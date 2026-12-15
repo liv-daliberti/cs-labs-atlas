@@ -1,0 +1,162 @@
+# Bryan Plummer
+
+156 source-linked bibliography records; 79 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Breaking the Assistant Mold: Modeling Behavioral Variation in LLM Based Procedural Character Generation.](https://arxiv.org/abs/2601.03396) — BU attributed
+- 2026: [Decompose, Mix, Adapt: A Unified Framework for Parameter-Efficient Neural Network Recombination and Compression.](https://openaccess.thecvf.com/content/CVPR2026/html/Tasnim_Decompose_Mix_Adapt_A_Unified_Framework_for_Parameter-Efficient_Neural_Network_CVPR_2026_paper.html) — BU attributed
+- 2026: [FuTCR: Future-Targeted Contrast and Repulsion for Continual Panoptic Segmentation.](https://arxiv.org/abs/2605.12451) — BU attributed
+- 2026: [Mull-Tokens: Modality-Agnostic Latent Thinking](https://doi.org/10.1109/cvprf71909.2026.00908) — BU attributed
+- 2026: [Multi-axis Analysis of Image Manipulation Localization.](https://openreview.net/forum?id=IYQSnqOkiH) — BU attributed
+- 2026: [PERSONAWEAVER: Controllable Diversity Beyond Conventional Archetypes in Procedural Character Generation](https://arxiv.org/abs/2609.26629) — BU attributed
+- 2026: [Seeing Isn't Orienting: A Cognitively Grounded Benchmark Reveals Systematic Orientation Failures in MLLMs Supplementary](http://arxiv.org/abs/2603.11410) — BU attributed
+- 2026: [Seeing Isn’t Orienting: A Cognitively Informed Hierarchical Benchmark for Object Orientation in MLLMs](https://doi.org/10.1007/978-3-032-37350-2_32) — BU attributed
+- 2026: [Vision-language framework for multi-sequence brain magnetic resonance imaging](https://doi.org/10.64898/2026.03.30.26349106) — BU attributed
+- 2025: [Anatomy‐Guided, Modality‐Agnostic Segmentation of Neuroimaging Abnormalities](https://doi.org/10.1002/hbm.70329) — BU attributed
+- 2025: [BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models.](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_BabyVLM-V2_Toward_Developmentally_Grounded_Pretraining_and_Benchmarking_of_Vision_Foundation_CVPR_2026_paper.html) — BU attributed
+- 2025: [Beyond Token Pruning: Operation Pruning in Vision-Language Models.](http://arxiv.org/abs/2507.02909) — BU attributed
+- 2025: [CHAMMI-75: pre-training multi-channel models with heterogeneous microscopy images.](http://arxiv.org/abs/2512.20833) — BU attributed
+- 2025: [ChA-MAEViT: Unifying Channel-Aware Masked Autoencoders and Multi-Channel Vision Transformers for Improved Cross-Channel Learning](https://doi.org/10.52202/085713-0401) — BU attributed
+- 2025: [ChA-MAEViT: Unifying Channel-Aware Masked Autoencoders and Multi-Channel Vision Transformers for Improved Cross-Channel Learning.](https://dblp.org/rec/conf/nips/PhamCP25) — broader bibliography
+- 2025: [ChA-MAEViT: Unifying Channel-Aware Masked Autoencoders and Multi-Channel Vision Transformers for Improved Cross-Channel Learning.](https://dblp.org/rec/journals/corr/abs-2503-19331) — broader bibliography
+- 2025: [ERM++: An Improved Baseline for Domain Generalization.](https://doi.org/10.1109/wacv61041.2025.00826) — BU attributed
+- 2025: [Enhancing Virtual Try-On with Synthetic Pairs and Error-Aware Noise Scheduling.](https://doi.org/10.1109/cvpr52734.2025.01978) — BU attributed
+- 2025: [Enhancing Virtual Try-On with Synthetic Pairs and Error-Aware Noise Scheduling.](https://dblp.org/rec/journals/corr/abs-2501-04666) — broader bibliography
+- 2025: [Is Large-scale Pretraining the Secret to Good Domain Generalization?](https://dblp.org/rec/conf/iclr/TeterwakSTPS25) — broader bibliography
+- 2025: [Mull-Tokens: Modality-Agnostic Latent Thinking.](https://dblp.org/rec/journals/corr/abs-2512-10941) — broader bibliography
+- 2025: [Noise-Aware Generalization: Robustness to In-Domain Noise and Out-of-Domain Generalization.](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6b90ec5be9adbaf8d6316da2211f745d-Abstract-Conference.html) — BU attributed
+- 2025: [RECAST: Reparameterized, Compact weight Adaptation for Sequential Tasks.](https://dblp.org/rec/conf/iclr/TasnimP25) — broader bibliography
+- 2025: [Real, Fake, or Manipulated? Detecting Machine-Influenced Text.](https://doi.org/10.18653/v1/2025.findings-emnlp.812) — BU attributed
+- 2025: [Real, Fake, or Manipulated? Detecting Machine-Influenced Text.](https://dblp.org/rec/journals/corr/abs-2509-15350) — broader bibliography
+- 2025: [Right Side Up? Disentangling Orientation Understanding in MLLMs with Fine-grained Multi-axis Perception Tasks.](https://dblp.org/rec/journals/corr/abs-2505-21649) — broader bibliography
+- 2025: [Scaling Up Temporal Domain Generalization via Temporal Experts Averaging.](https://doi.org/10.18653/v1/2025.emnlp-main.1432) — BU attributed
+- 2025: [Scaling Up Temporal Domain Generalization via Temporal Experts Averaging.](https://dblp.org/rec/journals/corr/abs-2509-26045) — broader bibliography
+- 2025: [Walk and Read Less: Improving the Efficiency of Vision-and-Language Navigation via Tuning-Free Multimodal Token Pruning.](https://doi.org/10.18653/v1/2025.emnlp-main.1202) — BU attributed
+- 2025: [Walk and Read Less: Improving the Efficiency of Vision-and-Language Navigation via Tuning-Free Multimodal Token Pruning.](https://dblp.org/rec/journals/corr/abs-2509-15250) — broader bibliography
+- 2025: [Web Artifact Attacks Disrupt Vision Language Models.](https://doi.org/10.1109/iccv51701.2025.00105) — BU attributed
+- 2025: [Web Artifact Attacks Disrupt Vision Language Models.](https://dblp.org/rec/journals/corr/abs-2503-13652) — broader bibliography
+- 2024: [AI-based differential diagnosis of dementia etiologies on multimodal data](https://doi.org/10.1038/s41591-024-03118-z) — BU attributed
+- 2024: [Disease‐driven domain generalization for neuroimaging‐based assessment of Alzheimer's disease](https://doi.org/10.1002/hbm.26707) — BU attributed
+- 2024: [Enhancing Feature Diversity Boosts Channel-Adaptive Vision Transformers](https://doi.org/10.52202/079017-2851) — BU attributed
+- 2024: [Enhancing Feature Diversity Boosts Channel-Adaptive Vision Transformers.](https://dblp.org/rec/conf/nips/PhamP24) — broader bibliography
+- 2024: [Enhancing Feature Diversity Boosts Channel-Adaptive Vision Transformers.](https://dblp.org/rec/journals/corr/abs-2405-16419) — broader bibliography
+- 2024: [From Fake to Real: Pretraining on Balanced Synthetic Images to Prevent Spurious Correlations in Image Recognition.](https://doi.org/10.1007/978-3-031-73636-0_14) — BU attributed
+- 2024: [Health Warnings on Instagram Advertisements for Synthetic Nicotine E-Cigarettes and Engagement](https://doi.org/10.1001/jamanetworkopen.2024.34434) — BU attributed
+- 2024: [Is Large-Scale Pretraining the Secret to Good Domain Generalization?](https://proceedings.iclr.cc/paper_files/paper/2025/hash/10fc83943b4540a9524af6fc67a23fef-Abstract-Conference.html) — BU attributed
+- 2024: [Koala: Key Frame-Conditioned Long Video-LLM.](https://doi.org/10.1109/cvpr52733.2024.01289) — BU attributed
+- 2024: [Koala: Key frame-conditioned long video-LLM.](https://dblp.org/rec/journals/corr/abs-2404-04346) — broader bibliography
+- 2024: [LNL+K: Enhancing Learning with Noisy Labels Through Noise Source Knowledge Integration.](https://doi.org/10.1007/978-3-031-73030-6_21) — BU attributed
+- 2024: [Learning to Compose SuperWeights for Neural Parameter Allocation Search.](https://doi.org/10.1109/wacv57701.2024.00273) — BU attributed
+- 2024: [Let Models Speak Ciphers: Multiagent Debate through Embeddings.](https://dblp.org/rec/conf/iclr/0001LY0LYP0Y24) — broader bibliography
+- 2024: [Machine-Generated Text Localization.](https://doi.org/10.18653/v1/2024.findings-acl.495) — BU attributed
+- 2024: [Machine-generated Text Localization.](https://dblp.org/rec/journals/corr/abs-2402-11744) — broader bibliography
+- 2024: [MixtureGrowth: Growing Neural Networks by Recombining Learned Parameters.](http://dx.doi.org/10.1109/wacv57701.2024.00278) — BU attributed
+- 2024: [Movie Genre Classification by Language Augmentation and Shot Sampling.](https://doi.org/10.1109/wacv57701.2024.00711) — BU attributed
+- 2024: [Multimodal Representation and Retrieval \[MRR 2024\].](https://doi.org/10.1145/3626772.3657987) — BU attributed
+- 2024: [OP-LoRA: The Blessing of Dimensionality.](https://arxiv.org/abs/2412.10362) — BU attributed
+- 2024: [PanoFree: Tuning-Free Holistic Multi-view Image Generation with Cross-View Self-guidance.](https://doi.org/10.1007/978-3-031-73383-3_9) — BU attributed
+- 2024: [PanoFree: Tuning-Free Holistic Multi-view Image Generation with Cross-view Self-Guidance.](https://dblp.org/rec/journals/corr/abs-2408-02157) — broader bibliography
+- 2024: [RECAST: Reparameterized, Compact weight Adaptation for Sequential Tasks.](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e0e571d8f63f1959d7db69db8abe4e8b-Abstract-Conference.html) — BU attributed
+- 2024: [SAT: Spatial Aptitude Training for Multimodal Language Models.](https://dblp.org/rec/journals/corr/abs-2412-07755) — broader bibliography
+- 2024: [SLANT: Spurious Logo ANalysis Toolkit.](http://arxiv.org/abs/2406.01449) — BU attributed
+- 2024: [Tell Me What's Next: Textual Foresight for Generic UI Representations.](https://dblp.org/rec/conf/acl/BurnsSP24) — broader bibliography
+- 2024: [Tell Me What's Next: Textual Foresight for Generic UI Representations.](https://dblp.org/rec/journals/corr/abs-2406-07822) — broader bibliography
+- 2024: [Text-to-image Editing by Image Information Removal.](https://doi.org/10.1109/wacv57701.2024.00515) — BU attributed
+- 2024: [UniHuman: A Unified Model For Editing Human Images in the Wild.](https://doi.org/10.1109/cvpr52733.2024.00199) — BU attributed
+- 2024: [Vision-LLMs Can Fool Themselves with Self-Generated Typographic Attacks.](http://arxiv.org/abs/2402.00626) — BU attributed
+- 2023: [A Suite of Generative Tasks for Multi-Level Multimodal Webpage Understanding.](http://dx.doi.org/10.18653/v1/2023.emnlp-main.119) — BU attributed
+- 2023: [A Suite of Generative Tasks for Multi-Level Multimodal Webpage Understanding.](https://dblp.org/rec/journals/corr/abs-2305-03668) — broader bibliography
+- 2023: [A Unified Framework for Connecting Noise Modeling to Boost Noise Detection.](http://arxiv.org/abs/2312.00827) — BU attributed
+- 2023: [Bias Mimicking: A Simple Sampling Approach for Bias Mitigation.](https://doi.org/10.1109/cvpr52729.2023.01945) — BU attributed
+- 2023: [CHAMMI: A benchmark for channel-adaptive models in microscopy imaging](https://doi.org/10.52202/075280-0865) — BU attributed
+- 2023: [CHAMMI: A benchmark for channel-adaptive models in microscopy imaging.](https://dblp.org/rec/conf/nips/ChenPWDMPC23) — broader bibliography
+- 2023: [CHAMMI: A benchmark for channel-adaptive models in microscopy imaging.](https://dblp.org/rec/journals/corr/abs-2310-19224) — broader bibliography
+- 2023: [CLAMP: Contrastive LAnguage Model Prompt-tuning.](http://arxiv.org/abs/2312.01629) — BU attributed
+- 2023: [COLA: How to adapt vision-language models to Compose Objects Localized with Attributes?](https://dblp.org/rec/journals/corr/abs-2305-03689) — broader bibliography
+- 2023: [Cola: A Benchmark for Compositional Text-to-image Retrieval](https://doi.org/10.52202/075280-2014) — BU attributed
+- 2023: [Cola: A Benchmark for Compositional Text-to-image Retrieval.](https://dblp.org/rec/conf/nips/RayRDPKS23) — broader bibliography
+- 2023: [Collecting The Puzzle Pieces: Disentangled Self-Driven Human Pose Transfer by Permuting Textures.](https://doi.org/10.1109/iccv51070.2023.00655) — BU attributed
+- 2023: [Complex Scene Image Editing by Scene Graph Comprehension.](https://dblp.org/rec/conf/bmvc/ZhangHPLW23) — broader bibliography
+- 2023: [ERM++: An Improved Baseline for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2304-01973) — broader bibliography
+- 2023: [From Fake to Real (FFR): A two-stage training pipeline for mitigating spurious correlations with synthetic data.](https://dblp.org/rec/journals/corr/abs-2308-04553) — broader bibliography
+- 2023: [LNL+K: Learning with Noisy Labels and Noise Source Distribution Knowledge.](https://dblp.org/rec/journals/corr/abs-2306-11911) — broader bibliography
+- 2023: [Language-Guided Audio-Visual Source Separation via Trimodal Consistency.](https://doi.org/10.1109/cvpr52729.2023.01019) — BU attributed
+- 2023: [Language-Guided Audio-Visual Source Separation via Trimodal Consistency.](https://dblp.org/rec/journals/corr/abs-2303-16342) — broader bibliography
+- 2023: [Learning to Compose SuperWeights for Neural Parameter Allocation Search.](https://dblp.org/rec/journals/corr/abs-2312-01274) — broader bibliography
+- 2023: [Let Models Speak Ciphers: Multiagent Debate through Embeddings.](http://arxiv.org/abs/2310.06272) — BU attributed
+- 2023: [MixtureGrowth: Growing Neural Networks by Recombining Learned Parameters.](https://dblp.org/rec/journals/corr/abs-2311-04251) — broader bibliography
+- 2023: [Multiscale Video Pretraining for Long-Term Activity Forecasting.](http://arxiv.org/abs/2307.12854) — BU attributed
+- 2023: [Show, Write, and Retrieve: Entity-aware Article Generation and Retrieval.](http://dx.doi.org/10.18653/v1/2023.findings-emnlp.581) — BU attributed
+- 2023: [Socratis: Are large multimodal models emotionally aware?](http://arxiv.org/abs/2308.16741) — BU attributed
+- 2023: [Text-to-image Editing by Image Information Removal.](https://dblp.org/rec/journals/corr/abs-2305-17489) — broader bibliography
+- 2023: [UniHuman: A Unified Model for Editing Human Images in the Wild.](https://dblp.org/rec/journals/corr/abs-2312-14985) — broader bibliography
+- 2023: [WikiWeb2M: A Page-Level Multimodal Wikipedia Dataset.](http://arxiv.org/abs/2305.05432) — BU attributed
+- 2022: [A Dataset for Interactive Vision-Language Navigation with Unknown Command Feasibility.](https://doi.org/10.1007/978-3-031-20074-8_18) — BU attributed
+- 2022: [Bias Mimicking: A Simple Sampling Approach for Bias Mitigation.](https://dblp.org/rec/journals/corr/abs-2209-15605) — broader bibliography
+- 2022: [Collecting The Puzzle Pieces: Disentangled Self-Driven Human Pose Transfer by Permuting Textures.](https://dblp.org/rec/journals/corr/abs-2210-01887) — broader bibliography
+- 2022: [Effectively leveraging Multi-modal Features for Movie Genre Classification.](https://dblp.org/rec/journals/corr/abs-2203-13281) — broader bibliography
+- 2022: [Explaining Reinforcement Learning Policies through Counterfactual Trajectories](https://openalex.org/W4225674220) — broader bibliography
+- 2022: [Explaining Reinforcement Learning Policies through Counterfactual Trajectories.](https://dblp.org/rec/journals/corr/abs-2201-12462) — broader bibliography
+- 2022: [Human Evaluation of Text-to-Image Models on a Multi-Task Benchmark.](http://arxiv.org/abs/2211.12112) — BU attributed
+- 2022: [Interactive Mobile App Navigation with Uncertain or Under-specified Natural Language Commands.](https://dblp.org/rec/journals/corr/abs-2202-02312) — broader bibliography
+- 2022: [Neural Parameter Allocation Search.](https://dblp.org/rec/conf/iclr/PlummerDFHS22) — broader bibliography
+- 2022: [NewsStories: Illustrating Articles with Visual Summaries.](https://doi.org/10.1007/978-3-031-20059-5_37) — BU attributed
+- 2022: [NewsStories: Illustrating articles with visual summaries.](https://dblp.org/rec/journals/corr/abs-2207-13061) — broader bibliography
+- 2022: [Revisiting Image-Language Networks for Open-Ended Phrase Detection.](https://doi.org/10.1109/tpami.2020.3029008) — BU attributed
+- 2022: [Semantic Image Manipulation with Background-guided Internal Learning.](http://arxiv.org/abs/2203.12849) — BU attributed
+- 2022: [Supervised Attribute Information Removal and Reconstruction for Image Manipulation.](https://doi.org/10.1007/978-3-031-19790-1_28) — BU attributed
+- 2022: [Supervised Attribute Information Removal and Reconstruction for Image Manipulation.](https://dblp.org/rec/journals/corr/abs-2207-06555) — broader bibliography
+- 2021: [Anchoring to Exemplars for Training Mixture-of-Expert Cell Embeddings](http://arxiv.org/abs/2112.03208) — BU attributed
+- 2021: [Anchoring to Exemplars for Training Mixture-of-Expert Cell Embeddings.](https://dblp.org/rec/journals/corr/abs-2112-03208) — broader bibliography
+- 2021: [CDS: Cross-Domain Self-supervised Pre-training.](https://doi.org/10.1109/iccv48922.2021.00899) — BU attributed
+- 2021: [Effectively Leveraging Attributes for Visual Similarity.](https://doi.org/10.1109/cvprw53098.2021.00434) — BU attributed
+- 2021: [Effectively Leveraging Attributes for Visual Similarity.](https://dblp.org/rec/conf/iccv/MishraZSKSP21) — broader bibliography
+- 2021: [Effectively Leveraging Attributes for Visual Similarity.](https://dblp.org/rec/journals/corr/abs-2105-01695) — broader bibliography
+- 2021: [Explaining robot policies](https://doi.org/10.1002/ail2.52) — BU attributed
+- 2021: [From Coarse to Fine-grained Concept based Discrimination for Phrase Detection](http://arxiv.org/abs/2112.03237) — BU attributed
+- 2021: [Learning to Reason from General Concepts to Fine-grained Tokens for Discriminative Phrase Detection.](https://dblp.org/rec/journals/corr/abs-2112-03237) — broader bibliography
+- 2021: [LoGAN: Latent Graph Co-Attention Network for Weakly-Supervised Video Moment Retrieval.](https://doi.org/10.1109/wacv48630.2021.00213) — BU attributed
+- 2021: [Look at What I'm Doing: Self-Supervised Spatial Grounding of Narrations in Instructional Videos](http://arxiv.org/abs/2110.10596) — BU attributed
+- 2021: [Look at What I'm Doing: Self-Supervised Spatial Grounding of Narrations in Instructional Videos.](https://dblp.org/rec/conf/nips/TanPSJR21) — broader bibliography
+- 2021: [MILA: Multi-Task Learning from Videos via Efficient Inter-Frame Attention.](https://doi.org/10.1109/iccvw54120.2021.00251) — BU attributed
+- 2021: [MixtureEnsembles: Leveraging Parameter Sharing for Efficient Ensembles](https://openalex.org/W3214962996) — broader bibliography
+- 2021: [Mobile App Tasks with Iterative Feedback (MoTIF): Addressing Task Feasibility in Interactive Visual Environments](http://arxiv.org/abs/2104.08560) — BU attributed
+- 2021: [Mobile App Tasks with Iterative Feedback (MoTIF): Addressing Task Feasibility in Interactive Visual Environments.](https://dblp.org/rec/journals/corr/abs-2104-08560) — broader bibliography
+- 2021: [Self-supervised Visual Attribute Learning for Fashion Compatibility.](https://doi.org/10.1109/iccvw54120.2021.00123) — BU attributed
+- 2021: [Show and Write: Entity-aware News Generation with Image Information.](https://dblp.org/rec/journals/corr/abs-2112-05917) — broader bibliography
+- 2020: [Cross-domain Self-supervised Learning for Domain Adaptation with Few Source Labels](http://arxiv.org/abs/2003.08264) — BU attributed
+- 2020: [Cross-domain Self-supervised Learning for Domain Adaptation with Few Source Labels.](https://dblp.org/rec/journals/corr/abs-2003-08264) — broader bibliography
+- 2020: [Detecting Cross-Modal Inconsistency to Defend Against Neural Fake News.](https://doi.org/10.18653/v1/2020.emnlp-main.163) — BU attributed
+- 2020: [Detecting Cross-Modal Inconsistency to Defend Against Neural Fake News.](https://dblp.org/rec/journals/corr/abs-2009-07698) — broader bibliography
+- 2020: [Learning to Scale Multilingual Representations for Vision-Language Tasks.](https://doi.org/10.1007/978-3-030-58548-8_12) — BU attributed
+- 2020: [Learning to Scale Multilingual Representations for Vision-Language Tasks.](https://dblp.org/rec/journals/corr/abs-2004-04312) — broader bibliography
+- 2020: [MULE: Multimodal Universal Language Embedding.](https://doi.org/10.1609/aaai.v34i07.6785) — BU attributed
+- 2020: [Multi-Task Learning from Videos via Efficient Inter-Frame Attention.](https://dblp.org/rec/journals/corr/abs-2002-07362) — broader bibliography
+- 2020: [Self-supervised Visual Attribute Learning for Fashion Compatibility.](https://dblp.org/rec/journals/corr/abs-2008-00348) — broader bibliography
+- 2020: [Shapeshifter Networks: Cross-layer Parameter Sharing for Scalable and Effective Deep Learning.](https://dblp.org/rec/journals/corr/abs-2006-10598) — broader bibliography
+- 2020: [Why Do These Match? Explaining the Behavior of Image Similarity Models.](https://doi.org/10.1007/978-3-030-58621-8_38) — BU attributed
+- 2019: [Combining Multiple Cues for Visual Madlibs Question Answering.](https://dblp.org/rec/journals/ijcv/TommasiMPLBB19) — broader bibliography
+- 2019: [Give Me a Hint! Navigating Image Databases Using Human-in-the-Loop Feedback.](https://doi.org/10.1109/wacv.2019.00222) — BU attributed
+- 2019: [Language Features Matter: Effective Language Representations for Vision-Language Tasks.](https://doi.org/10.1109/iccv.2019.00757) — BU attributed
+- 2019: [Language Features Matter: Effective Language Representations for Vision-Language Tasks.](https://dblp.org/rec/journals/corr/abs-1908-06327) — broader bibliography
+- 2019: [Learning Similarity Conditions Without Explicit Supervision.](https://doi.org/10.1109/iccv.2019.01047) — BU attributed
+- 2019: [Learning Similarity Conditions Without Explicit Supervision.](https://dblp.org/rec/journals/corr/abs-1908-08589) — broader bibliography
+- 2019: [MULE: Multimodal Universal Language Embedding.](https://dblp.org/rec/journals/corr/abs-1909-03493) — broader bibliography
+- 2019: [Multilevel Language and Vision Integration for Text-to-Clip Retrieval.](https://doi.org/10.1609/aaai.v33i01.33019062) — BU attributed
+- 2019: [Why do These Match? Explaining the Behavior of Image Similarity Models](https://openalex.org/W3108459690) — broader bibliography
+- 2019: [Why do These Match? Explaining the Behavior of Image Similarity Models.](https://dblp.org/rec/journals/corr/abs-1905-10797) — broader bibliography
+- 2019: [wMAN: Weakly-supervised Moment Alignment Network for Text-based Video Segment Retrieval.](https://dblp.org/rec/journals/corr/abs-1909-13784) — broader bibliography
+- 2018: [Conditional Image-Text Embedding Networks.](https://dblp.org/rec/conf/eccv/PlummerKKZPL18) — broader bibliography
+- 2018: [Give me a hint! Navigating Image Databases using Human-in-the-loop Feedback.](https://dblp.org/rec/journals/corr/abs-1809-08714) — broader bibliography
+- 2018: [Learning Type-Aware Embeddings for Fashion Compatibility](https://openalex.org/W2951555918) — broader bibliography
+- 2018: [Learning Type-Aware Embeddings for Fashion Compatibility.](https://dblp.org/rec/conf/eccv/VasilevaPDRKF18) — broader bibliography
+- 2018: [Learning Type-Aware Embeddings for Fashion Compatibility.](https://dblp.org/rec/journals/corr/abs-1803-09196) — broader bibliography
+- 2018: [Open-vocabulary Phrase Detection.](https://dblp.org/rec/journals/corr/abs-1811-07212) — broader bibliography
+- 2017: [Conditional Image-Text Embedding Networks.](https://dblp.org/rec/journals/corr/abs-1711-08389) — broader bibliography
+- 2017: [Enhancing Video Summarization via Vision-Language Embedding.](https://dblp.org/rec/conf/cvpr/PlummerBL17) — broader bibliography
+- 2017: [Flickr30k Entities: Collecting Region-to-Phrase Correspondences for Richer Image-to-Sentence Models.](https://dblp.org/rec/journals/ijcv/PlummerWCCHL17) — broader bibliography
+- 2017: [Phrase Localization and Visual Relationship Detection with Comprehensive Image-Language Cues.](https://dblp.org/rec/conf/iccv/PlummerMCHL17) — broader bibliography
+- 2016: [Phrase Localization and Visual Relationship Detection with Comprehensive Linguistic Cues.](https://dblp.org/rec/journals/corr/PlummerMCHL16) — broader bibliography
+- 2016: [Solving VIsual Madlibs with Multiple Cues.](https://dblp.org/rec/conf/bmvc/TommasiMPLBB16) — broader bibliography
+- 2016: [Visual Analogies: A Framework for Defining Aspect Categorization.](https://dblp.org/rec/conf/eccv/TsatsoulisPF16) — broader bibliography

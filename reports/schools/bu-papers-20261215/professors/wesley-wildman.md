@@ -1,0 +1,104 @@
+# Wesley Wildman
+
+98 source-linked bibliography records; 46 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Do People Think Abstractly Inside Cathedrals? The Role of Place Size and Religiosity on Construal Level](https://doi.org/10.1080/10508619.2026.2675179) — BU attributed
+- 2026: [Making sense of the cognitive and evolutionary science of religion as an intensively multidisciplinary field](https://doi.org/10.1080/2153599x.2026.2700680) — BU attributed
+- 2026: [Simulation Sleuthing: Using Model Calibration to Forensically Analyze Pandemic Management Strategies](https://doi.org/10.1007/978-3-032-31712-4_46) — BU attributed
+- 2026: [Uncoordinated, contradictory, yet cumulatively effective: how four critiques of the humanities study of religion inflict collateral damage on the scientific study of religion](https://doi.org/10.1080/2153599x.2026.2630498) — BU attributed
+- 2026: [Woke/anti-woke dynamics in Norway, 2014–2023](https://doi.org/10.1177/00016993261432785) — BU attributed
+- 2025: [A Systems Approach to Religion in the Mind-Culture Nexus](https://openalex.org/W4407791191) — broader bibliography
+- 2025: [Dream content influences daily spirituality](https://doi.org/10.3389/fpsyg.2025.1575174) — BU attributed
+- 2025: [Religion’s Hilbert problems, ten years later: progress, pitfalls, and new horizons](https://doi.org/10.1080/2153599x.2025.2464354) — BU attributed
+- 2025: [Simulation of a ‘suicidal mind’: Using the Integrated Motivational Volitional model of suicide to demonstrate dynamic suicidal states](https://doi.org/10.21203/rs.3.rs-6605926/v1) — BU attributed
+- 2025: [Spirituality is older than religion: Supporting the phylogenetic primacy of intensity over religiosity using the PCI-RSE](https://doi.org/10.1177/00846724251334672) — BU attributed
+- 2024: [Dataset of Integrated Measures of Religion (DIM-R). Harmonization of religiosity data from selected international multiwave surveys](https://doi.org/10.1080/2153599x.2024.2305447) — BU attributed
+- 2024: [Do people think abstractly inside cathedrals?](https://openalex.org/W7111770139) — broader bibliography
+- 2024: [Four Majestic Philosophical Thoroughbreds and a Deranged Donkey](http://dx.doi.org/10.5406/21564795.45.1.06) — BU attributed
+- 2024: [Nightmares in the elderly: Associations with self-reported executive functions](https://doi.org/10.1016/j.sleep.2024.10.001) — BU attributed
+- 2024: [Religion, Brain & Behavior adopts stricter transparency standards](https://doi.org/10.1080/2153599x.2024.2424031) — BU attributed
+- 2024: [Simulating Religion](https://openalex.org/W4405483613) — broader bibliography
+- 2024: [The Role of Values in Pandemic Management: An Agent-Based Model](https://doi.org/10.18564/jasss.5350) — BU attributed
+- 2023: [Approaching the Minds of the Gods through AI](https://openalex.org/W4317040894) — broader bibliography
+- 2023: [Assessing the Cost of Population Dynamics Design Options in a Microsimulation](https://doi.org/10.1007/978-3-031-34920-1_46) — BU attributed
+- 2023: [Computational Decision Support for Socio-Technical Awareness of Land-Use Planning under Complexity—A Dam Resilience Planning Case Study](https://doi.org/10.3390/land12050952) — BU attributed
+- 2023: [Cosmopolitan Nomads and Intensive Farmers: The Sense of Home in Transreligious and Comparative Theology](https://doi.org/10.3138/tjt-2023-0012) — BU attributed
+- 2023: [Introducing our new editors](https://openalex.org/W4323903871) — broader bibliography
+- 2023: [Methodological Naturalism and Methodological Secularism Scale: Shedding New Light on Scholarship in Religion](https://doi.org/10.1558/bsor.23700) — BU attributed
+- 2023: [Michael Tomasello's Vision of Human Uniqueness and the Place of Human Religion](https://openalex.org/W4319079022) — broader bibliography
+- 2023: [Prospects for a Naturalist, Critically Humanist, and Mystical Transreligious Understanding of Ultimate Reality](https://openalex.org/W4389079687) — broader bibliography
+- 2023: [Some Surprising Long‐Term Effects of Religious Moralizing of Alcohol: A Possibly Slightly Intoxicated Commentary on Edward Slingerland's Drunk](https://doi.org/10.1111/rsr.16363) — BU attributed
+- 2023: [Stay on Target: Population Projections and Microsimulation Design](http://dx.doi.org/10.34196/ijm.00289) — BU attributed
+- 2023: [The Dimensions of Spirituality Inventory](https://doi.org/10.1177/00846724231185180) — BU attributed
+- 2022: [Adapting Cohort-Component Methods to a Microsimulation: A case study](https://doi.org/10.1177/08944393221082685) — BU attributed
+- 2022: [Interpreting the rapidly changing landscape of spirit tech](https://doi.org/10.1080/2153599x.2022.2091010) — BU attributed
+- 2022: [It’s WEIRD how much Joseph Henrich needs computational simulation](https://doi.org/10.1080/2153599x.2021.1991456) — BU attributed
+- 2022: [Modeling Fuzzy Fidelity: Using Microsimulation to Explore Age, Period, and Cohort Effects in Secularization](https://doi.org/10.1163/2589742x-bja10012) — BU attributed
+- 2022: [Out with the Old, In with the New? From Conceptual Reconstruction in Philosophical Anthropology to a Realistic Theory of Change](https://doi.org/10.1007/978-3-030-84690-9_11) — BU attributed
+- 2022: [Paying the Piper: History, Humanities, and the Scientific Study of Religion](https://doi.org/10.1163/15700682-bja10081) — BU attributed
+- 2022: [Response to Religion in Multidisciplinary Perspective](https://openalex.org/W4392803137) — broader bibliography
+- 2022: [Scholarly Values, Methods, and Evidence in the Academic Study of Religion](https://doi.org/10.1163/15700682-bja10073) — BU attributed
+- 2022: [Synthesis and Explanatory Pluralism](https://openalex.org/W4297491120) — broader bibliography
+- 2022: [The Academic Study of Religion in Bibliometric Perspective](https://doi.org/10.1558/bsor.21127) — BU attributed
+- 2021: [A neurocomputational theory of nightmares: the role of formal properties of nightmare images](https://doi.org/10.1093/sleepadvances/zpab009) — BU attributed
+- 2021: [Advanced Computational Methods](https://openalex.org/W3211379995) — broader bibliography
+- 2021: [Artificial Societies in the Anthropocene: Challenges and Opportunities for Modeling Climate, Conflict, and Cooperation](https://doi.org/10.1109/wsc52266.2021.9715391) — BU attributed
+- 2021: [Computational Demography of Religion: A Proposal](https://doi.org/10.1007/978-3-030-61503-1_16) — BU attributed
+- 2021: [Computational Simulation Is a Vital Resource for Navigating the COVID-19 Pandemic](https://openalex.org/W3149894103) — broader bibliography
+- 2021: [Panel on Ethical Constraints on Validation, Verification, and Application of Simulation](https://doi.org/10.1109/wsc52266.2021.9715431) — BU attributed
+- 2021: [Religious Exiting and Social Networks: Computer Simulations of Religious/Secular Pluralism](https://doi.org/10.5334/snr.129) — BU attributed
+- 2021: [The Multidimensional Religious Ideology scale](https://doi.org/10.1177/00846724211027953) — BU attributed
+- 2020: [Artificial Social Ethics: Simulating Culture, Conflict, and Cooperation](https://doi.org/10.22360/springsim.2020.hsaa.003) — BU attributed
+- 2020: [Axiological Landscape Theory: Uniting Aesthetics, Ethics, and Inquiry](https://openalex.org/W4396538952) — broader bibliography
+- 2020: [Biological Symbiosis and Mutualism: Notable Advances, and More to Come](https://openalex.org/W3032576295) — broader bibliography
+- 2020: [Farewell, old syllabus!](https://doi.org/10.1080/2153599x.2020.1698771) — BU attributed
+- 2020: [Human Simulation and Sustainability: Ontological, Epistemological, and Ethical Reflections](https://doi.org/10.3390/su122310039) — BU attributed
+- 2020: [Minding morality: ethical artificial societies for public policy modeling](https://doi.org/10.1007/s00146-020-01028-5) — BU attributed
+- 2020: [Post-Supernatural Cultures: There and Back Again](https://doi.org/10.5334/snr.121) — BU attributed
+- 2020: [Reading Tea Leaves, Drinking Tea: Four Transformations in Philosophy of Religion](https://doi.org/10.1007/978-3-030-44606-2_2) — BU attributed
+- 2020: [Religion and the COVID-19 pandemic](https://doi.org/10.1080/2153599x.2020.1749339) — BU attributed
+- 2020: [The Artificial Society Analytics Platform](https://doi.org/10.1007/978-3-030-34127-5_42) — BU attributed
+- 2020: [The Artificial University: Decision Support for Universities in the COVID-19 Era](https://doi.org/10.1155/2020/5910209) — BU attributed
+- 2020: [What Do Religion Scholars Really Want? Scholarly Values in the Scientific Study of Religion](https://doi.org/10.1111/jssr.12643) — BU attributed
+- 2020: [Women-Centered Rituals and Levels of Domestic Violence: A Cross-Cultural Examination of Ritual as a Signaling and Solidarity-Building Strategy](https://doi.org/10.1558/jsrnc.38921) — BU attributed
+- 2019: [Analyzing the Effectiveness of Anti-Child-Sex-Trafficking Policies Targeting Demand versus Supply Using Agent-Based Modeling](https://openalex.org/W3044394681) — broader bibliography
+- 2019: [Daunting choices in transreligious theology](https://openalex.org/W2979588231) — broader bibliography
+- 2019: [Engaging Iain McGilchrist: Ascetical practice, brain lateralization, and philosophy of mind](https://openalex.org/W2956152953) — broader bibliography
+- 2019: [Ethics, Computer Simulation, and the Future of Humanity](https://openalex.org/W2964485535) — broader bibliography
+- 2019: [Human Simulation: A Transdisciplinary Approach to Studying Societal Problems](https://openalex.org/W2966532965) — broader bibliography
+- 2019: [Love and desire, human and divine](https://openalex.org/W2980239631) — broader bibliography
+- 2019: [Minority Integration in a Western City: An Agent-Based Modelling Approach](https://openalex.org/W2965709195) — broader bibliography
+- 2018: [1 Simulating Religious Entanglement and Social Investment in the Neolithic](https://openalex.org/W3150467209) — broader bibliography
+- 2018: [A Generative Model of the Mutual Escalation of Anxiety Between Religious Groups](https://openalex.org/W2898679635) — broader bibliography
+- 2018: [A potential explanation for self-radicalisation](https://openalex.org/W2912341444) — broader bibliography
+- 2018: [Affect as a foundational psychological process for spirituality and empathy](https://openalex.org/W2888614748) — broader bibliography
+- 2018: [Balancing](https://openalex.org/W4392802664) — broader bibliography
+- 2018: [Bliss](https://openalex.org/W4392802852) — broader bibliography
+- 2018: [Creating](https://openalex.org/W4392802832) — broader bibliography
+- 2018: [Dreaming](https://openalex.org/W4392802784) — broader bibliography
+- 2018: [EMERGENCE: WHAT DOES IT MEAN AND HOW IS IT RELEVANT TO COMPUTER ENGINEERING?](https://openalex.org/W2799437523) — broader bibliography
+- 2018: [Eclipsing](https://openalex.org/W4392803047) — broader bibliography
+- 2018: [Forecasting Changes in Religiosity and Existential Security with an Agent-Based Model](https://openalex.org/W2786879528) — broader bibliography
+- 2018: [Human Simulation as the Lingua Franca for Computational Social Sciences and Humanities: Potential and Pitfalls](https://openalex.org/W2981982310) — broader bibliography
+- 2018: [Intensity](https://openalex.org/W4392803080) — broader bibliography
+- 2018: [Loneliness](https://openalex.org/W4392802833) — broader bibliography
+- 2018: [Multiple Axialities: A Computational Model of the Axial Age](https://openalex.org/W2943012926) — broader bibliography
+- 2018: [Reforming Philosophy of Religion for the Modern Academy](https://openalex.org/W4395025670) — broader bibliography
+- 2018: [Slipping](https://openalex.org/W4392802810) — broader bibliography
+- 2018: [Suffering](https://openalex.org/W4392802940) — broader bibliography
+- 2018: [The Treachery of Words](https://openalex.org/W4392802728) — broader bibliography
+- 2018: [Virtual reality-enabled treatment of nightmares.](https://openalex.org/W2891552356) — broader bibliography
+- 2018: [Why do the godless prosper? Modeling the cognitive and coalitional mechanisms that promote atheism.](https://openalex.org/W2886308366) — broader bibliography
+- 2017: [Modelling terror management theory: computer simulations of the impact of mortality salience on religiosity](https://openalex.org/W2595908857) — broader bibliography
+- 2017: [Really Ultimate Reality](https://openalex.org/W2706477783) — broader bibliography
+- 2016: [Atoms May Be Small, But They’re Everywhere: Robert Russell’s Theological Engagement with the Quantum Revolution Kirk Wegter-McNelly](https://openalex.org/W4233215315) — broader bibliography
+- 2016: [Brains](https://openalex.org/W4236520789) — broader bibliography
+- 2016: [Distributed Identity](https://openalex.org/W4249008396) — broader bibliography
+- 2016: [Groups](https://openalex.org/W4250095665) — broader bibliography
+- 2016: [Habitat](https://openalex.org/W4240740942) — broader bibliography
+- 2016: [Homo Religiosus](https://openalex.org/W4256088576) — broader bibliography
+- 2016: [Impacts of religious semantic priming on an intertemporal discounting task: Response time effects and neural correlates](https://openalex.org/W2503230516) — broader bibliography
+- 2016: [Sex](https://openalex.org/W4237187353) — broader bibliography
+- 2016: [Theology Without Walls: The Future of Transreligious Theology](https://openalex.org/W2342721692) — broader bibliography

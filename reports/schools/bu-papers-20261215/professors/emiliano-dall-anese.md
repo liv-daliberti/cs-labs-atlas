@@ -1,0 +1,96 @@
+# Emiliano Dall’Anese
+
+90 source-linked bibliography records; 19 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Control Barrier Function-based Safety Filters: Characterization of Undesired Equilibria, Unbounded Trajectories, and Limit Cycles](https://doi.org/10.1007/s00332-026-10255-x) — BU attributed
+- 2026: [Demand Response Under Stochastic, Price-Dependent User Behavior](https://doi.org/10.1109/lcsys.2026.3711602) — BU attributed
+- 2026: [Independence of closed-loop equilibria and stability from the choice of control barrier function for a given safe set](https://doi.org/10.1016/j.automatica.2026.113105) — BU attributed
+- 2026: [Integrated Real-time Economic Dispatch and Optimal Automatic Generation Control](https://doi.org/10.1109/pesgm58988.2026.11693582) — BU attributed
+- 2026: [Learning to Pursue AC Optimal Power Flow Solutions With Feasibility Guarantees](https://doi.org/10.1109/ojcsys.2026.3679925) — BU attributed
+- 2026: [Local Safety Filters for Networked Systems via Two-Time-Scale Design](https://doi.org/10.1109/lcsys.2026.3692061) — BU attributed
+- 2026: [Omega-limit sets and input-to-state stability in power grids with switching equilibria](https://doi.org/10.1016/j.nahs.2026.101733) — BU attributed
+- 2026: [Online Feedback Optimization and Singular Perturbation via Contraction Theory](https://doi.org/10.1137/24m1684736) — BU attributed
+- 2026: [Online Feedback Optimization for Constrained Stochastic Problems with Decision-Dependent Distributions](https://doi.org/10.1109/lcsys.2026.3712514) — BU attributed
+- 2026: [Online Feedback Optimization for Constrained Stochastic Problems with Decision-Dependent Distributions: Extended Version](https://arxiv.org/abs/2606.19284) — BU attributed
+- 2026: [Reachability Analysis for Power Systems with Heterogeneous Resources via Jordan Transformation](https://arxiv.org/abs/2607.05599) — BU attributed
+- 2026: [Safe Policy Optimization via Control Barrier Function-based Safety Filters](https://openalex.org/W7148976838) — broader bibliography
+- 2026: [Sampled-Data Systems: Stability, Contractivity, and Single-Iteration Suboptimal MPC](https://doi.org/10.1109/tac.2026.3707455) — BU attributed
+- 2025: [Advances in Contraction Theory for Robust Optimization, Control, and Neural Computation](https://doi.org/10.1109/cdc57313.2025.11312936) — BU attributed
+- 2025: [Feedback-based safe gradient flow for optimal regulation of virtual power plants](https://doi.org/10.1049/icp.2024.4628) — BU attributed
+- 2025: [Incremental Volt/Var Control for Distribution Networks via Chance-Constrained Optimization](https://doi.org/10.1109/tpwrs.2025.3569572) — BU attributed
+- 2025: [Neural Network-assisted Interval Reachability for Systems with Control Barrier Function-Based Safe Controllers](https://proceedings.mlr.press/v283/ajeyemi25a.html) — BU attributed
+- 2025: [Online Convex Optimization for Robust Control of Constrained Dynamical Systems](https://doi.org/10.1109/tac.2025.3641731) — BU attributed
+- 2025: [Online Learning with Probing for Sequential User-Centric Selection](https://doi.org/10.3233/faia251181) — BU attributed
+- 2025: [The role of network connectivity in distributed k-agreement protocols](https://doi.org/10.1016/j.automatica.2025.112753) — BU attributed
+- 2024: [$k$-Dimensional Agreement in Multiagent Systems](https://openalex.org/W4400810441) — broader bibliography
+- 2024: [A Stochastic Operator Framework for Optimization and Learning With Sub-Weibull Errors](https://openalex.org/W4400032749) — broader bibliography
+- 2024: [On the Stability of Power Transmission Systems Under Persistent Inverter Attacks: A Bi-Linear Matrix Approach](https://openalex.org/W4399526507) — broader bibliography
+- 2024: [Optimal Power Flow Pursuit via Feedback-Based Safe Gradient Flow](https://openalex.org/W4405022267) — broader bibliography
+- 2024: [Solving Decision-Dependent Games by Learning From Feedback](https://openalex.org/W4399801141) — broader bibliography
+- 2023: [A Distributed Optimization Framework to Regulate the Electricity Consumption of a Residential Neighborhood with Renewables](https://openalex.org/W4381383943) — broader bibliography
+- 2023: [Autonomous Energy Grids: Controlling the Future Grid With Large Amounts of Distributed Energy Resources](https://openalex.org/W4360993256) — broader bibliography
+- 2023: [Bounds for the Tracking Error and Dynamic Regret of Inexact Online Optimization Methods: A General Analysis via Sequential Semidefinite Programs](https://openalex.org/W4323066656) — broader bibliography
+- 2023: [Data-Driven Optimization Strategies for Tunable RF Systems](https://openalex.org/W4387250244) — broader bibliography
+- 2023: [Online Regulation of Dynamical Systems to Solutions of Constrained Optimization Problems](https://openalex.org/W4389459452) — broader bibliography
+- 2023: [Online Stochastic Optimization for Unknown Linear Systems: Data-Driven Controller Synthesis and Analysis](https://openalex.org/W4387546437) — broader bibliography
+- 2023: [Perception-Based Sampled-Data Optimization of Dynamical Systems](https://openalex.org/W4388918774) — broader bibliography
+- 2023: [Renewable-based charging in green ride-sharing](https://openalex.org/W4386833261) — broader bibliography
+- 2023: [Stochastic Saddle Point Problems with Decision-Dependent Distributions](https://openalex.org/W4385548079) — broader bibliography
+- 2022: [Feedback-Based Optimization With Sub-Weibull Gradient Errors and Intermittent Updates](https://openalex.org/W4226503540) — broader bibliography
+- 2022: [Learning-based demand response in grid-interactive buildings via Gaussian Processes](https://openalex.org/W4285081895) — broader bibliography
+- 2022: [Novel use of online optimization in a mathematical model of COVID-19 to guide the relaxation of pandemic mitigation measures](https://openalex.org/W4220682941) — broader bibliography
+- 2022: [Online Optimization of Dynamical Systems With Deep Learning Perception](https://openalex.org/W4295789132) — broader bibliography
+- 2022: [Online Weak-form Sparse Identification of Partial Differential Equations](https://openalex.org/W4221156990) — broader bibliography
+- 2022: [Online optimization of LTI systems under persistent attacks: Stability, tracking, and robustness](https://openalex.org/W3132018833) — broader bibliography
+- 2022: [Online optimization of switched LTI systems using continuous-time and hybrid accelerated gradient flows](https://openalex.org/W3047941293) — broader bibliography
+- 2022: [Real-Time Distribution System State Estimation With Asynchronous Measurements](https://openalex.org/W4281625496) — broader bibliography
+- 2022: [Running Primal-Dual Gradient Method for Time-Varying Nonconvex Problems](https://openalex.org/W2903451074) — broader bibliography
+- 2022: [Time-Varying Optimization of Networked Systems With Human Preferences](https://openalex.org/W3137992723) — broader bibliography
+- 2021: [Bounds for the Tracking Error of First-Order Online Optimization Methods](https://openalex.org/W3010510584) — broader bibliography
+- 2021: [Distributed Optimization for Power and Energy Systems](https://openalex.org/W3136978508) — broader bibliography
+- 2021: [Extremum Seeking Under Persistent Gradient Deception: A Switching Systems Approach](https://openalex.org/W3120549309) — broader bibliography
+- 2021: [Online Projected Gradient Descent for Stochastic Optimization With Decision-Dependent Distributions](https://openalex.org/W3185668864) — broader bibliography
+- 2021: [Online Proximal-ADMM for Time-Varying Constrained Convex Optimization](https://openalex.org/W3022580144) — broader bibliography
+- 2021: [Online State Estimation for Time-Varying Systems](https://openalex.org/W3147542554) — broader bibliography
+- 2021: [Personalized optimization with user’s feedback](https://openalex.org/W2942565007) — broader bibliography
+- 2021: [Time-Varying Optimization of LTI Systems Via Projected Primal-Dual Gradient Flows](https://openalex.org/W3120601731) — broader bibliography
+- 2021: [When can we safely return to normal? A novel method for identifying safe levels of NPIs in the context of COVID-19 vaccinations](https://openalex.org/W3156489260) — broader bibliography
+- 2020: [Automatic controller tuning using a zeroth-order optimization algorithm](https://openalex.org/W3013767423) — broader bibliography
+- 2020: [Autonomous Energy Grids: Controlling the Future Grid With Large Amounts of Distributed Energy Resources](https://openalex.org/W3094360743) — broader bibliography
+- 2020: [High Probability Convergence Bounds for Non-convex Stochastic Gradient Descent with Sub-Weibull Noise](https://openalex.org/W4287759950) — broader bibliography
+- 2020: [Optimization and Learning With Information Streams: Time-varying algorithms and applications](https://openalex.org/W3023085450) — broader bibliography
+- 2020: [Time-Varying Convex Optimization: Time-Structured Algorithms and Applications](https://openalex.org/W3035326699) — broader bibliography
+- 2019: [A Model for Joint Probabilistic Forecast of Solar Photovoltaic Power and Outdoor Temperature](https://openalex.org/W2991156914) — broader bibliography
+- 2019: [A Primal-Dual Gradient Method for Time-Varying Optimization with Application to Power Systems](https://openalex.org/W2913563136) — broader bibliography
+- 2019: [Aggregate Power Flexibility in Unbalanced Distribution Systems](https://openalex.org/W2962975740) — broader bibliography
+- 2019: [Dynamic Distribution State Estimation Using Synchrophasor Data](https://openalex.org/W2975535243) — broader bibliography
+- 2019: [On the Convergence of the Inexact Running Krasnosel’skiĭ–Mann Method](https://openalex.org/W2937356094) — broader bibliography
+- 2019: [Online Optimization as a Feedback Controller: Stability and Tracking](https://openalex.org/W2804386772) — broader bibliography
+- 2019: [Online Primal-Dual Methods With Measurement Feedback for Time-Varying Convex Optimization](https://openalex.org/W2949595678) — broader bibliography
+- 2019: [Online Stochastic Optimization of Networked Distributed Energy Resources](https://openalex.org/W2795524417) — broader bibliography
+- 2019: [Optimal Rate of Convergence for Quasi-Stochastic Approximation](https://openalex.org/W2921010761) — broader bibliography
+- 2019: [Real-Time Feedback-Based Optimization of Distribution Grids: A Unified Approach](https://openalex.org/W2767466963) — broader bibliography
+- 2019: [Saddle-Flow Dynamics for Distributed Feedback-Based Optimization](https://openalex.org/W2947956236) — broader bibliography
+- 2019: [Wind direction estimation using SCADA data with consensus-based optimization](https://openalex.org/W2951316206) — broader bibliography
+- 2018: [Data-Based Distributionally Robust Stochastic Optimal Power Flow—Part I: Methodologies](https://openalex.org/W2964070407) — broader bibliography
+- 2018: [Data-Based Distributionally Robust Stochastic Optimal Power Flow—Part II: Case Studies](https://openalex.org/W2963289369) — broader bibliography
+- 2018: [Dynamic Power Distribution System Management With a Locally Connected Communication Network](https://openalex.org/W2794842761) — broader bibliography
+- 2018: [Load Flow in Multiphase Distribution Networks: Existence, Uniqueness, Non-Singularity and Linear Models](https://openalex.org/W2964100695) — broader bibliography
+- 2018: [Mitigating Communication Delays in Remotely Connected Hardware-in-the-Loop Experiments](https://openalex.org/W2795250173) — broader bibliography
+- 2018: [Optimal Water–Power Flow-Problem: Formulation and Distributed Optimal Solution](https://openalex.org/W2748921697) — broader bibliography
+- 2018: [Optimizing DER Participation in Inertial and Primary-Frequency Response](https://openalex.org/W2794121694) — broader bibliography
+- 2018: [Placement and Sizing of Inverter-Based Renewable Systems in Multi-Phase Distribution Networks](https://openalex.org/W2891071325) — broader bibliography
+- 2017: [A First-order Prediction-Correction Algorithm for Time-varying (Constrained) Optimization](https://openalex.org/W2770717798) — broader bibliography
+- 2017: [An Incentive-Based Online Optimization Framework for Distribution Grids](https://openalex.org/W2611308599) — broader bibliography
+- 2017: [Chance-Constrained AC Optimal Power Flow for Distribution Systems With Renewables](https://openalex.org/W2572169820) — broader bibliography
+- 2017: [Distributed Controllers Seeking AC Optimal Power Flow Solutions Using ADMM](https://openalex.org/W2589898154) — broader bibliography
+- 2017: [Network-Cognizant Voltage Droop Control for Distribution Grids](https://openalex.org/W2740655068) — broader bibliography
+- 2017: [Optimal Regulation of Virtual Power Plants](https://openalex.org/W2749664490) — broader bibliography
+- 2017: [Optimizing Power–Frequency Droop Characteristics of Distributed Energy Resources](https://openalex.org/W2752031739) — broader bibliography
+- 2017: [Prediction-Correction Algorithms for Time-Varying Constrained Optimization](https://openalex.org/W2566859239) — broader bibliography
+- 2017: [Unlocking Flexibility: Integrated Optimization and Control of Multienergy Systems](https://openalex.org/W2586273511) — broader bibliography
+- 2016: [Beyond Relaxation and Newton–Raphson: Solving AC OPF for Multi-Phase Systems With Renewables](https://openalex.org/W2564233542) — broader bibliography
+- 2016: [Design of Distributed Controllers Seeking Optimal Power Flow Solutions Under Communication Constraints](https://openalex.org/W2949483795) — broader bibliography
+- 2016: [Scalable Optimization Methods for Distribution Networks With High PV Integration](https://openalex.org/W2321414982) — broader bibliography

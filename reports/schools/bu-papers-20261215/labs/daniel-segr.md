@@ -1,0 +1,91 @@
+# Daniel Segrè
+
+85 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Dynamic metabolic modelling of ATP allocation during viral infection](https://doi.org/10.1098/rsif.2025.0254) — Journal of The Royal Society Interface
+- 2026: [Integrative analysis across metagenomic taxonomic classifiers: A case study of the gut microbiome in aging and longevity in the Integrative Longevity Omics Study](https://doi.org/10.1371/journal.pcbi.1013883) — PLoS Computational Biology
+- 2026: [Metabolic blueprints of monocultures enable prediction and design of synthetic microbial consortia](https://doi.org/10.64898/2026.01.11.698878) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Organizing principles in the nitrogen–carbon landscape of marine heterotrophic bacteria](https://doi.org/10.64898/2026.06.04.730220) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Reconstructing heterogeneous metabolic trajectories of E. coli diauxie via a dynamical Maximum Entropy Principle](https://doi.org/10.64898/2026.05.28.728366) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Reduced methane emissions in transgenic rice genotypes are associated with altered rhizosphere microbial hydrogen cycling](https://doi.org/10.1038/s41467-026-68640-9) — Nature Communications
+- 2026: [hypeR-GEM: connecting metabolite signatures to enzyme-coding genes via genome-scale metabolic models](https://doi.org/10.1093/bioinformatics/btag588) — Bioinformatics
+- 2025: [Biological insights and methodological challenges learned from working with a diverse heterotrophic marine bacterial library](https://doi.org/10.1101/2025.11.25.689180) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Exploring chemotaxis in spatio-temporal stoichiometric models of metabolism: Pseudomonas simiae as a case study](https://doi.org/10.1101/2025.08.05.668800) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Flux sampling and context-specific genome-scale metabolic models for biotechnological applications](https://doi.org/10.1016/j.tibtech.2025.07.010) — Trends in biotechnology
+- 2025: [Improved detection of fungi and uncultivated microorganisms in soil metagenomes using a comprehensive genome database](https://doi.org/10.1101/2025.03.21.644662) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Integrative analysis across metagenomic taxonomic classifiers: A case study of the gut microbiome in aging and longevity](https://doi.org/10.1101/2025.05.14.654104) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Ligand interaction landscape of transcription factors and essential enzymes in E. coli](https://doi.org/10.1016/j.cell.2025.01.003) — Cell
+- 2025: [MACAW: a method for semi-automatic detection of errors in genome-scale metabolic models](https://doi.org/10.1186/s13059-025-03533-6) — Genome biology
+- 2025: [Wasp intestinal cues drive yeast toward outbreeding strategies](https://doi.org/10.1093/ismejo/wraf243) — The ISME Journal
+- 2024: [A Unified Data Infrastructure for Biological and Environmental Research: A Report from the BER Advisory Committee](https://doi.org/10.2172/2331276) — venue unavailable
+- 2024: [Biophysical metabolic modeling of complex bacterial colony morphology](https://doi.org/10.1016/j.cels.2025.101352) — Cell Systems
+- 2024: [Diversity in the utilization of different molecular classes of dissolved organic matter by heterotrophic marine bacteria](https://doi.org/10.1128/aem.00256-24) — Applied and Environmental Microbiology
+- 2024: [Dynamic metabolic modeling of ATP allocation during viral infection](http://dx.doi.org/10.1101/2024.11.12.623198) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [Metabolic Flux Modeling in Marine Ecosystems](https://doi.org/10.1146/annurev-marine-032123-033718) — Annual Review of Marine Science
+- 2024: [Metabolic complexity drives divergence in microbial communities](https://doi.org/10.1038/s41559-024-02440-6) — Nature Ecology & Evolution
+- 2024: [Multi-Attribute Subset Selection enables prediction of representative phenotypes across microbial populations](https://doi.org/10.1038/s42003-024-06093-w) — Communications Biology
+- 2024: [Nasopharyngeal Dysbiosis Precedes the Development of Lower Respiratory Tract Infections in Young Infants, a Longitudinal Infant Cohort Study](https://doi.org/10.12688/gatesopenres.13561.2) — Gates Open Research
+- 2024: [Project Assessment for Biological and Environmental Research: Report from the BER Advisory Committee](https://doi.org/10.2172/2352752) — venue unavailable
+- 2024: [Quantitative principles of microbial metabolism shared across scales](https://doi.org/10.1038/s41564-024-01764-0) — Nature Microbiology
+- 2024: [Semi-Automatic Detection of Errors in Genome-Scale Metabolic Models](http://dx.doi.org/10.1101/2024.06.24.600481) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2023: [Construction and Modeling of a Coculture Microplate for Real-Time Measurement of Microbial Interactions](https://doi.org/10.1128/msystems.00017-21) — mSystems
+- 2023: [Environmental microbiome engineering for the mitigation of climate change](https://doi.org/10.1111/gcb.16609) — Global Change Biology
+- 2023: [Inferring microbial co-occurrence networks from amplicon data: a systematic evaluation](https://doi.org/10.1128/msystems.00961-22) — mSystems
+- 2023: [Unlocking the magic in mycelium: Using synthetic biology to optimize filamentous fungi for biomanufacturing and sustainability](https://doi.org/10.1016/j.mtbio.2023.100560) — Materials Today Bio
+- 2022: [A comparative whole-genome approach identifies bacterial traits for marine microbial interactions](https://doi.org/10.1038/s42003-022-03184-4) — Communications Biology
+- 2022: [A resource for the comparison and integration of heterogeneous microbiome networks](https://doi.org/10.1101/2022.08.07.503059) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Computational design and construction of an Escherichia coli strain engineered to produce a non-standard amino acid](https://doi.org/10.1101/2022.04.02.486821) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Computational design and engineering of an Escherichia coli strain producing the nonstandard amino acid para-aminophenylalanine](https://doi.org/10.1016/j.isci.2022.104562) — iScience
+- 2022: [Growth instabilities shape morphology and genetic diversity of cellular aggregates](https://doi.org/10.1101/2022.03.28.486080) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Growth instabilities shape morphology and genetic diversity of microbial colonies](https://doi.org/10.1088/1478-3975/ac8514) — Physical Biology
+- 2022: [Metabolic Phenotyping of Marine Heterotrophs on Refactored Media Reveals Diverse Metabolic Adaptations and Lifestyle Strategies](https://doi.org/10.1128/msystems.00070-22) — mSystems
+- 2022: [Microbial metabolites in the marine carbon cycle](https://doi.org/10.1038/s41564-022-01090-3) — Nature Microbiology
+- 2022: [Prediction of representative phenotypes using Multi-Attribute Subset Selection](https://doi.org/10.1101/2022.06.20.496733) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Protein cost minimization promotes the emergence of coenzyme redundancy](https://doi.org/10.1073/pnas.2110787119) — Proceedings of the National Academy of Sciences
+- 2022: [Toward FAIR Representations of Microbial Interactions](https://doi.org/10.1128/msystems.00659-22) — mSystems
+- 2021: [A co-culture microplate for real-time measurement of microbial interactions](https://doi.org/10.1101/2021.01.07.425753) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [A metabolic modeling platform for the computation of microbial ecosystems in time and space (COMETS)](https://doi.org/10.1038/s41596-021-00593-3) — Nature Protocols
+- 2021: [Addressing uncertainty in genome-scale metabolic model reconstruction and analysis](https://doi.org/10.1186/s13059-021-02289-z) — Genome biology
+- 2021: [An evolutionary algorithm for designing microbial communities via environmental modification](https://doi.org/10.1098/rsif.2021.0348) — Journal of The Royal Society Interface
+- 2021: [Antagonistic epistasis of Hnf4α and FoxO1 metabolic networks through enhancer interactions in β-cell function](https://doi.org/10.1016/j.molmet.2021.101256) — Molecular Metabolism
+- 2021: [BowSaw: Inferring Higher-Order Trait Interactions Associated With Complex Biological Phenotypes](https://doi.org/10.3389/fmolb.2021.663532) — Frontiers in Molecular Biosciences
+- 2021: [Dynamic Allocation of Carbon Storage and Nutrient-Dependent Exudation in a Revised Genome-Scale Model of Prochlorococcus](https://doi.org/10.3389/fgene.2021.586293) — Frontiers in Genetics
+- 2021: [Non-additive microbial community responses to environmental complexity](https://doi.org/10.1038/s41467-021-22426-3) — Nature Communications
+- 2021: [Optimality of extracellular enzyme production and activity in dynamic flux balance modeling](https://doi.org/10.1101/2021.11.01.466736) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [Particle‐associated and free‐living bacterial communities in an oligotrophic sea are affected by different environmental factors](https://doi.org/10.1111/1462-2920.15611) — Environmental Microbiology
+- 2021: [Stoichiometric Modeling of Artificial String Chemistries Reveals Constraints on Metabolic Network Structure](https://doi.org/10.1007/s00239-021-10018-0) — Journal of Molecular Evolution
+- 2021: [Understanding the Early Major Transitions in Evolutionary History Part 1: Stages in the Emergence of Complex Life](https://doi.org/10.3847/25c2cfeb.cb78fd8a) — venue unavailable
+- 2021: [Understanding the Early Major Transitions in Evolutionary History Part 2: Ancient Evolution of Biological Systems and the Biosphere](https://doi.org/10.3847/25c2cfeb.2e749fbd) — venue unavailable
+- 2021: [animalcules: interactive microbiome analytics and visualization in R](https://doi.org/10.1186/s40168-021-01013-0) — Microbiome
+- 2020: [A thermodynamic atlas of carbon redox chemical space](https://doi.org/10.1073/pnas.2005642117) — Proceedings of the National Academy of Sciences
+- 2020: [Comparative whole-genome approach to identify bacterial traits for microbial interactions](https://doi.org/10.1101/2020.06.30.179929) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2020: [Comparative whole-genome approach to identify traits underlying microbial interactions](https://doi.org/10.21203/rs.3.rs-81416/v1) — venue unavailable
+- 2020: [Stoichiometric modeling of artificial string chemistries](https://doi.org/10.1101/2020.09.16.300491) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2020: [The Role of Synthetic Biology in Atmospheric Greenhouse Gas Reduction: Prospects and Challenges](https://doi.org/10.34133/2020/1016207) — BioDesign Research
+- 2019: [A multidimensional perspective on microbial interactions](https://doi.org/10.1093/femsle/fnz125) — FEMS Microbiology Letters
+- 2019: [Costless metabolic secretions as drivers of interspecies interactions in microbial ecosystems](https://doi.org/10.1038/s41467-018-07946-9) — Nature Communications
+- 2019: [Designing Metabolic Division of Labor in Microbial Communities](https://doi.org/10.1128/msystems.00263-18) — mSystems
+- 2019: [Emergent Subpopulation Behavior Uncovered with a Community Dynamic Metabolic Model of Escherichia coli Diauxic Growth](https://doi.org/10.1128/msystems.00230-18) — mSystems
+- 2019: [Environmental boundary conditions for the origin of life converge to an organo-sulfur metabolism](https://doi.org/10.1038/s41559-019-1018-8) — Nature Ecology & Evolution
+- 2019: [Metabolic network percolation quantifies biosynthetic capabilities across the human oral microbiome](https://doi.org/10.7554/elife.39733) — eLife
+- 2019: [Microbial carbon use efficiency predicted from genome-scale metabolic models](https://doi.org/10.1038/s41467-019-11488-z) — Nature Communications
+- 2019: [Twenty Years of “Lipid World”: A Fertile Partnership with David Deamer](https://doi.org/10.3390/life9040077) — Life
+- 2018: [A linked organ-on-chip model of the human neurovascular unit reveals the metabolic coupling of endothelial and neuronal cells](https://doi.org/10.1038/nbt.4226) — Nature Biotechnology
+- 2018: [Bioprinting microbial communities to examine interspecies interactions in time and space](https://doi.org/10.1088/2057-1976/aad544) — Biomedical Physics & Engineering Express
+- 2018: [Emergent simplicity in microbial community assembly](https://doi.org/10.1126/science.aat1168) — Science
+- 2018: [Experiments and simulations on short chain fatty acid production in a colonic bacterial community](https://doi.org/10.1101/444760) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2018: [Final Report for Project "A high-throughput pipeline for mapping inter-species interactions and metabolic synergy relevant to next-generation biofuel production"](https://doi.org/10.2172/1415351) — venue unavailable
+- 2018: [Machine Learning Reveals Missing Edges and Putative Interaction Mechanisms in Microbial Ecosystem Networks](https://doi.org/10.1128/msystems.00181-18) — mSystems
+- 2018: [Modern views of ancient metabolic networks](https://doi.org/10.1016/j.coisb.2018.01.004) — Current Opinion in Systems Biology
+- 2017: [Data from: Upon accounting for the impact of isoenzyme loss, gene deletion costs anticorrelate with their evolutionary rates](https://easy.dans.knaw.nl/ui/datasets/id/easy-dataset:96209) — Data Archiving and Networked Services (DANS)
+- 2017: [Genome-Scale Architecture of Small Molecule Regulatory Networks and the Fundamental Trade-Off between Regulation and Enzymatic Activity](https://doi.org/10.1016/j.celrep.2017.08.066) — Cell Reports
+- 2017: [Genome-driven evolutionary game theory helps understand the rise of metabolic interdependencies in microbial communities](https://doi.org/10.1038/s41467-017-01407-5) — Nature Communications
+- 2017: [Intracellular metabolic circuits shape inter-species microbial interactions](https://doi.org/10.1101/127332) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2017: [Remnants of an Ancient Metabolism without Phosphate](https://doi.org/10.1016/j.cell.2017.02.001) — Cell
+- 2017: [Upon Accounting for the Impact of Isoenzyme Loss, Gene Deletion Costs Anticorrelate with Their Evolutionary Rates](https://doi.org/10.1371/journal.pone.0170164) — PLoS ONE
+- 2016: [Mapping the landscape of metabolic goals of a cell](https://doi.org/10.1186/s13059-016-0968-2) — Genome biology
+- 2016: [Optimal allocation of metabolic functions among organisms in a microbial ecosystem](https://doi.org/10.1109/cdc.2016.7799357) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2016: [The Cell as a Decision-Making Unit](https://doi.org/10.1109/lls.2016.2644648) — IEEE Life Sciences Letters
+- 2016: [Visualization of Metabolic Interaction Networks in Microbial Communities Using VisANT 5.0](https://doi.org/10.1371/journal.pcbi.1004875) — PLoS Computational Biology

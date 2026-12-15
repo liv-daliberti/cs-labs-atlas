@@ -1,0 +1,96 @@
+# Alina Ene
+
+90 source-linked bibliography records; 42 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Adaptive Power Iteration Method for Differentially Private PCA.](https://arxiv.org/abs/2602.11454) — BU attributed
+- 2026: [Efficient Algorithms for Influence Maximization in General Models and Observed Cascades](https://doi.org/10.24963/ijcai.2026/40) — BU attributed
+- 2026: [Efficient Algorithms for Influence Maximization in General Models and Observed Cascades.](https://dblp.org/rec/journals/corr/abs-2606-22241) — broader bibliography
+- 2026: [Gap-free Differentially Private PCA for Gaussian Data](https://arxiv.org/abs/2609.31614) — BU attributed
+- 2026: [Solving Positive Linear Programs with Differential Privacy.](https://arxiv.org/abs/2604.26838) — BU attributed
+- 2025: [Improved ℓp Regression via Iteratively Reweighted Least Squares.](http://arxiv.org/abs/2510.01729) — BU attributed
+- 2025: [Introduction: ACM-SIAM Symposium on Discrete Algorithms (SODA) 2021 Special Issue.](https://doi.org/10.1145/3744924) — BU attributed
+- 2025: [Maximum Coverage in Turnstile Streams with Applications to Fingerprinting Measures.](https://dblp.org/rec/conf/icml/EneEMNNWZ25) — broader bibliography
+- 2025: [Maximum Coverage in Turnstile Streams with Applications to Fingerprinting Measures.](https://proceedings.mlr.press/v267/ene25a.html) — BU attributed
+- 2025: [Online and Streaming Algorithms for Constrained k-Submodular Maximization.](https://doi.org/10.1609/aaai.v39i19.34266) — BU attributed
+- 2025: [Quasi-Self-Concordant Optimization with $\ell_{\infty}$ Lewis Weights](https://doi.org/10.52202/085713-4002) — BU attributed
+- 2025: [Quasi-Self-Concordant Optimization with Lewis Weights.](https://dblp.org/rec/journals/corr/abs-2510-22088) — broader bibliography
+- 2025: [Quasi-Self-Concordant Optimization with ℓ∞ Lewis Weights.](https://dblp.org/rec/conf/nips/EneNV25) — broader bibliography
+- 2025: [Solving Linear Programs with Differential Privacy.](http://arxiv.org/abs/2507.10946) — BU attributed
+- 2025: [Solving Linear Programs with Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2507-10946) — broader bibliography
+- 2024: [Multiplicative Weights Update, Area Convexity and Random Coordinate Descent for Densest Subgraph Problems.](https://dblp.org/rec/conf/icml/NguyenE24) — broader bibliography
+- 2024: [Multiplicative Weights Update, Area Convexity and Random Coordinate Descent for Densest Subgraph Problems.](http://arxiv.org/abs/2405.18809) — BU attributed
+- 2023: [High Probability Convergence of Clipped-SGD Under Heavy-tailed Noise](http://arxiv.org/abs/2302.05437) — BU attributed
+- 2023: [High Probability Convergence of Stochastic Gradient Methods.](https://dblp.org/rec/conf/icml/LiuNNEN23) — broader bibliography
+- 2023: [High Probability Convergence of Stochastic Gradient Methods.](http://arxiv.org/abs/2302.14843) — BU attributed
+- 2023: [Improved Convergence in High Probability of Clipped Gradient Methods with Heavy Tailed Noise](https://doi.org/10.52202/075280-1052) — BU attributed
+- 2023: [Improved Convergence in High Probability of Clipped Gradient Methods with Heavy Tailed Noise.](https://dblp.org/rec/conf/nips/NguyenNEN23) — broader bibliography
+- 2023: [Improved Convergence in High Probability of Clipped Gradient Methods with Heavy Tails](http://arxiv.org/abs/2304.01119) — BU attributed
+- 2023: [On the Convergence of AdaGrad(Norm) on ℝd: Beyond Convexity, Non-Asymptotic Rate and Acceleration.](https://dblp.org/rec/conf/iclr/LiuNEN23) — broader bibliography
+- 2023: [On the Generalization Error of Stochastic Mirror Descent for Quadratically-Bounded Losses: an Improved Analysis](https://doi.org/10.52202/075280-3034) — BU attributed
+- 2023: [On the Generalization Error of Stochastic Mirror Descent for Quadratically-Bounded Losses: an Improved Analysis.](https://dblp.org/rec/conf/nips/NguyenEN23) — broader bibliography
+- 2023: [Online Ad Allocation with Predictions](https://doi.org/10.52202/075280-0756) — BU attributed
+- 2023: [Online Ad Allocation with Predictions.](https://dblp.org/rec/conf/nips/SpaehE23) — broader bibliography
+- 2023: [Online Ad Allocation with Predictions.](https://dblp.org/rec/journals/corr/abs-2302-01827) — broader bibliography
+- 2023: [Online and Streaming Algorithms for Constrained k-Submodular Maximization.](https://dblp.org/rec/journals/corr/abs-2305-16013) — broader bibliography
+- 2022: [Adaptive Accelerated (Extra-)Gradient Methods with Variance Reduction](http://arxiv.org/abs/2201.12302) — BU attributed
+- 2022: [Adaptive Accelerated (Extra-)Gradient Methods with Variance Reduction.](https://dblp.org/rec/conf/icml/LiuNEN22) — broader bibliography
+- 2022: [Adaptive and Universal Algorithms for Variational Inequalities with Optimal Convergence.](https://doi.org/10.1609/aaai.v36i6.20609) — BU attributed
+- 2022: [An Optimal Streaming Algorithm for Submodular Maximization with a Cardinality Constraint.](https://doi.org/10.1287/moor.2021.1224) — BU attributed
+- 2022: [High Probability Convergence for Accelerated Stochastic Mirror Descent.](http://arxiv.org/abs/2210.00679) — BU attributed
+- 2022: [META-STORM: Generalized Fully-Adaptive Variance Reduced SGD for Unbounded Functions.](http://arxiv.org/abs/2209.14853) — BU attributed
+- 2022: [On the Convergence of AdaGrad on $\R^{d}$: Beyond Convexity, Non-Asymptotic Rate and Acceleration.](https://dblp.org/rec/journals/corr/abs-2209-14827) — broader bibliography
+- 2022: [Streaming Algorithm for Monotone k-Submodular Maximization with Cardinality Constraints.](https://dblp.org/rec/conf/icml/EneN22) — broader bibliography
+- 2021: [Adaptive Gradient Methods for Constrained Convex Optimization and Variational Inequalities.](https://doi.org/10.1609/aaai.v35i8.16898) — BU attributed
+- 2021: [An Efficient Framework for Balancing Submodularity and Cost.](https://doi.org/10.1145/3447548.3467367) — BU attributed
+- 2021: [Node-weighted Network Design in Planar and Minor-closed Families of Graphs.](https://doi.org/10.1145/3447959) — BU attributed
+- 2021: [Projection-Free Bandit Optimization with Privacy Guarantees](https://openalex.org/W3175262040) — broader bibliography
+- 2021: [Projection-Free Bandit Optimization with Privacy Guarantees.](https://doi.org/10.1609/aaai.v35i8.16899) — BU attributed
+- 2020: [A note on maximizing the difference between a monotone submodular function and a linear function.](https://dblp.org/rec/journals/corr/abs-2002-07782) — broader bibliography
+- 2020: [Adaptive Gradient Methods for Constrained Convex Optimization.](https://dblp.org/rec/journals/corr/abs-2007-08840) — broader bibliography
+- 2020: [Adaptive and Universal Single-gradient Algorithms for Variational Inequalities.](https://dblp.org/rec/journals/corr/abs-2010-07799) — broader bibliography
+- 2020: [An Efficient Framework for Balancing Submodularity and Cost](https://openalex.org/W3198840714) — broader bibliography
+- 2020: [Optimal Streaming Algorithms for Submodular Maximization with Cardinality Constraints.](http://arxiv.org/abs/1911.12959) — BU attributed
+- 2020: [Parallel Algorithm for Non-Monotone DR-Submodular Maximization](https://hdl.handle.net/2144/43038) — BU attributed
+- 2020: [Parallel Algorithm for Non-Monotone DR-Submodular Maximization.](https://dblp.org/rec/conf/icml/EneN20) — broader bibliography
+- 2020: [Projection-Free Bandit Optimization with Privacy Guarantees.](https://dblp.org/rec/journals/corr/abs-2012-12138) — broader bibliography
+- 2019: [A Nearly-Linear Time Algorithm for Submodular Maximization with a Knapsack Constraint.](http://arxiv.org/abs/1709.09767) — BU attributed
+- 2019: [An Optimal Streaming Algorithm for Non-monotone Submodular Maximization.](https://dblp.org/rec/journals/corr/abs-1911-12959) — broader bibliography
+- 2019: [Improved Convergence for $\ell_1$ and $\ell_∞$ Regression via Iteratively Reweighted Least Squares.](https://dblp.org/rec/conf/icml/EneV19) — broader bibliography
+- 2019: [Improved Convergence for $\ell_\infty$ and $\ell_1$ Regression via Iteratively Reweighted Least Squares](http://arxiv.org/abs/1902.06391) — BU attributed
+- 2019: [Improved Convergence for $\ell_\infty$ and $\ell_1$ Regression via Iteratively Reweighted Least Squares.](https://dblp.org/rec/journals/corr/abs-1902-06391) — broader bibliography
+- 2019: [Node-Weighted Network Design in Planar and Minor-Closed Families of Graphs.](https://dblp.org/rec/journals/corr/abs-1910-07616) — broader bibliography
+- 2019: [Parallel Algorithm for Non-Monotone DR-Submodular Maximization.](https://dblp.org/rec/journals/corr/abs-1905-13272) — broader bibliography
+- 2019: [Submodular Maximization with Nearly-optimal Approximation and Adaptivity in Nearly-linear Time.](https://doi.org/10.1137/1.9781611975482.18) — BU attributed
+- 2019: [Submodular maximization with matroid and packing constraints in parallel.](https://doi.org/10.1145/3313276.3316389) — BU attributed
+- 2019: [Towards Nearly-Linear Time Algorithms for Submodular Maximization with a Matroid Constraint.](http://arxiv.org/abs/1811.07464) — BU attributed
+- 2018: [A Parallel Double Greedy Algorithm for Submodular Maximization](http://arxiv.org/abs/1812.01591) — BU attributed
+- 2018: [A Parallel Double Greedy Algorithm for Submodular Maximization.](https://dblp.org/rec/journals/corr/abs-1812-01591) — broader bibliography
+- 2018: [Constant Congestion Routing of Symmetric Demands in Planar Directed Graphs.](https://doi.org/10.1137/17m1150694) — BU attributed
+- 2018: [Mining Tours and Paths in Activity Networks.](https://doi.org/10.1145/3178876.3186112) — BU attributed
+- 2018: [Online Buy-at-Bulk Network Design.](https://dblp.org/rec/journals/siamcomp/ChakrabartyEKP18) — broader bibliography
+- 2018: [Submodular Maximization with Nearly-optimal Approximation and Adaptivity in Nearly-linear Time.](https://dblp.org/rec/journals/corr/abs-1804-05379) — broader bibliography
+- 2018: [Submodular Maximization with Packing Constraints in Parallel.](https://dblp.org/rec/journals/corr/abs-1808-09987) — broader bibliography
+- 2018: [Submodular unsplittable flow on trees.](https://dblp.org/rec/journals/mp/AdamaszekCEW18) — broader bibliography
+- 2018: [Towards Nearly-linear Time Algorithms for Submodular Maximization with a Matroid Constraint.](https://dblp.org/rec/journals/corr/abs-1811-07464) — broader bibliography
+- 2017: [A Nearly-linear Time Algorithm for Submodular Maximization with a Knapsack Constraint.](https://dblp.org/rec/journals/corr/abs-1709-09767) — broader bibliography
+- 2017: [Approximation Algorithms for Stochastic k-TSP.](http://arxiv.org/abs/1610.01058) — BU attributed
+- 2017: [Decomposable Submodular Function Minimization: Discrete and Continuous](http://arxiv.org/abs/1703.01830) — BU attributed
+- 2017: [Decomposable Submodular Function Minimization: Discrete and Continuous.](https://dblp.org/rec/conf/nips/EneNV17) — broader bibliography
+- 2017: [Geometric Packing under Nonuniform Constraints.](https://doi.org/10.1137/120898413) — BU attributed
+- 2016: [A New Framework for Distributed Submodular Maximization.](https://doi.org/10.1109/focs.2016.74) — BU attributed
+- 2016: [A Reduction for Optimizing Lattice Submodular Functions with Diminishing Returns](https://openalex.org/W2473150540) — broader bibliography
+- 2016: [A Reduction for Optimizing Lattice Submodular Functions with Diminishing Returns.](https://dblp.org/rec/journals/corr/EneN16) — broader bibliography
+- 2016: [Approximation Algorithms for Stochastic k-TSP.](https://dblp.org/rec/journals/corr/EneNS16) — broader bibliography
+- 2016: [Constant Congestion Routing of Symmetric Demands in Planar Directed Graphs.](https://dblp.org/rec/conf/icalp/ChekuriEP16) — broader bibliography
+- 2016: [Constrained Submodular Maximization: Beyond 1/e.](https://doi.org/10.1109/focs.2016.34) — BU attributed
+- 2016: [Constrained Submodular Maximization: Beyond 1/e.](https://dblp.org/rec/journals/corr/EneN16a) — broader bibliography
+- 2016: [From Minimum Cut to Submodular Minimization: Leveraging the Decomposable Structure](https://openalex.org/W2544633043) — broader bibliography
+- 2016: [On Approximating Maximum Independent Set of Rectangles.](https://doi.org/10.1109/focs.2016.92) — BU attributed
+- 2016: [On Approximating Maximum Independent Set of Rectangles.](https://dblp.org/rec/journals/corr/ChuzhoyE16) — broader bibliography
+- 2016: [On Routing Disjoint Paths in Bounded Treewidth Graphs.](https://dblp.org/rec/conf/swat/EneMPR16) — broader bibliography
+- 2016: [Routing under Balance](https://openalex.org/W2952482082) — broader bibliography
+- 2016: [Routing under Balance.](https://dblp.org/rec/journals/corr/EneMPS16) — broader bibliography
+- 2016: [Routing under balance.](https://dblp.org/rec/conf/stoc/EneMPS16) — broader bibliography
+- 2016: [Submodular Unsplittable Flow on Trees.](https://dblp.org/rec/conf/ipco/AdamaszekCEW16) — broader bibliography

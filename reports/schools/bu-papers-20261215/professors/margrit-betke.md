@@ -1,0 +1,168 @@
+# Margrit Betke
+
+162 source-linked bibliography records; 102 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Budget-Optimized Crowdworker Allocation.](https://dblp.org/rec/journals/tmlr/LaiIB26) — broader bibliography
+- 2026: [FourierMIL: Fourier Filtering-based Multiple Instance Learning for Whole Slide Image Analysis.](https://doi.org/10.1007/s11263-025-02679-x) — BU attributed
+- 2026: [Gen-AFFECT: Generation of Avatar Fine-grained Facial Expressions with Consistent identiTy.](https://doi.org/10.1109/wacv61042.2026.00379) — BU attributed
+- 2026: [GenEava: Generating Cartoon Avatars With Fine-Grained Facial Expressions From Realistic Diffusion-Based Faces.](https://doi.org/10.1109/wacvw68408.2026.00100) — BU attributed
+- 2026: [Machine Learning Driven ‘Therapy Calculator’ for Self-Managed Digital Speech-Language Therapy for Individuals with Post-stroke Aphasia](https://doi.org/10.64898/2026.01.22.26344656) — BU attributed
+- 2025: [Aphasia severity prediction using a multi-modal machine learning approach.](https://doi.org/10.1016/j.neuroimage.2025.121300) — BU attributed
+- 2025: [CLARUS: Contrastive Learning and Anomaly Detection for Respiratory Ultrasound Screening](https://doi.org/10.1109/ius62464.2025.11201604) — BU attributed
+- 2025: [Data Bias Mitigation and Evaluation Framework for Diffusion-Based Generative Face Models.](https://doi.org/10.1109/iccvw69036.2025.00037) — BU attributed
+- 2025: [DebiasPI: Inference-time Debiasing by Prompt Iteration of a Text-to-Image Generative Model.](https://dblp.org/rec/journals/corr/abs-2501-18642) — broader bibliography
+- 2025: [Enhancing Text Entry for Users with Motor Impairments: Design and Evaluation of KeyGlide](https://doi.org/10.1145/3733155.3733218) — BU attributed
+- 2025: [Exploring an Alternative Computational Approach for News Framing Analysis Through Community Detection in Framing Element Networks](https://doi.org/10.1177/10776990251328597) — BU attributed
+- 2025: [Gen-AFFECT: Generation of Avatar Fine-grained Facial Expressions with Consistent identiTy.](https://dblp.org/rec/journals/corr/abs-2508-09461) — broader bibliography
+- 2025: [GenEAva: Generating Cartoon Avatars with Fine-Grained Facial Expressions from Realistic Diffusion-based Faces.](https://dblp.org/rec/journals/corr/abs-2504-07945) — broader bibliography
+- 2025: [Generative adversarial networks for handwriting image generation: a review.](https://doi.org/10.1007/s00371-024-03534-9) — BU attributed
+- 2025: [Insights into Climate Change Narratives: Emotional Alignment and Engagement Analysis on TikTok](https://doi.org/10.18653/v1/2025.nlp4pi-1.11) — BU attributed
+- 2025: [LUS-BP: A Simple and Effective Brightness Profile Based Representation of LUS Data and its Classification for Pediatric Pulmonary Consolidations](https://doi.org/10.1109/ius62464.2025.11201511) — BU attributed
+- 2025: [LoRA-Loop: Closing the Synthetic Replay Cycle for Continual VLM Learning.](https://doi.org/10.1109/iccvw69036.2025.00052) — BU attributed
+- 2025: [LoRA-Loop: Closing the Synthetic Replay Cycle for Continual VLM Learning.](https://dblp.org/rec/journals/corr/abs-2507-13568) — broader bibliography
+- 2025: [Walk and Read Less: Improving the Efficiency of Vision-and-Language Navigation via Tuning-Free Multimodal Token Pruning.](https://doi.org/10.18653/v1/2025.emnlp-main.1202) — BU attributed
+- 2025: [Walk and Read Less: Improving the Efficiency of Vision-and-Language Navigation via Tuning-Free Multimodal Token Pruning.](https://dblp.org/rec/journals/corr/abs-2509-15250) — broader bibliography
+- 2024: [A Lesion-Aware Edge-Based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia.](https://doi.org/10.1007/978-3-031-78761-4_9) — BU attributed
+- 2024: [A Lesion-aware Edge-based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia.](https://dblp.org/rec/journals/corr/abs-2409-02303) — broader bibliography
+- 2024: [Affect Behavior Prediction: Using Transformers and Timing Information to Make Early Predictions of Student Exercise Outcome.](https://doi.org/10.1007/978-3-031-64299-9_14) — BU attributed
+- 2024: [Curated and Annotated Dataset of Lung US Images in Zambian Children with Clinical Pneumonia](https://doi.org/10.1148/ryai.230147) — BU attributed
+- 2024: [DebiasPI: Inference-Time Debiasing by Prompt Iteration of a Text-to-Image Generative Model.](https://doi.org/10.1007/978-3-031-92648-8_5) — BU attributed
+- 2024: [Demonstration of CameraMouseAI: A Head-Based Mouse-Control System for People with Severe Motor Disabilities.](https://doi.org/10.1145/3663548.3688499) — BU attributed
+- 2024: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage.](https://dblp.org/rec/journals/corr/abs-2406-17213) — broader bibliography
+- 2024: [Enhancing Emotion Prediction in News Headlines: Insights from ChatGPT and Seq2Seq Models for Free-Text Generation](https://doi.org/10.63317/4wsywk8vkxm9) — BU attributed
+- 2024: [Enhancing Emotion Prediction in News Headlines: Insights from ChatGPT and Seq2Seq Models for Free-Text Generation.](https://dblp.org/rec/conf/coling/GaoKPNLBBW24) — broader bibliography
+- 2024: [Enhancing Emotion Prediction in News Headlines: Insights from ChatGPT and Seq2Seq Models for Free-Text Generation.](https://dblp.org/rec/journals/corr/abs-2407-10091) — broader bibliography
+- 2024: [ExeChecker: Where Did I Go Wrong?](https://doi.org/10.1007/978-3-031-92591-7_21) — BU attributed
+- 2024: [ExeChecker: Where Did I Go Wrong?](https://dblp.org/rec/journals/corr/abs-2412-10573) — broader bibliography
+- 2024: [FLUEnT: Transformer for detecting lung consolidations in videos using fused lung ultrasound encodings.](https://doi.org/10.1016/j.compbiomed.2024.109014) — BU attributed
+- 2024: [From Screen to Speech: Linking Digital Therapy Domain Scores to Clinical Aphasia Outcomes and Estimating the Causal Effect of Practice Dosage.](https://dblp.org/rec/journals/bcds/BetkeZ24) — broader bibliography
+- 2024: [Graph Attention-Based Fusion of Pathology Images and Gene Expression for Prediction of Cancer Survival.](https://doi.org/10.1109/tmi.2024.3386108) — BU attributed
+- 2024: [The Emotional Power of Partisan Media: A Computer Vision Analysis of the 2020 Democratic Party Presidential Primaries](https://doi.org/10.1080/15205436.2024.2370562) — BU attributed
+- 2023: [ATL-BP: A Student Engagement Dataset and Model for Affect Transfer Learning for Behavior Prediction.](https://doi.org/10.1109/tbiom.2022.3210479) — BU attributed
+- 2023: [Age-constrained Ear Recognition: The EICZA Dataset and SASE Baseline Model.](http://dx.doi.org/10.1109/ijcb57857.2023.10448594) — BU attributed
+- 2023: [Agenda Setting, Cross-cutting Effects, and Political Expression on Social Media: The Gun Violence Case](https://doi.org/10.1177/00936502231151555) — BU attributed
+- 2023: [Animal Pose Tracking: 3D Multimodal Dataset and Token-based Pose Optimization.](https://doi.org/10.1007/s11263-022-01714-5) — BU attributed
+- 2023: [BU-CVKit: Extendable Computer Vision Framework for Species Independent Tracking and Analysis.](https://dblp.org/rec/journals/corr/abs-2306-04736) — broader bibliography
+- 2023: [CDAC: Cross-domain Attention Consistency in Transformer for Domain Adaptive Semantic Segmentation.](https://doi.org/10.1109/iccv51070.2023.01058) — BU attributed
+- 2023: [COVES: A Cognitive-Affective Deep Model that Personalizes Math Problem Difficulty in Real Time and Improves Student Engagement with an Online Tutor.](https://doi.org/10.1145/3581783.3613965) — BU attributed
+- 2023: [Consistent long-term practice leads to consistent improvement: Benefits of self-managed therapy for language and cognitive deficits using a digital therapeutic.](https://doi.org/10.3389/fdgth.2023.1095110) — BU attributed
+- 2023: [Face Readers: The Frontier of Computer Vision and Math Learning.](https://dblp.org/rec/conf/aied/WoolfBYBAMAR23) — broader bibliography
+- 2023: [Fusion Approaches to Predict Post-stroke Aphasia Severity from Multimodal Neuroimaging Data.](https://doi.org/10.1109/iccvw60793.2023.00279) — BU attributed
+- 2023: [Investigating effective transfer of deep learning models from adults to children for lung ultrasound data analysis](https://doi.org/10.1109/ius51837.2023.10306962) — BU attributed
+- 2023: [Multimodal Early Prediction of Student Problem Outcomes from Vision and Interaction Logs in an Intelligent Math Tutor.](https://dblp.org/rec/journals/bcds/BetkeH23) — broader bibliography
+- 2023: [The Affective Nature of AI-Generated News Images: Impact on Visual Journalism.](https://doi.org/10.1109/acii59096.2023.10388166) — BU attributed
+- 2022: [3D multimodal dataset and token-based pose optimization](https://openalex.org/W7126294804) — broader bibliography
+- 2022: [A Graph-Transformer for Whole Slide Image Classification.](https://doi.org/10.1109/tmi.2022.3176598) — BU attributed
+- 2022: [A Unified Framework for Domain Adaptive Pose Estimation.](https://doi.org/10.1007/978-3-031-19827-4_35) — BU attributed
+- 2022: [A Unified Framework for Domain Adaptive Pose Estimation.](https://dblp.org/rec/journals/corr/abs-2204-00172) — broader bibliography
+- 2022: [A graph-transformer for whole slide image classification.](https://dblp.org/rec/journals/corr/abs-2205-09671) — broader bibliography
+- 2022: [An Unsupervised Approach to Discover Media Frames.](https://dblp.org/rec/conf/lrec/LaiJGBIW22) — broader bibliography
+- 2022: [BU-NEmo: an Affective Dataset of Gun Violence News](https://doi.org/10.63317/4vekz4obg3h6) — BU attributed
+- 2022: [BU-NEmo: an Affective Dataset of Gun Violence News.](https://dblp.org/rec/conf/lrec/ReardonPGPZ0BW22) — broader bibliography
+- 2022: [Exploring Consistency in Cross-Domain Transformer for Domain Adaptive Semantic Segmentation.](http://arxiv.org/abs/2211.14703) — BU attributed
+- 2022: [Feature analysis and extraction for post aphasia recovery prediction](https://openalex.org/W7126339592) — broader bibliography
+- 2022: [Measurements and Interventions to Improve Student Engagement Through Facial Expression Recognition.](https://doi.org/10.1007/978-3-031-05887-5_20) — BU attributed
+- 2022: [Multimodal Neural and Behavioral Data Predict Response to Rehabilitation in Chronic Poststroke Aphasia](https://doi.org/10.1161/strokeaha.121.036749) — BU attributed
+- 2022: [Prediction of People's Emotional Response towards Multi-modal News.](http://dx.doi.org/10.18653/v1/2022.aacl-main.29) — BU attributed
+- 2022: [Proposing an Open-Sourced Tool for Computational Framing Analysis of Multilingual Data](https://doi.org/10.1080/21670811.2022.2031241) — BU attributed
+- 2022: [Scaling Frame Analysis to Genuinely Low-Resource Languages: A Case Study in Swahili and Tamil.](https://dblp.org/rec/journals/bcds/BetkeW22) — broader bibliography
+- 2022: [Text and metadata extraction from scanned Arabic documents using support vector machines.](https://doi.org/10.1177/0165551520961256) — BU attributed
+- 2022: [Using artificial intelligence to interpret pneumonia CXR (chest X ray) findings in children with a phone application platform](https://openalex.org/W7126293111) — broader bibliography
+- 2021: [An Exploration of Machine Learning Methods for Predicting Post-stroke Aphasia Recovery.](https://doi.org/10.1145/3453892.3461319) — BU attributed
+- 2021: [Consistency Regularization with High-dimensional Non-adversarial Source-guided Perturbation for Unsupervised Domain Adaptation in Segmentation.](https://doi.org/10.1609/aaai.v35i11.17216) — BU attributed
+- 2021: [Deep-Learning–Driven Quantification of Interstitial Fibrosis in Digitized Kidney Biopsies](https://doi.org/10.1016/j.ajpath.2021.05.005) — BU attributed
+- 2021: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage.](https://doi.org/10.18653/v1/2021.findings-emnlp.339) — BU attributed
+- 2021: [Extracting text from scanned Arabic books: a large-scale benchmark dataset and a fine-tuned Faster-R-CNN model.](https://doi.org/10.1007/s10032-021-00382-4) — BU attributed
+- 2021: [HGaze Typing: Head-Gesture Assisted Gaze Typing.](https://doi.org/10.1145/3448017.3457379) — BU attributed
+- 2021: [Leveraging Affect Transfer Learning for Behavior Prediction in an Intelligent Tutoring System.](https://doi.org/10.1109/fg52635.2021.9667001) — BU attributed
+- 2021: [Measuring and Integrating Facial Expressions and Head Pose as Indicators of Engagement and Affect in Tutoring Systems.](https://doi.org/10.1007/978-3-030-77873-6_16) — BU attributed
+- 2021: [OpenFraming: Open-sourced Tool for Computational Framing Analysis of Multilingual Data.](https://doi.org/10.18653/v1/2021.emnlp-demo.28) — BU attributed
+- 2021: [Semantic-Based Sentence Recognition in Images Using Bimodal Deep Learning.](https://doi.org/10.1109/icip42928.2021.9506688) — BU attributed
+- 2021: [Student Engagement Dataset.](https://doi.org/10.1109/iccvw54120.2021.00405) — BU attributed
+- 2021: [The impact of ear growth on identification rates using an ear biometric system in young infants](https://doi.org/10.12688/gatesopenres.13459.1) — BU attributed
+- 2021: [Uncertainty Calibrated Visual Complexity from Pairwise Judgments.](https://dblp.org/rec/journals/bcds/Betke21) — broader bibliography
+- 2021: [What Makes Gun Violence a (Less) Prominent Issue? A Computational Analysis of Compelling Arguments and Selective Agenda Setting](https://doi.org/10.1080/15205436.2021.1898644) — BU attributed
+- 2020: [A machine learning approach for predicting post-stroke aphasia recovery: a pilot study.](https://doi.org/10.1145/3389189.3389204) — BU attributed
+- 2020: [A method for detecting text of arbitrary shapes in natural scenes that improves text spotting.](https://doi.org/10.1109/cvprw50498.2020.00278) — BU attributed
+- 2020: [Augmented Reality for Sculpture Stability Analysis and Conservation.](https://dblp.org/rec/conf/vast/HennemanLOBW20) — broader bibliography
+- 2020: [Consistency Regularization with High-dimensional Non-adversarial Source-guided Perturbation for Unsupervised Domain Adaptation in Segmentation.](https://dblp.org/rec/journals/corr/abs-2009-08610) — broader bibliography
+- 2020: [LAL: Linguistically Aware Learning for Scene Text Recognition.](https://doi.org/10.1145/3394171.3413913) — BU attributed
+- 2020: [Learning to Separate: Detecting Heavily-Occluded Objects in Urban Scenes.](https://doi.org/10.1007/978-3-030-58523-5_31) — BU attributed
+- 2020: [Leveraging Affect Transfer Learning for Behavior Prediction in an Intelligent Tutoring System.](https://dblp.org/rec/journals/corr/abs-2002-05242) — broader bibliography
+- 2020: [Multi-Label and Multilingual News Framing Analysis.](https://doi.org/10.18653/v1/2020.acl-main.763) — BU attributed
+- 2020: [OpenFraming: We brought the ML; you bring the data. Interact with your data and discover its frames.](https://dblp.org/rec/journals/corr/abs-2008-06974) — broader bibliography
+- 2020: [Performance Comparison of Crowdworkers and NLP Tools on Named-Entity Recognition and Sentiment Analysis of Political Tweets](http://arxiv.org/abs/2002.04181) — BU attributed
+- 2020: [Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets.](https://dblp.org/rec/journals/corr/abs-2002-04181) — broader bibliography
+- 2020: [Project SEARCH (Scanning EARs for Child Health): validating an ear biometric tool for patient identification in Zambia](https://doi.org/10.12688/gatesopenres.13197.1) — BU attributed
+- 2020: [SIDOD: A Synthetic Image Dataset for 3D Object Pose Recognition with Distractors.](https://dblp.org/rec/journals/corr/abs-2008-05955) — broader bibliography
+- 2020: [Swipe&Switch: Text Entry Using Gaze Paths and Context Switching.](https://doi.org/10.1145/3379350.3416193) — BU attributed
+- 2020: [Visual complexity analysis using deep intermediate-layer features.](https://doi.org/10.1016/j.cviu.2020.102949) — BU attributed
+- 2019: [Accurate, Fast, But Not Always Cheap: Evaluating “Crowdcoding” as an Alternative Approach to Analyze Social Media Data](https://doi.org/10.1177/1077699019891437) — BU attributed
+- 2019: [Affect-driven Learning Outcomes Prediction in Intelligent Tutoring Systems.](https://doi.org/10.1109/fg.2019.8756624) — BU attributed
+- 2019: [BUOCA: Budget-Optimized Crowd Worker Allocation](http://arxiv.org/abs/1901.06237) — BU attributed
+- 2019: [BUOCA: Budget-Optimized Crowd Worker Allocation.](https://dblp.org/rec/journals/corr/abs-1901-06237) — broader bibliography
+- 2019: [Deep Neural Network for Semantic-based Text Recognition in Images](http://arxiv.org/abs/1908.01403) — BU attributed
+- 2019: [Deep Neural Network for Semantic-based Text Recognition in Images.](https://dblp.org/rec/journals/corr/abs-1908-01403) — broader bibliography
+- 2019: [Detecting Frames in News Headlines and Its Application to Analyzing News Framing Trends Surrounding U.S. Gun Violence.](https://doi.org/10.18653/v1/k19-1047) — BU attributed
+- 2019: [ExerciseCheck: a scalable platform for remote physical therapy deployed as a hybrid desktop and web application.](https://dblp.org/rec/conf/petra/PanditTGSJ0CSSE19) — broader bibliography
+- 2019: [ExerciseCheck: data analytics for a remote monitoring and evaluation platform for home-based physical therapy.](https://doi.org/10.1145/3316782.3316790) — BU attributed
+- 2019: [Home-Based Physical Therapy with an Interactive Computer Vision System.](https://doi.org/10.1109/iccvw.2019.00320) — BU attributed
+- 2019: [Learning to Separate: Detecting Heavily-Occluded Objects in Urban Scenes.](https://dblp.org/rec/journals/corr/abs-1912-01674) — broader bibliography
+- 2019: [Predicting How to Distribute Work Between Algorithms and Humans to Segment an Image Batch.](https://doi.org/10.1007/s11263-019-01172-6) — BU attributed
+- 2019: [Predicting How to Distribute Work Between Algorithms and Humans to Segment an Image Batch.](https://dblp.org/rec/journals/corr/abs-1905-00060) — broader bibliography
+- 2019: [SA-Text: Simple but Accurate Detector for Text of Arbitrary Shapes.](https://dblp.org/rec/journals/corr/abs-1911-07046) — broader bibliography
+- 2019: [SIDOD: A Synthetic Image Dataset for 3D Object Pose Recognition With Distractors.](https://doi.org/10.1109/cvprw.2019.00063) — BU attributed
+- 2019: [Scraping Social Media Photos Posted in Kenya and Elsewhere to Detect and Analyze Food Types.](https://doi.org/10.1145/3347448.3357170) — BU attributed
+- 2019: [Scraping Social Media Photos Posted in Kenya and Elsewhere to Detect and Analyze Food Types.](https://dblp.org/rec/journals/corr/abs-1909-00134) — broader bibliography
+- 2018: [ASAR 2018 Layout Analysis Challenge: Using Random Forests to Analyze Scanned Arabic Books.](https://doi.org/10.1109/asar.2018.8480330) — BU attributed
+- 2018: [Context-Sensitive Prediction of Facial Expressivity Using Multimodal Hierarchical Bayesian Neural Networks.](https://doi.org/10.1109/fg.2018.00048) — BU attributed
+- 2018: [Enabling Early Gesture Recognition by Motion Augmentation.](https://doi.org/10.1145/3197768.3197788) — BU attributed
+- 2018: [Exploration of Assistive Technologies Used by People with Quadriplegia Caused by Degenerative Neurological Diseases.](https://doi.org/10.1080/10447318.2017.1395572) — BU attributed
+- 2018: [LABA: Logical Layout Analysis of Book Page Images in Arabic Using Multiple Support Vector Machines.](https://doi.org/10.1109/asar.2018.8480095) — BU attributed
+- 2018: [Making scanned Arabic documents machine accessible using an ensemble of SVM classifiers.](https://doi.org/10.1007/s10032-018-0298-x) — BU attributed
+- 2018: [Predicting Foreground Object Ambiguity and Efficiently Crowdsourcing the Segmentation(s).](https://doi.org/10.1007/s11263-018-1065-7) — BU attributed
+- 2018: [SAVOIAS: A Diverse, Multi-Category Visual Complexity Dataset](http://arxiv.org/abs/1810.01771) — BU attributed
+- 2018: [SAVOIAS: A Diverse, Multi-Category Visual Complexity Dataset.](https://dblp.org/rec/journals/corr/abs-1810-01771) — broader bibliography
+- 2018: [The ASAR 2018 Competition on Physical Layout Analysis of Scanned Arabic Books (PLA-SAB 2018).](https://dblp.org/rec/conf/asar/ElanwarB18) — broader bibliography
+- 2017: [A therapeutic robotic system for the upper body based on the Proficio robotic arm](https://doi.org/10.1109/icvr.2017.8007498) — BU attributed
+- 2017: [Advanced Techniques for Data Association](https://openalex.org/W4293159375) — broader bibliography
+- 2017: [An Introduction to Data Association in Computer Vision](https://openalex.org/W4293158680) — broader bibliography
+- 2017: [Application to Animal Group Tracking in 3D](https://openalex.org/W4293159351) — broader bibliography
+- 2017: [Automating Image Analysis by Annotating Landmarks with Deep Neural Networks.](https://dblp.org/rec/journals/corr/BreslavHSB17) — broader bibliography
+- 2017: [Benchmarks for Human Tracking](https://openalex.org/W4293159421) — broader bibliography
+- 2017: [Classic Batch Data Association Approaches](https://openalex.org/W4293158942) — broader bibliography
+- 2017: [Classic Sequential Data Association Approaches](https://openalex.org/W4293158974) — broader bibliography
+- 2017: [Comparing random forest approaches to segmenting and classifying gestures.](https://doi.org/10.1016/j.imavis.2016.06.001) — BU attributed
+- 2017: [Concluding Remarks](https://openalex.org/W4293158752) — broader bibliography
+- 2017: [Crowd-O-Meter: Predicting if a Person Is Vulnerable to Believe Political Claims.](https://doi.org/10.1609/hcomp.v5i1.13316) — BU attributed
+- 2017: [Data Association for Multi-Object Visual Tracking](https://doi.org/10.1007/978-3-031-01816-9) — BU attributed
+- 2017: [Evaluation Criteria](https://openalex.org/W4293159341) — broader bibliography
+- 2017: [ExerciseCheck: Remote Monitoring and Evaluation Platform for Home Based Physical Therapy.](https://dblp.org/rec/conf/petra/SaraeeSHZJEB17) — broader bibliography
+- 2017: [Multi-Camera Videography Methods for Aeroecology](https://doi.org/10.1007/978-3-319-68576-2_10) — BU attributed
+- 2017: [Personalizing Gesture Recognition Using Hierarchical Bayesian Neural Networks.](https://doi.org/10.1109/cvpr.2017.56) — BU attributed
+- 2017: [PostureCheck with the Kinect and Proficio: Posture Modeling for Exercise Assessment](https://openalex.org/W2601649886) — broader bibliography
+- 2017: [PostureCheck: Posture modeling for exercise assessment using the Microsoft Kinect](https://doi.org/10.1109/icvr.2017.8007497) — BU attributed
+- 2017: [Predicting Foreground Object Ambiguity and Efficiently Crowdsourcing the Segmentation(s).](https://dblp.org/rec/journals/corr/GurariHXZSJSBG17) — broader bibliography
+- 2017: [Salient Object Subitizing.](https://doi.org/10.1007/s11263-017-1011-0) — BU attributed
+- 2017: [The Tracklet Linking Approach](https://openalex.org/W4293159406) — broader bibliography
+- 2017: [Tracking with Multiple Cameras](https://openalex.org/W4293159050) — broader bibliography
+- 2016: [BCE-Arabic-v1 dataset: Towards interpreting Arabic document images for people with visual impairments.](https://doi.org/10.1145/2910674.2910725) — BU attributed
+- 2016: [Data Association for Multi-Object Visual Tracking](https://openalex.org/W4211011343) — broader bibliography
+- 2016: [Data from: Using collision cones to assess biological deconfliction methods](https://easy.dans.knaw.nl/ui/datasets/id/easy-dataset:95400) — BU attributed
+- 2016: [Discovering Useful Parts for Pose Estimation in Sparsely Annotated Datasets.](https://dblp.org/rec/journals/corr/BreslavHSB16) — broader bibliography
+- 2016: [Discovering useful parts for pose estimation in sparsely annotated datasets.](https://doi.org/10.1109/wacv.2016.7477670) — BU attributed
+- 2016: [Dynamic Adjustment of Physical Exercises Based on Performance Using the Proficio Robotic Arm.](https://doi.org/10.1145/2910674.2910724) — BU attributed
+- 2016: [Dynamic Allocation of Crowd Contributions for Sentiment Analysis during the 2016 U.S. Presidential Election](http://arxiv.org/abs/1608.08953) — BU attributed
+- 2016: [Dynamic Allocation of Crowd Contributions for Sentiment Analysis during the 2016 U.S. Presidential Election.](https://dblp.org/rec/journals/corr/SamekiGMGB16) — broader bibliography
+- 2016: [EyeSwipe: Dwell-free Text Entry Using Gaze Paths.](https://doi.org/10.1145/2858036.2858335) — BU attributed
+- 2016: [Global optimization for coupled detection and data association in multiple object tracking.](https://dblp.org/rec/journals/cviu/WuB16) — broader bibliography
+- 2016: [ICORD: Intelligent Collection of Redundant Data - A Dynamic System for Crowdsourcing Cell Segmentations Accurately and Efficiently.](https://doi.org/10.1109/cvprw.2016.174) — BU attributed
+- 2016: [Investigating the Influence of Data Familiarity to Improve the Design of a Crowdsourcing Image Annotation System.](https://doi.org/10.1609/hcomp.v4i1.13294) — BU attributed
+- 2016: [Perceptual Modalities Guiding Bat Flight in a Native Habitat](https://openalex.org/W2477241056) — broader bibliography
+- 2016: [Predicting Active Facial Expressivity in People with Parkinson's Disease.](https://doi.org/10.1145/2910674.2910686) — BU attributed
+- 2016: [Pull the Plug? Predicting If Computers or Humans Should Segment Images.](https://dblp.org/rec/conf/cvpr/GurariJBG16) — broader bibliography
+- 2016: [Salient Object Subitizing.](https://dblp.org/rec/journals/corr/ZhangMSSB0SPM16) — broader bibliography
+- 2016: [The Kinect Versus The Proficio: Measuring Hand Position During Exercise Monitoring.](https://doi.org/10.1145/2910674.2935842) — BU attributed
+- 2016: [Using collision cones to assess biological deconfliction methods](https://doi.org/10.1098/rsif.2016.0502) — BU attributed

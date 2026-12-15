@@ -1,0 +1,90 @@
+# Alan (Zaoxing) Liu
+
+84 source-linked bibliography records; 10 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A 15-layer multi-omics analysis of gastric cancer ecotypes provides therapeutic insights](https://openalex.org/W7154999048) — broader bibliography
+- 2026: [AIChilles: Automatically Uncovering Hidden Weaknesses in AI-Evolved Systems.](https://dblp.org/rec/journals/corr/abs-2606-15834) — broader bibliography
+- 2026: [ASAP: Reimagining the Data Lifecycle using Application Semantic-Aware Processing](https://openalex.org/W7203443191) — broader bibliography
+- 2026: [Continuous Discovery of Vulnerabilities in LLM Serving Systems with Fuzzing.](https://dblp.org/rec/journals/corr/abs-2605-11202) — broader bibliography
+- 2026: [DEMO: NetArena Adaptation for Next Waves of Network Benchmarks.](https://dblp.org/rec/conf/sigcomm/ZhouYHL26) — broader bibliography
+- 2026: [Don't Let a Few Network Failures Slow the Entire AllReduce.](https://dblp.org/rec/journals/corr/abs-2606-01680) — broader bibliography
+- 2026: [Enabling Performant and Flexible Model-Internal Observability for LLM Inference.](https://dblp.org/rec/journals/corr/abs-2605-11093) — broader bibliography
+- 2026: [MeshAgent: Enabling Reliable Network Management with Large Language Models.](https://dblp.org/rec/conf/sigmetrics/ZhouHMKL26) — broader bibliography
+- 2026: [Poster: Improving Resource Usage with Self-MeNDing Sketches.](https://dblp.org/rec/conf/sigcomm/DiamantFLB26) — broader bibliography
+- 2026: [PrvTel: Lightweight Models for Private and Accurate Telemetry Data Retention.](https://dblp.org/rec/conf/nsdi/ZhouZWCAAL26) — broader bibliography
+- 2026: [RTC Relay Server Infrastructure Study.](https://dblp.org/rec/conf/anrw/ChenUXL26) — broader bibliography
+- 2026: [Spatiotemporal Sketch Disaggregation: Streaming Analytics with Heterogeneous Resources.](https://dblp.org/rec/conf/icde/LangletCMLBA26) — broader bibliography
+- 2026: [Tidal: Tackling Concept Drift in Provenance-Based Advanced Persistent Threats Detection.](https://dblp.org/rec/conf/nines/ZhouYZL26) — broader bibliography
+- 2026: [Zero-Knowledge Cloud Analytics.](https://dblp.org/rec/conf/sigcomm/ZhuLFML26) — broader bibliography
+- 2025: [Analyzing the Benefits of Optical Topology Programming for Mitigating Link-Flood DDoS Attacks.](https://dblp.org/rec/journals/tdsc/HallLSD25) — broader bibliography
+- 2025: [Approximation-First Timeseries Monitoring Query At Scale.](https://dblp.org/rec/journals/pvldb/ZhuCWSL25) — broader bibliography
+- 2025: [Approximation-First Timeseries Monitoring Query At Scale.](https://dblp.org/rec/journals/corr/abs-2505-10560) — broader bibliography
+- 2025: [Compact Data Structures for Network Telemetry.](https://dblp.org/rec/journals/csur/FeibishLR25) — broader bibliography
+- 2025: [Exploiting Kubernetes Autoscaling for Economic Denial of Sustainability](https://openalex.org/W4411411483) — broader bibliography
+- 2025: [Exploiting Kubernetes Autoscaling for Economic Denial of Sustainability.](https://dblp.org/rec/conf/sigmetrics/ChamberlainZZLS25) — broader bibliography
+- 2025: [Exploiting Kubernetes Autoscaling for Economic Denial of Sustainability.](https://dblp.org/rec/journals/pomacs/ChamberlainZZLS25) — broader bibliography
+- 2025: [MeshAgent: Enabling Reliable Network Management with Large Language Models](https://openalex.org/W4416927413) — broader bibliography
+- 2025: [MeshAgent: Enabling Reliable Network Management with Large Language Models.](https://dblp.org/rec/journals/pomacs/ZhouHMKL25) — broader bibliography
+- 2025: [NetPress: Dynamically Generated LLM Benchmarks for Network Applications.](https://dblp.org/rec/journals/corr/abs-2506-03231) — broader bibliography
+- 2025: [OctoCache: Caching Voxels for Accelerating 3D Occupancy Mapping in Autonomous Systems.](https://dblp.org/rec/conf/asplos/ChenLWHYRL25) — broader bibliography
+- 2025: [Protocol Compliance in Popular RTC Applications.](https://dblp.org/rec/conf/imc/ChenQLL25) — broader bibliography
+- 2025: [Rearchitecting Approximation-First Cloud Telemetry.](https://dblp.org/rec/conf/sigcomm/ZhuL25) — broader bibliography
+- 2025: [Reliable and Resilient Collective Communication Library for LLM Training and Serving.](https://dblp.org/rec/journals/corr/abs-2512-25059) — broader bibliography
+- 2025: [Sketch Disaggregation Across Time and Space.](https://dblp.org/rec/journals/corr/abs-2503-13515) — broader bibliography
+- 2025: [TabSyM: A Generative Pipeline for Small Multi-Cohort Omics Tabular Data](https://openalex.org/W4412967924) — broader bibliography
+- 2025: [Towards Verifiable Network Telemetry without Special Purpose Hardware.](https://dblp.org/rec/conf/hotnets/AnZML25) — broader bibliography
+- 2024: [BitMatcher: Bit-level Counter Adjustment for Sketches.](https://dblp.org/rec/conf/icde/ShiJLLYJXZY24) — broader bibliography
+- 2024: [GEAR: An Efficient Error Reduction Framework for KV Cache Compression in LLM Inference.](https://dblp.org/rec/conf/enlsp/KangZKJLKZ24) — broader bibliography
+- 2024: [GEAR: An Efficient KV Cache Compression Recipe for Near-Lossless Generative Inference of LLM.](https://dblp.org/rec/journals/corr/abs-2403-05527) — broader bibliography
+- 2024: [In-Memory Key-Value Store Live Migration with NetMigrate.](https://dblp.org/rec/conf/fast/ZhuZL24) — broader bibliography
+- 2024: [OctoSketch: Enabling Real-Time, Continuous Network Monitoring over Multiple Cores.](https://dblp.org/rec/conf/nsdi/0002CL24) — broader bibliography
+- 2024: [Raising the Level of Abstraction for Sketch-Based Network Telemetry with SketchPlan.](https://dblp.org/rec/conf/imc/SrivastavaHNLLS24) — broader bibliography
+- 2024: [TrustSketch: Trustworthy Sketch-based Telemetry on Cloud Hosts.](https://dblp.org/rec/conf/ndss/ChengALS24) — broader bibliography
+- 2023: [Arya: Arbitrary Graph Pattern Mining with Decomposition-based Sampling.](https://dblp.org/rec/conf/nsdi/ZhuWL23) — broader bibliography
+- 2023: [Beyond a Centralized Verifier: Scaling Data Plane Checking via Distributed, On-Device Verification.](https://dblp.org/rec/conf/sigcomm/Xiang0WWFLKDLS23) — broader bibliography
+- 2023: [CocoSketch: High-Performance Sketch-Based Measurement Over Arbitrary Partial Key Query.](https://doi.org/10.1109/tnet.2023.3257226) — BU attributed
+- 2023: [Compact Data Structures for Network Telemetry.](https://dblp.org/rec/journals/corr/abs-2311-02636) — broader bibliography
+- 2023: [Enabling Privacy-preserving Multidimensional Network Telemetry with Autoencoders.](https://doi.org/10.1109/ic2e59103.2023.00036) — BU attributed
+- 2023: [Meili: Enabling SmartNIC as a Service in the Cloud.](https://dblp.org/rec/journals/corr/abs-2312-11871) — broader bibliography
+- 2023: [Panakos: Chasing the Tails for Multidimensional Data Streams.](https://doi.org/10.14778/3583140.3583147) — BU attributed
+- 2023: [Poster: Meili: Towards SmartNIC as a Service.](https://dblp.org/rec/conf/sigcomm/SuWN00XXL023) — broader bibliography
+- 2023: [Sketchovsky: Enabling Ensembles of Sketches on Programmable Switches.](https://dblp.org/rec/conf/nsdi/NamkungLKSS23) — broader bibliography
+- 2023: [Toward Fast Query Serving in Key-Value Store Migration with Approximate Telemetry.](https://dblp.org/rec/journals/sigmetrics/BravermanL23) — broader bibliography
+- 2023: [Towards Interactive Research Agents for Internet Incident Investigation.](https://dblp.org/rec/conf/hotnets/ZhouYL23) — broader bibliography
+- 2022: [Enabling Efficient and General Subpopulation Analytics in Multidimensional Data Streams.](https://doi.org/10.14778/3551793.3551867) — BU attributed
+- 2022: [Enabling Efficient and General Subpopulation Analytics in Multidimensional Data Streams.](https://dblp.org/rec/journals/corr/abs-2208-04927) — broader bibliography
+- 2022: [Flow-level loss detection with Δ-sketches.](https://doi.org/10.1145/3563647.3563653) — BU attributed
+- 2022: [HeteroSketch: Coordinating Network-wide Monitoring in Heterogeneous and Dynamic Networks.](https://dblp.org/rec/conf/nsdi/AgarwalLS22) — broader bibliography
+- 2022: [SketchLib: Enabling Efficient Sketch-based Monitoring on Programmable Switches.](https://dblp.org/rec/conf/nsdi/NamkungLKSS22) — broader bibliography
+- 2021: [CocoSketch: high-performance sketch-based measurement over arbitrary partial key query.](https://doi.org/10.1145/3452296.3472892) — BU attributed
+- 2021: [Jaqen: A High-Performance Switch-Native Approach for Detecting and Mitigating Volumetric DDoS Attacks with Programmable Switches.](https://dblp.org/rec/conf/uss/LiuNNLK0BYS21) — broader bibliography
+- 2021: [Precise error estimation for sketch-based flow measurement.](https://doi.org/10.1145/3487552.3487856) — BU attributed
+- 2021: [SecDeep: Secure and Performant On-device Deep Learning Inference Framework for Mobile and IoT Devices.](https://doi.org/10.1145/3450268.3453524) — BU attributed
+- 2021: [Sketchy With a Chance of Adoption: Can Sketch-Based Telemetry Be Ready for Prime Time?](https://doi.org/10.1109/netsoft51509.2021.9492582) — BU attributed
+- 2021: [Telemetry Retrieval Inaccuracy in Programmable Switches: Analysis and Recommendations.](https://doi.org/10.1145/3482898.3483359) — BU attributed
+- 2020: [DISCOvering the heavy hitters with disaggregated sketches.](https://dblp.org/rec/conf/conext/BruschiBLA0M20) — broader bibliography
+- 2020: [I Know What You Did Last Summer: Network Monitoring using Interval Queries](https://openalex.org/W4214559277) — broader bibliography
+- 2020: [I Know What You Did Last Summer: Network Monitoring using Interval Queries.](https://dblp.org/rec/conf/sigmetrics/IvkinBLEFB20) — broader bibliography
+- 2020: [Joltik: enabling energy-efficient "future-proof" analytics on low-power wide-area networks.](https://dblp.org/rec/conf/mobicom/YangZGLKS20) — broader bibliography
+- 2020: [Memory-Efficient Performance Monitoring on Programmable Switches with Lean Algorithms.](https://dblp.org/rec/conf/apocs/LiuZRBR20) — broader bibliography
+- 2020: [Sketchy With a Chance of Adoption: Can Sketch-Based Telemetry Be Ready for Prime Time?](https://dblp.org/rec/journals/corr/abs-2012-06001) — broader bibliography
+- 2020: [TEA: Enabling State-Intensive Network Functions on Programmable Switches.](https://dblp.org/rec/conf/sigcomm/KimLZKLSS20) — broader bibliography
+- 2020: [Unleashing In-network Computing on Scientific Workloads](https://openalex.org/W3083429244) — broader bibliography
+- 2020: [Unleashing In-network Computing on Scientific Workloads.](https://dblp.org/rec/journals/corr/abs-2009-02457) — broader bibliography
+- 2019: [Attack Time Localization using Interval Queries.](https://dblp.org/rec/conf/sigcomm/IvkinBLEFB19) — broader bibliography
+- 2019: [DistCache: Provable Load Balancing for Large-Scale Storage Systems with Distributed Caching](https://openalex.org/W2914329808) — broader bibliography
+- 2019: [DistCache: Provable Load Balancing for Large-Scale Storage Systems with Distributed Caching.](https://dblp.org/rec/conf/fast/LiuBLLKB0S19) — broader bibliography
+- 2019: [Enhancing the Privacy of Federated Learning with Sketching](https://openalex.org/W2985109827) — broader bibliography
+- 2019: [Enhancing the Privacy of Federated Learning with Sketching.](https://dblp.org/rec/journals/corr/abs-1911-01812) — broader bibliography
+- 2019: [I Know What You Did Last Summer: Network Monitoring using Interval Queries.](https://dblp.org/rec/journals/pomacs/IvkinBLEFB19) — broader bibliography
+- 2019: [Memory-Efficient Performance Monitoring on Programmable Switches with Lean Algorithms.](https://dblp.org/rec/journals/corr/abs-1911-06951) — broader bibliography
+- 2019: [Nitrosketch: robust and general sketch-based monitoring in software switches.](https://dblp.org/rec/conf/sigcomm/LiuBEKBFS19) — broader bibliography
+- 2019: [Privacy for Free: Communication-Efficient Learning with Differential Privacy Using Sketches](https://openalex.org/W2984259868) — broader bibliography
+- 2019: [Privacy for Free: Communication-Efficient Learning with Differential Privacy Using Sketches.](https://dblp.org/rec/journals/corr/abs-1911-00972) — broader bibliography
+- 2018: [ASAP: Fast, Approximate Graph Pattern Mining at Scale.](https://dblp.org/rec/conf/osdi/IyerL0VBS18) — broader bibliography
+- 2018: [New Bounds for the CLIQUE-GAP Problem Using Graph Decomposition Theory.](https://dblp.org/rec/journals/algorithmica/BravermanLSVY18) — broader bibliography
+- 2018: [Scalable streaming tools for analyzing N-body simulations: Finding halos and investigating excursion sets in one pass.](https://dblp.org/rec/journals/ascom/IvkinLYKLNSBB18) — broader bibliography
+- 2018: [Towards Fast and Scalable Graph Pattern Mining.](https://dblp.org/rec/conf/hotcloud/IyerLJVBS18) — broader bibliography
+- 2016: [One Sketch to Rule Them All: Rethinking Network Flow Monitoring with UnivMon.](https://dblp.org/rec/conf/sigcomm/LiuMVSB16) — broader bibliography

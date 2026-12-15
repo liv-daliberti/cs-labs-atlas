@@ -1,0 +1,108 @@
+# Margrit Betke
+
+102 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Gen-AFFECT: Generation of Avatar Fine-grained Facial Expressions with Consistent identiTy](https://doi.org/10.1109/wacv61042.2026.00379) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2026: [GenEava: Generating Cartoon Avatars With Fine-Grained Facial Expressions From Realistic Diffusion-Based Faces](https://doi.org/10.1109/wacvw68408.2026.00100) — IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)
+- 2026: [Machine Learning Driven ‘Therapy Calculator’ for Self-Managed Digital Speech-Language Therapy for Individuals with Post-stroke Aphasia](https://doi.org/10.64898/2026.01.22.26344656) — medRxiv
+- 2025: [Aphasia severity prediction using a multi-modal machine learning approach](https://doi.org/10.1016/j.neuroimage.2025.121300) — NeuroImage
+- 2025: [CLARUS: Contrastive Learning and Anomaly Detection for Respiratory Ultrasound Screening](https://doi.org/10.1109/ius62464.2025.11201604) — IEEE International Ultrasonics Symposium
+- 2025: [Data Bias Mitigation and Evaluation Framework for Diffusion-Based Generative Face Models](https://doi.org/10.1109/iccvw69036.2025.00037) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2025: [DebiasPI: Inference-Time Debiasing by Prompt Iteration of a Text-to-Image Generative Model](https://doi.org/10.1007/978-3-031-92648-8_5) — Lecture notes in computer science
+- 2025: [Enhancing Text Entry for Users with Motor Impairments: Design and Evaluation of KeyGlide](https://doi.org/10.1145/3733155.3733218) — ACM International Conference on PErvasive Technologies Related to Assistive Environments (PETRA)
+- 2025: [ExeChecker: Where Did I Go Wrong?](https://doi.org/10.1007/978-3-031-92591-7_21) — Lecture notes in computer science
+- 2025: [Exploring an Alternative Computational Approach for News Framing Analysis Through Community Detection in Framing Element Networks](https://doi.org/10.1177/10776990251328597) — Journalism & Mass Communication Quarterly
+- 2025: [FourierMIL: Fourier Filtering-based Multiple Instance Learning for Whole Slide Image Analysis](https://doi.org/10.1007/s11263-025-02679-x) — International Journal of Computer Vision
+- 2025: [Insights into Climate Change Narratives: Emotional Alignment and Engagement Analysis on TikTok](https://doi.org/10.18653/v1/2025.nlp4pi-1.11) — venue unavailable
+- 2025: [LUS-BP: A Simple and Effective Brightness Profile Based Representation of LUS Data and its Classification for Pediatric Pulmonary Consolidations](https://doi.org/10.1109/ius62464.2025.11201511) — IEEE International Ultrasonics Symposium
+- 2025: [LoRA-Loop: Closing the Synthetic Replay Cycle for Continual VLM Learning](https://doi.org/10.1109/iccvw69036.2025.00052) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2025: [Walk and Read Less: Improving the Efficiency of Vision-and-Language Navigation via Tuning-Free Multimodal Token Pruning](https://doi.org/10.18653/v1/2025.emnlp-main.1202) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [A Lesion-Aware Edge-Based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia](https://doi.org/10.1007/978-3-031-78761-4_9) — Lecture notes in computer science
+- 2024: [Affect Behavior Prediction: Using Transformers and Timing Information to Make Early Predictions of Student Exercise Outcome](https://doi.org/10.1007/978-3-031-64299-9_14) — Lecture notes in computer science
+- 2024: [Curated and Annotated Dataset of Lung US Images in Zambian Children with Clinical Pneumonia](https://doi.org/10.1148/ryai.230147) — Radiology Artificial Intelligence
+- 2024: [Demonstration of CameraMouseAI: A Head-Based Mouse-Control System for People with Severe Motor Disabilities](https://doi.org/10.1145/3663548.3688499) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2024: [Enhancing Emotion Prediction in News Headlines: Insights from ChatGPT and Seq2Seq Models for Free-Text Generation](https://doi.org/10.63317/4wsywk8vkxm9) — Language Resources and Evaluation Conference (LREC)
+- 2024: [FLUEnT: Transformer for detecting lung consolidations in videos using fused lung ultrasound encodings](https://doi.org/10.1016/j.compbiomed.2024.109014) — Computers in Biology and Medicine
+- 2024: [Generative adversarial networks for handwriting image generation: a review](https://doi.org/10.1007/s00371-024-03534-9) — The Visual Computer
+- 2024: [Graph Attention-Based Fusion of Pathology Images and Gene Expression for Prediction of Cancer Survival](https://doi.org/10.1109/tmi.2024.3386108) — IEEE Transactions on Medical Imaging
+- 2024: [The Emotional Power of Partisan Media: A Computer Vision Analysis of the 2020 Democratic Party Presidential Primaries](https://doi.org/10.1080/15205436.2024.2370562) — Mass Communication & Society
+- 2023: [Age-constrained Ear Recognition: The EICZA Dataset and SASE Baseline Model](http://dx.doi.org/10.1109/ijcb57857.2023.10448594) — IEEE International Joint Conference on Biometrics (IJCB)
+- 2023: [Agenda Setting, Cross-cutting Effects, and Political Expression on Social Media: The Gun Violence Case](https://doi.org/10.1177/00936502231151555) — Communication Research
+- 2023: [CDAC: Cross-domain Attention Consistency in Transformer for Domain Adaptive Semantic Segmentation](https://doi.org/10.1109/iccv51070.2023.01058) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [COVES: A Cognitive-Affective Deep Model that Personalizes Math Problem Difficulty in Real Time and Improves Student Engagement with an Online Tutor](https://doi.org/10.1145/3581783.3613965) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Consistent long-term practice leads to consistent improvement: Benefits of self-managed therapy for language and cognitive deficits using a digital therapeutic](https://doi.org/10.3389/fdgth.2023.1095110) — Frontiers in Digital Health
+- 2023: [Fusion Approaches to Predict Post-stroke Aphasia Severity from Multimodal Neuroimaging Data](https://doi.org/10.1109/iccvw60793.2023.00279) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2023: [Investigating effective transfer of deep learning models from adults to children for lung ultrasound data analysis](https://doi.org/10.1109/ius51837.2023.10306962) — IEEE International Ultrasonics Symposium
+- 2023: [The Affective Nature of AI-Generated News Images: Impact on Visual Journalism](https://doi.org/10.1109/acii59096.2023.10388166) — International Conference on Affective Computing and Intelligent Interaction (ACII)
+- 2022: [A Graph-Transformer for Whole Slide Image Classification](https://doi.org/10.1109/tmi.2022.3176598) — IEEE Transactions on Medical Imaging
+- 2022: [A Unified Framework for Domain Adaptive Pose Estimation](https://doi.org/10.1007/978-3-031-19827-4_35) — Lecture notes in computer science
+- 2022: [ATL-BP: A Student Engagement Dataset and Model for Affect Transfer Learning for Behavior Prediction](https://doi.org/10.1109/tbiom.2022.3210479) — IEEE Transactions on Biometrics Behavior and Identity Science
+- 2022: [Animal Pose Tracking: 3D Multimodal Dataset and Token-based Pose Optimization](https://doi.org/10.1007/s11263-022-01714-5) — International Journal of Computer Vision
+- 2022: [BU-NEmo: an Affective Dataset of Gun Violence News](https://doi.org/10.63317/4vekz4obg3h6) — Language Resources and Evaluation Conference (LREC)
+- 2022: [Exploring Consistency in Cross-Domain Transformer for Domain Adaptive Semantic Segmentation](http://arxiv.org/abs/2211.14703) — arXiv (Cornell University)
+- 2022: [Measurements and Interventions to Improve Student Engagement Through Facial Expression Recognition](https://doi.org/10.1007/978-3-031-05887-5_20) — Lecture notes in computer science
+- 2022: [Multimodal Neural and Behavioral Data Predict Response to Rehabilitation in Chronic Poststroke Aphasia](https://doi.org/10.1161/strokeaha.121.036749) — Stroke
+- 2022: [Prediction of People’s Emotional Response towards Multi-modal News](http://dx.doi.org/10.18653/v1/2022.aacl-main.29) — Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing (AACL-IJCNLP)
+- 2022: [Proposing an Open-Sourced Tool for Computational Framing Analysis of Multilingual Data](https://doi.org/10.1080/21670811.2022.2031241) — Digital Journalism
+- 2021: [An Exploration of Machine Learning Methods for Predicting Post-stroke Aphasia Recovery](https://doi.org/10.1145/3453892.3461319) — PErvasive Technologies Related to Assistive Environments Conference (PETRA)
+- 2021: [Consistency Regularization with High-dimensional Non-adversarial Source-guided Perturbation for Unsupervised Domain Adaptation in Segmentation](https://doi.org/10.1609/aaai.v35i11.17216) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Deep-Learning–Driven Quantification of Interstitial Fibrosis in Digitized Kidney Biopsies](https://doi.org/10.1016/j.ajpath.2021.05.005) — American Journal Of Pathology
+- 2021: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage](https://doi.org/10.18653/v1/2021.findings-emnlp.339) — venue unavailable
+- 2021: [Extracting text from scanned Arabic books: a large-scale benchmark dataset and a fine-tuned Faster-R-CNN model](https://doi.org/10.1007/s10032-021-00382-4) — International Journal on Document Analysis and Recognition (IJDAR)
+- 2021: [HGaze Typing: Head-Gesture Assisted Gaze Typing](https://doi.org/10.1145/3448017.3457379) — ACM Symposium on Eye Tracking Research and Applications (ETRA)
+- 2021: [Leveraging Affect Transfer Learning for Behavior Prediction in an Intelligent Tutoring System](https://doi.org/10.1109/fg52635.2021.9667001) — International Conference on Automatic Face and Gesture Recognition
+- 2021: [Measuring and Integrating Facial Expressions and Head Pose as Indicators of Engagement and Affect in Tutoring Systems](https://doi.org/10.1007/978-3-030-77873-6_16) — Lecture notes in computer science
+- 2021: [OpenFraming: Open-sourced Tool for Computational Framing Analysis of Multilingual Data](https://doi.org/10.18653/v1/2021.emnlp-demo.28) — Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)
+- 2021: [Semantic-Based Sentence Recognition in Images Using Bimodal Deep Learning](https://doi.org/10.1109/icip42928.2021.9506688) — Proceedings - International Conference on Image Processing
+- 2021: [Student Engagement Dataset](https://doi.org/10.1109/iccvw54120.2021.00405) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2021: [The impact of ear growth on identification rates using an ear biometric system in young infants](https://doi.org/10.12688/gatesopenres.13459.1) — Gates Open Research
+- 2021: [What Makes Gun Violence a (Less) Prominent Issue? A Computational Analysis of Compelling Arguments and Selective Agenda Setting](https://doi.org/10.1080/15205436.2021.1898644) — Mass Communication & Society
+- 2020: [A machine learning approach for predicting post-stroke aphasia recovery](https://doi.org/10.1145/3389189.3389204) — ACM International Conference on PErvasive Technologies Related to Assistive Environments (PETRA)
+- 2020: [A method for detecting text of arbitrary shapes in natural scenes that improves text spotting](https://doi.org/10.1109/cvprw50498.2020.00278) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2020: [LAL: Linguistically Aware Learning for Scene Text Recognition](https://doi.org/10.1145/3394171.3413913) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Learning to Separate: Detecting Heavily-Occluded Objects in Urban Scenes](https://doi.org/10.1007/978-3-030-58523-5_31) — Lecture notes in computer science
+- 2020: [Multi-Label and Multilingual News Framing Analysis](https://doi.org/10.18653/v1/2020.acl-main.763) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Performance Comparison of Crowdworkers and NLP Tools on Named-Entity Recognition and Sentiment Analysis of Political Tweets](http://arxiv.org/abs/2002.04181) — arXiv
+- 2020: [Project SEARCH (Scanning EARs for Child Health): validating an ear biometric tool for patient identification in Zambia](https://doi.org/10.12688/gatesopenres.13197.1) — Gates Open Research
+- 2020: [Swipe&Switch](https://doi.org/10.1145/3379350.3416193) — venue unavailable
+- 2020: [Text and metadata extraction from scanned Arabic documents using support vector machines](https://doi.org/10.1177/0165551520961256) — Journal of Information Science
+- 2020: [Visual complexity analysis using deep intermediate-layer features](https://doi.org/10.1016/j.cviu.2020.102949) — Computer Vision and Image Understanding
+- 2019: [Accurate, Fast, But Not Always Cheap: Evaluating “Crowdcoding” as an Alternative Approach to Analyze Social Media Data](https://doi.org/10.1177/1077699019891437) — Journalism & Mass Communication Quarterly
+- 2019: [Affect-driven Learning Outcomes Prediction in Intelligent Tutoring Systems](https://doi.org/10.1109/fg.2019.8756624) — International Conference on Automatic Face and Gesture Recognition
+- 2019: [BUOCA: Budget-Optimized Crowd Worker Allocation](http://arxiv.org/abs/1901.06237) — arXiv
+- 2019: [Deep Neural Network for Semantic-based Text Recognition in Images](http://arxiv.org/abs/1908.01403) — arXiv (Cornell University)
+- 2019: [Detecting Frames in News Headlines and Its Application to Analyzing News Framing Trends Surrounding U.S. Gun Violence](https://doi.org/10.18653/v1/k19-1047) — Conference on Computational Natural Language Learning
+- 2019: [ExerciseCheck](https://doi.org/10.1145/3316782.3316790) — ACM International Conference on PErvasive Technologies Related to Assistive Environments (PETRA)
+- 2019: [Home-Based Physical Therapy with an Interactive Computer Vision System](https://doi.org/10.1109/iccvw.2019.00320) — venue unavailable
+- 2019: [Predicting How to Distribute Work Between Algorithms and Humans to Segment an Image Batch](https://doi.org/10.1007/s11263-019-01172-6) — International Journal of Computer Vision
+- 2019: [SIDOD: A Synthetic Image Dataset for 3D Object Pose Recognition With Distractors](https://doi.org/10.1109/cvprw.2019.00063) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2019: [Scraping Social Media Photos Posted in Kenya and Elsewhere to Detect and Analyze Food Types](https://doi.org/10.1145/3347448.3357170) — venue unavailable
+- 2018: [ASAR 2018 Layout Analysis Challenge: Using Random Forests to Analyze Scanned Arabic Books](https://doi.org/10.1109/asar.2018.8480330) — venue unavailable
+- 2018: [Context-Sensitive Prediction of Facial Expressivity Using Multimodal Hierarchical Bayesian Neural Networks](https://doi.org/10.1109/fg.2018.00048) — International Conference on Automatic Face and Gesture Recognition
+- 2018: [Enabling Early Gesture Recognition by Motion Augmentation](https://doi.org/10.1145/3197768.3197788) — PErvasive Technologies Related to Assistive Environments Conference (PETRA)
+- 2018: [LABA: Logical Layout Analysis of Book Page Images in Arabic Using Multiple Support Vector Machines](https://doi.org/10.1109/asar.2018.8480095) — venue unavailable
+- 2018: [Making scanned Arabic documents machine accessible using an ensemble of SVM classifiers](https://doi.org/10.1007/s10032-018-0298-x) — International Journal on Document Analysis and Recognition (IJDAR)
+- 2018: [Predicting Foreground Object Ambiguity and Efficiently Crowdsourcing the Segmentation(s)](https://doi.org/10.1007/s11263-018-1065-7) — International Journal of Computer Vision
+- 2018: [SAVOIAS: A Diverse, Multi-Category Visual Complexity Dataset](http://arxiv.org/abs/1810.01771) — arXiv
+- 2017: [A therapeutic robotic system for the upper body based on the Proficio robotic arm](https://doi.org/10.1109/icvr.2017.8007498) — International Conference on Virtual Rehabilitation
+- 2017: [Crowd-O-Meter: Predicting if a Person Is Vulnerable to Believe Political Claims](https://doi.org/10.1609/hcomp.v5i1.13316) — Proceedings of the AAAI Conference on Human Computation and Crowdsourcing
+- 2017: [Data Association for Multi-Object Visual Tracking](https://doi.org/10.1007/978-3-031-01816-9) — Synthesis lectures on computer vision
+- 2017: [Exploration of Assistive Technologies Used by People with Quadriplegia Caused by Degenerative Neurological Diseases](https://doi.org/10.1080/10447318.2017.1395572) — International Journal of Human-Computer Interaction
+- 2017: [Multi-Camera Videography Methods for Aeroecology](https://doi.org/10.1007/978-3-319-68576-2_10) — Springer eBooks
+- 2017: [Personalizing Gesture Recognition Using Hierarchical Bayesian Neural Networks](https://doi.org/10.1109/cvpr.2017.56) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2017: [PostureCheck: Posture modeling for exercise assessment using the Microsoft Kinect](https://doi.org/10.1109/icvr.2017.8007497) — International Conference on Virtual Rehabilitation
+- 2017: [Salient Object Subitizing](https://doi.org/10.1007/s11263-017-1011-0) — International Journal of Computer Vision
+- 2016: [BCE-Arabic-v1 dataset](https://doi.org/10.1145/2910674.2910725) — ACM International Conference on PErvasive Technologies Related to Assistive Environments (PETRA)
+- 2016: [Comparing random forest approaches to segmenting and classifying gestures](https://doi.org/10.1016/j.imavis.2016.06.001) — Image and Vision Computing
+- 2016: [Data from: Using collision cones to assess biological deconfliction methods](https://easy.dans.knaw.nl/ui/datasets/id/easy-dataset:95400) — Data Archiving and Networked Services (DANS)
+- 2016: [Discovering useful parts for pose estimation in sparsely annotated datasets](https://doi.org/10.1109/wacv.2016.7477670) — IEEE Winter Conference on Applications of Computer Vision
+- 2016: [Dynamic Adjustment of Physical Exercises Based on Performance Using the Proficio Robotic Arm](https://doi.org/10.1145/2910674.2910724) — ACM International Conference on PErvasive Technologies Related to Assistive Environments (PETRA)
+- 2016: [Dynamic Allocation of Crowd Contributions for Sentiment Analysis during the 2016 U.S. Presidential Election](http://arxiv.org/abs/1608.08953) — arXiv
+- 2016: [EyeSwipe](https://doi.org/10.1145/2858036.2858335) — CHI Conference on Human Factors in Computing Systems
+- 2016: [ICORD: Intelligent Collection of Redundant Data — A Dynamic System for Crowdsourcing Cell Segmentations Accurately and Efficiently](https://doi.org/10.1109/cvprw.2016.174) — IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2016: [Investigating the Influence of Data Familiarity to Improve the Design of a Crowdsourcing Image Annotation System](https://doi.org/10.1609/hcomp.v4i1.13294) — Proceedings of the AAAI Conference on Human Computation and Crowdsourcing
+- 2016: [Predicting Active Facial Expressivity in People with Parkinson's Disease](https://doi.org/10.1145/2910674.2910686) — ACM International Conference on PErvasive Technologies Related to Assistive Environments (PETRA)
+- 2016: [The Kinect Versus The Proficio](https://doi.org/10.1145/2910674.2935842) — ACM International Conference on PErvasive Technologies Related to Assistive Environments (PETRA)
+- 2016: [Using collision cones to assess biological deconfliction methods](https://doi.org/10.1098/rsif.2016.0502) — Journal of The Royal Society Interface

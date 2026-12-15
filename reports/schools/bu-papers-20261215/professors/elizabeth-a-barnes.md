@@ -1,0 +1,183 @@
+# Elizabeth A. Barnes
+
+177 source-linked bibliography records; 13 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [AI-informed model-analogs for understanding subseasonal-to-seasonal jet stream and North American temperature predictability](https://openalex.org/W4415311373) — broader bibliography
+- 2026: [Am I confused or is this confusing?: Deep ensembles for ENSO uncertainty quantification](https://doi.org/10.1088/3049-4753/ae4fc0) — BU attributed
+- 2026: [Deep-learning climate emulator ACE2 reveals a global decrease in 15th-century tropical cyclone frequency under El Niño-like sea surface temperatures](https://doi.org/10.1038/s41612-026-01562-x) — BU attributed
+- 2026: [Digestible Pieces: Comparing Three Options for Partitioning the Northeast Pacific Coast for S2S Sea Surface Height Prediction](https://doi.org/10.1175/aies-d-25-0103.1) — BU attributed
+- 2026: [Distinguishing Between the Short‐Term Climate Responses to Different Stratospheric Aerosol Injection Latitudes With Explainable Artificial Intelligence](https://openalex.org/W7135081232) — broader bibliography
+- 2026: [Do AI Forecast Ensembles Sample the Correct Conditional Distribution?](https://arxiv.org/abs/2608.08954) — BU attributed
+- 2026: [Exploring the influence of internal climate variability and forced change on Arctic greening](https://doi.org/10.1088/1748-9326/aea62b) — BU attributed
+- 2026: [Extremes on Rewind: Generating 1,000-Member Ensembles Initialized at a Final Condition](https://arxiv.org/abs/2608.19008) — BU attributed
+- 2026: [Forecasting the Future With Yesterday's Climate: Temperature Bias in AI Weather and Climate Models](https://doi.org/10.1029/2025gl119740) — BU attributed
+- 2026: [Global Emissions Since the Paris Agreement Have Intensified Europe's Recent Heatwaves](https://doi.org/10.1029/2026gl125079) — BU attributed
+- 2026: [Identifying the Timing of Regional Summertime Minimum Temperature Threshold Crossings and the Potential Subsequent Climate Evolutions](https://openalex.org/W4411603568) — broader bibliography
+- 2026: [Improving Annual Predictability of Mosquito Climate Suitability](https://doi.org/10.22541/essoar.15004157/v1) — BU attributed
+- 2026: [Modulation of Tropical Cyclogenesis by the Convectively Coupled Kelvin Waves: Insights From Data‐Driven Climate Emulator ACE2](https://openalex.org/W7125776024) — broader bibliography
+- 2026: [Multi-year-to-decadal temperature prediction using a machine learning model-analog framework](https://doi.org/10.1088/3049-4753/aec452) — BU attributed
+- 2026: [On the Seasonal Predictability of the 2020 North Atlantic Tropical Cyclone Season](https://openalex.org/W7212054120) — broader bibliography
+- 2026: [Precipitation diffusion downscaling and application to out-of-distribution simulations with and without stratospheric aerosol injection](https://openalex.org/W7162306107) — broader bibliography
+- 2026: [Precipitation diffusion downscaling and application to out-of-distribution simulations with and without stratospheric aerosol injection](https://arxiv.org/abs/2605.23776) — BU attributed
+- 2026: [The role of internal variability and external forcing on the emergence of hot and dry compound extremes in the CESM2 large ensemble](https://doi.org/10.3389/fclim.2026.1739394) — BU attributed
+- 2026: [Turning up the Heat: Assessing 2‐m Temperature Forecast Errors in Artificial Intelligence Weather Prediction Models During Heat Waves](https://doi.org/10.1002/met.70249) — BU attributed
+- 2026: [Watch an AI Weather Model Learn (and Overshoot) Tropical Cyclones](https://openalex.org/W7140163346) — broader bibliography
+- 2025: [A Model Study Exploring the Decision Loop Between Unilateral Stratospheric Aerosol Injection Scenario Design and Earth System Simulations](https://openalex.org/W4410369859) — broader bibliography
+- 2025: [A Regimes‐Based Approach to Identifying Seasonal State‐Dependent Prediction Skill](https://openalex.org/W4409488079) — broader bibliography
+- 2025: [An explainable machine learning prediction system for early warning of heat stress on Florida’s Coral Reef](https://openalex.org/W4416754104) — broader bibliography
+- 2025: [Application of an Interpretable Prototypical-Part Network to Subseasonal to Seasonal Climate Prediction over North America](https://openalex.org/W4415517652) — broader bibliography
+- 2025: [Assessing MJO Tropical-Extratropical Teleconnections in Deep Learning Weather Prediction Models](https://openalex.org/W4410471833) — broader bibliography
+- 2025: [Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety](https://openalex.org/W4414946584) — broader bibliography
+- 2025: [Convolutional Neural Networks Trained on Internal Variability Predict Forced Response of TOA Radiation by Learning the Pattern Effect](https://openalex.org/W4407705329) — broader bibliography
+- 2025: [Exposure to compound climate hazards transmitted via global agricultural trade networks](https://openalex.org/W4407779047) — broader bibliography
+- 2025: [HCAST: Human-Calibrated Autonomy Software Tasks](https://openalex.org/W4417159298) — broader bibliography
+- 2025: [How does an AI Weather Model Learn to Forecast Extreme Weather?](https://openalex.org/W4415090735) — broader bibliography
+- 2025: [Learning Propagators for Sea Surface Height Forecasts Using Koopman Autoencoders](https://openalex.org/W4407561028) — broader bibliography
+- 2025: [Macroclimate growing conditions for luxury crops after stratospheric aerosol injection](https://openalex.org/W4415848073) — broader bibliography
+- 2025: [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://openalex.org/W4414690271) — broader bibliography
+- 2025: [Modulation of tropical cyclogenesis on subseasonal-to-interannual timescales in the deep-learning climate emulator ACE2](https://openalex.org/W4413348968) — broader bibliography
+- 2025: [Observation-based estimate of Earth’s effective radiative forcing](https://openalex.org/W4411177374) — broader bibliography
+- 2025: [Predicting Tropical Cyclone Track Forecast Errors Using a Probabilistic Neural Network](https://openalex.org/W4410116027) — broader bibliography
+- 2025: [Reanalysis‐Based Global Radiative Response to Sea Surface Temperature Patterns: Evaluating the Ai2 Climate Emulator](https://openalex.org/W4412834791) — broader bibliography
+- 2025: [Recommendations for Comprehensive and Independent Evaluation of Machine Learning‐Based Earth System Models](https://openalex.org/W4408457719) — broader bibliography
+- 2025: [Sea Surface Salinity Provides Subseasonal Predictability for Forecasts of Opportunity of U.S. Summertime Precipitation](https://openalex.org/W4408509888) — broader bibliography
+- 2025: [Southern Hemisphere Surface Warming Drives Southwestern U.S. Precipitation according to AI-Informed Climate Model Simulations](https://openalex.org/W4415518155) — broader bibliography
+- 2025: [Studying climate intervention scenarios with data science methods](https://openalex.org/W7123265735) — broader bibliography
+- 2025: [Uncertainty-Permitting Machine Learning Reveals Sources of Dynamic Sea Level Predictability across Daily to Seasonal Time Scales](https://openalex.org/W4415358797) — broader bibliography
+- 2025: [Uncovering patterns of converging human-induced pressure on global lands](https://openalex.org/W4416526500) — broader bibliography
+- 2024: [AI2ES: The NSF AI Institute for Research on Trustworthy AI for Weather, Climate, and Coastal Oceanography](https://openalex.org/W4391823469) — broader bibliography
+- 2024: [Combining Neural Networks and CMIP6 Simulations to Learn Windows of Opportunity for Skillful Prediction of Multiyear Sea Surface Temperature Variability](https://openalex.org/W4399332197) — broader bibliography
+- 2024: [Combining climate models and observations to predict the time remaining until regional warming thresholds are reached](https://openalex.org/W4405211147) — broader bibliography
+- 2024: [Data‐Driven Predictions of Peak Warming Under Rapid Decarbonization](https://openalex.org/W4405239747) — broader bibliography
+- 2024: [Errors of Opportunity: Using Neural Networks to Predict Errors in the Global Ensemble Forecast System (GEFS) on S2S Time Scales](https://openalex.org/W4403864144) — broader bibliography
+- 2024: [Ethics in climate AI: From theory to practice](https://openalex.org/W4401247287) — broader bibliography
+- 2024: [Future seasonal surface temperature predictability with and without ARISE-stratospheric aerosol injection-1.5](https://openalex.org/W4405098554) — broader bibliography
+- 2024: [Incorrect computation of Madden-Julian oscillation prediction skill](https://openalex.org/W4399731413) — broader bibliography
+- 2024: [Machine learning–based extreme event attribution](https://openalex.org/W4401724841) — broader bibliography
+- 2024: [Natural Variability Can Mask Forced Permafrost Response to Stratospheric Aerosol Injection in the ARISE‐SAI‐1.5 Simulations](https://openalex.org/W4399756431) — broader bibliography
+- 2024: [Projected changes to Arctic shipping routes after stratospheric aerosol deployment in the ARISE-SAI scenarios](https://openalex.org/W4402933240) — broader bibliography
+- 2024: [Pushing the frontiers in climate modelling and analysis with machine learning](https://openalex.org/W4401806513) — broader bibliography
+- 2024: [Quantifying the Impact of Internal Variability on the CESM2 Control Algorithm for Stratospheric Aerosol Injection](https://openalex.org/W4399859094) — broader bibliography
+- 2024: [Speed of environmental change frames relative ecological risk in climate change and climate intervention scenarios](https://openalex.org/W4394923902) — broader bibliography
+- 2024: [Stratospheric Aerosol Injection to Stabilize Northern Hemisphere Terrestrial Permafrost Under the ARISE‐SAI‐1.5 Scenario](https://openalex.org/W4394013615) — broader bibliography
+- 2023: [Assessing Outcomes in Stratospheric Aerosol Injection Scenarios Shortly After Deployment](https://openalex.org/W4377292408) — broader bibliography
+- 2023: [Assessing decadal variability of subseasonal forecasts of opportunity using explainable AI](https://openalex.org/W4385568832) — broader bibliography
+- 2023: [Data-driven predictions of the time remaining until critical global warming thresholds are reached](https://openalex.org/W4318577731) — broader bibliography
+- 2023: [Evaluating Language-Model Agents on Realistic Autonomous Tasks](https://openalex.org/W4390041563) — broader bibliography
+- 2023: [Identifying the regional emergence of climate patterns in the ARISE-SAI-1.5 simulations](https://openalex.org/W4361218883) — broader bibliography
+- 2023: [Influence of ENSO on stratospheric sulfur dioxide injection in the CESM2 ARISE-SAI-1.5 simulations](https://openalex.org/W4381730596) — broader bibliography
+- 2023: [Optimizing Seasonal‐To‐Decadal Analog Forecasts With a Learned Spatially‐Weighted Mask](https://openalex.org/W4389199456) — broader bibliography
+- 2023: [Probability of continued local-scale warming and extreme events during and after decarbonization](https://openalex.org/W4366726159) — broader bibliography
+- 2023: [Separating internal and forced contributions to near term SST predictability in the CESM2-LE](https://openalex.org/W4387080649) — broader bibliography
+- 2023: [Sinh-arcsinh-normal distributions to add uncertainty to neural network regression tasks: Applications to tropical cyclone intensity forecasts](https://openalex.org/W4380987700) — broader bibliography
+- 2023: [Spring Regional Sea Surface Temperatures as a Precursor of European Summer Heatwaves](https://openalex.org/W4317397246) — broader bibliography
+- 2023: [Using Explainable Artificial Intelligence to Quantify “Climate Distinguishability” After Stratospheric Aerosol Injection](https://openalex.org/W4387570282) — broader bibliography
+- 2023: [Using Machine Learning With Partial Dependence Analysis to Investigate Coupling Between Soil Moisture and Near‐Surface Temperature](https://openalex.org/W4380442531) — broader bibliography
+- 2023: [Using Neural Networks to Learn the Jet Stream Forced Response from Natural Variability](https://openalex.org/W4362607273) — broader bibliography
+- 2022: [Carefully Choose the Baseline: Lessons Learned from Applying XAI Attribution Methods for Regression Tasks in Geoscience](https://openalex.org/W4310442430) — broader bibliography
+- 2022: [Comparison of Climate Model Large Ensembles With Observations in the Arctic Using Simple Neural Networks](https://openalex.org/W4285042633) — broader bibliography
+- 2022: [Detecting Changes in Global Extremes Under the GLENS‐SAI Climate Intervention Strategy](https://openalex.org/W4307696221) — broader bibliography
+- 2022: [Detection of Forced Change Within Combined Climate Fields Using Explainable Neural Networks](https://openalex.org/W4283587237) — broader bibliography
+- 2022: [Incorporating Uncertainty Into a Regression Neural Network Enables Identification of Decadal State‐Dependent Predictability in CESM2](https://openalex.org/W4291720110) — broader bibliography
+- 2022: [Internal variability and forcing influence model–satellite differences in the rate of tropical tropospheric warming](https://openalex.org/W4309662170) — broader bibliography
+- 2022: [Investigating the Fidelity of Explainable Artificial Intelligence Methods for Applications of Convolutional Neural Networks in Geoscience](https://openalex.org/W4292133488) — broader bibliography
+- 2022: [Neural network attribution methods for problems in geoscience: A novel synthetic benchmark dataset](https://openalex.org/W3138147141) — broader bibliography
+- 2022: [Potential for perceived failure of stratospheric aerosol injection deployment](https://openalex.org/W4297250349) — broader bibliography
+- 2022: [Predicting Slowdowns in Decadal Climate Warming Trends With Explainable Neural Networks](https://openalex.org/W4225321588) — broader bibliography
+- 2022: [Quantifying the Effect of Climate Change on Midlatitude Subseasonal Prediction Skill Provided by the Tropics](https://openalex.org/W4282962435) — broader bibliography
+- 2022: [Role of the Tropics in State‐Dependent Improvements of US West Coast NOAA Unified Forecast System Precipitation Forecasts](https://openalex.org/W4213181803) — broader bibliography
+- 2022: [This Looks Like That There: Interpretable Neural Networks for Image Tasks When Location Matters](https://openalex.org/W4289846345) — broader bibliography
+- 2022: [Using Simple, Explainable Neural Networks to Predict the Madden‐Julian Oscillation](https://openalex.org/W4225282967) — broader bibliography
+- 2022: [Wintertime Rossby Wave Breaking Persistence in Extended-Range Seasonal Forecasts of Atlantic Tropical Cyclone Activity](https://openalex.org/W4205165905) — broader bibliography
+- 2021: [A machine-learning approach to human footprint index estimation with applications to sustainable development](https://openalex.org/W3125282169) — broader bibliography
+- 2021: [Adding Uncertainty to Neural Network Regression Tasks in the Geosciences](https://openalex.org/W3199275497) — broader bibliography
+- 2021: [Assessing Decadal Predictability in an Earth‐System Model Using Explainable Neural Networks](https://openalex.org/W3167768106) — broader bibliography
+- 2021: [Controlled Abstention Neural Networks for Identifying Skillful Predictions for Classification Problems](https://openalex.org/W3155898105) — broader bibliography
+- 2021: [Controlled Abstention Neural Networks for Identifying Skillful Predictions for Regression Problems](https://openalex.org/W3154875356) — broader bibliography
+- 2021: [Detecting Climate Signals Using Explainable AI With Single‐Forcing Large Ensembles](https://openalex.org/W3118474455) — broader bibliography
+- 2021: [Drivers of uncertainty in future projections of Madden–Julian Oscillation teleconnections](https://openalex.org/W3187032429) — broader bibliography
+- 2021: [Evaluating Large Language Models Trained on Code](https://openalex.org/W3177813494) — broader bibliography
+- 2021: [Improving S2S precipitation forecasts in UFS through Tropical Nudging and Explainable Machine Learning](https://openalex.org/W4200387058) — broader bibliography
+- 2021: [Mapping Large-Scale Climate Variability to Hydrological Extremes: An Application of the Linear Inverse Model to Subseasonal Prediction](https://openalex.org/W3131711537) — broader bibliography
+- 2021: [Oceanic Harbingers of Pacific Decadal Oscillation Predictability in CESM2 Detected by Neural Networks](https://openalex.org/W3191986693) — broader bibliography
+- 2021: [Past Variance and Future Projections of the Environmental Conditions Driving Western U.S. Summertime Wildfire Burn Area](https://openalex.org/W3042999389) — broader bibliography
+- 2021: [Strengthened Causal Connections Between the MJO and the North Atlantic With Climate Warming](https://openalex.org/W3119017883) — broader bibliography
+- 2021: [Subseasonal Forecasts of Opportunity Identified by an Explainable Neural Network](https://openalex.org/W3160924831) — broader bibliography
+- 2021: [Towards neural Earth system modelling by integrating artificial intelligence in Earth system science](https://openalex.org/W3194456427) — broader bibliography
+- 2021: [Using neural networks to explore regional climate patterns in single-forcing large ensembles](https://openalex.org/W3205228738) — broader bibliography
+- 2020: [Estimating the Spread in Future Fine Dust Concentrations in the Southwest United States](https://openalex.org/W3093798476) — broader bibliography
+- 2020: [Forecasts of Opportunity: Opening Windows of Skill, Subseasonal and Beyond](https://openalex.org/W3190723858) — broader bibliography
+- 2020: [Identifying Opportunities for Skillful Weather Prediction with Interpretable Neural Networks](https://openalex.org/W3111043129) — broader bibliography
+- 2020: [Indicator Patterns of Forced Change Learned by an Artificial Neural Network](https://openalex.org/W3029338315) — broader bibliography
+- 2020: [Introduction to Special Collection: “Bridging Weather and Climate: Subseasonal‐to‐Seasonal (S2S) Prediction”](https://openalex.org/W2999424048) — broader bibliography
+- 2020: [Investigating Recent Changes in MJO Precipitation and Circulation in Multiple Reanalyses](https://openalex.org/W3081560107) — broader bibliography
+- 2020: [Moisture‐ Versus Wind‐Dominated Flavors of Atmospheric Rivers](https://openalex.org/W3106442345) — broader bibliography
+- 2020: [North Pacific zonal wind response to sea ice loss in the Polar Amplification Model Intercomparison Project and its downstream implications](https://openalex.org/W3041848204) — broader bibliography
+- 2020: [Physically Interpretable Neural Networks for the Geosciences: Applications to Earth System Variability](https://openalex.org/W2993514765) — broader bibliography
+- 2020: [Quantifying and understanding current and future links between tropical convection and the large-scale circulation](https://openalex.org/W3197750623) — broader bibliography
+- 2020: [Skillful All-Season S2S Prediction of U.S. Precipitation Using the MJO and QBO](https://openalex.org/W3080603676) — broader bibliography
+- 2020: [Subseasonal midlatitude prediction skill following Quasi-Biennial Oscillation and Madden–Julian Oscillation activity](https://openalex.org/W3022526774) — broader bibliography
+- 2020: [The Consistency of MJO Teleconnection Patterns on Interannual Time Scales](https://openalex.org/W3003825704) — broader bibliography
+- 2020: [The Global Teleconnection Signature of the Madden‐Julian Oscillation and Its Modulation by the Quasi‐Biennial Oscillation](https://openalex.org/W3010023511) — broader bibliography
+- 2020: [Toward Trustworthy AI Development: Mechanisms for Supporting Verifiable Claims](https://openalex.org/W4287552728) — broader bibliography
+- 2020: [Windows of Opportunity for Skillful Forecasts Subseasonal to Seasonal and Beyond](https://openalex.org/W2999917762) — broader bibliography
+- 2019: [2018 International Atmospheric Rivers Conference: Multi‐disciplinary studies and high‐impact applications of atmospheric rivers](https://openalex.org/W2965887793) — broader bibliography
+- 2019: [A Role for Barotropic Eddy–Mean Flow Feedbacks in the Zonal Wind Response to Sea Ice Loss and Arctic Amplification](https://openalex.org/W2965643235) — broader bibliography
+- 2019: [Bridging the Weather-to-Climate Prediction Gap](https://openalex.org/W2916210829) — broader bibliography
+- 2019: [Document Analysis Prediction Questions](https://openalex.org/W2995314271) — broader bibliography
+- 2019: [Documents Culmer Family Activity](https://openalex.org/W2996613948) — broader bibliography
+- 2019: [Interactions between the Madden-Julian oscillation and mesoscale to global scale phenomena](https://openalex.org/W3041526711) — broader bibliography
+- 2019: [Midlatitude prediction skill following QBO-MJO activity on subseasonal to seasonal timescales](https://openalex.org/W3004769687) — broader bibliography
+- 2019: [New Insights on Subseasonal Arctic–Midlatitude Causal Connections from a Regularized Regression Model](https://openalex.org/W2975264089) — broader bibliography
+- 2019: [Prediction of Northern Hemisphere Regional Surface Temperatures Using Stratospheric Ozone Information](https://openalex.org/W2933671062) — broader bibliography
+- 2019: [Quantifying Regional Sensitivities to Periodic Events: Application to the MJO](https://openalex.org/W2923921846) — broader bibliography
+- 2019: [Recent Warming of Landfalling Atmospheric Rivers Along the West Coast of the United States](https://openalex.org/W2947261361) — broader bibliography
+- 2019: [Size of the Atmospheric Blocking Events: Scaling Law and Response to Climate Change](https://openalex.org/W2984776965) — broader bibliography
+- 2019: [The Future of Climate Epidemiology: Opportunities for Advancing Health Research in the Context of Climate Change](https://openalex.org/W2921348944) — broader bibliography
+- 2019: [The Importance of Past MJO Activity in Determining the Future State of the Midlatitude Circulation](https://openalex.org/W2996173156) — broader bibliography
+- 2019: [The Madden Julian oscillation and tropical-extratropical teleconnections](https://openalex.org/W2989043141) — broader bibliography
+- 2019: [The Seasonality and Regionality of MJO Impacts on North American Temperature](https://openalex.org/W2964490020) — broader bibliography
+- 2019: [Thoughtfully Using Artificial Intelligence in Earth Science](https://openalex.org/W2980233812) — broader bibliography
+- 2019: [Tropospheric and Stratospheric Causal Pathways Between the MJO and NAO](https://openalex.org/W2969175358) — broader bibliography
+- 2019: [Tutorial on Machine Learning and Deep Learning for the Environmental and Geosciences](https://openalex.org/W3023813771) — broader bibliography
+- 2019: [Understanding Agent Incentives using Causal Influence Diagrams. Part I: Single Action Settings](https://openalex.org/W2917742641) — broader bibliography
+- 2019: [Viewing Forced Climate Patterns Through an AI Lens](https://openalex.org/W2991419155) — broader bibliography
+- 2018: [A Barotropic Mechanism for the Response of Jet Stream Variability to Arctic Amplification and Sea Ice Loss](https://openalex.org/W2807744110) — broader bibliography
+- 2018: [A study of links between the Arctic and the midlatitude jet stream using Granger and Pearl causality](https://openalex.org/W2898228591) — broader bibliography
+- 2018: [ARTMIP-early start comparison of atmospheric river detection tools: how many atmospheric rivers hit northern California’s Russian River watershed?](https://openalex.org/W2890171678) — broader bibliography
+- 2018: [Assessment of Numerical Weather Prediction Model Reforecasts of the Occurrence, Intensity, and Location of Atmospheric Rivers along the West Coast of North America](https://openalex.org/W2888210288) — broader bibliography
+- 2018: [Environmental Conditions, Ignition Type, and Air Quality Impacts of Wildfires in the Southeastern and Western United States](https://openalex.org/W2890266850) — broader bibliography
+- 2018: [Memory Matters: A Case for Granger Causality in Climate Variability Studies](https://openalex.org/W2783352038) — broader bibliography
+- 2018: [Modeled and Observed Multidecadal Variability in the North Atlantic Jet Stream and Its Connection to Sea Surface Temperatures](https://openalex.org/W2883977386) — broader bibliography
+- 2018: [Prediction of the Midlatitude Response to Strong Madden‐Julian Oscillation Events on S2S Time Scales](https://openalex.org/W2794562870) — broader bibliography
+- 2018: [Primary Modes of Global Drop Size Distributions](https://openalex.org/W2791512898) — broader bibliography
+- 2018: [Quantifying Isentropic Mixing Linked to Rossby Wave Breaking in a Modified Lagrangian Coordinate](https://openalex.org/W2789417396) — broader bibliography
+- 2018: [Skillful Subseasonal Forecasts of Weekly Tornado and Hail Activity Using the Madden‐Julian Oscillation](https://openalex.org/W2900522094) — broader bibliography
+- 2018: [Skillful empirical subseasonal prediction of landfalling atmospheric river activity using the Madden–Julian oscillation and quasi-biennial oscillation](https://openalex.org/W2807310756) — broader bibliography
+- 2018: [Synoptic Formation of Double Tropopauses](https://openalex.org/W2781721943) — broader bibliography
+- 2018: [The Consistency of MJO Teleconnection Patterns: An Explanation Using Linear Rossby Wave Theory](https://openalex.org/W2900392077) — broader bibliography
+- 2017: [A Census of Atmospheric Variability From Seconds to Decades](https://openalex.org/W2768532429) — broader bibliography
+- 2017: [Advancing atmospheric river forecasts into subseasonal‐to‐seasonal time scales](https://openalex.org/W2734568206) — broader bibliography
+- 2017: [An Assessment of Numerical Weather Prediction Models in Forecasting Atmospheric Rivers](https://openalex.org/W2786347885) — broader bibliography
+- 2017: [Climatology and variability of atmospheric rivers over the north Pacific](https://openalex.org/W2993171425) — broader bibliography
+- 2017: [Daily to Decadal Modulation of Jet Variability](https://openalex.org/W2768064229) — broader bibliography
+- 2017: [Intraseasonal Periodicity in the Southern Hemisphere Circulation on Regional Spatial Scales](https://openalex.org/W2566610908) — broader bibliography
+- 2017: [Quantifying the Lead Time Required for a Linear Trend to Emerge from Natural Climate Variability](https://openalex.org/W2754146941) — broader bibliography
+- 2017: [Quantifying the role of land–atmosphere feedbacks in mediating near‐surface temperature persistence](https://openalex.org/W2596677132) — broader bibliography
+- 2017: [Seasonal Sensitivity of the Northern Hemisphere Jet Streams to Arctic Temperatures on Subseasonal Time Scales](https://openalex.org/W2758035675) — broader bibliography
+- 2017: [Working with Daily Climate Model Output Data in R and the futureheatwaves Package](https://openalex.org/W2789380116) — broader bibliography
+- 2016: [All-Season Climatology and Variability of Atmospheric River Frequencies over the North Pacific](https://openalex.org/W2338094677) — broader bibliography
+- 2016: [Are There Indeterminate States of Affairs? No](https://openalex.org/W2908609626) — broader bibliography
+- 2016: [Causing Disability](https://openalex.org/W4233436641) — broader bibliography
+- 2016: [Detection of trends in surface ozone in the presence of climate variability](https://openalex.org/W2319855674) — broader bibliography
+- 2016: [Disability Pride](https://openalex.org/W4254822915) — broader bibliography
+- 2016: [Find, Characterize, and Explore Extreme Events in Climate Projections \[R package futureheatwaves version 1.0.3\]](https://openalex.org/W3109542622) — broader bibliography
+- 2016: [Isentropic transport and the seasonal cycle amplitude of CO2](https://openalex.org/W2886379042) — broader bibliography
+- 2016: [Modulation of atmospheric rivers near Alaska and the U.S. West Coast by northeast Pacific height anomalies](https://openalex.org/W2551044500) — broader bibliography
+- 2016: [Reconciling the observed and modeled Southern Hemisphere circulation response to volcanic eruptions](https://openalex.org/W2465163455) — broader bibliography
+- 2016: [Robust Wind and Precipitation Responses to the Mount Pinatubo Eruption, as Simulated in the CMIP5 Models](https://openalex.org/W2318721979) — broader bibliography
+- 2016: [Seasonal Sensitivity of the Eddy-Driven Jet to Tropospheric Heating in an Idealized AGCM](https://openalex.org/W2336306970) — broader bibliography
+- 2016: [Storm track processes and the opposing influences of climate change](https://openalex.org/W2512447799) — broader bibliography
+- 2016: [The Influence of the Madden–Julian Oscillation on Northern Hemisphere Winter Blocking](https://openalex.org/W2302902094) — broader bibliography

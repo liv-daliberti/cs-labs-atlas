@@ -1,0 +1,124 @@
+# Francesco Orabona
+
+118 source-linked bibliography records; 21 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Note on How to Remove the ln ln T Term from the Squint Bound.](https://dblp.org/rec/journals/corr/abs-2604-26926) — broader bibliography
+- 2026: [A Robust $\widetilde{\mathcal{O}}(1/\sqrt{T})$ Rate for Unprojected TD Learning with Linear Function Approximation.](https://dblp.org/rec/journals/tmlr/LeeO26) — broader bibliography
+- 2026: [A Single Stepsize Suffices for Unprojected Linear TD(0): Simultaneous Robust and Fast Rates via Polyak-Ruppert Averaging.](https://dblp.org/rec/conf/colt/LeeO26a) — broader bibliography
+- 2026: [A Single Stepsize Suffices for Unprojected Linear TD(0): Simultaneous Robust and Fast Rates via Polyak-Ruppert Averaging.](https://dblp.org/rec/journals/corr/abs-2606-24981) — broader bibliography
+- 2026: [Cards Against Contamination: TCG-Bench for Difficulty-Scalable Multilingual LLM Reasoning.](https://dblp.org/rec/conf/eacl/AlRashedWO26) — broader bibliography
+- 2026: [From Betting to Empirical Bernstein LIL.](https://dblp.org/rec/journals/corr/abs-2605-22124) — broader bibliography
+- 2026: [Last-Iterate Convergence of Optimistic Multiplicative Weight Update.](https://dblp.org/rec/journals/corr/abs-2606-11773) — broader bibliography
+- 2026: [Nonparametric Teaching of Attention Learners.](https://dblp.org/rec/journals/corr/abs-2602-20461) — broader bibliography
+- 2026: [Online Conformal Prediction via Universal Portfolio Algorithms.](https://dblp.org/rec/journals/corr/abs-2602-03168) — broader bibliography
+- 2026: [kappa-LoRA: Condition Numbers Reveal Which LoRA Matrices Worth Updating.](https://dblp.org/rec/journals/corr/abs-2607-22489) — broader bibliography
+- 2025: [A Best-of-Both-Worlds Proof for Tsallis-INF without Fenchel Conjugates.](https://dblp.org/rec/journals/corr/abs-2511-11211) — broader bibliography
+- 2025: [A Finite-Time Analysis of TD Learning with Linear Function Approximation without Projections nor Strong Convexity.](https://dblp.org/rec/journals/corr/abs-2506-01052) — broader bibliography
+- 2025: [A Unified Theoretical Analysis of Private and Robust Offline Alignment: from RLHF to DPO.](https://dblp.org/rec/conf/icml/0001WO25) — broader bibliography
+- 2025: [A Unified Theoretical Analysis of Private and Robust Offline Alignment: from RLHF to DPO.](https://dblp.org/rec/journals/corr/abs-2505-15694) — broader bibliography
+- 2025: [ATA: Adaptive Task Allocation for Efficient Resource Management in Distributed Machine Learning.](https://dblp.org/rec/conf/icml/MaranjyanSRO25) — broader bibliography
+- 2025: [ATA: Adaptive Task Allocation for Efficient Resource Management in Distributed Machine Learning.](https://dblp.org/rec/journals/corr/abs-2502-00775) — broader bibliography
+- 2025: [AraMix: Recycling, Refiltering, and Deduplicating to Deliver the Largest Arabic Pretraining Corpus.](https://dblp.org/rec/journals/corr/abs-2512-18834) — broader bibliography
+- 2025: [Beyond the Ideal: Analyzing the Inexact Muon Update.](https://dblp.org/rec/journals/corr/abs-2510-19933) — broader bibliography
+- 2025: [Dynamic Regret Reduces to Kernelized Static Regret.](https://dblp.org/rec/conf/nips/JacobsenROC25) — broader bibliography
+- 2025: [Dynamic Regret Reduces to Kernelized Static Regret.](https://dblp.org/rec/journals/corr/abs-2507-05478) — broader bibliography
+- 2025: [New Lower Bounds for Non-Convex Stochastic Optimization through Divergence Decomposition.](https://dblp.org/rec/conf/colt/SaadLO25) — broader bibliography
+- 2025: [New Lower Bounds for Stochastic Non Convex Optimization through Divergence Composition](https://openalex.org/W4407806266) — broader bibliography
+- 2025: [New Lower Bounds for Stochastic Non-Convex Optimization through Divergence Composition.](https://dblp.org/rec/journals/corr/abs-2502-14060) — broader bibliography
+- 2025: [New Perspectives on the Polyak Stepsize: Surrogate Functions and Negative Results.](https://dblp.org/rec/conf/nips/OrabonaD25) — broader bibliography
+- 2025: [New Perspectives on the Polyak Stepsize: Surrogate Functions and Negative Results.](https://dblp.org/rec/journals/corr/abs-2505-20219) — broader bibliography
+- 2025: [Offline and Online KL-Regularized RLHF under Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2510-13512) — broader bibliography
+- 2025: [Optimal Regret of Bandits under Differential Privacy.](https://dblp.org/rec/conf/nips/AzizeWHOIB25) — broader bibliography
+- 2025: [Optimal Regret of Bernoulli Bandits under Global Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2505-05613) — broader bibliography
+- 2025: [Position: Machine Learning Conferences Should Establish a "Refutations and Critiques" Track.](https://dblp.org/rec/conf/nips/SchaefferKDMGZH25) — broader bibliography
+- 2025: [Position: Machine Learning Conferences Should Establish a "Refutations and Critiques" Track.](https://dblp.org/rec/journals/corr/abs-2506-19882) — broader bibliography
+- 2025: [STAR-Bets: Sequential TArget-Recalculating Bets for Tighter Confidence Intervals.](https://dblp.org/rec/conf/nips/VoracekO25) — broader bibliography
+- 2025: [STaR-Bets: Sequential Target-Recalculating Bets for Tighter Confidence Intervals.](https://dblp.org/rec/journals/corr/abs-2505-22422) — broader bibliography
+- 2025: [Self-Directed Node Classification on Graphs.](https://dblp.org/rec/conf/alt/SokolovTAVO25) — broader bibliography
+- 2025: [SmolKalam: Ensemble Quality-Filtered Translation at Scale for High Quality Arabic Post-Training Data.](https://dblp.org/rec/journals/corr/abs-2511-18411) — broader bibliography
+- 2025: [SquareχPO: Differentially Private and Robust χ2-Preference Optimization in Offline Direct Alignment.](https://dblp.org/rec/conf/icml/0001WWO25) — broader bibliography
+- 2025: [SquareχPO: Differentially Private and Robust χ2-Preference Optimization in Offline Direct Alignment.](https://dblp.org/rec/journals/corr/abs-2505-21395) — broader bibliography
+- 2024: [An Equivalence Between Static and Dynamic Regret Minimization.](https://dblp.org/rec/conf/nips/JacobsenO24) — broader bibliography
+- 2024: [An Equivalence Between Static and Dynamic Regret Minimization.](https://dblp.org/rec/journals/corr/abs-2406-01577) — broader bibliography
+- 2024: [Better-than-KL PAC-Bayes Bounds.](https://dblp.org/rec/conf/colt/KuzborskijJWJO24) — broader bibliography
+- 2024: [Better-than-KL PAC-Bayes Bounds.](https://dblp.org/rec/journals/corr/abs-2402-09201) — broader bibliography
+- 2024: [Self-Directed Learning of Convex Labelings on Graphs.](https://dblp.org/rec/journals/corr/abs-2409-01428) — broader bibliography
+- 2024: [Tight Concentrations and Confidence Sequences From the Regret of Universal Portfolio.](https://dblp.org/rec/journals/tit/OrabonaJ24) — broader bibliography
+- 2024: [Towards Training Without Depth Limits: Batch Normalization Without Gradient Explosion.](https://dblp.org/rec/conf/iclr/MeterezJOIRD24) — broader bibliography
+- 2023: [Generalized Implicit Follow-The-Regularized-Leader.](https://dblp.org/rec/conf/icml/0001O23) — broader bibliography
+- 2023: [Generalized Implicit Follow-The-Regularized-Leader.](https://proceedings.mlr.press/v202/chen23t.html) — BU attributed
+- 2023: [Implicit Interpretation of Importance Weight Aware Updates.](https://dblp.org/rec/journals/corr/abs-2307-11955) — broader bibliography
+- 2023: [Normalized Gradients for All.](https://dblp.org/rec/journals/corr/abs-2308-05621) — broader bibliography
+- 2023: [Optimal Stochastic Non-smooth Non-convex Optimization through Online-to-Non-convex Conversion.](https://dblp.org/rec/conf/icml/CutkoskyMO23) — broader bibliography
+- 2023: [Optimal Stochastic Non-smooth Non-convex Optimization through Online-to-Non-convex Conversion.](http://arxiv.org/abs/2302.03775) — BU attributed
+- 2023: [Tighter PAC-Bayes Bounds Through Coin-Betting.](https://dblp.org/rec/conf/colt/JangJKO23) — broader bibliography
+- 2023: [Tighter PAC-Bayes Bounds Through Coin-Betting.](https://proceedings.mlr.press/v195/jang23a.html) — BU attributed
+- 2023: [Towards Training Without Depth Limits: Batch Normalization Without Gradient Explosion](https://openalex.org/W4387356149) — broader bibliography
+- 2023: [Towards Training Without Depth Limits: Batch Normalization Without Gradient Explosion.](https://dblp.org/rec/journals/corr/abs-2310-02012) — broader bibliography
+- 2022: [Better Parameter-Free Stochastic Optimization with ODE Updates for Coin-Betting.](https://doi.org/10.1609/aaai.v36i6.20573) — BU attributed
+- 2022: [Implicit Parameter-free Online Learning with Truncated Linear Models.](https://dblp.org/rec/conf/alt/0001CO22) — broader bibliography
+- 2022: [Implicit Parameter-free Online Learning with Truncated Linear Models.](https://proceedings.mlr.press/v167/chen22a.html) — BU attributed
+- 2022: [On the Initialization for Convex-Concave Min-max Problems](https://proceedings.mlr.press/v167/liu22a.html) — BU attributed
+- 2022: [On the Initialization for Convex-Concave Min-max Problems.](https://dblp.org/rec/conf/alt/LiuO22) — broader bibliography
+- 2022: [On the Last Iterate Convergence of Momentum Methods](http://arxiv.org/abs/2102.07002) — BU attributed
+- 2022: [On the Last Iterate Convergence of Momentum Methods.](https://dblp.org/rec/conf/alt/LiLO22) — broader bibliography
+- 2022: [Robustness to Unbounded Smoothness of Generalized SignSGD](https://doi.org/10.52202/068431-0723) — BU attributed
+- 2022: [Robustness to Unbounded Smoothness of Generalized SignSGD.](https://dblp.org/rec/conf/nips/CrawshawLO0Z22) — broader bibliography
+- 2022: [Robustness to Unbounded Smoothness of Generalized SignSGD.](https://dblp.org/rec/journals/corr/abs-2208-11195) — broader bibliography
+- 2022: [Understanding AdamW through Proximal Methods and Scale-Freeness](http://arxiv.org/abs/2202.00089) — BU attributed
+- 2022: [Understanding AdamW through Proximal Methods and Scale-Freeness.](https://dblp.org/rec/journals/tmlr/ZhuangLCO22) — broader bibliography
+- 2021: [A Parameter-free Algorithm for Convex-concave Min-max Problems.](https://dblp.org/rec/journals/corr/abs-2103-00284) — broader bibliography
+- 2021: [A Second look at Exponential and Cosine Step Sizes: Simplicity, Adaptivity, and Performance.](http://proceedings.mlr.press/v139/li21z.html) — BU attributed
+- 2021: [A closer look at temporal variability in dynamic online learning](http://arxiv.org/abs/2102.07666) — BU attributed
+- 2021: [A closer look at temporal variability in dynamic online learning.](https://dblp.org/rec/journals/corr/abs-2102-07666) — broader bibliography
+- 2021: [Minimax Optimal Quantile and Semi-Adversarial Regret via Root-Logarithmic Regularizers](https://arxiv.org/abs/2110.14804) — BU attributed
+- 2021: [Minimax Optimal Quantile and Semi-Adversarial Regret via Root-Logarithmic Regularizers.](https://dblp.org/rec/conf/nips/NegreaBCOR21) — broader bibliography
+- 2021: [On the Last Iterate Convergence of Momentum Methods.](https://dblp.org/rec/journals/corr/abs-2102-07002) — broader bibliography
+- 2021: [Online Learning with Optimism and Delay](http://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcApp=PARTNER_APP&SrcAuth=LinksAMR&KeyUT=WOS:000683104603034&DestLinkType=FullRecord&DestApp=ALL_WOS&UsrCustomerID=6e74115fe3da270499c3d65c9b17d654) — BU attributed
+- 2021: [Online Learning with Optimism and Delay.](https://dblp.org/rec/conf/icml/FlaspohlerOCMOO21) — broader bibliography
+- 2021: [Parameter-free Stochastic Optimization of Variationally Coherent Functions](http://arxiv.org/abs/2102.00236) — BU attributed
+- 2021: [Parameter-free Stochastic Optimization of Variationally Coherent Functions.](https://dblp.org/rec/journals/corr/abs-2102-00236) — broader bibliography
+- 2021: [Tight Concentrations and Confidence Sequences from the Regret of Universal Portfolio.](https://dblp.org/rec/journals/corr/abs-2110-14099) — broader bibliography
+- 2020: [A High Probability Analysis of Adaptive SGD with Momentum.](https://dblp.org/rec/journals/corr/abs-2007-14294) — broader bibliography
+- 2020: [Adam$^+$: A Stochastic Method with Adaptive Variance Reduction](http://arxiv.org/abs/2011.11985) — BU attributed
+- 2020: [Adam+: A Stochastic Method with Adaptive Variance Reduction.](https://dblp.org/rec/journals/corr/abs-2011-11985) — broader bibliography
+- 2020: [Better Parameter-free Stochastic Optimization with ODE Updates for Coin-Betting.](https://dblp.org/rec/journals/corr/abs-2006-07507) — broader bibliography
+- 2020: [Exponential Step Sizes for Non-Convex Optimization.](https://dblp.org/rec/journals/corr/abs-2002-05273) — broader bibliography
+- 2020: [Online Learning Algorithms](https://doi.org/10.1146/annurev-statistics-040620-035329) — BU attributed
+- 2020: [Temporal Variability in Implicit Online Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/9239be5f9dc4058ec647f14fd04b1290-Abstract.html) — BU attributed
+- 2020: [Temporal Variability in Implicit Online Learning.](https://dblp.org/rec/conf/nips/CampolongoO20) — broader bibliography
+- 2019: [A Modern Introduction to Online Learning.](https://dblp.org/rec/journals/corr/abs-1912-13213) — broader bibliography
+- 2019: [High Dimensional Inference With Random Maximum A-Posteriori Perturbations.](https://dblp.org/rec/journals/tit/HazanOSMJ19) — broader bibliography
+- 2019: [Kernel Truncated Randomized Ridge Regression: Optimal Rates and Low Noise Acceleration.](https://dblp.org/rec/conf/nips/JunCO19) — broader bibliography
+- 2019: [Momentum-Based Variance Reduction in Non-Convex SGD](https://proceedings.neurips.cc/paper_files/paper/2019/hash/b8002139cdde66b87638f7f91d169d96-Abstract.html) — BU attributed
+- 2019: [Momentum-Based Variance Reduction in Non-Convex SGD.](https://dblp.org/rec/conf/nips/CutkoskyO19) — broader bibliography
+- 2019: [On the Convergence of Stochastic Gradient Descent with Adaptive Stepsizes](http://arxiv.org/abs/1805.08114) — BU attributed
+- 2019: [On the Convergence of Stochastic Gradient Descent with Adaptive Stepsizes.](https://dblp.org/rec/conf/aistats/LiO19) — broader bibliography
+- 2019: [Online Learning: A Modern Introduction Using Convex Optimization](https://openalex.org/W2997976910) — broader bibliography
+- 2019: [Parameter-Free Locally Differentially Private Stochastic Subgradient Descent](https://hdl.handle.net/2144/40906) — BU attributed
+- 2019: [Parameter-Free Locally Differentially Private Stochastic Subgradient Descent.](https://dblp.org/rec/journals/corr/abs-1911-09564) — broader bibliography
+- 2019: [Parameter-Free Online Convex Optimization with Sub-Exponential Noise.](https://dblp.org/rec/conf/colt/JunO19) — broader bibliography
+- 2019: [Surrogate Losses for Online Learning of Stepsizes in Stochastic Non-Convex Optimization](https://hdl.handle.net/2144/40899) — BU attributed
+- 2019: [Surrogate Losses for Online Learning of Stepsizes in Stochastic Non-Convex Optimization.](https://dblp.org/rec/conf/icml/ZhuangCO19) — broader bibliography
+- 2018: [Black-Box Reductions for Parameter-free Online Learning in Banach Spaces.](https://dblp.org/rec/conf/colt/CutkoskyO18) — broader bibliography
+- 2018: [On the Convergence of Stochastic Gradient Descent with Adaptive Stepsizes.](https://dblp.org/rec/journals/corr/abs-1805-08114) — broader bibliography
+- 2018: [Scale-free online learning.](https://dblp.org/rec/journals/tcs/OrabonaP18) — broader bibliography
+- 2017: [Backprop without Learning Rates Through Coin Betting.](https://dblp.org/rec/journals/corr/OrabonaT17) — broader bibliography
+- 2017: [Efficient Online Bandit Multiclass Learning with $\tilde{O}(\sqrt{T})$ Regret.](https://dblp.org/rec/journals/corr/BeygelzimerOZ17) — broader bibliography
+- 2017: [Efficient Online Bandit Multiclass Learning with Õ(√T) Regret.](https://dblp.org/rec/conf/icml/BeygelzimerOZ17) — broader bibliography
+- 2017: [Fast rates by transferring from auxiliary hypotheses.](https://dblp.org/rec/journals/ml/KuzborskijO17) — broader bibliography
+- 2017: [Improved Strongly Adaptive Online Learning using Coin Betting.](https://dblp.org/rec/conf/aistats/JunOWW17) — broader bibliography
+- 2017: [Online Learning for Changing Environments using Coin Betting.](https://dblp.org/rec/journals/corr/abs-1711-02545) — broader bibliography
+- 2017: [Online learning for changing environments using coin betting](https://openalex.org/W2963137451) — broader bibliography
+- 2017: [Scalable greedy algorithms for transfer learning.](https://dblp.org/rec/journals/cviu/KuzborskijOC17) — broader bibliography
+- 2017: [Training Deep Networks without Learning Rates Through Coin Betting.](https://dblp.org/rec/conf/nips/OrabonaT17) — broader bibliography
+- 2016: [Coin Betting and Parameter-Free Online Learning.](https://dblp.org/rec/conf/nips/OrabonaP16) — broader bibliography
+- 2016: [From Coin Betting to Parameter-Free Online Learning.](https://dblp.org/rec/journals/corr/OrabonaP16a) — broader bibliography
+- 2016: [High Dimensional Inference with Random Maximum A-Posteriori Perturbations.](https://dblp.org/rec/journals/corr/HazanOSMJ16) — broader bibliography
+- 2016: [Improved Strongly Adaptive Online Learning using Coin Betting.](https://dblp.org/rec/journals/corr/JunOWW16) — broader bibliography
+- 2016: [Open Problem: Parameter-Free and Scale-Free Online Algorithms.](https://dblp.org/rec/conf/colt/OrabonaP16) — broader bibliography
+- 2016: [Parameter-Free Convex Learning through Coin Betting.](https://dblp.org/rec/conf/icml/OrabonaP16) — broader bibliography
+- 2016: [Scale-Free Online Learning.](https://dblp.org/rec/journals/corr/OrabonaP16) — broader bibliography
+- 2016: [Solving Ridge Regression using Sketched Preconditioned SVRG.](https://dblp.org/rec/conf/icml/GonenOS16) — broader bibliography

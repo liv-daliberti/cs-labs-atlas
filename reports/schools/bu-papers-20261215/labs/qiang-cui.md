@@ -1,0 +1,75 @@
+# Qiang Cui
+
+69 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Advancing Reproducibility and Open Data in Theoretical and Computational Chemistry](https://doi.org/10.1021/acs.jctc.6c00733) — Journal of Chemical Theory and Computation
+- 2026: [Bilayer thickness and transmembrane domain dynamics drive directional ER-Golgi traffic via Erv14/cornichon](https://doi.org/10.64898/2026.08.05.742935) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Catalysis tuned for metabolic sensing: dynamics and mechanism of the RNA methyltransferase METTL16](https://doi.org/10.1039/d6cb00242k) — RSC Chemical Biology
+- 2026: [Cholesterol Mediates Gp41 Linear Aggregation and Enhanced Membrane Curvature during HIV-1 Infection](https://doi.org/10.1021/acs.jpcb.5c08775) — The Journal of Physical Chemistry B
+- 2026: [Counterions, Polarization and Pore Hydration Relay Drive Ion Permeation through Hydrophobic Pore Formed by the MERS Coronavirus E Protein](https://doi.org/10.64898/2026.09.03.749198) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Measuring Differences in Protein Allosteric Graphs Constructed via Molecular Dynamics Simulations](https://doi.org/10.1021/acs.jctc.6c00082) — Journal of Chemical Theory and Computation
+- 2026: [Mg2+ Catalyzes Nonenzymatic RNA Primer Extension through a Concerted Outer-Sphere Mechanism](https://doi.org/10.1021/jacs.6c06167) — Journal of the American Chemical Society
+- 2026: [PFAS Adsorption on Amine-Functionalized Silica Nanoparticles: Interactions, Mechanisms, and Molecular Insights](https://doi.org/10.1021/acsami.5c24583) — ACS Applied Materials & Interfaces
+- 2026: [Pathway-resolved observable memory reveals hidden mediation from sparse conformational measurements](https://doi.org/10.1063/5.0349718) — The Journal of Chemical Physics
+- 2026: [Proximity-Induced Rewiring of Oncogenic Kinase Triggers Apoptosis](https://doi.org/10.1021/acscentsci.5c02202) — ACS Central Science
+- 2026: [SARS-CoV-2 peptide fragments selectively dysregulate specific immune cell populations via Gaussian curvature targeting](https://doi.org/10.1073/pnas.2521841122) — Proceedings of the National Academy of Sciences
+- 2026: [Size and Cross-Linking Dependent Gold Nanoparticle Interactions with Dynamic Pectin Model Plant Cell Walls](https://doi.org/10.1021/acsnano.5c08388) — ACS Nano
+- 2026: [Special Topics: Developments of Theoretical and Computational Chemistry Methods in Asia](https://doi.org/10.1021/acs.jctc.6c01244) — Journal of Chemical Theory and Computation
+- 2026: [Storage Buffer Composition Impacts Internal Structure, Freeze–Thaw Stability, and Transfection Efficiency of mRNA-Lipid Nanoparticles](https://doi.org/10.1021/acsnano.5c22170) — ACS Nano
+- 2026: [Structural and dynamical consistency in lipid vesicles across all-atom, MARTINI, and dissipative particle dynamics](https://doi.org/10.1039/d6ra06719k) — RSC Advances
+- 2026: [The scientific legacy of Martin Karplus from the perspective of his collaborators](https://doi.org/10.1016/j.bpj.2026.03.050) — Biophysical Journal
+- 2025: [Approaches for regulating enzyme activities: Recent advances in experiment and computation](https://doi.org/10.1016/j.sbi.2025.103124) — Current Opinion in Structural Biology
+- 2025: [Comparative Analysis of Polarizable and Nonpolarizable CHARMM Family Force Fields for Proteins with Flexible Loops and High Charge Density](https://doi.org/10.1021/acs.jcim.5c01328) — Journal of Chemical Information and Modeling
+- 2025: [Comparative analysis of Im7 dynamics with polarizable and non-polarizable CHARMM family of force fields](https://doi.org/10.26434/chemrxiv-2025-c4515) — ChemRxiv
+- 2025: [Designing Ultraporous Mesostructured Silica Nanoparticles for the Remediation of Per- and Polyfluoroalkyl Substances](https://doi.org/10.1021/acsnano.5c02008) — ACS Nano
+- 2025: [Dynamic Electronic Structure Fluctuations in the De Novo Peptide ACC-Dimer Revealed by First-Principles Theory and Machine Learning](https://doi.org/10.1021/acs.jcim.4c01979) — Journal of Chemical Information and Modeling
+- 2025: [Force fields matter in DNA pol η mechanistic analysis](https://doi.org/10.1002/pro.70348) — Protein Science
+- 2025: [Hydrogen bonding blues: Vibrational spectroscopy of the TIP3P water model](https://doi.org/10.1063/5.0243509) — The Journal of Chemical Physics
+- 2025: [Identification and understanding of allostery hotspots in proteins: Integration of deep mutational scanning and multi-faceted computational analyses](https://doi.org/10.1016/j.jmb.2025.168998) — Journal of Molecular Biology
+- 2025: [Impact of Fluctuations in the Peridinin-Chlorophyll a-Protein on the Energy Transfer: Insights from Classical and QM/MM Molecular Dynamics Simulations](https://doi.org/10.1021/acs.biochem.4c00568) — Biochemistry
+- 2025: [Insights into de-mixing and morphology modulation in coacervate-membrane interactions from integrating experiments and simulations](https://doi.org/10.1038/s42004-025-01810-w) — Communications Chemistry
+- 2025: [Integrating experiments and simulations to unravel coacervate-membrane Interactions: Insights into de-mixing and morphology modulation](https://doi.org/10.1101/2025.05.16.654554) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Machine learning in molecular biophysics: Protein allostery, multi-level free energy simulations, and lipid phase transitions](https://doi.org/10.1063/5.0248589) — Biophysics Reviews
+- 2025: [New and notable: Polarizing phosphorylated proteins](https://doi.org/10.1016/j.bpj.2025.11.022) — Biophysical Journal
+- 2025: [Non-covalent Interactions at the QM–MM Interface in the Semiempirical and Density Functional Limit](https://doi.org/10.1021/acs.jctc.5c01621) — Journal of Chemical Theory and Computation
+- 2025: [Polystyrene-Induced Dehydration of Lipid Membranes: Insights from Atomistic Simulations](https://doi.org/10.1021/acs.jpcb.5c03171) — The Journal of Physical Chemistry B
+- 2025: [Recent Developments in DFTB+, a Software Package for Efficient Atomistic Quantum Mechanical Simulations](https://doi.org/10.1021/acs.jpca.5c01146) — The Journal of Physical Chemistry A
+- 2025: [The role of polymer coatings in lipid membrane penetration by graphene oxide dots](https://doi.org/10.1039/d5nr00838g) — Nanoscale
+- 2025: [Toward Improving Multiple Time Step QM/MM Simulations with Δ-Machine Learning](https://doi.org/10.1021/acs.jpcb.5c05255) — The Journal of Physical Chemistry B
+- 2024: [A parameterized two-domain thermodynamic model explains diverse mutational effects on protein allostery](https://doi.org/10.7554/elife.92262.3) — eLife
+- 2024: [A parametrized two-domain thermodynamic model explains diverse mutational effects on protein allostery](https://doi.org/10.7554/elife.92262.2) — eLife
+- 2024: [CHARMM at 45: Enhancements in Accessibility, Functionality, and Speed](https://doi.org/10.1021/acs.jpcb.4c04100) — The Journal of Physical Chemistry B
+- 2024: [Click-free imaging of carbohydrate trafficking in live cells using an azido photothermal probe](https://doi.org/10.1126/sciadv.adq0294) — Science Advances
+- 2024: [Comparative study of Im7 dynamics: CHARMM36m vs. DRUDE2019 force fields with NMR validation](https://doi.org/10.1016/j.bpj.2023.11.189) — Biophysical Journal
+- 2024: [Complete Computational Reaction Mechanism for Foldamer-Catalyzed Aldol Condensation](https://doi.org/10.1021/acscatal.4c00937) — ACS Catalysis
+- 2024: [Delineating the shape of COat Protein complex-II coated membrane bud](https://doi.org/10.1093/pnasnexus/pgae305) — PNAS Nexus
+- 2024: [Efficient Sampling of Cavity Hydration in Proteins with Nonequilibrium Grand Canonical Monte Carlo and Polarizable Force Fields](https://doi.org/10.1021/acs.jctc.4c00013) — Journal of Chemical Theory and Computation
+- 2024: [Electronic Polarization Leads to a Drier Dewetted State for Hydrophobic Gating in the Big Potassium Channel](https://doi.org/10.1021/acs.jpclett.4c01359) — The Journal of Physical Chemistry Letters
+- 2024: [Flexibility of Binding Site is Essential to the Ca2+ Selectivity in EF-Hand Calcium-Binding Proteins](https://doi.org/10.1021/jacs.3c13981) — Journal of the American Chemical Society
+- 2024: [Introduction to Statistical Thermodynamics](https://doi.org/10.1007/978-3-031-54994-6) — Physical chemistry in action
+- 2024: [Introduction to new views of allostery](https://doi.org/10.1063/5.0239162) — The Journal of Chemical Physics
+- 2024: [Modulation of Allostery with Multiple Mechanisms by Hotspot Mutations in TetR](https://doi.org/10.1021/jacs.3c12494) — Journal of the American Chemical Society
+- 2024: [Sequence Sensitivity in Membrane Remodeling by Polyampholyte Condensates](https://doi.org/10.1021/acs.jpcb.3c08149) — The Journal of Physical Chemistry B
+- 2024: [The Next Twenty Years of the Journal of Chemical Theory and Computation](http://dx.doi.org/10.1021/acs.jctc.4c01067) — Journal of Chemical Theory and Computation
+- 2024: [The catalytic mechanism of the RNA methyltransferase METTL3](https://doi.org/10.7554/elife.92537.3) — eLife
+- 2024: [The effect of polymer coating on nanoparticles’ interaction with lipid membranes studied by coarse-grained molecular dynamics simulations](https://doi.org/10.1039/d4nr00495g) — Nanoscale
+- 2024: [The juxtamembrane linker of synaptotagmin 1 regulates Ca2+ binding via liquid-liquid phase separation](https://doi.org/10.1038/s41467-023-44414-5) — Nature Communications
+- 2024: [The molecular basis for the increased stability of the FUS-LC fibril at the anionic membrane- and air–water interfaces](https://doi.org/10.1039/d4sc02295e) — Chemical Science
+- 2023: [Accurate and Efficient Multilevel Free Energy Simulations with Neural Network-Assisted Enhanced Sampling](https://doi.org/10.1021/acs.jctc.3c00591) — Journal of Chemical Theory and Computation
+- 2023: [Atomistic insights into the role of Sar1 GTPase in COPII mediated protein secretary pathway](https://doi.org/10.1016/j.bpj.2022.11.348) — Biophysical Journal
+- 2023: [B56δ long-disordered arms form a dynamic PP2A regulation interface coupled with global allostery and Jordan’s syndrome mutations](https://doi.org/10.1073/pnas.2310727120) — Proceedings of the National Academy of Sciences
+- 2023: [Coacervation-Induced Remodeling of Nanovesicles](https://doi.org/10.1021/acs.jpclett.3c00705) — The Journal of Physical Chemistry Letters
+- 2023: [Extended regulation interface coupled to the allosteric network and disease mutations in the PP2A-B56δ holoenzyme](http://dx.doi.org/10.1101/2023.03.09.530109) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2023: [Hybrid Quantum Mechanical/Molecular Mechanical Methods For Studying Energy Transduction in Biomolecular Machines](https://doi.org/10.1146/annurev-biophys-111622-091140) — Annual Review of Biophysics
+- 2023: [Membrane remodeling and vesicle formation by biomolecular condensates: A coarse grained simulation study](https://doi.org/10.1016/j.bpj.2022.11.562) — Biophysical Journal
+- 2023: [Molecular mechanism of GTP binding- and dimerization-induced enhancement of Sar1-mediated membrane remodeling](https://doi.org/10.1073/pnas.2212513120) — Proceedings of the National Academy of Sciences
+- 2023: [Multipole Expansion of Atomic Electron Density Fluctuation Interactions in the Density-Functional Tight-Binding Method](https://doi.org/10.1021/acs.jctc.3c00778) — Journal of Chemical Theory and Computation
+- 2023: [Non-equilibrium transport of nanoparticles across the lipid membrane](https://doi.org/10.1039/d3nr00930k) — Nanoscale
+- 2023: [Reparameterization of the chemical-potential equalization model with DFTB3: A practical balance between accuracy and transferability](https://doi.org/10.1063/5.0132903) — The Journal of Chemical Physics
+- 2023: [Second-Shell Residues Contribute to Catalysis by Predominately Preorganizing the Apo State in PafA](https://doi.org/10.1021/jacs.3c02423) — Journal of the American Chemical Society
+- 2023: [Selective and sensitive surface condensation driven by coupled phase behaviors of membrane and biopolymers](https://doi.org/10.1016/j.bpj.2022.11.1247) — Biophysical Journal
+- 2023: [Sensitive and selective polymer condensation at membrane surface driven by positive co-operativity](https://doi.org/10.1073/pnas.2212516120) — Proceedings of the National Academy of Sciences
+- 2023: [Synaptotagmin-7 outperforms synaptotagmin-1 to promote the formation of large, stable fusion pores via robust membrane penetration](https://doi.org/10.1038/s41467-023-42497-8) — Nature Communications
+- 2023: [Untangling the Interactions between Anionic Polystyrene Nanoparticles and Lipid Membranes Using Laurdan Fluorescence Spectroscopy and Molecular Simulations](https://doi.org/10.1021/jacs.2c13403) — Journal of the American Chemical Society

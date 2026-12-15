@@ -1,0 +1,78 @@
+# Eshed Ohn-Bar
+
+72 source-linked bibliography records; 22 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Amira AI Tutor vs. Scalable Human Tutoring for Early Reading: A Bayesian Adaptive Randomized Controlled Trial](https://openalex.org/W7156229996) — broader bibliography
+- 2026: [Characterizing the Performance Gap in Human Activity Recognition for Older Adults](https://doi.org/10.1145/3830727.3834835) — BU attributed
+- 2026: [Time-Aware Assistive Navigation](https://doi.org/10.1109/icra57385.2026.11696883) — BU attributed
+- 2025: [DriveQA: Passing the Driving Knowledge Test](http://arxiv.org/abs/2508.21824) — BU attributed
+- 2025: [Navigating the challenges of remotely supporting blind riders in ridesharing.](https://doi.org/10.1016/j.ijhcs.2025.103594) — BU attributed
+- 2025: [Passing the Driving Knowledge Test.](https://doi.org/10.1109/iccv51701.2025.00786) — BU attributed
+- 2025: [Scalable Offline Metrics for Autonomous Driving.](https://doi.org/10.1109/iros60139.2025.11247722) — BU attributed
+- 2025: [Scalable Offline Metrics for Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2510-08571) — broader bibliography
+- 2025: [ZeroVO: Visual Odometry with Minimal Assumptions.](https://doi.org/10.1109/cvpr52734.2025.01593) — BU attributed
+- 2025: [ZeroVO: Visual Odometry with Minimal Assumptions.](https://dblp.org/rec/journals/corr/abs-2506-08005) — broader bibliography
+- 2024: [Feedback-Guided Autonomous Driving.](https://doi.org/10.1109/cvpr52733.2024.01421) — BU attributed
+- 2024: [Motion Diversification Networks.](https://doi.org/10.1109/cvpr52733.2024.00163) — BU attributed
+- 2024: [Neural Volumetric World Models for Autonomous Driving.](https://doi.org/10.1007/978-3-031-72643-9_12) — BU attributed
+- 2024: [Scalable Early Childhood Reading Performance Prediction](https://doi.org/10.52202/079017-2337) — BU attributed
+- 2024: [Scalable Early Childhood Reading Performance Prediction.](https://dblp.org/rec/conf/nips/ShangguanHOOKSF24) — broader bibliography
+- 2024: [Scalable Early Childhood Reading Performance Prediction.](https://dblp.org/rec/journals/corr/abs-2412-10401) — broader bibliography
+- 2024: [Text to Blind Motion](https://doi.org/10.52202/079017-0519) — BU attributed
+- 2024: [Text to Blind Motion.](https://dblp.org/rec/conf/nips/KimSKKO24) — broader bibliography
+- 2024: [Text to Blind Motion.](https://dblp.org/rec/journals/corr/abs-2412-05277) — broader bibliography
+- 2024: [Uncertainty-Guided Never-Ending Learning to Drive.](https://doi.org/10.1109/cvpr52733.2024.01429) — BU attributed
+- 2024: [UniLCD: Unified Local-Cloud Decision-Making via Reinforcement Learning.](http://arxiv.org/abs/2409.11403) — BU attributed
+- 2024: [Unified Local-Cloud Decision-Making via Reinforcement Learning.](https://doi.org/10.1007/978-3-031-72940-9_11) — BU attributed
+- 2023: [Coaching a Teachable Student.](https://doi.org/10.1109/cvpr52729.2023.00754) — BU attributed
+- 2023: [Coaching a Teachable Student.](https://dblp.org/rec/journals/corr/abs-2306-10014) — broader bibliography
+- 2023: [Learning to Drive Anywhere.](https://dblp.org/rec/conf/corl/ZhuHOS23) — broader bibliography
+- 2023: [Learning to Drive Anywhere.](https://proceedings.mlr.press/v229/zhu23c.html) — BU attributed
+- 2023: [XVO: Generalized Visual Odometry via Cross-Modal Self-Training.](https://doi.org/10.1109/iccv51070.2023.00926) — BU attributed
+- 2023: [XVO: Generalized Visual Odometry via Cross-Modal Self-Training.](https://dblp.org/rec/journals/corr/abs-2309-16772) — broader bibliography
+- 2022: [ASSISTER: Assistive Navigation via Conditional Instruction Generation.](https://doi.org/10.1007/978-3-031-20059-5_16) — BU attributed
+- 2022: [SelfD: Self-Learning Large-Scale Driving Policies From the Web.](https://doi.org/10.1109/cvpr52688.2022.01680) — BU attributed
+- 2022: [SelfD: Self-Learning Large-Scale Driving Policies From the Web.](https://dblp.org/rec/journals/corr/abs-2204-10320) — broader bibliography
+- 2021: [Learning by Watching.](https://doi.org/10.1109/cvpr46437.2021.01252) — BU attributed
+- 2021: [Learning by Watching.](https://dblp.org/rec/journals/corr/abs-2106-05966) — broader bibliography
+- 2021: [X-World: Accessibility, Vision, and Autonomy Meet.](https://doi.org/10.1109/iccv48922.2021.00962) — BU attributed
+- 2020: [Exploring Data Aggregation in Policy Learning for Vision-Based Urban Autonomous Driving.](https://dblp.org/rec/conf/cvpr/PrakashBOCG20) — broader bibliography
+- 2020: [Label Efficient Visual Abstractions for Autonomous Driving.](https://dblp.org/rec/conf/iros/BehlCPO020) — broader bibliography
+- 2020: [Label Efficient Visual Abstractions for Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2005-10091) — broader bibliography
+- 2020: [Learning Context-dependent Personal Preferences for Adaptive Recommendation.](https://dblp.org/rec/journals/tiis/HiguchiTOSK20) — broader bibliography
+- 2020: [Learning Situational Driving.](https://dblp.org/rec/conf/cvpr/Ohn-BarPBCG20) — broader bibliography
+- 2020: [Virtual navigation for blind people: Transferring route knowledge to the real-World.](https://dblp.org/rec/journals/ijmms/GuerreiroSAOKA20) — broader bibliography
+- 2019: [A-EXP4: Online Social Policy Learning for Adaptive Robot-Pedestrian Interaction.](https://dblp.org/rec/conf/iros/JinOKA19) — broader bibliography
+- 2019: [Forecasting Time-to-Collision from Monocular Video: Feasibility, Dataset, and Challenges.](https://dblp.org/rec/conf/iros/ManglikWOK19) — broader bibliography
+- 2019: [Future Near-Collision Prediction from Monocular Video: Feasibility, Dataset, and Challenges.](https://dblp.org/rec/journals/corr/abs-1903-09102) — broader bibliography
+- 2019: [Impact of Expertise on Interaction Preferences for Navigation Assistance of Visually Impaired Individuals.](https://dblp.org/rec/conf/w4a/AhmetovicGOKA19) — broader bibliography
+- 2018: [Driver Hand Localization and Grasp Analysis: A Vision-based Real-time Approach.](https://dblp.org/rec/journals/corr/abs-1802-07854) — broader bibliography
+- 2018: [Environmental Factors in Indoor Navigation Based on Real-World Trajectories of Blind Users.](https://dblp.org/rec/conf/chi/KacorriOKA18) — broader bibliography
+- 2018: [How Context and User Behavior Affect Indoor Navigation Assistance for Blind People.](https://dblp.org/rec/conf/w4a/GuerreiroOAKA18) — broader bibliography
+- 2018: [Human-Interactive Subgoal Supervision for Efficient Inverse Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-1806-08479) — broader bibliography
+- 2018: [Modeling Expertise in Assistive Navigation Interfaces for Blind People.](https://dblp.org/rec/conf/iui/Ohn-BarGAKA18) — broader bibliography
+- 2018: [Personalized Dynamics Models for Adaptive Assistive Navigation Interfaces.](https://dblp.org/rec/journals/corr/abs-1804-04118) — broader bibliography
+- 2018: [Personalized Dynamics Models for Adaptive Assistive Navigation Systems.](https://dblp.org/rec/conf/corl/Ohn-BarKA18) — broader bibliography
+- 2018: [SmartPartNet: Part-Informed Person Detection for Body-Worn Smartphones.](https://dblp.org/rec/conf/wacv/YuOYK18) — broader bibliography
+- 2018: [Variability in Reactions to Instructional Guidance during Smartphone-Based Assisted Navigation of Blind Users.](https://dblp.org/rec/journals/imwut/Ohn-BarGKA18) — broader bibliography
+- 2017: [Are all objects equal? Deep spatio-temporal importance prediction in driving videos.](https://dblp.org/rec/journals/pr/Ohn-BarT17a) — broader bibliography
+- 2017: [Multi-scale volumes for deep object detection and localization.](https://dblp.org/rec/journals/pr/Ohn-BarT17) — broader bibliography
+- 2017: [To Boost or Not to Boost? On the Limits of Boosted Trees for Object Detection.](https://dblp.org/rec/journals/corr/Ohn-BarT17) — broader bibliography
+- 2016: [A study of vehicle detector generalization on U.S. highway.](https://dblp.org/rec/conf/itsc/RajaramOT16) — broader bibliography
+- 2016: [Detection and localization with multi-scale models.](https://dblp.org/rec/conf/icpr/Ohn-BarT16) — broader bibliography
+- 2016: [Driver hand localization and grasp analysis: A vision-based real-time approach.](https://dblp.org/rec/conf/itsc/SiddharthROT16) — broader bibliography
+- 2016: [Hidden Hands: Tracking Hands with an Occlusion Aware Tracker.](https://dblp.org/rec/conf/cvpr/RangeshOT16) — broader bibliography
+- 2016: [Long-Term Multi-Cue Tracking of Hands in Vehicles.](https://dblp.org/rec/journals/tits/RangeshOT16) — broader bibliography
+- 2016: [Looking at Humans in the Age of Self-Driving and Highly Automated Vehicles.](https://dblp.org/rec/journals/tiv/Ohn-BarT16) — broader bibliography
+- 2016: [Looking at Pedestrians at Different Scales: A Multiresolution Approach and Evaluations.](https://dblp.org/rec/journals/tits/RajaramOT16) — broader bibliography
+- 2016: [Multi-perspective vehicle detection and tracking: Challenges, dataset, and metrics.](https://dblp.org/rec/conf/itsc/DueholmKSOMT16) — broader bibliography
+- 2016: [Pedestrians and their phones - detecting phone-based activities of pedestrians for autonomous vehicles.](https://dblp.org/rec/conf/itsc/RangeshOYT16) — broader bibliography
+- 2016: [Preparatory coordination of head, eyes and hands: Experimental study at intersections.](https://dblp.org/rec/conf/icpr/MartinROT16) — broader bibliography
+- 2016: [RefineNet: Iterative refinement for accurate object localization.](https://dblp.org/rec/conf/itsc/RajaramOT16a) — broader bibliography
+- 2016: [RefineNet: Refining Object Detectors for Autonomous Driving.](https://dblp.org/rec/journals/tiv/RajaramOT16) — broader bibliography
+- 2016: [Surround vehicles trajectory analysis with recurrent neural networks.](https://dblp.org/rec/conf/itsc/KhosroshahiOT16) — broader bibliography
+- 2016: [The rhythms of head, eyes and hands at intersections.](https://dblp.org/rec/conf/ivs/MartinROT16) — broader bibliography
+- 2016: [To boost or not to boost? On the limits of boosted trees for object detection.](https://dblp.org/rec/conf/icpr/Ohn-BarT16a) — broader bibliography
+- 2016: [What makes an on-road object important?](https://dblp.org/rec/conf/icpr/Ohn-BarT16b) — broader bibliography

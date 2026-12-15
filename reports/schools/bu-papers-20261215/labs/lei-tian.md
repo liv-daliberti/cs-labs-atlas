@@ -1,0 +1,61 @@
+# Lei Tian
+
+55 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [An end-to-end hybrid deep-learning approach for single-shot wavefront sensing and correction](https://doi.org/10.1038/s41467-026-72364-1) — Nature Communications
+- 2026: [Bio-CM²: Distributed computational optics for cortex-wide cellular imaging](https://doi.org/10.64898/2026.07.27.740823) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Chiral Phase-Imaging Metasurface Photodetectors](https://doi.org/10.1364/cleo_fs.2026.fw1c.3) — venue unavailable
+- 2026: [Coordinate-Conditioned Deconvolution for Scalable Spatially Varying High-Throughput Imaging](https://doi.org/10.1109/tci.2026.3715066) — IEEE Transactions on Computational Imaging
+- 2026: [Dual-Mode Bio-CM 2 : Multimodal Computational Miniature Mesoscope for Fluorescence and Label-Free Imaging](https://doi.org/10.64898/2026.09.08.750281) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Dual-Wavelength Fourier Ptychographic Topography](https://doi.org/10.1109/tci.2026.3712486) — IEEE Transactions on Computational Imaging
+- 2026: [Dual-channel event microscopy for ultrafast biological imaging](https://doi.org/10.1073/pnas.2531386123) — Proceedings of the National Academy of Sciences
+- 2026: [Physics-Informed Neural Network for Mapping Vascular and Tissue Dynamics Using Laser Speckle Contrast Imaging](https://doi.org/10.1364/ots.2026.os3d.6) — venue unavailable
+- 2026: [Point Spread Function Engineering Using Implicit Neural Representations](https://arxiv.org/abs/2608.20277) — arXiv
+- 2026: [Reflection-Mode Multi-Slice Fourier Ptychographic Tomography](https://doi.org/10.1109/tci.2026.3668501) — IEEE Transactions on Computational Imaging
+- 2026: [The neurovascular impulse response function differentially reflects intrinsic neuromodulation across cortical regions](https://doi.org/10.1038/s41593-026-02239-7) — Nature Neuroscience
+- 2026: [Transfer-function approach to substrate-enhanced diffraction tomography](https://doi.org/10.1364/optica.580672) — Optica
+- 2026: [Versatile high-speed volumetric imaging from microscopic to macroscopic scale by self-adaptive oblique plane microscopy](https://doi.org/10.21203/rs.3.rs-8613781/v1) — Research Square
+- 2025: [Advancing computational microscopy by physics-simulator and deep learning](https://doi.org/10.1117/12.3055563) — SPIE Three-Dimensional Imaging, Visualization, and Display
+- 2025: [Advancing computational miniature microscopy: leveraging physics-based simulation and deep learning](https://doi.org/10.1117/12.3040796) — AI and Optical Data Sciences
+- 2025: [Age-informed, attention-based weakly supervised learning for neuropathological image assessment](https://doi.org/10.1186/s40708-025-00276-9) — Brain Informatics
+- 2025: [Chiral phase‐imaging meta‐sensors](https://doi.org/10.1515/nanoph-2024-0759) — Nanophotonics
+- 2025: [Enhanced multiscale human brain imaging by semi-supervised digital staining and serial sectioning optical coherence tomography](https://doi.org/10.1038/s41377-024-01658-0) — Light Science & Applications
+- 2025: [Heterochiral and Heterotypic Self-Assembly of Intrinsically Disordered Peptides Confers Peptide Supercoils with Exceptional Proteolytic Stability](https://doi.org/10.1021/jacs.5c13598) — Journal of the American Chemical Society
+- 2025: [In vivo fundus imaging and computational refocusing with a diffuser-based fundus camera](https://doi.org/10.1117/1.bios.2.4.042306) — Biophotonics discovery.
+- 2025: [Label-free nanoscopy of cell metabolism by ultrasensitive reweighted visible stimulated Raman scattering](https://doi.org/10.1038/s41592-024-02575-1) — Nature Methods
+- 2025: [Plasmonic phase-imaging meta-sensors for cell classification](https://doi.org/10.1364/cleo_fs.2025.ff127_1) — venue unavailable
+- 2025: [Roadmap on deep learning for microscopy](https://doi.org/10.1088/2515-7647/ae0fd1) — Journal of Physics Photonics
+- 2025: [Self-supervised elimination of non-independent noise in hyperspectral imaging](https://doi.org/10.1016/j.newton.2025.100195) — Newton
+- 2025: [Strategies for Exploiting Multiple Scattering Information in Holographic Imaging](https://doi.org/10.1364/dh.2025.dw3c.2) — Optica Imaging Congress
+- 2025: [Synthetic data for fluorescence imaging in scattering media by modeling the signal-to-background ratio](https://doi.org/10.1117/12.3039810) — venue unavailable
+- 2025: [Ultrafast tomograms in a flash](https://doi.org/10.1126/sciadv.aea2494) — Science Advances
+- 2025: [Whitened Score Diffusion: A Structured Prior for Imaging Inverse Problems](https://doi.org/10.52202/085713-2183) — neural information processing systems
+- 2024: [Cell classification with phase-imaging meta-sensors](https://doi.org/10.1364/ol.533765) — Optics Letters
+- 2024: [DeepVID v2: self-supervised denoising with decoupled spatiotemporal enhancement for low-photon voltage imaging](https://doi.org/10.1117/1.nph.11.4.045007) — Neurophotonics
+- 2024: [EventLFM: event camera integrated Fourier light field microscopy for ultrafast 3D imaging](https://doi.org/10.1038/s41377-024-01502-5) — Light Science & Applications
+- 2024: [HiLo microscopy with caustic illumination](https://doi.org/10.1364/boe.527264) — Biomedical Optics Express
+- 2024: [Implementing caustic illumination in HiLo microscopy](https://doi.org/10.1117/12.2692805) — venue unavailable
+- 2024: [Leveraging computational imaging for large-scale neural recording](http://dx.doi.org/10.1117/12.3011376) — venue unavailable
+- 2024: [Multi-channel FourierNet for large-scale shift variant reconstruction](https://doi.org/10.1117/12.3001718) — venue unavailable
+- 2024: [NeuPh: scalable and generalizable neural phase retrieval with local conditional neural fields](https://doi.org/10.1117/1.apn.3.5.056005) — Advanced Photonics Nexus
+- 2024: [Neurovascular Impulse Response Function (IRF) during spontaneous activity differentially reflects intrinsic neuromodulation across cortical regions](https://doi.org/10.1101/2024.09.14.612514) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [Reflection-mode diffraction tomography of multiple-scattering samples on a reflective substrate from intensity images](http://arxiv.org/abs/2411.04369) — arXiv (Cornell University)
+- 2024: [Resolution-improved self-supervised two-photon voltage imaging denoising](https://doi.org/10.1117/12.3003148) — Neural Imaging and Sensing
+- 2024: [Robust single-shot 3D fluorescence imaging in scattering media with a simulator-trained neural network](https://doi.org/10.1364/oe.514072) — Optics Express
+- 2024: [Scalable and generalizable deep learning reconstructions for computational imaging by local conditional neural fields](https://doi.org/10.1117/12.3000111) — venue unavailable
+- 2024: [Wide-field, high-resolution reconstruction in computational multi-aperture miniscope using a Fourier neural network](https://doi.org/10.1364/optica.523636) — Optica
+- 2023: [3D Chemical Imaging by Fluorescence-detected Mid-Infrared Photothermal Fourier Light Field Microscopy](https://doi.org/10.1021/cbmi.3c00022) — Chemical & Biomedical Imaging
+- 2023: [3D phase imaging from intensity measurements with non-paraxial multiple scattering model](https://doi.org/10.1364/3d.2023.dm4a.4) — Optica Imaging Congress
+- 2023: [Advancing Computational Miniature Mesoscope with Simulator-based Deep Learning Reconstruction](https://doi.org/10.1364/3d.2023.dm1a.2) — Optica Imaging Congress
+- 2023: [Asymmetric metasurface photodetectors for single‐shot quantitative phase imaging](https://doi.org/10.1515/nanoph-2023-0354) — Nanophotonics
+- 2023: [Caustic Illumination-based HiLo Microscopy](https://doi.org/10.1364/isa.2023.itu3e.3) — Optica Imaging Congress
+- 2023: [EDoF-Miniscope: a computational miniscope for extended depth-of-field neural imaging](http://dx.doi.org/10.1117/12.2648565) — venue unavailable
+- 2023: [High-speed low-light in vivo two-photon voltage imaging of large neuronal populations](https://doi.org/10.1038/s41592-023-01820-3) — Nature Methods
+- 2023: [Mid-infrared chemical imaging of intracellular tau fibrils using fluorescence-guided computational photothermal microscopy](https://doi.org/10.1038/s41377-023-01191-6) — Light Science & Applications
+- 2023: [Plasmonic Phase-Gradient Image Sensors](https://doi.org/10.1364/cleo_si.2023.sth3r.1) — venue unavailable
+- 2023: [Pupil engineering for extended depth-of-field imaging in a fluorescence miniscope](https://doi.org/10.1117/1.nph.10.4.044302) — Neurophotonics
+- 2023: [Quantitative Phase Contrast Imaging with Plasmonic Metasurface Photodetectors](https://doi.org/10.1364/flatoptics.2023.fw5d.6) — Optica Imaging Congress
+- 2023: [Two-photon voltage imaging denoising by self-supervised learning](https://doi.org/10.1117/12.2648122) — Neural Imaging and Sensing
+- 2023: [Wide-field, high-resolution reflection-mode Fourier ptychographic microscopy](https://doi.org/10.1364/dh.2023.hw3c.2) — Optica Imaging Congress

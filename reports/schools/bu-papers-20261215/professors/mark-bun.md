@@ -1,0 +1,107 @@
+# Mark Bun
+
+101 source-linked bibliography records; 36 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Characterizing Quantum Advantage for Generalizations of the Boolean Hidden Matching Problem](https://arxiv.org/abs/2610.06789) — BU attributed
+- 2026: [Interactive Proofs for Distribution Testing with Conditional Oracles.](http://arxiv.org/abs/2511.22122) — BU attributed
+- 2026: [Privately Learning Decision Lists and a Differentially Private Winnow.](https://proceedings.mlr.press/v313/bun26a.html) — BU attributed
+- 2026: [QMA Lower Bounds for Batch Verification via Approximate Degree](https://arxiv.org/abs/2607.08888) — BU attributed
+- 2026: [QMA Lower Bounds for Batch Verification via Approximate Degree.](https://dblp.org/rec/journals/corr/abs-2607-08888) — broader bibliography
+- 2026: [Separating Oblivious and Adaptive Differential Privacy Under Continual Observation.](https://arxiv.org/abs/2603.11029) — BU attributed
+- 2026: [Separating Oblivious and Adaptive Differential Privacy under Continual Observation.](https://dblp.org/rec/journals/corr/abs-2603-11029) — broader bibliography
+- 2026: [Testing Distributions Against Bounded Distinguishers.](https://dblp.org/rec/journals/corr/abs-2607-15645) — broader bibliography
+- 2026: [Testing Distributions against Bounded Distinguishers.](https://doi.org/10.1145/3798129.3800891) — BU attributed
+- 2025: [Differentially Private Wasserstein Barycenters.](http://arxiv.org/abs/2510.03021) — BU attributed
+- 2025: [Enforcing Demographic Coherence: A Harms Aware Framework for Reasoning about Private Data Release.](https://dblp.org/rec/journals/corr/abs-2502-02709) — broader bibliography
+- 2025: [Interactive Proofs For Distribution Testing With Conditional Oracles.](https://dblp.org/rec/journals/eccc/BiswasB0S25) — broader bibliography
+- 2025: [Interactive Proofs For Distribution Testing With Conditional Oracles.](https://dblp.org/rec/journals/corr/abs-2511-22122) — broader bibliography
+- 2024: [Continual Release of Differentially Private Synthetic Data from Longitudinal Data Collections.](https://doi.org/10.1145/3651595) — BU attributed
+- 2024: [Differentially private confidence intervals for proportions under stratified random sampling](https://doi.org/10.1214/24-ejs2234) — BU attributed
+- 2024: [Not All Learnable Distribution Classes are Privately Learnable.](https://dblp.org/rec/conf/alt/Bun0MS24) — broader bibliography
+- 2024: [Not All Learnable Distribution Classes are Privately Learnable.](https://hdl.handle.net/2144/48691) — BU attributed
+- 2024: [Optimal Hypothesis Selection in (Almost) Linear Time](https://doi.org/10.52202/079017-4493) — BU attributed
+- 2024: [Optimal Hypothesis Selection in (Almost) Linear Time.](https://dblp.org/rec/conf/nips/AliakbarpourBS24) — broader bibliography
+- 2024: [Oracle-Efficient Differentially Private Learning with Public Data](https://doi.org/10.52202/079017-3597) — BU attributed
+- 2024: [Oracle-Efficient Differentially Private Learning with Public Data.](https://dblp.org/rec/conf/nips/BlockBDSW24) — broader bibliography
+- 2024: [Oracle-Efficient Differentially Private Learning with Public Data.](https://dblp.org/rec/journals/corr/abs-2402-09483) — broader bibliography
+- 2024: [Private PAC Learning May be Harder than Online Learning.](https://dblp.org/rec/conf/alt/BunCD24) — broader bibliography
+- 2024: [Private PAC Learning May be Harder than Online Learning.](http://arxiv.org/abs/2402.11119) — BU attributed
+- 2023: [Approximate Degree Lower Bounds for Oracle Identification Problems.](https://hdl.handle.net/2144/48689) — BU attributed
+- 2023: [Approximate degree lower bounds for oracle identification problems.](https://dblp.org/rec/journals/eccc/BunV23) — broader bibliography
+- 2023: [Approximate degree lower bounds for oracle identification problems.](https://dblp.org/rec/journals/corr/abs-2303-03921) — broader bibliography
+- 2023: [Continual Release of Differentially Private Synthetic Data.](https://dblp.org/rec/journals/corr/abs-2306-07884) — broader bibliography
+- 2023: [Differentially Private Confidence Intervals for Proportions under Stratified Random Sampling.](https://dblp.org/rec/journals/corr/abs-2301-08324) — broader bibliography
+- 2023: [Hypothesis Selection with Memory Constraints](https://doi.org/10.52202/075280-2195) — BU attributed
+- 2023: [Hypothesis Selection with Memory Constraints.](https://dblp.org/rec/conf/nips/AliakbarpourBS23) — broader bibliography
+- 2023: [Stability Is Stable: Connections between Replicability, Privacy, and Adaptive Generalization.](https://doi.org/10.1145/3564246.3585246) — BU attributed
+- 2023: [Stability is Stable: Connections between Replicability, Privacy, and Adaptive Generalization.](https://dblp.org/rec/journals/corr/abs-2303-12921) — broader bibliography
+- 2023: [The Complexity of Verifying Boolean Programs as Differentially Private.](https://dblp.org/rec/journals/corr/abs-2309-04642) — broader bibliography
+- 2022: [Approximate Degree in Classical and Quantum Computing.](https://doi.org/10.1561/0400000107) — BU attributed
+- 2022: [Controlling Privacy Loss in Sampling Schemes: An Analysis of Stratified and Cluster Sampling.](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FORC.2022.1) — BU attributed
+- 2022: [Private and Online Learnability Are Equivalent.](https://doi.org/10.1145/3526074) — BU attributed
+- 2022: [Strong Memory Lower Bounds for Learning Natural Models.](https://dblp.org/rec/conf/colt/BrownBS22) — broader bibliography
+- 2022: [Strong Memory Lower Bounds for Learning Natural Models.](http://arxiv.org/abs/2206.04743) — BU attributed
+- 2022: [The Complexity of Verifying Boolean Programs as Differentially Private.](https://doi.org/10.1109/csf54842.2022.9919653) — BU attributed
+- 2021: [Differentially Private Correlation Clustering](http://arxiv.org/abs/2102.08885) — BU attributed
+- 2021: [Differentially Private Correlation Clustering.](https://dblp.org/rec/conf/icml/Bun0K21) — broader bibliography
+- 2021: [Multiclass versus Binary Differentially Private PAC Learning.](https://hdl.handle.net/2144/44936) — BU attributed
+- 2021: [Private Hypothesis Selection.](https://doi.org/10.1109/tit.2021.3049802) — BU attributed
+- 2021: [Quantum algorithms and approximating polynomials for composed functions with shared inputs.](https://doi.org/10.22331/q-2021-09-16-543) — BU attributed
+- 2021: [Sign-rank Can Increase under Intersection.](https://doi.org/10.1145/3470863) — BU attributed
+- 2021: [The Large-Error Approximate Degree of AC0.](https://dblp.org/rec/journals/toc/BunT21) — broader bibliography
+- 2021: [When is memorization of irrelevant training data necessary for high-accuracy learning?](https://doi.org/10.1145/3406325.3451131) — BU attributed
+- 2020: [A Computational Separation between Private Learning and Online Learning](http://arxiv.org/abs/2007.05665) — BU attributed
+- 2020: [A Computational Separation between Private Learning and Online Learning.](https://dblp.org/rec/conf/nips/Bun20) — broader bibliography
+- 2020: [A Nearly Optimal Lower Bound on the Approximate Degree of AC0.](https://dblp.org/rec/journals/siamcomp/BunT20) — broader bibliography
+- 2020: [An Equivalence Between Private Classification and Online Prediction.](https://doi.org/10.1109/focs46700.2020.00044) — BU attributed
+- 2020: [An Equivalence Between Private Classification and Online Prediction.](https://dblp.org/rec/journals/corr/abs-2003-00563) — broader bibliography
+- 2020: [Controlling Privacy Loss in Survey Sampling (Working Paper).](https://dblp.org/rec/journals/corr/abs-2007-12674) — broader bibliography
+- 2020: [Efficient, Noise-Tolerant, and Private Learning via Boosting](http://arxiv.org/abs/2002.01100) — BU attributed
+- 2020: [Efficient, Noise-Tolerant, and Private Learning via Boosting.](https://dblp.org/rec/conf/colt/BunCS20) — broader bibliography
+- 2020: [Guest Column: Approximate Degree in Classical and Quantum Computing.](https://doi.org/10.1145/3444815.3444825) — BU attributed
+- 2020: [New Oracle-Efficient Algorithms for Private Synthetic Data Release](http://arxiv.org/abs/2007.05453) — BU attributed
+- 2020: [New Oracle-Efficient Algorithms for Private Synthetic Data Release.](https://dblp.org/rec/conf/icml/VietriTBSW20) — broader bibliography
+- 2020: [The Polynomial Method Strikes Back: Tight Quantum Query Bounds via Dual Polynomials.](https://dblp.org/rec/journals/toc/BunKT20) — broader bibliography
+- 2020: [When is Memorization of Irrelevant Training Data Necessary for High-Accuracy Learning?](https://dblp.org/rec/journals/corr/abs-2012-06421) — broader bibliography
+- 2019: [Average-Case Averages: Private Algorithms for Smooth Sensitivity and Mean Estimation](http://arxiv.org/abs/1906.02830) — BU attributed
+- 2019: [Average-Case Averages: Private Algorithms for Smooth Sensitivity and Mean Estimation.](https://dblp.org/rec/conf/nips/BunS19) — broader bibliography
+- 2019: [Heavy Hitters and the Structure of Local Privacy.](https://doi.org/10.1145/3344722) — BU attributed
+- 2019: [Make Up Your Mind: The Price of Online Queries in Differential Privacy.](https://dblp.org/rec/journals/jpc/BunSU19) — broader bibliography
+- 2019: [Private Hypothesis Selection.](https://dblp.org/rec/conf/nips/Bun0SW19) — broader bibliography
+- 2019: [Quantum algorithms and approximating polynomials for composed functions with shared inputs.](https://dblp.org/rec/conf/soda/BunKT19) — broader bibliography
+- 2019: [Sign-Rank Can Increase Under Intersection.](http://arxiv.org/abs/1901.00988) — BU attributed
+- 2019: [Sign-Rank Can Increase Under Intersection.](https://dblp.org/rec/journals/eccc/BunMT19) — broader bibliography
+- 2019: [Simultaneous Private Learning of Multiple Concepts.](https://dblp.org/rec/journals/jmlr/BunNS19) — broader bibliography
+- 2019: [The Large-Error Approximate Degree of AC0.](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2019.55) — BU attributed
+- 2019: [Towards Instance-Optimal Private Query Release.](https://dblp.org/rec/conf/soda/BlasiokBNS19) — broader bibliography
+- 2018: [Approximate Degree and the Complexity of Depth Three Circuits.](https://dblp.org/rec/conf/approx/BunT18) — broader bibliography
+- 2018: [Bridging the Gap between Computer Science and Legal Approaches to Privacy](https://openalex.org/W2888303200) — broader bibliography
+- 2018: [Composable and versatile privacy via truncated CDP.](https://dblp.org/rec/conf/stoc/BunDRS18) — broader bibliography
+- 2018: [Differential Privacy: A Primer for a Non-Technical Audience](https://openalex.org/W3124206246) — broader bibliography
+- 2018: [Fingerprinting Codes and the Price of Approximate Differential Privacy.](https://dblp.org/rec/journals/siamcomp/BunUV18) — broader bibliography
+- 2018: [Heavy Hitters and the Structure of Local Privacy.](https://dblp.org/rec/conf/pods/BunNS18) — broader bibliography
+- 2018: [Quantum algorithms and approximating polynomials for composed functions with shared inputs.](https://dblp.org/rec/journals/eccc/BunKT18) — broader bibliography
+- 2018: [The Large-Error Approximate Degree of AC0.](https://dblp.org/rec/journals/eccc/BunT18) — broader bibliography
+- 2018: [The polynomial method strikes back: tight quantum query bounds via dual polynomials.](https://dblp.org/rec/conf/stoc/BunKT18) — broader bibliography
+- 2018: [Towards Instance-Optimal Private Query Release](https://openalex.org/W4289300235) — broader bibliography
+- 2018: [Towards Instance-Optimal Private Query Release.](https://dblp.org/rec/journals/corr/abs-1811-03763) — broader bibliography
+- 2017: [A Nearly Optimal Lower Bound on the Approximate Degree of AC0.](https://dblp.org/rec/conf/focs/BunT17) — broader bibliography
+- 2017: [A Nearly Optimal Lower Bound on the Approximate Degree of AC0.](https://dblp.org/rec/journals/eccc/BunT17) — broader bibliography
+- 2017: [Differentially Private Submodular Maximization: Data Summarization in Disguise.](https://dblp.org/rec/conf/icml/MitrovicB0K17) — broader bibliography
+- 2017: [Heavy Hitters and the Structure of Local Privacy.](https://dblp.org/rec/journals/corr/abs-1711-04740) — broader bibliography
+- 2017: [Make Up Your Mind: The Price of Online Queries in Differential Privacy.](https://dblp.org/rec/conf/soda/BunSU17) — broader bibliography
+- 2017: [Make up your mind: the price of online queries in differential privacy](https://openalex.org/W2964227563) — broader bibliography
+- 2017: [The Polynomial Method Strikes Back: Tight Quantum Query Bounds via Dual Polynomials.](https://dblp.org/rec/journals/eccc/BunKT17) — broader bibliography
+- 2016: [Approximate Degree and the Complexity of Depth Three Circuits.](https://dblp.org/rec/journals/eccc/BunT16a) — broader bibliography
+- 2016: [Concentrated Differential Privacy: Simplifications, Extensions, and Lower Bounds.](https://dblp.org/rec/conf/tcc/BunS16) — broader bibliography
+- 2016: [Concentrated Differential Privacy: Simplifications, Extensions, and Lower Bounds.](https://dblp.org/rec/journals/iacr/BunS16) — broader bibliography
+- 2016: [Dual Polynomials for Collision and Element Distinctness.](https://dblp.org/rec/journals/toc/BunT16) — broader bibliography
+- 2016: [Improved Bounds on the Sign-Rank of AC0.](https://dblp.org/rec/journals/eccc/BunT16) — broader bibliography
+- 2016: [Improved Bounds on the Sign-Rank of AC^0.](https://dblp.org/rec/conf/icalp/BunT16) — broader bibliography
+- 2016: [Make Up Your Mind: The Price of Online Queries in Differential Privacy.](https://dblp.org/rec/journals/corr/BunSU16) — broader bibliography
+- 2016: [Order-Revealing Encryption and the Hardness of Private Learning.](https://dblp.org/rec/conf/tcc/BunZ16) — broader bibliography
+- 2016: [Separating Computational and Statistical Differential Privacy in the Client-Server Model.](https://dblp.org/rec/conf/tcc/BunCV16) — broader bibliography
+- 2016: [Separating Computational and Statistical Differential Privacy in the Client-Server Model.](https://dblp.org/rec/journals/iacr/BunCV16) — broader bibliography
+- 2016: [Simultaneous Private Learning of Multiple Concepts.](https://dblp.org/rec/conf/innovations/BunNS16) — broader bibliography

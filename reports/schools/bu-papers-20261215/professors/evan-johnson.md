@@ -1,0 +1,96 @@
+# Evan Johnson
+
+90 source-linked bibliography records; 60 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [An orally available PfPKG inhibitor blocks Plasmodium’s infection of the liver](https://openalex.org/W7171822743) — broader bibliography
+- 2026: [Attenuated Mycobacterium tuberculosis -Specific Th1 Cytokine Responses in Household Contacts With Undernutrition and Their Partial Reconstitution During 6 Months of Nutritional Support](https://openalex.org/W7211931671) — broader bibliography
+- 2026: [ComBatFamQC: Streamlining Interactive Batch-Effect Diagnostics and Harmonization for Neuroimaging Data in R](https://openalex.org/W7172417589) — broader bibliography
+- 2026: [Development of a four-gene host signature for paucibacillary TB among symptomatic individuals with sputum Xpert MTB/RIF Ultra very low and trace results](https://openalex.org/W7160266828) — broader bibliography
+- 2026: [Distinct transcriptional remodeling of immune and metabolic pathways in severe undernutrition during latent tuberculosis infection does not consistently predict tuberculosis progression across independent cohorts](https://openalex.org/W7212170994) — broader bibliography
+- 2026: [Erythrocyte Count, Anemia, and the Human Natural Lifespan Limit: Evidence from the Long Life Family Study](https://openalex.org/W7164829506) — broader bibliography
+- 2026: [Impacts of batch effects on the performance of machine learning classifiers across multiple studies](https://openalex.org/W7166742594) — broader bibliography
+- 2026: [Letter: The Acute Care Surgery Evidence Vacuum in Surgical Site Infection Research](https://openalex.org/W7123367597) — broader bibliography
+- 2026: [Nasal Gene Expression in ART-Naive Adults with HIV and Pulmonary Tuberculosis in Uganda](https://openalex.org/W7119534154) — broader bibliography
+- 2026: [Reproducible Tools and Enhanced Computational Workflows for Batch Effect Evaluation of High-Throughput Data Using BatchQC](https://openalex.org/W7128916803) — broader bibliography
+- 2025: [Analysis of the Cross-Study Replicability of Tuberculosis Gene Signatures Using 49 Curated Transcriptomic Datasets](https://openalex.org/W4410199245) — broader bibliography
+- 2025: [Atp1a2 and Kcnj9 Are Candidate Genes Underlying Sensitivity to Oxycodone‐Induced Locomotor Activation and Withdrawal‐Induced Anxiety‐Like Behaviors in C57BL /6 Substrains](https://openalex.org/W4406346186) — broader bibliography
+- 2025: [Bridging the gap between R and Python in bulk transcriptomic data analysis with InMoose](https://openalex.org/W4410715874) — broader bibliography
+- 2025: [Combining blood transcriptomic signatures improves the prediction of progression to tuberculosis among household contacts in Brazil](https://openalex.org/W4414454090) — broader bibliography
+- 2025: [Defining the Mycobacterium tuberculosis Pangenome and Suggestions for a New Composite Reference Sequence](https://openalex.org/W4415833593) — broader bibliography
+- 2025: [Early Insights Into the Healthy Laryngeal Microbiome: A Pilot Study Evaluating Salivary and Oropharyngeal Sampling as Proxies](https://openalex.org/W4413138016) — broader bibliography
+- 2025: [Helminth infection favors reprogramming and proliferation of lung neutrophils](https://openalex.org/W4408986258) — broader bibliography
+- 2025: [Lipid peroxidation and type I interferon coupling fuels pathogenic macrophage activation causing tuberculosis susceptibility](https://openalex.org/W4413821409) — broader bibliography
+- 2025: [Longitudinal Analysis of Nasopharyngeal Microbial Risk Markers for Fatal Acute Febrile Illness in a Zambian Birth Cohort](https://openalex.org/W4410876533) — broader bibliography
+- 2025: [MetaScope: A High-Resolution Framework for Species-Level 16S Metataxonomic Classification](https://openalex.org/W4414029497) — broader bibliography
+- 2025: [Sex specific correction of maternal inflammation-induced behavioral abnormalities by the inhibition of colony-stimulating factor 1 receptor](https://openalex.org/W4415824236) — broader bibliography
+- 2025: [The impact of tuberculosis and its treatment on the lung and gut microbiota: a global systematic review, meta-analysis, and amplicon-based metagenomic meta-analysis](https://openalex.org/W7117554151) — broader bibliography
+- 2025: [The new microbiome on the block: challenges and opportunities of using human tumor sequencing data to study microbes](https://openalex.org/W4414183236) — broader bibliography
+- 2025: [The striatal heterogeneous nuclear ribonucleoprotein H1 mRNA targetome associated with methamphetamine administration and behavior](https://openalex.org/W7117116002) — broader bibliography
+- 2024: [Aberrant zonal recycling of germinal center B cells impairs appropriate selection in lupus](https://openalex.org/W4404210706) — broader bibliography
+- 2024: [Comparison of gene set scoring methods for reproducible evaluation of tuberculosis gene signatures](https://openalex.org/W4399857174) — broader bibliography
+- 2024: [Hepatotoxicity of silver nanoparticles: Benchmark concentration modeling of an in vitro transcriptomics study in human iPSC-derived hepatocytes](https://openalex.org/W4399207743) — broader bibliography
+- 2023: [ICAT: a novel algorithm to robustly identify cell states following perturbations in single-cell transcriptomes.](https://doi.org/10.1093/bioinformatics/btad278) — BU attributed
+- 2023: [Interactive analysis of single-cell data using flexible workflows with SCTK2.](https://doi.org/10.1016/j.patter.2023.100814) — BU attributed
+- 2023: [Metagenomic profiling pipelines improve taxonomic classification for 16S amplicon sequencing data](https://openalex.org/W4386193794) — broader bibliography
+- 2023: [Postmortem Nasopharyngeal Microbiome Analysis of Zambian Infants With and Without Respiratory Syncytial Virus Disease: A Nested Case Control Study](https://doi.org/10.1097/inf.0000000000003941) — BU attributed
+- 2023: [Psychosocial stressors and breast cancer gene expression in the Black Women’s Health Study](https://doi.org/10.1007/s10549-023-07182-w) — BU attributed
+- 2023: [Total RNA sequencing reveals gene expression and microbial alterations shared by oral pre-malignant lesions and cancer](https://openalex.org/W4385579927) — broader bibliography
+- 2022: [A comprehensive update to the Mycobacterium tuberculosis H37Rv reference genome](https://openalex.org/W4309562323) — broader bibliography
+- 2022: [Celda: a Bayesian model to perform co-clustering of genes into modules and cells into subpopulations using single-cell RNA-seq data](https://doi.org/10.1093/nargab/lqac066) — BU attributed
+- 2022: [Characterization of longitudinal nasopharyngeal microbiome patterns in maternally HIV-exposed Zambian infants](https://doi.org/10.12688/gatesopenres.14041.2) — BU attributed
+- 2022: [Comprehensive generation, visualization, and reporting of quality control metrics for single-cell RNA sequencing data](https://doi.org/10.1038/s41467-022-29212-9) — BU attributed
+- 2022: [Development and Validation of a Parsimonious Tuberculosis Gene Signature Using the digital NanoString nCounter Platform](https://doi.org/10.1093/cid/ciac010) — BU attributed
+- 2022: [Development of prognostic scoring system for predicting 1-year mortality among pulmonary tuberculosis patients in South India](https://doi.org/10.1093/pubmed/fdac087) — BU attributed
+- 2022: [Effect of treatment adherence on the association between sex and unfavourable treatment outcomes among tuberculosis patients in Puducherry, India: a mediation analysis](https://doi.org/10.1093/pubmed/fdac062) — BU attributed
+- 2022: [Immunopathogenic overlap between COVID-19 and tuberculosis identified from transcriptomic meta-analysis and human macrophage infection](https://doi.org/10.1016/j.isci.2022.104464) — BU attributed
+- 2022: [Influenza D virus exposure among US cattle workers: A call for surveillance](https://doi.org/10.1111/zph.13008) — BU attributed
+- 2022: [Interactive Analysis of Single-Cell Data Using Flexible Workflows With SCTK2.0](https://doi.org/10.2139/ssrn.4174578) — BU attributed
+- 2022: [Malnutrition leads to increased inflammation and expression of tuberculosis risk signatures in recently exposed household contacts of pulmonary tuberculosis](https://doi.org/10.3389/fimmu.2022.1011166) — BU attributed
+- 2022: [Metagenomic profiling pipelines improve taxonomic classification for 16S amplicon sequencing data](https://doi.org/10.1101/2022.07.27.501757) — BU attributed
+- 2022: [Nasopharyngeal Dysbiosis Precedes the Development of Lower Respiratory Tract Infections in Young Infants, a Longitudinal Infant Cohort Study](https://doi.org/10.12688/gatesopenres.13561.2) — BU attributed
+- 2021: [A quantitative trait variant in Gabra2 underlies increased methamphetamine stimulant sensitivity](https://doi.org/10.1111/gbb.12774) — BU attributed
+- 2021: [Comparing tuberculosis gene signatures in malnourished individuals using the TBSignatureProfiler](https://doi.org/10.1186/s12879-020-05598-z) — BU attributed
+- 2021: [Immunopathogenic Overlap and Shared Therapeutic Targets for Covid-19 and Tuberculosis Predicted from Transcriptomic Meta-Analysis](https://doi.org/10.2139/ssrn.3815987) — BU attributed
+- 2021: [Novel temporal and spatial patterns of metastatic colonization from breast cancer rapid-autopsy tumor biopsies](https://doi.org/10.1186/s13073-021-00989-6) — BU attributed
+- 2021: [Overcoming the impacts of two-step batch effect correction on gene expression estimation and inference](https://doi.org/10.1093/biostatistics/kxab039) — BU attributed
+- 2021: [Prevalence and risk factors associated with latent tuberculosis infection among household contacts of smear positive pulmonary tuberculosis patients in South India](https://doi.org/10.1111/tmi.13693) — BU attributed
+- 2021: [Respiratory syncytial virus M2-1 protein associates non-specifically with viral messenger RNA and with specific cellular messenger RNA transcripts](https://doi.org/10.1371/journal.ppat.1009589) — BU attributed
+- 2021: [Robustifying genomic classifiers to batch effects via ensemble learning.](https://doi.org/10.1093/bioinformatics/btaa986) — BU attributed
+- 2021: [Sex Differences in Behavioral and Brainstem Transcriptomic Neuroadaptations following Neonatal Opioid Exposure in Outbred Mice](https://doi.org/10.1523/eneuro.0143-21.2021) — BU attributed
+- 2021: [The oral microbiome in relation to pancreatic cancer risk in African Americans](https://doi.org/10.1038/s41416-021-01578-5) — BU attributed
+- 2021: [Tuberculosis—Learning the Impact of Nutrition (TB LION): protocol for an interventional study to decrease TB risk in household contacts](https://doi.org/10.1186/s12879-021-06734-z) — BU attributed
+- 2021: [Wolframin-1–expressing neurons in the entorhinal cortex propagate tau to CA1 neurons and impair hippocampal memory in mice](https://doi.org/10.1126/scitranslmed.abe8455) — BU attributed
+- 2021: [animalcules: interactive microbiome analytics and visualization in R](https://doi.org/10.1186/s40168-021-01013-0) — BU attributed
+- 2020: [5′ UTR variants in the quantitative trait gene Hnrnph1 support reduced 5′ UTR usage and hnRNP H protein as a molecular mechanism underlying reduced methamphetamine sensitivity](https://doi.org/10.1096/fj.202000092r) — BU attributed
+- 2020: [ComBat-seq: batch effect adjustment for RNA-seq count data](https://doi.org/10.1093/nargab/lqaa078) — BU attributed
+- 2020: [Cross-validation of existing signatures and derivation of a novel 29-gene transcriptomic signature predictive of progression to TB in a Brazilian cohort of household contacts of pulmonary TB](https://doi.org/10.1016/j.tube.2020.101898) — BU attributed
+- 2020: [Decontamination of ambient RNA in single-cell RNA-seq with DecontX](https://doi.org/10.1186/s13059-020-1950-6) — BU attributed
+- 2020: [Evaluation of computational methods for human microbiome analysis using simulated data](https://doi.org/10.7717/peerj.9688) — BU attributed
+- 2020: [Exploring changes in the human gut microbiota and microbial-derived metabolites in response to diets enriched in simple, refined, or unrefined carbohydrate-containing foods: a post hoc analysis of a randomized clinical trial](https://doi.org/10.1093/ajcn/nqaa254) — BU attributed
+- 2020: [Inhibition of colony stimulating factor 1 receptor corrects maternal inflammation-induced microglial and synaptic dysfunction and behavioral abnormalities](https://doi.org/10.1038/s41380-020-0671-2) — BU attributed
+- 2020: [Non-surgical oral hygiene interventions on disease activity of Rheumatoid arthritis patients with periodontitis: A randomized controlled trial](https://doi.org/10.34172/joddd.2020.004) — BU attributed
+- 2020: [The Cancer Microbiome: Distinguishing Direct and Indirect Effects Requires a Systemic View](https://doi.org/10.1016/j.trecan.2020.01.004) — BU attributed
+- 2020: [The effect of the demyelinating agent cuprizone on binge-like eating of sweetened palatable food in female and male C57BL/6 substrains](https://doi.org/10.1016/j.appet.2020.104678) — BU attributed
+- 2019: [A Parsimonious Host Inflammatory Biomarker Signature Predicts Incident Tuberculosis and Mortality in Advanced Human Immunodeficiency Virus](https://doi.org/10.1093/cid/ciz1147) — BU attributed
+- 2019: [A Western-Type Dietary Pattern Induces an Atherogenic Gene Expression Profile in the Coronary Arteries of the Ossabaw Pig](https://doi.org/10.1093/cdn/nzz023) — BU attributed
+- 2019: [A Western-type dietary pattern and atorvastatin induce epicardial adipose tissue interferon signaling in the Ossabaw pig](https://doi.org/10.1016/j.jnutbio.2019.02.003) — BU attributed
+- 2019: [C57BL/6 substrain differences in inflammatory and neuropathic nociception and genetic mapping of a major quantitative trait locus underlying acute thermal nociception](https://doi.org/10.1177/1744806918825046) — BU attributed
+- 2019: [Pathway activity profiling of growth factor receptor network and stemness pathways differentiates metaplastic breast cancer histological subtypes](https://doi.org/10.1186/s12885-019-6052-z) — BU attributed
+- 2019: [Periodontitis and Rheumatoid Arthritis in Sub-Saharan Africa, Gaps and Way Forward: A Systematic Review and Meta-Analysis](https://doi.org/10.4236/ojst.2019.910023) — BU attributed
+- 2019: [scruff: an R/Bioconductor package for preprocessing single-cell RNA-sequencing data.](https://doi.org/10.1186/s12859-019-2797-2) — BU attributed
+- 2018: [Alternative empirical Bayes models for adjusting for batch effects in genomic studies.](https://doi.org/10.1186/s12859-018-2263-6) — BU attributed
+- 2018: [Detection of Multiple Perturbations in Multi-Omics Biological Networks](https://doi.org/10.1111/biom.12893) — BU attributed
+- 2018: [Existing blood transcriptional classifiers accurately discriminate active tuberculosis from latent infection in individuals from south India](https://doi.org/10.1016/j.tube.2018.01.002) — BU attributed
+- 2018: [Interactive single cell RNA-Seq analysis with the Single Cell Toolkit (SCTK)](https://doi.org/10.1101/329755) — BU attributed
+- 2017: [Activity of distinct growth factor receptor network components in breast tumors uncovers two biologically relevant subtypes](https://doi.org/10.1186/s13073-017-0429-x) — BU attributed
+- 2017: [Casein kinase 1‐epsilon deletion increases mu opioid receptor‐dependent behaviors and binge eating1](https://doi.org/10.1111/gbb.12397) — BU attributed
+- 2017: [Combating subclonal evolution of resistant cancer phenotypes](https://doi.org/10.1038/s41467-017-01174-3) — BU attributed
+- 2017: [Shared Gene Expression Alterations in Nasal and Bronchial Epithelium for Lung Cancer Detection](https://doi.org/10.1093/jnci/djw327) — BU attributed
+- 2016: [A Randomized Phase IIb Trial of myo -Inositol in Smokers with Bronchial Dysplasia](https://doi.org/10.1158/1940-6207.capr-15-0254) — BU attributed
+- 2016: [BatchQC: interactive software for evaluating sample and batch effects in genomic data.](https://doi.org/10.1093/bioinformatics/btw538) — BU attributed
+- 2016: [Cytoplasmic FMR1-Interacting Protein 2 Is a Major Genetic Factor Underlying Binge Eating](https://doi.org/10.1016/j.biopsych.2016.10.021) — BU attributed
+- 2016: [Integrative analyses reveal signaling pathways underlying familial breast cancer susceptibility](https://doi.org/10.15252/msb.20156506) — BU attributed
+- 2016: [Metataxonomic and Metagenomic Approaches vs. Culture-Based Techniques for Clinical Pathology](https://doi.org/10.3389/fmicb.2016.00484) — BU attributed
+- 2016: [Striatal transcriptome analysis of a congenic mouse line (chromosome 11: 50–60Mb) exhibiting reduced methamphetamine sensitivity](https://doi.org/10.1016/j.gdata.2016.03.009) — BU attributed

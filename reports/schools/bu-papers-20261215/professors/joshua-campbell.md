@@ -1,0 +1,84 @@
+# Joshua Campbell
+
+78 source-linked bibliography records; 24 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A compendium of next-generation patient-derived models for diverse cancers](https://doi.org/10.1038/s41586-026-10806-y) — BU attributed
+- 2026: [A single-cell and spatial atlas of prostate cancer reveals the combinatorial nature of gene modules underlying lineage plasticity and metastasis](https://doi.org/10.64898/2026.03.25.711335) — BU attributed
+- 2026: [Benchmarking of local ancestry inference with different assays and parameters](https://doi.org/10.64898/2026.05.18.726085) — BU attributed
+- 2026: [Defining mutational signatures of lung cancer-associated carcinogens through in vitro exposure of human airway epithelial cells](https://doi.org/10.64898/2026.03.05.707509) — BU attributed
+- 2026: [Defining the combinatorial nature of gene modules in prostate cancer underlying lineage plasticity and metastasis](https://doi.org/10.21203/rs.3.rs-9430776/v1) — BU attributed
+- 2026: [Dynamical systems analysis identifies aberrant alveolar epithelial cells as comprising a stable attractor basin](https://openalex.org/W7202045864) — broader bibliography
+- 2026: [Endothelial Erg Regulates Expression of Pulmonary Lymphatic Junctional and Inflammation Genes in Mouse Lungs Impacting Lymphatic Transport](https://doi.org/10.21203/rs.3.rs-3808970/v2) — BU attributed
+- 2026: [Multimodal single-cell spatial profiling reveals altered T cell immunity and B-cell follicular architecture in non-metastatic lymph nodes of advanced NSCLC patients](https://doi.org/10.64898/2026.01.12.25343268) — BU attributed
+- 2026: [PGC-1α agonism via oral administration of ZLN005 induces fetal hemoglobin and is antisickling in sickle mice](https://doi.org/10.1182/bloodadvances.2025018409) — BU attributed
+- 2026: [Spatially Resolved Heterogeneity of Lymphatic Vasculature in the Adult Lung—Brief Report](https://doi.org/10.1161/atvbaha.126.324437) — BU attributed
+- 2026: [Subphenotypes of pneumonia defined by pulmonary histopathological features](https://doi.org/10.1093/ajrccm/aamag182) — BU attributed
+- 2026: [The evolving role of the immune microenvironment of tumor draining lymph nodes in the development of biomarkers of non-small cell lung cancer](https://doi.org/10.3389/fonc.2026.1803196) — BU attributed
+- 2026: [Transcriptional and functional profiles of muscarinic receptor-expressing neurons in primate lateral prefrontal and anterior cingulate cortices](https://doi.org/10.1038/s42003-026-09866-7) — BU attributed
+- 2026: [Upregulation of an Epithelial miRNA Is Associated with Immune Evasion in Progressive Bronchial Premalignant Lesions](https://doi.org/10.1158/2326-6066.cir-25-0431) — BU attributed
+- 2025: [A gene program association study (GPAS) delineates novel patterns of lineage plasticity and aggressiveness in non-small cell lung cancer](https://doi.org/10.1101/2025.05.06.652317) — BU attributed
+- 2025: [Characterization of Mutational Signatures in Tumors from a Large Chinese Population](https://doi.org/10.1158/2767-9764.crc-24-0496) — BU attributed
+- 2025: [Lipid peroxidation and type I interferon coupling fuels pathogenic macrophage activation causing tuberculosis susceptibility](https://doi.org/10.7554/elife.106814.2) — BU attributed
+- 2025: [Mucus plugs-associated gene expression identifies pathophysiology shared with chronic bronchitis](https://openalex.org/W4415054888) — broader bibliography
+- 2025: [Multi-modal comparison of molecular programs driving nurse cell death and clearance in Drosophila melanogaster oogenesis](https://doi.org/10.1371/journal.pgen.1011220) — BU attributed
+- 2025: [Repeated head trauma causes neuron loss and inflammation in young athletes](https://doi.org/10.1038/s41586-025-09534-6) — BU attributed
+- 2025: [Transcriptomic responses of lung mesenchymal cells during pneumonia](https://doi.org/10.1172/jci.insight.177084) — BU attributed
+- 2024: [Defining precancer: a grand challenge for the cancer community](https://doi.org/10.1038/s41568-024-00744-0) — BU attributed
+- 2024: [Endothelial Erg Regulates Expression of Pulmonary Lymphatic Junctional and Inflammation Genes in Mouse Lungs Impacting Lymphatic Transport](https://openalex.org/W4391175427) — broader bibliography
+- 2024: [MAMS: matrix and analysis metadata standards to facilitate harmonization and reproducibility of single-cell data](https://doi.org/10.1186/s13059-024-03349-w) — BU attributed
+- 2024: [Neutrophil transcriptome diverges into two discrete trajectories in a murine model of severe Streptococcus pneumoniae pneumonia](https://doi.org/10.1101/2024.10.29.620672) — BU attributed
+- 2024: [PGC-1α agonism induces fetal hemoglobin and exerts antisickling effects in sickle cell disease](https://doi.org/10.1126/sciadv.adn8750) — BU attributed
+- 2024: [Repetitive head impacts induce neuronal loss and neuroinflammation in young athletes](https://doi.org/10.1101/2024.03.26.586815) — BU attributed
+- 2023: [A contamination focused approach for optimizing the single-cell RNA-seq experiment](https://openalex.org/W4382358142) — broader bibliography
+- 2023: [Bronchial epithelial gene expression and interstitial lung abnormalities](https://openalex.org/W4387503546) — broader bibliography
+- 2023: [Bulk brain tissue cell-type deconvolution with bias correction for single-nuclei RNA sequencing data using DeTREM](https://openalex.org/W4386864438) — broader bibliography
+- 2023: [Characterization and decontamination of background noise in droplet-based single-cell protein expression data with DecontPro](https://openalex.org/W4388801365) — broader bibliography
+- 2023: [Integrative genetic and genomic networks identify microRNA associated with COPD and ILD](https://openalex.org/W4385761710) — broader bibliography
+- 2023: [Interactive analysis of single-cell data using flexible workflows with SCTK2](https://openalex.org/W4385547792) — broader bibliography
+- 2023: [Single-Cell Characterization of Pulmonary Nodules Implicates Suppression of Immunosurveillance across Early Stages of Lung Adenocarcinoma](https://openalex.org/W4384925954) — broader bibliography
+- 2022: [A single-cell lung atlas of complement genes identifies the mesothelium and epithelium as prominent sources of extrahepatic complement proteins](https://openalex.org/W4281674456) — broader bibliography
+- 2022: [Celda: a Bayesian model to perform co-clustering of genes into modules and cells into subpopulations using single-cell RNA-seq data](https://openalex.org/W4295530758) — broader bibliography
+- 2022: [Comprehensive generation, visualization, and reporting of quality control metrics for single-cell RNA sequencing data](https://openalex.org/W4226031055) — broader bibliography
+- 2022: [Humanized mice reveal a macrophage-enriched gene signature defining human lung tissue protection during SARS-CoV-2 infection](https://openalex.org/W4223942547) — broader bibliography
+- 2022: [Inactivation of the Hippo tumor suppressor pathway promotes melanoma](https://openalex.org/W4283695147) — broader bibliography
+- 2022: [Inhibition of LSD1 Attenuates Oral Cancer Development and Promotes Therapeutic Efficacy of Immune Checkpoint Blockade and YAP/TAZ Inhibition](https://openalex.org/W4210295655) — broader bibliography
+- 2022: [MITI minimum information guidelines for highly multiplexed tissue images](https://openalex.org/W3194359278) — broader bibliography
+- 2022: [Multi-modal profiling of human fetal liver hematopoietic stem cells reveals the molecular signature of engraftment](https://openalex.org/W4214629326) — broader bibliography
+- 2022: [Smoking modulates different secretory subpopulations expressing SARS-CoV-2 entry genes in the nasal and bronchial airways](https://openalex.org/W4307720276) — broader bibliography
+- 2021: [An In Vivo Platform to Dissect Myeloid-Mediated Mechanisms of Protection Against Respiratory Viruses](https://openalex.org/W3185556513) — broader bibliography
+- 2021: [Comparative Genomics Reveals Distinct Immune-oncologic Pathways in African American Men with Prostate Cancer](https://openalex.org/W3092635944) — broader bibliography
+- 2021: [Elevated T cell repertoire diversity is associated with progression of lung squamous cell premalignant lesions](https://openalex.org/W3204434485) — broader bibliography
+- 2021: [ExperimentSubset: an R package to manage subsets of Bioconductor Experiment objects](https://openalex.org/W3137597500) — broader bibliography
+- 2021: [Genetic Ancestry Contributes to Somatic Mutations in Lung Cancers from Admixed Latin American Populations](https://openalex.org/W3109420156) — broader bibliography
+- 2021: [Inactivation of the Hippo Tumor Suppressor Pathway Promotes Melanoma](https://openalex.org/W3159415813) — broader bibliography
+- 2021: [The Mutational Signature Comprehensive Analysis Toolkit (musicatk) for the Discovery, Prediction, and Exploration of Mutational Signatures](https://openalex.org/W3202283507) — broader bibliography
+- 2021: [Whole-genome characterization of lung adenocarcinomas lacking alterations in the RTK/RAS/RAF pathway](https://openalex.org/W3127767100) — broader bibliography
+- 2021: [Whole-genome doubling confers unique genetic vulnerabilities on tumour cells](https://openalex.org/W3124945471) — broader bibliography
+- 2020: [Cross organelle stress response disruption promotes gentamicin-induced proteotoxicity](https://openalex.org/W3014452388) — broader bibliography
+- 2020: [Decontamination of ambient RNA in single-cell RNA-seq with DecontX](https://openalex.org/W3010766518) — broader bibliography
+- 2020: [Generation of Genetically Engineered Mouse Lung Organoid Models for Squamous Cell Lung Cancers Allows for the Study of Combinatorial Immunotherapy](https://openalex.org/W3014043586) — broader bibliography
+- 2020: [Genetics of Lung Cancer](https://openalex.org/W3004077260) — broader bibliography
+- 2020: [Genomic Profiling of Prostate Cancers from Men with African and European Ancestry](https://openalex.org/W3041588542) — broader bibliography
+- 2020: [Single-cell characterization of subsolid and solid lesions in the lung adenocarcinoma spectrum](https://openalex.org/W3115272658) — broader bibliography
+- 2020: [The Human Tumor Atlas Network: Charting Tumor Transitions across Space and Time at Single-Cell Resolution](https://openalex.org/W3016787828) — broader bibliography
+- 2019: [Assessment of a Highly Multiplexed RNA Sequencing Platform and Comparison to Existing High-Throughput Gene Expression Profiling Techniques](https://openalex.org/W2949570560) — broader bibliography
+- 2019: [Characterizing smoking-induced transcriptional heterogeneity in the human bronchial epithelium at single-cell resolution](https://openalex.org/W2996720629) — broader bibliography
+- 2019: [Genomic and immune profiling of pre-invasive lung adenocarcinoma](https://openalex.org/W2991567593) — broader bibliography
+- 2019: [Molecular subtyping reveals immune alterations associated with progression of bronchial premalignant lesions](https://openalex.org/W2890055040) — broader bibliography
+- 2019: [Pipeliner: A Nextflow-Based Framework for the Definition of Sequencing Data Processing Pipelines](https://openalex.org/W2952787115) — broader bibliography
+- 2019: [scruff: an R/Bioconductor package for preprocessing single-cell RNA-sequencing data](https://openalex.org/W2910366648) — broader bibliography
+- 2018: [Genomic, Pathway Network, and Immunologic Features Distinguishing Squamous Carcinomas](https://openalex.org/W2795903481) — broader bibliography
+- 2018: [Interactive single cell RNA-Seq analysis with the Single Cell Toolkit (SCTK)](https://openalex.org/W2803829986) — broader bibliography
+- 2018: [Somatic Superenhancer Duplications and Hotspot Mutations Lead to Oncogenic Activation of the KLF5 Transcription Factor](https://openalex.org/W2758929914) — broader bibliography
+- 2017: [Alterations in Bronchial Airway miRNA Expression for Lung Cancer Detection](https://openalex.org/W2751507925) — broader bibliography
+- 2017: [Comparison of Prevalence and Types of Mutations in Lung Cancers Among Black and White Populations](https://openalex.org/W2582493317) — broader bibliography
+- 2017: [Genomic approaches to accelerate cancer interception](https://openalex.org/W2741807244) — broader bibliography
+- 2017: [Identification of transforming growth factor-beta-regulated microRNAs and the microRNA-targetomes in primary lung fibroblasts](https://openalex.org/W2754640436) — broader bibliography
+- 2017: [NetSig: network-based discovery from cancer genomes](https://openalex.org/W2772435237) — broader bibliography
+- 2017: [The cellular and molecular determinants of emphysematous destruction in COPD](https://openalex.org/W2746932197) — broader bibliography
+- 2016: [Distinct patterns of somatic genome alterations in lung adenocarcinomas and squamous cell carcinomas](https://openalex.org/W2346025119) — broader bibliography
+- 2016: [High-throughput Phenotyping of Lung Cancer Somatic Mutations](https://openalex.org/W2506418499) — broader bibliography
+- 2016: [Institutional implementation of clinical tumor profiling on an unselected cancer population](https://openalex.org/W2551013093) — broader bibliography
+- 2016: [The Case for a Pre-Cancer Genome Atlas (PCGA)](https://openalex.org/W2257647775) — broader bibliography

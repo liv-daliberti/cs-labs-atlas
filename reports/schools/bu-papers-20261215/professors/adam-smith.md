@@ -1,0 +1,126 @@
+# Adam Smith
+
+120 source-linked bibliography records; 51 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Differentially Private Modeling of Disease Transmission within Human Contact Networks.](http://arxiv.org/abs/2604.07493) — BU attributed
+- 2026: [Generate-then-Verify: Reconstructing Data from Limited Published Statistics.](https://doi.org/10.1109/sp63933.2026.00038) — BU attributed
+- 2026: [Local Node Differential Privacy.](https://arxiv.org/abs/2602.15802) — BU attributed
+- 2026: [Node-Differentially Private Estimation of the Number of Connected Components.](https://doi.org/10.1145/3762664) — BU attributed
+- 2026: [Robust Statistical Estimators with Bounded Empirical Sensitivity.](https://arxiv.org/abs/2605.21860) — BU attributed
+- 2025: [Beyond the Worst Case: Extending Differential Privacy Guarantees to Realistic Adversaries.](https://arxiv.org/abs/2507.08158) — BU attributed
+- 2025: [Black-Box Privacy Attacks on Shared Representations in Multitask Learning.](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d61054c13fb29ef36028f18353df40e-Abstract-Conference.html) — BU attributed
+- 2025: [Differentially Private Sampling from Distributions.](https://doi.org/10.1137/22m1538703) — BU attributed
+- 2025: [Generate-then-Verify: Reconstructing Data from Limited Published Statistics.](https://dblp.org/rec/journals/corr/abs-2504-21199) — broader bibliography
+- 2025: [High-Dimensional Privacy-Utility Dynamics of Noisy Stochastic Gradient Descent on Least Squares.](http://arxiv.org/abs/2510.16687) — BU attributed
+- 2025: [It's My Data Too: Private ML for Datasets with Multi-User Training Examples.](https://dblp.org/rec/conf/icml/GaneshMM0W25) — broader bibliography
+- 2025: [It's My Data Too: Private ML for Datasets with Multi-User Training Examples.](https://proceedings.mlr.press/v267/ganesh25a.html) — BU attributed
+- 2025: [Privacy in Metalearning and Multitask Learning: Modeling and Separations.](https://dblp.org/rec/conf/aistats/AliakbarpourBSSU25) — broader bibliography
+- 2025: [Privately Evaluating Untrusted Black-Box Functions.](https://doi.org/10.1145/3717823.3718247) — BU attributed
+- 2025: [Privately Evaluating Untrusted Black-Box Functions.](https://dblp.org/rec/journals/corr/abs-2503-19268) — broader bibliography
+- 2025: [The Last Iterate Advantage: Empirical Auditing and Principled Heuristic Analysis of Differentially Private SGD.](https://dblp.org/rec/conf/iclr/Nasr0BCGJHT0T25) — broader bibliography
+- 2025: [The Sample Complexity of Membership Inference and Privacy Auditing.](https://arxiv.org/abs/2508.19458) — BU attributed
+- 2025: [Triangle Counting With Local Edge Differential Privacy.](https://doi.org/10.1002/rsa.70002) — BU attributed
+- 2024: [Auditing Privacy Mechanisms via Label Inference Attacks](https://doi.org/10.52202/079017-2634) — BU attributed
+- 2024: [Auditing Privacy Mechanisms via Label Inference Attacks.](https://dblp.org/rec/conf/nips/Busa-FeketeDGM024) — broader bibliography
+- 2024: [Auditing Privacy Mechanisms via Label Inference Attacks.](https://dblp.org/rec/journals/corr/abs-2406-02797) — broader bibliography
+- 2024: [Differentially private confidence intervals for proportions under stratified random sampling](https://doi.org/10.1214/24-ejs2234) — BU attributed
+- 2024: [Differentially private survey research](https://doi.org/10.1111/ajps.12890) — BU attributed
+- 2024: [Insufficient Statistics Perturbation: Stable Estimators for Private Least Squares Extended Abstract.](https://dblp.org/rec/conf/colt/0003HHKLOPS24) — broader bibliography
+- 2024: [Insufficient Statistics Perturbation: Stable Estimators for Private Least Squares.](https://dblp.org/rec/journals/corr/abs-2404-15409) — broader bibliography
+- 2024: [Metalearning with Very Few Samples Per Task.](https://dblp.org/rec/conf/colt/AliakbarpourB0S24) — broader bibliography
+- 2024: [Optimal Hypothesis Selection in (Almost) Linear Time](https://doi.org/10.52202/079017-4493) — BU attributed
+- 2024: [Optimal Hypothesis Selection in (Almost) Linear Time.](https://dblp.org/rec/conf/nips/AliakbarpourBS24) — broader bibliography
+- 2024: [Privacy in Metalearning and Multitask Learning: Modeling and Separations.](https://dblp.org/rec/journals/corr/abs-2412-12374) — broader bibliography
+- 2024: [Private Gradient Descent for Linear Regression: Tighter Error Bounds and Instance-Specific Uncertainty Estimation.](https://dblp.org/rec/conf/icml/0003DELST24) — broader bibliography
+- 2024: [Private Gradient Descent for Linear Regression: Tighter Error Bounds and Instance-Specific Uncertainty Estimation.](https://proceedings.mlr.press/v235/brown24a.html) — BU attributed
+- 2024: [The Last Iterate Advantage: Empirical Auditing and Principled Heuristic Analysis of Differentially Private SGD.](https://dblp.org/rec/journals/corr/abs-2410-06186) — broader bibliography
+- 2024: [Time-Aware Projections: Truly Node-Private Graph Statistics under Continual Observation.](https://doi.org/10.1109/sp54263.2024.00196) — BU attributed
+- 2024: [Time-Aware Projections: Truly Node-Private Graph Statistics under Continual Observation.](https://dblp.org/rec/journals/corr/abs-2403-04630) — broader bibliography
+- 2023: [Control, Confidentiality, and the Right to be Forgotten.](https://doi.org/10.1145/3576915.3616585) — BU attributed
+- 2023: [Counting Distinct Elements in the Turnstile Model with Differential Privacy under Continual Observation](https://doi.org/10.52202/075280-0205) — BU attributed
+- 2023: [Counting Distinct Elements in the Turnstile Model with Differential Privacy under Continual Observation.](https://dblp.org/rec/conf/nips/0004KRSS23) — broader bibliography
+- 2023: [Counting Distinct Elements in the Turnstile Model with Differential Privacy under Continual Observation.](https://dblp.org/rec/journals/corr/abs-2306-06723) — broader bibliography
+- 2023: [Differentially Private Confidence Intervals for Proportions under Stratified Random Sampling.](https://dblp.org/rec/journals/corr/abs-2301-08324) — broader bibliography
+- 2023: [Fast, Sample-Efficient, Affine-Invariant Private Mean and Covariance Estimation for Subgaussian Distributions.](https://dblp.org/rec/conf/colt/BrownHS23) — broader bibliography
+- 2023: [Fast, Sample-Efficient, Affine-Invariant Private Mean and Covariance Estimation for Subgaussian Distributions.](http://arxiv.org/abs/2301.12250) — BU attributed
+- 2023: [Hypothesis Selection with Memory Constraints](https://doi.org/10.52202/075280-2195) — BU attributed
+- 2023: [Hypothesis Selection with Memory Constraints.](https://dblp.org/rec/conf/nips/AliakbarpourBS23) — broader bibliography
+- 2023: [Metalearning with Very Few Samples Per Task.](http://arxiv.org/abs/2312.13978) — BU attributed
+- 2023: [Node-Differentially Private Estimation of the Number of Connected Components.](https://dblp.org/rec/conf/pods/KalemajRST23) — broader bibliography
+- 2023: [Node-Differentially Private Estimation of the Number of Connected Components.](https://dblp.org/rec/journals/corr/abs-2304-05890) — broader bibliography
+- 2023: [The Price of Differential Privacy under Continual Observation](http://arxiv.org/abs/2112.00828) — BU attributed
+- 2023: [The Price of Differential Privacy under Continual Observation.](https://dblp.org/rec/conf/icml/0004RSS23) — broader bibliography
+- 2023: [Triangle Counting with Local Edge Differential Privacy.](https://dblp.org/rec/conf/icalp/EdenLRS23) — broader bibliography
+- 2023: [Triangle Counting with Local Edge Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2305-02263) — broader bibliography
+- 2022: [Control, Confidentiality, and the Right to be Forgotten.](https://dblp.org/rec/journals/corr/abs-2210-07876) — broader bibliography
+- 2022: [Differentially Private Sampling from Distributions.](https://dblp.org/rec/journals/corr/abs-2211-08193) — broader bibliography
+- 2022: [Differentially Private Simple Linear Regression.](https://doi.org/10.2478/popets-2022-0041) — BU attributed
+- 2022: [Fully Adaptive Composition for Gaussian Differential Privacy.](http://arxiv.org/abs/2210.17520) — BU attributed
+- 2022: [Improved Differential Privacy for SGD Via Optimal Private Linear Operators on Adaptive Streams](https://doi.org/10.52202/068431-0428) — BU attributed
+- 2022: [Improved Differential Privacy for SGD via Optimal Private Linear Operators on Adaptive Streams.](https://dblp.org/rec/conf/nips/DenisovMRST22) — broader bibliography
+- 2022: [Instance-Optimal Differentially Private Estimation.](http://arxiv.org/abs/2210.15819) — BU attributed
+- 2022: [Nonparametric Differentially Private Confidence Intervals for the Median](https://openalex.org/W3174023303) — broader bibliography
+- 2022: [Strong Memory Lower Bounds for Learning Natural Models.](https://dblp.org/rec/conf/colt/BrownBS22) — broader bibliography
+- 2022: [Strong Memory Lower Bounds for Learning Natural Models.](http://arxiv.org/abs/2206.04743) — BU attributed
+- 2021: [Algorithmic Stability for Adaptive Data Analysis.](https://dblp.org/rec/journals/siamcomp/BassilyNSSSU21) — broader bibliography
+- 2021: [Covariance-Aware Private Mean Estimation Without Private Covariance Estimation](http://arxiv.org/abs/2106.13329) — BU attributed
+- 2021: [Covariance-Aware Private Mean Estimation Without Private Covariance Estimation.](https://dblp.org/rec/conf/nips/BrownGSUZ21) — broader bibliography
+- 2021: [Differentially Private Model Personalization.](https://proceedings.neurips.cc/paper_files/paper/2021/hash/f8580959e35cb0934479bb007fb241c2-Abstract.html) — BU attributed
+- 2021: [Differentially Private Sampling from Distributions.](https://dblp.org/rec/conf/nips/RaskhodnikovaSS21) — broader bibliography
+- 2021: [Manipulation Attacks in Local Differential Privacy.](https://doi.org/10.1109/sp40001.2021.00001) — BU attributed
+- 2021: [Manipulation Attacks in Local Differential Privacy.](https://dblp.org/rec/journals/jpc/CheuSU21) — broader bibliography
+- 2021: [Non-parametric Differentially Private Confidence Intervals for the Median.](https://arxiv.org/abs/2106.10333) — BU attributed
+- 2021: [Reusable Fuzzy Extractors for Low-Entropy Distributions.](https://doi.org/10.1007/s00145-020-09367-8) — BU attributed
+- 2021: [The Price of Differential Privacy under Continual Observation.](https://dblp.org/rec/journals/corr/abs-2112-00828) — broader bibliography
+- 2021: [Turning HATE into LOVE: Compact Homomorphic Ad Hoc Threshold Encryption for Scalable MPC.](https://doi.org/10.1007/978-3-030-78086-9_27) — BU attributed
+- 2021: [When is memorization of irrelevant training data necessary for high-accuracy learning?](https://doi.org/10.1145/3406325.3451131) — BU attributed
+- 2020: [Differentially Private Simple Linear Regression.](https://dblp.org/rec/journals/corr/abs-2007-05157) — broader bibliography
+- 2020: [Empirical Risk Minimization in the Non-interactive Local Model of Differential Privacy](http://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcApp=PARTNER_APP&SrcAuth=LinksAMR&KeyUT=WOS:000590005400001&DestLinkType=FullRecord&DestApp=ALL_WOS&UsrCustomerID=6e74115fe3da270499c3d65c9b17d654) — BU attributed
+- 2020: [Empirical Risk Minimization in the Non-interactive Local Model of Differential Privacy.](https://dblp.org/rec/journals/jmlr/0015GS020) — broader bibliography
+- 2020: [Guaranteed Validity for Empirical Approaches to Adaptive Data Analysis](http://arxiv.org/abs/1906.09231) — BU attributed
+- 2020: [Guaranteed Validity for Empirical Approaches to Adaptive Data Analysis.](https://dblp.org/rec/conf/aistats/00020SS0W20) — broader bibliography
+- 2020: [The Flajolet-Martin Sketch Itself Preserves Differential Privacy: Private Counting with Minimal Space.](https://hdl.handle.net/2144/43265) — BU attributed
+- 2020: [When Are Fuzzy Extractors Possible?](https://doi.org/10.1109/tit.2020.2984751) — BU attributed
+- 2020: [When is Memorization of Irrelevant Training Data Necessary for High-Accuracy Learning?](https://dblp.org/rec/journals/corr/abs-2012-06421) — broader bibliography
+- 2019: [Distributed Differential Privacy via Shuffling.](https://doi.org/10.1007/978-3-030-17653-2_13) — BU attributed
+- 2019: [Distributed Differential Privacy via Shuffling.](https://dblp.org/rec/journals/iacr/CheuSUZZ19) — broader bibliography
+- 2019: [From Soft Classifiers to Hard Decisions: How fair can we be?](https://doi.org/10.1145/3287560.3287561) — BU attributed
+- 2019: [Guaranteed Validity for Empirical Approaches to Adaptive Data Analysis.](https://dblp.org/rec/journals/corr/abs-1906-09231) — broader bibliography
+- 2019: [How to Determine the Best Time of Day to Send Reminder Texts](https://openalex.org/W3160388598) — broader bibliography
+- 2019: [Manipulation Attacks in Local Differential Privacy.](https://dblp.org/rec/journals/corr/abs-1909-09630) — broader bibliography
+- 2019: [Noninteractive Locally Private Learning of Linear Models via Polynomial Approximations](https://proceedings.mlr.press/v98/wang19c.html) — BU attributed
+- 2019: [Noninteractive Locally Private Learning of Linear Models via Polynomial Approximations.](https://dblp.org/rec/conf/alt/WangS019) — broader bibliography
+- 2019: [The structure of optimal private tests for simple hypotheses.](https://doi.org/10.1145/3313276.3316336) — BU attributed
+- 2018: [Differentially Private Empirical Risk Minimization in Non-interactive Local Model via Polynomial of Inner Product Approximation.](https://dblp.org/rec/journals/corr/abs-1812-06825) — broader bibliography
+- 2018: [Distributed Differential Privacy via Mixnets.](https://dblp.org/rec/journals/corr/abs-1808-01394) — broader bibliography
+- 2018: [From Soft Classifiers to Hard Decisions: How fair can we be?](https://dblp.org/rec/journals/corr/abs-1810-02003) — broader bibliography
+- 2018: [From Soft Classifiers to Hard Decisions: How fair can we be?](http://arxiv.org/abs/1810.02003) — BU attributed
+- 2018: [Graph Oracle Models, Lower Bounds, and Gaps for Parallel Stochastic Optimization](https://hdl.handle.net/2144/37837) — BU attributed
+- 2018: [Graph Oracle Models, Lower Bounds, and Gaps for Parallel Stochastic Optimization.](https://dblp.org/rec/conf/nips/WoodworthWSMS18) — broader bibliography
+- 2018: [Private Algorithms Can Always Be Extended](http://arxiv.org/abs/1810.12518) — BU attributed
+- 2018: [Private Algorithms Can Always Be Extended.](https://dblp.org/rec/journals/corr/abs-1810-12518) — broader bibliography
+- 2018: [Reminiscences about Steve Fienberg](https://doi.org/10.29012/jpc.696) — BU attributed
+- 2018: [Revealing Network Structure, Confidentially: Improved Rates for Node-Private Graphon Estimation.](https://doi.org/10.1109/focs.2018.00057) — BU attributed
+- 2018: [Revealing Network Structure, Confidentially: Improved Rates for Node-Private Graphon Estimation.](https://dblp.org/rec/journals/corr/abs-1810-02183) — broader bibliography
+- 2018: [The Limits of Post-Selection Generalization.](https://papers.nips.cc/paper/7876-the-limits-of-post-selection-generalization.pdf) — BU attributed
+- 2018: [The Structure of Optimal Private Tests for Simple Hypotheses.](https://dblp.org/rec/journals/corr/abs-1811-11148) — broader bibliography
+- 2018: [Turning HATE Into LOVE: Homomorphic Ad Hoc Threshold Encryption for Scalable MPC.](https://dblp.org/rec/journals/iacr/ReyzinSY18) — broader bibliography
+- 2017: [Differentially Private Model Selection with Penalized and Constrained Likelihood](https://openalex.org/W2487468973) — broader bibliography
+- 2017: [Exposed! A Survey of Attacks on Private Data](https://openalex.org/W2520881573) — broader bibliography
+- 2017: [Information, Privacy and Stability in Adaptive Data Analysis](https://openalex.org/W2622815969) — broader bibliography
+- 2017: [Information, Privacy and Stability in Adaptive Data Analysis.](https://dblp.org/rec/journals/corr/Smith17b) — broader bibliography
+- 2017: [Instantiability of RSA-OAEP Under Chosen-Plaintext Attack.](https://dblp.org/rec/journals/joc/KiltzOS17) — broader bibliography
+- 2017: [Is Interaction Necessary for Distributed Private Learning?](https://dblp.org/rec/conf/sp/SmithTU17) — broader bibliography
+- 2017: [When is non-trivial estimation possible for graphons and stochastic block models?‡](https://openalex.org/W2341288886) — broader bibliography
+- 2016: [Algorithmic stability for adaptive data analysis.](https://dblp.org/rec/conf/stoc/BassilyNSSSU16) — broader bibliography
+- 2016: [Calibrating Noise to Sensitivity in Private Data Analysis.](https://dblp.org/rec/journals/jpc/DworkMNS16) — broader bibliography
+- 2016: [Differentially Private Analysis of Graphs.](https://dblp.org/rec/reference/algo/RaskhodnikovaS16) — broader bibliography
+- 2016: [Lipschitz Extensions for Node-Private Graph Statistics and the Generalized Exponential Mechanism.](https://dblp.org/rec/conf/focs/RaskhodnikovaS16) — broader bibliography
+- 2016: [Max-Information, Differential Privacy, and Post-Selection Hypothesis Testing.](https://dblp.org/rec/journals/corr/RogersRST16) — broader bibliography
+- 2016: [Max-Information, Differential Privacy, and Post-selection Hypothesis Testing.](https://dblp.org/rec/conf/focs/RogersRST16) — broader bibliography
+- 2016: [Optimal Rate Code Constructions for Computationally Simple Channels.](https://dblp.org/rec/journals/jacm/GuruswamiS16) — broader bibliography
+- 2016: [Reusable Fuzzy Extractors for Low-Entropy Distributions.](https://dblp.org/rec/conf/eurocrypt/CanettiFPRS16) — broader bibliography
+- 2016: [When Are Fuzzy Extractors Possible?](https://dblp.org/rec/conf/asiacrypt/FullerRS16) — broader bibliography
+- 2016: [When is Nontrivial Estimation Possible for Graphons and Stochastic Block Models?](https://dblp.org/rec/journals/corr/McMillanS16) — broader bibliography

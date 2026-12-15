@@ -1,0 +1,110 @@
+# Ran Canetti
+
+104 source-linked bibliography records; 56 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Analyzing Cryptography in Context: A Cryptography-Native Approach to Threat Modeling.](https://dblp.org/rec/journals/iacr/CanettiHK26) — broader bibliography
+- 2026: [How to Encrypt with Random Reversible Circuits.](https://dblp.org/rec/journals/iacr/CanettiLZ26) — broader bibliography
+- 2026: [How to Encrypt with Random Reversible Circuits: Functional, Homomorphic and CCA-Secure.](https://doi.org/10.1007/978-3-032-35367-2_18) — BU attributed
+- 2026: [Proofs of Ownership for Machine Learning Models.](https://arxiv.org/abs/2606.30423) — BU attributed
+- 2025: [Circuit complexity and functionality: A statistical thermodynamics perspective](https://doi.org/10.1073/pnas.2415913122) — BU attributed
+- 2025: [Deniable Secret Sharing.](https://doi.org/10.1007/978-3-032-12293-3_13) — BU attributed
+- 2025: [Deniable Secret Sharing.](https://dblp.org/rec/journals/iacr/CanettiDKRY25) — broader bibliography
+- 2025: [Differentially Private Release of Israel's National Registry of Live Births.](https://doi.org/10.1109/sp61157.2025.00101) — BU attributed
+- 2025: [Refereed Learning.](http://arxiv.org/abs/2510.05440) — BU attributed
+- 2025: [Universally Composable Succinct Vector Commitments and Applications.](https://doi.org/10.1007/978-3-032-12290-2_21) — BU attributed
+- 2025: [Universally Composable Succinct Vector Commitments and Applications.](https://dblp.org/rec/journals/iacr/CanettiC25) — broader bibliography
+- 2025: [Zero-Knowledge Mechanisms.](https://doi.org/10.1145/3736252.3742535) — BU attributed
+- 2024: [Differentially Private Release of Israel's National Registry of Live Births.](https://dblp.org/rec/journals/corr/abs-2405-00267) — broader bibliography
+- 2024: [Towards General-Purpose Program Obfuscation via Local Mixing.](https://doi.org/10.1007/978-3-031-78023-3_2) — BU attributed
+- 2024: [Towards general-purpose program obfuscation via local mixing.](https://dblp.org/rec/journals/iacr/CanettiCMR24) — broader bibliography
+- 2023: [Circuit complexity and functionality: a thermodynamic perspective](http://dx.doi.org/10.21203/rs.3.rs-3346487/v1) — BU attributed
+- 2023: [Circuit complexity and functionality: a thermodynamic perspective.](https://dblp.org/rec/journals/corr/abs-2309-05731) — broader bibliography
+- 2023: [National Telecommunications and Information Administration: Comments from Researchers at Boston University and the University of Chicago](https://doi.org/10.2139/ssrn.4480590) — BU attributed
+- 2023: [On the Computational Hardness Needed for Quantum Cryptography.](http://arxiv.org/abs/2209.04101) — BU attributed
+- 2023: [SoK: Data Sovereignty.](https://doi.org/10.1109/eurosp57164.2023.00017) — BU attributed
+- 2023: [SoK: Data Sovereignty.](https://dblp.org/rec/journals/iacr/ErnstbergerLEZSCMGS23) — broader bibliography
+- 2023: [Taming Adaptivity in YOSO Protocols: The Modular Way.](https://doi.org/10.1007/978-3-031-48618-0_2) — BU attributed
+- 2023: [Taming Adaptivity in YOSO Protocols: The Modular Way.](https://dblp.org/rec/journals/iacr/CanettiKRSY23) — broader bibliography
+- 2023: [Zero-Knowledge Mechanisms.](http://arxiv.org/pdf/2302.05590) — BU attributed
+- 2022: [Automated Exposure Notification for COVID-19.](https://pubmed.ncbi.nlm.nih.gov/37408595) — BU attributed
+- 2022: [COA-Secure Obfuscation and Applications.](https://doi.org/10.1007/978-3-031-06944-4_25) — BU attributed
+- 2022: [COA-Secure Obfuscation and Applications.](https://dblp.org/rec/journals/iacr/CanettiCKKPP22) — broader bibliography
+- 2022: [Equivocating Yao: Constant-Round Adaptively Secure Multiparty Computation in the Plain Model.](https://doi.org/10.1137/17m1151602) — BU attributed
+- 2022: [On the computational hardness needed for quantum cryptography.](https://dblp.org/rec/journals/iacr/BrakerskiCQ22) — broader bibliography
+- 2022: [On the computational hardness needed for quantum cryptography.](https://dblp.org/rec/journals/corr/abs-2209-04101) — broader bibliography
+- 2022: [Triply Adaptive UC NIZK.](https://doi.org/10.1007/978-3-031-22966-4_16) — BU attributed
+- 2022: [Unclonable Polymers and Their Cryptographic Applications.](https://doi.org/10.1007/978-3-031-06944-4_26) — BU attributed
+- 2022: [Unclonable Polymers and Their Cryptographic Applications.](https://dblp.org/rec/journals/iacr/AlmashaqbehCEGM22) — broader bibliography
+- 2022: [Universally Composable End-to-End Secure Messaging.](https://doi.org/10.1007/978-3-031-15979-4_1) — BU attributed
+- 2022: [Universally Composable End-to-End Secure Messaging.](https://dblp.org/rec/journals/iacr/CanettiJSV22) — broader bibliography
+- 2022: [Using Zero-Knowledge to Reconcile Law Enforcement Secrecy and Fair Trial Rights in Criminal Cases.](https://doi.org/10.1145/3511265.3550452) — BU attributed
+- 2021: [Covert Learning: How to Learn with an Untrusted Intermediary.](https://doi.org/10.1007/978-3-030-90456-2_1) — BU attributed
+- 2021: [Covert Learning: How to Learn with an Untrusted Intermediary.](https://dblp.org/rec/journals/iacr/CanettiK21) — broader bibliography
+- 2021: [Reusable Fuzzy Extractors for Low-Entropy Distributions.](https://doi.org/10.1007/s00145-020-09367-8) — BU attributed
+- 2021: [UC Non-Interactive, Proactive, Threshold ECDSA with Identifiable Aborts.](https://dblp.org/rec/journals/iacr/CanettiGGMP21) — broader bibliography
+- 2021: [Verification Dilemmas, Law, and the Promise of Zero-Knowledge Proofs](https://doi.org/10.2139/ssrn.3781082) — BU attributed
+- 2020: [Anonymous Collocation Discovery: Harnessing Privacy to Tame the Coronavirus](http://arxiv.org/abs/2003.13670) — BU attributed
+- 2020: [Anonymous Collocation Discovery: Taming the Coronavirus While Preserving Privacy.](https://dblp.org/rec/journals/corr/abs-2003-13670) — broader bibliography
+- 2020: [Blazing Fast OT for Three-Round UC OT Extension.](https://doi.org/10.1007/978-3-030-45388-6_11) — BU attributed
+- 2020: [Blazing Fast OT for Three-Round UC OT Extension.](https://dblp.org/rec/journals/iacr/CanettiSW20) — broader bibliography
+- 2020: [Efficient and Round-Optimal Oblivious Transfer and Commitment with Adaptive Security.](https://doi.org/10.1007/978-3-030-64840-4_10) — BU attributed
+- 2020: [Efficient and Round-Optimal Oblivious Transfer and Commitment with Adaptive Security.](https://dblp.org/rec/journals/iacr/CanettiSW20a) — broader bibliography
+- 2020: [Fully Deniable Interactive Encryption.](https://doi.org/10.1007/978-3-030-56784-2_27) — BU attributed
+- 2020: [Privacy-Preserving Automated Exposure Notification.](https://dblp.org/rec/journals/iacr/CanettiKLRSSTVW20) — broader bibliography
+- 2020: [Towards Multiparty Computation Withstanding Coercion of All Parties.](https://doi.org/10.1007/978-3-030-64378-2_15) — BU attributed
+- 2020: [Towards Multiparty Computation Withstanding Coercion of All Parties.](https://dblp.org/rec/journals/iacr/CanettiP20) — broader bibliography
+- 2020: [Triply Adaptive UC NIZK.](https://dblp.org/rec/journals/iacr/CanettiSW20b) — broader bibliography
+- 2020: [UC Non-Interactive, Proactive, Threshold ECDSA with Identifiable Aborts.](https://doi.org/10.1145/3372297.3423367) — BU attributed
+- 2020: [UC Non-Interactive, Proactive, Threshold ECDSA.](https://dblp.org/rec/journals/iacr/CanettiMP20) — broader bibliography
+- 2020: [Universal Composition with Global Subroutines: Capturing Global Setup Within Plain UC.](https://doi.org/10.1007/978-3-030-64381-2_1) — BU attributed
+- 2020: [Universal Composition with Global Subroutines: Capturing Global Setup within plain UC.](https://dblp.org/rec/journals/iacr/BadertscherCHTZ20) — broader bibliography
+- 2020: [Universally Composable Accumulators.](https://doi.org/10.1007/978-3-030-40186-3_27) — BU attributed
+- 2020: [Universally Composable Security.](https://doi.org/10.1145/3402457) — BU attributed
+- 2020: [Using Universal Composition to Design and Analyze Secure Complex Hardware Systems.](https://doi.org/10.23919/date48585.2020.9116295) — BU attributed
+- 2019: [EasyUC: Using EasyCrypt to Mechanize Proofs of Universally Composable Security.](https://doi.org/10.1109/csf.2019.00019) — BU attributed
+- 2019: [EasyUC: Using EasyCrypt to Mechanize Proofs of Universally Composable Security.](https://dblp.org/rec/journals/iacr/CanettiSV19) — broader bibliography
+- 2019: [Fiat-Shamir: from practice to theory.](https://doi.org/10.1145/3313276.3316380) — BU attributed
+- 2019: [From Soft Classifiers to Hard Decisions: How fair can we be?](https://doi.org/10.1145/3287560.3287561) — BU attributed
+- 2019: [On the Universally Composable Security of OpenStack.](https://doi.org/10.1109/secdev.2019.00015) — BU attributed
+- 2018: [Certifying Trapdoor Permutations, Revisited.](https://doi.org/10.1007/978-3-030-03807-6_18) — BU attributed
+- 2018: [Fiat-Shamir From Simpler Assumptions.](https://dblp.org/rec/journals/iacr/CanettiCHLRR18) — broader bibliography
+- 2018: [Fiat-Shamir and Correlation Intractability from Strong KDM-Secure Encryption.](https://doi.org/10.1007/978-3-319-78381-9_4) — BU attributed
+- 2018: [Fiat-Shamir and Correlation Intractability from Strong KDM-Secure Encryption.](https://dblp.org/rec/journals/iacr/CanettiCRR18) — broader bibliography
+- 2018: [Fiat-Shamir: From Practice to Theory, Part II (NIZK and Correlation Intractability from Circular-Secure FHE)](https://openalex.org/W3206830572) — broader bibliography
+- 2018: [From Soft Classifiers to Hard Decisions: How fair can we be?](https://dblp.org/rec/journals/corr/abs-1810-02003) — broader bibliography
+- 2018: [From Soft Classifiers to Hard Decisions: How fair can we be?](http://arxiv.org/abs/1810.02003) — BU attributed
+- 2018: [Fully Bideniable Interactive Encryption.](https://dblp.org/rec/journals/iacr/CanettiPP18) — broader bibliography
+- 2018: [Indistinguishability Obfuscation for RAM Programs and Succinct Randomized Encodings.](https://dblp.org/rec/journals/siamcomp/BitanskyCGHJLPT18) — broader bibliography
+- 2018: [Non-Interactive Zero Knowledge and Correlation Intractability from Circular-Secure FHE.](https://dblp.org/rec/journals/iacr/CanettiLW18) — broader bibliography
+- 2018: [On the Universally Composable Security of OpenStack.](https://dblp.org/rec/journals/iacr/HoganMRCDHVZ18) — broader bibliography
+- 2018: [Task-structured probabilistic I/O automata.](https://doi.org/10.1016/j.jcss.2017.09.007) — BU attributed
+- 2018: [Universally Composable Accumulators.](https://dblp.org/rec/journals/iacr/BaldimtsiCY18) — broader bibliography
+- 2017: [A Universally Composable Treatment of Network Time.](https://doi.org/10.1109/csf.2017.38) — BU attributed
+- 2017: [A Universally Composable Treatment of Network Time.](https://dblp.org/rec/journals/iacr/CanettiHMV17) — broader bibliography
+- 2017: [Better Two-Round Adaptive Multi-party Computation.](https://doi.org/10.1007/978-3-662-54388-7_14) — BU attributed
+- 2017: [Certifying Trapdoor Permutations, Revisited.](https://dblp.org/rec/journals/iacr/CanettiL17) — broader bibliography
+- 2017: [Chosen-Ciphertext Secure Fully Homomorphic Encryption.](https://doi.org/10.1007/978-3-662-54388-7_8) — BU attributed
+- 2017: [Constraint-Hiding Constrained PRFs for NC1 from LWE.](https://doi.org/10.1007/978-3-319-56620-7_16) — BU attributed
+- 2017: [Constraint-hiding Constrained PRFs for NC1 from LWE.](https://dblp.org/rec/journals/iacr/CanettiC17) — broader bibliography
+- 2017: [Equivocating Yao: constant-round adaptively secure multiparty computation in the plain model.](https://doi.org/10.1145/3055399.3055495) — BU attributed
+- 2017: [On Virtual Grey Box Obfuscation for General Circuits.](https://doi.org/10.1007/s00453-016-0218-8) — BU attributed
+- 2017: [Optimal-Rate Non-Committing Encryption.](https://doi.org/10.1007/978-3-319-70700-6_8) — BU attributed
+- 2017: [The Hunting of the SNARK.](https://doi.org/10.1007/s00145-016-9241-9) — BU attributed
+- 2017: [Towards Doubly Efficient Private Information Retrieval.](https://doi.org/10.1007/978-3-319-70503-3_23) — BU attributed
+- 2017: [Towards Doubly Efficient Private Information Retrieval.](https://dblp.org/rec/journals/iacr/CanettiHR17) — broader bibliography
+- 2016: [Adaptive Hardness and Composable Security in the Plain Model from Standard Assumptions.](https://dblp.org/rec/journals/siamcomp/CanettiLP16) — broader bibliography
+- 2016: [Adaptive Succinct Garbled RAM or: How to Delegate Your Database.](https://doi.org/10.1007/978-3-662-53644-5_3) — BU attributed
+- 2016: [Advances in Cryptology](https://openalex.org/W2566204433) — broader bibliography
+- 2016: [Better Two-Round Adaptive Multiparty Computation.](https://dblp.org/rec/journals/iacr/CanettiP16) — broader bibliography
+- 2016: [Concurrent Secure Computation with Optimal Query Complexity](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.735.5885) — BU attributed
+- 2016: [Equivocating Yao: Constant-Round Adaptively Secure Multiparty Computation in the Plain Model.](https://dblp.org/rec/journals/iacr/CanettiPV16) — broader bibliography
+- 2016: [Fully Succinct Garbled RAM.](https://doi.org/10.1145/2840728.2840765) — BU attributed
+- 2016: [On the Correlation Intractability of Obfuscated Pseudorandom Functions.](https://dblp.org/rec/conf/tcc/CanettiCR16) — broader bibliography
+- 2016: [On the Existence of Extractable One-Way Functions](https://openalex.org/W2613804628) — broader bibliography
+- 2016: [On the Existence of Extractable One-Way Functions.](https://dblp.org/rec/journals/siamcomp/BitanskyCPR16) — broader bibliography
+- 2016: [Optimal-Rate Non-Committing Encryption in a CRS Model.](https://dblp.org/rec/journals/iacr/CanettiPR16) — broader bibliography
+- 2016: [Reusable Fuzzy Extractors for Low-Entropy Distributions.](https://dblp.org/rec/conf/eurocrypt/CanettiFPRS16) — broader bibliography
+- 2016: [Toward a Game Theoretic View of Secure Computation.](https://dblp.org/rec/journals/joc/AsharovCH16) — broader bibliography
+- 2016: [Universally Composable Authentication and Key-Exchange with Global PKI.](https://doi.org/10.1007/978-3-662-49387-8_11) — BU attributed

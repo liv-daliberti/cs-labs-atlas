@@ -1,0 +1,76 @@
+# Chen Yang
+
+70 source-linked bibliography records; 7 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Blood-Mediated Opto-Acoustic Stimulation of Brain Cortex at Sub-millimeter Precision](https://doi.org/10.64898/2026.08.06.743316) — BU attributed
+- 2026: [Distinguishing Photoacoustic and Photothermal Neuron Stimulation Through Quantitative Mapping Spatiotemporal Field Evolution](https://doi.org/10.64898/2026.06.02.729635) — BU attributed
+- 2026: [Flexible photoacoustic retina prothesis](https://doi.org/10.1117/12.3078102) — BU attributed
+- 2026: [Microwaves stimulate and inhibit neurons via modulation of TRPV and TREK channels](https://doi.org/10.1088/1741-2552/ae62a7) — BU attributed
+- 2026: [Miniaturized optically generated Bessel beam ultrasound for volumetric transcranial brain stimulation](https://doi.org/10.1126/sciadv.adz7708) — BU attributed
+- 2026: [Nanomaterial based photoacoustic interface for non-genetic neuromodulation](https://doi.org/10.1088/2399-1984/ae44dc) — BU attributed
+- 2026: [Optoacoustic Neuromodulator by In Situ Photothermal Curing of Polydimethylsiloxane](https://doi.org/10.1002/adom.202503610) — BU attributed
+- 2025: [A flexible photoacoustic retinal prosthesis](https://openalex.org/W7116924685) — broader bibliography
+- 2025: [Spatial-offset pump-probe imaging of nonradiative dynamics at optical resolution](https://openalex.org/W4411948298) — broader bibliography
+- 2024: [Blood-Catalyzed Polymerization Creates Conductive Polymer in Live Zebrafish](https://openalex.org/W4400010820) — broader bibliography
+- 2024: [FPGA-Accelerated Range-Limited Molecular Dynamics.](https://dblp.org/rec/journals/tc/WuYBGGHLH24) — broader bibliography
+- 2024: [High‐Precision Photoacoustic Neural Modulation Uses a Non‐Thermal Mechanism](https://openalex.org/W4400048217) — broader bibliography
+- 2024: [Mid‐Infrared Photoacoustic Stimulation of Neurons through Vibrational Excitation in Polydimethylsiloxane](https://openalex.org/W4400586414) — broader bibliography
+- 2024: [Photoacoustic: A Versatile Nongenetic Method for High-Precision Neuromodulation](https://openalex.org/W4396993001) — broader bibliography
+- 2024: [Report for FUS Foundation Project Optical-Driven Focus Ultrasound for Neuro-modulation](https://openalex.org/W4402507201) — broader bibliography
+- 2024: [Wireless neuromodulation at submillimeter precision via a microwave split-ring resonator](https://openalex.org/W4403114803) — broader bibliography
+- 2023: [Gap-enhanced gold nanodumbbells with single-particle surface-enhanced Raman scattering sensitivity](https://openalex.org/W4386710760) — broader bibliography
+- 2023: [Multifunctional Fiber‐Based Optoacoustic Emitter as a Bidirectional Brain Interface](https://openalex.org/W4384297108) — broader bibliography
+- 2023: [Multifunctional fiber-based optoacoustic emitter for non-genetic bidirectional neural communication](https://openalex.org/W4315705767) — broader bibliography
+- 2022: [High-precision neural stimulation by a highly efficient candle soot fiber optoacoustic emitter](https://openalex.org/W4308419205) — broader bibliography
+- 2022: [High-precision neural stimulation through optoacoustic emitters](https://openalex.org/W4221033782) — broader bibliography
+- 2022: [Optically-generated focused ultrasound for noninvasive brain stimulation with ultrahigh precision](https://openalex.org/W4307987752) — broader bibliography
+- 2022: [Photoacoustic Carbon Nanotubes Embedded Silk Scaffolds for Neural Stimulation and Regeneration](https://openalex.org/W4210406104) — broader bibliography
+- 2022: [Plasmon-enhanced stimulated Raman scattering microscopy](https://openalex.org/W4206710230) — broader bibliography
+- 2022: [Reconfigurable switches for high performance and flexible MPI collectives.](https://dblp.org/rec/journals/concurrency/HaghiGXYGBMSSH22) — broader bibliography
+- 2022: [Wide-Field Surface-Enhanced Coherent Anti-Stokes Raman Scattering Microscopy](https://openalex.org/W4281837554) — broader bibliography
+- 2021: [Functional silicon nanowires for cellular binding and internalization](https://openalex.org/W3199710653) — broader bibliography
+- 2021: [Non-genetic photoacoustic stimulation of single neurons by a tapered fiber optoacoustic emitter](https://openalex.org/W3180804891) — broader bibliography
+- 2021: [Plasmon-enhanced coherent anti-stokes Raman scattering vs plasmon-enhanced stimulated Raman scattering: Comparison of line shape and enhancement factor](https://openalex.org/W3121254242) — broader bibliography
+- 2021: [Upgrade of FPGA Range-Limited Molecular Dynamics to Handle Hundreds of Processors.](https://dblp.org/rec/conf/fccm/WuGB0SSH21) — broader bibliography
+- 2020: [A Communication-Efficient Multi-Chip Design for Range-Limited Molecular Dynamics.](https://dblp.org/rec/conf/hpec/WuGYSSH20) — broader bibliography
+- 2020: [A fiber optoacoustic emitter with controlled ultrasound frequency for cell membrane sonoporation at submillimeter spatial resolution](https://openalex.org/W3090671190) — broader bibliography
+- 2020: [Accelerating MPI Collectives with FPGAs in the Network and Novel Communicator Support.](https://dblp.org/rec/conf/fccm/XiongYHSH20) — broader bibliography
+- 2020: [Au@SiO2@Au core-shell-shell nanoparticles for enhancing photocatalytic activity of hematite](https://openalex.org/W3097936843) — broader bibliography
+- 2020: [FPGAs in the Network and Novel Communicator Support Accelerate MPI Collectives.](https://dblp.org/rec/conf/hpec/HaghiGXPYGBMSH20) — broader bibliography
+- 2020: [Neural Stimulation In Vitro and In Vivo by Photoacoustic Nanotransducers](https://openalex.org/W3114862831) — broader bibliography
+- 2020: [Optoacoustic brain stimulation at submillimeter spatial precision](https://openalex.org/W3006510929) — broader bibliography
+- 2020: [Plasma Enhanced Atomic Layer Deposition of Plasmonic TiN Ultrathin Films Using TDMATi and NH3](https://openalex.org/W3008647747) — broader bibliography
+- 2020: [Self‐Folding 3D Silk Biomaterial Rolls to Facilitate Axon and Bone Regeneration](https://openalex.org/W3081645336) — broader bibliography
+- 2020: [Zirconium Nitride for Plasmonic Cloaking of Visible Nanowire Photodetectors](https://openalex.org/W3009488134) — broader bibliography
+- 2019: [Fully Integrated On-FPGA Molecular Dynamics Simulations.](https://dblp.org/rec/journals/corr/abs-1905-05359) — broader bibliography
+- 2019: [Fully integrated FPGA molecular dynamics simulations.](https://dblp.org/rec/conf/sc/YangGWPXSWSLSSH19) — broader bibliography
+- 2019: [GhostSZ: A Transparent FPGA-Accelerated Lossy Compression Framework.](https://dblp.org/rec/conf/fccm/XiongPYGSH19) — broader bibliography
+- 2019: [LP-BNN: Ultra-low-Latency BNN Inference with Layer Parallelism.](https://dblp.org/rec/conf/asap/GengWWYSLH19) — broader bibliography
+- 2019: [Molecular Dynamics Range-Limited Force Evaluation Optimized for FPGAs.](https://dblp.org/rec/conf/asap/YangGWLSSSH19) — broader bibliography
+- 2019: [O3BNN: an out-of-order architecture for high-performance binarized neural network inference with fine-grained pruning.](https://dblp.org/rec/conf/ics/GengWWYWLH19) — broader bibliography
+- 2019: [Plasmon-enhanced stimulated Raman scattering microscopy with single-molecule detection sensitivity](https://openalex.org/W2922351258) — broader bibliography
+- 2018: [A Framework for Acceleration of CNN Training on Deeply-Pipelined FPGA Clusters with Work and Weight Load Balancing.](https://dblp.org/rec/conf/fpl/GengWSYPH18) — broader bibliography
+- 2018: [Application Aware Tuning of Reconfigurable Multi-Layer Perceptron Architectures.](https://dblp.org/rec/conf/hpec/SanaullahYAYH18) — broader bibliography
+- 2018: [FPDeep: Acceleration and Load Balancing of CNN Training on FPGA Clusters.](https://dblp.org/rec/conf/fccm/GengWSYXPH18) — broader bibliography
+- 2018: [High Performance Communication on Reconfigurable Clusters.](https://dblp.org/rec/conf/fpl/ShengYH18) — broader bibliography
+- 2018: [High Performance Dynamic Communication on Reconfigurable Clusters.](https://dblp.org/rec/conf/fccm/ShengYWH18) — broader bibliography
+- 2018: [High-Speed Spectroscopic Transient Absorption Imaging of Defects in Graphene](https://openalex.org/W2782562712) — broader bibliography
+- 2018: [Nanoladders Facilitate Directional Axonal Outgrowth and Regeneration](https://openalex.org/W2786077494) — broader bibliography
+- 2018: [Nanoladders for directional axonal outgrowth and functional regeneration](https://openalex.org/W2810371660) — broader bibliography
+- 2018: [Plasmonic Core–Multishell Nanowire Phosphors for Light-Emitting Diodes](https://openalex.org/W2794664909) — broader bibliography
+- 2018: [Real-time data analysis for medical diagnosis using FPGA-accelerated neural networks.](https://dblp.org/rec/journals/bmcbi/SanaullahYAYH18) — broader bibliography
+- 2018: [The role of graphene as an overlayer on nanostructured hematite photoanodes for improved solar water oxidation](https://openalex.org/W2792250849) — broader bibliography
+- 2017: [An FPGA-based data acquisition system for directional dark matter detection.](https://dblp.org/rec/conf/hpec/YangSSHNB17) — broader bibliography
+- 2017: [Design of Contact Electrodes for Semiconductor Nanowire Solar Energy Harvesting Devices](https://openalex.org/W2590914299) — broader bibliography
+- 2017: [HPC on FPGA clouds: 3D FFTs and implications for molecular dynamics.](https://dblp.org/rec/conf/fpl/ShengYSPCH17) — broader bibliography
+- 2017: [OpenCL for HPC with FPGAs: Case study in molecular electrostatics.](https://dblp.org/rec/conf/hpec/YangSPSSH17) — broader bibliography
+- 2017: [Understanding Self-Catalyzed Epitaxial Growth of III–V Nanowires toward Controlled Synthesis](https://openalex.org/W2572129712) — broader bibliography
+- 2017: [Understanding cellular internalization pathways of silicon nanowires](https://openalex.org/W2594513402) — broader bibliography
+- 2016: [Application-Aware Collective Communication (Extended Abstract).](https://dblp.org/rec/conf/fccm/ShengXYH16) — broader bibliography
+- 2016: [CIACP: A Correlation- and Iteration- Aware Cache Partitioning Mechanism to Improve Performance of Multiple Coarse-Grained Reconfigurable Arrays](https://openalex.org/W2337791724) — broader bibliography
+- 2016: [Collective Communication on FPGA Clusters with Static Scheduling.](https://dblp.org/rec/journals/sigarch/ShengXYH16) — broader bibliography
+- 2016: [Novo-G#: Large-scale reconfigurable computing with direct and programmable interconnects.](https://dblp.org/rec/conf/hpec/GeorgeHLLSY16) — broader bibliography
+- 2016: [Parallel Nanoshaping of Brittle Semiconductor Nanowires for Strained Electronics](https://openalex.org/W2548679986) — broader bibliography
+- 2016: [Trap studies in silicon nanowire junctionless transistors using low-frequency noise](https://openalex.org/W2238916837) — broader bibliography

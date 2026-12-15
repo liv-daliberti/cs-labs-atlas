@@ -1,0 +1,163 @@
+# Vasan Ramachandran
+
+157 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2021: [A framework for detecting noncoding rare variant associations of large-scale whole-genome sequencing studies](https://doi.org/10.1101/2021.11.05.467531) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [A high-resolution HLA reference panel capturing global population diversity enables multi-ancestry fine-mapping in HIV host response](https://doi.org/10.1038/s41588-021-00935-7) — Nature Genetics
+- 2021: [Abnormal hearing patterns are not associated with endothelium-dependent vasodilation and carotid intima–media thickness: The Framingham Heart Study](https://doi.org/10.1177/1358863x211025087) — Vascular Medicine
+- 2021: [Adiposity and Obesity-Related Metabolomics: The CRIC Study](http://dx.doi.org/10.1681/asn.20213210s137c) — Journal of the American Society of Nephrology
+- 2021: [Age dependent associations of risk factors with heart failure: pooled population based cohort study](https://doi.org/10.1136/bmj.n461) — BMJ
+- 2021: [Aortic Root Diameter and Arterial Stiffness: Conjoint Relations to the Incidence of Cardiovascular Disease in the Framingham Heart Study](https://doi.org/10.1161/hypertensionaha.121.17702) — Hypertension
+- 2021: [Arteriosclerosis, Atherosclerosis, and Cardiovascular Health: Joint Relations to the Incidence of Cardiovascular Disease](https://doi.org/10.1161/hypertensionaha.121.18075) — Hypertension
+- 2021: [Association of Blood Pressure and Heart Rate Responses to Submaximal Exercise With Incident Heart Failure: The Framingham Heart Study](https://doi.org/10.1161/jaha.120.019460) — Journal of the American Heart Association
+- 2021: [Association of Estimated Cardiorespiratory Fitness in Midlife With Cardiometabolic Outcomes and Mortality](https://doi.org/10.1001/jamanetworkopen.2021.31284) — JAMA Network Open
+- 2021: [Association of Mildly Reduced Kidney Function With Cardiovascular Disease: The Framingham Heart Study](https://doi.org/10.1161/jaha.120.020301) — Journal of the American Heart Association
+- 2021: [Association of antecedent cardiovascular risk factor levels and trajectories with cardiovascular magnetic resonance-derived cardiac function and structure](https://doi.org/10.1186/s12968-020-00698-w) — Journal of Cardiovascular Magnetic Resonance
+- 2021: [Association of clonal hematopoiesis with chronic obstructive pulmonary disease](https://doi.org/10.1182/blood.2021013531) — Blood
+- 2021: [Association of lung diffusion capacity with cardiac remodeling and risk of heart failure: The Framingham heart study](https://doi.org/10.1371/journal.pone.0246355) — PLoS ONE
+- 2021: [Association of mitochondrial DNA copy number with cardiometabolic diseases](https://doi.org/10.1016/j.xgen.2021.100006) — Cell Genomics
+- 2021: [Association of sex-specific differences in lipoprotein(a) concentrations with cardiovascular mortality in individuals with type 2 diabetes mellitus](https://doi.org/10.1186/s12933-021-01363-x) — Cardiovascular Diabetology
+- 2021: [Associations of Plasma Biomarkers of Inflammation, Fibrosis, and Kidney Tubular Injury With Progression of Diabetic Kidney Disease: A Cohort Study](https://doi.org/10.1053/j.ajkd.2021.09.018) — American Journal of Kidney Diseases
+- 2021: [Associations of circulating dimethylarginines with the metabolic syndrome in the Framingham Offspring study](https://doi.org/10.1371/journal.pone.0254577) — PLoS ONE
+- 2021: [Associations of the Mediterranean-Dietary Approaches to Stop Hypertension Intervention for Neurodegenerative Delay diet with cardiac remodelling in the community: the Framingham Heart Study](https://doi.org/10.1017/s0007114521000660) — British Journal Of Nutrition
+- 2021: [BinomiRare: A robust test for association of a rare genetic variant with a binary outcome for mixed models and any case-control proportion](https://doi.org/10.1016/j.xhgg.2021.100040) — Human Genetics and Genomics Advances
+- 2021: [Biological Pathways in Adolescent Aortic Stiffness](https://doi.org/10.1161/jaha.120.018419) — Journal of the American Heart Association
+- 2021: [Biomarkers representing key aging-related biological pathways are associated with subclinical atherosclerosis and all-cause mortality: The Framingham Study](https://doi.org/10.1371/journal.pone.0251308) — PLoS ONE
+- 2021: [Blood DNA Methylation and Incident Coronary Heart Disease](https://doi.org/10.1001/jamacardio.2021.2704) — JAMA Cardiology
+- 2021: [Cardiac MRI shows an association of lower cardiorespiratory fitness with decreased myocardial mass and higher cardiac stiffness in the general population – The Sedentary's Heart](https://doi.org/10.1016/j.pcad.2021.09.003) — Progress in Cardiovascular Diseases
+- 2021: [Cardiovascular Risk Factors Are Associated With Future Cancer](https://doi.org/10.1016/j.jaccao.2020.12.003) — JACC CardioOncology
+- 2021: [Chromosome Xq23 is associated with lower atherogenic lipid concentrations and favorable cardiometabolic indices](https://doi.org/10.1038/s41467-021-22339-1) — Nature Communications
+- 2021: [Circulating growth factors and cardiac remodeling in the community: The Framingham Heart Study](https://doi.org/10.1016/j.ijcard.2020.12.088) — International Journal of Cardiology
+- 2021: [Comparison of proteomic methods in evaluating biomarker-AKI associations in cardiac surgery patients](https://doi.org/10.1016/j.trsl.2021.07.005) — Translational research
+- 2021: [Conjoint Associations of Adherence to Physical Activity and Dietary Guidelines With Cardiometabolic Health: The Framingham Heart Study](https://doi.org/10.1161/jaha.120.019800) — Journal of the American Heart Association
+- 2021: [Coronary Artery Calcium Assessed Years Before Was Positively Associated With Subtle White Matter Injury of the Brain in Asymptomatic Middle-Aged Men: The Framingham Heart Study](https://doi.org/10.1161/circimaging.120.011753) — Circulation Cardiovascular Imaging
+- 2021: [Deep convolutional neural networks to predict cardiovascular risk from computed tomography](https://doi.org/10.1038/s41467-021-20966-2) — Nature Communications
+- 2021: [Deep learning enables genetic analysis of the human thoracic aorta](https://doi.org/10.1038/s41588-021-00962-4) — Nature Genetics
+- 2021: [Determinants of penetrance and variable expressivity in monogenic metabolic conditions across 77,184 exomes](https://doi.org/10.1038/s41467-021-23556-4) — Nature Communications
+- 2021: [Device-measured physical activity, adiposity and mortality: a harmonised meta-analysis of eight prospective cohort studies](https://doi.org/10.1136/bjsports-2021-104827) — British Journal of Sports Medicine
+- 2021: [Diet Quality Scores Are Positively Associated with Whole Blood–Derived Mitochondrial DNA Copy Number in the Framingham Heart Study](https://doi.org/10.1093/jn/nxab418) — Journal of Nutrition
+- 2021: [Differences in estimates for 10-year risk of cardiovascular disease in Black versus White individuals with identical risk factor profiles using pooled cohort equations: an in silico cohort study](https://doi.org/10.1016/s2589-7500(21)00236-3) — The Lancet Digital Health
+- 2021: [Digital Peripheral Arterial Tonometry and Cardiovascular Disease Events: The Framingham Heart Study](https://doi.org/10.1161/strokeaha.120.031102) — Stroke
+- 2021: [Discrepancies in Observed and Predicted Longitudinal Change in Central Hemodynamic Measures: The Framingham Heart Study](https://doi.org/10.1161/hypertensionaha.121.17558) — Hypertension
+- 2021: [Epidemiology of Heart Failure Stages in Middle‐Aged Black People in the Community: Prevalence and Prognosis in the Atherosclerosis Risk in Communities Study](https://doi.org/10.1161/jaha.120.016524) — Journal of the American Heart Association
+- 2021: [Feasibility, Methodology, and Interpretation of Broad-Scale Assessment of Cardiorespiratory Fitness in a Large Community-Based Sample](https://doi.org/10.1016/j.amjcard.2021.07.020) — The American Journal of Cardiology
+- 2021: [Framingham Heart Study](https://doi.org/10.1016/j.jacc.2021.01.059) — Journal of the American College of Cardiology
+- 2021: [Genetic and environmental correlations between complex phenotypes differ by race/ethnicity and sex](https://doi.org/10.1101/2021.09.05.21263126) — medRxiv
+- 2021: [Genome sequencing unveils a regulatory landscape of platelet reactivity](https://doi.org/10.1038/s41467-021-23470-9) — Nature Communications
+- 2021: [Genome-wide association summary statistics for plasma Lp(a) in the UK Biobank](https://zenodo.org/record/7554928) — Zenodo (CERN European Organization for Nuclear Research)
+- 2021: [Heart failure risk estimation based on novel biomarkers](https://doi.org/10.1080/14737159.2021.1933446) — Expert Review of Molecular Diagnostics
+- 2021: [Higher Dietary Inflammatory Index Scores Are Associated With Higher Concentrations of Inflammatory Markers in the Framingham Heart Study](https://doi.org/10.1093/cdn/nzab053_052) — Current Developments in Nutrition
+- 2021: [Hypertension-Mediated Organ Damage: Prevalence, Correlates, and Prognosis in the Community](https://doi.org/10.1161/hypertensionaha.121.18502) — Hypertension
+- 2021: [Identification of novel and rare variants associated with handgrip strength using whole genome sequence data from the NHLBI Trans-Omics in Precision Medicine (TOPMed) Program](https://doi.org/10.1371/journal.pone.0253611) — PLoS ONE
+- 2021: [Inclusion of Smoking Data in Cardiovascular Disease Risk Estimation](https://doi.org/10.1001/jamacardio.2021.4990) — JAMA Cardiology
+- 2021: [Intrinsic Frequencies of Carotid Pressure Waveforms Predict Heart Failure Events](https://doi.org/10.1161/hypertensionaha.120.15632) — Hypertension
+- 2021: [Joint associations of accelerometer-measured physical activity and BMI with mortality: harmonized meta-analysis of cohort studies: Oral Presentation B12.7](https://hfjc.library.ubc.ca/index.php/HFJC/article/view/574) — Health & fitness journal of Canada
+- 2021: [Kidney Function and Aortic Stiffness, Pulsatility, and Endothelial Function in African Americans: The Jackson Heart Study](https://doi.org/10.1016/j.xkme.2021.03.018) — Kidney Medicine
+- 2021: [Lifetime Risk of Heart Failure and Trends in Incidence Rates Among Individuals With Type 2 Diabetes Between 1995 and 2018](https://doi.org/10.1161/jaha.121.021230) — Journal of the American Heart Association
+- 2021: [Matrix Gla Protein Levels Are Associated With Arterial Stiffness and Incident Heart Failure With Preserved Ejection Fraction](https://doi.org/10.1161/atvbaha.121.316664) — Arteriosclerosis Thrombosis and Vascular Biology
+- 2021: [Metabolic Cost of Exercise Initiation in Patients With Heart Failure With Preserved Ejection Fraction vs Community-Dwelling Adults](https://doi.org/10.1001/jamacardio.2021.0292) — JAMA Cardiology
+- 2021: [Metabolite Biomarkers of CKD Progression in Children](https://doi.org/10.2215/cjn.00220121) — Clinical Journal of the American Society of Nephrology
+- 2021: [Metabolomic Profiles and Heart Failure Risk in Black Adults: Insights From the Jackson Heart Study](https://doi.org/10.1161/circheartfailure.120.007275) — Circulation Heart Failure
+- 2021: [Mind Diet Adherence and Cognitive Performance in the Framingham Heart Study](https://doi.org/10.3233/jad-201238) — Journal of Alzheimer s Disease
+- 2021: [Multiethnic genome-wide and HLA association study of total serum IgE level](https://doi.org/10.1016/j.jaci.2021.09.011) — Journal of Allergy and Clinical Immunology
+- 2021: [Physical activity and fitness in the community: the Framingham Heart Study](https://doi.org/10.1093/eurheartj/ehab580) — European Heart Journal
+- 2021: [Plasma EFEMP1 Is Associated with Brain Aging and Dementia: The Framingham Heart Study](https://doi.org/10.3233/jad-215053) — Journal of Alzheimer s Disease
+- 2021: [Plasma Kidney Injury Molecule 1 in CKD: Findings From the Boston Kidney Biopsy Cohort and CRIC Studies](https://doi.org/10.1053/j.ajkd.2021.05.013) — American Journal of Kidney Diseases
+- 2021: [Plasma Metabolomic Signatures of Healthy Dietary Patterns in the Chronic Renal Insufficiency Cohort (CRIC) Study](https://doi.org/10.1093/jn/nxab203) — Journal of Nutrition
+- 2021: [Plasma Oxalate and Risk of Adverse Outcomes in CKD](http://dx.doi.org/10.1681/asn.20213210s1688c) — Journal of the American Society of Nephrology
+- 2021: [Population sequencing data reveal a compendium of mutational processes in the human germ line](https://doi.org/10.1126/science.aba7408) — Science
+- 2021: [Population study of the gut microbiome: associations with diet, lifestyle, and cardiometabolic disease](https://doi.org/10.1186/s13073-021-01007-5) — Genome Medicine
+- 2021: [Presence and transmission of mitochondrial heteroplasmic mutations in human populations of European and African ancestry](https://doi.org/10.1016/j.mito.2021.07.004) — Mitochondrion
+- 2021: [Prognostic Significance of Echocardiographic Measures of Cardiac Remodeling in the Community](https://doi.org/10.1007/s11886-021-01512-4) — Current Cardiology Reports
+- 2021: [Progress and Research Priorities in Imaging Genomics for Heart and Lung Disease: Summary of an NHLBI Workshop](https://doi.org/10.1161/circimaging.121.012943) — Circulation Cardiovascular Imaging
+- 2021: [Proteomic profiling reveals biomarkers and pathways in type 2 diabetes risk](https://doi.org/10.1172/jci.insight.144392) — JCI Insight
+- 2021: [Rare Coding Variants Associated With Electrocardiographic Intervals Identify Monogenic Arrhythmia Susceptibility Genes: A Multi-Ancestry Analysis](https://doi.org/10.1161/circgen.120.003300) — Circulation Genomic and Precision Medicine
+- 2021: [Rare coding variants in 35 genes associate with circulating lipid levels—A multi-ancestry analysis of 170,000 exomes](https://doi.org/10.1016/j.ajhg.2021.11.021) — The American Journal of Human Genetics
+- 2021: [Relations of arterial stiffness and endothelial dysfunction with incident venous thromboembolism](https://doi.org/10.1016/j.thromres.2021.06.012) — Thrombosis Research
+- 2021: [Sequencing of 53,831 diverse genomes from the NHLBI TOPMed Program](https://doi.org/10.1038/s41586-021-03205-y) — Nature
+- 2021: [Sex Differences in the Associations of Visceral Adipose Tissue and Cardiometabolic and Cardiovascular Disease Risk: The Framingham Heart Study](https://doi.org/10.1161/jaha.120.019968) — Journal of the American Heart Association
+- 2021: [Sex-Specific Prevalence, Incidence, and Mortality Associated With Atrial Fibrillation in Heart Failure](https://doi.org/10.1016/j.jacep.2021.02.021) — JACC. Clinical electrophysiology
+- 2021: [Shared Genetic and Environmental Architecture of Cardiac Phenotypes Assessed via Echocardiography](https://doi.org/10.1161/circgen.120.003244) — Circulation Genomic and Precision Medicine
+- 2021: [The Genomics of Heart Failure: Design and Rationale of the HERMES Consortium](https://doi.org/10.1002/ehf2.13517) — ESC Heart Failure
+- 2021: [The Molecular Basis of Predicting Atherosclerotic Cardiovascular Disease Risk](https://doi.org/10.1161/circresaha.120.315890) — Circulation Research
+- 2021: [Urine Biomarkers of Kidney Tubule Health, Injury, and Inflammation are Associated with Progression of CKD in Children](https://doi.org/10.1681/asn.2021010094) — Journal of the American Society of Nephrology
+- 2021: [Using an erythrocyte fatty acid fingerprint to predict risk of all-cause mortality: the Framingham Offspring Cohort](https://doi.org/10.1093/ajcn/nqab195) — American Journal of Clinical Nutrition
+- 2021: [Variant-specific inflation factors for assessing population stratification at the phenotypic variance level](https://doi.org/10.1038/s41467-021-23655-2) — Nature Communications
+- 2021: [Whole genome sequence analyses of eGFR in 23,732 people representing multiple ancestries in the NHLBI trans-omics for precision medicine (TOPMed) consortium](https://doi.org/10.1016/j.ebiom.2020.103157) — EBioMedicine
+- 2021: [Whole genome sequence analysis of platelet traits in the NHLBI Trans-Omics for Precision Medicine (TOPMed) initiative](https://doi.org/10.1093/hmg/ddab252) — Human Molecular Genetics
+- 2021: [Whole-Genome Sequencing Association Analyses of Stroke and Its Subtypes in Ancestrally Diverse Populations From Trans-Omics for Precision Medicine Project](https://doi.org/10.1161/strokeaha.120.031792) — Stroke
+- 2021: [Whole-genome association analyses of sleep-disordered breathing phenotypes in the NHLBI TOPMed program](https://doi.org/10.1186/s13073-021-00917-8) — Genome Medicine
+- 2021: [Whole-genome sequencing association analysis of quantitative red blood cell phenotypes: The NHLBI TOPMed program](https://doi.org/10.1016/j.ajhg.2021.04.003) — The American Journal of Human Genetics
+- 2021: [Whole-genome sequencing in diverse subjects identifies genetic correlates of leukocyte traits: The NHLBI TOPMed program](https://doi.org/10.1016/j.ajhg.2021.08.007) — The American Journal of Human Genetics
+- 2020: [A Contemporary Approach to Hypertensive Cardiomyopathy: Reversing Left Ventricular Hypertrophy](https://doi.org/10.1007/s11906-020-01092-8) — Current Hypertension Reports
+- 2020: [Accelerometer-assessed physical activity and incident diabetes in a population covering the adult life span: the Hispanic Community Health Study/Study of Latinos](https://doi.org/10.1093/ajcn/nqaa232) — American Journal of Clinical Nutrition
+- 2020: [An Early-Onset Subgroup of Type 2 Diabetes: A Multigenerational, Prospective Analysis in the Framingham Heart Study](https://doi.org/10.2337/dc19-1758) — Diabetes Care
+- 2020: [An update on genetic risk scores for coronary artery disease: are they useful for predicting disease risk and guiding clinical decisions?](https://doi.org/10.1080/14779072.2020.1797489) — Expert Review of Cardiovascular Therapy
+- 2020: [Aptamer-Based Proteomic Platform Identifies Novel Protein Predictors of Incident Heart Failure and Echocardiographic Traits](https://doi.org/10.1161/circheartfailure.119.006749) — Circulation Heart Failure
+- 2020: [Association of Blood Pressure Responses to Submaximal Exercise in Midlife With the Incidence of Cardiovascular Outcomes and All‐Cause Mortality: The Framingham Heart Study](https://doi.org/10.1161/jaha.119.015554) — Journal of the American Heart Association
+- 2020: [Association of Cardiorespiratory Fitness and Hemodynamic Responses to Submaximal Exercise Testing With the Incidence of Chronic Kidney Disease: The Framingham Heart Study](https://doi.org/10.1016/j.mayocp.2019.11.004) — Mayo Clinic Proceedings
+- 2020: [Association of Changes in Cardiovascular Health Metrics and Risk of Subsequent Cardiovascular Disease and Mortality](https://doi.org/10.1161/jaha.120.017458) — Journal of the American Heart Association
+- 2020: [Association of Circulating Metabolites in Plasma or Serum and Risk of Stroke: Meta-analysis From 7 Prospective Cohorts](https://doi.org/10.1212/wnl.0000000000011236) — Neurology
+- 2020: [Association of Exhaled Carbon Monoxide With Ideal Cardiovascular Health, Circulating Biomarkers, and Incidence of Heart Failure in the Framingham Offspring Study](https://doi.org/10.1161/jaha.120.016762) — Journal of the American Heart Association
+- 2020: [Association of FADS1/2 Locus Variants and Polyunsaturated Fatty Acids With Aortic Stenosis](https://doi.org/10.1001/jamacardio.2020.0246) — JAMA Cardiology
+- 2020: [Association of Lower Plasma Homoarginine Concentrations with Greater Risk of All-Cause Mortality in the Community: The Framingham Offspring Study](https://doi.org/10.3390/jcm9062016) — Journal of Clinical Medicine
+- 2020: [Association of Multiple Plasma Biomarker Concentrations with Progression of Prevalent Diabetic Kidney Disease: Findings from the Chronic Renal Insufficiency Cohort (CRIC) Study](https://doi.org/10.1681/asn.2020040487) — Journal of the American Society of Nephrology
+- 2020: [Association of plasma EFEMP1 with brain aging and dementia](https://doi.org/10.1002/alz.041009) — Alzheimer s & Dementia
+- 2020: [Association of subclinical atherosclerosis with echocardiographic indices of cardiac remodeling: The Framingham Study](https://doi.org/10.1371/journal.pone.0233321) — PLoS ONE
+- 2020: [Association of the Duration of Ideal Cardiovascular Health Through Adulthood With Cardiometabolic Outcomes and Mortality in the Framingham Offspring Study](https://doi.org/10.1001/jamacardio.2020.0109) — JAMA Cardiology
+- 2020: [Associations of accelerometer-measured physical activity and sedentary time with chronic kidney disease: The Framingham Heart Study](https://doi.org/10.1371/journal.pone.0234825) — PLoS ONE
+- 2020: [Cardiovascular health, genetic risk, and risk of dementia in the Framingham Heart Study](https://doi.org/10.1212/wnl.0000000000010306) — Neurology
+- 2020: [Cholesterol Metabolism by Uncultured Human Gut Bacteria Influences Host Cholesterol Level](https://doi.org/10.1016/j.chom.2020.05.013) — Cell Host & Microbe
+- 2020: [Circulating ceramide ratios and risk of vascular brain aging and dementia](https://doi.org/10.1002/acn3.50973) — Annals of Clinical and Translational Neurology
+- 2020: [Circulating testican-2 is a podocyte-derived marker of kidney health](https://doi.org/10.1073/pnas.2009606117) — Proceedings of the National Academy of Sciences
+- 2020: [Clinical Associations of Vascular Stiffness, Microvascular Dysfunction, and Prevalent Cardiovascular Disease in a Black Cohort: The Jackson Heart Study](https://doi.org/10.1161/jaha.120.017018) — Journal of the American Heart Association
+- 2020: [Clinical Course After a First Episode of Heart Failure: Insights from the Framingham Heart Study](https://doi.org/10.1002/ejhf.1918) — European Journal of Heart Failure
+- 2020: [Clinical and Hemodynamic Associations and Prognostic Implications of Ventilatory Efficiency in Patients With Preserved Left Ventricular Systolic Function](https://doi.org/10.1161/circheartfailure.119.006729) — Circulation Heart Failure
+- 2020: [Comprehensive Metabolic Phenotyping Refines Cardiovascular Risk in Young Adults](https://doi.org/10.1161/circulationaha.120.047689) — Circulation
+- 2020: [Coronary Artery Calcium Score–Directed Primary Prevention With Statins on the Basis of the 2018 American College of Cardiology/American Heart Association/Multisociety Cholesterol Guidelines](https://doi.org/10.1161/jaha.120.018342) — Journal of the American Heart Association
+- 2020: [Diastolic dysfunction and cognitive impairment](https://doi.org/10.1002/alz.038487) — Alzheimer s & Dementia
+- 2020: [Dietary Patterns, Ceramide Ratios, and Risk of All-Cause and Cause-Specific Mortality: The Framingham Offspring Study](https://doi.org/10.1093/jn/nxaa269) — Journal of Nutrition
+- 2020: [Discovery of rare variants associated with blood pressure regulation through meta-analysis of 1.3 million individuals](https://doi.org/10.1038/s41588-020-00713-x) — Nature Genetics
+- 2020: [Dynamic incorporation of multiple in silico functional annotations empowers rare variant association analysis of large whole-genome sequencing studies at scale](https://doi.org/10.1038/s41588-020-0676-4) — Nature Genetics
+- 2020: [Eicosanoid Inflammatory Mediators Are Robustly Associated With Blood Pressure in the General Population](https://doi.org/10.1161/jaha.120.017598) — Journal of the American Heart Association
+- 2020: [FIB-4 stage of liver fibrosis is associated with incident heart failure with preserved, but not reduced, ejection fraction among people with and without HIV or hepatitis C](https://doi.org/10.1016/j.pcad.2020.02.010) — Progress in Cardiovascular Diseases
+- 2020: [Familial Clustering of Aortic Size, Aneurysms, and Dissections in the Community](https://doi.org/10.1161/circulationaha.120.045990) — Circulation
+- 2020: [Genetic Architecture of Circulating Very-Long-Chain (C24:0 and C22:0) Ceramide Concentrations](https://doi.org/10.12997/jla.2020.9.1.172) — Journal of Lipid and Atherosclerosis
+- 2020: [Genome-Wide Association Study Highlights APOH as a Novel Locus for Lipoprotein(a) Levels—Brief Report](https://doi.org/10.1161/atvbaha.120.314965) — Arteriosclerosis Thrombosis and Vascular Biology
+- 2020: [Genome-wide association and Mendelian randomisation analysis provide insights into the pathogenesis of heart failure](https://doi.org/10.1038/s41467-019-13690-5) — Nature Communications
+- 2020: [Growth Differentiation Factor 15 and NT‐proBNP as Blood‐Based Markers of Vascular Brain Injury and Dementia](https://doi.org/10.1161/jaha.119.014659) — Journal of the American Heart Association
+- 2020: [High-throughput digitization of analog human echocardiography data](https://doi.org/10.1016/j.mex.2020.101159) — MethodsX
+- 2020: [How to Diagnose Heart Failure with Preserved Ejection Fraction: The HFA–PEFF Diagnostic Algorithm: A Consensus Recommendation from the Heart Failure Association (HFA) of the European Society of Cardiology (ESC)](https://doi.org/10.1002/ejhf.1741) — European Journal of Heart Failure
+- 2020: [Inherited causes of clonal haematopoiesis in 97,691 whole genomes](https://doi.org/10.1038/s41586-020-2819-2) — Nature
+- 2020: [Joint associations of accelerometer-measured physical activity and sedentary time with all-cause mortality: a harmonised meta-analysis in more than 44 000 middle-aged and older individuals](https://doi.org/10.1136/bjsports-2020-103270) — British Journal of Sports Medicine
+- 2020: [Joint influences of obesity, diabetes, and hypertension on indices of ventricular remodeling: Findings from the community-based Framingham Heart Study](https://doi.org/10.1371/journal.pone.0243199) — PLoS ONE
+- 2020: [Left Ventricular Mass and Incident Chronic Kidney Disease](https://doi.org/10.1161/hypertensionaha.119.14258) — Hypertension
+- 2020: [Life Course Developmental Approach to Cardiovascular Health and Cardiovascular Disease Prevention](https://doi.org/10.1016/j.jacc.2020.10.011) — Journal of the American College of Cardiology
+- 2020: [Loss-of-function genomic variants highlight potential therapeutic targets for cardiovascular disease](https://doi.org/10.1038/s41467-020-20086-3) — Nature Communications
+- 2020: [Metabolic Architecture of Acute Exercise Response in Middle-Aged Adults in the Community](https://doi.org/10.1161/circulationaha.120.050281) — Circulation
+- 2020: [Metabolomic Signatures of Cardiac Remodelling and Heart Failure Risk in the Community](https://doi.org/10.1002/ehf2.12923) — ESC Heart Failure
+- 2020: [Metabolomics Insights into Osteoporosis Through Association With Bone Mineral Density](https://doi.org/10.1002/jbmr.4240) — Journal of Bone and Mineral Research
+- 2020: [Network analysis to identify proteomic markers for brain aging and dementia in healthy older adults](https://doi.org/10.1002/alz.037711) — Alzheimer s & Dementia
+- 2020: [Pathophysiology of Hypertensive Heart Disease: Beyond Left Ventricular Hypertrophy](https://doi.org/10.1007/s11906-020-1017-9) — Current Hypertension Reports
+- 2020: [Performance of the Pooled Cohort Equations to Estimate Atherosclerotic Cardiovascular Disease Risk by Body Mass Index](https://doi.org/10.1001/jamanetworkopen.2020.23242) — JAMA Network Open
+- 2020: [Plasma Biomarkers of Tubular Injury and Inflammation Are Associated with CKD Progression in Children](https://doi.org/10.1681/asn.2019070723) — Journal of the American Society of Nephrology
+- 2020: [Population sequencing data reveal a compendium of mutational processes in human germline](https://doi.org/10.1101/2020.01.10.893024) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2020: [Predictors of coronary artery calcium among 20-30-year-olds: The Coronary Artery Calcium Consortium](https://doi.org/10.1016/j.atherosclerosis.2020.04.006) — Atherosclerosis
+- 2020: [Preheart failure comorbidities and impact on prognosis in heart failure patients: a nationwide study](https://doi.org/10.1111/joim.13033) — Journal of Internal Medicine
+- 2020: [Premature Parental Cardiovascular Disease and Subclinical Disease Burden in the Offspring](https://doi.org/10.1161/jaha.119.015406) — Journal of the American Heart Association
+- 2020: [Prognosis of “pre-heart failure” clinical phenotypes](https://doi.org/10.1371/journal.pone.0231254) — PLoS ONE
+- 2020: [Proteomic Profiling in Biracial Cohorts Implicates DC-SIGN as a Mediator of Genetic Risk in COVID-19](https://doi.org/10.1101/2020.06.09.20125690) — medRxiv
+- 2020: [Proteomic Signatures of Lifestyle Risk Factors for Cardiovascular Disease: A Cross‐Sectional Analysis of the Plasma Proteome in the Framingham Heart Study](https://doi.org/10.1161/jaha.120.018020) — Journal of the American Heart Association
+- 2020: [Proteomic and Metabolomic Correlates of Healthy Dietary Patterns: The Framingham Heart Study](https://doi.org/10.3390/nu12051476) — Nutrients
+- 2020: [Radiomics of Coronary Artery Calcium in the Framingham Heart Study](https://doi.org/10.1148/ryct.2020190119) — Radiology Cardiothoracic Imaging
+- 2020: [Rare Non-coding Variation Identified by Large Scale Whole Genome Sequencing Reveals Unexplained Heritability of Type 2 Diabetes](https://doi.org/10.1101/2020.11.13.20221812) — medRxiv
+- 2020: [Relations between plasma microRNAs, echocardiographic markers of atrial remodeling, and atrial fibrillation: Data from the Framingham Offspring study](https://doi.org/10.1371/journal.pone.0236960) — PLoS ONE
+- 2020: [Risks of Incident Cardiovascular Disease Associated With Concomitant Elevations in Lipoprotein(a) and Low‐Density Lipoprotein Cholesterol—The Framingham Heart Study](https://doi.org/10.1161/jaha.119.014711) — Journal of the American Heart Association
+- 2020: [Searching for parent-of-origin effects on cardiometabolic traits in imprinted genomic regions](https://doi.org/10.1038/s41431-019-0568-1) — European Journal of Human Genetics
+- 2020: [Sex-Specific Associations of Cardiovascular Risk Factors and Biomarkers With Incident Heart Failure](https://doi.org/10.1016/j.jacc.2020.07.044) — Journal of the American College of Cardiology
+- 2020: [Systemic Biomarkers of Lung Function and FEV 1 Decline Across Multiple Cohorts](https://doi.org/10.2139/ssrn.3684473) — SSRN Electronic Journal
+- 2020: [The association of non‐alcoholic fatty liver disease and cardiac structure and function—Framingham Heart Study](https://doi.org/10.1111/liv.14600) — Liver International
+- 2020: [The southern rural health and mortality penalty: A review of regional health inequities in the United States](https://doi.org/10.1016/j.socscimed.2020.113443) — Social Science & Medicine
+- 2020: [Whole genome sequence analysis of pulmonary function and COPD in 19,996 multi-ethnic participants](https://doi.org/10.1038/s41467-020-18334-7) — Nature Communications

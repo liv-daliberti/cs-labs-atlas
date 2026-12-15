@@ -1,0 +1,64 @@
+# Eran Tromer
+
+58 source-linked bibliography records; 4 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [BORG: Extendable Distributed Vector Commitments from Reconfigurable Erasure Codes.](https://dblp.org/rec/journals/iacr/AlhaddadTV26) — broader bibliography
+- 2026: [UnifOMR: Oblivious Message Retrieval with Near-optimal Concrete Efficiency.](https://dblp.org/rec/journals/iacr/FischLTW26) — broader bibliography
+- 2025: [Cheesecloth: Zero-Knowledge Proofs of Real-World Vulnerabilities.](https://doi.org/10.1145/3747589) — BU attributed
+- 2025: [InstantOMR: Oblivious Message Retrieval with Low Latency and Optimal Parallelizability.](https://dblp.org/rec/journals/iacr/LiangLTXY25) — broader bibliography
+- 2025: [Laminate: Succinct SIMD-Friendly Verifiable FHE.](https://dblp.org/rec/journals/iacr/PeshawariaLFT25) — broader bibliography
+- 2025: [Lattice-Based Multi-message Multi-recipient KEM/PKE with Malicious Security.](https://doi.org/10.1007/978-981-95-5099-9_14) — BU attributed
+- 2025: [Lattice-based Multi-message Multi-recipient KEM/PKE with Malicious Security.](https://dblp.org/rec/journals/iacr/LiuSTW25) — broader bibliography
+- 2025: [Snake-Eye Resistant PKE from LWE for Oblivious Message Retrieval and Robust Encryption.](https://doi.org/10.1007/978-3-031-91131-6_5) — BU attributed
+- 2024: [DoS-resistant Oblivious Message Retrieval from Snake-eye Resistant PKE.](https://dblp.org/rec/journals/iacr/LiuSTW24) — broader bibliography
+- 2024: [Group Oblivious Message Retrieval.](https://doi.org/10.1109/sp54263.2024.00115) — BU attributed
+- 2024: [PerfOMR: Oblivious Message Retrieval with Reduced Communication and Computation.](https://dblp.org/rec/conf/uss/0004TW24) — broader bibliography
+- 2024: [ZKSMT: A VM for Proving SMT Theorems in Zero Knowledge.](https://dblp.org/rec/conf/uss/LuickKAHPPT0L24) — broader bibliography
+- 2023: [Cheesecloth: Zero-Knowledge Proofs of Real World Vulnerabilities.](https://dblp.org/rec/conf/uss/CuellarHPPT23) — broader bibliography
+- 2023: [Cheesecloth: Zero-Knowledge Proofs of Real-World Vulnerabilities.](https://dblp.org/rec/journals/corr/abs-2301-01321) — broader bibliography
+- 2023: [Group Oblivious Message Retrieval.](https://dblp.org/rec/journals/iacr/LiuTW23) — broader bibliography
+- 2023: [Optical Cryptanalysis: Recovering Cryptographic Keys from Power LED Light Fluctuations.](https://dblp.org/rec/conf/ccs/NassiVINJGTZE23) — broader bibliography
+- 2023: [Optical Cryptanalysis: Recovering Cryptographic Keys from Power LED Light Fluctuations.](https://dblp.org/rec/journals/iacr/NassiVINCJGTZE23) — broader bibliography
+- 2023: [Squint Hard Enough: Attacking Perceptual Hashing with Adversarial Machine Learning.](https://dblp.org/rec/conf/uss/ProkosF0STJC23) — broader bibliography
+- 2023: [ZKSMT: A VM for Proving SMT Theorems in Zero Knowledge.](https://dblp.org/rec/journals/iacr/LuickKAHPPTWL23) — broader bibliography
+- 2022: [Formalizing Human Ingenuity: A Quantitative Framework for Copyright Law's Substantial Similarity.](https://dblp.org/rec/conf/cslaw/SchefflerTV22) — broader bibliography
+- 2022: [Formalizing Human Ingenuity: A Quantitative Framework for Copyright Law's Substantial Similarity.](https://dblp.org/rec/journals/corr/abs-2206-01230) — broader bibliography
+- 2022: [Lend Me Your Ear: Passive Remote Physical Side Channels on PCs.](https://dblp.org/rec/conf/uss/GenkinNST22) — broader bibliography
+- 2022: [Oblivious Message Retrieval.](https://dblp.org/rec/conf/crypto/LiuT22) — broader bibliography
+- 2022: [Plumo: An Ultralight Blockchain Client.](https://dblp.org/rec/conf/fc/VeselyGSGJKOOT22) — broader bibliography
+- 2022: [Proving UNSAT in Zero Knowledge.](https://dblp.org/rec/conf/ccs/LuoAHPTW22) — broader bibliography
+- 2022: [Proving UNSAT in Zero Knowledge.](https://dblp.org/rec/journals/iacr/LuoAHPTW22) — broader bibliography
+- 2022: [Toward Proactive Support for Older Adults: Predicting the Right Moment for Providing Mobile Safety Help.](https://dblp.org/rec/journals/imwut/MendelSTT22) — broader bibliography
+- 2022: [Unclonable Polymers and Their Cryptographic Applications.](https://dblp.org/rec/conf/eurocrypt/AlmashaqbehCEGM22) — broader bibliography
+- 2022: [Unclonable Polymers and Their Cryptographic Applications.](https://dblp.org/rec/journals/iacr/AlmashaqbehCEGM22) — broader bibliography
+- 2021: [Gage MPC: Bypassing Residual Function Leakage for Non-Interactive MPC.](https://dblp.org/rec/journals/popets/AlmashaqbehBHJM21) — broader bibliography
+- 2021: [Gage MPC: Bypassing Residual Function Leakage for Non-Interactive MPC.](https://dblp.org/rec/journals/iacr/AlmashaqbehBHJM21) — broader bibliography
+- 2021: [Oblivious Messsage Retrieval.](https://dblp.org/rec/journals/iacr/LiuT21) — broader bibliography
+- 2021: [Plumo: An Ultralight Blockchain Client.](https://dblp.org/rec/journals/iacr/VeselyGSGJKOOT21) — broader bibliography
+- 2021: [Squint Hard Enough: Evaluating Perceptual Hashing with Machine Learning.](https://dblp.org/rec/journals/iacr/ProkosJFSGTC21) — broader bibliography
+- 2021: [You Autocomplete Me: Poisoning Vulnerabilities in Neural Code Completion.](https://dblp.org/rec/conf/uss/SchusterSTS21) — broader bibliography
+- 2020: [You Autocomplete Me: Poisoning Vulnerabilities in Neural Code Completion](https://openalex.org/W3038680626) — broader bibliography
+- 2020: [You Autocomplete Me: Poisoning Vulnerabilities in Neural Code Completion.](https://dblp.org/rec/journals/corr/abs-2007-02220) — broader bibliography
+- 2019: [Synesthesia: Detecting Screen Content via Remote Acoustic Side Channels.](https://dblp.org/rec/conf/sp/GenkinPST19) — broader bibliography
+- 2018: [Drive-By Key-Extraction Cache Attacks from Portable Code.](https://dblp.org/rec/conf/acns/GenkinPTY18) — broader bibliography
+- 2018: [Drive-by Key-Extraction Cache Attacks from Portable Code.](https://dblp.org/rec/journals/iacr/GenkinPTY18) — broader bibliography
+- 2018: [Situational Access Control in the Internet of Things.](https://dblp.org/rec/conf/ccs/SchusterST18) — broader bibliography
+- 2018: [Synesthesia: Detecting Screen Content via Remote Acoustic Side Channels.](https://dblp.org/rec/journals/corr/abs-1809-02629) — broader bibliography
+- 2017: [Acoustic Cryptanalysis.](https://dblp.org/rec/journals/joc/GenkinST17) — broader bibliography
+- 2017: [Beauty and the Burst: Remote Identification of Encrypted Video Streams.](https://dblp.org/rec/conf/uss/SchusterST17) — broader bibliography
+- 2017: [Computational Integrity with a Public Random String from Quasi-Linear PCPs.](https://dblp.org/rec/conf/eurocrypt/Ben-SassonBCGGH17) — broader bibliography
+- 2017: [Multikey Fully Homomorphic Encryption and Applications.](https://dblp.org/rec/journals/siamcomp/Lopez-AltTV17) — broader bibliography
+- 2017: [Scalable Zero Knowledge Via Cycles of Elliptic Curves.](https://dblp.org/rec/journals/algorithmica/Ben-SassonCTV17) — broader bibliography
+- 2017: [The Hunting of the SNARK.](https://dblp.org/rec/journals/joc/BitanskyCCGLRT17) — broader bibliography
+- 2016: [Computational integrity with a public random string from quasi-linear PCPs.](https://dblp.org/rec/journals/iacr/Ben-SassonBCGGH16) — broader bibliography
+- 2016: [DroidDisintegrator: Intra-Application Information Flow Control in Android Apps.](https://dblp.org/rec/conf/ccs/TromerS16) — broader bibliography
+- 2016: [ECDH Key-Extraction via Low-Bandwidth Electromagnetic Attacks on PCs.](https://dblp.org/rec/conf/ctrsa/GenkinPPT16) — broader bibliography
+- 2016: [ECDH Key-Extraction via Low-Bandwidth Electromagnetic Attacks on PCs.](https://dblp.org/rec/journals/iacr/GenkinPPT16) — broader bibliography
+- 2016: [ECDSA Key Extraction from Mobile Devices via Nonintrusive Physical Side Channels.](https://dblp.org/rec/conf/ccs/GenkinPPTY16) — broader bibliography
+- 2016: [ECDSA Key Extraction from Mobile Devices via Nonintrusive Physical Side Channels.](https://dblp.org/rec/journals/iacr/GenkinPPTY16) — broader bibliography
+- 2016: [ECDSA key extraction from mobile devices via nonintrusive electromagnetic attacks](https://openalex.org/W2613544654) — broader bibliography
+- 2016: [Fast Multiplication in Binary Fields on GPUs via Register Cache.](https://dblp.org/rec/conf/ics/Ben-SassonHST16) — broader bibliography
+- 2016: [PhotoProof: Cryptographic Image Authentication for Any Set of Permissible Transformations.](https://dblp.org/rec/conf/sp/NavehT16) — broader bibliography
+- 2016: [Physical key extraction attacks on PCs.](https://dblp.org/rec/journals/cacm/GenkinPST16) — broader bibliography

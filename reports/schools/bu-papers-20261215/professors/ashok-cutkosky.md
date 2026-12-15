@@ -1,0 +1,126 @@
+# Ashok Cutkosky
+
+120 source-linked bibliography records; 40 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Adaptive Weighted Averaging.](https://dblp.org/rec/conf/colt/BhaskaraCKP26) — broader bibliography
+- 2026: [Adaptive Weighted Averaging.](https://arxiv.org/abs/2606.12763) — BU attributed
+- 2026: [Pretraining improves prediction of genomic datasets across species.](https://doi.org/10.1093/bioinformatics/btag139) — BU attributed
+- 2026: [Stochastic Inertial Krasnosel'skii-Mann Iteration Achieves Near-Optimal Sample Complexity](https://arxiv.org/abs/2609.28543) — BU attributed
+- 2025: [Adaptive bandit algorithms increase efficiency of mobile tuberculosis screening programs](https://doi.org/10.1038/s41598-025-31829-x) — BU attributed
+- 2025: [Descent with Misaligned Gradients and Applications to Hidden Convexity.](https://dblp.org/rec/conf/iclr/BhaskaraC0P25) — broader bibliography
+- 2025: [General framework for online-to-nonconvex conversion: Schedule-free SGD is also effective for nonconvex optimization.](https://dblp.org/rec/conf/icml/AhnMC25) — broader bibliography
+- 2025: [Unconstrained Robust Online Convex Optimization.](https://dblp.org/rec/conf/icml/ZhangC25) — broader bibliography
+- 2025: [Unconstrained Robust Online Convex Optimization.](https://proceedings.mlr.press/v267/zhang25o.html) — BU attributed
+- 2024: [Adam with model exponential moving average is effective for nonconvex optimization](https://doi.org/10.52202/079017-3008) — BU attributed
+- 2024: [Adam with model exponential moving average is effective for nonconvex optimization.](https://dblp.org/rec/conf/nips/AhnC24) — broader bibliography
+- 2024: [Adam with model exponential moving average is effective for nonconvex optimization.](https://dblp.org/rec/journals/corr/abs-2405-18199) — broader bibliography
+- 2024: [Empirical Tests of Optimization Assumptions in Deep Learning.](http://arxiv.org/abs/2407.01825) — BU attributed
+- 2024: [Fully Unconstrained Online Learning](https://doi.org/10.52202/079017-0326) — BU attributed
+- 2024: [Fully Unconstrained Online Learning.](https://dblp.org/rec/conf/nips/CutkoskyM24) — broader bibliography
+- 2024: [Fully Unconstrained Online Learning.](https://dblp.org/rec/journals/corr/abs-2405-20540) — broader bibliography
+- 2024: [General framework for online-to-nonconvex conversion: Schedule-free SGD is also effective for nonconvex optimization.](http://arxiv.org/abs/2411.07061) — BU attributed
+- 2024: [Improving Adaptive Online Learning Using Refined Discretization.](https://dblp.org/rec/conf/alt/ZhangYCP24) — broader bibliography
+- 2024: [Online Linear Regression in Dynamic Environments via Discounting.](https://dblp.org/rec/conf/icml/JacobsenC24) — broader bibliography
+- 2024: [Online Linear Regression in Dynamic Environments via Discounting.](https://proceedings.mlr.press/v235/jacobsen24a.html) — BU attributed
+- 2024: [Private Zeroth-Order Nonsmooth Nonconvex Optimization.](https://dblp.org/rec/conf/iclr/ZhangTC24) — broader bibliography
+- 2024: [Private Zeroth-Order Nonsmooth Nonconvex Optimization.](http://arxiv.org/abs/2406.19579) — BU attributed
+- 2024: [Random Scaling and Momentum for Non-smooth Non-convex Optimization.](https://dblp.org/rec/conf/icml/ZhangC24) — broader bibliography
+- 2024: [Random Scaling and Momentum for Non-smooth Non-convex Optimization.](https://proceedings.mlr.press/v235/zhang24k.html) — BU attributed
+- 2024: [The Road Less Scheduled](https://doi.org/10.52202/079017-0320) — BU attributed
+- 2024: [The Road Less Scheduled.](https://dblp.org/rec/conf/nips/DefazioY0MMC24) — broader bibliography
+- 2024: [The Road Less Scheduled.](https://dblp.org/rec/journals/corr/abs-2405-15682) — broader bibliography
+- 2023: [Alternation makes the adversary weaker in two-player games](https://doi.org/10.52202/075280-0804) — BU attributed
+- 2023: [Alternation makes the adversary weaker in two-player games.](https://dblp.org/rec/conf/nips/CevherCKPSV23) — broader bibliography
+- 2023: [Bandit Online Linear Optimization with Hints and Queries.](https://dblp.org/rec/conf/icml/BhaskaraC0P23) — broader bibliography
+- 2023: [Blackbox optimization of unimodal functions.](https://dblp.org/rec/conf/uai/CutkoskyDKLS23) — broader bibliography
+- 2023: [Differentially Private Image Classification from Features.](https://dblp.org/rec/journals/tmlr/MehtaKTKC23) — broader bibliography
+- 2023: [Improving Adaptive Online Learning Using Refined Discretization.](https://hdl.handle.net/2144/48787) — BU attributed
+- 2023: [Long Range Language Modeling via Gated State Spaces.](https://dblp.org/rec/conf/iclr/Mehta0CN23) — broader bibliography
+- 2023: [Mechanic: A Learning Rate Tuner](https://doi.org/10.52202/075280-2074) — BU attributed
+- 2023: [Mechanic: A Learning Rate Tuner.](https://dblp.org/rec/conf/nips/CutkoskyDM23) — broader bibliography
+- 2023: [Mechanic: A Learning Rate Tuner.](https://dblp.org/rec/journals/corr/abs-2306-00144) — broader bibliography
+- 2023: [Optimal Stochastic Non-smooth Non-convex Optimization through Online-to-Non-convex Conversion.](https://dblp.org/rec/conf/icml/CutkoskyMO23) — broader bibliography
+- 2023: [Optimal Stochastic Non-smooth Non-convex Optimization through Online-to-Non-convex Conversion.](http://arxiv.org/abs/2302.03775) — BU attributed
+- 2023: [Towards Large Scale Transfer Learning for Differentially Private Image Classification.](https://dblp.org/rec/journals/tmlr/MehtaTKC23) — broader bibliography
+- 2023: [Unconstrained Dynamic Regret via Sparse Coding](https://doi.org/10.52202/075280-3263) — BU attributed
+- 2023: [Unconstrained Dynamic Regret via Sparse Coding.](https://dblp.org/rec/conf/nips/ZhangCP23) — broader bibliography
+- 2023: [Unconstrained Dynamic Regret via Sparse Coding.](https://dblp.org/rec/journals/corr/abs-2301-13349) — broader bibliography
+- 2023: [Unconstrained Online Learning with Unbounded Losses.](https://dblp.org/rec/conf/icml/JacobsenC23) — broader bibliography
+- 2023: [Unconstrained Online Learning with Unbounded Losses.](http://arxiv.org/abs/2306.04923) — BU attributed
+- 2023: [When, Why and How Much? Adaptive Learning Rate Scheduling by Refinement.](http://arxiv.org/abs/2310.07831) — BU attributed
+- 2022: [Adversarial Tracking Control via Strongly Adaptive Online Learning with Memory](http://arxiv.org/abs/2102.01623) — BU attributed
+- 2022: [Adversarial Tracking Control via Strongly Adaptive Online Learning with Memory.](https://dblp.org/rec/conf/aistats/0003CP22) — broader bibliography
+- 2022: [Better SGD Using Second-Order Momentum](https://doi.org/10.52202/068431-0255) — BU attributed
+- 2022: [Better SGD using Second-order Momentum.](https://dblp.org/rec/conf/nips/TranC22) — broader bibliography
+- 2022: [Differentially Private Image Classification from Features.](http://arxiv.org/abs/2211.13403) — BU attributed
+- 2022: [Differentially Private Online-To-Batch for Smooth Losses](https://doi.org/10.52202/068431-2356) — BU attributed
+- 2022: [Differentially Private Online-to-Batch for Smooth Losses.](https://dblp.org/rec/journals/corr/abs-2210-06593) — broader bibliography
+- 2022: [Differentially Private Online-to-batch for Smooth Losses.](https://dblp.org/rec/conf/nips/ZhangTC22) — broader bibliography
+- 2022: [Implicit Parameter-free Online Learning with Truncated Linear Models.](https://dblp.org/rec/conf/alt/0001CO22) — broader bibliography
+- 2022: [Implicit Parameter-free Online Learning with Truncated Linear Models.](https://proceedings.mlr.press/v167/chen22a.html) — BU attributed
+- 2022: [Large Scale Transfer Learning for Differentially Private Image Classification.](http://arxiv.org/abs/2205.02973) — BU attributed
+- 2022: [Leveraging Initial Hints for Free in Stochastic Linear Bandits.](https://dblp.org/rec/conf/alt/CutkoskyDDZ22) — broader bibliography
+- 2022: [Leveraging Initial Hints for Free in Stochastic Linear Bandits.](https://dblp.org/rec/journals/corr/abs-2203-04274) — broader bibliography
+- 2022: [Long Range Language Modeling via Gated State Spaces.](http://arxiv.org/abs/2206.13947) — BU attributed
+- 2022: [Momentum Aggregation for Private Non-Convex ERM](https://doi.org/10.52202/068431-0799) — BU attributed
+- 2022: [Momentum Aggregation for Private Non-convex ERM.](https://dblp.org/rec/conf/nips/TranC22a) — broader bibliography
+- 2022: [Momentum Aggregation for Private Non-convex ERM.](https://dblp.org/rec/journals/corr/abs-2210-06328) — broader bibliography
+- 2022: [Optimal Comparator Adaptive Online Learning with Switching Cost](https://doi.org/10.52202/068431-1738) — BU attributed
+- 2022: [Optimal Comparator Adaptive Online Learning with Switching Cost.](https://dblp.org/rec/conf/nips/0003CP22) — broader bibliography
+- 2022: [Optimal Parameter-free Online Learning with Switching Cost.](https://dblp.org/rec/journals/corr/abs-2205-06846) — broader bibliography
+- 2022: [PDE-Based Optimal Strategy for Unconstrained Online Learning](http://arxiv.org/abs/2201.07877) — BU attributed
+- 2022: [PDE-Based Optimal Strategy for Unconstrained Online Learning.](https://dblp.org/rec/conf/icml/0003CP22) — broader bibliography
+- 2022: [Parameter-Free Regret in High Probability with Heavy Tails](https://doi.org/10.52202/068431-0581) — BU attributed
+- 2022: [Parameter-free Mirror Descent.](https://dblp.org/rec/conf/colt/JacobsenC22) — broader bibliography
+- 2022: [Parameter-free Mirror Descent.](http://arxiv.org/abs/2203.00444) — BU attributed
+- 2022: [Parameter-free Regret in High Probability with Heavy Tails.](https://dblp.org/rec/conf/nips/ZhangC22) — broader bibliography
+- 2022: [Parameter-free Regret in High Probability with Heavy Tails.](https://dblp.org/rec/journals/corr/abs-2210-14355) — broader bibliography
+- 2022: [Understanding AdamW through Proximal Methods and Scale-Freeness](http://arxiv.org/abs/2202.00089) — BU attributed
+- 2022: [Understanding AdamW through Proximal Methods and Scale-Freeness.](https://dblp.org/rec/journals/tmlr/ZhuangLCO22) — broader bibliography
+- 2021: [Better SGD using Second-order Momentum](https://openalex.org/W3179101329) — broader bibliography
+- 2021: [Correcting Momentum with Second-order Information.](https://dblp.org/rec/journals/corr/abs-2103-03265) — broader bibliography
+- 2021: [Dynamic Balancing for Model Selection in Bandits and RL.](http://proceedings.mlr.press/v139/cutkosky21a/cutkosky21a.pdf) — BU attributed
+- 2021: [Extreme Memorization via Scale of Initialization](http://arxiv.org/abs/2008.13363) — BU attributed
+- 2021: [Extreme Memorization via Scale of Initialization.](https://dblp.org/rec/conf/iclr/MehtaCN21) — broader bibliography
+- 2021: [High-probability Bounds for Non-Convex Stochastic Optimization with Heavy Tails](http://arxiv.org/abs/2106.14343) — BU attributed
+- 2021: [High-probability Bounds for Non-Convex Stochastic Optimization with Heavy Tails.](https://dblp.org/rec/conf/nips/CutkoskyM21) — broader bibliography
+- 2021: [Logarithmic Regret from Sublinear Hints](http://arxiv.org/abs/2111.05257) — BU attributed
+- 2021: [Logarithmic Regret from Sublinear Hints.](https://dblp.org/rec/conf/nips/BhaskaraCKP21) — broader bibliography
+- 2021: [Online Selective Classification with Limited Feedback](http://arxiv.org/abs/2110.14243) — BU attributed
+- 2021: [Online Selective Classification with Limited Feedback.](https://dblp.org/rec/conf/nips/GangradeKCS21) — broader bibliography
+- 2021: [Power of Hints for Online Learning with Movement Costs.](http://proceedings.mlr.press/v130/bhaskara21b/bhaskara21b.pdf) — BU attributed
+- 2021: [Robust Pure Exploration in Linear Bandits with Limited Budget.](http://proceedings.mlr.press/v139/alieva21a/alieva21a.pdf) — BU attributed
+- 2021: [Strongly Adaptive OCO with Memory.](https://dblp.org/rec/journals/corr/abs-2102-01623) — broader bibliography
+- 2020: [Adaptive Online Learning with Varying Norms](https://openalex.org/W3004925519) — broader bibliography
+- 2020: [Adaptive Online Learning with Varying Norms.](https://dblp.org/rec/journals/corr/abs-2002-03963) — broader bibliography
+- 2020: [Better Full-Matrix Regret via Parameter-Free Online Learning.](https://dblp.org/rec/conf/nips/Cutkosky20) — broader bibliography
+- 2020: [Comparator-Adaptive Convex Bandits.](https://dblp.org/rec/conf/nips/HoevenCL20) — broader bibliography
+- 2020: [Extreme Memorization via Scale of Initialization.](https://dblp.org/rec/journals/corr/abs-2008-13363) — broader bibliography
+- 2020: [Momentum Improves Normalized SGD](https://openalex.org/W3004988528) — broader bibliography
+- 2020: [Momentum Improves Normalized SGD.](https://dblp.org/rec/conf/icml/CutkoskyM20) — broader bibliography
+- 2020: [Online Learning with Imperfect Hints](https://openalex.org/W3034654422) — broader bibliography
+- 2020: [Online Learning with Imperfect Hints.](https://dblp.org/rec/conf/icml/BhaskaraC0P20) — broader bibliography
+- 2020: [Online Linear Optimization with Many Hints.](https://dblp.org/rec/conf/nips/BhaskaraC0P20) — broader bibliography
+- 2020: [Parameter-free, Dynamic, and Strongly-Adaptive Online Learning.](https://dblp.org/rec/conf/icml/Cutkosky20) — broader bibliography
+- 2020: [Upper Confidence Bounds for Combining Stochastic Bandits](https://openalex.org/W3115017114) — broader bibliography
+- 2020: [Upper Confidence Bounds for Combining Stochastic Bandits.](https://dblp.org/rec/journals/corr/abs-2012-13115) — broader bibliography
+- 2019: [Anytime Online-to-Batch Conversions, Optimism, and Acceleration](https://openalex.org/W2919535769) — broader bibliography
+- 2019: [Anytime Online-to-Batch Conversions, Optimism, and Acceleration.](https://dblp.org/rec/journals/corr/abs-1903-00974) — broader bibliography
+- 2019: [Anytime Online-to-Batch, Optimism and Acceleration.](https://dblp.org/rec/conf/icml/Cutkosky19) — broader bibliography
+- 2019: [Artificial Constraints and Hints for Unbounded Online Learning.](https://dblp.org/rec/conf/colt/Cutkosky19) — broader bibliography
+- 2019: [Artificial Constraints and Lipschitz Hints for Unconstrained Online Learning](https://openalex.org/W2917325174) — broader bibliography
+- 2019: [Artificial Constraints and Lipschitz Hints for Unconstrained Online Learning.](https://dblp.org/rec/journals/corr/abs-1902-09013) — broader bibliography
+- 2019: [Combining Online Learning Guarantees.](https://dblp.org/rec/conf/colt/Cutkosky19a) — broader bibliography
+- 2019: [Kernel Truncated Randomized Ridge Regression: Optimal Rates and Low Noise Acceleration.](https://dblp.org/rec/conf/nips/JunCO19) — broader bibliography
+- 2019: [Matrix-Free Preconditioning in Online Learning.](https://dblp.org/rec/conf/icml/CutkoskyS19) — broader bibliography
+- 2019: [Momentum-Based Variance Reduction in Non-Convex SGD.](https://dblp.org/rec/conf/nips/CutkoskyO19) — broader bibliography
+- 2019: [Surrogate Losses for Online Learning of Stepsizes in Stochastic Non-Convex Optimization.](https://dblp.org/rec/conf/icml/ZhuangCO19) — broader bibliography
+- 2018: [Black-Box Reductions for Parameter-free Online Learning in Banach Spaces.](https://dblp.org/rec/conf/colt/CutkoskyO18) — broader bibliography
+- 2018: [Distributed Stochastic Optimization via Adaptive SGD.](https://dblp.org/rec/conf/nips/CutkoskyB18) — broader bibliography
+- 2018: [Distributed Stochastic Optimization via Adaptive Stochastic Gradient Descent.](https://dblp.org/rec/journals/corr/abs-1802-05811) — broader bibliography
+- 2017: [Online Convex Optimization with Unconstrained Domains and Losses.](https://dblp.org/rec/journals/corr/CutkoskyB17) — broader bibliography
+- 2017: [Online Learning Without Prior Information.](https://dblp.org/rec/conf/colt/CutkoskyB17) — broader bibliography
+- 2017: [Stochastic and Adversarial Online Learning without Hyperparameters.](https://dblp.org/rec/conf/nips/CutkoskyB17) — broader bibliography
+- 2016: [Online Convex Optimization with Unconstrained Domains and Losses.](https://dblp.org/rec/conf/nips/CutkoskyB16) — broader bibliography

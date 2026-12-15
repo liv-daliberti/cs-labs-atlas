@@ -1,0 +1,71 @@
+# Brian Kulis
+
+65 source-linked bibliography records; 36 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2025: [Image-Caption Encoding for Improving Zero-Shot Generalization.](https://doi.org/10.1109/wacv61041.2025.00678) — BU attributed
+- 2025: [Job Grouping Based Intelligent Resource Prediction Framework.](https://doi.org/10.1007/978-3-032-10507-3_2) — BU attributed
+- 2025: [Multimodal Unsupervised Domain Generalization by Retrieving Across the Modality Gap.](https://dblp.org/rec/conf/iclr/LiaoSTK25) — broader bibliography
+- 2025: [Refine: A Robust Approach to Unsupervised Anomaly Detection for Production HPC Systems](https://doi.org/10.23919/isc.2025.11018307) — BU attributed
+- 2025: [Refine: A Robust Approach to Unsupervised Anomaly Detection for Production HPC Systems.](https://dblp.org/rec/conf/supercomputer/SencanLCSLBKEC25) — broader bibliography
+- 2024: [A Data Centric Approach for Unsupervised Domain Generalization via Retrieval from Web Scale Multimodal Data.](http://arxiv.org/abs/2402.04416) — BU attributed
+- 2024: [Descriptor and Word Soups Q: Overcoming the Parameter Efficiency Accuracy Tradeoff for Out-of-Distribution Few-shot Learning.](https://doi.org/10.1109/cvpr52733.2024.02551) — BU attributed
+- 2024: [Image-Caption Encoding for Improving Zero-Shot Generalization.](https://dblp.org/rec/journals/corr/abs-2402-02662) — broader bibliography
+- 2024: [Maximum-Entropy Adversarial Audio Augmentation for Keyword Spotting.](https://doi.org/10.1109/icassp48485.2024.10446557) — BU attributed
+- 2024: [Runtime Performance Anomaly Diagnosis in Production HPC Systems Using Active Learning.](https://doi.org/10.1109/tpds.2024.3365462) — BU attributed
+- 2024: [The NeurIPS 2023 Machine Learning for Audio Workshop: Affective Audio Benchmarks and Novel Data.](http://arxiv.org/abs/2403.14048) — BU attributed
+- 2023: [Descriptor and Word Soups: Overcoming the Parameter Efficiency Accuracy Tradeoff for Out-of-Distribution Few-shot Learning.](http://arxiv.org/abs/2311.13612) — BU attributed
+- 2023: [Prodigy: Towards Unsupervised Anomaly Detection in Production HPC Systems.](https://doi.org/10.1145/3581784.3607076) — BU attributed
+- 2023: [Supervised Metric Learning to Rank for Retrieval via Contextual Similarity Optimization.](https://dblp.org/rec/conf/icml/LiaoTK23) — broader bibliography
+- 2023: [Towards Practical Machine Learning Frameworks for Performance Diagnostics in Supercomputers](http://dx.doi.org/10.1145/3588982.3603609) — BU attributed
+- 2022: [ALBADross: Active Learning Based Anomaly Diagnosis for Production HPC Systems.](https://doi.org/10.1109/cluster51413.2022.00048) — BU attributed
+- 2022: [Faster Algorithms for Learning Convex Functions](http://arxiv.org/abs/2111.01348) — BU attributed
+- 2022: [Faster Algorithms for Learning Convex Functions.](https://dblp.org/rec/conf/icml/SiahkamariALGSK22) — broader bibliography
+- 2022: [Latency Control for Keyword Spotting.](https://dblp.org/rec/conf/interspeech/JoseWSKMK22) — broader bibliography
+- 2022: [Latency Control for Keyword Spotting.](https://dblp.org/rec/journals/corr/abs-2206-07261) — broader bibliography
+- 2022: [Pick up the PACE: Fast and Simple Domain Adaptation via Ensemble Pseudo-Labeling.](http://arxiv.org/abs/2205.13508) — BU attributed
+- 2022: [Substitutional Neural Image Compression.](http://dx.doi.org/10.1109/pcs56426.2022.10018005) — BU attributed
+- 2022: [Supervised Metric Learning for Retrieval via Contextual Similarity Optimization.](http://arxiv.org/abs/2210.01908) — BU attributed
+- 2021: [$β$-Annealed Variational Autoencoder for glitches](http://arxiv.org/abs/2107.10667) — BU attributed
+- 2021: [$β$-Annealed Variational Autoencoder for glitches.](https://dblp.org/rec/journals/corr/abs-2107-10667) — broader bibliography
+- 2021: [Convolutional Neural Network Denoising of Focused Ion Beam Micrographs.](https://doi.org/10.1109/mlsp52302.2021.9596272) — BU attributed
+- 2021: [Faster Convex Lipschitz Regression via 2-block ADMM.](https://dblp.org/rec/journals/corr/abs-2111-01348) — broader bibliography
+- 2021: [Real-time Localized Photorealistic Video Style Transfer.](https://doi.org/10.1109/wacv48630.2021.00113) — BU attributed
+- 2021: [Substitutional Neural Image Compression.](https://dblp.org/rec/journals/corr/abs-2105-07512) — broader bibliography
+- 2021: [Tiny-CRNN: Streaming Wakeword Detection In A Low Footprint Setting.](https://dblp.org/rec/journals/corr/abs-2109-14725) — broader bibliography
+- 2021: [Tiny-CRNN: Streaming Wakeword Detection in a Low Footprint Setting.](https://doi.org/10.1109/asru51503.2021.9688299) — BU attributed
+- 2020: [An Audio-Based Wakeword-Independent Verification System.](https://doi.org/10.21437/interspeech.2020-1843) — BU attributed
+- 2020: [Building a Robust Word-Level Wakeword Verification Network.](https://doi.org/10.21437/interspeech.2020-2018) — BU attributed
+- 2020: [Deep Divergence Learning](https://hdl.handle.net/2144/43021) — BU attributed
+- 2020: [Deep Divergence Learning.](https://dblp.org/rec/conf/icml/CilingirMK20) — broader bibliography
+- 2020: [Joint Bilateral Learning for Real-Time Universal Photorealistic Style Transfer.](https://doi.org/10.1007/978-3-030-58598-3_20) — BU attributed
+- 2020: [Joint Bilateral Learning for Real-time Universal Photorealistic Style Transfer.](https://dblp.org/rec/journals/corr/abs-2004-10955) — broader bibliography
+- 2020: [Learning to Approximate a Bregman Divergence](https://papers.nips.cc/paper/2020/hash/24bcb4d0caa4120575bb45c8a156b651-Abstract.html) — BU attributed
+- 2020: [Learning to Approximate a Bregman Divergence.](https://dblp.org/rec/conf/nips/SiahkamariXSCK20) — broader bibliography
+- 2020: [Metadata-Aware End-to-End Keyword Spotting.](https://dblp.org/rec/conf/interspeech/0004AMSFKSSV20) — broader bibliography
+- 2020: [Piecewise Linear Regression via a Difference of Convex Functions](https://hdl.handle.net/2144/42926) — BU attributed
+- 2020: [Piecewise Linear Regression via a Difference of Convex Functions.](https://dblp.org/rec/conf/icml/SiahkamariGKS20) — broader bibliography
+- 2020: [Real-time Localized Photorealistic Video Style Transfer.](https://dblp.org/rec/journals/corr/abs-2010-10056) — broader bibliography
+- 2020: [Small Footprint Convolutional Recurrent Networks for Streaming Wakeword Detection](https://openalex.org/W3109677641) — broader bibliography
+- 2019: [Deep Metric Learning to Rank.](https://doi.org/10.1109/cvpr.2019.00196) — BU attributed
+- 2019: [Dynamic Clustering Algorithms via Small-Variance Analysis of Markov Chain Mixture Models.](https://doi.org/10.1109/tpami.2018.2833467) — BU attributed
+- 2019: [Learning Bregman Divergences.](https://dblp.org/rec/journals/corr/abs-1905-11545) — broader bibliography
+- 2019: [Protecting Neural Networks with Hierarchical Random Switching: Towards Better Robustness-Accuracy Trade-off for Stochastic Defenses.](https://doi.org/10.24963/ijcai.2019/833) — BU attributed
+- 2019: [Protecting Neural Networks with Hierarchical Random Switching: Towards Better Robustness-Accuracy Trade-off for Stochastic Defenses.](https://dblp.org/rec/journals/corr/abs-1908-07116) — broader bibliography
+- 2018: [Conditioning Deep Generative Raw Audio Models for Structured Automatic Music](http://arxiv.org/abs/1806.09905) — BU attributed
+- 2018: [Conditioning Deep Generative Raw Audio Models for Structured Automatic Music.](https://dblp.org/rec/conf/ismir/ManzelliTSK18) — broader bibliography
+- 2018: [Inferring Human Traits From Facebook Statuses.](https://dblp.org/rec/journals/corr/abs-1805-08718) — broader bibliography
+- 2018: [Inferring Human Traits from Facebook Statuses.](https://doi.org/10.1007/978-3-030-01129-1_11) — BU attributed
+- 2018: [Learning Compact Networks via Adaptive Network Regularization](https://openalex.org/W2914579316) — broader bibliography
+- 2018: [Stable Distribution Alignment Using the Dual of the Adversarial Distance.](https://dblp.org/rec/conf/iclr/UsmanSK18) — broader bibliography
+- 2017: [Combinatorial Topic Models using Small-Variance Asymptotics](http://proceedings.mlr.press/v54/jiang17a/jiang17a.pdf) — BU attributed
+- 2017: [Combinatorial Topic Models using Small-Variance Asymptotics.](https://dblp.org/rec/conf/aistats/JiangSK17) — broader bibliography
+- 2017: [Stable Distribution Alignment Using the Dual of the Adversarial Distance](http://arxiv.org/abs/1707.04046) — BU attributed
+- 2017: [Stable Distribution Alignment Using the Dual of the Adversarial Distance.](https://dblp.org/rec/journals/corr/UsmanSK17) — broader bibliography
+- 2017: [W-Net: A Deep Model for Fully Unsupervised Image Segmentation](http://arxiv.org/abs/1711.08506) — BU attributed
+- 2017: [W-Net: A Deep Model for Fully Unsupervised Image Segmentation.](https://dblp.org/rec/journals/corr/abs-1711-08506) — broader bibliography
+- 2016: [A Sufficient Statistics Construction of Bayesian Nonparametric Exponential Family Conjugate Models](http://arxiv.org/abs/1601.02257) — BU attributed
+- 2016: [A Sufficient Statistics Construction of Bayesian Nonparametric Exponential Family Conjugate Models.](https://dblp.org/rec/journals/corr/FinnK16) — broader bibliography
+- 2016: [Combinatorial Topic Models using Small-Variance Asymptotics.](https://dblp.org/rec/journals/corr/JiangSK16) — broader bibliography
+- 2016: [Robust Monte Carlo Sampling using Riemannian Nosé-Poincaré Hamiltonian Dynamics.](http://jmlr.org/proceedings/papers/v48/roychowdhury16.pdf) — BU attributed

@@ -1,0 +1,111 @@
+# Gordon Burtch
+
+105 source-linked bibliography records; 57 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Digital Lyrebirds: Experimental Evidence That Voice-Based Deep Fakes Influence Trust.](https://doi.org/10.1287/mnsc.2022.03316) — BU attributed
+- 2026: [EnsembleIV: Creating Instrumental Variables from Ensemble Learners for Robust Statistical Inference with ML- Generated Variables](https://doi.org/10.1287/mnsc.2024.08999) — BU attributed
+- 2026: [Evaluating the Efficacy of Application Costs for Managing Congestion in Online Matching Markets.](https://doi.org/10.1287/mnsc.2021.03495) — BU attributed
+- 2026: [Operational Decision Making Around Movie Piracy and Theatrical Release: A Structural Model of Movie Piracy vs. Legal (in-Theater) Consumption.](https://doi.org/10.1287/msom.2023.0407) — BU attributed
+- 2026: [Physician Responses to Patient Use of Generative AI for Self-Diagnosis: A Field Experiment](https://doi.org/10.1257/rct.17590) — BU attributed
+- 2026: [Pilot - Valuing Voice](https://doi.org/10.1257/rct.19074-2.0) — BU attributed
+- 2026: [The Hitchhiker's Guide to Monoculture](https://arxiv.org/abs/2607.13077) — BU attributed
+- 2026: [The Hitchhiker's Guide to Monoculture.](https://dblp.org/rec/journals/corr/abs-2607-13077) — broader bibliography
+- 2026: [The Impact of Telehealth Expansion on Doctor Shopping and Drug Overdose](https://doi.org/10.2139/ssrn.6814960) — BU attributed
+- 2026: [The Market Consequences of Perceived Strategic Generosity: An Empirical Examination of NFT Charity Fundraisers](https://doi.org/10.1287/isre.2024.1004) — BU attributed
+- 2026: [When Do Equity Appeals Increase Giving? Evidence from Educational Crowdfunding](https://doi.org/10.1287/isre.2024.1190) — BU attributed
+- 2025: [Abortion Restrictions and Infant Mortality in the United States, 2018–2023](https://doi.org/10.2105/ajph.2025.308228) — BU attributed
+- 2025: [An Empirical Study of Strategic Opacity in Crowdsourced Evaluations.](https://doi.org/10.25300/misq/2024/17441) — BU attributed
+- 2025: [An Experimental Evaluation of Gender Differences in Responses to Major-Donor Funding Schemes for Crowdfunded Social Ventures.](https://doi.org/10.1287/isre.2022.0318) — BU attributed
+- 2025: [Balancing Interpersonal and Informational Privacy Concerns in AI Mental Health](https://doi.org/10.2139/ssrn.5557362) — BU attributed
+- 2025: [Can Regulation Restore Authenticity? Evidence from Policies Against Online Review Suppression](https://doi.org/10.1287/isre.2023.0436) — BU attributed
+- 2025: [Characterizing and Minimizing Divergent Delivery in Meta Advertising Experiments](http://arxiv.org/abs/2508.21251) — BU attributed
+- 2025: [Estimating Career Benefits from Online Community Leadership: Evidence from Stack Exchange Moderators.](https://doi.org/10.1287/mnsc.2019.03252) — BU attributed
+- 2025: [Frontiers: Recommending What to Search: Sales Volume and Consumption Diversity Effects of a Query Recommender System.](https://doi.org/10.1287/mksc.2024.1121) — BU attributed
+- 2025: [Lucy and the Chocolate Factory: Warehouse Robotics and Worker Safety](https://openalex.org/W4409678104) — broader bibliography
+- 2025: [Operational Decision-making Around Movie Piracy & Theatrical Release A Structural Model of Movie Piracy vs. Legal (in-Theater) Consumption](https://doi.org/10.2139/ssrn.5580232) — BU attributed
+- 2025: [Personal appeals to male investors can backfire in fundraising for women’s health ventures](https://openalex.org/W7111481991) — broader bibliography
+- 2025: [Personal appeals to male investors can backfire in fundraising for women’s reproductive health ventures](https://doi.org/10.2139/ssrn.5296265) — BU attributed
+- 2025: [Physician Use of Large Language Models: A Quantitative Study Based on Large-Scale Query-Level Data](https://doi.org/10.2196/76941) — BU attributed
+- 2025: [Take caution in using LLMs as human surrogates](https://doi.org/10.1073/pnas.2501660122) — BU attributed
+- 2025: [The Effect of Gunshot Detection Technologies on Policing Practices: An Empirical Examination of the Chicago Police Department](https://doi.org/10.2139/ssrn.5223847) — BU attributed
+- 2025: [The Freedom to Choose: The Effects of Ad Choice Architecture on Video Ad Performance in Online Streaming](https://doi.org/10.2139/ssrn.5553242) — BU attributed
+- 2024: [Do digital technologies reduce racially biased reporting? Evidence from NYPD administrative data](https://doi.org/10.1073/pnas.2402375121) — BU attributed
+- 2024: [Gender Bias and Property Taxes.](http://arxiv.org/pdf/2412.12610) — BU attributed
+- 2024: [Generative AI Degrades Online Communities.](https://doi.org/10.1145/3624732) — BU attributed
+- 2024: [Healthcare Across Boundaries: Urban-Rural Differences in the Consequences of Telehealth Adoption.](https://doi.org/10.1287/isre.2021.0380) — BU attributed
+- 2024: [Individual Sellers’ Social Media Participation and Sales Performance in Peer-to-Peer Marketplaces: Evidence From a Quasi-Natural Experiment](https://doi.org/10.1177/10591478241302768) — BU attributed
+- 2024: [Knowledge sharing between project creators and backers in rewards-based crowdfunding.](https://doi.org/10.1108/jkm-09-2022-0728) — BU attributed
+- 2024: [Managing the Transition from Crowd Volunteerism to Paid Work in Firm-Sponsored Online Communities: Evidence from the Field](https://doi.org/10.2139/ssrn.5016105) — BU attributed
+- 2024: [Market Responses to Genuine Versus Strategic Generosity: An Empirical Examination of NFT Charity Fundraisers.](https://dblp.org/rec/journals/corr/abs-2401-12064) — broader bibliography
+- 2024: [Recharging Retail: Estimating Consumer Demand Spillovers from Electric Vehicle Charging Stations.](https://doi.org/10.1287/msom.2022.0519) — BU attributed
+- 2024: [Recommending What to Search: Sales Volume and Consumption Diversity Effects of a Query Recommender System](https://doi.org/10.2139/ssrn.4667778) — BU attributed
+- 2024: [Recommending What to Search: Sales Volume and Consumption Diversity Effects of a Query Recommender System.](https://dblp.org/rec/conf/icis/ZhengTKBL24) — broader bibliography
+- 2024: [Take Caution in Using LLMs as Human Surrogates: Scylla Ex Machina.](https://dblp.org/rec/journals/corr/abs-2410-19599) — broader bibliography
+- 2024: [The Next Frontiers of Digital Innovation Research.](https://doi.org/10.1287/isre.2024.editorial.v35.n4) — BU attributed
+- 2024: [The consequences of generative AI for online knowledge communities](https://doi.org/10.1038/s41598-024-61221-0) — BU attributed
+- 2024: [The impact of abortion restrictions on American mental health](https://doi.org/10.1126/sciadv.adl5743) — BU attributed
+- 2024: [Understanding the Role of Lead Organizational Donor Types in Civic Crowdfunding](https://doi.org/10.17705/1jais.00874) — BU attributed
+- 2024: [Understanding the Role of Lead Organizational Donor Types in Civic Crowdfunding.](https://dblp.org/rec/journals/jais/HassnaBZ24) — broader bibliography
+- 2023: [Market punishment of strategic generosity: An empirical examination of NFT charity auctions](https://research.tilburguniversity.edu/en/publications/566e2a61-423c-48ce-a98b-cdcb4f774dac) — BU attributed
+- 2023: [Putting Religious Bias in Context: How Offline and Online Contexts Shape Religious Bias in Online Prosocial Lending.](https://doi.org/10.25300/misq/2022/16959) — BU attributed
+- 2023: [The Consequences of Generative AI for UGC and Online Community Engagement](https://doi.org/10.2139/ssrn.4521754) — BU attributed
+- 2023: [The Effects of Online Social Identity Signals on Retailer Demand.](https://doi.org/10.1287/mnsc.2023.01168) — BU attributed
+- 2023: [Volatile Gifts: How Price Trends and Urgency Shape Cryptocurrency Donation Decisions](https://doi.org/10.2139/ssrn.4599471) — BU attributed
+- 2022: [A Little Too Personal: Effects of Standardization versus Personalization on Job Acquisition, Work Completion, and Revenue for Online Freelancers.](https://doi.org/10.1145/3491102.3517546) — BU attributed
+- 2022: [A Little Too Personal: Effects of Standardization versus Personalization on Job Acquisition, Work Completion, and Revenue for Online Freelancers.](https://dblp.org/rec/journals/corr/abs-2204-04339) — broader bibliography
+- 2022: [Achieving Reliable Causal Inference with Data-Mined Variables: A Random Forest Approach to the Measurement Error Problem](https://doi.org/10.1287/ijds.2022.0019) — BU attributed
+- 2022: [Dynamic Voice Clones Elicit Consumer Trust](https://doi.org/10.24251/hicss.2022.538) — BU attributed
+- 2022: [Dynamic Voice Clones Elicit Consumer Trust.](https://dblp.org/rec/conf/hicss/SchankeBR22) — broader bibliography
+- 2022: [How Do Peer Awards Motivate Creative Content? Experimental Evidence from Reddit.](https://doi.org/10.1287/mnsc.2021.4040) — BU attributed
+- 2022: [Managing Congestion in a Matching Market via Demand Information Disclosure.](https://doi.org/10.1287/isre.2022.1148) — BU attributed
+- 2022: [Online Review Censorship.](https://dblp.org/rec/conf/icis/sanatizadehB0H22) — broader bibliography
+- 2022: [The Heterogeneous Effects of P2P Ride-Hailing on Traffic: Evidence from Uber's Entry in California.](https://doi.org/10.1287/trsc.2021.1077) — BU attributed
+- 2022: [The Influence of Status on Evaluations: Evidence from Online Coding Contests](https://doi.org/10.25300/misq/2022/16178) — BU attributed
+- 2021: [Buyer-Seller Social Interaction and Sales Activity in Online P2P Markets for Used Goods](https://doi.org/10.2139/ssrn.3799776) — BU attributed
+- 2021: [Collateral Damage: The Relationship Between High-Salience Events and Variation in Racial Discrimination](https://doi.org/10.1287/orsc.2021.1527) — BU attributed
+- 2021: [Combating Procrastination on Massive Online Open Courses via Optimal Calls to Action.](https://dblp.org/rec/journals/isr/HuangZBLC21) — broader bibliography
+- 2021: [Estimating the Impact of "Humanizing" Customer Service Chatbots.](https://doi.org/10.1287/isre.2021.1015) — BU attributed
+- 2021: [Evaluating the Efficacy of Platform-Imposed Application Costs for Managing Congestion in Online Matching Markets](https://doi.org/10.2139/ssrn.3946059) — BU attributed
+- 2021: [Individual Sellers' Social Media Participation and Sales Activities in Social Marketplaces: Evidence from a Natural Experiment.](https://dblp.org/rec/conf/icis/TongZBL21) — broader bibliography
+- 2021: [Just DM Me (Politely): Direct Messaging, Politeness, and Hiring Outcomes in Online Labor Markets.](https://doi.org/10.1287/isre.2021.1003) — BU attributed
+- 2021: [Referral Timing and Fundraising Success in Crowdfunding.](https://dblp.org/rec/journals/msom/BurtchGM21) — broader bibliography
+- 2021: [Ride-Hailing Services and Alcohol Consumption: Longitudinal Analysis](https://doi.org/10.2196/15402) — BU attributed
+- 2021: [Temporal Bias](https://openalex.org/W7110516195) — broader bibliography
+- 2021: [The Heterogeneous Effects of Peer-to-Peer Ride-Hailing on Traffic: Evidence from Uber's Entry in California](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3847349) — BU attributed
+- 2021: [When Does Dispute Resolution Substitute for a Reputation System? Empirical Evidence from a Service Procurement Platform](https://openalex.org/W3111778245) — broader bibliography
+- 2021: [Who Watches the Watchmen: Evidence of the Effect of Body-Worn Cameras on New York City Policing](https://doi.org/10.1093/jleo/ewab026) — BU attributed
+- 2020: [Achieving Reliable Causal Inference with Data-Mined Variables: A Random Forest Approach to the Measurement Error Problem.](https://dblp.org/rec/journals/corr/abs-2012-10790) — broader bibliography
+- 2020: [Examining the Heterogeneous Impact of Ride-Hailing Services on Public Transit Use.](https://dblp.org/rec/journals/isr/BabarB20) — broader bibliography
+- 2020: [Peer recognition increases user content generation but reduces content novelty](https://openalex.org/W2991112347) — broader bibliography
+- 2020: [The Impact of Early Digital Movie Releases on Box Office Revenue: Evidence from the Korean Market](https://openalex.org/W3126415538) — broader bibliography
+- 2020: [The Role of Religion in Online Pro-social Lending](https://openalex.org/W2991434405) — broader bibliography
+- 2020: [The Role of Religion in Online Pro-social Lending: An Interactional View](https://openalex.org/W3094177626) — broader bibliography
+- 2020: [Unemployment and Worker Participation in the Gig Economy: Evidence from an Online Labor Market.](https://dblp.org/rec/journals/isr/HuangBHP20) — broader bibliography
+- 2019: [Achieving Reliable Causal Inference with Data-Mined Variables: A Random Forest Approach to the Measurement Error Problem](https://openalex.org/W2945847948) — broader bibliography
+- 2019: [Falling from Digital Grace: Participation in Online Software Contests Following Loss of Status.](https://dblp.org/rec/conf/hicss/DeodharBB19) — broader bibliography
+- 2019: [Investigating the Relationship Between Medical Crowdfunding and Personal Bankruptcy in the United States: Evidence of a Digital Divide.](https://dblp.org/rec/journals/misq/BurtchC19) — broader bibliography
+- 2019: [Motivating User-Generated Content with Performance Feedback: Evidence from Randomized Field Experiments.](https://dblp.org/rec/journals/mansci/HuangBGHLWFY19) — broader bibliography
+- 2019: [Peer Recognition Increases User Content Generation but Reduces Content Novelty.](https://dblp.org/rec/conf/icis/BurtchH0L19) — broader bibliography
+- 2019: [TV Ad Events and Digital Search: On the Selection of Outcome Measures.](https://dblp.org/rec/conf/bigdataconf/HillCSB19) — broader bibliography
+- 2019: [The Role of Religion in Online Prosocial Lending.](https://dblp.org/rec/conf/icis/SabzehzarB0S19) — broader bibliography
+- 2018: [Can You Gig It? An Empirical Examination of the Gig Economy and Entrepreneurial Activity.](https://dblp.org/rec/journals/mansci/BurtchCG18) — broader bibliography
+- 2018: [Embeddedness, Prosociality, and Social Influence: Evidence from Online Crowdfunding.](https://dblp.org/rec/journals/misq/HongHB18) — broader bibliography
+- 2018: [Embeddedness, Prosociality, and Social Influence: Evidence from Online Crowdfunding1](https://openalex.org/W2789053332) — broader bibliography
+- 2018: [Lab Experiment and Field Experiment in the Digital Age: Friend or Foe?](https://dblp.org/rec/conf/icis/BapnaBHST18) — broader bibliography
+- 2018: [Local Economic Conditions and Worker Participation in the Online Gig Economy.](https://dblp.org/rec/conf/icis/HuangBP18) — broader bibliography
+- 2018: [Mind the Gap: Accounting for Measurement Error and Misclassification in Variables Generated via Data Mining.](https://dblp.org/rec/journals/isr/YangABR18) — broader bibliography
+- 2018: [Role of Communication in Online Platforms.](https://dblp.org/rec/conf/amcis/0002PBH18) — broader bibliography
+- 2018: [Stimulating Online Reviews by Combining Financial Incentives and Social Norms.](https://dblp.org/rec/journals/mansci/BurtchHBG18) — broader bibliography
+- 2018: [The Role of Provision Points in Online Crowdfunding.](https://dblp.org/rec/journals/jmis/BurtchHL18) — broader bibliography
+- 2017: [Designing Effective Performance Feedback Notification Systems to Stimulate Content Contribution: Evidence from a Crowdsourcing Recipe Platform.](https://dblp.org/rec/conf/hicss/HuangGBHCWFYL17) — broader bibliography
+- 2017: [Incentive design for ad-sponsored content: Results from a randomized trial.](https://dblp.org/rec/conf/infocom/SenBGR17) — broader bibliography
+- 2017: [Social Network Integration and User Content Generation: Evidence from Natural Experiments.](https://dblp.org/rec/journals/misq/HuangHB17) — broader bibliography
+- 2017: [Television and Digital Advertising: Second Screen Response and Coordination with Sponsored Search](https://openalex.org/W2587980502) — broader bibliography
+- 2017: [Unknowns of the gig-economy.](https://dblp.org/rec/journals/cacm/GreenwoodB17) — broader bibliography
+- 2016: [Assessing and Quantifying Local Network Effects in an Online Dating Market](https://openalex.org/W2528951755) — broader bibliography
+- 2016: [Culture, Conformity, and Emotional Suppression in Online Reviews.](https://dblp.org/rec/journals/jais/HongHBL16) — broader bibliography
+- 2016: [Effectiveness of Performance Feedback in Stimulating User-Generated Content.](https://dblp.org/rec/conf/icis/HongGBHLWWF16) — broader bibliography
+- 2016: [Effects of multiple psychological distances on construal and consumer evaluation: A field study of online reviews](https://openalex.org/W2345138829) — broader bibliography
+- 2016: [Secret Admirers: An Empirical Examination of Information Hiding and Contribution Dynamics in Online Crowdfunding.](https://dblp.org/rec/journals/isr/BurtchGW16) — broader bibliography

@@ -1,0 +1,113 @@
+# Sean B. Andersson
+
+107 source-linked bibliography records; 22 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Accelerating Lyapunov-Stable Neural Control using Fulfillment Priority Logic.](https://dblp.org/rec/conf/amcc/AbdelGawadMWMAT26) — broader bibliography
+- 2025: [A Formation based Multi-agent Receding Horizon Control Method for Signal Strength Model Estimation.](https://doi.org/10.23919/acc63710.2025.11107976) — BU attributed
+- 2025: [Accelerated Decision Making for Distributed Network Estimation Problems.](https://doi.org/10.23919/ecc65951.2025.11187016) — BU attributed
+- 2025: [BoxMap: Efficient Structural Mapping and Navigation.](https://doi.org/10.1109/icra55743.2025.11127722) — BU attributed
+- 2025: [Double-Helix based Real-Time Single Particle Tracking.](http://arxiv.org/abs/2512.02695) — BU attributed
+- 2025: [Multi-agent Robust and Optimal Policy Learning for Data Harvesting.](https://dblp.org/rec/journals/corr/abs-2508-16490) — broader bibliography
+- 2025: [Persistent Monitoring Trajectory Optimization in Partitioned Environments.](https://doi.org/10.23919/acc63710.2025.11107796) — BU attributed
+- 2025: [Quantitative Mixing of Fluids Using Dip-Pen Nanolithography for Combinatorial Materials Science](https://doi.org/10.1021/acs.nanolett.5c02539) — BU attributed
+- 2025: [Regularization by neural style transfer for MRI field-transfer reconstruction with limited data.](https://doi.org/10.3389/frai.2025.1579251) — BU attributed
+- 2025: [Robust Behavior Cloning Via Global Lipschitz Regularization.](http://arxiv.org/abs/2506.19250) — BU attributed
+- 2025: [Time Optimal Control for Data Harvesting in Mobile Wireless Sensor Networks.](https://doi.org/10.1109/tac.2024.3518395) — BU attributed
+- 2024: [A Fisher Information based Receding Horizon Control Method for Signal Strength Model Estimation.](https://dblp.org/rec/conf/amcc/ZhuA24) — broader bibliography
+- 2024: [A Fisher Information based Receding Horizon Control Method for Signal Strength Model Estimation.](https://dblp.org/rec/journals/corr/abs-2402-11483) — broader bibliography
+- 2024: [A Receding Horizon Optimal Control Method using Neural Network HJB for Signal Model Estimation.](https://doi.org/10.1109/cdc56724.2024.10886111) — BU attributed
+- 2024: [BoxMap: Efficient Structural Mapping and Navigation.](https://dblp.org/rec/journals/corr/abs-2410-06263) — broader bibliography
+- 2024: [Lyapunov Neural Network with Region of Attraction Search.](http://dx.doi.org/10.23919/acc60939.2024.10644877) — BU attributed
+- 2024: [Lyapunov Neural Network with Region of Attraction Search.](https://dblp.org/rec/journals/corr/abs-2403-10621) — broader bibliography
+- 2024: [Online Trajectory Optimization for Persistent Monitoring Problems in Partitioned Environments](http://arxiv.org/abs/2403.19769) — BU attributed
+- 2023: [A Bilevel Optimization Scheme for Persistent Monitoring.](http://dx.doi.org/10.1109/cdc49753.2023.10383756) — BU attributed
+- 2023: [A Tutorial on Real-Time Computing Issues for Control Systems.](http://dx.doi.org/10.23919/acc55779.2023.10156102) — BU attributed
+- 2023: [Do More with Less: Single-Model, Multi-Goal Architectures for Resource-Constrained Robots.](https://doi.org/10.1109/iros55552.2023.10341879) — BU attributed
+- 2023: [Information optimization of laser scanning microscopes for real-time feedback-driven single particle tracking](https://doi.org/10.1364/oe.485357) — BU attributed
+- 2023: [MRI Field-transfer Reconstruction with Limited Data: Regularization by Neural Style Transfer.](https://dblp.org/rec/journals/corr/abs-2308-10968) — broader bibliography
+- 2023: [Minimax Persistent Monitoring of a network system.](https://doi.org/10.1016/j.automatica.2022.110808) — BU attributed
+- 2023: [Optimal Persistent Monitoring of Mobile Targets in One Dimension.](https://doi.org/10.23919/acc55779.2023.10156104) — BU attributed
+- 2023: [Quantitative nanopatterning of fg-scale liquids with dip-pen nanolithography](https://doi.org/10.1088/1361-6528/acdc2d) — BU attributed
+- 2023: [REACTMIN: Reactive Scanning Based Single Particle Tracking using a Minimum of Light.](https://dblp.org/rec/conf/amcc/VickersSA23) — broader bibliography
+- 2023: [REACTMIN: Reactive scanning based single particle tracking using a minimum of light](https://doi.org/10.1016/j.bpj.2022.11.1713) — BU attributed
+- 2023: [Safety Guaranteed Optimal Control Policy for Multi-agent Data Harvesting using a CLF-CBF approach.](https://doi.org/10.23919/acc55779.2023.10156282) — BU attributed
+- 2023: [Time Optimal Data Harvesting in Two Dimensions through Reinforcement Learning Without Engineered Reward Functions.](http://dx.doi.org/10.23919/acc55779.2023.10156033) — BU attributed
+- 2022: [Automatic particle detection, localization, and physical parameter estimation via combined expectation maximization and deep learning](https://openalex.org/W4211155856) — broader bibliography
+- 2022: [Bearing-Based Formation Control with Optimal Motion Trajectory.](https://dblp.org/rec/conf/amcc/WangAT22) — broader bibliography
+- 2022: [Bearing-Based Formation Control with Optimal Motion Trajectory.](https://dblp.org/rec/journals/corr/abs-2203-11967) — broader bibliography
+- 2022: [Control Policy Optimization for Data Harvesting in a Wireless Sensor Network.](https://dblp.org/rec/conf/cdc/ZhuA22) — broader bibliography
+- 2022: [Janus USPION modular platform (JUMP) for theranostic ultrasound-mediated targeted intratumoral microvascular imaging and DNA/miRNA delivery](https://openalex.org/W4310597089) — broader bibliography
+- 2022: [Minimax Multi-Agent Persistent Monitoring of a Network System.](https://dblp.org/rec/journals/corr/abs-2201-06607) — broader bibliography
+- 2022: [Multiagent Persistent Monitoring of Targets With Uncertain States.](https://dblp.org/rec/journals/tac/PintoAHC22) — broader bibliography
+- 2022: [Real-time feedback-driven single particle tracking spectroscopy](https://openalex.org/W4211238101) — broader bibliography
+- 2022: [Real‐Time Feedback‐Driven Single‐Particle Tracking: A Survey and Perspective](https://openalex.org/W3213584427) — broader bibliography
+- 2022: [Receding Horizon Linear Quadratic Tracking Design and Implementation: A Practical Study on a Dual-stage Piezoactuator.](https://dblp.org/rec/conf/amcc/ChangA22) — broader bibliography
+- 2022: [Synthetic Stochastic Motion Platform for Testing Single Particle Tracking Microscopes.](https://dblp.org/rec/journals/tcst/VickersA22) — broader bibliography
+- 2021: [A Semidefinite Programming Approach to Discrete-time Infinite Horizon Persistent Monitoring.](https://dblp.org/rec/conf/eucc/PintoAHC21) — broader bibliography
+- 2021: [A Semidefinite Programming Approach to Discrete-time Infinite Horizon Persistent Monitoring.](https://dblp.org/rec/journals/corr/abs-2104-00166) — broader bibliography
+- 2021: [An Estimation Algorithm for General Linear Single Particle Tracking Models with Time-Varying Parameters](https://openalex.org/W3125467309) — broader bibliography
+- 2021: [Analysis of an Extremum Seeking Controller Under Bounded Disturbance.](https://dblp.org/rec/conf/cdc/PintoA21) — broader bibliography
+- 2021: [Closed-Loop Nanopatterning of Liquids with Dip-Pen Nanolithography](https://openalex.org/W3137727176) — broader bibliography
+- 2021: [Comparison of Two Optimization-Based Controllers for Feature Tracking SPM Scanning in Dual-Stage Nanopositioners.](https://dblp.org/rec/conf/amcc/ChangNLA21) — broader bibliography
+- 2021: [Computationally efficient application of Sequential Monte Carlo expectation maximization to confined single particle tracking.](https://dblp.org/rec/conf/eucc/LinA21) — broader bibliography
+- 2021: [EM-based algorithms for single particle tracking of Ornstein-Uhlenbeck motion from sCMOS camera data.](https://dblp.org/rec/conf/amcc/LinA21) — broader bibliography
+- 2021: [Expectation maximization based framework for joint localization and parameter estimation in single particle tracking from segmented images](https://openalex.org/W3162484250) — broader bibliography
+- 2021: [Information Optimal Control for Single Particle Tracking Microscopy](https://openalex.org/W3199643088) — broader bibliography
+- 2021: [Information Optimal Particle Tracking with a Confocal or 2-Photon Microscope](https://openalex.org/W3130026835) — broader bibliography
+- 2021: [Joint Estimation of Trajectory and Model Parameters for Single Particle Tracking of 3D Confined Diffusion Using the Double-Helix Point Spread Function](https://openalex.org/W3199005416) — broader bibliography
+- 2021: [Joint Estimation of Trajectory and Motion Model Parameters in Three-Dimensional Single Particle Tracking using the Double-Helix Point Spread Function](https://openalex.org/W3130045658) — broader bibliography
+- 2021: [Low-Coupling Hybrid Parallel-Serial-Kinematic Nanopositioner with Nonorthogonal Flexure: Nonlinear Design and Control](https://openalex.org/W4205556889) — broader bibliography
+- 2021: [Model Segmentation in Single Particle Tracking](https://openalex.org/W4206030154) — broader bibliography
+- 2021: [Optimal Minimax Mobile Sensor Scheduling Over a Network.](https://dblp.org/rec/conf/amcc/PintoAHC21) — broader bibliography
+- 2021: [Single Particle Tracking Model Segmentation using Change Detection Techniques](https://openalex.org/W3133022158) — broader bibliography
+- 2021: [The Price of Decentralization: Event-Driven Optimization for Multiagent Persistent Monitoring Tasks.](https://dblp.org/rec/journals/tcns/ZhouCYA21) — broader bibliography
+- 2021: [Three-dimensional localization refinement and motion model parameter estimation for confined single particle tracking under low-light conditions](https://openalex.org/W3191130445) — broader bibliography
+- 2021: [Tracking Multiple Diffusing Particles Using Information Optimal Control.](https://dblp.org/rec/conf/amcc/PintoVSA21) — broader bibliography
+- 2020: [A time-varying approach to single particle tracking with a nonlinear observation model.](https://dblp.org/rec/conf/amcc/GodoyLA20) — broader bibliography
+- 2020: [Compressive Sensing-Based Reconstruction of Lissajous-Like Nodding Lidar Data](https://openalex.org/W3037033481) — broader bibliography
+- 2020: [Controlled microparticle separation using whispering gallery mode forces](https://openalex.org/W3153207855) — broader bibliography
+- 2020: [Estimation of general time-varying single particle tracking linear models using local likelihood.](https://dblp.org/rec/conf/eucc/GodoyVLA20) — broader bibliography
+- 2020: [Feedforward Control for Single Particle Tracking Synthetic Motion](https://openalex.org/W3156938625) — broader bibliography
+- 2020: [High-resolution measurement of atomic force microscope cantilever resonance frequency](https://openalex.org/W3114417599) — broader bibliography
+- 2020: [Improving the Image Acquisition Rate of an Atomic Force Microscope Through Spatial Subsampling and Reconstruction](https://openalex.org/W3007450135) — broader bibliography
+- 2020: [Method of Synthetic Motion for Testing Single Particle Tracking Microscopes](https://openalex.org/W3004627866) — broader bibliography
+- 2020: [Multi-Agent Infinite Horizon Persistent Monitoring of Targets with Uncertain States in Multi-Dimensional Environments](https://openalex.org/W3154324567) — broader bibliography
+- 2020: [Multi-Agent Persistent Monitoring of Targets with Uncertain States.](https://dblp.org/rec/journals/corr/abs-2004-09647) — broader bibliography
+- 2020: [Optimal Minimax Mobile Sensor Scheduling Over a Network.](https://dblp.org/rec/journals/corr/abs-2009-11386) — broader bibliography
+- 2020: [Optimal Periodic Multi-Agent Persistent Monitoring of a Finite Set of Targets with Uncertain States.](https://dblp.org/rec/conf/amcc/PintoAHC20) — broader bibliography
+- 2020: [Quantitative Comparisons of Single Particle Tracking Algorithms Quantitative Comparison of Single Particle Tracking Algorithms Across Different Signal and Noise Levels](https://openalex.org/W3005501335) — broader bibliography
+- 2020: [Scheduling Multiple Agents in a Persistent Monitoring Task Using Reachability Analysis.](https://dblp.org/rec/journals/tac/0001A0C20) — broader bibliography
+- 2019: [A 2-step algorithm for the estimation of time-varying single particle tracking models using Maximum Likelihood.](https://dblp.org/rec/conf/ascc/GodoyLAA19) — broader bibliography
+- 2019: [A stepped-sine curve-fit algorithm for finding cantilever resonance shifts in AFM.](https://dblp.org/rec/conf/amcc/KangSBA19) — broader bibliography
+- 2019: [Brownian Motion using a Piezo Actuated Microscope Stage](https://openalex.org/W2911478397) — broader bibliography
+- 2019: [Estimation of Time-Varying Single Particle Tracking Models using Local Likelihood](https://openalex.org/W2912493849) — broader bibliography
+- 2019: [Image reconstruction for sub-sampled atomic force microscopy images using deep neural networks](https://openalex.org/W2996855101) — broader bibliography
+- 2019: [Investigation of Single Particle Tracking Performance by Different Particle Filter and Smoother Algorithms](https://openalex.org/W2914013080) — broader bibliography
+- 2019: [Monte Carlo Simulation of Brownian Motion using a Piezo-Actuated Microscope Stage.](https://dblp.org/rec/conf/amcc/VickersA19) — broader bibliography
+- 2019: [Optimal Multi-Agent Persistent Monitoring of the Uncertain State of a Finite Set of Targets.](https://dblp.org/rec/conf/cdc/PintoAHC19) — broader bibliography
+- 2019: [Optimal Periodic Multi-Agent Persistent Monitoring of a Finite Set of Targets with Uncertain States.](https://dblp.org/rec/journals/corr/abs-1909-13783) — broader bibliography
+- 2019: [Optimal Threshold-Based Distributed Control Policies for Persistent Monitoring on Graphs.](https://dblp.org/rec/conf/amcc/0008C0A19) — broader bibliography
+- 2019: [Reconstruction of Ultrasound Signals Using Randomly Acquired Samples in a Sparse Environment](https://openalex.org/W2972958687) — broader bibliography
+- 2019: [Simultaneous Localization and Parameter Estimation for Single Particle Tracking via Sigma Points based EM.](https://dblp.org/rec/conf/cdc/LinA19) — broader bibliography
+- 2018: [A continuous sampling pattern design algorithm for atomic force microscopy images](https://openalex.org/W2898828403) — broader bibliography
+- 2018: [Feature Tracking for High Speed AFM Imaging of Biopolymers](https://openalex.org/W2794709592) — broader bibliography
+- 2018: [Hardware Demonstration of Atomic Force Microscopy Imaging Via Compressive Sensing and μ-Path Scans.](https://dblp.org/rec/conf/amcc/BrakerLPA18) — broader bibliography
+- 2018: [Optimal Event-Driven Multiagent Persistent Monitoring of a Finite Set of Data Sources.](https://dblp.org/rec/journals/tac/ZhouYAC18) — broader bibliography
+- 2018: [Optimal Threshold-Based Control Policies for Persistent Monitoring on Graphs](https://openalex.org/W2789546032) — broader bibliography
+- 2018: [Optimal visiting schedule search for persistent monitoring of a finite set of targets.](https://dblp.org/rec/conf/amcc/YuAZC18) — broader bibliography
+- 2018: [Tracking a Diffusing Three-Dimensional Source via Nonholonomic Extremum Seeking.](https://dblp.org/rec/journals/tac/AshleyA18) — broader bibliography
+- 2017: [Decentralized event-driven algorithms for multi-agent persistent monitoring tasks.](https://dblp.org/rec/conf/cdc/ZhouCYA17) — broader bibliography
+- 2017: [Feature tracking for high speed AFM: Experimental demonstration.](https://dblp.org/rec/conf/amcc/HartmanA17) — broader bibliography
+- 2017: [Non-Raster High-Speed AFM Imaging of Biopolymers](https://openalex.org/W2584176343) — broader bibliography
+- 2017: [Optimal Event-Driven Multi-Agent Persistent Monitoring with Graph-Limited Mobility](https://openalex.org/W2765943834) — broader bibliography
+- 2017: [Optimal discovery of ambient acoustic noise field.](https://dblp.org/rec/conf/amcc/BogdanWMA17) — broader bibliography
+- 2017: [Optimal dwell times for persistent monitoring of a finite set of targets.](https://dblp.org/rec/conf/amcc/YuAZC17) — broader bibliography
+- 2017: [Sampling pattern design algorithm for atomic force microscopy images.](https://dblp.org/rec/conf/icip/LuoA17) — broader bibliography
+- 2016: [A Method for Estimating Unknown Parameters from Particle Tracking Experiments](https://openalex.org/W2418704215) — broader bibliography
+- 2016: [A compressive sensing-based pixel sharing algorithm for high-speed atomic force microscopy.](https://dblp.org/rec/conf/cdc/LuoA16) — broader bibliography
+- 2016: [A control law for seeking an extremum of a three-dimensional scalar potential field.](https://dblp.org/rec/conf/amcc/AshleyA16) — broader bibliography
+- 2016: [High Speed AFM Through Non-Raster Scanning and High Speed Actuation](https://openalex.org/W2487322784) — broader bibliography
+- 2016: [Optimal event-driven multi-agent persistent monitoring of a finite set of targets.](https://dblp.org/rec/conf/cdc/ZhouYAC16) — broader bibliography
+- 2016: [Tracking single fluorescent particles in three dimensions via extremum seeking](https://openalex.org/W2516340849) — broader bibliography

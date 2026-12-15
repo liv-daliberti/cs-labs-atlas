@@ -1,0 +1,230 @@
+# Boqing Gong
+
+224 source-linked bibliography records; 17 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [AdverIN: Monotonic adversarial intensity attack for domain generalization in medical image segmentation.](https://doi.org/10.1016/j.media.2025.103848) — BU attributed
+- 2026: [Attention to Neural Plagiarism: Diffusion Models Can Plagiarize Your Copyrighted Images!](https://dblp.org/rec/journals/corr/abs-2603-00150) — broader bibliography
+- 2026: [DAVE: Diverse Atomic Visual Elements Dataset with High Representation of Vulnerable Road Users in Complex and Unpredictable Environments.](https://doi.org/10.1109/iv66570.2026.11623930) — BU attributed
+- 2026: [Ego2Web: A Web Agent Benchmark Grounded in Egocentric Videos.](https://dblp.org/rec/journals/corr/abs-2603-22529) — broader bibliography
+- 2026: [EgoReasoner: Learning Egocentric 4D Reasoning via Task-Adaptive Structured Thinking.](https://dblp.org/rec/journals/corr/abs-2603-06561) — broader bibliography
+- 2026: [FALCON: Future-Aware Learning with Contextual Object-Centric Pretraining for UAV Action Recognition](https://doi.org/10.1109/iros61738.2026.11777601) — BU attributed
+- 2026: [GenScale: A Benchmark for Relative Object Scale in Image Generation and Editing](https://openalex.org/W7206206214) — broader bibliography
+- 2026: [IBRSteG: Learning a Generalizable Steganography Framework for 3D Gaussian Splatting](https://openalex.org/W7166653019) — broader bibliography
+- 2026: [KeyRec: Bounded Visual Memory for Streaming and Long-Video Understanding](https://openalex.org/W7214768022) — broader bibliography
+- 2026: [Lifting Data-Tracing Machine Unlearning to Knowledge-Tracing for Foundation Models.](https://dblp.org/rec/journals/tmlr/TanG26) — broader bibliography
+- 2026: [LiteFrame: Efficient Vision Encoders Unlock Frame Scaling in Video LLMs.](https://dblp.org/rec/journals/corr/abs-2605-17260) — broader bibliography
+- 2026: [Making Sense of Touch From the Child's View for Contrastive Learning](https://doi.org/10.1109/icdl67399.2026.11816910) — BU attributed
+- 2026: [Making Sense of Touch from the Child's View for Contrastive Learning.](https://dblp.org/rec/journals/corr/abs-2606-31943) — broader bibliography
+- 2026: [Moiré Video Authentication: A Physical Signature Against AI Video Generation](https://doi.org/10.1007/978-3-032-37152-2_14) — BU attributed
+- 2026: [Moiré Video Authentication: A Physical Signature Against AI Video Generation.](https://dblp.org/rec/journals/corr/abs-2604-01654) — broader bibliography
+- 2026: [Natural Language Camera Movement Understanding](https://doi.org/10.1007/978-3-032-37013-6_15) — BU attributed
+- 2026: [Natural Language Camera Movement Understanding.](https://dblp.org/rec/journals/corr/abs-2607-03043) — broader bibliography
+- 2026: [RynnWorld-Teleop: An Action-Conditioned World Model for Digital Teleoperation](https://openalex.org/W7167688301) — broader bibliography
+- 2026: [StochasT: Learning with Stochastic Turn Depth for Visual Instruction Tuning](https://doi.org/10.1007/978-3-032-37152-2_30) — BU attributed
+- 2026: [StochasT: Learning with Stochastic Turn Depth for Visual Instruction Tuning.](https://dblp.org/rec/journals/corr/abs-2607-00465) — broader bibliography
+- 2025: [Attention to Neural Plagiarism: Diffusion Models Can Plagiarize Your Copyrighted Images!](https://doi.org/10.1109/iccv51701.2025.01817) — BU attributed
+- 2025: [BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models.](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_BabyVLM-V2_Toward_Developmentally_Grounded_Pretraining_and_Benchmarking_of_Vision_Foundation_CVPR_2026_paper.html) — BU attributed
+- 2025: [BabyVLM: Data-Efficient Pretraining of VLMs Inspired by Infant Learning.](https://doi.org/10.1109/iccv51701.2025.00136) — BU attributed
+- 2025: [BabyVLM: Data-Efficient Pretraining of VLMs Inspired by Infant Learning.](https://dblp.org/rec/journals/corr/abs-2504-09426) — broader bibliography
+- 2025: [Beyond Token Pruning: Operation Pruning in Vision-Language Models.](http://arxiv.org/abs/2507.02909) — BU attributed
+- 2025: [Culture in Action: Evaluating Text-to-Image Models through Social Activities.](https://dblp.org/rec/journals/corr/abs-2511-05681) — broader bibliography
+- 2025: [Epsilon-VAE: Denoising as Visual Decoding.](https://dblp.org/rec/conf/icml/0003WWL0GAJ025) — broader bibliography
+- 2025: [HYPDAE: Hyperbolic Diffusion Autoencoders for Hierarchical Few-Shot Image Generation.](https://doi.org/10.1109/iccv51701.2025.01590) — BU attributed
+- 2025: [Image Diffusion Preview with Consistency Solver.](https://dblp.org/rec/journals/corr/abs-2512-13592) — broader bibliography
+- 2025: [Large-scale multi-center CT and MRI segmentation of pancreas with deep learning.](https://dblp.org/rec/journals/mia/ZhangKDTSGJOMYWIPPVBVGS25) — broader bibliography
+- 2025: [Lifting Data-Tracing Machine Unlearning to Knowledge-Tracing for Foundation Models.](https://arxiv.org/abs/2506.11253) — BU attributed
+- 2025: [OmnixR: Evaluating Omni-modality Language Models on Reasoning across Modalities.](https://dblp.org/rec/conf/iclr/ChenHZCWLSZH0G25) — broader bibliography
+- 2025: [SITE: Towards Spatial Intelligence Thorough Evaluation.](https://doi.org/10.1109/iccv51701.2025.00847) — BU attributed
+- 2025: [SITE: towards Spatial Intelligence Thorough Evaluation.](https://dblp.org/rec/journals/corr/abs-2505-05456) — broader bibliography
+- 2025: [Scaling Up Temporal Domain Generalization via Temporal Experts Averaging.](https://doi.org/10.18653/v1/2025.emnlp-main.1432) — BU attributed
+- 2025: [Scaling Up Temporal Domain Generalization via Temporal Experts Averaging.](https://dblp.org/rec/journals/corr/abs-2509-26045) — broader bibliography
+- 2025: [The Crystal Ball Hypothesis in diffusion models: Anticipating object positions from initial noise.](https://dblp.org/rec/conf/iclr/BanWZGHC25) — broader bibliography
+- 2025: [VideoAds for Fast-Paced Video Understanding.](https://doi.org/10.1109/iccv51701.2025.02025) — BU attributed
+- 2025: [VideoAds for Fast-Paced Video Understanding: Where Opensource Foundation Models Beat GPT-4o & Gemini-1.5 Pro.](https://dblp.org/rec/journals/corr/abs-2504-09282) — broader bibliography
+- 2025: [Vision LLMs Are Bad at Hierarchical Visual Understanding, and LLMs Are the Bottleneck.](http://arxiv.org/abs/2505.24840) — BU attributed
+- 2024: [Automatic Jailbreaking of the Text-to-Image Generative AI Systems.](https://dblp.org/rec/journals/corr/abs-2405-16567) — broader bibliography
+- 2024: [DAVE: Diverse Atomic Visual Elements Dataset with High Representation of Vulnerable Road Users in Complex and Unpredictable Environments.](https://dblp.org/rec/journals/corr/abs-2412-20042) — broader bibliography
+- 2024: [Diffusion Autoencoders for Few-shot Image Generation in Hyperbolic Space.](https://dblp.org/rec/journals/corr/abs-2411-17784) — broader bibliography
+- 2024: [Distilling Vision-Language Models on Millions of Videos.](https://dblp.org/rec/conf/cvpr/00060ZWCMSA0GKY24) — broader bibliography
+- 2024: [Distilling Vision-Language Models on Millions of Videos.](https://dblp.org/rec/journals/corr/abs-2401-06129) — broader bibliography
+- 2024: [Extending Video Masked Autoencoders to 128 frames.](https://dblp.org/rec/conf/nips/GundavarapuFGHA24) — broader bibliography
+- 2024: [Extending Video Masked Autoencoders to 128 frames.](https://dblp.org/rec/journals/corr/abs-2411-13683) — broader bibliography
+- 2024: [Instruct-Imagen: Image Generation with Multi-modal Instruction.](https://dblp.org/rec/conf/cvpr/HuCSCLSZBGCCJ24) — broader bibliography
+- 2024: [Instruct-Imagen: Image Generation with Multi-modal Instruction.](https://dblp.org/rec/journals/corr/abs-2401-01952) — broader bibliography
+- 2024: [Language Model Beats Diffusion - Tokenizer is key to visual generation.](https://dblp.org/rec/conf/iclr/YuLGVSMCGGHG0ER24) — broader bibliography
+- 2024: [Large-Scale Multi-Center CT and MRI Segmentation of Pancreas with Deep Learning.](https://dblp.org/rec/journals/corr/abs-2405-12367) — broader bibliography
+- 2024: [Neptune: The Long Orbit to Benchmarking Long Video Understanding.](https://dblp.org/rec/journals/corr/abs-2412-09582) — broader bibliography
+- 2024: [OmnixR: Evaluating Omni-modality Language Models on Reasoning across Modalities.](https://dblp.org/rec/journals/corr/abs-2410-12219) — broader bibliography
+- 2024: [On Discrete Prompt Optimization for Diffusion Models.](https://dblp.org/rec/conf/icml/Wang0HG24) — broader bibliography
+- 2024: [On Discrete Prompt Optimization for Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2407-01606) — broader bibliography
+- 2024: [Open Long-Tailed Recognition in a Dynamic World.](https://dblp.org/rec/journals/pami/LiuMZWGY24) — broader bibliography
+- 2024: [SOAR: Self-supervision Optimized UAV Action Recognition with Efficient Object-Aware Pretraining.](https://dblp.org/rec/journals/corr/abs-2409-18300) — broader bibliography
+- 2024: [Structured Video-Language Modeling with Temporal Grouping and Spatial Grounding.](https://dblp.org/rec/conf/iclr/Xiong0G0S0HY24) — broader bibliography
+- 2024: [The Crystal Ball Hypothesis in diffusion models: Anticipating object positions from initial noise.](https://dblp.org/rec/journals/corr/abs-2406-01970) — broader bibliography
+- 2024: [Understanding the Impact of Negative Prompts: When and How Do They Take Effect?](https://dblp.org/rec/conf/eccv/BanWZCGH24) — broader bibliography
+- 2024: [Understanding the Impact of Negative Prompts: When and How Do They Take Effect?](https://dblp.org/rec/journals/corr/abs-2406-02965) — broader bibliography
+- 2024: [VideoGLUE: Video General Understanding Evaluation of Foundation Models.](https://dblp.org/rec/journals/tmlr/YuanG00C0YJWFSW24) — broader bibliography
+- 2024: [VideoPrism: A Foundational Visual Encoder for Video Understanding.](https://dblp.org/rec/conf/icml/0003GYZYSFQW0HS24) — broader bibliography
+- 2024: [VideoPrism: A Foundational Visual Encoder for Video Understanding.](https://dblp.org/rec/journals/corr/abs-2402-13217) — broader bibliography
+- 2024: [ε-VAE: Denoising as Visual Decoding.](https://dblp.org/rec/journals/corr/abs-2410-04081) — broader bibliography
+- 2023: [Domain Generalization with Adversarial Intensity Attack for Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2304-02720) — broader bibliography
+- 2023: [Federated Learning of Shareable Bases for Personalization-Friendly Image Classification.](https://dblp.org/rec/journals/corr/abs-2304-07882) — broader bibliography
+- 2023: [Identity Encoder for Personalized Diffusion.](https://dblp.org/rec/journals/corr/abs-2304-07429) — broader bibliography
+- 2023: [Language Model Beats Diffusion - Tokenizer is Key to Visual Generation.](https://dblp.org/rec/journals/corr/abs-2310-05737) — broader bibliography
+- 2023: [Module-wise Adaptive Distillation for Multimodality Foundation Models.](https://dblp.org/rec/conf/nips/0006Y0BCZG023) — broader bibliography
+- 2023: [Module-wise Adaptive Distillation for Multimodality Foundation Models.](https://dblp.org/rec/journals/corr/abs-2310-04550) — broader bibliography
+- 2023: [Multi-modal Domain Adaptation for REG via Relation Transfer.](https://dblp.org/rec/journals/corr/abs-2309-13247) — broader bibliography
+- 2023: [On Calibrating Semantic Segmentation Models: Analyses and An Algorithm.](https://dblp.org/rec/conf/cvpr/WangGW23) — broader bibliography
+- 2023: [Spatiotemporally Discriminative Video-Language Pre-Training with Text Grounding.](https://dblp.org/rec/journals/corr/abs-2303-16341) — broader bibliography
+- 2023: [Taming Encoder for Zero Fine-tuning Image Customization with Text-to-Image Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2304-02642) — broader bibliography
+- 2023: [Towards A Unified Neural Architecture for Visual Recognition and Reasoning.](https://dblp.org/rec/journals/corr/abs-2311-06386) — broader bibliography
+- 2023: [Unified Visual Relationship Detection with Vision and Language Models.](https://dblp.org/rec/conf/iccv/0003YGCS0A023) — broader bibliography
+- 2023: [Unified Visual Relationship Detection with Vision and Language Models.](https://dblp.org/rec/journals/corr/abs-2303-08998) — broader bibliography
+- 2023: [Video Timeline Modeling For News Story Understanding.](https://dblp.org/rec/conf/nips/LiuZLD0JFG23) — broader bibliography
+- 2023: [Video Timeline Modeling For News Story Understanding.](https://dblp.org/rec/journals/corr/abs-2309-13446) — broader bibliography
+- 2023: [VideoGLUE: Video General Understanding Evaluation of Foundation Models.](https://dblp.org/rec/journals/corr/abs-2307-03166) — broader bibliography
+- 2022: [2.5D visual relationship detection.](https://dblp.org/rec/journals/cviu/SuCCTHSSABYG22) — broader bibliography
+- 2022: [Anti-Neuron Watermarking: Protecting Personal Data Against Unauthorized Neural Networks.](https://dblp.org/rec/conf/eccv/ZouGW22) — broader bibliography
+- 2022: [Contextualized Spatio-Temporal Contrastive Learning with Self-Supervision.](https://dblp.org/rec/conf/cvpr/YuanQCGS0A022) — broader bibliography
+- 2022: [Federated Multi-Target Domain Adaptation.](https://dblp.org/rec/conf/wacv/YaoGQCZ022) — broader bibliography
+- 2022: [LESS: Label-Efficient Semantic Segmentation for LiDAR Point Clouds.](https://dblp.org/rec/conf/eccv/LiuZQGSA22) — broader bibliography
+- 2022: [LESS: Label-Efficient Semantic Segmentation for LiDAR Point Clouds.](https://dblp.org/rec/journals/corr/abs-2210-08064) — broader bibliography
+- 2022: [On Calibrating Semantic Segmentation Models: Analysis and An Algorithm.](https://dblp.org/rec/journals/corr/abs-2212-12053) — broader bibliography
+- 2022: [On Temporal Granularity in Self-Supervised Video Representation Learning.](https://dblp.org/rec/conf/bmvc/QianLYG0BB0AC22) — broader bibliography
+- 2022: [Open Long-Tailed Recognition in a Dynamic World.](https://dblp.org/rec/journals/corr/abs-2208-08349) — broader bibliography
+- 2022: [Surrogate Gap Minimization Improves Sharpness-Aware Training.](https://dblp.org/rec/conf/iclr/ZhuangGYCADtD022) — broader bibliography
+- 2022: [Surrogate Gap Minimization Improves Sharpness-Aware Training.](https://dblp.org/rec/journals/corr/abs-2203-08065) — broader bibliography
+- 2022: [When Vision Transformers Outperform ResNets without Pre-training or Strong Data Augmentations.](https://dblp.org/rec/conf/iclr/ChenHG22) — broader bibliography
+- 2022: [medXGAN: Visual Explanations for Medical Classifiers through a Generative Latent Space.](https://dblp.org/rec/conf/cvpr/DravidSGK22) — broader bibliography
+- 2022: [medXGAN: Visual Explanations for Medical Classifiers through a Generative Latent Space.](https://dblp.org/rec/journals/corr/abs-2204-05376) — broader bibliography
+- 2021: [2.5D Visual Relationship Detection.](https://dblp.org/rec/journals/corr/abs-2104-12727) — broader bibliography
+- 2021: [A Lazy Approach to Long-Horizon Gradient-Based Meta-Learning.](https://dblp.org/rec/conf/iccv/JamalWG21) — broader bibliography
+- 2021: [A Simple and Effective Use of Object-Centric Images for Long-Tailed Object Detection.](https://dblp.org/rec/journals/corr/abs-2102-08884) — broader bibliography
+- 2021: [Adversarially Adaptive Normalization for Single Domain Generalization.](https://dblp.org/rec/conf/cvpr/FanWKYGZ21) — broader bibliography
+- 2021: [Adversarially Adaptive Normalization for Single Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2106-01899) — broader bibliography
+- 2021: [Analyzing Deep Neural Network's Transferability via Fréchet Distance.](https://dblp.org/rec/conf/wacv/DingWG21) — broader bibliography
+- 2021: [Anti-Neuron Watermarking: Protecting Personal Data Against Unauthorized Neural Model Training.](https://dblp.org/rec/journals/corr/abs-2109-09023) — broader bibliography
+- 2021: [Bridging the Gap Between Object Detection and User Intent via Query-Modulation](https://openalex.org/W3175415106) — broader bibliography
+- 2021: [Bridging the Gap Between Object Detection and User Intent via Query-Modulation.](https://dblp.org/rec/journals/corr/abs-2106-10258) — broader bibliography
+- 2021: [Class-Balanced Distillation for Long-Tailed Visual Recognition.](https://dblp.org/rec/conf/bmvc/IscenAGS21) — broader bibliography
+- 2021: [Complete & Label: A Domain Adaptation Approach to Semantic Segmentation of LiDAR Point Clouds.](https://dblp.org/rec/conf/cvpr/YiGF21) — broader bibliography
+- 2021: [Contextualized Spatio-Temporal Contrastive Learning with Self-Supervision.](https://dblp.org/rec/journals/corr/abs-2112-05181) — broader bibliography
+- 2021: [Contrastive Learning for Label Efficient Semantic Segmentation.](https://dblp.org/rec/conf/iccv/ZhaoVMGGSW21) — broader bibliography
+- 2021: [CrossVQA: Scalably Generating Benchmarks for Systematically Testing VQA Generalization.](https://dblp.org/rec/conf/emnlp/AkulaCGSZS21) — broader bibliography
+- 2021: [Exploring Temporal Granularity in Self-Supervised Video Representation Learning](https://openalex.org/W4226270967) — broader bibliography
+- 2021: [Exploring Temporal Granularity in Self-Supervised Video Representation Learning.](https://dblp.org/rec/journals/corr/abs-2112-04480) — broader bibliography
+- 2021: [Federated Multi-Target Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2108-07792) — broader bibliography
+- 2021: [Large-Scale Meta-Learning with Continual Trajectory Shifting.](https://dblp.org/rec/conf/icml/ShinLGH21) — broader bibliography
+- 2021: [MoViNets: Mobile Video Networks for Efficient Video Recognition.](https://dblp.org/rec/conf/cvpr/KondratyukYLZTB21) — broader bibliography
+- 2021: [MoViNets: Mobile Video Networks for Efficient Video Recognition.](https://dblp.org/rec/journals/corr/abs-2103-11511) — broader bibliography
+- 2021: [MosaicOS: A Simple and Effective Use of Object-Centric Images for Long-Tailed Object Detection.](https://dblp.org/rec/conf/iccv/ZhangPLHXCGC21) — broader bibliography
+- 2021: [On Model Calibration for Long-Tailed Object Detection and Instance Segmentation.](https://dblp.org/rec/conf/nips/PanZLHXCGC21) — broader bibliography
+- 2021: [Ranking Neural Checkpoints.](https://dblp.org/rec/conf/cvpr/LiJSZGWG21) — broader bibliography
+- 2021: [Robust and Accurate Object Detection via Adversarial Learning.](https://dblp.org/rec/conf/cvpr/ChenXTZHG21) — broader bibliography
+- 2021: [Robust and Accurate Object Detection via Adversarial Learning.](https://dblp.org/rec/journals/corr/abs-2103-13886) — broader bibliography
+- 2021: [Spatiotemporal Contrastive Video Representation Learning.](https://dblp.org/rec/conf/cvpr/QianMG0WBC21) — broader bibliography
+- 2021: [Towards a Unified Foundation Model: Jointly Pre-Training Transformers on Unpaired Images and Text](https://openalex.org/W4200634001) — broader bibliography
+- 2021: [Towards a Unified Foundation Model: Jointly Pre-Training Transformers on Unpaired Images and Text.](https://dblp.org/rec/journals/corr/abs-2112-07074) — broader bibliography
+- 2021: [VATT: Transformers for Multimodal Self-Supervised Learning from Raw Video, Audio and Text.](https://dblp.org/rec/conf/nips/AkbariYQCCCG21) — broader bibliography
+- 2021: [When Vision Transformers Outperform ResNets without Pretraining or Strong Data Augmentations.](https://dblp.org/rec/journals/corr/abs-2106-01548) — broader bibliography
+- 2020: [A Curriculum Domain Adaptation Approach to the Semantic Segmentation of Urban Scenes.](https://dblp.org/rec/journals/pami/ZhangDFG20) — broader bibliography
+- 2020: [Adversarial Examples Improve Image Recognition.](https://dblp.org/rec/conf/cvpr/XieTGWYL20) — broader bibliography
+- 2020: [Classifier and Exemplar Synthesis for Zero-Shot Learning.](https://dblp.org/rec/journals/ijcv/ChangpinyoCGS20) — broader bibliography
+- 2020: [Complete & Label: A Domain Adaptation Approach to Semantic Segmentation of LiDAR Point Clouds.](https://dblp.org/rec/journals/corr/abs-2007-08488) — broader bibliography
+- 2020: [Contrastive Learning for Label-Efficient Semantic Segmentation](https://openalex.org/W3202866438) — broader bibliography
+- 2020: [Contrastive Learning for Label-Efficient Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2012-06985) — broader bibliography
+- 2020: [Improving Object Detection with Selective Self-supervised Self-training.](https://dblp.org/rec/conf/eccv/LiHQWG20) — broader bibliography
+- 2020: [Improving Object Detection with Selective Self-supervised Self-training.](https://dblp.org/rec/journals/corr/abs-2007-09162) — broader bibliography
+- 2020: [Look, Listen, and Act: Towards Audio-Visual Embodied Navigation.](https://dblp.org/rec/conf/icra/GanZ0GT20) — broader bibliography
+- 2020: [MACER: Attack-free and Scalable Robust Training via Maximizing Certified Radius.](https://dblp.org/rec/conf/iclr/ZhaiDHZGRH020) — broader bibliography
+- 2020: [Neural Networks Are More Productive Teachers Than Human Raters: Active Mixup for Data-Efficient Knowledge Distillation From a Blackbox Model.](https://dblp.org/rec/conf/cvpr/WangLWG20) — broader bibliography
+- 2020: [Neural Networks Are More Productive Teachers Than Human Raters: Active Mixup for Data-Efficient Knowledge Distillation from a Blackbox Model.](https://dblp.org/rec/journals/corr/abs-2003-13960) — broader bibliography
+- 2020: [Open Compound Domain Adaptation.](https://dblp.org/rec/conf/cvpr/0002MPZLYG20) — broader bibliography
+- 2020: [PolarNet: An Improved Grid Representation for Online LiDAR Point Clouds Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/0035ZDYXGF20) — broader bibliography
+- 2020: [Ranking Neural Checkpoints.](https://dblp.org/rec/journals/corr/abs-2011-11200) — broader bibliography
+- 2020: [Rethinking Class-Balanced Methods for Long-Tailed Visual Recognition From a Domain Adaptation Perspective.](https://dblp.org/rec/conf/cvpr/JamalB0WG20) — broader bibliography
+- 2020: [Rethinking Class-Balanced Methods for Long-Tailed Visual Recognition from a Domain Adaptation Perspective.](https://dblp.org/rec/journals/corr/abs-2003-10780) — broader bibliography
+- 2020: [Smooth Adversarial Training](https://openalex.org/W3037742886) — broader bibliography
+- 2020: [Smooth Adversarial Training.](https://dblp.org/rec/journals/corr/abs-2006-14536) — broader bibliography
+- 2020: [Spatiotemporal Contrastive Video Representation Learning.](https://dblp.org/rec/journals/corr/abs-2008-03800) — broader bibliography
+- 2020: [When Ensembling Smaller Models is More Efficient than Single Large Models](https://openalex.org/W3021166038) — broader bibliography
+- 2020: [When Ensembling Smaller Models is More Efficient than Single Large Models.](https://dblp.org/rec/journals/corr/abs-2005-00570) — broader bibliography
+- 2019: [A Fast and Accurate One-Stage Approach to Visual Grounding.](https://dblp.org/rec/conf/iccv/YangGWHYL19) — broader bibliography
+- 2019: [A Fast and Accurate One-Stage Approach to Visual Grounding.](https://dblp.org/rec/journals/corr/abs-1908-06354) — broader bibliography
+- 2019: [A Robust Zero-Sum Game Framework for Pool-based Active Learning.](https://dblp.org/rec/conf/aistats/Zhu0WGY19) — broader bibliography
+- 2019: [Adversarial Examples Improve Image Recognition.](https://dblp.org/rec/journals/corr/abs-1911-09665) — broader bibliography
+- 2019: [CAMOU: Learning Physical Vehicle Camouflages to Adversarially Attack Detectors in the Wild.](https://dblp.org/rec/conf/iclr/ZhangFDG19) — broader bibliography
+- 2019: [Compound Domain Adaptation in an Open World.](https://dblp.org/rec/journals/corr/abs-1909-03403) — broader bibliography
+- 2019: [Constructing Self-Motivated Pyramid Curriculums for Cross-Domain Semantic Segmentation: A Non-Adversarial Approach.](https://dblp.org/rec/conf/iccv/LianDLG19) — broader bibliography
+- 2019: [Constructing Self-motivated Pyramid Curriculums for Cross-Domain Semantic Segmentation: A Non-Adversarial Approach.](https://dblp.org/rec/journals/corr/abs-1908-09547) — broader bibliography
+- 2019: [Controllable Image-to-Video Translation: A Case Study on Facial Expression Generation.](https://dblp.org/rec/conf/aaai/FanHGHG19) — broader bibliography
+- 2019: [DHER: Hindsight Experience Replay for Dynamic Goals.](https://dblp.org/rec/conf/iclr/FangZSGXZ19) — broader bibliography
+- 2019: [Defending Against Adversarial Attacks Using Random Forest.](https://dblp.org/rec/conf/cvpr/DingWZYFG19) — broader bibliography
+- 2019: [Defending Against Adversarial Attacks Using Random Forests.](https://dblp.org/rec/journals/corr/abs-1906-06765) — broader bibliography
+- 2019: [Domain Randomization and Pyramid Consistency: Simulation-to-Real Generalization Without Accessing Target Domain Data.](https://dblp.org/rec/conf/iccv/YueZZSKG19) — broader bibliography
+- 2019: [Domain Randomization and Pyramid Consistency: Simulation-to-Real Generalization without Accessing Target Domain Data.](https://dblp.org/rec/journals/corr/abs-1909-00889) — broader bibliography
+- 2019: [End-to-End Video Captioning With Multitask Reinforcement Learning.](https://dblp.org/rec/conf/wacv/LiG19) — broader bibliography
+- 2019: [Facial Image-to-Video Translation by a Hidden Affine Transformation.](https://dblp.org/rec/conf/mm/ShenHGTH0G19) — broader bibliography
+- 2019: [Joint Modeling of Dense and Incomplete Trajectories for Citywide Traffic Volume Inference.](https://dblp.org/rec/conf/www/TangGYYL0W19) — broader bibliography
+- 2019: [Joint Modeling of Dense and Incomplete Trajectories for Citywide Traffic Volume Inference.](https://dblp.org/rec/journals/corr/abs-1902-09255) — broader bibliography
+- 2019: [Large-Scale Long-Tailed Recognition in an Open World.](https://dblp.org/rec/conf/cvpr/0002MZWGY19) — broader bibliography
+- 2019: [Large-Scale Long-Tailed Recognition in an Open World.](https://dblp.org/rec/journals/corr/abs-1904-05160) — broader bibliography
+- 2019: [Look, Listen, and Act: Towards Audio-Visual Embodied Navigation.](https://dblp.org/rec/journals/corr/abs-1912-11684) — broader bibliography
+- 2019: [NATTACK: Learning the Distributions of Adversarial Examples for an Improved Black-Box Attack on Deep Neural Networks.](https://dblp.org/rec/conf/icml/LiLWZG19) — broader bibliography
+- 2019: [Not All Frames Are Equal: Weakly-Supervised Video Grounding With Contextual Similarity and Visual Clustering Losses.](https://dblp.org/rec/conf/cvpr/0005XGX19) — broader bibliography
+- 2019: [Optimize Deep Convolutional Neural Network with Ternarized Weights and High Accuracy.](https://dblp.org/rec/conf/wacv/HeGF19) — broader bibliography
+- 2019: [Synthesized Policies for Transfer and Adaptation across Tasks and Environments.](https://dblp.org/rec/journals/corr/abs-1904-03276) — broader bibliography
+- 2018: [A Curriculum Domain Adaptation Approach to the Semantic Segmentation of Urban Scenes.](https://dblp.org/rec/journals/corr/abs-1812-09953) — broader bibliography
+- 2018: [A Semi-Supervised Two-Stage Approach to Learning from Noisy Labels.](https://dblp.org/rec/conf/wacv/DingWFG18) — broader bibliography
+- 2018: [A Semi-Supervised Two-Stage Approach to Learning from Noisy Labels.](https://dblp.org/rec/journals/corr/abs-1802-02679) — broader bibliography
+- 2018: [Blind Pre-Processing: A Robust Defense Method Against Adversarial Examples](https://openalex.org/W2785711003) — broader bibliography
+- 2018: [Blind Pre-Processing: A Robust Defense Method Against Adversarial Examples.](https://dblp.org/rec/journals/corr/abs-1802-01549) — broader bibliography
+- 2018: [Classifier and Exemplar Synthesis for Zero-Shot Learning.](https://dblp.org/rec/journals/corr/abs-1812-06423) — broader bibliography
+- 2018: [Controllable Image-to-Video Translation: A Case Study on Facial Expression Generation.](https://dblp.org/rec/journals/corr/abs-1808-02992) — broader bibliography
+- 2018: [Deep Face Detector Adaptation Without Negative Transfer or Catastrophic Forgetting.](https://dblp.org/rec/conf/cvpr/JamalLG18) — broader bibliography
+- 2018: [Defend Deep Neural Networks Against Adversarial Examples via Fixed and Dynamic Quantized Activation Functions](https://openalex.org/W2884491628) — broader bibliography
+- 2018: [Defend Deep Neural Networks Against Adversarial Examples via Fixed andDynamic Quantized Activation Functions.](https://dblp.org/rec/journals/corr/abs-1807-06714) — broader bibliography
+- 2018: [End-to-End Learning of Motion Representation for Video Understanding.](https://dblp.org/rec/conf/cvpr/FanHGEGH18) — broader bibliography
+- 2018: [End-to-End Learning of Motion Representation for Video Understanding.](https://dblp.org/rec/journals/corr/abs-1804-00413) — broader bibliography
+- 2018: [End-to-End Video Captioning with Multitask Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-1803-07950) — broader bibliography
+- 2018: [Exploring a SOT-MRAM Based In-Memory Computing for Data Processing.](https://dblp.org/rec/journals/tmscs/HeZAGF18) — broader bibliography
+- 2018: [Geometry Guided Convolutional Neural Networks for Self-Supervised Video Representation Learning.](https://dblp.org/rec/conf/cvpr/GanGLSG18) — broader bibliography
+- 2018: [How Local Is the Local Diversity? Reinforcing Sequential Determinantal Point Processes with Dynamic Ground Sets for Supervised Video Summarization.](https://dblp.org/rec/conf/eccv/LiWYG18) — broader bibliography
+- 2018: [How Local is the Local Diversity? Reinforcing Sequential Determinantal Point Processes with Dynamic Ground Sets for Supervised Video Summarization.](https://dblp.org/rec/journals/corr/abs-1807-04219) — broader bibliography
+- 2018: [Improving Sequential Determinantal Point Processes for Supervised Video Summarization.](https://dblp.org/rec/conf/eccv/SharghiBLYG18) — broader bibliography
+- 2018: [Improving Sequential Determinantal Point Processes for Supervised Video Summarization.](https://dblp.org/rec/journals/corr/abs-1807-10957) — broader bibliography
+- 2018: [Improving the Improved Training of Wasserstein GANs: A Consistency Term and Its Dual Effect](https://openalex.org/W2790871512) — broader bibliography
+- 2018: [Improving the Improved Training of Wasserstein GANs: A Consistency Term and Its Dual Effect.](https://dblp.org/rec/conf/iclr/WeiGL0W18) — broader bibliography
+- 2018: [Learning a Multi-Concept Video Retrieval Model with Multiple Latent Variables.](https://dblp.org/rec/journals/tomccap/MazaheriGS18) — broader bibliography
+- 2018: [NATTACK: A STRONG AND UNIVERSAL GAUSSIAN BLACK-BOX ADVERSARIAL ATTACK](https://openalex.org/W2921425822) — broader bibliography
+- 2018: [Optimize Deep Convolutional Neural Network with Ternarized Weights and High Accuracy.](https://dblp.org/rec/journals/corr/abs-1807-07948) — broader bibliography
+- 2018: [Synthesize Policies for Transfer and Adaptation across Tasks and Environments.](https://dblp.org/rec/conf/nips/HuCGS18) — broader bibliography
+- 2017: [A Multisource Domain Generalization Approach to Visual Attribute Detection.](https://dblp.org/rec/series/acvpr/GanYG17) — broader bibliography
+- 2017: [Curriculum Domain Adaptation for Semantic Segmentation of Urban Scenes.](https://dblp.org/rec/conf/iccv/ZhangDG17) — broader bibliography
+- 2017: [Curriculum Domain Adaptation for Semantic Segmentation of Urban Scenes.](https://dblp.org/rec/journals/corr/ZhangDG17) — broader bibliography
+- 2017: [Geodesic Flow Kernel and Landmarks: Kernel Methods for Unsupervised Domain Adaptation.](https://dblp.org/rec/series/acvpr/GongGS17) — broader bibliography
+- 2017: [Improving Facial Attribute Prediction Using Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/KalayehGS17) — broader bibliography
+- 2017: [Query-Focused Video Summarization: Dataset, Evaluation, and A Memory Network Based Approach.](https://dblp.org/rec/journals/corr/SharghiLG17) — broader bibliography
+- 2017: [Query-Focused Video Summarization: Dataset, Evaluation, and a Memory Network Based Approach.](https://dblp.org/rec/conf/cvpr/SharghiLG17) — broader bibliography
+- 2017: [VQS: Linking Segmentations to Questions and Answers for Supervised Attention in VQA and Question-Focused Semantic Segmentation.](https://dblp.org/rec/conf/iccv/GanLLSG17) — broader bibliography
+- 2017: [VQS: Linking Segmentations to Questions and Answers for Supervised Attention in VQA and Question-Focused Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-1708-04686) — broader bibliography
+- 2017: [Weighted Singular Value Thresholding and its Application to Background Estimation](https://openalex.org/W2730482097) — broader bibliography
+- 2017: [Weighted geodesic flow kernel for interpersonal mutual influence modeling and emotion recognition in dyadic interactions.](https://dblp.org/rec/conf/acii/YangGN17) — broader bibliography
+- 2016: [An Empirical Study and Analysis of Generalized Zero-Shot Learning for Object Recognition in the Wild.](https://dblp.org/rec/conf/eccv/ChaoCGS16) — broader bibliography
+- 2016: [An Empirical Study and Analysis of Generalized Zero-Shot Learning for Object Recognition in the Wild.](https://dblp.org/rec/journals/corr/ChaoCGS16) — broader bibliography
+- 2016: [Fast Zero-Shot Image Tagging.](https://dblp.org/rec/conf/cvpr/ZhangGS16) — broader bibliography
+- 2016: [Fast Zero-Shot Image Tagging.](https://dblp.org/rec/journals/corr/ZhangGS16) — broader bibliography
+- 2016: [Improved Dropout for Shallow and Deep Learning.](https://dblp.org/rec/conf/nips/LiGY16) — broader bibliography
+- 2016: [Infinite-Label Learning with Semantic Output Codes](https://openalex.org/W2509162332) — broader bibliography
+- 2016: [Infinite-Label Learning with Semantic Output Codes.](https://dblp.org/rec/journals/corr/ZhangALG16) — broader bibliography
+- 2016: [Learning Attributes Equals Multi-Source Domain Generalization.](https://dblp.org/rec/conf/cvpr/GanYG16) — broader bibliography
+- 2016: [Learning Attributes Equals Multi-Source Domain Generalization.](https://dblp.org/rec/journals/corr/GanYG16) — broader bibliography
+- 2016: [Learning a Multi-concept Video Retrieval Model with Multiple Latent Variables.](https://dblp.org/rec/conf/ism/MazaheriGS16) — broader bibliography
+- 2016: [Query-Focused Extractive Video Summarization](https://openalex.org/W2951747563) — broader bibliography
+- 2016: [Query-Focused Extractive Video Summarization.](https://dblp.org/rec/conf/eccv/SharghiGS16) — broader bibliography
+- 2016: [Query-Focused Extractive Video Summarization.](https://dblp.org/rec/journals/corr/SharghiGS16) — broader bibliography
+- 2016: [Synthesized Classifiers for Zero-Shot Learning.](https://dblp.org/rec/conf/cvpr/ChangpinyoCGS16) — broader bibliography
+- 2016: [Synthesized Classifiers for Zero-Shot Learning.](https://dblp.org/rec/journals/corr/ChangpinyoCGS16) — broader bibliography
+- 2016: [Webly-Supervised Video Recognition by Mutually Voting for Relevant Web Images and Web Video Frames.](https://dblp.org/rec/conf/eccv/GanSDG16) — broader bibliography

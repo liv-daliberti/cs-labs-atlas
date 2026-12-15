@@ -1,0 +1,72 @@
+# Marc W. Howard
+
+66 source-linked bibliography records; 13 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Continuous attractor circuits for decision making with Laplace-domain neural representations](https://doi.org/10.64898/2026.08.03.742594) — BU attributed
+- 2026: [Hierarchical temporal receptive windows and zero-shot timescale generalization in biologically constrained scale-invariant deep networks.](https://pubmed.ncbi.nlm.nih.gov/41542162) — BU attributed
+- 2026: [Hippocampal astrocytic sequences emerge during learning and memory recall](https://doi.org/10.1038/s41593-026-02448-0) — BU attributed
+- 2026: [“What” × “When” working memory representations using Laplace Neural Manifolds](https://openalex.org/W4403815855) — broader bibliography
+- 2026: [“What” × “When” working memory representations using Laplace Neural Manifolds](https://doi.org/10.7554/elife.108804.1) — BU attributed
+- 2025: [Continuous Attractor Networks for Laplace Neural Manifolds](https://doi.org/10.1007/s42113-024-00234-4) — BU attributed
+- 2025: [Ramping dynamics in the frontal cortex unfold over multiple timescales during motor planning](https://doi.org/10.1152/jn.00234.2024) — BU attributed
+- 2024: ["What" x "When" working memory representations using Laplace Neural Manifolds.](http://arxiv.org/abs/2409.20484) — BU attributed
+- 2024: [Hippocampal astrocytic sequences emerge during learning and memory](http://dx.doi.org/10.1101/2024.09.06.611660) — BU attributed
+- 2024: [Learning Temporal Relationships Between Symbols with Laplace Neural Manifolds](https://doi.org/10.1007/s42113-024-00230-8) — BU attributed
+- 2024: [Memory for Time](http://dx.doi.org/10.1093/oxfordhb/9780190917982.013.16) — BU attributed
+- 2024: [Ramping cells in rodent mPFC encode time to past and future events via real Laplace transform](https://doi.org/10.1101/2024.02.13.580170) — BU attributed
+- 2024: [Ramping cells in the rodent medial prefrontal cortex encode time to past and future events via real Laplace transform](https://doi.org/10.1073/pnas.2404169121) — BU attributed
+- 2024: [The influence of emotion on temporal context models](https://doi.org/10.1080/02699931.2024.2371075) — BU attributed
+- 2023: [Coding of time with non-linear mixed selectivity in Prefrontal Cortex ensembles](https://openalex.org/W4362722655) — broader bibliography
+- 2023: [Formal Models of Memory Based on Temporally-Varying Representations](https://openalex.org/W4366385018) — broader bibliography
+- 2023: [Learning temporal relationships between symbols with Laplace Neural Manifolds](https://openalex.org/W4321472494) — broader bibliography
+- 2023: [Representing Latent Dimensions Using Compressed Number Lines.](https://dblp.org/rec/conf/ijcnn/MainiMIJSHT23) — broader bibliography
+- 2022: [A deep convolutional neural network that is invariant to time rescaling.](https://dblp.org/rec/conf/icml/JacquesTSHS22) — broader bibliography
+- 2022: [Consistent population activity on the scale of minutes in the mouse hippocampus](https://openalex.org/W4220802663) — broader bibliography
+- 2022: [Internally generated time in the rodent hippocampus is logarithmically compressed](https://openalex.org/W4306406729) — broader bibliography
+- 2022: [Predicting the Future With a Scale-Invariant Temporal Memory for the Past.](https://dblp.org/rec/journals/neco/GohUH22) — broader bibliography
+- 2022: [Scanning a compressed ordered representation of the future.](https://openalex.org/W4289278023) — broader bibliography
+- 2022: [The time to initiate retrieval of a memory depends on recency](https://openalex.org/W4296459861) — broader bibliography
+- 2021: [A computational model for simulating the future using a memory timeline.](https://dblp.org/rec/conf/cogsci/TiganjTH21) — broader bibliography
+- 2021: [DeepSITH: Efficient Learning via Decomposition of What and When Across Time Scales.](https://dblp.org/rec/conf/nips/JacquesTHS21) — broader bibliography
+- 2021: [Predicting the future with a scale-invariant temporal memory for the past.](https://dblp.org/rec/journals/corr/abs-2101-10953) — broader bibliography
+- 2021: [SITHCon: A neural network robust to variations in input scaling on the time dimension.](https://dblp.org/rec/journals/corr/abs-2107-04616) — broader bibliography
+- 2021: [Scale-Dependent Relationships in Natural Language](https://openalex.org/W2996556565) — broader bibliography
+- 2021: [“A compressed representation of spatial distance in the rodent hippocampus’’](https://openalex.org/W3133335466) — broader bibliography
+- 2020: [A temporal record of the past with a spectrum of time constants in the monkey entorhinal cortex](https://openalex.org/W3047556643) — broader bibliography
+- 2020: [Cognitive computation using neural representations of time and space in the Laplace domain](https://openalex.org/W3013508793) — broader bibliography
+- 2020: [Conjunctive representation of what and when in monkey hippocampus and lateral prefrontal cortex during an associative memory task](https://openalex.org/W3100397196) — broader bibliography
+- 2020: [Generation of Scale-Invariant Sequential Activity in Linear Recurrent Networks.](https://dblp.org/rec/journals/neco/LiuH20) — broader bibliography
+- 2020: [Time flies: Hippocampal time cells represent the distant past with less resolution.](https://dblp.org/rec/conf/cogsci/CaoCBH20) — broader bibliography
+- 2019: [Estimating Scale-Invariant Future in Continuous Time.](https://dblp.org/rec/journals/neco/TiganjGSH19) — broader bibliography
+- 2019: [In a Temporally Segmented Experience Hippocampal Neurons Represent Temporally Drifting Context But Not Discrete Segments](https://openalex.org/W2954000323) — broader bibliography
+- 2019: [Medial Temporal Lobe Amnesia Is Associated with a Deficit in Recovering Temporal Context.](https://dblp.org/rec/journals/jocn/PalomboLHV19) — broader bibliography
+- 2019: [Rapid Presentation Rate Negatively Impacts the Contiguity Effect in Free Recall.](https://dblp.org/rec/conf/cogsci/Toro-SereyBWH19) — broader bibliography
+- 2019: [Scale-dependent Relationships in Natural Language.](https://dblp.org/rec/journals/corr/abs-1912-07506) — broader bibliography
+- 2019: [The Effect of Multiple Repetitions on Scanning in Long-Term Memory.](https://dblp.org/rec/conf/cogsci/BrightDCH19) — broader bibliography
+- 2019: [Time-conjunctive representations of future events](https://openalex.org/W2996206499) — broader bibliography
+- 2019: [Towards a neural-level cognitive architecture: modeling behavior in working memory tasks with neurons.](https://dblp.org/rec/conf/cogsci/TiganjCH19) — broader bibliography
+- 2018: [A neural microcircuit model for a scalable scale‐invariant representation of time](https://openalex.org/W2953020290) — broader bibliography
+- 2018: [Compressed Timeline of Recent Experience in Monkey Lateral Prefrontal Cortex.](https://dblp.org/rec/journals/jocn/TiganjCRMH18) — broader bibliography
+- 2018: [Estimating scale-invariant future in continuous time.](https://dblp.org/rec/journals/corr/abs-1802-06426) — broader bibliography
+- 2018: [Evidence Accumulation in a Laplace Domain Decision Space](https://openalex.org/W2805116847) — broader bibliography
+- 2018: [Human Episodic Memory Retrieval Is Accompanied by a Neural Contiguity Effect](https://openalex.org/W2795822810) — broader bibliography
+- 2018: [Is working memory stored along a logarithmic timeline? Converging evidence from neuroscience, behavior and models](https://openalex.org/W2802824204) — broader bibliography
+- 2018: [Memory as Perception of the Past: Compressed Time inMind and Brain](https://openalex.org/W2782821321) — broader bibliography
+- 2018: [Neural scaling laws for an uncertain world.](https://openalex.org/W2508186765) — broader bibliography
+- 2018: [Predicting the Future with Multi-scale Successor Representations](https://openalex.org/W2897698970) — broader bibliography
+- 2018: [The Same Hippocampal CA1 Population Simultaneously Codes Temporal Information over Multiple Timescales](https://openalex.org/W2800261909) — broader bibliography
+- 2018: [The legacy of Adam Johnson](https://openalex.org/W2795171500) — broader bibliography
+- 2017: [Evidence for sequential access in visual long-term memory](https://openalex.org/W2751868994) — broader bibliography
+- 2017: [Howard Eichenbaum 1947–2017](https://openalex.org/W2765311211) — broader bibliography
+- 2017: [Human episodic memory retrieval is accompanied by a neural contiguity effect](https://openalex.org/W2597783215) — broader bibliography
+- 2017: [Neural and computational arguments for memory as a compressed supported timeline.](https://dblp.org/rec/conf/cogsci/TiganjSH17) — broader bibliography
+- 2017: [Recency order judgments in short term memory: Replication and extension of Hacker (1980)](https://openalex.org/W2620645289) — broader bibliography
+- 2017: [Scale Invariant Value Computation for Reinforcement Learning in Continuous Time.](https://dblp.org/rec/conf/aaaiss/TiganjSH17) — broader bibliography
+- 2017: [Scale-invariant temporal history (SITH): optimal slicing of the past in an uncertain world.](https://dblp.org/rec/journals/corr/abs-1712-07165) — broader bibliography
+- 2017: [Temporal and spatial context in the mind and brain](https://openalex.org/W2623750405) — broader bibliography
+- 2017: [Visual memories are stored along a compressed timeline](https://openalex.org/W2589517171) — broader bibliography
+- 2016: [Neural Mechanism to Simulate a Scale-Invariant Future.](https://dblp.org/rec/journals/neco/ShankarSH16) — broader bibliography
+- 2016: [Sequential Firing Codes for Time in Rodent Medial Prefrontal Cortex](https://openalex.org/W2557342183) — broader bibliography
+- 2016: [Time Cells in Hippocampal Area CA3](https://openalex.org/W2473196525) — broader bibliography

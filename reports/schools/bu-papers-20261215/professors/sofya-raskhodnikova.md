@@ -1,0 +1,91 @@
+# Sofya Raskhodnikova
+
+85 source-linked bibliography records; 29 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Computational Complexity in Property Testing.](https://doi.org/10.1137/1.9781611978971.19) — BU attributed
+- 2026: [Local Node Differential Privacy.](https://arxiv.org/abs/2602.15802) — BU attributed
+- 2026: [Node-Differentially Private Estimation of the Number of Connected Components.](https://doi.org/10.1145/3762664) — BU attributed
+- 2026: [Property Testing with Online Adversaries.](https://doi.org/10.1145/3778165) — BU attributed
+- 2026: [Query Complexity of Testing Structured Parenthesis Languages](https://arxiv.org/abs/2609.37431) — BU attributed
+- 2025: [Computational Complexity in Property Testing.](https://dblp.org/rec/journals/eccc/PintoPR25) — broader bibliography
+- 2025: [Computational Complexity in Property Testing.](https://dblp.org/rec/journals/corr/abs-2510-05927) — broader bibliography
+- 2025: [Differentially Private Sampling from Distributions.](https://doi.org/10.1137/22m1538703) — BU attributed
+- 2025: [Fast Agnostic Learners in the Plane.](http://arxiv.org/abs/2510.18057) — BU attributed
+- 2025: [Fully Dynamic Algorithms for Graph Databases with Edge Differential Privacy.](https://doi.org/10.1145/3725236) — BU attributed
+- 2025: [Homomorphism Testing with Resilience to Online Manipulations](http://arxiv.org/abs/2511.23363) — BU attributed
+- 2025: [Homomorphism Testing with Resilience to Online Manipulations.](https://dblp.org/rec/journals/corr/abs-2511-23363) — broader bibliography
+- 2025: [Local Lipschitz Filters for Bounded-Range Functions with Applications to Arbitrary Real-Valued Functions.](https://doi.org/10.1137/1.9781611978322.93) — BU attributed
+- 2025: [Online Versus Offline Adversaries in Property Testing.](http://arxiv.org/abs/2411.18617) — BU attributed
+- 2025: [Privately Evaluating Untrusted Black-Box Functions.](https://doi.org/10.1145/3717823.3718247) — BU attributed
+- 2025: [Privately Evaluating Untrusted Black-Box Functions.](https://dblp.org/rec/journals/corr/abs-2503-19268) — broader bibliography
+- 2025: [Triangle Counting With Local Edge Differential Privacy.](https://doi.org/10.1002/rsa.70002) — BU attributed
+- 2024: [Fully Dynamic Graph Algorithms with Edge Differential Privacy.](https://arxiv.org/abs/2409.17623) — BU attributed
+- 2024: [Isoperimetric inequalities for real-valued functions with applications to monotonicity testing.](https://doi.org/10.1002/rsa.21211) — BU attributed
+- 2024: [Online versus Offline Adversaries in Property Testing.](https://dblp.org/rec/journals/corr/abs-2411-18617) — broader bibliography
+- 2024: [Property Testing with Online Adversaries.](https://dblp.org/rec/conf/innovations/Ben-EliezerKMR24) — broader bibliography
+- 2024: [Testing Connectedness of Images.](http://dx.doi.org/10.1007/s00453-024-01248-x) — BU attributed
+- 2024: [The Role of Local Algorithms in Privacy (Invited Talk).](https://dblp.org/rec/conf/stacs/Raskhodnikova24) — broader bibliography
+- 2023: [Counting Distinct Elements in the Turnstile Model with Differential Privacy under Continual Observation](https://doi.org/10.52202/075280-0205) — BU attributed
+- 2023: [Counting Distinct Elements in the Turnstile Model with Differential Privacy under Continual Observation.](https://dblp.org/rec/conf/nips/0004KRSS23) — broader bibliography
+- 2023: [Counting Distinct Elements in the Turnstile Model with Differential Privacy under Continual Observation.](https://dblp.org/rec/journals/corr/abs-2306-06723) — broader bibliography
+- 2023: [Isoperimetric Inequalities for Real-Valued Functions with Applications to Monotonicity Testing.](https://dblp.org/rec/conf/icalp/BlackKR23) — broader bibliography
+- 2023: [Local Lipschitz Filters for Bounded-Range Functions.](https://dblp.org/rec/journals/corr/abs-2308-14716) — broader bibliography
+- 2023: [Node-Differentially Private Estimation of the Number of Connected Components.](https://dblp.org/rec/conf/pods/KalemajRST23) — broader bibliography
+- 2023: [Node-Differentially Private Estimation of the Number of Connected Components.](https://dblp.org/rec/journals/corr/abs-2304-05890) — broader bibliography
+- 2023: [Property Testing with Online Adversaries.](https://dblp.org/rec/journals/corr/abs-2311-16566) — broader bibliography
+- 2023: [Sublinear-Time Computation in the Presence of Online Erasures.](https://dblp.org/rec/journals/toc/KalemajR023) — broader bibliography
+- 2023: [Testing Connectedness of Images](https://openalex.org/W4298090225) — broader bibliography
+- 2023: [Testing Connectedness of Images.](https://dblp.org/rec/conf/approx/BermanMRR23) — broader bibliography
+- 2023: [Testing Connectedness of Images.](https://dblp.org/rec/journals/corr/abs-2312-03681) — broader bibliography
+- 2023: [The Price of Differential Privacy under Continual Observation](http://arxiv.org/abs/2112.00828) — BU attributed
+- 2023: [The Price of Differential Privacy under Continual Observation.](https://dblp.org/rec/conf/icml/0004RSS23) — broader bibliography
+- 2023: [Triangle Counting with Local Edge Differential Privacy.](https://dblp.org/rec/conf/icalp/EdenLRS23) — broader bibliography
+- 2023: [Triangle Counting with Local Edge Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2305-02263) — broader bibliography
+- 2022: [Approximating the distance to monotonicity of Boolean functions.](https://doi.org/10.1002/rsa.21029) — BU attributed
+- 2022: [Differential Privacy from Locally Adjustable Graph Algorithms: k-Core Decomposition, Low Out-Degree Ordering, and Densest Subgraphs.](https://doi.org/10.1109/focs54457.2022.00077) — BU attributed
+- 2022: [Differential Privacy from Locally Adjustable Graph Algorithms: k-Core Decomposition, Low Out-Degree Ordering, and Densest Subgraphs.](https://dblp.org/rec/journals/corr/abs-2211-10887) — broader bibliography
+- 2022: [Differentially Private Sampling from Distributions.](https://dblp.org/rec/journals/corr/abs-2211-08193) — broader bibliography
+- 2022: [Erasure-Resilient Sublinear-Time Graph Algorithms.](https://doi.org/10.1145/3488250) — BU attributed
+- 2022: [Sublinear-Time Computation in the Presence of Online Erasures.](http://arxiv.org/abs/2109.08745) — BU attributed
+- 2022: [Tolerant Testers of Image Properties.](https://doi.org/10.1145/3531527) — BU attributed
+- 2021: [Differentially Private Sampling from Distributions.](https://dblp.org/rec/conf/nips/RaskhodnikovaSS21) — broader bibliography
+- 2021: [Erasure-Resilient Sublinear-Time Graph Algorithms.](https://dblp.org/rec/conf/innovations/LeviPRV21) — broader bibliography
+- 2021: [Erasures versus errors in local decoding and property testing.](https://doi.org/10.1002/rsa.21031) — BU attributed
+- 2021: [Sublinear-Time Computation in the Presence of Online Erasures.](https://dblp.org/rec/journals/corr/abs-2109-08745) — broader bibliography
+- 2021: [The Price of Differential Privacy under Continual Observation.](https://dblp.org/rec/journals/corr/abs-2112-00828) — broader bibliography
+- 2020: [Approximating the Distance to Monotonicity of Boolean Functions.](https://dblp.org/rec/conf/soda/PallavoorRW20) — broader bibliography
+- 2020: [Bipartite graphs of small readability.](https://doi.org/10.1016/j.tcs.2019.07.022) — BU attributed
+- 2020: [Erasure-Resilient Sublinear-Time Graph Algorithms.](https://dblp.org/rec/journals/eccc/LeviPRV20) — broader bibliography
+- 2020: [Isoperimetric Inequalities for Real-Valued Functions with Applications to Monotonicity Testing.](https://dblp.org/rec/journals/eccc/BlackKR20) — broader bibliography
+- 2020: [Optimal Unateness Testers for Real-Valued Functions: Adaptivity Helps.](https://dblp.org/rec/journals/toc/BaleshzarCPRS20) — broader bibliography
+- 2019: [Approximating the Distance to Monotonicity of Boolean Functions.](https://dblp.org/rec/journals/eccc/PallavoorRW19) — broader bibliography
+- 2019: [Erasures vs. Errors in Local Decoding and Property Testing.](https://dblp.org/rec/conf/innovations/RaskhodnikovaRV19) — broader bibliography
+- 2019: [Testing convexity of figures under the uniform distribution.](https://doi.org/10.1002/rsa.20797) — BU attributed
+- 2019: [The Power and Limitations of Uniform Samples in Testing Properties of Figures.](https://doi.org/10.1007/s00453-018-0467-9) — BU attributed
+- 2018: [Bipartite Graphs of Small Readability.](https://dblp.org/rec/conf/cocoon/ChikhiJKMMRV18) — broader bibliography
+- 2018: [Bipartite Graphs of Small Readability.](https://dblp.org/rec/journals/corr/abs-1805-04765) — broader bibliography
+- 2018: [Brief Announcement: Erasure-Resilience Versus Tolerance to Errors.](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2018.111) — BU attributed
+- 2018: [Erasure-Resilient Property Testing.](https://dblp.org/rec/journals/siamcomp/DixitRTV18) — broader bibliography
+- 2018: [Erasures versus Errors in Local Decoding and Property Testing.](https://dblp.org/rec/journals/eccc/RaskhodnikovaRV18) — broader bibliography
+- 2018: [Parameterized Property Testing of Functions.](https://doi.org/10.1145/3155296) — BU attributed
+- 2017: [A Lower Bound for Nonadaptive, One-Sided Error Testing of Unateness of Boolean Functions over the Hypercube](https://openalex.org/W2964071615) — broader bibliography
+- 2017: [A Lower Bound for Nonadaptive, One-Sided Error Testing of Unateness of Boolean Functions over the Hypercube.](https://dblp.org/rec/journals/eccc/BaleshzarCPRS17a) — broader bibliography
+- 2017: [Optimal Unateness Testers for Real-Valued Functions: Adaptivity Helps.](https://dblp.org/rec/conf/icalp/BaleshzarCPRS17) — broader bibliography
+- 2017: [Optimal Unateness Testers for Real-Valued Functions: Adaptivity Helps.](https://dblp.org/rec/journals/eccc/BaleshzarCPRS17) — broader bibliography
+- 2017: [Parameterized Property Testing of Functions.](https://dblp.org/rec/conf/innovations/PallavoorRV17) — broader bibliography
+- 2017: [Parameterized Property Testing of Functions.](https://dblp.org/rec/journals/eccc/PallavoorRV17) — broader bibliography
+- 2016: [Differentially Private Analysis of Graphs.](https://dblp.org/rec/reference/algo/RaskhodnikovaS16) — broader bibliography
+- 2016: [Erasure-Resilient Property Testing.](https://dblp.org/rec/conf/icalp/DixitRTV16) — broader bibliography
+- 2016: [Erasure-Resilient Property Testing.](https://dblp.org/rec/journals/corr/DixitRTV16) — broader bibliography
+- 2016: [Linearity Testing/Testing Hadamard Codes.](https://dblp.org/rec/reference/algo/RaskhodnikovaR16) — broader bibliography
+- 2016: [Lipschitz Extensions for Node-Private Graph Statistics and the Generalized Exponential Mechanism.](https://dblp.org/rec/conf/focs/RaskhodnikovaS16) — broader bibliography
+- 2016: [On the readability of overlap digraphs.](https://dblp.org/rec/journals/dam/ChikhiMMR16) — broader bibliography
+- 2016: [Testing Convexity of Figures Under the Uniform Distribution.](https://dblp.org/rec/conf/compgeom/BermanMR16) — broader bibliography
+- 2016: [Testing Lipschitz Functions on Hypergrid Domains.](https://dblp.org/rec/journals/algorithmica/AwasthiJMR16) — broader bibliography
+- 2016: [Testing Unateness of Real-Valued Functions](https://openalex.org/W2516351643) — broader bibliography
+- 2016: [Testing Unateness of Real-Valued Functions.](https://dblp.org/rec/journals/corr/BaleshzarMPR16) — broader bibliography
+- 2016: [Testing if an Array Is Sorted.](https://dblp.org/rec/reference/algo/Raskhodnikova16) — broader bibliography
+- 2016: [The Power and Limitations of Uniform Samples in Testing Properties of Figures.](https://dblp.org/rec/conf/fsttcs/BermanMR16) — broader bibliography
+- 2016: [Tolerant Testers of Image Properties.](https://dblp.org/rec/conf/icalp/BermanMR16) — broader bibliography

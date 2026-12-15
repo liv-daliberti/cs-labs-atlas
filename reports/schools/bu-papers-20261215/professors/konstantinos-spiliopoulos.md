@@ -1,0 +1,74 @@
+# Konstantinos Spiliopoulos
+
+68 source-linked bibliography records; 25 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Macroscopically Consistent Reactive Langevin Dynamics Model](https://doi.org/10.1137/25m1728594) — BU attributed
+- 2026: [Convergence Analysis of Newton's Method for Neural Networks in the Overparameterized Limit](https://arxiv.org/abs/2605.08352) — BU attributed
+- 2026: [Global Convergence of DGM and PINN Algorithms for Solving Nonlinear PDEs](https://arxiv.org/abs/2607.24726) — BU attributed
+- 2026: [Kernel limit for a class of recurrent neural networks trained on ergodic data sequences](https://doi.org/10.1214/25-aap2252) — BU attributed
+- 2026: [Mean Field Limits for Stochastic, Underdamped Reactive Langevin Dynamics Models](https://openalex.org/W7163341059) — broader bibliography
+- 2026: [Mean-field analysis of latent variable process models on dynamically evolving graphs with feedback effects](https://doi.org/10.1007/s00440-026-01485-x) — BU attributed
+- 2026: [Optimizing Irreversible Perturbations of the Unadjusted Langevin Algorithm](https://doi.org/10.21203/rs.3.rs-9997335/v1) — BU attributed
+- 2026: [Quantitative Fluctuation Analysis for Continuous-Time Stochastic Gradient Descent via Malliavin Calculus](https://arxiv.org/abs/2603.07149) — BU attributed
+- 2026: [Scaling effects and uncertainty quantification in neural actor-critic algorithms](https://doi.org/10.3934/fods.2026032) — BU attributed
+- 2026: [Uniform-in-time quantitative fluctuations of large scale interacting particle systems](https://arxiv.org/abs/2605.03057) — BU attributed
+- 2026: [Who's Afraid of Coalition Talk? Mapping Polarization Among Northern Europe's Cabinets in a Coevolving Latent Space](https://doi.org/10.2139/ssrn.6561898) — BU attributed
+- 2025: [Convergence Analysis of Real-time Recurrent Learning (RTRL) for a class of Recurrent Neural Networks](http://arxiv.org/abs/2501.08040) — BU attributed
+- 2025: [Global Convergence of Adjoint-Optimized Neural PDEs](http://arxiv.org/abs/2506.13633) — BU attributed
+- 2025: [Mean field limits of particle-based stochastic reaction-drift-diffusion models*](https://doi.org/10.1088/1361-6544/ad8fea) — BU attributed
+- 2025: [On the large-time behaviour of affine Volterra processes](https://doi.org/10.1080/17442508.2025.2548587) — BU attributed
+- 2025: [Stochastic Gradient Descent-based Inference for Dynamic Network Models with Attractors](https://doi.org/10.1080/10618600.2024.2447478) — BU attributed
+- 2025: [Uniform attraction and exit problems for stochastic damped wave equations](https://openalex.org/W4407184864) — broader bibliography
+- 2025: [Uniform-in-time bounds for a stochastic hybrid system with fast periodic sampling and small white-noise](https://doi.org/10.1142/s0219493725500066) — BU attributed
+- 2024: [Quantitative fluctuation analysis of multiscale diffusion systems via Malliavin calculus](https://doi.org/10.1016/j.spa.2024.104524) — BU attributed
+- 2024: [Transport map unadjusted Langevin algorithms: Learning and discretizing perturbed samplers](https://doi.org/10.3934/fods.2024047) — BU attributed
+- 2023: [Disentangling positive and negative partisanship in social media interactions using a coevolving latent space network with attractors model](https://doi.org/10.1093/jrsssa/qnad008) — BU attributed
+- 2023: [Fluctuation analysis for particle-based stochastic reaction–diffusion models](https://doi.org/10.1016/j.spa.2023.104234) — BU attributed
+- 2023: [Importance sampling for stochastic reaction–diffusion equations in the moderate deviation regime](https://doi.org/10.1007/s40072-023-00320-x) — BU attributed
+- 2023: [Moderate Deviation Principle for Multiscale Systems Driven by Fractional Brownian Motion](https://doi.org/10.1007/s10959-023-01235-y) — BU attributed
+- 2023: [Moderate deviations for fully coupled multiscale weakly interacting particle systems](https://doi.org/10.1007/s40072-023-00301-0) — BU attributed
+- 2023: [Normalization effects on deep neural networks](https://doi.org/10.3934/fods.2023004) — BU attributed
+- 2023: [PDE-constrained models with neural network terms: Optimization and global convergence](https://doi.org/10.1016/j.jcp.2023.112016) — BU attributed
+- 2022: [Geometry-informed irreversible perturbations for accelerated convergence of Langevin dynamics](https://openalex.org/W3194724043) — broader bibliography
+- 2022: [Large deviations for interacting multiscale particle systems](https://openalex.org/W3095306929) — broader bibliography
+- 2022: [Mean Field Limits of Particle-Based Stochastic Reaction-Diffusion Models](https://openalex.org/W3013862997) — broader bibliography
+- 2022: [Moderate deviations for systems of slow–fast stochastic reaction–diffusion equations](https://openalex.org/W3120060906) — broader bibliography
+- 2022: [Online Adjoint Methods for Optimization of PDEs](https://openalex.org/W3122225344) — broader bibliography
+- 2022: [Rate of homogenization for fully-coupled McKean–Vlasov SDEs](https://openalex.org/W4308731721) — broader bibliography
+- 2021: [Asymptotics of Reinforcement Learning with Neural Networks](https://openalex.org/W2984810828) — broader bibliography
+- 2021: [Discrete-Time Inference for Slow-Fast Systems Driven by Fractional Brownian Motion](https://openalex.org/W3044661987) — broader bibliography
+- 2021: [How Reaction-Diffusion PDEs Approximate the Large-Population Limit of Stochastic Particle Models](https://openalex.org/W3081689550) — broader bibliography
+- 2021: [Mean Field Analysis of Deep Neural Networks](https://openalex.org/W2921395510) — broader bibliography
+- 2021: [Metastability and exit problems for systems of stochastic reaction–diffusion equations](https://openalex.org/W2922455686) — broader bibliography
+- 2021: [Normalization effects on shallow neural networks and related asymptotic expansions](https://openalex.org/W3171655036) — broader bibliography
+- 2020: [Importance Sampling for Slow-Fast Diffusions Based on Moderate Deviations](https://openalex.org/W3007536079) — broader bibliography
+- 2020: [Information Geometry for Approximate Bayesian Computation](https://openalex.org/W2903275657) — broader bibliography
+- 2020: [Optimal investment, derivative demand, and arbitrage under price impact](https://openalex.org/W2981573292) — broader bibliography
+- 2020: [Selection of Quasi-stationary States in the Stochastically Forced Navier–Stokes Equation on the Torus](https://openalex.org/W3009400030) — broader bibliography
+- 2020: [Stochastic Gradient Descent in Continuous Time: A Central Limit Theorem](https://openalex.org/W2763147483) — broader bibliography
+- 2020: [Typical dynamics and fluctuation analysis of slow–fast systems driven by fractional Brownian motion](https://openalex.org/W2948650238) — broader bibliography
+- 2019: [Large deviations and averaging for systems of slow-fast stochastic reaction–diffusion equations](https://openalex.org/W2964012032) — broader bibliography
+- 2019: [Mean Field Analysis of Neural Networks: A Law of Large Numbers](https://openalex.org/W2889237180) — broader bibliography
+- 2019: [Network Effects in Default Clustering for Large Systems](https://openalex.org/W2947615987) — broader bibliography
+- 2019: [Optimal scaling of the MALA algorithm with irreversible proposals for Gaussian targets](https://openalex.org/W2593254544) — broader bibliography
+- 2019: [Pathwise moderate deviations for option pricing](https://openalex.org/W2789343218) — broader bibliography
+- 2019: [Scaling Limit of Neural Networks with the Xavier Initialization and Convergence to a Global Minimum](https://openalex.org/W2959176742) — broader bibliography
+- 2018: [Analysis of Multiscale Integrators for Multiple Attractors and Irreversible Langevin Samplers](https://openalex.org/W2963335562) — broader bibliography
+- 2018: [DGM: A deep learning algorithm for solving partial differential equations](https://openalex.org/W2749028154) — broader bibliography
+- 2018: [Discrete-Time Statistical Inference for Multiscale Diffusions](https://openalex.org/W2891284720) — broader bibliography
+- 2018: [Selection of quasi-stationary states in the Navier–Stokes equation on the torus](https://openalex.org/W2580609994) — broader bibliography
+- 2017: [Dimension Reduction in Statistical Estimation of Partially Observed Multiscale Processes](https://openalex.org/W2480954488) — broader bibliography
+- 2017: [Hypoelliptic multiscale Langevin diffusions: large deviations, invariant measures and small mass asymptotics](https://openalex.org/W2964240862) — broader bibliography
+- 2017: [Importance Sampling for Metastable and Multiscale Dynamical Systems](https://openalex.org/W2739982958) — broader bibliography
+- 2017: [Markov processes with spatial delay: Path space characterization, occupation time and properties](https://openalex.org/W2315606943) — broader bibliography
+- 2017: [Moderate deviations for systems of slow-fast diffusions](https://openalex.org/W2767178308) — broader bibliography
+- 2017: [On the effect of heterogeneity on flocking behavior and systemic risk](https://openalex.org/W2502870997) — broader bibliography
+- 2017: [Rare event simulation via importance sampling for linear SPDE’s](https://openalex.org/W2518907709) — broader bibliography
+- 2017: [Sequential Monte Carlo for fractional stochastic volatility models](https://openalex.org/W2592967010) — broader bibliography
+- 2017: [Stochastic Gradient Descent in Continuous Time](https://openalex.org/W2550039210) — broader bibliography
+- 2017: [The pricing of contingent claims and optimal positions in asymptotically complete markets](https://openalex.org/W1949167631) — broader bibliography
+- 2016: [INDIFFERENCE PRICING FOR CONTINGENT CLAIMS: LARGE DEVIATIONS EFFECTS](https://openalex.org/W1918507440) — broader bibliography
+- 2016: [Improving the Convergence of Reversible Samplers](https://openalex.org/W2257408096) — broader bibliography
+- 2016: [Statistical inference for perturbed multiscale dynamical systems](https://openalex.org/W2261559556) — broader bibliography

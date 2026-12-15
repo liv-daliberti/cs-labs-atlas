@@ -1,0 +1,63 @@
+# Gordon Burtch
+
+57 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [EnsembleIV: Creating Instrumental Variables from Ensemble Learners for Robust Statistical Inference with ML- Generated Variables](https://doi.org/10.1287/mnsc.2024.08999) — Management Science
+- 2026: [Physician Responses to Patient Use of Generative AI for Self-Diagnosis: A Field Experiment](https://doi.org/10.1257/rct.17590) — AEA Randomized Controlled Trials
+- 2026: [Pilot - Valuing Voice](https://doi.org/10.1257/rct.19074-2.0) — AEA Randomized Controlled Trials
+- 2026: [The Hitchhiker's Guide to Monoculture](https://arxiv.org/abs/2607.13077) — arXiv (Cornell University)
+- 2026: [The Impact of Telehealth Expansion on Doctor Shopping and Drug Overdose](https://doi.org/10.2139/ssrn.6814960) — SSRN Electronic Journal
+- 2026: [The Market Consequences of Perceived Strategic Generosity: An Empirical Examination of NFT Charity Fundraisers](https://doi.org/10.1287/isre.2024.1004) — Information Systems Research
+- 2026: [When Do Equity Appeals Increase Giving? Evidence from Educational Crowdfunding](https://doi.org/10.1287/isre.2024.1190) — Information Systems Research
+- 2025: [Abortion Restrictions and Infant Mortality in the United States, 2018–2023](https://doi.org/10.2105/ajph.2025.308228) — American Journal of Public Health
+- 2025: [An Empirical Study of Strategic Opacity in Crowdsourced Evaluations](https://doi.org/10.25300/misq/2024/17441) — MIS Quarterly
+- 2025: [Balancing Interpersonal and Informational Privacy Concerns in AI Mental Health](https://doi.org/10.2139/ssrn.5557362) — SSRN Electronic Journal
+- 2025: [Can Regulation Restore Authenticity? Evidence from Policies Against Online Review Suppression](https://doi.org/10.1287/isre.2023.0436) — Information Systems Research
+- 2025: [Characterizing and Minimizing Divergent Delivery in Meta Advertising Experiments](http://arxiv.org/abs/2508.21251) — arXiv
+- 2025: [Evaluating the Efficacy of Application Costs for Managing Congestion in Online Matching Markets](https://doi.org/10.1287/mnsc.2021.03495) — Management Science
+- 2025: [Frontiers: Recommending What to Search: Sales Volume and Consumption Diversity Effects of a Query Recommender System](https://doi.org/10.1287/mksc.2024.1121) — Marketing Science
+- 2025: [Operational Decision Making Around Movie Piracy and Theatrical Release: A Structural Model of Movie Piracy vs. Legal (in-Theater) Consumption](https://doi.org/10.1287/msom.2023.0407) — Manufacturing & Service Operations Management
+- 2025: [Operational Decision-making Around Movie Piracy & Theatrical Release A Structural Model of Movie Piracy vs. Legal (in-Theater) Consumption](https://doi.org/10.2139/ssrn.5580232) — SSRN Electronic Journal
+- 2025: [Personal appeals to male investors can backfire in fundraising for women’s reproductive health ventures](https://doi.org/10.2139/ssrn.5296265) — SSRN Electronic Journal
+- 2025: [Physician Use of Large Language Models: A Quantitative Study Based on Large-Scale Query-Level Data](https://doi.org/10.2196/76941) — Journal of Medical Internet Research
+- 2025: [Take caution in using LLMs as human surrogates](https://doi.org/10.1073/pnas.2501660122) — Proceedings of the National Academy of Sciences
+- 2025: [The Effect of Gunshot Detection Technologies on Policing Practices: An Empirical Examination of the Chicago Police Department](https://doi.org/10.2139/ssrn.5223847) — SSRN Electronic Journal
+- 2025: [The Freedom to Choose: The Effects of Ad Choice Architecture on Video Ad Performance in Online Streaming](https://doi.org/10.2139/ssrn.5553242) — SSRN Electronic Journal
+- 2024: [An Experimental Evaluation of Gender Differences in Responses to Major-Donor Funding Schemes for Crowdfunded Social Ventures](https://doi.org/10.1287/isre.2022.0318) — Information Systems Research
+- 2024: [Digital Lyrebirds: Experimental Evidence That Voice-Based Deep Fakes Influence Trust](https://doi.org/10.1287/mnsc.2022.03316) — Management Science
+- 2024: [Do digital technologies reduce racially biased reporting? Evidence from NYPD administrative data](https://doi.org/10.1073/pnas.2402375121) — Proceedings of the National Academy of Sciences
+- 2024: [Estimating Career Benefits from Online Community Leadership: Evidence from Stack Exchange Moderators](https://doi.org/10.1287/mnsc.2019.03252) — Management Science
+- 2024: [Gender Bias and Property Taxes](http://arxiv.org/pdf/2412.12610) — RePEc: Research Papers in Economics
+- 2024: [Generative AI Degrades Online Communities](https://doi.org/10.1145/3624732) — Communications of the ACM
+- 2024: [Individual Sellers’ Social Media Participation and Sales Performance in Peer-to-Peer Marketplaces: Evidence From a Quasi-Natural Experiment](https://doi.org/10.1177/10591478241302768) — Production and Operations Management
+- 2024: [Knowledge sharing between project creators and backers in rewards-based crowdfunding](https://doi.org/10.1108/jkm-09-2022-0728) — Journal of Knowledge Management
+- 2024: [Managing the Transition from Crowd Volunteerism to Paid Work in Firm-Sponsored Online Communities: Evidence from the Field](https://doi.org/10.2139/ssrn.5016105) — SSRN Electronic Journal
+- 2024: [Recharging Retail: Estimating Consumer Demand Spillovers from Electric Vehicle Charging Stations](https://doi.org/10.1287/msom.2022.0519) — Manufacturing & Service Operations Management
+- 2024: [Recommending What to Search: Sales Volume and Consumption Diversity Effects of a Query Recommender System](https://doi.org/10.2139/ssrn.4667778) — SSRN Electronic Journal
+- 2024: [The Next Frontiers of Digital Innovation Research](https://doi.org/10.1287/isre.2024.editorial.v35.n4) — Information Systems Research
+- 2024: [The consequences of generative AI for online knowledge communities](https://doi.org/10.1038/s41598-024-61221-0) — Scientific Reports
+- 2024: [The impact of abortion restrictions on American mental health](https://doi.org/10.1126/sciadv.adl5743) — Science Advances
+- 2024: [Understanding the Role of Lead Organizational Donor Types in Civic Crowdfunding](https://doi.org/10.17705/1jais.00874) — Journal of the Association for Information Systems
+- 2023: [Healthcare Across Boundaries: Urban-Rural Differences in the Consequences of Telehealth Adoption](https://doi.org/10.1287/isre.2021.0380) — Information Systems Research
+- 2023: [Market punishment of strategic generosity: An empirical examination of NFT charity auctions](https://research.tilburguniversity.edu/en/publications/566e2a61-423c-48ce-a98b-cdcb4f774dac) — Research portal (Tilburg University)
+- 2023: [Putting Religious Bias in Context: How Offline and Online Contexts Shape Religious Bias in Online Prosocial Lending](https://doi.org/10.25300/misq/2022/16959) — MIS Quarterly
+- 2023: [The Consequences of Generative AI for UGC and Online Community Engagement](https://doi.org/10.2139/ssrn.4521754) — SSRN Electronic Journal
+- 2023: [The Effects of Online Social Identity Signals on Retailer Demand](https://doi.org/10.1287/mnsc.2023.01168) — Management Science
+- 2023: [Volatile Gifts: How Price Trends and Urgency Shape Cryptocurrency Donation Decisions](https://doi.org/10.2139/ssrn.4599471) — SSRN Electronic Journal
+- 2022: [A Little Too Personal: Effects of Standardization versus Personalization on Job Acquisition, Work Completion, and Revenue for Online Freelancers](https://doi.org/10.1145/3491102.3517546) — CHI Conference on Human Factors in Computing Systems
+- 2022: [Achieving Reliable Causal Inference with Data-Mined Variables: A Random Forest Approach to the Measurement Error Problem](https://doi.org/10.1287/ijds.2022.0019) — INFORMS Journal on Data Science
+- 2022: [Dynamic Voice Clones Elicit Consumer Trust](https://doi.org/10.24251/hicss.2022.538) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2022: [Managing Congestion in a Matching Market via Demand Information Disclosure](https://doi.org/10.1287/isre.2022.1148) — Information Systems Research
+- 2022: [The Influence of Status on Evaluations: Evidence from Online Coding Contests](https://doi.org/10.25300/misq/2022/16178) — MIS Quarterly
+- 2021: [Buyer-Seller Social Interaction and Sales Activity in Online P2P Markets for Used Goods](https://doi.org/10.2139/ssrn.3799776) — SSRN Electronic Journal
+- 2021: [Collateral Damage: The Relationship Between High-Salience Events and Variation in Racial Discrimination](https://doi.org/10.1287/orsc.2021.1527) — Organization Science
+- 2021: [Estimating the Impact of “Humanizing” Customer Service Chatbots](https://doi.org/10.1287/isre.2021.1015) — Information Systems Research
+- 2021: [Evaluating the Efficacy of Platform-Imposed Application Costs for Managing Congestion in Online Matching Markets](https://doi.org/10.2139/ssrn.3946059) — SSRN Electronic Journal
+- 2021: [How Do Peer Awards Motivate Creative Content? Experimental Evidence from Reddit](https://doi.org/10.1287/mnsc.2021.4040) — Management Science
+- 2021: [Just DM Me (Politely): Direct Messaging, Politeness, and Hiring Outcomes in Online Labor Markets](https://doi.org/10.1287/isre.2021.1003) — Information Systems Research
+- 2021: [Ride-Hailing Services and Alcohol Consumption: Longitudinal Analysis](https://doi.org/10.2196/15402) — Journal of Medical Internet Research
+- 2021: [The Heterogeneous Effects of P2P Ride-Hailing on Traffic: Evidence from Uber’s Entry in California](https://doi.org/10.1287/trsc.2021.1077) — Transportation Science
+- 2021: [The Heterogeneous Effects of Peer-to-Peer Ride-Hailing on Traffic: Evidence from Uber's Entry in California](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3847349) — SSRN Electronic Journal
+- 2021: [Who Watches the Watchmen: Evidence of the Effect of Body-Worn Cameras on New York City Policing](https://doi.org/10.1093/jleo/ewab026) — The Journal of Law Economics and Organization

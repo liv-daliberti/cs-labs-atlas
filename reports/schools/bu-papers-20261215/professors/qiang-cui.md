@@ -1,0 +1,209 @@
+# Qiang Cui
+
+203 source-linked bibliography records; 69 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Advancing Reproducibility and Open Data in Theoretical and Computational Chemistry](https://doi.org/10.1021/acs.jctc.6c00733) — BU attributed
+- 2026: [Bilayer thickness and transmembrane domain dynamics drive directional ER-Golgi traffic via Erv14/cornichon](https://doi.org/10.64898/2026.08.05.742935) — BU attributed
+- 2026: [Catalysis tuned for metabolic sensing: dynamics and mechanism of the RNA methyltransferase METTL16](https://doi.org/10.1039/d6cb00242k) — BU attributed
+- 2026: [Cholesterol Mediates Gp41 Linear Aggregation and Enhanced Membrane Curvature during HIV-1 Infection](https://doi.org/10.1021/acs.jpcb.5c08775) — BU attributed
+- 2026: [Counterions, Polarization and Pore Hydration Relay Drive Ion Permeation through Hydrophobic Pore Formed by the MERS Coronavirus E Protein](https://doi.org/10.64898/2026.09.03.749198) — BU attributed
+- 2026: [Counterions, polarization, and pore hydration relay drive ion permeation through hydrophobic pore formed by the MERS coronavirus E protein](https://openalex.org/W7211958574) — broader bibliography
+- 2026: [Measuring Differences in Protein Allosteric Graphs Constructed via Molecular Dynamics Simulations](https://doi.org/10.1021/acs.jctc.6c00082) — BU attributed
+- 2026: [Mechanistic insights into NHC-catalyzed transformation reaction of chloroaldehyde with enolate as key intermediate](https://openalex.org/W7202080647) — broader bibliography
+- 2026: [Mg2+ Catalyzes Nonenzymatic RNA Primer Extension through a Concerted Outer-Sphere Mechanism](https://doi.org/10.1021/jacs.6c06167) — BU attributed
+- 2026: [PFAS Adsorption on Amine-Functionalized Silica Nanoparticles: Interactions, Mechanisms, and Molecular Insights](https://doi.org/10.1021/acsami.5c24583) — BU attributed
+- 2026: [Pathway-resolved observable memory reveals hidden mediation from sparse conformational measurements](https://doi.org/10.1063/5.0349718) — BU attributed
+- 2026: [Proximity-Induced Rewiring of Oncogenic Kinase Triggers Apoptosis](https://doi.org/10.1021/acscentsci.5c02202) — BU attributed
+- 2026: [SARS-CoV-2 peptide fragments selectively dysregulate specific immune cell populations via Gaussian curvature targeting](https://doi.org/10.1073/pnas.2521841122) — BU attributed
+- 2026: [Size and Cross-Linking Dependent Gold Nanoparticle Interactions with Dynamic Pectin Model Plant Cell Walls](https://doi.org/10.1021/acsnano.5c08388) — BU attributed
+- 2026: [Special Topics: Developments of Theoretical and Computational Chemistry Methods in Asia](https://doi.org/10.1021/acs.jctc.6c01244) — BU attributed
+- 2026: [Storage Buffer Composition Impacts Internal Structure, Freeze–Thaw Stability, and Transfection Efficiency of mRNA-Lipid Nanoparticles](https://doi.org/10.1021/acsnano.5c22170) — BU attributed
+- 2026: [Structural and dynamical consistency in lipid vesicles across all-atom, MARTINI, and dissipative particle dynamics](https://doi.org/10.1039/d6ra06719k) — BU attributed
+- 2026: [The scientific legacy of Martin Karplus from the perspective of his collaborators](https://doi.org/10.1016/j.bpj.2026.03.050) — BU attributed
+- 2026: [Treating Noncovalent Interactions in Biomolecules with QM and QM / MM Models](https://openalex.org/W7202207638) — broader bibliography
+- 2025: [Approaches for regulating enzyme activities: Recent advances in experiment and computation](https://doi.org/10.1016/j.sbi.2025.103124) — BU attributed
+- 2025: [Comparative Analysis of Polarizable and Nonpolarizable CHARMM Family Force Fields for Proteins with Flexible Loops and High Charge Density.](https://doi.org/10.1021/acs.jcim.5c01328) — BU attributed
+- 2025: [Comparative analysis of Im7 dynamics with polarizable and non-polarizable CHARMM family of force fields](https://doi.org/10.26434/chemrxiv-2025-c4515) — BU attributed
+- 2025: [Designing Ultraporous Mesostructured Silica Nanoparticles for the Remediation of Per- and Polyfluoroalkyl Substances](https://doi.org/10.1021/acsnano.5c02008) — BU attributed
+- 2025: [Dynamic Electronic Structure Fluctuations in the De Novo Peptide ACC-Dimer Revealed by First-Principles Theory and Machine Learning.](https://doi.org/10.1021/acs.jcim.4c01979) — BU attributed
+- 2025: [Force fields matter in DNA pol η mechanistic analysis](https://doi.org/10.1002/pro.70348) — BU attributed
+- 2025: [Hydrogen bonding blues: Vibrational spectroscopy of the TIP3P water model](https://doi.org/10.1063/5.0243509) — BU attributed
+- 2025: [Identification and understanding of allostery hotspots in proteins: Integration of deep mutational scanning and multi-faceted computational analyses](https://doi.org/10.1016/j.jmb.2025.168998) — BU attributed
+- 2025: [Impact of Fluctuations in the Peridinin-Chlorophyll a-Protein on the Energy Transfer: Insights from Classical and QM/MM Molecular Dynamics Simulations](https://doi.org/10.1021/acs.biochem.4c00568) — BU attributed
+- 2025: [Insights into de-mixing and morphology modulation in coacervate-membrane interactions from integrating experiments and simulations](https://doi.org/10.1038/s42004-025-01810-w) — BU attributed
+- 2025: [Integrating experiments and simulations to unravel coacervate-membrane Interactions: Insights into de-mixing and morphology modulation](https://doi.org/10.1101/2025.05.16.654554) — BU attributed
+- 2025: [Lipid Membrane Remodeling by (Bio)Polymers and Nanoparticles Mechanistic Insights From Multi-Scale Simulations](https://openalex.org/W4408190877) — broader bibliography
+- 2025: [Machine learning in molecular biophysics: Protein allostery, multi-level free energy simulations, and lipid phase transitions](https://doi.org/10.1063/5.0248589) — BU attributed
+- 2025: [New and notable: Polarizing phosphorylated proteins](https://doi.org/10.1016/j.bpj.2025.11.022) — BU attributed
+- 2025: [Non-covalent Interactions at the QM–MM Interface in the Semiempirical and Density Functional Limit](https://doi.org/10.1021/acs.jctc.5c01621) — BU attributed
+- 2025: [Polystyrene-Induced Dehydration of Lipid Membranes: Insights from Atomistic Simulations](https://doi.org/10.1021/acs.jpcb.5c03171) — BU attributed
+- 2025: [Recent Developments in DFTB+, a Software Package for Efficient Atomistic Quantum Mechanical Simulations](https://doi.org/10.1021/acs.jpca.5c01146) — BU attributed
+- 2025: [The role of polymer coatings in lipid membrane penetration by graphene oxide dots](https://doi.org/10.1039/d5nr00838g) — BU attributed
+- 2025: [Toward Improving Multiple Time Step QM/MM Simulations with Δ-Machine Learning](https://doi.org/10.1021/acs.jpcb.5c05255) — BU attributed
+- 2024: [A parameterized two-domain thermodynamic model explains diverse mutational effects on protein allostery](https://doi.org/10.7554/elife.92262.3) — BU attributed
+- 2024: [A parametrized two-domain thermodynamic model explains diverse mutational effects on protein allostery](https://doi.org/10.7554/elife.92262.2) — BU attributed
+- 2024: [Application to 2-Level Systems: Spin Systems](https://openalex.org/W4396760124) — broader bibliography
+- 2024: [Application to Ideal Gases of Polyatomic Molecules](https://openalex.org/W4396769572) — broader bibliography
+- 2024: [Application to Solid Bodies](https://openalex.org/W4396769210) — broader bibliography
+- 2024: [CHARMM at 45: Enhancements in Accessibility, Functionality, and Speed](https://doi.org/10.1021/acs.jpcb.4c04100) — BU attributed
+- 2024: [Chemical Equilibria and Kinetics](https://openalex.org/W4396769561) — broader bibliography
+- 2024: [Click-free imaging of carbohydrate trafficking in live cells using an azido photothermal probe](https://doi.org/10.1126/sciadv.adq0294) — BU attributed
+- 2024: [Comparative study of Im7 dynamics: CHARMM36m vs. DRUDE2019 force fields with NMR validation](https://doi.org/10.1016/j.bpj.2023.11.189) — BU attributed
+- 2024: [Complete Computational Reaction Mechanism for Foldamer-Catalyzed Aldol Condensation](https://doi.org/10.1021/acscatal.4c00937) — BU attributed
+- 2024: [Delineating the shape of COat Protein complex-II coated membrane bud](https://doi.org/10.1093/pnasnexus/pgae305) — BU attributed
+- 2024: [Density Functional Theory (DFT)](https://openalex.org/W4396769565) — broader bibliography
+- 2024: [Dynamics of Molecules](https://openalex.org/W4396769211) — broader bibliography
+- 2024: [Efficient Sampling of Cavity Hydration in Proteins with Nonequilibrium Grand Canonical Monte Carlo and Polarizable Force Fields](https://doi.org/10.1021/acs.jctc.4c00013) — BU attributed
+- 2024: [Electron Densities and Electron Correlations](https://openalex.org/W4396769499) — broader bibliography
+- 2024: [Electronic Polarization Leads to a Drier Dewetted State for Hydrophobic Gating in the Big Potassium Channel](https://doi.org/10.1021/acs.jpclett.4c01359) — BU attributed
+- 2024: [Energies of Molecules](https://openalex.org/W4396769567) — broader bibliography
+- 2024: [Flexibility of Binding Site is Essential to the Ca2+ Selectivity in EF-Hand Calcium-Binding Proteins](https://doi.org/10.1021/jacs.3c13981) — BU attributed
+- 2024: [Introduction to Statistical Thermodynamics](https://doi.org/10.1007/978-3-031-54994-6) — BU attributed
+- 2024: [Introduction to new views of allostery](https://doi.org/10.1063/5.0239162) — BU attributed
+- 2024: [Modulation of Allostery with Multiple Mechanisms by Hotspot Mutations in TetR](https://doi.org/10.1021/jacs.3c12494) — BU attributed
+- 2024: [Modulation of allostery with multiple mechanisms by hotspot mutations in TetR](https://openalex.org/W4391658565) — broader bibliography
+- 2024: [Non-covalent Interactions](https://openalex.org/W4396769266) — broader bibliography
+- 2024: [Noninteracting and Interacting Systems](https://openalex.org/W4396769249) — broader bibliography
+- 2024: [Principle of Maximum Entropy](https://openalex.org/W4396769461) — broader bibliography
+- 2024: [Quantum Statistics](https://openalex.org/W4396769306) — broader bibliography
+- 2024: [Sequence Sensitivity in Membrane Remodeling by Polyampholyte Condensates](https://doi.org/10.1021/acs.jpcb.3c08149) — BU attributed
+- 2024: [Spatial Distributions](https://openalex.org/W4396769476) — broader bibliography
+- 2024: [State Sum (Partition Function) for Noninteracting Systems](https://openalex.org/W4396769352) — broader bibliography
+- 2024: [The Boltzmann Distribution](https://openalex.org/W4396769351) — broader bibliography
+- 2024: [The Canonical Distribution](https://openalex.org/W4396769517) — broader bibliography
+- 2024: [The Canonical Ensemble](https://openalex.org/W4396760458) — broader bibliography
+- 2024: [The Laws of Thermodynamics](https://openalex.org/W4396769489) — broader bibliography
+- 2024: [The Microscopic Entropy](https://openalex.org/W4396769275) — broader bibliography
+- 2024: [The Next Twenty Years of the Journal of Chemical Theory and Computation](http://dx.doi.org/10.1021/acs.jctc.4c01067) — BU attributed
+- 2024: [The catalytic mechanism of the RNA methyltransferase METTL3](https://doi.org/10.7554/elife.92537.3) — BU attributed
+- 2024: [The effect of polymer coating on nanoparticles’ interaction with lipid membranes studied by coarse-grained molecular dynamics simulations](https://doi.org/10.1039/d4nr00495g) — BU attributed
+- 2024: [The juxtamembrane linker of synaptotagmin 1 regulates Ca2+ binding via liquid-liquid phase separation](https://doi.org/10.1038/s41467-023-44414-5) — BU attributed
+- 2024: [The molecular basis for the increased stability of the FUS-LC fibril at the anionic membrane- and air–water interfaces](https://doi.org/10.1039/d4sc02295e) — BU attributed
+- 2024: [Thermodynamics of Real Gases, Liquids, and Polymers](https://openalex.org/W4396769407) — broader bibliography
+- 2024: [Wave-Function-Based Methods](https://openalex.org/W4396769468) — broader bibliography
+- 2024: [Why Statistical Thermodynamics?](https://openalex.org/W4396760195) — broader bibliography
+- 2023: [Accurate and Efficient Multilevel Free Energy Simulations with Neural Network-Assisted Enhanced Sampling](https://doi.org/10.1021/acs.jctc.3c00591) — BU attributed
+- 2023: [Atomistic insights into the role of Sar1 GTPase in COPII mediated protein secretary pathway](https://doi.org/10.1016/j.bpj.2022.11.348) — BU attributed
+- 2023: [B56δ long-disordered arms form a dynamic PP2A regulation interface coupled with global allostery and Jordan’s syndrome mutations](https://doi.org/10.1073/pnas.2310727120) — BU attributed
+- 2023: [Coacervation-Induced Remodeling of Nanovesicles](https://doi.org/10.1021/acs.jpclett.3c00705) — BU attributed
+- 2023: [Extended regulation interface coupled to the allosteric network and disease mutations in the PP2A-B56δ holoenzyme](http://dx.doi.org/10.1101/2023.03.09.530109) — BU attributed
+- 2023: [Hybrid Quantum Mechanical/Molecular Mechanical Methods For Studying Energy Transduction in Biomolecular Machines](https://doi.org/10.1146/annurev-biophys-111622-091140) — BU attributed
+- 2023: [Membrane remodeling and vesicle formation by biomolecular condensates: A coarse grained simulation study](https://doi.org/10.1016/j.bpj.2022.11.562) — BU attributed
+- 2023: [Molecular mechanism of GTP binding- and dimerization-induced enhancement of Sar1-mediated membrane remodeling](https://doi.org/10.1073/pnas.2212513120) — BU attributed
+- 2023: [Multipole Expansion of Atomic Electron Density Fluctuation Interactions in the Density-Functional Tight-Binding Method](https://doi.org/10.1021/acs.jctc.3c00778) — BU attributed
+- 2023: [Non-equilibrium transport of nanoparticles across the lipid membrane](https://doi.org/10.1039/d3nr00930k) — BU attributed
+- 2023: [Reparameterization of the chemical-potential equalization model with DFTB3: A practical balance between accuracy and transferability](https://doi.org/10.1063/5.0132903) — BU attributed
+- 2023: [Second-Shell Residues Contribute to Catalysis by Predominately Preorganizing the Apo State in PafA](https://doi.org/10.1021/jacs.3c02423) — BU attributed
+- 2023: [Selective and sensitive surface condensation driven by coupled phase behaviors of membrane and biopolymers](https://doi.org/10.1016/j.bpj.2022.11.1247) — BU attributed
+- 2023: [Sensitive and selective polymer condensation at membrane surface driven by positive co-operativity](https://doi.org/10.1073/pnas.2212516120) — BU attributed
+- 2023: [Synaptotagmin-7 outperforms synaptotagmin-1 to promote the formation of large, stable fusion pores via robust membrane penetration](https://doi.org/10.1038/s41467-023-42497-8) — BU attributed
+- 2023: [Untangling the Interactions between Anionic Polystyrene Nanoparticles and Lipid Membranes Using Laurdan Fluorescence Spectroscopy and Molecular Simulations](https://doi.org/10.1021/jacs.2c13403) — BU attributed
+- 2022: [Analysis and prediction of TetR allostery with machine learning methods and a statistical model](https://openalex.org/W4211026164) — broader bibliography
+- 2022: [Binding of polar and hydrophobic molecules at the LiCoO 2 (001)-water interface: force field development and molecular dynamics simulations](https://openalex.org/W4224945270) — broader bibliography
+- 2022: [Coacervation of poly-electrolytes in the presence of lipid bilayers: mutual alteration of structure and morphology](https://openalex.org/W4285163608) — broader bibliography
+- 2022: [Conformations and binding pockets of HRas and its guanine nucleotide exchange factors complexes in the guanosine triphosphate exchange process.](https://dblp.org/rec/journals/jcc/XiongZXCDX22) — broader bibliography
+- 2022: [Deep mutational scanning and machine learning reveal structural and molecular rules governing allosteric hotspots in homologous proteins](https://openalex.org/W4304944453) — broader bibliography
+- 2022: [Electronic Polarization Is Essential for the Stabilization and Dynamics of Buried Ion Pairs in Staphylococcal Nuclease Mutants](https://openalex.org/W4214902540) — broader bibliography
+- 2022: [Electronic Structure of de Novo Peptide ACC-Hex from First Principles](https://openalex.org/W4281780819) — broader bibliography
+- 2022: [Factors That Determine the Variation of Equilibrium and Kinetic Properties of QM/MM Enzyme Simulations: QM Region, Conformation, and Boundary Condition](https://openalex.org/W4214561932) — broader bibliography
+- 2022: [How to Stabilize Carbenes in Enzyme Active Sites without Metal Ions](https://openalex.org/W4308017806) — broader bibliography
+- 2022: [Identification of functional substates of KRas during GTP hydrolysis with enhanced sampling simulations](https://openalex.org/W4220954810) — broader bibliography
+- 2022: [Machine Learning-Assisted Phase Transition Temperatures from Generalized Replica Exchange Simulations of Dry Martini Lipid Bilayers](https://openalex.org/W4285041400) — broader bibliography
+- 2022: [Molecular Dynamics Simulations Establish the Molecular Basis for the Broad Allostery Hotspot Distributions in the Tetracycline Repressor](https://openalex.org/W4282942954) — broader bibliography
+- 2022: [The complexin C-terminal amphipathic helix stabilizes the fusion pore open state by sculpting membranes](https://openalex.org/W4210946638) — broader bibliography
+- 2022: [Thermodynamic Driving Forces for Divalent Cations Binding to Zwitterionic Phospholipid Membranes](https://openalex.org/W4310398030) — broader bibliography
+- 2022: [Thermodynamic analysis of the GASright transmembrane motif supports energetic model of dimerization](https://openalex.org/W4308891388) — broader bibliography
+- 2022: [Unconventional aliphatic fluorophores discovered as the luminescence origin in citric acid–urea carbon dots](https://openalex.org/W4283644415) — broader bibliography
+- 2021: [Biomolecular QM/MM Simulations: What Are Some of the “Burning Issues”?](https://openalex.org/W3119263526) — broader bibliography
+- 2021: [Cholesterol-Mediated Clustering of the HIV Fusion Protein gp41 in Lipid Bilayers](https://openalex.org/W3213424717) — broader bibliography
+- 2021: [Conformational Features of Ras: Key Hydrogen-Bonding Interactions of Gln61 in the Intermediate State during GTP Hydrolysis](https://openalex.org/W3183565205) — broader bibliography
+- 2021: [DNMT1 reads heterochromatic H4K20me3 to reinforce LINE-1 DNA methylation](https://openalex.org/W3159459467) — broader bibliography
+- 2021: [Implications for an Imidazole-2-yl Carbene Intermediate in the Rhodanase-Catalyzed C–S Bond Formation Reaction of Anaerobic Ergothioneine Biosynthesis](https://openalex.org/W3134836683) — broader bibliography
+- 2021: [Influence of Surface Ligand Molecular Structure on Phospholipid Membrane Disruption by Cationic Nanoparticles](https://openalex.org/W3167380214) — broader bibliography
+- 2021: [Interfacial Polarization and Ionic Structure at the Ionic Liquid–Metal Interface Studied by Vibrational Spectroscopy and Molecular Dynamics Simulations](https://openalex.org/W3135713637) — broader bibliography
+- 2021: [Mapping temperature-dependent conformational change in the voltage-sensing domain of an engineered heat-activated K + channel](https://openalex.org/W3147679603) — broader bibliography
+- 2021: [Modulation of Nanoparticle Diffusion by Surface Ligand Length and Charge: Analysis with Molecular Dynamics Simulations](https://openalex.org/W3153310819) — broader bibliography
+- 2021: [Multicolor polymeric carbon dots: synthesis, separation and polyamide-supported molecular fluorescence](https://openalex.org/W3114555428) — broader bibliography
+- 2021: [Multiple deprotonation paths of the nucleophile 3′-OH in the DNA synthesis reaction](https://openalex.org/W3164159145) — broader bibliography
+- 2021: [O to bR transition in bacteriorhodopsin occurs through a proton hole mechanism](https://openalex.org/W3200314848) — broader bibliography
+- 2021: [Protein-induced membrane curvature in coarse-grained simulations](https://openalex.org/W3177265863) — broader bibliography
+- 2021: [Reverse Protonation of Buried Ion-Pairs in Staphylococcal Nuclease Mutants](https://openalex.org/W3170945174) — broader bibliography
+- 2021: [Substrate deformation regulates DRM2-mediated DNA methylation in plants](https://openalex.org/W3164719229) — broader bibliography
+- 2021: [The coiled-coil domain of E. coli FtsLB is a structurally detuned element critical for modulating its activation in bacterial cell division](https://openalex.org/W3153380594) — broader bibliography
+- 2021: [The coiled-coil domain of Escherichia coli FtsLB is a structurally detuned element critical for modulating its activation in bacterial cell division](https://openalex.org/W4206137854) — broader bibliography
+- 2020: [Anionic nanoparticle-induced perturbation to phospholipid membranes affects ion channel function](https://openalex.org/W3094347280) — broader bibliography
+- 2020: [Artificial Intracellular Filaments](https://openalex.org/W3038633512) — broader bibliography
+- 2020: [Cholesterol Interaction with the Trimeric HIV Fusion Protein gp41 in Lipid Bilayers Investigated by Solid-State NMR Spectroscopy and Molecular Dynamics Simulations](https://openalex.org/W3037331781) — broader bibliography
+- 2020: [Differences in the Nature of the Phosphoryl Transfer Transition State in Protein Phosphatase 1 and Alkaline Phosphatase: Insights from QM Cluster Models](https://openalex.org/W3092311004) — broader bibliography
+- 2020: [Direct readout of heterochromatic H3K9me3 regulates DNMT1-mediated maintenance DNA methylation](https://openalex.org/W3042955551) — broader bibliography
+- 2020: [Functional plasticity and evolutionary adaptation of allosteric regulation](https://openalex.org/W3091498413) — broader bibliography
+- 2020: [Identifying the proton loading site cluster in the ba cytochrome c oxidase that loads and traps protons](https://openalex.org/W3035056782) — broader bibliography
+- 2020: [Improvement of d–d interactions in density functional tight binding for transition metal ions with a ligand field model: assessment of a DFTB3+ U model on nickel coordination compounds](https://openalex.org/W3102222145) — broader bibliography
+- 2020: [Interfacial water and ion distribution determine ζ potential and binding affinity of nanoparticles to biomolecules](https://openalex.org/W3081377936) — broader bibliography
+- 2020: [Ligand Length and Surface Curvature Modulate Nanoparticle Surface Heterogeneity and Electrostatics](https://openalex.org/W3095474219) — broader bibliography
+- 2020: [Molecular Simulation of Mechanical Properties and Membrane Activities of the ESCRT-III Complexes](https://openalex.org/W3005007698) — broader bibliography
+- 2020: [Multi-level free energy simulation with a staged transformation approach](https://openalex.org/W3045664177) — broader bibliography
+- 2020: [Photo‐Disassembly of Membrane Microdomains Revives Conventional Antibiotics against MRSA](https://openalex.org/W3002295700) — broader bibliography
+- 2020: [Protonation-Driven Aqueous Lyotropic Self-Assembly of Synthetic Six-Tail Lipidoids](https://openalex.org/W3041858740) — broader bibliography
+- 2020: [Single-Step Replacement of an Unreactive C–H Bond by a C–S Bond Using Polysulfide as the Direct Sulfur Source in the Anaerobic Ergothioneine Biosynthesis](https://openalex.org/W3042344159) — broader bibliography
+- 2020: [What Does the Brønsted Slope Measure in the Phosphoryl Transfer Transition State?](https://openalex.org/W3101237139) — broader bibliography
+- 2019: [A systematic determination of hubbard U using the GBRV ultrasoft pseudopotential set](https://openalex.org/W2965021820) — broader bibliography
+- 2019: [Analysis of Density Functional Tight Binding with Natural Bonding Orbitals](https://openalex.org/W2966516140) — broader bibliography
+- 2019: [Electrostatics, Hydrogen Bonding, and Molecular Structure at Polycation and Peptide:Lipid Membrane Interfaces](https://openalex.org/W2997308219) — broader bibliography
+- 2019: [Exploring the applicability of density functional tight binding to transition metal ions. Parameterization for nickel with the spin-polarized DFTB3 model.](https://dblp.org/rec/journals/jcc/VujovicHSGECG19) — broader bibliography
+- 2019: [Extensive free-energy simulations identify water as the base in nucleotide addition by DNA polymerase](https://openalex.org/W2990994864) — broader bibliography
+- 2019: [Molecular Dynamics Simulation of Interaction between Functionalized Nanoparticles with Lipid Membranes: Analysis of Coarse-Grained Models](https://openalex.org/W2985359220) — broader bibliography
+- 2019: [Molecular Dynamics-Decorated Finite Element Method (MDeFEM): Application to the Gating Mechanism of Mechanosensitive Channels](https://openalex.org/W4231927025) — broader bibliography
+- 2019: [NMR Structural Analysis of Isolated Shaker Voltage-Sensing Domain in LPPG Micelles](https://openalex.org/W2955645262) — broader bibliography
+- 2019: [Proper Thermal Equilibration of Simulations with Drude Polarizable Models: Temperature-Grouped Dual-Nosé–Hoover Thermostat](https://openalex.org/W2988220986) — broader bibliography
+- 2019: [Quantitative Analysis of QM/MM Boundary Artifacts and Correction in Adaptive QM/MM Simulations](https://openalex.org/W2946401421) — broader bibliography
+- 2018: [Analysis of Phosphoryl-Transfer Enzymes with QM/MM Free Energy Simulations](https://openalex.org/W2886144695) — broader bibliography
+- 2018: [Analysis of the conformational properties of amine ligands at the gold/water interface with QM, MM and QM/MM simulations](https://openalex.org/W2772867558) — broader bibliography
+- 2018: [Conformational and Dynamic Properties of Poly(ethylene oxide) in BMIM+BF4–: A Microsecond Computer Simulation Study Using ab Initio Force Fields](https://openalex.org/W2868728396) — broader bibliography
+- 2018: [Counting charges on membrane-bound peptides](https://openalex.org/W2795392370) — broader bibliography
+- 2018: [Dynamics and number of trans-SNARE complexes determine nascent fusion pore properties](https://openalex.org/W2787436621) — broader bibliography
+- 2018: [Essence of Small Molecule-Mediated Control of Hydroxyapatite Growth: Free Energy Calculations of Amino Acid Side Chain Analogues](https://openalex.org/W2788651235) — broader bibliography
+- 2018: [Gating and inactivation of mechanosensitive channels of small conductance: A continuum mechanics study](https://openalex.org/W2898614865) — broader bibliography
+- 2018: [Hydrogen-Bond Networks near Supported Lipid Bilayers from Vibrational Sum Frequency Generation Experiments and Atomistic Simulations](https://openalex.org/W2793042787) — broader bibliography
+- 2018: [Keiji Morokuma (1934–2017)](https://openalex.org/W2790075283) — broader bibliography
+- 2018: [Keiji Morokuma (1934–2017)](https://openalex.org/W4254577210) — broader bibliography
+- 2018: [Lipid Corona Formation from Nanoparticle Interactions with Bilayers](https://openalex.org/W2896884795) — broader bibliography
+- 2018: [Membrane-mediated interaction drives mitochondrial ATPase assembly and cristae formation](https://openalex.org/W2803150711) — broader bibliography
+- 2018: [Molecular Dynamics-Decorated Finite Element Method (MDeFEM): Application to the Gating Mechanism of Mechanosensitive Channels](https://openalex.org/W2799408243) — broader bibliography
+- 2018: [Multiple Pathways and Time Scales for Conformational Transitions in apo-Adenylate Kinase](https://openalex.org/W2786992197) — broader bibliography
+- 2018: [N6-methyldeoxyadenosine directs nucleosome positioning in Tetrahymena DNA](https://openalex.org/W2901907865) — broader bibliography
+- 2018: [Network analysis of a proposed exit pathway for protons to the P-side of cytochrome c oxidase](https://openalex.org/W2804111795) — broader bibliography
+- 2018: [Specific Substates of Ras To Interact with GAPs and Effectors: Revealed by Theoretical Simulations and FTIR Experiments](https://openalex.org/W2793589905) — broader bibliography
+- 2018: [Specificity landscapes unmask submaximal binding site preferences of transcription factors](https://openalex.org/W2897329580) — broader bibliography
+- 2018: [Structural and mechanistic basis for preferential deadenylation of U6 snRNA by Usb1](https://openalex.org/W2892210955) — broader bibliography
+- 2017: [A Hybrid Molecular Dynamics/Multiconformer Continuum Electrostatics (MD/MCCE) Approach for the Determination of Surface Charge of Nanomaterials](https://openalex.org/W2581193797) — broader bibliography
+- 2017: [Benchmarking density functional tight binding models for barrier heights and reaction energetics of organic molecules.](https://dblp.org/rec/journals/jcc/GrudenAJSZCE17) — broader bibliography
+- 2017: [Cavity hydration dynamics in cytochrome c oxidase and functional implications](https://openalex.org/W2763823574) — broader bibliography
+- 2017: [Elastic Models of Biomolecules](https://openalex.org/W2904724442) — broader bibliography
+- 2017: [Intermolecular interactions in the condensed phase: Evaluation of semi-empirical quantum mechanical methods](https://openalex.org/W2626500894) — broader bibliography
+- 2017: [Molecular Dynamics Simulations of the Predicted E. Coli FtsB-FtsL Tetrameric Complex](https://openalex.org/W2583172740) — broader bibliography
+- 2017: [Quantifying the Electrostatics of Polycation–Lipid Bilayer Interactions](https://openalex.org/W2602225508) — broader bibliography
+- 2017: [Regulation and Plasticity of Catalysis in Enzymes: Insights from Analysis of Mechanochemical Coupling in Myosin](https://openalex.org/W2589483645) — broader bibliography
+- 2017: [Small Molecule Chelators Reveal That Iron Starvation Inhibits Late Stages of Bacterial Cytokinesis](https://openalex.org/W2771605945) — broader bibliography
+- 2017: [The FtsLB subcomplex of the bacterial divisome is a tetramer with an uninterrupted FtsL helix linking the transmembrane and periplasmic regions](https://openalex.org/W2774438235) — broader bibliography
+- 2016: [A computational investigation on the substrate preference of ten-eleven-translocation 2 (TET2)](https://openalex.org/W2276368768) — broader bibliography
+- 2016: [Comparison of native and non-native ubiquitin oligomers reveals analogous structures and reactivities](https://openalex.org/W1881356601) — broader bibliography
+- 2016: [Crystal Structure of the Unliganded form of Cyclic Nucleotide Binding Domain (CNBD) from HCN2 Channel](https://openalex.org/W2499585709) — broader bibliography
+- 2016: [Different states of synaptotagmin regulate evoked versus spontaneous release](https://openalex.org/W2312134955) — broader bibliography
+- 2016: [First-Principles United Atom Force Field for the Ionic Liquid BMIM + BF 4 –: An Alternative to Charge Scaling](https://openalex.org/W2323184976) — broader bibliography
+- 2016: [Gating mechanism of mechanosensitive channel of large conductance: a coupled continuum mechanical-continuum solvation approach](https://openalex.org/W2332503227) — broader bibliography
+- 2016: [Ionic Hydrogen Bonds and Lipid Packing Defects Determine the Binding Orientation and Insertion Depth of RecA on Multicomponent Lipid Bilayers](https://openalex.org/W2336630003) — broader bibliography
+- 2016: [Leaving Group Ability Observably Affects Transition State Structure in a Single Enzyme Active Site](https://openalex.org/W2405622199) — broader bibliography
+- 2016: [Microscopic mechanisms that govern the titration response and p K a values of buried residues in staphylococcal nuclease mutants](https://openalex.org/W2556522674) — broader bibliography
+- 2016: [Multiple gas-phase conformations of proline-containing peptides: is it always cis/trans isomerization?](https://openalex.org/W2471939286) — broader bibliography
+- 2016: [Perspective: Quantum mechanical methods in biochemistry and biophysics](https://openalex.org/W2531251464) — broader bibliography
+- 2016: [Predicting the Structure–Activity Relationship of Hydroxyapatite-Binding Peptides by Enhanced-Sampling Molecular Simulation](https://openalex.org/W2465928740) — broader bibliography
+- 2016: [QM/MM Analysis of Transition States and Transition State Analogues in Metalloenzymes](https://openalex.org/W2483887434) — broader bibliography
+- 2016: [QM/MM free energy simulations: recent progress and challenges](https://openalex.org/W2471079269) — broader bibliography
+- 2016: [Semiempirical Quantum Mechanical Methods for Noncovalent Interactions for Chemical and Biochemical Applications](https://openalex.org/W2337403656) — broader bibliography
+- 2016: [Structure and dynamics underlying elementary ligand binding events in human pacemaking channels](https://openalex.org/W2552464041) — broader bibliography
+- 2016: [Substrate and Transition State Binding in Alkaline Phosphatase Analyzed by Computation of Oxygen Isotope Effects](https://openalex.org/W2515387332) — broader bibliography
+- 2016: [Sustainable Nanotechnology: Opportunities and Challenges for Theoretical/Computational Studies](https://openalex.org/W2470611687) — broader bibliography
+- 2016: [Towards a barrier height benchmark set for biologically relevant systems](https://openalex.org/W2259815766) — broader bibliography

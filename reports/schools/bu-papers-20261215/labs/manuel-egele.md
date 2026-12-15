@@ -1,0 +1,73 @@
+# Manuel Egele
+
+67 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Comparative Analysis of NVD, JVNDB and CNVD: Insights into Global and Regional Vulnerability Reporting](https://doi.org/10.1145/3779208.3806085) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2026: [Job Grouping Based Intelligent Resource Prediction Framework](https://doi.org/10.1007/978-3-032-10507-3_2) — Lecture notes in computer science
+- 2026: [Silent Consent, Persistent Risk: Android Permission Groups and Custom Permissions](https://arxiv.org/abs/2605.27667) — arXiv (Cornell University)
+- 2026: [The Cost of Convenience: Identifying, Analyzing, and Mitigating Predatory Loan Applications on Android](https://doi.org/10.1145/3779208.3785263) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2025: [EasyCSPeasy: A Server-Side and Language-Agnostic XSS Mitigation by Devising and Ensuring Compliance with CSP](https://doi.org/10.1007/978-3-031-94455-0_15) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2025: [Refine: A Robust Approach to Unsupervised Anomaly Detection for Production HPC Systems](https://doi.org/10.23919/isc.2025.11018307) — venue unavailable
+- 2025: [ScanWars: (A Multi-network Approach to Detecting and Analyzing) The Rise of Scanning Activity](https://doi.org/10.1109/ecrime66972.2025.11327971) — APWG Symposium on Electronic Crime Research (eCrime)
+- 2025: [Zeus-IoT: Comprehensive Code Signing to Prevent IoT Device Weaponization](https://doi.org/10.1109/acsac67867.2025.00072) — venue unavailable
+- 2024: [A Viewpoint: Safer Heaps With Practical Architectural Security Primitives](http://dx.doi.org/10.1109/msec.2024.3404672) — IEEE Security & Privacy
+- 2024: [EmbedFuzz: High Speed Fuzzing Through Transplantation](http://arxiv.org/abs/2412.12746) — arXiv
+- 2024: [FirmDiff: Improving the Configuration of Linux Kernels Geared Towards Firmware Re-hosting](https://doi.org/10.14722/bar.2024.23012) — venue unavailable
+- 2024: [HYPERPILL: Fuzzing for Hypervisor-bugs by Leveraging the Hardware Virtualization Interface](https://www.usenix.org/conference/usenixsecurity24/presentation/bulekov) — USENIX Security Symposium
+- 2024: [IOMMU Deferred Invalidation Vulnerability: Exploit and Defense](http://dx.doi.org/10.23919/date58400.2024.10546528) — venue unavailable
+- 2024: [Runtime Performance Anomaly Diagnosis in Production HPC Systems Using Active Learning](https://doi.org/10.1109/tpds.2024.3365462) — IEEE Transactions on Parallel and Distributed Systems
+- 2024: [SURGEON: Performant, Flexible, and Accurate Re-Hosting via Transplantation](https://doi.org/10.14722/bar.2024.23011) — venue unavailable
+- 2023: [No Grammar, No Problem: Towards Fuzzing the Linux Kernel without System-Call Descriptions](https://doi.org/10.14722/ndss.2023.24688) — Network and Distributed System Security Symposium
+- 2023: [PellucidAttachment: Protecting Users From Attacks via E-Mail Attachments](https://doi.org/10.1109/tdsc.2023.3279032) — IEEE Transactions on Dependable and Secure Computing
+- 2023: [ProcessorFuzz: Processor Fuzzing with Control and Status Registers Guidance](https://doi.org/10.1109/host55118.2023.10133714) — IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
+- 2023: [Prodigy: Towards Unsupervised Anomaly Detection in Production HPC Systems](https://doi.org/10.1145/3581784.3607076) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2023: [SIGFuzz: A Framework for Discovering Microarchitectural Timing Side Channels](https://doi.org/10.23919/date56975.2023.10136966) — Design, Automation, and Test in Europe
+- 2023: [ThreadLock: Native Principal Isolation Through Memory Protection Keys](https://doi.org/10.1145/3579856.3595797) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2023: [Towards Practical Machine Learning Frameworks for Performance Diagnostics in Supercomputers](http://dx.doi.org/10.1145/3588982.3603609) — venue unavailable
+- 2022: [Evocatio](https://doi.org/10.1145/3548606.3560575) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [FirmSolo: Enabling dynamic analysis of binary Linux-based IoT kernel modules](https://www.usenix.org/conference/usenixsecurity23/presentation/angelakopoulos) — USENIX Security Symposium
+- 2022: [HotFuzz: Discovering Temporal and Spatial Denial-of-Service Vulnerabilities Through Guided Micro-Fuzzing](https://doi.org/10.1145/3532184) — ACM Transactions on Privacy and Security
+- 2022: [MPKAlloc: Efficient Heap Meta-data Integrity Through Hardware Memory Protection Keys](https://doi.org/10.1007/978-3-031-09484-2_8) — Lecture notes in computer science
+- 2022: [ProcessorFuzz: Guiding Processor Fuzzing using Control and Status Registers](http://arxiv.org/abs/2209.01789) — arXiv (Cornell University)
+- 2022: [TargetFuzz](https://doi.org/10.1145/3488932.3501276) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [A Cautionary Tale About Detecting Malware Using Hardware Performance Counters and Machine Learning](https://doi.org/10.1109/mdat.2021.3063338) — IEEE Design and Test
+- 2021: [AppJitsu: Investigating the Resiliency of Android Applications](https://doi.org/10.1109/eurosp51992.2021.00038) — IEEE European Symposium on Security and Privacy
+- 2021: [DirectFuzz: Automated Test Generation for RTL Designs using Directed Graybox Fuzzing](https://doi.org/10.1109/dac18074.2021.9586289) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [E2EWatch: An End-to-End Anomaly Diagnosis Framework for Production HPC Systems](https://doi.org/10.1007/978-3-030-85665-6_5) — Lecture notes in computer science
+- 2021: [FlexFilt: Towards Flexible Instruction Filtering for Security](https://doi.org/10.1145/3485832.3488019) — Annual Computer Security Applications Conference
+- 2021: [Oversharing Is Not Caring: How CNAME Cloaking Can Expose Your Session Cookies](https://doi.org/10.1145/3433210.3437524) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [Proctor: A Semi-Supervised Performance Anomaly Diagnosis Framework for Production HPC Systems](https://doi.org/10.1007/978-3-030-78713-4_11) — Lecture notes in computer science
+- 2021: [Saphire: Sandboxing PHP Applications with Tailored System Call Allowlists.](https://dblp.uni-trier.de/db/conf/uss/uss2021.html#BulekovJE21) — venue unavailable
+- 2021: [SealPK: Sealable Protection Keys for RISC-V](https://doi.org/10.23919/date51398.2021.9473932) — Design, Automation, and Test in Europe
+- 2021: [SoK: Enabling Security Analyses of Embedded Systems via Rehosting](https://doi.org/10.1145/3433210.3453093) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [To Err.Is Human: Characterizing the Threat of Unintended URLs in Social Media](https://doi.org/10.14722/ndss.2021.24322) — Network and Distributed System Security Symposium
+- 2021: [Using Monitoring Data to Improve HPC Performance via Network-Data-Driven Allocation](https://doi.org/10.1109/hpec49654.2021.9622783) — IEEE High Performance Extreme Computing Conference
+- 2020: [Efficient Context-Sensitive CFI Enforcement Through a Hardware Monitor](https://doi.org/10.1007/978-3-030-52683-2_13) — Lecture notes in computer science
+- 2020: [Libspector : Context-Aware Large-Scale Network Traffic Analysis of Android Applications](https://doi.org/10.1109/dsn48063.2020.00048) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2020: [Meddling Middlemen: Empirical Analysis of the Risks of Data-Saving Mobile Browsers](https://doi.org/10.1109/sp40000.2020.00077) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2020: [PHMon: A Programmable Hardware Monitor and Its Security Use Cases](https://atc.usenix.org/system/files/sec20spring_delshadtehrani_prepub.pdf) — venue unavailable
+- 2020: [Studying the Privacy Issues of the Incorrect Use of the Feature Policy](https://doi.org/10.14722/madweb.2020.23014) — venue unavailable
+- 2020: [You shall not pass: Mitigating SQL Injection Attacks on Legacy Web Applications](https://doi.org/10.1145/3320269.3384760) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2019: [BorderPatrol: Securing BYOD using Fine-Grained Contextual Information](https://doi.org/10.1109/dsn.2019.00054) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2019: [HPAS](https://doi.org/10.1145/3337821.3337907) — Proceedings of the International Conference on Parallel Processing
+- 2019: [Late Breaking Results: Towards Practical Record and Replay for Mobile Applications](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8806876) — venue unavailable
+- 2019: [On the Perils of Leaking Referrers in Online Collaboration Services](https://doi.org/10.1007/978-3-030-22038-9_4) — Lecture notes in computer science
+- 2019: [RANDR: Record and Replay for Android Applications via Targeted Runtime Instrumentation](https://doi.org/10.1109/ase.2019.00022) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2019: [The Art, Science, and Engineering of Fuzzing: A Survey](https://doi.org/10.1109/tse.2019.2946563) — IEEE Transactions on Software Engineering
+- 2019: [Towards Practical Record and Replay for Mobile Applications](https://doi.org/10.1145/3316781.3322476) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [Hardware Performance Counters Can Detect Malware](https://doi.org/10.1145/3196494.3196515) — venue unavailable
+- 2018: [Online Diagnosis of Performance Variation in HPC Systems Using Machine Learning](https://doi.org/10.1109/tpds.2018.2870403) — IEEE Transactions on Parallel and Distributed Systems
+- 2018: [Proteus: Detecting Android Emulators from Instruction-Level Profiles](https://doi.org/10.1007/978-3-030-00470-5_1) — Lecture notes in computer science
+- 2018: [Taxonomist: Application Detection Through Rich Monitoring Data](https://doi.org/10.1007/978-3-319-96983-1_7) — Lecture notes in computer science
+- 2017: [Diagnosing Performance Variations in HPC Applications Using Machine Learning](https://doi.org/10.1007/978-3-319-58667-0_19) — Lecture notes in computer science
+- 2017: [Nile: A Programmable Monitoring Coprocessor](https://doi.org/10.1109/lca.2017.2784416) — IEEE Computer Architecture Letters
+- 2017: [PayBreak](https://doi.org/10.1145/3052973.3053035) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2017: [Semi-automated discovery of server-based information oversharing vulnerabilities in Android applications](https://doi.org/10.1145/3092703.3092708) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2017: [What's in a Name?](https://doi.org/10.1145/3038912.3052589) — International World Wide Web Conference (WWW)
+- 2017: [What's in a Name? Understanding Profile Name Reuse on Twitter](http://arxiv.org/abs/1702.04256) — arXiv (Cornell University)
+- 2016: [CRiOS](https://doi.org/10.1145/2994459.2994473) — venue unavailable
+- 2016: [EmailProfiler: Spearphishing Filtering with Header and Stylometric Features of Emails](https://doi.org/10.1109/compsac.2016.105) — IEEE Annual Computer Software and Applications Conference (COMPSAC)
+- 2016: [Towards Automated Dynamic Analysis for Linux-based Embedded Firmware](https://doi.org/10.14722/ndss.2016.23415) — Network and Distributed System Security Symposium
+- 2016: [Why allowing profile name reuse is a bad idea](https://doi.org/10.1145/2905760.2905762) — venue unavailable

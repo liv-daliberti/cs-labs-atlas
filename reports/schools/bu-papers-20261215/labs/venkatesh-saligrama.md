@@ -1,0 +1,107 @@
+# Venkatesh Saligrama
+
+101 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Data Deletion Can Help in Adaptive RL](https://arxiv.org/abs/2605.00298) — arXiv (Cornell University)
+- 2026: [DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality](https://doi.org/10.18653/v1/2026.acl-long.1586) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [Do Audio Language Models Use Paralinguistic Evidence? Counterfactual Audits for Response Evaluation](https://arxiv.org/abs/2608.06718) — arXiv (Cornell University)
+- 2026: [Hearing Between the Lines: Unlocking the Reasoning Power of LLMs for Speech Evaluation](https://doi.org/10.18653/v1/2026.findings-eacl.151) — Findings of the Association for Computational Linguistics: EACL
+- 2026: [PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges](https://doi.org/10.18653/2026.emnlp-main.2653) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2026: [Symmetry Reveals Layerwise Dynamics: How Transformers Perform In-Context Classification](https://proceedings.mlr.press/v306/lutz26a.html) — International Conference on Machine Learning
+- 2026: [When Can Safe Controllers Adapt? Information before Commitment](https://arxiv.org/abs/2607.16895) — arXiv (Cornell University)
+- 2025: [BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_BabyVLM-V2_Toward_Developmentally_Grounded_Pretraining_and_Benchmarking_of_Vision_Foundation_CVPR_2026_paper.html) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [BabyVLM: Data-Efficient Pretraining of VLMs Inspired by Infant Learning*](https://doi.org/10.1109/iccv51701.2025.00136) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Constrained Linear Thompson Sampling](https://doi.org/10.52202/085713-4062) — neural information processing systems
+- 2025: [GPS: A Probabilistic Distributional Similarity with Gumbel Priors for Set-to-Set Matching.](https://pubmed.ncbi.nlm.nih.gov/42080137) — PubMed
+- 2025: [Linear Transformers Implicitly Discover Unified Numerical Algorithms](https://doi.org/10.52202/085713-1145) — neural information processing systems
+- 2025: [SCRAMBLe: Enhancing Multimodal LLM Compositionality with Synthetic Preference Data](https://doi.org/10.1109/iccvw69036.2025.00654) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2025: [SPARC: Score Prompting and Adaptive Fusion for Zero-Shot Multi-Label Recognition in Vision-Language Models](https://doi.org/10.1109/cvpr52734.2025.00407) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Scaling Up Temporal Domain Generalization via Temporal Experts Averaging](https://doi.org/10.18653/v1/2025.emnlp-main.1432) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Deep Companion Learning: Enhancing Generalization Through Historical Consistency](https://doi.org/10.1007/978-3-031-72913-3_22) — Lecture notes in computer science
+- 2024: [Safe Linear Bandits over Unknown Polytopes](http://arxiv.org/abs/2209.13694) — arXiv (Cornell University)
+- 2024: [SynCDR : Training Cross Domain Retrieval Models with Synthetic Data](http://arxiv.org/abs/2401.00420) — arXiv
+- 2024: [Testing the Feasibility of Linear Programs with Bandit Feedback](http://arxiv.org/abs/2406.15648) — arXiv (Cornell University)
+- 2023: [Filtering Context Mitigates Scarcity and Selection Bias in Political Ideology Prediction](http://arxiv.org/abs/2302.00239) — arXiv (Cornell University)
+- 2023: [Ideology Prediction from Scarce and Biased Supervision: Learn to Disregard the “What” and Focus on the “How”!](https://doi.org/10.18653/v1/2023.acl-long.530) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [InfoCD: A Contrastive Chamfer Distance Loss for Point Cloud Completion](https://doi.org/10.52202/075280-3364) — neural information processing systems
+- 2023: [Learning Human Action Recognition Representations Without Real Humans](https://doi.org/10.52202/075280-2839) — neural information processing systems
+- 2023: [Learning to Drive Anywhere](https://proceedings.mlr.press/v229/zhu23c.html) — Conference on Robot Learning
+- 2022: [Condensing CNNs with Partial Differential Equations](https://doi.org/10.1109/cvpr52688.2022.00069) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Faster Algorithms for Learning Convex Functions](http://arxiv.org/abs/2111.01348) — arXiv (Cornell University)
+- 2022: [How Transferable Are Video Representations Based on Synthetic Data?](https://doi.org/10.52202/068431-2588) — neural information processing systems
+- 2022: [Interpretable Compositional Representations for Robust Few-Shot Generalization](https://doi.org/10.1109/tpami.2022.3212633) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2022: [Strategies for Safe Multi-Armed Bandits with Logarithmic Regret and Risk](http://arxiv.org/abs/2204.00706) — arXiv (Cornell University)
+- 2022: [Task2Sim: Towards Effective Pre-training and Transfer from Synthetic Data](https://doi.org/10.1109/cvpr52688.2022.00898) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Bandit Quickest Changepoint Detection](https://eprints.iisc.ac.in/73993/1/NeurIPS%202021_35_29064-29073_2021%20.pdf) — NOT FOUND REPOSITORY (Indian Institute of Science Bangalore)
+- 2021: [Effectively Leveraging Attributes for Visual Similarity](https://doi.org/10.1109/cvprw53098.2021.00434) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2021: [Federated Learning Based on Dynamic Regularization](http://arxiv.org/abs/2111.04263) — arXiv (Cornell University)
+- 2021: [Low Dimensional Visual Attributes: An Interpretable Image Encoding](https://doi.org/10.1007/978-3-030-68796-0_7) — Lecture notes in computer science
+- 2021: [Machine learning combining CT findings and clinical parameters improves prediction of length of stay and ICU admission in torso trauma](https://doi.org/10.1007/s00330-020-07534-w) — European Radiology
+- 2021: [Memory Efficient Online Meta Learning](http://proceedings.mlr.press/v139/acar21b/acar21b.pdf) — venue unavailable
+- 2021: [Online Selective Classification with Limited Feedback](http://arxiv.org/abs/2110.14243) — arXiv (Cornell University)
+- 2021: [RNN Training along Locally Optimal Trajectories via Frank-Wolfe Algorithm](https://doi.org/10.1109/icpr48806.2021.9412188) — Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition
+- 2021: [Selective Classification via One-Sided Prediction](http://arxiv.org/abs/2010.07853) — arXiv (Cornell University)
+- 2021: [Surprisingly Simple Semi-Supervised Domain Adaptation with Pretraining and Consistency](https://doi.org/10.5244/c.35.224) — British Machine Vision Conference (BMVC)
+- 2021: [Time Adaptive Recurrent Neural Network](https://doi.org/10.1109/cvpr46437.2021.01490) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Training Recurrent Neural Networks via Forward Propagation Through Time](http://proceedings.mlr.press/v139/kag21a/kag21a.pdf) — venue unavailable
+- 2020: [Budget Learning via Bracketing](http://arxiv.org/abs/2004.06298) — arXiv (Cornell University)
+- 2020: [Don’t Even Look Once: Synthesizing Features for Zero-Shot Detection](https://doi.org/10.1109/cvpr42600.2020.01171) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2020: [Learning to Approximate a Bregman Divergence](https://papers.nips.cc/paper/2020/hash/24bcb4d0caa4120575bb45c8a156b651-Abstract.html) — OpenBU (Boston University)
+- 2020: [Limits on Testing Structural Changes in Ising Models](http://arxiv.org/abs/2011.03678) — arXiv (Cornell University)
+- 2020: [Minimax Rank-$1$ Matrix Factorization](http://proceedings.mlr.press/v108/saligrama20a/saligrama20a.pdf) — International Conference on Artificial Intelligence and Statistics
+- 2020: [Minimax Rate for Learning From Pairwise Comparisons in the BTL Model](http://hdl.handle.net/2078.1/249156) — Digital Access to Libraries (Université catholique de Louvain (UCL), l'Université de Namur (UNamur) and the Université Saint-Louis (USL-B))
+- 2020: [Online Algorithm for Unsupervised Sequential Selection with Contextual Information](https://hdl.handle.net/2144/42924) — OpenBU (Boston University)
+- 2020: [Piecewise Linear Regression via a Difference of Convex Functions](https://hdl.handle.net/2144/42926) — OpenBU (Boston University)
+- 2020: [RNNs Incrementally Evolving on an Equilibrium Manifold: A Panacea for Vanishing and Exploding Gradients?](https://openreview.net/pdf?id=HylpqA4FwS) — International Conference on Learning Representations
+- 2019: [A gene filter for comparative analysis of single-cell RNA-sequencing trajectory datasets](https://doi.org/10.1101/637488) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [Cost aware Inference for IoT Devices](http://proceedings.mlr.press/v89/zhu19d/zhu19d.pdf) — venue unavailable
+- 2019: [Cost-Aware Fine-Grained Recognition for IoTs Based on Sequential Fixations](https://doi.org/10.1109/iccv.2019.00134) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2019: [Efficient Near-Optimal Testing of Community Changes in Balanced Stochastic Block Models](https://papers.nips.cc/paper/2019/file/fb4c835feb0a65cc39739320d7a51c02-Paper.pdf) — neural information processing systems
+- 2019: [Equilibrated Recurrent Neural Network: Neuronal Time-Delayed Self-Feedback Improves Accuracy and Stability](http://arxiv.org/abs/1903.00755) — arXiv (Cornell University)
+- 2019: [Generalized Zero-Shot Recognition Based on Visually Semantic Embedding](https://doi.org/10.1109/cvpr.2019.00311) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [Learning Classifiers for Domain Adaptation, Zero and Few-Shot Recognition Based on Learning Latent Semantic Parts](http://arxiv.org/abs/1901.09079) — arXiv (Cornell University)
+- 2019: [Learning Classifiers for Target Domain with Limited or No Labels](https://arxiv.org/abs/1901.09079v2) — arXiv (Cornell University)
+- 2019: [Online Algorithm for Unsupervised Sensor Selection](http://arxiv.org/abs/1901.04676) — arXiv (Cornell University)
+- 2019: [RNNs Evolving on an Equilibrium Manifold: A Panacea for Vanishing and Exploding Gradients?](https://hdl.handle.net/2144/42919) — OpenBU (Boston University)
+- 2019: [Robust Text Classifier on Test-Time Budgets](https://doi.org/10.18653/v1/d19-1108) — venue unavailable
+- 2019: [Shallow RNN: Accurate Time-series Classification on Resource Constrained Devices](https://papers.nips.cc/paper/9451-shallow-rnn-accurate-time-series-classification-on-resource-constrained-devices.pdf) — neural information processing systems
+- 2019: [Unique contributions of parvalbumin and cholinergic interneurons in organizing striatal networks during movement](https://doi.org/10.1038/s41593-019-0341-3) — Nature Neuroscience
+- 2019: [Zero Shot Detection](https://doi.org/10.1109/tcsvt.2019.2899569) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2018: [Mild Blast Injury Produces Acute Changes in Basal Intracellular Calcium Levels and Activity Patterns in Mouse Hippocampal Neurons](https://doi.org/10.1089/neu.2017.5029) — Journal of Neurotrauma
+- 2018: [Probabilistic Semantic Retrieval for Surveillance Videos With Activity Graphs](https://doi.org/10.1109/tmm.2018.2865860) — IEEE Transactions on Multimedia
+- 2018: [Remember the curse of dimensionality: the case of goodness-of-fit testing in arbitrary dimension](https://doi.org/10.1080/10485252.2018.1435875) — Journal of nonparametric statistics
+- 2018: [Testing Changes in Communities for the Stochastic Block Model](http://arxiv.org/abs/1812.00769) — arXiv (Cornell University)
+- 2018: [Two-Sample Testing can be as Hard as Structure Learning in Ising Models: Minimax Lower Bounds](https://doi.org/10.1109/icassp.2018.8462370) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2017: [Adaptive Classification for Prediction Under a Budget](http://arxiv.org/abs/1705.10194) — arXiv (Cornell University)
+- 2017: [Adaptive Neural Networks for Efficient Inference](http://arxiv.org/abs/1702.07811) — arXiv (Cornell University)
+- 2017: [Comments on the Proof of Adaptive Stochastic Set Cover Based on Adaptive Submodularity and Its Implications for the Group Identification Problem in “Group-Based Active Query Selection for Rapid Diagnosis in Time-Critical Situations”](https://doi.org/10.1109/tit.2017.2749505) — IEEE Transactions on Information Theory
+- 2017: [Comments on the proof of adaptive submodular function minimization](http://arxiv.org/abs/1705.03771) — arXiv
+- 2017: [Connected subgraph detection with mirror descent on SDPs](https://hdl.handle.net/2144/39019) — OpenBU (Boston University)
+- 2017: [Dynamic Model Selection for Prediction Under a Budget](http://arxiv.org/abs/1704.07505) — arXiv
+- 2017: [Field of Groves: An Energy-Efficient Random Forest](http://arxiv.org/abs/1704.02978) — arXiv (Cornell University)
+- 2017: [Learning Immune-Defectives Graph through Group Tests](https://doi.org/10.1109/tit.2016.2647600) — IEEE Transactions on Information Theory
+- 2017: [Lower bounds for two-sample structural change detection in ising and Gaussian models](https://doi.org/10.1109/allerton.2017.8262849) — Allerton Conference on Communication, Control, and Computing
+- 2017: [On the Non-Existence of Unbiased Estimators in Constrained Estimation Problems](https://doi.org/10.1109/tit.2017.2731845) — IEEE Transactions on Information Theory
+- 2017: [Resource Constrained Structured Prediction](https://doi.org/10.1609/aaai.v31i1.10917) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [Sequential Dynamic Decision Making with Deep Neural Nets on a Test-Time Budget](http://arxiv.org/abs/1705.10924) — arXiv (Cornell University)
+- 2017: [Sequential Optimization for Efficient High-Quality Object Proposal Generation](https://doi.org/10.1109/tpami.2017.2707492) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2017: [Unsupervised Sequential Sensor Acquisition](http://proceedings.mlr.press/v54/hanawal17a/hanawal17a.pdf) — International Conference on Artificial Intelligence and Statistics
+- 2016: [A Provably Efficient Algorithm for Separable Topic Discovery](https://doi.org/10.1109/jstsp.2016.2555240) — IEEE Journal of Selected Topics in Signal Processing
+- 2016: [A multi-resolution approach for discovery and 3-D modeling of archaeological sites using satellite imagery and a UAV-borne camera](https://doi.org/10.1109/acc.2016.7525107) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2016: [Clustering and Community Detection With Imbalanced Clusters](https://doi.org/10.1109/tsipn.2016.2601022) — IEEE Transactions on Signal and Information Processing over Networks
+- 2016: [Efficient Training of Very Deep Neural Networks for Supervised Hashing](https://doi.org/10.1109/cvpr.2016.165) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2016: [Efficient algorithms for linear polyhedral bandits](https://doi.org/10.1109/icassp.2016.7472588) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2016: [Energy-Efficient Adaptive Classifier Design for Mobile Systems](https://doi.org/10.1145/2934583.2934615) — International Symposium on Low Power Electronics and Design (ISLPED)
+- 2016: [Learning Joint Feature Adaptation for Zero-Shot Recognition](http://arxiv.org/abs/1611.07593) — arXiv (Cornell University)
+- 2016: [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](http://arxiv.org/abs/1607.06520) — arXiv (Cornell University)
+- 2016: [Minimax Optimal Sparse Signal Recovery With Poisson Statistics](https://doi.org/10.1109/tsp.2016.2529588) — IEEE Transactions on Signal Processing
+- 2016: [Optimally Pruning Decision Tree Ensembles With Feature Cost](http://arxiv.org/abs/1601.00955) — arXiv
+- 2016: [PRISM: Person Reidentification via Structured Matching](https://doi.org/10.1109/tcsvt.2016.2596159) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2016: [Pruning Random Forests for Prediction on a Budget](http://arxiv.org/abs/1606.05060) — arXiv (Cornell University)
+- 2016: [Quantifying and Reducing Stereotypes in Word Embeddings](https://arxiv.org/abs/1606.06121) — OpenBU (Boston University)
+- 2016: [Sequential Learning without Feedback](http://arxiv.org/abs/1610.05394) — arXiv (Cornell University)
+- 2016: [Sparse Signal Processing With Linear and Nonlinear Observations: A Unified Shannon-Theoretic Approach](https://doi.org/10.1109/tit.2016.2605122) — IEEE Transactions on Information Theory
+- 2016: [Zero-Shot Learning via Joint Latent Similarity Embedding](https://doi.org/10.1109/cvpr.2016.649) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2016: [Zero-Shot Recognition via Structured Prediction](https://doi.org/10.1007/978-3-319-46478-7_33) — Lecture notes in computer science

@@ -1,0 +1,62 @@
+# Ran Canetti
+
+56 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [How to Encrypt with Random Reversible Circuits: Functional, Homomorphic and CCA-Secure](https://doi.org/10.1007/978-3-032-35367-2_18) — Lecture notes in computer science
+- 2026: [Proofs of Ownership for Machine Learning Models](https://arxiv.org/abs/2606.30423) — arXiv (Cornell University)
+- 2025: [Circuit complexity and functionality: A statistical thermodynamics perspective](https://doi.org/10.1073/pnas.2415913122) — Proceedings of the National Academy of Sciences
+- 2025: [Deniable Secret Sharing](https://doi.org/10.1007/978-3-032-12293-3_13) — Lecture notes in computer science
+- 2025: [Differentially Private Release of Israel's National Registry of Live Births](https://doi.org/10.1109/sp61157.2025.00101) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2025: [Refereed Learning](http://arxiv.org/abs/2510.05440) — arXiv (Cornell University)
+- 2025: [Universally Composable Succinct Vector Commitments and Applications](https://doi.org/10.1007/978-3-032-12290-2_21) — Lecture notes in computer science
+- 2025: [Zero-Knowledge Mechanisms](https://doi.org/10.1145/3736252.3742535) — ACM Conference on Economics and Computation (EC)
+- 2024: [Towards General-Purpose Program Obfuscation via Local Mixing](https://doi.org/10.1007/978-3-031-78023-3_2) — Lecture notes in computer science
+- 2023: [Circuit complexity and functionality: a thermodynamic perspective](http://dx.doi.org/10.21203/rs.3.rs-3346487/v1) — Research Square
+- 2023: [Mechanism Design Without Disclosure: Committing to and Running Hidden Mechanisms](http://arxiv.org/pdf/2302.05590) — RePEc: Research Papers in Economics
+- 2023: [National Telecommunications and Information Administration: Comments from Researchers at Boston University and the University of Chicago](https://doi.org/10.2139/ssrn.4480590) — SSRN Electronic Journal
+- 2023: [On the Computational Hardness Needed for Quantum Cryptography](http://arxiv.org/abs/2209.04101) — arXiv (Cornell University)
+- 2023: [SoK: Data Sovereignty](https://doi.org/10.1109/eurosp57164.2023.00017) — IEEE European Symposium on Security and Privacy
+- 2023: [Taming Adaptivity in YOSO Protocols: The Modular Way](https://doi.org/10.1007/978-3-031-48618-0_2) — Lecture notes in computer science
+- 2022: [Automated Exposure Notification for COVID-19.](https://pubmed.ncbi.nlm.nih.gov/37408595) — PubMed
+- 2022: [COA-Secure Obfuscation and Applications](https://doi.org/10.1007/978-3-031-06944-4_25) — Lecture notes in computer science
+- 2022: [Equivocating Yao: Constant-Round Adaptively Secure Multiparty Computation in the Plain Model](https://doi.org/10.1137/17m1151602) — SIAM Journal on Computing
+- 2022: [Triply Adaptive UC NIZK](https://doi.org/10.1007/978-3-031-22966-4_16) — Lecture notes in computer science
+- 2022: [Unclonable Polymers and Their Cryptographic Applications](https://doi.org/10.1007/978-3-031-06944-4_26) — Lecture notes in computer science
+- 2022: [Universally Composable End-to-End Secure Messaging](https://doi.org/10.1007/978-3-031-15979-4_1) — Lecture notes in computer science
+- 2022: [Using Zero-Knowledge to Reconcile Law Enforcement Secrecy and Fair Trial Rights in Criminal Cases](https://doi.org/10.1145/3511265.3550452) — venue unavailable
+- 2021: [Covert Learning: How to Learn with an Untrusted Intermediary](https://doi.org/10.1007/978-3-030-90456-2_1) — Lecture notes in computer science
+- 2021: [Verification Dilemmas, Law, and the Promise of Zero-Knowledge Proofs](https://doi.org/10.2139/ssrn.3781082) — SSRN Electronic Journal
+- 2020: [Anonymous Collocation Discovery: Harnessing Privacy to Tame the Coronavirus](http://arxiv.org/abs/2003.13670) — arXiv (Cornell University)
+- 2020: [Blazing Fast OT for Three-Round UC OT Extension](https://doi.org/10.1007/978-3-030-45388-6_11) — Lecture notes in computer science
+- 2020: [Efficient and Round-Optimal Oblivious Transfer and Commitment with Adaptive Security](https://doi.org/10.1007/978-3-030-64840-4_10) — Lecture notes in computer science
+- 2020: [Fully Deniable Interactive Encryption](https://doi.org/10.1007/978-3-030-56784-2_27) — Lecture notes in computer science
+- 2020: [Reusable Fuzzy Extractors for Low-Entropy Distributions](https://doi.org/10.1007/s00145-020-09367-8) — Journal of Cryptology
+- 2020: [Towards Multiparty Computation Withstanding Coercion of All Parties](https://doi.org/10.1007/978-3-030-64378-2_15) — Lecture notes in computer science
+- 2020: [UC Non-Interactive, Proactive, Threshold ECDSA with Identifiable Aborts](https://doi.org/10.1145/3372297.3423367) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2020: [Universal Composition with Global Subroutines: Capturing Global Setup Within Plain UC](https://doi.org/10.1007/978-3-030-64381-2_1) — Lecture notes in computer science
+- 2020: [Universally Composable Accumulators](https://doi.org/10.1007/978-3-030-40186-3_27) — Lecture notes in computer science
+- 2020: [Universally Composable Security](https://doi.org/10.1145/3402457) — Journal of the ACM
+- 2020: [Using Universal Composition to Design and Analyze Secure Complex Hardware Systems](https://doi.org/10.23919/date48585.2020.9116295) — Design, Automation, and Test in Europe
+- 2019: [EasyUC: Using EasyCrypt to Mechanize Proofs of Universally Composable Security](https://doi.org/10.1109/csf.2019.00019) — Proceedings - Computer Security Foundations Workshop/Proceedings
+- 2019: [Fiat-Shamir: from practice to theory](https://doi.org/10.1145/3313276.3316380) — ACM SIGACT Symposium on Theory of Computing (STOC)
+- 2019: [From Soft Classifiers to Hard Decisions](https://doi.org/10.1145/3287560.3287561) — venue unavailable
+- 2019: [From Soft Classifiers to Hard Decisions: How fair can we be?](http://arxiv.org/abs/1810.02003) — arXiv (Cornell University)
+- 2019: [On the Universally Composable Security of OpenStack](https://doi.org/10.1109/secdev.2019.00015) — IEEE Cybersecurity Development (SecDev)
+- 2018: [Certifying Trapdoor Permutations, Revisited](https://doi.org/10.1007/978-3-030-03807-6_18) — Lecture notes in computer science
+- 2018: [Fiat-Shamir and Correlation Intractability from Strong KDM-Secure Encryption](https://doi.org/10.1007/978-3-319-78381-9_4) — Lecture notes in computer science
+- 2017: [A Universally Composable Treatment of Network Time](https://doi.org/10.1109/csf.2017.38) — Proceedings - Computer Security Foundations Workshop/Proceedings
+- 2017: [Better Two-Round Adaptive Multi-party Computation](https://doi.org/10.1007/978-3-662-54388-7_14) — Lecture notes in computer science
+- 2017: [Chosen-Ciphertext Secure Fully Homomorphic Encryption](https://doi.org/10.1007/978-3-662-54388-7_8) — Lecture notes in computer science
+- 2017: [Constraint-Hiding Constrained PRFs for NC $$^1$$ from LWE](https://doi.org/10.1007/978-3-319-56620-7_16) — Lecture notes in computer science
+- 2017: [Equivocating Yao](https://doi.org/10.1145/3055399.3055495) — ACM SIGACT Symposium on Theory of Computing (STOC)
+- 2017: [Optimal-Rate Non-Committing Encryption](https://doi.org/10.1007/978-3-319-70700-6_8) — Lecture notes in computer science
+- 2017: [Task-structured probabilistic I/O automata](https://doi.org/10.1016/j.jcss.2017.09.007) — Journal of Computer and System Sciences
+- 2017: [Towards Doubly Efficient Private Information Retrieval](https://doi.org/10.1007/978-3-319-70503-3_23) — Lecture notes in computer science
+- 2016: [Adaptive Succinct Garbled RAM or: How to Delegate Your Database](https://doi.org/10.1007/978-3-662-53644-5_3) — Lecture notes in computer science
+- 2016: [Concurrent Secure Computation with Optimal Query Complexity](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.735.5885) — venue unavailable
+- 2016: [Fully Succinct Garbled RAM](https://doi.org/10.1145/2840728.2840765) — venue unavailable
+- 2016: [On Virtual Grey Box Obfuscation for General Circuits](https://doi.org/10.1007/s00453-016-0218-8) — Algorithmica
+- 2016: [The Hunting of the SNARK](https://doi.org/10.1007/s00145-016-9241-9) — Journal of Cryptology
+- 2016: [Universally Composable Authentication and Key-Exchange with Global PKI](https://doi.org/10.1007/978-3-662-49387-8_11) — Lecture notes in computer science

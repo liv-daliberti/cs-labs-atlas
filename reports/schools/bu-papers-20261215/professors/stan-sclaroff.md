@@ -1,0 +1,145 @@
+# Stan Sclaroff
+
+139 source-linked bibliography records; 75 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Generalized prompt-driven zero-shot domain adaptive segmentation with feature rectification and semantic modulation.](https://doi.org/10.1016/j.cviu.2025.104615) — BU attributed
+- 2024: [DualCoOp++: Fast and Effective Adaptation to Multi-Label Recognition With Limited Annotations.](https://doi.org/10.1109/tpami.2023.3346405) — BU attributed
+- 2024: [Video Frame Interpolation With Many-to-Many Splatting and Spatial Selective Refinement.](https://doi.org/10.1109/tpami.2023.3327092) — BU attributed
+- 2023: [ATL-BP: A Student Engagement Dataset and Model for Affect Transfer Learning for Behavior Prediction.](https://doi.org/10.1109/tbiom.2022.3210479) — BU attributed
+- 2023: [DualCoOp++: Fast and Effective Adaptation to Multi-Label Recognition with Limited Annotations.](https://dblp.org/rec/journals/corr/abs-2308-01890) — broader bibliography
+- 2023: [Hardwiring ViT Patch Selectivity into CNNs using Patch Mixing.](http://arxiv.org/abs/2306.17848) — BU attributed
+- 2023: [Practical Disruption of Image Translation Deepfake Networks.](https://doi.org/10.1609/aaai.v37i12.26693) — BU attributed
+- 2023: [The 7th AI City Challenge.](https://doi.org/10.1109/cvprw59228.2023.00586) — BU attributed
+- 2023: [The 7th AI City Challenge.](https://dblp.org/rec/journals/corr/abs-2304-07500) — broader bibliography
+- 2023: [Video Frame Interpolation with Many-to-many Splatting and Spatial Selective Refinement.](https://dblp.org/rec/journals/corr/abs-2310-18946) — broader bibliography
+- 2022: [A Broad Study of Pre-training for Domain Generalization and Adaptation.](https://doi.org/10.1007/978-3-031-19827-4_36) — BU attributed
+- 2022: [A Broad Study of Pre-training for Domain Generalization and Adaptation.](https://dblp.org/rec/journals/corr/abs-2203-11819) — broader bibliography
+- 2022: [A Unified Framework for Domain Adaptive Pose Estimation.](https://doi.org/10.1007/978-3-031-19827-4_35) — BU attributed
+- 2022: [A Unified Framework for Domain Adaptive Pose Estimation.](https://dblp.org/rec/journals/corr/abs-2204-00172) — broader bibliography
+- 2022: [Ani-GIFs: A benchmark dataset for domain generalization of action recognition from GIFs.](https://doi.org/10.3389/fcomp.2022.876846) — BU attributed
+- 2022: [Finding Differences Between Transformers and ConvNets Using Counterfactual Simulation Testing](https://doi.org/10.52202/068431-1047) — BU attributed
+- 2022: [Finding Differences Between Transformers and ConvNets Using Counterfactual Simulation Testing.](https://dblp.org/rec/conf/nips/RuizBXSS22) — broader bibliography
+- 2022: [Finding Differences Between Transformers and ConvNets Using Counterfactual Simulation Testing.](https://dblp.org/rec/journals/corr/abs-2211-16499) — broader bibliography
+- 2022: [Leveraging Geometric Structure for Label-Efficient Semi-Supervised Scene Segmentation.](https://doi.org/10.1109/tip.2022.3208735) — BU attributed
+- 2022: [Many-to-many Splatting for Efficient Video Frame Interpolation.](https://doi.org/10.1109/cvpr52688.2022.00354) — BU attributed
+- 2022: [Many-to-many Splatting for Efficient Video Frame Interpolation.](https://dblp.org/rec/journals/corr/abs-2204-03513) — broader bibliography
+- 2022: [Multi-varied Cumulative Alignment for Domain Adaptation.](https://doi.org/10.1007/978-3-031-06430-2_27) — BU attributed
+- 2022: [Revisiting Image-Language Networks for Open-Ended Phrase Detection.](https://doi.org/10.1109/tpami.2020.3029008) — BU attributed
+- 2022: [Simulated Adversarial Testing of Face Recognition Models.](https://doi.org/10.1109/cvpr52688.2022.00411) — BU attributed
+- 2022: [Temporal Relevance Analysis for Video Action Models.](https://dblp.org/rec/journals/corr/abs-2204-11929) — broader bibliography
+- 2022: [The 6th AI City Challenge.](https://doi.org/10.1109/cvprw56347.2022.00378) — BU attributed
+- 2022: [The 6th AI City Challenge.](https://dblp.org/rec/journals/corr/abs-2204-10380) — broader bibliography
+- 2021: [CDS: Cross-Domain Self-supervised Pre-training.](https://doi.org/10.1109/iccv48922.2021.00899) — BU attributed
+- 2021: [CityFlow-NL: Tracking and Retrieval of Vehicles at City Scale by Natural Language Descriptions](http://arxiv.org/abs/2101.04741) — BU attributed
+- 2021: [CityFlow-NL: Tracking and Retrieval of Vehicles at City Scale by Natural Language Descriptions.](https://dblp.org/rec/journals/corr/abs-2101-04741) — broader bibliography
+- 2021: [Distillation Multiple Choice Learning for Multimodal Action Recognition.](https://doi.org/10.1109/wacv48630.2021.00280) — BU attributed
+- 2021: [Excitation Dropout: Encouraging Plasticity in Deep Neural Networks.](https://doi.org/10.1007/s11263-020-01422-y) — BU attributed
+- 2021: [Explainable Deep Classification Models for Domain Generalization.](https://doi.org/10.1109/cvprw53098.2021.00361) — BU attributed
+- 2021: [Guided Zoom: Zooming into Network Evidence to Refine Fine-Grained Model Decisions.](https://doi.org/10.1109/tpami.2021.3054303) — BU attributed
+- 2021: [Learning Cross-Modal Contrastive Features for Video Domain Adaptation.](https://doi.org/10.1109/iccv48922.2021.01336) — BU attributed
+- 2021: [Learning Cross-modal Contrastive Features for Video Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2108-11974) — broader bibliography
+- 2021: [Leveraging Affect Transfer Learning for Behavior Prediction in an Intelligent Tutoring System.](https://doi.org/10.1109/fg52635.2021.9667001) — BU attributed
+- 2021: [MILA: Multi-Task Learning from Videos via Efficient Inter-Frame Attention.](https://doi.org/10.1109/iccvw54120.2021.00251) — BU attributed
+- 2021: [Real-Time Semantic Segmentation With Fast Attention.](https://doi.org/10.1109/lra.2020.3039744) — BU attributed
+- 2021: [Self-supervised Visual Attribute Learning for Fashion Compatibility.](https://doi.org/10.1109/iccvw54120.2021.00123) — BU attributed
+- 2021: [Siamese Natural Language Tracker: Tracking by Natural Language Descriptions With Siamese Trackers.](https://doi.org/10.1109/cvpr46437.2021.00579) — BU attributed
+- 2021: [Simulated Adversarial Testing of Face Recognition Models.](https://dblp.org/rec/journals/corr/abs-2106-04569) — broader bibliography
+- 2021: [The 5th AI City Challenge.](https://doi.org/10.1109/cvprw53098.2021.00482) — BU attributed
+- 2021: [The 5th AI City Challenge.](https://dblp.org/rec/journals/corr/abs-2104-12233) — broader bibliography
+- 2021: [Tune it the Right Way: Unsupervised Validation of Domain Adaptation via Soft Neighborhood Density.](https://doi.org/10.1109/iccv48922.2021.00905) — BU attributed
+- 2021: [Tune it the Right Way: Unsupervised Validation of Domain Adaptation via Soft Neighborhood Density.](https://dblp.org/rec/journals/corr/abs-2108-10860) — broader bibliography
+- 2020: [Beyond the Visual Analysis of Deep Model Saliency.](https://doi.org/10.1007/978-3-031-04083-2_13) — BU attributed
+- 2020: [Cross-domain Self-supervised Learning for Domain Adaptation with Few Source Labels](http://arxiv.org/abs/2003.08264) — BU attributed
+- 2020: [Cross-domain Self-supervised Learning for Domain Adaptation with Few Source Labels.](https://dblp.org/rec/journals/corr/abs-2003-08264) — broader bibliography
+- 2020: [DIPNet: Dynamic Identity Propagation Network for Video Object Segmentation.](https://doi.org/10.1109/wacv45572.2020.9093333) — BU attributed
+- 2020: [Disrupting Deepfakes: Adversarial Attacks Against Conditional Image Translation Networks and Facial Manipulation Systems.](https://doi.org/10.1007/978-3-030-66823-5_14) — BU attributed
+- 2020: [Disrupting Deepfakes: Adversarial Attacks Against Conditional Image Translation Networks and Facial Manipulation Systems.](https://dblp.org/rec/journals/corr/abs-2003-01279) — broader bibliography
+- 2020: [Explainable Deep Classification Models for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2003-06498) — broader bibliography
+- 2020: [Leveraging Affect Transfer Learning for Behavior Prediction in an Intelligent Tutoring System.](https://dblp.org/rec/journals/corr/abs-2002-05242) — broader bibliography
+- 2020: [MULE: Multimodal Universal Language Embedding.](https://doi.org/10.1609/aaai.v34i07.6785) — BU attributed
+- 2020: [Multi-Task Learning from Videos via Efficient Inter-Frame Attention.](https://dblp.org/rec/journals/corr/abs-2002-07362) — broader bibliography
+- 2020: [Multi-way Encoding for Robustness.](https://doi.org/10.1109/wacv45572.2020.9093609) — BU attributed
+- 2020: [Protecting Against Image Translation Deepfakes by Leaking Universal Perturbations from Black-Box Neural Networks](http://arxiv.org/abs/2006.06493) — BU attributed
+- 2020: [Protecting Against Image Translation Deepfakes by Leaking Universal Perturbations from Black-Box Neural Networks.](https://dblp.org/rec/journals/corr/abs-2006-06493) — broader bibliography
+- 2020: [Real-time Semantic Segmentation with Fast Attention.](https://dblp.org/rec/journals/corr/abs-2007-03815) — broader bibliography
+- 2020: [Real-time Visual Object Tracking with Natural Language Description.](https://doi.org/10.1109/wacv45572.2020.9093425) — BU attributed
+- 2020: [Self-supervised Visual Attribute Learning for Fashion Compatibility.](https://dblp.org/rec/journals/corr/abs-2008-00348) — broader bibliography
+- 2020: [Spatio-Temporal Action Detection with Multi-Object Interaction](http://arxiv.org/abs/2004.00180) — BU attributed
+- 2020: [Spatio-Temporal Action Detection with Multi-Object Interaction.](https://dblp.org/rec/journals/corr/abs-2004-00180) — broader bibliography
+- 2020: [Temporally Distributed Networks for Fast Video Semantic Segmentation.](https://doi.org/10.1109/cvpr42600.2020.00884) — BU attributed
+- 2020: [Temporally Distributed Networks for Fast Video Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2004-01800) — broader bibliography
+- 2020: [Uncertainty-Aware Learning for Zero-Shot Semantic Segmentation.](https://proceedings.neurips.cc/paper/2020/file/f73b76ce8949fe29bf2a537cfa420e8f-Paper.pdf) — BU attributed
+- 2020: [Universal Domain Adaptation through Self Supervision.](https://proceedings.neurips.cc/paper/2020/file/bb7946e7d85c81a9e69fee1cea4a087c-Paper.pdf) — BU attributed
+- 2019: [A Distance Transform Perspective](https://openalex.org/W2914965370) — broader bibliography
+- 2019: [Affect-driven Learning Outcomes Prediction in Intelligent Tutoring Systems.](https://doi.org/10.1109/fg.2019.8756624) — BU attributed
+- 2019: [Are CNN Predictions based on Reasonable Evidence?](https://openaccess.thecvf.com/content_CVPRW_2019/papers/Explainable AI/Bargal_Are_CNN_Predictions_based_on_Reasonable_Evidence_CVPRW_2019_paper.pdf) — BU attributed
+- 2019: [Boolean Map Saliency: A Surprisingly Simple Method](https://openalex.org/W2913593348) — broader bibliography
+- 2019: [Conclusion and Future Work](https://openalex.org/W4255740425) — broader bibliography
+- 2019: [Cost-Aware Fine-Grained Recognition for IoTs Based on Sequential Fixations.](https://doi.org/10.1109/iccv.2019.00134) — BU attributed
+- 2019: [DMCL: Distillation Multiple Choice Learning for Multimodal Action Recognition](https://hdl.handle.net/2144/43071) — BU attributed
+- 2019: [DMCL: Distillation Multiple Choice Learning for Multimodal Action Recognition.](https://dblp.org/rec/journals/corr/abs-1912-10982) — broader bibliography
+- 2019: [Deep Metric Learning to Rank.](https://doi.org/10.1109/cvpr.2019.00196) — BU attributed
+- 2019: [Efficient Distance Transform for Salient Region Detection](https://openalex.org/W2912612260) — broader bibliography
+- 2019: [Generalized Majorization-Minimization](https://proceedings.mlr.press/v97/parizi19a.html) — BU attributed
+- 2019: [Generalized Majorization-Minimization.](https://dblp.org/rec/conf/icml/Parizi0ASF19) — broader bibliography
+- 2019: [Guided Zoom: Questioning Network Evidence for Fine-grained Classification](http://arxiv.org/abs/1812.02626) — BU attributed
+- 2019: [Guided Zoom: Questioning Network Evidence for Fine-grained Classification.](https://dblp.org/rec/conf/bmvc/BargalZPZSMS19) — broader bibliography
+- 2019: [Hashing with Mutual Information.](https://doi.org/10.1109/tpami.2019.2914897) — BU attributed
+- 2019: [Language Features Matter: Effective Language Representations for Vision-Language Tasks.](https://doi.org/10.1109/iccv.2019.00757) — BU attributed
+- 2019: [Language Features Matter: Effective Language Representations for Vision-Language Tasks.](https://dblp.org/rec/journals/corr/abs-1908-06327) — broader bibliography
+- 2019: [MULE: Multimodal Universal Language Embedding.](https://dblp.org/rec/journals/corr/abs-1909-03493) — broader bibliography
+- 2019: [Multi-way Encoding for Robustness.](https://dblp.org/rec/journals/corr/abs-1906-02033) — broader bibliography
+- 2019: [Multilevel Language and Vision Integration for Text-to-Clip Retrieval.](https://doi.org/10.1609/aaai.v33i01.33019062) — BU attributed
+- 2019: [Overview](https://openalex.org/W4251571416) — broader bibliography
+- 2019: [Robust Visual Object Tracking with Natural Language Region Proposal Network.](https://dblp.org/rec/journals/corr/abs-1912-02048) — broader bibliography
+- 2019: [Salient Object Subitizing](https://openalex.org/W2952588030) — broader bibliography
+- 2019: [Semi-Supervised Domain Adaptation via Minimax Entropy.](https://doi.org/10.1109/iccv.2019.00814) — BU attributed
+- 2019: [Semi-supervised Domain Adaptation via Minimax Entropy.](https://dblp.org/rec/journals/corr/abs-1904-06487) — broader bibliography
+- 2019: [Tell Me What to Track.](https://dblp.org/rec/journals/corr/abs-1907-11751) — broader bibliography
+- 2019: [Unconstrained Salient Object Detection](https://openalex.org/W2912751582) — broader bibliography
+- 2019: [Visual Saliency: From Pixel-Level to Object-Level Analysis](https://doi.org/10.1007/978-3-030-04831-0) — BU attributed
+- 2019: [Weakly-supervised Compositional FeatureAggregation for Few-shot Recognition](http://arxiv.org/abs/1906.04833) — BU attributed
+- 2019: [Weakly-supervised Compositional FeatureAggregation for Few-shot Recognition.](https://dblp.org/rec/journals/corr/abs-1906-04833) — broader bibliography
+- 2018: [Context-Sensitive Prediction of Facial Expressivity Using Multimodal Hierarchical Bayesian Neural Networks.](https://doi.org/10.1109/fg.2018.00048) — BU attributed
+- 2018: [Excitation Backprop for RNNs.](https://doi.org/10.1109/cvpr.2018.00156) — BU attributed
+- 2018: [Excitation Dropout: Encouraging Plasticity in Deep Neural Networks.](https://dblp.org/rec/journals/corr/abs-1805-09092) — broader bibliography
+- 2018: [Guided Zoom: Questioning Network Evidence for Fine-grained Classification.](https://dblp.org/rec/journals/corr/abs-1812-02626) — broader bibliography
+- 2018: [Hashing as Tie-Aware Learning to Rank.](https://doi.org/10.1109/cvpr.2018.00423) — BU attributed
+- 2018: [Hashing with Binary Matrix Pursuit](https://openalex.org/W2950261206) — broader bibliography
+- 2018: [Hashing with Binary Matrix Pursuit.](https://doi.org/10.1007/978-3-030-01228-1_21) — BU attributed
+- 2018: [Hashing with Binary Matrix Pursuit.](https://dblp.org/rec/journals/corr/abs-1808-01990) — broader bibliography
+- 2018: [Hashing with Mutual Information.](https://dblp.org/rec/journals/corr/abs-1803-00974) — broader bibliography
+- 2018: [Learning Where to Fixate on Foveated Images.](https://dblp.org/rec/journals/corr/abs-1811-06868) — broader bibliography
+- 2018: [Local Descriptors Optimized for Average Precision.](https://doi.org/10.1109/cvpr.2018.00069) — BU attributed
+- 2018: [Local Descriptors Optimized for Average Precision.](https://dblp.org/rec/journals/corr/abs-1804-05312) — broader bibliography
+- 2018: [Multi-way Encoding for Robustness to Adversarial Attacks](https://openalex.org/W2943736438) — broader bibliography
+- 2018: [Open-vocabulary Phrase Detection.](https://dblp.org/rec/journals/corr/abs-1811-07212) — broader bibliography
+- 2018: [Predicting Foreground Object Ambiguity and Efficiently Crowdsourcing the Segmentation(s).](https://doi.org/10.1007/s11263-018-1065-7) — BU attributed
+- 2018: [Space-Time Tree Ensemble for Action Recognition and Localization.](https://doi.org/10.1007/s11263-016-0980-8) — BU attributed
+- 2018: [Text-to-Clip Video Retrieval with Early Fusion and Re-Captioning.](https://dblp.org/rec/journals/corr/abs-1804-05113) — broader bibliography
+- 2018: [Top-Down Neural Attention by Excitation Backprop.](https://doi.org/10.1007/s11263-017-1059-x) — BU attributed
+- 2017: [Automating Image Analysis by Annotating Landmarks with Deep Neural Networks.](https://dblp.org/rec/journals/corr/BreslavHSB17) — broader bibliography
+- 2017: [Comparing random forest approaches to segmenting and classifying gestures.](https://doi.org/10.1016/j.imavis.2016.06.001) — BU attributed
+- 2017: [Do less and achieve more: Training CNNs for action recognition utilizing action images from the Web.](https://doi.org/10.1016/j.patcog.2017.01.027) — BU attributed
+- 2017: [Excitation Backprop for RNNs.](https://dblp.org/rec/journals/corr/abs-1711-06778) — broader bibliography
+- 2017: [Hashing as Tie-Aware Learning to Rank.](https://dblp.org/rec/journals/corr/HeCBS17) — broader bibliography
+- 2017: [MIHash: Online Hashing with Mutual Information](https://openalex.org/W2950680818) — broader bibliography
+- 2017: [MIHash: Online Hashing with Mutual Information.](https://doi.org/10.1109/iccv.2017.55) — BU attributed
+- 2017: [MIHash: Online Hashing with Mutual Information.](https://dblp.org/rec/journals/corr/CakirHBS17) — broader bibliography
+- 2017: [Online supervised hashing.](https://doi.org/10.1016/j.cviu.2016.10.009) — BU attributed
+- 2017: [Personalizing Gesture Recognition Using Hierarchical Bayesian Neural Networks.](https://doi.org/10.1109/cvpr.2017.56) — BU attributed
+- 2017: [Predicting Foreground Object Ambiguity and Efficiently Crowdsourcing the Segmentation(s).](https://dblp.org/rec/journals/corr/GurariHXZSJSBG17) — broader bibliography
+- 2017: [Salient Object Subitizing.](https://doi.org/10.1007/s11263-017-1011-0) — BU attributed
+- 2017: [The Boolean Map Distance: Theory and Efficient Computation.](https://doi.org/10.1007/978-3-319-66272-5_27) — BU attributed
+- 2016: [Differential Geometric Regularization for Supervised Learning of Classifiers.](https://hdl.handle.net/2144/26694) — BU attributed
+- 2016: [Discovering Useful Parts for Pose Estimation in Sparsely Annotated Datasets.](https://dblp.org/rec/journals/corr/BreslavHSB16) — broader bibliography
+- 2016: [Discovering useful parts for pose estimation in sparsely annotated datasets.](https://doi.org/10.1109/wacv.2016.7477670) — BU attributed
+- 2016: [Exploiting Surroundedness for Saliency Detection: A Boolean Map Approach.](https://dblp.org/rec/journals/pami/ZhangS16) — broader bibliography
+- 2016: [Learning Activity Progression in LSTMs for Activity Detection and Early Detection.](https://doi.org/10.1109/cvpr.2016.214) — BU attributed
+- 2016: [Poselet-Based Contextual Rescoring for Human Pose Estimation via Pictorial Structures.](https://dblp.org/rec/journals/ijcv/Hernandez-VelaS16) — broader bibliography
+- 2016: [Salient Object Subitizing.](https://dblp.org/rec/journals/corr/ZhangMSSB0SPM16) — broader bibliography
+- 2016: [Top-Down Neural Attention by Excitation Backprop.](https://dblp.org/rec/conf/eccv/ZhangLBSS16) — broader bibliography
+- 2016: [Top-down Neural Attention by Excitation Backprop.](https://dblp.org/rec/journals/corr/Zhang0BSS16) — broader bibliography
+- 2016: [Unconstrained Salient Object Detection via Proposal Subset Optimization.](https://doi.org/10.1109/cvpr.2016.618) — BU attributed

@@ -1,0 +1,77 @@
+# Derry Wijaya
+
+71 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Survey of AI Misconception and Adoption Among Indonesian K-12 Teachers](https://doi.org/10.1007/978-3-032-29773-0_20) — Lecture notes in computer science
+- 2026: [Beyond Transfer Accuracy: Mechanism-Guided Controlled Adaptation for Low-Resource Languages](https://arxiv.org/abs/2601.08146) — arXiv (Cornell University)
+- 2026: [Do Language Models Track Entities Across State Changes?](https://proceedings.mlr.press/v306/tang26ah.html) — International Conference on Machine Learning
+- 2026: [Does Visual Rendering Bypass Tokenization? Investigating Script-Tokenizer Misalignment in Pixel-Based Language Models](http://arxiv.org/abs/2602.06973) — arXiv
+- 2026: [Linguistics Theory Meets LLM: Code-Switched Text Generation via Equivalence Constrained Large Language Models](https://doi.org/10.18653/v1/2026.cdl-1.1) — venue unavailable
+- 2026: [Predicting LLM Correctness in Prosthodontics Using Metadata and Hallucination Signals](https://doi.org/10.5220/0014357700004070) — International Joint Conference on Biomedical Engineering Systems and Technologies (BIOSTEC)
+- 2025: [A Multi-Labeled Dataset for Indonesian Discourse: Examining Toxicity, Polarization, and Demographics Information](https://doi.org/10.18653/v1/2025.findings-acl.966) — venue unavailable
+- 2025: [DebiasPI: Inference-Time Debiasing by Prompt Iteration of a Text-to-Image Generative Model](https://doi.org/10.1007/978-3-031-92648-8_5) — Lecture notes in computer science
+- 2025: [Do Language Models Understand Honorific Systems in Javanese?](http://arxiv.org/abs/2502.20864) — arXiv
+- 2025: [Exploring an Alternative Computational Approach for News Framing Analysis Through Community Detection in Framing Element Networks](https://doi.org/10.1177/10776990251328597) — Journalism & Mass Communication Quarterly
+- 2025: [Insights into Climate Change Narratives: Emotional Alignment and Engagement Analysis on TikTok](https://doi.org/10.18653/v1/2025.nlp4pi-1.11) — venue unavailable
+- 2025: [Is Active Persona Inference Necessary for Aligning Small Models to Personal Preferences?](http://arxiv.org/abs/2505.13257) — arXiv (Cornell University)
+- 2025: [MetaMetrics: Calibrating Metrics For Generation Tasks Using Human Preferences](http://arxiv.org/abs/2410.02381) — arXiv (Cornell University)
+- 2025: [NusaAksara: A Multimodal and Multilingual Benchmark for Preserving Indonesian Indigenous Scripts](https://doi.org/10.18653/v1/2025.acl-long.1377) — Proceedings of the conference - Association for Computational Linguistics. Meeting
+- 2025: [Patterns of Suicidal Stress Disclosure on Social Media: Integrating Computational and Qualitative Approaches](https://doi.org/10.1101/2025.06.09.25329115) — medRxiv
+- 2025: [R3: Robust Rubric-Agnostic Reward Models](https://arxiv.org/abs/2505.13388) — arXiv (Cornell University)
+- 2025: [WorldCuisines: A Massive-Scale Benchmark for Multilingual and Multicultural Visual Question Answering on Global Cuisines](https://doi.org/10.18653/v1/2025.naacl-long.167) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [mR3: Multilingual Rubric-Agnostic Reward Reasoning Models](http://arxiv.org/abs/2510.01146) — arXiv (Cornell University)
+- 2024: [Concurrent Mentions of Vaping and Alcohol on Twitter: Latent Dirichlet Analysis](https://doi.org/10.2196/51870) — Journal of Medical Internet Research
+- 2024: [Could We Have Had Better Multilingual LLMs if English Was Not the Central Language?](https://doi.org/10.63317/2kcbeu42qww4) — Language Resources and Evaluation Conference (LREC)
+- 2024: [Deductive Closure Training of Language Models for Coherence, Accuracy, and Updatability](https://doi.org/10.18653/v1/2024.findings-acl.584) — venue unavailable
+- 2024: [Enhancing Emotion Prediction in News Headlines: Insights from ChatGPT and Seq2Seq Models for Free-Text Generation](https://doi.org/10.63317/4wsywk8vkxm9) — Language Resources and Evaluation Conference (LREC)
+- 2024: [Health Warnings on Instagram Advertisements for Synthetic Nicotine E-Cigarettes and Engagement](https://doi.org/10.1001/jamanetworkopen.2024.34434) — JAMA Network Open
+- 2024: [Large Language Models for Career Readiness Prediction](https://doi.org/10.1007/978-3-031-64315-6_26) — Communications in computer and information science
+- 2024: [MetaMetrics-MT: Tuning Meta-Metrics for Machine Translation via Human Preference Calibration](https://doi.org/10.18653/v1/2024.wmt-1.32) — Conference on Machine Translation (WMT)
+- 2024: [Mitigating Translationese in Low-resource Languages: The Storyboard Approach](https://doi.org/10.63317/2fcrdnuf4q34) — Language Resources and Evaluation Conference (LREC)
+- 2024: [Monitoring Hate Speech in Indonesia: An NLP-based Classification of Social Media Texts](http://dx.doi.org/10.18653/v1/2024.emnlp-demo.15) — Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)
+- 2024: [Posted in Error: Did the CDC’s Retraction of Aerosol Guidance Undercut Its Public Reputation?](https://doi.org/10.1080/10810730.2024.2427943) — Journal of Health Communication
+- 2024: [Social media use, brand engagement, and tobacco product initiation among youth: Evidence from a prospective cohort study](https://doi.org/10.1016/j.addbeh.2024.108000) — Addictive Behaviors
+- 2023: [A Novel Method for Analysing Racial Bias: Collection of Person Level References](http://arxiv.org/abs/2310.15847) — arXiv
+- 2023: [Agenda Setting, Cross-cutting Effects, and Political Expression on Social Media: The Gun Violence Case](https://doi.org/10.1177/00936502231151555) — Communication Research
+- 2023: [An Empirical study of Unsupervised Neural Machine Translation: analyzing NMT output, model's behavior and sentences' contribution](http://arxiv.org/abs/2312.12588) — arXiv (Cornell University)
+- 2023: [COVID-19 Vaccine Misinformation in Middle Income Countries](https://doi.org/10.18653/v1/2023.emnlp-main.237) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Compliance With the US Food and Drug Administration’s Guidelines for Health Warning Labels and Engagement in Little Cigar and Cigarillo Content: Computer Vision Analysis of Instagram Posts](https://doi.org/10.2196/41969) — JMIR Infodemiology
+- 2023: [DUnE: Dataset for Unified Editing](https://doi.org/10.18653/v1/2023.emnlp-main.114) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Effects of #coronavirus content moderation on misinformation and anti-Asian hate on Instagram](https://doi.org/10.1177/14614448231187529) — New Media & Society
+- 2023: [Explain-then-translate: an analysis on improving program translation with self-generated explanations](https://doi.org/10.18653/v1/2023.findings-emnlp.119) — venue unavailable
+- 2023: [Low-Resource Machine Translation Training Curriculum Fit for Low-Resource Languages](https://doi.org/10.1007/978-981-99-7025-4_39) — Lecture notes in computer science
+- 2023: [RL4F: Generating Natural Language Feedback with Reinforcement Learning for Repairing Model Outputs](https://doi.org/10.18653/v1/2023.acl-long.427) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Relevance-guided Neural Machine Translation](http://arxiv.org/abs/2312.00214) — arXiv (Cornell University)
+- 2023: [Replicable Benchmarking of Neural Machine Translation (NMT) on Low-Resource Local Languages in Indonesia](http://dx.doi.org/10.18653/v1/2023.sealp-1.8) — venue unavailable
+- 2023: [The Affective Nature of AI-Generated News Images: Impact on Visual Journalism](https://doi.org/10.1109/acii59096.2023.10388166) — International Conference on Affective Computing and Intelligent Interaction (ACII)
+- 2022: [AugCSE: Contrastive Sentence Embedding with Diverse Augmentations](http://dx.doi.org/10.18653/v1/2022.aacl-main.30) — Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing (AACL-IJCNLP)
+- 2022: [BU-NEmo: an Affective Dataset of Gun Violence News](https://doi.org/10.63317/4vekz4obg3h6) — Language Resources and Evaluation Conference (LREC)
+- 2022: [Better Quality Estimation for Low Resource Corpus Mining](https://doi.org/10.18653/v1/2022.findings-acl.45) — Findings of the Association for Computational Linguistics: ACL 2022
+- 2022: [Challenges in Measuring Bias via Open-Ended Language Generation](https://doi.org/10.18653/v1/2022.gebnlp-1.9) — Workshop on Gender Bias in Natural Language Processing (GeBNLP)
+- 2022: [Creating Multimedia Summaries Using Tweets and Videos](http://arxiv.org/abs/2203.08931) — arXiv (Cornell University)
+- 2022: [Knowledge Based Template Machine Translation In Low-Resource Setting](http://arxiv.org/abs/2209.03554) — arXiv (Cornell University)
+- 2022: [On Measuring Social Biases in Prompt-Based Multi-Task Learning](https://doi.org/10.18653/v1/2022.findings-naacl.42) — Findings of the Association for Computational Linguistics: NAACL
+- 2022: [Prediction of People’s Emotional Response towards Multi-modal News](http://dx.doi.org/10.18653/v1/2022.aacl-main.29) — Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing (AACL-IJCNLP)
+- 2022: [Proposing an Open-Sourced Tool for Computational Framing Analysis of Multilingual Data](https://doi.org/10.1080/21670811.2022.2031241) — Digital Journalism
+- 2022: [Referring Expressions with Rational Speech Act Framework: A Probabilistic Approach](http://doi.org/10.5121/csit.2022.120709) — venue unavailable
+- 2022: [Subspace Regularizers for Few-Shot Class Incremental Learning](http://arxiv.org/abs/2110.07059) — arXiv (Cornell University)
+- 2022: [The Impact of Influencers on Cigar Promotions: A Content Analysis of Large Cigar and Swisher Sweets Videos on TikTok](https://doi.org/10.3390/ijerph19127064) — International Journal of Environmental Research and Public Health
+- 2021: [Cultural and Geographical Influences on Image Translatability of Words across Languages](https://doi.org/10.18653/v1/2021.naacl-main.19) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage](https://doi.org/10.18653/v1/2021.findings-emnlp.339) — venue unavailable
+- 2021: [Explore the Potential Performance of Vision-and-Language Navigation Model: a Snapshot Ensemble Method](http://arxiv.org/abs/2111.14267) — arXiv (Cornell University)
+- 2021: [Extracting text from scanned Arabic books: a large-scale benchmark dataset and a fine-tuned Faster-R-CNN model](https://doi.org/10.1007/s10032-021-00382-4) — International Journal on Document Analysis and Recognition (IJDAR)
+- 2021: [JUUL the heartbreaker: Twitter analysis of cardiovascular health perceptions of vaping](https://doi.org/10.18332/tid/130961) — Tobacco Induced Diseases
+- 2021: [Majority Voting with Bidirectional Pre-translation For Bitext Retrieval](http://doi.org/10.26615/978-954-452-076-2_007) — venue unavailable
+- 2021: [Sentiment-based Candidate Selection for NMT](http://arxiv.org/abs/2104.04840) — arXiv
+- 2021: [What Makes Gun Violence a (Less) Prominent Issue? A Computational Analysis of Compelling Arguments and Selective Agenda Setting](https://doi.org/10.1080/15205436.2021.1898644) — Mass Communication & Society
+- 2021: [“Wikily” Supervised Neural Translation Tailored to Cross-Lingual Tasks](https://doi.org/10.18653/v1/2021.emnlp-main.124) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [Discussions of miscarriage and preterm births on Twitter](https://doi.org/10.1111/ppe.12622) — Paediatric and Perinatal Epidemiology
+- 2020: [LAL: Linguistically Aware Learning for Scene Text Recognition](https://doi.org/10.1145/3394171.3413913) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Learning to Scale Multilingual Representations for Vision-Language Tasks](https://doi.org/10.1007/978-3-030-58548-8_12) — Lecture notes in computer science
+- 2020: [Learning to mirror speaking styles incrementally](http://arxiv.org/abs/2003.04993) — arXiv (Cornell University)
+- 2020: [Multi-Label and Multilingual News Framing Analysis](https://doi.org/10.18653/v1/2020.acl-main.763) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Detecting Frames in News Headlines and Its Application to Analyzing News Framing Trends Surrounding U.S. Gun Violence](https://doi.org/10.18653/v1/k19-1047) — Conference on Computational Natural Language Learning
+- 2019: [Detecting reports of unsafe foods in consumer product reviews](https://doi.org/10.1093/jamiaopen/ooz030) — JAMIA Open
+- 2019: [Winter is here: Summarizing Twitter Streams related to Pre-Scheduled Events](https://doi.org/10.18653/v1/w19-3412) — venue unavailable

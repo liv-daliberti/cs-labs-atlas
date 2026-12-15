@@ -1,0 +1,95 @@
+# Reza Rawassizadeh
+
+89 source-linked bibliography records; 29 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [An Explainable Multimodal Diagnostic Tool for Alzheimer's Disease Diagnosis](https://doi.org/10.1109/icee70628.2026.11710502) — BU attributed
+- 2026: [Data-efficient prostate cancer classification from T2-weighted MRI with mechanistic auditing and a dual-agent quality-control workflow](https://doi.org/10.64898/2026.09.20.26363529) — BU attributed
+- 2026: [From Clicks to Conversations: Evaluating the Effectiveness of Conversational Agents in Statistical Analysis.](https://doi.org/10.1080/10447318.2025.2561760) — BU attributed
+- 2026: [From predictive maintenance to prescriptive: A survey of Retrieval-Augmented Generation-Driven Systems for End-to-End Maintenance Decision-Making](https://doi.org/10.2139/ssrn.7180409) — BU attributed
+- 2026: [Global Burden of Elevated LDL-C](https://doi.org/10.1001/jama.2026.8628) — BU attributed
+- 2026: [Global, regional, and national levels and trends in maternal mortality, progress towards the Sustainable Development Goals, and mortality from COVID-19 infection in pregnant women, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023](https://doi.org/10.1016/s3050-5038(26)00047-6) — BU attributed
+- 2026: [Gradient Under Microscope: Benchmarking Resource Utilization of Memory-Efficient Gradient Computation Methods](https://openalex.org/W7202194839) — broader bibliography
+- 2026: [Interpretable Prostate Cancer Detection using a Small Cohort of MRI Images.](http://arxiv.org/abs/2603.18460) — BU attributed
+- 2026: [NeuroViz: Real-time Interactive Visualization of Forward and Backward Passes in Neural Network Training.](https://arxiv.org/abs/2605.02044) — BU attributed
+- 2026: [Small but Specialized: A Domain-Adapted Retrieval-Augmented LLM Outperforms Frontier Generalists in Pediatric and Adolescent Gynecology](https://doi.org/10.64898/2026.07.22.26358688) — BU attributed
+- 2025: [Analyzing the Resource Utilization of Lambda Functions on Mobile Devices: Case Studies on Kotlin and Swift.](https://doi.org/10.1109/mprv.2025.3572675) — BU attributed
+- 2025: [Analyzing the Resource Utilization of Lambda Functions on Mobile Devices: Case Studies on Kotlin and Swift.](https://dblp.org/rec/journals/corr/abs-2502-07809) — broader bibliography
+- 2025: [Attentions Under the Microscope: A Comparative Study of Resource Utilization for Variants of Self-Attention.](https://arxiv.org/abs/2507.07247) — BU attributed
+- 2025: [Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023](https://doi.org/10.1016/s0140-6736(25)01637-x) — BU attributed
+- 2025: [Characterising acute and chronic care needs: insights from the Global Burden of Disease Study 2019](https://doi.org/10.1038/s41467-025-56910-x) — BU attributed
+- 2025: [From Clicks to Conversations: Evaluating the Effectiveness of Conversational Agents in Statistical Analysis.](https://dblp.org/rec/journals/corr/abs-2502-08114) — broader bibliography
+- 2025: [Global burden of 292 causes of death in 204 countries and territories and 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023](https://doi.org/10.1016/s0140-6736(25)01917-8) — BU attributed
+- 2025: [GradES: Significantly Faster Training in Transformers with Gradient-Based Early Stopping.](https://dblp.org/rec/journals/corr/abs-2509-01842) — broader bibliography
+- 2025: [Leveraging artificial intelligence-mediated communication for cancer prevention and control and drug addiction: A systematic review](https://doi.org/10.1093/tbm/ibaf007) — BU attributed
+- 2025: [Pruning and Quantization Impact on Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2510-22058) — broader bibliography
+- 2025: [TinyMusician: On-Device Music Generation with Knowledge Distillation and Mixed Precision Quantization.](http://arxiv.org/abs/2509.00914) — BU attributed
+- 2024: [Can LLMs substitute SQL? Comparing Resource Utilization of Querying LLMs versus Traditional Relational Databases.](https://dblp.org/rec/conf/acl/ZhangKR24) — broader bibliography
+- 2024: [Can LLMs substitute SQL? Comparing Resource Utilization of Querying LLMs versus Traditional Relational Databases.](https://dblp.org/rec/journals/corr/abs-2404-08727) — broader bibliography
+- 2024: [LightDepth: A resource efficient depth estimation approach for dealing with ground truth sparsity via curriculum learning.](https://doi.org/10.1016/j.robot.2024.104784) — BU attributed
+- 2024: [Longitudinal analysis of heart rate and physical activity collected from smartwatches.](https://doi.org/10.1007/s42486-024-00147-y) — BU attributed
+- 2024: [The Impact of Quantization and Pruning on Deep Reinforcement Learning Models.](http://arxiv.org/abs/2407.04803) — BU attributed
+- 2024: [The global, regional, and national burden of urolithiasis in 204 countries and territories, 2000–2021: a systematic analysis for the Global Burden of Disease Study 2021](https://openalex.org/W4404582246) — broader bibliography
+- 2024: [XKidneyOnco: An Explainable Framework to Classify Renal Oncocytoma and Chromophobe Renal Cell Carcinoma with a Small Sample Size](http://dx.doi.org/10.1101/2024.01.23.576782) — BU attributed
+- 2023: [A Survey of AI Music Generation Tools and Models.](http://arxiv.org/abs/2308.12982) — BU attributed
+- 2023: [ADA-SHARK: A Shark Detection Framework Employing Underwater Cameras and Domain Adversarial Neural Nets.](https://doi.org/10.1145/3631416) — BU attributed
+- 2023: [Augmenting Vision-Based Human Pose Estimation with Rotation Matrix.](https://dblp.org/rec/journals/corr/abs-2310-06068) — broader bibliography
+- 2023: [Beta-Rank: A Robust Convolutional Filter Pruning Method For Imbalanced Medical Image Analysis.](http://arxiv.org/abs/2304.07461) — BU attributed
+- 2023: [Lightdepth: A Resource Efficient Depth Estimation Approach for Dealing with Ground Truth Sparsity Via Curriculum Learning](https://openalex.org/W4309391331) — broader bibliography
+- 2023: [The Global, Regional, and National Burden of Adult Lip, Oral, and Pharyngeal Cancer in 204 Countries and Territories](https://doi.org/10.1001/jamaoncol.2023.2960) — BU attributed
+- 2022: [A consumer-centered security framework for sharing health data in social networks.](https://doi.org/10.1016/j.jisa.2022.103303) — BU attributed
+- 2022: [LightDepth: A Resource Efficient Depth Estimation Approach for Dealing with Ground Truth Sparsity via Curriculum Learning.](https://dblp.org/rec/journals/corr/abs-2211-08608) — broader bibliography
+- 2022: [Longitudinal Analysis of Heart Rate and Physical Activity Collected from Smartwatches.](https://dblp.org/rec/journals/corr/abs-2211-08628) — broader bibliography
+- 2022: [Mapping age- and sex-specific HIV prevalence in adults in sub-Saharan Africa, 2000–2018](https://doi.org/10.1186/s12916-022-02639-z) — BU attributed
+- 2022: [Mortalidade global associada a 33 patógenos bacterianos em 2019: uma análise sistemática para o Estudo de Carga Global de Doenças 2019](https://openalex.org/W7119347229) — broader bibliography
+- 2022: [ODSearch: A Fast and Resource Efficient On-device Information Retrieval for Mobile and Wearable Devices.](https://dblp.org/rec/journals/corr/abs-2201-13202) — broader bibliography
+- 2022: [ODSearch: Fast and Resource Efficient On-device Natural Language Search for Fitness Trackers' Data.](https://doi.org/10.1145/3569488) — BU attributed
+- 2022: [Speeding Up Question Answering Task of Language Models via Inverted Index.](http://arxiv.org/abs/2210.13578) — BU attributed
+- 2022: [The global, regional, and national burden of benign prostatic hyperplasia in 204 countries and territories from 2000 to 2019: a systematic analysis for the Global Burden of Disease Study 2019](https://openalex.org/W4306907106) — broader bibliography
+- 2022: [The overlapping burden of the three leading causes of disability and death in sub-Saharan African children](https://doi.org/10.1038/s41467-022-34240-6) — BU attributed
+- 2021: [11 Years with Wearables: Quantitative Analysis of Social Media, Academia, News Agencies, and Lead User Community from 2009-2020 on Wearable Technologies.](https://dblp.org/rec/journals/imwut/GanWJMDHR21) — broader bibliography
+- 2021: [A diagnostic prediction model for chronic kidney disease in internet of things platform.](https://dblp.org/rec/journals/mta/HosseinzadehKBA21) — broader bibliography
+- 2021: [Advances for Indoor Fitness Tracking, Coaching, and Motivation: A Review of Existing Technological Advances](https://openalex.org/W3123742557) — broader bibliography
+- 2021: [Blockchain Technology in Healthcare: A Scientific and Technological Driving Force.](https://dblp.org/rec/conf/cbms/LiuZVCZGR21) — broader bibliography
+- 2021: [Burden of Transport-Related Injuries in the Eastern Mediterranean Region: A Systematic Analysis for the Global Burden of Disease Study 2017](https://openalex.org/W3195979508) — broader bibliography
+- 2021: [CovidCTNet: an open-source deep learning approach to diagnose covid-19 using small cohort of CT images.](https://dblp.org/rec/journals/npjdm/JavaheriHARHALR21) — broader bibliography
+- 2021: [FEDZIP: A Compression Framework for Communication-Efficient Federated Learning](https://openalex.org/W3127292243) — broader bibliography
+- 2021: [FEDZIP: A Compression Framework for Communication-Efficient Federated Learning.](https://dblp.org/rec/journals/corr/abs-2102-01593) — broader bibliography
+- 2021: [Topic Discovery on Farsi, English, French, and Arabic Tweets Related to COVID-19 Using Text Mining Techniques.](https://dblp.org/rec/conf/ehealth2/JafarianMJSNSHM21) — broader bibliography
+- 2021: [Understanding usage style transformation during long-term smartwatch use.](https://dblp.org/rec/journals/puc/VisuriBGRFK21) — broader bibliography
+- 2020: [A Virtual Conversational Agent for Teens with Autism Spectrum Disorder: Experimental Results and Design Lessons.](https://dblp.org/rec/conf/iva/AliRLMKRSH20) — broader bibliography
+- 2020: [CovidCTNet: An Open-Source Deep Learning Approach to Identify Covid-19 Using CT Image.](https://dblp.org/rec/journals/corr/abs-2005-03059) — broader bibliography
+- 2020: [Exploiting BERT to improve aspect-based sentiment analysis performance on Persian language.](https://dblp.org/rec/journals/corr/abs-2012-07510) — broader bibliography
+- 2020: [Ghost Imputation: Accurately Reconstructing Missing Data of the Off Period.](https://dblp.org/rec/journals/tkde/RawassizadehKP20) — broader bibliography
+- 2020: [Immediate or Reflective?: Effects of Real-timeFeedback on Group Discussions over Videochat](https://openalex.org/W3099878678) — broader bibliography
+- 2020: [Immediate or Reflective?: Effects of Real-timeFeedback on Group Discussions over Videochat.](https://dblp.org/rec/journals/corr/abs-2011-06529) — broader bibliography
+- 2020: [Public vs media opinion on robots and their evolution over recent years.](https://dblp.org/rec/journals/ccftpci/JavaheriMKJDMR20) — broader bibliography
+- 2020: [Quantifying Mechanical Properties of Automotive Steels with Deep Learning Based Computer Vision Algorithms](https://openalex.org/W3002055758) — broader bibliography
+- 2020: [SEFR: A Fast Linear-Time Classifier for Ultra-Low Power Devices](https://openalex.org/W3033182743) — broader bibliography
+- 2020: [SEFR: A Fast Linear-Time Classifier for Ultra-Low Power Devices.](https://dblp.org/rec/journals/corr/abs-2006-04620) — broader bibliography
+- 2020: [The importance of AI for the timely detection, prevention and treatment of pandemic diseases such as COVID-19 in developing countries](https://openalex.org/W3046397517) — broader bibliography
+- 2020: [Understanding Smartwatch Battery Utilization in the Wild.](https://dblp.org/rec/journals/sensors/HomayounfarMVDP20) — broader bibliography
+- 2020: [What are the perceived experiences of health fitness trackers for the elderly A qualitative post-adoption study](https://openalex.org/W3081378883) — broader bibliography
+- 2019: [Electronic Medical Records for Mental Disorders: What Data Elements Should These Systems Contain?](https://openalex.org/W2945935572) — broader bibliography
+- 2019: [Indexing Multivariate Mobile Data through Spatio-Temporal Event Detection and Clustering.](https://dblp.org/rec/journals/sensors/RawassizadehDAP19) — broader bibliography
+- 2019: [Manifestation of virtual assistants and robots into daily life: vision and challenges.](https://dblp.org/rec/journals/ccftpci/RawassizadehSKM19) — broader bibliography
+- 2019: [Public vs Media Opinion on Robots.](https://dblp.org/rec/journals/corr/abs-1905-01615) — broader bibliography
+- 2019: [What Computers Can Teach Us About Doctor-Patient Communication: Leveraging Gender Differences in Cancer Care.](https://dblp.org/rec/conf/acii/AliSNHERD19) — broader bibliography
+- 2018: [A Virtual Conversational Agent for Teens with Autism: Experimental Results and Design Lessons.](https://dblp.org/rec/journals/corr/abs-1811-03046) — broader bibliography
+- 2018: [NoCloud: Exploring Network Disconnection through On-Device Data Analysis.](https://dblp.org/rec/journals/pervasive/RawassizadehPPK18) — broader bibliography
+- 2018: [SAW: Wristband-based Authentication for Desktop Computers.](https://dblp.org/rec/journals/imwut/MareRPK18) — broader bibliography
+- 2018: [Towards Clustering of Mobile and Smartwatch Accelerometer Data for Physical Activity Recognition.](https://dblp.org/rec/journals/informatics/DobbinsR18) — broader bibliography
+- 2018: [Vocal Resonance: Using Internal Body Voice for Wearable Authentication.](https://dblp.org/rec/journals/imwut/LiuCRPK18) — broader bibliography
+- 2017: [A natural language query interface for searching personal information on smartwatches.](https://dblp.org/rec/conf/percom/RawassizadehDNG17) — broader bibliography
+- 2017: [Detecting physical activity within lifelogs towards preventing obesity and aiding ambient assisted living.](https://dblp.org/rec/journals/ijon/DobbinsRM17) — broader bibliography
+- 2017: [Leveraging Semantic Facets for Adaptive Ranking of Social Comments.](https://dblp.org/rec/conf/mir/MomeniRA17) — broader bibliography
+- 2017: [Poster: Vocal Resonance as a Passive Biometric.](https://dblp.org/rec/conf/mobisys/LiuCRPK17) — broader bibliography
+- 2017: [Quantifying Sources and Types of Smartwatch Usage Sessions.](https://dblp.org/rec/conf/chi/VisuriSBGRKF17) — broader bibliography
+- 2017: [Secure Information Transfer Between Nearby Wireless Devices.](https://dblp.org/rec/conf/mobicom/PiersonRPK17) — broader bibliography
+- 2017: [Toward Accurate and Efficient Feature Selection for Speaker Recognition on Wearables.](https://dblp.org/rec/conf/mobisys/LiuRK17) — broader bibliography
+- 2016: [A Natural Language Query Interface for Searching Personal Information on Smartwatches.](https://dblp.org/rec/journals/corr/RawassizadehDNG16) — broader bibliography
+- 2016: [Datasets for Mobile, Wearable and IOT Research.](https://dblp.org/rec/journals/sigmobile/RawassizadehK16) — broader bibliography
+- 2016: [Learning Mobile App Usage Routine through Learning Automata](https://openalex.org/W2511790943) — broader bibliography
+- 2016: [Learning Mobile App Usage Routine through Learning Automata.](https://dblp.org/rec/journals/corr/RahnamounRM16) — broader bibliography
+- 2016: [Scalable Daily Human Behavioral Pattern Mining from Multivariate Temporal Data.](https://dblp.org/rec/journals/tkde/RawassizadehMDG16) — broader bibliography

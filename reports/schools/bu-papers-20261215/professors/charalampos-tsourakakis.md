@@ -1,0 +1,91 @@
+# Charalampos Tsourakakis
+
+85 source-linked bibliography records; 39 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Node-Differentially Private Estimation of the Number of Connected Components.](https://doi.org/10.1145/3762664) — BU attributed
+- 2025: [Countering Election Sway: Strategic Algorithms in Friedkin-Johnsen Dynamics.](http://arxiv.org/abs/2502.01874) — BU attributed
+- 2025: [Estimating Hitting Times Locally At Scale.](https://dblp.org/rec/journals/corr/abs-2511-04343) — broader bibliography
+- 2025: [Estimating Hitting Times Locally at Scale](https://doi.org/10.52202/085713-1406) — BU attributed
+- 2025: [Estimating Hitting Times Locally at Scale.](https://dblp.org/rec/conf/nips/HarisSDT25) — broader bibliography
+- 2025: [Q-DISCO: Query-Centric Densest Subgraphs in Networks with Opinion Information.](https://dblp.org/rec/conf/wsdm/Chen0T25) — broader bibliography
+- 2025: [Targeted Least Cardinality Candidate Key for Relational Databases.](https://dblp.org/rec/conf/icdt/Nakos0T25) — broader bibliography
+- 2024: [A Note on Computing Betweenness Centrality from the 2-core.](https://dblp.org/rec/journals/corr/abs-2408-01157) — broader bibliography
+- 2024: [Finding Dense and Persistently Expansive Subgraphs.](https://doi.org/10.1145/3589335.3651507) — BU attributed
+- 2024: [Markovletics: Methods and A Novel Application for Learning Continuous-Time Markov Chain Mixtures.](https://doi.org/10.1145/3589334.3645491) — BU attributed
+- 2024: [Markovletics: Methods and A Novel Application for Learning Continuous-Time Markov Chain Mixtures.](https://dblp.org/rec/journals/corr/abs-2402-17730) — broader bibliography
+- 2024: [On the Role of Edge Dependency in Graph Generative Models.](https://dblp.org/rec/conf/icml/ChanpuriyaMST24) — broader bibliography
+- 2024: [Parallel Motif-Based Community Detection.](https://dblp.org/rec/conf/bigdataconf/ChenT24) — broader bibliography
+- 2024: [Parallel Motif-Based Community Detection.](https://dblp.org/rec/journals/corr/abs-2412-12382) — broader bibliography
+- 2024: [Q-DISCO: Query-Centric Densest Subgraphs in Networks with Opinion Information.](https://dblp.org/rec/journals/corr/abs-2412-11647) — broader bibliography
+- 2024: [Targeted Least Cardinality Candidate Key for Relational Databases.](https://dblp.org/rec/journals/corr/abs-2408-13540) — broader bibliography
+- 2024: [ULTRA-MC: A Unified Approach to Learning Mixtures of Markov Chains via Hitting Times.](http://arxiv.org/abs/2405.15094) — BU attributed
+- 2024: [Wiser than the Wisest of Crowds: The Asch Effect Revisited under Friedkin-Johnsen Opinion Dynamics.](http://arxiv.org/abs/2406.07805) — BU attributed
+- 2024: [Wiser than the Wisest of Crowds: The Asch Effect and Polarization Revisited.](https://doi.org/10.1007/978-3-031-70362-1_26) — BU attributed
+- 2023: [Densest Diverse Subgraphs: How to Plan a Successful Cocktail Party with Diversity.](https://doi.org/10.1145/3580305.3599306) — BU attributed
+- 2023: [Densest Diverse Subgraphs: How to Plan a Successful Cocktail Party with Diversity.](https://dblp.org/rec/journals/corr/abs-2306-02338) — broader bibliography
+- 2023: [Learning Mixtures of Markov Chains with Quality Guarantees.](https://doi.org/10.1145/3543507.3583524) — BU attributed
+- 2023: [Learning Mixtures of Markov Chains with Quality Guarantees.](https://dblp.org/rec/journals/corr/abs-2302-04680) — broader bibliography
+- 2023: [Node-Differentially Private Estimation of the Number of Connected Components.](https://dblp.org/rec/conf/pods/KalemajRST23) — broader bibliography
+- 2023: [Node-Differentially Private Estimation of the Number of Connected Components.](https://dblp.org/rec/journals/corr/abs-2304-05890) — broader bibliography
+- 2023: [On the Role of Edge Dependency in Graph Generative Models.](http://arxiv.org/abs/2312.03691) — BU attributed
+- 2022: [Algorithmic Tools for Understanding the Motif Structure of Networks.](https://doi.org/10.1007/978-3-031-26390-3_1) — BU attributed
+- 2022: [AntiBenford Subgraphs: Unsupervised Anomaly Detection in Financial Networks.](https://doi.org/10.1145/3534678.3539100) — BU attributed
+- 2022: [AntiBenford Subgraphs: Unsupervised Anomaly Detection in Financial Networks.](https://dblp.org/rec/journals/corr/abs-2205-13426) — broader bibliography
+- 2022: [Dense and well-connected subgraph detection in dual networks.](https://doi.org/10.1137/1.9781611977172.41) — BU attributed
+- 2022: [Discovering Polarization Niches via Dense Subgraphs with Attractors and Repulsers.](https://doi.org/10.14778/3565838.3565843) — BU attributed
+- 2022: [Edge-colored directed subgraph enumeration on the connectome](https://doi.org/10.1038/s41598-022-15027-7) — BU attributed
+- 2022: [Opinion Dynamics Optimization by Varying Susceptibility to Persuasion via Non-Convex Local Search.](https://doi.org/10.1145/3466617) — BU attributed
+- 2022: [Polarizing Opinion Dynamics with Confirmation Bias.](https://doi.org/10.1007/978-3-031-19097-1_9) — BU attributed
+- 2022: [Practical Almost-Linear-Time Approximation Algorithms for Hybrid and Overlapping Graph Clustering.](https://dblp.org/rec/conf/icml/OrecchiaATT22) — broader bibliography
+- 2021: [DeepWalking Backwards: From Embeddings Back to Graphs](http://arxiv.org/abs/2102.08532) — BU attributed
+- 2021: [DeepWalking Backwards: From Embeddings Back to Graphs.](https://dblp.org/rec/conf/icml/ChanpuriyaMST21) — broader bibliography
+- 2021: [Dense and well-connected subgraph detection in dual networks.](https://dblp.org/rec/journals/corr/abs-2112-03337) — broader bibliography
+- 2021: [Finding densest k-connected subgraphs.](https://doi.org/10.1016/j.dam.2021.08.032) — BU attributed
+- 2021: [On the Power of Edge Independent Graph Models](http://arxiv.org/abs/2111.00048) — BU attributed
+- 2021: [On the Power of Edge Independent Graph Models.](https://dblp.org/rec/conf/nips/ChanpuriyaMST21) — broader bibliography
+- 2021: [Smurf-Based Anti-money Laundering in Time-Evolving Transaction Networks.](https://doi.org/10.1007/978-3-030-86514-6_11) — BU attributed
+- 2021: [Triangle-aware Spectral Sparsifiers and Community Detection.](https://doi.org/10.1145/3447548.3467260) — BU attributed
+- 2020: [Clustering with a faulty oracle.](https://doi.org/10.1145/3366423.3380045) — BU attributed
+- 2020: [Finding Densest k-Connected Subgraphs.](https://dblp.org/rec/journals/corr/abs-2007-01533) — broader bibliography
+- 2020: [Flowless: Extracting Densest Subgraphs Without Flow Computations.](https://doi.org/10.1145/3366423.3380140) — BU attributed
+- 2020: [Joint Alignment From Pairwise Differences with a Noisy Oracle](https://doi.org/10.24166/im.06.2019) — BU attributed
+- 2020: [Joint Alignment From Pairwise Differences with a Noisy Oracle.](https://dblp.org/rec/journals/corr/abs-2003-06076) — broader bibliography
+- 2020: [Node Embeddings and Exact Low-Rank Representations of Complex Networks](http://arxiv.org/abs/2006.05592) — BU attributed
+- 2020: [Node Embeddings and Exact Low-Rank Representations of Complex Networks.](https://dblp.org/rec/conf/nips/ChanpuriyaMST20) — broader bibliography
+- 2020: [Opinion Dynamics with Varying Susceptibility to Persuasion via Non-Convex Local Search.](https://dblp.org/rec/journals/corr/abs-2011-02583) — broader bibliography
+- 2020: [Optimal Learning of Joint Alignments with a Faulty Oracle.](https://doi.org/10.1109/isit44484.2020.9174310) — BU attributed
+- 2020: [Optimal Learning of Joint Alignments with a Faulty Oracle.](https://dblp.org/rec/conf/ita/LarsenMT20) — broader bibliography
+- 2020: [Predicting Positive and Negative Links with Noisy Queries: Theory & Practice](https://doi.org/10.24166/im.05.2019) — BU attributed
+- 2020: [Query-Efficient Correlation Clustering.](https://doi.org/10.1145/3366423.3380220) — BU attributed
+- 2020: [Query-Efficient Correlation Clustering.](https://dblp.org/rec/journals/corr/abs-2002-11557) — broader bibliography
+- 2019: [Flowless: Extracting Densest Subgraphs Without Flow Computations.](https://dblp.org/rec/journals/corr/abs-1910-07087) — broader bibliography
+- 2019: [Novel Dense Subgraph Discovery Primitives: Risk Aversion and Exclusion Queries.](https://doi.org/10.1007/978-3-030-46150-8_23) — BU attributed
+- 2019: [Novel Dense Subgraph Discovery Primitives: Risk Aversion and Exclusion Queries.](https://dblp.org/rec/journals/corr/abs-1904-08178) — broader bibliography
+- 2019: [Optimal Learning of Joint Alignments with a Faulty Oracle.](https://dblp.org/rec/journals/corr/abs-1909-09912) — broader bibliography
+- 2019: [TwitterMancer: Predicting Interactions on Twitter Accurately.](https://dblp.org/rec/journals/corr/abs-1904-11119) — broader bibliography
+- 2019: [TwitterMancer: Predicting User Interactions on Twitter.](https://doi.org/10.1109/allerton.2019.8919702) — BU attributed
+- 2018: [Inferring Networks From Random Walk-Based Node Similarities.](https://papers.nips.cc/paper/2018/file/2f25f6e326adb93c5787175dda209ab6-Paper.pdf) — BU attributed
+- 2018: [Joint Alignment from Pairwise Differences with a Noisy Oracle.](https://dblp.org/rec/conf/waw/MitzenmacherT18) — broader bibliography
+- 2018: [Learning Networks from Random Walk-Based Node Similarities](https://proceedings.neurips.cc/paper_files/paper/2018/hash/2f25f6e326adb93c5787175dda209ab6-Abstract.html) — BU attributed
+- 2018: [Learning Networks from Random Walk-Based Node Similarities.](https://dblp.org/rec/journals/corr/abs-1801-07386) — broader bibliography
+- 2018: [Minimizing Polarization and Disagreement in Social Networks.](https://doi.org/10.1145/3178876.3186103) — BU attributed
+- 2018: [Opinion Dynamics with Varying Susceptibility to Persuasion.](https://doi.org/10.1145/3219819.3219983) — BU attributed
+- 2018: [Opinion Dynamics with Varying Susceptibility to Persuasion.](https://dblp.org/rec/journals/corr/abs-1801-07863) — broader bibliography
+- 2018: [Risk-Averse Matchings over Uncertain Graph Databases.](https://doi.org/10.1007/978-3-030-10928-8_5) — BU attributed
+- 2018: [Risk-Averse Matchings over Uncertain Graph Databases.](https://dblp.org/rec/journals/corr/abs-1801-03190) — broader bibliography
+- 2017: [Minimizing Polarization and Disagreement in Social Networks.](https://dblp.org/rec/journals/corr/abs-1712-09948) — broader bibliography
+- 2017: [Predicting Positive and Negative Links with Noisy Queries: Theory & Practice.](https://dblp.org/rec/journals/corr/abs-1709-07308) — broader bibliography
+- 2017: [Scalable Motif-aware Graph Clustering.](https://doi.org/10.1145/3038912.3052653) — BU attributed
+- 2016: [ADAGIO: Fast Data-Aware Near-Isometric Linear Embeddings.](https://dblp.org/rec/conf/icdm/BlasiokT16) — broader bibliography
+- 2016: [ADAGIO: Fast Data-aware Near-Isometric Linear Embeddings](https://arxiv.org/pdf/1609.05388v1) — BU attributed
+- 2016: [ADAGIO: Fast Data-aware Near-Isometric Linear Embeddings.](https://dblp.org/rec/journals/corr/BlasiokT16) — broader bibliography
+- 2016: [Motif-driven graph analysis.](https://dblp.org/rec/conf/allerton/Tsourakakis16) — broader bibliography
+- 2016: [Node Immunization on Large Graphs: Theory and Algorithms.](https://dblp.org/rec/journals/tkde/ChenTPTEFC16) — broader bibliography
+- 2016: [Predicting Signed Edges with $O(n^{1+o(1)} \log{n})$ Queries](https://openalex.org/W2552272575) — broader bibliography
+- 2016: [Predicting Signed Edges with O(n log n) Queries.](https://dblp.org/rec/journals/corr/MitzenmacherT16) — broader bibliography
+- 2016: [Scalable Betweenness Centrality Maximization via Sampling](https://openalex.org/W2952528013) — broader bibliography
+- 2016: [Scalable Betweenness Centrality Maximization via Sampling.](https://dblp.org/rec/conf/kdd/MahmoodyTU16) — broader bibliography
+- 2016: [Scalable Betweenness Centrality Maximization via Sampling.](https://dblp.org/rec/journals/corr/MahmoodyTU16) — broader bibliography
+- 2016: [Scalable motif-aware graph clustering.](https://dblp.org/rec/journals/corr/TsourakakisPM16) — broader bibliography

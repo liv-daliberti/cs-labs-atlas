@@ -1,0 +1,74 @@
+# Uri T. Eden
+
+68 source-linked bibliography records; 0 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2025: [A State-Space Framework for Causal Detection of Hippocampal Ripple-Replay Events](https://openalex.org/W4407384806) — broader bibliography
+- 2025: [A multimodal machine learning approach to predict Fugl-Meyer scores and motor recovery potential in stroke rehabilitation: Toward precision-based therapies](https://openalex.org/W4412981170) — broader bibliography
+- 2025: [Assessing the Information Content of Individual Spikes in Population-Level Models of Neural Spiking Activity](https://openalex.org/W7111394036) — broader bibliography
+- 2025: [Closed-loop modulation of remote hippocampal representations with neurofeedback](https://openalex.org/W4406617358) — broader bibliography
+- 2025: [Individualized temporal patterns drive human sleep spindle timing](https://openalex.org/W4406119000) — broader bibliography
+- 2025: [Photothrombosis induced cortical stroke produces electrographic epileptic biomarkers in mice](https://openalex.org/W4415832893) — broader bibliography
+- 2025: [RealtimeDecoder: A Fast Software Module for Online Clusterless Decoding](https://openalex.org/W4416431042) — broader bibliography
+- 2024: [A Bayesian Gaussian Process-Based Latent Discriminative Generative Decoder (LDGD) Model for High-Dimensional Data](https://openalex.org/W4391420769) — broader bibliography
+- 2024: [Integrating Big Data, Artificial Intelligence, and motion analysis for emerging precision medicine applications in Parkinson’s Disease](https://openalex.org/W4403886078) — broader bibliography
+- 2024: [Reply: The challenge of assessing invasive biomarkers for epilepsy surgery and To plan efficacious epilepsy surgery](https://openalex.org/W4396948819) — broader bibliography
+- 2024: [Spike ripples localize the epileptogenic zone best: an international intracranial study](https://openalex.org/W4391664472) — broader bibliography
+- 2024: [Switching Models of Oscillatory Networks Greatly Improve Inference of Dynamic Functional Connectivity](https://openalex.org/W4396821254) — broader bibliography
+- 2024: [Thalamic epileptic spikes disrupt sleep spindles in patients with epileptic encephalopathy](https://openalex.org/W4395025021) — broader bibliography
+- 2023: [Deep Direct Discriminative Decoders for High-dimensional Time-series Data Analysis](https://openalex.org/W4385718863) — broader bibliography
+- 2023: [Different Methods to Estimate the Phase of Neural Rhythms Agree But Only During Times of Low Uncertainty](https://openalex.org/W4387611363) — broader bibliography
+- 2023: [Sleep spindles in the healthy brain from birth through 18 years](https://openalex.org/W4318667340) — broader bibliography
+- 2023: [Spike height improves prediction of future seizure risk](https://openalex.org/W4328098487) — broader bibliography
+- 2022: [Cost-Effectiveness Analysis to Inform Randomized Controlled Trial Design in Chronic Pain Research: Methods for Guiding Decisions on the Addition of a Run-In Period](https://openalex.org/W4298050678) — broader bibliography
+- 2022: [Direct Discriminative Decoder Models for Analysis of High-Dimensional Dynamical Neural Data](https://openalex.org/W4220678824) — broader bibliography
+- 2022: [Dynamic models of obstructive sleep apnea provide robust prediction of respiratory event timing and a statistical framework for phenotype exploration](https://openalex.org/W4290052780) — broader bibliography
+- 2022: [Integrating Statistical and Machine Learning Approaches for Neural Classification](https://openalex.org/W4312272703) — broader bibliography
+- 2022: [Integrating Statistical and Machine Learning Approaches to Identify Receptive Field Structure in Neural Populations](https://openalex.org/W4288700188) — broader bibliography
+- 2022: [Integrating Statistical and Machine Learning Approaches to Identify Receptive Field Structure in Neural Populations](https://openalex.org/W4288712305) — broader bibliography
+- 2022: [Multiple Sources of Fast Traveling Waves during Human Seizures: Resolving a Controversy](https://openalex.org/W4288713673) — broader bibliography
+- 2022: [Source EEG reveals that Rolandic epilepsy is a regional epileptic encephalopathy](https://openalex.org/W4210522313) — broader bibliography
+- 2022: [Spike ripples in striatum correlate with seizure risk in two mouse models](https://openalex.org/W4210901899) — broader bibliography
+- 2022: [State Space Models for Spike Data](https://openalex.org/W4205979556) — broader bibliography
+- 2022: [Statistical Models of Spike Train Data](https://openalex.org/W4312378730) — broader bibliography
+- 2022: [Treating Refractory Mental Illness With Closed-Loop Brain Stimulation: Progress Towards a Patient-Specific Transdiagnostic Approach](https://openalex.org/W4226207640) — broader bibliography
+- 2021: [A state space modeling approach to real-time phase estimation](https://openalex.org/W3202706149) — broader bibliography
+- 2021: [Application of a convolutional neural network for fully-automated detection of spike ripples in the scalp electroencephalogram](https://openalex.org/W3167029940) — broader bibliography
+- 2021: [Closed-loop enhancement and neural decoding of cognitive control in humans](https://openalex.org/W3211307130) — broader bibliography
+- 2021: [Efficient spline regression for neural spiking data](https://openalex.org/W3207163980) — broader bibliography
+- 2021: [Focal Sleep Spindle Deficits Reveal Focal Thalamocortical Dysfunction and Predict Cognitive Deficits in Sleep Activated Developmental Epilepsy](https://openalex.org/W3121923915) — broader bibliography
+- 2021: [Hippocampal replay of experience at real-world speeds](https://openalex.org/W3202646677) — broader bibliography
+- 2021: [Hippocampal replay reflects specific past experiences rather than a plan for subsequent choice](https://openalex.org/W3195308249) — broader bibliography
+- 2021: [Modulating and decoding cognitive control in human subjects](https://openalex.org/W3215864839) — broader bibliography
+- 2021: [The problem of perfect predictors in statistical spike train models](https://openalex.org/W3128311621) — broader bibliography
+- 2020: [Analysis of Distributed Neural Synchrony through State-Space Coherence Analysis](https://openalex.org/W3042035890) — broader bibliography
+- 2020: [Assessing Goodness-of-Fit in Marked Point Process Models of Neural Population Coding via Time and Rate Rescaling](https://openalex.org/W3087310269) — broader bibliography
+- 2020: [Python for the practicing neuroscientist: an online educational resource](https://openalex.org/W3117124903) — broader bibliography
+- 2020: [Real-Time Point Process Filter for Multidimensional Decoding Problems Using Mixture Models](https://openalex.org/W3109675292) — broader bibliography
+- 2019: [A statistical framework to assess cross-frequency coupling while accounting for confounding analysis effects](https://openalex.org/W2980498342) — broader bibliography
+- 2019: [A statistical modeling framework to assess cross-frequency coupling while accounting for confounding effects](https://openalex.org/W2909595105) — broader bibliography
+- 2019: [Bidirectional modulation of human emotional conflict resolution using intracranial stimulation](https://openalex.org/W2982329496) — broader bibliography
+- 2019: [COMPASS: An Open-Source, General-Purpose Software Toolkit for Computational Psychiatry](https://openalex.org/W2949667920) — broader bibliography
+- 2019: [Decoding Hidden Cognitive States From Behavior and Physiology Using a Bayesian Approach](https://openalex.org/W2964164757) — broader bibliography
+- 2019: [Dysmature superficial white matter microstructure in developmental focal epilepsy](https://openalex.org/W2952160551) — broader bibliography
+- 2019: [Efficient Decoding of Multi-Dimensional Signals From Population Spiking Activity Using a Gaussian Mixture Particle Filter](https://openalex.org/W2928808799) — broader bibliography
+- 2019: [Quantifying statistical uncertainty in metrics of sleep disordered breathing](https://openalex.org/W2951486627) — broader bibliography
+- 2019: [Risk-taking bias in human decision-making is encoded via a right–left brain push–pull system](https://openalex.org/W2909855748) — broader bibliography
+- 2019: [Scalp recorded spike ripples predict seizure risk in childhood epilepsy better than spikes](https://openalex.org/W2943251004) — broader bibliography
+- 2018: [A common goodness-of-fit framework for neural population models using marked point process time-rescaling](https://openalex.org/W2950731900) — broader bibliography
+- 2018: [A procedure to increase the power of Granger-causal analysis through temporal smoothing](https://openalex.org/W2883559763) — broader bibliography
+- 2018: [Changes in Ugandan Climate Rainfall at the Village and Forest Level](https://openalex.org/W2614527772) — broader bibliography
+- 2018: [Marked point process filter for clusterless and adaptive encoding-decoding of multiunit activity](https://openalex.org/W2896207532) — broader bibliography
+- 2018: [Timing matters: Impact of anticonvulsant drug treatment and spikes on seizure risk in benign epilepsy with centrotemporal spikes](https://openalex.org/W2810916702) — broader bibliography
+- 2017: [Capturing Spike Variability in Noisy Izhikevich Neurons Using Point Process Generalized Linear Models](https://openalex.org/W2767107887) — broader bibliography
+- 2017: [Characterizing Complex, Multi-Scale Neural Phenomena Using State-Space Models](https://openalex.org/W2781294193) — broader bibliography
+- 2017: [Computational Neuroscience: Mathematical and Statistical Perspectives](https://openalex.org/W2622511289) — broader bibliography
+- 2017: [Dynamic connectivity modulates local activity in the core regions of the default-mode network](https://openalex.org/W2749259067) — broader bibliography
+- 2017: [Estimating Dynamic Signals From Trial Data With Censored Values](https://openalex.org/W2749125689) — broader bibliography
+- 2017: [Human seizures couple across spatial scales through travelling wave dynamics](https://openalex.org/W2604172498) — broader bibliography
+- 2017: [What Can Trial-to-Trial Variability Tell Us? A Distribution-Based Approach to Spike Train Decoding in the Rat Hippocampus and Entorhinal Cortex](https://openalex.org/W2781470465) — broader bibliography
+- 2016: [Motor Cortex Neurostimulation Technologies for Chronic Post-stroke Pain: Implications of Tissue Damage on Stimulation Currents](https://openalex.org/W2554620792) — broader bibliography
+- 2016: [Rapid classification of hippocampal replay content for real-time applications](https://openalex.org/W2516362387) — broader bibliography
+- 2016: [Statistical Models of Spike Train Data](https://openalex.org/W2483503089) — broader bibliography
+- 2016: [Treating refractory mental illness with closed-loop brain stimulation: Progress towards a patient-specific transdiagnostic approach](https://openalex.org/W2476003573) — broader bibliography

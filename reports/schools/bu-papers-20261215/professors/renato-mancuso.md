@@ -1,0 +1,105 @@
+# Renato Mancuso
+
+99 source-linked bibliography records; 64 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Accelerating Lyapunov-Stable Neural Control using Fulfillment Priority Logic.](https://dblp.org/rec/conf/amcc/AbdelGawadMWMAT26) — broader bibliography
+- 2026: [CAPA: A Framework for Contention-Aware and Progress-Aware Multi-Core Real-Time Systems.](https://doi.org/10.1109/tc.2026.3688446) — BU attributed
+- 2026: [FRACTAL: Fast Reverse Address translation over Coherence for Tracing And Logging.](https://doi.org/10.1109/rage71062.2026.00013) — BU attributed
+- 2026: [NeoRacer: An Open, Standardized 1:12 Scale Autonomous Race Car for Benchmarking and Education.](https://arxiv.org/abs/2607.26855) — BU attributed
+- 2026: [Revisiting MemGuard Overhead: A Reproduction Report](https://arxiv.org/abs/2609.04547) — BU attributed
+- 2026: [Tensor Memory Engine: On-the-fly Data Reorganization for Ideal Locality.](https://arxiv.org/abs/2604.13319) — BU attributed
+- 2025: [Burning Fetch Execution: A Framework for Zero-Trust Multi-party Confidential Computing](https://doi.org/10.1007/978-981-95-1050-4_24) — BU attributed
+- 2025: [Closing the Intent-to-Behavior Gap via Fulfillment Priority Logic.](https://dblp.org/rec/journals/corr/abs-2503-05818) — broader bibliography
+- 2025: [Closing the intent-to-behavior gap via Fulfillment Priority Logic.](https://doi.org/10.1109/iros60139.2025.11247623) — BU attributed
+- 2025: [Flight Testing Instrumentation Development and Integration for a Subscale Integrated High Lift Propulsor Testbed](https://doi.org/10.2514/6.2025-2416) — BU attributed
+- 2025: [Heterogeneous Memory Benchmarking Toolkit.](http://arxiv.org/abs/2505.00901) — BU attributed
+- 2025: [Light Virtualization: a proof-of-concept for hardware-based virtualization.](http://arxiv.org/abs/2502.15738) — BU attributed
+- 2025: [MEMSCOPE: Open-Source Kernel-Level Framework for Heterogeneous Memory Characterization.](https://doi.org/10.1109/rtss66672.2025.00047) — BU attributed
+- 2025: [Micro-architectural Exploration of the Relational Memory Engine (RME) in RISC-V and FireSim.](https://dblp.org/rec/conf/vldb/StricklerMSHMAY25) — broader bibliography
+- 2025: [Surgical Software-less I/O Virtualization.](https://doi.org/10.1145/3722567.3727847) — BU attributed
+- 2024: [Coherence-Aided Memory Bandwidth Regulation.](https://doi.org/10.1109/rtss62706.2024.00035) — BU attributed
+- 2024: [Effortless Locality on Data Systems Using Relational Fabric.](https://doi.org/10.1109/tkde.2024.3386827) — BU attributed
+- 2024: [Mcti: mixed-criticality task-based isolation.](https://dblp.org/rec/journals/rts/HoornaertGBMCC24) — broader bibliography
+- 2024: [MemPol: polling-based microsecond-scale per-core memory bandwidth regulation.](https://doi.org/10.1007/s11241-024-09422-8) — BU attributed
+- 2024: [Shared Resource Contention in MCUs: A Reality Check and the Quest for Timeliness.](https://dblp.org/rec/conf/ecrts/000300024) — broader bibliography
+- 2024: [The Omnivisor: A Real-Time Static Partitioning Hypervisor Extension for Heterogeneous Core Virtualization over MPSoCs.](https://dblp.org/rec/conf/ecrts/OttavianoC0C24) — broader bibliography
+- 2024: [The Omnivisor: A real-time static partitioning hypervisor extension for heterogeneous core virtualization over MPSoCs (Artifact).](https://dblp.org/rec/journals/darts/OttavianoC0C24) — broader bibliography
+- 2024: [UniLCD: Unified Local-Cloud Decision-Making via Reinforcement Learning.](http://arxiv.org/abs/2409.11403) — BU attributed
+- 2024: [Unified Local-Cloud Decision-Making via Reinforcement Learning.](https://doi.org/10.1007/978-3-031-72940-9_11) — BU attributed
+- 2023: [Expanded Flight & Ground Testing Data Set for an Unmanned Aircraft: Great Planes Avistar Elite](http://dx.doi.org/10.2514/6.2023-2105) — BU attributed
+- 2023: [Investigating and Mitigating Contention on Low-End Multi-Core Microcontrollers.](https://doi.org/10.1145/3576914.3587513) — BU attributed
+- 2023: [Lazy Load Scheduling for Mixed-criticality Applications in Heterogeneous MPSoCs.](https://doi.org/10.1145/3587694) — BU attributed
+- 2023: [Low-Overhead Online Assessment of Timely Progress as a System Commodity.](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECRTS.2023.13) — BU attributed
+- 2023: [MemPol: Policing Core Memory Bandwidth from Outside of the Cores.](https://doi.org/10.1109/rtas58335.2023.00026) — BU attributed
+- 2023: [Memory Latency Distribution-Driven Regulation for Temporal Isolation in MPSoCs.](https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-262.) — BU attributed
+- 2023: [Message from the Program, Track, and General Chairs.](https://dblp.org/rec/conf/rtss/ShinG0KC23) — broader bibliography
+- 2023: [On-the-fly Data Transformation in Action.](https://doi.org/10.14778/3611540.3611593) — BU attributed
+- 2023: [Relational Fabric: Transparent Data Transformation.](https://doi.org/10.1109/icde55515.2023.00297) — BU attributed
+- 2023: [Relational Memory: Native In-Memory Accesses on Rows and Columns.](https://dblp.org/rec/conf/edbt/RoozkhoshHMPSD023) — broader bibliography
+- 2023: [Software-Shaped Platforms.](https://doi.org/10.1145/3576914.3587546) — BU attributed
+- 2023: [The SwaNNFlight System: On-the-Fly Sim-to-Real Adaptation via Anchored Learning.](https://dblp.org/rec/journals/corr/abs-2301-06987) — broader bibliography
+- 2023: [Unikernel Linux (UKL).](https://doi.org/10.1145/3552326.3587458) — BU attributed
+- 2023: [X-Stream: Accelerating streaming segments on MPSoCs for real-time applications.](https://doi.org/10.1016/j.sysarc.2023.102857) — BU attributed
+- 2022: [A Closer Look at Intel Resource Director Technology (RDT).](https://doi.org/10.1145/3534879.3534882) — BU attributed
+- 2022: [CAESAR: Coherence-Aided Elective and Seamless Alternative Routing via on-chip FPGA.](https://doi.org/10.1109/rtss55097.2022.00038) — BU attributed
+- 2022: [Integrating Unikernel Optimizations in a General Purpose OS.](https://dblp.org/rec/journals/corr/abs-2206-00789) — broader bibliography
+- 2022: [Observing the Invisible: Live Cache Inspection for High-Performance Embedded Systems.](https://doi.org/10.1109/tc.2021.3060650) — BU attributed
+- 2022: [Profile-driven memory bandwidth management for accelerators and CPUs in QoS-enabled platforms.](https://doi.org/10.1007/s11241-022-09382-x) — BU attributed
+- 2022: [Propulsion System Instrumentation Development and Integration on Small- and Medium-Sized Electric Unmanned Aircraft](https://doi.org/10.2514/6.2022-2156) — BU attributed
+- 2022: [RT-Bench: an Extensible Benchmark Framework for the Analysis and Management of Real-Time Applications.](https://doi.org/10.1145/3534879.3534888) — BU attributed
+- 2022: [RT-Bench: an Extensible Benchmark Framework for the Analysis and Management of Real-Time Applications.](https://dblp.org/rec/journals/corr/abs-2203-11423) — broader bibliography
+- 2021: [A Memory Scheduling Infrastructure for Multi-Core Systems with Re-Programmable Logic.](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECRTS.2021.2) — BU attributed
+- 2021: [A Real-Time Virtio-Based Framework for Predictable Inter-VM Communication.](https://doi.org/10.1109/rtss52674.2021.00015) — BU attributed
+- 2021: [An Analyzable Inter-core Communication Framework for High-Performance Multicore Embedded Systems.](https://doi.org/10.1016/j.sysarc.2021.102178) — BU attributed
+- 2021: [Energy System Instrumentation and Data Acquisition for Flight Testing a Long-Endurance, Solar-Powered Unmanned Aircraft](https://doi.org/10.2514/6.2021-3721) — BU attributed
+- 2021: [Good Actors can come in Smaller Sizes: A Case Study on the Value of Actor-Critic Asymmetry.](https://dblp.org/rec/journals/corr/abs-2102-11893) — broader bibliography
+- 2021: [Governing with Insights: Towards Profile-Driven Cache Management of Black-Box Applications.](https://doi.org/10.4230/LIPIcs.ECRTS.2021.4) — BU attributed
+- 2021: [Honey. I Shrunk The Actor: A Case Study on Preserving Performance with Smaller Actors in Actor-Critic RL.](https://doi.org/10.1109/cog52621.2021.9619008) — BU attributed
+- 2021: [How to Train Your Quadrotor: A Framework for Consistently Smooth and Responsive Flight Control via Reinforcement Learning.](https://doi.org/10.1145/3466618) — BU attributed
+- 2021: [Regularizing Action Policies for Smooth Control with Reinforcement Learning.](https://doi.org/10.1109/icra48506.2021.9561138) — BU attributed
+- 2021: [Relational Memory: Native In-Memory Accesses on Rows and Columns](http://arxiv.org/abs/2109.14349) — BU attributed
+- 2021: [Relational Memory: Native In-Memory Accesses on Rows and Columns.](https://dblp.org/rec/journals/corr/abs-2109-14349) — broader bibliography
+- 2021: [Work in Progress: Identifying Unexpected Inter-core Interference Induced by Shared Cache.](https://doi.org/10.1109/rtas52030.2021.00066) — BU attributed
+- 2020: [Akita: A CPU scheduler for virtualized Clouds](http://arxiv.org/abs/2009.09104) — BU attributed
+- 2020: [Akita: A CPU scheduler for virtualized Clouds.](https://dblp.org/rec/journals/corr/abs-2009-09104) — broader bibliography
+- 2020: [Continued Development and Flight Testing of a Long-Endurance Solar-Powered Unmanned Aircraft: UIUC-TUM Solar Flyer](https://doi.org/10.2514/6.2020-0781) — BU attributed
+- 2020: [E-WarP: A System-wide Framework for Memory Bandwidth Profiling and Management.](https://doi.org/10.1109/rtss49844.2020.00039) — BU attributed
+- 2020: [Flight & Ground Testing Data Set for an Unmanned Aircraft: Great Planes Avistar Elite](https://doi.org/10.2514/6.2020-0780) — BU attributed
+- 2020: [How to Train your Quadrotor: A Framework for Consistently Smooth and Responsive Flight Control via Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2012-06656) — broader bibliography
+- 2020: [Observing the Invisible: Live Cache Inspection for High-Performance Embedded Systems.](https://dblp.org/rec/journals/corr/abs-2007-12271) — broader bibliography
+- 2020: [Reconciling Predictability and Coherent Caching.](https://doi.org/10.1109/meco49872.2020.9134262) — BU attributed
+- 2020: [Regularizing Action Policies for Smooth Control with Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2012-06644) — broader bibliography
+- 2020: [SCE-Comm: A Real-Time Inter-Core Communication Framework for Strictly Partitioned Multi-core Processors.](https://doi.org/10.1109/meco49872.2020.9134178) — BU attributed
+- 2020: [The Potential of Programmable Logic in the Middle: Cache Bleaching.](https://doi.org/10.1109/rtas48715.2020.00006) — BU attributed
+- 2019: [A real-time scratchpad-centric OS with predictable inter/intra-core communication for multi-core embedded systems.](https://doi.org/10.1007/s11241-019-09340-0) — BU attributed
+- 2019: [Cache Where you Want! Reconciling Predictability and Coherent Caching.](https://dblp.org/rec/journals/corr/abs-1909-05349) — broader bibliography
+- 2019: [Design of Multi-Agent UAV Simulator to Support the Development of the MARSNet Communication Protocol](https://doi.org/10.2514/6.2019-3114) — BU attributed
+- 2019: [Designing Mixed Criticality Applications on Modern Heterogeneous MPSoC Platforms.](https://hdl.handle.net/2144/40668) — BU attributed
+- 2019: [Deterministic Memory Hierarchy and Virtualization for Modern Multi-Core Embedded Systems.](https://doi.org/10.1109/rtas.2019.00009) — BU attributed
+- 2019: [Flight Data Acquisition Platform Development, Integration, and Operation on Small- to Medium-Sized Unmanned Aircraft](https://doi.org/10.2514/6.2019-1262) — BU attributed
+- 2019: [Flight Testing Data Set for Subscale GA Aircraft: 26%-scale Cub Crafters CC11-100 Sport Cub S2](https://doi.org/10.2514/6.2019-1616) — BU attributed
+- 2019: [Impact of DM-LRU on WCET: A Static Analysis Approach.](https://doi.org/10.4230/LIPIcs.ECRTS.2019.17) — BU attributed
+- 2019: [Neuroflight: Next Generation Flight Control Firmware](http://arxiv.org/abs/1901.06553) — BU attributed
+- 2019: [Neuroflight: Next Generation Flight Control Firmware.](https://dblp.org/rec/journals/corr/abs-1901-06553) — broader bibliography
+- 2019: [Reinforcement Learning for UAV Attitude Control.](https://doi.org/10.1145/3301273) — BU attributed
+- 2019: [Tech Report: A Virtualized Scratchpad-Based Architecture for Real-time Event-Triggered Applications](https://openalex.org/W2948934054) — broader bibliography
+- 2019: [Unikernels: The Next Stage of Linux's Dominance.](https://doi.org/10.1145/3317550.3321445) — BU attributed
+- 2018: [Analysis of Dynamic Memory Bandwidth Regulation in Multi-core Real-Time Systems.](https://doi.org/10.1109/rtss.2018.00040) — BU attributed
+- 2018: [Analysis of Dynamic Memory Bandwidth Regulation in Multi-core Real-Time Systems.](https://dblp.org/rec/journals/corr/abs-1809-05921) — broader bibliography
+- 2018: [Design, Development, and Initial Testing of a Computationally-Intensive, Long-Endurance Solar-Powered Unmanned Aircraft](https://doi.org/10.2514/6.2018-4217) — BU attributed
+- 2018: [Deterministic Memory Abstraction and Supporting Multicore System Architecture.](https://hdl.handle.net/2144/37773) — BU attributed
+- 2018: [Reinforcement Learning for UAV Attitude Control.](https://dblp.org/rec/journals/corr/abs-1804-04154) — broader bibliography
+- 2017: [A Reliable and Predictable Scratchpad-centric OS for Multi-core Embedded Systems.](https://dblp.org/rec/conf/rtas/Tabish0WPPC17) — broader bibliography
+- 2017: [A scheduling framework for handling integrated modular avionic systems on multicore platforms.](https://dblp.org/rec/conf/rtcsa/Melani0CBFU17) — broader bibliography
+- 2017: [Deterministic Memory Abstraction and Supporting Cache Architecture for Real-Time Systems.](https://dblp.org/rec/journals/corr/FarshchiV0Y17) — broader bibliography
+- 2017: [On Exploiting Structured Human Interactions to Enhance Sensing Accuracy in Cyber-physical Systems.](https://dblp.org/rec/journals/tcps/WangGHWMKWSSA17) — broader bibliography
+- 2017: [Optimizing resource speed for two-stage real-time tasks.](https://dblp.org/rec/journals/rts/MelaniMCCT17) — broader bibliography
+- 2017: [Restart-Based Fault-Tolerance: System Design and Schedulability Analysis.](https://dblp.org/rec/journals/corr/Abdi0TC17) — broader bibliography
+- 2017: [Restart-based fault-tolerance: System design and schedulability analysis.](https://dblp.org/rec/conf/rtcsa/Abdi0TC17) — broader bibliography
+- 2017: [WCET Derivation under Single Core Equivalence with Explicit Memory Budget Assignment.](https://dblp.org/rec/conf/ecrts/0001PTC17) — broader bibliography
+- 2016: [A Real-Time Scratchpad-Centric OS for Multi-Core Embedded Systems.](https://dblp.org/rec/conf/rtas/TabishMWAPPC16) — broader bibliography
+- 2016: [Real-Time Computing on Multicore Processors.](https://dblp.org/rec/journals/computer/ShaCMKYPYKPAB16) — broader bibliography
+- 2016: [Reset-based recovery for real-time cyber-physical systems with temporal safety constraints.](https://dblp.org/rec/conf/etfa/AbadMBDC16) — broader bibliography
+- 2016: [Speed optimization for tasks with two resources.](https://dblp.org/rec/conf/date/MelaniMCCT16) — broader bibliography

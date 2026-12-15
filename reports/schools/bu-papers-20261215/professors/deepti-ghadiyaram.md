@@ -1,0 +1,72 @@
+# Deepti Ghadiyaram
+
+66 source-linked bibliography records; 15 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Systematic Study of Cross-Modal Typographic Attacks on Audio-Visual Reasoning.](https://arxiv.org/abs/2604.03995) — BU attributed
+- 2026: [DDiT: Dynamic Patch Scheduling for Efficient Diffusion Transformers.](http://arxiv.org/abs/2602.16968) — BU attributed
+- 2026: [FAGER: Factually Grounded Evaluation and Refinement of Text-to-Image Models.](https://openaccess.thecvf.com/content/CVPR2026W/EvaGenFM/html/Lim_FAGER_Factually_Grounded_Evaluation_and_Refinement_of_Text-to-Image_Models_CVPRW_2026_paper.html) — BU attributed
+- 2026: [FuTCR: Future-Targeted Contrast and Repulsion for Continual Panoptic Segmentation.](https://arxiv.org/abs/2605.12451) — BU attributed
+- 2026: [Generative Action Tell-Tales: Assessing Human Motion in Synthesized Videos](https://doi.org/10.1007/978-3-032-37020-4_7) — BU attributed
+- 2026: [Seeing Isn't Orienting: A Cognitively Grounded Benchmark Reveals Systematic Orientation Failures in MLLMs Supplementary](http://arxiv.org/abs/2603.11410) — BU attributed
+- 2026: [Seeing Isn’t Orienting: A Cognitively Informed Hierarchical Benchmark for Object Orientation in MLLMs](https://doi.org/10.1007/978-3-032-37350-2_32) — BU attributed
+- 2026: [Semantic Richness or Geometric Reasoning? The Fragility of VLM's Visual Invariance.](https://arxiv.org/abs/2604.01848) — BU attributed
+- 2026: [Some Modalities are More Equal Than Others: Decoding and Architecting Multimodal Integration in MLLMs](https://doi.org/10.1109/cvprf71909.2026.00210) — BU attributed
+- 2026: [Swift Sampling: Selecting Temporal Surprises via Taylor Series.](https://arxiv.org/abs/2605.22678) — BU attributed
+- 2025: [Concept Steerers: Leveraging K-Sparse Autoencoders for Controllable Generations.](http://arxiv.org/abs/2501.19066) — BU attributed
+- 2025: [DebiasPI: Inference-time Debiasing by Prompt Iteration of a Text-to-Image Generative Model.](https://dblp.org/rec/journals/corr/abs-2501-18642) — broader bibliography
+- 2025: [Generative Action Tell-Tales: Assessing Human Motion in Synthesized Videos.](https://dblp.org/rec/journals/corr/abs-2512-01803) — broader bibliography
+- 2025: [Improving Physical Object State Representation in Text-to-Image Generative Systems.](http://arxiv.org/abs/2505.02236) — BU attributed
+- 2025: [Progressive Prompt Detailing for Improved Alignment in Text-to-Image Generative Models.](http://arxiv.org/abs/2503.17794) — BU attributed
+- 2025: [Revelio: Interpreting and Leveraging Semantic Information in Diffusion Models.](https://dblp.org/rec/conf/iccv/KimTG25) — broader bibliography
+- 2025: [Right Side Up? Disentangling Orientation Understanding in MLLMs with Fine-grained Multi-axis Perception Tasks.](https://dblp.org/rec/journals/corr/abs-2505-21649) — broader bibliography
+- 2025: [Some Modalities are More Equal Than Others: Decoding and Architecting Multimodal Integration in MLLMs.](https://dblp.org/rec/journals/corr/abs-2511-22826) — broader bibliography
+- 2025: [What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization.](https://doi.org/10.1109/iccv51701.2025.00211) — BU attributed
+- 2025: [What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2503-06698) — broader bibliography
+- 2024: [DebiasPI: Inference-Time Debiasing by Prompt Iteration of a Text-to-Image Generative Model.](https://doi.org/10.1007/978-3-031-92648-8_5) — BU attributed
+- 2024: [Revelio: Interpreting and leveraging semantic information in diffusion models.](https://dblp.org/rec/journals/corr/abs-2411-16725) — broader bibliography
+- 2023: [Beyond web-scraping: Crowd-sourcing a geographically diverse image dataset.](https://dblp.org/rec/journals/corr/abs-2301-02560) — broader bibliography
+- 2023: [GeoDE: a Geographically Diverse Evaluation Dataset for Object Recognition.](https://dblp.org/rec/conf/nips/RamaswamyLZAMGR23) — broader bibliography
+- 2023: [Helping Visually Impaired People Take Better Quality Pictures.](https://dblp.org/rec/journals/tip/MandalGGB23) — broader bibliography
+- 2023: [Helping Visually Impaired People Take Better Quality Pictures.](https://dblp.org/rec/journals/corr/abs-2305-08066) — broader bibliography
+- 2023: [Mitigating stereotypical biases in text to image generative systems.](https://dblp.org/rec/journals/corr/abs-2310-06904) — broader bibliography
+- 2022: [Effects of Conceptual Titles on the Aesthetic Appreciation of Artistic Photographs](https://openalex.org/W4220986171) — broader bibliography
+- 2022: [Making Heads or Tails: Towards Semantically Consistent Visual Counterfactuals.](https://dblp.org/rec/conf/eccv/VandenhendeMRG22) — broader bibliography
+- 2022: [Making Heads or Tails: Towards Semantically Consistent Visual Counterfactuals.](https://dblp.org/rec/journals/corr/abs-2203-12892) — broader bibliography
+- 2022: [Telepresence Video Quality Assessment.](https://dblp.org/rec/conf/eccv/YingGB22) — broader bibliography
+- 2022: [Telepresence Video Quality Assessment.](https://dblp.org/rec/journals/corr/abs-2207-09956) — broader bibliography
+- 2021: [Generic Event Boundary Detection: A Benchmark for Event Segmentation](https://openalex.org/W3202264577) — broader bibliography
+- 2021: [Generic Event Boundary Detection: A Benchmark for Event Segmentation.](https://dblp.org/rec/conf/iccv/ShouL0GF21) — broader bibliography
+- 2021: [Generic Event Boundary Detection: A Benchmark for Event Segmentation.](https://dblp.org/rec/journals/corr/abs-2101-10511) — broader bibliography
+- 2021: [How2Sign: A Large-Scale Multimodal Dataset for Continuous American Sign Language.](https://dblp.org/rec/conf/cvpr/DuartePVGDMTG21) — broader bibliography
+- 2021: [Patch-VQ: 'Patching Up' the Video Quality Problem.](https://dblp.org/rec/conf/cvpr/YingMGB21) — broader bibliography
+- 2020: [ClusterFit: Improving Generalization of Visual Representations.](https://dblp.org/rec/conf/cvpr/YanM0GM20) — broader bibliography
+- 2020: [Don't Judge an Object by Its Context: Learning to Overcome Contextual Bias.](https://dblp.org/rec/conf/cvpr/SinghMGLFG20) — broader bibliography
+- 2020: [Don't Judge an Object by Its Context: Learning to Overcome Contextual Bias.](https://dblp.org/rec/journals/corr/abs-2001-03152) — broader bibliography
+- 2020: [From Patches to Pictures (PaQ-2-PiQ): Mapping the Perceptual Space of Picture Quality.](https://dblp.org/rec/conf/cvpr/YingNGMGB20) — broader bibliography
+- 2020: [How2Sign: A Large-scale Multimodal Dataset for Continuous American Sign Language.](https://dblp.org/rec/journals/corr/abs-2008-08143) — broader bibliography
+- 2020: [Patch-VQ: 'Patching Up' the Video Quality Problem.](https://dblp.org/rec/journals/corr/abs-2011-13544) — broader bibliography
+- 2019: [A Subjective and Objective Study of Stalling Events in Mobile Streaming Videos.](https://dblp.org/rec/journals/tcsv/GhadiyaramPB19) — broader bibliography
+- 2019: [Activity Driven Weakly Supervised Object Detection.](https://dblp.org/rec/conf/cvpr/YangMGNR19) — broader bibliography
+- 2019: [Activity Driven Weakly Supervised Object Detection.](https://dblp.org/rec/journals/corr/abs-1904-01665) — broader bibliography
+- 2019: [An efficient child activity tracker by using context-based learning techniques](https://openalex.org/W3012746622) — broader bibliography
+- 2019: [ClusterFit: Improving Generalization of Visual Representations.](https://dblp.org/rec/journals/corr/abs-1912-03330) — broader bibliography
+- 2019: [From Patches to Pictures (PaQ-2-PiQ): Mapping the Perceptual Space of Picture Quality.](https://dblp.org/rec/journals/corr/abs-1912-10088) — broader bibliography
+- 2019: [Large-Scale Weakly-Supervised Pre-Training for Video Action Recognition.](https://dblp.org/rec/conf/cvpr/GhadiyaramTM19) — broader bibliography
+- 2019: [Large-scale weakly-supervised pre-training for video action recognition.](https://dblp.org/rec/journals/corr/abs-1905-00561) — broader bibliography
+- 2019: [Less Is More: Learning Highlight Detection From Video Duration.](https://dblp.org/rec/conf/cvpr/XiongKGG19) — broader bibliography
+- 2019: [Less is More: Learning Highlight Detection from Video Duration.](https://dblp.org/rec/journals/corr/abs-1903-00859) — broader bibliography
+- 2018: [In-Capture Mobile Video Distortions: A Study of Subjective Behavior and Objective Algorithms.](https://dblp.org/rec/journals/tcsv/GhadiyaramPBMPY18) — broader bibliography
+- 2018: [Learning a Continuous-Time Streaming Video QoE Model.](https://dblp.org/rec/journals/tip/GhadiyaramPB18) — broader bibliography
+- 2018: [Perceptual Image and Video Quality](https://openalex.org/W2949759844) — broader bibliography
+- 2017: [A no-reference video quality predictor for compression and scaling artifacts.](https://dblp.org/rec/conf/icip/GhadiyaramCIK17) — broader bibliography
+- 2017: [Deep Convolutional Neural Models for Picture-Quality Prediction: Challenges and Solutions to Data-Driven Image Quality Assessment.](https://dblp.org/rec/journals/spm/KimZGLZB17) — broader bibliography
+- 2017: [Large-Scale Crowdsourced Study for Tone-Mapped HDR Pictures.](https://dblp.org/rec/journals/tip/KunduGBE17a) — broader bibliography
+- 2017: [No-Reference Quality Assessment of Tone-Mapped HDR Pictures.](https://dblp.org/rec/journals/tip/KunduGBE17) — broader bibliography
+- 2017: [Perceptual quality prediction on authentically distorted images using a bag of features approach](https://openalex.org/W2521359813) — broader bibliography
+- 2017: [Quality Assessment of Mobile Videos with In-Capture Distortions](https://openalex.org/W2610476529) — broader bibliography
+- 2017: [Subjective and objective quality assessment of Mobile Videos with In-Capture distortions.](https://dblp.org/rec/conf/icassp/GhadiyaramPBMPY17) — broader bibliography
+- 2016: [Massive Online Crowdsourced Study of Subjective and Objective Picture Quality.](https://dblp.org/rec/journals/tip/GhadiyaramB16) — broader bibliography
+- 2016: [No-reference image quality assessment for high dynamic range images.](https://dblp.org/rec/conf/acssc/KunduGBE16) — broader bibliography
+- 2016: [Perceptual Quality Prediction on Authentically Distorted Images Using a Bag of Features Approach.](https://dblp.org/rec/journals/corr/GhadiyaramB16) — broader bibliography

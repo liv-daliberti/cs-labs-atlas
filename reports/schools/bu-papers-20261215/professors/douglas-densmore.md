@@ -1,0 +1,62 @@
+# Douglas Densmore
+
+56 source-linked bibliography records; 17 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [GROQ-seq Datasets Across Transcription Factors (LacI, RamR, VanR), T7 RNA Polymerase and TEV Protease](https://doi.org/10.64898/2026.04.15.718744) — BU attributed
+- 2026: [GROQ-seq Enables Cross-site Reproducibility for High-Throughput Measurement of Protein Function](https://doi.org/10.64898/2026.04.07.716961) — BU attributed
+- 2025: [A Roadmap for Cyber-Secure Biological Systems](https://openalex.org/W7111546756) — broader bibliography
+- 2025: [Cell-free recombinase-integrated Boolean output system](https://doi.org/10.1016/j.cels.2025.101395) — BU attributed
+- 2025: [Component library creation and pixel array generation with micromilled droplet microfluidics](https://doi.org/10.1038/s41378-024-00839-6) — BU attributed
+- 2025: [Constraint-Based Sub-Graph Partitioning for Multi-Cellular Biological Networks.](https://doi.org/10.1109/tcbbio.2025.3575288) — BU attributed
+- 2025: [Improving engineered biological systems with electronics and microfluidics](https://doi.org/10.1038/s41587-025-02709-6) — BU attributed
+- 2025: [Vespa: Logic-Level Constraint-Based Validation for Continuous-Flow Microfluidic Devices.](https://doi.org/10.1109/tcad.2024.3435706) — BU attributed
+- 2024: [17.7 Droplet Microfluidics Co-Designed with Real-Time CMOS Luminescence Sensing and Impedance Spectroscopy of 4nL Droplets at a 67mm/s Velocity.](https://doi.org/10.1109/isscc49657.2024.10454379) — BU attributed
+- 2024: [Design automation of microfluidic single and double emulsion droplets with machine learning](https://doi.org/10.1038/s41467-023-44068-3) — BU attributed
+- 2024: [GOLDBAR: A Framework for Combinatorial Biological Design](https://doi.org/10.1021/acssynbio.4c00296) — BU attributed
+- 2024: [Integrated Real-Time CMOS Luminescence Sensing and Impedance Spectroscopy in Droplet Microfluidics.](https://doi.org/10.1109/tbcas.2024.3491594) — BU attributed
+- 2024: [Partitioning of a 2-bit hash function across 66 communicating cells](https://doi.org/10.1038/s41589-024-01730-1) — BU attributed
+- 2023: [Droplet-based microfluidics](https://doi.org/10.1038/s43586-023-00212-3) — BU attributed
+- 2023: [ICOR: improving codon optimization with recurrent neural networks.](https://doi.org/10.1186/s12859-023-05246-8) — BU attributed
+- 2023: [Safety by design: Biosafety and biosecurity in the age of synthetic genomics](https://doi.org/10.1016/j.isci.2023.106165) — BU attributed
+- 2023: [Ten simple rules for managing laboratory information.](https://doi.org/10.1371/journal.pcbi.1011652) — BU attributed
+- 2023: [Versatility and stability optimization of flow-focusing droplet generators via quality metric-driven design automation](https://doi.org/10.1039/d3lc00189j) — BU attributed
+- 2022: [Buildout and integration of an automated high-throughput CLIA laboratory for SARS-CoV-2 testing on a large urban campus](https://openalex.org/W4283030933) — broader bibliography
+- 2022: [Genetic circuit design automation with Cello 2.0](https://openalex.org/W4214512478) — broader bibliography
+- 2022: [Hardware, Software, and Wetware Codesign Environment for Synthetic Biology](https://openalex.org/W4294588936) — broader bibliography
+- 2022: [Machine learning for microfluidic design and control](https://openalex.org/W4288540357) — broader bibliography
+- 2021: [Algorithms for the selection of fluorescent reporters](https://openalex.org/W3123501538) — broader bibliography
+- 2021: [Assessment of a COVID-19 Control Plan on an Urban University Campus During a Second Wave of the Pandemic](https://openalex.org/W3174441576) — broader bibliography
+- 2021: [Machine learning enables design automation of microfluidic flow-focusing droplet generation](https://openalex.org/W3119505952) — broader bibliography
+- 2020: [Genetic circuit design automation for yeast](https://openalex.org/W3046581440) — broader bibliography
+- 2020: [Rapid and inexpensive microfluidic electrode integration with conductive ink](https://openalex.org/W3081747776) — broader bibliography
+- 2019: [3DμF - Interactive Design Environment for Continuous Flow Microfluidic Devices](https://openalex.org/W2949626172) — broader bibliography
+- 2019: [Design of Asynchronous Genetic Circuits.](https://dblp.org/rec/journals/pieee/NguyenJFMZDM19) — broader bibliography
+- 2019: [Modular microfluidic design automation using machine learning](https://openalex.org/W2966529562) — broader bibliography
+- 2019: [Performance tuning of microfluidic flow-focusing droplet generators](https://openalex.org/W2914725793) — broader bibliography
+- 2019: [Specification, Integration, and Benchmarking of Continuous Flow Microfluidic Devices: Invited Paper.](https://dblp.org/rec/conf/iccad/SankaCMBD19) — broader bibliography
+- 2019: [Standardizing Automated DNA Assembly: Best Practices, Metrics, and Protocols Using Robots](https://openalex.org/W2913803735) — broader bibliography
+- 2018: [A Computational Workflow for the Automated Generation of Models of Genetic Designs](https://openalex.org/W2804708123) — broader bibliography
+- 2018: [An adaptive neural-fuzzy approach for microfluidic droplet size prediction.](https://dblp.org/rec/journals/mj/LashkaripourGMD18) — broader bibliography
+- 2018: [Automating functional enzyme screening & characterization](https://openalex.org/W2938828910) — broader bibliography
+- 2018: [Desktop micromilled microfluidics](https://openalex.org/W2789980209) — broader bibliography
+- 2018: [Metrics for Signal Temporal Logic Formulae](https://openalex.org/W2950740517) — broader bibliography
+- 2018: [Metrics for Signal Temporal Logic Formulae.](https://dblp.org/rec/conf/cdc/MadsenVSVDWDB18) — broader bibliography
+- 2018: [Metrics for Signal Temporal Logic Formulae.](https://dblp.org/rec/journals/corr/abs-1808-03315) — broader bibliography
+- 2018: [ParchMint: A Microfluidics Benchmark Suite.](https://dblp.org/rec/conf/iiswc/CritesSLMBD18) — broader bibliography
+- 2018: [Small-molecule-based regulation of RNA-delivered circuits in mammalian cells](https://openalex.org/W2897810347) — broader bibliography
+- 2017: [Automated Robotic Liquid Handling Assembly of Modular DNA Devices](https://openalex.org/W2768874101) — broader bibliography
+- 2017: [Design Automation in Synthetic Biology](https://openalex.org/W2592150400) — broader bibliography
+- 2017: [Genetic Design via Combinatorial Constraint Specification](https://openalex.org/W2752015380) — broader bibliography
+- 2017: [Grid-based temporal logic inference.](https://dblp.org/rec/conf/cdc/VaidyanathanIBD17) — broader bibliography
+- 2017: [Needs and opportunities in bio-design automation: four areas for focus](https://openalex.org/W2756263303) — broader bibliography
+- 2017: [Rapid prototyping and parametric optimization of plastic acoustofluidic devices for blood–bacteria separation](https://openalex.org/W2742684591) — broader bibliography
+- 2017: [Reducing DNA context dependence in bacterial promoters](https://openalex.org/W2606245667) — broader bibliography
+- 2016: [A reconfigurable continuous-flow fluidic routing fabric using a modular, scalable primitive](https://openalex.org/W2431357112) — broader bibliography
+- 2016: [Double Dutch: A Tool for Designing Combinatorial Libraries of Biological Systems](https://openalex.org/W2342617287) — broader bibliography
+- 2016: [Genetic circuit design automation](https://openalex.org/W2330245166) — broader bibliography
+- 2016: [Merlin: Computer-Aided Oligonucleotide Design for Large Scale Genome Engineering with MAGE](https://openalex.org/W2314811416) — broader bibliography
+- 2016: [Permutation Machines](https://openalex.org/W4240574403) — broader bibliography
+- 2016: [Registry in a tube: multiplexed pools of retrievable parts for genetic design space exploration](https://openalex.org/W2563706108) — broader bibliography
+- 2016: [Sharing Structure and Function in Biological Design with SBOL 2.0](https://openalex.org/W2342621714) — broader bibliography

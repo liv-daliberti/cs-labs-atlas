@@ -1,0 +1,277 @@
+# Gianluca Stringhini
+
+271 source-linked bibliography records; 118 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Comparative Analysis of NVD, JVNDB and CNVD: Insights into Global and Regional Vulnerability Reporting.](https://doi.org/10.1145/3779208.3806085) — BU attributed
+- 2026: [Experience Paper: Is This the Real Life? Is This Just Fantasy? Hunting for Hallucinated References in Paper Submissions.](https://doi.org/10.1109/spw72489.2026.00037) — BU attributed
+- 2026: [LOKI: Proactively Discovering Online Scam Websites by Mining Toxic Search Queries.](https://dblp.org/rec/conf/ndss/PaudelS26) — broader bibliography
+- 2026: [Loki: Proactively discovering online scams by mining toxic search queries](https://doi.org/10.14722/ndss.2026.230184) — BU attributed
+- 2026: [Praxium: Diagnosing Cloud Anomalies with AI-based Telemetry and Dependency Analysis.](https://arxiv.org/abs/2603.23890) — BU attributed
+- 2026: [Protests and Radicalization in the Digital Age](https://doi.org/10.1017/9781009769204) — BU attributed
+- 2026: [Revealing The Secret Power: How Algorithms Can Influence Content Visibility on Social Media](https://doi.org/10.14722/ndss.2026.230718) — BU attributed
+- 2026: [Revealing The Secret Power: How Algorithms Can Influence Content Visibility on Twitter/X.](https://dblp.org/rec/conf/ndss/GaleazziPCCS26) — broader bibliography
+- 2026: [SelfOp: An Optimization Algorithm for Self-Improving Security Agents](https://arxiv.org/abs/2609.22792) — BU attributed
+- 2026: [Silent Consent, Persistent Risk: Android Permission Groups and Custom Permissions.](https://arxiv.org/abs/2605.27667) — BU attributed
+- 2026: [The Cost of Convenience: Identifying, Analyzing, and Mitigating Predatory Loan Applications on Android.](https://doi.org/10.1145/3779208.3785263) — BU attributed
+- 2026: [The Cost of Convenience: Identifying, Analyzing, and Mitigating Predatory Loan Applications on Android.](https://dblp.org/rec/journals/corr/abs-2601-12634) — broader bibliography
+- 2025: [Evolving Hate Speech Online: An Adaptive Framework for Detection and Mitigation.](http://arxiv.org/abs/2502.10921) — BU attributed
+- 2025: [From CVE Entries to Verifiable Exploits: An Automated Multi-Agent Framework for Reproducing CVEs.](http://arxiv.org/abs/2509.01835) — BU attributed
+- 2025: [LOKI: Proactively Discovering Online Scam Websites by Mining Toxic Search Queries.](https://dblp.org/rec/journals/corr/abs-2509-12181) — broader bibliography
+- 2025: [Lessons Learned from Anomaly Detection in Chameleon Cloud.](https://doi.org/10.1109/ic2e65552.2025.00013) — BU attributed
+- 2025: [Mirror Mirror on the Wall, which APK Mirror Site is the Largest of Them All?](https://doi.org/10.1145/3730567.3764499) — BU attributed
+- 2025: [ScanWars: (A Multi-network Approach to Detecting and Analyzing) The Rise of Scanning Activity.](https://doi.org/10.1109/ecrime66972.2025.11327971) — BU attributed
+- 2025: [Timeliness Matters: Leveraging Reinforcement Learning on Social Media Data to Prioritize High-Risk Conversations for Promoting Youth Online Safety.](https://doi.org/10.1609/icwsm.v19i1.35802) — BU attributed
+- 2024: ["It was jerks on the Internet being jerks on the Internet": Understanding Zoombombing Through the Eyes of Its Victims.](https://doi.org/10.1145/3688459.3688466) — BU attributed
+- 2024: [An Online Probabilistic Distributed Tracing System.](https://dblp.org/rec/journals/corr/abs-2405-15645) — broader bibliography
+- 2024: [Browser Polygraph: Efficient Deployment of Coarse-Grained Browser Fingerprints for Web-Scale Detection of Fraud Browsers.](https://doi.org/10.1145/3646547.3688455) — BU attributed
+- 2024: [EasyCSPeasy: A Server-Side and Language-Agnostic XSS Mitigation by Devising and Ensuring Compliance with CSP.](https://doi.org/10.1007/978-3-031-94455-0_15) — BU attributed
+- 2024: [Enabling Contextual Soft Moderation on Social Media through Contrastive Textual Deviation.](https://dblp.org/rec/conf/uss/PaudelSAWS24) — broader bibliography
+- 2024: [Enabling Contextual Soft Moderation on Social Media through Contrastive Textual Deviation.](https://hdl.handle.net/2144/49909) — BU attributed
+- 2024: [FirmDiff: Improving the Configuration of Linux Kernels Geared Towards Firmware Re-hosting](https://doi.org/10.14722/bar.2024.23012) — BU attributed
+- 2024: [From Victims to Defenders: An Exploration of the Phishing Attack Reporting Ecosystem.](https://doi.org/10.1145/3678890.3678926) — BU attributed
+- 2024: [Introduction to the ACSAC'22 Special Issue.](https://doi.org/10.1145/3659210) — BU attributed
+- 2024: [LLMs Cannot Reliably Identify and Reason About Security Vulnerabilities (Yet?): A Comprehensive Evaluation, Framework, and Benchmarks.](https://doi.org/10.1109/sp54263.2024.00210) — BU attributed
+- 2024: [PIXELMOD: Improving Soft Moderation of Visual Misleading Information on Twitter.](https://dblp.org/rec/conf/uss/PaudelLBS24) — broader bibliography
+- 2024: [PIXELMOD: Improving Soft Moderation of Visual Misleading Information on Twitter.](https://dblp.org/rec/journals/corr/abs-2407-20987) — broader bibliography
+- 2024: [Pandawan: Quantifying Progress in Linux-based Firmware Rehosting.](https://dblp.org/rec/conf/uss/AngelakopoulosS24) — broader bibliography
+- 2024: [PraxiPaaS: A Decomposable Machine Learning System for Efficient Container Package Discovery.](https://doi.org/10.1109/ic2e61754.2024.00027) — BU attributed
+- 2024: [Profiling the Offline and Online Risk Experiences of Youth to Develop Targeted Interventions for Online Safety.](https://doi.org/10.1145/3637391) — BU attributed
+- 2024: [Revealing The Secret Power: How Algorithms Can Influence Content Visibility on Social Media.](https://dblp.org/rec/journals/corr/abs-2410-17390) — broader bibliography
+- 2024: [Systemization of Knowledge (SoK): Creating a Research Agenda for Human-Centered Real-Time Risk Detection on Social Media Platforms.](https://doi.org/10.1145/3613904.3642315) — BU attributed
+- 2024: [TUBERAIDER: Attributing Coordinated Hate Attacks on YouTube Videos to Their Source Communities.](https://doi.org/10.1609/icwsm.v18i1.31394) — BU attributed
+- 2024: [Understanding the Phases and Themes of Coordinated Online Aggression Attacks](https://openalex.org/W4400883432) — broader bibliography
+- 2024: [Unleashing Performance Insights with Online Probabilistic Tracing.](https://doi.org/10.1109/ic2e61754.2024.00015) — BU attributed
+- 2024: [Unraveling the Web of Disinformation: Exploring the Larger Context of State-Sponsored Influence Campaigns on Twitter.](https://doi.org/10.1145/3678890.3678911) — BU attributed
+- 2024: [Unraveling the Web of Disinformation: Exploring the Larger Context of State-Sponsored Influence Campaigns on Twitter.](https://dblp.org/rec/journals/corr/abs-2407-18098) — broader bibliography
+- 2024: [iDRAMA-Scored-2024: A Dataset of the Scored Social Media Platform from 2020 to 2023.](https://doi.org/10.1609/icwsm.v18i1.31444) — BU attributed
+- 2024: [iDRAMA-Scored-2024: A Dataset of the Scored Social Media Platform from 2020 to 2023.](https://dblp.org/rec/journals/corr/abs-2405-10233) — broader bibliography
+- 2023: [A Data Donation Approach for Youth Online Safety](https://doi.org/10.2139/ssrn.4627341) — BU attributed
+- 2023: [Beyond Fish and Bicycles: Exploring the Varieties of Online Women's Ideological Spaces.](https://doi.org/10.1145/3578503.3583618) — BU attributed
+- 2023: [Beyond Fish and Bicycles: Exploring the Varieties of Online Women's Ideological Spaces.](https://dblp.org/rec/journals/corr/abs-2303-07099) — broader bibliography
+- 2023: [Can Large Language Models Identify And Reason About Security Vulnerabilities? Not Yet.](https://dblp.org/rec/journals/corr/abs-2312-12575) — broader bibliography
+- 2023: [Enabling Privacy-preserving Multidimensional Network Telemetry with Autoencoders.](https://doi.org/10.1109/ic2e59103.2023.00036) — BU attributed
+- 2023: [FirmSolo: Enabling dynamic analysis of binary Linux-based IoT kernel modules.](https://dblp.org/rec/conf/uss/AngelakopoulosS23) — broader bibliography
+- 2023: [Getting Meta: A Multimodal Approach for Detecting Unsafe Conversations within Instagram Direct Messages of Youth.](https://doi.org/10.1145/3579608) — BU attributed
+- 2023: [Lambretta: Learning to Rank for Twitter Soft Moderation.](https://doi.org/10.1109/sp46215.2023.10179392) — BU attributed
+- 2023: [Non-polar Opposites: Analyzing the Relationship between Echo Chambers and Hostile Intergroup Interactions on Reddit.](https://doi.org/10.1609/icwsm.v17i1.22138) — BU attributed
+- 2023: [Poster Paper: Efficient Navigation of Cloud Performance with 'nuffTrace.](http://dx.doi.org/10.1109/ic2e59103.2023.00035) — BU attributed
+- 2023: [Sliding into My DMs: Detecting Uncomfortable or Unsafe Sexual Risk Experiences within Instagram Direct Messages Grounded in the Perspective of Youth.](https://doi.org/10.1145/3579522) — BU attributed
+- 2023: [SoK: Content Moderation in Social Media, from Guidelines to Enforcement, and Research to Practice.](https://doi.org/10.1109/eurosp57164.2023.00056) — BU attributed
+- 2023: [TUBERAIDER: Attributing Coordinated Hate Attacks on YouTube Videos to their Source Communities.](https://dblp.org/rec/journals/corr/abs-2308-05247) — broader bibliography
+- 2023: [Towards Automated Detection of Risky Images Shared by Youth on Social Media.](https://doi.org/10.1145/3543873.3587607) — BU attributed
+- 2023: [Understanding the Use of Images to Spread COVID-19 Misinformation on Twitter.](https://doi.org/10.1145/3579542) — BU attributed
+- 2022: ["It Is Just a Flu": Assessing the Effect of Watch History on YouTube's Pseudoscientific Video Recommendations.](https://dblp.org/rec/conf/icwsm/PapadamouZBCSS22) — broader bibliography
+- 2022: [A First Look at Zoombombing.](https://doi.org/10.1109/msec.2021.3127392) — BU attributed
+- 2022: [A Large-scale Temporal Measurement of Android Malicious Apps: Persistence, Migration, and Lessons Learned](http://arxiv.org/abs/2108.04754) — BU attributed
+- 2022: [A Large-scale Temporal Measurement of Android Malicious Apps: Persistence, Migration, and Lessons Learned.](https://dblp.org/rec/conf/uss/ShenVS22) — broader bibliography
+- 2022: [A Longitudinal Study of the Gettr Social Network.](https://dblp.org/rec/conf/icwsm/PaudelBCZS22) — broader bibliography
+- 2022: [CERBERUS: Exploring Federated Prediction of Security Events.](https://doi.org/10.1145/3548606.3560580) — BU attributed
+- 2022: [Cerberus: Exploring Federated Prediction of Security Events.](http://arxiv.org/abs/2209.03050) — BU attributed
+- 2022: [Eight Years of Rider Measurement in the Android Malware Ecosystem.](https://doi.org/10.1109/tdsc.2020.2982635) — BU attributed
+- 2022: [Feels Bad Man: Dissecting Automated Hateful Meme Detection Through the Lens of Facebook's Challenge](https://hdl.handle.net/2144/46013) — BU attributed
+- 2022: [Feels Bad Man: Dissecting Automated Hateful Meme Detection Through the Lens of Facebook's Challenge.](https://dblp.org/rec/conf/icwsm/JenniferTBSZC22) — broader bibliography
+- 2022: [Feels Bad Man: Dissecting Automated Hateful Meme Detection Through the Lens of Facebook's Challenge.](https://dblp.org/rec/journals/corr/abs-2202-08492) — broader bibliography
+- 2022: [Finding MNEMON: Reviving Memories of Node Embeddings.](https://doi.org/10.1145/3548606.3559358) — BU attributed
+- 2022: [Finding MNEMON: Reviving Memories of Node Embeddings.](https://dblp.org/rec/journals/corr/abs-2204-06963) — broader bibliography
+- 2022: [FirmSolo: Enabling dynamic analysis of binary Linux-based IoT kernel modules](https://www.usenix.org/conference/usenixsecurity23/presentation/angelakopoulos) — BU attributed
+- 2022: [Instagram Data Donation: A Case Study on Collecting Ecologically Valid Social Media Data for the Purpose of Adolescent Online Risk Detection.](https://doi.org/10.1145/3491101.3503569) — BU attributed
+- 2022: [Introduction to the ACSAC'20 Special Issue.](https://doi.org/10.1145/3534708) — BU attributed
+- 2022: [LAMBRETTA: Learning to Rank for Twitter Soft Moderation.](https://dblp.org/rec/journals/corr/abs-2212-05926) — broader bibliography
+- 2022: [Non-Polar Opposites: Analyzing the Relationship Between Echo Chambers and Hostile Intergroup Interactions on Reddit.](https://dblp.org/rec/journals/corr/abs-2211-14388) — broader bibliography
+- 2022: [Shedding Light on the Targeted Victim Profiles of Malicious Downloaders.](https://doi.org/10.1145/3538969.3544435) — BU attributed
+- 2022: [Shedding Light on the Targeted Victim Profiles of Malicious Downloaders.](https://dblp.org/rec/journals/corr/abs-2208-13278) — broader bibliography
+- 2022: [Slapping Cats, Bopping Heads, and Oreo Shakes: Understanding Indicators of Virality in TikTok Short Videos.](https://doi.org/10.1145/3501247.3531551) — BU attributed
+- 2022: [SoK: Content Moderation in Social Media, from Guidelines to Enforcement, and Research to Practice.](https://dblp.org/rec/journals/corr/abs-2206-14855) — broader bibliography
+- 2022: [The Gospel according to Q: Understanding the QAnon Conspiracy from the Perspective of Canonical Information](https://doi.org/10.1609/icwsm.v16i1.19330) — BU attributed
+- 2022: [The Gospel according to Q: Understanding the QAnon Conspiracy from the Perspective of Canonical Information.](https://dblp.org/rec/conf/icwsm/PapasavvaABCSZB22) — broader bibliography
+- 2022: [There are N Impostors Among Us: Understanding the Effect of State-Sponsored Troll Accounts on Reddit Discussions.](https://dblp.org/rec/conf/icwsm/SaeedBS22) — broader bibliography
+- 2022: [TrollMagnifier: Detecting State-Sponsored Troll Accounts on Reddit.](https://doi.org/10.1109/sp46214.2022.9833706) — BU attributed
+- 2022: [Understanding the Digital Lives of Youth: Analyzing Media Shared within Safe Versus Unsafe Private Conversations on Instagram.](https://doi.org/10.1145/3491102.3501969) — BU attributed
+- 2022: [Why So Toxic? Measuring and Triggering Toxic Behavior in Open-Domain Chatbots.](http://arxiv.org/abs/2209.03463) — BU attributed
+- 2022: [Why So Toxic?: Measuring and Triggering Toxic Behavior in Open-Domain Chatbots.](https://doi.org/10.1145/3548606.3560599) — BU attributed
+- 2022: [“It Is Just a Flu”: Assessing the Effect of Watch History on YouTube’s Pseudoscientific Video Recommendations](https://doi.org/10.1609/icwsm.v16i1.19329) — BU attributed
+- 2021: ["Go eat a bat, Chang!": On the Emergence of Sinophobic Behavior on Web Communities in the Face of COVID-19.](https://doi.org/10.1145/3442381.3450024) — BU attributed
+- 2021: ["How over is it?" Understanding the Incel Community on YouTube.](https://doi.org/10.1145/3479556) — BU attributed
+- 2021: ["I'm a Professor, which isn't usually a dangerous job": Internet-Facilitated Harassment and its Impact on Researchers.](https://dblp.org/rec/journals/corr/abs-2104-11145) — broader bibliography
+- 2021: ["I'm a Professor, which isn't usually a dangerous job": Internet-facilitated Harassment and Its Impact on Researchers.](https://doi.org/10.1145/3476082) — BU attributed
+- 2021: ["Is it a Qoincidence?": An Exploratory Study of QAnon on Voat.](https://doi.org/10.1145/3442381.3450036) — BU attributed
+- 2021: [A First Look at Zoombombing.](https://dblp.org/rec/conf/sp/LingBBS21) — broader bibliography
+- 2021: [A Human-Centered Systematic Literature Review of Cyberbullying Detection Algorithms.](https://doi.org/10.1145/3476066) — BU attributed
+- 2021: [A Human-Centered Systematic Literature Review of the Computational Approaches for Online Sexual Risk Detection.](https://doi.org/10.1145/3479609) — BU attributed
+- 2021: [A Large Open Dataset from the Parler Social Network](https://doi.org/10.1609/icwsm.v15i1.18117) — BU attributed
+- 2021: [A Large Open Dataset from the Parler Social Network.](https://dblp.org/rec/conf/icwsm/AliapouliosBBBC21) — broader bibliography
+- 2021: [A Large-scale Temporal Measurement of Android Malicious Apps: Persistence, Migration, and Lessons Learned.](https://dblp.org/rec/journals/corr/abs-2108-04754) — broader bibliography
+- 2021: [A Multi-Platform Analysis of Political News Discussion and Sharing on Web Communities.](https://doi.org/10.1109/bigdata52589.2021.9671843) — BU attributed
+- 2021: [A Multi-Platform Analysis of Political News Discussion and Sharing on Web Communities.](https://dblp.org/rec/journals/corr/abs-2103-03631) — broader bibliography
+- 2021: [ANDRUSPEX : Leveraging Graph Representation Learning to Predict Harmful App Installations on Mobile Devices.](https://dblp.org/rec/journals/corr/abs-2103-05476) — broader bibliography
+- 2021: [ANDRuspex: Leveraging Graph Representation Learning to Predict Harmful App Installations on Mobile Devices.](https://doi.org/10.1109/eurosp51992.2021.00044) — BU attributed
+- 2021: [An Early Look at the Gettr Social Network](http://arxiv.org/abs/2108.05876) — BU attributed
+- 2021: [An Early Look at the Gettr Social Network.](https://dblp.org/rec/journals/corr/abs-2108-05876) — broader bibliography
+- 2021: [An Early Look at the Parler Online Social Network](http://arxiv.org/abs/2101.03820) — BU attributed
+- 2021: [An Early Look at the Parler Online Social Network.](https://dblp.org/rec/journals/corr/abs-2101-03820) — broader bibliography
+- 2021: [AppJitsu: Investigating the Resiliency of Android Applications.](https://doi.org/10.1109/eurosp51992.2021.00038) — BU attributed
+- 2021: [Computational Methods to Understand and Mitigate Online Aggression](https://www.usenix.org/conference/enigma2021/presentation/stringhini) — BU attributed
+- 2021: [Dissecting the Meme Magic: Understanding Indicators of Virality in Image Memes.](https://doi.org/10.1145/3449155) — BU attributed
+- 2021: [Dissecting the Meme Magic: Understanding Indicators of Virality in Image Memes.](https://dblp.org/rec/journals/corr/abs-2101-06535) — broader bibliography
+- 2021: [Do Platform Migrations Compromise Content Moderation? Evidence from r/The_Donald and r/Incels.](https://doi.org/10.1145/3476057) — BU attributed
+- 2021: [Instagram Data Donation: A Case for Partnering with Social Media Platforms to Protect Adolescents Online](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3851331) — BU attributed
+- 2021: [Introduction to the ACSAC'19 Special Issue - Vol. 2.](https://dblp.org/rec/journals/dtrap/PerdisciLDLKS21) — broader bibliography
+- 2021: [JABBIC Lookups: A Backend Telemetry-Based System for Malware Triage.](https://doi.org/10.1007/978-3-030-90022-9_9) — BU attributed
+- 2021: [MOSafely: Building an Open-Source HCAI Community to Make the Internet a Safer Place for Youth.](https://doi.org/10.1145/3462204.3481731) — BU attributed
+- 2021: [Marked for Disruption: Tracing the Evolution of Malware Delivery Operations Targeted for Takedown.](https://doi.org/10.1145/3471621.3471844) — BU attributed
+- 2021: [Marked for Disruption: Tracing the Evolution of Malware Delivery Operations Targeted for Takedown.](https://dblp.org/rec/journals/corr/abs-2104-01631) — broader bibliography
+- 2021: [Slapping Cats, Bopping Heads, and Oreo Shakes: Understanding Indicators of Virality in TikTok Short Videos.](https://dblp.org/rec/journals/corr/abs-2111-02452) — broader bibliography
+- 2021: [SoK: Hate, Harassment, and the Changing Landscape of Online Abuse.](https://doi.org/10.1109/sp40001.2021.00028) — BU attributed
+- 2021: [SocialHEISTing: Understanding Stolen Facebook Accounts.](https://hdl.handle.net/2144/44181) — BU attributed
+- 2021: [Soros, Child Sacrifices, and 5G: Understanding the Spread of Conspiracy Theories on Web Communities](http://arxiv.org/abs/2111.02187) — BU attributed
+- 2021: [Soros, Child Sacrifices, and 5G: Understanding the Spread of Conspiracy Theories on Web Communities.](https://dblp.org/rec/journals/corr/abs-2111-02187) — broader bibliography
+- 2021: [TROLLMAGNIFIER: Detecting State-Sponsored Troll Accounts on Reddit](https://openalex.org/W4226298760) — broader bibliography
+- 2021: [TROLLMAGNIFIER: Detecting State-Sponsored Troll Accounts on Reddit.](https://dblp.org/rec/journals/corr/abs-2112-00443) — broader bibliography
+- 2021: [Teens at the Margin: Artificially Intelligent Technology for Promoting Adolescent Online Safety](https://doi.org/10.2139/ssrn.3851317) — BU attributed
+- 2021: [The Evolution of the Manosphere across the Web](https://doi.org/10.1609/icwsm.v15i1.18053) — BU attributed
+- 2021: [The Evolution of the Manosphere across the Web.](https://dblp.org/rec/conf/icwsm/RibeiroBBCSLGZ21) — broader bibliography
+- 2021: [The Gospel According to Q: Understanding the QAnon Conspiracy from the Perspective of Canonical Information.](https://dblp.org/rec/journals/corr/abs-2101-08750) — broader bibliography
+- 2021: [The Great Awakening: An Exploratory Study of QAnon on Voat](https://www2021.thewebconf.org/program/papers-program/#41) — BU attributed
+- 2021: [The shady economy: Understanding the difference in trading activity from underground forums in different layers of the Web.](https://doi.org/10.1109/ecrime54498.2021.9738751) — BU attributed
+- 2021: [To Err.Is Human: Characterizing the Threat of Unintended URLs in Social Media](https://doi.org/10.14722/ndss.2021.24322) — BU attributed
+- 2021: [To Err.Is Human: Characterizing the Threat of Unintended URLs in Social Media.](https://dblp.org/rec/conf/ndss/KaleliKENS21) — broader bibliography
+- 2021: [Understanding Worldwide Private Information Collection on Android](https://doi.org/10.14722/ndss.2021.24076) — BU attributed
+- 2021: [Understanding Worldwide Private Information Collection on Android.](https://dblp.org/rec/conf/ndss/ShenVS21) — broader bibliography
+- 2021: [Understanding the Effect of Deplatforming on Social Networks.](https://doi.org/10.1145/3447535.3462637) — BU attributed
+- 2021: [Understanding the Use of Fauxtography on Social Media](https://doi.org/10.1609/icwsm.v15i1.18102) — BU attributed
+- 2021: [Understanding the Use of Fauxtography on Social Media.](https://dblp.org/rec/conf/icwsm/WangTBBCMZS21) — broader bibliography
+- 2021: [You Don't Know How I Feel: Insider-Outsider Perspective Gaps in Cyberbullying Risk Detection](https://doi.org/10.1609/icwsm.v15i1.18061) — BU attributed
+- 2021: [You Don't Know How I Feel: Insider-Outsider Perspective Gaps in Cyberbullying Risk Detection.](https://dblp.org/rec/conf/icwsm/KimRSWC21) — broader bibliography
+- 2021: [e-Game of FAME: Automatic Detection of FAke MEmes.](https://dblp.org/rec/conf/tto/JabiyevOSK21) — broader bibliography
+- 2020: ["Go eat a bat, Chang!": An Early Look on the Emergence of Sinophobic Behavior on Web Communities in the Face of COVID-19.](https://dblp.org/rec/journals/corr/abs-2004-04046) — broader bibliography
+- 2020: ["Is it a Qoincidence?": A First Step Towards Understanding and Characterizing the QAnon Movement on Voat.co.](https://dblp.org/rec/journals/corr/abs-2009-04885) — broader bibliography
+- 2020: [A First Look at Zoombombing.](https://dblp.org/rec/journals/corr/abs-2009-03822) — broader bibliography
+- 2020: [A Measurement Study on the Advertisements Displayed to Web Users Coming from the Regular Web and from Tor.](https://doi.org/10.1109/eurospw51379.2020.00072) — BU attributed
+- 2020: [Automatically Dismantling Online Dating Fraud.](https://doi.org/10.1109/tifs.2019.2930479) — BU attributed
+- 2020: [BOTection: Bot Detection by Building Markov Chain Models of Bots Network Behavior.](https://doi.org/10.1145/3320269.3372202) — BU attributed
+- 2020: [Characterizing the Use of Images in State-Sponsored Information Warfare Operations by Russian Trolls on Twitter](https://doi.org/10.1609/icwsm.v14i1.7342) — BU attributed
+- 2020: [Characterizing the Use of Images in State-Sponsored Information Warfare Operations by Russian Trolls on Twitter.](https://dblp.org/rec/conf/icwsm/ZannettouCBCSB20) — broader bibliography
+- 2020: [Detecting Spam in Twitter Microblogging Services: A Novel Machine Learning Approach based on Domain Popularity](https://openalex.org/W3112288684) — broader bibliography
+- 2020: [Disturbed YouTube for Kids: Characterizing and Detecting Inappropriate Videos Targeting Young Children](https://doi.org/10.1609/icwsm.v14i1.7320) — BU attributed
+- 2020: [Disturbed YouTube for Kids: Characterizing and Detecting Inappropriate Videos Targeting Young Children.](https://dblp.org/rec/conf/icwsm/PapadamouPZBKLS20) — broader bibliography
+- 2020: [Does Platform Migration Compromise Content Moderation? Evidence from r/The_Donald and r/Incels.](https://dblp.org/rec/journals/corr/abs-2010-10397) — broader bibliography
+- 2020: [Examining the Impact of Social Distance on the Reaction to a Tragedy. A Case Study on Sulli's Death.](https://dblp.org/rec/conf/icwsm/LingS20) — broader bibliography
+- 2020: [From Pick-Up Artists to Incels: A Data-Driven Sketch of the Manosphere.](https://dblp.org/rec/journals/corr/abs-2001-07600) — broader bibliography
+- 2020: [Introduction to the ACSAC'19 Special Issue - Part 1.](https://dblp.org/rec/journals/dtrap/PerdisciLDLKS20) — broader bibliography
+- 2020: [Libspector : Context-Aware Large-Scale Network Traffic Analysis of Android Applications.](https://doi.org/10.1109/dsn48063.2020.00048) — BU attributed
+- 2020: [Measuring and Characterizing Hate Speech on News Websites.](https://doi.org/10.1145/3394231.3397902) — BU attributed
+- 2020: [Measuring and Characterizing Hate Speech on News Websites.](https://dblp.org/rec/journals/corr/abs-2005-07926) — broader bibliography
+- 2020: [Pseudoscientific Content on YouTube: Assessing the Effects of Watch History on the Recommendation Algorithm.](https://dblp.org/rec/journals/corr/abs-2010-11638) — broader bibliography
+- 2020: [Raiders of the Lost Kek: 3.5 Years of Augmented 4chan Posts from the Politically Incorrect Board](https://openalex.org/W4307802662) — broader bibliography
+- 2020: [Raiders of the Lost Kek: 3.5 Years of Augmented 4chan Posts from the Politically Incorrect Board](https://doi.org/10.1609/icwsm.v14i1.7354) — BU attributed
+- 2020: [Raiders of the Lost Kek: 3.5 Years of Augmented 4chan Posts from the Politically Incorrect Board.](https://dblp.org/rec/conf/icwsm/PapasavvaZCSB20) — broader bibliography
+- 2020: [Studying the Privacy Issues of the Incorrect Use of the Feature Policy](https://doi.org/10.14722/madweb.2020.23014) — BU attributed
+- 2020: [Understanding the Incel Community on YouTube.](https://dblp.org/rec/journals/corr/abs-2001-08293) — broader bibliography
+- 2020: [Understanding the Use of Fauxtography on Social Media.](https://dblp.org/rec/journals/corr/abs-2009-11792) — broader bibliography
+- 2019: ["You Know What to Do": Proactive Detection of YouTube Videos Targeted by Coordinated Hate Attacks.](https://doi.org/10.1145/3359309) — BU attributed
+- 2019: [A Qualitative Evaluation of Two Different Law Enforcement Approaches on Dark Net Markets.](https://doi.org/10.1109/eurospw.2019.00057) — BU attributed
+- 2019: [ATTACK2VEC: Leveraging Temporal Word Embeddings to Understand the Evolution of Cyberattacks](http://arxiv.org/abs/1905.12590) — BU attributed
+- 2019: [ATTACK2VEC: Leveraging Temporal Word Embeddings to Understand the Evolution of Cyberattacks.](https://dblp.org/rec/conf/uss/ShenS19) — broader bibliography
+- 2019: [Adversarial behaviours knowledge area](https://openalex.org/W3019563377) — broader bibliography
+- 2019: [AndrEnsemble: Leveraging API Ensembles to Characterize Android Malware Families.](https://doi.org/10.1145/3321705.3329854) — BU attributed
+- 2019: [Automatically Dismantling Online Dating Fraud.](https://dblp.org/rec/journals/corr/abs-1905-12593) — broader bibliography
+- 2019: [BorderPatrol: Securing BYOD using Fine-Grained Contextual Information.](https://doi.org/10.1109/dsn.2019.00054) — BU attributed
+- 2019: [Bridging Information Security and Environmental Criminology Research to Better Mitigate Cybercrime](https://openalex.org/W2981233703) — broader bibliography
+- 2019: [Bridging Information Security and Environmental Criminology Research to Better Mitigate Cybercrime.](https://dblp.org/rec/journals/corr/abs-1910-06380) — broader bibliography
+- 2019: [Characterizing the Use of Images by State-Sponsored Troll Accounts on Twitter.](https://dblp.org/rec/journals/corr/abs-1901-05997) — broader bibliography
+- 2019: [Characterizing the Use of Images in State-Sponsored Information Warfare Operations by Russian Trolls on Twitter](https://openalex.org/W4288630277) — broader bibliography
+- 2019: [Detecting Cyberbullying and Cyberaggression in Social Media.](https://doi.org/10.1145/3343484) — BU attributed
+- 2019: [Detecting Cyberbullying and Cyberaggression in Social Media.](https://dblp.org/rec/journals/corr/abs-1907-08873) — broader bibliography
+- 2019: [Disinformation Warfare: Understanding State-Sponsored Trolls on Twitter and Their Influence on the Web.](https://doi.org/10.1145/3308560.3316495) — BU attributed
+- 2019: [Disturbed YouTube for Kids: Characterizing and Detecting Disturbing Content on YouTube](https://arxiv.org/pdf/1901.07046.pdf) — BU attributed
+- 2019: [Disturbed YouTube for Kids: Characterizing and Detecting Disturbing Content on YouTube.](https://dblp.org/rec/journals/corr/abs-1901-07046) — broader bibliography
+- 2019: [Disturbed YouTube for Kids: Characterizing and Detecting Inappropriate Videos Targeting Young Children](https://openalex.org/W4307802501) — broader bibliography
+- 2019: [Fatal attraction: identifying mobile devices through electromagnetic emissions.](https://doi.org/10.1145/3317549.3319726) — BU attributed
+- 2019: [MaMaDroid: Detecting Android Malware by Building Markov Chains of Behavioral Models (Extended Version)](http://eprints.uwe.ac.uk/39734/1/31594279_File000007_778131745.pdf) — BU attributed
+- 2019: [MaMaDroid: Detecting Android Malware by Building Markov Chains of Behavioral Models (Extended Version).](https://doi.org/10.1145/3313391) — BU attributed
+- 2019: [Master of Sheets: A Tale of Compromised Cloud Documents.](https://doi.org/10.1109/eurospw.2019.00053) — BU attributed
+- 2019: [On light sharing TOF-PET modules with depth of interaction and 157 ps FWHM coincidence time resolution](https://openalex.org/W2956004925) — broader bibliography
+- 2019: [On the Perils of Leaking Referrers in Online Collaboration Services.](https://doi.org/10.1007/978-3-030-22038-9_4) — BU attributed
+- 2019: [PYTHIA: a Framework for the Automated Analysis of Web Hosting Environments.](https://doi.org/10.1145/3308558.3313664) — BU attributed
+- 2019: [Pythia: a Framework for the Automated Analysis of Web Hosting Environments.](https://dblp.org/rec/journals/corr/abs-1903-06925) — broader bibliography
+- 2019: [Tiresias: Predicting Security Events Through Deep Learning.](https://dblp.org/rec/journals/corr/abs-1905-10328) — broader bibliography
+- 2019: [Waves of Malice: A Longitudinal Measurement of the Malicious File Delivery Ecosystem on the Web.](https://doi.org/10.1145/3321705.3329807) — BU attributed
+- 2019: [Who Let The Trolls Out? Towards Understanding State-Sponsored Trolls](http://arxiv.org/abs/1811.03130) — BU attributed
+- 2019: [Who Let The Trolls Out?: Towards Understanding State-Sponsored Trolls.](https://doi.org/10.1145/3292522.3326016) — BU attributed
+- 2019: [Who Watches the Watchmen: Exploring Complaints on the Web.](https://doi.org/10.1145/3308558.3313438) — BU attributed
+- 2019: [Who Watches the Watchmen: Exploring Complaints on the Web.](https://dblp.org/rec/journals/corr/abs-1902-05796) — broader bibliography
+- 2018: ["You Know What to Do": Proactive Detection of YouTube Videos Targeted by Coordinated Hate Attacks](https://hdl.handle.net/2144/40283) — BU attributed
+- 2018: ["You Know What to Do": Proactive Detection of YouTube Videos Targeted by Coordinated Hate Attacks.](https://dblp.org/rec/journals/corr/abs-1805-08168) — broader bibliography
+- 2018: [A Family of Droids-Android Malware Detection via Behavioral Modeling: Static vs Dynamic Analysis.](https://dblp.org/rec/conf/pst/OnwuzurikeAMBSC18) — broader bibliography
+- 2018: [A Family of Droids: Analyzing Behavioral Model based Android Malware Detection via Static and Dynamic Analysis.](https://dblp.org/rec/journals/corr/abs-1803-03448) — broader bibliography
+- 2018: [BABELTOWER: How Language Affects Criminal Activity in Stolen Webmail Accounts.](https://dblp.org/rec/conf/www/Bernard-JonesOS18) — broader bibliography
+- 2018: [Disinformation Warfare: Understanding State-Sponsored Trolls on Twitter and Their Influence on the Web.](https://dblp.org/rec/journals/corr/abs-1801-09288) — broader bibliography
+- 2018: [Eight Years of Rider Measurement in the Android Malware Ecosystem: Evolution and Lessons Learned.](https://dblp.org/rec/journals/corr/abs-1801-08115) — broader bibliography
+- 2018: [Fighting cybercrime once it switches from the online world to the real world](https://openalex.org/W2945659610) — broader bibliography
+- 2018: [From risk factors to detection and intervention: a practical proposal for future work on cyberbullying.](https://dblp.org/rec/journals/behaviourIT/IoannouBSCKS18) — broader bibliography
+- 2018: [LOBO - Evaluation of Generalization Deficiencies in Twitter Bot Classifiers.](https://dblp.org/rec/journals/corr/abs-1809-09684) — broader bibliography
+- 2018: [LOBO -- Evaluation of Generalization Deficiencies in Twitter Bot Classifiers](https://openalex.org/W2950794755) — broader bibliography
+- 2018: [LOBO: Evaluation of Generalization Deficiencies in Twitter Bot Classifiers.](https://dblp.org/rec/conf/acsac/EcheverriaCKLSZ18) — broader bibliography
+- 2018: [Large Scale Crowdsourcing and Characterization of Twitter Abusive Behavior](https://openalex.org/W4293436862) — broader bibliography
+- 2018: [Large Scale Crowdsourcing and Characterization of Twitter Abusive Behavior.](https://dblp.org/rec/conf/icwsm/FountaDCLBSVSK18) — broader bibliography
+- 2018: [Movie Pirates of the Caribbean: Exploring Illegal Streaming Cyberlockers.](https://dblp.org/rec/conf/icwsm/IbosiolaSGSUT18) — broader bibliography
+- 2018: [On the Origins of Memes by Means of Fringe Web Communities.](https://dblp.org/rec/conf/imc/ZannettouCBCSSS18) — broader bibliography
+- 2018: [Studying users' adaptation to Android's run-time fine-grained access control system.](https://dblp.org/rec/journals/istr/AndriotisSS18) — broader bibliography
+- 2018: [Tiresias: Predicting Security Events Through Deep Learning.](https://dblp.org/rec/conf/ccs/ShenMVS18) — broader bibliography
+- 2018: [Under and over the surface: a comparison of the use of leaked account credentials in the Dark and Surface Web](https://openalex.org/W2901951497) — broader bibliography
+- 2018: [Understanding Web Archiving Services and Their (Mis)Use on Social Media](https://openalex.org/W4307858308) — broader bibliography
+- 2018: [Understanding Web Archiving Services and Their (Mis)Use on Social Media.](https://dblp.org/rec/conf/icwsm/ZannettouBCSS18) — broader bibliography
+- 2018: [What is Gab: A Bastion of Free Speech or an Alt-Right Echo Chamber.](https://dblp.org/rec/conf/www/ZannettouBCKSSB18) — broader bibliography
+- 2018: [What is Gab? A Bastion of Free Speech or an Alt-Right Echo Chamber?](https://dblp.org/rec/journals/corr/abs-1802-05287) — broader bibliography
+- 2018: [Who Let The Trolls Out? Towards Understanding State-Sponsored Trolls.](https://dblp.org/rec/journals/corr/abs-1811-03130) — broader bibliography
+- 2018: [You Are Your Metadata: Identification and Obfuscation of Social Media Users Using Metadata Information.](https://dblp.org/rec/conf/icwsm/PerezMS18) — broader bibliography
+- 2017: [A Comparative Study of Android Users' Privacy Preferences Under the Runtime Permission Model.](https://dblp.org/rec/conf/hci/AndriotisLSS17) — broader bibliography
+- 2017: [All your cards are belong to us: Understanding online carding forums.](https://dblp.org/rec/conf/ecrime/HaslebacherOS17) — broader bibliography
+- 2017: [Class-based Prediction Errors to Categorize Text with Out-of-vocabulary Words](https://openalex.org/W2905371971) — broader bibliography
+- 2017: [Class-based Prediction Errors to Detect Hate Speech with Out-of-vocabulary Words.](https://dblp.org/rec/conf/acl-alw/SerraLSSBV17) — broader bibliography
+- 2017: [Detecting Aggressors and Bullies on Twitter.](https://dblp.org/rec/conf/www/ChatzakouKBCSV17) — broader bibliography
+- 2017: [Email Babel: Does Language Affect Criminal Activity in Compromised Webmail Accounts?](https://dblp.org/rec/journals/corr/Bernard-JonesOS17) — broader bibliography
+- 2017: [Ethical and Social Challenges with developing Automated Methods to Detect and Warn potential victims of Mass-marketing Fraud (MMF).](https://dblp.org/rec/conf/www/WhittyELPRSSS17) — broader bibliography
+- 2017: [Ex-Ray: Detection of History-Leaking Browser Extensions.](https://dblp.org/rec/conf/acsac/WeissbacherMSSR17) — broader bibliography
+- 2017: [Flipping 419 Cybercrime Scams: Targeting the Weak and the Vulnerable.](https://dblp.org/rec/conf/www/MbaOSC17) — broader bibliography
+- 2017: [Hate is not Binary: Studying Abusive Behavior of #GamerGate on Twitter](https://openalex.org/W2949116922) — broader bibliography
+- 2017: [Hate is not Binary: Studying Abusive Behavior of #GamerGate on Twitter.](https://dblp.org/rec/conf/ht/ChatzakouKBCSV17) — broader bibliography
+- 2017: [Hate is not Binary: Studying Abusive Behavior of #GamerGate on Twitter.](https://dblp.org/rec/journals/corr/ChatzakouKBCSV17b) — broader bibliography
+- 2017: [International comparison of bank fraud reimbursement: customer perceptions and contractual terms.](https://dblp.org/rec/journals/cybersecurity/BeckerHAABMSS17) — broader bibliography
+- 2017: [Kek, Cucks, and God Emperor Trump: A Measurement Study of 4chan's Politically Incorrect Forum and Its Effects on the Web.](https://dblp.org/rec/conf/icwsm/HineOCKLSSB17) — broader bibliography
+- 2017: [Kissing Cuisines: Exploring Worldwide Culinary Habits on the Web.](https://dblp.org/rec/conf/www/SajadmaneshJORH17) — broader bibliography
+- 2017: [MaMaDroid: Detecting Android Malware by Building Markov Chains of Behavioral Models (Extended Version).](https://dblp.org/rec/journals/corr/abs-1711-07477) — broader bibliography
+- 2017: [MaMaDroid: Detecting Android Malware by Building Markov Chains of Behavioral Models.](https://dblp.org/rec/conf/ndss/MaricontiOACRS17) — broader bibliography
+- 2017: [Marmite: Spreading Malicious File Reputation Through Download Graphs.](https://dblp.org/rec/conf/acsac/StringhiniSHZ17) — broader bibliography
+- 2017: [Mean Birds: Detecting Aggression and Bullying on Twitter](https://openalex.org/W4293449511) — broader bibliography
+- 2017: [Mean Birds: Detecting Aggression and Bullying on Twitter.](https://dblp.org/rec/conf/websci/ChatzakouKBCSV17) — broader bibliography
+- 2017: [Mean Birds: Detecting Aggression and Bullying on Twitter.](https://dblp.org/rec/journals/corr/ChatzakouKBCSV17) — broader bibliography
+- 2017: [Measuring #GamerGate: A Tale of Hate, Sexism, and Bullying](https://openalex.org/W2952569145) — broader bibliography
+- 2017: [Measuring #GamerGate: A Tale of Hate, Sexism, and Bullying.](https://dblp.org/rec/conf/www/ChatzakouKBCSV17a) — broader bibliography
+- 2017: [Measuring #GamerGate: A Tale of Hate, Sexism, and Bullying.](https://dblp.org/rec/journals/corr/ChatzakouKBCSV17a) — broader bibliography
+- 2017: [POISED: Spotting Twitter Spam Off the Beaten Paths.](https://dblp.org/rec/conf/ccs/NilizadehLSZFKS17) — broader bibliography
+- 2017: [POISED: Spotting Twitter Spam Off the Beaten Paths.](https://dblp.org/rec/journals/corr/abs-1708-09058) — broader bibliography
+- 2017: [PayBreak: Defense Against Cryptographic Ransomware.](https://dblp.org/rec/conf/ccs/KolodenkerKSE17) — broader bibliography
+- 2017: [The Cause of All Evils: Assessing Causality Between User Actions and Malware Activity.](https://dblp.org/rec/conf/uss/MaricontiORS17) — broader bibliography
+- 2017: [The Web Centipede: Understanding How Web Communities Influence Each Other Through the Lens of Mainstream and Alternative News Sources](https://openalex.org/W2952799392) — broader bibliography
+- 2017: [The Web Centipede: Understanding How Web Communities Influence Each Other Through the Lens of Mainstream and Alternative News Sources.](https://dblp.org/rec/journals/corr/ZannettouCCKLSS17) — broader bibliography
+- 2017: [The web centipede: understanding how web communities influence each other through the lens of mainstream and alternative news sources.](https://dblp.org/rec/conf/imc/ZannettouCCKLSS17) — broader bibliography
+- 2017: [Towards Detecting Compromised Accounts on Social Networks.](https://dblp.org/rec/journals/tdsc/EgeleSKV17) — broader bibliography
+- 2017: [What's in a Name? Understanding Profile Name Reuse on Twitter](https://openalex.org/W2953286824) — broader bibliography
+- 2017: [What's in a Name? Understanding Profile Name Reuse on Twitter.](https://dblp.org/rec/journals/corr/MaricontiOANENS17) — broader bibliography
+- 2017: [What's in a Name?: Understanding Profile Name Reuse on Twitter.](https://dblp.org/rec/conf/www/MaricontiOANENS17) — broader bibliography
+- 2016: [A Longitudinal Measurement Study of 4chan's Politically Incorrect Forum and its Effect on the Web.](https://dblp.org/rec/journals/corr/HineOCKLSSB16) — broader bibliography
+- 2016: [All Your Cards Are Belong To Us: Understanding Online Carding Forums.](https://dblp.org/rec/journals/corr/HaslebacherOS16) — broader bibliography
+- 2016: [Are Payment Card Contracts Unfair? (Short Paper).](https://dblp.org/rec/conf/fc/MurdochBAABHSS16) — broader bibliography
+- 2016: [Automated Security Experimentation](https://openalex.org/W2914151758) — broader bibliography
+- 2016: [Honey Sheets: What Happens to Leaked Google Spreadsheets?](https://dblp.org/rec/conf/uss/LazarovOS16) — broader bibliography
+- 2016: [Honey Sheets: What Happens to Leaked Google Spreadsheets?](https://openalex.org/W2468331754) — broader bibliography
+- 2016: [Kissing Cuisines: Exploring Worldwide Culinary Habits on the Web](https://openalex.org/W2949651313) — broader bibliography
+- 2016: [Kissing Cuisines: Exploring Worldwide Culinary Habits on the Web.](https://dblp.org/rec/journals/corr/SajadmaneshJORH16) — broader bibliography
+- 2016: [MaMaDroid: Detecting Android Malware by Building Markov Chains of Behavioral Models.](https://dblp.org/rec/journals/corr/MaricontiOACRS16) — broader bibliography
+- 2016: [Permissions snapshots: Assessing users' adaptation to the Android runtime permission model.](https://dblp.org/rec/conf/wifs/AndriotisSS16) — broader bibliography
+- 2016: [What Happens After You Are Pwnd: Understanding the Use of Leaked Webmail Credentials in the Wild.](https://dblp.org/rec/conf/imc/OnaolapoMS16) — broader bibliography
+- 2016: [What's Your Major Threat? On the Differences between the Network Behavior of Targeted and Commodity Malware.](https://dblp.org/rec/conf/IEEEares/MaricontiORS16) — broader bibliography
+- 2016: [Why allowing profile name reuse is a bad idea.](https://dblp.org/rec/conf/eurosec/MaricontiOANENS16) — broader bibliography

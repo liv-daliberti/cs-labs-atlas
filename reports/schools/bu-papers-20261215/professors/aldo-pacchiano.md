@@ -1,0 +1,163 @@
+# Aldo Pacchiano
+
+157 source-linked bibliography records; 32 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Diffusion Approximation for Temporal-Difference Learning with Linear Features under Markovian Noise.](https://arxiv.org/abs/2606.18183) — BU attributed
+- 2026: [Bayesian Online Model Selection.](http://arxiv.org/abs/2602.17958) — BU attributed
+- 2026: [Future Information-Directed Sampling for Bayesian Nonstationary Bandits](https://arxiv.org/abs/2609.33981) — BU attributed
+- 2026: [ICMAPE: In-Context Multiagent Pure Exploration](https://arxiv.org/abs/2609.33986) — BU attributed
+- 2026: [In-Context Learning for Pure Exploration in Continuous Spaces.](https://arxiv.org/abs/2602.17976) — BU attributed
+- 2026: [Non-Asymptotic Best Policy Identification Guarantees in Online Reinforcement Learning.](https://arxiv.org/abs/2607.17201) — BU attributed
+- 2026: [Principled Fine-tuning of LLMs from User-Edits: A Medley of Preference, Supervision, and Reward.](https://dblp.org/rec/journals/corr/abs-2601-19055) — broader bibliography
+- 2026: [Safety by Design: Realized-Cost Constraints for Contextual Bandits with Continuous Actions](https://arxiv.org/abs/2608.26755) — BU attributed
+- 2026: [Scaling In-Context Online Learning Capability of LLMs via Cross-Episode Meta-RL.](http://arxiv.org/abs/2602.04089) — BU attributed
+- 2026: [When Less is Enough: Efficient Inference via Collaborative Reasoning.](https://arxiv.org/abs/2605.01111) — BU attributed
+- 2025: [A Theoretical Framework for Partially-Observed Reward States in RLHF.](https://dblp.org/rec/conf/iclr/KausikMPT25) — broader bibliography
+- 2025: [Active Preference Optimization for Sample Efficient RLHF.](https://doi.org/10.1007/978-3-032-06096-9_6) — BU attributed
+- 2025: [Adaptive Exploration for Multi-Reward Multi-Policy Evaluation.](https://dblp.org/rec/conf/icml/RussoP25) — broader bibliography
+- 2025: [Adaptive Exploration for Multi-Reward Multi-Policy Evaluation.](https://proceedings.mlr.press/v267/russo25a.html) — BU attributed
+- 2025: [Contextual Bandits with Stage-wise Constraints.](https://dblp.org/rec/journals/jmlr/PacchianoGB25) — broader bibliography
+- 2025: [Enhancing Diversity in Large Language Models via Determinantal Point Processes.](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cfeb1fa78c5fb06be27c0980aa8ee581-Abstract-Conference.html) — BU attributed
+- 2025: [Feasible Action Search for Bandit Linear Programs via Thompson Sampling.](https://dblp.org/rec/conf/icml/GangradePSS25) — broader bibliography
+- 2025: [Improved Training Mechanism for Reinforcement Learning via Online Model Selection.](http://arxiv.org/abs/2512.02214) — BU attributed
+- 2025: [Language Model Personalization via Reward Factorization.](https://dblp.org/rec/journals/corr/abs-2503-06358) — broader bibliography
+- 2025: [Learning to Explore: An In-Context Learning Approach for Pure Exploration.](http://arxiv.org/abs/2506.01876) — BU attributed
+- 2025: [Meet Me at the Arm: The Cooperative Multi-Armed Bandits Problem with Shareable Arms.](http://arxiv.org/abs/2506.10127) — BU attributed
+- 2025: [Multiple-policy Evaluation via Density Estimation.](https://dblp.org/rec/conf/icml/ChenPP25) — broader bibliography
+- 2025: [ORSO: Accelerating Reward Design via Online Reward Selection and Policy Optimization.](https://dblp.org/rec/conf/iclr/ZhangHP025) — broader bibliography
+- 2025: [On the Hardness of Bandit Learning.](https://dblp.org/rec/conf/colt/BrukhimPDS25) — broader bibliography
+- 2025: [On the Hardness of Bandit Learning.](https://proceedings.mlr.press/v291/brukhim25a.html) — BU attributed
+- 2025: [Principled Fine-tuning of LLMs from User-Edits: A Medley of Preference, Supervision, and Reward](https://doi.org/10.52202/085713-5625) — BU attributed
+- 2025: [Principled Fine-tuning of LLMs from User-Edits: A Medley of Preference, Supervision, and Reward.](https://dblp.org/rec/conf/nips/MisraPCG25) — broader bibliography
+- 2025: [Pure Exploration with Feedback Graphs.](https://dblp.org/rec/conf/aistats/RussoSP25) — broader bibliography
+- 2025: [Pure Exploration with Feedback Graphs.](https://proceedings.mlr.press/v258/russo25a.html) — BU attributed
+- 2025: [Second Order Bounds for Contextual Bandits with Function Approximation.](https://dblp.org/rec/conf/iclr/Pacchiano25) — broader bibliography
+- 2025: [The Good, the Bad, and the Sampled: a No-Regret Approach to Safe Online Classification.](https://dblp.org/rec/journals/corr/abs-2510-01020) — broader bibliography
+- 2024: [A Framework for Partially Observed Reward-States in RLHF.](http://arxiv.org/abs/2402.03282) — BU attributed
+- 2024: [Contextual Bandits with Stage-wise Constraints.](http://arxiv.org/abs/2401.08016) — BU attributed
+- 2024: [Data-Driven Online Model Selection With Regret Guarantees.](https://dblp.org/rec/conf/aistats/DannGP24) — broader bibliography
+- 2024: [Estimating Optimal Policy Value in Linear Contextual Bandits Beyond Gaussianity.](https://dblp.org/rec/journals/tmlr/0002KPMB24) — broader bibliography
+- 2024: [Experiment Planning with Function Approximation.](https://dblp.org/rec/journals/corr/abs-2401-05193) — broader bibliography
+- 2024: [Improving Offline RL by Blending Heuristics.](https://dblp.org/rec/conf/iclr/GengPKC24) — broader bibliography
+- 2024: [Learning Rate-Free Reinforcement Learning: A Case for Model Selection with Non-Stationary Objectives.](http://arxiv.org/abs/2408.04046) — BU attributed
+- 2024: [Multiple-policy Evaluation via Density Estimation.](http://arxiv.org/abs/2404.00195) — BU attributed
+- 2024: [ORSO: Accelerating Reward Design via Online Reward Selection and Policy Optimization.](http://arxiv.org/abs/2410.13837) — BU attributed
+- 2024: [Provable Interactive Learning with Hindsight Instruction Feedback.](https://dblp.org/rec/conf/icml/MisraPS24) — broader bibliography
+- 2024: [Provable Interactive Learning with Hindsight Instruction Feedback.](http://arxiv.org/abs/2404.09123) — BU attributed
+- 2024: [Provably Sample Efficient RLHF via Active Preference Optimization.](https://dblp.org/rec/journals/corr/abs-2402-10500) — broader bibliography
+- 2024: [Second Order Bounds for Contextual Bandits with Function Approximation.](http://arxiv.org/abs/2409.16197) — BU attributed
+- 2024: [State-free Reinforcement Learning](https://doi.org/10.52202/079017-3738) — BU attributed
+- 2024: [State-free Reinforcement Learning.](https://dblp.org/rec/conf/nips/0012PZ24) — broader bibliography
+- 2024: [State-free Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2409-18439) — broader bibliography
+- 2023: [A Unified Model and Dimension for Interactive Estimation](https://doi.org/10.52202/075280-2819) — BU attributed
+- 2023: [A Unified Model and Dimension for Interactive Estimation.](https://dblp.org/rec/conf/nips/BrukhimDPS23) — broader bibliography
+- 2023: [A Unified Model and Dimension for Interactive Estimation.](https://dblp.org/rec/journals/corr/abs-2306-06184) — broader bibliography
+- 2023: [An Instance-Dependent Analysis for the Cooperative Multi-Player Multi-Armed Bandit.](https://dblp.org/rec/conf/alt/PacchianoBJ23) — broader bibliography
+- 2023: [Anytime Model Selection in Linear Bandits](https://doi.org/10.52202/075280-1282) — BU attributed
+- 2023: [Anytime Model Selection in Linear Bandits.](https://dblp.org/rec/conf/nips/KassraieE0P23) — broader bibliography
+- 2023: [Anytime Model Selection in Linear Bandits.](https://dblp.org/rec/journals/corr/abs-2307-12897) — broader bibliography
+- 2023: [Data-Driven Regret Balancing for Online Model Selection in Bandits.](http://arxiv.org/abs/2306.02869) — BU attributed
+- 2023: [Dueling RL: Reinforcement Learning with Trajectory Preferences.](https://dblp.org/rec/conf/aistats/SahaP023) — broader bibliography
+- 2023: [Estimating Optimal Policy Value in General Linear Contextual Bandits.](https://dblp.org/rec/journals/corr/abs-2302-09451) — broader bibliography
+- 2023: [Experiment Planning with Function Approximation](https://doi.org/10.52202/075280-0412) — BU attributed
+- 2023: [Experiment Planning with Function Approximation.](https://dblp.org/rec/conf/nips/Pacchiano0B23) — broader bibliography
+- 2023: [Improving Offline RL by Blending Heuristics.](https://proceedings.iclr.cc/paper_files/paper/2024/hash/b40cd8bb212ad8ad0a8c8a43c4da5f0b-Abstract-Conference.html) — BU attributed
+- 2023: [Leveraging Offline Data in Online Reinforcement Learning.](https://dblp.org/rec/conf/icml/WagenmakerP23) — broader bibliography
+- 2023: [Neural Design for Genetic Perturbation Experiments.](https://dblp.org/rec/conf/iclr/PacchianoWBV23) — broader bibliography
+- 2023: [Supervised Pretraining Can Learn In-Context Reinforcement Learning](https://doi.org/10.52202/075280-1866) — BU attributed
+- 2023: [Supervised Pretraining Can Learn In-Context Reinforcement Learning.](https://dblp.org/rec/conf/nips/0002XPCFNB23) — broader bibliography
+- 2023: [Supervised Pretraining Can Learn In-Context Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2306-14892) — broader bibliography
+- 2023: [Unbiased Decisions Reduce Regret: Adversarial Domain Adaptation for the Bank Loan Problem.](https://dblp.org/rec/journals/corr/abs-2308-08051) — broader bibliography
+- 2022: [Best of Both Worlds Model Selection.](https://dblp.org/rec/conf/nips/PacchianoDG22) — broader bibliography
+- 2022: [Best of Both Worlds Model Selection.](https://dblp.org/rec/journals/corr/abs-2206-14912) — broader bibliography
+- 2022: [Joint Representation Training in Sequential Tasks with Shared Structure.](https://dblp.org/rec/journals/corr/abs-2206-12441) — broader bibliography
+- 2022: [Learning General World Models in a Handful of Reward-Free Deployments.](https://dblp.org/rec/conf/nips/XuPPBR0RG22) — broader bibliography
+- 2022: [Learning General World Models in a Handful of Reward-Free Deployments.](https://dblp.org/rec/journals/corr/abs-2210-12719) — broader bibliography
+- 2022: [Leveraging Offline Data in Online Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2211-04974) — broader bibliography
+- 2022: [Meta Learning MDPs with linear transition models.](https://dblp.org/rec/conf/aistats/MullerP22) — broader bibliography
+- 2022: [Neural Design for Genetic Perturbation Experiments.](https://dblp.org/rec/journals/corr/abs-2207-12805) — broader bibliography
+- 2022: [Online Nonsubmodular Minimization with Delayed Costs: From Full Information to Bandit Feedback.](https://dblp.org/rec/conf/icml/LinPYJ22) — broader bibliography
+- 2022: [Online Nonsubmodular Minimization with Delayed Costs: From Full Information to Bandit Feedback.](https://dblp.org/rec/journals/corr/abs-2205-07217) — broader bibliography
+- 2022: [Towards an Understanding of Default Policies in Multitask Policy Optimization.](https://dblp.org/rec/conf/aistats/MoskovitzAPP22) — broader bibliography
+- 2022: [Transfer RL via the Undo Maps Formalism.](https://dblp.org/rec/journals/corr/abs-2211-14469) — broader bibliography
+- 2022: [Unpacking Reward Shaping: Understanding the Benefits of Reward Engineering on Sample Complexity.](https://dblp.org/rec/conf/nips/0004PZKL22) — broader bibliography
+- 2022: [Unpacking Reward Shaping: Understanding the Benefits of Reward Engineering on Sample Complexity.](https://dblp.org/rec/journals/corr/abs-2210-09579) — broader bibliography
+- 2021: [An Instance-Dependent Analysis for the Cooperative Multi-Player Multi-Armed Bandit.](https://dblp.org/rec/journals/corr/abs-2111-04873) — broader bibliography
+- 2021: [Deep Reinforcement Learning with Dynamic Optimism.](https://dblp.org/rec/journals/corr/abs-2102-03765) — broader bibliography
+- 2021: [Dueling RL: Reinforcement Learning with Trajectory Preferences](https://openalex.org/W3213126186) — broader bibliography
+- 2021: [Dueling RL: Reinforcement Learning with Trajectory Preferences.](https://dblp.org/rec/journals/corr/abs-2111-04850) — broader bibliography
+- 2021: [Dynamic Balancing for Model Selection in Bandits and RL.](https://dblp.org/rec/conf/icml/CutkoskyDDGPP21) — broader bibliography
+- 2021: [ES-ENAS: Combining Evolution Strategies with Neural Architecture Search at No Extra Cost for Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2101-07415) — broader bibliography
+- 2021: [ES-ENAS: Efficient Evolutionary Optimization for Large Hybrid Search Spaces](https://openalex.org/W3199952435) — broader bibliography
+- 2021: [Fairness with Continuous Optimal Transport](https://openalex.org/W3119825333) — broader bibliography
+- 2021: [Fairness with Continuous Optimal Transport.](https://dblp.org/rec/journals/corr/abs-2101-02084) — broader bibliography
+- 2021: [Learning the Truth From Only One Side of the Story.](https://dblp.org/rec/conf/aistats/JiangJP21) — broader bibliography
+- 2021: [Near Optimal Policy Optimization via REPS.](https://dblp.org/rec/conf/nips/PacchianoLBN21) — broader bibliography
+- 2021: [Neural Pseudo-Label Optimism for the Bank Loan Problem.](https://dblp.org/rec/conf/nips/PacchianoSCBF21) — broader bibliography
+- 2021: [On the Theory of Reinforcement Learning with Once-per-Episode Feedback.](https://dblp.org/rec/conf/nips/ChatterjiPBJ21) — broader bibliography
+- 2021: [Online Model Selection for Reinforcement Learning with Function Approximation.](https://dblp.org/rec/conf/aistats/LeePMKB21) — broader bibliography
+- 2021: [Parallelizing Contextual Bandits](https://openalex.org/W4319451687) — broader bibliography
+- 2021: [Parallelizing Contextual Linear Bandits.](https://dblp.org/rec/journals/corr/abs-2105-10590) — broader bibliography
+- 2021: [Reinforcement Learning in Linear MDPs: Constant Regret and Representation Selection](https://openalex.org/W3209987675) — broader bibliography
+- 2021: [Reinforcement Learning in Linear MDPs: Constant Regret and Representation Selection.](https://dblp.org/rec/conf/nips/PapiniTPRLP21) — broader bibliography
+- 2021: [Robustness Guarantees for Mode Estimation with an Application to Bandits](https://openalex.org/W3174178712) — broader bibliography
+- 2021: [Robustness Guarantees for Mode Estimation with an Application to Bandits.](https://dblp.org/rec/conf/aaai/PacchianoJJ21) — broader bibliography
+- 2021: [Sample Efficient Reinforcement Learning In Continuous State Spaces: A Perspective Beyond Linearity.](https://dblp.org/rec/conf/icml/MalikPSL21) — broader bibliography
+- 2021: [Stochastic Bandits with Linear Constraints.](https://dblp.org/rec/conf/aistats/PacchianoGBJ21) — broader bibliography
+- 2021: [Tactical Optimism and Pessimism for Deep Reinforcement Learning](https://openalex.org/W3168538470) — broader bibliography
+- 2021: [Tactical Optimism and Pessimism for Deep Reinforcement Learning.](https://dblp.org/rec/conf/nips/MoskovitzPPAJ21) — broader bibliography
+- 2021: [Towards an Understanding of Default Policies in Multitask Policy Optimization](https://openalex.org/W3209343152) — broader bibliography
+- 2021: [Towards an Understanding of Default Policies in Multitask Policy Optimization.](https://dblp.org/rec/journals/corr/abs-2111-02994) — broader bibliography
+- 2021: [Towards tractable optimism in model-based reinforcement learning.](https://dblp.org/rec/conf/uai/PacchianoBPCR21) — broader bibliography
+- 2021: [Unlocking Pixels for Reinforcement Learning via Implicit Attention](https://openalex.org/W3130662706) — broader bibliography
+- 2021: [Unlocking Pixels for Reinforcement Learning via Implicit Attention.](https://dblp.org/rec/journals/corr/abs-2102-04353) — broader bibliography
+- 2020: [A General Approach to Fairness with Optimal Transport.](https://dblp.org/rec/conf/aaai/ChiappaJSPJA20) — broader bibliography
+- 2020: [Accelerated Message Passing for Entropy-Regularized MAP Inference.](https://dblp.org/rec/conf/icml/LeePBJ20) — broader bibliography
+- 2020: [Convergence Rates of Smooth Message Passing with Rounding in Entropy-Regularized MAP Inference.](https://dblp.org/rec/conf/aistats/LeePJ20) — broader bibliography
+- 2020: [ES-MAML: Simple Hessian-Free Meta Learning.](https://dblp.org/rec/conf/iclr/SongGYCPT20) — broader bibliography
+- 2020: [Effective Diversity in Population Based Reinforcement Learning.](https://dblp.org/rec/conf/nips/Parker-HolderPC20) — broader bibliography
+- 2020: [Learning the Truth From Only One Side of the Story.](https://dblp.org/rec/journals/corr/abs-2006-04858) — broader bibliography
+- 2020: [Learning to Score Behaviors for Guided Policy Optimization.](https://dblp.org/rec/conf/icml/PacchianoPTCCJ20) — broader bibliography
+- 2020: [Model Selection in Contextual Stochastic Bandit Problems.](https://dblp.org/rec/conf/nips/PacchianoPA0ZLS20) — broader bibliography
+- 2020: [On Approximate Thompson Sampling with Langevin Algorithms.](https://dblp.org/rec/conf/icml/MazumdarPMJB20) — broader bibliography
+- 2020: [On Optimism in Model-Based Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2006-11911) — broader bibliography
+- 2020: [On Thompson Sampling with Langevin Algorithms](https://openalex.org/W3034624941) — broader bibliography
+- 2020: [On Thompson Sampling with Langevin Algorithms.](https://dblp.org/rec/journals/corr/abs-2002-10002) — broader bibliography
+- 2020: [Online Model Selection for Reinforcement Learning with Function Approximation.](https://dblp.org/rec/journals/corr/abs-2011-09750) — broader bibliography
+- 2020: [Practical Nonisotropic Monte Carlo Sampling in High Dimensions via Determinantal Point Processes.](https://dblp.org/rec/conf/aistats/ChoromanskiPPT20) — broader bibliography
+- 2020: [Ready Policy One: World Building Through Active Learning.](https://dblp.org/rec/conf/icml/BallPPCR20) — broader bibliography
+- 2020: [Regret Balancing for Bandit and RL Model Selection](https://openalex.org/W3034273763) — broader bibliography
+- 2020: [Regret Balancing for Bandit and RL Model Selection.](https://dblp.org/rec/journals/corr/abs-2006-05491) — broader bibliography
+- 2020: [Regret Bound Balancing and Elimination for Model Selection in Bandits and RL](https://openalex.org/W3116405532) — broader bibliography
+- 2020: [Regret Bound Balancing and Elimination for Model Selection in Bandits and RL.](https://dblp.org/rec/journals/corr/abs-2012-13045) — broader bibliography
+- 2020: [Ridge Rider: Finding Diverse Solutions by Following Eigenvectors of the Hessian.](https://dblp.org/rec/conf/nips/Parker-HolderMR20) — broader bibliography
+- 2020: [Robustness Guarantees for Mode Estimation with an Application to Bandits.](https://dblp.org/rec/journals/corr/abs-2003-02932) — broader bibliography
+- 2020: [Stochastic Bandits with Linear Constraints.](https://dblp.org/rec/journals/corr/abs-2006-10185) — broader bibliography
+- 2020: [Stochastic Flows and Geometric Optimization on the Orthogonal Group.](https://dblp.org/rec/conf/icml/ChoromanskiCDLN20) — broader bibliography
+- 2020: [Taming the Herd: Multi-Modal Meta-Learning with a Population of Agents](https://openalex.org/W3109098168) — broader bibliography
+- 2019: [Adaptive Sample-Efficient Blackbox Optimization via ES-active Subspaces.](https://dblp.org/rec/journals/corr/abs-1903-04268) — broader bibliography
+- 2019: [Approximate Sherali-Adams Relaxations for MAP Inference via Entropy Regularization.](https://dblp.org/rec/journals/corr/abs-1907-01127) — broader bibliography
+- 2019: [Behavior-Guided Reinforcement Learning](https://openalex.org/W2975183446) — broader bibliography
+- 2019: [Computing Stable Solutions in Threshold Network Flow Games With Bounded Treewidth.](https://dblp.org/rec/conf/atal/PacchianoB19) — broader bibliography
+- 2019: [ES-MAML: Simple Hessian-Free Meta Learning.](https://dblp.org/rec/journals/corr/abs-1910-01215) — broader bibliography
+- 2019: [From Complexity to Simplicity: Adaptive ES-Active Subspaces for Blackbox Optimization.](https://dblp.org/rec/conf/nips/ChoromanskiPPTS19) — broader bibliography
+- 2019: [KAMA-NNs: Low-dimensional Rotation Based Neural Networks.](https://dblp.org/rec/conf/aistats/ChoromanskiPPT19) — broader bibliography
+- 2019: [Online learning with kernel losses.](https://dblp.org/rec/conf/icml/ChatterjiPB19) — broader bibliography
+- 2019: [Provably Robust Blackbox Optimization for Reinforcement Learning.](https://dblp.org/rec/conf/corl/ChoromanskiPPTJ19) — broader bibliography
+- 2019: [Reinforcement Learning with Chromatic Networks for Compact Architecture Search](https://openalex.org/W3009352231) — broader bibliography
+- 2019: [Reinforcement Learning with Chromatic Networks.](https://dblp.org/rec/journals/corr/abs-1907-06511) — broader bibliography
+- 2019: [Structured Monte Carlo Sampling for Nonisotropic Distributions via Determinantal Point Processes](https://openalex.org/W2946849466) — broader bibliography
+- 2019: [Structured Monte Carlo Sampling for Nonisotropic Distributions via Determinantal Point Processes.](https://dblp.org/rec/journals/corr/abs-1905-12667) — broader bibliography
+- 2019: [Wasserstein Fair Classification.](https://dblp.org/rec/conf/uai/JiangPSJC19) — broader bibliography
+- 2019: [Wasserstein Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-1906-04349) — broader bibliography
+- 2019: [When random search is not enough: Sample-Efficient and Noise-Robust Blackbox Optimization of RL Policies.](https://dblp.org/rec/journals/corr/abs-1903-02993) — broader bibliography
+- 2018: [A note on reinforcement learning with Wasserstein distance regularisation, with applications to multipolicy learning.](https://dblp.org/rec/journals/corr/abs-1802-03976) — broader bibliography
+- 2018: [Gen-Oja: A Simple and Efficient Algorithm for Streaming Generalized Eigenvector Computation.](https://dblp.org/rec/journals/corr/abs-1811-08393) — broader bibliography
+- 2018: [Gen-Oja: Simple & Efficient Algorithm for Streaming Generalized Eigenvector Computation.](https://dblp.org/rec/conf/nips/BhatiaPFBJ18) — broader bibliography
+- 2018: [Geometrically Coupled Monte Carlo Sampling.](https://dblp.org/rec/conf/nips/RowlandCCPSTW18) — broader bibliography
+- 2018: [Online learning with kernel losses](https://openalex.org/W2788761811) — broader bibliography
+- 2018: [Online learning with kernel losses.](https://dblp.org/rec/journals/corr/abs-1802-09732) — broader bibliography
+- 2018: [Reinforcement Learning with Wasserstein Distance Regularisation, with Applications to Multipolicy Learning](https://openalex.org/W4297673437) — broader bibliography
+- 2017: [Conditions beyond treewidth for tightness of higher-order LP relaxations.](https://dblp.org/rec/conf/aistats/RowlandPW17) — broader bibliography

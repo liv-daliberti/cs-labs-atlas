@@ -1,0 +1,128 @@
+# Lei Tian
+
+122 source-linked bibliography records; 55 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [An end-to-end hybrid deep-learning approach for single-shot wavefront sensing and correction](https://doi.org/10.1038/s41467-026-72364-1) — BU attributed
+- 2026: [Bio-CM²: Distributed computational optics for cortex-wide cellular imaging](https://openalex.org/W7171513680) — broader bibliography
+- 2026: [Bio-CM²: Distributed computational optics for cortex-wide cellular imaging](https://doi.org/10.64898/2026.07.27.740823) — BU attributed
+- 2026: [Chiral Phase-Imaging Metasurface Photodetectors](https://doi.org/10.1364/cleo_fs.2026.fw1c.3) — BU attributed
+- 2026: [Coordinate-Conditioned Deconvolution for Scalable Spatially Varying High-Throughput Imaging](https://doi.org/10.1109/tci.2026.3715066) — BU attributed
+- 2026: [DeepFilters: Scattering-Aware Pupil Engineering with Learned Digital Filter Reconstruction for Extended Depth of Field Microscopy.](https://dblp.org/rec/journals/corr/abs-2605-13619) — broader bibliography
+- 2026: [Dual-Mode Bio-CM 2: Multimodal Computational Miniature Mesoscope for Fluorescence and Label-Free Imaging](https://doi.org/10.64898/2026.09.08.750281) — BU attributed
+- 2026: [Dual-Wavelength Fourier Ptychographic Topography.](https://doi.org/10.1109/tci.2026.3712486) — BU attributed
+- 2026: [Dual-channel event microscopy for ultrafast biological imaging](https://doi.org/10.1073/pnas.2531386123) — BU attributed
+- 2026: [Mid-infrared photothermal relaxation intensity diffraction tomography for video-rate volumetric chemical imaging](https://openalex.org/W7152479956) — broader bibliography
+- 2026: [Physics-Informed Neural Network for Mapping Vascular and Tissue Dynamics Using Laser Speckle Contrast Imaging](https://doi.org/10.1364/ots.2026.os3d.6) — BU attributed
+- 2026: [Point Spread Function Engineering Using Implicit Neural Representations](https://arxiv.org/abs/2608.20277) — BU attributed
+- 2026: [Reflection-Mode Multi-Slice Fourier Ptychographic Tomography.](https://doi.org/10.1109/tci.2026.3668501) — BU attributed
+- 2026: [Roadmap on deep learning for microscopy](https://doi.org/10.1088/2515-7647/ae0fd1) — BU attributed
+- 2026: [The neurovascular impulse response function differentially reflects intrinsic neuromodulation across cortical regions](https://doi.org/10.1038/s41593-026-02239-7) — BU attributed
+- 2026: [Transfer-function approach to substrate-enhanced diffraction tomography](https://doi.org/10.1364/optica.580672) — BU attributed
+- 2025: [Advancing computational microscopy by physics-simulator and deep learning](https://doi.org/10.1117/12.3055563) — BU attributed
+- 2025: [Advancing computational miniature microscopy: leveraging physics-based simulation and deep learning](https://doi.org/10.1117/12.3040796) — BU attributed
+- 2025: [Age-informed, attention-based weakly supervised learning for neuropathological image assessment.](https://doi.org/10.1186/s40708-025-00276-9) — BU attributed
+- 2025: [Chiral phase‐imaging meta‐sensors](https://doi.org/10.1515/nanoph-2024-0759) — BU attributed
+- 2025: [Data of "Fourier ptychographic topography"](https://openalex.org/W7106278650) — broader bibliography
+- 2025: [Enhanced multiscale human brain imaging by semi-supervised digital staining and serial sectioning optical coherence tomography](https://doi.org/10.1038/s41377-024-01658-0) — BU attributed
+- 2025: [Heterochiral and Heterotypic Self-Assembly of Intrinsically Disordered Peptides Confers Peptide Supercoils with Exceptional Proteolytic Stability](https://doi.org/10.1021/jacs.5c13598) — BU attributed
+- 2025: [In vivo fundus imaging and computational refocusing with a diffuser-based fundus camera](https://doi.org/10.1117/1.bios.2.4.042306) — BU attributed
+- 2025: [Label-free nanoscopy of cell metabolism by ultrasensitive reweighted visible stimulated Raman scattering](https://doi.org/10.1038/s41592-024-02575-1) — BU attributed
+- 2025: [Plasmonic phase-imaging meta-sensors for cell classification](https://doi.org/10.1364/cleo_fs.2025.ff127_1) — BU attributed
+- 2025: [Reflection-mode diffraction tomography of multiple-scattering samples on a reflective substrate from intensity images](https://openalex.org/W4407394589) — broader bibliography
+- 2025: [Self-supervised elimination of non-independent noise in hyperspectral imaging](https://doi.org/10.1016/j.newton.2025.100195) — BU attributed
+- 2025: [Strategies for Exploiting Multiple Scattering Information in Holographic Imaging](https://doi.org/10.1364/dh.2025.dw3c.2) — BU attributed
+- 2025: [Synthetic data for fluorescence imaging in scattering media by modeling the signal-to-background ratio](https://doi.org/10.1117/12.3039810) — BU attributed
+- 2025: [Ultrafast tomograms in a flash](https://doi.org/10.1126/sciadv.aea2494) — BU attributed
+- 2025: [Versatile high-speed volumetric imaging from microscopic to macroscopic scale by self-adaptive oblique plane microscopy](https://doi.org/10.21203/rs.3.rs-8613781/v1) — BU attributed
+- 2025: [Whitened Score Diffusion: A Structured Prior for Imaging Inverse Problems](https://doi.org/10.52202/085713-2183) — BU attributed
+- 2025: [Whitened Score Diffusion: A Structured Prior for Imaging Inverse Problems.](https://dblp.org/rec/conf/nips/AlidoLST25) — broader bibliography
+- 2024: [Block-modulating video compression: an ultralow complexity image compression encoder for resource-limited platforms](https://openalex.org/W4401430555) — broader bibliography
+- 2024: [Cell classification with phase-imaging meta-sensors](https://doi.org/10.1364/ol.533765) — BU attributed
+- 2024: [DeepVID v2: self-supervised denoising with decoupled spatiotemporal enhancement for low-photon voltage imaging](https://doi.org/10.1117/1.nph.11.4.045007) — BU attributed
+- 2024: [EventLFM: event camera integrated Fourier light field microscopy for ultrafast 3D imaging](https://doi.org/10.1038/s41377-024-01502-5) — BU attributed
+- 2024: [HiLo microscopy with caustic illumination](https://doi.org/10.1364/boe.527264) — BU attributed
+- 2024: [Implementing caustic illumination in HiLo microscopy](https://doi.org/10.1117/12.2692805) — BU attributed
+- 2024: [Leveraging computational imaging for large-scale neural recording](http://dx.doi.org/10.1117/12.3011376) — BU attributed
+- 2024: [Multi-channel FourierNet for large-scale shift variant reconstruction](https://doi.org/10.1117/12.3001718) — BU attributed
+- 2024: [NeuPh: scalable and generalizable neural phase retrieval with local conditional neural fields](https://doi.org/10.1117/1.apn.3.5.056005) — BU attributed
+- 2024: [Neurovascular Impulse Response Function (IRF) during spontaneous activity differentially reflects intrinsic neuromodulation across cortical regions](https://doi.org/10.1101/2024.09.14.612514) — BU attributed
+- 2024: [Reflection-mode diffraction tomography of multiple-scattering samples on a reflective substrate from intensity images](http://arxiv.org/abs/2411.04369) — BU attributed
+- 2024: [Resolution-improved self-supervised two-photon voltage imaging denoising](https://doi.org/10.1117/12.3003148) — BU attributed
+- 2024: [Robust single-shot 3D fluorescence imaging in scattering media with a simulator-trained neural network](https://doi.org/10.1364/oe.514072) — BU attributed
+- 2024: [Scalable and generalizable deep learning reconstructions for computational imaging by local conditional neural fields](https://doi.org/10.1117/12.3000111) — BU attributed
+- 2024: [Wide-field, high-resolution reconstruction in computational multi-aperture miniscope using a Fourier neural network](https://doi.org/10.1364/optica.523636) — BU attributed
+- 2023: [3D Chemical Imaging by Fluorescence-detected Mid-Infrared Photothermal Fourier Light Field Microscopy](https://doi.org/10.1021/cbmi.3c00022) — BU attributed
+- 2023: [3D phase imaging from intensity measurements with non-paraxial multiple scattering model](https://doi.org/10.1364/3d.2023.dm4a.4) — BU attributed
+- 2023: [Advancing Computational Miniature Mesoscope with Simulator-based Deep Learning Reconstruction](https://doi.org/10.1364/3d.2023.dm1a.2) — BU attributed
+- 2023: [Asymmetric metasurface photodetectors for single‐shot quantitative phase imaging](https://doi.org/10.1515/nanoph-2023-0354) — BU attributed
+- 2023: [Caustic Illumination-based HiLo Microscopy](https://doi.org/10.1364/isa.2023.itu3e.3) — BU attributed
+- 2023: [EDoF-Miniscope: a computational miniscope for extended depth-of-field neural imaging](http://dx.doi.org/10.1117/12.2648565) — BU attributed
+- 2023: [Fourier ptychographic topography](https://openalex.org/W4323316324) — broader bibliography
+- 2023: [High-speed low-light in vivo two-photon voltage imaging of large neuronal populations](https://doi.org/10.1038/s41592-023-01820-3) — BU attributed
+- 2023: [Local Conditional Neural Fields for Versatile and Generalizable Large-Scale Reconstructions in Computational Imaging.](https://dblp.org/rec/journals/corr/abs-2307-06207) — broader bibliography
+- 2023: [Mid-infrared chemical imaging of intracellular tau fibrils using fluorescence-guided computational photothermal microscopy](https://doi.org/10.1038/s41377-023-01191-6) — BU attributed
+- 2023: [Multiple-scattering simulator-trained neural network for intensity diffraction tomography](https://openalex.org/W4313648380) — broader bibliography
+- 2023: [Plasmonic Phase-Gradient Image Sensors](https://doi.org/10.1364/cleo_si.2023.sth3r.1) — BU attributed
+- 2023: [Pupil engineering for extended depth-of-field imaging in a fluorescence miniscope](https://doi.org/10.1117/1.nph.10.4.044302) — BU attributed
+- 2023: [Quantitative Phase Contrast Imaging with Plasmonic Metasurface Photodetectors](https://doi.org/10.1364/flatoptics.2023.fw5d.6) — BU attributed
+- 2023: [Quantitative differential phase contrast imaging in an LED array microscope: errata](https://openalex.org/W4323847848) — broader bibliography
+- 2023: [Two-photon voltage imaging denoising by self-supervised learning](https://doi.org/10.1117/12.2648122) — BU attributed
+- 2023: [Wide-field, high-resolution reflection-mode Fourier ptychographic microscopy](https://doi.org/10.1364/dh.2023.hw3c.2) — BU attributed
+- 2022: [Bond-selective intensity diffraction tomography](https://openalex.org/W4311759581) — broader bibliography
+- 2022: [Deep-learning-augmented computational miniature mesoscope](https://openalex.org/W4289593538) — broader bibliography
+- 2022: [High-fidelity intensity diffraction tomography with a non-paraxial multiple-scattering model](https://openalex.org/W4292857494) — broader bibliography
+- 2022: [Neurophotonic tools for microscopic measurements and manipulation: status report](https://openalex.org/W4285684864) — broader bibliography
+- 2022: [Optical spatial filtering with plasmonic directional image sensors](https://openalex.org/W4285043494) — broader bibliography
+- 2022: [Recovery of continuous 3D refractive index maps from discrete intensity-only measurements using neural fields.](https://dblp.org/rec/journals/natmi/LiuSZTK22) — broader bibliography
+- 2022: [Roadmap on wavefront shaping and deep imaging in complex media](https://openalex.org/W3215540903) — broader bibliography
+- 2021: [Acousto-optic ptychography](https://openalex.org/W3164068970) — broader bibliography
+- 2021: [Adaptive 3D descattering with a dynamic synthesis network](https://openalex.org/W3175771303) — broader bibliography
+- 2021: [Deep Learning in Biomedical Optics](https://openalex.org/W3160844436) — broader bibliography
+- 2021: [Displacement-agnostic coherent imaging through scatter with an interpretable deep neural network](https://openalex.org/W3024276923) — broader bibliography
+- 2021: [Large-scale holographic particle 3D imaging with the beam propagation model](https://openalex.org/W3135185179) — broader bibliography
+- 2021: [Microsecond fingerprint stimulated Raman spectroscopic imaging by ultrafast tuning and spatial-spectral learning](https://openalex.org/W3165513143) — broader bibliography
+- 2021: [Physical model simulator-trained neural network for computational 3D phase imaging of multiple-scattering samples](https://openalex.org/W3143707917) — broader bibliography
+- 2021: [Physics-embedded deep learning for computational 3D phase microscopy](https://openalex.org/W3176135617) — broader bibliography
+- 2021: [Reliable deep-learning-based phase imaging with uncertainty quantification: supplementary material](https://openalex.org/W3174072855) — broader bibliography
+- 2021: [Review of bio-optical imaging systems with a high space-bandwidth product](https://openalex.org/W3176035260) — broader bibliography
+- 2021: [Roadmap on digital holography \[Invited\]](https://openalex.org/W3198236655) — broader bibliography
+- 2021: [Single-cell cytometry via multiplexed fluorescence prediction by label-free reflectance microscopy](https://openalex.org/W3119113183) — broader bibliography
+- 2021: [Zero-Shot Learning of Continuous 3D Refractive Index Maps from Discrete Intensity-Only Measurements.](https://dblp.org/rec/journals/corr/abs-2112-00002) — broader bibliography
+- 2020: [Anatomical Modeling of Brain Vasculature in Two-Photon Microscopy by Generalizable Deep Learning](https://openalex.org/W3110651938) — broader bibliography
+- 2020: [Comparing the fundamental imaging depth limit of two-photon, three-photon, and non-degenerate two-photon microscopy](https://openalex.org/W3017902160) — broader bibliography
+- 2020: [Design of a high-resolution light field miniscope for volumetric imaging in scattering tissue](https://openalex.org/W3007508039) — broader bibliography
+- 2020: [Diffuser-based computational imaging funduscope](https://openalex.org/W3007885134) — broader bibliography
+- 2020: [High-Throughput, High-Resolution Interferometric Light Microscopy of Biological Nanoparticles](https://openalex.org/W3004182719) — broader bibliography
+- 2020: [Inverse scattering for reflection intensity phase microscopy](https://openalex.org/W3000432223) — broader bibliography
+- 2020: [LED array reflectance microscopy for scattering-based multi-contrast imaging](https://openalex.org/W3005931298) — broader bibliography
+- 2020: [Model and learning-based computational 3D phase microscopy with intensity diffraction tomography.](https://dblp.org/rec/conf/eusipco/MatlockXLCTT20) — broader bibliography
+- 2020: [Plasmonic Computational Compound-Eye Camera](https://openalex.org/W3120835689) — broader bibliography
+- 2020: [Plasmonic ommatidia for lensless compound-eye vision](https://openalex.org/W3014664618) — broader bibliography
+- 2020: [Resolution-enhanced intensity diffraction tomography in high numerical aperture label-free microscopy](https://openalex.org/W3089916963) — broader bibliography
+- 2020: [SIMBA: Scalable Inversion in Optical Tomography Using Deep Denoising Priors.](https://dblp.org/rec/journals/jstsp/WuSMLTK20) — broader bibliography
+- 2020: [Single-shot 3D wide-field fluorescence imaging with a Computational Miniature Mesoscope](https://openalex.org/W3013604694) — broader bibliography
+- 2020: [Single‐Shot Ultraviolet Compressed Ultrafast Photography](https://openalex.org/W3086234072) — broader bibliography
+- 2019: [Deep spectral learning for label-free optical imaging oximetry with uncertainty quantification](https://openalex.org/W2990284741) — broader bibliography
+- 2019: [Development of a beam propagation method to simulate the point spread function degradation in scattering media](https://openalex.org/W2979942150) — broader bibliography
+- 2019: [High-speed in vitro intensity diffraction tomography](https://openalex.org/W2938586080) — broader bibliography
+- 2019: [High-throughput, volumetric quantitative phase imaging with multiplexed intensity diffraction tomography](https://openalex.org/W2990339112) — broader bibliography
+- 2019: [Holographic particle localization under multiple scattering](https://openalex.org/W2951485492) — broader bibliography
+- 2019: [Illumination coding meets uncertainty learning: toward reliable AI-augmented phase imaging](https://openalex.org/W2948534153) — broader bibliography
+- 2019: [Optimal illumination scheme for isotropic quantitative differential phase contrast microscopy](https://openalex.org/W2964252263) — broader bibliography
+- 2019: [Regularized Fourier Ptychography Using an Online Plug-and-play Algorithm.](https://dblp.org/rec/conf/icassp/0022XLTWK19) — broader bibliography
+- 2019: [Reliable deep-learning-based phase imaging with uncertainty quantification](https://openalex.org/W2909560691) — broader bibliography
+- 2019: [Scalable and reliable deep learning for computational microscopy in complex media](https://openalex.org/W2963361049) — broader bibliography
+- 2018: [Convolutional neural network for Fourier ptychography video reconstruction: learning temporal dynamics from spatial ensembles.](https://dblp.org/rec/journals/corr/abs-1805-00334) — broader bibliography
+- 2018: [Deep learning approach for Fourier ptychography microscopy](https://openalex.org/W2884332829) — broader bibliography
+- 2018: [Deep speckle correlation: a deep learning approach toward scalable imaging through scattering media](https://openalex.org/W2808192168) — broader bibliography
+- 2018: [High-throughput intensity diffraction tomography with a computational microscope](https://openalex.org/W2787812201) — broader bibliography
+- 2018: [Regularized Fourier Ptychography using an Online Plug-and-Play Algorithm.](https://dblp.org/rec/journals/corr/abs-1811-00120) — broader bibliography
+- 2017: [Compressive holographic video](https://openalex.org/W2539488881) — broader bibliography
+- 2017: [Computational microscopy: illumination coding and nonlinear optimization enables Gigapixel 3D phase imaging.](https://dblp.org/rec/conf/icassp/TianYEW17) — broader bibliography
+- 2017: [Structured illumination microscopy with unknown patterns and a statistical prior](https://openalex.org/W2546606549) — broader bibliography
+- 2016: [3D differential phase contrast microscopy](https://openalex.org/W2512216039) — broader bibliography
+- 2016: [Nonlinear Optimization Algorithm for Partially Coherent Phase Retrieval and Source Recovery.](https://dblp.org/rec/journals/tci/ZhongTVW16) — broader bibliography
+- 2016: [Relaxation of mask design for single-shot phase imaging with a coded aperture](https://openalex.org/W2298584686) — broader bibliography
+- 2016: [Structured illumination microscopy with unknown patterns and a statistical prior.](https://dblp.org/rec/journals/corr/YehTW16) — broader bibliography

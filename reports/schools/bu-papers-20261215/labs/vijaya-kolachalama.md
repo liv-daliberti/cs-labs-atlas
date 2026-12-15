@@ -1,0 +1,134 @@
+# Vijaya Kolachalama
+
+128 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Multimodal CNN for Dementia Screening: Integrating Structural MRI and Clinical Data for Radiologist Support (P2-13.011)](https://doi.org/10.1212/wnl.0000000000217668) — Neurology
+- 2026: [A Transformer-based Model for Dementia Classification Using a Limited EHR Feature Set from Annual Wellness Visits (P8-12.003)](https://doi.org/10.1212/wnl.0000000000217321) — Neurology
+- 2026: [Agentic memory-augmented retrieval and evidence grounding for medical question-answering tasks](https://doi.org/10.1016/j.ijmedinf.2026.106339) — International Journal of Medical Informatics
+- 2026: [Attention-based deep learning for analysis of pathology images and gene expression data in lung squamous premalignant lesions](https://doi.org/10.1186/s13073-026-01636-8) — Genome Medicine
+- 2026: [Domain-adapted language model using reinforcement learning for various dementias](https://doi.org/10.64898/2026.03.17.26348154) — medRxiv
+- 2026: [Entity-centric evaluation of large language model responses for medical question-answering tasks](https://doi.org/10.1371/journal.pdig.0001752) — PLOS Digital Health
+- 2026: [Gradient-guided adapter merging for neuroimaging vision-language models](https://doi.org/10.64898/2026.07.18.26358397) — medRxiv
+- 2026: [Higher-Order Domain Generalization in Magnetic Resonance-Based Assessment of Alzheimer's Disease](https://arxiv.org/abs/2601.01485) — arXiv
+- 2026: [Intravascular Ultrasound is More Accurate Than Angiography in Arteriovenous Vascular Access Lesions](https://doi.org/10.34067/kid.0000001128) — Kidney360
+- 2026: [Leveraging artificial intelligence for analysis of the gut microbiome for dementia diagnosis: a scoping review and discussion](https://doi.org/10.3389/frdem.2026.1865441) — Frontiers in Dementia
+- 2026: [Noninvasive optical coherence tomography biomarker for Alport syndrome, COL4-related focal segmental glomerulosclerosis, and COL4 variant interpretation](https://doi.org/10.1016/j.kint.2026.06.029) — Kidney International
+- 2026: [Performance of open-source large language models on nephrology self-assessment program](https://doi.org/10.64898/2026.04.16.26348910) — medRxiv
+- 2026: [Practice Effects on Repeated Self-Administered Digital Cognitive Assessments in Cognitively Intact Older Adults from the Framingham Heart Study: Longitudinal Observational Study](https://doi.org/10.2196/87208) — JMIR Aging
+- 2026: [Stenosis in Mature Arteriovenous Fistulas Characterized by Contractile Smooth Muscle Cells and Versican](https://doi.org/10.1016/j.ekir.2026.106997) — Kidney International Reports
+- 2026: [Tryptophan metabolism reprogramming potentially contributes to the prothrombotic milieu in mice and humans with SARS-CoV-2](https://doi.org/10.1016/j.bvth.2025.100128) — Blood Vessels Thrombosis & Hemostasis
+- 2026: [Vision-language framework for multi-sequence brain magnetic resonance imaging](https://doi.org/10.64898/2026.03.30.26349106) — medRxiv
+- 2025: [AI models, bias and data sharing efforts to tackle Alzheimer's disease and related dementias](https://doi.org/10.1016/j.tjpad.2025.100400) — The Journal of Prevention of Alzheimer s Disease
+- 2025: [AI-augmented frameworks for enhancing Alzheimer’s disease clinical trials: A memory clinic perspective](https://doi.org/10.1016/j.tjpad.2025.100396) — The Journal of Prevention of Alzheimer s Disease
+- 2025: [AI-driven fusion of multimodal data for Alzheimer’s disease biomarker assessment](https://doi.org/10.1038/s41467-025-62590-4) — Nature Communications
+- 2025: [Activation and targetability of TYMP–IL-6–TF signaling in the skin microenvironment in uremic calciphylaxis](https://doi.org/10.1126/scitranslmed.adn5772) — Science Translational Medicine
+- 2025: [Active Feature Acquisition Via Explainability-driven Ranking.](https://pubmed.ncbi.nlm.nih.gov/41321374) — PubMed
+- 2025: [Agentic AI for automated hypothesis testing in Alzheimer’s disease and related dementias](https://doi.org/10.64898/2025.12.02.25341517) — medRxiv
+- 2025: [An AI‐first framework for multimodal data in Alzheimer's disease and related dementias](https://doi.org/10.1002/alz.70719) — Alzheimer s & Dementia
+- 2025: [Anatomy‐Guided, Modality‐Agnostic Segmentation of Neuroimaging Abnormalities](https://doi.org/10.1002/hbm.70329) — Human Brain Mapping
+- 2025: [Augmenting radiological assessment of imaging evident dementias with radiomic analysis](https://doi.org/10.1038/s44400-025-00031-1) — npj Dementia
+- 2025: [Developing an accessible dementia assessment tool: Leveraging a residual network, the trail making test, and demographic data](https://doi.org/10.1177/13872877251359889) — Journal of Alzheimer s Disease
+- 2025: [Digital Neuropsychological Measures in Older Adults Exposed to Repetitive Head Impacts](https://doi.org/10.1002/alz70856_103835) — Alzheimer s & Dementia
+- 2025: [Digital Voice as an Alternative Screening Tool to the Montreal Cognitive Assessment](https://doi.org/10.1002/alz70856_106013) — Alzheimer s & Dementia
+- 2025: [Digital pathology assessment of kidney glomerular filtration barrier ultrastructure in an animal model of podocytopathy](https://doi.org/10.1093/biomethods/bpaf024) — Biology Methods and Protocols
+- 2025: [Effectiveness of Self‐Administered Mobile Assessment in Detecting Mild Cognitive Impairment](https://doi.org/10.1002/alz70856_105199) — Alzheimer s & Dementia
+- 2025: [Exploring nightly variability and clinical influences on sleep measures: insights from a digital brain health platform](https://doi.org/10.1016/j.sleep.2025.106532) — Sleep Medicine
+- 2025: [Exploring the Effect of Repetitive Head Impacts on the Stability of Digital Cognitive Measures in Cognitively Intact Older Adults: A Pilot Study](https://doi.org/10.1002/alz70856_103876) — Alzheimer s & Dementia
+- 2025: [FourierMIL: Fourier Filtering-based Multiple Instance Learning for Whole Slide Image Analysis](https://doi.org/10.1007/s11263-025-02679-x) — International Journal of Computer Vision
+- 2025: [GPS: A Probabilistic Distributional Similarity with Gumbel Priors for Set-to-Set Matching.](https://pubmed.ncbi.nlm.nih.gov/42080137) — PubMed
+- 2025: [Graphical Model Analysis of Global Amyloid’s Impact on Regional Tau Dynamics (S15.007)](https://doi.org/10.1212/wnl.0000000000211275) — Neurology
+- 2025: [Neural network analysis as a novel skin outcome in a trial of belumosudil in patients with systemic sclerosis](https://doi.org/10.1186/s13075-025-03508-9) — Arthritis Research & Therapy
+- 2025: [Obfuscation via pitch‐shifting for balancing privacy and diagnostic utility in voice‐based cognitive assessment](https://doi.org/10.1002/alz.70032) — Alzheimer s & Dementia
+- 2025: [PodGPT: an audio-augmented large language model for research and education](https://doi.org/10.1038/s44385-025-00022-0) — npj Biomedical Innovations.
+- 2025: [Practice effects on digital cognitive assessment tools: insights from the defense automated neurobehavioral assessment battery](https://doi.org/10.1002/alz.70644) — Alzheimer s & Dementia
+- 2025: [Predicting cognitive impairment using novel functional features of spatial proximity and circularity in the digital clock drawing test](https://doi.org/10.1002/alz70860_098476) — Alzheimer s & Dementia
+- 2025: [Prognostic performance across Alzheimer’s biomarkers, multi-modal physiological measures, and clinical history in asymptomatic individuals](https://doi.org/10.1101/2025.11.19.25340533) — medRxiv
+- 2025: [Spatiotemporal Transcriptomics Analysis of Central Venous Stenosis Suggests Tumor Necrosis Factor (TNF)-α as a Therapeutic Target in Rats with CKD](https://doi.org/10.1681/asn.20253bd0qfhh) — Journal of the American Society of Nephrology
+- 2025: [Technological advances enabling an enhanced understanding of early Alzheimer's disease](https://doi.org/10.1002/alz.70883) — Alzheimer s & Dementia
+- 2025: [The future of biomarkers for vascular contributions to cognitive impairment and dementia (VCID): proceedings of the 2025 annual workshop of the Albert research institute for white matter and cognition](https://doi.org/10.1007/s11357-025-01746-y) — GeroScience
+- 2025: [Towards the Integration of an Anti-Contractile Compound Within Drug-Coated Balloon Therapy](https://doi.org/10.1007/s13239-025-00798-7) — Cardiovascular Engineering and Technology
+- 2025: [Unleashing the Power of Digital Voice for Early Symptom Detection for Alzheimer's Disease and Related Dementias](https://doi.org/10.1002/alz70856_101171) — Alzheimer s & Dementia
+- 2025: [Validating Digital Linguistic Features as Potential Biomarkers of Alzheimer's Disease](https://doi.org/10.1002/alz70856_098414) — Alzheimer s & Dementia
+- 2024: [A web-based tool for real-time adequacy assessment of kidney biopsies](https://doi.org/10.1101/2024.02.01.24302147) — medRxiv
+- 2024: [AI-based differential diagnosis of dementia etiologies on multimodal data](https://doi.org/10.1038/s41591-024-03118-z) — Nature Medicine
+- 2024: [Adversarial Learning for MRI Reconstruction and Classification of Cognitively Impaired Individuals](https://doi.org/10.1109/access.2024.3408840) — IEEE Access
+- 2024: [Adversarial Learning for MRI Reconstruction and Classification of Cognitively Impaired Individuals (P1-9.008)](https://doi.org/10.1212/wnl.0000000000204800) — Neurology
+- 2024: [Alleviating iatrogenic effects of paclitaxel via antiinflammatory treatment](https://doi.org/10.1177/1358863x241231942) — Vascular Medicine
+- 2024: [Assessment of Wearable Device Adherence for Monitoring Physical Activity in Older Adults: Pilot Cohort Study](https://doi.org/10.2196/60209) — JMIR Aging
+- 2024: [Association Between Sleep Measures and Cognition Performance: Insights from a Digital Sleep Assessment Study](https://doi.org/10.1002/alz.088924) — Alzheimer s & Dementia
+- 2024: [CellDiffusion: Enhancing scRNA-seq data integration with accurate inference of cell-cell association](https://doi.org/10.1101/2024.01.28.577667) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [Comparing Cognitive Tests and Smartphone‐Based Assessment in 2 US Community‐Based Cohorts](https://doi.org/10.1161/jaha.123.032733) — Journal of the American Heart Association
+- 2024: [Connected Speech Fluency in Poststroke and Progressive Aphasia: A Scoping Review of Quantitative Approaches and Features](https://doi.org/10.1044/2024_ajslp-23-00208) — American Journal of Speech-Language Pathology
+- 2024: [Contrasting the Association of episodic memory using traditional neuropsychological test and acoustic features with PET imaging markers](https://doi.org/10.1002/alz.091608) — Alzheimer s & Dementia
+- 2024: [DREAMER: a computational framework to evaluate readiness of datasets for machine learning](https://doi.org/10.1186/s12911-024-02544-w) — BMC Medical Informatics and Decision Making
+- 2024: [Design and Feasibility Analysis of a Smartphone‐Based Digital Cognitive Assessment Study in the Framingham Heart Study](https://doi.org/10.1161/jaha.123.031348) — Journal of the American Heart Association
+- 2024: [Differential Privacy Preserving Voice Conversion for Audio Health Data](https://doi.org/10.1002/alz.091280) — Alzheimer s & Dementia
+- 2024: [Digital neuropsychological measures by defense automated neurocognitive assessment: reference values and clinical correlates](https://doi.org/10.3389/fneur.2024.1340710) — Frontiers in Neurology
+- 2024: [Disease‐driven domain generalization for neuroimaging‐based assessment of Alzheimer's disease](https://doi.org/10.1002/hbm.26707) — Human Brain Mapping
+- 2024: [Enhancing Efficiency with an AI-Augmented Clinician in Neurology](https://doi.org/10.14336/ad.2024.1249) — Aging and Disease
+- 2024: [Exploring the Perspectives of Older Adults on a Digital Brain Health Platform Using Natural Language Processing: Cohort Study](https://doi.org/10.2196/60453) — JMIR Formative Research
+- 2024: [Gait Alterations and Association With Worsening Knee Pain and Physical Function: A Machine Learning Approach With Wearable Sensors in the Multicenter Osteoarthritis Study](https://doi.org/10.1002/acr.25327) — Arthritis Care & Research
+- 2024: [Global amyloid burden enhances network efficiency of tau propagation in the brain](https://doi.org/10.1177/13872877241294084) — Journal of Alzheimer s Disease
+- 2024: [Graph Attention-Based Fusion of Pathology Images and Gene Expression for Prediction of Cancer Survival](https://doi.org/10.1109/tmi.2024.3386108) — IEEE Transactions on Medical Imaging
+- 2024: [Graph Perceiver Network for Lung Tumor and Bronchial Premalignant Lesion Stratification from Histopathology](https://doi.org/10.1016/j.ajpath.2024.03.009) — American Journal Of Pathology
+- 2024: [Hydrophilic Coating Microstructure Mediates Acute Drug Transfer in Drug-Coated Balloon Therapy](https://doi.org/10.1021/acsabm.4c00080) — ACS Applied Bio Materials
+- 2024: [Investigating test‐specific practice effects on self‐administered mobile‐based cognitive tasks in two diverse community‐based cohorts](https://doi.org/10.1002/alz.092876) — Alzheimer s & Dementia
+- 2024: [Machine learning for privacy‐protected voice analysis in dementia assessment](https://doi.org/10.1002/alz.091272) — Alzheimer s & Dementia
+- 2024: [Pilot Study of a Web-Based Tool for Real-Time Adequacy Assessment of Kidney Biopsies](https://doi.org/10.1016/j.ekir.2024.06.019) — Kidney International Reports
+- 2024: [Prediction of Alzheimer's disease progression within 6 years using speech: A novel approach leveraging language models](https://doi.org/10.1002/alz.13886) — Alzheimer s & Dementia
+- 2024: [Shifting From Active to Passive Monitoring of Alzheimer Disease: The State of the Research](https://doi.org/10.1161/jaha.123.031247) — Journal of the American Heart Association
+- 2024: [Survival analysis on subchondral bone length for total knee replacement](https://doi.org/10.1007/s00256-024-04627-1) — Skeletal Radiology
+- 2023: [A Deep Learning Framework for Risk-Based Stratification of Cognitively Impaired Individuals](https://doi.org/10.2139/ssrn.4444681) — SSRN Electronic Journal
+- 2023: [Association of acoustic perturbation measures with dementia status: A Framingham Heart Study](https://doi.org/10.1002/alz.068367) — Alzheimer s & Dementia
+- 2023: [Association of structural MRI with Braak staging using neural network‐based risk scoring](http://dx.doi.org/10.1002/alz.068032) — Alzheimer s & Dementia
+- 2023: [Contrast Venography Versus Intravenous Ultrasound in Hemodialysis Arteriovenous Access Dysfunction](https://doi.org/10.1016/j.ekir.2023.06.013) — Kidney International Reports
+- 2023: [Deep Learning Driven Estimation Of Knee Kinematics And Kinetics From Inertial Sensors During Walking In People With Knee Osteoarthritis](https://doi.org/10.1016/j.joca.2023.01.018) — Osteoarthritis and Cartilage
+- 2023: [Deep learning for risk-based stratification of cognitively impaired individuals](https://doi.org/10.1016/j.isci.2023.107522) — iScience
+- 2023: [Digital is the New Blood: Enabling the Present and the Future](https://doi.org/10.1002/alz.078220) — Alzheimer s & Dementia
+- 2023: [Fusion of Low-Level Descriptors of Digital Voice Recordings for Dementia Assessment](https://doi.org/10.3233/jad-230560) — Journal of Alzheimer s Disease
+- 2023: [Gait Alterations Associated With Worsening Physical Function Over 2 Years: A Machine-Learning Approach In The Multicenter Osteoarthritis (Most) Study](https://doi.org/10.1016/j.joca.2023.01.016) — Osteoarthritis and Cartilage
+- 2023: [Gait And Physical Activity Predictors Of Knee Replacement In The Multicenter Osteoarthritis Study: A Machine Learning Analysis](https://doi.org/10.1016/j.joca.2023.01.095) — Osteoarthritis and Cartilage
+- 2023: [Gait, physical activity and tibiofemoral cartilage damage: a longitudinal machine learning analysis in the Multicenter Osteoarthritis Study](https://doi.org/10.1136/bjsports-2022-106142) — British Journal of Sports Medicine
+- 2023: [Hepatic proinflammatory myeloid phenotypes are a hallmark of Ebola virus Kikwit pathogenesis in rhesus monkeys](https://doi.org/10.1177/03009858231171906) — Veterinary Pathology
+- 2023: [Implementation of a smartphone application for precision brain health assessment in a rural low socioeconomic setting: The Bogalusa Heart Study](https://doi.org/10.1002/alz.077806) — Alzheimer s & Dementia
+- 2023: [InfoCD: A Contrastive Chamfer Distance Loss for Point Cloud Completion](https://doi.org/10.52202/075280-3364) — neural information processing systems
+- 2023: [Interpretable Machine Learning on Metabolomics Data Reveals Biomarkers for Parkinson’s Disease](https://doi.org/10.1021/acscentsci.2c01468) — ACS Central Science
+- 2023: [Large Language Models in Neurology Research and Future Practice](https://doi.org/10.1212/wnl.0000000000207967) — Neurology
+- 2023: [Machine Learning in Clinical Trials: A Primer with Applications to Neurology](https://doi.org/10.1007/s13311-023-01384-2) — Neurotherapeutics
+- 2023: [Matching science to reality: how to deploy a participant-driven digital brain health platform](https://doi.org/10.3389/frdem.2023.1135451) — Frontiers in Dementia
+- 2023: [Midlife Neuropsychological Profiles and Associated Vascular Risk: The Bogalusa Heart Study](https://doi.org/10.3233/jad-220931) — Journal of Alzheimer s Disease
+- 2023: [Multimodal, longitudinal digital brain health platform using participant‐driven study design](http://dx.doi.org/10.1002/alz.066121) — Alzheimer s & Dementia
+- 2023: [Novel Payloads to Mitigate Maladaptive Inward Arterial Remodeling in Drug-Coated Balloon Therapy](https://doi.org/10.1115/1.4063122) — Journal of Biomechanical Engineering
+- 2023: [Predicting Transitions from Mild Cognitive Impairment to Dementia within 5‐years](https://doi.org/10.1002/alz.076873) — Alzheimer s & Dementia
+- 2022: [A Graph-Transformer for Whole Slide Image Classification](https://doi.org/10.1109/tmi.2022.3176598) — IEEE Transactions on Medical Imaging
+- 2022: [An AI‐based approach to detect cognitive impairment from digital voice recordings of neuropsychological assessments](https://doi.org/10.1002/alz.064029) — Alzheimer s & Dementia
+- 2022: [Automated detection of mild cognitive impairment and dementia from voice recordings: A natural language processing approach](https://doi.org/10.1002/alz.12721) — Alzheimer s & Dementia
+- 2022: [Deep learning for subtyping the Alzheimer’s disease spectrum](https://doi.org/10.1016/j.molmed.2021.12.004) — Trends in Molecular Medicine
+- 2022: [Gait Alterations Associated With Mild Unilateral Knee Pain During Walking: a Machine Learning Approach Using Wearable Sensors](https://doi.org/10.21203/rs.3.rs-1836855/v1) — Research Square
+- 2022: [Local Supply Of Postdischarge Care Options Tied To Hospital Readmission Rates](https://doi.org/10.1377/hlthaff.2021.01991) — Health Affairs
+- 2022: [Machine learning and pre-medical education](https://doi.org/10.1016/j.artmed.2022.102313) — Artificial Intelligence in Medicine
+- 2022: [Multimodal deep learning for Alzheimer’s disease dementia assessment](https://doi.org/10.1038/s41467-022-31037-5) — Nature Communications
+- 2022: [Redefining and Validating Digital Biomarkers as Fluid, Dynamic Multi-Dimensional Digital Signal Patterns](https://doi.org/10.3389/fdgth.2021.751629) — Frontiers in Digital Health
+- 2022: [Relation of gait measures with mild unilateral knee pain during walking using machine learning](https://doi.org/10.1038/s41598-022-21142-2) — Scientific Reports
+- 2022: [Understudied factors in drug‐coated balloon design and evaluation: A biophysical perspective](https://doi.org/10.1002/btm2.10370) — Bioengineering & Translational Medicine
+- 2021: [An Artificial Intelligence-Assisted Method for Dementia Detection Using Images from the Clock Drawing Test](https://doi.org/10.3233/jad-210299) — Journal of Alzheimer s Disease
+- 2021: [Blood pressure trajectories from early life and their association with cognitive function changes in midlife](https://doi.org/10.1002/alz.056628) — Alzheimer s & Dementia
+- 2021: [Comparative analysis of cerebrospinal fluid markers and multimodal imaging in predicting Alzheimer’s disease progression](https://doi.org/10.1002/alz.054457) — Alzheimer s & Dementia
+- 2021: [Deep-Learning–Driven Quantification of Interstitial Fibrosis in Digitized Kidney Biopsies](https://doi.org/10.1016/j.ajpath.2021.05.005) — American Journal Of Pathology
+- 2021: [Detection of Dementia on Raw Voice Recordings Using Deep Learning: A Framingham Heart Study](https://doi.org/10.2139/ssrn.3788945) — SSRN Electronic Journal
+- 2021: [Detection of dementia on voice recordings using deep learning: a Framingham Heart Study](https://doi.org/10.1186/s13195-021-00888-3) — Alzheimer s Research & Therapy
+- 2021: [Enhancing magnetic resonance imaging-driven Alzheimer’s disease classification performance using generative adversarial learning](https://doi.org/10.1186/s13195-021-00797-5) — Alzheimer s Research & Therapy
+- 2021: [Gait modifications occur even with mild to moderate unilateral knee pain: a machine learning approach using wearable sensors in the multicenter osteoarthritis study](https://doi.org/10.1016/j.joca.2021.02.238) — Osteoarthritis and Cartilage
+- 2021: [Machine Learning Applications in Nephrology: A Bibliometric Analysis Comparing Kidney Studies to Other Medicine Subspecialities](https://doi.org/10.1016/j.xkme.2021.04.012) — Kidney Medicine
+- 2021: [Medical diagnosis at the point-of-care by portable high-field asymmetric waveform ion mobility spectrometry: a systematic review and meta-analysis](https://doi.org/10.1088/1752-7163/ac135e) — Journal of Breath Research
+- 2021: [Smartphone-Based Neuropsychological Assessment in Parkinson’s Disease: Feasibility, Validity, and Contextually Driven Variability in Cognition](https://doi.org/10.1017/s1355617721000503) — Journal of the International Neuropsychological Society
+- 2021: [Subchondral Bone Length in Knee Osteoarthritis: A Deep Learning–Derived Imaging Measure and Its Association With Radiographic and Clinical Outcomes](https://doi.org/10.1002/art.41808) — Arthritis & Rheumatology
+- 2021: [U-Net-and-a-half: Convolutional network for biomedical image segmentation using multiple expert-driven annotations](http://arxiv.org/abs/2108.04658) — arXiv
+- 2020: [Assessment of knee pain from MR imaging using a convolutional Siamese network](https://doi.org/10.1007/s00330-020-06658-3) — European Radiology
+- 2020: [Development and validation of an interpretable deep learning framework for Alzheimer’s disease classification](https://doi.org/10.1093/brain/awaa137) — Brain
+- 2020: [Evolutionary Selection and Constraint on Human Knee Chondrocyte Regulation Impacts Osteoarthritis Risk](https://doi.org/10.1016/j.cell.2020.02.057) — Cell
+- 2020: [Flatter ground reaction force patterns are associated with incident knee pain over two years: the multicenter osteoarthritis study (MOST)](https://doi.org/10.1016/j.joca.2020.02.375) — Osteoarthritis and Cartilage
+- 2020: [Relationship Between Serum Severe Acute Respiratory Syndrome Coronavirus 2 Nucleic Acid and Organ Damage in Coronavirus 2019 Patients: A Cohort Study](https://doi.org/10.1093/cid/ciaa1085) — Clinical Infectious Diseases
+- 2020: [Surface Modification Using Ultraviolet-Ozone Treatment Enhances Acute Drug Transfer in Drug-Coated Balloon Therapy](https://doi.org/10.1021/acs.langmuir.0c00298) — Langmuir

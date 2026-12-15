@@ -1,0 +1,147 @@
+# Marco Gaboardi
+
+141 source-linked bibliography records; 45 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Bayesian Approach to Membership Inference for Statistical Release.](https://arxiv.org/abs/2605.30203) — BU attributed
+- 2026: [A Category-Theoretic Framework for Dependent Effect Systems.](https://doi.org/10.1007/978-3-032-22720-1_15) — BU attributed
+- 2026: [A Category-Theoretic Framework for Dependent Effect Systems.](https://dblp.org/rec/journals/corr/abs-2601-14846) — broader bibliography
+- 2026: [A Type-and-Effect System for Temporal Dependency Analysis of Render-based Reactive Programs.](https://dblp.org/rec/journals/corr/abs-2607-27074) — broader bibliography
+- 2026: [A proof system for upper and lower bounds in Probabilistic GKAT](https://hal.science/hal-05708875v1) — BU attributed
+- 2026: [Cryptis: Cryptographic Reasoning in Separation Logic.](https://doi.org/10.1145/3776730) — BU attributed
+- 2026: [Leaf: An Instrumentation-based Dynamic Analysis Framework for Rust.](https://arxiv.org/abs/2607.15025) — BU attributed
+- 2026: [Outrunning Big KATs: Efficient Decision Procedures for Variants of GKAT.](https://doi.org/10.1007/978-3-032-22723-2_14) — BU attributed
+- 2026: [Outrunning Big KATs: Efficient Decision Procedures for Variants of GKAT.](https://dblp.org/rec/journals/corr/abs-2601-09986) — broader bibliography
+- 2026: [Separating Oblivious and Adaptive Differential Privacy Under Continual Observation.](https://arxiv.org/abs/2603.11029) — BU attributed
+- 2026: [Separating Oblivious and Adaptive Differential Privacy under Continual Observation.](https://dblp.org/rec/journals/corr/abs-2603-11029) — broader bibliography
+- 2025: [A Kleene Algebra with Tests for Union Bound Reasoning About Probabilistic Programs.](https://hal.science/hal-04196675) — BU attributed
+- 2025: [Accuracy for Differentially Private Quotients by Fractional Uncertainties.](https://doi.org/10.1145/3719027.3744799) — BU attributed
+- 2025: [BiGKAT: An Algebraic Framework for Relational Verification of Probabilistic Programs.](https://doi.org/10.1007/978-3-031-90897-2_12) — BU attributed
+- 2025: [Chapter 12 Programming Frameworks for Differential Privacy](https://openalex.org/W4392972012) — broader bibliography
+- 2025: [Cryptis: Cryptographic Reasoning in Separation Logic.](https://dblp.org/rec/journals/corr/abs-2502-21156) — broader bibliography
+- 2025: [Kleene Algebra with Commutativity Conditions Is Undecidable.](http://arxiv.org/abs/2411.15979) — BU attributed
+- 2025: [Paper Artifact: Accuracy for Differentially Private Quotients by Fractional Uncertainties](https://doi.org/10.5281/zenodo.15497807) — BU attributed
+- 2025: [Probabilistic Refinement Session Types (Companion Report)](https://doi.org/10.5281/zenodo.15185260) — BU attributed
+- 2025: [Probabilistic Refinement Session Types.](https://doi.org/10.1145/3729317) — BU attributed
+- 2025: [Session Types for the Concurrent Composition of Interactive Differential Privacy.](https://doi.org/10.1109/csf64896.2025.00020) — BU attributed
+- 2024: [Continual Release of Differentially Private Synthetic Data from Longitudinal Data Collections.](https://doi.org/10.1145/3651595) — BU attributed
+- 2024: [Differentially private confidence intervals for proportions under stratified random sampling](https://doi.org/10.1214/24-ejs2234) — BU attributed
+- 2024: [Domain Reasoning in TopKAT](https://openalex.org/W4396820716) — broader bibliography
+- 2024: [Domain Reasoning in TopKAT](http://arxiv.org/abs/2404.18417) — BU attributed
+- 2024: [Domain Reasoning in TopKAT.](https://dblp.org/rec/conf/icalp/ZhangAG24) — broader bibliography
+- 2024: [Domain Reasoning in TopKAT.](https://dblp.org/rec/journals/corr/abs-2404-18417) — broader bibliography
+- 2024: [Kleene algebra with commutativity conditions is undecidable.](https://dblp.org/rec/journals/corr/abs-2411-15979) — broader bibliography
+- 2024: [Program Analysis for Adaptive Data Analysis.](https://doi.org/10.1145/3656414) — BU attributed
+- 2024: [Programming Frameworks for Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2403-11088) — broader bibliography
+- 2024: [Sensitivity by Parametricity.](https://doi.org/10.1145/3689726) — BU attributed
+- 2023: [A Formal Model for Secure Multiparty Computation.](http://arxiv.org/abs/2306.00308) — BU attributed
+- 2023: [A Kleene algebra with tests for union bound reasoning on probabilistic programs](https://hal.science/hal-04196675) — BU attributed
+- 2023: [Bunched Fuzz: Sensitivity for Vector Metrics.](https://doi.org/10.1007/978-3-031-30044-8_17) — BU attributed
+- 2023: [Continual Release of Differentially Private Synthetic Data.](https://dblp.org/rec/journals/corr/abs-2306-07884) — broader bibliography
+- 2023: [Differentially Private Confidence Intervals for Proportions under Stratified Random Sampling.](https://dblp.org/rec/journals/corr/abs-2301-08324) — broader bibliography
+- 2023: [Front Matter, Table of Contents, Preface, Conference Organization](https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-260) — BU attributed
+- 2023: [Generalized Linear Models in Non-interactive Local Differential Privacy with Public Data.](https://dblp.org/rec/journals/jmlr/0015HZG023) — broader bibliography
+- 2023: [National Telecommunications and Information Administration: Comments from Researchers at Boston University and the University of Chicago](https://doi.org/10.2139/ssrn.4480590) — BU attributed
+- 2023: [Report on Logic in Computer Science (LICS'23).](https://doi.org/10.1145/3636362.3636370) — BU attributed
+- 2023: [Stability Is Stable: Connections between Replicability, Privacy, and Adaptive Generalization.](https://doi.org/10.1145/3564246.3585246) — BU attributed
+- 2023: [Stability is Stable: Connections between Replicability, Privacy, and Adaptive Generalization.](https://dblp.org/rec/journals/corr/abs-2303-12921) — broader bibliography
+- 2023: [SymRustC: A Hybrid Fuzzer for Rust.](https://doi.org/10.1145/3597926.3604927) — BU attributed
+- 2023: [The Complexity of Verifying Boolean Programs as Differentially Private.](https://dblp.org/rec/journals/corr/abs-2309-04642) — broader bibliography
+- 2022: [A separation logic for negative dependence.](https://doi.org/10.1145/3498719) — BU attributed
+- 2022: [Bunched Fuzz: Sensitivity for Vector Metrics.](https://dblp.org/rec/journals/corr/abs-2202-01901) — broader bibliography
+- 2022: [Controlling Privacy Loss in Sampling Schemes: An Analysis of Stratified and Cluster Sampling.](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FORC.2022.1) — BU attributed
+- 2022: [Formalizing Algorithmic Bounds in the Query Model in EasyCrypt.](https://dblp.org/rec/conf/itp/StoughtonCGQ22) — broader bibliography
+- 2022: [On Facility Location Problem in the Local Differential Privacy Model.](https://dblp.org/rec/conf/aistats/Cohen-AddadEFG022) — broader bibliography
+- 2022: [On incorrectness logic and Kleene algebra with top and tests.](https://doi.org/10.1145/3498690) — BU attributed
+- 2022: [The Complexity of Verifying Boolean Programs as Differentially Private.](https://doi.org/10.1109/csf54842.2022.9919653) — BU attributed
+- 2021: [A Programming Language for Data Privacy with Accuracy Estimations.](https://doi.org/10.1145/3452096) — BU attributed
+- 2021: [A Separation Logic for Negative Dependence.](https://dblp.org/rec/journals/corr/abs-2111-14917) — broader bibliography
+- 2021: [A unifying type-theory for higher-order (amortized) cost analysis.](https://doi.org/10.1145/3434308) — BU attributed
+- 2021: [Coupled Relational Symbolic Execution for Differential Privacy.](https://doi.org/10.1007/978-3-030-72019-3_8) — BU attributed
+- 2021: [Covariance-Aware Private Mean Estimation Without Private Covariance Estimation](http://arxiv.org/abs/2106.13329) — BU attributed
+- 2021: [Covariance-Aware Private Mean Estimation Without Private Covariance Estimation.](https://dblp.org/rec/conf/nips/BrownGSUZ21) — broader bibliography
+- 2021: [Estimating Smooth GLM in Non-interactive Local Differential Privacy Model with Public Unlabeled Data](http://arxiv.org/abs/1910.00482) — BU attributed
+- 2021: [Estimating Smooth GLM in Non-interactive Local Differential Privacy Model with Public Unlabeled Data.](https://dblp.org/rec/conf/alt/WangZG021) — broader bibliography
+- 2021: [Graded Hoare Logic and its Categorical Semantics.](https://doi.org/10.1007/978-3-030-72019-3_9) — BU attributed
+- 2021: [Higher-order probabilistic adversarial computations: Categorical semantics and program logics.](https://dblp.org/rec/journals/corr/abs-2107-01155) — broader bibliography
+- 2021: [Higher-order probabilistic adversarial computations: categorical semantics and program logics.](https://doi.org/10.1145/3473598) — BU attributed
+- 2021: [Multiclass versus Binary Differentially Private PAC Learning.](https://hdl.handle.net/2144/44936) — BU attributed
+- 2021: [On Incorrectness Logic and Kleene Algebra With Top and Tests.](https://dblp.org/rec/journals/corr/abs-2108-07707) — broader bibliography
+- 2021: [Programming Languages Techniques for Controlling Generalization Errors in Adaptive Data Analysis.](https://dblp.org/rec/conf/ppdp/Gaboardi21) — broader bibliography
+- 2021: [Relational cost analysis in a functional-imperative setting.](https://doi.org/10.1017/s0956796821000071) — BU attributed
+- 2020: [A Programming Framework for Differential Privacy with Accuracy Concentration Bounds.](https://doi.org/10.1109/sp40000.2020.00086) — BU attributed
+- 2020: [A Type-theory for Higher-order Amortized Cost Analysis](https://openalex.org/W3176959225) — broader bibliography
+- 2020: [Controlling Privacy Loss in Survey Sampling (Working Paper).](https://dblp.org/rec/journals/corr/abs-2007-12674) — broader bibliography
+- 2020: [Coupled Relational Symbolic Execution for Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2007-12987) — broader bibliography
+- 2020: [Empirical Risk Minimization in the Non-interactive Local Model of Differential Privacy](http://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcApp=PARTNER_APP&SrcAuth=LinksAMR&KeyUT=WOS:000590005400001&DestLinkType=FullRecord&DestApp=ALL_WOS&UsrCustomerID=6e74115fe3da270499c3d65c9b17d654) — BU attributed
+- 2020: [Empirical Risk Minimization in the Non-interactive Local Model of Differential Privacy.](https://dblp.org/rec/journals/jmlr/0015GS020) — broader bibliography
+- 2020: [Graded Hoare Logic and its Categorical Semantics.](https://dblp.org/rec/journals/corr/abs-2007-11235) — broader bibliography
+- 2020: [Hypothesis Testing Interpretations and Renyi Differential Privacy.](https://dblp.org/rec/conf/aistats/BalleBGHS20) — broader bibliography
+- 2020: [Privacy Profiles and Amplification by Subsampling.](https://dblp.org/rec/journals/jpc/BalleBG20) — broader bibliography
+- 2020: [Probabilistic Programming Languages for Modeling Autonomous Systems.](https://dblp.org/rec/conf/mfi/ShamsiFGN20) — broader bibliography
+- 2020: [The Complexity of Verifying Loop-Free Programs as Differentially Private.](http://arxiv.org/abs/1911.03272) — BU attributed
+- 2019: [A Programming Framework for Differential Privacy with Accuracy Concentration Bounds.](https://dblp.org/rec/journals/corr/abs-1909-07918) — broader bibliography
+- 2019: [A relational logic for higher-order programs.](https://dblp.org/rec/journals/jfp/AguirreBGGS19) — broader bibliography
+- 2019: [Approximate Span Liftings: Compositional Semantics for Relaxations of Differential Privacy.](https://dblp.org/rec/conf/lics/SatoBGHK19) — broader bibliography
+- 2019: [Bidirectional type checking for relational properties.](https://dblp.org/rec/conf/pldi/CicekQBG019) — broader bibliography
+- 2019: [Estimating Smooth GLM in Non-interactive Local Differential Privacy Model with Public Unlabeled Data.](https://dblp.org/rec/journals/corr/abs-1910-00482) — broader bibliography
+- 2019: [Facility Location Problem in Differential Privacy Model Revisited](http://arxiv.org/abs/1910.12050) — BU attributed
+- 2019: [Facility Location Problem in Differential Privacy Model Revisited.](https://dblp.org/rec/conf/nips/EsencayiGLW19) — broader bibliography
+- 2019: [Formal verification of higher-order probabilistic programs: reasoning about approximation, convergence, Bayesian inference, and optimization.](https://dblp.org/rec/journals/pacmpl/SatoABGGH19) — broader bibliography
+- 2019: [Hypothesis Testing Interpretations and Renyi Differential Privacy.](https://dblp.org/rec/journals/corr/abs-1905-09982) — broader bibliography
+- 2019: [Locally Private Mean Estimation: $Z$-test and Tight Confidence Intervals.](https://dblp.org/rec/conf/aistats/Gaboardi0S19) — broader bibliography
+- 2019: [Privacy Amplification by Mixing and Diffusion Mechanisms.](https://dblp.org/rec/conf/nips/BalleBGG19) — broader bibliography
+- 2019: [Probabilistic Relational Reasoning via Metrics.](https://dblp.org/rec/conf/lics/AmorimGHK19) — broader bibliography
+- 2019: [Program for TPDP 2016.](https://dblp.org/rec/journals/jpc/BartheDGHRS19) — broader bibliography
+- 2019: [Relational Symbolic Execution.](https://dblp.org/rec/conf/ppdp/FarinaCG19) — broader bibliography
+- 2019: [Relational cost analysis for functional-imperative programs.](https://dblp.org/rec/journals/pacmpl/QuG019) — broader bibliography
+- 2019: [The Complexity of Verifying Circuits as Differentially Private.](https://dblp.org/rec/journals/corr/abs-1911-03272) — broader bibliography
+- 2018: [An Assertion-Based Program Logic for Probabilistic Programs.](https://dblp.org/rec/conf/esop/BartheEGGHS18) — broader bibliography
+- 2018: [An Assertion-Based Program Logic for Probabilistic Programs.](https://dblp.org/rec/journals/corr/abs-1803-05535) — broader bibliography
+- 2018: [Bidirectional Type Checking for Relational Properties.](https://dblp.org/rec/journals/corr/abs-1812-05067) — broader bibliography
+- 2018: [Bridging the Gap between Computer Science and Legal Approaches to Privacy](https://openalex.org/W2888303200) — broader bibliography
+- 2018: [Differential Privacy: A Primer for a Non-Technical Audience](https://openalex.org/W3124206246) — broader bibliography
+- 2018: [Efficient Empirical Risk Minimization with Smooth Loss Functions in Non-interactive Local Differential Privacy.](https://dblp.org/rec/journals/corr/abs-1802-04085) — broader bibliography
+- 2018: [Empirical Risk Minimization in Non-interactive Local Differential Privacy Revisited.](https://dblp.org/rec/conf/nips/WangG018) — broader bibliography
+- 2018: [Formal Verification of Differential Privacy.](https://dblp.org/rec/conf/ccs/Gaboardi18) — broader bibliography
+- 2018: [Formal verification of higher-order probabilistic programs.](https://dblp.org/rec/journals/corr/abs-1807-06091) — broader bibliography
+- 2018: [Local Private Hypothesis Testing: Chi-Square Tests.](https://dblp.org/rec/conf/icml/Gaboardi018) — broader bibliography
+- 2018: [Locally Private Mean Estimation: Z-test and Tight Confidence Intervals.](https://dblp.org/rec/journals/corr/abs-1810-08054) — broader bibliography
+- 2018: [Metric Semantics for Probabilistic Relational Reasoning.](https://dblp.org/rec/journals/corr/abs-1807-05091) — broader bibliography
+- 2018: [Monadic refinements for relational cost analysis.](https://dblp.org/rec/journals/pacmpl/RadicekBG0Z18) — broader bibliography
+- 2018: [Privacy Amplification by Subsampling: Tight Analyses via Couplings and Divergences.](https://dblp.org/rec/conf/nips/BalleBG18) — broader bibliography
+- 2018: [Relational Cost Analysis for Functional-Imperative Programs.](https://dblp.org/rec/journals/corr/abs-1812-04090) — broader bibliography
+- 2018: [Relational Reasoning for Markov Chains in a Probabilistic Guarded Lambda Calculus.](https://dblp.org/rec/conf/esop/0001BBBG018) — broader bibliography
+- 2018: [Relational Reasoning for Markov Chains in a Probabilistic Guarded Lambda Calculus.](https://dblp.org/rec/journals/corr/abs-1802-09787) — broader bibliography
+- 2017: [A Relational Logic for Higher-Order Programs.](https://dblp.org/rec/journals/corr/AguirreBG0S17) — broader bibliography
+- 2017: [A Semantic Account of Metric Preservation.](https://dblp.org/rec/journals/corr/AmorimGHKC17) — broader bibliography
+- 2017: [A relational logic for higher-order programs.](https://dblp.org/rec/journals/pacmpl/AguirreBG0S17) — broader bibliography
+- 2017: [A semantic account of metric preservation](https://openalex.org/W4230388387) — broader bibliography
+- 2017: [A semantic account of metric preservation.](https://dblp.org/rec/conf/popl/AmorimGHKC17) — broader bibliography
+- 2017: [Local Private Hypothesis Testing: Chi-Square Tests.](https://dblp.org/rec/journals/corr/abs-1709-07155) — broader bibliography
+- 2017: [PLAS 2017: ACM SIGSAC Workshop on Programming Languages and Analysis for Security.](https://dblp.org/rec/conf/ccs/BielovaG17) — broader bibliography
+- 2017: [Reasoning about Divergences for Relaxations of Differential Privacy.](https://dblp.org/rec/journals/corr/abs-1710-09010) — broader bibliography
+- 2017: [Relational Symbolic Execution.](https://dblp.org/rec/journals/corr/abs-1711-08349) — broader bibliography
+- 2017: [Relational cost analysis](https://openalex.org/W3014043685) — broader bibliography
+- 2017: [Relational cost analysis.](https://dblp.org/rec/conf/popl/CicekBG0H17) — broader bibliography
+- 2017: [Semantics of Effects, Resources, and Applications (NII Shonan Meeting 2017-4).](https://dblp.org/rec/journals/shonan-reports/GaboardiK17) — broader bibliography
+- 2017: [Type Systems for the Relational Verification of Higher Order Programs (Invited Talk).](https://dblp.org/rec/conf/rta/Gaboardi17) — broader bibliography
+- 2016: [A Program Logic for Union Bounds.](https://dblp.org/rec/conf/icalp/BartheGGHS16) — broader bibliography
+- 2016: [A program logic for union bounds.](https://dblp.org/rec/journals/corr/BartheGGHS16a) — broader bibliography
+- 2016: [Advanced Probabilistic Couplings for Differential Privacy.](https://dblp.org/rec/conf/ccs/BartheFGGHS16) — broader bibliography
+- 2016: [Advanced Probabilistic Couplings for Differential Privacy.](https://dblp.org/rec/journals/corr/BartheGGHS16b) — broader bibliography
+- 2016: [Combining effects and coeffects via grading](https://openalex.org/W3022418280) — broader bibliography
+- 2016: [Combining effects and coeffects via grading.](https://dblp.org/rec/conf/icfp/GaboardiKOBU16) — broader bibliography
+- 2016: [Computer-Aided Verification for Mechanism Design.](https://dblp.org/rec/conf/wine/BartheGAHRS16) — broader bibliography
+- 2016: [Differentially Private Bayesian Programming.](https://dblp.org/rec/conf/ccs/BartheFGAGHS16) — broader bibliography
+- 2016: [Differentially Private Bayesian Programming.](https://dblp.org/rec/journals/corr/BartheFGAGHS16) — broader bibliography
+- 2016: [Differentially Private Chi-Squared Hypothesis Testing: Goodness of Fit and Independence Testing.](https://dblp.org/rec/conf/icml/RogersVLG16) — broader bibliography
+- 2016: [Dual Query: Practical Private Query Release for High Dimensional Data.](https://dblp.org/rec/journals/jpc/GaboardiAHRW16) — broader bibliography
+- 2016: [On the reification of semantic linearity.](https://dblp.org/rec/journals/mscs/GaboardiPP16) — broader bibliography
+- 2016: [PSI (Ψ): a Private data Sharing Interface](https://openalex.org/W2523612053) — broader bibliography
+- 2016: [PSI (Ψ): a Private data Sharing Interface.](https://dblp.org/rec/journals/corr/GaboardiHKNUV16) — broader bibliography
+- 2016: [Programming language techniques for differential privacy.](https://dblp.org/rec/journals/siglog/BartheGHP16) — broader bibliography
+- 2016: [Proving Differential Privacy via Probabilistic Couplings.](https://dblp.org/rec/conf/lics/BartheGGHS16) — broader bibliography
+- 2016: [Proving Differential Privacy via Probabilistic Couplings.](https://dblp.org/rec/journals/corr/BartheGGHS16) — broader bibliography
+- 2016: [Sensitivity of Counting Queries.](https://dblp.org/rec/conf/icalp/ArapinisFG16) — broader bibliography

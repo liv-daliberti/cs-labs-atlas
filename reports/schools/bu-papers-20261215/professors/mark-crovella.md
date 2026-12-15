@@ -1,0 +1,75 @@
+# Mark Crovella
+
+69 source-linked bibliography records; 54 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Attention Mean Fields Predict Average Representation Dynamics and Reveal Context-Specific Computation](https://arxiv.org/abs/2609.16382) — BU attributed
+- 2026: [Finding Highly Interpretable Prompt-Specific Circuits in Language Models.](https://arxiv.org/abs/2602.13483) — BU attributed
+- 2026: [Geometric Hyperbolic Embedding of Metric Graphs Through Graph Decomposition *](https://doi.org/10.1137/1.9781611979329.12) — BU attributed
+- 2026: [Matisse: Visualizing Measured Internet Latencies as Manifolds](https://doi.org/10.1109/tnsm.2026.3730274) — BU attributed
+- 2026: [Singular Vectors of Attention Heads Align with Features.](https://proceedings.mlr.press/v306/franco26a.html) — BU attributed
+- 2026: [Testing the Limits of Truth Directions in LLMs.](https://arxiv.org/abs/2604.03754) — BU attributed
+- 2026: [The Interlingua Hypothesis: LLMs Translate via a Latent Task-agnostic Feature Space](https://arxiv.org/abs/2609.00515) — BU attributed
+- 2026: [namefill: Synthesizing DNS Naming Conventions](https://doi.org/10.1145/3777912.3839791) — BU attributed
+- 2025: [A Breath of Fresh Air: Visualizing How Networks "Breathe".](https://doi.org/10.1145/3772356.3772424) — BU attributed
+- 2025: [Disentangling Text and Math in Word Problems: Evidence for the Bidimensional Structure of Large Language Models' Reasoning.](https://doi.org/10.18653/v1/2025.findings-acl.656) — BU attributed
+- 2025: [Ligand interaction landscape of transcription factors and essential enzymes in E. coli](https://doi.org/10.1016/j.cell.2025.01.003) — BU attributed
+- 2025: [Matisse: Visualizing Measured Internet Latencies as Manifolds.](https://dblp.org/rec/journals/corr/abs-2509-08097) — broader bibliography
+- 2025: [Pinpointing Attention-Causal Communication in Language Models](https://doi.org/10.52202/085713-1239) — BU attributed
+- 2025: [Pinpointing Attention-Causal Communication in Language Models.](https://dblp.org/rec/conf/nips/FrancoC25) — broader bibliography
+- 2025: [Privacy-Preserving Machine Learning on Web Browsing for Public Opinion.](https://doi.org/10.1007/978-3-032-10759-6_10) — BU attributed
+- 2025: [Privacy-Preserving Machine Learning on Web Browsing for Public Opinion.](https://dblp.org/rec/journals/iacr/BuxbaumTBCVCC25) — broader bibliography
+- 2025: [Provenance Tracing in Network Diffusion Algorithms](https://doi.org/10.1142/9789819824755_0055) — BU attributed
+- 2025: [Squatspotting: Towards the Systematic Measurement of Typosquatting Techniques.](https://dblp.org/rec/conf/networking/WungKPBCS25) — broader bibliography
+- 2025: [The workflow motif: a widely-userful performance diagnosis abstraction for distributed applications.](http://arxiv.org/abs/2506.00749) — BU attributed
+- 2025: [Toward a Representative DNS Data Corpus: A Longitudinal Comparison of Collection Methods.](https://doi.org/10.23919/tma66427.2025.11096967) — BU attributed
+- 2024: [An Elemental Decomposition of DNS Name-to-IP Graphs.](http://dx.doi.org/10.1109/infocom52122.2024.10621147) — BU attributed
+- 2024: [DESP demixes cell-state profiles from dynamic bulk molecular measurements](https://doi.org/10.1016/j.crmeth.2024.100729) — BU attributed
+- 2024: [Sparse Attention Decomposition Applied to Circuit Tracing.](http://arxiv.org/abs/2410.00340) — BU attributed
+- 2023: [A Manifold View of Connectivity in the Private Backbone Networks of Hyperscalers.](https://doi.org/10.1145/3604620) — BU attributed
+- 2023: [DESP: Demixing Cell State Profiles from Dynamic Bulk Molecular Measurements](http://dx.doi.org/10.1101/2023.01.19.524460) — BU attributed
+- 2023: [Dependence and Model Selection in LLP: The Problem of Variants.](https://doi.org/10.1145/3580305.3599307) — BU attributed
+- 2023: [Dynamic remodeling of Escherichia coli interactome in response to environmental perturbations](https://doi.org/10.1002/pmic.202200404) — BU attributed
+- 2023: [Evaluating LLP Methods: Challenges and Approaches.](http://arxiv.org/abs/2310.19065) — BU attributed
+- 2023: [National Telecommunications and Information Administration: Comments from Researchers at Boston University and the University of Chicago](https://doi.org/10.2139/ssrn.4480590) — BU attributed
+- 2023: [Revealing an Inherently Limiting Factor in Human Mobility Prediction.](https://doi.org/10.1109/tetc.2022.3229088) — BU attributed
+- 2023: [State‐of‐the‐art computational methods to predict protein–protein interactions with high accuracy and coverage](https://doi.org/10.1002/pmic.202200292) — BU attributed
+- 2022: [Characterizing Covid Waves via Spatio-Temporal Decomposition.](https://doi.org/10.1145/3534678.3539136) — BU attributed
+- 2022: [Curvature-based Analysis of Network Connectivity in Private Backbone Infrastructures](https://openalex.org/W4284896379) — broader bibliography
+- 2022: [Curvature-based Analysis of Network Connectivity in Private Backbone Infrastructures.](https://dblp.org/rec/conf/sigmetrics/SalamatianAMBWC22) — broader bibliography
+- 2022: [Curvature-based Analysis of Network Connectivity in Private Backbone Infrastructures.](https://doi.org/10.1145/3508025) — BU attributed
+- 2022: [Frog embryos use multiple levels of temporal pattern in risk assessment for vibration-cued escape hatching](https://doi.org/10.1007/s10071-022-01634-4) — BU attributed
+- 2021: [Auditing Black-Box Prediction Models for Data Minimization Compliance.](https://proceedings.neurips.cc/paper/2021/hash/ac6b3cce8c74b2e23688c3e45532e2a7-Abstract.html) — BU attributed
+- 2021: [From movement purpose to perceptive spatial mobility prediction.](https://doi.org/10.1145/3474717.3484220) — BU attributed
+- 2021: [Impacts of novelty seeking on predictability in human mobility](https://inria.hal.science/hal-03211998) — BU attributed
+- 2021: [Interpretable network propagation with application to expanding the repertoire of human proteins that interact with SARS-CoV-2](https://doi.org/10.1093/gigascience/giab082) — BU attributed
+- 2021: [Leveraging Website Popularity Differences to Identify Performance Anomalies.](https://doi.org/10.1109/infocom42981.2021.9488832) — BU attributed
+- 2020: [Analysis of brain region-specific co-expression networks reveals clustering of established and novel genes associated with Alzheimer disease](https://doi.org/10.1186/s13195-020-00674-7) — BU attributed
+- 2020: [Explorateur ou Routinier: Quel est votre profile de mobilité?](https://hal.archives-ouvertes.fr/hal-02868049) — BU attributed
+- 2020: [Fair Inputs and Fair Outputs: The Incompatibility of Fairness in Privacy and Accuracy.](https://doi.org/10.1145/3386392.3399568) — BU attributed
+- 2020: [Fair Inputs and Fair Outputs: The Incompatibility of Fairness in Privacy and Accuracy.](https://dblp.org/rec/journals/corr/abs-2005-09209) — broader bibliography
+- 2020: [How YouTube Leads Privacy-Seeking Users Away from Reliable Information.](https://doi.org/10.1145/3386392.3399566) — BU attributed
+- 2020: [Matrix (factorization) reloaded: flexible methods for imputing genetic interactions with cross-species and side information.](https://doi.org/10.1093/bioinformatics/btaa818) — BU attributed
+- 2020: [Single-cell transcriptional networks in differentiating preadipocytes suggest drivers associated with tissue heterogeneity](https://doi.org/10.1038/s41467-020-16019-9) — BU attributed
+- 2020: [Understanding individuals' proclivity for novelty seeking.](https://doi.org/10.1145/3397536.3422248) — BU attributed
+- 2019: [Fighting Fire with Fire: Using Antidote Data to Improve Polarization and Fairness of Recommender Systems](http://arxiv.org/abs/1812.01504) — BU attributed
+- 2019: [Fighting Fire with Fire: Using Antidote Data to Improve Polarization and Fairness of Recommender Systems.](https://doi.org/10.1145/3289600.3291002) — BU attributed
+- 2019: [Functional protein representations from biological networks enable diverse cross-species inference](https://doi.org/10.1093/nar/gkz132) — BU attributed
+- 2019: [Mobility profiling: Identifying scouters in the crowd.](https://doi.org/10.1145/3360468.3366771) — BU attributed
+- 2019: [The skillful interrogation of the internet.](https://doi.org/10.1145/3371934.3371940) — BU attributed
+- 2018: [A Multi-species Functional Embedding Integrating Sequence and Network Structure.](https://dblp.org/rec/conf/recomb/LeisersonFCFLSC18) — broader bibliography
+- 2018: [Assessing Candidate Preference through Web Browsing History.](https://doi.org/10.1145/3219819.3219884) — BU attributed
+- 2018: [Fighting Fire with Fire: Using Antidote Data to Improve Polarization and Fairness of Recommender Systems.](https://dblp.org/rec/journals/corr/abs-1812-01504) — broader bibliography
+- 2018: [One for all and all for One: Improving replication of genetic studies through network diffusion](https://doi.org/10.1371/journal.pgen.1007306) — BU attributed
+- 2018: [Unravelling the Dynamics of Online Ratings.](https://doi.org/10.1109/hpcc/smartcity/dss.2018.00191) — BU attributed
+- 2017: [A Multi-Species Functional Embedding Integrating Sequence and Network Structure](https://doi.org/10.1101/229211) — BU attributed
+- 2017: [Active Positive-Definite Matrix Completion.](https://dblp.org/rec/conf/sdm/MavroforakisECT17) — broader bibliography
+- 2017: [Closed-Loop Opinion Formation.](https://doi.org/10.1145/3091478.3091483) — BU attributed
+- 2017: [Low-Stress Data Embedding in the Hyperbolic Plane Using Multidimensional Scaling](https://openalex.org/W2571342907) — broader bibliography
+- 2017: [Matrix completion with queries.](https://dblp.org/rec/journals/corr/RuchanskyCT17a) — broader bibliography
+- 2017: [Targeted matrix completion.](https://doi.org/10.1137/1.9781611974973.29) — BU attributed
+- 2017: [Targeted matrix completion.](https://dblp.org/rec/journals/corr/RuchanskyCT17) — broader bibliography
+- 2016: [Detecting Unusually-Routed ASes](https://doi.org/10.1145/2987443.2987478) — BU attributed
+- 2016: [Detecting Unusually-Routed ASes: Methods and Applications.](https://dblp.org/rec/conf/imc/ComarelaTC16) — broader bibliography
+- 2016: [Multidimensional Scaling in the Poincare disk](https://openalex.org/W2963806997) — broader bibliography

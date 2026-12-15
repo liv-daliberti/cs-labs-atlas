@@ -1,0 +1,108 @@
+# Archana Venkataraman
+
+102 source-linked bibliography records; 15 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Bayesian Uncertainty-aware Deep Learning with noisy labels: Tackling annotation ambiguity in EEG seizure detection](https://doi.org/10.1371/journal.pone.0352191) — BU attributed
+- 2026: [Behavioral Assessment Reliability in Clinical Phenotyping and Biomarker Research for Autism](https://doi.org/10.64898/2026.01.24.25343227) — BU attributed
+- 2026: [CALM: Interpretable Cross-Modal Alignment for Biomarker Discovery from Unpaired Data](https://doi.org/10.1007/978-3-032-38079-1_6) — BU attributed
+- 2026: [CALM: Interpretable Cross-Modal Alignment for Biomarker Discovery from Unpaired Data.](https://dblp.org/rec/journals/corr/abs-2607-01656) — broader bibliography
+- 2026: [EEG-PRISM: Physiologically-Grounded Interpretability of Predictions by EEG Foundation Models](https://arxiv.org/abs/2608.13676) — BU attributed
+- 2025: [BiSCoT: Behavior-Informed Subgroup-Consistent Connectome Template for Interpretable Brain Network Analysis.](https://doi.org/10.1007/978-3-032-05162-2_11) — BU attributed
+- 2025: [Harnessing Trial-to-Trial Variability of EEG Spectral Characteristics to Understand Autism](https://doi.org/10.1007/s10803-025-07125-y) — BU attributed
+- 2025: [LLM-Powered Cross-Modal Alignment for Explainable Seizure Detection from EEG.](https://doi.org/10.1007/978-3-032-05185-1_33) — BU attributed
+- 2025: [Learning Explainable Imaging-Genetics Associations Related to a Neurological Disorder.](https://doi.org/10.1007/978-3-032-05141-7_34) — BU attributed
+- 2025: [Learning Explainable Imaging-Genetics Associations Related to a Neurological Disorder.](https://dblp.org/rec/journals/corr/abs-2508-18303) — broader bibliography
+- 2024: [A Deep Learning Framework To Characterize Noisy Labels In Epileptogenic Zone Localization Using Functional Connectivity.](http://dx.doi.org/10.1109/isbi56570.2024.10635583) — BU attributed
+- 2024: [A Lesion-Aware Edge-Based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia.](https://doi.org/10.1007/978-3-031-78761-4_9) — BU attributed
+- 2024: [A Lesion-aware Edge-based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia.](https://dblp.org/rec/journals/corr/abs-2409-02303) — broader bibliography
+- 2024: [Artificial intelligence and pain management: cautiously optimistic](https://doi.org/10.1080/17581869.2024.2392483) — BU attributed
+- 2024: [BEATRICE: Bayesian fine-mapping from summary data using deep variational inference.](https://doi.org/10.1093/bioinformatics/btae590) — BU attributed
+- 2024: [BUNDL: Bayesian Uncertainty-aware Deep Learning with Noisy training Labels for Seizure Detection in EEG.](https://dblp.org/rec/journals/corr/abs-2410-19815) — broader bibliography
+- 2024: [GAMing the Brain: Investigating the Cross-Modal Relationships Between Functional Connectivity and Structural Features Using Generalized Additive Models.](https://doi.org/10.1007/978-3-031-78761-4_16) — BU attributed
+- 2024: [QID2: An Image-Conditioned Diffusion Model for Q-Space Up-Sampling of DWI Data.](https://doi.org/10.1007/978-3-031-86920-4_11) — BU attributed
+- 2024: [QID2: An Image-Conditioned Diffusion Model for Q-space Up-sampling of DWI Data.](https://dblp.org/rec/journals/corr/abs-2409-02309) — broader bibliography
+- 2024: [Re-ENACT: Reinforcement Learning for Emotional Speech Generation using Actor-Critic Strategy.](https://dblp.org/rec/journals/corr/abs-2408-01892) — broader bibliography
+- 2024: [Uncertainty-Aware Bayesian Deep Learning with Noisy Training Labels for Epileptic Seizure Detection.](https://doi.org/10.1007/978-3-031-73158-7_1) — BU attributed
+- 2023: [A Deep Learning Framework to Localize the Epileptogenic Zone from Dynamic Functional Connectivity Using a Combined Graph Convolutional and Transformer Network.](https://dblp.org/rec/conf/isbi/NandakumarHAV23) — broader bibliography
+- 2023: [A Diffeomorphic Flow-Based Variational Framework for Multi-Speaker Emotion Conversion.](https://dblp.org/rec/journals/taslp/ShankarHCV23) — broader bibliography
+- 2023: [Adaptive Duration Modification of Speech using Masked Convolutional Networks and Open-Loop Time Warping.](https://dblp.org/rec/conf/ssw/ShankarV23) — broader bibliography
+- 2023: [DeepEZ: A Graph Convolutional Network for Automated Epileptogenic Zone Localization From Resting-State fMRI Connectivity.](https://dblp.org/rec/journals/tbe/NandakumarHAV23) — broader bibliography
+- 2023: [DeepSOZ: A Robust Deep Model for Joint Temporal and Spatial Seizure Onset Localization from Multichannel EEG Data.](https://dblp.org/rec/conf/miccai/ShamaJV23) — broader bibliography
+- 2023: [EPViz: A flexible and lightweight visualizer to facilitate predictive modeling for multi-channel EEG](https://openalex.org/W4322491251) — broader bibliography
+- 2023: [Fusion Approaches to Predict Post-stroke Aphasia Severity from Multimodal Neuroimaging Data.](https://dblp.org/rec/conf/iccvw/ChennuriLBVBKVK23) — broader bibliography
+- 2023: [GIRUS-net: A Multimodal Deep Learning Model Identifying Imaging and Genetic Biomarkers Linked to Alzheimer's Disease Severity.](https://dblp.org/rec/conf/embc/WuVG23) — broader bibliography
+- 2023: [Network comparisons and their applications in connectomics](https://openalex.org/W4383292975) — broader bibliography
+- 2023: [Prediction of lactate concentrations after cardiac surgery using machine learning and deep learning approaches](https://openalex.org/W4386736362) — broader bibliography
+- 2023: [Prospective Learning: Principled Extrapolation to the Future.](https://dblp.org/rec/conf/collas/SilvaRUSCPLIRCV23) — broader bibliography
+- 2023: [mSPD-NN: A Geometrically Aware Neural Framework for Biomarker Discovery from Functional Connectomics Manifolds.](https://dblp.org/rec/conf/ipmi/DSouzaV23) — broader bibliography
+- 2023: [mSPD-NN: A Geometrically Aware Neural Framework for Biomarker Discovery from Functional Connectomics Manifolds.](https://dblp.org/rec/journals/corr/abs-2303-14986) — broader bibliography
+- 2022: [A Biologically Interpretable Graph Convolutional Network to Link Genetic Risk Pathways and Imaging Phenotypes of Disease.](https://dblp.org/rec/conf/iclr/GhosalCPGUWV22) — broader bibliography
+- 2022: [A Comparative Study of Data Augmentation Techniques for Deep Learning Based Emotion Recognition.](https://dblp.org/rec/journals/corr/abs-2211-05047) — broader bibliography
+- 2022: [A Diffeomorphic Flow-based Variational Framework for Multi-speaker Emotion Conversion.](https://dblp.org/rec/journals/corr/abs-2211-05071) — broader bibliography
+- 2022: [Automated seizure activity tracking and onset zone localization from scalp EEG using deep neural networks](https://openalex.org/W4214691766) — broader bibliography
+- 2022: [Differences in functional connectivity distribution after transcranial direct‐current stimulation: A connectivity density point of view](https://openalex.org/W4308890807) — broader bibliography
+- 2022: [Federated learning enables big data for rare cancer boundary detection](https://openalex.org/W4310852955) — broader bibliography
+- 2022: [Prospective Learning: Back to the Future.](https://dblp.org/rec/journals/corr/abs-2201-07372) — broader bibliography
+- 2022: [RefineNet: An Automated Framework to Generate Task and Subject-Specific Brain Parcellations for Resting-State fMRI Analysis.](https://dblp.org/rec/conf/miccai/NandakumarMASV22) — broader bibliography
+- 2022: [SZLoc: A Multi-resolution Architecture for Automated Epileptic Seizure Localization from Scalp EEG.](https://dblp.org/rec/conf/midl/CraleyJJHAV22) — broader bibliography
+- 2021: [A Biologically Interpretable Graph Convolutional Network to Link Genetic Risk Pathways and Neuroimaging Markers of Disease](https://openalex.org/W3171133004) — broader bibliography
+- 2021: [A Deep-Bayesian Framework for Adaptive Speech Duration Modification](https://openalex.org/W3181138750) — broader bibliography
+- 2021: [A Deep-Bayesian Framework for Adaptive Speech Duration Modification.](https://dblp.org/rec/journals/corr/abs-2107-04973) — broader bibliography
+- 2021: [A Matrix Autoencoder Framework to Align the Functional and Structural Connectivity Manifolds as Guided by Behavioral Phenotypes.](https://dblp.org/rec/conf/miccai/DSouzaNCRMV21) — broader bibliography
+- 2021: [A Matrix Autoencoder Framework to Align the Functional and Structural Connectivity Manifolds as Guided by Behavioral Phenotypes.](https://dblp.org/rec/journals/corr/abs-2105-14409) — broader bibliography
+- 2021: [A Multi-scale Spatial and Temporal Attention Network on Dynamic Connectivity to Localize the Eloquent Cortex in Brain Tumor Patients.](https://dblp.org/rec/conf/ipmi/NandakumarMAPGS21) — broader bibliography
+- 2021: [A generative-discriminative framework that integrates imaging, genetic, and diagnosis into coupled low dimensional space.](https://dblp.org/rec/journals/neuroimage/GhosalCPGUBBFRB21) — broader bibliography
+- 2021: [Automated eloquent cortex localization in brain tumor patients using multi-task graph neural networks.](https://dblp.org/rec/journals/mia/NandakumarMAPGS21) — broader bibliography
+- 2021: [Automated inter-patient seizure detection using multichannel Convolutional and Recurrent Neural Networks.](https://dblp.org/rec/journals/bspc/CraleyJJV21) — broader bibliography
+- 2021: [COUNTEN, an AI-Driven Tool for Rapid and Objective Structural Analyses of the Enteric Nervous System](https://openalex.org/W3140331287) — broader bibliography
+- 2021: [Cross-site Epileptic Seizure Detection Using Convolutional Neural Networks.](https://dblp.org/rec/conf/ciss/CurreyHAVC21) — broader bibliography
+- 2021: [Deep sr-DDL: Deep structurally regularized dynamic dictionary learning to integrate multimodal and dynamic functional connectomics data for multidimensional clinical characterizations.](https://dblp.org/rec/journals/neuroimage/DSouzaNCRWMV21) — broader bibliography
+- 2021: [G-MIND: An End-to-End Multimodal Imaging-Genetics Framework for Biomarker Identification and Disease Classification.](https://dblp.org/rec/journals/corr/abs-2101-11656) — broader bibliography
+- 2021: [G-MIND: an end-to-end multimodal imaging-genetics framework for biomarker identification and disease classification.](https://dblp.org/rec/conf/miip/GhosalCPGUBBFRB21) — broader bibliography
+- 2021: [M-GCN: A Multimodal Graph Convolutional Network to Integrate Functional and Structural Connectomics Data to Predict Multidimensional Phenotypic Characterizations.](https://dblp.org/rec/conf/midl/DSouzaNCRMV21) — broader bibliography
+- 2021: [Neuropsychiatric disease classification using functional connectomics - results of the connectomics in neuroimaging transfer learning challenge.](https://dblp.org/rec/journals/mia/SchirmerVRKMNRS21) — broader bibliography
+- 2021: [Predicting Acute Kidney Injury via Interpretable Ensemble Learning and Attention Weighted Convoutional-Recurrent Neural Networks.](https://dblp.org/rec/conf/ciss/PengDBBV21) — broader bibliography
+- 2020: [A Coupled Manifold Optimization Framework to Jointly Model the Functional Connectomics and Behavioral Data Spaces](https://openalex.org/W3038671665) — broader bibliography
+- 2020: [A Coupled Manifold Optimization Framework to Jointly Model the Functional Connectomics and Behavioral Data Spaces.](https://dblp.org/rec/journals/corr/abs-2007-01929) — broader bibliography
+- 2020: [A Deep-Generative Hybrid Model to Integrate Multimodal and Dynamic Connectivity for Predicting Spectrum-Level Deficits in Autism.](https://dblp.org/rec/conf/miccai/DSouzaNCWRMV20) — broader bibliography
+- 2020: [A Deep-Generative Hybrid Model to Integrate Multimodal and Dynamic Connectivity for Predicting Spectrum-Level Deficits in Autism.](https://dblp.org/rec/journals/corr/abs-2007-01931) — broader bibliography
+- 2020: [A Joint Network Optimization Framework to Predict Clinical Severity from Resting State Functional MRI Data.](https://dblp.org/rec/journals/corr/abs-2009-03238) — broader bibliography
+- 2020: [A Multi-Task Deep Learning Framework to Localize the Eloquent Cortex in Brain Tumor Patients Using Dynamic Functional Connectivity.](https://dblp.org/rec/journals/corr/abs-2011-08813) — broader bibliography
+- 2020: [A Multi-task Deep Learning Framework to Localize the Eloquent Cortex in Brain Tumor Patients Using Dynamic Functional Connectivity.](https://dblp.org/rec/conf/miccai/NandakumarDMPGS20) — broader bibliography
+- 2020: [A Spatio-Temporal Model of Seizure Propagation in Focal Epilepsy.](https://dblp.org/rec/journals/tmi/CraleyJV20) — broader bibliography
+- 2020: [A joint network optimization framework to predict clinical severity from resting state functional MRI data.](https://dblp.org/rec/journals/neuroimage/DSouzaNWMV20) — broader bibliography
+- 2020: [Deep sr-DDL: Deep Structurally Regularized Dynamic Dictionary Learning to Integrate Multimodal and Dynamic Functional Connectomics data for Multidimensional Clinical Characterizations.](https://dblp.org/rec/journals/corr/abs-2008-12410) — broader bibliography
+- 2020: [Determining Thresholds for Three Indices of Autoregulation to Identify the Lower Limit of Autoregulation During Cardiac Surgery*](https://openalex.org/W3112192517) — broader bibliography
+- 2020: [Integrating Neural Networks and Dictionary Learning for Multidimensional Clinical Characterizations from Functional Connectomics Data](https://openalex.org/W3038606589) — broader bibliography
+- 2020: [Integrating Neural Networks and Dictionary Learning for Multidimensional Clinical Characterizations from Functional Connectomics Data.](https://dblp.org/rec/journals/corr/abs-2007-01930) — broader bibliography
+- 2020: [Multi-Speaker Emotion Conversion via Latent Variable Regularization and a Chained Encoder-Decoder-Predictor Network.](https://dblp.org/rec/conf/interspeech/ShankarHCV20) — broader bibliography
+- 2020: [Multi-speaker Emotion Conversion via Latent Variable Regularization and a Chained Encoder-Decoder-Predictor Network.](https://dblp.org/rec/journals/corr/abs-2007-12937) — broader bibliography
+- 2020: [Neuropsychiatric Disease Classification Using Functional Connectomics - Results of the Connectomics in NeuroImaging Transfer Learning Challenge.](https://dblp.org/rec/journals/corr/abs-2006-03611) — broader bibliography
+- 2020: [Non-Parallel Emotion Conversion Using a Deep-Generative Hybrid Network and an Adversarial Pair Discriminator.](https://dblp.org/rec/conf/interspeech/ShankarSV20) — broader bibliography
+- 2020: [Non-parallel Emotion Conversion using a Deep-Generative Hybrid Network and an Adversarial Pair Discriminator.](https://dblp.org/rec/journals/corr/abs-2007-12932) — broader bibliography
+- 2019: [A Coupled Manifold Optimization Framework to Jointly Model the Functional Connectomics and Behavioral Data Spaces.](https://dblp.org/rec/conf/ipmi/DSouzaNWMV19) — broader bibliography
+- 2019: [A Multi-Speaker Emotion Morphing Model Using Highway Networks and Maximum Likelihood Objective.](https://dblp.org/rec/conf/interspeech/ShankarSV19) — broader bibliography
+- 2019: [A Novel Graph Neural Network to Localize Eloquent Cortex in Brain Tumor Patients from Resting-State fMRI Connectivity.](https://dblp.org/rec/conf/miccai/NandakumarMPGSV19) — broader bibliography
+- 2019: [A generative-predictive framework to capture altered brain activity in fMRI and its association with genetic risk: application to Schizophrenia.](https://dblp.org/rec/conf/miip/GhosalCGUBWMV19) — broader bibliography
+- 2019: [Automated Emotion Morphing in Speech Based on Diffeomorphic Curve Registration and Highway Networks.](https://dblp.org/rec/conf/interspeech/ShankarHCV19) — broader bibliography
+- 2019: [Automated Noninvasive Seizure Detection and Localization Using Switching Markov Models and Convolutional Neural Networks.](https://dblp.org/rec/conf/miccai/CraleyJJV19) — broader bibliography
+- 2019: [Bridging Imaging, Genetics, and Diagnosis in a Coupled Low-Dimensional Framework.](https://dblp.org/rec/conf/miccai/GhosalCGUBWMV19) — broader bibliography
+- 2019: [Integrating Convolutional Neural Networks and Probabilistic Graphical Modeling for Epileptic Seizure Detection in Multichannel EEG.](https://dblp.org/rec/conf/ipmi/CraleyJV19) — broader bibliography
+- 2019: [Integrating Neural Networks and Dictionary Learning for Multidimensional Clinical Characterizations from Functional Connectomics Data.](https://dblp.org/rec/conf/miccai/DSouzaNWMV19) — broader bibliography
+- 2019: [VESUS: A Crowd-Annotated Database to Study Emotion Production and Perception in Spoken English.](https://dblp.org/rec/conf/interspeech/SagerSRV19) — broader bibliography
+- 2019: [Weakly Supervised Syllable Segmentation by Vowel-Consonant Peak Classification.](https://dblp.org/rec/conf/interspeech/ShankarV19) — broader bibliography
+- 2018: [A Generative-Discriminative Basis Learning Framework to Predict Clinical Severity from Resting State Functional MRI Data.](https://dblp.org/rec/conf/miccai/DSouzaNWMV18) — broader bibliography
+- 2018: [A Novel Method for Epileptic Seizure Detection Using Coupled Hidden Markov Models.](https://dblp.org/rec/conf/miccai/CraleyJV18) — broader bibliography
+- 2018: [Autism spectrum disorders: Unbiased functional connectomics provide new insights into a multifaceted neurodevelopmental disorder](https://openalex.org/W2891578874) — broader bibliography
+- 2018: [Defining Patient Specific Functional Parcellations in Lesional Cohorts via Markov Random Fields.](https://dblp.org/rec/conf/miccai/NandakumarDCMPG18) — broader bibliography
+- 2018: [Prediction of Autism Treatment Response from Baseline fMRI using Random Forests and Tree Bagging](https://openalex.org/W2804685398) — broader bibliography
+- 2018: [Prediction of Autism Treatment Response from Baseline fMRI using Random Forests and Tree Bagging.](https://dblp.org/rec/journals/corr/abs-1805-09799) — broader bibliography
+- 2017: [A Unified Bayesian Approach to Extract Network-Based Functional Differences from a Heterogeneous Patient Cohort.](https://dblp.org/rec/conf/miccai/VenkataramanWNM17) — broader bibliography
+- 2017: [Identifying disease foci from static and dynamic effective connectivity networks: Illustration in soldiers with trauma](https://openalex.org/W2766833230) — broader bibliography
+- 2017: [Inter-trial coherence of medial frontal theta oscillations linked to differential feedback processing in youth and young adults with autism](https://openalex.org/W2588558505) — broader bibliography
+- 2017: [Investigating Focal Connectivity Deficits in Alzheimer's Disease Using Directional Brain Networks Derived from Resting-State fMRI](https://openalex.org/W2727259988) — broader bibliography
+- 2016: [Bayesian Community Detection in the Space of Group-Level Functional Differences.](https://dblp.org/rec/journals/tmi/VenkataramanYPD16) — broader bibliography
+- 2016: [Brain responses to biological motion predict treatment outcome in young children with autism](https://openalex.org/W2552482066) — broader bibliography
+- 2016: [Pivotal response treatment prompts a functional rewiring of the brain among individuals with autism spectrum disorder](https://openalex.org/W2516965440) — broader bibliography

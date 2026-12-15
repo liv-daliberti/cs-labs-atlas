@@ -1,0 +1,81 @@
+# David Starobinski
+
+75 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Analyzing Discovery Dynamics in Zigbee IoT Networks](https://doi.org/10.1109/icc59461.2026.11586981) — International Conference on Communications
+- 2026: [FixV2W: Correcting Invalid CVE-CWE Mappings with Knowledge Graph Embeddings](https://arxiv.org/abs/2604.22176) — arXiv (Cornell University)
+- 2026: [Geographic and Statistical Analysis of EESS-Passive Satellite Overpasses for Spectrum Coexistence](https://doi.org/10.1109/jstars.2026.3681270) — IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+- 2026: [Modeling Microwave Radiometer Sensing Performance as a Function of Spectrum Use](https://doi.org/10.1109/dyspan69846.2026.11571110) — venue unavailable
+- 2026: [Physics-grounded Mechanism Design for Spectrum Sharing between Passive and Active Users](https://doi.org/10.1109/dyspan69846.2026.11571130) — venue unavailable
+- 2026: [Scaling Up Parallel Decoding of LoRa Channels](https://doi.org/10.1109/icc59461.2026.11586797) — International Conference on Communications
+- 2026: [Scaling the Lightning Network with Practical Set Reconciliation](https://doi.org/10.1109/icbc67748.2026.11575524) — IEEE International Conference on Blockchain and Cryptocurrency (ICBC)
+- 2026: [VDGraph: A Knowledge Graph-Approach to Unlock Insights from Vulnerability and Dependency Data](https://doi.org/10.1145/3748522.3779798) — ACM/SIGAPP Symposium on Applied Computing (SAC)
+- 2025: [Advancing Spectrum Sharing through Statistical Analysis of EESS-Passive Satellite Overpasses](https://doi.org/10.1109/dyspan64764.2025.11115963) — IEEE International Symposium on Dynamic Spectrum Access Networks
+- 2025: [Approximation-First Timeseries Monitoring Query At Scale](http://arxiv.org/abs/2505.10560) — arXiv (Cornell University)
+- 2025: [Approximation-First Timeseries Query At Scale](https://doi.org/10.14778/3742728.3742732) — Proceedings of the VLDB Endowment
+- 2025: [Exploiting Kubernetes Autoscaling for Economic Denial of Sustainability](https://doi.org/10.1145/3726854.3727284) — venue unavailable
+- 2025: [Fixing Invalid CVE-CWE Mappings in Threat Databases](https://doi.org/10.1109/compsac65507.2025.00124) — IEEE Annual Computers, Software, and Applications Conference (COMPSAC)
+- 2024: [Estimating the Retrieval Performance of Passive Remote Sensing Under Alternate Spectrum Sharing Scenarios](https://doi.org/10.1109/igarss53475.2024.10640738) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2024: [Facilitating Spectrum Sharing With Passive Satellite Incumbents](https://doi.org/10.1109/jsac.2024.3459034) — IEEE Journal on Selected Areas in Communications
+- 2024: [Out‐of‐band transaction pool sync for large dynamic blockchain networks](https://doi.org/10.1002/nem.2265) — International Journal of Network Management
+- 2024: [Poster: Analyzing and Correcting Inaccurate CVE-CWE Mappings in the National Vulnerability Database](https://doi.org/10.1145/3658644.3691375) — venue unavailable
+- 2024: [Spectrum Sharing between Earth Exploration Satellite and Commercial Services: An Economic Feasibility Analysis](https://doi.org/10.1109/dyspan60163.2024.10632841) — IEEE International Symposium on Dynamic Spectrum Access Networks
+- 2024: [Uncovering CWE-CVE-CPE Relations with Threat Knowledge Graphs](https://doi.org/10.1145/3641819) — ACM Transactions on Privacy and Security
+- 2024: [Understanding Similarities and Differences Between Software Composition Analysis Tools](https://doi.org/10.1109/msec.2024.3410957) — IEEE Security & Privacy
+- 2023: [Capturing the Spread of Information in Heterogeneous V2X Through Scalable Computation](http://dx.doi.org/10.1109/tnet.2023.3321836) — IEEE/ACM Transactions on Networking
+- 2023: [Enabling Cost-Benefit Analysis of Data Sync Protocols](https://doi.org/10.1109/mc.2023.3251195) — Computer
+- 2023: [GRAND-EDGE: A Universal, Jamming-Resilient Algorithm with Error-and-Erasure Decoding](http://dx.doi.org/10.1109/icc45041.2023.10279273) — International Conference on Communications
+- 2023: [IoT-Scan: Network Reconnaissance for Internet of Things](https://doi.org/10.1109/jiot.2023.3327293) — IEEE Internet of Things Journal
+- 2023: [SREP: Out-Of-Band Sync of Transaction Pools for Large-Scale Blockchains](https://doi.org/10.1109/icbc56567.2023.10174977) — IEEE International Conference on Blockchain and Cryptocurrency (ICBC)
+- 2023: [Social Cost Analysis of Shared/Buy-in Computing Systems](https://doi.org/10.1145/3624355) — ACM Transactions on Economics and Computation
+- 2022: [A General Security Approach for Soft-information Decoding against Smart Bursty Jammers](https://doi.org/10.1109/gcwkshps56602.2022.10008541) — IEEE Globecom Workshops (GC Wkshps)
+- 2022: [Automated Exposure Notification for COVID-19.](https://pubmed.ncbi.nlm.nih.gov/37408595) — PubMed
+- 2022: [Empirical Comparison of Block Relay Protocols](https://doi.org/10.1109/tnsm.2022.3195976) — IEEE Transactions on Network and Service Management
+- 2022: [Game Theoretic Analysis of Citizens Broadband Radio Service](https://doi.org/10.23919/wiopt56218.2022.9930583) — International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt)
+- 2022: [GenSync: A New Framework for Benchmarking and Optimizing Reconciliation of Data](https://doi.org/10.1109/tnsm.2022.3164369) — IEEE Transactions on Network and Service Management
+- 2022: [IoT-Scan: Network Reconnaissance for the Internet of Things](http://arxiv.org/abs/2204.02538) — arXiv (Cornell University)
+- 2022: [Multi-Protocol IoT Network Reconnaissance](https://doi.org/10.1109/cns56114.2022.9947261) — IEEE Conference on Communications and Network Security
+- 2022: [Optimizing Freshness in IoT Scans](https://doi.org/10.1109/wf-iot54382.2022.10152289) — IEEE World Forum on Internet of Things (WF-IoT)
+- 2022: [Snout: A Middleware Platform for Software-Defined Radios](https://doi.org/10.1109/tnsm.2022.3215626) — IEEE Transactions on Network and Service Management
+- 2022: [Uncovering Product Vulnerabilities with Threat Knowledge Graphs](https://doi.org/10.1109/secdev53368.2022.00028) — IEEE Secure Development Conference (SecDev)
+- 2021: [Churn in the Bitcoin Network](https://doi.org/10.1109/tnsm.2021.3050428) — IEEE Transactions on Network and Service Management
+- 2021: [Countering Cascading Denial of Service Attacks on Wi-Fi Networks](https://doi.org/10.1109/tnet.2021.3062363) — IEEE/ACM Transactions on Networking
+- 2021: [Denial-of-Service Attacks on C-V2X Networks](https://doi.org/10.14722/autosec.2021.23006) — venue unavailable
+- 2021: [Investigating Orphan Transactions in the Bitcoin Network](https://doi.org/10.1109/tnsm.2021.3056949) — IEEE Transactions on Network and Service Management
+- 2021: [Strategic revenue management of preemptive versus non-preemptive queues](https://doi.org/10.1016/j.orl.2020.12.011) — Operations Research Letters
+- 2021: [Threat Modeling Tools: A Taxonomy](https://doi.org/10.1109/msec.2021.3125229) — IEEE Security & Privacy
+- 2020: [A Game-Theoretic Analysis of Shared/Buy-in Computing Systems](https://doi.org/10.1109/ojcoms.2020.2969646) — IEEE Open Journal of the Communications Society
+- 2020: [Birdwatching](https://doi.org/10.1145/3426746.3434063) — venue unavailable
+- 2020: [Cascading Attacks on Wi-Fi Networks: Theory and Experiments](https://doi.org/10.1109/tcns.2020.2999452) — IEEE Transactions on Control of Network Systems
+- 2020: [Characterizing Orphan Transactions in the Bitcoin Network](https://doi.org/10.1109/icbc48266.2020.9169449) — IEEE International Conference on Blockchain and Cryptocurrency (ICBC)
+- 2020: [Preemptible queues with advance reservations: Strategic behavior and revenue management](https://doi.org/10.1016/j.ejor.2020.12.044) — European Journal of Operational Research
+- 2020: [SDR-based PHY Characterization of Zigbee Devices](https://doi.org/10.1109/mwscas48704.2020.9184528) — Conference proceedings
+- 2020: [Social welfare and price of anarchy in preemptive priority queues](https://doi.org/10.1016/j.orl.2020.05.015) — Operations Research Letters
+- 2020: [Testing and fingerprinting the physical layer of wireless cards with software-defined radios](https://doi.org/10.1016/j.comcom.2020.05.031) — Computer Communications
+- 2020: [Truncate after preamble](https://doi.org/10.1145/3395351.3399356) — ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)
+- 2019: [An epidemiological diffusion framework for vehicular messaging in general transportation networks](https://doi.org/10.1016/j.trb.2019.11.004) — Transportation Research Part B Methodological
+- 2019: [Benchmarking the Physical Layer of Wireless Cards using Software-Defined Radios](https://doi.org/10.1145/3345768.3355907) — International ACM Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM)
+- 2019: [Churn in the Bitcoin Network: Characterization and Impact](https://doi.org/10.1109/bloc.2019.8751297) — IEEE International Conference on Blockchain and Cryptocurrency (ICBC)
+- 2019: [Modeling Information Propagation in General V2V-enabled Transportation Networks](http://arxiv.org/abs/1901.00527) — arXiv (Cornell University)
+- 2019: [Physical layer plausibility checks for misbehavior detection in V2X networks](https://doi.org/10.1145/3317549.3323406) — venue unavailable
+- 2019: [Security Assessment of Wideband Spectrum Sensors](https://doi.org/10.1109/dyspan.2019.8935821) — IEEE International Symposium on Dynamic Spectrum Access Networks
+- 2019: [Snout](https://doi.org/10.1145/3319535.3363248) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [Tracking Anonymized Bluetooth Devices](https://doi.org/10.2478/popets-2019-0036) — Proceedings on Privacy Enhancing Technologies
+- 2018: [A Robust Load Balancing and Routing Protocol for Intra-Car Hybrid Wired/Wireless Networks](https://doi.org/10.1109/tmc.2018.2832208) — IEEE Transactions on Mobile Computing
+- 2018: [A case study of a shared/buy-in computing ecosystem](https://doi.org/10.1007/s10586-018-2256-2) — Cluster Computing
+- 2018: [Cascading Attacks on Wi-Fi Networks with Weak Interferers](https://doi.org/10.1145/3242102.3242142) — ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM)
+- 2018: [Distributed Web Mining of Ethereum](https://doi.org/10.1007/978-3-319-94147-9_4) — Lecture notes in computer science
+- 2018: [Equilibrium and Learning in Queues with Advance Reservations](http://arxiv.org/abs/1806.08016) — arXiv (Cornell University)
+- 2018: [Improving Bitcoin's Resilience to Churn](http://arxiv.org/abs/1803.06559) — arXiv (Cornell University)
+- 2018: [Mitigation of Cascading Denial of Service Attacks on Wi-Fi Networks](https://doi.org/10.1109/cns.2018.8433124) — IEEE Conference on Communications and Network Security
+- 2017: [Advance Reservation Games](https://doi.org/10.1145/3053046) — ACM Transactions on Modeling and Performance Evaluation of Computing Systems
+- 2017: [Brief Announcement: Passive and Active Attacks on Audience Response Systems Using Software Defined Radios](https://doi.org/10.1007/978-3-319-69084-1_30) — Lecture notes in computer science
+- 2017: [On the impact of information disclosure on advance reservations: A game-theoretic view](https://doi.org/10.1016/j.ejor.2017.12.023) — European Journal of Operational Research
+- 2017: [Smart parking pricing: A machine learning approach](https://doi.org/10.1109/infcomw.2017.8116452) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2016: [A game-theoretic perspective on advance reservations](https://doi.org/10.1109/mnet.2016.7437018) — IEEE Network
+- 2016: [Cascading denial of service attacks on Wi-Fi networks](https://doi.org/10.1109/cns.2016.7860474) — IEEE Conference on Communications and Network Security
+- 2016: [Dynamic Pricing of Preemptive Service for Secondary Demand](https://doi.org/10.1109/tccn.2016.2582177) — IEEE Transactions on Cognitive Communications and Networking
+- 2016: [Protocol-Compliant DoS Attacks on CAN: Demonstration and Mitigation](https://doi.org/10.1109/vtcfall.2016.7881182) — IEEE Vehicular Technology Conference
+- 2016: [Workload characterization of the shared/buy-in computing cluster at boston university](https://doi.org/10.1109/urtc.2016.8284071) — IEEE MIT Undergraduate Research Technology Conference (URTC)

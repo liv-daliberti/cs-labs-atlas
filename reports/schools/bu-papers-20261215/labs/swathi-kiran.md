@@ -1,0 +1,107 @@
+# Swathi Kiran
+
+101 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A preliminary investigation of neural changes following a morphology-based naming therapy in aphasia](https://doi.org/10.1080/02687038.2026.2680450) — Aphasiology
+- 2026: [Assessing spoken discourse in aphasia using multimodal artificial intelligence](https://doi.org/10.64898/2026.09.27.26364108) — medRxiv
+- 2026: [Automated Macrolinguistic Discourse Analysis for Transdiagnostic Detection of Language Impairment](https://doi.org/10.64898/2026.05.19.26353614) — medRxiv
+- 2026: [Communication as a Two-Person Neural Process: fNIRS Hyperscanning in Adults with and without Post-Stroke Aphasia](https://doi.org/10.64898/2026.09.28.755138) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Cortical activity during narrative discourse production in individuals with post-stroke aphasia and controls measured via functional near-infrared spectroscopy](https://doi.org/10.64898/2026.06.05.26354921) — medRxiv
+- 2026: [Cortical activity for conversational responses in young neurotypical individuals, older neurotypical individuals, and individuals with aphasia: A functional near-infrared spectroscopy study](https://doi.org/10.1162/imag.a.1125) — Imaging Neuroscience
+- 2026: [Cross-Linguistic Insights From the Boston Naming Test: Structural Comparability and Performance Comparisons of English and Korean Speakers With Aphasia](https://doi.org/10.1044/2026_ajslp-25-00417) — American Journal of Speech-Language Pathology
+- 2026: [Cross-linguistic differences in the semantic networks for animal fluency between English and Korean speakers with and without aphasia](https://doi.org/10.1080/02687038.2026.2648119) — Aphasiology
+- 2026: [Culture-Agnostic and Culture-Specific Analyses of Semantic Fluency in Korean and English Speakers With Alzheimer's Disease](https://doi.org/10.1044/2026_ajslp-25-00418) — American Journal of Speech-Language Pathology
+- 2026: [Diagnostic Accuracy of the Boston Criteria v2.0 in Memory Clinic Patients](https://doi.org/10.1212/wnl.0000000000218314) — Neurology
+- 2026: [Evidence for an integrated bilingual language system from discourse tasks in aphasia](https://doi.org/10.1080/02687038.2026.2624735) — Aphasiology
+- 2026: [Gaining Insight into Brain Damage and Rehabilitation through Digital Twins](https://doi.org/10.29007/25m8) — EPiC series in technology
+- 2026: [Language comprehension in chronic aphasia relies on the language network, not the Multiple Demand network](https://doi.org/10.64898/2026.03.16.26348460) — medRxiv
+- 2026: [Machine Learning Driven ‘Therapy Calculator’ for Self-Managed Digital Speech-Language Therapy for Individuals with Post-stroke Aphasia](https://doi.org/10.64898/2026.01.22.26344656) — medRxiv
+- 2026: [Mental-state reasoning or downstream vascular burden? Theory of Mind task performance in post-stroke aphasia](https://doi.org/10.64898/2026.04.14.26350532) — medRxiv
+- 2026: [Network flexibility facilitates treatment-induced recovery in post-stroke aphasia](https://doi.org/10.1093/braincomms/fcag279) — Brain Communications
+- 2026: [Network measures from the REWIRED simulation framework enhance prediction of post-stroke aphasia severity](https://doi.org/10.64898/2026.05.19.726069) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Predicting bilingual aphasia treatment outcomes using digital twins: a double-blind randomized controlled trial](https://doi.org/10.1038/s41746-026-02583-9) — npj Digital Medicine
+- 2026: [Preserved topography, lateralization, selectivity, and functional connectivity of the language network in older brains](https://doi.org/10.1038/s41467-026-76598-x) — Nature Communications
+- 2026: [Rethinking anomia across the frontotemporal dementia spectrum: marker of language dysfunction or global cognitive decline?](https://doi.org/10.64898/2026.05.14.26353233) — medRxiv
+- 2026: [Simulating bilingual naming in laterally-connected self-organizing maps](https://doi.org/10.5281/zenodo.22640189) — Zenodo (CERN European Organization for Nuclear Research)
+- 2026: [User profiles and digital engagement patterns in app based aphasia rehabilitation in a multilingual low resource setting](https://doi.org/10.1080/02687038.2026.2729378) — Aphasiology
+- 2026: [Using Digital Twins to Predict Recovery and Decline in Neurological Disorders](https://doi.org/10.1109/tnsre.2026.3740549) — IEEE Transactions on Neural Systems and Rehabilitation Engineering
+- 2025: [Aphasia severity prediction using a multi-modal machine learning approach](https://doi.org/10.1016/j.neuroimage.2025.121300) — NeuroImage
+- 2025: [Cross-Linguistic and Multicultural Effects on Animal Fluency Performance in Persons With Aphasia](https://doi.org/10.1044/2025_ajslp-24-00398) — American Journal of Speech-Language Pathology
+- 2025: [Cross-language interaction during sequential anomia treatment in three languages: Evidence from a trilingual person with aphasia](https://doi.org/10.1016/j.cortex.2025.05.017) — Cortex
+- 2025: [Cultural‐linguistic divergences in animal fluency performance between Korean‐ and English‐speaking older adults with Alzheimer's disease](https://doi.org/10.1002/alz70858_101960) — Alzheimer s & Dementia
+- 2025: [Introduction](https://doi.org/10.1017/9781009202336.001) — Cambridge University Press eBooks
+- 2025: [Machine Learning Predictions of Recovery in Bilingual Poststroke Aphasia: Aligning Insights With Clinical Evidence](https://doi.org/10.1161/strokeaha.124.047867) — Stroke
+- 2025: [Measurement of cross-language and cross-domain generalization following semantic feature-based anomia treatment in bilingual aphasia](https://doi.org/10.1080/09602011.2025.2522196) — Neuropsychological Rehabilitation
+- 2025: [Navigating the Complexity of Bilingual Aphasia: Current Insights and Future Directions](https://doi.org/10.3390/brainsci15090989) — Brain Sciences
+- 2025: [Noisy-channel language comprehension in aphasia: A Bayesian mixture modeling approach](https://doi.org/10.3758/s13423-025-02639-z) — Psychonomic Bulletin & Review
+- 2025: [Quantifying the impact of hair and skin characteristics on fNIRS signal quality for enhanced inclusivity](https://doi.org/10.1038/s41562-025-02274-7) — Nature Human Behaviour
+- 2025: [Temporal Variability of Dynamic Functional Connectivity as a Predictor of Network Changes and Recovery in Post-stroke Aphasia (P4-4.005)](https://doi.org/10.1212/wnl.0000000000210687) — Neurology
+- 2025: [The Efficacy and Utility of Constant Therapy in Poststroke Aphasia Rehabilitation](https://doi.org/10.1044/2025_persp-24-00260) — Perspectives of the ASHA Special Interest Groups
+- 2025: [The evolution of word retrieval errors during semantic feature-based therapy in bilingual aphasia](https://doi.org/10.1017/s1366728925100370) — Bilingualism Language and Cognition
+- 2025: [Using Digital Twins to Predict Language Treatment Outcomes in Spanish-English Bilingual Aphasia: A Double-Blind Randomized Controlled Trial](https://doi.org/10.2139/ssrn.5432082) — SSRN Electronic Journal
+- 2025: [Using unsupervised dimensionality reduction to identify lesion patterns predictive of post-stroke aphasia severity](https://doi.org/10.1016/j.cortex.2025.04.015) — Cortex
+- 2024: [A Lesion-Aware Edge-Based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia](https://doi.org/10.1007/978-3-031-78761-4_9) — Lecture notes in computer science
+- 2024: [An Introduction to Machine Learning for Speech-Language Pathologists: Concepts, Terminology, and Emerging Applications](https://doi.org/10.1044/2024_persp-24-00037) — Perspectives of the ASHA Special Interest Groups
+- 2024: [Charting the Course of Aphasia Recovery: Factors, Trajectories, and Outcomes](https://doi.org/10.1146/annurev-linguistics-011724-121245) — Annual Review of Linguistics
+- 2024: [Connected Speech Fluency in Poststroke and Progressive Aphasia: A Scoping Review of Quantitative Approaches and Features](https://doi.org/10.1044/2024_ajslp-23-00208) — American Journal of Speech-Language Pathology
+- 2024: [Cross-Linguistic and Multicultural Considerations in Evaluating Bilingual Adults With Aphasia](https://doi.org/10.1044/2024_ajslp-23-00496) — American Journal of Speech-Language Pathology
+- 2024: [Disentangling neuroplasticity mechanisms in post-stroke language recovery](https://doi.org/10.1016/j.bandl.2024.105381) — Brain and Language
+- 2024: [Evolution of word production errors after typicality-based semantic naming treatment in individuals with aphasia](https://doi.org/10.1080/02687038.2024.2377325) — Aphasiology
+- 2024: [Further disentangling neuroplasticity mechanisms: Response to open peer commentaries](http://dx.doi.org/10.1016/j.bandl.2024.105484) — Brain and Language
+- 2024: [Inclusivity in fNIRS Studies: Quantifying the Impact of Hair and Skin Characteristics on Signal Quality with Practical Recommendations for Improvement](https://doi.org/10.1101/2024.10.28.620644) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [Introduction: Clinical aspects of bilingualism research in adults](http://dx.doi.org/10.1017/s136672892400004x) — Bilingualism Language and Cognition
+- 2024: [Investigating silent pauses in connected speech: integrating linguistic, neuropsychological, and neuroanatomical perspectives across narrative tasks in post-stroke aphasia](https://doi.org/10.3389/fneur.2024.1347514) — Frontiers in Neurology
+- 2024: [Measuring Impairment-Specific Gains in Individual Cognitive Rehabilitation Through a Systematic Therapy Protocol](https://doi.org/10.1044/2024_ajslp-23-00421) — American Journal of Speech-Language Pathology
+- 2024: [Pars Opercularis Underlies Efferent Predictions and Successful Auditory Feedback Processing in Speech: Evidence From Left-Hemisphere Stroke](https://doi.org/10.1162/nol_a_00139) — Neurobiology of Language
+- 2024: [Quantifying Dosage in Self-Managed Speech-Language Therapy: Exploring Components of Cumulative Intervention Intensity in a Real-World Mobile Health Data Set](https://doi.org/10.1044/2024_ajslp-23-00285) — American Journal of Speech-Language Pathology
+- 2024: [Resting-state brain network connectivity is an independent predictor of responsiveness to language therapy in chronic post-stroke aphasia](https://doi.org/10.1016/j.cortex.2023.11.022) — Cortex
+- 2024: [Teasing apart time reference-related encoding and retrieval deficits in aphasia: evidence from Greek, Russian, Italian and English](https://doi.org/10.1080/02687038.2024.2415927) — Aphasiology
+- 2024: [The Active Ingredients of Semantic Naming Treatment: Evidence From Mandarin–English Bilingual Adults With Aphasia](https://doi.org/10.1044/2024_jslhr-23-00705) — Journal of Speech Language and Hearing Research
+- 2024: [The language network ages well: Preserved topography, lateralization, selectivity, and within-network functional connectivity in older brains](https://doi.org/10.1101/2024.10.23.619954) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [What we mean when we say semantic: Toward a multidisciplinary semantic glossary](https://doi.org/10.3758/s13423-024-02556-7) — Psychonomic Bulletin & Review
+- 2023: [65 Neuroscience in the Everyday World: Lateralization of Brain Activity During Dual-Task Walking](http://dx.doi.org/10.1017/s135561772300615x) — Journal of the International Neuropsychological Society
+- 2023: [Association Between Social Determinants of Health and Communication Difficulties in Poststroke U.S. Hispanic and Non-Hispanic White Populations](http://dx.doi.org/10.1044/2023_ajslp-23-00232) — American Journal of Speech-Language Pathology
+- 2023: [Cerebral Small Vessel Disease Burden: An Independent Biomarker for Anomia Treatment Responsiveness in Chronic Stroke Patients With Aphasia](https://doi.org/10.1016/j.apmr.2023.05.008) — Archives of Physical Medicine and Rehabilitation
+- 2023: [Consistent long-term practice leads to consistent improvement: Benefits of self-managed therapy for language and cognitive deficits using a digital therapeutic](https://doi.org/10.3389/fdgth.2023.1095110) — Frontiers in Digital Health
+- 2023: [Fusion Approaches to Predict Post-stroke Aphasia Severity from Multimodal Neuroimaging Data](https://doi.org/10.1109/iccvw60793.2023.00279) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2023: [Fusion of Low-Level Descriptors of Digital Voice Recordings for Dementia Assessment](https://doi.org/10.3233/jad-230560) — Journal of Alzheimer s Disease
+- 2023: [Impact of Bilingualism on the Cognitive Outcomes in Stroke Survivors: A Systematic Review (P4-12.005)](https://doi.org/10.1212/wnl.0000000000203584) — Neurology
+- 2023: [Insights gained over 60 years on factors shaping post-stroke aphasia recovery: A commentary on Vignolo (1964)](https://doi.org/10.1016/j.cortex.2023.12.002) — Cortex
+- 2023: [Modeling Bilingualism as a Dynamic Phenomenon in Healthy and Neurologically Affected Speakers Across the Lifespan: A Commentary on “Computational Modeling of Bilingual Language Learning: Current Models and Future Directions”](https://doi.org/10.1111/lang.12566) — Language Learning
+- 2023: [Multilevel factors predict treatment response following semantic feature-based intervention in bilingual aphasia](https://doi.org/10.1017/s1366728923000391) — Bilingualism Language and Cognition
+- 2023: [NinjaNIRS: An Open-Source Ecosystem for Wearable, Whole-Head and High Density fNIRS with EEG Co-Localization](https://doi.org/10.1364/brain.2023.bm2b.3) — venue unavailable
+- 2023: [Noun and Verb Impairment in Single-Word Naming and Discourse Production in Mandarin-English Bilingual Adults with Aphasia](https://doi.org/10.1080/02687038.2023.2189994) — Aphasiology
+- 2023: [Observability of Visual Working Memory Brain Circuitry With Functional Near-Infrared Spectroscopy](http://dx.doi.org/10.1167/jov.23.9.5841) — Journal of Vision
+- 2023: [The cognate facilitation effect on lexical access in bilingual aphasia: Evidence from the Boston Naming Test](https://doi.org/10.1017/s1366728923000251) — Bilingualism Language and Cognition
+- 2023: [Treatment-Induced Recovery Patterns Between Nouns and Verbs in Mandarin–English Bilingual Adults With Aphasia](https://doi.org/10.1044/2023_ajslp-22-00236) — American Journal of Speech-Language Pathology
+- 2023: [What We Mean When We Say Semantic: A multidiscilpinary semantic glossary](https://doi.org/10.31234/osf.io/xrnb2) — venue unavailable
+- 2022: [Clinical perspectives and strategies for confronting disparities in social determinants of health for Hispanic bilinguals with aphasia](https://doi.org/10.1016/j.jcomdis.2022.106231) — Journal of Communication Disorders
+- 2022: [Dosage Frequency Effects on Treatment Outcomes Following Self-managed Digital Therapy: Retrospective Cohort Study](https://doi.org/10.2196/36135) — Journal of Medical Internet Research
+- 2022: [Functional MRI evidence for reorganization of language networks after stroke](https://doi.org/10.1016/b978-0-12-823384-9.00007-4) — Handbook of clinical neurology
+- 2022: [LEX-BADAT: Language EXperience in Bilinguals With and Without Aphasia DATaset](https://doi.org/10.3389/fpsyg.2022.875928) — Frontiers in Psychology
+- 2022: [Measuring communication as a core outcome in aphasia trials: Results of the ROMA‐2 international core outcome set development meeting](https://doi.org/10.1111/1460-6984.12840) — International Journal of Language & Communication Disorders
+- 2022: [Multi-level outcomes for young adults with acquired brain injury through a remote intensive cognitive rehabilitation approach: a pilot intervention study](https://doi.org/10.1080/02699052.2022.2034961) — Brain Injury
+- 2022: [Multimodal Neural and Behavioral Data Predict Response to Rehabilitation in Chronic Poststroke Aphasia](https://doi.org/10.1161/strokeaha.121.036749) — Stroke
+- 2022: [Operationalising treatment success in aphasia rehabilitation](https://doi.org/10.1080/02687038.2021.2016594) — Aphasiology
+- 2022: [Perilesional Perfusion in Chronic Stroke-Induced Aphasia and Its Response to Behavioral Treatment Interventions](https://doi.org/10.1162/nol_a_00068) — Neurobiology of Language
+- 2022: [Stimulus- and Person-Level Variables Influence Word Production and Response to Anomia Treatment for Individuals With Chronic Poststroke Aphasia](https://doi.org/10.1044/2022_jslhr-21-00527) — Journal of Speech Language and Hearing Research
+- 2022: [Structural disconnections associated with language impairments in chronic post-stroke aphasia using disconnectome maps](https://doi.org/10.1016/j.cortex.2022.06.016) — Cortex
+- 2022: [Treatment-induced neural reorganization in aphasia is language-domain specific: Evidence from a large-scale fMRI study](https://doi.org/10.1016/j.cortex.2022.11.008) — Cortex
+- 2022: [Understanding, facilitating and predicting aphasia recovery after rehabilitation](https://doi.org/10.1080/17549507.2022.2075036) — International Journal of Speech-Language Pathology
+- 2022: [White matter microstructural integrity pre- and post-treatment in individuals with chronic post-stroke aphasia](https://doi.org/10.1016/j.bandl.2022.105163) — Brain and Language
+- 2022: [Young Adults With Acquired Brain Injury Show Longitudinal Improvements in Cognition After Intensive Cognitive Rehabilitation](https://doi.org/10.1044/2021_jslhr-21-00324) — Journal of Speech Language and Hearing Research
+- 2021: [A Virtual, Randomized, Control Trial of a Digital Therapeutic for Speech, Language, and Cognitive Intervention in Post-stroke Persons With Aphasia](https://doi.org/10.3389/fneur.2021.626780) — Frontiers in Neurology
+- 2021: [Abnormally weak functional connections get stronger in chronic stroke patients who benefit from naming therapy](https://doi.org/10.1016/j.bandl.2021.105042) — Brain and Language
+- 2021: [Acquired Brain Injury in Adults: A Review of Pathophysiology, Recovery, and Rehabilitation](https://doi.org/10.1044/2021_persp-21-00013) — Perspectives of the ASHA Special Interest Groups
+- 2021: [An Exploration of Machine Learning Methods for Predicting Post-stroke Aphasia Recovery](https://doi.org/10.1145/3453892.3461319) — PErvasive Technologies Related to Assistive Environments Conference (PETRA)
+- 2021: [Clustering and Switching in Verbal Fluency Across Varying Degrees of Cognitive Control Demands: Evidence From Healthy Bilinguals and Bilingual Patients With Aphasia](https://doi.org/10.1162/nol_a_00053) — Neurobiology of Language
+- 2021: [Defining the Neurobiological Mechanisms of Action in Aphasia Therapies: Applying the Rehabilitation Treatment Specification System Framework to Research and Practice in Aphasia](https://doi.org/10.1016/j.apmr.2021.10.017) — Archives of Physical Medicine and Rehabilitation
+- 2021: [Demystifying the Complexity of Aphasia Treatment: Application of the Rehabilitation Treatment Specification Systemx](https://doi.org/10.1016/j.apmr.2021.08.025) — Archives of Physical Medicine and Rehabilitation
+- 2021: [Evaluating Cognitive-Linguistic Approaches to Interventions for Aphasia Within the Rehabilitation Treatment Specification System](https://doi.org/10.1016/j.apmr.2021.07.816) — Archives of Physical Medicine and Rehabilitation
+- 2021: [Investigating Language and Domain-General Processing in Neurotypicals and Individuals With Aphasia — A Functional Near-Infrared Spectroscopy Pilot Study](https://doi.org/10.3389/fnhum.2021.728151) — Frontiers in Human Neuroscience
+- 2021: [Predicting language recovery in post-stroke aphasia using behavior and functional MRI](https://doi.org/10.1038/s41598-021-88022-z) — Scientific Reports
+- 2021: [Representation of semantic typicality in brain activation in healthy adults and individuals with aphasia: A multi-voxel pattern analysis](https://doi.org/10.1016/j.neuropsychologia.2021.107893) — Neuropsychologia
+- 2021: [Telerehabilitation for Word Retrieval Deficits in Bilinguals With Aphasia: Effectiveness and Reliability as Compared to In-person Language Therapy](https://doi.org/10.3389/fneur.2021.589330) — Frontiers in Neurology
+- 2021: [Toward Neuroscience of the Everyday World (NEW) using functional near-infrared spectroscopy](https://doi.org/10.1016/j.cobme.2021.100272) — Current Opinion in Biomedical Engineering

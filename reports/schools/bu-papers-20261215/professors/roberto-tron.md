@@ -1,0 +1,150 @@
+# Roberto Tron
+
+144 source-linked bibliography records; 41 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Accelerating Lyapunov-Stable Neural Control using Fulfillment Priority Logic.](https://dblp.org/rec/conf/amcc/AbdelGawadMWMAT26) — broader bibliography
+- 2026: [Composable Model-Free RL for Navigation with Input-Affine Systems.](http://arxiv.org/abs/2602.12492) — BU attributed
+- 2026: [Conformalized Signal Temporal Logic Inference under Covariate Shift.](https://dblp.org/rec/journals/corr/abs-2603-27062) — broader bibliography
+- 2026: [Distributed Online Task Assignment via Inexact ADMM for Unplanned Online Tasks and Its Applications to Security.](https://doi.org/10.1109/tcns.2026.3667771) — BU attributed
+- 2026: [Embedding Semantic Risk Into Distance Fields and CBFs for Online Monocular Safe Control](https://openalex.org/W7163193658) — broader bibliography
+- 2026: [Embedding Semantic Risk into Distance Fields and CBFs for Online Monocular Safe Control.](https://arxiv.org/abs/2606.01605) — BU attributed
+- 2026: [Enhancing Security in Multirobot Systems Through Co-Observation Planning, Reachability Analysis, and Network Flow](https://doi.org/10.1109/tcns.2026.3697318) — BU attributed
+- 2026: [Gradient-Enhanced Partitioned Gaussian Processes for Real-Time Quadrotor Dynamics Modeling.](http://arxiv.org/abs/2602.12487) — BU attributed
+- 2026: [Koopman Control Parametrization: Data-Driven Convex Controller Design for a Class of Nonlinear Systems.](https://dblp.org/rec/conf/amcc/OndoganJST26) — broader bibliography
+- 2026: [Learning Personalized Safety Interventions for Haptic Human-Robot Shared Control.](https://arxiv.org/abs/2607.19534) — BU attributed
+- 2026: [Markov Decision Process-based Real-time Navigation for Autonomous Aerial Vehicles Using Video](https://doi.org/10.1007/s10846-026-02388-8) — BU attributed
+- 2026: [Model Predictive Control for Magnetically Actuated Cellbots](https://openalex.org/W4399437888) — broader bibliography
+- 2026: [RRTη: Sampling-based Motion Planning and Control from STL Specifications using Arithmetic-Geometric Mean Robustness.](http://arxiv.org/abs/2602.16825) — BU attributed
+- 2025: [A Control Barrier Function Candidate for Quadrotors with Limited Field of View.](https://doi.org/10.23919/acc63710.2025.11107490) — BU attributed
+- 2025: [Accelerating Proximal Policy Optimization Learning Using Task Prediction for Solving Environments with Delayed Rewards.](https://dblp.org/rec/conf/l4dc/AhmadKLSSMVTB25) — broader bibliography
+- 2025: [Adaptive Bi-Level Multi-Robot Task Allocation and Learning under Uncertainty with Temporal Logic Constraints](https://doi.org/10.65109/qjak1271) — BU attributed
+- 2025: [Adaptive Bi-Level Multi-Robot Task Allocation and Learning under Uncertainty with Temporal Logic Constraints.](https://dblp.org/rec/conf/ifaamas/LinT25) — broader bibliography
+- 2025: [Adaptive Bi-Level Multi-Robot Task Allocation and Learning under Uncertainty with Temporal Logic Constraints.](https://dblp.org/rec/journals/corr/abs-2502-10062) — broader bibliography
+- 2025: [BoxMap: Efficient Structural Mapping and Navigation.](https://doi.org/10.1109/icra55743.2025.11127722) — BU attributed
+- 2025: [Certifiably Optimal Estimation and Calibration in Robotics via Trace-Constrained Semi-Definite Programming.](https://dblp.org/rec/journals/corr/abs-2509-23656) — broader bibliography
+- 2025: [Conformal Prediction for Signal Temporal Logic Inference.](http://arxiv.org/abs/2509.25473) — BU attributed
+- 2025: [Designing Robust Linear Output Feedback Controller Based on CLF-CBF Framework via Linear-Programming (LP-CLF-CBF).](https://doi.org/10.1109/tac.2025.3528354) — BU attributed
+- 2025: [Distributed Online Task Assignment via Inexact ADMM for unplanned online tasks and its Applications to Security.](https://dblp.org/rec/journals/corr/abs-2502-18893) — broader bibliography
+- 2025: [Interpretable Imitation Learning via Generative Adversarial STL Inference and Control.](https://dblp.org/rec/conf/neus/LiuLARTB25) — broader bibliography
+- 2025: [Koopman Control Factorization: Data-Driven Convex Controller Design for a Class of Nonlinear Systems.](http://arxiv.org/abs/2510.05359) — BU attributed
+- 2025: [LQR-CBF-RRT*: Safe and Optimal Motion Planning.](https://doi.org/10.23919/acc63710.2025.11108073) — BU attributed
+- 2025: [Pose Averaging from Relative Translations using a Riemannian Staircase.](https://doi.org/10.23919/acc63710.2025.11107718) — BU attributed
+- 2025: [Real-Time Navigation for Autonomous Aerial Vehicles Using Video.](https://dblp.org/rec/journals/corr/abs-2504-01996) — broader bibliography
+- 2025: [Safe and stable teleoperation of quadrotor UAVs under haptic shared autonomy.](https://doi.org/10.1007/s10514-024-10186-0) — BU attributed
+- 2025: [Visual Inverse Kinematics: Finding Feasible Robot Poses under Kinematic and Vision Constraints.](https://doi.org/10.23919/acc63710.2025.11107783) — BU attributed
+- 2024: [A Control Barrier Function Candidate for Limited Field of View Sensors.](https://dblp.org/rec/journals/corr/abs-2410-01277) — broader bibliography
+- 2024: [Accelerating Proximal Policy Optimization Learning Using Task Prediction for Solving Environments with Delayed Rewards.](http://arxiv.org/abs/2411.17861) — BU attributed
+- 2024: [BoxMap: Efficient Structural Mapping and Navigation.](https://dblp.org/rec/journals/corr/abs-2410-06263) — broader bibliography
+- 2024: [Control Barrier Function Toolbox: An Extensible Framework for Provable Safety.](https://doi.org/10.1007/978-3-031-60698-4_21) — BU attributed
+- 2024: [Control of Microrobots Using Model Predictive Control and Gaussian Processes for Disturbance Estimation.](http://arxiv.org/abs/2406.02722) — BU attributed
+- 2024: [Designing Robust Linear Output Feedback Controller based on CLF-CBF framework via Linear~Programming(LP-CLF-CBF).](https://dblp.org/rec/journals/corr/abs-2403-14519) — broader bibliography
+- 2024: [Enhancing Security in Multi-Robot Systems through Co-Observation Planning, Reachability Analysis, and Network Flow.](https://dblp.org/rec/journals/corr/abs-2403-13266) — broader bibliography
+- 2024: [IKSPARK: An Inverse Kinematics Solver using Semidefinite Relaxation and Rank Minimization.](https://arxiv.org/abs/2403.12235) — BU attributed
+- 2024: [Interpretable Generative Adversarial Imitation Learning.](http://arxiv.org/abs/2402.10310) — BU attributed
+- 2024: [Inverse Kinematics with Vision-Based Constraints.](https://dblp.org/rec/journals/corr/abs-2406-10682) — broader bibliography
+- 2024: [LP-Planning: Linear Control-Based Planning Using Probability Mass Function Measurements.](https://doi.org/10.23919/acc60939.2024.10644840) — BU attributed
+- 2024: [Learning deep Koopman operators with convex stability constraints.](http://arxiv.org/abs/2404.15978) — BU attributed
+- 2024: [Lyapunov Neural Network with Region of Attraction Search.](http://dx.doi.org/10.23919/acc60939.2024.10644877) — BU attributed
+- 2024: [Lyapunov Neural Network with Region of Attraction Search.](https://dblp.org/rec/journals/corr/abs-2403-10621) — broader bibliography
+- 2024: [Multi-Class Temporal Logic Neural Networks.](http://dx.doi.org/10.23919/acc60939.2024.10644538) — BU attributed
+- 2024: [Multi-class Temporal Logic Neural Networks.](https://dblp.org/rec/journals/corr/abs-2402-12397) — broader bibliography
+- 2024: [Navigating the Noise: A CBF Approach for Nonlinear Control with Integral Constraints.](https://doi.org/10.1109/cdc56724.2024.10886603) — BU attributed
+- 2024: [Safe and Stable Teleoperation of Quadrotor UAVs under Haptic Shared Autonomy.](https://dblp.org/rec/journals/corr/abs-2403-15335) — broader bibliography
+- 2024: [Spline Trajectory Tracking and Obstacle Avoidance for Mobile Agents via Convex Optimization.](https://doi.org/10.1109/cdc56724.2024.10886654) — BU attributed
+- 2024: [Spline Trajectory Tracking and Obstacle Avoidance for Mobile Agents via Convex Optimization.](https://dblp.org/rec/journals/corr/abs-2403-16900) — broader bibliography
+- 2024: [TLINet: Differentiable Neural Network Temporal Logic Inference.](http://arxiv.org/abs/2405.06670) — BU attributed
+- 2023: [A Graph-Based Approach to Generate Energy-Optimal Robot Trajectories in Polygonal Environments](https://doi.org/10.1016/j.ifacol.2023.10.542) — BU attributed
+- 2023: [An SDP Optimization Formulation for the Inverse Kinematics Problem.](http://dx.doi.org/10.1109/cdc49753.2023.10384035) — BU attributed
+- 2023: [Automation of Functional Mobility Assessments at Home Using a Multimodal Sensor System Integrating Inertial Measurement Units and Computer Vision (IMU-Vision)](https://doi.org/10.1093/ptj/pzad184) — BU attributed
+- 2023: [Byzantine Resilience at Swarm Scale: A Decentralized Blocklist Protocol from Inter-robot Accusations](https://doi.org/10.65109/axit8893) — BU attributed
+- 2023: [Byzantine Resilience at Swarm Scale: A Decentralized Blocklist Protocol from Inter-robot Accusations.](https://dblp.org/rec/conf/atal/WardegaHTN023) — broader bibliography
+- 2023: [Byzantine Resilience at Swarm Scale: A Decentralized Blocklist Protocol from Inter-robot Accusations.](https://dblp.org/rec/journals/corr/abs-2301-06977) — broader bibliography
+- 2023: [Control-Based Planning over Probability Mass Function Measurements via Robust Linear Programming.](https://dblp.org/rec/journals/corr/abs-2310-08413) — broader bibliography
+- 2023: [Distance-coupling as an Approach to Position and Formation Control.](https://dblp.org/rec/journals/corr/abs-2311-17909) — broader bibliography
+- 2023: [Do More with Less: Single-Model, Multi-Goal Architectures for Resource-Constrained Robots.](https://doi.org/10.1109/iros55552.2023.10341879) — BU attributed
+- 2023: [Efficient LQR-CBF-RRT*: Safe and Optimal Motion Planning.](https://dblp.org/rec/journals/corr/abs-2304-00790) — broader bibliography
+- 2023: [Essential Matrix Estimation using Convex Relaxations in Orthogonal Space.](https://doi.org/10.1109/iccv51070.2023.01572) — BU attributed
+- 2023: [HoLA Robots: Mitigating Plan-Deviation Attacks in Multi-Robot Systems with Co-Observations and Horizon-Limiting Announcements](https://doi.org/10.65109/joyj5018) — BU attributed
+- 2023: [HoLA Robots: Mitigating Plan-Deviation Attacks in Multi-Robot Systems with Co-Observations and Horizon-Limiting Announcements.](https://dblp.org/rec/conf/atal/WardegaHTN023a) — broader bibliography
+- 2023: [HoLA Robots: Mitigating Plan-Deviation Attacks in Multi-Robot Systems with Co-Observations and Horizon-Limiting Announcements.](https://dblp.org/rec/journals/corr/abs-2301-10704) — broader bibliography
+- 2023: [Learning Signal Temporal Logic through Neural Network for Interpretable Classification.](http://dx.doi.org/10.23919/acc55779.2023.10156357) — BU attributed
+- 2023: [Localization Verifiability Under Outlier Measurements With Linear Programming.](https://dblp.org/rec/journals/tcns/BahreinianT23) — broader bibliography
+- 2023: [Reactive and Safe Co-Navigation with Haptic Guidance.](http://dx.doi.org/10.1109/iros55552.2023.10342042) — BU attributed
+- 2023: [Robust Filtering based on Complex Cell Networks from the Visual Cortex.](http://dx.doi.org/10.23919/acc55779.2023.10155933) — BU attributed
+- 2023: [Robustness Measures and Monitors for Time Window Temporal Logic.](http://dx.doi.org/10.1109/cdc49753.2023.10383712) — BU attributed
+- 2023: [Robustness Measures and Monitors for Time Window Temporal Logic.](https://dblp.org/rec/journals/corr/abs-2304-06645) — broader bibliography
+- 2022: [A Graph-Based Approach to Generate Energy-Optimal Robot Trajectories in Polygonal Environments.](https://dblp.org/rec/journals/corr/abs-2211-05251) — broader bibliography
+- 2022: [Adaptive Sampling-based Motion Planning with Control Barrier Functions.](https://dblp.org/rec/conf/cdc/AhmadBT22) — broader bibliography
+- 2022: [Adaptive Sampling-based Motion Planning with Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2206-00795) — broader bibliography
+- 2022: [Bearing-Based Formation Control with Optimal Motion Trajectory.](https://dblp.org/rec/conf/amcc/WangAT22) — broader bibliography
+- 2022: [Bearing-Based Formation Control with Optimal Motion Trajectory.](https://dblp.org/rec/journals/corr/abs-2203-11967) — broader bibliography
+- 2022: [Bearing-Only Navigation With Field of View Constraints.](https://dblp.org/rec/journals/csysl/KarimianT22) — broader bibliography
+- 2022: [Distributed K-Clustering with Exponential Convergence.](https://dblp.org/rec/conf/amcc/WangT22) — broader bibliography
+- 2022: [Koopman pose predictions for temporally consistent human walking estimations.](https://dblp.org/rec/conf/iros/MitjansLAT22) — broader bibliography
+- 2022: [Koopman pose predictions for temporally consistent human walking estimations.](https://dblp.org/rec/journals/corr/abs-2205-02737) — broader bibliography
+- 2022: [Learning Signal Temporal Logic through Neural Network for Interpretable Classification.](https://dblp.org/rec/journals/corr/abs-2210-01910) — broader bibliography
+- 2022: [Online Automatic Gain Tuning for Geometric Attitude Control.](https://dblp.org/rec/conf/amcc/VangT22) — broader bibliography
+- 2022: [Optimal Linear Multiple Estimation for Landmark-Based Planning via Control Synthesis.](https://dblp.org/rec/conf/cdc/WangT22) — broader bibliography
+- 2022: [Output-Feedback Path Planning with Robustness to State-Dependent Errors.](https://dblp.org/rec/conf/cdc/BahreinianT22) — broader bibliography
+- 2022: [Output-Feedback Path Planning with Robustness to State-Dependent Errors.](https://dblp.org/rec/journals/corr/abs-2205-07337) — broader bibliography
+- 2022: [Robust Control Barrier Functions for Nonlinear Control Systems with Uncertainty: A Duality-based Approach.](https://dblp.org/rec/conf/cdc/CohenBT22) — broader bibliography
+- 2022: [Robust Control Barrier Functions for Nonlinear Control Systems with Uncertainty: A Duality-based Approach.](https://dblp.org/rec/journals/corr/abs-2208-05955) — broader bibliography
+- 2022: [Sample-Based Output-Feedback Navigation with Bearing Measurements.](https://dblp.org/rec/journals/corr/abs-2203-04416) — broader bibliography
+- 2022: [Scalable and Robust Algorithms for Task-Based Coordination From High-Level Specifications (ScRATCHeS).](https://dblp.org/rec/journals/trob/LeahySVSJTB22) — broader bibliography
+- 2021: [Bearing-Only Navigation with Field of View Constraints.](https://dblp.org/rec/conf/amcc/KarimianT21) — broader bibliography
+- 2021: [Chance Constraint Robust Control with Control Barrier Functions.](https://dblp.org/rec/conf/amcc/WangBT21) — broader bibliography
+- 2021: [Experimental and Computational Aeroacoustic Investigation of Small Rotor Interactions in Hover](https://openalex.org/W3209803364) — broader bibliography
+- 2021: [Haptic Feedback Improves Human-Robot Agreement and User Satisfaction in Shared-Autonomy Teleoperation.](https://dblp.org/rec/conf/icra/0005TK21) — broader bibliography
+- 2021: [Haptic Feedback Improves Human-Robot Agreement and User Satisfaction in Shared-Autonomy Teleoperation.](https://dblp.org/rec/journals/corr/abs-2103-03453) — broader bibliography
+- 2021: [Multi-Agent Trajectory Optimization Against Plan-Deviation Attacks using Co-Observations and Reachability Constraints.](https://dblp.org/rec/conf/cdc/YangT21) — broader bibliography
+- 2021: [Robust Path Planning and Control For Polygonal Environments via Linear Programming.](https://dblp.org/rec/conf/amcc/BahreinianAT21) — broader bibliography
+- 2021: [Robust Sample-Based Output-Feedback Path Planning.](https://dblp.org/rec/conf/iros/BahreinianMT21) — broader bibliography
+- 2021: [Robust Sample-Based Output-Feedback Path Planning.](https://dblp.org/rec/journals/corr/abs-2105-14118) — broader bibliography
+- 2021: [Sensing via Collisions: a Smart Cage for Quadrotors with Applications to Self-Localization.](https://dblp.org/rec/conf/icra/LiuT21) — broader bibliography
+- 2021: [Stable Haptic Teleoperation of UAVs via Small $L_2$ Gain and Control Barrier Functions](https://openalex.org/W4287258886) — broader bibliography
+- 2021: [Stable Haptic Teleoperation of UAVs via Small L2 Gain and Control Barrier Functions.](https://dblp.org/rec/conf/iros/0005T21) — broader bibliography
+- 2021: [Stable Haptic Teleoperation of UAVs via Small L2 Gain and Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2103-11916) — broader bibliography
+- 2021: [Temporal Siamese Networks for Clutter Mitigation Applied to Vision-Based Quadcopter Formation Control.](https://dblp.org/rec/journals/ral/DunnT21) — broader bibliography
+- 2021: [Visual-Inertial Filtering for Human Walking Quantification.](https://dblp.org/rec/conf/icra/MitjansTCDLAT21) — broader bibliography
+- 2020: [Aerial-DeepSearch: Distributed Multi-Agent Deep Reinforcement Learning for Search Missions.](https://dblp.org/rec/conf/mass/SadhuSKTP20) — broader bibliography
+- 2020: [Bearing-Only Consensus and Formation Control under Directed Topologies.](https://dblp.org/rec/conf/amcc/KarimianT20) — broader bibliography
+- 2020: [Bearing-Only Navigation with Field of View Constraints.](https://dblp.org/rec/journals/corr/abs-2009-07308) — broader bibliography
+- 2020: [Continuous-time Signal Temporal Logic Planning with Control Barrier Functions.](https://dblp.org/rec/conf/amcc/0018BT20) — broader bibliography
+- 2020: [Distributed and consistent multi-image feature matching via QuickMatch.](https://dblp.org/rec/journals/ijrr/SerlinYSBT20) — broader bibliography
+- 2020: [Global Attitude Control via Contraction on Manifolds with Reference Trajectory and Optimization.](https://dblp.org/rec/conf/cdc/VangT20) — broader bibliography
+- 2020: [Multi-Agent Path Planning Under Observation Schedule Constraints.](https://dblp.org/rec/conf/iros/YangT20) — broader bibliography
+- 2020: [Non-uniform Sampled Motion Planning for Continuous-time STL](https://openalex.org/W3033924160) — broader bibliography
+- 2020: [Non-uniform Sampled Motion Planning for Continuous-time STL.](https://dblp.org/rec/journals/corr/abs-2006-02351) — broader bibliography
+- 2020: [Rotational Outlier Identification in Pose Graphs using Dual Decomposition.](https://dblp.org/rec/conf/eccv/KarimianYT20) — broader bibliography
+- 2020: [Statistical Outlier Identification in Multi-robot Visual SLAM using Expectation Maximization](https://openalex.org/W3004602972) — broader bibliography
+- 2020: [Statistical Outlier Identification in Multi-robot Visual SLAM using Expectation Maximization.](https://dblp.org/rec/journals/corr/abs-2002-02638) — broader bibliography
+- 2019: [A Bearing-Based Control Law for Trajectory Tracking.](https://dblp.org/rec/conf/amcc/GreenawaltT19) — broader bibliography
+- 2019: [A Computational Theory of Robust Localization Verifiability in the Presence of Pure Outlier Measurements.](https://dblp.org/rec/conf/cdc/BahreinianT19) — broader bibliography
+- 2019: [Bearing-Only Consensus and Formation Control under Directed Topologies.](https://dblp.org/rec/journals/corr/abs-1910-00183) — broader bibliography
+- 2019: [Continuous-time Signal Temporal Logic Planning with Control Barrier Function.](https://dblp.org/rec/journals/corr/abs-1903-03860) — broader bibliography
+- 2019: [Distributed 3-D Bearing-Only Orientation Localization.](https://dblp.org/rec/conf/cdc/LeonardosDT19) — broader bibliography
+- 2019: [Distributed and Consistent Multi-Image Feature Matching via QuickMatch.](https://dblp.org/rec/journals/corr/abs-1910-13317) — broader bibliography
+- 2019: [Geometric Attitude Control via Contraction on Manifolds with Automatic Gain Selection.](https://dblp.org/rec/conf/cdc/VangT19) — broader bibliography
+- 2019: [Masquerade Attack Detection Through Observation Planning for Multi-Robot Systems.](https://dblp.org/rec/conf/atal/WardegaTL19) — broader bibliography
+- 2019: [Resilience of Multi-robot Systems to Physical Masquerade Attacks.](https://dblp.org/rec/conf/sp/WardegaTL19) — broader bibliography
+- 2019: [Robust Planning and Control For Polygonal Environments via Linear Programming.](https://dblp.org/rec/journals/corr/abs-1910-07976) — broader bibliography
+- 2019: [Sampling-based Motion Planning via Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-1907-06722) — broader bibliography
+- 2019: [ScRATCHS: Scalable and Robust Algorithms for Task-Based Coordination from High-Level Specifications.](https://dblp.org/rec/conf/isrr/Jones0VSSTB19) — broader bibliography
+- 2019: [Self-triggered Control for Safety Critical Systems Using Control Barrier Functions.](https://dblp.org/rec/conf/amcc/YangBT19) — broader bibliography
+- 2019: [Self-triggered Control for Safety Critical Systems using Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-1903-03692) — broader bibliography
+- 2018: [Bearing-Based Formation Control with Second-Order Agent Dynamics.](https://dblp.org/rec/conf/cdc/Tron18) — broader bibliography
+- 2018: [Consistent Multi-robot Object Matching via QuickMatch.](https://dblp.org/rec/conf/iser/SerlinSBT18) — broader bibliography
+- 2018: [Distributed Sensing Subject to Temporal Logic Constraints.](https://dblp.org/rec/conf/iros/SerlinLTB18) — broader bibliography
+- 2018: [Light-Weight Object Detection and Decision Making via Approximate Computing in Resource-Constrained Mobile Robots.](https://dblp.org/rec/conf/iros/PandeyHPT18) — broader bibliography
+- 2018: [Non-Natural Metrics on the Tangent Bundle](https://openalex.org/W2891755645) — broader bibliography
+- 2018: [The Dynamic Bearing Observability Matrix Nonlinear Observability and Estimation for Multi-Agent Systems.](https://dblp.org/rec/conf/icra/SchianoT18) — broader bibliography
+- 2017: [Fast Multi-image Matching via Density-Based Clustering.](https://dblp.org/rec/conf/iccv/TronZED17) — broader bibliography
+- 2017: [The Space of Essential Matrices as a Riemannian Quotient Manifold.](https://dblp.org/rec/journals/siamis/TronD17) — broader bibliography
+- 2017: [Theory and methods for bearing rigidity recovery.](https://dblp.org/rec/conf/cdc/KarimianT17) — broader bibliography
+- 2016: [A Distributed Optimization Framework for Localization and Formation Control: Applications to Vision-Based Measurements](https://openalex.org/W2496562802) — broader bibliography
+- 2016: [A Factorization Approach to Inertial Affine Structure from Motion](https://openalex.org/W2501920400) — broader bibliography
+- 2016: [A Factorization Approach to Inertial Affine Structure from Motion.](https://dblp.org/rec/journals/corr/Tron16) — broader bibliography
+- 2016: [A Survey on Rotation Optimization in Structure from Motion.](https://dblp.org/rec/conf/cvpr/TronZD16) — broader bibliography
+- 2016: [Bearing-only formation control with auxiliary distance measurements, leaders, and collision avoidance.](https://dblp.org/rec/conf/cdc/TronTLD016) — broader bibliography

@@ -1,0 +1,111 @@
+# Martin C. Herbordt
+
+105 source-linked bibliography records; 21 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [KernelSight-LM: A Kernel-Level LLM Inference Simulator.](https://arxiv.org/abs/2606.28565) — BU attributed
+- 2026: [SmartFuse-LLM: Fusing Computation into Collectives for Efficient Tensor-Parallel LLM Systems.](https://doi.org/10.1145/3814576.3814596) — BU attributed
+- 2026: [VNS: An Open-Source FPGA SmartNIC for SR-IOV Inter-VM Switching and Function Offload](https://doi.org/10.1109/hpec72120.2026.11802058) — BU attributed
+- 2025: [ACiS: Complex Processing in the Switch Fabric.](http://arxiv.org/abs/2501.18749) — BU attributed
+- 2025: [Accelerating Multi-Party Computation Using Heterogeneous Systems.](https://doi.org/10.1109/hpec67600.2025.11196126) — BU attributed
+- 2025: [AnnotationGym: A Generic Framework for Automatic Source Code Annotation.](https://doi.org/10.1109/access.2025.3605852) — BU attributed
+- 2025: [Load Imbalance in HPC Applications: Improved Profiling and New Ways to Use Wasted Cycles.](https://doi.org/10.1109/hpec67600.2025.11196678) — BU attributed
+- 2025: [SmartNIC-GPU-CPU Heterogeneous System for Large Machine Learning Model with Software-Hardware Codesign.](https://doi.org/10.1145/3721145.3729514) — BU attributed
+- 2025: [Towards -OmL: A Deep Learning Based Approach for Outperforming Compiler Defaults.](https://doi.org/10.1109/hpec67600.2025.11196093) — BU attributed
+- 2025: [VeBPF Many-Core Architecture for Network Functions in FPGA-based SmartNICs and IoT.](https://dblp.org/rec/journals/corr/abs-2512-12778) — broader bibliography
+- 2024: [A Graph-Based Algorithm for Optimizing GCC Compiler Flag Settings.](https://doi.org/10.1109/hpec62836.2024.10938458) — BU attributed
+- 2024: [A Neural Network Based GCC Cost Model for Faster Compiler Tuning.](https://doi.org/10.1109/hpec62836.2024.10938477) — BU attributed
+- 2024: [AutoAnnotate: Reinforcement Learning based Code Annotation for High Level Synthesis.](https://doi.org/10.1109/isqed60706.2024.10528738) — BU attributed
+- 2024: [Cycle-Stealing in Load-Imbalanced HPC Applications.](https://doi.org/10.1109/hpec62836.2024.10938500) — BU attributed
+- 2024: [FPGA-Accelerated Range-Limited Molecular Dynamics.](https://doi.org/10.1109/tc.2024.3375613) — BU attributed
+- 2024: [Fully Transparent Client-Side Caching for Key-Value Store Applications Using FPGAs.](https://doi.org/10.1109/hpec62836.2024.10938436) — BU attributed
+- 2024: [Further Optimizations and Analysis of Smith-Waterman with Vector Extensions.](https://doi.org/10.1109/ipdpsw63119.2024.00113) — BU attributed
+- 2024: [Long-Range MD Electrostatics Force Computation on FPGAs.](https://doi.org/10.1109/tpds.2024.3434347) — BU attributed
+- 2024: [Multi-Core Multi-Rule VeBPF Firewall for Secure FPGA IoT Device Deployments.](https://doi.org/10.1109/ipdpsw63119.2024.00053) — BU attributed
+- 2024: [Performance Evaluation of VirtIO Device Drivers for Host-FPGA PCIe Communication.](https://doi.org/10.1109/ipdpsw63119.2024.00043) — BU attributed
+- 2024: [SmartFuse: Reconfigurable Smart Switches to Accelerate Fused Collectives in HPC Applications.](https://doi.org/10.1145/3650200.3656616) — BU attributed
+- 2024: [VeBPF Many-Core Architecture for Network Functions in FPGA-based SmartNICs and IoT.](https://doi.org/10.1109/hpec62836.2024.10938505) — BU attributed
+- 2023: [A Survey of Potential MPI Complex Collectives: Large-Scale Mining and Analysis of HPC Applications.](https://dblp.org/rec/journals/corr/abs-2305-19946) — broader bibliography
+- 2023: [FASDA: An FPGA-Aided, Scalable and Distributed Accelerator for Range-Limited Molecular Dynamics.](https://dblp.org/rec/conf/sc/WuGGBHLLH23) — broader bibliography
+- 2023: [FLASH: FPGA-Accelerated Smart Switches with GCN Case Study.](https://dblp.org/rec/conf/ics/HaghiKTGCGGHWLS23) — broader bibliography
+- 2023: [Improved Models for Policy-Agent Learning of Compiler Directives in HLS.](https://dblp.org/rec/conf/hpec/MunafoSSADH23) — broader bibliography
+- 2023: [Software-Hardware Co-design of Heterogeneous SmartNIC System for Recommendation Models Inference and Training.](https://dblp.org/rec/conf/ics/GuoHWHPSTLHG23) — broader bibliography
+- 2022: [A Framework for Neural Network Inference on FPGA-Centric SmartNICs.](https://dblp.org/rec/conf/fpl/GuoGZHW0LLH22) — broader bibliography
+- 2022: [COPA Use Case: Distributed Secure Joint Computation.](https://dblp.org/rec/conf/fccm/PatelHJKKVH22) — broader bibliography
+- 2022: [Distributed Hardware Accelerated Secure Joint Computation on the COPA Framework.](https://dblp.org/rec/conf/hpec/PatelHJKKVH22) — broader bibliography
+- 2022: [Distributed Hardware Accelerated Secure Joint Computation on the COPA Framework.](https://dblp.org/rec/journals/corr/abs-2204-04816) — broader bibliography
+- 2022: [Enabling VirtIO Driver Support on FPGAs.](https://dblp.org/rec/conf/h2rc/BandaraSTDH22) — broader bibliography
+- 2022: [FCsN: A FPGA-Centric SmartNIC Framework for Neural Networks.](https://dblp.org/rec/conf/fccm/GuoGZHWTLLH22) — broader bibliography
+- 2022: [H-GCN: A Graph Convolutional Network Accelerator on Versal ACAP Architecture.](https://dblp.org/rec/conf/fpl/0006GGTHLT22) — broader bibliography
+- 2022: [H-GCN: A Graph Convolutional Network Accelerator on Versal ACAP Architecture.](https://dblp.org/rec/journals/corr/abs-2206-13734) — broader bibliography
+- 2022: [I-GCN: A Graph Convolutional Network Accelerator with Runtime Locality Enhancement through Islandization.](https://dblp.org/rec/journals/corr/abs-2203-03606) — broader bibliography
+- 2022: [Optimized Mappings for Symmetric Range-Limited Molecular Force Calculations on FPGAs.](https://dblp.org/rec/conf/fpl/WuBGGHSSH22) — broader bibliography
+- 2022: [Reconfigurable switches for high performance and flexible MPI collectives.](https://dblp.org/rec/journals/concurrency/HaghiGXYGBMSSH22) — broader bibliography
+- 2022: [Reinforcement Learning Strategies for Compiler Optimization in High level Synthesis.](https://dblp.org/rec/conf/llvmhpc/ShahzadSAMYDH22) — broader bibliography
+- 2022: [The Future of FPGA Acceleration in Datacenters and the Cloud.](https://dblp.org/rec/journals/trets/BobdaMCETVEKHLH22) — broader bibliography
+- 2022: [The Viability of Using Online Prediction to Perform Extra Work while Executing BSP Applications.](https://dblp.org/rec/conf/hpec/ChenHCGWSH22) — broader bibliography
+- 2021: [A Survey: Handling Irregularities in Neural Network Acceleration with FPGAs.](https://dblp.org/rec/conf/hpec/GengWTXGHHLHL21) — broader bibliography
+- 2021: [I-GCN: A Graph Convolutional Network Accelerator with Runtime Locality Enhancement through Islandization.](https://dblp.org/rec/conf/micro/GengWZ00YHLL21) — broader bibliography
+- 2021: [O3BNN-R: An Out-of-Order Architecture for High-Performance and Regularized BNN Inference.](https://dblp.org/rec/journals/tpds/GengLWWLSWH21) — broader bibliography
+- 2021: [OCT: The Open Cloud FPGA Testbed](https://openalex.org/W3214614717) — broader bibliography
+- 2021: [Particle Mesh Ewald for Molecular Dynamics in OpenCL on an FPGA Cluster.](https://dblp.org/rec/conf/fccm/StewartPDSHS21) — broader bibliography
+- 2021: [Survey and Future Trends for FPGA Cloud Architectures.](https://dblp.org/rec/conf/hpec/ShahzadSH21) — broader bibliography
+- 2021: [System-Level Modeling of GPU/FPGA Clusters for Molecular Dynamics Simulations.](https://dblp.org/rec/conf/hpec/WuBGSSH21) — broader bibliography
+- 2021: [The Open Cloud Testbed (OCT): A Platform for Research into new Cloud Technologies.](https://dblp.org/rec/conf/cloudnet/ZinkICSKHDDLH21) — broader bibliography
+- 2021: [Upgrade of FPGA Range-Limited Molecular Dynamics to Handle Hundreds of Processors.](https://dblp.org/rec/conf/fccm/WuGB0SSH21) — broader bibliography
+- 2021: [Uwb-GCN: Accelerating Graph Convolutional Networks Through Runtime Workload Rebalancing](https://openalex.org/W3157903467) — broader bibliography
+- 2021: [Workload Imbalance in HPC Applications: Effect on Performance of In-Network Processing.](https://dblp.org/rec/conf/hpec/HaghiGGSH21) — broader bibliography
+- 2020: [A Communication-Efficient Multi-Chip Design for Range-Limited Molecular Dynamics.](https://dblp.org/rec/conf/hpec/WuGYSSH20) — broader bibliography
+- 2020: [A Reconfigurable Compute-in-the-Network FPGA Assistant for High-Level Collective Support with Distributed Matrix Multiply Case Study.](https://dblp.org/rec/conf/icfpt/HaghiGGBSSH20) — broader bibliography
+- 2020: [AWB-GCN: A Graph Convolutional Network Accelerator with Runtime Workload Rebalancing.](https://dblp.org/rec/conf/micro/GengLSWWLHTCRH20) — broader bibliography
+- 2020: [Accelerating MPI Collectives with FPGAs in the Network and Novel Communicator Support.](https://dblp.org/rec/conf/fccm/XiongYHSH20) — broader bibliography
+- 2020: [An OpenCL 3D FFT for Molecular Dynamics Distributed Across Multiple FPGAs](https://openalex.org/W3102680804) — broader bibliography
+- 2020: [An OpenCL 3D FFT for Molecular Dynamics Simulations on Multiple FPGAs.](https://dblp.org/rec/journals/corr/abs-2009-12617) — broader bibliography
+- 2020: [Arithmetic and Boolean Secret Sharing MPC on FPGAs in the Data Center.](https://dblp.org/rec/conf/hpec/PatelWMVH20) — broader bibliography
+- 2020: [CQNN: a CGRA-based QNN Framework.](https://dblp.org/rec/conf/hpec/GengWTFLH20) — broader bibliography
+- 2020: [CSB-RNN: A Faster-than-Realtime RNN Acceleration Framework with Compressed Structured Blocks.](https://dblp.org/rec/journals/corr/abs-2005-05758) — broader bibliography
+- 2020: [CSB-RNN: a faster-than-realtime RNN acceleration framework with compressed structured blocks.](https://dblp.org/rec/conf/ics/ShiDGDMSHLW20) — broader bibliography
+- 2020: [Execution of Complete Molecular Dynamics Simulations on Multiple FPGAs.](https://dblp.org/rec/conf/hpec/PascoeSSSH20) — broader bibliography
+- 2020: [FP-AMG: FPGA-Based Acceleration Framework for Algebraic Multigrid Solvers.](https://dblp.org/rec/conf/fccm/HaghiGGWH20) — broader bibliography
+- 2020: [FPDeep: Scalable Acceleration of CNN Training on Deeply-Pipelined FPGA Clusters.](https://dblp.org/rec/journals/tc/WangGLJH20) — broader bibliography
+- 2020: [FPGAs in the Network and Novel Communicator Support Accelerate MPI Collectives.](https://dblp.org/rec/conf/hpec/HaghiGXPYGBMSH20) — broader bibliography
+- 2020: [Secret Sharing MPC on FPGAs in the Datacenter.](https://dblp.org/rec/conf/fpl/WolfePMVH20) — broader bibliography
+- 2020: [Secret Sharing MPC on FPGAs in the Datacenter.](https://dblp.org/rec/journals/corr/abs-2007-00826) — broader bibliography
+- 2019: [A Scalable Framework for Acceleration of CNN Training on Deeply-Pipelined FPGA Clusters with Weight and Workload Balancing.](https://dblp.org/rec/journals/corr/abs-1901-01007) — broader bibliography
+- 2019: [Accelerating AP3M-Based Computational Astrophysics Simulations with Reconfigurable Clusters.](https://dblp.org/rec/conf/asap/WangGJH19) — broader bibliography
+- 2019: [BSTC: a novel binarized-soft-tensor-core design for accelerating bit-based approximated neural nets.](https://dblp.org/rec/conf/sc/LiGWHSB19) — broader bibliography
+- 2019: [FP-AMR: A Reconfigurable Fabric Framework for Adaptive Mesh Refinement Applications.](https://dblp.org/rec/conf/fccm/WangGJH19) — broader bibliography
+- 2019: [Fully Integrated On-FPGA Molecular Dynamics Simulations.](https://dblp.org/rec/journals/corr/abs-1905-05359) — broader bibliography
+- 2019: [Fully integrated FPGA molecular dynamics simulations.](https://dblp.org/rec/conf/sc/YangGWPXSWSLSSH19) — broader bibliography
+- 2019: [GhostSZ: A Transparent FPGA-Accelerated Lossy Compression Framework.](https://dblp.org/rec/conf/fccm/XiongPYGSH19) — broader bibliography
+- 2019: [LP-BNN: Ultra-low-Latency BNN Inference with Layer Parallelism.](https://dblp.org/rec/conf/asap/GengWWYSLH19) — broader bibliography
+- 2019: [Molecular Dynamics Range-Limited Force Evaluation Optimized for FPGAs.](https://dblp.org/rec/conf/asap/YangGWLSSSH19) — broader bibliography
+- 2019: [O3BNN: an out-of-order architecture for high-performance binarized neural network inference with fine-grained pruning.](https://dblp.org/rec/conf/ics/GengWWYWLH19) — broader bibliography
+- 2019: [UWB-GCN: Hardware Acceleration of Graph-Convolution-Network through Runtime Workload Rebalancing.](https://dblp.org/rec/journals/corr/abs-1908-10834) — broader bibliography
+- 2018: [A Framework for Acceleration of CNN Training on Deeply-Pipelined FPGA Clusters with Work and Weight Load Balancing.](https://dblp.org/rec/conf/fpl/GengWSYPH18) — broader bibliography
+- 2018: [Accelerating MPI Message Matching through FPGA Offload.](https://dblp.org/rec/conf/fpl/XiongSH18) — broader bibliography
+- 2018: [An Access-Pattern-Aware On-Chip Vector Memory System with Automatic Loading for SIMD Architectures.](https://dblp.org/rec/conf/hpec/GengDWJH18) — broader bibliography
+- 2018: [An Empirically Guided Optimization Framework for FPGA OpenCL.](https://dblp.org/rec/conf/fpt/SanaullahPH18) — broader bibliography
+- 2018: [Application Aware Tuning of Reconfigurable Multi-Layer Perceptron Architectures.](https://dblp.org/rec/conf/hpec/SanaullahYAYH18) — broader bibliography
+- 2018: [Benchmarking Heterogeneous HPC Systems Including Reconfigurable Fabrics: Community Aspirations for Ideal Comparisons.](https://dblp.org/rec/conf/hpec/JamiesonSH18) — broader bibliography
+- 2018: [FPDeep: Acceleration and Load Balancing of CNN Training on FPGA Clusters.](https://dblp.org/rec/conf/fccm/GengWSYXPH18) — broader bibliography
+- 2018: [FPGA HPC using OpenCL: Case Study in 3D FFT.](https://dblp.org/rec/conf/heart/SanaullahH18) — broader bibliography
+- 2018: [High Performance Communication on Reconfigurable Clusters.](https://dblp.org/rec/conf/fpl/ShengYH18) — broader bibliography
+- 2018: [High Performance Dynamic Communication on Reconfigurable Clusters.](https://dblp.org/rec/conf/fccm/ShengYWH18) — broader bibliography
+- 2018: [MPI Derived Datatypes: Performance and Portability Issues.](https://dblp.org/rec/conf/pvm/XiongBSH18) — broader bibliography
+- 2018: [Real-time data analysis for medical diagnosis using FPGA-accelerated neural networks.](https://dblp.org/rec/journals/bmcbi/SanaullahYAYH18) — broader bibliography
+- 2018: [Soft-Core. Multiple-Lane, FPGA-based ADCs for a Liquid Helium Environment.](https://dblp.org/rec/conf/hpec/XiangWGXJH18) — broader bibliography
+- 2018: [Tangram: Colocating HPC Applications with Oversubscription.](https://dblp.org/rec/conf/hpec/XiongAHC18) — broader bibliography
+- 2018: [Unlocking Performance-Programmability by Penetrating the Intel FPGA OpenCL Toolflow.](https://dblp.org/rec/conf/hpec/SanaullahH18) — broader bibliography
+- 2017: [An FPGA-based data acquisition system for directional dark matter detection.](https://dblp.org/rec/conf/hpec/YangSSHNB17) — broader bibliography
+- 2017: [Bonded Force Computations on FPGAs.](https://dblp.org/rec/conf/fccm/XiongH17) — broader bibliography
+- 2017: [HPC on FPGA clouds: 3D FFTs and implications for molecular dynamics.](https://dblp.org/rec/conf/fpl/ShengYSPCH17) — broader bibliography
+- 2017: [OpenCL for HPC with FPGAs: Case study in molecular electrostatics.](https://dblp.org/rec/conf/hpec/YangSPSSH17) — broader bibliography
+- 2016: [A hardware design for in-brain neural spike sorting.](https://dblp.org/rec/conf/hpec/LiuSH16) — broader bibliography
+- 2016: [Application-Aware Collective Communication (Extended Abstract).](https://dblp.org/rec/conf/fccm/ShengXYH16) — broader bibliography
+- 2016: [Collective Communication on FPGA Clusters with Static Scheduling.](https://dblp.org/rec/journals/sigarch/ShengXYH16) — broader bibliography
+- 2016: [Communication and cooling aware job allocation in data centers for communication-intensive workloads.](https://dblp.org/rec/journals/jpdc/MengLKZSHSC16) — broader bibliography
+- 2016: [FPGA-Accelerated Particle-Grid Mapping.](https://dblp.org/rec/conf/fccm/SanaullahKH16) — broader bibliography
+- 2016: [GPU-accelerated charge mapping.](https://dblp.org/rec/conf/hpec/SanaullahMLH16) — broader bibliography
+- 2016: [Novo-G#: Large-scale reconfigurable computing with direct and programmable interconnects.](https://dblp.org/rec/conf/hpec/GeorgeHLLSY16) — broader bibliography

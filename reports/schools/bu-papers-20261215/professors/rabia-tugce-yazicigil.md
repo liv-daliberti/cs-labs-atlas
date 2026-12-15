@@ -1,0 +1,72 @@
+# Rabia Tugce Yazicigil
+
+66 source-linked bibliography records; 17 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [An Optimal Modulation Bits-to-RF Digital Transmitter Using Time-Interleaved Multi-Subharmonic Switching.](https://doi.org/10.1109/jssc.2026.3659903) — BU attributed
+- 2026: [Passive Cell-Flux Partitioning Enables Single-Cell-Constrained Impedance Sensing From High-Density Microbial Cultures](https://doi.org/10.64898/2026.09.30.755765) — BU attributed
+- 2026: [Soft-Output Threshold-Guided CRC Decoding with SOGRAND in 40nm CMOS.](https://doi.org/10.1109/cicc65509.2026.11509496) — BU attributed
+- 2025: [A Fully Integrated Optimal Modulation Bits-to-RF Digital Transmitter using Time-Interleaved Multi-Subharmonic-Switching DPA](https://doi.org/10.1109/rfic61188.2025.11082855) — BU attributed
+- 2025: [A Roadmap for Cyber-Secure Biological Systems](https://openalex.org/W7111546756) — broader bibliography
+- 2025: [A Secure Multimodal Electrochemical Sensor for Sustainable Biomanufacturing](https://doi.org/10.1109/esserc66193.2025.11213984) — BU attributed
+- 2025: [A Sub-0.8-pJ/bit Universal Soft-Detection Decoder Using ORBGRAND.](https://doi.org/10.1109/jssc.2024.3502240) — BU attributed
+- 2025: [IGRAND Query Reduction using Even Codes.](https://doi.org/10.1109/sips66314.2025.11261257) — BU attributed
+- 2025: [Improving engineered biological systems with electronics and microfluidics](https://doi.org/10.1038/s41587-025-02709-6) — BU attributed
+- 2025: [Iterative Guessing Random Additive Noise Decoder for Universal Decoding of Product Codes.](https://doi.org/10.1109/tcsi.2025.3570774) — BU attributed
+- 2025: [Low-Latency Modulation- and Correlation-Adaptive ORBGRAND-AI Decoder](https://doi.org/10.1109/esserc66193.2025.11213945) — BU attributed
+- 2025: [Modulo Sampling and Recovery with Unknown and Time-Varying Folding Parameter.](https://doi.org/10.1109/icassp49660.2025.10889565) — BU attributed
+- 2025: [ORBGRAND: An SDR Study.](https://doi.org/10.1109/ieeeconf67917.2025.11443664) — BU attributed
+- 2025: [Power-Efficient Sampling: Towards low-power analog-to-digital converters.](https://doi.org/10.1109/msp.2025.3543669) — BU attributed
+- 2025: [Static and Dynamic Finite Constellation Decomposition for Wireless Physical Layer Security.](https://doi.org/10.1109/iccworkshops67674.2025.11162481) — BU attributed
+- 2025: [Writing a Good Security Paper for ISSCC (2025).](http://arxiv.org/abs/2505.12700) — BU attributed
+- 2024: [17.7 Droplet Microfluidics Co-Designed with Real-Time CMOS Luminescence Sensing and Impedance Spectroscopy of 4nL Droplets at a 67mm/s Velocity.](https://doi.org/10.1109/isscc49657.2024.10454379) — BU attributed
+- 2024: [A 1.54-mm2, 264-GHz Wake-Up Receiver With Integrated Cryptographic Authentication for Ultra-Miniaturized Platforms.](https://dblp.org/rec/journals/jssc/LeeKCBMYHC24) — broader bibliography
+- 2024: [Integrated Real-Time CMOS Luminescence Sensing and Impedance Spectroscopy in Droplet Microfluidics.](https://doi.org/10.1109/tbcas.2024.3491594) — BU attributed
+- 2023: [A 1.54mm2 Wake-Up Receiver Based on THz Carrier Wave and Integrated Cryptographic Authentication.](https://dblp.org/rec/conf/cicc/LeeKCBMYHC23) — broader bibliography
+- 2023: [A Threshold-Based Bioluminescence Detector With a CMOS-Integrated Photodiode Array in 65 nm for a Multi-Diagnostic Ingestible Capsule.](https://dblp.org/rec/journals/jssc/LiuJIRZCLTNY23) — broader bibliography
+- 2023: [Demo: Universal Soft-Detection Decoder with Ultra-Low Energy Consumption Using ORBGRAND.](https://dblp.org/rec/conf/wowmom/RiazKYEAGMDY23) — broader bibliography
+- 2023: [FAB: An FPGA-based Accelerator for Bootstrappable Fully Homomorphic Encryption.](https://dblp.org/rec/conf/hpca/AgrawalCYJYCVJ23) — broader bibliography
+- 2023: [GRAND-EDGE: A Universal, Jamming-Resilient Algorithm with Error-and-Erasure Decoding.](https://dblp.org/rec/conf/icc/ErcanGSMDY23) — broader bibliography
+- 2023: [GRAND-EDGE: A Universal, Jamming-resilient Algorithm with Error-and-Erasure Decoding.](https://dblp.org/rec/journals/corr/abs-2301-09778) — broader bibliography
+- 2023: [Hardware-Limited Task-Based Quantization in Systems](https://openalex.org/W4387360060) — broader bibliography
+- 2023: [Leveraging Noise Recycling in Soft Detection Decoding Using ORBGRAND.](https://dblp.org/rec/conf/isit/KizilatesRCMDY23) — broader bibliography
+- 2023: [Noise Recycling using GRAND for Improving the Decoding Performance.](https://dblp.org/rec/conf/comsnets/RiazSEMYD23) — broader bibliography
+- 2023: [Physical-Layer Security for Energy-Constrained Integrated Systems: Challenges and Design Perspectives](https://openalex.org/W4387934949) — broader bibliography
+- 2023: [Sub-1.4 cm3 capsule for detecting labile inflammatory biomarkers in situ](https://openalex.org/W4385295140) — broader bibliography
+- 2023: [Task-Specific Low-Power Beamforming MIMO Receiver Using 2-Bit Analog-to-Digital Converters.](https://dblp.org/rec/conf/asscc/ZirtilogluCTRESY23) — broader bibliography
+- 2022: [A 0.31-THz Orbital-Angular-Momentum (OAM) Wave Transceiver in CMOS With Bits-to-OAM Mode Mapping.](https://dblp.org/rec/journals/jssc/KhanWYIYCH22) — broader bibliography
+- 2022: [A General Security Approach for Soft-information Decoding against Smart Bursty Jammers.](https://dblp.org/rec/conf/globecom/ErcanGDMSY22) — broader bibliography
+- 2022: [A General Security Approach for Soft-information Decoding against Smart Bursty Jammers.](https://dblp.org/rec/journals/corr/abs-2210-04061) — broader bibliography
+- 2022: [A Universal Maximum Likelihood GRAND Decoder in 40nm CMOS.](https://dblp.org/rec/conf/comsnets/RiazMDY22) — broader bibliography
+- 2022: [FAB: An FPGA-based Accelerator for Bootstrappable Fully Homomorphic Encryption.](https://dblp.org/rec/journals/corr/abs-2207-11872) — broader bibliography
+- 2022: [Interleaved Noise Recycling using GRAND.](https://dblp.org/rec/conf/icc/RiazSEMYD22) — broader bibliography
+- 2022: [Physical-Layer Security for THz Communications via Orbital Angular Momentum Waves.](https://dblp.org/rec/conf/sips/WooKIHCY22) — broader bibliography
+- 2022: [Power-Efficient Hybrid MIMO Receiver with Task-Specific Beamforming using Low-Resolution ADCs.](https://dblp.org/rec/conf/icassp/ZirtilogluSEY22) — broader bibliography
+- 2022: [Robust Task-Specific Beamforming with Low-Resolution ADCs for Power-Efficient Hybrid MIMO Receivers](https://openalex.org/W4310628006) — broader bibliography
+- 2022: [Security Assessment of Phase-Based Ranging Systems in a Multipath Environment.](https://dblp.org/rec/journals/jetc/RiazNNJNYY22) — broader bibliography
+- 2021: [CMOS THz-ID: A 1.6-mm² Package-Less Identification Tag Using Asymmetric Cryptography and 260-GHz Far-Field Backscatter Communication.](https://dblp.org/rec/journals/jssc/KhanIJJYCH21) — broader bibliography
+- 2021: [Does Fully Homomorphic Encryption Need Compute Acceleration?](https://dblp.org/rec/journals/iacr/CastroAYCVJJ21) — broader bibliography
+- 2021: [Does Fully Homomorphic Encryption Need Compute Acceleration?](https://openalex.org/W4200628863) — broader bibliography
+- 2021: [Emerging Terahertz Integrated Systems in Silicon.](https://dblp.org/rec/journals/tcasI/YiWHHKIKDPKYCH21) — broader bibliography
+- 2021: [IGRAND: decode any product code.](https://dblp.org/rec/conf/globecom/GalliganSRMYD21) — broader bibliography
+- 2021: [Live Panel at ISSCC 2021: Making a Career Choice \[Conference Reports\]](https://openalex.org/W3173764581) — broader bibliography
+- 2021: [Multi-Code Multi-Rate Universal Maximum Likelihood Decoder using GRAND.](https://dblp.org/rec/conf/esscirc/RiazBSALGDMY21) — broader bibliography
+- 2021: [SE4: ICs in PandemICs.](https://dblp.org/rec/conf/isscc/ReiskarimianDGW21) — broader bibliography
+- 2021: [SE5: Making a Career Choice.](https://dblp.org/rec/conf/isscc/DalyLYBMMMWU21) — broader bibliography
+- 2021: [Securing Embedded Medical Devices using Dual-Factor Authentication.](https://dblp.org/rec/conf/cbms/MajiBFYC21) — broader bibliography
+- 2021: [Session 18 Overview: Biomedical Devices, Circuits, and Systems Technology Directions Subcommittee.](https://dblp.org/rec/conf/isscc/YazicigilZM21) — broader bibliography
+- 2021: [Zero-Crossing-Based Bio-Engineered Sensor.](https://dblp.org/rec/conf/cicc/LiuRZIJLSDTLCNY21) — broader bibliography
+- 2020: [29.8 THzID: A 1.6mm2 Package-Less Cryptographic Identification Tag with Backscattering and Beam-Steering at 260GHz.](https://dblp.org/rec/conf/isscc/IbrahimIKJYJC020) — broader bibliography
+- 2020: [A Low-Power Dual-Factor Authentication Unit for Secure Implantable Devices.](https://dblp.org/rec/conf/cicc/MajiBFANYC20) — broader bibliography
+- 2020: [A Low-Power Dual-Factor Authentication Unit for Secure Implantable Devices.](https://dblp.org/rec/journals/corr/abs-2004-13709) — broader bibliography
+- 2020: [Beyond Crypto: Physical-Layer Security for Internet of Things Devices](https://openalex.org/W3106581868) — broader bibliography
+- 2019: [Security Assessment of Wideband Spectrum Sensors.](https://dblp.org/rec/conf/dyspan/YazicigilGS19) — broader bibliography
+- 2019: [Taking Compressive Sensing to the Hardware Level: Breaking Fundamental Radio-Frequency Hardware Performance Tradeoffs.](https://dblp.org/rec/journals/spm/YazicigilHKW19) — broader bibliography
+- 2018: [How to Make Analog-to-Information Converters Work in Dynamic Spectrum Environments With Changing Sparsity Conditions.](https://dblp.org/rec/journals/tcas/YazicigilHKYWK18) — broader bibliography
+- 2017: [SSCS DL Prof. Marian Verhelst Visits MIT \[Chapters\]](https://openalex.org/W2714445214) — broader bibliography
+- 2017: [Single-BAW multi-channel transmitter with low power and fast start-up time.](https://dblp.org/rec/conf/esscirc/NadeauYC17) — broader bibliography
+- 2016: [Band-pass compressive sampling as an enabling technology for rapid wideband RF spectrum sensing.](https://dblp.org/rec/conf/acssc/YazicigilHWK16) — broader bibliography
+- 2016: [Compressive Sampling as an Enabling Solution for Energy-Efficient and Rapid Wideband RF Spectrum Sensing in Emerging Cognitive Radio Systems](https://openalex.org/W2738010757) — broader bibliography
+- 2016: [RF circuit and system innovations for a new generation of wireless terminals.](https://dblp.org/rec/conf/iscas/YazicigilHZXK16) — broader bibliography
+- 2016: [SSCS Boston Chapter Hosts a Mini Workshop by Prof. Willy Sansen, Dr. Gabriele Manganaro, and Prof. Peter R. Kinget at MIT \[Chapters\]](https://openalex.org/W2507346247) — broader bibliography

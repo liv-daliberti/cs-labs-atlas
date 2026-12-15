@@ -1,0 +1,95 @@
+# Manuel Egele
+
+89 source-linked bibliography records; 67 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Comparative Analysis of NVD, JVNDB and CNVD: Insights into Global and Regional Vulnerability Reporting.](https://doi.org/10.1145/3779208.3806085) — BU attributed
+- 2026: [Silent Consent, Persistent Risk: Android Permission Groups and Custom Permissions.](https://arxiv.org/abs/2605.27667) — BU attributed
+- 2026: [The Cost of Convenience: Identifying, Analyzing, and Mitigating Predatory Loan Applications on Android.](https://doi.org/10.1145/3779208.3785263) — BU attributed
+- 2026: [The Cost of Convenience: Identifying, Analyzing, and Mitigating Predatory Loan Applications on Android.](https://dblp.org/rec/journals/corr/abs-2601-12634) — broader bibliography
+- 2025: [Job Grouping Based Intelligent Resource Prediction Framework.](https://doi.org/10.1007/978-3-032-10507-3_2) — BU attributed
+- 2025: [Refine: A Robust Approach to Unsupervised Anomaly Detection for Production HPC Systems](https://doi.org/10.23919/isc.2025.11018307) — BU attributed
+- 2025: [Refine: A Robust Approach to Unsupervised Anomaly Detection for Production HPC Systems.](https://dblp.org/rec/conf/supercomputer/SencanLCSLBKEC25) — broader bibliography
+- 2025: [ScanWars: (A Multi-network Approach to Detecting and Analyzing) The Rise of Scanning Activity.](https://doi.org/10.1109/ecrime66972.2025.11327971) — BU attributed
+- 2025: [Zeus-IoT: Comprehensive Code Signing to Prevent IoT Device Weaponization.](https://doi.org/10.1109/acsac67867.2025.00072) — BU attributed
+- 2024: [A Viewpoint: Safer Heaps With Practical Architectural Security Primitives.](http://dx.doi.org/10.1109/msec.2024.3404672) — BU attributed
+- 2024: [Argus: All your (PHP) Injection-sinks are belong to us.](https://dblp.org/rec/conf/uss/JahanshahiE24) — broader bibliography
+- 2024: [EasyCSPeasy: A Server-Side and Language-Agnostic XSS Mitigation by Devising and Ensuring Compliance with CSP.](https://doi.org/10.1007/978-3-031-94455-0_15) — BU attributed
+- 2024: [EmbedFuzz: High Speed Fuzzing Through Transplantation.](http://arxiv.org/abs/2412.12746) — BU attributed
+- 2024: [FirmDiff: Improving the Configuration of Linux Kernels Geared Towards Firmware Re-hosting](https://doi.org/10.14722/bar.2024.23012) — BU attributed
+- 2024: [HYPERPILL: Fuzzing for Hypervisor-bugs by leveraging the Hardware Virtualization Interface.](https://www.usenix.org/conference/usenixsecurity24/presentation/bulekov) — BU attributed
+- 2024: [IOMMU Deferred Invalidation Vulnerability: Exploit and Defense.](http://dx.doi.org/10.23919/date58400.2024.10546528) — BU attributed
+- 2024: [Pandawan: Quantifying Progress in Linux-based Firmware Rehosting.](https://dblp.org/rec/conf/uss/AngelakopoulosS24) — broader bibliography
+- 2024: [PellucidAttachment: Protecting Users From Attacks via E-Mail Attachments.](https://doi.org/10.1109/tdsc.2023.3279032) — BU attributed
+- 2024: [Runtime Performance Anomaly Diagnosis in Production HPC Systems Using Active Learning.](https://doi.org/10.1109/tpds.2024.3365462) — BU attributed
+- 2024: [SURGEON: Performant, Flexible, and Accurate Re-Hosting via Transplantation](https://doi.org/10.14722/bar.2024.23011) — BU attributed
+- 2023: [AnimateDead: Debloating Web Applications Using Concolic Execution.](https://dblp.org/rec/conf/uss/AzadJTEN23) — broader bibliography
+- 2023: [FirmSolo: Enabling dynamic analysis of binary Linux-based IoT kernel modules.](https://dblp.org/rec/conf/uss/AngelakopoulosS23) — broader bibliography
+- 2023: [Minimalist: Semi-automated Debloating of PHP Web Applications through Static Analysis.](https://dblp.org/rec/conf/uss/JahanshahiANE23) — broader bibliography
+- 2023: [No Grammar, No Problem: Towards Fuzzing the Linux Kernel without System-Call Descriptions](https://doi.org/10.14722/ndss.2023.24688) — BU attributed
+- 2023: [No Grammar, No Problem: Towards Fuzzing the Linux Kernel without System-Call Descriptions.](https://dblp.org/rec/conf/ndss/BulekovDHE23) — broader bibliography
+- 2023: [ProcessorFuzz: Processor Fuzzing with Control and Status Registers Guidance.](https://doi.org/10.1109/host55118.2023.10133714) — BU attributed
+- 2023: [Prodigy: Towards Unsupervised Anomaly Detection in Production HPC Systems.](https://doi.org/10.1145/3581784.3607076) — BU attributed
+- 2023: [SIGFuzz: A Framework for Discovering Microarchitectural Timing Side Channels.](https://doi.org/10.23919/date56975.2023.10136966) — BU attributed
+- 2023: [ThreadLock: Native Principal Isolation Through Memory Protection Keys.](https://doi.org/10.1145/3579856.3595797) — BU attributed
+- 2023: [Towards Practical Machine Learning Frameworks for Performance Diagnostics in Supercomputers](http://dx.doi.org/10.1145/3588982.3603609) — BU attributed
+- 2022: [Evocatio: Conjuring Bug Capabilities from a Single PoC.](https://doi.org/10.1145/3548606.3560575) — BU attributed
+- 2022: [FirmSolo: Enabling dynamic analysis of binary Linux-based IoT kernel modules](https://www.usenix.org/conference/usenixsecurity23/presentation/angelakopoulos) — BU attributed
+- 2022: [HotFuzz: Discovering Temporal and Spatial Denial-of-Service Vulnerabilities Through Guided Micro-Fuzzing.](https://doi.org/10.1145/3532184) — BU attributed
+- 2022: [MPKAlloc: Efficient Heap Meta-data Integrity Through Hardware Memory Protection Keys.](https://doi.org/10.1007/978-3-031-09484-2_8) — BU attributed
+- 2022: [Morphuzz: Bending (Input) Space to Fuzz Virtual Devices.](https://dblp.org/rec/conf/uss/BulekovDHE22) — broader bibliography
+- 2022: [Polytope: Practical Memory Access Control for C++ Applications](https://openalex.org/W4225991564) — broader bibliography
+- 2022: [Polytope: Practical Memory Access Control for C++ Applications.](https://dblp.org/rec/journals/corr/abs-2201-08461) — broader bibliography
+- 2022: [ProcessorFuzz: Guiding Processor Fuzzing using Control and Status Registers.](http://arxiv.org/abs/2209.01789) — BU attributed
+- 2022: [TargetFuzz: Using DARTs to Guide Directed Greybox Fuzzers.](https://doi.org/10.1145/3488932.3501276) — BU attributed
+- 2021: [A Cautionary Tale About Detecting Malware Using Hardware Performance Counters and Machine Learning.](https://doi.org/10.1109/mdat.2021.3063338) — BU attributed
+- 2021: [AppJitsu: Investigating the Resiliency of Android Applications.](https://doi.org/10.1109/eurosp51992.2021.00038) — BU attributed
+- 2021: [DirectFuzz: Automated Test Generation for RTL Designs using Directed Graybox Fuzzing.](https://doi.org/10.1109/dac18074.2021.9586289) — BU attributed
+- 2021: [E2EWatch: An End-to-End Anomaly Diagnosis Framework for Production HPC Systems.](https://doi.org/10.1007/978-3-030-85665-6_5) — BU attributed
+- 2021: [FlexFilt: Towards Flexible Instruction Filtering for Security.](https://doi.org/10.1145/3485832.3488019) — BU attributed
+- 2021: [Oversharing Is Not Caring: How CNAME Cloaking Can Expose Your Session Cookies.](https://doi.org/10.1145/3433210.3437524) — BU attributed
+- 2021: [Proctor: A Semi-Supervised Performance Anomaly Diagnosis Framework for Production HPC Systems.](https://doi.org/10.1007/978-3-030-78713-4_11) — BU attributed
+- 2021: [Saphire: Sandboxing PHP Applications with Tailored System Call Allowlists.](https://dblp.uni-trier.de/db/conf/uss/uss2021.html#BulekovJE21) — BU attributed
+- 2021: [SealPK: Sealable Protection Keys for RISC-V.](https://doi.org/10.23919/date51398.2021.9473932) — BU attributed
+- 2021: [SoK: Enabling Security Analyses of Embedded Systems via Rehosting.](https://doi.org/10.1145/3433210.3453093) — BU attributed
+- 2021: [The Art, Science, and Engineering of Fuzzing: A Survey.](https://doi.org/10.1109/tse.2019.2946563) — BU attributed
+- 2021: [To Err.Is Human: Characterizing the Threat of Unintended URLs in Social Media](https://doi.org/10.14722/ndss.2021.24322) — BU attributed
+- 2021: [To Err.Is Human: Characterizing the Threat of Unintended URLs in Social Media.](https://dblp.org/rec/conf/ndss/KaleliKENS21) — broader bibliography
+- 2021: [Using Monitoring Data to Improve HPC Performance via Network-Data-Driven Allocation.](https://doi.org/10.1109/hpec49654.2021.9622783) — BU attributed
+- 2020: [Efficient Context-Sensitive CFI Enforcement Through a Hardware Monitor.](https://doi.org/10.1007/978-3-030-52683-2_13) — BU attributed
+- 2020: [Efficient Sealable Protection Keys for RISC-V](https://openalex.org/W3113229168) — broader bibliography
+- 2020: [Efficient Sealable Protection Keys for RISC-V.](https://dblp.org/rec/journals/corr/abs-2012-02715) — broader bibliography
+- 2020: [HotFuzz: Discovering Algorithmic Denial-of-Service Vulnerabilities Through Guided Micro-Fuzzing.](https://dblp.org/rec/conf/ndss/BlairMAW0KE20) — broader bibliography
+- 2020: [Libspector : Context-Aware Large-Scale Network Traffic Analysis of Android Applications.](https://doi.org/10.1109/dsn48063.2020.00048) — BU attributed
+- 2020: [Meddling Middlemen: Empirical Analysis of the Risks of Data-Saving Mobile Browsers.](https://doi.org/10.1109/sp40000.2020.00077) — BU attributed
+- 2020: [PHMon: A Programmable Hardware Monitor and Its Security Use Cases.](https://atc.usenix.org/system/files/sec20spring_delshadtehrani_prepub.pdf) — BU attributed
+- 2020: [Studying the Privacy Issues of the Incorrect Use of the Feature Policy](https://doi.org/10.14722/madweb.2020.23014) — BU attributed
+- 2020: [You shall not pass: Mitigating SQL Injection Attacks on Legacy Web Applications.](https://doi.org/10.1145/3320269.3384760) — BU attributed
+- 2020: [You shall not pass: Mitigating SQL Injection Attacks on Legacy Web Applications.](https://dblp.org/rec/journals/corr/abs-2006-11996) — broader bibliography
+- 2019: [BorderPatrol: Securing BYOD using Fine-Grained Contextual Information.](https://doi.org/10.1109/dsn.2019.00054) — BU attributed
+- 2019: [HPAS: An HPC Performance Anomaly Suite for Reproducing Performance Variations.](https://doi.org/10.1145/3337821.3337907) — BU attributed
+- 2019: [Late Breaking Results: Towards Practical Record and Replay for Mobile Applications](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8806876) — BU attributed
+- 2019: [On the Perils of Leaking Referrers in Online Collaboration Services.](https://doi.org/10.1007/978-3-030-22038-9_4) — BU attributed
+- 2019: [Online Diagnosis of Performance Variation in HPC Systems Using Machine Learning.](https://doi.org/10.1109/tpds.2018.2870403) — BU attributed
+- 2019: [RANDR: Record and Replay for Android Applications via Targeted Runtime Instrumentation.](https://doi.org/10.1109/ase.2019.00022) — BU attributed
+- 2019: [Towards Practical Record and Replay for Mobile Applications.](https://doi.org/10.1145/3316781.3322476) — BU attributed
+- 2018: [Fuzzing: Art, Science, and Engineering.](https://dblp.org/rec/journals/corr/abs-1812-00140) — broader bibliography
+- 2018: [Hardware Performance Counters Can Detect Malware: Myth or Fact?](https://doi.org/10.1145/3196494.3196515) — BU attributed
+- 2018: [Nile: A Programmable Monitoring Coprocessor.](https://doi.org/10.1109/lca.2017.2784416) — BU attributed
+- 2018: [Proteus: Detecting Android Emulators from Instruction-Level Profiles.](https://doi.org/10.1007/978-3-030-00470-5_1) — BU attributed
+- 2018: [Taxonomist: Application Detection Through Rich Monitoring Data.](https://doi.org/10.1007/978-3-319-96983-1_7) — BU attributed
+- 2017: [Diagnosing Performance Variations in HPC Applications Using Machine Learning.](https://doi.org/10.1007/978-3-319-58667-0_19) — BU attributed
+- 2017: [High-performance low-energy implementation of cryptographic algorithms on a programmable SoC for IoT devices.](https://dblp.org/rec/conf/hpec/ZhouEJ17) — broader bibliography
+- 2017: [PayBreak: Defense Against Cryptographic Ransomware.](https://doi.org/10.1145/3052973.3053035) — BU attributed
+- 2017: [Semi-automated discovery of server-based information oversharing vulnerabilities in Android applications.](https://doi.org/10.1145/3092703.3092708) — BU attributed
+- 2017: [Towards Detecting Compromised Accounts on Social Networks.](https://dblp.org/rec/journals/tdsc/EgeleSKV17) — broader bibliography
+- 2017: [What's in a Name? Understanding Profile Name Reuse on Twitter](http://arxiv.org/abs/1702.04256) — BU attributed
+- 2017: [What's in a Name? Understanding Profile Name Reuse on Twitter.](https://dblp.org/rec/journals/corr/MaricontiOANENS17) — broader bibliography
+- 2017: [What's in a Name?: Understanding Profile Name Reuse on Twitter.](https://doi.org/10.1145/3038912.3052589) — BU attributed
+- 2016: [CRiOS](https://doi.org/10.1145/2994459.2994473) — BU attributed
+- 2016: [CRiOS: Toward Large-Scale iOS Application Analysis.](https://dblp.org/rec/conf/ccs/OrikogboBE16) — broader bibliography
+- 2016: [EmailProfiler: Spearphishing Filtering with Header and Stylometric Features of Emails.](https://doi.org/10.1109/compsac.2016.105) — BU attributed
+- 2016: [Towards Automated Dynamic Analysis for Linux-based Embedded Firmware](https://doi.org/10.14722/ndss.2016.23415) — BU attributed
+- 2016: [Towards Automated Dynamic Analysis for Linux-based Embedded Firmware.](https://dblp.org/rec/conf/ndss/ChenWBE16) — broader bibliography
+- 2016: [Why allowing profile name reuse is a bad idea.](https://doi.org/10.1145/2905760.2905762) — BU attributed

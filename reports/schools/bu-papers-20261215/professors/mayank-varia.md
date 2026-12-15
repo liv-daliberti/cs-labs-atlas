@@ -1,0 +1,115 @@
+# Mayank Varia
+
+109 source-linked bibliography records; 51 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [BORG: Extendable Distributed Vector Commitments from Reconfigurable Erasure Codes.](https://dblp.org/rec/journals/iacr/AlhaddadTV26) — broader bibliography
+- 2026: [C rypt D ough : A Unified Analytics Engine for Secure Multiparty Computation](https://doi.org/10.1145/3830418.3843909) — BU attributed
+- 2026: [Making Sense of Private Advertising: A Principled Approach to a Complex Ecosystem.](https://doi.org/10.56553/popets-2026-0023) — BU attributed
+- 2026: [ORQ: Scaling Complex Multiparty Computations to Large Private Datasets](https://doi.org/10.1145/3820248) — BU attributed
+- 2026: [Ticket to Hide: Private, Practical Proofs of Provenance for TLS.](https://dblp.org/rec/journals/iacr/LittleRV26) — broader bibliography
+- 2025: [Accelerating Multi-Party Computation Using Heterogeneous Systems.](https://doi.org/10.1109/hpec67600.2025.11196126) — BU attributed
+- 2025: [Efficient Byzantine Broadcast From Succinct Erasure Coding Proof System.](https://doi.org/10.1109/tifs.2025.3592564) — BU attributed
+- 2025: [Making Sense of Private Advertising: A Principled Approach to a Complex Ecosystem.](https://dblp.org/rec/journals/iacr/HoganCKVD25) — broader bibliography
+- 2025: [Making Sense of Private Advertising: A Principled Approach to a Complex Ecosystem.](https://dblp.org/rec/journals/corr/abs-2512-20583) — broader bibliography
+- 2025: [Murmurs of the Silenced: Secure Reporting of Misconduct Settlements.](https://doi.org/10.1145/3709025.3712207) — BU attributed
+- 2025: [ORQ: Complex Analytics on Private Data with Strong Security Guarantees.](https://doi.org/10.1145/3731569.3764833) — BU attributed
+- 2025: [ORQ: Complex Analytics on Private Data with Strong Security Guarantees.](https://dblp.org/rec/journals/iacr/BaumBMFKVL25) — broader bibliography
+- 2025: [ORQ: Complex Analytics on Private Data with Strong Security Guarantees.](https://dblp.org/rec/journals/corr/abs-2509-10793) — broader bibliography
+- 2025: [Privacy-Preserving Machine Learning on Web Browsing for Public Opinion.](https://doi.org/10.1007/978-3-032-10759-6_10) — BU attributed
+- 2025: [Privacy-Preserving Machine Learning on Web Browsing for Public Opinion.](https://dblp.org/rec/journals/iacr/BuxbaumTBCVCC25) — broader bibliography
+- 2024: [Committing AVID with Partial Retrieval and Optimal Storage.](https://dblp.org/rec/journals/iacr/AlhaddadRV24) — broader bibliography
+- 2024: [Haven++: Batched and Packed Dual-Threshold Asynchronous Complete Secret Sharing with Applications.](https://dblp.org/rec/journals/iacr/AlhaddadVY24) — broader bibliography
+- 2024: [Haven++: Batched and Packed Dual-Threshold Asynchronous Complete Secret Sharing with Applications.](https://doi.org/10.62056/a0qj5w7sf) — BU attributed
+- 2024: [QueryShield: Cryptographically Secure Analytics in the Cloud.](https://doi.org/10.1145/3626246.3654749) — BU attributed
+- 2024: [Secure Account Recovery for a Privacy-Preserving Web Service.](https://dblp.org/rec/conf/uss/LittleQV24) — broader bibliography
+- 2023: [SECRECY: Secure collaborative analytics in untrusted clouds.](https://dblp.org/rec/conf/nsdi/LiagourisKFV23) — broader bibliography
+- 2023: [TVA: A multi-party computation system for secure and expressive time series analytics.](https://dblp.org/rec/conf/uss/FaisalZLKV23) — broader bibliography
+- 2022: [(∈, δ)-Indistinguishable Mixing for Cryptocurrencies.](https://doi.org/10.2478/popets-2022-0004) — BU attributed
+- 2022: [Asynchronous Verifiable Information Dispersal with Near-Optimal Communication.](https://dblp.org/rec/journals/iacr/AlhaddadDD0VXZ22) — broader bibliography
+- 2022: [Automated Exposure Notification for COVID-19.](https://pubmed.ncbi.nlm.nih.gov/37408595) — BU attributed
+- 2022: [Balanced Byzantine Reliable Broadcast with Near-Optimal Communication and Improved Computation.](https://doi.org/10.1145/3519270.3538475) — BU attributed
+- 2022: [Balanced Byzantine Reliable Broadcast with Near-Optimal Communication and Improved Computation.](https://dblp.org/rec/journals/iacr/AlhaddadDD0VXZ22a) — broader bibliography
+- 2022: [Batched Differentially Private Information Retrieval.](https://dblp.org/rec/conf/uss/AlbabIVG22) — broader bibliography
+- 2022: [Brief Announcement: Asynchronous Verifiable Information Dispersal with Near-Optimal Communication.](https://doi.org/10.1145/3519270.3538476) — BU attributed
+- 2022: [COPA Use Case: Distributed Secure Joint Computation.](https://doi.org/10.1109/fccm53951.2022.9786156) — BU attributed
+- 2022: [Can the Government Compel Decryption? Don't Trust - Verify.](http://arxiv.org/abs/2208.02905v2) — BU attributed
+- 2022: [Can the Government Compel Decryption?: Don't Trust - Verify.](https://doi.org/10.1145/3511265.3550441) — BU attributed
+- 2022: [Distributed Hardware Accelerated Secure Joint Computation on the COPA Framework.](https://dblp.org/rec/conf/hpec/PatelHJKKVH22) — broader bibliography
+- 2022: [Distributed Hardware Accelerated Secure Joint Computation on the COPA Framework.](https://dblp.org/rec/journals/corr/abs-2204-04816) — broader bibliography
+- 2022: [Formalizing Human Ingenuity: A Quantitative Framework for Copyright Law's Substantial Similarity.](https://doi.org/10.1145/3511265.3550444) — BU attributed
+- 2022: [Formalizing Human Ingenuity: A Quantitative Framework for Copyright Law's Substantial Similarity.](https://dblp.org/rec/journals/corr/abs-2206-01230) — broader bibliography
+- 2022: [Hecate: Abuse Reporting in Secure Messengers with Sealed Sender.](https://www.usenix.org/conference/usenixsecurity22/presentation/issa) — BU attributed
+- 2022: [Multi-Regulation Computing: Examining the Legal and Policy Questions That Arise From Secure Multiparty Computation.](https://doi.org/10.1145/3511265.3550445) — BU attributed
+- 2022: [Practical and Improved Byzantine Reliable Broadcast and Asynchronous Verifiable Information Dispersal from Hash Functions.](https://dblp.org/rec/journals/iacr/AlhaddadDVZ22) — broader bibliography
+- 2022: [Universally Composable End-to-End Secure Messaging.](https://doi.org/10.1007/978-3-031-15979-4_1) — BU attributed
+- 2022: [Universally Composable End-to-End Secure Messaging.](https://dblp.org/rec/journals/iacr/CanettiJSV22) — broader bibliography
+- 2021: [(ε, δ)-indistinguishable Mixing for Cryptocurrencies.](https://dblp.org/rec/journals/iacr/LiangKBGV21) — broader bibliography
+- 2021: [BooLigero: Improved Sublinear Zero Knowledge Proofs for Boolean Circuits.](https://doi.org/10.1007/978-3-662-64322-8_23) — BU attributed
+- 2021: [BooLigero: Improved Sublinear Zero Knowledge Proofs for Boolean Circuits.](https://dblp.org/rec/journals/iacr/GviliSV21) — broader bibliography
+- 2021: [Hecate: Abuse Reporting in Secure Messengers with Sealed Sender.](https://dblp.org/rec/journals/iacr/IssaAV21) — broader bibliography
+- 2021: [High-Threshold AVSS with Optimal Communication Complexity.](https://doi.org/10.1007/978-3-662-64331-0_25) — BU attributed
+- 2021: [High-Threshold AVSS with Optimal Communication Complexity.](https://dblp.org/rec/journals/iacr/AlhaddadVZ21) — broader bibliography
+- 2021: [Protecting Cryptography Against Compelled Self-Incrimination.](https://hdl.handle.net/2144/43223) — BU attributed
+- 2021: [Secrecy: Secure collaborative analytics on secret-shared data](http://arxiv.org/abs/2102.01048) — BU attributed
+- 2021: [Secrecy: Secure collaborative analytics on secret-shared data.](https://dblp.org/rec/journals/corr/abs-2102-01048) — broader bibliography
+- 2021: [Succinct Erasure Coding Proof Systems.](https://dblp.org/rec/journals/iacr/AlhaddadDVZ21) — broader bibliography
+- 2021: [TurboIKOS: Improved Non-interactive Zero Knowledge and Post-Quantum Signatures.](https://dblp.org/rec/journals/iacr/GviliHSVYZ21) — broader bibliography
+- 2021: [TurboIKOS: Improved Non-interactive Zero Knowledge and Post-quantum Signatures.](https://doi.org/10.1007/978-3-030-78375-4_15) — BU attributed
+- 2021: [Two-Server Distributed ORAM with Sublinear Computation and Constant Rounds.](https://doi.org/10.1007/978-3-030-75248-4_18) — BU attributed
+- 2020: [Anonymous Collocation Discovery: Harnessing Privacy to Tame the Coronavirus](http://arxiv.org/abs/2003.13670) — BU attributed
+- 2020: [Anonymous Collocation Discovery: Taming the Coronavirus While Preserving Privacy.](https://dblp.org/rec/journals/corr/abs-2003-13670) — broader bibliography
+- 2020: [Arithmetic and Boolean Secret Sharing MPC on FPGAs in the Data Center.](https://doi.org/10.1109/hpec43674.2020.9286159) — BU attributed
+- 2020: [Batched Differentially Private Information Retrieval.](https://www.usenix.org/conference/usenixsecurity22/presentation/albab) — BU attributed
+- 2020: [Privacy-Preserving Automated Exposure Notification.](https://dblp.org/rec/journals/iacr/CanettiKLRSSTVW20) — broader bibliography
+- 2020: [Protecting Cryptography Against Compelled Self-Incrimination.](https://dblp.org/rec/journals/iacr/SchefflerV20) — broader bibliography
+- 2020: [Secret Sharing MPC on FPGAs in the Datacenter.](https://doi.org/10.1109/fpl50879.2020.00047) — BU attributed
+- 2020: [Secret Sharing MPC on FPGAs in the Datacenter.](https://dblp.org/rec/journals/corr/abs-2007-00826) — broader bibliography
+- 2020: [Two-server Distributed ORAM with Sublinear Computation and Constant Rounds.](https://dblp.org/rec/journals/iacr/HamlinV20) — broader bibliography
+- 2019: [2019 Cybersecurity Research Transition to Practice Workshop Slides](https://openalex.org/W2955565578) — broader bibliography
+- 2019: [Case Study: Disclosure of Indirect Device Fingerprinting in Privacy Policies.](https://doi.org/10.1007/978-3-030-55958-8_10) — BU attributed
+- 2019: [Case Study: Disclosure of Indirect Device Fingerprinting in Privacy Policies.](https://dblp.org/rec/journals/corr/abs-1908-07965) — broader bibliography
+- 2019: [Conclave: secure multi-party computation on big data (extended TR).](https://dblp.org/rec/journals/corr/abs-1902-06288) — broader bibliography
+- 2019: [Conclave: secure multi-party computation on big data.](https://doi.org/10.1145/3302424.3303982) — BU attributed
+- 2019: [EasyUC: Using EasyCrypt to Mechanize Proofs of Universally Composable Security.](https://doi.org/10.1109/csf.2019.00019) — BU attributed
+- 2019: [EasyUC: Using EasyCrypt to Mechanize Proofs of Universally Composable Security.](https://dblp.org/rec/journals/iacr/CanettiSV19) — broader bibliography
+- 2019: [From Usability to Secure Computing and Back Again.](https://hdl.handle.net/2144/40720) — BU attributed
+- 2019: [On the Universally Composable Security of OpenStack.](https://doi.org/10.1109/secdev.2019.00015) — BU attributed
+- 2019: [Privacy With Estimation Guarantees.](https://doi.org/10.1109/tit.2019.2934414) — BU attributed
+- 2019: [Role-Based Ecosystem for the Design, Development, and Deployment of Secure Multi-Party Data Analytics Applications.](https://doi.org/10.1109/secdev.2019.00023) — BU attributed
+- 2018: [A Cryptographic Airbag for Metadata: Protecting Business Records Against Unlimited Search and Seizure.](https://www.usenix.org/conference/foci18) — BU attributed
+- 2018: [Accessible Privacy-Preserving Web-Based Data Analysis for Assessing and Addressing Economic Inequalities.](https://doi.org/10.1145/3209811.3212701) — BU attributed
+- 2018: [An Analysis of Acceptance Policies For Blockchain Transactions.](https://dblp.org/rec/journals/iacr/NeumayerVE18) — broader bibliography
+- 2018: [Callisto: A Cryptographic Approach to Detecting Serial Perpetrators of Sexual Misconduct.](https://doi.org/10.1145/3209811.3212699) — BU attributed
+- 2018: [Crypto Crumple Zones: Enabling Limited Access without Mass Surveillance.](https://dblp.org/rec/conf/eurosp/WrightV18) — broader bibliography
+- 2018: [Cryptographically Secure Data Analysis for Social Good](https://atc.usenix.org/conference/enigma2018/presentation/varia) — BU attributed
+- 2018: [On the Universally Composable Security of OpenStack.](https://dblp.org/rec/journals/iacr/HoganMRCDHVZ18) — broader bibliography
+- 2018: [Trusted CI Webinar: Trustworthy Computing for Scientific Workflows](https://openalex.org/W2887839534) — broader bibliography
+- 2017: [A Universally Composable Treatment of Network Time.](https://doi.org/10.1109/csf.2017.38) — BU attributed
+- 2017: [A Universally Composable Treatment of Network Time.](https://dblp.org/rec/journals/iacr/CanettiHMV17) — broader bibliography
+- 2017: [Bounded-Collusion Attribute-Based Encryption from Minimal Assumptions.](https://doi.org/10.1007/978-3-662-54388-7_3) — BU attributed
+- 2017: [Bounded-Collusion Attribute-Based Encryption from Minimal Assumptions.](https://dblp.org/rec/journals/iacr/ItkisSVWY17) — broader bibliography
+- 2017: [Brief Announcement: Federated Code Auditing and Delivery for MPC.](https://doi.org/10.1007/978-3-319-69084-1_20) — BU attributed
+- 2017: [Mechanizing the Proof of Adaptive, Information-Theoretic Security of Cryptographic Protocols in the Random Oracle Model.](https://doi.org/10.1109/csf.2017.36) — BU attributed
+- 2017: [Principal Inertia Components and Applications.](https://doi.org/10.1109/tit.2017.2700857) — BU attributed
+- 2017: [Principal Inertia Components and Applications.](https://dblp.org/rec/journals/corr/CalmonMMVCD17) — broader bibliography
+- 2017: [Revealing the Unseen: How to Expose Cloud Usage While Protecting User Privacy.](https://doi.org/10.1109/icdmw.2017.143) — BU attributed
+- 2017: [Revealing the Unseen: How to Expose Cloud Usage While Protecting User Privacy.](https://dblp.org/rec/journals/corr/abs-1710-00714) — broader bibliography
+- 2017: [Role-Based Ecosystem Model for Design, Development, and Deployment of Secure Multi-Party Data Analytics Applications.](https://dblp.org/rec/journals/iacr/LapetsVBJ17) — broader bibliography
+- 2017: [SoK: Cryptographically Protected Database Search](https://openalex.org/W2953028665) — broader bibliography
+- 2017: [SoK: Cryptographically Protected Database Search.](https://doi.org/10.1109/sp.2017.10) — BU attributed
+- 2017: [SoK: Cryptographically Protected Database Search.](https://dblp.org/rec/journals/corr/FullerVYSHGSMC17) — broader bibliography
+- 2017: [The Security of NTP's Datagram Protocol.](https://doi.org/10.1007/978-3-319-70972-7_23) — BU attributed
+- 2017: [User-centric distributed solutions for privacy-preserving analytics.](https://doi.org/10.1145/3029603) — BU attributed
+- 2016: [Cryptography for Big Data Security](https://openalex.org/W4211151213) — broader bibliography
+- 2016: [Cryptography for Big Data Security . . . . . . . . . . . . . . . . . . . . . . . . and Arkady Yerukhimovich](https://openalex.org/W2486638475) — broader bibliography
+- 2016: [Cryptography for Big Data Security Book Chapter for Big Data: Storage, Sharing, and Security (3S)](https://openalex.org/W2345163474) — broader bibliography
+- 2016: [Cryptography for Big Data Security.](https://dblp.org/rec/journals/iacr/HamlinSSVYY16) — broader bibliography
+- 2016: [DEMO: Integrating MPC in Big Data Workflows.](https://dblp.org/rec/conf/ccs/VolgushevSLVB16) — broader bibliography
+- 2016: [DEMO: Integrating MPC in Big Data Workflows.](https://dblp.org/rec/journals/iacr/VolgushevSLVB16) — broader bibliography
+- 2016: [Diversity Within the Rijndael Design Principles for Resistance to Differential Power Analysis.](https://dblp.org/rec/conf/cans/SpainV16) — broader bibliography
+- 2016: [Evolving S-Boxes with Reduced Differential Power Analysis Susceptibility.](https://dblp.org/rec/journals/iacr/SpainV16) — broader bibliography
+- 2016: [Moving in Next Door: Network Flooding as a Side Channel in Cloud Environments.](https://dblp.org/rec/conf/cans/AgarwalMHHV16) — broader bibliography
+- 2016: [Secure MPC for Analytics as a Web Application.](https://dblp.org/rec/conf/secdev/LapetsVBJV16) — broader bibliography
+- 2016: [The Security of NTP's Datagram Protocol.](https://dblp.org/rec/journals/iacr/MalhotraGVKGG16) — broader bibliography

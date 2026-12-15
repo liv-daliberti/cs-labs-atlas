@@ -1,0 +1,136 @@
+# Paola Sebastiani
+
+130 source-linked bibliography records; 9 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Human Pharmacogenomics Approach Provides Insight Into the Pathogenesis and Pathophysiology of Steroid-Induced Ocular Hypertension](https://openalex.org/W7161958723) — broader bibliography
+- 2026: [A Resampling-Based Framework for Network Structure Learning in High-Dimensional Data.](https://dblp.org/rec/journals/corr/abs-2605-12706) — broader bibliography
+- 2026: [Adherence to various dietary quality indices of centenarian offspring in the New England Centenarian Study](https://openalex.org/W7134913606) — broader bibliography
+- 2026: [Exceptional Parental Longevity and Onset of Morbidity and Mortality Across Cohorts](https://openalex.org/W7204248174) — broader bibliography
+- 2026: [Factors associated with antimicrobial drug prescription in inpatient dogs and cats at a veterinary teaching hospital](https://openalex.org/W7127344128) — broader bibliography
+- 2026: [Genetic associations with longevity in a Calabrian cohort: an exploratory genome-wide study](https://openalex.org/W7162147038) — broader bibliography
+- 2026: [Genetic modifiers of cognitive function: novel genetic associations with memory, executive function, and attention in the Long Life Family Study](https://openalex.org/W7127601840) — broader bibliography
+- 2026: [Identification of novel plasma proteomic biomarkers of Dupuytren disease](https://openalex.org/W7139071317) — broader bibliography
+- 2026: [Integrative analysis across metagenomic taxonomic classifiers: A case study of the gut microbiome in aging and longevity in the Integrative Longevity Omics Study.](https://dblp.org/rec/journals/ploscb/KaragiannisCBTRMAPSSS26) — broader bibliography
+- 2026: [Linguistic features from paragraph recall are markers of cognitive impairment](https://openalex.org/W4417516626) — broader bibliography
+- 2026: [Metabolomic signatures of extreme old age: findings from the New England Centenarian Study](https://openalex.org/W7141527336) — broader bibliography
+- 2026: [Occupationally relevant wildfire smoke inhalation impairs nitric oxide signaling and promotes progressive aortic stiffening in hypercholesterolemic mice](https://openalex.org/W7161811136) — broader bibliography
+- 2026: [Pathway analysis of cognitive resilience factors and cognitive function in the Long Life Family Study (LLFS).](https://openalex.org/W4414609091) — broader bibliography
+- 2026: [Structural Lung Remodeling Precedes Functional Decline After Chronic Smoldering Douglas Fir Smoke Exposure in Apoe -/- Mice](https://openalex.org/W7162809581) — broader bibliography
+- 2026: [Sustained fish intake and 21-year Alzheimer’s disease risk: a target trial emulation](https://openalex.org/W7171428715) — broader bibliography
+- 2026: [Whole blood transcriptional signatures of age and survival identified in long life family and integrative longevity omics studies](https://openalex.org/W7130825972) — broader bibliography
+- 2026: [hypeR-GEM: connecting metabolite signatures to enzyme-coding genes via genome-scale metabolic models](https://openalex.org/W4417251584) — broader bibliography
+- 2025: [A Robust Serum Proteomic Signature of the E2 Allele of Apolipoprotein E](https://openalex.org/W4416814112) — broader bibliography
+- 2025: [APOE genotype and biological age impact inter-omic associations related to bioenergetics](https://openalex.org/W4410055495) — broader bibliography
+- 2025: [Additional Cover](https://openalex.org/W4406164471) — broader bibliography
+- 2025: [Dietary Carbohydrate Intake, Carbohydrate Quality, and Healthy Aging in Women](https://openalex.org/W4410433445) — broader bibliography
+- 2025: [IPSC-based modeling of resiliency in centenarians reveals longevity-specific signatures](https://openalex.org/W4415082357) — broader bibliography
+- 2025: [Impact of Lactobacillus RhamnosusGG on Weight Loss in Post-Bariatric Surgery Patients: A Randomized, Double-Blind Pilot Clinical Trial](https://openalex.org/W4416994533) — broader bibliography
+- 2025: [Increased genetic protection against Alzheimer’s disease in centenarians](https://openalex.org/W4412022541) — broader bibliography
+- 2025: [Learning Gaussian graphical models from correlated data](https://openalex.org/W4411976482) — broader bibliography
+- 2025: [Longitudinal Electronic Cigarette Exposures Impair Respiratory Function and Structure in the Female Apoe−/− Mouse](https://openalex.org/W4409781858) — broader bibliography
+- 2025: [Mean Corpuscular Hemoglobin Modulates HbF /F‐Cell and Clinical Response to Gene Therapy and Hydroxyurea in Sickle Cell Disease](https://openalex.org/W4410823133) — broader bibliography
+- 2025: [Plasma free hemoglobin is associated with LDH, AST, total bilirubin, reticulocyte count, and the hemolysis score in patients with sickle cell anemia](https://openalex.org/W4407719286) — broader bibliography
+- 2025: [SNP rs6543176 is associated with extreme human longevity but increased risk for cancer](https://openalex.org/W4406051957) — broader bibliography
+- 2025: [Symposia Report of The Annual Biological Sciences Section Meeting of the Gerontological Society of America 2023, Tampa, Florida](https://openalex.org/W4407372305) — broader bibliography
+- 2025: [The role of lipids in the effect of APOE2 on cognitive function: a causal mediation analysis](https://openalex.org/W4414771099) — broader bibliography
+- 2024: [A longevity‐specific bank of induced pluripotent stem cells from centenarians and their offspring](https://openalex.org/W4402841303) — broader bibliography
+- 2024: [Adherence to the Alternative Health Eating Index and Planetary Health Diet Index in the New England Centenarian Study](https://openalex.org/W4400150220) — broader bibliography
+- 2024: [Assessment of Left Lung Remodeling With Magnetic Resonance Imaging in a Murine Model Following Exposure to Douglas Fir Smoke](https://openalex.org/W4394013641) — broader bibliography
+- 2024: [Communication Disparities and Trusted Sources of COVID-19 Information in Massachusetts School Districts](https://openalex.org/W4402356156) — broader bibliography
+- 2024: [Cross-platform proteomics signatures of extreme old age](https://openalex.org/W4401001181) — broader bibliography
+- 2024: [Dietary protein intake in midlife in relation to healthy aging – results from the prospective Nurses’ Health Study cohort](https://openalex.org/W4390944309) — broader bibliography
+- 2024: [Estimating the Impact of Long-Term Fish Consumption and Alzheimer’s Disease Risk: Insights From a Target Trial Emulation](https://openalex.org/W4400148844) — broader bibliography
+- 2024: [Estimating treatment effects from observational data under truncation by death using survival-incorporated quantiles](https://openalex.org/W4400341441) — broader bibliography
+- 2024: [Identifying mitigating strategies for endothelial cell dysfunction and hypertension in response to VEGF receptor inhibitors](https://openalex.org/W4402581284) — broader bibliography
+- 2024: [Investigating the Genetic Influence of Omega-3 Fatty Acids on Alzheimer's Disease Risk Through Mendelian Randomization](https://openalex.org/W4400150053) — broader bibliography
+- 2024: [Metabolite signatures of chronological age, aging, survival, and longevity](https://openalex.org/W4404056202) — broader bibliography
+- 2024: [Systemic inflammation in relation to exceptional memory in the Long Life Family Study (LLFS)](https://openalex.org/W4392103493) — broader bibliography
+- 2024: [The relationship between 11 different polygenic longevity scores, parental lifespan, and disease diagnosis in the UK Biobank](https://openalex.org/W4392553129) — broader bibliography
+- 2024: [yQTL Pipeline: A structured computational workflow for large scale quantitative trait loci discovery and downstream visualization](https://openalex.org/W4399324869) — broader bibliography
+- 2023: [A Simple Strategy for Identifying Conserved Features across Non-independent Omics Studies](https://openalex.org/W4388933630) — broader bibliography
+- 2023: [Bayesian differential analysis of cell type proportions: opinion](https://openalex.org/W4379054717) — broader bibliography
+- 2023: [Dietary Carbohydrate Intake and Carbohydrate Quality in Relation to Healthy Aging in Women](https://openalex.org/W4385364293) — broader bibliography
+- 2023: [Mosaic Chromosomal Alterations and Human Longevity](https://openalex.org/W4361304009) — broader bibliography
+- 2023: [Multi-modal profiling of peripheral blood cells across the human lifespan reveals distinct immune cell signatures of aging and longevity](https://openalex.org/W4362466820) — broader bibliography
+- 2023: [Rare Genetic Variants Correlate with Better Processing Speed](https://openalex.org/W4318447245) — broader bibliography
+- 2023: [Signatures of Neuropsychological Test Results in the Long Life Family Study: A Cluster Analysis](https://openalex.org/W4376647874) — broader bibliography
+- 2023: [The Implications of High Expression of VISTA, a Negative Check Point Regulator, on Prognosis Across Malignant Solid Tumors: a Systematic Review and Meta-Analysis](https://openalex.org/W4366830715) — broader bibliography
+- 2022: [A Genome-Wide Association Study of 2304 Extreme Longevity Cases Identifies Novel Longevity Variants](https://openalex.org/W4313505525) — broader bibliography
+- 2022: [A metabolomic signature of the APOE2 allele](https://openalex.org/W4293254839) — broader bibliography
+- 2022: [Association between late maternal age and age-related endophenotypes in the Long Life Family Study](https://openalex.org/W4282590283) — broader bibliography
+- 2022: [Cell Type Diversity Statistic: An Entropy-Based Metric to Compare Overall Cell Type Composition Across Samples](https://openalex.org/W4226017964) — broader bibliography
+- 2022: [Digitally generated Trail Making Test data: Analysis using hidden Markov modeling](https://openalex.org/W4225960488) — broader bibliography
+- 2022: [Distribution of 54 polygenic risk scores for common diseases in long lived individuals and their offspring](https://openalex.org/W4225551595) — broader bibliography
+- 2022: [Effecting the culture: Impact of changing urinalysis with reflex to culture criteria on culture rates and outcomes](https://openalex.org/W4289745175) — broader bibliography
+- 2022: [Evaluation of GENESIS, SAIGE, REGENIE and fastGWA-GLMM for genome-wide association studies of binary traits in correlated data](https://openalex.org/W4296826507) — broader bibliography
+- 2022: [Fetal hemoglobin per erythrocyte (HbF/F‐cell) after gene therapy for sickle cell anemia](https://openalex.org/W4309890824) — broader bibliography
+- 2022: [Heterogeneity in statin responses explained by variation in the human gut microbiome](https://openalex.org/W4280572368) — broader bibliography
+- 2022: [Impact of provider-selected indication requirement on urine test utilization and positivity](https://openalex.org/W4285217968) — broader bibliography
+- 2022: [Leveraging Observational Cohorts to Study Diet and Nutrition in Older Adults: Opportunities and Obstacles](https://openalex.org/W4226063615) — broader bibliography
+- 2021: [ANNORE: genetic fine-mapping with functional annotation](https://openalex.org/W3185052852) — broader bibliography
+- 2021: [APOE E2/E2 Is Associated with Slower Rate of Cognitive Decline with Age](https://openalex.org/W3188306461) — broader bibliography
+- 2021: [Bayesian Variable Selection Utilizing Posterior Probability Credible Intervals](https://openalex.org/W3120768146) — broader bibliography
+- 2021: [Digital Technology Differentiates Graphomotor and Information Processing Speed Patterns of Behavior](https://openalex.org/W3173300727) — broader bibliography
+- 2021: [Effect of longevity genetic variants on the molecular aging rate](https://openalex.org/W3157782327) — broader bibliography
+- 2021: [Estimation of the generation interval using pairwise relative transmission probabilities](https://openalex.org/W3128097013) — broader bibliography
+- 2021: [NIA Long Life Family Study: Objectives, Design, and Heritability of Cross-Sectional and Longitudinal Phenotypes](https://openalex.org/W3210119926) — broader bibliography
+- 2021: [Protein signatures of centenarians and their offspring suggest centenarians age slower than other humans](https://openalex.org/W3126029420) — broader bibliography
+- 2021: [Slower Decline in Processing Speed Is Associated with Familial Longevity](https://openalex.org/W3159844608) — broader bibliography
+- 2021: [Studying the Interplay Between Apolipoprotein E and Education on Cognitive Decline in Centenarians Using Bayesian Beta Regression](https://openalex.org/W3119215170) — broader bibliography
+- 2021: [Systems Approach to Integrating Preclinical Apolipoprotein E-Knockout Investigations Reveals Novel Etiologic Pathways and Master Atherosclerosis Network in Humans](https://openalex.org/W3213769838) — broader bibliography
+- 2021: [nf-gwas-pipeline: A Nextflow Genome-Wide Association Study Pipeline.](https://dblp.org/rec/journals/jossw/SongGFMS21) — broader bibliography
+- 2020: [A comparison of genetic imputation methods using Long Life Family Study genotypes and sequence data with the 1000 Genome reference panel.](https://dblp.org/rec/journals/ijbra/KrajaDLWLWWLMST20) — broader bibliography
+- 2020: [A gene-diet interaction-based score predicts response to dietary fat in the Women’s Health Initiative](https://openalex.org/W3009676470) — broader bibliography
+- 2020: [Association Between APOE Alleles and Change of Neuropsychological Tests in the Long Life Family Study](https://openalex.org/W3103509914) — broader bibliography
+- 2020: [Cancer Diagnosis, Polygenic Risk, and Longevity-Associated Variants](https://openalex.org/W3087022626) — broader bibliography
+- 2020: [Epigenomic Assessment of Cardiovascular Disease Risk and Interactions With Traditional Risk Metrics](https://openalex.org/W3016911859) — broader bibliography
+- 2020: [Estimating the relative probability of direct transmission between infectious disease patients](https://openalex.org/W3012761818) — broader bibliography
+- 2020: [Patterns of multi-domain cognitive aging in participants of the Long Life Family Study](https://openalex.org/W3033301946) — broader bibliography
+- 2020: [Using Cure Models to Estimate the Serial Interval of Tuberculosis With Limited Follow-up](https://openalex.org/W3030625056) — broader bibliography
+- 2019: [A meta-analysis of genome-wide association studies identifies multiple longevity genes](https://openalex.org/W2967338832) — broader bibliography
+- 2019: [A novel healthy metabolic phenotype developed among a cohort of families enriched for longevity](https://openalex.org/W2914790723) — broader bibliography
+- 2019: [A serum protein signature of APOE genotypes in centenarians](https://openalex.org/W2965286162) — broader bibliography
+- 2019: [BCL2L1 is associated with γ-globin gene expression](https://openalex.org/W2980355056) — broader bibliography
+- 2019: [CaDrA: A Computational Framework for Performing Candidate Driver Analyses Using Genomic Features](https://openalex.org/W2949124738) — broader bibliography
+- 2019: [DNA methylation modules associate with incident cardiovascular disease and cumulative risk factor exposure](https://openalex.org/W2980865512) — broader bibliography
+- 2019: [Genetic Markers of Extreme Human Longevity](https://openalex.org/W2972320660) — broader bibliography
+- 2019: [Genetic associations with age of menopause in familial longevity](https://openalex.org/W2951348544) — broader bibliography
+- 2019: [Harvard HIV and Aging Workshop: Perspectives and Priorities from Claude D. Pepper Centers and Centers for AIDS Research](https://openalex.org/W2970213074) — broader bibliography
+- 2019: [Heterogeneity of healthy aging: comparing long-lived families across five healthy aging phenotypes of blood pressure, memory, pulmonary function, grip strength, and metabolism](https://openalex.org/W2963667370) — broader bibliography
+- 2019: [Identification of candidate cancer drivers by integrative Epi-DNA and Gene Expression (iEDGE) data analysis](https://openalex.org/W2982957574) — broader bibliography
+- 2019: [PopCluster: an algorithm to identify genetic variants with ethnicity-dependent effects.](https://dblp.org/rec/journals/bioinformatics/GurinovichBFAMP19) — broader bibliography
+- 2019: [Prevalence, Incidence, and Risk Factors for Overall, Physical, and Cognitive Independence Among Those From Exceptionally Long-Lived Families: The Long Life Family Study](https://openalex.org/W2945184681) — broader bibliography
+- 2019: [Varying Effects of APOE Alleles on Extreme Longevity in European Ethnicities](https://openalex.org/W2988606949) — broader bibliography
+- 2018: [APOE Alleles and Extreme Human Longevity](https://doi.org/10.1093/gerona/gly174) — BU attributed
+- 2018: [Biomarker signatures of sickle cell disease severity](https://doi.org/10.1016/j.bcmd.2018.05.001) — BU attributed
+- 2018: [Cis- and Trans-Acting Expression Quantitative Trait Loci Differentially Regulate Gamma-Globin Gene Expression](https://doi.org/10.1101/304899) — BU attributed
+- 2018: [DNA methylation modules associate with incident cardiovascular disease and cumulative risk factor exposure](https://doi.org/10.1101/471722) — BU attributed
+- 2018: [Inflammatory signatures distinguish metabolic health in African American women with obesity](https://doi.org/10.1371/journal.pone.0196755) — BU attributed
+- 2018: [Manual and Automated Procedures for Compiling a Very Large Sample of Centenarian Pedigrees](https://doi.org/10.1080/10920277.2018.1462716) — BU attributed
+- 2018: [Purpose in Life Among Centenarian Offspring](https://doi.org/10.1093/geronb/gby023) — BU attributed
+- 2018: [Reduced Prevalence and Incidence of Cognitive Impairment Among Centenarian Offspring](https://doi.org/10.1093/gerona/gly141) — BU attributed
+- 2018: [Sex Differences in Genetic Associations With Longevity](https://doi.org/10.1001/jamanetworkopen.2018.1670) — BU attributed
+- 2017: [A Comprehensive, Ethnically Diverse Library of Sickle Cell Disease-Specific Induced Pluripotent Stem Cells](https://openalex.org/W2572921361) — broader bibliography
+- 2017: [A novel healthy blood pressure phenotype in the Long Life Family Study](https://openalex.org/W2748261697) — broader bibliography
+- 2017: [A phased SNP-based classification of sickle cell anemia HBB haplotypes](https://openalex.org/W2742539294) — broader bibliography
+- 2017: [Assortative Mating by Ethnicity in Longevous Families](https://openalex.org/W2770335672) — broader bibliography
+- 2017: [Biomarker signatures of aging](https://openalex.org/W2568684118) — broader bibliography
+- 2017: [Effects of FOXO3 Polymorphisms on Survival to Extreme Longevity in Four Centenarian Studies](https://openalex.org/W2687836533) — broader bibliography
+- 2017: [Four Genome-Wide Association Studies Identify New Extreme Longevity Variants](https://openalex.org/W2622914125) — broader bibliography
+- 2017: [Genetic determinants of HbF in Saudi Arabian and African Benin haplotype sickle cell anemia](https://openalex.org/W2626855714) — broader bibliography
+- 2017: [Limitations and risks of meta-analyses of longevity studies](https://openalex.org/W2581423053) — broader bibliography
+- 2017: [Relationships Among Obesity, Type 2 Diabetes, and Plasma Cytokines in African American Women](https://openalex.org/W2745516640) — broader bibliography
+- 2017: [Uroplakin 3a+ Cells Are a Distinctive Population of Epithelial Progenitors that Contribute to Airway Maintenance and Post-injury Repair](https://openalex.org/W2606843392) — broader bibliography
+- 2016: [A candidate transacting modulator of fetal hemoglobin gene expression in the Arab—Indian haplotype of sickle cell anemia](https://openalex.org/W2516766220) — broader bibliography
+- 2016: [Age and Sex Distributions of Age‐Related Biomarker Values in Healthy Older Adults from the Long Life Family Study](https://openalex.org/W2542995574) — broader bibliography
+- 2016: [Compression of Morbidity Is Observed Across Cohorts with Exceptional Longevity](https://openalex.org/W2468091767) — broader bibliography
+- 2016: [Detection of Significant Groups in Hierarchical Clustering by Resampling](https://openalex.org/W2514592256) — broader bibliography
+- 2016: [Homozygosity for a haplotype in the HBG2‐OR51B4 region is exclusive to Arab‐Indian haplotype sickle cell anemia](https://openalex.org/W2298548348) — broader bibliography
+- 2016: [Learning Bayesian Networks from Correlated Data](https://openalex.org/W2346754386) — broader bibliography
+- 2016: [Novel loci and pathways significantly associated with longevity](https://openalex.org/W2290260868) — broader bibliography
+- 2016: [Original Research: A case-control genome-wide association study identifies genetic modifiers of fetal hemoglobin in sickle cell disease](https://openalex.org/W2336636993) — broader bibliography
+- 2016: [Telomere length is longer in women with late maternal age](https://openalex.org/W2560482582) — broader bibliography
+- 2016: [The comparative safety of buprenorphine versus methadone in pregnancy—what about confounding?](https://openalex.org/W2553195594) — broader bibliography
+- 2016: [Variants of ZBTB7A (LRF) and its β-globin gene cluster binding motifs in sickle cell anemia](https://openalex.org/W2340174946) — broader bibliography

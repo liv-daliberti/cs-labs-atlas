@@ -1,0 +1,314 @@
+# Calin Belta
+
+308 source-linked bibliography records; 23 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Belief-Informed Hybrid Control with Almost-Sure Target-Set Convergence](https://openalex.org/W7220926805) — broader bibliography
+- 2026: [Differentiable Ternary Temporal Logic Semantics with Polynomial Surrogate Networks](https://openalex.org/W7220683996) — broader bibliography
+- 2026: [Distributed Trust-Based Multi-Agent Control under Signal Temporal Logic Specifications.](https://dblp.org/rec/conf/eucc/CharitidouBB26) — broader bibliography
+- 2026: [Does Imitation Learning Preserve Temporal Robustness in Dexterous Manipulation? An Expert-Learner Comparison Across Task Execution Speeds](https://openalex.org/W7206199703) — broader bibliography
+- 2026: [EquiDexFlow: Contact-Grounded SE(3)-Equivariant Dexterous Grasp Generative Flows.](https://dblp.org/rec/journals/corr/abs-2606-12728) — broader bibliography
+- 2026: [Event-Triggered Adaptive Taylor-Lagrange Control for Safety-Critical Systems.](https://dblp.org/rec/journals/corr/abs-2604-00334) — broader bibliography
+- 2026: [Exact Signed-Distance Control Barrier Functions via Minkowski Operations for Safe Navigation among Polytopes](https://openalex.org/W7172485440) — broader bibliography
+- 2026: [Experimental Design for Controller Selection in Synthetic Biology](https://openalex.org/W7213997035) — broader bibliography
+- 2026: [FIRMGrasp: A Friction-Informed Risk Margin for Robust Grasp Synthesis.](https://dblp.org/rec/journals/corr/abs-2607-25049) — broader bibliography
+- 2026: [GJK-CBF: Control Barrier Functions for Convex Rigid Body Collision Avoidance on SE(3)](https://openalex.org/W7220719872) — broader bibliography
+- 2026: [Generative Neuromorphic Programming of Mammalian Cells](https://openalex.org/W7214046164) — broader bibliography
+- 2026: [Grasp Execution Without a Planner: Configuration-Space Grasp Distance Fields with Certified Safety & Guaranteed Quality](https://openalex.org/W7172382291) — broader bibliography
+- 2026: [Iterative Convex Optimization with Control Barrier Functions for Obstacle Avoidance among Polytopes.](https://arxiv.org/abs/2603.05916) — BU attributed
+- 2026: [Koopman-Based Linear MPC for Safe Control using Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2603-21070) — broader bibliography
+- 2026: [Learning for feasible and safe control with control barrier functions: A tutorial](https://openalex.org/W7134989472) — broader bibliography
+- 2026: [Learning from Imperfect Demonstrations via Temporal Behavior Tree-Guided Trajectory Repair.](https://dblp.org/rec/journals/corr/abs-2604-04225) — broader bibliography
+- 2026: [Learning-Enabled Parameter Synthesis for Nonlinear Systems From Signal Temporal Logic](https://openalex.org/W7168182607) — broader bibliography
+- 2026: [Learning-enabled Parameter Synthesis for Nonlinear Systems from Signal Temporal Logic.](https://dblp.org/rec/journals/corr/abs-2607-08899) — broader bibliography
+- 2026: [Long-Horizon Geometry-Aware Navigation among Polytopes via MILP-MPC and Minkowski-Based CBFs.](https://dblp.org/rec/journals/corr/abs-2604-00162) — broader bibliography
+- 2026: [Model Predictive Control for Magnetically Actuated Cellbots](https://openalex.org/W4399437888) — broader bibliography
+- 2026: [Model Predictive Control for Safety-Critical Systems Using Taylor's Theorem with Lagrange Remainder](https://openalex.org/W7220894133) — broader bibliography
+- 2026: [On the Stability and Realizability of Recurrent Polynomial Surrogate Ternary Logic Gate Networks.](https://dblp.org/rec/journals/corr/abs-2605-24649) — broader bibliography
+- 2026: [RRTη: Sampling-based Motion Planning and Control from STL Specifications using Arithmetic-Geometric Mean Robustness.](https://dblp.org/rec/journals/corr/abs-2602-16825) — broader bibliography
+- 2026: [Risk-Constrained Belief-Space Optimization for Safe Control under Latent Uncertainty.](https://dblp.org/rec/journals/corr/abs-2604-03868) — broader bibliography
+- 2026: [Safety-Critical Control with Guaranteed Lipschitz Continuity via Filtered Control Barrier Functions.](https://dblp.org/rec/conf/amcc/LiuXB26) — broader bibliography
+- 2026: [Sampling-Aware Control Barrier Functions for Safety-Critical and Finite-Time Constrained Control.](https://dblp.org/rec/conf/eucc/LiuXB26) — broader bibliography
+- 2026: [Ternary Logic Encodings of Temporal Behavior Trees with Application to Control Synthesis.](https://dblp.org/rec/journals/corr/abs-2604-12092) — broader bibliography
+- 2026: [Variational Neural Belief Parameterizations for Robust Dexterous Grasping under Multimodal Uncertainty.](https://dblp.org/rec/journals/corr/abs-2604-25897) — broader bibliography
+- 2025: [A Two-Level Control Algorithm for Autonomous Driving in Urban Environments.](https://dblp.org/rec/journals/tits/AasiCVB25) — broader bibliography
+- 2025: [Accelerated Learning with Linear Temporal Logic using Differentiable Simulation.](https://dblp.org/rec/journals/corr/abs-2506-01167) — broader bibliography
+- 2025: [Accelerating Proximal Policy Optimization Learning Using Task Prediction for Solving Environments with Delayed Rewards.](https://dblp.org/rec/conf/l4dc/AhmadKLSSMVTB25) — broader bibliography
+- 2025: [Auxiliary-Variable Adaptive Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2502-15026) — broader bibliography
+- 2025: [BT2Automata: Expressing Behavior Trees as Automata for Formal Control Synthesis.](https://dblp.org/rec/conf/hybrid/MatheuPBB25) — broader bibliography
+- 2025: [Control Barrier Functions via Minkowski Operations for Safe Navigation among Polytopic Sets.](https://dblp.org/rec/conf/cdc/ChenLXBO25) — broader bibliography
+- 2025: [Control Barrier Functions via Minkowski Operations for Safe Navigation among Polytopic Sets.](https://dblp.org/rec/journals/corr/abs-2504-00364) — broader bibliography
+- 2025: [Ensuring Safe and Smooth Control in Safety-Critical Systems via Filtered Control Barrier Functions.](http://arxiv.org/abs/2503.23267) — BU attributed
+- 2025: [Generalized Mean Robustness for Signal Temporal Logic.](https://dblp.org/rec/journals/tac/MehdipourVB25) — broader bibliography
+- 2025: [Interpretable Imitation Learning via Generative Adversarial STL Inference and Control.](https://dblp.org/rec/conf/neus/LiuLARTB25) — broader bibliography
+- 2025: [LQR-CBF-RRT*: Safe and Optimal Motion Planning.](https://dblp.org/rec/conf/amcc/YangCAPTB25) — broader bibliography
+- 2025: [Learning Biomolecular Models using Signal Temporal Logic.](https://dblp.org/rec/conf/l4dc/KrasowskiPBA25) — broader bibliography
+- 2025: [Learning Robust and Correct Controllers Guided by Feasibility-Aware Signal Temporal Logic via BarrierNet.](https://dblp.org/rec/journals/corr/abs-2512-06973) — broader bibliography
+- 2025: [Learning Safety for Obstacle Avoidance via Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2509-16037) — broader bibliography
+- 2025: [Learning-Enabled Iterative Convex Optimization for Safety-Critical Model Predictive Control](https://openalex.org/W4414348256) — broader bibliography
+- 2025: [Magnetized Cellbots to Spatiotemporally Control Differentiation of Human-Induced Pluripotent Stem Cells](https://openalex.org/W4408841861) — broader bibliography
+- 2025: [OMTBT: Online Monitoring of Temporal Behavior Trees with Applications to Closed-Loop Learning.](https://dblp.org/rec/conf/eucc/MatheuPBB25) — broader bibliography
+- 2025: [Optimal On-the-Fly Route Planning With Rich Transportation Requests.](https://dblp.org/rec/journals/trob/VasileTKBR25) — broader bibliography
+- 2025: [Quantifying the Satisfaction of Spatio-Temporal Logic Specifications for Multiagent Control.](https://dblp.org/rec/journals/tac/LiuAMBB25) — broader bibliography
+- 2025: [Risk-Aware Adaptive Control Barrier Functions for Safe Control of Nonlinear Systems under Stochastic Uncertainty.](https://dblp.org/rec/conf/cdc/LiuB25) — broader bibliography
+- 2025: [SPLASH! Sample-efficient Preference-based inverse reinforcement learning for Long-horizon Adversarial tasks from Suboptimal Hierarchical demonstrations.](https://dblp.org/rec/journals/corr/abs-2507-08707) — broader bibliography
+- 2025: [STL-based Optimization of Biomolecular Neural Networks for Regression and Control.](https://dblp.org/rec/conf/cdc/PalanquesTostKAWB25) — broader bibliography
+- 2025: [STL-based Optimization of Biomolecular Neural Networks for Regression and Control.](https://dblp.org/rec/journals/corr/abs-2509-05481) — broader bibliography
+- 2025: [Safety-Aware Reinforcement Learning for Control via Risk-Sensitive Action-Value Iteration and Quantile Regression.](https://dblp.org/rec/conf/cdc/EnweremPBB25) — broader bibliography
+- 2025: [Safety-Aware Reinforcement Learning for Control via Risk-Sensitive Action-Value Iteration and Quantile Regression.](https://dblp.org/rec/journals/corr/abs-2506-06954) — broader bibliography
+- 2025: [Safety-Critical Planning and Control for Dynamic Obstacle Avoidance Using Control Barrier Functions.](https://dblp.org/rec/conf/amcc/LiuMB25) — broader bibliography
+- 2025: [Sampling-Aware Control Barrier Functions for Safety-Critical and Finite-Time Constrained Control.](http://arxiv.org/abs/2511.11897) — BU attributed
+- 2024: [Accelerating Proximal Policy Optimization Learning Using Task Prediction for Solving Environments with Delayed Rewards.](https://dblp.org/rec/journals/corr/abs-2411-17861) — broader bibliography
+- 2024: [Algorithms for Autonomous Formation of Multicellular Shapes from Single Cells](https://doi.org/10.1021/acssynbio.4c00037) — BU attributed
+- 2024: [Auxiliary-Variable Adaptive Control Lyapunov Barrier Functions for Spatio-Temporally Constrained Safety-Critical Applications.](https://dblp.org/rec/conf/cdc/LiuXB24) — broader bibliography
+- 2024: [Capability Augmentation for Heterogeneous Dynamic Teaming with Temporal Logic Tasks.](https://doi.org/10.1109/cdc56724.2024.10886375) — BU attributed
+- 2024: [Capability Augmentation for Heterogeneous Dynamic Teaming with Temporal Logic Tasks.](https://dblp.org/rec/journals/corr/abs-2409-09285) — broader bibliography
+- 2024: [Compositional synthesis for linear systems via convex optimization of assume-guarantee contracts.](https://dblp.org/rec/journals/automatica/GhasemiSB24) — broader bibliography
+- 2024: [Control of Microrobots Using Model Predictive Control and Gaussian Processes for Disturbance Estimation.](https://dblp.org/rec/journals/corr/abs-2406-02722) — broader bibliography
+- 2024: [Cooperative Driving of Connected Autonomous vehicle using Responsibility Sensitive Safety Rules: A Control Barrier Functions Approach.](https://dblp.org/rec/journals/tcps/KhayatianMTLBS24) — broader bibliography
+- 2024: [Feasibility-Guaranteed Safety-Critical Control with Applications to Heterogeneous Platoons.](https://dblp.org/rec/conf/cdc/Liu0B24) — broader bibliography
+- 2024: [Interpretable Generative Adversarial Imitation Learning.](https://dblp.org/rec/journals/corr/abs-2402-10310) — broader bibliography
+- 2024: [Iterative Convex Optimization for Safety-Critical Model Predictive Control.](https://dblp.org/rec/journals/corr/abs-2409-08300) — broader bibliography
+- 2024: [Janus Mazebots and Cellbots Navigating Obstacles in Dense Mammalian Environment](https://openalex.org/W4399443732) — broader bibliography
+- 2024: [LP-Planning: Linear Control-Based Planning Using Probability Mass Function Measurements.](https://doi.org/10.23919/acc60939.2024.10644840) — BU attributed
+- 2024: [Learning Biomolecular Models using Signal Temporal Logic](https://openalex.org/W4405966201) — broader bibliography
+- 2024: [Learning a Tracking Controller for Rolling $\mu$bots.](http://dx.doi.org/10.1109/lra.2024.3350968) — BU attributed
+- 2024: [Toward model-free safety-critical control with humans in the loop.](https://doi.org/10.1016/j.arcontrol.2024.100944) — BU attributed
+- 2024: [Uncertainty Quantification for Recursive Estimation in Adaptive Safety-Critical Control.](https://dblp.org/rec/conf/amcc/CohenMLB24) — broader bibliography
+- 2023: [A Modular Approach to Adaptive Safety-Critical Control](https://openalex.org/W4376623106) — broader bibliography
+- 2023: [Adaptive Control Barrier Functions](https://openalex.org/W4376456337) — broader bibliography
+- 2023: [Adaptive Control Lyapunov Functions](https://openalex.org/W4376623669) — broader bibliography
+- 2023: [Adaptive Safety-Critical Control](https://openalex.org/W4376623080) — broader bibliography
+- 2023: [Adaptive and Learning-Based Control of Safety-Critical Systems](https://doi.org/10.1007/978-3-031-29310-8) — BU attributed
+- 2023: [Applications to Autonomous Vehicles in Traffic Networks](https://openalex.org/W4376456299) — broader bibliography
+- 2023: [Applications to Robotics](https://openalex.org/W4376456267) — broader bibliography
+- 2023: [Auxiliary- Variable Adaptive Control Barrier Functions for Safety Critical Systems.](https://doi.org/10.1109/cdc49753.2023.10383595) — BU attributed
+- 2023: [Auxiliary-Adaptive Control Barrier Functions for Safety Critical Systems.](https://dblp.org/rec/journals/corr/abs-2304-00372) — broader bibliography
+- 2023: [CatlNet: Learning Communication and Coordination Policies from CaTL+ Specifications.](https://dblp.org/rec/conf/l4dc/Liu0SB23) — broader bibliography
+- 2023: [Closed-Loop Control for a Heterogeneous Group of Magnetically-Actuated Microrobots](https://doi.org/10.1109/marss58567.2023.10294164) — BU attributed
+- 2023: [Control Barrier Functions](https://openalex.org/W4376456374) — broader bibliography
+- 2023: [Control-Based Planning over Probability Mass Function Measurements via Robust Linear Programming.](https://dblp.org/rec/journals/corr/abs-2310-08413) — broader bibliography
+- 2023: [Efficient LQR-CBF-RRT*: Safe and Optimal Motion Planning.](https://dblp.org/rec/journals/corr/abs-2304-00790) — broader bibliography
+- 2023: [Event-Triggered Control for Safety-Critical Systems With Unknown Dynamics.](https://dblp.org/rec/journals/tac/XiaoBC23) — broader bibliography
+- 2023: [Feasibility Guarantees for CBF-Based Optimal Control](https://openalex.org/W4376456437) — broader bibliography
+- 2023: [Feasibility for CBF-Based Optimal Control Using Machine Learning](https://openalex.org/W4376456606) — broader bibliography
+- 2023: [Feasibility-Guaranteed Safety Critical Control with Applications to Heterogeneous Platoons.](https://dblp.org/rec/journals/corr/abs-2310-00238) — broader bibliography
+- 2023: [Formal methods to comply with rules of the road in autonomous driving: State of the art and grand challenges.](https://doi.org/10.1016/j.automatica.2022.110692) — BU attributed
+- 2023: [Hierarchical Optimal Control with Barrier Functions](https://openalex.org/W4376456520) — broader bibliography
+- 2023: [High Order Control Barrier Functions](https://openalex.org/W4376456425) — broader bibliography
+- 2023: [Introduction](https://openalex.org/W4376623873) — broader bibliography
+- 2023: [Introduction to Autonomy and Safety](https://openalex.org/W4376456378) — broader bibliography
+- 2023: [Iterative Convex Optimization for Model Predictive Control with Discrete-Time High-Order Control Barrier Functions.](https://doi.org/10.23919/acc55779.2023.10156532) — BU attributed
+- 2023: [Learning Feasibility Constraints for Control Barrier Functions.](http://dx.doi.org/10.23919/ecc57647.2023.10178142) — BU attributed
+- 2023: [Learning Feasibility Constraints for Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2303-09403) — broader bibliography
+- 2023: [Learning Robust and Correct Controllers from Signal Temporal Logic Specifications Using BarrierNet.](https://doi.org/10.1109/cdc49753.2023.10383857) — BU attributed
+- 2023: [Learning Robust and Correct Controllers from Signal Temporal Logic Specifications Using BarrierNet.](https://dblp.org/rec/journals/corr/abs-2304-06160) — broader bibliography
+- 2023: [Modular Adaptive Safety-Critical Control.](https://doi.org/10.23919/acc55779.2023.10156396) — BU attributed
+- 2023: [Modular Adaptive Safety-Critical Control.](https://dblp.org/rec/journals/corr/abs-2303-04241) — broader bibliography
+- 2023: [Overcoming Exploration: Deep Reinforcement Learning for Continuous Control in Cluttered Environments From Temporal Logic Specifications.](https://doi.org/10.1109/lra.2023.3246844) — BU attributed
+- 2023: [Robust Filtering based on Complex Cell Networks from the Visual Cortex.](http://dx.doi.org/10.23919/acc55779.2023.10155933) — BU attributed
+- 2023: [Robust Multi-Agent Coordination from CaTL+ Specifications.](https://doi.org/10.23919/acc55779.2023.10156237) — BU attributed
+- 2023: [Robust Safety-Critical Control for Systems with Actuation Uncertainty](https://openalex.org/W4376623159) — broader bibliography
+- 2023: [Robustness Measures and Monitors for Time Window Temporal Logic.](http://dx.doi.org/10.1109/cdc49753.2023.10383712) — BU attributed
+- 2023: [Robustness Measures and Monitors for Time Window Temporal Logic.](https://dblp.org/rec/journals/corr/abs-2304-06645) — broader bibliography
+- 2023: [Safe Autonomy with Control Barrier Functions](https://doi.org/10.1007/978-3-031-27576-0) — BU attributed
+- 2023: [Safe Exploration in Model-Based Reinforcement Learning](https://openalex.org/W4376623601) — broader bibliography
+- 2023: [Safe Model-based Control from Signal Temporal Logic Specifications Using Recurrent Neural Networks.](https://doi.org/10.1109/icra48891.2023.10161201) — BU attributed
+- 2023: [Safe exploration in model-based reinforcement learning using control barrier functions.](https://dblp.org/rec/journals/automatica/CohenB23) — broader bibliography
+- 2023: [Safety Guarantees for Systems with Unknown Dynamics: An Event-Driven Framework](https://openalex.org/W4376456323) — broader bibliography
+- 2023: [Safety-Critical Control](https://openalex.org/W4376623235) — broader bibliography
+- 2023: [Stabilizing Control Design](https://openalex.org/W4376623511) — broader bibliography
+- 2023: [Temporal Logic Guided Safe Model-Based Reinforcement Learning](https://openalex.org/W4376623360) — broader bibliography
+- 2023: [Time-Incremental Learning of Temporal Logic Classifiers Using Decision Trees.](https://dblp.org/rec/conf/l4dc/AasiCVB23) — broader bibliography
+- 2023: [Uncertainty Quantification for Recursive Estimation in Adaptive Safety-Critical Control.](https://dblp.org/rec/journals/corr/abs-2304-01901) — broader bibliography
+- 2022: [Adaptive Control Barrier Functions.](https://dblp.org/rec/journals/tac/XiaoBC22) — broader bibliography
+- 2022: [Adaptive Sampling-based Motion Planning with Control Barrier Functions.](https://dblp.org/rec/conf/cdc/AhmadBT22) — broader bibliography
+- 2022: [Adaptive Sampling-based Motion Planning with Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2206-00795) — broader bibliography
+- 2022: [CatlNet: Learning Communication and Coordination Policies from CaTL+ Specifications.](https://proceedings.mlr.press/v211/liu23a.html) — BU attributed
+- 2022: [Classification of Time-Series Data Using Boosted Decision Trees.](https://dblp.org/rec/conf/iros/AasiVBB22) — broader bibliography
+- 2022: [Compositional Synthesis for Linear Systems via Convex Optimization of Assume-Guarantee Contracts.](https://dblp.org/rec/journals/corr/abs-2208-01701) — broader bibliography
+- 2022: [Control Barrier Functions for Systems with Multiple Control Inputs.](https://dblp.org/rec/conf/amcc/XiaoCBR22) — broader bibliography
+- 2022: [Control Barrier Functions for Systems with Multiple Control Inputs.](https://dblp.org/rec/journals/corr/abs-2203-07978) — broader bibliography
+- 2022: [Decentralized Signal Temporal Logic Control for Perturbed Interconnected Systems via Assume-Guarantee Contract Optimization.](https://dblp.org/rec/conf/cdc/GhasemiSB22) — broader bibliography
+- 2022: [Decentralized Signal Temporal Logic Control for Perturbed Interconnected Systems via Assume-Guarantee Contract Optimization.](https://dblp.org/rec/journals/corr/abs-2207-00115) — broader bibliography
+- 2022: [Distributed Control using Reinforcement Learning with Temporal-Logic-Based Reward Shaping.](https://dblp.org/rec/conf/l4dc/ZhangLB22) — broader bibliography
+- 2022: [Distributed Control using Reinforcement Learning with Temporal-Logic-Based Reward Shaping.](https://dblp.org/rec/journals/corr/abs-2203-04172) — broader bibliography
+- 2022: [High Order Robust Adaptive Control Barrier Functions and Exponentially Stabilizing Adaptive Control Lyapunov Functions.](https://dblp.org/rec/conf/amcc/CohenB22) — broader bibliography
+- 2022: [High Order Robust Adaptive Control Barrier Functions and Exponentially Stabilizing Adaptive Control Lyapunov Functions.](https://dblp.org/rec/journals/corr/abs-2203-01999) — broader bibliography
+- 2022: [High-Order Control Barrier Functions.](https://dblp.org/rec/journals/tac/XiaoB22) — broader bibliography
+- 2022: [Iterative Convex Optimization for Model Predictive Control with Discrete-Time High-Order Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2210-04361) — broader bibliography
+- 2022: [Learning Spatio-Temporal Specifications for Dynamical Systems.](https://dblp.org/rec/conf/l4dc/AlsalehiAWB22) — broader bibliography
+- 2022: [Learning for Control of Rolling ubots.](https://dblp.org/rec/journals/corr/abs-2212-00188) — broader bibliography
+- 2022: [Overcoming Exploration: Deep Reinforcement Learning in Complex Environments from Temporal Logic Specifications.](https://dblp.org/rec/journals/corr/abs-2201-12231) — broader bibliography
+- 2022: [Recurrent Neural Network Controllers for Signal Temporal Logic Specifications Subject to Safety Constraints.](https://dblp.org/rec/journals/csysl/LiuMB22) — broader bibliography
+- 2022: [Robust Control Barrier Functions for Nonlinear Control Systems with Uncertainty: A Duality-based Approach.](https://dblp.org/rec/conf/cdc/CohenBT22) — broader bibliography
+- 2022: [Robust Control Barrier Functions for Nonlinear Control Systems with Uncertainty: A Duality-based Approach.](https://dblp.org/rec/journals/corr/abs-2208-05955) — broader bibliography
+- 2022: [Robust Multi-Agent Coordination from CaTL+ Specifications.](https://dblp.org/rec/journals/corr/abs-2210-01732) — broader bibliography
+- 2022: [Scalable and Robust Algorithms for Task-Based Coordination From High-Level Specifications (ScRATCHeS).](https://dblp.org/rec/journals/trob/LeahySVSJTB22) — broader bibliography
+- 2022: [Sufficient conditions for feasibility of optimal control problems using Control Barrier Functions.](https://dblp.org/rec/journals/automatica/XiaoBC22) — broader bibliography
+- 2022: [Temporal logic guided safe model-based reinforcement learning: A hybrid systems approach](https://openalex.org/W4306783402) — broader bibliography
+- 2021: [A Control Architecture for Provably-Correct Autonomous Driving.](https://dblp.org/rec/conf/amcc/AasiVB21) — broader bibliography
+- 2021: [A Control Architecture for Provably-Correct Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2105-02759) — broader bibliography
+- 2021: [Bridging the gap between optimal trajectory planning and safety-critical control with applications to autonomous vehicles.](https://dblp.org/rec/journals/automatica/XiaoCB21) — broader bibliography
+- 2021: [Classification of Time-Series Data Using Boosted Decision Trees.](https://dblp.org/rec/journals/corr/abs-2110-00581) — broader bibliography
+- 2021: [Event-Triggered Safety-Critical Control for Systems with Unknown Dynamics.](https://dblp.org/rec/conf/cdc/XiaoBC21) — broader bibliography
+- 2021: [Event-Triggered Safety-Critical Control for Systems with Unknown Dynamics.](https://dblp.org/rec/journals/corr/abs-2103-15874) — broader bibliography
+- 2021: [Experimental Validation of Linear and Nonlinear MPC on an Articulated Unmanned Ground Vehicle.](https://dblp.org/rec/journals/corr/abs-2103-13800) — broader bibliography
+- 2021: [High Order Control Lyapunov-Barrier Functions for Temporal Logic Specifications.](https://dblp.org/rec/conf/amcc/XiaoBC21) — broader bibliography
+- 2021: [High Order Control Lyapunov-Barrier Functions for Temporal Logic Specifications.](https://dblp.org/rec/journals/corr/abs-2102-06787) — broader bibliography
+- 2021: [Inferring Temporal Logic Properties from Data using Boosted Decision Trees](https://openalex.org/W3165036997) — broader bibliography
+- 2021: [Inferring Temporal Logic Properties from Data using Boosted Decision Trees.](https://dblp.org/rec/journals/corr/abs-2105-11508) — broader bibliography
+- 2021: [Learning Spatio-Temporal Specifications for Dynamical Systems.](https://dblp.org/rec/journals/corr/abs-2112-10714) — broader bibliography
+- 2021: [Model-Based Reinforcement Learning for Approximate Optimal Control with Temporal Logic Specifications.](https://dblp.org/rec/journals/corr/abs-2101-07156) — broader bibliography
+- 2021: [Model-Based Safe Policy Search from Signal Temporal Logic Specifications Using Recurrent Neural Networks.](https://dblp.org/rec/journals/corr/abs-2103-15938) — broader bibliography
+- 2021: [Model-based reinforcement learning for approximate optimal control with temporal logic specifications.](https://dblp.org/rec/conf/hybrid/CohenB21) — broader bibliography
+- 2021: [Neural Network-based Control for Multi-Agent Systems from Spatio-Temporal Specifications.](https://dblp.org/rec/conf/cdc/AlsalehiMBB21) — broader bibliography
+- 2021: [Neural Network-based Control for Multi-Agent Systems from Spatio-Temporal Specifications.](https://dblp.org/rec/journals/corr/abs-2104-02737) — broader bibliography
+- 2021: [Offline and Online Learning of Signal Temporal Logic Formulae Using Decision Trees.](https://dblp.org/rec/journals/tcps/BombaraB21) — broader bibliography
+- 2021: [Recurrent Neural Network Controllers for Signal Temporal Logic Specifications Subject to Safety Constraints.](https://dblp.org/rec/conf/amcc/LiuMB21) — broader bibliography
+- 2021: [Rule-based Evaluation and Optimal Control for Autonomous Driving](https://openalex.org/W3182501195) — broader bibliography
+- 2021: [Rule-based Evaluation and Optimal Control for Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2107-07460) — broader bibliography
+- 2021: [Rule-based Optimal Control for Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2101-05709) — broader bibliography
+- 2021: [Rule-based optimal control for autonomous driving.](https://dblp.org/rec/conf/iccps/XiaoMCBFTB21) — broader bibliography
+- 2021: [Safe Exploration in Model-based Reinforcement Learning using Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2104-08171) — broader bibliography
+- 2021: [Safety-Critical Optimal Control for Autonomous Systems.](https://dblp.org/rec/journals/jossac/XiaoCB21) — broader bibliography
+- 2021: [Specifying User Preferences Using Weighted Signal Temporal Logic.](https://dblp.org/rec/journals/csysl/MehdipourVB21) — broader bibliography
+- 2021: [Specifying User Preferences using Weighted Signal Temporal Logic.](https://dblp.org/rec/conf/amcc/MehdipourVB21) — broader bibliography
+- 2021: [The Reasonable Crowd: Towards evidence-based and interpretable models of driving behavior.](https://dblp.org/rec/conf/iros/HelouDCMCLBWTB21) — broader bibliography
+- 2021: [The Reasonable Crowd: Towards evidence-based and interpretable models of driving behavior.](https://dblp.org/rec/journals/corr/abs-2107-13507) — broader bibliography
+- 2021: [Time-Incremental Learning from Data Using Temporal Logics](https://openalex.org/W4226036745) — broader bibliography
+- 2021: [Time-Incremental Learning from Data Using Temporal Logics.](https://dblp.org/rec/journals/corr/abs-2112-14300) — broader bibliography
+- 2020: [Adaptive Control Barrier Functions for Safety-Critical Systems.](https://dblp.org/rec/journals/corr/abs-2002-04577) — broader bibliography
+- 2020: [Approximate Optimal Control for Safety-Critical Systems with Control Barrier Functions.](https://dblp.org/rec/conf/cdc/CohenB20) — broader bibliography
+- 2020: [Approximate Optimal Control for Safety-Critical Systems with Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2008-04122) — broader bibliography
+- 2020: [Automata Guided Semi-Decentralized Multi-Agent Reinforcement Learning.](https://dblp.org/rec/conf/amcc/SunLB20) — broader bibliography
+- 2020: [Bridging the Gap between Optimal Trajectory Planning and Safety-Critical Control with Applications to Autonomous Vehicles.](https://dblp.org/rec/journals/corr/abs-2008-07632) — broader bibliography
+- 2020: [Compositional Synthesis via a Convex Parameterization of Assume-Guarantee Contracts.](https://dblp.org/rec/journals/corr/abs-2002-06494) — broader bibliography
+- 2020: [Compositional synthesis via a convex parameterization of assume-guarantee contracts.](https://dblp.org/rec/conf/hybrid/GhasemiSB20) — broader bibliography
+- 2020: [Continuous-time Signal Temporal Logic Planning with Control Barrier Functions.](https://dblp.org/rec/conf/amcc/0018BT20) — broader bibliography
+- 2020: [Decentralized Optimal Control in Multi-lane Merging for Connected and Automated Vehicles.](https://dblp.org/rec/conf/itsc/XiaoCB20) — broader bibliography
+- 2020: [Decentralized Optimal Control in Multi-lane Merging for Connected and Automated Vehicles.](https://dblp.org/rec/journals/corr/abs-2006-00286) — broader bibliography
+- 2020: [Distributed and consistent multi-image feature matching via QuickMatch.](https://dblp.org/rec/journals/ijrr/SerlinYSBT20) — broader bibliography
+- 2020: [Feasibility-Guided Learning for Constrained Optimal Control Problems.](https://dblp.org/rec/conf/cdc/XiaoBC20) — broader bibliography
+- 2020: [How Retroactivity Affects the Behavior of Incoherent Feedforward Loops](https://openalex.org/W3097717962) — broader bibliography
+- 2020: [Non-uniform Sampled Motion Planning for Continuous-time STL](https://openalex.org/W3033924160) — broader bibliography
+- 2020: [Non-uniform Sampled Motion Planning for Continuous-time STL.](https://dblp.org/rec/journals/corr/abs-2006-02351) — broader bibliography
+- 2020: [Reactive sampling-based path planning with temporal logic specifications.](https://dblp.org/rec/journals/ijrr/VasileLB20) — broader bibliography
+- 2020: [Recurrent Neural Network Controllers for Signal Temporal Logic Specifications Subject to Safety Constraints.](https://dblp.org/rec/journals/corr/abs-2009-11468) — broader bibliography
+- 2020: [Specifying User Preferences using Weighted Signal Temporal Logic.](https://dblp.org/rec/journals/corr/abs-2010-00752) — broader bibliography
+- 2020: [Sufficient Conditions for Feasibility of Optimal Control Problems Using Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2011-08248) — broader bibliography
+- 2019: [A formal methods approach to interpretable reinforcement learning for robotic planning.](https://dblp.org/rec/journals/scirobotics/LiSYB19) — broader bibliography
+- 2019: [Arithmetic-Geometric Mean Robustness for Control from Signal Temporal Logic Specifications.](https://dblp.org/rec/conf/amcc/MehdipourVB19) — broader bibliography
+- 2019: [Arithmetic-Geometric Mean Robustness for Control from Signal Temporal Logic Specifications.](https://dblp.org/rec/journals/corr/abs-1903-05186) — broader bibliography
+- 2019: [Automated Design of Pluripotent Stem Cell Self-Organization](https://openalex.org/W2989991450) — broader bibliography
+- 2019: [Average-based Robustness for Continuous-Time Signal Temporal Logic.](https://dblp.org/rec/conf/cdc/MehdipourVB19) — broader bibliography
+- 2019: [Average-based Robustness for Continuous-Time Signal Temporal Logic.](https://dblp.org/rec/journals/corr/abs-1909-00898) — broader bibliography
+- 2019: [Compositional Synthesis of Decentralized Robust Set-Invariance Controllers for Large-scale Linear Systems.](https://dblp.org/rec/conf/cdc/GhasemiSB19) — broader bibliography
+- 2019: [Compositional Synthesis of Decentralized Robust Set-Invariance Controllers for Large-scale Linear Systems.](https://dblp.org/rec/journals/corr/abs-1909-06425) — broader bibliography
+- 2019: [Continuous-time Signal Temporal Logic Planning with Control Barrier Function.](https://dblp.org/rec/journals/corr/abs-1903-03860) — broader bibliography
+- 2019: [Control Barrier Functions for Systems with High Relative Degree.](https://dblp.org/rec/conf/cdc/XiaoB19) — broader bibliography
+- 2019: [Control Barrier Functions for Systems with High Relative Degree.](https://dblp.org/rec/journals/corr/abs-1903-04706) — broader bibliography
+- 2019: [Control from Signal Temporal Logic Specifications with Smooth Cumulative Quantitative Semantics.](https://dblp.org/rec/conf/cdc/HaghighiMBB19) — broader bibliography
+- 2019: [Control from Signal Temporal Logic Specifications with Smooth Cumulative Quantitative Semantics.](https://dblp.org/rec/journals/corr/abs-1904-11611) — broader bibliography
+- 2019: [Control in belief space with temporal logic specifications using vision-based localization.](https://dblp.org/rec/journals/ijrr/LeahyCVJMSB19) — broader bibliography
+- 2019: [Decentralized Merging Control in Traffic Networks with Noisy Vehicle Dynamics: a Joint Optimal Control and Barrier Function Approach.](https://dblp.org/rec/conf/itsc/XiaoCB19) — broader bibliography
+- 2019: [Decentralized merging control in traffic networks: a control barrier function approach.](https://dblp.org/rec/conf/iccps/XiaoBC19) — broader bibliography
+- 2019: [Distributed and Consistent Multi-Image Feature Matching via QuickMatch.](https://dblp.org/rec/journals/corr/abs-1910-13317) — broader bibliography
+- 2019: [Feasibility-Guided Learning for Robust Control in Constrained Optimal Control Problems](https://openalex.org/W2992729032) — broader bibliography
+- 2019: [Feasibility-Guided Learning for Robust Control in Constrained Optimal Control Problems.](https://dblp.org/rec/journals/corr/abs-1912-04066) — broader bibliography
+- 2019: [Formal Methods for Control Synthesis: An Optimization Perspective.](https://dblp.org/rec/journals/arcras/BeltaS19) — broader bibliography
+- 2019: [Formal Synthesis of Control Strategies for Positive Monotone Systems.](https://dblp.org/rec/journals/tac/SadraddiniB19) — broader bibliography
+- 2019: [Modeling Genetic Circuit Behavior in Transiently Transfected Mammalian Cells](https://openalex.org/W2923151577) — broader bibliography
+- 2019: [Reactive Control Meets Runtime Verification: A Case Study of Navigation.](https://dblp.org/rec/conf/rv/UlusB19) — broader bibliography
+- 2019: [Reactive Control Meets Runtime Verification: A Case Study of Navigation.](https://dblp.org/rec/journals/corr/abs-1902-04024) — broader bibliography
+- 2019: [Retroactivity Affects the Adaptive Robustness of Transcriptional Regulatory Networks.](https://dblp.org/rec/conf/amcc/WangB19) — broader bibliography
+- 2019: [Sampling-based Motion Planning via Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-1907-06722) — broader bibliography
+- 2019: [ScRATCHS: Scalable and Robust Algorithms for Task-Based Coordination from High-Level Specifications.](https://dblp.org/rec/conf/isrr/Jones0VSSTB19) — broader bibliography
+- 2019: [Self-triggered Control for Safety Critical Systems Using Control Barrier Functions.](https://dblp.org/rec/conf/amcc/YangBT19) — broader bibliography
+- 2019: [Self-triggered Control for Safety Critical Systems using Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-1903-03692) — broader bibliography
+- 2019: [Temporal Logic Guided Safe Reinforcement Learning Using Control Barrier Functions](https://openalex.org/W2923132828) — broader bibliography
+- 2019: [Temporal Logic Guided Safe Reinforcement Learning Using Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-1903-09885) — broader bibliography
+- 2018: [A Formal Methods Approach to Pattern Recognition and Synthesis in Reaction Diffusion Networks.](https://dblp.org/rec/journals/tcns/BartocciGHB18) — broader bibliography
+- 2018: [A Policy Search Method For Temporal Logic Specified Reinforcement Learning Tasks.](https://dblp.org/rec/conf/amcc/LiMB18) — broader bibliography
+- 2018: [AUTOMATA GUIDED HIERARCHICAL REINFORCEMENT LEARNING FOR ZERO-SHOT SKILL COMPOSITION](https://openalex.org/W2765735863) — broader bibliography
+- 2018: [Automata Guided Reinforcement Learning With Demonstrations](https://openalex.org/W2890179775) — broader bibliography
+- 2018: [Automata Guided Reinforcement Learning With Demonstrations.](https://dblp.org/rec/journals/corr/abs-1809-06305) — broader bibliography
+- 2018: [Automata Guided Skill Composition](https://openalex.org/W2934409608) — broader bibliography
+- 2018: [Consistent Multi-robot Object Matching via QuickMatch.](https://dblp.org/rec/conf/iser/SerlinSBT18) — broader bibliography
+- 2018: [Control Synthesis for Partial Differential Equations from Spatio-Temporal Specifications.](https://dblp.org/rec/conf/cdc/PenedoPB18) — broader bibliography
+- 2018: [Distributed Robust Set-Invariance for Interconnected Linear Systems.](https://dblp.org/rec/conf/amcc/SadraddiniB18) — broader bibliography
+- 2018: [Distributed Sensing Subject to Temporal Logic Constraints.](https://dblp.org/rec/conf/iros/SerlinLTB18) — broader bibliography
+- 2018: [Experimental Validation of Linear and Nonlinear MPC on an Articulated Unmanned Ground Vehicle](https://openalex.org/W2863749457) — broader bibliography
+- 2018: [Formal Guarantees in Data-Driven Model Identification and Control Synthesis.](https://dblp.org/rec/conf/hybrid/SadraddiniB18) — broader bibliography
+- 2018: [Metrics for Signal Temporal Logic Formulae](https://openalex.org/W2950740517) — broader bibliography
+- 2018: [Metrics for Signal Temporal Logic Formulae.](https://dblp.org/rec/conf/cdc/MadsenVSVDWDB18) — broader bibliography
+- 2018: [Metrics for Signal Temporal Logic Formulae.](https://dblp.org/rec/journals/corr/abs-1808-03315) — broader bibliography
+- 2018: [Online Learning of Temporal Logic Formulae for Signal Classification.](https://dblp.org/rec/conf/eucc/BombaraB18) — broader bibliography
+- 2018: [Spatial-Temporal pattern Synthesis in a Network of Locally Interacting Cells.](https://dblp.org/rec/conf/cdc/MehdipourBHGKB18) — broader bibliography
+- 2018: [Translational and Rotational Invariance in Networked Dynamical Systems.](https://dblp.org/rec/journals/tcns/VasileSB18) — broader bibliography
+- 2017: [A Policy Search Method For Temporal Logic Specified Reinforcement Learning Tasks.](https://dblp.org/rec/journals/corr/abs-1709-09611) — broader bibliography
+- 2017: [An Approximate Dynamic Programming Approach to Multiagent Persistent Monitoring in Stochastic Environments With Temporal Logic Constraints.](https://dblp.org/rec/journals/tac/DengCB17) — broader bibliography
+- 2017: [Automata Guided Hierarchical Reinforcement Learning for Zero-shot Skill Composition.](https://dblp.org/rec/journals/corr/abs-1711-00129) — broader bibliography
+- 2017: [Automata-Guided Hierarchical Reinforcement Learning for Skill Composition](https://openalex.org/W2803793821) — broader bibliography
+- 2017: [Discrete-Time Dynamical Systems](https://openalex.org/W2591854757) — broader bibliography
+- 2017: [Distributed Robust Set-Invariance for Interconnected Linear Systems.](https://dblp.org/rec/journals/corr/abs-1709-10036) — broader bibliography
+- 2017: [Distributed control policies for localization of large disturbances in urban traffic networks.](https://dblp.org/rec/conf/amcc/SSGB17) — broader bibliography
+- 2017: [Dynamic contracts for distributed temporal logic control of traffic networks.](https://dblp.org/rec/conf/cdc/KimSBAS17) — broader bibliography
+- 2017: [Finite Bisimulations](https://openalex.org/W4231660210) — broader bibliography
+- 2017: [Finite Temporal Logic Control](https://openalex.org/W2594205029) — broader bibliography
+- 2017: [Formal Methods for Adaptive Control of Dynamical Systems](https://openalex.org/W2949980327) — broader bibliography
+- 2017: [Formal Methods for Adaptive Control of Dynamical Systems.](https://dblp.org/rec/journals/corr/SadraddiniB17a) — broader bibliography
+- 2017: [Formal Methods for Control of Traffic Flow: Automated Control Synthesis from Finite-State Transition Models](https://openalex.org/W2595217965) — broader bibliography
+- 2017: [Formal Synthesis of Control Strategies for Positive Monotone Systems.](https://dblp.org/rec/journals/corr/SadraddiniB17) — broader bibliography
+- 2017: [Formal methods for adaptive control of dynamical systems.](https://dblp.org/rec/conf/cdc/SadraddiniB17) — broader bibliography
+- 2017: [Formal synthesis of distributed optimal traffic control policies.](https://dblp.org/rec/conf/iccps/SadraddiniRB17) — broader bibliography
+- 2017: [Grid-based temporal logic inference.](https://dblp.org/rec/conf/cdc/VaidyanathanIBD17) — broader bibliography
+- 2017: [Informative path planning under temporal logic constraints with performance guarantees.](https://dblp.org/rec/conf/amcc/LeahyAB17) — broader bibliography
+- 2017: [Language Guided Controller Synthesis](https://openalex.org/W2592278235) — broader bibliography
+- 2017: [Largest Finite Satisfying Region](https://openalex.org/W2592966713) — broader bibliography
+- 2017: [Largest Satisfying Region](https://openalex.org/W2594059048) — broader bibliography
+- 2017: [Minimum-violation scLTL motion planning for mobility-on-demand.](https://dblp.org/rec/conf/icra/VasileTKBR17) — broader bibliography
+- 2017: [Model Checking](https://openalex.org/W4231257526) — broader bibliography
+- 2017: [Optimal Temporal Logic Control](https://openalex.org/W2594109234) — broader bibliography
+- 2017: [Parameter Synthesis](https://openalex.org/W4245493047) — broader bibliography
+- 2017: [Provably Safe Cruise Control of Vehicular Platoons.](https://dblp.org/rec/journals/csysl/SadraddiniSGB17) — broader bibliography
+- 2017: [Provably Safe Cruise Control of Vehicular Platoons.](https://dblp.org/rec/journals/corr/SadraddiniSGB17) — broader bibliography
+- 2017: [Reinforcement learning with temporal logic rewards.](https://dblp.org/rec/conf/iros/LiVB17) — broader bibliography
+- 2017: [Rich Time Series Classification Using Temporal Logic.](https://dblp.org/rec/conf/rss/YooB17) — broader bibliography
+- 2017: [Semi-supervised pattern synthesis in spatially distributed dynamical systems.](https://dblp.org/rec/conf/amcc/Haghighi0IB17) — broader bibliography
+- 2017: [Signal Clustering Using Temporal Logics.](https://dblp.org/rec/conf/rv/BombaraB17) — broader bibliography
+- 2017: [Temporal Logic Control](https://openalex.org/W2593522135) — broader bibliography
+- 2017: [Temporal Logics and Automata](https://openalex.org/W2591730923) — broader bibliography
+- 2017: [Temporal Logics for Learning and Detection of Anomalous Behavior.](https://dblp.org/rec/journals/tac/KongJB17) — broader bibliography
+- 2017: [Time window temporal logic.](https://dblp.org/rec/journals/tcs/VasileAB17) — broader bibliography
+- 2017: [Transition Systems](https://openalex.org/W4234171066) — broader bibliography
+- 2016: [A Decision Tree Approach to Data Classification using Signal Temporal Logic.](https://dblp.org/rec/conf/hybrid/BombaraVPYB16) — broader bibliography
+- 2016: [A Hierarchical Reinforcement Learning Method for Persistent Time-Sensitive Tasks.](https://dblp.org/rec/journals/corr/LiB16b) — broader bibliography
+- 2016: [A Provably Correct MPC Approach to Safety Control of Urban Traffic Networks.](https://dblp.org/rec/journals/corr/SadraddiniB16) — broader bibliography
+- 2016: [A Temporal Logic Inference Approach for Model Discrimination](https://openalex.org/W2566678492) — broader bibliography
+- 2016: [A provably correct MPC approach to safety control of urban traffic networks.](https://dblp.org/rec/conf/amcc/SadraddiniB16a) — broader bibliography
+- 2016: [Control in belief space with Temporal Logic specifications.](https://dblp.org/rec/conf/cdc/Vasile0CJSB16) — broader bibliography
+- 2016: [Dynamic routing of energy-aware vehicles with Temporal Logic Constraints.](https://dblp.org/rec/conf/icra/AksarayVB16) — broader bibliography
+- 2016: [Feasibility envelopes for metric temporal logic specifications.](https://dblp.org/rec/conf/cdc/SadraddiniB16a) — broader bibliography
+- 2016: [Finite state abstraction and formal methods for traffic flow networks.](https://dblp.org/rec/conf/amcc/CooganAB16) — broader bibliography
+- 2016: [Formal synthesis of control strategies for dynamical systems.](https://dblp.org/rec/conf/cdc/Belta16) — broader bibliography
+- 2016: [Integration of deterministic inference with formal synthesis for control under uncertainty.](https://dblp.org/rec/conf/amcc/LeahyKJTHB16) — broader bibliography
+- 2016: [Language-Guided Sampling-based Planning using Temporal Relaxation.](https://dblp.org/rec/conf/wafr/PenedoVB16) — broader bibliography
+- 2016: [Least-Violating Planning in Road Networks from Temporal Logic Specifications.](https://dblp.org/rec/conf/iccps/TumovaKBR16) — broader bibliography
+- 2016: [Localization of a Ground Robot by Aerial Robots for GPS-Deprived Control with Temporal Logic Constraints.](https://dblp.org/rec/conf/iser/Cristofalo0VMSB16) — broader bibliography
+- 2016: [Model predictive control of urban traffic networks with temporal logic constraints.](https://dblp.org/rec/conf/amcc/SadraddiniB16) — broader bibliography
+- 2016: [Pattern synthesis in a 3D agent-based model of stem cell differentiation.](https://dblp.org/rec/conf/cdc/BriersHWKB16) — broader bibliography
+- 2016: [Persistent surveillance for unmanned aerial vehicles subject to charging and temporal logic constraints.](https://dblp.org/rec/journals/arobots/0001ZVOSB16) — broader bibliography
+- 2016: [Q-Learning for Robust Satisfaction of Signal Temporal Logic Specifications.](https://dblp.org/rec/journals/corr/AksarayJKSB16) — broader bibliography
+- 2016: [Q-Learning for robust satisfaction of signal temporal logic specifications.](https://dblp.org/rec/conf/cdc/AksarayJKSB16) — broader bibliography
+- 2016: [Receding horizon robot control in partially unknown environments with temporal logic constraints.](https://dblp.org/rec/conf/eucc/NenchevB16) — broader bibliography
+- 2016: [Reinforcement Learning With Temporal Logic Rewards.](https://dblp.org/rec/journals/corr/LiVB16) — broader bibliography
+- 2016: [Robotic Swarm Control from Spatio-Temporal Specifications](https://openalex.org/W2950594140) — broader bibliography
+- 2016: [Robotic Swarm Control from Spatio-Temporal Specifications.](https://dblp.org/rec/journals/corr/HaghighiSB16) — broader bibliography
+- 2016: [Robotic swarm control from spatio-temporal specifications.](https://dblp.org/rec/conf/cdc/HaghighiSB16) — broader bibliography
+- 2016: [Safety Control of Monotone Systems with Bounded Uncertainties.](https://dblp.org/rec/journals/corr/SadraddiniB16a) — broader bibliography
+- 2016: [Safety control of monotone systems with bounded uncertainties.](https://dblp.org/rec/conf/cdc/SadraddiniB16) — broader bibliography
+- 2016: [Temporal logic control for stochastic linear systems using abstraction refinement of probabilistic games](https://openalex.org/W2409296555) — broader bibliography
+- 2016: [Time Window Temporal Logic.](https://dblp.org/rec/journals/corr/VasileAB16) — broader bibliography
+- 2016: [Traffic Network Control From Temporal Logic Specifications.](https://dblp.org/rec/journals/tcns/CooganGAB16) — broader bibliography

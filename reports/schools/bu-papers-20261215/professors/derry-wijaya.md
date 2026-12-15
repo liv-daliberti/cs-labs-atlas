@@ -1,0 +1,141 @@
+# Derry Wijaya
+
+135 source-linked bibliography records; 71 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Survey of AI Misconception and Adoption Among Indonesian K-12 Teachers.](https://doi.org/10.1007/978-3-032-29773-0_20) — BU attributed
+- 2026: [Do Language Models Track Entities Across State Changes?](https://proceedings.mlr.press/v306/tang26ah.html) — BU attributed
+- 2026: [Does Visual Rendering Bypass Tokenization? Investigating Script-Tokenizer Misalignment in Pixel-Based Language Models.](http://arxiv.org/abs/2602.06973) — BU attributed
+- 2026: [From unstructured text to structured reasoning: a hybrid knowledge graph for Indonesian sentencing analysis](https://openalex.org/W7153775168) — broader bibliography
+- 2026: [Linguistics Theory Meets LLM: Code-Switched Text Generation via Equivalence Constrained Large Language Models](https://doi.org/10.18653/v1/2026.cdl-1.1) — BU attributed
+- 2026: [Mechanisms are Transferable: Data-Efficient Low-Resource Adaptation via Circuit-Targeted Supervised Fine-Tuning.](https://arxiv.org/abs/2601.08146) — BU attributed
+- 2026: [Predicting LLM Correctness in Prosthodontics Using Metadata and Hallucination Signals.](https://doi.org/10.5220/0014357700004070) — BU attributed
+- 2025: [A Multi-Labeled Dataset for Indonesian Discourse: Examining Toxicity, Polarization, and Demographics Information.](https://doi.org/10.18653/v1/2025.findings-acl.966) — BU attributed
+- 2025: [A Multi-Labeled Dataset for Indonesian Discourse: Examining Toxicity, Polarization, and Demographics Information.](https://dblp.org/rec/journals/corr/abs-2503-00417) — broader bibliography
+- 2025: [Datasheets Aren't Enough: DataRubrics for Automated Quality Metrics and Accountability.](https://dblp.org/rec/journals/corr/abs-2506-01789) — broader bibliography
+- 2025: [DebiasPI: Inference-time Debiasing by Prompt Iteration of a Text-to-Image Generative Model.](https://dblp.org/rec/journals/corr/abs-2501-18642) — broader bibliography
+- 2025: [Do Language Models Understand Honorific Systems in Javanese?](https://dblp.org/rec/conf/acl/FarhansyahDKWAW25) — broader bibliography
+- 2025: [Do Language Models Understand Honorific Systems in Javanese?](http://arxiv.org/abs/2502.20864) — BU attributed
+- 2025: [Effects of #coronavirus content moderation on misinformation and anti-Asian hate on Instagram.](https://doi.org/10.1177/14614448231187529) — BU attributed
+- 2025: [Exploring an Alternative Computational Approach for News Framing Analysis Through Community Detection in Framing Element Networks](https://doi.org/10.1177/10776990251328597) — BU attributed
+- 2025: [Insights into Climate Change Narratives: Emotional Alignment and Engagement Analysis on TikTok](https://doi.org/10.18653/v1/2025.nlp4pi-1.11) — BU attributed
+- 2025: [MetaMetrics: Calibrating Metrics for Generation Tasks Using Human Preferences.](https://dblp.org/rec/conf/iclr/WinataASKW25) — broader bibliography
+- 2025: [NusaAksara: A Multimodal and Multilingual Benchmark for Preserving Indonesian Indigenous Scripts.](https://doi.org/10.18653/v1/2025.acl-long.1377) — BU attributed
+- 2025: [NusaAksara: A Multimodal and Multilingual Benchmark for Preserving Indonesian Indigenous Scripts.](https://dblp.org/rec/journals/corr/abs-2502-18148) — broader bibliography
+- 2025: [Patterns of Suicidal Stress Disclosure on Social Media: Integrating Computational and Qualitative Approaches](https://doi.org/10.1101/2025.06.09.25329115) — BU attributed
+- 2025: [Predicting LLM Correctness in Prosthodontics Using Metadata and Hallucination Signals.](https://dblp.org/rec/journals/corr/abs-2512-22508) — broader bibliography
+- 2025: [R3: Robust Rubric-Agnostic Reward Models.](https://arxiv.org/abs/2505.13388) — BU attributed
+- 2025: [What Do Indonesians Really Need from Language Technology? A Nationwide Survey.](https://dblp.org/rec/conf/emnlp/KautsarSWK25) — broader bibliography
+- 2025: [What Do Indonesians Really Need from Language Technology? A Nationwide Survey.](https://dblp.org/rec/journals/corr/abs-2506-07506) — broader bibliography
+- 2025: [WikiPersonas: What Can We Learn From Personalized Alignment to Famous People?](http://arxiv.org/abs/2505.13257) — BU attributed
+- 2025: [WorldCuisines: A Massive-Scale Benchmark for Multilingual and Multicultural Visual Question Answering on Global Cuisines.](https://doi.org/10.18653/v1/2025.naacl-long.167) — BU attributed
+- 2025: [mR3: Multilingual Rubric-Agnostic Reward Reasoning Models.](http://arxiv.org/abs/2510.01146) — BU attributed
+- 2024: [Concurrent Mentions of Vaping and Alcohol on Twitter: Latent Dirichlet Analysis](https://doi.org/10.2196/51870) — BU attributed
+- 2024: [Could We Have Had Better Multilingual LLMs if English Was Not the Central Language?](https://dblp.org/rec/conf/coling/DiandaruSTPW24) — broader bibliography
+- 2024: [Could We Have Had Better Multilingual LLMs if English Was Not the Central Language?](https://doi.org/10.63317/2kcbeu42qww4) — BU attributed
+- 2024: [DebiasPI: Inference-Time Debiasing by Prompt Iteration of a Text-to-Image Generative Model.](https://doi.org/10.1007/978-3-031-92648-8_5) — BU attributed
+- 2024: [Deductive Closure Training of Language Models for Coherence, Accuracy, and Updatability.](https://doi.org/10.18653/v1/2024.findings-acl.584) — BU attributed
+- 2024: [Deductive Closure Training of Language Models for Coherence, Accuracy, and Updatability.](https://dblp.org/rec/journals/corr/abs-2401-08574) — broader bibliography
+- 2024: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage.](https://dblp.org/rec/journals/corr/abs-2406-17213) — broader bibliography
+- 2024: [DriveThru: a Document Extraction Platform and Benchmark Datasets for Indonesian Local Language Archives.](https://dblp.org/rec/journals/corr/abs-2411-09318) — broader bibliography
+- 2024: [Enhancing Emotion Prediction in News Headlines: Insights from ChatGPT and Seq2Seq Models for Free-Text Generation](https://doi.org/10.63317/4wsywk8vkxm9) — BU attributed
+- 2024: [Enhancing Emotion Prediction in News Headlines: Insights from ChatGPT and Seq2Seq Models for Free-Text Generation.](https://dblp.org/rec/conf/coling/GaoKPNLBBW24) — broader bibliography
+- 2024: [Enhancing Emotion Prediction in News Headlines: Insights from ChatGPT and Seq2Seq Models for Free-Text Generation.](https://dblp.org/rec/journals/corr/abs-2407-10091) — broader bibliography
+- 2024: [Generating Faithful and Salient Text from Multimodal Data.](https://dblp.org/rec/conf/inlg/HashemWWAL24) — broader bibliography
+- 2024: [Generating Faithful and Salient Text from Multimodal Data.](https://dblp.org/rec/journals/corr/abs-2409-03961) — broader bibliography
+- 2024: [Health Warnings on Instagram Advertisements for Synthetic Nicotine E-Cigarettes and Engagement](https://doi.org/10.1001/jamanetworkopen.2024.34434) — BU attributed
+- 2024: [How Does Information about Regional Unusual Weather Diffuse on Social Media? A Case Study of the 2022 UK Heatwave.](https://dblp.org/rec/conf/icis/SunWZS24) — broader bibliography
+- 2024: [IndoToxic2024: A Demographically-Enriched Dataset of Hate Speech and Toxicity Types for Indonesian Language.](https://dblp.org/rec/journals/corr/abs-2406-19349) — broader bibliography
+- 2024: [Large Language Models for Career Readiness Prediction.](https://doi.org/10.1007/978-3-031-64315-6_26) — BU attributed
+- 2024: [Learning Translations via Matrix Completion.](https://dblp.org/rec/journals/corr/abs-2406-13195) — broader bibliography
+- 2024: [Linguistics Theory Meets LLM: Code-Switched Text Generation via Equivalence Constrained Large Language Models.](https://dblp.org/rec/journals/corr/abs-2410-22660) — broader bibliography
+- 2024: [MetaMetrics-MT: Tuning Meta-Metrics for Machine Translation via Human Preference Calibration.](https://doi.org/10.18653/v1/2024.wmt-1.32) — BU attributed
+- 2024: [MetaMetrics-MT: Tuning Meta-Metrics for Machine Translation via Human Preference Calibration.](https://dblp.org/rec/journals/corr/abs-2411-00390) — broader bibliography
+- 2024: [MetaMetrics: Calibrating Metrics For Generation Tasks Using Human Preferences.](http://arxiv.org/abs/2410.02381) — BU attributed
+- 2024: [Mitigating Translationese in Low-resource Languages: The Storyboard Approach](https://doi.org/10.63317/2fcrdnuf4q34) — BU attributed
+- 2024: [Mitigating Translationese in Low-resource Languages: The Storyboard Approach.](https://dblp.org/rec/conf/coling/KuwantoUAMAONNA24) — broader bibliography
+- 2024: [Mitigating Translationese in Low-resource Languages: The Storyboard Approach.](https://dblp.org/rec/journals/corr/abs-2407-10152) — broader bibliography
+- 2024: [Monitoring Hate Speech in Indonesia: An NLP-based Classification of Social Media Texts.](http://dx.doi.org/10.18653/v1/2024.emnlp-demo.15) — BU attributed
+- 2024: [Posted in Error: Did the CDC’s Retraction of Aerosol Guidance Undercut Its Public Reputation?](https://doi.org/10.1080/10810730.2024.2427943) — BU attributed
+- 2024: [Protecting historically marginalized groups or targeted marketing? A computational analysis of individuals engaging with public and protected cigar-branded tweets](https://openalex.org/W4404852105) — broader bibliography
+- 2024: [Social media use, brand engagement, and tobacco product initiation among youth: Evidence from a prospective cohort study](https://doi.org/10.1016/j.addbeh.2024.108000) — BU attributed
+- 2024: [What Linguistic Features and Languages are Important in LLM Translation?](https://dblp.org/rec/journals/corr/abs-2402-13917) — broader bibliography
+- 2024: [WorldCuisines: A Massive-Scale Benchmark for Multilingual and Multicultural Visual Question Answering on Global Cuisines.](https://dblp.org/rec/journals/corr/abs-2410-12705) — broader bibliography
+- 2023: [A Novel Method for Analysing Racial Bias: Collection of Person Level References.](http://arxiv.org/abs/2310.15847) — BU attributed
+- 2023: [Agenda Setting, Cross-cutting Effects, and Political Expression on Social Media: The Gun Violence Case](https://doi.org/10.1177/00936502231151555) — BU attributed
+- 2023: [An Empirical study of Unsupervised Neural Machine Translation: analyzing NMT output, model's behavior and sentences' contribution.](http://arxiv.org/abs/2312.12588) — BU attributed
+- 2023: [COVID-19 Vaccine Misinformation in Middle Income Countries.](https://doi.org/10.18653/v1/2023.emnlp-main.237) — BU attributed
+- 2023: [COVID-19 Vaccine Misinformation in Middle Income Countries.](https://dblp.org/rec/journals/corr/abs-2311-18195) — broader bibliography
+- 2023: [Compliance With the US Food and Drug Administration’s Guidelines for Health Warning Labels and Engagement in Little Cigar and Cigarillo Content: Computer Vision Analysis of Instagram Posts](https://doi.org/10.2196/41969) — BU attributed
+- 2023: [DUnE: Dataset for Unified Editing.](https://doi.org/10.18653/v1/2023.emnlp-main.114) — BU attributed
+- 2023: [DUnE: Dataset for Unified Editing.](https://dblp.org/rec/journals/corr/abs-2311-16087) — broader bibliography
+- 2023: [Explain-then-Translate: An Analysis on Improving Program Translation with Self-generated Explanations.](https://dblp.org/rec/journals/corr/abs-2311-07070) — broader bibliography
+- 2023: [Explain-then-translate: an analysis on improving program translation with self-generated explanations.](https://doi.org/10.18653/v1/2023.findings-emnlp.119) — BU attributed
+- 2023: [Generating Faithful Text From a Knowledge Graph with Noisy Reference Text.](https://dblp.org/rec/conf/inlg/HashemWWAL23) — broader bibliography
+- 2023: [Generating Faithful Text From a Knowledge Graph with Noisy Reference Text.](https://dblp.org/rec/journals/corr/abs-2308-06488) — broader bibliography
+- 2023: [Low-Resource Machine Translation Training Curriculum Fit for Low-Resource Languages.](https://doi.org/10.1007/978-981-99-7025-4_39) — BU attributed
+- 2023: [RL4F: Generating Natural Language Feedback with Reinforcement Learning for Repairing Model Outputs.](https://doi.org/10.18653/v1/2023.acl-long.427) — BU attributed
+- 2023: [RL4F: Generating Natural Language Feedback with Reinforcement Learning for Repairing Model Outputs.](https://dblp.org/rec/journals/corr/abs-2305-08844) — broader bibliography
+- 2023: [Relevance-guided Neural Machine Translation.](http://arxiv.org/abs/2312.00214) — BU attributed
+- 2023: [Replicable Benchmarking of Neural Machine Translation (NMT) on Low-Resource Local Languages in Indonesia](http://dx.doi.org/10.18653/v1/2023.sealp-1.8) — BU attributed
+- 2023: [Replicable Benchmarking of Neural Machine Translation (NMT) on Low-Resource Local Languages in Indonesia.](https://dblp.org/rec/journals/corr/abs-2311-00998) — broader bibliography
+- 2023: [The Affective Nature of AI-Generated News Images: Impact on Visual Journalism.](https://doi.org/10.1109/acii59096.2023.10388166) — BU attributed
+- 2022: [An Unsupervised Approach to Discover Media Frames.](https://dblp.org/rec/conf/lrec/LaiJGBIW22) — broader bibliography
+- 2022: [AugCSE: Contrastive Sentence Embedding with Diverse Augmentations.](http://dx.doi.org/10.18653/v1/2022.aacl-main.30) — BU attributed
+- 2022: [AugCSE: Contrastive Sentence Embedding with Diverse Augmentations.](https://dblp.org/rec/journals/corr/abs-2210-13749) — broader bibliography
+- 2022: [BU-NEmo: an Affective Dataset of Gun Violence News](https://doi.org/10.63317/4vekz4obg3h6) — BU attributed
+- 2022: [BU-NEmo: an Affective Dataset of Gun Violence News.](https://dblp.org/rec/conf/lrec/ReardonPGPZ0BW22) — broader bibliography
+- 2022: [Better Quality Estimation for Low Resource Corpus Mining.](https://doi.org/10.18653/v1/2022.findings-acl.45) — BU attributed
+- 2022: [Better Quality Estimation for Low Resource Corpus Mining.](https://dblp.org/rec/journals/corr/abs-2203-08259) — broader bibliography
+- 2022: [Challenges in Measuring Bias via Open-Ended Language Generation](https://doi.org/10.18653/v1/2022.gebnlp-1.9) — BU attributed
+- 2022: [Challenges in Measuring Bias via Open-Ended Language Generation.](https://dblp.org/rec/journals/corr/abs-2205-11601) — broader bibliography
+- 2022: [Creating Multimedia Summaries Using Tweets and Videos.](http://arxiv.org/abs/2203.08931) — BU attributed
+- 2022: [Did that happen? Predicting Social Media Posts that are Indicative of what happened in a scene: A case study of a TV show.](https://dblp.org/rec/conf/lrec/AndyKGWC22) — broader bibliography
+- 2022: [Knowledge Based Template Machine Translation In Low-Resource Setting.](http://arxiv.org/abs/2209.03554) — BU attributed
+- 2022: [On Measuring Social Biases in Prompt-Based Multi-Task Learning.](https://doi.org/10.18653/v1/2022.findings-naacl.42) — BU attributed
+- 2022: [On Measuring Social Biases in Prompt-Based Multi-Task Learning.](https://dblp.org/rec/journals/corr/abs-2205-11605) — broader bibliography
+- 2022: [Prediction of People's Emotional Response towards Multi-modal News.](http://dx.doi.org/10.18653/v1/2022.aacl-main.29) — BU attributed
+- 2022: [Proposing an Open-Sourced Tool for Computational Framing Analysis of Multilingual Data](https://doi.org/10.1080/21670811.2022.2031241) — BU attributed
+- 2022: [Referring Expressions with Rational Speech Act Framework: A Probabilistic Approach](https://openalex.org/W4293070637) — broader bibliography
+- 2022: [Referring Expressions with Rational Speech Act Framework: A Probabilistic Approach](http://doi.org/10.5121/csit.2022.120709) — BU attributed
+- 2022: [Referring Expressions with Rational Speech Act Framework: A Probabilistic Approach.](https://dblp.org/rec/journals/corr/abs-2205-07795) — broader bibliography
+- 2022: [Subspace Regularizers for Few-Shot Class Incremental Learning](http://arxiv.org/abs/2110.07059) — BU attributed
+- 2022: [Subspace Regularizers for Few-Shot Class Incremental Learning.](https://dblp.org/rec/conf/iclr/AkyurekAWA22) — broader bibliography
+- 2022: [The Impact of Influencers on Cigar Promotions: A Content Analysis of Large Cigar and Swisher Sweets Videos on TikTok](https://doi.org/10.3390/ijerph19127064) — BU attributed
+- 2021: ["Wikily" Neural Machine Translation Tailored to Cross-Lingual Tasks.](https://dblp.org/rec/journals/corr/abs-2104-08384) — broader bibliography
+- 2021: ["Wikily" Supervised Neural Translation Tailored to Cross-Lingual Tasks.](https://doi.org/10.18653/v1/2021.emnlp-main.124) — BU attributed
+- 2021: [Cultural and Geographical Influences on Image Translatability of Words across Languages.](https://doi.org/10.18653/v1/2021.naacl-main.19) — BU attributed
+- 2021: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage.](https://doi.org/10.18653/v1/2021.findings-emnlp.339) — BU attributed
+- 2021: [Explore the Potential Performance of Vision-and-Language Navigation Model: a Snapshot Ensemble Method](http://arxiv.org/abs/2111.14267) — BU attributed
+- 2021: [Explore the Potential Performance of Vision-and-Language Navigation Model: a Snapshot Ensemble Method.](https://dblp.org/rec/journals/corr/abs-2111-14267) — broader bibliography
+- 2021: [Extracting text from scanned Arabic books: a large-scale benchmark dataset and a fine-tuned Faster-R-CNN model.](https://doi.org/10.1007/s10032-021-00382-4) — BU attributed
+- 2021: [IndoCollex: A Testbed for Morphological Transformation of Indonesian Word Colloquialism.](https://dblp.org/rec/conf/acl/WibowoNAFAPW21) — broader bibliography
+- 2021: [JUUL the heartbreaker: Twitter analysis of cardiovascular health perceptions of vaping](https://doi.org/10.18332/tid/130961) — BU attributed
+- 2021: [Low-Resource Machine Translation for Low-Resource Languages: Leveraging Comparable Data, Code-Switching and Compute Resources.](https://dblp.org/rec/journals/corr/abs-2103-13272) — broader bibliography
+- 2021: [Majority Voting with Bidirectional Pre-translation For Bitext Retrieval](https://openalex.org/W3215080138) — broader bibliography
+- 2021: [Majority Voting with Bidirectional Pre-translation For Bitext Retrieval](http://doi.org/10.26615/978-954-452-076-2_007) — BU attributed
+- 2021: [Majority Voting with Bidirectional Pre-translation For Bitext Retrieval.](https://dblp.org/rec/conf/acl-bucc/JonesW21) — broader bibliography
+- 2021: [OpenFraming: Open-sourced Tool for Computational Framing Analysis of Multilingual Data.](https://dblp.org/rec/conf/emnlp/BhatiaAPGJSTHSB21) — broader bibliography
+- 2021: [Sentiment-based Candidate Selection for NMT](http://arxiv.org/abs/2104.04840) — BU attributed
+- 2021: [Sentiment-based Candidate Selection for NMT.](https://dblp.org/rec/conf/mtsummit/JonesW21) — broader bibliography
+- 2021: [Subspace Regularizers for Few-Shot Class Incremental Learning.](https://dblp.org/rec/journals/corr/abs-2110-07059) — broader bibliography
+- 2021: [What Makes Gun Violence a (Less) Prominent Issue? A Computational Analysis of Compelling Arguments and Selective Agenda Setting](https://doi.org/10.1080/15205436.2021.1898644) — BU attributed
+- 2020: [Discussions of miscarriage and preterm births on Twitter](https://doi.org/10.1111/ppe.12622) — BU attributed
+- 2020: [LAL: Linguistically Aware Learning for Scene Text Recognition.](https://doi.org/10.1145/3394171.3413913) — BU attributed
+- 2020: [Learning to Scale Multilingual Representations for Vision-Language Tasks.](https://doi.org/10.1007/978-3-030-58548-8_12) — BU attributed
+- 2020: [Learning to Scale Multilingual Representations for Vision-Language Tasks.](https://dblp.org/rec/journals/corr/abs-2004-04312) — broader bibliography
+- 2020: [Learning to mirror speaking styles incrementally](http://arxiv.org/abs/2003.04993) — BU attributed
+- 2020: [Learning to mirror speaking styles incrementally.](https://dblp.org/rec/journals/corr/abs-2003-04993) — broader bibliography
+- 2020: [Multi-Label and Multilingual News Framing Analysis.](https://doi.org/10.18653/v1/2020.acl-main.763) — BU attributed
+- 2020: [OpenFraming: We brought the ML; you bring the data. Interact with your data and discover its frames.](https://dblp.org/rec/journals/corr/abs-2008-06974) — broader bibliography
+- 2019: [Detecting Frames in News Headlines and Its Application to Analyzing News Framing Trends Surrounding U.S. Gun Violence.](https://doi.org/10.18653/v1/k19-1047) — BU attributed
+- 2019: [Detecting reports of unsafe foods in consumer product reviews](https://doi.org/10.1093/jamiaopen/ooz030) — BU attributed
+- 2019: [Winter is here: Summarizing Twitter Streams related to Pre-Scheduled Events](https://doi.org/10.18653/v1/w19-3412) — BU attributed
+- 2018: [Learning Translations via Images with a Massively Multilingual Image Dataset.](https://dblp.org/rec/conf/acl/Callison-BurchW18) — broader bibliography
+- 2018: [Never-ending learning.](https://dblp.org/rec/journals/cacm/MitchellCHTYBCM18) — broader bibliography
+- 2017: [Deriving Verb Predicates By Clustering Verbs with Arguments](https://openalex.org/W2742128465) — broader bibliography
+- 2017: [Deriving Verb Predicates By Clustering Verbs with Arguments.](https://dblp.org/rec/journals/corr/abs-1708-00416) — broader bibliography
+- 2017: [Learning Translations via Matrix Completion.](https://dblp.org/rec/conf/emnlp/WijayaCHGLAC17) — broader bibliography
+- 2016: [CMUML Micro-Reader System for KBP 2016 Cold Start Slot Filling, Event Nugget Detection, and Event Argument Linking.](https://dblp.org/rec/conf/tac/YangNKPSSWM16) — broader bibliography
+- 2016: [Mapping Verbs in Different Languages to Knowledge Base Relations using Web Text as Interlingua.](https://dblp.org/rec/conf/naacl/WijayaM16) — broader bibliography

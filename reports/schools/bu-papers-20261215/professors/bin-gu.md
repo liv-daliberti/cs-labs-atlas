@@ -1,0 +1,85 @@
+# Bin Gu
+
+79 source-linked bibliography records; 24 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [AI's Job Shakeup: Analyzing the Uneven Impact of AI Adoption on Labor Demand](https://openalex.org/W7150755532) — broader bibliography
+- 2026: [Generative Measurement Systems](https://doi.org/10.2139/ssrn.7441858) — BU attributed
+- 2026: [Navigating the Storm: Toward a Theory of IT Portfolio Diversity, Leadership Power, and Organizational Resilience to Major Shocks.](https://doi.org/10.1287/isre.2022.0385) — BU attributed
+- 2026: [Physician Responses to Patient Use of Generative AI for Self-Diagnosis: A Field Experiment](https://doi.org/10.1257/rct.17590) — BU attributed
+- 2025: [AI-Generated Summaries as Differentiating Reference: Impact on User Content Generation in Online Communities](https://doi.org/10.2139/ssrn.5180947) — BU attributed
+- 2025: [Advancing Next-Generation Multimethod Research in Information Systems: A Framework and Some Recommendations for Authors and Evaluators.](https://doi.org/10.1287/isre.2025.editorial.v36.n2) — BU attributed
+- 2025: [Balancing Interpersonal and Informational Privacy Concerns in AI Mental Health](https://doi.org/10.2139/ssrn.5557362) — BU attributed
+- 2025: [Course Competition Dynamics in Large-Scale Online Learning Platforms](https://doi.org/10.1007/978-981-96-8931-6_15) — BU attributed
+- 2025: [Do Reductions in Search Costs for Partial Information on Online Platforms Lead to Better Consumer Decisions? Evidence of Cognitive Miser Behavior from a Natural Experiment.](https://doi.org/10.1287/isre.2022.0432) — BU attributed
+- 2025: [Domestic Policy, Global Shifts: The High-Tech Industry’s Response to Restrictive Immigration Policies](https://doi.org/10.24251/hicss.2025.464) — BU attributed
+- 2025: [Engaging Physicians with Introductory Incentives: References to Online and Offline Income.](https://doi.org/10.25300/misq/2024/18172) — BU attributed
+- 2025: [Investigating the impacts of fundraisers’ self-donations on donors’ contribution in charitable crowdfunding: A warm glow perspective](https://doi.org/10.1016/j.im.2025.104300) — BU attributed
+- 2025: [Machine Behaviorism: Exploring the Behavioral Dynamics of Large Language Models in Decision Making](https://doi.org/10.24251/hicss.2025.503) — BU attributed
+- 2025: [Monitoring and Home Bias in Global Hiring: Evidence from an Online Labor Platform.](https://doi.org/10.1287/isre.2021.0526) — BU attributed
+- 2025: [Monitoring and the Cold Start Problem in Digital Platforms: Theory and Evidence from Online Labor Markets.](https://doi.org/10.1287/isre.2021.0146) — BU attributed
+- 2025: [Omnificence or Differentiation? An Empirical Study of Knowledge Structure and Career Development of IT Workers.](https://doi.org/10.1287/isre.2022.0634) — BU attributed
+- 2025: [Who expands the human creative frontier with generative AI: Hive minds or masterminds?](https://doi.org/10.1126/sciadv.adu5800) — BU attributed
+- 2024: [Can Telework Adjustment Help Reduce Disaster-Induced Gender Inequality in Job Market Outcomes?](https://dblp.org/rec/journals/isr/HouLCG24) — broader bibliography
+- 2024: [Overcoming Algorithmic Exclusion: Evidence from A Large-Scale Randomized Field Experiment on Human versus AI Decision-Making](http://dx.doi.org/10.2139/ssrn.4963318) — BU attributed
+- 2024: [Resilience Messaging: The Effect of Governors' Social Media Communications on Community Compliance During a Public Health Crisis.](https://dblp.org/rec/journals/isr/MousaviG24) — broader bibliography
+- 2024: [The Attention Economy of Crowdfunding: Investor Attention and Decisions](http://dx.doi.org/10.2139/ssrn.4813261) — BU attributed
+- 2024: [The Effect of AI-Enabled Credit Scoring on Financial Inclusion: Evidence from an Underserved Population of over One Million](https://doi.org/10.25300/misq/2024/18340) — BU attributed
+- 2024: [The Effect of Interpretable Artificial Intelligence on Repeated Managerial Decision-Making under Uncertainty](https://doi.org/10.24251/hicss.2024.752) — BU attributed
+- 2024: [The Great American Job Export: The Global Detour of "Buy American, Hire American"](https://doi.org/10.2139/ssrn.4990085) — BU attributed
+- 2024: [The Market of Programming Skills: Market Tightness and Pay Equity](https://doi.org/10.24251/hicss.2024.488) — BU attributed
+- 2024: [The Risk of Cryptocurrency Payment Adoption and the Role of Social Media: Evidence From Online Travel Agencies](https://doi.org/10.1177/10591478241231860) — BU attributed
+- 2024: [Uncertainty Reduction vs. Reciprocity: Understanding the Effect of a Platform-Initiated Reviewer Incentive Program on Regular Ratings.](https://dblp.org/rec/journals/isr/PuKHYG24) — broader bibliography
+- 2024: [When local governments’ stay-at-home orders meet the white house’s “opening up america again”](https://doi.org/10.1371/journal.pone.0298115) — BU attributed
+- 2023: [The Hidden Costs and Benefits of Monitoring in the Gig Economy.](https://dblp.org/rec/journals/isr/LiangPHG23) — broader bibliography
+- 2022: [Conscientious Entrepreneurs and Online Crowdfunding](https://openalex.org/W4312919071) — broader bibliography
+- 2022: [Economics of NFTs: The Value of Creator Royalties](https://openalex.org/W4312674958) — broader bibliography
+- 2022: [Gender Heterogeneity in the Effect of Telework on Labor Market Outcomes during the COVID-19 Pandemic.](https://dblp.org/rec/conf/hicss/HouLCG22) — broader bibliography
+- 2022: [Is College Education Less Necessary with AI? Evidence from Firm-Level Labor Structure Changes](https://openalex.org/W4293796151) — broader bibliography
+- 2022: [The Risk of Cryptocurrency Payment Adoption.](https://dblp.org/rec/conf/icis/GaoGL022) — broader bibliography
+- 2021: [Does Exposure to Shared Solutions Lead to Better Outcomes? An Empirical Investigation in Online Crowdsourcing Contests.](https://dblp.org/rec/conf/hicss/HouCG21) — broader bibliography
+- 2021: [Gender Heterogeneity in the Effect of Telework on Labor Market Outcomes during the COVID-19 Pandemic.](https://dblp.org/rec/conf/icis/HouLCG21) — broader bibliography
+- 2021: [Managing Artificial Intelligence](https://openalex.org/W4413478458) — broader bibliography
+- 2021: [The Effect of Resilience Messaging on Community Conformity to Government Healthcare Guidelines: An Empirical Analysis of Governors' Twitter Use During COVID-19 Pandemic.](https://dblp.org/rec/conf/icis/MousaviG21) — broader bibliography
+- 2021: [Uncertainty-reduction or reciprocity? Understanding the effects of a platform-initiated reviewer incentive program on regular review generation](https://openalex.org/W3156631676) — broader bibliography
+- 2021: [Workplace flexibility and worker resilience: the role of teleworkability in the COVID-19 pandemic](https://openalex.org/W3139514040) — broader bibliography
+- 2020: [Chasing the Trends: How does IT Knowledge Impact Individuals’ Career Development?](https://openalex.org/W3163501665) — broader bibliography
+- 2020: [IT workforce research curation](https://openalex.org/W7126306347) — broader bibliography
+- 2020: [Internet-of-things enabled supply chain planning and coordination with big data services: Certain theoretic implications](https://openalex.org/W3013431458) — broader bibliography
+- 2020: [The Growth of Follower Networks on Social Media Platforms for Humanitarian Operations](https://openalex.org/W3042744203) — broader bibliography
+- 2019: [Diffusion on Social Media Platforms: A Point Process Model for Interaction among Similar Content](https://openalex.org/W2979546618) — broader bibliography
+- 2019: [Does AI-based Credit Scoring Improve Financial Inclusion? Evidence from Online Payday Lending.](https://dblp.org/rec/conf/icis/WangLGM19) — broader bibliography
+- 2019: [Measuring and Managing the Externality of Managerial Responses to Online Customer Reviews.](https://dblp.org/rec/journals/isr/ChenGYZ19) — broader bibliography
+- 2019: [Motivating User-Generated Content with Performance Feedback: Evidence from Randomized Field Experiments.](https://dblp.org/rec/journals/mansci/HuangBGHLWFY19) — broader bibliography
+- 2019: [Online Labor Market Signaling with App-based Monitoring](https://openalex.org/W2989898071) — broader bibliography
+- 2019: [Predicting Financial Risk Using Non-Financial Data: Design and Evaluation of a Predictive Analytics Framework.](https://dblp.org/rec/conf/amcis/LiWMTG19) — broader bibliography
+- 2019: [Product-Driven Entrepreneurs and Online Crowdfunding Campaign](https://openalex.org/W3151437493) — broader bibliography
+- 2019: [Product-driven Entrepreneurs and Crowdfunding.](https://openalex.org/W2991047965) — broader bibliography
+- 2019: [The Impact of Twitter Adoption on Lawmakers' Voting Orientations.](https://dblp.org/rec/journals/isr/MousaviG19) — broader bibliography
+- 2018: [Business Values/Implications of AI and Machine Learning.](https://dblp.org/rec/journals/dim/ZhangFGMZZ18) — broader bibliography
+- 2018: [External Bridging and Internal Bonding: Unlocking the Generative Resources of Member Time and Attention Spent in Online Communities1](https://openalex.org/W2786283769) — broader bibliography
+- 2018: [Gender Wage Gap in Online Gig Economy and Gender Differences in Job Preferences](https://openalex.org/W2904762717) — broader bibliography
+- 2018: [Gender Wage Gap in Online Gig Economy and Gender Differences in Job Preferences.](https://dblp.org/rec/conf/icis/Liang0GP18) — broader bibliography
+- 2018: [Home Bias in Hiring: Evidence from an Online Labor Market.](https://dblp.org/rec/conf/pacis/Liang0G18) — broader bibliography
+- 2018: [Home Bias in Online Employment.](https://dblp.org/rec/conf/hicss/LiangHG18) — broader bibliography
+- 2018: [Strategic Behavior in Mobile Behavioral Intervention Platforms: Evidence from a Field Quasi-experiment on a Health Management App.](https://dblp.org/rec/conf/icsh/LiGG18) — broader bibliography
+- 2018: [When Do Buyer Protection Mechanisms Help Low-Reputation Sellers? --- The Strategic Interaction between Buyer Protection Mechanism and Reputation Systems](https://openalex.org/W3195790587) — broader bibliography
+- 2017: [Designing Effective Performance Feedback Notification Systems to Stimulate Content Contribution: Evidence from a Crowdsourcing Recipe Platform.](https://dblp.org/rec/conf/hicss/HuangGBHCWFYL17) — broader bibliography
+- 2017: [Does Housing Make I.T. Boom? The Collateral Channel, Information Technology, and Skilled Labor](https://openalex.org/W2756220843) — broader bibliography
+- 2017: [Expert Blogs and Consumer Perceptions of Competing Brands1](https://openalex.org/W3124387699) — broader bibliography
+- 2017: [Home Bias in Global Employment](https://openalex.org/W2773153988) — broader bibliography
+- 2017: [Home Bias in Online Employment.](https://dblp.org/rec/conf/icis/LiangHG17) — broader bibliography
+- 2017: [If You Let Them Build It, They Will Stay! An Empirical Study of Add-on Content and User Engagement.](https://dblp.org/rec/conf/hicss/KanatHGS17) — broader bibliography
+- 2017: [Moral Hazards and Effects of IT-enabled Monitoring Systems in Online Labor Markets.](https://dblp.org/rec/conf/hicss/LiangHG17) — broader bibliography
+- 2017: [Predicting and Deterring Default with Social Media Information in Peer-to-Peer Lending](https://openalex.org/W2747436277) — broader bibliography
+- 2017: [Review Dimensionality and Helpfulness: A Multi-Method Study](https://openalex.org/W2607276421) — broader bibliography
+- 2017: [The Double-Edged Sword of Expert Reviewer Programs: The Effects of Offering Expert Reviewer Status on Review Generation.](https://openalex.org/W2770360727) — broader bibliography
+- 2017: [The Effects of a Platform-Initiated Reviewer Incentive Program on Regular Review Generation](https://openalex.org/W2740138827) — broader bibliography
+- 2017: [The Impact of Introductory Incentives on New Users: Evidence from an Online Health Community.](https://dblp.org/rec/conf/icis/ZhangCGG17) — broader bibliography
+- 2017: [The time-varying nature of social media sentiments in modeling stock returns.](https://dblp.org/rec/journals/dss/HoDGK17) — broader bibliography
+- 2016: [Borrower’s default and self-disclosure of social media information in P2P lending](https://openalex.org/W2563983200) — broader bibliography
+- 2016: [Effectiveness of Performance Feedback in Stimulating User-Generated Content.](https://dblp.org/rec/conf/icis/HongGBHLWWF16) — broader bibliography
+- 2016: [Effects of IT-Enabled Monitoring on Labor Contracting in Online Platforms: Evidence from a Natural Experiment](https://openalex.org/W2530995067) — broader bibliography
+- 2016: [Effects of IT-enabled Monitoring Systems in Online Labor Markets.](https://dblp.org/rec/conf/icis/LiangHG16) — broader bibliography
+- 2016: [Theme: Embracing the Internet of Things to Drive Data-Driven Decisions](https://openalex.org/W2283195435) — broader bibliography

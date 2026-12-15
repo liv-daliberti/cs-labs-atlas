@@ -1,0 +1,309 @@
+# Christos G. Cassandras
+
+303 source-linked bibliography records; 37 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Mixed-Reality Testbed for Autonomous Vehicles.](https://arxiv.org/abs/2606.19267) — BU attributed
+- 2026: [Adaptive signal control for conflicting vehicle and pedestrian flows.](https://doi.org/10.1007/s10626-026-00425-0) — BU attributed
+- 2026: [Event-Triggered Adaptive Taylor-Lagrange Control for Safety-Critical Systems.](https://arxiv.org/abs/2604.00334) — BU attributed
+- 2026: [Exact-Time Safety Recovery using Time-Varying Control Barrier Functions with Optimal Barrier Tracking.](https://dblp.org/rec/journals/corr/abs-2603-19119) — broader bibliography
+- 2026: [Finite-time Convergent Control Barrier Functions with Feasibility Guarantees.](https://dblp.org/rec/journals/corr/abs-2603-22445) — broader bibliography
+- 2026: [Learning for feasible and safe control with control barrier functions: A tutorial](https://openalex.org/W7134989472) — broader bibliography
+- 2026: [Robust Dynamic Pricing and Admission Control with Fairness Guarantees.](https://dblp.org/rec/journals/corr/abs-2603-17764) — broader bibliography
+- 2026: [Robust Taylor-Lagrange Control for Safety-Critical Systems.](https://arxiv.org/abs/2602.20076) — BU attributed
+- 2026: [Safe and Secure Control of Connected and Automated Vehicles: An Event-Triggered Control Approach Using Trust-Aware Robust Control Barrier Functions.](https://doi.org/10.1145/3776545) — BU attributed
+- 2026: [Safe interactions between autonomous and human-driven vehicles with cooperation compliance for social optimality](https://doi.org/10.1049/pbtr049e_ch10) — BU attributed
+- 2025: [A Cooperative Compliance Control Framework for Socially Optimal Mixed Traffic Routing.](https://doi.org/10.1109/cdc57313.2025.11312531) — BU attributed
+- 2025: [A Cooperative Compliance Control Framework for Socially Optimal Mixed Traffic Routing.](https://dblp.org/rec/journals/corr/abs-2503-22837) — broader bibliography
+- 2025: [Accelerated Decision Making for Distributed Network Estimation Problems.](https://doi.org/10.23919/ecc65951.2025.11187016) — BU attributed
+- 2025: [Control, Learning, and Optimization Methods for Autonomous Multi-Agent Systems in Transportation.](https://doi.org/10.1109/cdc57313.2025.11312853) — BU attributed
+- 2025: [Dynamic access pricing control for fair and stable resource sharing](https://arxiv.org/abs/2507.17939) — BU attributed
+- 2025: [Generalized Policy Improvement Algorithms With Theoretically Supported Sample Reuse.](https://doi.org/10.1109/tac.2024.3454011) — BU attributed
+- 2025: [HMARL-CBF - Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems.](https://dblp.org/rec/conf/nips/AhmadSWBGZFCL25) — broader bibliography
+- 2025: [HMARL-CBF – Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems](https://doi.org/10.52202/085713-2754) — BU attributed
+- 2025: [Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems.](http://arxiv.org/abs/2507.14850) — BU attributed
+- 2025: [Optimal Safe Sequencing and Motion Control for Mixed Traffic Roundabouts.](https://doi.org/10.1109/cdc57313.2025.11312190) — BU attributed
+- 2025: [Optimal Safe Sequencing and Motion Control for Mixed Traffic Roundabouts.](https://dblp.org/rec/journals/corr/abs-2503-19738) — broader bibliography
+- 2025: [Optimal Sequencing and Motion Control in a Roundabout With Safety and Comfort Guarantees.](https://doi.org/10.1109/tits.2025.3593441) — BU attributed
+- 2025: [Persistent Monitoring Trajectory Optimization in Partitioned Environments.](https://doi.org/10.23919/acc63710.2025.11107796) — BU attributed
+- 2025: [Robust optimal lane-changing control for Connected Autonomous Vehicles in mixed traffic.](https://doi.org/10.1016/j.automatica.2025.112169) — BU attributed
+- 2025: [Routing Guidance for Emerging Transportation Systems with Improved Dynamic Trip Equity.](https://doi.org/10.1109/cdc57313.2025.11312449) — BU attributed
+- 2025: [Routing Guidance for Emerging Transportation Systems with Improved Dynamic Trip Equity.](https://dblp.org/rec/journals/corr/abs-2503-12601) — broader bibliography
+- 2025: [Safe Model Predictive Control of a Non-Holonomic Mobile Manipulator Under Multiple Constraints Using Control Barrier Functions.](https://doi.org/10.1109/access.2025.3565550) — BU attributed
+- 2025: [Scalable adaptive traffic light control over a traffic network including turns, transit delays, and blocking.](https://doi.org/10.1007/s10626-025-00416-7) — BU attributed
+- 2025: [Towards Achieving Cooperation Compliance of Human Drivers in Mixed Traffic.](https://doi.org/10.23919/acc63710.2025.11107539) — BU attributed
+- 2025: [Wise Goose Chase: A Predictive Path Planning Algorithm for Dynamic Rebalancing in Ride-Hailing Systems.](https://doi.org/10.1109/itsc60802.2025.11423297) — BU attributed
+- 2025: [Wise Goose Chase: A Predictive Path Planning Algorithm for Dynamic Rebalancing in Ride-Hailing Systems.](https://dblp.org/rec/journals/corr/abs-2505-02603) — broader bibliography
+- 2024: [Adaptive Traffic Light Control for Competing Vehicle and Pedestrian Flows.](https://doi.org/10.23919/ecc64448.2024.10590924) — BU attributed
+- 2024: [Automated Mobility and Cooperation Compliance in Mixed Vehicle Traffic Environments](https://doi.org/10.1007/978-3-031-64769-7_2) — BU attributed
+- 2024: [Cooperative energy and time-optimal lane change maneuvers with minimal highway traffic disruption.](https://www.sciencedirect.com/science/article/am/pii/S0005109824001444) — BU attributed
+- 2024: [Decentralized Optimal Merging Control for Mixed Traffic with Vehicle Inference.](http://dx.doi.org/10.23919/acc60939.2024.10644430) — BU attributed
+- 2024: [Online Trajectory Optimization for Persistent Monitoring Problems in Partitioned Environments](http://arxiv.org/abs/2403.19769) — BU attributed
+- 2024: [Optimal Sequencing and Motion Control in a Roundabout with Safety Guarantees.](https://doi.org/10.1109/cdc56724.2024.10886252) — BU attributed
+- 2024: [Optimal Sequencing and Motion Control in a Roundabout with Safety Guarantees.](https://dblp.org/rec/journals/corr/abs-2403-09923) — broader bibliography
+- 2024: [Optimal Transport Perturbations for Safe Reinforcement Learning with Robustness Guarantees.](https://dblp.org/rec/journals/tmlr/QueeneyOPC24) — broader bibliography
+- 2024: [Optimal control of connected automated vehicles with event/self-triggered control barrier functions.](https://doi.org/10.1016/j.automatica.2024.111530) — BU attributed
+- 2024: [Performance-Guaranteed Solutions for Multi-Agent Optimal Coverage Problems using Submodularity, Curvature, and Greedy Algorithms.](https://doi.org/10.1109/cdc56724.2024.10886187) — BU attributed
+- 2024: [Performance-Guaranteed Solutions for Multi-Agent Optimal Coverage Problems using Submodularity, Curvature, and Greedy Algorithms.](https://dblp.org/rec/journals/corr/abs-2403-14028) — broader bibliography
+- 2024: [Reinforcement Learning-based Receding Horizon Control using Adaptive Control Barrier Functions for Safety-Critical Systems.](https://doi.org/10.1109/cdc56724.2024.10886217) — BU attributed
+- 2024: [Reinforcement Learning-based Receding Horizon Control using Adaptive Control Barrier Functions for Safety-Critical Systems.](https://dblp.org/rec/journals/corr/abs-2403-17338) — broader bibliography
+- 2024: [Robust Optimal Lane-changing Control for Connected Autonomous Vehicles in Mixed Traffic.](https://dblp.org/rec/journals/corr/abs-2406-16870) — broader bibliography
+- 2024: [Safe Optimal Interactions Between Automated and Human-Driven Vehicles in Mixed Traffic with Event-Triggered Control Barrier Functions.](https://doi.org/10.23919/acc60939.2024.10644297) — BU attributed
+- 2024: [Safety-critical control for autonomous multi-agent systems.](https://doi.org/10.1016/j.arcontrol.2024.100953) — BU attributed
+- 2024: [Scalable Adaptive Traffic Light Control Over a Traffic Network Including Turns, Transit Delays, and Blocking.](https://dblp.org/rec/journals/corr/abs-2404-17479) — broader bibliography
+- 2024: [Secure Control of Connected and Automated Vehicles Using Trust-Aware Robust Event-Triggered Control Barrier Functions](https://doi.org/10.14722/vehiclesec.2024.23037) — BU attributed
+- 2024: [Secure Control of Connected and Automated Vehicles Using Trust-Aware Robust Event-Triggered Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2401-02306) — broader bibliography
+- 2024: [Spline Trajectory Tracking and Obstacle Avoidance for Mobile Agents via Convex Optimization.](https://doi.org/10.1109/cdc56724.2024.10886654) — BU attributed
+- 2024: [Spline Trajectory Tracking and Obstacle Avoidance for Mobile Agents via Convex Optimization.](https://dblp.org/rec/journals/corr/abs-2403-16900) — broader bibliography
+- 2024: [Toward model-free safety-critical control with humans in the loop.](https://doi.org/10.1016/j.arcontrol.2024.100944) — BU attributed
+- 2024: [Towards Achieving Cooperation Compliance of Human Drivers in Mixed Traffic.](https://dblp.org/rec/journals/corr/abs-2405-17594) — broader bibliography
+- 2024: [Vehicle Rebalancing Under Adherence Uncertainty](https://openalex.org/W4405766265) — broader bibliography
+- 2023: [A Bilevel Optimization Scheme for Persistent Monitoring.](https://dblp.org/rec/conf/cdc/HallBCA23) — broader bibliography
+- 2023: [A Graph-Based Approach to Generate Energy-Optimal Robot Trajectories in Polygonal Environments](https://openalex.org/W4388917824) — broader bibliography
+- 2023: [Adaptive Control Barrier Functions](https://openalex.org/W4376456337) — broader bibliography
+- 2023: [Adaptive Traffic Light Control for Competing Vehicle and Pedestrian Flows.](https://dblp.org/rec/journals/corr/abs-2303-08173) — broader bibliography
+- 2023: [Applications to Autonomous Vehicles in Traffic Networks](https://openalex.org/W4376456299) — broader bibliography
+- 2023: [Applications to Robotics](https://openalex.org/W4376456267) — broader bibliography
+- 2023: [Control Barrier Functions](https://openalex.org/W4376456374) — broader bibliography
+- 2023: [Control education for societal-scale challenges: A community roadmap.](https://dblp.org/rec/journals/arc/RossiterCHDTRVHMALP23) — broader bibliography
+- 2023: [Cooperative Lane Changing in Mixed Traffic Can Be Robust to Human Driver Behavior.](https://dblp.org/rec/conf/cdc/LiAC23) — broader bibliography
+- 2023: [Cooperative Lane Changing in Mixed Traffic can be Robust to Human Driver Behavior.](https://dblp.org/rec/journals/corr/abs-2303-16948) — broader bibliography
+- 2023: [Decentralized Time and Energy-Optimal Control of Connected and Automated Vehicles in a Roundabout With Safety and Comfort Guarantees.](https://dblp.org/rec/journals/tits/XuCX23) — broader bibliography
+- 2023: [Distributed Estimation in Network Systems Using Event-Driven Receding Horizon Control.](https://dblp.org/rec/journals/tac/WelikalaC23) — broader bibliography
+- 2023: [Evaluations of Cyber Attacks on Cooperative Control of Connected and Autonomous Vehicles at Bottleneck Points.](https://dblp.org/rec/conf/vehiclesec/AhmadS0C023) — broader bibliography
+- 2023: [Event-Triggered Control for Safety-Critical Systems With Unknown Dynamics.](https://dblp.org/rec/journals/tac/XiaoBC23) — broader bibliography
+- 2023: [Feasibility Guarantees for CBF-Based Optimal Control](https://openalex.org/W4376456437) — broader bibliography
+- 2023: [Feasibility for CBF-Based Optimal Control Using Machine Learning](https://openalex.org/W4376456606) — broader bibliography
+- 2023: [Hierarchical Optimal Control with Barrier Functions](https://openalex.org/W4376456520) — broader bibliography
+- 2023: [High Order Control Barrier Functions](https://openalex.org/W4376456425) — broader bibliography
+- 2023: [Introduction to Autonomy and Safety](https://openalex.org/W4376456378) — broader bibliography
+- 2023: [Learning Feasibility Constraints for Control Barrier Functions.](https://dblp.org/rec/conf/eucc/0003CB23) — broader bibliography
+- 2023: [Learning Feasibility Constraints for Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2303-09403) — broader bibliography
+- 2023: [Maximizing Safety and Efficiency for Cooperative Lane-Changing: A Minimally Disruptive Approach.](https://dblp.org/rec/conf/itsc/ArmijosLC23) — broader bibliography
+- 2023: [Maximizing Safety and Efficiency for Cooperative Lane-Changing: A Minimally Disruptive Approach.](https://dblp.org/rec/journals/corr/abs-2305-17883) — broader bibliography
+- 2023: [Merging Control in Mixed Traffic with Safety Guarantees: A Safe Sequencing Policy with Optimal Motion Control.](https://dblp.org/rec/conf/itsc/SabouniAC023) — broader bibliography
+- 2023: [Merging control in mixed traffic with safety guarantees: a safe sequencing policy with optimal motion control.](https://dblp.org/rec/journals/corr/abs-2305-16725) — broader bibliography
+- 2023: [Minimally Disruptive Cooperative Lane-Change Maneuvers.](https://dblp.org/rec/journals/csysl/ChalakiTMDMALC23) — broader bibliography
+- 2023: [Minimally Disruptive Cooperative Lane-change Maneuvers.](https://dblp.org/rec/journals/corr/abs-2303-05991) — broader bibliography
+- 2023: [Minimax Persistent Monitoring of a network system.](https://dblp.org/rec/journals/automatica/PintoWAHC23) — broader bibliography
+- 2023: [Optimal Control of Connected Automated Vehicles with Event-Triggered Control Barrier Functions: a Test Bed for Safe Optimal Merging.](https://dblp.org/rec/conf/ccta/SabouniAXCL23) — broader bibliography
+- 2023: [Optimal Control of Connected Automated Vehicles with Event-Triggered Control Barrier Functions: a Test Bed for Safe Optimal Merging.](https://dblp.org/rec/journals/corr/abs-2306-01871) — broader bibliography
+- 2023: [Optimal Merging Control of an Autonomous Vehicle in Mixed Traffic: an Optimal Index Policy](https://openalex.org/W4388903941) — broader bibliography
+- 2023: [Optimal Persistent Monitoring of Mobile Targets in One Dimension.](https://dblp.org/rec/conf/amcc/HallAC23) — broader bibliography
+- 2023: [Optimal Transport Perturbations for Safe Reinforcement Learning with Robustness Guarantees.](http://arxiv.org/abs/2301.13375) — BU attributed
+- 2023: [Optimal coverage control of stationary and moving agents under effective coverage constraints.](https://dblp.org/rec/journals/automatica/SunRDC23) — broader bibliography
+- 2023: [Safe Control Synthesis Using Environmentally Robust Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2304-11600) — broader bibliography
+- 2023: [Safe Merging Control in Mixed Vehicular Traffic.](https://dblp.org/rec/conf/amcc/HamdipoorMC23) — broader bibliography
+- 2023: [Safe Optimal Interactions Between Automated and Human-Driven Vehicles in Mixed Traffic with Event-triggered Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2310-00534) — broader bibliography
+- 2023: [Safe control synthesis using environmentally robust control barrier functions.](https://dblp.org/rec/journals/ejcon/HamdipoorMC23) — broader bibliography
+- 2023: [Safety Guarantees for Systems with Unknown Dynamics: An Event-Driven Framework](https://openalex.org/W4376456323) — broader bibliography
+- 2023: [Scalable Adaptive Traffic Light Control Over a Traffic Network Including Transit Delays.](https://dblp.org/rec/conf/itsc/ChenC23) — broader bibliography
+- 2023: [Scalable Adaptive Traffic Light Control Over a Traffic Network Including Transit Delays.](https://dblp.org/rec/journals/corr/abs-2305-09024) — broader bibliography
+- 2023: [Scaling up the Optimal Safe Control of Connected and Automated Vehicles to a Traffic Network: A Hierarchical Framework of Modular Control Zones.](https://dblp.org/rec/conf/itsc/XuC23) — broader bibliography
+- 2023: [Scaling up the Optimal Safe Control of Connected and Automated Vehicles to a Traffic Network: A Hierarchical Framework of Modular Control Zones.](https://dblp.org/rec/journals/corr/abs-2308-03182) — broader bibliography
+- 2023: [Trust-Aware Resilient Control and Coordination of Connected and Automated Vehicles.](https://dblp.org/rec/conf/itsc/AhmadS0C023) — broader bibliography
+- 2023: [Trust-Aware Resilient Control and Coordination of Connected and Automated Vehicles.](https://dblp.org/rec/journals/corr/abs-2305-16818) — broader bibliography
+- 2022: [A General Framework for Decentralized Safe Optimal Control of Connected and Automated Vehicles in Multi-Lane Signal-Free Intersections.](https://dblp.org/rec/journals/tits/XuXCZL22) — broader bibliography
+- 2022: [A Graph-Based Approach to Generate Energy-Optimal Robot Trajectories in Polygonal Environments.](https://dblp.org/rec/journals/corr/abs-2211-05251) — broader bibliography
+- 2022: [A new performance bound for submodular maximization problems and its application to multi-agent optimal coverage problems.](https://dblp.org/rec/journals/automatica/WelikalaCLA22) — broader bibliography
+- 2022: [Adaptive Control Barrier Functions.](https://dblp.org/rec/journals/tac/XiaoBC22) — broader bibliography
+- 2022: [Combined Eco-Routing and Power-Train Control of Plug-In Hybrid Electric Vehicles in Transportation Networks.](https://dblp.org/rec/journals/tits/HoushmandCZHLP22) — broader bibliography
+- 2022: [Comparison of Cooperative Driving Strategies for CAVs at Signal-Free Intersections.](https://dblp.org/rec/journals/tits/XuC0022) — broader bibliography
+- 2022: [Control Barrier Functions for Systems with Multiple Control Inputs.](https://dblp.org/rec/conf/amcc/XiaoCBR22) — broader bibliography
+- 2022: [Control Barrier Functions for Systems with Multiple Control Inputs.](https://dblp.org/rec/journals/corr/abs-2203-07978) — broader bibliography
+- 2022: [Cooperative Energy and Time-Optimal Lane Change Maneuvers with Minimal Highway Traffic Disruption.](https://dblp.org/rec/journals/corr/abs-2211-08636) — broader bibliography
+- 2022: [Cooperative Time and Energy-Optimal Lane Change Maneuvers for Connected Automated Vehicles.](https://dblp.org/rec/journals/tits/ChenCTSMA22) — broader bibliography
+- 2022: [Eco-Driving of Autonomous Vehicles for Nonstop Crossing of Signalized Intersections.](https://dblp.org/rec/journals/tase/MengC22) — broader bibliography
+- 2022: [Feasibility Guaranteed Traffic Merging Control Using Control Barrier Functions.](https://dblp.org/rec/conf/amcc/XuXC22) — broader bibliography
+- 2022: [Feasibility Guaranteed Traffic Merging Control Using Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2203-04348) — broader bibliography
+- 2022: [Generalized Policy Improvement Algorithms with Theoretically Supported Sample Reuse.](https://dblp.org/rec/journals/corr/abs-2206-13714) — broader bibliography
+- 2022: [Joint Data-Driven Estimation of Origin-Destination Demand and Travel Latency Functions in Multiclass Transportation Networks.](https://dblp.org/rec/journals/tcns/Wollenstein-Betech22) — broader bibliography
+- 2022: [Minimax Multi-Agent Persistent Monitoring of a Network System.](https://dblp.org/rec/journals/corr/abs-2201-06607) — broader bibliography
+- 2022: [Multiagent Persistent Monitoring of Targets With Uncertain States.](https://dblp.org/rec/journals/tac/PintoAHC22) — broader bibliography
+- 2022: [Optimal Assignments in Mobility-on-Demand Systems Using Event-Driven Receding Horizon Control.](https://dblp.org/rec/journals/tits/ChenC22) — broader bibliography
+- 2022: [Optimal Control of Connected Automated Vehicles with Event-Triggered Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2203-12089) — broader bibliography
+- 2022: [Optimal Control of Connected Automated Vehicles with Event/Self-Triggered Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2209-13053) — broader bibliography
+- 2022: [Optimal Merging Control of an Autonomous Vehicle in Mixed Traffic: an Optimal Index Policy.](https://dblp.org/rec/journals/corr/abs-2211-03829) — broader bibliography
+- 2022: [Optimizing Lane Reversals in Transportation Networks to Reduce Traffic Congestion](https://openalex.org/W4293763785) — broader bibliography
+- 2022: [Routing and Rebalancing Intermodal Autonomous Mobility-on-Demand Systems in Mixed Traffic.](https://dblp.org/rec/journals/tits/Wollenstein-Betech22) — broader bibliography
+- 2022: [Security Analysis of Merging Control for Connected and Automated Vehicles.](https://dblp.org/rec/conf/ivs/JaroufMASC22) — broader bibliography
+- 2022: [Self-Triggered Coordination Control of Connected Automated Vehicles in Traffic Networks.](https://dblp.org/rec/journals/corr/abs-2203-13147) — broader bibliography
+- 2022: [Sequential Cooperative Energy and Time-Optimal Lane Change Maneuvers for Highway Traffic.](https://dblp.org/rec/conf/itsc/ArmijosCCAMA22) — broader bibliography
+- 2022: [Sequential Cooperative Energy and Time-Optimal Lane Change Maneuvers for Highway Traffic.](https://dblp.org/rec/journals/corr/abs-2203-17102) — broader bibliography
+- 2022: [Sufficient conditions for feasibility of optimal control problems using Control Barrier Functions.](https://dblp.org/rec/journals/automatica/XiaoBC22) — broader bibliography
+- 2022: [The Price of Decentralization in Cooperative Coverage Problems With Energy-Constrained Agents.](https://dblp.org/rec/journals/tcns/MengCSX22) — broader bibliography
+- 2021: [A Semidefinite Programming Approach to Discrete-time Infinite Horizon Persistent Monitoring.](https://dblp.org/rec/conf/eucc/PintoAHC21) — broader bibliography
+- 2021: [A Semidefinite Programming Approach to Discrete-time Infinite Horizon Persistent Monitoring.](https://dblp.org/rec/journals/corr/abs-2104-00166) — broader bibliography
+- 2021: [Bridging the gap between optimal trajectory planning and safety-critical control with applications to autonomous vehicles.](https://dblp.org/rec/journals/automatica/XiaoCB21) — broader bibliography
+- 2021: [Control Barrier Function-based Lateral Control of Autonomous Vehicle for Roundabout Crossing.](https://dblp.org/rec/conf/itsc/AbduljabbarMC21) — broader bibliography
+- 2021: [Controlled Markov Chains](https://openalex.org/W4244433661) — broader bibliography
+- 2021: [Decentralized Optimal Merging Control for Connected and Automated Vehicles on Curved Roads.](https://dblp.org/rec/conf/cdc/XiaoC21) — broader bibliography
+- 2021: [Decentralized Time and Energy-Optimal Control of Connected and Automated Vehicles in a Roundabout.](https://dblp.org/rec/conf/itsc/XuCX21) — broader bibliography
+- 2021: [Decentralized Time and Energy-Optimal Control of Connected and Automated Vehicles in a Roundabout.](https://dblp.org/rec/journals/corr/abs-2104-06242) — broader bibliography
+- 2021: [Decentralized optimal merging control for Connected and Automated Vehicles with safety constraint guarantees.](https://dblp.org/rec/journals/automatica/XiaoC21) — broader bibliography
+- 2021: [Distributed Nonconvex Optimization of Multiagent Systems Using Boosting Functions to Escape Local Optima.](https://dblp.org/rec/journals/tac/WelikalaC21) — broader bibliography
+- 2021: [Event-Driven Receding Horizon Control for Distributed Estimation in Network Systems.](https://dblp.org/rec/conf/amcc/WelikalaC21) — broader bibliography
+- 2021: [Event-Driven Receding Horizon Control of Energy-Aware Dynamic Agents For Distributed Persistent Monitoring.](https://dblp.org/rec/journals/corr/abs-2102-12963) — broader bibliography
+- 2021: [Event-Driven Receding Horizon Control of Energy-Aware Dynamic Agents for Distributed Persistent Monitoring.](https://dblp.org/rec/conf/cdc/WelikalaC21) — broader bibliography
+- 2021: [Event-Triggered Safety-Critical Control for Systems with Unknown Dynamics.](https://dblp.org/rec/conf/cdc/XiaoBC21) — broader bibliography
+- 2021: [Event-Triggered Safety-Critical Control for Systems with Unknown Dynamics.](https://dblp.org/rec/journals/corr/abs-2103-15874) — broader bibliography
+- 2021: [Event-driven receding horizon control for distributed persistent monitoring in network systems.](https://dblp.org/rec/journals/automatica/WelikalaC21) — broader bibliography
+- 2021: [Generalized Proximal Policy Optimization with Sample Reuse.](https://dblp.org/rec/conf/nips/QueeneyPC21) — broader bibliography
+- 2021: [Greedy initialization for distributed persistent monitoring in network systems.](https://dblp.org/rec/journals/automatica/WelikalaC21a) — broader bibliography
+- 2021: [High Order Control Lyapunov-Barrier Functions for Temporal Logic Specifications.](https://dblp.org/rec/conf/amcc/XiaoBC21) — broader bibliography
+- 2021: [High Order Control Lyapunov-Barrier Functions for Temporal Logic Specifications.](https://dblp.org/rec/journals/corr/abs-2102-06787) — broader bibliography
+- 2021: [Introduction to Discrete-Event Simulation](https://openalex.org/W4230358667) — broader bibliography
+- 2021: [Introduction to Queueing Theory](https://openalex.org/W4233157343) — broader bibliography
+- 2021: [Languages and Automata](https://openalex.org/W4248670533) — broader bibliography
+- 2021: [Markov Chains](https://openalex.org/W4242497483) — broader bibliography
+- 2021: [Optimal Minimax Mobile Sensor Scheduling Over a Network.](https://dblp.org/rec/conf/amcc/PintoAHC21) — broader bibliography
+- 2021: [Optimal Operations Management of Mobility-on-Demand Systems](https://openalex.org/W3179371521) — broader bibliography
+- 2021: [Petri Nets](https://openalex.org/W4249535941) — broader bibliography
+- 2021: [Planning Strategies for Lane Reversals in Transportation Networks.](https://dblp.org/rec/conf/itsc/Wollenstein-Betech21) — broader bibliography
+- 2021: [Planning Strategies for Lane Reversals in Transportation Networks.](https://dblp.org/rec/journals/corr/abs-2107-06937) — broader bibliography
+- 2021: [Safety-Critical Optimal Control for Autonomous Systems.](https://dblp.org/rec/journals/jossac/XiaoCB21) — broader bibliography
+- 2021: [Sensitivity Analysis and Concurrent Estimation](https://openalex.org/W4253991733) — broader bibliography
+- 2021: [Stochastic Timed Automata](https://openalex.org/W4252420221) — broader bibliography
+- 2021: [Supervisory Control](https://openalex.org/W4234367808) — broader bibliography
+- 2021: [Systems and Models](https://openalex.org/W4250976381) — broader bibliography
+- 2021: [The Price of Decentralization: Event-Driven Optimization for Multiagent Persistent Monitoring Tasks.](https://dblp.org/rec/journals/tcns/ZhouCYA21) — broader bibliography
+- 2021: [Timed and Hybrid Models](https://openalex.org/W3214147832) — broader bibliography
+- 2021: [Uncertainty-Aware Policy Optimization: A Robust, Adaptive Trust Region Approach](https://openalex.org/W3177232011) — broader bibliography
+- 2021: [Uncertainty-Aware Policy Optimization: A Robust, Adaptive Trust Region Approach.](https://dblp.org/rec/conf/aaai/QueeneyPC21) — broader bibliography
+- 2020: [A General Framework for Decentralized Safe Optimal Control of Connected and Automated Vehicles in Multi-Lane Intersections.](https://dblp.org/rec/journals/corr/abs-2010-02881) — broader bibliography
+- 2020: [A bi-level cooperative driving strategy allowing lane changes](https://openalex.org/W3086302379) — broader bibliography
+- 2020: [Adaptive Control Barrier Functions for Safety-Critical Systems.](https://dblp.org/rec/journals/corr/abs-2002-04577) — broader bibliography
+- 2020: [Asymptotic Analysis for Greedy Initialization of Threshold-Based Distributed Optimization of Persistent Monitoring on Graphs](https://openalex.org/W2988688251) — broader bibliography
+- 2020: [Bridging the Gap between Optimal Trajectory Planning and Safety-Critical Control with Applications to Autonomous Vehicles.](https://dblp.org/rec/journals/corr/abs-2008-07632) — broader bibliography
+- 2020: [Collision-Free Trajectory Design for 2-D Persistent Monitoring Using Second-Order Agents.](https://dblp.org/rec/journals/tcns/WangZYZC20) — broader bibliography
+- 2020: [Combined Eco-Routing and Power-Train Control of Plug-In Hybrid Electric Vehicles in Transportation Networks.](https://dblp.org/rec/journals/corr/abs-2004-05161) — broader bibliography
+- 2020: [Comparison of Centralized and Decentralized Approaches in Cooperative Coverage Problems with Energy-Constrained Agents.](https://dblp.org/rec/conf/cdc/MengSCX20) — broader bibliography
+- 2020: [Comparison of Centralized and Decentralized Approaches in Cooperative Coverage Problems with Energy-Constrained Agents.](https://dblp.org/rec/journals/corr/abs-2008-11337) — broader bibliography
+- 2020: [Comparison of Cooperative Driving Strategies for CAVs at Signal-Free Intersections.](https://dblp.org/rec/journals/corr/abs-2010-03148) — broader bibliography
+- 2020: [Congestion-aware Routing and Rebalancing of Autonomous Mobility-on-Demand Systems in Mixed Traffic.](https://dblp.org/rec/conf/itsc/Wollenstein-Betech20) — broader bibliography
+- 2020: [Congestion-aware Routing and Rebalancing of Autonomous Mobility-on-Demand Systems in Mixed Traffic.](https://dblp.org/rec/journals/corr/abs-2003-04335) — broader bibliography
+- 2020: [Decentralized Optimal Control in Multi-lane Merging for Connected and Automated Vehicles.](https://dblp.org/rec/conf/itsc/XiaoCB20) — broader bibliography
+- 2020: [Decentralized Optimal Control in Multi-lane Merging for Connected and Automated Vehicles.](https://dblp.org/rec/journals/corr/abs-2006-00286) — broader bibliography
+- 2020: [Decentralized Optimal Merging Control for Connected and Automated Vehicles with Optimal Dynamic Resequencing.](https://dblp.org/rec/conf/amcc/XiaoC20) — broader bibliography
+- 2020: [Distributed Non-convex Optimization of Multi-agent Systems Using Boosting Functions to Escape Local Optima.](https://dblp.org/rec/conf/amcc/WelikalaC20) — broader bibliography
+- 2020: [Event-Driven Receding Horizon Control For Distributed Persistent Monitoring on Graphs.](https://dblp.org/rec/conf/cdc/WelikalaC20) — broader bibliography
+- 2020: [Event-Driven Receding Horizon Control For Distributed Persistent Monitoring on Graphs.](https://dblp.org/rec/journals/corr/abs-2003-11713) — broader bibliography
+- 2020: [Event-Driven Receding Horizon Control for Distributed Estimation in Network Systems.](https://dblp.org/rec/journals/corr/abs-2009-11958) — broader bibliography
+- 2020: [Explainability of Intelligent Transportation Systems using Knowledge Compilation: a Traffic Light Controller Case.](https://dblp.org/rec/conf/itsc/Wollenstein-Betech20a) — broader bibliography
+- 2020: [Explainability of Intelligent Transportation Systems using Knowledge Compilation: a Traffic Light Controller Case.](https://dblp.org/rec/journals/corr/abs-2007-04916) — broader bibliography
+- 2020: [Feasibility-Guided Learning for Constrained Optimal Control Problems.](https://dblp.org/rec/conf/cdc/XiaoBC20) — broader bibliography
+- 2020: [Finite-Time Distributed Convex Optimization for Continuous-Time Multiagent Systems With Disturbance Rejection.](https://dblp.org/rec/journals/tcns/FengHC20) — broader bibliography
+- 2020: [Joint Pricing and Rebalancing of Autonomous Mobility-on-Demand Systems.](https://dblp.org/rec/conf/cdc/Wollenstein-Betech20) — broader bibliography
+- 2020: [Joint Pricing and Rebalancing of Autonomous Mobility-on-Demand Systems.](https://dblp.org/rec/journals/corr/abs-2003-13614) — broader bibliography
+- 2020: [Multi-Agent Infinite Horizon Persistent Monitoring of Targets with Uncertain States in Multi-Dimensional Environments](https://openalex.org/W3154324567) — broader bibliography
+- 2020: [Multi-Agent Persistent Monitoring of Targets with Uncertain States.](https://dblp.org/rec/journals/corr/abs-2004-09647) — broader bibliography
+- 2020: [Optimal Composition of Heterogeneous Multi-Agent Teams for Coverage Problems with Performance Bound Guarantees.](https://dblp.org/rec/journals/corr/abs-2003-05587) — broader bibliography
+- 2020: [Optimal Minimax Mobile Sensor Scheduling Over a Network.](https://dblp.org/rec/journals/corr/abs-2009-11386) — broader bibliography
+- 2020: [Optimal Periodic Multi-Agent Persistent Monitoring of a Finite Set of Targets with Uncertain States.](https://dblp.org/rec/conf/amcc/PintoAHC20) — broader bibliography
+- 2020: [Optimal composition of heterogeneous multi-agent teams for coverage problems with performance bound guarantees.](https://dblp.org/rec/journals/automatica/SunWC20) — broader bibliography
+- 2020: [Optimization of Ride Sharing Systems Using Event-driven Receding Horizon Control](https://openalex.org/W3161635047) — broader bibliography
+- 2020: [Personalized predictive models for symptomatic COVID-19 patients using basic preconditions: Hospitalizations, mortality, and the need for an ICU or ventilator.](https://dblp.org/rec/journals/ijmi/Wollenstein-Betech20) — broader bibliography
+- 2020: [Physiological and socioeconomic characteristics predict COVID-19 mortality and resource utilization in Brazil](https://openalex.org/W3093335254) — broader bibliography
+- 2020: [Receding Horizon Control for Station Inventory Management in a Bike-Sharing System.](https://dblp.org/rec/journals/tase/SwaszekC20) — broader bibliography
+- 2020: [Scheduling Multiple Agents in a Persistent Monitoring Task Using Reachability Analysis.](https://dblp.org/rec/journals/tac/0001A0C20) — broader bibliography
+- 2020: [Stochastic flow models with delays, blocking and applications to multi-intersection traffic light control.](https://dblp.org/rec/journals/deds/ChenC20) — broader bibliography
+- 2020: [Sufficient Conditions for Feasibility of Optimal Control Problems Using Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2011-08248) — broader bibliography
+- 2020: [Trajectory Optimization of Autonomous Agents With Spatio-Temporal Constraints.](https://dblp.org/rec/journals/tcns/MengC20) — broader bibliography
+- 2020: [Uncertainty-Aware Policy Optimization: A Robust, Adaptive Trust Region Approach.](https://dblp.org/rec/journals/corr/abs-2012-10791) — broader bibliography
+- 2019: [A Bi-Level Cooperative Driving Strategy Allowing Lane Changes.](https://dblp.org/rec/journals/corr/abs-1912-11495) — broader bibliography
+- 2019: [A Hierarchical Heuristic Approach for Solving Air Traffic Scheduling and Routing Problem With a Novel Air Traffic Model.](https://dblp.org/rec/journals/tits/ZhangSSZCX19) — broader bibliography
+- 2019: [A Real-Time Optimal Eco-driving Approach for Autonomous Vehicles Crossing Multiple Signalized Intersections* This work was supported in part by NSF under grants ECCS-1509084, IIP-1430145, and CNS-1645681, by AFOSR under grant FA9550-12-1-0113, by ARPA-E‘s NEXTCAR program under grant DE-AR0000796, and by Bosch and the MathWorks.](https://openalex.org/W2973002147) — broader bibliography
+- 2019: [A Real-Time Optimal Eco-driving Approach for Autonomous Vehicles Crossing Multiple Signalized Intersections.](https://dblp.org/rec/conf/amcc/MengC19) — broader bibliography
+- 2019: [A discrete-event and hybrid traffic simulation model based on SimEvents for intelligent transportation system analysis in Mcity.](https://dblp.org/rec/journals/deds/ZhangCLM19) — broader bibliography
+- 2019: [A pan-cancer analysis of progression mechanisms and drug sensitivity in cancer cell lines](https://openalex.org/W2974114865) — broader bibliography
+- 2019: [An impact study of integrating connected automated vehicles with conventional traffic.](https://dblp.org/rec/journals/arc/ZhangC19) — broader bibliography
+- 2019: [Asymptotic Analysis for Greedy Initialization of Threshold-Based Distributed Optimization of Persistent Monitoring on Graphs.](https://dblp.org/rec/journals/corr/abs-1911-02658) — broader bibliography
+- 2019: [Conditions for Improving the Computational Efficiency of Decentralized Optimal Merging Controllers for Connected and Automated Vehicles.](https://dblp.org/rec/conf/cdc/XiaoC19) — broader bibliography
+- 2019: [Decentralized Merging Control in Traffic Networks with Noisy Vehicle Dynamics: a Joint Optimal Control and Barrier Function Approach.](https://dblp.org/rec/conf/itsc/XiaoCB19) — broader bibliography
+- 2019: [Decentralized Optimal Merging Control for Connected and Automated Vehicles.](https://dblp.org/rec/conf/amcc/XiaoC19) — broader bibliography
+- 2019: [Decentralized merging control in traffic networks: a control barrier function approach.](https://dblp.org/rec/conf/iccps/XiaoBC19) — broader bibliography
+- 2019: [Decentralized optimal control of Connected Automated Vehicles at signal-free intersections including comfort-constrained turns and safety guarantees.](https://dblp.org/rec/journals/automatica/ZhangC19a) — broader bibliography
+- 2019: [Exploiting submodularity to quantify near-optimality in multi-agent coverage problems.](https://dblp.org/rec/journals/automatica/SunCM19) — broader bibliography
+- 2019: [Feasibility-Guided Learning for Robust Control in Constrained Optimal Control Problems](https://openalex.org/W2992729032) — broader bibliography
+- 2019: [Feasibility-Guided Learning for Robust Control in Constrained Optimal Control Problems.](https://dblp.org/rec/journals/corr/abs-1912-04066) — broader bibliography
+- 2019: [Freeway Traffic Modelling and Control \[Bookshelf\]](https://openalex.org/W2909749292) — broader bibliography
+- 2019: [Joint Time and Energy-Optimal Control of Connected Automated Vehicles at Signal-Free Intersections with Speed-Dependent Safety Guarantees.](https://dblp.org/rec/conf/cdc/0019C19) — broader bibliography
+- 2019: [Load Balancing in Mobility-on-Demand Systems: Reallocation Via Parametric Control Using Concurrent Estimation.](https://dblp.org/rec/conf/itsc/SwaszekC19) — broader bibliography
+- 2019: [Optimal Multi-Agent Persistent Monitoring of the Uncertain State of a Finite Set of Targets.](https://dblp.org/rec/conf/cdc/PintoAHC19) — broader bibliography
+- 2019: [Optimal Periodic Multi-Agent Persistent Monitoring of a Finite Set of Targets with Uncertain States.](https://dblp.org/rec/journals/corr/abs-1909-13783) — broader bibliography
+- 2019: [Optimal Persistent Monitoring Using Second-Order Agents With Physical Constraints.](https://dblp.org/rec/journals/tac/WangWLZC19) — broader bibliography
+- 2019: [Optimal Routing and Energy Management Strategies for Plug-in Hybrid Electric Vehicles.](https://dblp.org/rec/conf/itsc/SalazarHCP19) — broader bibliography
+- 2019: [Optimal Threshold-Based Distributed Control Policies for Persistent Monitoring on Graphs.](https://dblp.org/rec/conf/amcc/0008C0A19) — broader bibliography
+- 2019: [Optimization of Ride Sharing Systems Using Event-driven Receding Horizon Control.](https://dblp.org/rec/journals/corr/abs-1901-01919) — broader bibliography
+- 2019: [The Penetration Rate Effect of Connected and Automated Vehicles in Mixed Traffic Routing.](https://dblp.org/rec/conf/itsc/HoushmandWC19) — broader bibliography
+- 2019: [The Penetration Rate Effect of Connected and Automated Vehicles in Mixed Traffic Routing.](https://dblp.org/rec/journals/corr/abs-1905-05842) — broader bibliography
+- 2019: [Time and Energy Optimal Lane Change Maneuvers for Cooperating Connected Automated Vehicles.](https://dblp.org/rec/journals/corr/abs-1902-08121) — broader bibliography
+- 2019: [Time and Energy-Optimal Lane Change Maneuvers for Cooperating Connected and Automated Vehicles⋆.](https://dblp.org/rec/conf/cdc/ChenCT19) — broader bibliography
+- 2018: [A Decentralized Optimal Control Framework for Connected Automated Vehicles at Urban Intersections with Dynamic Resequencing.](https://dblp.org/rec/conf/cdc/ZhangC18) — broader bibliography
+- 2018: [A Discrete-Event and Hybrid Simulation Framework Based on SimEvents for Intelligent Transportation System Analysis](https://openalex.org/W2883355540) — broader bibliography
+- 2018: [A Mobile App to Increase Informed Decisions About Colorectal Cancer Screening Among African American and Caucasian Women: A Pilot Study](https://openalex.org/W2886055271) — broader bibliography
+- 2018: [A decentralized energy-optimal control framework for connected automated vehicles at signal-free intersections.](https://dblp.org/rec/journals/automatica/MalikopoulosCZ18) — broader bibliography
+- 2018: [Decentralized Optimal Merging Control for Connected and Automated Vehicles.](https://dblp.org/rec/journals/corr/abs-1809-07916) — broader bibliography
+- 2018: [Eco-Routing of Plug-In Hybrid Electric Vehicles in Transportation Networks.](https://dblp.org/rec/conf/itsc/HoushmandC18) — broader bibliography
+- 2018: [Event-Driven Cooperative Receding Horizon Control for Multi-Agent Systems in Uncertain Environments.](https://dblp.org/rec/journals/tcns/KhazaeniC18) — broader bibliography
+- 2018: [Event-Driven Trajectory Optimization for Data Harvesting in Multiagent Systems.](https://dblp.org/rec/journals/tcns/KhazaeniC18a) — broader bibliography
+- 2018: [Event-driven optimal control for a robotic exploration, pick-up and delivery problem](https://openalex.org/W2460704196) — broader bibliography
+- 2018: [Hybrid Models for the Control and Optimization of Manufacturing Systems](https://openalex.org/W2506042544) — broader bibliography
+- 2018: [Hybrid System Modeling of Multi-Agent Coverage Problems with Energy Depletion and Repletion.](https://dblp.org/rec/conf/adhs/MengHC18) — broader bibliography
+- 2018: [Multi-Agent Coverage Control with Energy Depletion and Repletion.](https://dblp.org/rec/conf/cdc/MengHC18) — broader bibliography
+- 2018: [Multi-Agent Coverage Control with Energy Depletion and Repletion.](https://dblp.org/rec/journals/corr/abs-1807-09359) — broader bibliography
+- 2018: [Optimal Control of Autonomous Vehicles Approaching A Traffic Light](https://openalex.org/W2789226850) — broader bibliography
+- 2018: [Optimal Control of Autonomous Vehicles for Non-Stop Signalized Intersection Crossing.](https://dblp.org/rec/conf/cdc/MengC18) — broader bibliography
+- 2018: [Optimal Event-Driven Multiagent Persistent Monitoring of a Finite Set of Data Sources.](https://dblp.org/rec/journals/tac/ZhouYAC18) — broader bibliography
+- 2018: [Optimal Routing of Energy-Aware Vehicles in Transportation Networks With Inhomogeneous Charging Nodes.](https://dblp.org/rec/journals/tits/PourazarmC18) — broader bibliography
+- 2018: [Optimal Threshold-Based Control Policies for Persistent Monitoring on Graphs](https://openalex.org/W2789546032) — broader bibliography
+- 2018: [Optimal visiting schedule search for persistent monitoring of a finite set of targets.](https://dblp.org/rec/conf/amcc/YuAZC18) — broader bibliography
+- 2018: [Perturbation analysis: A framework for data-driven control and optimization of discrete event and hybrid systems.](https://dblp.org/rec/journals/arc/WardiCC18) — broader bibliography
+- 2018: [Smart Cities \[Scanning the Issue\].](https://dblp.org/rec/journals/pieee/BetisCN18) — broader bibliography
+- 2018: [Solving a class of simulation-based optimization problems using "optimality in probability".](https://dblp.org/rec/journals/deds/MaoC18) — broader bibliography
+- 2018: [Stochastic Flow Models with Delays and Applications to Multi-Intersection Traffic Light Control](https://openalex.org/W2884107971) — broader bibliography
+- 2018: [The Penetration Effect of Connected Automated Vehicles in Urban Traffic: An Energy Impact Study.](https://dblp.org/rec/conf/ccta/ZhangC18) — broader bibliography
+- 2018: [The Price of Anarchy in Transportation Networks: Data-Driven Evaluation and Reduction Strategies.](https://dblp.org/rec/journals/pieee/ZhangPCP18) — broader bibliography
+- 2017: [A Submodularity-Based Approach for Multi-Agent Optimal Coverage Problems.](https://dblp.org/rec/journals/corr/abs-1708-04201) — broader bibliography
+- 2017: [A hierarchical approach for air traffic routing and scheduling.](https://dblp.org/rec/conf/cdc/0001SSZC17) — broader bibliography
+- 2017: [A receding horizon routing controller for inventory replenishment agents in bike sharing systems with time-varying demand.](https://dblp.org/rec/conf/ccta/SwaszekC17) — broader bibliography
+- 2017: [A simevents model for hybrid traffic simulation.](https://dblp.org/rec/conf/wsc/ZhangCLM17) — broader bibliography
+- 2017: [A submodularity-based approach for multi-agent optimal coverage problems.](https://dblp.org/rec/conf/cdc/SunCM17) — broader bibliography
+- 2017: [Automating mobility in smart cities.](https://dblp.org/rec/journals/arc/Cassandras17) — broader bibliography
+- 2017: [City-Scale Intelligent Systems and Platforms](https://openalex.org/W2612216756) — broader bibliography
+- 2017: [City-Scale Intelligent Systems and Platforms.](https://dblp.org/rec/journals/corr/NahrstedtCC17) — broader bibliography
+- 2017: [Complexity Made Simple (at a Small Price).](https://dblp.org/rec/conf/apn/Cassandras17) — broader bibliography
+- 2017: [Data-driven Estimation of Origin-Destination Demand and User Cost Functions for the Optimization of Transportation Networks](https://openalex.org/W2545553757) — broader bibliography
+- 2017: [Decentralized event-driven algorithms for multi-agent persistent monitoring tasks.](https://dblp.org/rec/conf/cdc/ZhouCYA17) — broader bibliography
+- 2017: [Decentralized optimal control for connected automated vehicles at intersections including left and right turns.](https://dblp.org/rec/conf/cdc/ZhangMC17) — broader bibliography
+- 2017: [Distributed Flight Routing and Scheduling for Air Traffic Flow Management.](https://dblp.org/rec/journals/tits/ZhangSLCX17) — broader bibliography
+- 2017: [Energy-Based Lifetime Maximization and Security of Wireless-Sensor Networks With General Nonideal Battery Models.](https://dblp.org/rec/journals/tcns/PourazarmC17) — broader bibliography
+- 2017: [Infinitesimal Perturbation Analysis of Stochastic Flow Models with Delays: Application to Multi-Intersection Traffic Light Control.](https://dblp.org/rec/journals/corr/ChenC17) — broader bibliography
+- 2017: [Optimal Energy-Efficient Downlink Transmission Scheduling for Real-Time Wireless Networks.](https://dblp.org/rec/journals/tcns/MiaoMC17) — broader bibliography
+- 2017: [Optimal Event-Driven Multi-Agent Persistent Monitoring with Graph-Limited Mobility](https://openalex.org/W2765943834) — broader bibliography
+- 2017: [Optimal Routing for Lifetime Maximization of Wireless-Sensor Networks With a Mobile Source Node.](https://dblp.org/rec/journals/tcns/PourazarmC17a) — broader bibliography
+- 2017: [Optimal control of Connected Automated Vehicles at urban traffic intersections: A feasibility enforcement analysis.](https://dblp.org/rec/conf/amcc/ZhangCM17) — broader bibliography
+- 2017: [Optimal dwell times for persistent monitoring of a finite set of targets.](https://dblp.org/rec/conf/amcc/YuAZC17) — broader bibliography
+- 2017: [Perturbation Analysis: A Framework for Data-Driven Control and Optimization of Discrete Event and Hybrid Systems](https://openalex.org/W2766966456) — broader bibliography
+- 2016: [Adaptive Quasi-Dynamic Traffic Light Control.](https://dblp.org/rec/journals/tcst/FleckCG16) — broader bibliography
+- 2016: [Data-driven Estimation of Origin-Destination Demand and User Cost Functions for the Optimization of Transportation Networks.](https://dblp.org/rec/journals/corr/ZhangPCP16a) — broader bibliography
+- 2016: [Distributed flight routing and scheduling in air traffic flow management.](https://dblp.org/rec/conf/cdc/0001SLCX16) — broader bibliography
+- 2016: [Event excitation for event-driven control and optimization of multi-agent systems.](https://dblp.org/rec/conf/wodes/KhazaeniC16) — broader bibliography
+- 2016: [Event excitation for event-driven control and optimization of multi-agent systems.](https://dblp.org/rec/journals/corr/KhazaeniC16) — broader bibliography
+- 2016: [Event-driven Trajectory Optimization for Data Harvesting in Multi-Agent Systems.](https://dblp.org/rec/journals/corr/KhazaeniC16a) — broader bibliography
+- 2016: [Integrating mutation and gene expression cross-sectional data to infer cancer progression.](https://dblp.org/rec/journals/bmcsb/FleckPC16) — broader bibliography
+- 2016: [New Transportation Systems for Smart Cities](https://openalex.org/W4237685312) — broader bibliography
+- 2016: [Online Control and Optimization for Cyber-Physical Systems](https://openalex.org/W2519898798) — broader bibliography
+- 2016: [Optimal Energy-Efficient Downlink Transmission Scheduling for Real-Time Wireless Networks.](https://dblp.org/rec/journals/corr/0001MC16) — broader bibliography
+- 2016: [Optimal control and coordination of connected and automated vehicles at urban traffic intersections.](https://dblp.org/rec/conf/amcc/ZhangMC16) — broader bibliography
+- 2016: [Optimal control for a robotic exploration, pick-up and delivery problem.](https://dblp.org/rec/journals/corr/NenchevCR16) — broader bibliography
+- 2016: [Optimal dynamic formation control of multi-agent systems in constrained environments.](https://dblp.org/rec/journals/automatica/SunC16) — broader bibliography
+- 2016: [Optimal event-driven multi-agent persistent monitoring of a finite set of targets.](https://dblp.org/rec/conf/cdc/ZhouYAC16) — broader bibliography
+- 2016: [Personalized cancer therapy design: Robustness vs. optimality.](https://dblp.org/rec/conf/cdc/FleckC16) — broader bibliography
+- 2016: [Provision of Regulation Service by Smart Buildings.](https://dblp.org/rec/journals/tsg/BilginCPC16) — broader bibliography
+- 2016: [Sensing and Classifying Roadway Obstacles in Smart Cities: The Street Bump System.](https://dblp.org/rec/journals/access/BrisimiCOPZ16) — broader bibliography
+- 2016: [Smart Cities as Cyber-Physical Social Systems](https://openalex.org/W2471979706) — broader bibliography
+- 2016: [Solving a class of discrete event simulation-based optimization problems using "optimality in probability".](https://dblp.org/rec/conf/wodes/MaoC16) — broader bibliography
+- 2016: [The Price of Anarchy in Transportation Networks by Estimating User Cost Functions from Actual Traffic Data.](https://dblp.org/rec/journals/corr/ZhangPCP16) — broader bibliography
+- 2016: [The price of anarchy in transportation networks by estimating user cost functions from actual traffic data.](https://dblp.org/rec/conf/cdc/ZhangPCP16) — broader bibliography

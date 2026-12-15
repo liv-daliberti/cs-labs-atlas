@@ -1,0 +1,193 @@
+# Venkatesh Saligrama
+
+187 source-linked bibliography records; 101 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Threshold Exceedance Framework for CBRN Uplift Evaluation in Frontier Language Models.](https://dblp.org/rec/journals/corr/abs-2607-12200) — broader bibliography
+- 2026: [Data Deletion Can Help in Adaptive RL.](https://arxiv.org/abs/2605.00298) — BU attributed
+- 2026: [DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality.](https://doi.org/10.18653/v1/2026.acl-long.1586) — BU attributed
+- 2026: [DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality.](https://dblp.org/rec/journals/corr/abs-2603-05912) — broader bibliography
+- 2026: [Do Audio Language Models Use Paralinguistic Evidence? Counterfactual Audits for Response Evaluation](https://arxiv.org/abs/2608.06718) — BU attributed
+- 2026: [Hearing Between the Lines: Unlocking the Reasoning Power of LLMs for Speech Evaluation.](https://doi.org/10.18653/v1/2026.findings-eacl.151) — BU attributed
+- 2026: [Hearing Between the Lines: Unlocking the Reasoning Power of LLMs for Speech Evaluation.](https://dblp.org/rec/journals/corr/abs-2601-13742) — broader bibliography
+- 2026: [Layerwise Dynamics for In-Context Classification in Transformers.](https://proceedings.mlr.press/v306/lutz26a.html) — BU attributed
+- 2026: [PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges](https://doi.org/10.18653/2026.emnlp-main.2653) — BU attributed
+- 2026: [PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges.](https://dblp.org/rec/journals/corr/abs-2605-30803) — broader bibliography
+- 2026: [When Can Safe Controllers Adapt? Information before Commitment.](https://arxiv.org/abs/2607.16895) — BU attributed
+- 2025: [BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models.](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_BabyVLM-V2_Toward_Developmentally_Grounded_Pretraining_and_Benchmarking_of_Vision_Foundation_CVPR_2026_paper.html) — BU attributed
+- 2025: [BabyVLM: Data-Efficient Pretraining of VLMs Inspired by Infant Learning.](https://doi.org/10.1109/iccv51701.2025.00136) — BU attributed
+- 2025: [BabyVLM: Data-Efficient Pretraining of VLMs Inspired by Infant Learning.](https://dblp.org/rec/journals/corr/abs-2504-09426) — broader bibliography
+- 2025: [Constrained Linear Thompson Sampling](https://doi.org/10.52202/085713-4062) — BU attributed
+- 2025: [Constrained Linear Thompson Sampling.](https://dblp.org/rec/conf/nips/GangradeS25) — broader bibliography
+- 2025: [Constrained Linear Thompson Sampling.](https://dblp.org/rec/journals/corr/abs-2503-02043) — broader bibliography
+- 2025: [Enhancing Compositional Reasoning in Vision-Language Models with Synthetic Preference Data.](https://dblp.org/rec/journals/corr/abs-2504-04740) — broader bibliography
+- 2025: [Feasible Action Search for Bandit Linear Programs via Thompson Sampling.](https://dblp.org/rec/conf/icml/GangradePSS25) — broader bibliography
+- 2025: [GPS: A Probabilistic Distributional Similarity with Gumbel Priors for Set-to-Set Matching.](https://pubmed.ncbi.nlm.nih.gov/42080137) — BU attributed
+- 2025: [Linear Transformers Implicitly Discover Unified Numerical Algorithms](https://doi.org/10.52202/085713-1145) — BU attributed
+- 2025: [Linear Transformers Implicitly Discover Unified Numerical Algorithms.](https://dblp.org/rec/conf/nips/LutzGDS25) — broader bibliography
+- 2025: [Linear Transformers Implicitly Discover Unified Numerical Algorithms.](https://dblp.org/rec/journals/corr/abs-2509-19702) — broader bibliography
+- 2025: [SCRAMBLe: Enhancing Multimodal LLM Compositionality with Synthetic Preference Data.](https://doi.org/10.1109/iccvw69036.2025.00654) — BU attributed
+- 2025: [SPARC: Score Prompting and Adaptive Fusion for Zero-Shot Multi-Label Recognition in Vision-Language Models.](https://doi.org/10.1109/cvpr52734.2025.00407) — BU attributed
+- 2025: [SPARC: Score Prompting and Adaptive Fusion for Zero-Shot Multi-Label Recognition in Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2502-16911) — broader bibliography
+- 2025: [Scaling Up Temporal Domain Generalization via Temporal Experts Averaging.](https://doi.org/10.18653/v1/2025.emnlp-main.1432) — BU attributed
+- 2025: [Scaling Up Temporal Domain Generalization via Temporal Experts Averaging.](https://dblp.org/rec/journals/corr/abs-2509-26045) — broader bibliography
+- 2024: [Deep Companion Learning: Enhancing Generalization Through Historical Consistency](https://doi.org/10.1007/978-3-031-72913-3_22) — BU attributed
+- 2024: [Deep Companion Learning: Enhancing Generalization Through Historical Consistency.](https://dblp.org/rec/journals/corr/abs-2407-18821) — broader bibliography
+- 2024: [Interpretable Compositional Representations for Robust Few-Shot Generalization.](https://doi.org/10.1109/tpami.2022.3212633) — BU attributed
+- 2024: [Safe Linear Bandits over Unknown Polytopes.](https://dblp.org/rec/conf/colt/GangradeCS24) — broader bibliography
+- 2024: [SynCDR : Training Cross Domain Retrieval Models with Synthetic Data.](http://arxiv.org/abs/2401.00420) — BU attributed
+- 2024: [Testing the Feasibility of Linear Programs with Bandit Feedback.](https://dblp.org/rec/conf/icml/GangradeGSS24) — broader bibliography
+- 2024: [Testing the Feasibility of Linear Programs with Bandit Feedback.](http://arxiv.org/abs/2406.15648) — BU attributed
+- 2023: [Efficient Edge Inference by Selective Query.](https://dblp.org/rec/conf/iclr/KagFGWS23) — broader bibliography
+- 2023: [Filtering Context Mitigates Scarcity and Selection Bias in Political Ideology Prediction.](http://arxiv.org/abs/2302.00239) — BU attributed
+- 2023: [Fine-grained Few-shot Recognition by Deep Object Parsing.](https://dblp.org/rec/conf/bmvc/ZhuZMS23) — broader bibliography
+- 2023: [Ideology Prediction from Scarce and Biased Supervision: Learn to Disregard the "What" and Focus on the "How"!](https://doi.org/10.18653/v1/2023.acl-long.530) — BU attributed
+- 2023: [InfoCD: A Contrastive Chamfer Distance Loss for Point Cloud Completion](https://doi.org/10.52202/075280-3364) — BU attributed
+- 2023: [InfoCD: A Contrastive Chamfer Distance Loss for Point Cloud Completion.](https://dblp.org/rec/conf/nips/LinYZHYKS23) — broader bibliography
+- 2023: [Learning Human Action Recognition Representations Without Real Humans](https://doi.org/10.52202/075280-2839) — BU attributed
+- 2023: [Learning Human Action Recognition Representations Without Real Humans.](https://dblp.org/rec/conf/nips/ZhongMKJPKKSOF23) — broader bibliography
+- 2023: [Learning Human Action Recognition Representations Without Real Humans.](https://dblp.org/rec/journals/corr/abs-2311-06231) — broader bibliography
+- 2023: [Learning to Drive Anywhere.](https://dblp.org/rec/conf/corl/ZhuHOS23) — broader bibliography
+- 2023: [Learning to Drive Anywhere.](https://proceedings.mlr.press/v229/zhu23c.html) — BU attributed
+- 2023: [Scaffolding a Student to Instill Knowledge.](https://dblp.org/rec/conf/iclr/KagAGS23) — broader bibliography
+- 2022: [A Doubly Optimistic Strategy for Safe Linear Bandits.](http://arxiv.org/abs/2209.13694) — BU attributed
+- 2022: [ActiveHedge: Hedge meets Active Learning.](https://dblp.org/rec/conf/icml/KumarAS22) — broader bibliography
+- 2022: [Condensing CNNs with Partial Differential Equations.](https://doi.org/10.1109/cvpr52688.2022.00069) — BU attributed
+- 2022: [Faster Algorithms for Learning Convex Functions](http://arxiv.org/abs/2111.01348) — BU attributed
+- 2022: [Faster Algorithms for Learning Convex Functions.](https://dblp.org/rec/conf/icml/SiahkamariALGSK22) — broader bibliography
+- 2022: [FedHeN: Federated Learning in Heterogeneous Networks.](https://dblp.org/rec/journals/corr/abs-2207-03031) — broader bibliography
+- 2022: [Fine-grained Few-shot Recognition by Deep Object Parsing.](https://dblp.org/rec/journals/corr/abs-2207-07110) — broader bibliography
+- 2022: [How Transferable Are Video Representations Based on Synthetic Data?](https://doi.org/10.52202/068431-2588) — BU attributed
+- 2022: [How Transferable are Video Representations Based on Synthetic Data?](https://dblp.org/rec/conf/nips/KimMJPKKSSOF22) — broader bibliography
+- 2022: [Learning Compositional Representations for Effective Low-Shot Generalization.](https://dblp.org/rec/journals/corr/abs-2204-08090) — broader bibliography
+- 2022: [Strategies for Safe Multi-Armed Bandits with Logarithmic Regret and Risk.](https://dblp.org/rec/conf/icml/ChenGS22) — broader bibliography
+- 2022: [Strategies for Safe Multi-Armed Bandits with Logarithmic Regret and Risk.](http://arxiv.org/abs/2204.00706) — BU attributed
+- 2022: [Task2Sim: Towards Effective Pre-training and Transfer from Synthetic Data.](https://doi.org/10.1109/cvpr52688.2022.00898) — BU attributed
+- 2021: [Bandit Quickest Changepoint Detection](https://eprints.iisc.ac.in/73993/1/NeurIPS%202021_35_29064-29073_2021%20.pdf) — BU attributed
+- 2021: [Bandit Quickest Changepoint Detection.](https://dblp.org/rec/conf/nips/GopalanLS21) — broader bibliography
+- 2021: [Debiasing Model Updates for Improving Personalized Federated Training.](https://dblp.org/rec/conf/icml/AcarZZNMWS21) — broader bibliography
+- 2021: [Effectively Leveraging Attributes for Visual Similarity.](https://doi.org/10.1109/cvprw53098.2021.00434) — BU attributed
+- 2021: [Effectively Leveraging Attributes for Visual Similarity.](https://dblp.org/rec/conf/iccv/MishraZSKSP21) — broader bibliography
+- 2021: [Effectively Leveraging Attributes for Visual Similarity.](https://dblp.org/rec/journals/corr/abs-2105-01695) — broader bibliography
+- 2021: [Faster Convex Lipschitz Regression via 2-block ADMM.](https://dblp.org/rec/journals/corr/abs-2111-01348) — broader bibliography
+- 2021: [Federated Learning Based on Dynamic Regularization](http://arxiv.org/abs/2111.04263) — BU attributed
+- 2021: [Federated Learning Based on Dynamic Regularization.](https://dblp.org/rec/conf/iclr/AcarZNMWS21) — broader bibliography
+- 2021: [Machine learning combining CT findings and clinical parameters improves prediction of length of stay and ICU admission in torso trauma](https://doi.org/10.1007/s00330-020-07534-w) — BU attributed
+- 2021: [Memory Efficient Online Meta Learning.](http://proceedings.mlr.press/v139/acar21b/acar21b.pdf) — BU attributed
+- 2021: [Online Selective Classification with Limited Feedback](http://arxiv.org/abs/2110.14243) — BU attributed
+- 2021: [Online Selective Classification with Limited Feedback.](https://dblp.org/rec/conf/nips/GangradeKCS21) — broader bibliography
+- 2021: [Selective Classification via One-Sided Prediction](http://arxiv.org/abs/2010.07853) — BU attributed
+- 2021: [Selective Classification via One-Sided Prediction.](https://dblp.org/rec/conf/aistats/GangradeKS21) — broader bibliography
+- 2021: [Surprisingly Simple Semi-Supervised Domain Adaptation with Pretraining and Consistency](https://openalex.org/W4287365181) — broader bibliography
+- 2021: [Surprisingly Simple Semi-Supervised Domain Adaptation with Pretraining and Consistency](https://doi.org/10.5244/c.35.224) — BU attributed
+- 2021: [Surprisingly Simple Semi-Supervised Domain Adaptation with Pretraining and Consistency.](https://dblp.org/rec/conf/bmvc/MishraSS21) — broader bibliography
+- 2021: [Task2Sim : Towards Effective Pre-training and Transfer from Synthetic Data.](https://dblp.org/rec/journals/corr/abs-2112-00054) — broader bibliography
+- 2021: [Time Adaptive Recurrent Neural Network.](https://doi.org/10.1109/cvpr46437.2021.01490) — BU attributed
+- 2021: [Training Recurrent Neural Networks via Forward Propagation Through Time.](http://proceedings.mlr.press/v139/kag21a/kag21a.pdf) — BU attributed
+- 2020: [Budget Learning via Bracketing](http://arxiv.org/abs/2004.06298) — BU attributed
+- 2020: [Budget Learning via Bracketing.](https://dblp.org/rec/conf/aistats/AcarGS20) — broader bibliography
+- 2020: [Don't Even Look Once: Synthesizing Features for Zero-Shot Detection.](https://doi.org/10.1109/cvpr42600.2020.01171) — BU attributed
+- 2020: [Gradient Descent for Sparse Rank-One Matrix Completion for Crowd-Sourced Aggregation of Sparsely Interacting Workers.](https://dblp.org/rec/journals/jmlr/MaOSS20) — broader bibliography
+- 2020: [Learning to Approximate a Bregman Divergence](https://papers.nips.cc/paper/2020/hash/24bcb4d0caa4120575bb45c8a156b651-Abstract.html) — BU attributed
+- 2020: [Learning to Approximate a Bregman Divergence.](https://dblp.org/rec/conf/nips/SiahkamariXSCK20) — broader bibliography
+- 2020: [Limits on Testing Structural Changes in Ising Models](http://arxiv.org/abs/2011.03678) — BU attributed
+- 2020: [Limits on Testing Structural Changes in Ising Models.](https://dblp.org/rec/conf/nips/GangradeNS20) — broader bibliography
+- 2020: [Low Dimensional Visual Attributes: An Interpretable Image Encoding.](https://doi.org/10.1007/978-3-030-68796-0_7) — BU attributed
+- 2020: [Minimax Rank-$1$ Matrix Factorization.](http://proceedings.mlr.press/v108/saligrama20a/saligrama20a.pdf) — BU attributed
+- 2020: [Minimax Rate for Learning From Pairwise Comparisons in the BTL Model.](http://hdl.handle.net/2078.1/249156) — BU attributed
+- 2020: [Online Algorithm for Unsupervised Sequential Selection with Contextual Information](https://hdl.handle.net/2144/42924) — BU attributed
+- 2020: [Online Algorithm for Unsupervised Sequential Selection with Contextual Information.](https://dblp.org/rec/conf/nips/VermaHSS20) — broader bibliography
+- 2020: [Piecewise Linear Regression via a Difference of Convex Functions](https://hdl.handle.net/2144/42926) — BU attributed
+- 2020: [Piecewise Linear Regression via a Difference of Convex Functions.](https://dblp.org/rec/conf/icml/SiahkamariGKS20) — broader bibliography
+- 2020: [RNN Training along Locally Optimal Trajectories via Frank-Wolfe Algorithm.](https://doi.org/10.1109/icpr48806.2021.9412188) — BU attributed
+- 2020: [RNN Training along Locally Optimal Trajectories via Frank-Wolfe Algorithm.](https://dblp.org/rec/journals/corr/abs-2010-05397) — broader bibliography
+- 2020: [RNNs Incrementally Evolving on an Equilibrium Manifold: A Panacea for Vanishing and Exploding Gradients?](https://openreview.net/pdf?id=HylpqA4FwS) — BU attributed
+- 2020: [Selective Classification via One-Sided Prediction.](https://dblp.org/rec/journals/corr/abs-2010-07853) — broader bibliography
+- 2020: [Zero Shot Detection.](https://doi.org/10.1109/tcsvt.2019.2899569) — BU attributed
+- 2019: [A gene filter for comparative analysis of single-cell RNA-sequencing trajectory datasets](https://doi.org/10.1101/637488) — BU attributed
+- 2019: [Cost aware Inference for IoT Devices.](http://proceedings.mlr.press/v89/zhu19d/zhu19d.pdf) — BU attributed
+- 2019: [Cost-Aware Fine-Grained Recognition for IoTs Based on Sequential Fixations.](https://doi.org/10.1109/iccv.2019.00134) — BU attributed
+- 2019: [Dont Even Look Once: Synthesizing Features for Zero-Shot Detection.](https://dblp.org/rec/journals/corr/abs-1911-07933) — broader bibliography
+- 2019: [Efficient Near-Optimal Testing of Community Changes in Balanced Stochastic Block Models.](https://papers.nips.cc/paper/2019/file/fb4c835feb0a65cc39739320d7a51c02-Paper.pdf) — BU attributed
+- 2019: [Equilibrated Recurrent Neural Network: Neuronal Time-Delayed Self-Feedback Improves Accuracy and Stability](http://arxiv.org/abs/1903.00755) — BU attributed
+- 2019: [Equilibrated Recurrent Neural Network: Neuronal Time-Delayed Self-Feedback Improves Accuracy and Stability.](https://dblp.org/rec/journals/corr/abs-1903-00755) — broader bibliography
+- 2019: [Generalized Zero-Shot Recognition Based on Visually Semantic Embedding.](https://doi.org/10.1109/cvpr.2019.00311) — BU attributed
+- 2019: [Gradient Descent for Sparse Rank-One Matrix Completion for Crowd-Sourced Aggregation of Sparsely Interacting Workers.](https://dblp.org/rec/journals/corr/abs-1904-11608) — broader bibliography
+- 2019: [Graph Resistance and Learning from Pairwise Comparisons.](https://dblp.org/rec/conf/icml/HendrickxOS19) — broader bibliography
+- 2019: [Learning Bregman Divergences.](https://dblp.org/rec/journals/corr/abs-1905-11545) — broader bibliography
+- 2019: [Learning Classifiers for Domain Adaptation, Zero and Few-Shot Recognition Based on Learning Latent Semantic Parts](http://arxiv.org/abs/1901.09079) — BU attributed
+- 2019: [Learning Classifiers for Target Domain with Limited or No Labels.](https://arxiv.org/abs/1901.09079v2) — BU attributed
+- 2019: [Learning for New Visual Environments with Limited Labels.](https://dblp.org/rec/journals/corr/abs-1901-09079) — broader bibliography
+- 2019: [Online Algorithm for Unsupervised Sensor Selection](http://arxiv.org/abs/1901.04676) — BU attributed
+- 2019: [Online Algorithm for Unsupervised Sensor Selection.](https://dblp.org/rec/conf/aistats/VermaHSS19) — broader bibliography
+- 2019: [Probabilistic Semantic Retrieval for Surveillance Videos With Activity Graphs.](https://doi.org/10.1109/tmm.2018.2865860) — BU attributed
+- 2019: [RNNs Evolving on an Equilibrium Manifold: A Panacea for Vanishing and Exploding Gradients?](https://dblp.org/rec/journals/corr/abs-1908-08574) — broader bibliography
+- 2019: [RNNs Evolving on an Equilibrium Manifold: A Panacea for Vanishing and Exploding Gradients?](https://hdl.handle.net/2144/42919) — BU attributed
+- 2019: [Robust Text Classifier on Test-Time Budgets.](https://doi.org/10.18653/v1/d19-1108) — BU attributed
+- 2019: [Shallow RNN: Accurate Time-series Classification on Resource Constrained Devices.](https://papers.nips.cc/paper/9451-shallow-rnn-accurate-time-series-classification-on-resource-constrained-devices.pdf) — BU attributed
+- 2019: [Unique contributions of parvalbumin and cholinergic interneurons in organizing striatal networks during movement](https://doi.org/10.1038/s41593-019-0341-3) — BU attributed
+- 2018: [Generalized Zero-Shot Recognition based on Visually Semantic Embedding.](https://dblp.org/rec/journals/corr/abs-1811-07993) — broader bibliography
+- 2018: [Gradient Descent for Sparse Rank-One Matrix Completion for Crowd-Sourced Aggregation of Sparsely Interacting Workers.](https://dblp.org/rec/conf/icml/MaOSS18) — broader bibliography
+- 2018: [Learning Where to Fixate on Foveated Images.](https://dblp.org/rec/journals/corr/abs-1811-06868) — broader bibliography
+- 2018: [Mild Blast Injury Produces Acute Changes in Basal Intracellular Calcium Levels and Activity Patterns in Mouse Hippocampal Neurons](https://doi.org/10.1089/neu.2017.5029) — BU attributed
+- 2018: [On the Non-Existence of Unbiased Estimators in Constrained Estimation Problems.](https://doi.org/10.1109/tit.2017.2731845) — BU attributed
+- 2018: [Remember the curse of dimensionality: the case of goodness-of-fit testing in arbitrary dimension](https://doi.org/10.1080/10485252.2018.1435875) — BU attributed
+- 2018: [Sequential Optimization for Efficient High-Quality Object Proposal Generation.](https://doi.org/10.1109/tpami.2017.2707492) — BU attributed
+- 2018: [Testing Changes in Communities for the Stochastic Block Model](http://arxiv.org/abs/1812.00769) — BU attributed
+- 2018: [Testing Changes in Communities for the Stochastic Block Model.](https://dblp.org/rec/journals/corr/abs-1812-00769) — broader bibliography
+- 2018: [Two-Sample Testing can be as Hard as Structure Learning in Ising Models: Minimax Lower Bounds.](https://doi.org/10.1109/icassp.2018.8462370) — BU attributed
+- 2018: [Zero-Shot Detection.](https://dblp.org/rec/journals/corr/abs-1803-07113) — broader bibliography
+- 2017: [Adaptive Classification for Prediction Under a Budget](http://arxiv.org/abs/1705.10194) — BU attributed
+- 2017: [Adaptive Classification for Prediction Under a Budget.](https://dblp.org/rec/conf/nips/NanS17) — broader bibliography
+- 2017: [Adaptive Neural Networks for Efficient Inference](http://arxiv.org/abs/1702.07811) — BU attributed
+- 2017: [Adaptive Neural Networks for Efficient Inference.](https://dblp.org/rec/conf/icml/BolukbasiWDS17) — broader bibliography
+- 2017: [Adaptive Neural Networks for Fast Test-Time Prediction.](https://dblp.org/rec/journals/corr/BolukbasiWDS17) — broader bibliography
+- 2017: [Clustering and Community Detection With Imbalanced Clusters.](https://doi.org/10.1109/tsipn.2016.2601022) — BU attributed
+- 2017: [Comments on the Proof of Adaptive Stochastic Set Cover Based on Adaptive Submodularity and Its Implications for the Group Identification Problem in "Group-Based Active Query Selection for Rapid Diagnosis in Time-Critical Situations".](https://doi.org/10.1109/tit.2017.2749505) — BU attributed
+- 2017: [Comments on the proof of adaptive submodular function minimization](http://arxiv.org/abs/1705.03771) — BU attributed
+- 2017: [Comments on the proof of adaptive submodular function minimization.](https://dblp.org/rec/journals/corr/NanS17a) — broader bibliography
+- 2017: [Connected Subgraph Detection with Mirror Descent on SDPs.](https://hdl.handle.net/2144/39019) — BU attributed
+- 2017: [Crowdsourcing with Sparsely Interacting Workers](https://openalex.org/W2636291236) — broader bibliography
+- 2017: [Crowdsourcing with Sparsely Interacting Workers.](https://dblp.org/rec/journals/corr/MaOSS17) — broader bibliography
+- 2017: [Dynamic Model Selection for Prediction Under a Budget](http://arxiv.org/abs/1704.07505) — BU attributed
+- 2017: [Dynamic Model Selection for Prediction Under a Budget.](https://dblp.org/rec/journals/corr/NanS17) — broader bibliography
+- 2017: [Field of Groves: An Energy-Efficient Random Forest](http://arxiv.org/abs/1704.02978) — BU attributed
+- 2017: [Field of Groves: An Energy-Efficient Random Forest.](https://dblp.org/rec/journals/corr/TakhirovWLSJ17) — broader bibliography
+- 2017: [Learning Immune-Defectives Graph Through Group Tests.](https://doi.org/10.1109/tit.2016.2647600) — BU attributed
+- 2017: [Lower Bounds for Two-Sample Structural Change Detection in Ising and Gaussian Models.](https://dblp.org/rec/journals/corr/abs-1710-10366) — broader bibliography
+- 2017: [Lower bounds for two-sample structural change detection in ising and Gaussian models.](https://doi.org/10.1109/allerton.2017.8262849) — BU attributed
+- 2017: [PRISM: Person Reidentification via Structured Matching.](https://doi.org/10.1109/tcsvt.2016.2596159) — BU attributed
+- 2017: [Probabilistic Semantic Retrieval for Surveillance Videos with Activity Graphs.](https://dblp.org/rec/journals/corr/abs-1712-06204) — broader bibliography
+- 2017: [Resource Constrained Structured Prediction.](https://doi.org/10.1609/aaai.v31i1.10917) — BU attributed
+- 2017: [Sequential Dynamic Decision Making with Deep Neural Nets on a Test-Time Budget](http://arxiv.org/abs/1705.10924) — BU attributed
+- 2017: [Sequential Dynamic Decision Making with Deep Neural Nets on a Test-Time Budget.](https://dblp.org/rec/journals/corr/ZhuNPS17) — broader bibliography
+- 2017: [Sparse Signal Processing With Linear and Nonlinear Observations: A Unified Shannon-Theoretic Approach.](https://doi.org/10.1109/tit.2016.2605122) — BU attributed
+- 2017: [Unsupervised Sequential Sensor Acquisition.](http://proceedings.mlr.press/v54/hanawal17a/hanawal17a.pdf) — BU attributed
+- 2016: [A Provably Efficient Algorithm for Separable Topic Discovery.](https://doi.org/10.1109/jstsp.2016.2555240) — BU attributed
+- 2016: [A multi-resolution approach for discovery and 3-D modeling of archaeological sites using satellite imagery and a UAV-borne camera.](https://doi.org/10.1109/acc.2016.7525107) — BU attributed
+- 2016: [Clustering and Community Detection with Imbalanced Clusters.](https://dblp.org/rec/journals/corr/AksoylarQS16) — broader bibliography
+- 2016: [Efficient Training of Very Deep Neural Networks for Supervised Hashing.](https://doi.org/10.1109/cvpr.2016.165) — BU attributed
+- 2016: [Efficient algorithms for linear polyhedral bandits.](https://doi.org/10.1109/icassp.2016.7472588) — BU attributed
+- 2016: [Energy-Efficient Adaptive Classifier Design for Mobile Systems.](https://doi.org/10.1145/2934583.2934615) — BU attributed
+- 2016: [Learning Joint Feature Adaptation for Zero-Shot Recognition](http://arxiv.org/abs/1611.07593) — BU attributed
+- 2016: [Learning Joint Feature Adaptation for Zero-Shot Recognition.](https://dblp.org/rec/journals/corr/ZhangS16f) — broader bibliography
+- 2016: [Learning Minimum Volume Sets and Anomaly Detectors from KNN Graphs](https://openalex.org/W2256865640) — broader bibliography
+- 2016: [Learning Minimum Volume Sets and Anomaly Detectors from KNN Graphs.](https://dblp.org/rec/journals/corr/RootSQ16) — broader bibliography
+- 2016: [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](http://arxiv.org/abs/1607.06520) — BU attributed
+- 2016: [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings.](https://dblp.org/rec/conf/nips/BolukbasiCZSK16) — broader bibliography
+- 2016: [Minimax Optimal Sparse Signal Recovery With Poisson Statistics.](https://doi.org/10.1109/tsp.2016.2529588) — BU attributed
+- 2016: [On the Non-Existence of Unbiased Estimators in Constrained Estimation Problems.](https://dblp.org/rec/journals/corr/Somekh-BaruchLS16) — broader bibliography
+- 2016: [Optimally Pruning Decision Tree Ensembles With Feature Cost](http://arxiv.org/abs/1601.00955) — BU attributed
+- 2016: [Optimally Pruning Decision Tree Ensembles With Feature Cost.](https://dblp.org/rec/journals/corr/NanWS16) — broader bibliography
+- 2016: [Pruning Random Forests for Prediction on a Budget](http://arxiv.org/abs/1606.05060) — BU attributed
+- 2016: [Pruning Random Forests for Prediction on a Budget.](https://dblp.org/rec/conf/nips/NanWS16) — broader bibliography
+- 2016: [Quantifying and Reducing Stereotypes in Word Embeddings](https://arxiv.org/abs/1606.06121) — BU attributed
+- 2016: [Quantifying and Reducing Stereotypes in Word Embeddings.](https://dblp.org/rec/journals/corr/BolukbasiCZSK16) — broader bibliography
+- 2016: [Retrieval in Long-Surveillance Videos Using User-Described Motion and Object Attributes.](https://dblp.org/rec/journals/tcsv/CastanonESJ16) — broader bibliography
+- 2016: [Sequential Learning without Feedback](http://arxiv.org/abs/1610.05394) — BU attributed
+- 2016: [Sequential Learning without Feedback.](https://dblp.org/rec/journals/corr/HanawalSS16) — broader bibliography
+- 2016: [Structured Prediction with Test-time Budget Constraints.](https://dblp.org/rec/journals/corr/BolukbasiCWS16) — broader bibliography
+- 2016: [Technical Committee on Networks and Communication Systems \[Technical Activities\]](https://openalex.org/W4248483903) — broader bibliography
+- 2016: [Zero-Shot Learning via Joint Latent Similarity Embedding.](https://doi.org/10.1109/cvpr.2016.649) — BU attributed
+- 2016: [Zero-Shot Recognition via Structured Prediction.](https://doi.org/10.1007/978-3-319-46478-7_33) — BU attributed

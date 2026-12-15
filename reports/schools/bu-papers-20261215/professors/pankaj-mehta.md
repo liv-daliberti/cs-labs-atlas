@@ -1,0 +1,78 @@
+# Pankaj Mehta
+
+72 source-linked bibliography records; 47 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Bidirectional fibrogenic cross-talk revealed in a human iPSC-derived epithelial-mesenchymal co-culture model of pulmonary fibrosis](https://doi.org/10.64898/2026.01.30.702837) — BU attributed
+- 2026: [Collective gene dynamics leave signatures of decision landscapes in cell fate coordinates](https://doi.org/10.1103/y4js-jw5x) — BU attributed
+- 2026: [Dynamical systems analysis identifies aberrant alveolar epithelial cells as comprising a stable attractor basin](https://openalex.org/W7202045864) — broader bibliography
+- 2026: [Ecology of metagenomes: incorporating genotype-to-phenotype maps into ecological models](https://doi.org/10.64898/2026.04.07.717079) — BU attributed
+- 2026: [Emergent frequency-dependent selection predicts mutation outcomes in complex ecological communities](https://doi.org/10.64898/2026.04.13.718251) — BU attributed
+- 2026: [From genes to collective modes: biological constraints shape metabolic evolution](https://doi.org/10.64898/2026.03.11.711104) — BU attributed
+- 2026: [Hopfield Networks as Models of Emergent Function in Biology](https://doi.org/10.1146/annurev-biophys-101425-023356) — BU attributed
+- 2026: [Inferring genotype–phenotype maps using attention models](https://doi.org/10.1093/pnasnexus/pgag046) — BU attributed
+- 2026: [Random-with-constraints: Constructing minimal models for high-dimensional biology](https://doi.org/10.1073/pnas.2526777123) — BU attributed
+- 2026: [Simple models outperform single-cell foundation models on downstream benchmarks](https://doi.org/10.64898/2026.02.11.705358) — BU attributed
+- 2026: [Ultra-high-throughput mapping of genetic design space](https://doi.org/10.1038/s41586-025-09933-9) — BU attributed
+- 2025: [A differentiable Gillespie algorithm for simulating chemical kinetics, parameter estimation, and designing synthetic biological circuits](https://openalex.org/W4408522875) — broader bibliography
+- 2025: [A differentiable Gillespie algorithm for simulating chemical kinetics, parameter estimation, and designing synthetic biological circuits](https://doi.org/10.7554/elife.103877) — BU attributed
+- 2025: [A theory of ecological invasions and its implications for eco-evolutionary dynamics](https://doi.org/10.1073/pnas.2505850122) — BU attributed
+- 2025: [Engineering synthetic phosphorylation signaling networks in human cells](https://doi.org/10.1126/science.adm8485) — BU attributed
+- 2025: [Finding signatures of low-dimensional geometric landscapes in high-dimensional cell fate transitions](https://doi.org/10.1101/2025.05.27.656406) — BU attributed
+- 2025: [Universal Niche Geometry Governs the Response of Ecosystems to Environmental Perturbations](https://doi.org/10.1103/prxlife.3.013010) — BU attributed
+- 2024: [A differentiable Gillespie algorithm for simulating chemical kinetics, parameter estimation, and designing synthetic biological circuits](https://openalex.org/W4400517578) — broader bibliography
+- 2024: [A twenty-first century statistical physics of life](https://openalex.org/W4404314106) — broader bibliography
+- 2024: [An elementary mean-field approach to the spectral densities of random matrix ensembles](https://doi.org/10.1016/j.physa.2024.129608) — BU attributed
+- 2024: [Emergent competition shapes top-down versus bottom-up control in multi-trophic ecosystems](https://doi.org/10.1371/journal.pcbi.1011675) — BU attributed
+- 2024: [Generation of human alveolar epithelial type I cells from pluripotent stem cells](https://doi.org/10.1016/j.stem.2024.03.017) — BU attributed
+- 2024: [Integrating local energetics into Maxwell-Calladine constraint counting to design mechanical metamaterials](https://doi.org/10.1103/physreve.110.025002) — BU attributed
+- 2024: [Les Houches Lectures on Community Ecology: From Niche Theory to Statistical Mechanics](https://pubmed.ncbi.nlm.nih.gov/38495557) — BU attributed
+- 2024: [Phase Transition to Chaos in Complex Ecosystems with Nonreciprocal Species-Resource Interactions](https://doi.org/10.1103/physrevlett.132.127401) — BU attributed
+- 2024: [Understanding chaos and diversity in complex ecosystems – insights from statistical physics](https://doi.org/10.36471/jccm_april_2024_03) — BU attributed
+- 2023: [Durable alveolar engraftment of PSC-derived lung epithelial cells into immunocompetent mice](https://doi.org/10.1016/j.stem.2023.07.016) — BU attributed
+- 2023: [Emergent competition shapes the ecological properties of multi-trophic ecosystems](https://pubmed.ncbi.nlm.nih.gov/36945692) — BU attributed
+- 2023: [Geometry of ecological coexistence and niche differentiation](https://doi.org/10.1103/physreve.108.044409) — BU attributed
+- 2023: [Metabolic similarity and the predictability of microbial community assembly](https://doi.org/10.1101/2023.10.25.564019) — BU attributed
+- 2023: [Multipotent Embryonic Lung Progenitors: Foundational Units of In Vitro and In Vivo Lung Organogenesis](https://doi.org/10.1007/978-3-031-26625-6_4) — BU attributed
+- 2023: [scTOP: physics-inspired order parameters for cellular identification and visualization](https://doi.org/10.1242/dev.201873) — BU attributed
+- 2022: [Bias-variance decomposition of overparameterized regression with random linear features](https://doi.org/10.1103/physreve.106.025304) — BU attributed
+- 2022: [HAL-X: Scalable hierarchical clustering for rapid and tunable single-cell analysis](https://doi.org/10.1371/journal.pcbi.1010349) — BU attributed
+- 2022: [Memorizing without overfitting: Bias, variance, and interpolation in overparameterized models](https://doi.org/10.1103/physrevresearch.4.013201) — BU attributed
+- 2022: [Thermodynamic origins of topological protection in nonequilibrium stochastic systems](https://openalex.org/W4283070258) — broader bibliography
+- 2021: [Arnold tongues in oscillator systems with nonuniform spatial driving](https://doi.org/10.1103/physreve.103.042211) — BU attributed
+- 2021: [Cross-feeding shapes both competition and cooperation in microbial ecosystems](https://doi.org/10.1101/2021.10.10.463852) — BU attributed
+- 2021: [Diverse communities behave like typical random ecosystems](https://doi.org/10.1103/physreve.104.034416) — BU attributed
+- 2021: [Robust coordination of collective oscillatory signaling requires single-cell excitability and fold-change detection](https://doi.org/10.1101/2021.09.02.457527) — BU attributed
+- 2021: [Scalable clustering with supervised linkage methods](https://doi.org/10.1101/2021.08.01.454697) — BU attributed
+- 2021: [The Geometry of Over-parameterized Regression and Adversarial Perturbations](http://arxiv.org/abs/2103.14108) — BU attributed
+- 2021: [Understanding Species Abundance Distributions in Complex Ecosystems of Interacting Species](http://arxiv.org/abs/2103.02081) — BU attributed
+- 2020: [A minimal model for microbial biodiversity can reproduce experimentally observed ecological patterns](https://openalex.org/W2949644321) — broader bibliography
+- 2020: [Data-driven modeling reveals a universal dynamic underlying the COVID-19 pandemic under social distancing](https://doi.org/10.1101/2020.04.21.20073890) — BU attributed
+- 2020: [Data-driven modeling reveals a universal dynamic underlying the COVID-19 pandemic under social distancing](https://openalex.org/W4287813197) — broader bibliography
+- 2020: [Effect of Resource Dynamics on Species Packing in Diverse Ecosystems](https://doi.org/10.1103/physrevlett.125.048101) — BU attributed
+- 2020: [Machine learning as ecology](https://doi.org/10.1088/1751-8121/ab956e) — BU attributed
+- 2020: [Spatial gradient sensing and chemotaxis via excitability in Dictyostelium discoideum](https://doi.org/10.1103/physreve.101.062410) — BU attributed
+- 2020: [The Community Simulator: A Python package for microbial ecology](https://doi.org/10.1371/journal.pone.0230430) — BU attributed
+- 2020: [The Minimum Environmental Perturbation Principle: A New Perspective on Niche Theory](https://doi.org/10.1086/710093) — BU attributed
+- 2020: [The Perturbative Resolvent Method: spectral densities of random matrix ensembles via perturbation theory](http://arxiv.org/abs/2012.00663) — BU attributed
+- 2020: [The in vivo genetic program of murine primordial lung epithelial progenitors](https://doi.org/10.1038/s41467-020-14348-3) — BU attributed
+- 2020: [Tregs self-organize into a computing ecosystem and implement a sophisticated optimization algorithm for mediating immune response](https://doi.org/10.1073/pnas.2011709118) — BU attributed
+- 2019: [A high-bias, low-variance introduction to Machine Learning for physicists](https://openalex.org/W2789845225) — broader bibliography
+- 2019: [Available energy fluxes drive a transition in the diversity, stability, and functional structure of microbial communities](https://openalex.org/W2806126901) — broader bibliography
+- 2019: [Constrained optimization as ecological dynamics with applications to random quadratic programming in high dimensions](https://openalex.org/W2890756696) — broader bibliography
+- 2019: [Defective glycosylation and multisystem abnormalities characterize the primary immunodeficiency XMEN disease](https://openalex.org/W2989454521) — broader bibliography
+- 2019: [Glassy Phase of Optimal Quantum Control](https://openalex.org/W2794731980) — broader bibliography
+- 2018: [Broken symmetry in a two-qubit quantum control landscape](https://openalex.org/W2769935109) — broader bibliography
+- 2018: [Emergent simplicity in microbial community assembly](https://openalex.org/W2765970410) — broader bibliography
+- 2018: [Identifying feasible operating regimes for early T-cell recognition: The speed, energy, accuracy trade-off in kinetic proofreading and adaptive sorting](https://openalex.org/W2951431250) — broader bibliography
+- 2018: [Reinforcement Learning in Different Phases of Quantum Control](https://openalex.org/W2761015455) — broader bibliography
+- 2018: [Statistical physics of community ecology: a cavity solution to MacArthur’s consumer resource model](https://openalex.org/W2794022651) — broader bibliography
+- 2018: [The strength of protein-protein interactions controls the information capacity and dynamical response of signaling networks](https://openalex.org/W2901328420) — broader bibliography
+- 2017: [Cellular reprogramming dynamics follow a simple 1D reaction coordinate](https://openalex.org/W2774176202) — broader bibliography
+- 2017: [Geometry and non-adiabatic response in quantum and classical systems](https://openalex.org/W2263936791) — broader bibliography
+- 2017: [Thermodynamic Paradigm for Solution Demixing Inspired by Nuclear Transport in Living Cells](https://openalex.org/W2294357822) — broader bibliography
+- 2017: [Thyroid Progenitors Are Robustly Derived from Embryonic Stem Cells through Transient, Developmental Stage-Specific Overexpression of Nkx2-1](https://openalex.org/W2584411507) — broader bibliography
+- 2016: [Analytically tractable model for community ecology with many species](https://openalex.org/W2264585225) — broader bibliography
+- 2016: [Controlling energy landscapes with correlations between minima](https://openalex.org/W2554284526) — broader bibliography
+- 2016: [Landauer in the Age of Synthetic Biology: Energy Consumption and Information Processing in Biochemical Networks](https://openalex.org/W1771886792) — broader bibliography

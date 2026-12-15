@@ -1,0 +1,66 @@
+# Evan Johnson
+
+60 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [Characterization of longitudinal nasopharyngeal microbiome patterns in maternally HIV-exposed Zambian infants](https://doi.org/10.12688/gatesopenres.14041.2) — Gates Open Research
+- 2024: [Nasopharyngeal Dysbiosis Precedes the Development of Lower Respiratory Tract Infections in Young Infants, a Longitudinal Infant Cohort Study](https://doi.org/10.12688/gatesopenres.13561.2) — Gates Open Research
+- 2023: [ICAT: a novel algorithm to robustly identify cell states following perturbations in single-cell transcriptomes](https://doi.org/10.1093/bioinformatics/btad278) — Bioinformatics
+- 2023: [Interactive analysis of single-cell data using flexible workflows with SCTK2](https://doi.org/10.1016/j.patter.2023.100814) — Patterns
+- 2023: [Postmortem Nasopharyngeal Microbiome Analysis of Zambian Infants With and Without Respiratory Syncytial Virus Disease: A Nested Case Control Study](https://doi.org/10.1097/inf.0000000000003941) — The Pediatric Infectious Disease Journal
+- 2023: [Psychosocial stressors and breast cancer gene expression in the Black Women’s Health Study](https://doi.org/10.1007/s10549-023-07182-w) — Breast Cancer Research and Treatment
+- 2022: [Celda: a Bayesian model to perform co-clustering of genes into modules and cells into subpopulations using single-cell RNA-seq data](https://doi.org/10.1093/nargab/lqac066) — NAR Genomics and Bioinformatics
+- 2022: [Comprehensive generation, visualization, and reporting of quality control metrics for single-cell RNA sequencing data](https://doi.org/10.1038/s41467-022-29212-9) — Nature Communications
+- 2022: [Development and Validation of a Parsimonious Tuberculosis Gene Signature Using the digital NanoString nCounter Platform](https://doi.org/10.1093/cid/ciac010) — Clinical Infectious Diseases
+- 2022: [Development of prognostic scoring system for predicting 1-year mortality among pulmonary tuberculosis patients in South India](https://doi.org/10.1093/pubmed/fdac087) — Journal of Public Health
+- 2022: [Effect of treatment adherence on the association between sex and unfavourable treatment outcomes among tuberculosis patients in Puducherry, India: a mediation analysis](https://doi.org/10.1093/pubmed/fdac062) — Journal of Public Health
+- 2022: [Immunopathogenic overlap between COVID-19 and tuberculosis identified from transcriptomic meta-analysis and human macrophage infection](https://doi.org/10.1016/j.isci.2022.104464) — iScience
+- 2022: [Influenza D virus exposure among US cattle workers: A call for surveillance](https://doi.org/10.1111/zph.13008) — Zoonoses and Public Health
+- 2022: [Interactive Analysis of Single-Cell Data Using Flexible Workflows With SCTK2.0](https://doi.org/10.2139/ssrn.4174578) — SSRN Electronic Journal
+- 2022: [Malnutrition leads to increased inflammation and expression of tuberculosis risk signatures in recently exposed household contacts of pulmonary tuberculosis](https://doi.org/10.3389/fimmu.2022.1011166) — Frontiers in Immunology
+- 2022: [Metagenomic profiling pipelines improve taxonomic classification for 16S amplicon sequencing data](https://doi.org/10.1101/2022.07.27.501757) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [A quantitative trait variant in Gabra2 underlies increased methamphetamine stimulant sensitivity](https://doi.org/10.1111/gbb.12774) — Genes Brain & Behavior
+- 2021: [Comparing tuberculosis gene signatures in malnourished individuals using the TBSignatureProfiler](https://doi.org/10.1186/s12879-020-05598-z) — BMC Infectious Diseases
+- 2021: [Immunopathogenic Overlap and Shared Therapeutic Targets for Covid-19 and Tuberculosis Predicted from Transcriptomic Meta-Analysis](https://doi.org/10.2139/ssrn.3815987) — SSRN Electronic Journal
+- 2021: [Novel temporal and spatial patterns of metastatic colonization from breast cancer rapid-autopsy tumor biopsies](https://doi.org/10.1186/s13073-021-00989-6) — Genome Medicine
+- 2021: [Overcoming the impacts of two-step batch effect correction on gene expression estimation and inference](https://doi.org/10.1093/biostatistics/kxab039) — Biostatistics
+- 2021: [Prevalence and risk factors associated with latent tuberculosis infection among household contacts of smear positive pulmonary tuberculosis patients in South India](https://doi.org/10.1111/tmi.13693) — Tropical Medicine & International Health
+- 2021: [Respiratory syncytial virus M2-1 protein associates non-specifically with viral messenger RNA and with specific cellular messenger RNA transcripts](https://doi.org/10.1371/journal.ppat.1009589) — PLoS Pathogens
+- 2021: [Sex Differences in Behavioral and Brainstem Transcriptomic Neuroadaptations following Neonatal Opioid Exposure in Outbred Mice](https://doi.org/10.1523/eneuro.0143-21.2021) — eNeuro
+- 2021: [The oral microbiome in relation to pancreatic cancer risk in African Americans](https://doi.org/10.1038/s41416-021-01578-5) — British Journal of Cancer
+- 2021: [Tuberculosis—Learning the Impact of Nutrition (TB LION): protocol for an interventional study to decrease TB risk in household contacts](https://doi.org/10.1186/s12879-021-06734-z) — BMC Infectious Diseases
+- 2021: [Wolframin-1–expressing neurons in the entorhinal cortex propagate tau to CA1 neurons and impair hippocampal memory in mice](https://doi.org/10.1126/scitranslmed.abe8455) — Science Translational Medicine
+- 2021: [animalcules: interactive microbiome analytics and visualization in R](https://doi.org/10.1186/s40168-021-01013-0) — Microbiome
+- 2020: [5′ UTR variants in the quantitative trait gene Hnrnph1 support reduced 5′ UTR usage and hnRNP H protein as a molecular mechanism underlying reduced methamphetamine sensitivity](https://doi.org/10.1096/fj.202000092r) — The FASEB Journal
+- 2020: [ComBat-seq: batch effect adjustment for RNA-seq count data](https://doi.org/10.1093/nargab/lqaa078) — NAR Genomics and Bioinformatics
+- 2020: [Cross-validation of existing signatures and derivation of a novel 29-gene transcriptomic signature predictive of progression to TB in a Brazilian cohort of household contacts of pulmonary TB](https://doi.org/10.1016/j.tube.2020.101898) — Tuberculosis
+- 2020: [Decontamination of ambient RNA in single-cell RNA-seq with DecontX](https://doi.org/10.1186/s13059-020-1950-6) — Genome biology
+- 2020: [Evaluation of computational methods for human microbiome analysis using simulated data](https://doi.org/10.7717/peerj.9688) — PeerJ
+- 2020: [Exploring changes in the human gut microbiota and microbial-derived metabolites in response to diets enriched in simple, refined, or unrefined carbohydrate-containing foods: a post hoc analysis of a randomized clinical trial](https://doi.org/10.1093/ajcn/nqaa254) — American Journal of Clinical Nutrition
+- 2020: [Inhibition of colony stimulating factor 1 receptor corrects maternal inflammation-induced microglial and synaptic dysfunction and behavioral abnormalities](https://doi.org/10.1038/s41380-020-0671-2) — Molecular Psychiatry
+- 2020: [Non-surgical oral hygiene interventions on disease activity of Rheumatoid arthritis patients with periodontitis: A randomized controlled trial](https://doi.org/10.34172/joddd.2020.004) — Journal of Dental Research Dental Clinics Dental Prospects
+- 2020: [Robustifying genomic classifiers to batch effects via ensemble learning](https://doi.org/10.1093/bioinformatics/btaa986) — Bioinformatics
+- 2020: [The Cancer Microbiome: Distinguishing Direct and Indirect Effects Requires a Systemic View](https://doi.org/10.1016/j.trecan.2020.01.004) — Trends in cancer
+- 2020: [The effect of the demyelinating agent cuprizone on binge-like eating of sweetened palatable food in female and male C57BL/6 substrains](https://doi.org/10.1016/j.appet.2020.104678) — Appetite
+- 2019: [A Parsimonious Host Inflammatory Biomarker Signature Predicts Incident Tuberculosis and Mortality in Advanced Human Immunodeficiency Virus](https://doi.org/10.1093/cid/ciz1147) — Clinical Infectious Diseases
+- 2019: [A Western-Type Dietary Pattern Induces an Atherogenic Gene Expression Profile in the Coronary Arteries of the Ossabaw Pig](https://doi.org/10.1093/cdn/nzz023) — Current Developments in Nutrition
+- 2019: [A Western-type dietary pattern and atorvastatin induce epicardial adipose tissue interferon signaling in the Ossabaw pig](https://doi.org/10.1016/j.jnutbio.2019.02.003) — The Journal of Nutritional Biochemistry
+- 2019: [C57BL/6 substrain differences in inflammatory and neuropathic nociception and genetic mapping of a major quantitative trait locus underlying acute thermal nociception](https://doi.org/10.1177/1744806918825046) — Molecular Pain
+- 2019: [Pathway activity profiling of growth factor receptor network and stemness pathways differentiates metaplastic breast cancer histological subtypes](https://doi.org/10.1186/s12885-019-6052-z) — BMC Cancer
+- 2019: [Periodontitis and Rheumatoid Arthritis in Sub-Saharan Africa, Gaps and Way Forward: A Systematic Review and Meta-Analysis](https://doi.org/10.4236/ojst.2019.910023) — Open Journal of Stomatology
+- 2019: [scruff: an R/Bioconductor package for preprocessing single-cell RNA-sequencing data](https://doi.org/10.1186/s12859-019-2797-2) — BMC Bioinformatics
+- 2018: [Alternative empirical Bayes models for adjusting for batch effects in genomic studies](https://doi.org/10.1186/s12859-018-2263-6) — BMC Bioinformatics
+- 2018: [Detection of Multiple Perturbations in Multi-Omics Biological Networks](https://doi.org/10.1111/biom.12893) — Biometrics
+- 2018: [Existing blood transcriptional classifiers accurately discriminate active tuberculosis from latent infection in individuals from south India](https://doi.org/10.1016/j.tube.2018.01.002) — Tuberculosis
+- 2018: [Interactive single cell RNA-Seq analysis with the Single Cell Toolkit (SCTK)](https://doi.org/10.1101/329755) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2017: [Activity of distinct growth factor receptor network components in breast tumors uncovers two biologically relevant subtypes](https://doi.org/10.1186/s13073-017-0429-x) — Genome Medicine
+- 2017: [Casein kinase 1‐epsilon deletion increases mu opioid receptor‐dependent behaviors and binge eating1](https://doi.org/10.1111/gbb.12397) — Genes Brain & Behavior
+- 2017: [Combating subclonal evolution of resistant cancer phenotypes](https://doi.org/10.1038/s41467-017-01174-3) — Nature Communications
+- 2017: [Shared Gene Expression Alterations in Nasal and Bronchial Epithelium for Lung Cancer Detection](https://doi.org/10.1093/jnci/djw327) — JNCI Journal of the National Cancer Institute
+- 2016: [A Randomized Phase IIb Trial of myo -Inositol in Smokers with Bronchial Dysplasia](https://doi.org/10.1158/1940-6207.capr-15-0254) — Cancer Prevention Research
+- 2016: [BatchQC: interactive software for evaluating sample and batch effects in genomic data](https://doi.org/10.1093/bioinformatics/btw538) — Bioinformatics
+- 2016: [Cytoplasmic FMR1-Interacting Protein 2 Is a Major Genetic Factor Underlying Binge Eating](https://doi.org/10.1016/j.biopsych.2016.10.021) — Biological Psychiatry
+- 2016: [Integrative analyses reveal signaling pathways underlying familial breast cancer susceptibility](https://doi.org/10.15252/msb.20156506) — Molecular Systems Biology
+- 2016: [Metataxonomic and Metagenomic Approaches vs. Culture-Based Techniques for Clinical Pathology](https://doi.org/10.3389/fmicb.2016.00484) — Frontiers in Microbiology
+- 2016: [Striatal transcriptome analysis of a congenic mouse line (chromosome 11: 50–60Mb) exhibiting reduced methamphetamine sensitivity](https://doi.org/10.1016/j.gdata.2016.03.009) — Genomics Data

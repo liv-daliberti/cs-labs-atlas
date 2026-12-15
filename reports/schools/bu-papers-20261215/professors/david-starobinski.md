@@ -1,0 +1,103 @@
+# David Starobinski
+
+97 source-linked bibliography records; 75 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Analyzing Discovery Dynamics in Zigbee IoT Networks.](https://doi.org/10.1109/icc59461.2026.11586981) — BU attributed
+- 2026: [FixV2W: Correcting Invalid CVE-CWE Mappings with Knowledge Graph Embeddings.](https://arxiv.org/abs/2604.22176) — BU attributed
+- 2026: [Geographic and Statistical Analysis of EESS-Passive Satellite Overpasses for Spectrum Coexistence](https://doi.org/10.1109/jstars.2026.3681270) — BU attributed
+- 2026: [Modeling Microwave Radiometer Sensing Performance as a Function of Spectrum Use.](https://doi.org/10.1109/dyspan69846.2026.11571110) — BU attributed
+- 2026: [Physics-grounded Mechanism Design for Spectrum Sharing between Passive and Active Users.](https://doi.org/10.1109/dyspan69846.2026.11571130) — BU attributed
+- 2026: [Physics-grounded Mechanism Design for Spectrum Sharing between Passive and Active Users.](https://dblp.org/rec/journals/corr/abs-2603-18776) — broader bibliography
+- 2026: [Scaling Up Parallel Decoding of LoRa Channels.](https://doi.org/10.1109/icc59461.2026.11586797) — BU attributed
+- 2026: [Scaling the Lightning Network with Practical Set Reconciliation.](https://doi.org/10.1109/icbc67748.2026.11575524) — BU attributed
+- 2026: [VDGraph: A Knowledge Graph-Approach to Unlock Insights from Vulnerability and Dependency Data.](https://doi.org/10.1145/3748522.3779798) — BU attributed
+- 2025: [Advancing Spectrum Sharing through Statistical Analysis of EESS-Passive Satellite Overpasses.](https://doi.org/10.1109/dyspan64764.2025.11115963) — BU attributed
+- 2025: [Approximation-First Timeseries Monitoring Query At Scale.](https://doi.org/10.14778/3742728.3742732) — BU attributed
+- 2025: [Approximation-First Timeseries Monitoring Query At Scale.](http://arxiv.org/abs/2505.10560) — BU attributed
+- 2025: [Exploiting Kubernetes Autoscaling for Economic Denial of Sustainability](https://openalex.org/W4411411483) — broader bibliography
+- 2025: [Exploiting Kubernetes Autoscaling for Economic Denial of Sustainability.](https://doi.org/10.1145/3726854.3727284) — BU attributed
+- 2025: [Exploiting Kubernetes Autoscaling for Economic Denial of Sustainability.](https://dblp.org/rec/journals/pomacs/ChamberlainZZLS25) — broader bibliography
+- 2025: [Fixing Invalid CVE-CWE Mappings in Threat Databases.](https://doi.org/10.1109/compsac65507.2025.00124) — BU attributed
+- 2025: [Understanding Similarities and Differences Between Software Composition Analysis Tools.](https://doi.org/10.1109/msec.2024.3410957) — BU attributed
+- 2025: [VDGraph: A Graph-Theoretic Approach to Unlock Insights from SBOM and SCA Data.](https://dblp.org/rec/journals/corr/abs-2507-20502) — broader bibliography
+- 2024: [Capturing the Spread of Information in Heterogeneous V2X Through Scalable Computation.](http://dx.doi.org/10.1109/tnet.2023.3321836) — BU attributed
+- 2024: [Estimating the Retrieval Performance of Passive Remote Sensing Under Alternate Spectrum Sharing Scenarios.](https://doi.org/10.1109/igarss53475.2024.10640738) — BU attributed
+- 2024: [Facilitating Spectrum Sharing With Passive Satellite Incumbents.](https://doi.org/10.1109/jsac.2024.3459034) — BU attributed
+- 2024: [IoT-Scan: Network Reconnaissance for Internet of Things.](https://doi.org/10.1109/jiot.2023.3327293) — BU attributed
+- 2024: [Out-of-band transaction pool sync for large dynamic blockchain networks.](https://doi.org/10.1002/nem.2265) — BU attributed
+- 2024: [Poster: Analyzing and Correcting Inaccurate CVE-CWE Mappings in the National Vulnerability Database.](https://doi.org/10.1145/3658644.3691375) — BU attributed
+- 2024: [Spectrum Sharing between Earth Exploration Satellite and Commercial Services: An Economic Feasibility Analysis.](https://doi.org/10.1109/dyspan60163.2024.10632841) — BU attributed
+- 2024: [Uncovering CWE-CVE-CPE Relations with Threat Knowledge Graphs.](https://doi.org/10.1145/3641819) — BU attributed
+- 2023: [Enabling Cost-Benefit Analysis of Data Sync Protocols.](https://doi.org/10.1109/mc.2023.3251195) — BU attributed
+- 2023: [Enabling Cost-Benefit Analysis of Data Sync Protocols.](https://dblp.org/rec/journals/corr/abs-2303-17530) — broader bibliography
+- 2023: [GRAND-EDGE: A Universal, Jamming-Resilient Algorithm with Error-and-Erasure Decoding.](http://dx.doi.org/10.1109/icc45041.2023.10279273) — BU attributed
+- 2023: [GRAND-EDGE: A Universal, Jamming-resilient Algorithm with Error-and-Erasure Decoding.](https://dblp.org/rec/journals/corr/abs-2301-09778) — broader bibliography
+- 2023: [SREP: Out-Of-Band Sync of Transaction Pools for Large-Scale Blockchains.](https://doi.org/10.1109/icbc56567.2023.10174977) — BU attributed
+- 2023: [SREP: Out-Of-Band Sync of Transaction Pools for Large-Scale Blockchains.](https://dblp.org/rec/journals/corr/abs-2303-16809) — broader bibliography
+- 2023: [Snout: A Middleware Platform for Software-Defined Radios.](https://doi.org/10.1109/tnsm.2022.3215626) — BU attributed
+- 2023: [Social Cost Analysis of Shared/Buy-in Computing Systems.](https://doi.org/10.1145/3624355) — BU attributed
+- 2023: [Uncovering CWE-CVE-CPE Relations with Threat Knowledge Graphs.](https://dblp.org/rec/journals/corr/abs-2305-00632) — broader bibliography
+- 2022: [A General Security Approach for Soft-information Decoding against Smart Bursty Jammers.](https://doi.org/10.1109/gcwkshps56602.2022.10008541) — BU attributed
+- 2022: [A General Security Approach for Soft-information Decoding against Smart Bursty Jammers.](https://dblp.org/rec/journals/corr/abs-2210-04061) — broader bibliography
+- 2022: [Automated Exposure Notification for COVID-19.](https://pubmed.ncbi.nlm.nih.gov/37408595) — BU attributed
+- 2022: [Empirical Comparison of Block Relay Protocols.](https://doi.org/10.1109/tnsm.2022.3195976) — BU attributed
+- 2022: [Game Theoretic Analysis of Citizens Broadband Radio Service.](https://doi.org/10.23919/wiopt56218.2022.9930583) — BU attributed
+- 2022: [GenSync: A New Framework for Benchmarking and Optimizing Reconciliation of Data.](https://doi.org/10.1109/tnsm.2022.3164369) — BU attributed
+- 2022: [IoT-Scan: Network Reconnaissance for the Internet of Things.](http://arxiv.org/abs/2204.02538) — BU attributed
+- 2022: [Multi-Protocol IoT Network Reconnaissance.](https://doi.org/10.1109/cns56114.2022.9947261) — BU attributed
+- 2022: [Optimizing Freshness in IoT Scans.](https://doi.org/10.1109/wf-iot54382.2022.10152289) — BU attributed
+- 2022: [Threat Modeling Tools: A Taxonomy.](https://doi.org/10.1109/msec.2021.3125229) — BU attributed
+- 2022: [Uncovering Product Vulnerabilities with Threat Knowledge Graphs.](https://doi.org/10.1109/secdev53368.2022.00028) — BU attributed
+- 2021: [Churn in the Bitcoin Network.](https://doi.org/10.1109/tnsm.2021.3050428) — BU attributed
+- 2021: [Countering Cascading Denial of Service Attacks on Wi-Fi Networks.](https://doi.org/10.1109/tnet.2021.3062363) — BU attributed
+- 2021: [Denial-of-Service Attacks on C-V2X Networks](https://doi.org/10.14722/autosec.2021.23006) — BU attributed
+- 2021: [Investigating Orphan Transactions in the Bitcoin Network.](https://doi.org/10.1109/tnsm.2021.3056949) — BU attributed
+- 2021: [Preemptible queues with advance reservations: Strategic behavior and revenue management.](https://doi.org/10.1016/j.ejor.2020.12.044) — BU attributed
+- 2021: [Strategic revenue management of preemptive versus non-preemptive queues.](https://doi.org/10.1016/j.orl.2020.12.011) — BU attributed
+- 2020: [A Game-Theoretic Analysis of Shared/Buy-in Computing Systems.](https://doi.org/10.1109/ojcoms.2020.2969646) — BU attributed
+- 2020: [Birdwatching False Negatives In Cuckoo Filters](https://openalex.org/W3160449321) — broader bibliography
+- 2020: [Birdwatching: False Negatives In Cuckoo Filters.](https://doi.org/10.1145/3426746.3434063) — BU attributed
+- 2020: [Cascading Attacks on Wi-Fi Networks: Theory and Experiments.](https://doi.org/10.1109/tcns.2020.2999452) — BU attributed
+- 2020: [Characterizing Orphan Transactions in the Bitcoin Network.](https://doi.org/10.1109/icbc48266.2020.9169449) — BU attributed
+- 2020: [Denial-of-Service Attacks on C-V2X Networks.](https://dblp.org/rec/journals/corr/abs-2010-13725) — broader bibliography
+- 2020: [SDR-based PHY Characterization of Zigbee Devices.](https://doi.org/10.1109/mwscas48704.2020.9184528) — BU attributed
+- 2020: [Social Welfare and Price of Anarchy in Preemptive Priority Queues.](https://dblp.org/rec/journals/corr/abs-2002-12914) — broader bibliography
+- 2020: [Social welfare and price of anarchy in preemptive priority queues.](https://doi.org/10.1016/j.orl.2020.05.015) — BU attributed
+- 2020: [Strategic Revenue Management of Preemptive versus Non-Preemptive Queues.](https://dblp.org/rec/journals/corr/abs-2007-06764) — broader bibliography
+- 2020: [Testing and fingerprinting the physical layer of wireless cards with software-defined radios.](https://doi.org/10.1016/j.comcom.2020.05.031) — BU attributed
+- 2020: [Truncate after preamble: PHY-based starvation attacks on IoT networks.](https://doi.org/10.1145/3395351.3399356) — BU attributed
+- 2019: [A Robust Load Balancing and Routing Protocol for Intra-Car Hybrid Wired/Wireless Networks.](https://doi.org/10.1109/tmc.2018.2832208) — BU attributed
+- 2019: [An epidemiological diffusion framework for vehicular messaging in general transportation networks](https://doi.org/10.1016/j.trb.2019.11.004) — BU attributed
+- 2019: [Benchmarking the Physical Layer of Wireless Cards using Software-Defined Radios.](https://doi.org/10.1145/3345768.3355907) — BU attributed
+- 2019: [Characterizing Orphan Transactions in the Bitcoin Network.](https://dblp.org/rec/journals/corr/abs-1912-11541) — broader bibliography
+- 2019: [Churn in the Bitcoin Network: Characterization and Impact.](https://doi.org/10.1109/bloc.2019.8751297) — BU attributed
+- 2019: [Modeling Information Propagation in General V2V-enabled Transportation Networks](http://arxiv.org/abs/1901.00527) — BU attributed
+- 2019: [Modeling Information Propagation in General V2V-enabled Transportation Networks.](https://dblp.org/rec/journals/corr/abs-1901-00527) — broader bibliography
+- 2019: [Physical layer plausibility checks for misbehavior detection in V2X networks.](https://doi.org/10.1145/3317549.3323406) — BU attributed
+- 2019: [Security Assessment of Wideband Spectrum Sensors.](https://doi.org/10.1109/dyspan.2019.8935821) — BU attributed
+- 2019: [Snout: An Extensible IoT Pen-Testing Tool.](https://doi.org/10.1145/3319535.3363248) — BU attributed
+- 2019: [Tracking Anonymized Bluetooth Devices.](https://doi.org/10.2478/popets-2019-0036) — BU attributed
+- 2018: [A case study of a shared/buy-in computing ecosystem.](https://doi.org/10.1007/s10586-018-2256-2) — BU attributed
+- 2018: [Cascading Attacks on Wi-Fi Networks with Weak Interferers.](https://doi.org/10.1145/3242102.3242142) — BU attributed
+- 2018: [Distributed Web Mining of Ethereum.](https://doi.org/10.1007/978-3-319-94147-9_4) — BU attributed
+- 2018: [Equilibrium and Learning in Queues with Advance Reservations](http://arxiv.org/abs/1806.08016) — BU attributed
+- 2018: [Equilibrium and Learning in Queues with Advance Reservations.](https://dblp.org/rec/journals/corr/abs-1806-08016) — broader bibliography
+- 2018: [Improving Bitcoin's Resilience to Churn](http://arxiv.org/abs/1803.06559) — BU attributed
+- 2018: [Improving Bitcoin's Resilience to Churn.](https://dblp.org/rec/journals/corr/abs-1803-06559) — broader bibliography
+- 2018: [Mitigation of Cascading Denial of Service Attacks on Wi-Fi Networks.](https://doi.org/10.1109/cns.2018.8433124) — BU attributed
+- 2018: [On the impact of information disclosure on advance reservations: A game-theoretic view.](https://doi.org/10.1016/j.ejor.2017.12.023) — BU attributed
+- 2017: [Advance Reservation Games.](https://doi.org/10.1145/3053046) — BU attributed
+- 2017: [Brief Announcement: Passive and Active Attacks on Audience Response Systems Using Software Defined Radios.](https://doi.org/10.1007/978-3-319-69084-1_30) — BU attributed
+- 2017: [Distance Vector-based Advance Reservation with Delay Performance Guarantees.](https://dblp.org/rec/journals/mst/FazlollahiS17) — broader bibliography
+- 2017: [Smart parking pricing: A machine learning approach.](https://doi.org/10.1109/infcomw.2017.8116452) — BU attributed
+- 2016: [A game-theoretic perspective on advance reservations.](https://doi.org/10.1109/mnet.2016.7437018) — BU attributed
+- 2016: [Cascading Denial of Service Attacks on Wi-Fi Networks.](https://dblp.org/rec/journals/corr/XinSN16) — broader bibliography
+- 2016: [Cascading denial of service attacks on Wi-Fi networks.](https://doi.org/10.1109/cns.2016.7860474) — BU attributed
+- 2016: [Channel Sensitivity of LIFO-Backpressure: Quirks and Improvements.](https://dblp.org/rec/journals/tcns/SiSHLT16) — broader bibliography
+- 2016: [Competition in Private Commons: Price War or Market Sharing?](https://dblp.org/rec/journals/ton/KavurmaciogluAS16) — broader bibliography
+- 2016: [Dynamic Pricing of Preemptive Service for Secondary Demand.](https://doi.org/10.1109/tccn.2016.2582177) — BU attributed
+- 2016: [Optimal information disclosure policies in strategic queueing games.](https://dblp.org/rec/journals/orl/SimhonHSZ16) — broader bibliography
+- 2016: [Protocol-Compliant DoS Attacks on CAN: Demonstration and Mitigation.](https://doi.org/10.1109/vtcfall.2016.7881182) — BU attributed
+- 2016: [Workload characterization of the shared/buy-in computing cluster at boston university](https://doi.org/10.1109/urtc.2016.8284071) — BU attributed

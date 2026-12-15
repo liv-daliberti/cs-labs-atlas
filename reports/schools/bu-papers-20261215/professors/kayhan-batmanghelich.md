@@ -1,0 +1,142 @@
+# Kayhan Batmanghelich
+
+136 source-linked bibliography records; 33 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Cautionary Tale of Self-Supervised Learning for Imaging Biomarkers: Alzheimer's Disease Case Study.](http://arxiv.org/abs/2601.16467) — BU attributed
+- 2026: [BreastMammo and DenseMammo: Benchmarks for Mammography Domain Generalization](https://arxiv.org/abs/2608.10271) — BU attributed
+- 2026: [Enhancing Fine-Grained Spatial Grounding in 3D CT Report Generation via Discriminative Guidance.](https://arxiv.org/abs/2604.10437) — BU attributed
+- 2026: [Generalist foundation models from a multimodal dataset for 3D computed tomography](https://doi.org/10.1038/s41551-025-01599-y) — BU attributed
+- 2026: [Hybrid novice–AI system achieves expert-level performance in intraoperative ischemia detection](https://doi.org/10.64898/2026.08.01.26359457) — BU attributed
+- 2026: [Machine learning to detect intraoperative ischemia from electroencephalography in carotid endarterectomy surgery](https://doi.org/10.64898/2026.08.01.26359458) — BU attributed
+- 2026: [MedSyn2: Flexible Control of 3D CT Generation via Text and Semantically-Defined Segmentation Prompts.](https://dblp.org/rec/journals/corr/abs-2606-00967) — broader bibliography
+- 2026: [MedSynV2: Flexible Control of 3D CT Generation via Text and Semantically-Defined Segmentation Prompts](https://doi.org/10.1007/978-3-032-37517-9_22) — BU attributed
+- 2026: [PhyDiCT: Plug-and-Play CT Reconstruction from Sparse X-Rays via Differentiable Rendering and Strong Priors](https://doi.org/10.1007/978-3-032-38179-8_38) — BU attributed
+- 2026: [VLM-UQBench: A Benchmark for Modality-Specific and Cross-Modality Uncertainties in Vision Language Models.](https://arxiv.org/abs/2602.09214) — BU attributed
+- 2025: [A Human-Centered Approach to Identifying Promises, Risks, & Challenges of Text-to-Image Generative AI in Radiology.](https://doi.org/10.1609/aies.v8i2.36672) — BU attributed
+- 2025: [A Human-Centered Approach to Identifying Promises, Risks, & Challenges of Text-to-Image Generative AI in Radiology.](https://dblp.org/rec/journals/corr/abs-2507-16207) — broader bibliography
+- 2025: [Enhancing Biomedical Multi-modal Representation Learning with Multi-scale Pre-training and Perturbed Report Discrimination.](https://dblp.org/rec/journals/corr/abs-2506-01902) — broader bibliography
+- 2025: [High-dimensional causal mediation analysis by partial sum statistic and sample splitting strategy in imaging genetics application.](https://doi.org/10.1093/bioinformatics/btaf493) — BU attributed
+- 2025: [LADDER: Language-Driven Slice Discovery and Error Rectification in Vision Classifiers.](https://doi.org/10.18653/v1/2025.findings-acl.1177) — BU attributed
+- 2025: [Mammo-FM: Breast-specific foundational model for Integrated Mammographic Diagnosis, Prognosis, and Reporting.](https://arxiv.org/abs/2512.00198) — BU attributed
+- 2025: [Multi-Modal Large Language Models are Effective Vision Learners.](https://doi.org/10.1109/wacv61041.2025.00835) — BU attributed
+- 2025: [Performance of Natural Language Processing versus International Classification of Diseases Codes in Building Registries for Patients With Fall Injury: Retrospective Analysis](https://doi.org/10.2196/66973) — BU attributed
+- 2025: [Semantic Consistency-Based Uncertainty Quantification for Factuality in Radiology Report Generation.](https://doi.org/10.18653/v1/2025.findings-naacl.95) — BU attributed
+- 2024: [Anatomy-specific Progression Classification in Chest Radiographs via Weakly Supervised Learning](https://doi.org/10.1148/ryai.230277) — BU attributed
+- 2024: [DrasCLR: A self-supervised framework of learning disease-related and anatomy-specific representation for 3D lung CT images.](https://doi.org/10.1016/j.media.2023.103062) — BU attributed
+- 2024: [Electroencephalographic Changes in Carotid Endarterectomy Correlated with Ischemia](https://doi.org/10.1007/978-3-031-51893-5_2) — BU attributed
+- 2024: [Enhancing Biomedical Multi-modal Representation Learning with Multi-scale Pre-training and Perturbed Report Discrimination.](https://doi.org/10.1109/cai59869.2024.00097) — BU attributed
+- 2024: [LADDER: Language Driven Slice Discovery and Error Rectification.](https://dblp.org/rec/journals/corr/abs-2408-07832) — broader bibliography
+- 2024: [Mammo-CLIP: A Vision Language Foundation Model to Enhance Data Efficiency and Robustness in Mammography.](https://doi.org/10.1007/978-3-031-72390-2_59) — BU attributed
+- 2024: [Mammo-CLIP: A Vision Language Foundation Model to Enhance Data Efficiency and Robustness in Mammography.](https://dblp.org/rec/journals/corr/abs-2405-12255) — broader bibliography
+- 2024: [MedSyn: Text-Guided Anatomy-Aware Synthesis of High-Fidelity 3-D CT Images.](https://doi.org/10.1109/tmi.2024.3415032) — BU attributed
+- 2024: [Natural Language Processing Algorithms Outperform ICD Codes in the Development of Fall Injuries Registry](http://dx.doi.org/10.1101/2024.09.26.24314444) — BU attributed
+- 2024: [Semantic Consistency-Based Uncertainty Quantification for Factuality in Radiology Report Generation.](https://dblp.org/rec/journals/corr/abs-2412-04606) — broader bibliography
+- 2023: [Augmentation by Counterfactual Explanation -Fixing an Overconfident Classifier.](https://dblp.org/rec/conf/wacv/SinglaMATB23) — broader bibliography
+- 2023: [Beyond Distribution Shift: Spurious Features Through the Lens of Training Dynamics.](https://dblp.org/rec/journals/tmlr/MuraliPYRB23) — broader bibliography
+- 2023: [ComBat Harmonization: Empirical Bayes versus fully Bayes approaches](https://openalex.org/W4384207068) — broader bibliography
+- 2023: [CrossMoDA 2021 challenge: Benchmark of cross-modality domain adaptation techniques for vestibular schwannoma and cochlea segmentation.](https://dblp.org/rec/journals/mia/DorentKIBRJGCMB23) — broader bibliography
+- 2023: [Deep Learning Integration of Chest Computed Tomography Imaging and Gene Expression Identifies Novel Aspects of COPD](https://openalex.org/W4383334971) — broader bibliography
+- 2023: [Detecting Cerebral Ischemia from Electroencephalography During Carotid Endarterectomy Using Machine Learning](https://doi.org/10.1101/2023.10.04.23295638) — BU attributed
+- 2023: [Distilling BlackBox to Interpretable Models for Efficient Transfer Learning.](https://doi.org/10.1007/978-3-031-43895-0_59) — BU attributed
+- 2023: [Distilling BlackBox to Interpretable models for Efficient Transfer Learning.](https://dblp.org/rec/journals/corr/abs-2305-17303) — broader bibliography
+- 2023: [Dividing and Conquering a BlackBox to a Mixture of Interpretable Models: Route, Interpret, Repeat.](https://proceedings.mlr.press/v202/ghosh23c.html) — BU attributed
+- 2023: [Dividing and Conquering a BlackBox to a Mixture of Interpretable Models: Route, Interpret, Repeat.](https://dblp.org/rec/journals/corr/abs-2307-05350) — broader bibliography
+- 2023: [DrasCLR: A Self-supervised Framework of Learning Disease-related and Anatomy-specific Representation for 3D Medical Images.](https://dblp.org/rec/journals/corr/abs-2302-10390) — broader bibliography
+- 2023: [Explaining the black-box smoothly - A counterfactual approach.](https://dblp.org/rec/journals/mia/SinglaEPWB23) — broader bibliography
+- 2023: [Exploring the Lottery Ticket Hypothesis with Explainability Methods: Insights into Sparse Network Performance.](http://arxiv.org/abs/2307.13698) — BU attributed
+- 2023: [From Characters to Words: Hierarchical Pre-trained Language Model for Open-vocabulary Language Understanding.](http://dx.doi.org/10.18653/v1/2023.acl-long.200) — BU attributed
+- 2023: [From Characters to Words: Hierarchical Pre-trained Language Model for Open-vocabulary Language Understanding.](https://dblp.org/rec/journals/corr/abs-2305-14571) — broader bibliography
+- 2023: [MedSyn: Text-guided Anatomy-aware Synthesis of High-Fidelity 3D CT Images.](https://dblp.org/rec/journals/corr/abs-2310-03559) — broader bibliography
+- 2023: [Physics-Informed Neural Networks for Tissue Elasticity Reconstruction in Magnetic Resonance Elastography.](https://doi.org/10.1007/978-3-031-43999-5_32) — BU attributed
+- 2023: [Route, Interpret, Repeat: Blurring the Line Between Post hoc Explainability and Interpretable Models.](http://arxiv.org/abs/2302.10289) — BU attributed
+- 2023: [Semi-Implicit Denoising Diffusion Models (SIDDMs)](https://doi.org/10.52202/075280-0762) — BU attributed
+- 2023: [Semi-Implicit Denoising Diffusion Models (SIDDMs).](https://dblp.org/rec/conf/nips/0003GXWGBH23) — broader bibliography
+- 2023: [Semi-Implicit Denoising Diffusion Models (SIDDMs).](https://dblp.org/rec/journals/corr/abs-2306-12511) — broader bibliography
+- 2023: [Shortcut Learning Through the Lens of Early Training Dynamics.](https://pubmed.ncbi.nlm.nih.gov/38645403) — BU attributed
+- 2023: [Time-Series Aware Metrics for the Evaluation of Intraoperative Electroencephalography-Based Ischemia Detection.](https://dblp.org/rec/conf/medinfo/MinaEBTBV23) — broader bibliography
+- 2023: [Two-Step Active Learning for Instance Segmentation with Uncertainty and Diversity Sampling.](http://arxiv.org/abs/2309.16139) — BU attributed
+- 2022: [Adversarial Consistency for Single Domain Generalization in Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/XuXRRGB22) — broader bibliography
+- 2022: [Adversarial Consistency for Single Domain Generalization in Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2206-13737) — broader bibliography
+- 2022: [Anatomy-Guided Weakly-Supervised Abnormality Localization in Chest X-rays.](https://dblp.org/rec/conf/miccai/YuGLDB22) — broader bibliography
+- 2022: [Anatomy-Guided Weakly-Supervised Abnormality Localization in Chest X-rays.](https://dblp.org/rec/journals/corr/abs-2206-12704) — broader bibliography
+- 2022: [Augmentation by Counterfactual Explanation - Fixing an Overconfident Classifier.](https://dblp.org/rec/journals/corr/abs-2210-12196) — broader bibliography
+- 2022: [Automated detection of premalignant oral lesions on whole slide images using convolutional neural networks](https://openalex.org/W4296250191) — broader bibliography
+- 2022: [Context-aware Self-supervised Learning for Medical Images Using Graph Neural Network.](https://dblp.org/rec/journals/corr/abs-2207-02957) — broader bibliography
+- 2022: [CrossMoDA 2021 challenge: Benchmark of Cross-Modality Domain Adaptation techniques for Vestibular Schwnannoma and Cochlea Segmentation.](https://dblp.org/rec/journals/corr/abs-2201-02831) — broader bibliography
+- 2022: [Hierarchical Amortized GAN for 3D High Resolution Medical Image Synthesis.](https://dblp.org/rec/journals/titb/SunCXGYB22) — broader bibliography
+- 2022: [Hyperbolic Molecular Representation Learning for Drug Repositioning.](https://dblp.org/rec/journals/corr/abs-2208-06361) — broader bibliography
+- 2022: [Knowledge Distillation via Constrained Variational Inference.](https://dblp.org/rec/conf/aaai/SaeediUSBL22) — broader bibliography
+- 2022: [Maximum Spatial Perturbation Consistency for Unpaired Image-to-Image Translation.](https://dblp.org/rec/conf/cvpr/0003XW0GB22) — broader bibliography
+- 2022: [Maximum Spatial Perturbation Consistency for Unpaired Image-to-Image Translation.](https://dblp.org/rec/journals/corr/abs-2203-12707) — broader bibliography
+- 2021: [Box-Adapt: Domain-Adaptive Medical Image Segmentation using Bounding BoxSupervision](https://openalex.org/W3195278733) — broader bibliography
+- 2021: [Box-Adapt: Domain-Adaptive Medical Image Segmentation using Bounding BoxSupervision.](https://dblp.org/rec/journals/corr/abs-2108-08432) — broader bibliography
+- 2021: [Can contrastive learning avoid shortcut solutions?](https://dblp.org/rec/conf/nips/RobinsonSYBJS21) — broader bibliography
+- 2021: [Can contrastive learning avoid shortcut solutions?](https://openalex.org/W3173806377) — broader bibliography
+- 2021: [Context Matters: Graph-based Self-supervised Representation Learning for Medical Images.](https://dblp.org/rec/conf/aaai/SunYB21) — broader bibliography
+- 2021: [Deep Learning Prediction of Voxel-Level Liver Stiffness in Patients with Nonalcoholic Fatty Liver Disease](https://openalex.org/W3202157605) — broader bibliography
+- 2021: [Explaining the Black-box Smoothly- A Counterfactual Approach.](https://dblp.org/rec/journals/corr/abs-2101-04230) — broader bibliography
+- 2021: [Extracting Disease-Relevant Features with Adversarial Regularization.](https://dblp.org/rec/conf/bibm/ChenSYB21) — broader bibliography
+- 2021: [Improving clinical disease subtyping and future events prediction through a chest CT‐based deep learning approach](https://openalex.org/W3115499644) — broader bibliography
+- 2021: [Incorporating External Information in Tissue Subtyping: A Topic Modeling Approach.](https://dblp.org/rec/conf/mlhc/SaeediYSPWSB21) — broader bibliography
+- 2021: [Self-Supervised Vessel Enhancement Using Flow-Based Consistencies.](https://dblp.org/rec/journals/corr/abs-2101-05145) — broader bibliography
+- 2021: [Self-supervised Vessel Enhancement Using Flow-Based Consistencies.](https://dblp.org/rec/conf/miccai/JenaSB21) — broader bibliography
+- 2021: [Unpaired data empowers association tests.](https://dblp.org/rec/journals/bioinformatics/GongLSSTTZB21) — broader bibliography
+- 2021: [Using Causal Analysis for Conceptual Deep Learning Explanation.](https://dblp.org/rec/conf/miccai/SinglaWTB21) — broader bibliography
+- 2021: [Using Causal Analysis for Conceptual Deep Learning Explanation.](https://dblp.org/rec/journals/corr/abs-2107-06098) — broader bibliography
+- 2020: [3D-BoxSup: Positive-Unlabeled Learning of Brain Tumor Segmentation Networks From 3D Bounding Boxes](https://openalex.org/W3021008272) — broader bibliography
+- 2020: [Context Matters: Graph-based Self-supervised Representation Learning for Medical Images](https://openalex.org/W4287342310) — broader bibliography
+- 2020: [Context Matters: Graph-based Self-supervised Representation Learning for Medical Images.](https://dblp.org/rec/journals/corr/abs-2012-06457) — broader bibliography
+- 2020: [Explanation by Progressive Exaggeration.](https://dblp.org/rec/conf/iclr/SinglaPCB20) — broader bibliography
+- 2020: [Generative-Discriminative Complementary Learning.](https://dblp.org/rec/conf/aaai/XuGCLZB20) — broader bibliography
+- 2020: [Hierarchical Amortized Training for Memory-efficient High Resolution 3D GAN.](https://dblp.org/rec/journals/corr/abs-2008-01910) — broader bibliography
+- 2020: [Human-Machine Collaboration for Medical Image Segmentation.](https://dblp.org/rec/conf/icassp/RavanbakhshTLKB20) — broader bibliography
+- 2020: [Label-Noise Robust Domain Adaptation.](https://dblp.org/rec/conf/icml/YuLG0BT20) — broader bibliography
+- 2020: [Semi-Supervised Hierarchical Drug Embedding in Hyperbolic Space.](https://dblp.org/rec/journals/corr/abs-2006-00986) — broader bibliography
+- 2020: [Semi-supervised Hierarchical Drug Embedding in Hyperbolic Space.](https://dblp.org/rec/journals/jcisd/YuVB20) — broader bibliography
+- 2020: [Weakly Supervised Disentanglement by Pairwise Similarities.](https://dblp.org/rec/conf/aaai/ChenB20) — broader bibliography
+- 2019: [Explanation by Progressive Exaggeration.](https://dblp.org/rec/journals/corr/abs-1911-00483) — broader bibliography
+- 2019: [Generative-Discriminative Complementary Learning.](https://dblp.org/rec/journals/corr/abs-1904-01612) — broader bibliography
+- 2019: [Geometry-Consistent Generative Adversarial Networks for One-Sided Unsupervised Domain Mapping.](https://dblp.org/rec/conf/cvpr/FuGWB0T19) — broader bibliography
+- 2019: [Learning Depth from Monocular Videos Using Synthetic Data: A Temporally-Consistent Domain Adaptation Approach](https://openalex.org/W2957392140) — broader bibliography
+- 2019: [Learning Depth from Monocular Videos Using Synthetic Data: A Temporally-Consistent Domain Adaptation Approach.](https://dblp.org/rec/journals/corr/abs-1907-06882) — broader bibliography
+- 2019: [Robust Angular Local Descriptor Learning.](https://dblp.org/rec/journals/corr/abs-1901-07076) — broader bibliography
+- 2019: [Robust Ordinal VAE: Employing Noisy Pairwise Comparisons for Disentanglement](https://openalex.org/W2980118882) — broader bibliography
+- 2019: [Robust Ordinal VAE: Employing Noisy Pairwise Comparisons for Disentanglement.](https://dblp.org/rec/journals/corr/abs-1910-05898) — broader bibliography
+- 2019: [Twin Auxilary Classifiers GAN.](https://dblp.org/rec/conf/nips/GongXL0B19) — broader bibliography
+- 2019: [Twin Auxiliary Classifiers GAN.](https://dblp.org/rec/journals/corr/abs-1907-02690) — broader bibliography
+- 2019: [Uncertainty-Driven Semantic Segmentation through Human-Machine Collaborative Learning](https://openalex.org/W2955763856) — broader bibliography
+- 2019: [Weakly Supervised Disentanglement by Pairwise Similarities.](https://dblp.org/rec/journals/corr/abs-1906-01044) — broader bibliography
+- 2018: [A structural equation model for imaging genetics using spatial transcriptomics.](https://dblp.org/rec/journals/braininf/HuismanMBLR18) — broader bibliography
+- 2018: [An Efficient and Provable Approach for Mixture Proportion Estimation Using Linear Independence Assumption.](https://dblp.org/rec/conf/cvpr/YuLGBT18) — broader bibliography
+- 2018: [Causal Discovery with Linear Non-Gaussian Models under Measurement Error: Structural Identifiability Results.](https://dblp.org/rec/conf/uai/0001GRBSG18) — broader bibliography
+- 2018: [Causal Generative Domain Adaptation Networks](https://openalex.org/W2798170780) — broader bibliography
+- 2018: [Causal Generative Domain Adaptation Networks.](https://dblp.org/rec/journals/corr/abs-1804-04333) — broader bibliography
+- 2018: [Deep Diffeomorphic Normalizing Flows](https://openalex.org/W2894976470) — broader bibliography
+- 2018: [Deep Diffeomorphic Normalizing Flows.](https://dblp.org/rec/journals/corr/abs-1810-03256) — broader bibliography
+- 2018: [Deep Ordinal Regression Network for Monocular Depth Estimation.](https://dblp.org/rec/conf/cvpr/FuGWBT18) — broader bibliography
+- 2018: [Deep Ordinal Regression Network for Monocular Depth Estimation.](https://dblp.org/rec/journals/corr/abs-1806-02446) — broader bibliography
+- 2018: [Geometry-Consistent Adversarial Networks for One-Sided Unsupervised Domain Mapping.](https://dblp.org/rec/journals/corr/abs-1809-05852) — broader bibliography
+- 2018: [Identifying the Best Machine Learning Algorithms for Brain Tumor Segmentation, Progression Assessment, and Overall Survival Prediction in the BRATS Challenge](https://openalex.org/W2900298334) — broader bibliography
+- 2018: [Identifying the Best Machine Learning Algorithms for Brain Tumor Segmentation, Progression Assessment, and Overall Survival Prediction in the BRATS Challenge.](https://dblp.org/rec/journals/corr/abs-1811-02629) — broader bibliography
+- 2018: [Introduction](https://openalex.org/W4250135659) — broader bibliography
+- 2018: [Multi-scale Masked 3-D U-Net for Brain Tumor Segmentation.](https://dblp.org/rec/conf/miccai/XuGFTZB18) — broader bibliography
+- 2018: [Robust Angular Local Descriptor Learning.](https://dblp.org/rec/conf/accv/XuGLBW18) — broader bibliography
+- 2018: [Subject2Vec: Generative-Discriminative Approach from a Set of Image Patches to a Vector](https://openalex.org/W2950019763) — broader bibliography
+- 2018: [Subject2Vec: Generative-Discriminative Approach from a Set of Image Patches to a Vector.](https://dblp.org/rec/conf/miccai/SinglaGRSPB18) — broader bibliography
+- 2018: [Subject2Vec: Generative-Discriminative Approach from a Set of Image Patches to a Vector.](https://dblp.org/rec/journals/corr/abs-1806-11217) — broader bibliography
+- 2017: [A Likelihood-Free Approach for Characterizing Heterogeneous Diseases in Large-Scale Studies.](https://dblp.org/rec/conf/ipmi/SchabdachWCB17) — broader bibliography
+- 2017: [BatmanLab in the ImageCLEF Tuberculosis task 2017.](https://dblp.org/rec/conf/clef/CidMB17) — broader bibliography
+- 2017: [Causal Discovery in the Presence of Measurement Error: Identifiability Conditions](https://openalex.org/W2626207843) — broader bibliography
+- 2017: [Causal Discovery in the Presence of Measurement Error: Identifiability Conditions.](https://dblp.org/rec/journals/corr/ZhangGRBSG17) — broader bibliography
+- 2017: [Textured Graph-Based Model of the Lungs: Application on Tuberculosis Type Classification and Multi-drug Resistance Detection.](https://dblp.org/rec/conf/clef/CidBM17a) — broader bibliography
+- 2017: [Textured Graph-model of the Lungs for Tuberculosis Type Classification and Drug Resistance Prediction: Participation in ImageCLEF 2017.](https://dblp.org/rec/conf/clef/CidBM17) — broader bibliography
+- 2017: [Textured graph-model of the lungs for tuberculosis type classification and drug resistance prediction :](https://openalex.org/W2921112041) — broader bibliography
+- 2017: [Transfer Learning with Label Noise](https://openalex.org/W2739943470) — broader bibliography
+- 2017: [Transformations Based on Continuous Piecewise-Affine Velocity Fields.](https://dblp.org/rec/journals/pami/FreifeldHBF17) — broader bibliography
+- 2016: [Inferring Disease Status by Non-parametric Probabilistic Embedding.](https://dblp.org/rec/conf/miccai/BatmanghelichSE16) — broader bibliography
+- 2016: [Nonparametric Spherical Topic Modeling with Word Embeddings.](https://dblp.org/rec/conf/acl/BatmanghelichSN16) — broader bibliography
+- 2016: [Nonparametric Spherical Topic Modeling with Word Embeddings.](https://dblp.org/rec/journals/corr/BatmanghelichSN16) — broader bibliography
+- 2016: [Probabilistic Modeling of Imaging, Genetics and Diagnosis](https://openalex.org/W2317350755) — broader bibliography
+- 2016: [Unsupervised Discovery of Emphysema Subtypes in a Large Clinical Cohort.](https://dblp.org/rec/conf/miccai/BinderBEG16) — broader bibliography

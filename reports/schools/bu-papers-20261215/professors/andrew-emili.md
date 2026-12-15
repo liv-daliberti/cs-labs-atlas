@@ -1,0 +1,147 @@
+# Andrew Emili
+
+141 source-linked bibliography records; 40 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [CSF3R compound mutations produce a hyperproliferative leukemia driven by overexpression of PIM kinases](https://openalex.org/W7214960663) — broader bibliography
+- 2026: [Chemo-omic pipeline enables discovery of prion synaptotoxic pathways and inhibitory drugs](https://openalex.org/W7165134890) — broader bibliography
+- 2026: [Cohesin preservation across mitosis contributes to restart transcription via Cdk9-mediated activation of RNAPol2](https://openalex.org/W7213425272) — broader bibliography
+- 2026: [Collagen-Bearing Exosomes from Breast Cancer–Associated Fibroblasts Promote T-cell Dysfunction](https://openalex.org/W7130517946) — broader bibliography
+- 2026: [Decoding protein-phospholipid interaction networks in cancer: the role of acyl-chain remodeling](https://openalex.org/W7155392400) — broader bibliography
+- 2026: [Integrative analysis reveals extensive interactions among C2H2 zinc finger proteins at chromatin loop anchors](https://openalex.org/W7134247817) — broader bibliography
+- 2026: [Light-driven spatial proteomics: Photocatalytic strategies for mapping protein microenvironments](https://openalex.org/W7161127017) — broader bibliography
+- 2026: [OmNI: a modular open-source framework for interactive multi-omics data integration and visualization](https://openalex.org/W7121549724) — broader bibliography
+- 2026: [Progressive remodeling of global protein interaction networks in a mouse model of tauopathy](https://openalex.org/W7215062545) — broader bibliography
+- 2026: [Proteolytic activation of c-MYC facilitated by DOT1L](https://openalex.org/W7171524891) — broader bibliography
+- 2026: [circPDE4B downregulation triggers GEMIN5‑dependent translational stress response and autophagy to reduce MAPT pathology](https://openalex.org/W7160120935) — broader bibliography
+- 2025: [Cell type-specific immune regulation under symbiosis in a facultatively symbiotic coral](https://openalex.org/W4411672111) — broader bibliography
+- 2025: [Discovery of RNA-Protein Molecular Clamps Using Proteome-Wide Stability Assays](https://openalex.org/W4408416172) — broader bibliography
+- 2025: [Distinct age- and pathology-dependent epitranscriptome and translational dysfunction in a tauopathy mouse model](https://openalex.org/W4410519337) — broader bibliography
+- 2025: [Empagliflozin enhances metabolic efficiency and improves left ventricular hypertrophy in a hypertrophic cardiomyopathy mouse model](https://openalex.org/W4410545882) — broader bibliography
+- 2025: [Ligand interaction landscape of transcription factors and essential enzymes in E. coli](https://openalex.org/W4406798116) — broader bibliography
+- 2025: [Microenvironmental signals combine to induce non-additive molecular and phenotypic responses in mammary epithelial cells](https://openalex.org/W4413406528) — broader bibliography
+- 2025: [Multi-modal comparison of molecular programs driving nurse cell death and clearance in Drosophila melanogaster oogenesis](https://openalex.org/W4406047712) — broader bibliography
+- 2025: [Photo-proximity labeling in live primary neurons identifies an AMPA-receptor signal transducer in homeostatic synaptic plasticity](https://openalex.org/W4417198393) — broader bibliography
+- 2025: [Protocol for dual metabolomics and proteomics using nanoflow liquid chromatography-tandem mass spectrometry](https://openalex.org/W4409236056) — broader bibliography
+- 2025: [Proximity Labeling: Precise Proteomics Technology for Mapping Receptor Protein Neighborhoods at the Cancer Cell Surface](https://openalex.org/W4406180643) — broader bibliography
+- 2025: [Structure of a SLC26 Anion Transporter STAS Domain in Complex with Acyl Carrier Protein: Implications for E. coli YchM in Fatty Acid Metabolism](https://openalex.org/W4415879132) — broader bibliography
+- 2025: [Toward standardization and a concerted vision for platelet proteomics research: communication from the SSC of the ISTH](https://openalex.org/W4407423601) — broader bibliography
+- 2025: [Validation studies and multi-omics analysis of Zhx2 as a candidate quantitative trait gene underlying brain oxycodone metabolite (oxymorphone) levels and behavior](https://openalex.org/W4408740113) — broader bibliography
+- 2025: [What is the current bottleneck in mapping molecular interaction networks?](https://openalex.org/W4410550709) — broader bibliography
+- 2024: [A Genome-Wide Screen Identifies the Evolutionarily Conserved KEOPS Complex as a Telomere Regulator](https://openalex.org/W4405801228) — broader bibliography
+- 2024: [Beyond Glycolysis: Aldolase A Is a Novel Effector in Reelin-Mediated Dendritic Development](https://openalex.org/W4402208602) — broader bibliography
+- 2024: [DESP demixes cell-state profiles from dynamic bulk molecular measurements](https://openalex.org/W4392802700) — broader bibliography
+- 2024: [Development of BODIPY-based fluorescent probes for highly selective amino acid identification](https://openalex.org/W4393868273) — broader bibliography
+- 2024: [Human pluripotent stem cell modeling of alveolar type 2 cell dysfunction caused by ABCA3 mutations](https://openalex.org/W4390875144) — broader bibliography
+- 2024: [Inhibition of K63 ubiquitination by G-Protein pathway suppressor 2 (GPS2) regulates mitochondria-associated translation](https://openalex.org/W4401169374) — broader bibliography
+- 2024: [Lead toxicity regulation via protein degradation and tetrapyrrole biosynthesis pathways in Brassica species: A comparative quantitative analysis of proteomic study](https://openalex.org/W4399910430) — broader bibliography
+- 2024: [Multiomic profiling of chronically activated CD4+ T cells identifies drivers of exhaustion and metabolic reprogramming](https://openalex.org/W4405495041) — broader bibliography
+- 2024: [PANAMA-enabled high-sensitivity dual nanoflow LC-MS metabolomics and proteomics analysis](https://openalex.org/W4400239020) — broader bibliography
+- 2024: [Phospho-Tune: Enhanced Structural Modeling of Phosphorylated Protein Interactions](https://openalex.org/W4392529513) — broader bibliography
+- 2024: [Platelet proteomics emerges from the womb: mass spectrometry insights into neonatal platelet biology](https://openalex.org/W4395077033) — broader bibliography
+- 2024: [Proximity labeling reveals dynamic changes in the SQSTM1 protein network](https://openalex.org/W4401282361) — broader bibliography
+- 2024: [TIA1 Mediates Divergent Inflammatory Responses to Tauopathy in Microglia and Macrophages](https://openalex.org/W4404143079) — broader bibliography
+- 2024: [The influences of ApoE isoforms on endothelial adherens junctions and actin cytoskeleton responding to mCRP](https://openalex.org/W4402538358) — broader bibliography
+- 2024: [ToxoNet: A high confidence map of protein-protein interactions in Toxoplasma gondii](https://openalex.org/W4399849541) — broader bibliography
+- 2024: [Trends in co-fractionation mass spectrometry: A new gold-standard in global protein interaction network discovery](https://openalex.org/W4400523334) — broader bibliography
+- 2023: [Compound Mechanism of Action and Polypharmacology can be Elucidated by Large-Scale Perturbational Profile Analysis](https://openalex.org/W4387486148) — broader bibliography
+- 2023: [Dynamic remodeling of Escherichia coli interactome in response to environmental perturbations](https://openalex.org/W4378746369) — broader bibliography
+- 2023: [GPS2-mediated regulation of the adipocyte secretome modulates adipose tissue remodeling at the onset of diet-induced obesity](https://openalex.org/W4318561842) — broader bibliography
+- 2023: [HTRS2023.O8B.2 Proteome and phosphoproteome analyses of SARS-CoV-2 infected humanized ACE2 mice platelets reveal early hyperactive and late antiviral phenotypes](https://openalex.org/W4386296026) — broader bibliography
+- 2023: [High-resolution photocatalytic mapping of SARS-CoV-2 spike interactions on the cell surface](https://openalex.org/W4385275690) — broader bibliography
+- 2023: [Human herpesvirus 8 ORF57 protein is able to reduce TDP-43 pathology: network analysis identifies interacting pathways](https://openalex.org/W4385406368) — broader bibliography
+- 2023: [Integrated metabolomics and proteomics reveal biomarkers associated with hemodialysis in end-stage kidney disease](https://openalex.org/W4389054609) — broader bibliography
+- 2023: [Integration of Metabolomic and Proteomic Data to Uncover Actionable Metabolic Pathways](https://openalex.org/W4376641352) — broader bibliography
+- 2023: [Multi-Omics Profiling of Hypertrophic Cardiomyopathy Reveals Altered Mechanisms in Mitochondrial Dynamics and Excitation–Contraction Coupling](https://openalex.org/W4322743027) — broader bibliography
+- 2023: [OC 22.1 Proteome and Phosphoproteome Analyses of SARS-CoV-2 Infected Humanized ACE2 Mice Platelets Revealed Reprogramming of Platelets from Early Hyperreactive to Late Antiviral Phenotypes](https://openalex.org/W4388598605) — broader bibliography
+- 2023: [Parallelized multidimensional analytic framework applied to mammary epithelial cells uncovers regulatory principles in EMT](https://openalex.org/W4319596275) — broader bibliography
+- 2023: [Poly(GR) interacts with key stress granule factors promoting its assembly into cytoplasmic inclusions](https://openalex.org/W4384923071) — broader bibliography
+- 2023: [Proteomics and phosphoproteomics of failing human left ventricle identifies dilated cardiomyopathy-associated phosphorylation of CTNNA3](https://openalex.org/W4367625262) — broader bibliography
+- 2023: [SND1 binds to ERG and promotes tumor growth in genetic mouse models of prostate cancer](https://openalex.org/W4388718466) — broader bibliography
+- 2023: [State‐of‐the‐art computational methods to predict protein–protein interactions with high accuracy and coverage](https://openalex.org/W4383058747) — broader bibliography
+- 2022: [DNAJB1-PRKACA in HEK293T cells induces LINC00473 overexpression that depends on PKA signaling](https://openalex.org/W4226126716) — broader bibliography
+- 2022: [Factor quinolinone inhibitors disrupt spindles and multiple LSF (TFCP2)-protein interactions in mitosis, including with microtubule-associated proteins](https://openalex.org/W4282928610) — broader bibliography
+- 2022: [Genetic basis of thermal nociceptive sensitivity and brain weight in a BALB/c reduced complexity cross](https://openalex.org/W4210406162) — broader bibliography
+- 2022: [Humanized mice reveal a macrophage-enriched gene signature defining human lung tissue protection during SARS-CoV-2 infection](https://openalex.org/W4223942547) — broader bibliography
+- 2022: [Integrated multi-omics analysis of adverse cardiac remodeling and metabolic inflexibility upon ErbB2 and ERRα deficiency](https://openalex.org/W4295292875) — broader bibliography
+- 2022: [Neuralized-like protein 4 (NEURL4) mediates ADP-ribosylation of mitochondrial proteins](https://doi.org/10.1083/jcb.202101021) — BU attributed
+- 2022: [Pilot Study Showing Feasibility of Phosphoproteomic Profiling of Pathway-Level Molecular Alterations in Barrett’s Esophagus](https://openalex.org/W4284880928) — broader bibliography
+- 2022: [Proteomic and phosphoproteomic profiling in heart failure with preserved ejection fraction (HFpEF)](https://openalex.org/W4293222237) — broader bibliography
+- 2022: [Recombinant Lloviu virus as a tool to study viral replication and host responses](https://openalex.org/W4210342336) — broader bibliography
+- 2022: [Scalable multiplex co-fractionation/mass spectrometry platform for accelerated protein interactome discovery](https://openalex.org/W4285085647) — broader bibliography
+- 2022: [The protein organization of a red blood cell](https://openalex.org/W4286250189) — broader bibliography
+- 2022: [ZFC3H1 and U1-70K promote the nuclear retention of mRNAs with 5′ splice site motifs within nuclear speckles](https://openalex.org/W4221087280) — broader bibliography
+- 2022: [Zhx2 Is a Candidate Gene Underlying Oxymorphone Metabolite Brain Concentration Associated with State-Dependent Oxycodone Reward](https://openalex.org/W4281706290) — broader bibliography
+- 2021: [A multi-tiered map of EMT defines major transition points and identifies vulnerabilities](https://doi.org/10.1101/2021.06.01.446492) — BU attributed
+- 2021: [An In Vivo Platform to Dissect Myeloid-Mediated Mechanisms of Protection Against Respiratory Viruses](https://openalex.org/W3185556513) — broader bibliography
+- 2021: [Enrichment of Phosphorylated Tau (Thr181) and Functionally Interacting Molecules in Chronic Traumatic Encephalopathy Brain-derived Extracellular Vesicles](https://doi.org/10.14336/ad.2020.1007) — BU attributed
+- 2021: [Global Landscape of Native Protein Complexes in Synechocystis sp. PCC 6803](https://doi.org/10.1016/j.gpb.2020.06.020) — BU attributed
+- 2021: [Imaging the future: the emerging era of single‐cell spatial proteomics](https://doi.org/10.1111/febs.15685) — BU attributed
+- 2021: [Inhibition of Mul1-mediated ubiquitination promotes mitochondria-associated translation](https://doi.org/10.1101/2021.07.28.454107) — BU attributed
+- 2021: [Interaction of tau with HNRNPA2B1 and N6-methyladenosine RNA mediates the progression of tauopathy](https://doi.org/10.1016/j.molcel.2021.07.038) — BU attributed
+- 2021: [Intracellular Density of Wolbachia Is Mediated by Host Autophagy and the Bacterial Cytoplasmic Incompatibility Gene cifB in a Cell Type-Dependent Manner in Drosophila melanogaster](https://doi.org/10.1128/mbio.02205-20) — BU attributed
+- 2021: [Loss of G-Protein Pathway Suppressor 2 Promotes Tumor Growth Through Activation of AKT Signaling](https://doi.org/10.3389/fcell.2020.608044) — BU attributed
+- 2021: [Macrophages govern antiviral responses in human lung tissues protected from SARS-CoV-2 infection](https://doi.org/10.1101/2021.07.17.452554) — BU attributed
+- 2021: [Mass Spectrometry-Based Phosphoproteomics and Systems Biology: Approaches to Study T Lymphocyte Activation and Exhaustion](https://doi.org/10.1016/j.jmb.2021.167318) — BU attributed
+- 2021: [Mass-Spectrometry-Based Functional Proteomic and Phosphoproteomic Technologies and Their Application for Analyzing Ex Vivo and In Vitro Models of Hypertrophic Cardiomyopathy](https://doi.org/10.3390/ijms222413644) — BU attributed
+- 2021: [Monomeric C‐reactive protein via endothelial CD31 for neurovascular inflammation in an ApoE genotype‐dependent pattern: A risk factor for Alzheimer’s disease?](https://doi.org/10.1111/acel.13501) — BU attributed
+- 2021: [Multiomic Metabolic Enrichment Network Analysis Reveals Metabolite–Protein Physical Interaction Subnetworks Altered in Cancer](https://doi.org/10.1016/j.mcpro.2021.100189) — BU attributed
+- 2021: [Omics Notebook: robust, reproducible and flexible automated multiomics exploratory analysis and reporting](https://doi.org/10.1093/bioadv/vbab024) — BU attributed
+- 2021: [Patient-specific iPSCs carrying an SFTPC mutation reveal the intrinsic alveolar epithelial dysfunction at the inception of interstitial lung disease](https://doi.org/10.1016/j.celrep.2021.109636) — BU attributed
+- 2021: [Platelet proteome analysis reveals an early hyperactive phenotype in SARS-CoV-2-infected humanized ACE2 mice](https://doi.org/10.1101/2021.08.19.457020) — BU attributed
+- 2021: [Recombinant Lloviu virus as a model to study inaccessible zoonotic viruses](https://doi.org/10.1101/2021.08.02.454777) — BU attributed
+- 2021: [SARS-CoV-2 Disrupts Proximal Elements in the JAK-STAT Pathway](https://doi.org/10.1128/jvi.00862-21) — BU attributed
+- 2021: [Subcellular proteomics](https://doi.org/10.1038/s43586-021-00029-y) — BU attributed
+- 2021: [The chemical biology of coronavirus host–cell interactions](https://doi.org/10.1039/d0cb00197j) — BU attributed
+- 2021: [The cyclin dependent kinase inhibitor Roscovitine prevents diet-induced metabolic disruption in obese mice](https://doi.org/10.1038/s41598-021-99871-z) — BU attributed
+- 2021: [The cyclin dependent kinase inhibitor Roscovitine reverses diet- induced metabolic disruption in obese mice](https://doi.org/10.21203/rs.3.rs-537133/v1) — BU attributed
+- 2021: [Usher syndrome type 1-associated gene, pcdh15b, is required for photoreceptor structural integrity in zebrafish](https://doi.org/10.1242/dmm.048965) — BU attributed
+- 2020: [A Complex Containing HNRNPA2B1 and N 6 -methyladenosine Modified Transcripts Mediates Actions of Toxic Tau Oligomers](https://doi.org/10.1101/2020.12.03.409334) — BU attributed
+- 2020: [Actionable Cytopathogenic Host Responses of Human Alveolar Type 2 Cells to SARS-CoV-2](https://doi.org/10.1016/j.molcel.2020.11.028) — BU attributed
+- 2020: [Applicability of Chromatographic Co‐Elution for Antibiotic Target Identification](https://doi.org/10.1002/pmic.202000038) — BU attributed
+- 2020: [Assessment of separation methods for extracellular vesicles from human and mouse brain tissues and human cerebrospinal fluids](https://doi.org/10.1016/j.ymeth.2020.02.002) — BU attributed
+- 2020: [BraInMap Elucidates the Macromolecular Connectivity Landscape of Mammalian Brain](https://doi.org/10.1016/j.cels.2020.03.003) — BU attributed
+- 2020: [Dengue Virus Infection of Aedes aegypti Alters Extracellular Vesicle Protein Cargo to Enhance Virus Transmission](https://doi.org/10.3390/ijms21186609) — BU attributed
+- 2020: [MKRN2 Physically Interacts with GLE1 to Regulate mRNA Export and Zebrafish Retinal Development](https://doi.org/10.1016/j.celrep.2020.107693) — BU attributed
+- 2020: [Mapping signalling perturbations in myocardial fibrosis via the integrative phosphoproteomic profiling of tissue from diverse sources](https://doi.org/10.1038/s41551-020-0585-y) — BU attributed
+- 2020: [Modulation of lymphocyte-mediated tissue repair by rational design of heterocyclic aryl hydrocarbon receptor agonists](https://doi.org/10.1126/sciadv.aay8230) — BU attributed
+- 2020: [Organoids Model Transcriptional Hallmarks of Oncogenic KRAS Activation in Lung Epithelial Progenitor Cells](https://doi.org/10.1016/j.stem.2020.07.022) — BU attributed
+- 2020: [PDX-derived organoids model in vivo drug response and secrete biomarkers](https://doi.org/10.1172/jci.insight.135544) — BU attributed
+- 2020: [Patient-Specific iPSCs Carrying an SFTPC Mutation Reveal the Intrinsic Alveolar Epithelial Dysfunction at the Inception of Interstitial Lung Disease](https://openalex.org/W4285723209) — broader bibliography
+- 2020: [Protein Interaction Network Biology in Neuroscience](https://doi.org/10.1002/pmic.201900311) — BU attributed
+- 2020: [SARS-CoV-2 Spike Protein Interacts with Multiple Innate Immune Receptors](https://doi.org/10.1101/2020.07.29.227462) — BU attributed
+- 2020: [SARS-CoV-2 desensitizes host cells to interferon through inhibition of the JAK-STAT pathway](https://doi.org/10.1101/2020.10.27.358259) — BU attributed
+- 2020: [TPR is required for the efficient nuclear export of mRNAs and lncRNAs from short and intron-poor genes](https://doi.org/10.1093/nar/gkaa919) — BU attributed
+- 2020: [Triphenyl phosphate is a selective PPARγ modulator that does not induce brite adipogenesis in vitro and in vivo](https://doi.org/10.1007/s00204-020-02815-1) — BU attributed
+- 2019: [A Mutation in Hnrnph1 That Decreases Methamphetamine-Induced Reinforcement, Reward, and Dopamine Release and Increases Synaptosomal hnRNP H and Mitochondrial Proteins](https://openalex.org/W2986143808) — broader bibliography
+- 2019: [EPIC: software toolkit for elution profile-based inference of protein complexes](https://openalex.org/W2959238762) — broader bibliography
+- 2019: [Egr1 mediates the effect of insulin on leptin transcription in adipocytes](https://openalex.org/W2921251124) — broader bibliography
+- 2019: [Functional Proteomics](https://openalex.org/W2944664637) — broader bibliography
+- 2019: [Global proteomic analyses define an environmentally contingent Hsp90 interactome and reveal chaperone-dependent regulation of stress granule proteins and the R2TP complex in a fungal pathogen](https://openalex.org/W2956222167) — broader bibliography
+- 2019: [Protein–Protein Interaction Profiling in Candida albicans Revealed by Biochemical Purification–Mass Spectrometry (BP/MS)](https://openalex.org/W2980203649) — broader bibliography
+- 2018: [Automated Computational Inference of Multi-protein Assemblies from Biochemical Co-purification Data](https://openalex.org/W2794596317) — broader bibliography
+- 2018: [Global Characterization of Protein Complexes by Biochemical Purification-Mass Spectrometry (BP/MS)](https://openalex.org/W2794635858) — broader bibliography
+- 2018: [Single-platform ‘multi-omic’ profiling: unified mass spectrometry and computational workflows for integrative proteomics–metabolomics analysis](https://openalex.org/W2889710563) — broader bibliography
+- 2018: [Two-Dimensional Biochemical Purification for Global Proteomic Analysis of Macromolecular Protein Complexes](https://openalex.org/W2895580950) — broader bibliography
+- 2017: [A Global Analysis of the Receptor Tyrosine Kinase-Protein Phosphatase Interactome](https://openalex.org/W2570114214) — broader bibliography
+- 2017: [Disease ‘interactome’ maps that may one day point to NEW diagnostics](https://openalex.org/W2999024712) — broader bibliography
+- 2017: [Exercise-responsive phosphoproteins in the heart](https://openalex.org/W2744903816) — broader bibliography
+- 2017: [FZD4 Marks Lateral Plate Mesoderm and Signals with NORRIN to Increase Cardiomyocyte Induction from Pluripotent Stem Cell-Derived Cardiac Progenitors](https://openalex.org/W2774402858) — broader bibliography
+- 2017: [Global landscape of cell envelope protein complexes in Escherichia coli](https://openalex.org/W2768421721) — broader bibliography
+- 2017: [Hypoxia-Induced Changes in the Fibroblast Secretome, Exosome, and Whole-Cell Proteome Using Cultured, Cardiac-Derived Cells Isolated from Neonatal Mice](https://openalex.org/W2712187352) — broader bibliography
+- 2017: [Mass spectrometry methods to study protein-metabolite interactions](https://openalex.org/W2760568006) — broader bibliography
+- 2017: [Native KCC2 interactome reveals PACSIN1 as a critical regulator of synaptic inhibition](https://openalex.org/W2952793599) — broader bibliography
+- 2017: [Panomics for Precision Medicine](https://openalex.org/W2774742000) — broader bibliography
+- 2017: [Protein complexes, big data, machine learning and integrative proteomics: lessons learned over a decade of systematic analysis of protein interaction networks](https://openalex.org/W2755483397) — broader bibliography
+- 2017: [The Nitrogen Regulatory PII Protein (GlnB) and N -Acetylglucosamine 6-Phosphate Epimerase (NanE) Allosterically Activate Glucosamine 6-Phosphate Deaminase (NagB) in Escherichia coli](https://openalex.org/W2773518219) — broader bibliography
+- 2017: [The phosphocarrier protein HPr of the bacterial phosphotransferase system globally regulates energy metabolism by directly interacting with multiple enzymes in Escherichia coli](https://openalex.org/W2710170885) — broader bibliography
+- 2016: [An Unbiased Chemical Proteomics Method Identifies FabI as the Primary Target of 6-OH-BDE-47](https://openalex.org/W2525618658) — broader bibliography
+- 2016: [Conditional Epistatic Interaction Maps Reveal Global Functional Rewiring of Genome Integrity Pathways in Escherichia coli](https://openalex.org/W2231659008) — broader bibliography
+- 2016: [DLG5 connects cell polarity and Hippo signaling protein networks by linking PAR-1 with MST1/2](https://openalex.org/W2573374261) — broader bibliography
+- 2016: [Extracellular histones identified in crocodile blood inhibit in-vitro HIV-1 infection](https://openalex.org/W2398740493) — broader bibliography
+- 2016: [G9a and ZNF644 Physically Associate to Suppress Progenitor Gene Expression during Neurogenesis](https://openalex.org/W2509351424) — broader bibliography
+- 2016: [Global phosphoproteomic profiling reveals perturbed signaling in a mouse model of dilated cardiomyopathy](https://openalex.org/W2531146006) — broader bibliography
+- 2016: [Multiparameter functional diversity of human C2H2 zinc finger proteins](https://openalex.org/W2556063213) — broader bibliography
+- 2016: [Systematic Genetic Screens Reveal the Dynamic Global Functional Organization of the Bacterial Translation Machinery](https://openalex.org/W2530566872) — broader bibliography
+- 2016: [The profile of adsorbed plasma and serum proteins on methacrylic acid copolymer beads: Effect on complement activation](https://openalex.org/W2550993130) — broader bibliography

@@ -1,0 +1,70 @@
+# Renato Mancuso
+
+64 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [CAPA: A Framework for Contention-Aware and Progress-Aware Multi-Core Real-Time Systems](https://doi.org/10.1109/tc.2026.3688446) — IEEE Transactions on Computers
+- 2026: [FRACTAL: Fast Reverse Address translation over Coherence for Tracing And Logging](https://doi.org/10.1109/rage71062.2026.00013) — venue unavailable
+- 2026: [NeoRacer: An Open, Standardized 1:12 Scale Autonomous Race Car for Benchmarking and Education](https://arxiv.org/abs/2607.26855) — arXiv (Cornell University)
+- 2026: [Revisiting MemGuard Overhead: A Reproduction Report](https://arxiv.org/abs/2609.04547) — arXiv (Cornell University)
+- 2026: [Tensor Memory Engine: On-the-fly Data Reorganization for Ideal Locality](https://arxiv.org/abs/2604.13319) — arXiv (Cornell University)
+- 2025: [Burning Fetch Execution: A Framework for Zero-Trust Multi-party Confidential Computing](https://doi.org/10.1007/978-981-95-1050-4_24) — Springer eBooks
+- 2025: [Closing the intent-to-behavior gap via Fulfillment Priority Logic](https://doi.org/10.1109/iros60139.2025.11247623) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2025: [Flight Testing Instrumentation Development and Integration for a Subscale Integrated High Lift Propulsor Testbed](https://doi.org/10.2514/6.2025-2416) — AIAA SciTech Forum
+- 2025: [Heterogeneous Memory Benchmarking Toolkit](http://arxiv.org/abs/2505.00901) — arXiv
+- 2025: [Light Virtualization: a proof-of-concept for hardware-based virtualization](http://arxiv.org/abs/2502.15738) — arXiv
+- 2025: [MEMSCOPE: Open-Source Kernel-Level Framework for Heterogeneous Memory Characterization](https://doi.org/10.1109/rtss66672.2025.00047) — Proceedings/Proceedings - Real-Time Systems Symposium
+- 2025: [Surgical Software-less I/O Virtualization](https://doi.org/10.1145/3722567.3727847) — venue unavailable
+- 2024: [Coherence-Aided Memory Bandwidth Regulation](https://doi.org/10.1109/rtss62706.2024.00035) — Proceedings/Proceedings - Real-Time Systems Symposium
+- 2024: [Effortless Locality on Data Systems Using Relational Fabric](https://doi.org/10.1109/tkde.2024.3386827) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [MemPol: polling-based microsecond-scale per-core memory bandwidth regulation](https://doi.org/10.1007/s11241-024-09422-8) — Real-Time Systems
+- 2024: [UniLCD: Unified Local-Cloud Decision-Making via Reinforcement Learning](http://arxiv.org/abs/2409.11403) — arXiv (Cornell University)
+- 2024: [Unified Local-Cloud Decision-Making via Reinforcement Learning](https://doi.org/10.1007/978-3-031-72940-9_11) — Lecture notes in computer science
+- 2023: [Expanded Flight & Ground Testing Data Set for an Unmanned Aircraft: Great Planes Avistar Elite](http://dx.doi.org/10.2514/6.2023-2105) — AIAA SciTech Forum
+- 2023: [Investigating and Mitigating Contention on Low-End Multi-Core Microcontrollers](https://doi.org/10.1145/3576914.3587513) — venue unavailable
+- 2023: [Lazy Load Scheduling for Mixed-criticality Applications in Heterogeneous MPSoCs](https://doi.org/10.1145/3587694) — ACM Transactions on Embedded Computing Systems
+- 2023: [Low-Overhead Online Assessment of Timely Progress as a System Commodity](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECRTS.2023.13) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2023: [MemPol: Policing Core Memory Bandwidth from Outside of the Cores](https://doi.org/10.1109/rtas58335.2023.00026) — Proceedings - Real-Time Technology and Applications Symposium
+- 2023: [Memory Latency Distribution-Driven Regulation for Temporal Isolation in MPSoCs](https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-262.) — OpenBU (Boston University)
+- 2023: [On-the-Fly Data Transformation in Action](https://doi.org/10.14778/3611540.3611593) — Proceedings of the VLDB Endowment
+- 2023: [Relational Fabric: Transparent Data Transformation](https://doi.org/10.1109/icde55515.2023.00297) — Proceedings - International Conference on Data Engineering
+- 2023: [Relational Memory: Native In-Memory Accesses on Rows and Columns](http://arxiv.org/abs/2109.14349) — arXiv (Cornell University)
+- 2023: [Software-Shaped Platforms](https://doi.org/10.1145/3576914.3587546) — venue unavailable
+- 2023: [Unikernel Linux (UKL)](https://doi.org/10.1145/3552326.3587458) — venue unavailable
+- 2023: [X-Stream: Accelerating streaming segments on MPSoCs for real-time applications](https://doi.org/10.1016/j.sysarc.2023.102857) — Journal of Systems Architecture
+- 2022: [A Closer Look at Intel Resource Director Technology (RDT)](https://doi.org/10.1145/3534879.3534882) — International Conference on Real-Time Networks and Systems (RTNS)
+- 2022: [CAESAR: Coherence-Aided Elective and Seamless Alternative Routing via on-chip FPGA](https://doi.org/10.1109/rtss55097.2022.00038) — Proceedings/Proceedings - Real-Time Systems Symposium
+- 2022: [Profile-driven memory bandwidth management for accelerators and CPUs in QoS-enabled platforms](https://doi.org/10.1007/s11241-022-09382-x) — Real-Time Systems
+- 2022: [Propulsion System Instrumentation Development and Integration on Small- and Medium-Sized Electric Unmanned Aircraft](https://doi.org/10.2514/6.2022-2156) — AIAA SciTech Forum
+- 2022: [RT-Bench: an Extensible Benchmark Framework for the Analysis and Management of Real-Time Applications](https://doi.org/10.1145/3534879.3534888) — International Conference on Real-Time Networks and Systems (RTNS)
+- 2021: [A Memory Scheduling Infrastructure for Multi-Core Systems with Re-Programmable Logic](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECRTS.2021.2) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2021: [A Real-Time Virtio-Based Framework for Predictable Inter-VM Communication](https://doi.org/10.1109/rtss52674.2021.00015) — Proceedings/Proceedings - Real-Time Systems Symposium
+- 2021: [An Analyzable Inter-core Communication Framework for High-Performance Multicore Embedded Systems](https://doi.org/10.1016/j.sysarc.2021.102178) — Journal of Systems Architecture
+- 2021: [Energy System Instrumentation and Data Acquisition for Flight Testing a Long-Endurance, Solar-Powered Unmanned Aircraft](https://doi.org/10.2514/6.2021-3721) — AIAA Propulsion and Energy Forum
+- 2021: [Governing with Insights: Towards Profile-Driven Cache Management of Black-Box Applications](https://doi.org/10.4230/LIPIcs.ECRTS.2021.4) — OpenBU (Boston University)
+- 2021: [Honey. I Shrunk The Actor: A Case Study on Preserving Performance with Smaller Actors in Actor-Critic RL](https://doi.org/10.1109/cog52621.2021.9619008) — IEEE Conference on Games (CoG)
+- 2021: [How to Train Your Quadrotor: A Framework for Consistently Smooth and Responsive Flight Control via Reinforcement Learning](https://doi.org/10.1145/3466618) — ACM Transactions on Cyber-Physical Systems
+- 2021: [Observing the Invisible: Live Cache Inspection for High-Performance Embedded Systems](https://doi.org/10.1109/tc.2021.3060650) — IEEE Transactions on Computers
+- 2021: [Regularizing Action Policies for Smooth Control with Reinforcement Learning](https://doi.org/10.1109/icra48506.2021.9561138) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2021: [Work in Progress: Identifying Unexpected Inter-core Interference Induced by Shared Cache](https://doi.org/10.1109/rtas52030.2021.00066) — Proceedings - Real-Time Technology and Applications Symposium
+- 2020: [Akita: A CPU scheduler for virtualized Clouds](http://arxiv.org/abs/2009.09104) — arXiv (Cornell University)
+- 2020: [Continued Development and Flight Testing of a Long-Endurance Solar-Powered Unmanned Aircraft: UIUC-TUM Solar Flyer](https://doi.org/10.2514/6.2020-0781) — AIAA SciTech Forum
+- 2020: [E-WarP: A System-wide Framework for Memory Bandwidth Profiling and Management](https://doi.org/10.1109/rtss49844.2020.00039) — Proceedings/Proceedings - Real-Time Systems Symposium
+- 2020: [Flight & Ground Testing Data Set for an Unmanned Aircraft: Great Planes Avistar Elite](https://doi.org/10.2514/6.2020-0780) — AIAA SciTech Forum
+- 2020: [Reconciling Predictability and Coherent Caching](https://doi.org/10.1109/meco49872.2020.9134262) — Mediterranean Conference on Embedded Computing (MECO)
+- 2020: [SCE-Comm: A Real-Time Inter-Core Communication Framework for Strictly Partitioned Multi-core Processors](https://doi.org/10.1109/meco49872.2020.9134178) — Mediterranean Conference on Embedded Computing (MECO)
+- 2020: [The Potential of Programmable Logic in the Middle: Cache Bleaching](https://doi.org/10.1109/rtas48715.2020.00006) — Proceedings - Real-Time Technology and Applications Symposium
+- 2019: [A real-time scratchpad-centric OS with predictable inter/intra-core communication for multi-core embedded systems](https://doi.org/10.1007/s11241-019-09340-0) — Real-Time Systems
+- 2019: [Design of Multi-Agent UAV Simulator to Support the Development of the MARSNet Communication Protocol](https://doi.org/10.2514/6.2019-3114) — AIAA AVIATION Forum
+- 2019: [Designing Mixed Criticality Applications on Modern Heterogeneous MPSoC Platforms](https://hdl.handle.net/2144/40668) — OpenBU (Boston University)
+- 2019: [Deterministic Memory Hierarchy and Virtualization for Modern Multi-Core Embedded Systems](https://doi.org/10.1109/rtas.2019.00009) — Proceedings - Real-Time Technology and Applications Symposium
+- 2019: [Flight Data Acquisition Platform Development, Integration, and Operation on Small- to Medium-Sized Unmanned Aircraft](https://doi.org/10.2514/6.2019-1262) — AIAA SciTech Forum
+- 2019: [Flight Testing Data Set for Subscale GA Aircraft: 26%-scale Cub Crafters CC11-100 Sport Cub S2](https://doi.org/10.2514/6.2019-1616) — AIAA SciTech Forum
+- 2019: [Impact of DM-LRU on WCET: A Static Analysis Approach](https://doi.org/10.4230/LIPIcs.ECRTS.2019.17) — OpenBU (Boston University)
+- 2019: [Neuroflight: Next Generation Flight Control Firmware](http://arxiv.org/abs/1901.06553) — arXiv (Cornell University)
+- 2019: [Reinforcement Learning for UAV Attitude Control](https://doi.org/10.1145/3301273) — ACM Transactions on Cyber-Physical Systems
+- 2019: [Unikernels](https://doi.org/10.1145/3317550.3321445) — Workshop on Hot Topics in Operating Systems
+- 2018: [Analysis of Dynamic Memory Bandwidth Regulation in Multi-core Real-Time Systems](https://doi.org/10.1109/rtss.2018.00040) — Proceedings/Proceedings - Real-Time Systems Symposium
+- 2018: [Design, Development, and Initial Testing of a Computationally-Intensive, Long-Endurance Solar-Powered Unmanned Aircraft](https://doi.org/10.2514/6.2018-4217) — AIAA Applied Aerodynamics Conference
+- 2018: [Deterministic Memory Abstraction and Supporting Multicore System Architecture](https://hdl.handle.net/2144/37773) — OpenBU (Boston University)

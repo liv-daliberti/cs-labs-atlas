@@ -1,0 +1,114 @@
+# Wenchao Li
+
+108 source-linked bibliography records; 66 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Mixed-Reality Testbed for Autonomous Vehicles.](https://arxiv.org/abs/2606.19267) — BU attributed
+- 2026: [Enhancing Fine-Grained Spatial Grounding in 3D CT Report Generation via Discriminative Guidance.](https://arxiv.org/abs/2604.10437) — BU attributed
+- 2026: [Multi-Robot Multi-Queue Control via Exhaustive Assignment Actor-Critic Learning.](http://arxiv.org/abs/2604.03605) — BU attributed
+- 2026: [Names Don't Matter: Symbol-Invariant Transformer for Open-Vocabulary Learning](https://proceedings.mlr.press/v306/isik26a.html) — BU attributed
+- 2026: [Optimal and Scalable Black-Start Planning via Dynamically Factored Markov Decision Processes](https://doi.org/10.36227/techrxiv.177220109.93165743/v1) — BU attributed
+- 2026: [Safe and Secure Control of Connected and Automated Vehicles: An Event-Triggered Control Approach Using Trust-Aware Robust Control Barrier Functions.](https://doi.org/10.1145/3776545) — BU attributed
+- 2026: [SpecRLBench: A Benchmark for Generalization in Specification-Guided Reinforcement Learning.](https://arxiv.org/abs/2604.24729) — BU attributed
+- 2026: [Trojans in Artificial Intelligence (TrojAI) Final Report.](http://arxiv.org/abs/2602.07152) — BU attributed
+- 2026: [VLM-UQBench: A Benchmark for Modality-Specific and Cross-Modality Uncertainties in Vision Language Models.](https://arxiv.org/abs/2602.09214) — BU attributed
+- 2025: [Constraint-Conditioned Actor-Critic for Offline Safe Reinforcement Learning.](https://dblp.org/rec/conf/iclr/GuoZW025) — broader bibliography
+- 2025: [HMARL-CBF - Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems.](https://dblp.org/rec/conf/nips/AhmadSWBGZFCL25) — broader bibliography
+- 2025: [HMARL-CBF – Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems](https://doi.org/10.52202/085713-2754) — BU attributed
+- 2025: [Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems.](http://arxiv.org/abs/2507.14850) — BU attributed
+- 2025: [One Subgoal at a Time: Zero-Shot Generalization to Arbitrary Linear Temporal Logic Requirements in Multi-Task Reinforcement Learning](https://doi.org/10.52202/085713-2599) — BU attributed
+- 2025: [One Subgoal at a Time: Zero-Shot Generalization to Arbitrary Linear Temporal Logic Requirements in Multi-Task Reinforcement Learning.](https://dblp.org/rec/conf/nips/GuoIAL25) — broader bibliography
+- 2025: [One Subgoal at a Time: Zero-Shot Generalization to Arbitrary Linear Temporal Logic Requirements in Multi-Task Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2508-01561) — broader bibliography
+- 2025: [Rethinking Robustness: A New Approach to Evaluating Feature Attribution Methods.](http://arxiv.org/abs/2512.06665) — BU attributed
+- 2025: [Robust and Safe Multi-Agent Reinforcement Learning Framework with Communication for Autonomous Vehicles.](https://arxiv.org/abs/2506.00982) — BU attributed
+- 2025: [Safety Guaranteed Robust Multi-Agent Reinforcement Learning with Hierarchical Control for Connected and Automated Vehicles.](https://doi.org/10.1109/icra55743.2025.11128447) — BU attributed
+- 2025: [Semantic Consistency-Based Uncertainty Quantification for Factuality in Radiology Report Generation.](https://doi.org/10.18653/v1/2025.findings-naacl.95) — BU attributed
+- 2024: [DeLF: Designing Learning Environments with Foundation Models](http://arxiv.org/abs/2401.08936) — BU attributed
+- 2024: [HyQE: Ranking Contexts with Hypothetical Query Embeddings.](https://doi.org/10.18653/v1/2024.findings-emnlp.761) — BU attributed
+- 2024: [HyQE: Ranking Contexts with Hypothetical Query Embeddings.](https://dblp.org/rec/journals/corr/abs-2410-15262) — broader bibliography
+- 2024: [POLAR-Express: Efficient and Precise Formal Reachability Analysis of Neural-Network Controlled Systems.](https://doi.org/10.1109/tcad.2023.3331215) — BU attributed
+- 2024: [REGLO: Provable Neural Network Repair for Global Robustness Properties.](https://doi.org/10.1609/aaai.v38i11.29094) — BU attributed
+- 2024: [Reinforcement Learning-based Receding Horizon Control using Adaptive Control Barrier Functions for Safety-Critical Systems.](https://doi.org/10.1109/cdc56724.2024.10886217) — BU attributed
+- 2024: [Reinforcement Learning-based Receding Horizon Control using Adaptive Control Barrier Functions for Safety-Critical Systems.](https://dblp.org/rec/journals/corr/abs-2403-17338) — broader bibliography
+- 2024: [Rethinking Inverse Reinforcement Learning: from Data Alignment to Task Alignment](https://doi.org/10.52202/079017-0869) — BU attributed
+- 2024: [Rethinking Inverse Reinforcement Learning: from Data Alignment to Task Alignment.](https://dblp.org/rec/conf/nips/Zhou024) — broader bibliography
+- 2024: [Rethinking Inverse Reinforcement Learning: from Data Alignment to Task Alignment.](https://dblp.org/rec/journals/corr/abs-2410-23680) — broader bibliography
+- 2024: [Secure Control of Connected and Automated Vehicles Using Trust-Aware Robust Event-Triggered Control Barrier Functions](https://doi.org/10.14722/vehiclesec.2024.23037) — BU attributed
+- 2024: [Secure Control of Connected and Automated Vehicles Using Trust-Aware Robust Event-Triggered Control Barrier Functions.](https://dblp.org/rec/journals/corr/abs-2401-02306) — broader bibliography
+- 2024: [Semantic Consistency-Based Uncertainty Quantification for Factuality in Radiology Report Generation.](https://dblp.org/rec/journals/corr/abs-2412-04606) — broader bibliography
+- 2024: [Temporal Logic Specification-Conditioned Decision Transformer for Offline Safe Reinforcement Learning.](https://dblp.org/rec/conf/icml/GuoZ024) — broader bibliography
+- 2024: [Temporal Logic Specification-Conditioned Decision Transformer for Offline Safe Reinforcement Learning.](https://proceedings.mlr.press/v235/guo24j.html) — BU attributed
+- 2023: [Byzantine Resilience at Swarm Scale: A Decentralized Blocklist Protocol from Inter-robot Accusations](https://doi.org/10.65109/axit8893) — BU attributed
+- 2023: [Byzantine Resilience at Swarm Scale: A Decentralized Blocklist Protocol from Inter-robot Accusations.](https://dblp.org/rec/conf/atal/WardegaHTN023) — broader bibliography
+- 2023: [Byzantine Resilience at Swarm Scale: A Decentralized Blocklist Protocol from Inter-robot Accusations.](https://dblp.org/rec/journals/corr/abs-2301-06977) — broader bibliography
+- 2023: [Dormant Neural Trojans.](http://dx.doi.org/10.1109/icmla58977.2023.00271) — BU attributed
+- 2023: [Evaluations of Cyber Attacks on Cooperative Control of Connected and Autonomous Vehicles at Bottleneck Points.](https://doi.org/10.14722/vehiclesec.2023.23082) — BU attributed
+- 2023: [HoLA Robots: Mitigating Plan-Deviation Attacks in Multi-Robot Systems with Co-Observations and Horizon-Limiting Announcements](https://doi.org/10.65109/joyj5018) — BU attributed
+- 2023: [HoLA Robots: Mitigating Plan-Deviation Attacks in Multi-Robot Systems with Co-Observations and Horizon-Limiting Announcements.](https://dblp.org/rec/conf/atal/WardegaHTN023a) — broader bibliography
+- 2023: [HoLA Robots: Mitigating Plan-Deviation Attacks in Multi-Robot Systems with Co-Observations and Horizon-Limiting Announcements.](https://dblp.org/rec/journals/corr/abs-2301-10704) — broader bibliography
+- 2023: [Merging Control in Mixed Traffic with Safety Guarantees: A Safe Sequencing Policy with Optimal Motion Control.](https://doi.org/10.1109/itsc57777.2023.10422265) — BU attributed
+- 2023: [Merging control in mixed traffic with safety guarantees: a safe sequencing policy with optimal motion control.](https://dblp.org/rec/journals/corr/abs-2305-16725) — broader bibliography
+- 2023: [OVLA: Neural Network Ownership Verification using Latent Watermarks.](http://arxiv.org/abs/2306.13215) — BU attributed
+- 2023: [Optimal Control of Connected Automated Vehicles with Event-Triggered Control Barrier Functions: a Test Bed for Safe Optimal Merging.](https://doi.org/10.1109/ccta54093.2023.10253379) — BU attributed
+- 2023: [Optimal Control of Connected Automated Vehicles with Event-Triggered Control Barrier Functions: a Test Bed for Safe Optimal Merging.](https://dblp.org/rec/journals/corr/abs-2306-01871) — broader bibliography
+- 2023: [PAGAR: Imitation Learning with Protagonist Antagonist Guided Adversarial Reward.](https://dblp.org/rec/journals/corr/abs-2306-01731) — broader bibliography
+- 2023: [POLAR-Express: Efficient and Precise Formal Reachability Analysis of Neural-Network Controlled Systems.](https://dblp.org/rec/journals/corr/abs-2304-01218) — broader bibliography
+- 2023: [Safety-Assured Design and Adaptation of Connected and Autonomous Vehicles](https://doi.org/10.1007/978-3-031-28016-0_26) — BU attributed
+- 2023: [Trust-Aware Resilient Control and Coordination of Connected and Automated Vehicles.](https://doi.org/10.1109/itsc57777.2023.10421858) — BU attributed
+- 2023: [Trust-Aware Resilient Control and Coordination of Connected and Automated Vehicles.](https://dblp.org/rec/journals/corr/abs-2305-16818) — broader bibliography
+- 2023: [Verification and Design of Robust and Safe Neural Network-enabled Autonomous Systems.](https://doi.org/10.1109/allerton58177.2023.10313451) — BU attributed
+- 2022: [A Hierarchical Bayesian Approach to Inverse Reinforcement Learning with Symbolic Reward Machines.](https://dblp.org/rec/conf/icml/ZhouL22) — broader bibliography
+- 2022: [A Hierarchical Bayesian Approach to Inverse Reinforcement Learning with Symbolic Reward Machines.](https://proceedings.mlr.press/v162/zhou22b.html) — BU attributed
+- 2022: [A Tool for Neural Network Global Robustness Certification and Training.](http://arxiv.org/abs/2208.07289) — BU attributed
+- 2022: [ARCH-COMP22 Category Report: Artificial Intelligence and Neural Network Control Systems (AINNCS) for Continuous and Hybrid Systems Plants.](https://doi.org/10.29007/wfgr) — BU attributed
+- 2022: [DRIBO: Robust Deep Reinforcement Learning via Multi-View Information Bottleneck](http://arxiv.org/abs/2102.13268) — BU attributed
+- 2022: [DRIBO: Robust Deep Reinforcement Learning via Multi-View Information Bottleneck.](https://dblp.org/rec/conf/icml/FanL22) — broader bibliography
+- 2022: [Dormant Neural Trojans.](https://dblp.org/rec/journals/corr/abs-2211-01808) — broader bibliography
+- 2022: [Opportunistic Communication with Latency Guarantees for Intermittently-Powered Devices.](https://doi.org/10.23919/date54114.2022.9774732) — BU attributed
+- 2022: [POLAR: A Polynomial Arithmetic Framework for Verifying Neural-Network Controlled Systems.](https://doi.org/10.1007/978-3-031-19992-9_27) — BU attributed
+- 2022: [Programmatic Reward Design by Example.](https://doi.org/10.1609/aaai.v36i8.20910) — BU attributed
+- 2022: [Sound and Complete Neural Network Repair with Minimality and Locality Guarantees](http://arxiv.org/abs/2110.07682) — BU attributed
+- 2022: [Sound and Complete Neural Network Repair with Minimality and Locality Guarantees.](https://dblp.org/rec/conf/iclr/FuL22) — broader bibliography
+- 2021: [Adversarial Training and Provable Robustness: A Tale of Two Objectives.](https://doi.org/10.1609/aaai.v35i8.16904) — BU attributed
+- 2021: [Cross-Layer Adaptation with Safety-Assured Proactive Task Job Skipping.](https://doi.org/10.1145/3477031) — BU attributed
+- 2021: [MISA: Online Defense of Trojaned Models using Misattributions.](https://doi.org/10.1145/3485832.3485908) — BU attributed
+- 2021: [Online Defense of Trojaned Models using Misattributions.](http://export.arxiv.org/pdf/2103.15918) — BU attributed
+- 2021: [POLAR: A Polynomial Arithmetic Framework for Verifying Neural-Network Controlled Systems.](https://dblp.org/rec/journals/corr/abs-2106-13867) — broader bibliography
+- 2021: [Programmatic Reward Design by Example.](https://dblp.org/rec/journals/corr/abs-2112-08438) — broader bibliography
+- 2021: [Robust Deep Reinforcement Learning via Multi-View Information Bottleneck.](https://dblp.org/rec/journals/corr/abs-2102-13268) — broader bibliography
+- 2021: [Sound and Complete Neural Network Repair with Minimality and Locality Guarantees.](https://dblp.org/rec/journals/corr/abs-2110-07682) — broader bibliography
+- 2020: [Adversarial Training and Provable Robustness: A Tale of Two Objectives.](https://dblp.org/rec/journals/corr/abs-2008-06081) — broader bibliography
+- 2020: [Application-Aware Scheduling of Networked Applications over the Low-Power Wireless Bus.](https://doi.org/10.23919/date48585.2020.9116206) — BU attributed
+- 2020: [Divide and Slide: Layer-Wise Refinement for Output Range Analysis of Deep Neural Networks.](https://doi.org/10.1109/tcad.2020.3013071) — BU attributed
+- 2020: [Know the Unknowns: Addressing Disturbances and Uncertainties in Autonomous Systems : Invited Paper](https://dblp.uni-trier.de/db/conf/iccad/iccad2020.html#0002LKXWWWLHFC20) — BU attributed
+- 2020: [Know the Unknowns: Addressing Disturbances and Uncertainties in Autonomous Systems : Invited Paper.](https://doi.org/10.1145/3400302.3415768) — BU attributed
+- 2020: [Opportunistic Intermittent Control with Safety Guarantees for Autonomous Systems.](https://doi.org/10.1109/dac18072.2020.9218742) — BU attributed
+- 2020: [Opportunistic Intermittent Control with Safety Guarantees for Autonomous Systems.](https://dblp.org/rec/journals/corr/abs-2005-03726) — broader bibliography
+- 2020: [ReachNN*: A Tool for Reachability Analysis of Neural-Network Controlled Systems.](https://doi.org/10.1007/978-3-030-59152-6_30) — BU attributed
+- 2020: [Runtime-Safety-Guided Policy Repair.](https://doi.org/10.1007/978-3-030-60508-7_7) — BU attributed
+- 2020: [Runtime-Safety-Guided Policy Repair.](https://dblp.org/rec/journals/corr/abs-2008-07667) — broader bibliography
+- 2020: [TrojDRL: Evaluation of Backdoor Attacks on Deep Reinforcement Learning.](https://doi.org/10.1109/dac18072.2020.9218663) — BU attributed
+- 2019: [Exploring weakly-hard paradigm for networked systems.](https://doi.org/10.1145/3313151.3313165) — BU attributed
+- 2019: [Formal verification of weakly-hard systems.](https://doi.org/10.1145/3302504.3311811) — BU attributed
+- 2019: [Masquerade Attack Detection Through Observation Planning for Multi-Robot Systems](https://doi.org/10.65109/udam6768) — BU attributed
+- 2019: [Masquerade Attack Detection Through Observation Planning for Multi-Robot Systems.](https://dblp.org/rec/conf/atal/WardegaTL19) — broader bibliography
+- 2019: [ReachNN: Reachability Analysis of Neural-Network Controlled Systems](http://arxiv.org/abs/1906.10654) — BU attributed
+- 2019: [ReachNN: Reachability Analysis of Neural-Network Controlled Systems.](https://doi.org/10.1145/3358228) — BU attributed
+- 2019: [ReachNN: Reachability Analysis of Neural-Network Controlled Systems.](https://dblp.org/rec/journals/corr/abs-1906-10654) — broader bibliography
+- 2019: [Resilience of Multi-robot Systems to Physical Masquerade Attacks.](https://doi.org/10.1109/spw.2019.00031) — BU attributed
+- 2019: [Safety-Guided Deep Reinforcement Learning via Online Gaussian Process Estimation](https://hdl.handle.net/2144/40703) — BU attributed
+- 2019: [Safety-Guided Deep Reinforcement Learning via Online Gaussian Process Estimation.](https://dblp.org/rec/journals/corr/abs-1903-02526) — broader bibliography
+- 2019: [Towards Verification-Aware Knowledge Distillation for Neural-Network Controlled Systems: Invited Paper.](https://doi.org/10.1109/iccad45719.2019.8942059) — BU attributed
+- 2019: [TrojDRL: Trojan Attacks on Deep Reinforcement Learning Agents](http://arxiv.org/abs/1903.06638) — BU attributed
+- 2019: [TrojDRL: Trojan Attacks on Deep Reinforcement Learning Agents.](https://dblp.org/rec/journals/corr/abs-1903-06638) — broader bibliography
+- 2018: [Safety-Aware Apprenticeship Learning.](https://doi.org/10.1007/978-3-319-96145-3_38) — BU attributed
+- 2017: [Delay-Aware Design, Analysis and Verification of Intelligent Intersection Management.](https://doi.org/10.1109/smartcomp.2017.7946999) — BU attributed
+- 2017: [Design Automation of Cyber-Physical Systems: Challenges, Advances, and Opportunities.](https://dblp.org/rec/journals/tcad/SeshiaHLZ17) — broader bibliography
+- 2017: [Extensibility-Driven Automotive In-Vehicle Architecture Design: Invited.](https://doi.org/10.1145/3061639.3072956) — BU attributed
+- 2017: [Safety-Aware Apprenticeship Learning.](https://dblp.org/rec/journals/corr/abs-1710-07983) — broader bibliography
+- 2016: [ARSENAL: Automatic Requirements Specification Extraction from Natural Language.](https://dblp.org/rec/conf/nfm/GhoshELLSS16) — broader bibliography
+- 2016: [Analysis of production data manipulation attacks in petroleum cyber-physical systems.](https://dblp.org/rec/conf/iccad/ChenZZWZLH16) — broader bibliography
+- 2016: [Contract-Based Verification of Complex Time-Dependent Behaviors in Avionic Systems.](https://dblp.org/rec/conf/nfm/BhattCLOOS16) — broader bibliography
+- 2016: [Detecting Similar Programs via The Weisfeiler-Leman Graph Kernel.](https://dblp.org/rec/conf/icsr/LiSSSS16) — broader bibliography
+- 2016: [Privacy and Security in Crowd- Sourcing Projects: Some Issues and Strategies](https://openalex.org/W2584765645) — broader bibliography

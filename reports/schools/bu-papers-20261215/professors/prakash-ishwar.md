@@ -1,0 +1,106 @@
+# Prakash Ishwar
+
+100 source-linked bibliography records; 50 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Budget-Optimized Crowdworker Allocation.](https://dblp.org/rec/journals/tmlr/LaiIB26) — broader bibliography
+- 2026: [Machine Learning Driven ‘Therapy Calculator’ for Self-Managed Digital Speech-Language Therapy for Individuals with Post-stroke Aphasia](https://doi.org/10.64898/2026.01.22.26344656) — BU attributed
+- 2026: [Multi-Marginal Inverse Optimal Transport for Contrastive Learning Via Explicit Anchor-Positive-Negative Coupling](https://arxiv.org/abs/2609.33741) — BU attributed
+- 2026: [Optimal Representations for Generalized Contrastive Learning with Imbalanced Datasets.](https://arxiv.org/abs/2605.11291) — BU attributed
+- 2026: [PROSERPINA: An Automated Pipeline for Martian Ionospheric Radio-occultation Retrievals with Probabilistic Uncertainty and Spherical-symmetry Bias Quantification](https://doi.org/10.3847/psj/aea408) — BU attributed
+- 2025: [A Hybrid Cross-Attentive CNN-BiLSTM-Transformer Network for Dysarthria Severity Classification](https://doi.org/10.1038/s41598-025-26049-2) — BU attributed
+- 2025: [Aphasia severity prediction using a multi-modal machine learning approach.](https://doi.org/10.1016/j.neuroimage.2025.121300) — BU attributed
+- 2025: [Exploring an Alternative Computational Approach for News Framing Analysis Through Community Detection in Framing Element Networks](https://doi.org/10.1177/10776990251328597) — BU attributed
+- 2025: [Hard-Negative Sampling for Contrastive Learning: Optimal Representation Geometry and Neural- vs Dimensional-Collapse.](https://dblp.org/rec/journals/tmlr/JiangNAI25) — broader bibliography
+- 2024: [A Lesion-Aware Edge-Based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia.](https://doi.org/10.1007/978-3-031-78761-4_9) — BU attributed
+- 2024: [A Lesion-aware Edge-based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia.](https://dblp.org/rec/journals/corr/abs-2409-02303) — broader bibliography
+- 2024: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage.](https://dblp.org/rec/journals/corr/abs-2406-17213) — broader bibliography
+- 2024: [High-accuracy people counting in large spaces using overhead fisheye cameras](https://doi.org/10.1016/j.enbuild.2024.113936) — BU attributed
+- 2024: [IoMT and AI Enabled Time Critical System for Tele-Cardiac Rehabilitation.](https://doi.org/10.1109/access.2024.3409759) — BU attributed
+- 2024: [On Neural Collapse in Contrastive Learning with Imbalanced Datasets.](https://doi.org/10.1109/mlsp58920.2024.10734809) — BU attributed
+- 2024: [Overhead fisheye cameras for indoor monitoring: challenges and recent progress](https://doi.org/10.3389/fimag.2024.1387543) — BU attributed
+- 2024: [Supervised Contrastive Learning with Hard Negative Samples.](https://doi.org/10.1109/ijcnn60899.2024.10650863) — BU attributed
+- 2023: [A Principled Approach to Model Validation in Domain Generalization.](http://dx.doi.org/10.1109/icassp49357.2023.10094659) — BU attributed
+- 2023: [A principled approach to model validation in domain generalization.](https://dblp.org/rec/journals/corr/abs-2304-00629) — broader bibliography
+- 2023: [Barycentric-Alignment and Reconstruction Loss Minimization for Domain Generalization.](https://doi.org/10.1109/access.2023.3276775) — BU attributed
+- 2023: [Complexity Evaluation of Parallel Execution of the RAPiD Deep-Learning Algorithm on Intel CPU.](http://arxiv.org/abs/2312.06544) — BU attributed
+- 2023: [Consistent long-term practice leads to consistent improvement: Benefits of self-managed therapy for language and cognitive deficits using a digital therapeutic.](https://doi.org/10.3389/fdgth.2023.1095110) — BU attributed
+- 2023: [Ergodic Limits, Relaxations, and Geometric Properties of Random Walk Node Embeddings.](https://doi.org/10.1109/tnse.2022.3208520) — BU attributed
+- 2023: [Estimating Distances Between People Using a Single Overhead Fisheye Camera with Application to Social-Distancing Oversight.](http://dx.doi.org/10.5220/0011653100003417) — BU attributed
+- 2023: [Estimating Distances Between People using a Single Overhead Fisheye Camera with Application to Social-Distancing Oversight.](https://dblp.org/rec/journals/corr/abs-2303-11520) — broader bibliography
+- 2023: [Fusion Approaches to Predict Post-stroke Aphasia Severity from Multimodal Neuroimaging Data.](https://doi.org/10.1109/iccvw60793.2023.00279) — BU attributed
+- 2023: [Hard Negative Sampling via Regularized Optimal Transport for Contrastive Representation Learning.](https://doi.org/10.1109/ijcnn54540.2023.10191650) — BU attributed
+- 2023: [On neural and dimensional collapse in supervised and unsupervised contrastive learning with hard negative sampling.](https://dblp.org/rec/journals/corr/abs-2311-05139) — broader bibliography
+- 2023: [Scalable, Dual-Mode Occupancy Sensing for Commercial Venues](https://doi.org/10.2172/1958018) — BU attributed
+- 2023: [Spatio-Visual Fusion-Based Person Re-Identification for Overhead Fisheye Images.](http://dx.doi.org/10.1109/access.2023.3274600) — BU attributed
+- 2022: [An Unsupervised Approach to Discover Media Frames.](https://dblp.org/rec/conf/lrec/LaiJGBIW22) — broader bibliography
+- 2022: [Automatic Identification of the Main Ionospheric Trough in Total Electron Content Images](https://doi.org/10.1029/2021sw002994) — BU attributed
+- 2022: [Conditional entropy minimization principle for learning domain invariant representation features.](https://doi.org/10.1109/icpr56361.2022.9956548) — BU attributed
+- 2022: [Conditional entropy minimization principle for learning domain invariant representation features.](https://dblp.org/rec/journals/corr/abs-2201-10460) — broader bibliography
+- 2022: [FRIDA: Fisheye Re-Identification Dataset with Annotations.](https://doi.org/10.1109/avss56176.2022.9959697) — BU attributed
+- 2022: [FRIDA: Fisheye Re-Identification Dataset with Annotations.](https://dblp.org/rec/journals/corr/abs-2210-01582) — broader bibliography
+- 2022: [Feature analysis and extraction for post aphasia recovery prediction](https://openalex.org/W7126339592) — broader bibliography
+- 2022: [Joint Covariate-Alignment and Concept-Alignment: A Framework for Domain Generalization.](https://doi.org/10.1109/mlsp55214.2022.9943435) — BU attributed
+- 2022: [Joint covariate-alignment and concept-alignment: a framework for domain generalization.](https://dblp.org/rec/journals/corr/abs-2208-00898) — broader bibliography
+- 2022: [Multimodal Neural and Behavioral Data Predict Response to Rehabilitation in Chronic Poststroke Aphasia](https://doi.org/10.1161/strokeaha.121.036749) — BU attributed
+- 2022: [Prediction of People's Emotional Response towards Multi-modal News.](http://dx.doi.org/10.18653/v1/2022.aacl-main.29) — BU attributed
+- 2022: [Spatio-Visual Fusion-Based Person Re-Identification for Overhead Fisheye Images.](https://dblp.org/rec/journals/corr/abs-2212-11477) — broader bibliography
+- 2022: [Supervised Contrastive Learning with Hard Negative Samples.](https://dblp.org/rec/journals/corr/abs-2209-00078) — broader bibliography
+- 2022: [Trade-off between reconstruction loss and feature alignment for domain generalization.](http://dx.doi.org/10.1109/icmla55696.2022.00132) — BU attributed
+- 2022: [Trade-off between reconstruction loss and feature alignment for domain generalization.](https://dblp.org/rec/journals/corr/abs-2210-15000) — broader bibliography
+- 2022: [WEPDTOF: A Dataset and Benchmark Algorithms for In-the-Wild People Detection and Tracking from Overhead Fisheye Cameras.](https://doi.org/10.1109/wacv51458.2022.00145) — BU attributed
+- 2021: [An Exploration of Machine Learning Methods for Predicting Post-stroke Aphasia Recovery.](https://doi.org/10.1145/3453892.3461319) — BU attributed
+- 2021: [BSUV-Net 2.0: Spatio-Temporal Data Augmentations for Video-Agnostic Supervised Background Subtraction.](https://doi.org/10.1109/access.2021.3071163) — BU attributed
+- 2021: [BSUV-Net 2.0: Spatio-Temporal Data Augmentations for Video-AgnosticSupervised Background Subtraction.](https://dblp.org/rec/journals/corr/abs-2101-09585) — broader bibliography
+- 2021: [Barycenteric distribution alignment and manifold-restricted invertibility for domain generalization.](https://dblp.org/rec/journals/corr/abs-2109-01902) — broader bibliography
+- 2021: [Barycentric-alignment and invertibility for domain generalization.](https://openalex.org/W3208617561) — broader bibliography
+- 2021: [Convolutional Neural Network Denoising of Focused Ion Beam Micrographs.](https://doi.org/10.1109/mlsp52302.2021.9596272) — BU attributed
+- 2021: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage.](https://doi.org/10.18653/v1/2021.findings-emnlp.339) — BU attributed
+- 2021: [Ergodic Limits, Relaxations, and Geometric Properties of Random Walk Node Embeddings.](https://dblp.org/rec/journals/corr/abs-2109-04526) — broader bibliography
+- 2021: [Geometry-Based Person Re-Identification in Fisheye Stereo.](https://doi.org/10.1109/avss52988.2021.9663745) — BU attributed
+- 2021: [Hard Negative Sampling via Regularized Optimal Transport for Contrastive Representation Learning.](https://dblp.org/rec/journals/corr/abs-2111-03169) — broader bibliography
+- 2021: [OpenFraming: Open-sourced Tool for Computational Framing Analysis of Multilingual Data.](https://doi.org/10.18653/v1/2021.emnlp-demo.28) — BU attributed
+- 2021: [PETS2021: Through-foliage detection and tracking challenge and evaluation.](https://doi.org/10.1109/avss52988.2021.9663837) — BU attributed
+- 2020: [A Cyclically-Trained Adversarial Network for Invariant Representation Learning.](https://doi.org/10.1109/cvprw50498.2020.00399) — BU attributed
+- 2020: [BSUV-Net: A Fully-Convolutional Neural Network for Background Subtraction of Unseen Videos.](https://doi.org/10.1109/wacv45572.2020.9093464) — BU attributed
+- 2020: [Low-Resolution Overhead Thermal Tripwire for Occupancy Estimation.](https://doi.org/10.1109/cvprw50498.2020.00052) — BU attributed
+- 2020: [Low-Resolution Overhead Thermal Tripwire for Occupancy Estimation.](https://dblp.org/rec/journals/corr/abs-2004-05685) — broader bibliography
+- 2020: [Multi-Label and Multilingual News Framing Analysis.](https://dblp.org/rec/conf/acl/AkyurekGEIBW20) — broader bibliography
+- 2020: [OpenFraming: We brought the ML; you bring the data. Interact with your data and discover its frames.](https://dblp.org/rec/journals/corr/abs-2008-06974) — broader bibliography
+- 2020: [RAPiD: Rotation-Aware People Detection in Overhead Fisheye Images.](https://doi.org/10.1109/cvprw50498.2020.00326) — BU attributed
+- 2020: [RAPiD: Rotation-Aware People Detection in Overhead Fisheye Images.](https://dblp.org/rec/journals/corr/abs-2005-11623) — broader bibliography
+- 2020: [VAE/WGAN-Based Image Representation Learning For Pose-Preserving Seamless Identity Replacement In Facial Images.](https://dblp.org/rec/journals/corr/abs-2003-00641) — broader bibliography
+- 2019: [A Cyclically-Trained Adversarial Network for Invariant Representation Learning.](https://dblp.org/rec/journals/corr/abs-1906-09313) — broader bibliography
+- 2019: [A Fully-Convolutional Neural Network for Background Subtraction of Unseen Videos.](https://dblp.org/rec/journals/corr/abs-1907-11371) — broader bibliography
+- 2019: [Accurate, Fast, But Not Always Cheap: Evaluating “Crowdcoding” as an Alternative Approach to Analyze Social Media Data](https://doi.org/10.1177/1077699019891437) — BU attributed
+- 2019: [BUOCA: Budget-Optimized Crowd Worker Allocation](http://arxiv.org/abs/1901.06237) — BU attributed
+- 2019: [BUOCA: Budget-Optimized Crowd Worker Allocation.](https://dblp.org/rec/journals/corr/abs-1901-06237) — broader bibliography
+- 2019: [CNN-Based Indoor Occupant Localization via Active Scene Illumination.](https://doi.org/10.1109/icip.2019.8803016) — BU attributed
+- 2019: [Collaborative Privacy for Web Applications.](https://doi.org/10.1109/allerton.2019.8919948) — BU attributed
+- 2019: [Collaborative Privacy for Web Applications.](https://dblp.org/rec/journals/corr/abs-1901-03383) — broader bibliography
+- 2019: [Emerging NUI-Based Methods for User Authentication: A New Taxonomy and Survey.](https://doi.org/10.1109/tbiom.2019.2893297) — BU attributed
+- 2019: [Privacy-Preserving Adversarial Networks.](https://doi.org/10.1109/allerton.2019.8919758) — BU attributed
+- 2019: [Supervised People Counting Using An Overhead Fisheye Camera.](https://doi.org/10.1109/avss.2019.8909877) — BU attributed
+- 2019: [Vae/Wgan-Based Image Representation Learning For Pose-Preserving Seamless Identity Replacement In Facial Images.](https://doi.org/10.1109/mlsp.2019.8918926) — BU attributed
+- 2018: [Privacy-Preserving Indoor Localization via Active Scene Illumination.](https://dblp.org/rec/conf/cvpr/ZhaoFKI18) — broader bibliography
+- 2018: [VGAN-Based Image Representation Learning for Privacy-Preserving Facial Expression Recognition.](https://dblp.org/rec/conf/cvpr/ChenKI18) — broader bibliography
+- 2018: [VGAN-Based Image Representation Learning for Privacy-Preserving Facial Expression Recognition.](https://dblp.org/rec/journals/corr/abs-1803-07100) — broader bibliography
+- 2018: [When Less is Better: A Summarization Technique that Enhances Clinical Effectiveness of Data.](https://dblp.org/rec/conf/ehealth/DurgaPRI18) — broader bibliography
+- 2017: [Node Embedding via Word Embedding for Network Community Discovery.](https://dblp.org/rec/journals/tsipn/DingLI17) — broader bibliography
+- 2017: [Node embedding for network community discovery.](https://dblp.org/rec/conf/icassp/LinID17) — broader bibliography
+- 2017: [On methods for privacy-preserving energy disaggregation.](https://dblp.org/rec/conf/icassp/WangRIHHMS17) — broader bibliography
+- 2017: [Privacy-Preserving Adversarial Networks.](https://dblp.org/rec/journals/corr/abs-1712-07008) — broader bibliography
+- 2017: [Privacy-Utility Tradeoffs under Constrained Data Release Mechanisms](https://openalex.org/W2766599694) — broader bibliography
+- 2017: [Privacy-Utility Tradeoffs under Constrained Data Release Mechanisms.](https://dblp.org/rec/journals/corr/abs-1710-09295) — broader bibliography
+- 2017: [Privacy-preserving indoor localization via light transport analysis.](https://dblp.org/rec/conf/icassp/ZhaoIK17) — broader bibliography
+- 2017: [Semi-Coupled Two-Stream Fusion ConvNets for Action Recognition at Extremely Low Resolutions.](https://dblp.org/rec/conf/wacv/ChenWKI17) — broader bibliography
+- 2017: [Two-Stream CNNs for Gesture-Based Verification and Identification: Learning User Style](https://openalex.org/W2494476165) — broader bibliography
+- 2016: [A Provably Efficient Algorithm for Separable Topic Discovery.](https://dblp.org/rec/journals/jstsp/DingIS16) — broader bibliography
+- 2016: [Big Social Data Analytics in Journalism and Mass Communication: Comparing Dictionary-Based Text Analysis and Unsupervised Topic Modeling](https://openalex.org/W2325650048) — broader bibliography
+- 2016: [Estimating head pose orientation using extremely low resolution images.](https://dblp.org/rec/conf/ssiai/ChenWRKI16) — broader bibliography
+- 2016: [Node Embedding via Word Embedding for Network Community Discovery.](https://dblp.org/rec/journals/corr/DingLI16) — broader bibliography
+- 2016: [On privacy-utility tradeoffs for constrained data release mechanisms.](https://dblp.org/rec/conf/ita/BasciftciWI16) — broader bibliography
+- 2016: [Privacy-preserving, indoor occupant localization using a network of single-pixel sensors.](https://dblp.org/rec/conf/avss/RoeperCKI16) — broader bibliography
+- 2016: [Semi-Coupled Two-Stream Fusion ConvNets for Action Recognition at Extremely Low Resolutions.](https://dblp.org/rec/journals/corr/ChenWKI16) — broader bibliography
+- 2016: [Two-Stream CNNs for Gesture-Based Verification and Identification: Learning User Style.](https://dblp.org/rec/conf/cvpr/WuIK16) — broader bibliography

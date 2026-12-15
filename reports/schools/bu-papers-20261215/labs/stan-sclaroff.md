@@ -1,0 +1,81 @@
+# Stan Sclaroff
+
+75 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [Generalized prompt-driven zero-shot domain adaptive segmentation with feature rectification and semantic modulation](https://doi.org/10.1016/j.cviu.2025.104615) — Computer Vision and Image Understanding
+- 2023: [DualCoOp++: Fast and Effective Adaptation to Multi-Label Recognition With Limited Annotations](https://doi.org/10.1109/tpami.2023.3346405) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [Hardwiring ViT Patch Selectivity into CNNs using Patch Mixing](http://arxiv.org/abs/2306.17848) — arXiv
+- 2023: [Practical Disruption of Image Translation Deepfake Networks](https://doi.org/10.1609/aaai.v37i12.26693) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [The 7th AI City Challenge](https://doi.org/10.1109/cvprw59228.2023.00586) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2023: [Video Frame Interpolation With Many-to-Many Splatting and Spatial Selective Refinement](https://doi.org/10.1109/tpami.2023.3327092) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2022: [A Broad Study of Pre-training for Domain Generalization and Adaptation](https://doi.org/10.1007/978-3-031-19827-4_36) — Lecture notes in computer science
+- 2022: [A Unified Framework for Domain Adaptive Pose Estimation](https://doi.org/10.1007/978-3-031-19827-4_35) — Lecture notes in computer science
+- 2022: [ATL-BP: A Student Engagement Dataset and Model for Affect Transfer Learning for Behavior Prediction](https://doi.org/10.1109/tbiom.2022.3210479) — IEEE Transactions on Biometrics Behavior and Identity Science
+- 2022: [Ani-GIFs: A benchmark dataset for domain generalization of action recognition from GIFs](https://doi.org/10.3389/fcomp.2022.876846) — Frontiers in Computer Science
+- 2022: [Beyond the Visual Analysis of Deep Model Saliency](https://doi.org/10.1007/978-3-031-04083-2_13) — Lecture notes in computer science
+- 2022: [Finding Differences Between Transformers and ConvNets Using Counterfactual Simulation Testing](https://doi.org/10.52202/068431-1047) — neural information processing systems
+- 2022: [Leveraging Geometric Structure for Label-Efficient Semi-Supervised Scene Segmentation](https://doi.org/10.1109/tip.2022.3208735) — IEEE Transactions on Image Processing
+- 2022: [Many-to-many Splatting for Efficient Video Frame Interpolation](https://doi.org/10.1109/cvpr52688.2022.00354) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Multi-varied Cumulative Alignment for Domain Adaptation](https://doi.org/10.1007/978-3-031-06430-2_27) — Lecture notes in computer science
+- 2022: [Simulated Adversarial Testing of Face Recognition Models](https://doi.org/10.1109/cvpr52688.2022.00411) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [The 6th AI City Challenge](https://doi.org/10.1109/cvprw56347.2022.00378) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2021: [CDS: Cross-Domain Self-supervised Pre-training](https://doi.org/10.1109/iccv48922.2021.00899) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [CityFlow-NL: Tracking and Retrieval of Vehicles at City Scale by Natural Language Descriptions](http://arxiv.org/abs/2101.04741) — arXiv (Cornell University)
+- 2021: [Distillation Multiple Choice Learning for Multimodal Action Recognition](https://doi.org/10.1109/wacv48630.2021.00280) — IEEE Winter Conference on Applications of Computer Vision
+- 2021: [Excitation Dropout: Encouraging Plasticity in Deep Neural Networks](https://doi.org/10.1007/s11263-020-01422-y) — International Journal of Computer Vision
+- 2021: [Explainable Deep Classification Models for Domain Generalization](https://doi.org/10.1109/cvprw53098.2021.00361) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2021: [Guided Zoom: Zooming into Network Evidence to Refine Fine-Grained Model Decisions](https://doi.org/10.1109/tpami.2021.3054303) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2021: [Learning Cross-Modal Contrastive Features for Video Domain Adaptation](https://doi.org/10.1109/iccv48922.2021.01336) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [Leveraging Affect Transfer Learning for Behavior Prediction in an Intelligent Tutoring System](https://doi.org/10.1109/fg52635.2021.9667001) — International Conference on Automatic Face and Gesture Recognition
+- 2021: [MILA: Multi-Task Learning from Videos via Efficient Inter-Frame Attention](https://doi.org/10.1109/iccvw54120.2021.00251) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2021: [Self-supervised Visual Attribute Learning for Fashion Compatibility](https://doi.org/10.1109/iccvw54120.2021.00123) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2021: [Siamese Natural Language Tracker: Tracking by Natural Language Descriptions with Siamese Trackers](https://doi.org/10.1109/cvpr46437.2021.00579) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [The 5th AI City Challenge](https://doi.org/10.1109/cvprw53098.2021.00482) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2021: [Tune it the Right Way: Unsupervised Validation of Domain Adaptation via Soft Neighborhood Density](https://doi.org/10.1109/iccv48922.2021.00905) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2020: [Cross-domain Self-supervised Learning for Domain Adaptation with Few Source Labels](http://arxiv.org/abs/2003.08264) — arXiv
+- 2020: [DIPNet: Dynamic Identity Propagation Network for Video Object Segmentation](https://doi.org/10.1109/wacv45572.2020.9093333) — IEEE Winter Conference on Applications of Computer Vision
+- 2020: [Disrupting Deepfakes: Adversarial Attacks Against Conditional Image Translation Networks and Facial Manipulation Systems](https://doi.org/10.1007/978-3-030-66823-5_14) — Lecture notes in computer science
+- 2020: [MULE: Multimodal Universal Language Embedding](https://doi.org/10.1609/aaai.v34i07.6785) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Multi-way Encoding for Robustness](https://doi.org/10.1109/wacv45572.2020.9093609) — IEEE Winter Conference on Applications of Computer Vision
+- 2020: [Protecting Against Image Translation Deepfakes by Leaking Universal Perturbations from Black-Box Neural Networks](http://arxiv.org/abs/2006.06493) — arXiv
+- 2020: [Real-Time Semantic Segmentation With Fast Attention](https://doi.org/10.1109/lra.2020.3039744) — IEEE Robotics and Automation Letters
+- 2020: [Real-time Visual Object Tracking with Natural Language Description](https://doi.org/10.1109/wacv45572.2020.9093425) — IEEE Winter Conference on Applications of Computer Vision
+- 2020: [Revisiting Image-Language Networks for Open-Ended Phrase Detection](https://doi.org/10.1109/tpami.2020.3029008) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2020: [Spatio-Temporal Action Detection with Multi-Object Interaction](http://arxiv.org/abs/2004.00180) — arXiv
+- 2020: [Temporally Distributed Networks for Fast Video Semantic Segmentation](https://doi.org/10.1109/cvpr42600.2020.00884) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2020: [Uncertainty-Aware Learning for Zero-Shot Semantic Segmentation](https://proceedings.neurips.cc/paper/2020/file/f73b76ce8949fe29bf2a537cfa420e8f-Paper.pdf) — neural information processing systems
+- 2020: [Universal Domain Adaptation through Self Supervision](https://proceedings.neurips.cc/paper/2020/file/bb7946e7d85c81a9e69fee1cea4a087c-Paper.pdf) — neural information processing systems
+- 2019: [Affect-driven Learning Outcomes Prediction in Intelligent Tutoring Systems](https://doi.org/10.1109/fg.2019.8756624) — International Conference on Automatic Face and Gesture Recognition
+- 2019: [Are CNN Predictions based on Reasonable Evidence](https://openaccess.thecvf.com/content_CVPRW_2019/papers/Explainable AI/Bargal_Are_CNN_Predictions_based_on_Reasonable_Evidence_CVPRW_2019_paper.pdf) — venue unavailable
+- 2019: [Cost-Aware Fine-Grained Recognition for IoTs Based on Sequential Fixations](https://doi.org/10.1109/iccv.2019.00134) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2019: [DMCL: Distillation Multiple Choice Learning for Multimodal Action Recognition](https://hdl.handle.net/2144/43071) — OpenBU (Boston University)
+- 2019: [Deep Metric Learning to Rank](https://doi.org/10.1109/cvpr.2019.00196) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [Generalized Majorization-Minimization](https://proceedings.mlr.press/v97/parizi19a.html) — International Conference on Machine Learning
+- 2019: [Guided Zoom: Questioning Network Evidence for Fine-grained Classification](http://arxiv.org/abs/1812.02626) — arXiv (Cornell University)
+- 2019: [Hashing with Mutual Information](https://doi.org/10.1109/tpami.2019.2914897) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2019: [Language Features Matter: Effective Language Representations for Vision-Language Tasks](https://doi.org/10.1109/iccv.2019.00757) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2019: [Multilevel Language and Vision Integration for Text-to-Clip Retrieval](https://doi.org/10.1609/aaai.v33i01.33019062) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Semi-Supervised Domain Adaptation via Minimax Entropy](https://doi.org/10.1109/iccv.2019.00814) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2019: [Visual Saliency: From Pixel-Level to Object-Level Analysis](https://doi.org/10.1007/978-3-030-04831-0) — Springer eBooks
+- 2019: [Weakly-supervised Compositional FeatureAggregation for Few-shot Recognition](http://arxiv.org/abs/1906.04833) — arXiv (Cornell University)
+- 2018: [Context-Sensitive Prediction of Facial Expressivity Using Multimodal Hierarchical Bayesian Neural Networks](https://doi.org/10.1109/fg.2018.00048) — International Conference on Automatic Face and Gesture Recognition
+- 2018: [Excitation Backprop for RNNs](https://doi.org/10.1109/cvpr.2018.00156) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [Hashing as Tie-Aware Learning to Rank](https://doi.org/10.1109/cvpr.2018.00423) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [Hashing with Binary Matrix Pursuit](https://doi.org/10.1007/978-3-030-01228-1_21) — Lecture notes in computer science
+- 2018: [Local Descriptors Optimized for Average Precision](https://doi.org/10.1109/cvpr.2018.00069) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [Predicting Foreground Object Ambiguity and Efficiently Crowdsourcing the Segmentation(s)](https://doi.org/10.1007/s11263-018-1065-7) — International Journal of Computer Vision
+- 2017: [Do less and achieve more: Training CNNs for action recognition utilizing action images from the Web](https://doi.org/10.1016/j.patcog.2017.01.027) — Pattern Recognition
+- 2017: [MIHash: Online Hashing with Mutual Information](https://doi.org/10.1109/iccv.2017.55) — IEEE International Conference on Computer Vision (ICCV)
+- 2017: [Personalizing Gesture Recognition Using Hierarchical Bayesian Neural Networks](https://doi.org/10.1109/cvpr.2017.56) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2017: [Salient Object Subitizing](https://doi.org/10.1007/s11263-017-1011-0) — International Journal of Computer Vision
+- 2017: [Space-Time Tree Ensemble for Action Recognition and Localization](https://doi.org/10.1007/s11263-016-0980-8) — International Journal of Computer Vision
+- 2017: [The Boolean Map Distance: Theory and Efficient Computation](https://doi.org/10.1007/978-3-319-66272-5_27) — Lecture notes in computer science
+- 2017: [Top-Down Neural Attention by Excitation Backprop](https://doi.org/10.1007/s11263-017-1059-x) — International Journal of Computer Vision
+- 2016: [Comparing random forest approaches to segmenting and classifying gestures](https://doi.org/10.1016/j.imavis.2016.06.001) — Image and Vision Computing
+- 2016: [Differential geometric regularization for supervised learning of classifiers](https://hdl.handle.net/2144/26694) — OpenBU (Boston University)
+- 2016: [Discovering useful parts for pose estimation in sparsely annotated datasets](https://doi.org/10.1109/wacv.2016.7477670) — IEEE Winter Conference on Applications of Computer Vision
+- 2016: [Learning Activity Progression in LSTMs for Activity Detection and Early Detection](https://doi.org/10.1109/cvpr.2016.214) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2016: [Online supervised hashing](https://doi.org/10.1016/j.cviu.2016.10.009) — Computer Vision and Image Understanding
+- 2016: [Unconstrained Salient Object Detection via Proposal Subset Optimization](https://doi.org/10.1109/cvpr.2016.618) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings

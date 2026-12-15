@@ -1,0 +1,84 @@
+# Evimaria Terzi
+
+78 source-linked bibliography records; 45 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Approximate Pareto Frontiers for Submodular Utility and Cost Tradeoffs](https://arxiv.org/abs/2602.15964) — BU attributed
+- 2026: [Computing Approximate Pareto Frontiers for Submodular Utility and Cost Tradeoffs.](https://dblp.org/rec/journals/corr/abs-2602-15964) — broader bibliography
+- 2026: [Fairness in Opinion-Formation Dynamics.](https://doi.org/10.1145/3774904.3792648) — BU attributed
+- 2026: [Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective.](https://doi.org/10.18653/v1/2026.acl-long.1932) — BU attributed
+- 2026: [Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective.](https://dblp.org/rec/journals/corr/abs-2604-23267) — broader bibliography
+- 2026: [Testing the Limits of Truth Directions in LLMs.](https://arxiv.org/abs/2604.03754) — BU attributed
+- 2025: [A QUBO Framework for Team Formation.](https://doi.org/10.1007/978-3-032-05981-9_29) — BU attributed
+- 2025: [A QUBO Framework for Team Formation.](https://dblp.org/rec/journals/corr/abs-2503-23209) — broader bibliography
+- 2025: [Disentangling Text and Math in Word Problems: Evidence for the Bidimensional Structure of Large Language Models' Reasoning.](https://doi.org/10.18653/v1/2025.findings-acl.656) — BU attributed
+- 2025: [FACEGroup: Feasible and Actionable Counterfactual Explanations for Group Fairness.](https://doi.org/10.1007/978-3-032-06078-5_3) — BU attributed
+- 2025: [Forming Coordinated Teams that Balance Task Coverage and Expert Workload.](https://dblp.org/rec/journals/corr/abs-2503-05898) — broader bibliography
+- 2025: [Forming coordinated teams that balance task coverage and expert workload.](https://doi.org/10.1007/s10618-025-01090-x) — BU attributed
+- 2025: [Introduction to the "Best Papers of WSDM 2023" Special Issue.](https://doi.org/10.1145/3736730) — BU attributed
+- 2025: [Online Two-Stage Submodular Maximization](https://doi.org/10.52202/085713-0078) — BU attributed
+- 2025: [Online Two-Stage Submodular Maximization.](https://dblp.org/rec/conf/nips/NikolaouSIT25) — broader bibliography
+- 2025: [Online Two-Stage Submodular Maximization.](https://dblp.org/rec/journals/corr/abs-2510-19480) — broader bibliography
+- 2025: [Rethinking Memorization Measures and their Implications in Large Language Models.](https://arxiv.org/abs/2507.14777) — BU attributed
+- 2025: [Towards Reliable Latent Knowledge Estimation in LLMs: Zero-Prompt Many-Shot Based Factual Knowledge Extraction.](https://doi.org/10.1145/3701551.3703562) — BU attributed
+- 2025: [Understanding NBA Team Formations and Plays.](https://doi.org/10.1109/icdmw69685.2025.00265) — BU attributed
+- 2025: [Understanding Team Collapse via Probabilistic Graphical Models.](https://doi.org/10.1145/3690624.3709386) — BU attributed
+- 2024: [FGCE: Feasible Group Counterfactual Explanations for Auditing Fairness.](https://dblp.org/rec/journals/corr/abs-2410-22591) — broader bibliography
+- 2024: [Online Submodular Maximization via Online Convex Optimization.](http://dx.doi.org/10.1609/aaai.v38i13.29425) — BU attributed
+- 2024: [Team Formation amidst Conflicts.](https://doi.org/10.1145/3589334.3645444) — BU attributed
+- 2024: [Team Formation amidst Conflicts.](https://dblp.org/rec/journals/corr/abs-2403-00859) — broader bibliography
+- 2024: [Towards Reliable Latent Knowledge Estimation in LLMs: In-Context Learning vs. Prompting Based Factual Knowledge Extraction.](https://dblp.org/rec/journals/corr/abs-2404-12957) — broader bibliography
+- 2024: [Towards flexibility and robustness of LSM trees.](https://doi.org/10.1007/s00778-023-00826-9) — BU attributed
+- 2024: [Understanding Memorisation in LLMs: Dynamics, Influencing Factors, and Implications.](https://dblp.org/rec/journals/corr/abs-2407-19262) — broader bibliography
+- 2024: [Understanding team collapse via probabilistic graphical models.](https://dblp.org/rec/journals/corr/abs-2402-10243) — broader bibliography
+- 2023: [ACM WSDM 2023 Report.](https://doi.org/10.1145/3599685.3599686) — BU attributed
+- 2023: [Balancing Task Coverage and Expert Workload in Team Formation.](https://doi.org/10.1137/1.9781611977653.ch72) — BU attributed
+- 2023: [Online Submodular Maximization via Online Convex Optimization.](https://dblp.org/rec/journals/corr/abs-2309-04339) — broader bibliography
+- 2023: [Towards Flexibility and Robustness of LSM Trees.](https://dblp.org/rec/journals/corr/abs-2311-10005) — broader bibliography
+- 2022: [Characterizing Covid Waves via Spatio-Temporal Decomposition.](https://doi.org/10.1145/3534678.3539136) — BU attributed
+- 2022: [Endure: A Robust Tuning Paradigm for LSM Trees Under Workload Uncertainty.](https://doi.org/10.14778/3529337.3529345) — BU attributed
+- 2021: [An Efficient Framework for Balancing Submodularity and Cost.](https://doi.org/10.1145/3447548.3467367) — BU attributed
+- 2021: [Endure: A Robust Tuning Paradigm for LSM Trees Under Workload Uncertainty.](https://dblp.org/rec/journals/corr/abs-2110-13801) — broader bibliography
+- 2021: [Learning the Nature of Information in Social Networks](https://doi.org/10.1609/icwsm.v6i1.14257) — BU attributed
+- 2020: [Algorithms for Hiring and Outsourcing in the Online Labor Market.](https://dblp.org/rec/journals/corr/abs-2002-07618) — broader bibliography
+- 2020: [An Efficient Framework for Balancing Submodularity and Cost](https://openalex.org/W3198840714) — broader bibliography
+- 2020: [Finding Teams of Maximum Mutual Respect.](https://doi.org/10.1109/icdm50108.2020.00149) — BU attributed
+- 2020: [Finding teams that balance expert load and task coverage](http://arxiv.org/abs/2011.04428) — BU attributed
+- 2020: [Finding teams that balance expert load and task coverage.](https://dblp.org/rec/journals/corr/abs-2011-04428) — broader bibliography
+- 2020: [Learn to Earn: Enabling Coordination Within a Ride-Hailing Fleet.](https://doi.org/10.1109/bigdata50022.2020.9378416) — BU attributed
+- 2020: [Learn to Earn: Enabling Coordination within a Ride Hailing Fleet.](https://dblp.org/rec/journals/corr/abs-2006-10904) — broader bibliography
+- 2020: [Template-Driven Team Formation.](https://doi.org/10.1109/asonam49781.2020.9381478) — BU attributed
+- 2019: [A team-formation algorithm for faultline minimization.](https://doi.org/10.1016/j.eswa.2018.10.046) — BU attributed
+- 2019: [Finding lasting dense subgraphs.](https://doi.org/10.1007/s10618-018-0602-x) — BU attributed
+- 2019: [Recommendations for optimizing the collective user experience.](https://dblp.org/rec/conf/sdm/GolshanTT19) — broader bibliography
+- 2019: [The Guided Team-Partitioning Problem: Definition, Complexity, and Algorithm](http://arxiv.org/abs/1905.03037) — BU attributed
+- 2019: [The Guided Team-Partitioning Problem: Definition, Complexity, and Algorithm.](https://dblp.org/rec/conf/edm/BahargamLT19) — broader bibliography
+- 2018: [A Team-Formation Algorithm for Faultline Minimization.](https://dblp.org/rec/journals/corr/abs-1811-05015) — broader bibliography
+- 2018: [Algorithms for Hiring and Outsourcing in the Online Labor Market.](https://doi.org/10.1145/3219819.3220056) — BU attributed
+- 2018: [Intrusion Detection Technology.](https://dblp.org/rec/reference/db/GrandisonT18) — broader bibliography
+- 2018: [Markov Chain Monitoring.](https://doi.org/10.1137/1.9781611975321.50) — BU attributed
+- 2018: [Markov Chain Monitoring.](https://dblp.org/rec/journals/corr/abs-1801-07722) — broader bibliography
+- 2018: [Mining Tours and Paths in Activity Networks.](https://doi.org/10.1145/3178876.3186112) — BU attributed
+- 2018: [Putting Data in the Driver's Seat: Optimizing Earnings for On-Demand Ride-Hailing.](https://doi.org/10.1145/3159652.3159721) — BU attributed
+- 2017: [Active Network Alignment: A Matching-Based Approach.](https://doi.org/10.1145/3132847.3132983) — BU attributed
+- 2017: [Active Positive-Definite Matrix Completion.](https://dblp.org/rec/conf/sdm/MavroforakisECT17) — broader bibliography
+- 2017: [Community-aware network sparsification.](https://doi.org/10.1137/1.9781611974973.48) — BU attributed
+- 2017: [Community-aware network sparsification.](https://dblp.org/rec/journals/corr/GionisRTT17) — broader bibliography
+- 2017: [Finding low-tension communities.](https://doi.org/10.1137/1.9781611974973.38) — BU attributed
+- 2017: [Finding low-tension communities.](https://dblp.org/rec/journals/corr/GalbrunGGT17) — broader bibliography
+- 2017: [Matrix completion with queries.](https://dblp.org/rec/journals/corr/RuchanskyCT17a) — broader bibliography
+- 2017: [Measuring and moderating opinion polarization in social networks.](https://doi.org/10.1007/s10618-017-0527-9) — BU attributed
+- 2017: [Minimizing Tension in Teams.](https://doi.org/10.1145/3132847.3133013) — BU attributed
+- 2017: [Targeted matrix completion.](https://doi.org/10.1137/1.9781611974973.29) — BU attributed
+- 2017: [Targeted matrix completion.](https://dblp.org/rec/journals/corr/RuchanskyCT17) — broader bibliography
+- 2017: [Team Formation for Scheduling Educational Material in Massive Online Classes](http://arxiv.org/abs/1703.08762) — BU attributed
+- 2017: [Team Formation for Scheduling Educational Material in Massive Online Classes.](https://dblp.org/rec/journals/corr/BahargamEBT17) — broader bibliography
+- 2016: [ASONAM 2016 keynotes: Ideas and inventions.](https://doi.org/10.1109/asonam.2016.7752200) — BU attributed
+- 2016: [ASONAM 2016 panel: Social network analysis for social good.](https://doi.org/10.1109/asonam.2016.7752202) — BU attributed
+- 2016: [Active Network Alignment: A Matching-Based Approach](http://arxiv.org/abs/1610.05516) — BU attributed
+- 2016: [Active network alignment: a matching-based approach.](https://dblp.org/rec/journals/corr/MalmiTG16) — broader bibliography
+- 2016: [Best Friends Forever (BFF): Finding Lasting Dense Subgraphs.](https://dblp.org/rec/journals/corr/SemertzidisPTT16) — broader bibliography
+- 2016: [Detecting Unusually-Routed ASes](https://doi.org/10.1145/2987443.2987478) — BU attributed
+- 2016: [Detecting Unusually-Routed ASes: Methods and Applications.](https://dblp.org/rec/conf/imc/ComarelaTC16) — broader bibliography
+- 2016: [Urban navigation beyond shortest route: The case of safe paths.](https://dblp.org/rec/journals/is/GalbrunPT16) — broader bibliography

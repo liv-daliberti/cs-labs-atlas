@@ -1,0 +1,65 @@
+# Sang (“Peter”) Chin
+
+59 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [Adversarial Learning for MRI Reconstruction and Classification of Cognitively Impaired Individuals](https://doi.org/10.1109/access.2024.3408840) — IEEE Access
+- 2023: [A Deep Learning Framework for Risk-Based Stratification of Cognitively Impaired Individuals](https://doi.org/10.2139/ssrn.4444681) — SSRN Electronic Journal
+- 2023: [Deep learning for risk-based stratification of cognitively impaired individuals](https://doi.org/10.1016/j.isci.2023.107522) — iScience
+- 2023: [Improved and optimized drug repurposing for the SARS-CoV-2 pandemic](https://doi.org/10.1371/journal.pone.0266572) — PLoS ONE
+- 2022: [A Method to Reveal Speaker Identity in Distributed ASR Training, and How to Counter IT](https://doi.org/10.1109/icassp43922.2022.9746443) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [A Multi-scale Graph Signature for Persistence Diagrams based on Return Probabilities of Random Walks](http://arxiv.org/abs/2209.14264) — arXiv (Cornell University)
+- 2022: [Biologically Plausible Complex-Valued Neural Networks and Model Optimization](https://doi.org/10.1007/978-3-031-08333-4_30) — IFIP advances in information and communication technology
+- 2022: [Block Switching: A Stochastic Approach for Deep Learning Security](https://doi.org/10.47852/bonviewjcce2202320) — Journal of Computational and Cognitive Engineering
+- 2022: [Deep Reinforcement Learning for FlipIt Security Game](https://doi.org/10.1007/978-3-030-93409-5_68) — Studies in computational intelligence
+- 2022: [Drug Repurposing Using Link Prediction on Knowledge Graphs with Applications to Non-volatile Memory](https://doi.org/10.1007/978-3-030-93413-2_61) — Studies in computational intelligence
+- 2022: [Neural-Guided, Bidirectional Program Search for Abstraction and Reasoning](https://doi.org/10.1007/978-3-030-93409-5_54) — Studies in computational intelligence
+- 2022: [Non-Volatile Memory Accelerated Posterior Estimation](http://arxiv.org/abs/2202.10522) — arXiv (Cornell University)
+- 2022: [Referring Expressions with Rational Speech Act Framework: A Probabilistic Approach](http://doi.org/10.5121/csit.2022.120709) — venue unavailable
+- 2022: [Semi-supervised Adversarial Text Generation based on Seq2Seq models](http://dx.doi.org/10.18653/v1/2022.emnlp-industry.26) — Conference on Empirical Methods in Natural Language Processing: Industry Track (EMNLP)
+- 2022: [Substitutional Neural Image Compression](http://dx.doi.org/10.1109/pcs56426.2022.10018005) — Picture Coding Symposium
+- 2022: [Training Robust Zero-Shot Voice Conversion Models with Self-Supervised Features](https://doi.org/10.1109/icassp43922.2022.9747743) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [What Is Learned in Knowledge Graph Embeddings?](https://doi.org/10.1007/978-3-030-93413-2_49) — Studies in computational intelligence
+- 2022: [cs-net: structural approach to time-series forecasting for high-dimensional feature space data with limited observations](http://arxiv.org/abs/2212.02567) — arXiv (Cornell University)
+- 2021: [A Scale Invariant Measure of Flatness for Deep Network Minima](https://doi.org/10.1109/icassp39728.2021.9413771) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2021: [Application of Seq2Seq Models on Code Correction](https://doi.org/10.3389/frai.2021.590215) — Frontiers in Artificial Intelligence
+- 2021: [Comparative analysis of cerebrospinal fluid markers and multimodal imaging in predicting Alzheimer’s disease progression](https://doi.org/10.1002/alz.054457) — Alzheimer s & Dementia
+- 2021: [Corrupting Data to Remove Deceptive Perturbation: Using Preprocessing Method to Improve System Robustness](https://doi.org/10.1109/csci54926.2021.00308) — International Conference on Computational Science and Computational Intelligence (CSCI)
+- 2021: [Enhancing magnetic resonance imaging-driven Alzheimer’s disease classification performance using generative adversarial learning](https://doi.org/10.1186/s13195-021-00797-5) — Alzheimer s Research & Therapy
+- 2021: [How Dense Autoencoders can still Achieve the State-of-the-art in Time-Series Anomaly Detection](https://doi.org/10.1109/icmla52953.2021.00207) — IEEE International Conference on Machine Learning and Applications (ICMLA)
+- 2021: [Mixed Spatio-Temporal Neural Networks on Real-time Prediction of Crimes](https://doi.org/10.1109/icmla52953.2021.00277) — IEEE International Conference on Machine Learning and Applications (ICMLA)
+- 2021: [Neural Network Optimization with Biologically Inspired Low-Dimensional Manifold Learning](https://doi.org/10.1109/csci54926.2021.00006) — International Conference on Computational Science and Computational Intelligence (CSCI)
+- 2021: [Non-Volatile Memory Accelerated Geometric Multi-Scale Resolution Analysis](https://doi.org/10.1109/hpec49654.2021.9622854) — IEEE High Performance Extreme Computing Conference
+- 2021: [PATCHCOMM: Using Commonsense Knowledge to Guide Syntactic Parsers](https://doi.org/10.24963/kr.2021/75) — venue unavailable
+- 2021: [RetroGAN: A Cyclic Post-Specialization System for Improving Out-of-Knowledge and Rare Word Representations](https://doi.org/10.18653/v1/2021.findings-acl.183) — venue unavailable
+- 2021: [Revealing and Protecting Labels in Distributed Training](https://dblp.uni-trier.de/db/journals/corr/corr2111.html#abs-2111-00556) — neural information processing systems
+- 2021: [Revisiting the Prepositional-Phrase Attachment Problem Using Explicit Commonsense Knowledge](http://arxiv.org/abs/2102.00924) — arXiv (Cornell University)
+- 2021: [Training Many-to-Many Recurrent Neural Networks with Target Propagation](https://doi.org/10.1007/978-3-030-86380-7_35) — Lecture notes in computer science
+- 2020: [AdvMS: A Multi-Source Multi-Cost Defense Against Adversarial Attacks](https://doi.org/10.1109/icassp40776.2020.9052967) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2020: [GymFG: A Framework with a Gym Interface for FlightGear](http://arxiv.org/abs/2004.12481) — arXiv
+- 2020: [NodeDrop: A Method for Finding Sufficient Network Architecture Size](https://doi.org/10.1109/ijcnn48605.2020.9206880) — venue unavailable
+- 2020: [Reinforcement learning in FlipIt](http://export.arxiv.org/pdf/2002.12909) — arXiv (Cornell University)
+- 2019: [A Scale Invariant Flatness Measure for Deep Network Minima](http://arxiv.org/abs/1902.02434) — arXiv (Cornell University)
+- 2019: [A minimally invasive lens-free computational microendoscope](https://doi.org/10.1126/sciadv.aaw5595) — Science Advances
+- 2019: [Deep Learning for Minimal-context Block Tracking through Side-channel Analysis](https://doi.org/10.1109/icassp.2019.8683845) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2019: [JOBS: Joint-Sparse Optimization from Bootstrap Samples](https://doi.org/10.1109/isit.2019.8849654) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [NodeDrop: A Condition for Reducing Network Size without Effect on Output](http://arxiv.org/abs/1906.01026) — arXiv
+- 2019: [Non-Linear Dynamics Analysis of Protein Sequences. Application to CYP450](https://doi.org/10.3390/e21090852) — Entropy
+- 2019: [Protecting Neural Networks with Hierarchical Random Switching: Towards Better Robustness-Accuracy Trade-off for Stochastic Defenses](https://doi.org/10.24963/ijcai.2019/833) — International Joint Conference on Artificial Intelligence
+- 2019: [Tree-Transformer: A Transformer-Based Method for Correction of Tree-Structured Data](http://arxiv.org/abs/1908.00449) — arXiv (Cornell University)
+- 2018: [A Greedy Pursuit Algorithm for Separating Signals from Nonlinear Compressive Observations](https://doi.org/10.1109/icassp.2018.8462387) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2018: [Automated software vulnerability detection with machine learning](http://arxiv.org/abs/1803.04497) — arXiv
+- 2018: [Deep learning-based classification and anomaly detection of side-channel signals](https://doi.org/10.1117/12.2311329) — venue unavailable
+- 2018: [Defensive dropout for hardening deep neural networks under adversarial attacks](https://doi.org/10.1145/3240765.3264699) — venue unavailable
+- 2018: [Learning to Repair Software Vulnerabilities with Generative Adversarial Networks](http://arxiv.org/abs/1805.07475) — arXiv (Cornell University)
+- 2018: [Reducing Sampling Ratios Improves Bagging in Sparse Regression](http://arxiv.org/abs/1812.08808) — arXiv (Cornell University)
+- 2018: [Sound Signal Processing with Seq2Tree Network](https://doi.org/10.63317/4ze3sdpbibme) — Language Resources and Evaluation Conference (LREC)
+- 2018: [Tree Structured Multimedia Signal Modeling.](https://aaai.org/ocs/index.php/FLAIRS/FLAIRS18/paper/view/17675) — The Florida AI Research Society
+- 2017: [A Mathematical Analysis of Network Controllability Through Driver Nodes](https://doi.org/10.1109/tcss.2017.2698725) — IEEE Transactions on Computational Social Systems
+- 2017: [Automatic similarity detection and clustering of data](https://doi.org/10.1117/12.2267844) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Domain specific inpainting with concurrently pretrained generative adversarial networks](https://doi.org/10.1109/globalsip.2017.8309148) — IEEE Global Conference on Signal and Information Processing
+- 2016: [Compressive coding via random replicate mirror](https://doi.org/10.1109/globalsip.2016.7905821) — IEEE Global Conference on Signal and Information Processing
+- 2016: [Predicting local field potentials with recurrent neural networks](https://doi.org/10.1109/embc.2016.7590824) — venue unavailable
+- 2016: [Topological and statistical behavior classifiers for tracking applications](https://doi.org/10.1109/taes.2016.160405) — IEEE Transactions on Aerospace and Electronic Systems
+- 2016: [Wi(deband)-Fi](https://doi.org/10.1145/2989250.2989256) — ACM International Symposium on Mobility Management and Wireless Access (MobiWac)

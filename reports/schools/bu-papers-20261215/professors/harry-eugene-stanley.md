@@ -1,0 +1,289 @@
+# Harry Eugene Stanley
+
+283 source-linked bibliography records; 0 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2025: [Coordination of network heterogeneity and individual preferences promotes collective fairness.](https://dblp.org/rec/journals/patterns/HanMWSSCZ25) — broader bibliography
+- 2025: [Emergence of scaling in dockless bike-sharing systems for bike choice behavior](https://openalex.org/W4409546565) — broader bibliography
+- 2024: [Entropy production on cooperative opinion dynamics](https://openalex.org/W4392672799) — broader bibliography
+- 2024: [Limited visibility on the majority-vote model via scale-free network](https://openalex.org/W7215476345) — broader bibliography
+- 2024: [Local dominance unveils clusters in networks](https://openalex.org/W4399214944) — broader bibliography
+- 2024: [Spontaneous Recovery in Directed Dynamical Networks](https://openalex.org/W4391792488) — broader bibliography
+- 2024: [The evolution of k-shell in syndication networks reveals financial performance of venture capital institutions.](https://dblp.org/rec/journals/socnet/LiLCZZZS24) — broader bibliography
+- 2023: [A causal analytics framework for policy decisions on environmental health risks](https://openalex.org/W4385884311) — broader bibliography
+- 2023: [A general urban spreading pattern of COVID-19 and its underlying mechanism](https://openalex.org/W4318323745) — broader bibliography
+- 2023: [Acquaintance immunization with limited knowledge of network structure](https://openalex.org/W4385830020) — broader bibliography
+- 2023: [Unraveling the effects of network, direct and indirect reciprocity in online societies](https://openalex.org/W4322761492) — broader bibliography
+- 2022: [A Matrix Factorization Model for Hellinger-Based Trust Management in Social Internet of Things.](https://dblp.org/rec/journals/tdsc/AalibagiM0S22) — broader bibliography
+- 2022: [A New Look at Calendar Anomalies: Multifractality and Day-of-the-Week Effect.](https://dblp.org/rec/journals/entropy/StosicSVSS22) — broader bibliography
+- 2022: [A Novel Intelligent Ant Colony System Based on Blockchain.](https://dblp.org/rec/conf/swarm/WuPLSWK22) — broader bibliography
+- 2022: [Decompression dynamics of high density amorphous ice above and below the liquid-liquid critical point](https://openalex.org/W4205658207) — broader bibliography
+- 2022: [FLUCTUATIONS, NOISE AND SCALING IN THE CARDIO-PULMONARY SYSTEM](https://openalex.org/W4226061811) — broader bibliography
+- 2022: [Local dominance unveils clusters in networks.](https://dblp.org/rec/journals/corr/abs-2209-15497) — broader bibliography
+- 2022: [Most influential countries in the international medical device trade: Network-based analysis](https://openalex.org/W4283767731) — broader bibliography
+- 2022: [Network resilience](https://openalex.org/W4280523766) — broader bibliography
+- 2022: [Opinion dynamics in financial markets via random networks](https://openalex.org/W4226075388) — broader bibliography
+- 2022: [Percolation behaviors of finite components on complex networks](https://openalex.org/W4293107939) — broader bibliography
+- 2022: [Spatiotemporal Input Control: Leveraging Temporal Variation in Network Dynamics.](https://dblp.org/rec/journals/ieeejas/LinSLXWDS22) — broader bibliography
+- 2022: [Three Risky Decades: A Time for Econophysics?](https://dblp.org/rec/journals/entropy/KutnerSS22) — broader bibliography
+- 2022: [Three-state majority-vote model on small-world networks](https://openalex.org/W4205814339) — broader bibliography
+- 2021: [A Novel Causal Risk‐Based Decision‐Making Methodology: The Case of Coronavirus](https://openalex.org/W3093660866) — broader bibliography
+- 2021: [A Spatio-Temporal Co-Clustering Framework for Discovering Mobility Patterns: A Study of Manhattan Taxi Data.](https://dblp.org/rec/journals/access/LiuZSXL21) — broader bibliography
+- 2021: [A quantification method of non-failure cascading spreading in a network of networks](https://openalex.org/W4200238442) — broader bibliography
+- 2021: [A three-state opinion formation model for financial markets](https://openalex.org/W2944280318) — broader bibliography
+- 2021: [Assessing the Attraction of Cities on Venture Capital From a Scaling Law Perspective.](https://dblp.org/rec/journals/access/LiLCGMXS21) — broader bibliography
+- 2021: [Community detection and portfolio optimization](https://openalex.org/W4225592828) — broader bibliography
+- 2021: [Detecting the nation-based characteristics of industries in the global input-output network of networks](https://openalex.org/W3208662732) — broader bibliography
+- 2021: [Diffusion interactions between crossing fibers of the brain](https://openalex.org/W3131553318) — broader bibliography
+- 2021: [Gravity model in dockless bike-sharing systems within cities](https://openalex.org/W3121772369) — broader bibliography
+- 2021: [Impacts of Export Restrictions on the Global Personal Protective Equipment Trade Network During COVID‐19](https://openalex.org/W4200604069) — broader bibliography
+- 2021: [Measuring the systemic risk in indirect financial networks](https://openalex.org/W3189886232) — broader bibliography
+- 2021: [Multilayer financial networks and systemic importance: Evidence from China](https://openalex.org/W3196569328) — broader bibliography
+- 2021: [Non-Markovian thermal-bath-induced Brownian motion in velocity space in the presence of a magnetic field at arbitrary direction](https://openalex.org/W3130641398) — broader bibliography
+- 2021: [Optimal resilience of modular interacting networks](https://openalex.org/W3164302135) — broader bibliography
+- 2021: [Percolation of edge-coupled interdependent networks](https://openalex.org/W3170358534) — broader bibliography
+- 2021: [Percolation on coupled networks with multiple effective dependency links](https://openalex.org/W3145834068) — broader bibliography
+- 2021: [Short-run disequilibrium adjustment and long-run equilibrium in the international stock markets: A network-based approach](https://openalex.org/W3125936348) — broader bibliography
+- 2021: [Short-time Monte Carlo simulation of the majority-vote model on cubic lattices](https://openalex.org/W3080767579) — broader bibliography
+- 2021: [Three transport models for charged particles in three-dimensional semiconductors driven by a fractional noise](https://openalex.org/W3133823736) — broader bibliography
+- 2021: [Tracking Performance Limitations of Networked Control Systems With Repeated Zeros and Poles.](https://dblp.org/rec/journals/tac/ChenLWYGS21) — broader bibliography
+- 2020: [An Integrated Approach for Assessing the Impact of Large‐Scale Future Floods on a Highway Transport System](https://openalex.org/W3033511608) — broader bibliography
+- 2020: [Appendices](https://openalex.org/W4211104314) — broader bibliography
+- 2020: [Asymmetric interdependent networks with multiple-dependence relation](https://openalex.org/W3007810988) — broader bibliography
+- 2020: [Conclusions](https://openalex.org/W4211185305) — broader bibliography
+- 2020: [Control of mobile chaotic agents with jump-based connection adaption strategy](https://openalex.org/W3033270890) — broader bibliography
+- 2020: [Empirical Regularities](https://openalex.org/W4211020074) — broader bibliography
+- 2020: [Experimental tests for a liquid-liquid critical point in water](https://openalex.org/W3095008697) — broader bibliography
+- 2020: [Freedom of choice adds value to public goods](https://openalex.org/W3041731576) — broader bibliography
+- 2020: [History-dependent percolation on multiplex networks](https://openalex.org/W3007578665) — broader bibliography
+- 2020: [Innovation and the Growth of Business Firms A Stochastic Framework](https://openalex.org/W3201302146) — broader bibliography
+- 2020: [Introduction](https://openalex.org/W4211258966) — broader bibliography
+- 2020: [Majority-vote model with limited visibility: An investigation into filter bubbles](https://openalex.org/W3081429862) — broader bibliography
+- 2020: [Measuring social response to different journalistic techniques on Facebook](https://openalex.org/W3040624321) — broader bibliography
+- 2020: [Multilayer information spillover networks: measuring interconnectedness of financial institutions](https://openalex.org/W3094140700) — broader bibliography
+- 2020: [Multiple metastable network states in urban traffic](https://openalex.org/W3043151583) — broader bibliography
+- 2020: [Multiple phase transition in the non-symmetrical interdependent networks](https://openalex.org/W3035756437) — broader bibliography
+- 2020: [Nonlinear model of cascade failure in weighted complex networks considering overloaded edges](https://openalex.org/W3047737308) — broader bibliography
+- 2020: [Power-law distribution of degree–degree distance: A better representation of the scale-free property of complex networks](https://openalex.org/W3034343267) — broader bibliography
+- 2020: [Realistic modelling of information spread using peer-to-peer diffusion patterns](https://openalex.org/W3082139969) — broader bibliography
+- 2020: [Structural feedback in the control of complex networks](https://openalex.org/W3040303055) — broader bibliography
+- 2020: [Testing Our Assumptions](https://openalex.org/W4210970674) — broader bibliography
+- 2020: [Testing Our Predictions](https://openalex.org/W3187452258) — broader bibliography
+- 2020: [The impact of memory effect on resonance behavior in a fractional oscillator with small time delay](https://openalex.org/W3093224153) — broader bibliography
+- 2020: [The institutional characteristics of multifractal spectrum of China’s stock market](https://openalex.org/W2999439409) — broader bibliography
+- 2020: [The new wealth of nations: How STEM fields generate the prosperity and inequality of individuals, companies, and countries](https://openalex.org/W3097793156) — broader bibliography
+- 2020: [Three-State Majority-vote Model on Scale-Free Networks and the Unitary Relation for Critical Exponents](https://openalex.org/W3028086251) — broader bibliography
+- 2020: [Understanding interurban networks from a multiplexity perspective](https://openalex.org/W3003423694) — broader bibliography
+- 2020: [Universal Urban Spreading Pattern of COVID-19 and Its Underlying Mechanism.](https://dblp.org/rec/journals/corr/abs-2012-15161) — broader bibliography
+- 2020: [Universal patterns in passenger flight departure delays](https://openalex.org/W3098599226) — broader bibliography
+- 2020: [Unveiling causal interactions in complex systems](https://openalex.org/W3013034383) — broader bibliography
+- 2020: [Unveiling the Physics of the Mutual Interactions in Paramagnets](https://openalex.org/W3013727837) — broader bibliography
+- 2019: [A Comparative Study of Agricultural Exports between China and Thailand in the Background of the Belt and Road Initiative](https://openalex.org/W2946031873) — broader bibliography
+- 2019: [A Matrix Factorization Model for Hellinger-based Trust Management in Social IoT.](https://dblp.org/rec/journals/corr/abs-1909-12432) — broader bibliography
+- 2019: [A novel hybrid approach to Baltic Dry Index forecasting based on a combined dynamic fluctuation network and artificial intelligence method.](https://dblp.org/rec/journals/amc/ZhangCWGS19) — broader bibliography
+- 2019: [A universal state equation of particle gases for passenger flights in United States](https://openalex.org/W2995700556) — broader bibliography
+- 2019: [Cluster-based topological features of nodes in a multiplex network—from a network of networks perspective](https://openalex.org/W2973374504) — broader bibliography
+- 2019: [Communities and regularities in the behavior of investment fund managers](https://openalex.org/W2924331158) — broader bibliography
+- 2019: [Comparing null models for testing multifractality in time series](https://openalex.org/W2911306083) — broader bibliography
+- 2019: [Comparison of Econometric Models and Artificial Neural Networks Algorithms for the Prediction of Baltic Dry Index.](https://dblp.org/rec/journals/access/ZhangXS19) — broader bibliography
+- 2019: [Complex network approach for the structural optimization of global crude oil trade system](https://openalex.org/W2991185306) — broader bibliography
+- 2019: [Compressive Closeness in Networks.](https://dblp.org/rec/journals/corr/abs-1906-08335) — broader bibliography
+- 2019: [Compressive closeness in networks.](https://dblp.org/rec/journals/ans/MahyarHS19) — broader bibliography
+- 2019: [Correlation analysis and systemic risk measurement of regional, financial and global stock indices](https://openalex.org/W2972341183) — broader bibliography
+- 2019: [Credit creation under multiple banking regulations: The impact of balance sheet diversity on money supply](https://openalex.org/W2976035284) — broader bibliography
+- 2019: [Critical transitions in heterogeneous networks: Loss of low-degree nodes as an early warning signal](https://openalex.org/W2926835215) — broader bibliography
+- 2019: [Dynamic behavior analysis of an internet flow interaction model under cascading failures](https://openalex.org/W2967351337) — broader bibliography
+- 2019: [Effective degree theory for awareness and epidemic spreading on multiplex networks](https://openalex.org/W2913226385) — broader bibliography
+- 2019: [Electronic supplementary material for "spatial reciprocity in the evolution of cooperation" from Spatial reciprocity in the evolution of cooperation](https://openalex.org/W2971403823) — broader bibliography
+- 2019: [Enhanced Grüneisen Parameter in Supercooled Water](https://openalex.org/W2968583842) — broader bibliography
+- 2019: [Extreme risk induced by communities in interdependent networks](https://openalex.org/W2944327834) — broader bibliography
+- 2019: [Heterogeneous Graph Based Similarity Measure for Categorical Data Unsupervised Learning.](https://dblp.org/rec/journals/access/YeJGYS19) — broader bibliography
+- 2019: [Hidden interactions in financial markets](https://openalex.org/W2945702958) — broader bibliography
+- 2019: [Hydrophilic and hydrophobic competition in water-methanol solutions](https://openalex.org/W2948719860) — broader bibliography
+- 2019: [Identifying the peak point of systemic risk in international crude oil importing trade](https://openalex.org/W2930944228) — broader bibliography
+- 2019: [Increasing trend of scientists to switch between topics](https://openalex.org/W2905469878) — broader bibliography
+- 2019: [Insights into bootstrap percolation: Its equivalence with k-core percolation and the giant component](https://openalex.org/W2900364084) — broader bibliography
+- 2019: [Local floods induce large-scale abrupt failures of road networks](https://openalex.org/W2946721559) — broader bibliography
+- 2019: [Localized attack on networks with clustering](https://openalex.org/W2903597346) — broader bibliography
+- 2019: [Loss aversion, overconfidence and their effects on a virtual stock exchange](https://openalex.org/W2998348104) — broader bibliography
+- 2019: [Modeling Risk Contagion in the Venture Capital Market: A Multilayer Network Approach.](https://dblp.org/rec/journals/complexity/ZhangVSB19) — broader bibliography
+- 2019: [Multiple phase transitions in networks of directed networks](https://openalex.org/W2909361555) — broader bibliography
+- 2019: [Multiple-scale perturbation method on integro-differential equations: Application to continuous-time quantum walks on regular networks in non-Markovian reservoirs](https://openalex.org/W2949001221) — broader bibliography
+- 2019: [NON-POISSON DONATION BEHAVIORS IN VIRTUAL WORLDS](https://openalex.org/W2912110068) — broader bibliography
+- 2019: [Network analysis of the worldwide footballer transfer market](https://openalex.org/W2898972681) — broader bibliography
+- 2019: [New dynamics between volume and volatility](https://openalex.org/W2923288173) — broader bibliography
+- 2019: [P-Tensor Product in Compressed Sensing.](https://dblp.org/rec/journals/iotj/PengMLSY19) — broader bibliography
+- 2019: [Propinquity drives the emergence of network structure and density](https://openalex.org/W2975514780) — broader bibliography
+- 2019: [Repulsive synchronization in complex networks](https://openalex.org/W2946839437) — broader bibliography
+- 2019: [Research on the Growth Rate of China-Thailand Agriculture Import and Export Comparatively under the Background of the Belt and Road](https://openalex.org/W2972887021) — broader bibliography
+- 2019: [Revisiting the weak-form efficiency of the EUR/CHF exchange rate market: Evidence from episodes of different Swiss franc regimes](https://openalex.org/W2918344600) — broader bibliography
+- 2019: [Robustness of partially interdependent networks under combined attack](https://openalex.org/W2912003131) — broader bibliography
+- 2019: [Robustness on interdependent networks with a multiple-to-multiple dependent relationship](https://openalex.org/W2962107956) — broader bibliography
+- 2019: [Scale-free resilience of real traffic jams](https://openalex.org/W2799147922) — broader bibliography
+- 2019: [Scaling relations and finite-size scaling in gravitationally correlated lattice percolation models](https://openalex.org/W2998639372) — broader bibliography
+- 2019: [Spatial reciprocity in the evolution of cooperation](https://openalex.org/W2930839691) — broader bibliography
+- 2019: [Structural and functional robustness of networked critical infrastructure systems under different failure scenarios](https://openalex.org/W2911992473) — broader bibliography
+- 2019: [Structural properties of statistically validated empirical information networks](https://openalex.org/W2922325712) — broader bibliography
+- 2019: [Study Comparatively on Agricultural Imports between China and Thailand in the Background of the Belt and Road Initiative](https://openalex.org/W2949041517) — broader bibliography
+- 2019: [The Versatility of Money Multiplier Under Basel III Regulations](https://openalex.org/W2908470335) — broader bibliography
+- 2019: [The impact of regional financial development on economic growth in Beijing–Tianjin–Hebei region: A spatial econometric analysis](https://openalex.org/W2912316643) — broader bibliography
+- 2019: [The resonance behavior in the fractional harmonic oscillator with time delay and fluctuating mass](https://openalex.org/W2996093294) — broader bibliography
+- 2019: [Time-varying lead–lag structure between the crude oil spot and futures markets](https://openalex.org/W2921039356) — broader bibliography
+- 2019: [Ultrafast synchronization via local observation](https://openalex.org/W2963388538) — broader bibliography
+- 2019: [Universal behavior of cascading failures in interdependent networks](https://openalex.org/W2980897376) — broader bibliography
+- 2019: [Universal fluctuations in growth dynamics of economic systems](https://openalex.org/W2773464391) — broader bibliography
+- 2019: [Water’s two-critical-point scenario in the Ising paradigm](https://openalex.org/W2954662355) — broader bibliography
+- 2019: [リオ・オリンピックにおける獲得メダル数のZipfの分布](https://openalex.org/W7213960082) — broader bibliography
+- 2019: [多重ネットワークにおけるノードのクラスタに基づくトポロジー的特徴-ネットワークからの視点【JST・京大機械翻訳】](https://openalex.org/W3215483364) — broader bibliography
+- 2018: [A Compressive Sensing Framework for Distributed Detection of High Closeness Centrality Nodes in Networks.](https://dblp.org/rec/conf/complexnetworks/MahyarHKGS18) — broader bibliography
+- 2018: [A general social contagion dynamic in interconnected lattices](https://openalex.org/W2884407555) — broader bibliography
+- 2018: [A methodological framework for vulnerability analysis of interdependent infrastructure systems under deliberate attacks](https://openalex.org/W2897860375) — broader bibliography
+- 2018: [A multiple perspective method for urban subway network robustness analysis](https://openalex.org/W2884582013) — broader bibliography
+- 2018: [A novel hybrid method of forecasting crude oil prices using complex network science and artificial intelligence algorithms](https://openalex.org/W2802180511) — broader bibliography
+- 2018: [A study of Chinese regional hierarchical structure based on surnames](https://openalex.org/W2903410691) — broader bibliography
+- 2018: [An Analytical Solution to the $k$-core Pruning Process](https://openalex.org/W4307055612) — broader bibliography
+- 2018: [An approach for cascading effects within critical infrastructure systems](https://openalex.org/W2811082449) — broader bibliography
+- 2018: [Analysis of fluctuations in the first return times of random walks on regular branched networks](https://openalex.org/W2804128632) — broader bibliography
+- 2018: [Comparison of the roughness scaling of the surface topography of Earth and Venus](https://openalex.org/W2889656203) — broader bibliography
+- 2018: [Control energy of complex networks towards distinct mixture states](https://openalex.org/W2831763325) — broader bibliography
+- 2018: [Cross-sectional fluctuation scaling in the high-frequency illiquidity of Chinese stocks](https://openalex.org/W2802962747) — broader bibliography
+- 2018: [Degree distributions and motif profiles of limited penetrable horizontal visibility graphs](https://openalex.org/W2808939476) — broader bibliography
+- 2018: [Dual-induced multifractality in online viewing activity](https://openalex.org/W2784306928) — broader bibliography
+- 2018: [Dynamics of social contagions with local trend imitation](https://openalex.org/W2964082667) — broader bibliography
+- 2018: [Economic and political effects on currency clustering dynamics](https://openalex.org/W2762896470) — broader bibliography
+- 2018: [Effect of Strong Opinions on the Dynamics of the Majority-Vote Model](https://openalex.org/W2805145710) — broader bibliography
+- 2018: [Effects of time-delays in the dynamics of social contagions](https://openalex.org/W2772826573) — broader bibliography
+- 2018: [Emergence of the unified right- and left-wing populism—When radical societal changes become more important than ideology](https://openalex.org/W2901160859) — broader bibliography
+- 2018: [Enabling Controlling Complex Networks with Local Topological Information](https://openalex.org/W2807485049) — broader bibliography
+- 2018: [Exact results of the limited penetrable horizontal visibility graph associated to random time series and its application](https://openalex.org/W2963832159) — broader bibliography
+- 2018: [Extracting h-Backbone as a Core Structure in Weighted Networks](https://openalex.org/W2890030419) — broader bibliography
+- 2018: [Factors influencing message dissemination through social media](https://openalex.org/W2806999105) — broader bibliography
+- 2018: [Flexibility of thought in high creative individuals represented by percolation analysis](https://openalex.org/W2783488042) — broader bibliography
+- 2018: [Forecasting innovations in science, technology, and education](https://openalex.org/W2904226860) — broader bibliography
+- 2018: [Industrial structure upgrading and the impact of the capital market from 1998 to 2015: A spatial econometric analysis in Chinese regions](https://openalex.org/W2891510022) — broader bibliography
+- 2018: [Information Feedback in Temporal Networks as a Predictor of Market Crashes.](https://dblp.org/rec/journals/complexity/BegusicKKSP18) — broader bibliography
+- 2018: [Insights into Bootstrap Percolation: Its Equivalence with k-core Percolation and the Giant Component.](https://dblp.org/rec/journals/corr/abs-1811-03995) — broader bibliography
+- 2018: [Inter-event time interval analysis of organizational-level activity: Venture capital market case](https://openalex.org/W2892363386) — broader bibliography
+- 2018: [Interactive social contagions and co-infections on complex networks](https://openalex.org/W2785136027) — broader bibliography
+- 2018: [Ising-like Models with Energy-Volume Coupling](https://openalex.org/W2791452225) — broader bibliography
+- 2018: [Local structure can identify and quantify influential global spreaders in large scale social networks](https://openalex.org/W2804502241) — broader bibliography
+- 2018: [Majority-vote model for financial markets](https://openalex.org/W2897554671) — broader bibliography
+- 2018: [Moments of global first passage time and first return time on tree-like fractals](https://openalex.org/W2892007910) — broader bibliography
+- 2018: [Optimal community structure for social contagions](https://openalex.org/W2798345312) — broader bibliography
+- 2018: [Optimal imitation capacity and crossover phenomenon in the dynamics of social contagions](https://openalex.org/W2809654944) — broader bibliography
+- 2018: [Optimal resource diffusion for suppressing disease spreading in multiplex networks](https://openalex.org/W2783911066) — broader bibliography
+- 2018: [Power iteration ranking via hybrid diffusion for vital nodes identification](https://openalex.org/W2801037426) — broader bibliography
+- 2018: [Predicting epidemic threshold of correlated networks: A comparison of methods](https://openalex.org/W2796136344) — broader bibliography
+- 2018: [Regional surname affinity: A spatial network approach](https://openalex.org/W2906185283) — broader bibliography
+- 2018: [Resilience of networks with community structure behaves as if under an external field](https://openalex.org/W2798719097) — broader bibliography
+- 2018: [Scaling properties of extreme price fluctuations in Bitcoin markets](https://openalex.org/W2791577170) — broader bibliography
+- 2018: [Social contagions with communication channel alternation on multiplex networks](https://openalex.org/W2743044718) — broader bibliography
+- 2018: [Statistical mechanics of a coevolving spin system](https://openalex.org/W2740633893) — broader bibliography
+- 2018: [Stock market as temporal network](https://openalex.org/W2771915725) — broader bibliography
+- 2018: [Strategy for stopping failure cascades in interdependent networks](https://openalex.org/W2807492715) — broader bibliography
+- 2018: [Suppressing epidemic spreading in multiplex networks with social-support](https://openalex.org/W2742439845) — broader bibliography
+- 2018: [Switch between critical percolation modes in city traffic dynamics](https://openalex.org/W2907222094) — broader bibliography
+- 2018: [The Zipf’s Distribution of the Number of Medals in 2016 Olympic Game in Rio DeJaneiro](https://openalex.org/W2907186185) — broader bibliography
+- 2018: [The impact of margin trading on share price evolution: A cascading failure model investigation](https://openalex.org/W2794847989) — broader bibliography
+- 2018: [The q -dependent detrended cross-correlation analysis of stock market](https://openalex.org/W2610454053) — broader bibliography
+- 2018: [The role of bridge nodes between layers on epidemic spreading](https://openalex.org/W2904485785) — broader bibliography
+- 2018: [Topological properties of the limited penetrable horizontal visibility graph family](https://openalex.org/W2768400051) — broader bibliography
+- 2018: [Understanding spatial public goods games on three-layer networks](https://openalex.org/W2897369576) — broader bibliography
+- 2018: [Which Artificial Intelligence Algorithm Better Predicts the Chinese Stock Market?](https://dblp.org/rec/journals/access/ChenQWWDS18) — broader bibliography
+- 2017: [A generalization of random matrix theory and its application to statistical physics](https://openalex.org/W2583475798) — broader bibliography
+- 2017: [A hybrid network-based method for the detection of disease-related genes](https://openalex.org/W2765751921) — broader bibliography
+- 2017: [A nonlinear delayed model for the immune response in the presence of viral mutation](https://openalex.org/W2618408485) — broader bibliography
+- 2017: [Analysis and evaluation of the entropy indices of a static network structure](https://openalex.org/W2745993794) — broader bibliography
+- 2017: [Anatomy of news consumption on Facebook](https://openalex.org/W2594227947) — broader bibliography
+- 2017: [Biological conservation law as an emerging functionality in dynamical neuronal networks](https://openalex.org/W2767025419) — broader bibliography
+- 2017: [Cascading Failures in Interdependent Networks with Multiple Supply-Demand Links and Functionality Thresholds](https://openalex.org/W2739720881) — broader bibliography
+- 2017: [Characterizing core–periphery structure of complex network by h -core and fingerprint curve](https://openalex.org/W2771808924) — broader bibliography
+- 2017: [Characterizing departure delays of flights in passenger aviation network of United States](https://openalex.org/W2582607408) — broader bibliography
+- 2017: [Comparative Analysis and Classification of Cassette Exons and Constitutive Exons](https://openalex.org/W2771919826) — broader bibliography
+- 2017: [Confidence and self-attribution bias in an artificial stock market](https://openalex.org/W2591514681) — broader bibliography
+- 2017: [Contrasting microscopic interactions determine the properties of water/methanol solutions](https://openalex.org/W2749523883) — broader bibliography
+- 2017: [Controllability of giant connected components in a directed network](https://openalex.org/W2607797726) — broader bibliography
+- 2017: [Cross-correlations and influence in world gold markets](https://openalex.org/W2751859639) — broader bibliography
+- 2017: [Discovering disease-associated genes in weighted protein–protein interaction networks](https://openalex.org/W2778301454) — broader bibliography
+- 2017: [Dynamical Systems and Chaos](https://openalex.org/W2583388998) — broader bibliography
+- 2017: [Electricity and Magnetism](https://openalex.org/W4235779584) — broader bibliography
+- 2017: [Emergence of communities and diversity in social networks](https://openalex.org/W2539708994) — broader bibliography
+- 2017: [Emergence of hysteresis loop in social contagions on complex networks](https://openalex.org/W2735117501) — broader bibliography
+- 2017: [Eradicating catastrophic collapse in interdependent networks via reinforced nodes](https://openalex.org/W2354380180) — broader bibliography
+- 2017: [Extreme risk spillover network: application to financial institutions](https://openalex.org/W2593136423) — broader bibliography
+- 2017: [Fractals in Theoretical Physics](https://openalex.org/W406008493) — broader bibliography
+- 2017: [Generalized model for k -core percolation and interdependent networks](https://openalex.org/W2593757147) — broader bibliography
+- 2017: [Geometric Navigation of Axons in a Cerebral Pathway: Comparing dMRI with Tract Tracing and Immunohistochemistry](https://openalex.org/W2587950606) — broader bibliography
+- 2017: [Income and wealth distribution of the richest Norwegian individuals: An inequality analysis](https://openalex.org/W2545423529) — broader bibliography
+- 2017: [Interconnectedness and systemic risk of China's financial institutions](https://openalex.org/W2771804219) — broader bibliography
+- 2017: [Limit-order book resiliency after effective market orders: spread, depth and intensity](https://openalex.org/W2586281751) — broader bibliography
+- 2017: [MULTIFRACTAL CROSS WAVELET ANALYSIS](https://openalex.org/W2547738023) — broader bibliography
+- 2017: [Mechanics](https://openalex.org/W4253695068) — broader bibliography
+- 2017: [Model of brain activation predicts the neural collective influence map of the brain](https://openalex.org/W2598580203) — broader bibliography
+- 2017: [Modeling confirmation bias and polarization](https://openalex.org/W2471945448) — broader bibliography
+- 2017: [Multiplex network analysis of employee performance and employee social relationships](https://openalex.org/W2748044899) — broader bibliography
+- 2017: [Multiscale multifractal DCCA and complexity behaviors of return intervals for Potts price model](https://openalex.org/W2770183279) — broader bibliography
+- 2017: [Opinion dynamics in activity-driven networks](https://openalex.org/W2783074899) — broader bibliography
+- 2017: [Predicting the Rise of EU Right-Wing Populism in Response to Unbalanced Immigration.](https://dblp.org/rec/journals/complexity/PodobnikJKS17) — broader bibliography
+- 2017: [Promotion of cooperation induced by two-sided players in prisoner’s dilemma game](https://openalex.org/W2752954581) — broader bibliography
+- 2017: [Punishment diminishes the benefits of network reciprocity in social dilemma experiments](https://openalex.org/W2778282313) — broader bibliography
+- 2017: [Quantum Mechanics](https://openalex.org/W4250041713) — broader bibliography
+- 2017: [Ranking the economic importance of countries and industries](https://openalex.org/W2963813562) — broader bibliography
+- 2017: [Short term prediction of extreme returns based on the recurrence interval analysis](https://openalex.org/W2545771372) — broader bibliography
+- 2017: [Simple spatial scaling rules behind complex cities](https://openalex.org/W2769918300) — broader bibliography
+- 2017: [Social contagions on interdependent lattice networks](https://openalex.org/W2595289951) — broader bibliography
+- 2017: [Social contagions with communication channels alternation on multiplex networks.](https://dblp.org/rec/journals/corr/abs-1708-01724) — broader bibliography
+- 2017: [Statistical Physics](https://openalex.org/W4252562636) — broader bibliography
+- 2017: [Statistical characteristics of breakthrough discoveries in science using the metaphor of black and white swans](https://openalex.org/W2623220055) — broader bibliography
+- 2017: [Stock market contagion during the global financial crisis: A multiscale approach](https://openalex.org/W2570822076) — broader bibliography
+- 2017: [The Role of Credit Expansion and Debt Circulation in Economic Growth](https://openalex.org/W2770217184) — broader bibliography
+- 2017: [The co-evolution of networks and prisoner’s dilemma game by considering sensitivity and visibility](https://openalex.org/W2598321664) — broader bibliography
+- 2017: [The mechanisms of labor division from the perspective of individual optimization](https://openalex.org/W2734838390) — broader bibliography
+- 2017: [The resonant behavior in the oscillator with double fractional-order damping under the action of nonlinear multiplicative noise](https://openalex.org/W2750816092) — broader bibliography
+- 2017: [The science of science: From the perspective of complex systems](https://openalex.org/W2765658614) — broader bibliography
+- 2017: [Unification of theoretical approaches for epidemic spreading on complex networks](https://openalex.org/W2565615699) — broader bibliography
+- 2017: [Unveiling Molecular Changes in Water by Small Luminescent Nanoparticles](https://openalex.org/W2626165134) — broader bibliography
+- 2016: [$k$-core percolation on complex networks: Comparing random, localized and targeted attacks.](https://dblp.org/rec/journals/corr/YuanDSH16) — broader bibliography
+- 2016: [A statistical physics implementation of Coase׳s theory of the firm](https://openalex.org/W2515429812) — broader bibliography
+- 2016: [Breakdown of interdependent directed networks](https://openalex.org/W2258345980) — broader bibliography
+- 2016: [Cascading failures in interdependent networks with finite functional components](https://openalex.org/W2308013388) — broader bibliography
+- 2016: [Community Analysis of Global Financial Markets](https://openalex.org/W2370290609) — broader bibliography
+- 2016: [Correlation Structure and Evolution of World Stock Markets: Evidence from Pearson and Partial Correlation-Based Networks](https://openalex.org/W2537156869) — broader bibliography
+- 2016: [Crises and Physical Phases of a Bipartite Market Model](https://openalex.org/W2523356623) — broader bibliography
+- 2016: [Dynamical properties of water-methanol solutions](https://openalex.org/W2257803161) — broader bibliography
+- 2016: [Early warning of large volatilities based on recurrence interval analysis in Chinese stock markets](https://openalex.org/W2249909508) — broader bibliography
+- 2016: [Energy landscape in protein folding and unfolding](https://openalex.org/W2296239589) — broader bibliography
+- 2016: [Estimating Tipping Points in Feedback-Driven Financial Networks.](https://dblp.org/rec/journals/jstsp/KostanjcarBSP16) — broader bibliography
+- 2016: [Exacerbated vulnerability of coupled socio-economic risk in complex networks](https://openalex.org/W2551950867) — broader bibliography
+- 2016: [Extreme risk spillover effects in world gold markets and the global financial crisis](https://openalex.org/W2509089208) — broader bibliography
+- 2016: [Fractal dynamics in physioloc disease and aging](https://openalex.org/W2436184145) — broader bibliography
+- 2016: [How Fear of Future Outcomes Affects Social Dynamics](https://openalex.org/W2478163924) — broader bibliography
+- 2016: [Localized attack on clustering networks.](https://dblp.org/rec/journals/corr/DongHDSSH16) — broader bibliography
+- 2016: [Locating the source of diffusion in complex networks by time-reversal backward spreading](https://openalex.org/W2319805406) — broader bibliography
+- 2016: [Measuring information-based energy and temperature of literary texts](https://openalex.org/W2554989099) — broader bibliography
+- 2016: [Modeling confirmation bias and polarization.](https://dblp.org/rec/journals/corr/VicarioSCSQ16) — broader bibliography
+- 2016: [Multiple tipping points and optimal repairing in interacting networks](https://openalex.org/W1588489296) — broader bibliography
+- 2016: [Multiple-scale integro-differential perturbation method for generic non-Markovian environments](https://openalex.org/W2305520446) — broader bibliography
+- 2016: [Multiscale multifractal detrended-fluctuation analysis of two-dimensional surfaces](https://openalex.org/W2338026059) — broader bibliography
+- 2016: [NMR spectroscopy study of local correlations in water](https://openalex.org/W2560049131) — broader bibliography
+- 2016: [On the existence of two states in liquid water: impact on biological and nanoscopic systems](https://openalex.org/W2528612598) — broader bibliography
+- 2016: [Percolation of networks with directed dependency links](https://openalex.org/W2295661434) — broader bibliography
+- 2016: [Predicting the epidemic threshold of the susceptible-infected-recovered model](https://openalex.org/W2201842515) — broader bibliography
+- 2016: [Quantifying immediate price impact of trades based on the k-shell decomposition of stock trading networks](https://openalex.org/W2556884869) — broader bibliography
+- 2016: [Recovery of Interdependent Networks](https://openalex.org/W2283913623) — broader bibliography
+- 2016: [Robustness of assembly supply chain networks by considering risk propagation and cascading failure](https://openalex.org/W2343815678) — broader bibliography
+- 2016: [Skill complementarity enhances heterophily in collaboration networks](https://openalex.org/W1922643369) — broader bibliography
+- 2016: [Some Considerations on Confined Water: The Thermal Behavior of Transport Properties in Water-Glycerol and Water-Methanol Mixtures](https://openalex.org/W2519093584) — broader bibliography
+- 2016: [Some considerations on the transport properties of water-glycerol suspensions](https://openalex.org/W2225141776) — broader bibliography
+- 2016: [Statistical Collapse of Excessive Market Losses](https://openalex.org/W2431110550) — broader bibliography
+- 2016: [Stochastic model of financial markets reproducing scaling and memory in volatility return intervals](https://openalex.org/W985360121) — broader bibliography
+- 2016: [Structural Interpretation of the Large Slowdown of Water Dynamics at Stacked Phospholipid Membranes for Decreasing Hydration Level: All-Atom Molecular Dynamics](https://openalex.org/W2344118589) — broader bibliography
+- 2016: [Suppressing disease spreading by using information diffusion on multiplex networks](https://openalex.org/W2338335864) — broader bibliography
+- 2016: [The H-index of a network node and its relation to degree and coreness](https://openalex.org/W2261717057) — broader bibliography
+- 2016: [The phase behavior study of human antibody solution using multi-scale modeling](https://openalex.org/W2556530402) — broader bibliography
+- 2016: [The spreading of misinformation online](https://openalex.org/W2232384272) — broader bibliography
+- 2016: [Universality of market superstatistics](https://openalex.org/W1739386434) — broader bibliography
+- 2016: [Water: A Tale of Two Liquids](https://openalex.org/W2462754557) — broader bibliography
+- 2016: [Who are the net senders and recipients of volatility spillovers in China’s financial markets?](https://openalex.org/W2346898093) — broader bibliography
+- 2016: [k -core percolation on complex networks: Comparing random, localized, and targeted attacks](https://openalex.org/W2406732918) — broader bibliography

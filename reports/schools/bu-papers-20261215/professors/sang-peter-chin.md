@@ -1,0 +1,193 @@
+# Sang (“Peter”) Chin
+
+187 source-linked bibliography records; 59 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [ABCD: All Biases Come Disguised.](https://dblp.org/rec/journals/corr/abs-2602-17445) — broader bibliography
+- 2026: [Analytica: Soft Propositional Reasoning for Robust and Scalable LLM-Driven Analysis.](https://dblp.org/rec/journals/corr/abs-2604-23072) — broader bibliography
+- 2026: [AsymPuzl: A minimal puzzle testbed for LLM-based two agent communication with information asymmetry.](https://dblp.org/rec/conf/esann/CadetKC26) — broader bibliography
+- 2026: [BlueSTAR: Tiered Agentic Architecture for Autonomous Cyber Defense](https://openalex.org/W7212311174) — broader bibliography
+- 2026: [CDGP: Contrastive Dual Gaussian Processes for Weakly Supervised Anomaly Segmentation](https://openalex.org/W7203902030) — broader bibliography
+- 2026: [Cost-Effective Agent Harnesses for Abstract Reasoning and Generalization on ARC-AGI-1](https://openalex.org/W7167824343) — broader bibliography
+- 2026: [DNQ: Deep Nash Q-Network for Partially Observable n-Player Games.](https://dblp.org/rec/journals/corr/abs-2606-06480) — broader bibliography
+- 2026: [Decoding disorder: Machine learning unlocks multi-wavelength and intensity sensing in a single indium oxysulfide phototransistor](https://openalex.org/W7127984431) — broader bibliography
+- 2026: [Do Audio Language Models Hear and Read Distinctive Features Alike?](https://openalex.org/W7214366863) — broader bibliography
+- 2026: [FORMULA: FORmation MPC with neUral barrier Learning for safety Assurance.](https://dblp.org/rec/conf/ivs/XieZC26) — broader bibliography
+- 2026: [FORMULA: FORmation MPC with neUral barrier Learning for safety Assurance.](https://dblp.org/rec/journals/corr/abs-2604-04409) — broader bibliography
+- 2026: [L2R-EV: Learning What to Repair in Electric Ride-Pooling with Finite Charger Queues](https://openalex.org/W7215060884) — broader bibliography
+- 2026: [MoDAl: Self-Supervised Neural Modality Discovery via Decorrelation for Speech Neuroprosthesis.](https://dblp.org/rec/journals/corr/abs-2605-00025) — broader bibliography
+- 2026: [Optimistic Policy Regularization.](https://dblp.org/rec/journals/corr/abs-2603-06793) — broader bibliography
+- 2026: [Probing Minimalist Phase Structure in LLMs: What Universal Dependencies Cannot Represent.](https://dblp.org/rec/journals/corr/abs-2605-26431) — broader bibliography
+- 2026: [Quantum-Inspired Hybrid Neural Networks for Neural Decoding: A Controlled Ablation Study of Learnable Quantum Sidecar Integration](https://openalex.org/W7204182922) — broader bibliography
+- 2026: [RADAR: Relative Angular Divergence Across Representations.](https://dblp.org/rec/journals/corr/abs-2605-23028) — broader bibliography
+- 2026: [Retrieval-Augmented LLMs for Security Incident Analysis.](https://dblp.org/rec/conf/cais/CadetSMKFBBCO26) — broader bibliography
+- 2026: [Retrieval-Augmented LLMs for Security Incident Analysis.](https://dblp.org/rec/journals/corr/abs-2603-18196) — broader bibliography
+- 2026: [SBM With Multiple Samples: Improved Spectral Recovery.](https://dblp.org/rec/journals/corr/abs-2606-24141) — broader bibliography
+- 2026: [SPARC: Subspace Position-Aware Robust Few-Shot Calibration for Distribution-Shifted Industrial Anomaly Detection](https://openalex.org/W7203894665) — broader bibliography
+- 2026: [Simplify to Amplify: Achieving Information-Theoretic Bounds with Fewer Steps in Spectral Community Detection.](https://dblp.org/rec/journals/corr/abs-2602-17104) — broader bibliography
+- 2026: [Sphere of Influence Centrality via Shapley Values: Empirical Approximation and Network Coverage Analysis.](https://dblp.org/rec/journals/corr/abs-2606-24121) — broader bibliography
+- 2026: [TADA: A Generative Framework for Speech Modeling via Text-Acoustic Dual Alignment.](https://dblp.org/rec/journals/corr/abs-2602-23068) — broader bibliography
+- 2026: [Weak adversarial networks for solving 2D incompressible Navier–Stokes-Brinkman equations](https://openalex.org/W7196957593) — broader bibliography
+- 2025: [$K$-MSHC: Unmasking Minimally Sufficient Head Circuits in Large Language Models with Experiments on Syntactic Classification Tasks](https://openalex.org/W4416131043) — broader bibliography
+- 2025: [Advancing Differentiable Economics: A Neural Network Framework for Revenue-Maximizing Combinatorial Auction Mechanisms.](https://dblp.org/rec/journals/corr/abs-2501-19219) — broader bibliography
+- 2025: [AsymPuzl: An Asymmetric Puzzle for multi-agent cooperation.](https://dblp.org/rec/journals/corr/abs-2512-03466) — broader bibliography
+- 2025: [Degree Matrix Comparison for Graph Alignment.](https://dblp.org/rec/conf/hpec/WangC25) — broader bibliography
+- 2025: [Explore Reinforced: Equilibrium Approximation with Reinforcement Learning.](https://dblp.org/rec/conf/gamesec/NowakXGYFLCC24) — broader bibliography
+- 2025: [Hermitian Matrix Function Synthesis without Block-Encoding](https://openalex.org/W7117166851) — broader bibliography
+- 2025: [Hierarchical Multi-agent Reinforcement Learning for Cyber Network Defense.](https://dblp.org/rec/conf/ifaamas/SinghRGOB0O25) — broader bibliography
+- 2025: [Implementation of a machine learning model and direct-to-patient outreach program for targeted screening for familial hypercholesterolemia](https://openalex.org/W4409360593) — broader bibliography
+- 2025: [MA-RAG: Multi-Agent Retrieval-Augmented Generation via Collaborative Chain-of-Thought Reasoning.](https://dblp.org/rec/journals/corr/abs-2505-20096) — broader bibliography
+- 2025: [Nash Q-Network for Multi-Agent Cybersecurity Simulation.](https://dblp.org/rec/journals/corr/abs-2509-00678) — broader bibliography
+- 2025: [Nash Q-Network for Multi-agent Cybersecurity Simulation.](https://dblp.org/rec/conf/gamesec/XieKCC24) — broader bibliography
+- 2025: [PoolFlip: A Multi-Agent Reinforcement Learning Security Environment for Cyber Defense.](https://dblp.org/rec/journals/corr/abs-2508-19488) — broader bibliography
+- 2025: [PoolFlip: A Multi-agent Reinforcement Learning Security Environment for Cyber Defense.](https://dblp.org/rec/conf/gamesec/CadetBDOC24) — broader bibliography
+- 2025: [Quantitative Resilience Modeling for Autonomous Cyber Defense.](https://dblp.org/rec/journals/corr/abs-2503-02780) — broader bibliography
+- 2025: [Ricci Matrix Comparison for Graph Alignment: A DMC Variation.](https://dblp.org/rec/journals/corr/abs-2505-15831) — broader bibliography
+- 2025: [Strategic Cyber Defense via Reinforcement Learning-Guided Combinatorial Auctions.](https://dblp.org/rec/conf/hpec/PhamVC25) — broader bibliography
+- 2025: [Strategic Cyber Defense via Reinforcement Learning-Guided Combinatorial Auctions.](https://dblp.org/rec/journals/corr/abs-2509-10983) — broader bibliography
+- 2025: [Teaching Wav2Vec2 the Language of the Brain.](https://dblp.org/rec/journals/corr/abs-2501-09459) — broader bibliography
+- 2025: [Teleportation-Based Defenses for Privacy in Approximate Machine Unlearning.](https://dblp.org/rec/journals/corr/abs-2512-00272) — broader bibliography
+- 2025: [Tree Search for Simultaneous Move Games via Equilibrium Approximation.](https://dblp.org/rec/conf/gamesec/YuOC24) — broader bibliography
+- 2025: [VoD-3DGS: View-opacity-Dependent 3D Gaussian Splatting.](https://dblp.org/rec/journals/corr/abs-2501-17978) — broader bibliography
+- 2025: [ZipNN: Lossless Compression for AI Models.](https://dblp.org/rec/conf/IEEEcloud/HershcovitchWCGLOEMCSH25) — broader bibliography
+- 2024: [AAPM: Large Language Model Agent-based Asset Pricing Models.](https://dblp.org/rec/journals/corr/abs-2409-17266) — broader bibliography
+- 2024: [Adversarial Learning for MRI Reconstruction and Classification of Cognitively Impaired Individuals.](https://doi.org/10.1109/access.2024.3408840) — BU attributed
+- 2024: [Bridging Neural and Symbolic Representations with Transitional Dictionary Learning.](https://dblp.org/rec/conf/iclr/Cheng024a) — broader bibliography
+- 2024: [Can Language Models Take A Hint? Prompting for Controllable Contextualized Commonsense Inference.](https://dblp.org/rec/journals/corr/abs-2410-02202) — broader bibliography
+- 2024: [Degree Matrix Comparison for Graph Alignment.](https://dblp.org/rec/journals/corr/abs-2411-07475) — broader bibliography
+- 2024: [Detecting Continuous Gravitational Waves Using Generated Training Data.](https://dblp.org/rec/conf/icassp/HerrmannKHMGC0024) — broader bibliography
+- 2024: [Explore Reinforced: Equilibrium Approximation with Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2412-02016) — broader bibliography
+- 2024: [Graphical Learning Optimization and Dimensionality Reduction with Geometric Multi-Resolution Analysis.](https://dblp.org/rec/conf/hpec/SchenkelbergGGL24) — broader bibliography
+- 2024: [Hierarchical Multi-agent Reinforcement Learning for Cyber Network Defense.](https://dblp.org/rec/journals/corr/abs-2410-17351) — broader bibliography
+- 2024: [Lossless and Near-Lossless Compression for Foundation Models.](https://dblp.org/rec/journals/corr/abs-2404-15198) — broader bibliography
+- 2024: [Reward-RAG: Enhancing RAG with Reward Driven Supervision.](https://dblp.org/rec/journals/corr/abs-2410-03780) — broader bibliography
+- 2024: [Safe multi-agent reinforcement learning for bimanual dexterous manipulation.](https://dblp.org/rec/conf/iros/ZhanC24) — broader bibliography
+- 2024: [SocioDojo: Building Lifelong Analytical Agents with Real-world Text and Time Series.](https://dblp.org/rec/conf/iclr/Cheng024) — broader bibliography
+- 2024: [TopoX: A Suite of Python Packages for Machine Learning on Topological Domains.](https://dblp.org/rec/journals/jmlr/HajijPFAABBBBB024) — broader bibliography
+- 2024: [TopoX: A Suite of Python Packages for Machine Learning on Topological Domains.](https://dblp.org/rec/journals/corr/abs-2402-02441) — broader bibliography
+- 2024: [Tree Search for Simultaneous Move Games via Equilibrium Approximation.](https://dblp.org/rec/journals/corr/abs-2406-10411) — broader bibliography
+- 2024: [Weisfeiler and Lehman Go Paths: Learning Topological Features via Path Complexes.](https://dblp.org/rec/conf/aaai/Truong024) — broader bibliography
+- 2024: [ZipNN: Lossless Compression for AI Models.](https://dblp.org/rec/journals/corr/abs-2411-05239) — broader bibliography
+- 2023: [A Deep Learning Framework for Risk-Based Stratification of Cognitively Impaired Individuals](https://doi.org/10.2139/ssrn.4444681) — BU attributed
+- 2023: [ANEDA: Adaptable Node Embeddings for Shortest Path Distance Approximation.](https://dblp.org/rec/conf/hpec/PaciniGCC23) — broader bibliography
+- 2023: [Adversarial Transformer Language Models for Contextual Commonsense Inference.](https://dblp.org/rec/journals/corr/abs-2302-05406) — broader bibliography
+- 2023: [Deep Distance Sensitivity Oracles.](https://dblp.org/rec/conf/complexnetworks/JeongGCK0B0023) — broader bibliography
+- 2023: [Deep learning for risk-based stratification of cognitively impaired individuals](https://doi.org/10.1016/j.isci.2023.107522) — BU attributed
+- 2023: [Generalizing Topological Graph Neural Networks with Paths.](https://dblp.org/rec/journals/corr/abs-2308-06838) — broader bibliography
+- 2023: [Improved and optimized drug repurposing for the SARS-CoV-2 pandemic](https://doi.org/10.1371/journal.pone.0266572) — BU attributed
+- 2023: [Improving Low-Latency Mono-Channel Speech Enhancement by Compensation Windows in STFT Analysis.](https://dblp.org/rec/conf/complexnetworks/BuiTKT023) — broader bibliography
+- 2023: [Learned Approximate Distance Labels for Graphs.](https://dblp.org/rec/conf/complexnetworks/AbioyeGWC023) — broader bibliography
+- 2023: [On the Transition from Neural Representation to Symbolic Knowledge.](https://dblp.org/rec/journals/corr/abs-2308-02000) — broader bibliography
+- 2022: [A Method to Reveal Speaker Identity in Distributed ASR Training, and How to Counter IT.](https://doi.org/10.1109/icassp43922.2022.9746443) — BU attributed
+- 2022: [A Multi-scale Graph Signature for Persistence Diagrams based on Return Probabilities of Random Walks.](http://arxiv.org/abs/2209.14264) — BU attributed
+- 2022: [A Study on Self-Supervised Object Detection Pretraining.](https://dblp.org/rec/conf/eccv/DangKNCK22) — broader bibliography
+- 2022: [A Study on Self-Supervised Object Detection Pretraining.](https://dblp.org/rec/journals/corr/abs-2207-04186) — broader bibliography
+- 2022: [Biologically Plausible Complex-Valued Neural Networks and Model Optimization.](https://doi.org/10.1007/978-3-031-08333-4_30) — BU attributed
+- 2022: [Block Switching: A Stochastic Approach for Deep Learning Security](https://doi.org/10.47852/bonviewjcce2202320) — BU attributed
+- 2022: [Collusion Detection in Team-Based Multiplayer Games.](https://dblp.org/rec/conf/aaaiss/GreigeSTLCV22) — broader bibliography
+- 2022: [Collusion Detection in Team-Based Multiplayer Games.](https://dblp.org/rec/journals/corr/abs-2203-05121) — broader bibliography
+- 2022: [Corrupting Data to Remove Deceptive Perturbation: Using Preprocessing Method to Improve System Robustness.](https://dblp.org/rec/journals/corr/abs-2201-01399) — broader bibliography
+- 2022: [Deep Distance Sensitivity Oracles.](https://dblp.org/rec/journals/corr/abs-2211-02681) — broader bibliography
+- 2022: [Non-Volatile Memory Accelerated Geometric Multi-Scale Resolution Analysis.](https://dblp.org/rec/journals/corr/abs-2202-11518) — broader bibliography
+- 2022: [Non-Volatile Memory Accelerated Posterior Estimation](http://arxiv.org/abs/2202.10522) — BU attributed
+- 2022: [Non-Volatile Memory Accelerated Posterior Estimation.](https://dblp.org/rec/journals/corr/abs-2202-10522) — broader bibliography
+- 2022: [Referring Expressions with Rational Speech Act Framework: A Probabilistic Approach](https://openalex.org/W4293070637) — broader bibliography
+- 2022: [Referring Expressions with Rational Speech Act Framework: A Probabilistic Approach](http://doi.org/10.5121/csit.2022.120709) — BU attributed
+- 2022: [Referring Expressions with Rational Speech Act Framework: A Probabilistic Approach.](https://dblp.org/rec/journals/corr/abs-2205-07795) — broader bibliography
+- 2022: [Semi-supervised Adversarial Text Generation based on Seq2Seq models.](http://dx.doi.org/10.18653/v1/2022.emnlp-industry.26) — BU attributed
+- 2022: [Substitutional Neural Image Compression.](http://dx.doi.org/10.1109/pcs56426.2022.10018005) — BU attributed
+- 2022: [Towards Fast Crash-Consistent Cluster Checkpointing.](https://dblp.org/rec/conf/hpec/WoodHEZCCSWC22) — broader bibliography
+- 2022: [Training Robust Zero-Shot Voice Conversion Models with Self-Supervised Features.](https://doi.org/10.1109/icassp43922.2022.9747743) — BU attributed
+- 2022: [cs-net: structural approach to time-series forecasting for high-dimensional feature space data with limited observations.](http://arxiv.org/abs/2212.02567) — BU attributed
+- 2021: [A Method to Reveal Speaker Identity in Distributed ASR Training, and How to Counter It](https://openalex.org/W4303580678) — broader bibliography
+- 2021: [A Method to Reveal Speaker Identity in Distributed ASR Training, and How to Counter It.](https://dblp.org/rec/journals/corr/abs-2104-07815) — broader bibliography
+- 2021: [A Scale Invariant Measure of Flatness for Deep Network Minima.](https://doi.org/10.1109/icassp39728.2021.9413771) — BU attributed
+- 2021: [Application of Seq2Seq Models on Code Correction.](https://doi.org/10.3389/frai.2021.590215) — BU attributed
+- 2021: [Comparative analysis of cerebrospinal fluid markers and multimodal imaging in predicting Alzheimer’s disease progression](https://doi.org/10.1002/alz.054457) — BU attributed
+- 2021: [Corrupting Data to Remove Deceptive Perturbation: Using Preprocessing Method to Improve System Robustness.](https://doi.org/10.1109/csci54926.2021.00308) — BU attributed
+- 2021: [Deep Reinforcement Learning for FlipIt Security Game.](https://doi.org/10.1007/978-3-030-93409-5_68) — BU attributed
+- 2021: [Drug Repurposing Using Link Prediction on Knowledge Graphs with Applications to Non-volatile Memory.](https://doi.org/10.1007/978-3-030-93413-2_61) — BU attributed
+- 2021: [Enhancing magnetic resonance imaging-driven Alzheimer’s disease classification performance using generative adversarial learning](https://doi.org/10.1186/s13195-021-00797-5) — BU attributed
+- 2021: [How Dense Autoencoders can still Achieve the State-of-the-art in Time-Series Anomaly Detection.](https://doi.org/10.1109/icmla52953.2021.00207) — BU attributed
+- 2021: [Intrinsic Examples: Robust Fingerprinting of Deep Neural Networks.](https://dblp.org/rec/conf/bmvc/WangZ0CWFCL21) — broader bibliography
+- 2021: [Mixed Spatio-Temporal Neural Networks on Real-time Prediction of Crimes.](https://doi.org/10.1109/icmla52953.2021.00277) — BU attributed
+- 2021: [Neural Network Optimization with Biologically Inspired Low-Dimensional Manifold Learning.](https://doi.org/10.1109/csci54926.2021.00006) — BU attributed
+- 2021: [Neural-Guided, Bidirectional Program Search for Abstraction and Reasoning.](https://doi.org/10.1007/978-3-030-93409-5_54) — BU attributed
+- 2021: [Neural-guided, Bidirectional Program Search for Abstraction and Reasoning.](https://dblp.org/rec/journals/corr/abs-2110-11536) — broader bibliography
+- 2021: [Non-Volatile Memory Accelerated Geometric Multi-Scale Resolution Analysis.](https://doi.org/10.1109/hpec49654.2021.9622854) — BU attributed
+- 2021: [PATCHCOMM: Using Commonsense Knowledge to Guide Syntactic Parsers.](https://doi.org/10.24963/kr.2021/75) — BU attributed
+- 2021: [RetroGAN: A Cyclic Post-Specialization System for Improving Out-of-Knowledge and Rare Word Representations.](https://doi.org/10.18653/v1/2021.findings-acl.183) — BU attributed
+- 2021: [RetroGAN: A Cyclic Post-Specialization System for Improving Out-of-Knowledge and Rare Word Representations.](https://dblp.org/rec/journals/corr/abs-2108-12941) — broader bibliography
+- 2021: [Revealing and Protecting Labels in Distributed Training.](https://dblp.uni-trier.de/db/journals/corr/corr2111.html#abs-2111-00556) — BU attributed
+- 2021: [Revisiting the Prepositional-Phrase Attachment Problem Using Explicit Commonsense Knowledge](http://arxiv.org/abs/2102.00924) — BU attributed
+- 2021: [Revisiting the Prepositional-Phrase Attachment Problem Using Explicit Commonsense Knowledge.](https://dblp.org/rec/journals/corr/abs-2102-00924) — broader bibliography
+- 2021: [Substitutional Neural Image Compression.](https://dblp.org/rec/journals/corr/abs-2105-07512) — broader bibliography
+- 2021: [TAK-ML: Applying Machine Learning at the Tactical Edge.](https://dblp.org/rec/conf/milcom/ChinDDKLLLMNRSW21) — broader bibliography
+- 2021: [Training Many-to-Many Recurrent Neural Networks with Target Propagation.](https://doi.org/10.1007/978-3-030-86380-7_35) — BU attributed
+- 2021: [Training Robust Zero-Shot Voice Conversion Models with Self-supervised Features](https://openalex.org/W4290075393) — broader bibliography
+- 2021: [Training Robust Zero-Shot Voice Conversion Models with Self-supervised Features.](https://dblp.org/rec/journals/corr/abs-2112-04424) — broader bibliography
+- 2021: [What Is Learned in Knowledge Graph Embeddings?](https://doi.org/10.1007/978-3-030-93413-2_49) — BU attributed
+- 2021: [What is Learned in Knowledge Graph Embeddings?](https://dblp.org/rec/journals/corr/abs-2110-09978) — broader bibliography
+- 2020: [A Study of Pyramid Structure for Code Correction.](https://dblp.org/rec/journals/corr/abs-2001-11367) — broader bibliography
+- 2020: [AdvMS: A Multi-Source Multi-Cost Defense Against Adversarial Attacks.](https://doi.org/10.1109/icassp40776.2020.9052967) — BU attributed
+- 2020: [AdvMS: A Multi-source Multi-cost Defense Against Adversarial Attacks.](https://dblp.org/rec/journals/corr/abs-2002-08439) — broader bibliography
+- 2020: [Block Switching: A Stochastic Approach for Deep Learning Security.](https://dblp.org/rec/journals/corr/abs-2002-07920) — broader bibliography
+- 2020: [Dreaming with ARC](https://openalex.org/W3116311411) — broader bibliography
+- 2020: [GymFG: A Framework with a Gym Interface for FlightGear](http://arxiv.org/abs/2004.12481) — BU attributed
+- 2020: [GymFG: A Framework with a Gym Interface for FlightGear.](https://dblp.org/rec/journals/corr/abs-2004-12481) — broader bibliography
+- 2020: [NodeDrop: A Method for Finding Sufficient Network Architecture Size.](https://doi.org/10.1109/ijcnn48605.2020.9206880) — BU attributed
+- 2020: [Reinforcement Learning in FlipIt.](http://export.arxiv.org/pdf/2002.12909) — BU attributed
+- 2019: [A Scale Invariant Flatness Measure for Deep Network Minima](http://arxiv.org/abs/1902.02434) — BU attributed
+- 2019: [A minimally invasive lens-free computational microendoscope](https://doi.org/10.1126/sciadv.aaw5595) — BU attributed
+- 2019: [Deep Learning for Minimal-context Block Tracking through Side-channel Analysis](https://doi.org/10.1109/icassp.2019.8683845) — BU attributed
+- 2019: [Deep learning for Minimal Context Classification of Block-types through Side-Channel Analysis](https://openalex.org/W2944442468) — broader bibliography
+- 2019: [JOBS: Joint-Sparse Optimization from Bootstrap Samples.](https://doi.org/10.1109/isit.2019.8849654) — BU attributed
+- 2019: [NodeDrop: A Condition for Reducing Network Size without Effect on Output](http://arxiv.org/abs/1906.01026) — BU attributed
+- 2019: [NodeDrop: A Condition for Reducing Network Size without Effect on Output.](https://dblp.org/rec/journals/corr/abs-1906-01026) — broader bibliography
+- 2019: [Non-Linear Dynamics Analysis of Protein Sequences. Application to CYP450.](https://doi.org/10.3390/e21090852) — BU attributed
+- 2019: [Optical coherence tomography using physical domain data compression to achieve MHz A-scan rates](https://openalex.org/W2989723292) — broader bibliography
+- 2019: [Protecting Neural Networks with Hierarchical Random Switching: Towards Better Robustness-Accuracy Trade-off for Stochastic Defenses.](https://doi.org/10.24963/ijcai.2019/833) — BU attributed
+- 2019: [Protecting Neural Networks with Hierarchical Random Switching: Towards Better Robustness-Accuracy Trade-off for Stochastic Defenses.](https://dblp.org/rec/journals/corr/abs-1908-07116) — broader bibliography
+- 2019: [Reducing Sampling Ratios and Increasing Number of Estimates Improve Bagging in Sparse Regression.](https://dblp.org/rec/conf/ciss/LiuCT19) — broader bibliography
+- 2019: [Tree-Transformer: A Transformer-Based Method for Correction of Tree-Structured Data](http://arxiv.org/abs/1908.00449) — BU attributed
+- 2019: [Tree-Transformer: A Transformer-Based Method for Correction of Tree-Structured Data.](https://dblp.org/rec/journals/corr/abs-1908-00449) — broader bibliography
+- 2018: [A Greedy Pursuit Algorithm for Separating Signals from Nonlinear Compressive Observations.](https://doi.org/10.1109/icassp.2018.8462387) — BU attributed
+- 2018: [An Unsupervised Compressed Sensing Algorithm for Multi-Channel Neural Recording and Spike Sorting](https://openalex.org/W2802154369) — broader bibliography
+- 2018: [Automated software vulnerability detection with machine learning](http://arxiv.org/abs/1803.04497) — BU attributed
+- 2018: [Automated software vulnerability detection with machine learning.](https://dblp.org/rec/journals/corr/abs-1803-04497) — broader bibliography
+- 2018: [Deep learning-based classification and anomaly detection of side-channel signals](https://doi.org/10.1117/12.2311329) — BU attributed
+- 2018: [Defensive dropout for hardening deep neural networks under adversarial attacks](https://doi.org/10.1145/3240765.3264699) — BU attributed
+- 2018: [Defensive dropout for hardening deep neural networks under adversarial attacks.](https://dblp.org/rec/conf/iccad/WangWZWKCL18) — broader bibliography
+- 2018: [JOBS: Joint-Sparse Optimization from Bootstrap Samples.](https://dblp.org/rec/journals/corr/abs-1810-03743) — broader bibliography
+- 2018: [Learning to Repair Software Vulnerabilities with Generative Adversarial Networks](http://arxiv.org/abs/1805.07475) — BU attributed
+- 2018: [Learning to Repair Software Vulnerabilities with Generative Adversarial Networks.](https://dblp.org/rec/conf/nips/HarerOLRRKC18) — broader bibliography
+- 2018: [Reconstruction-Free Deep Convolutional Neural Networks for Partially Observed Images.](https://dblp.org/rec/conf/globalsip/NairLRCBT18) — broader bibliography
+- 2018: [Reducing Sampling Ratios Improves Bagging in Sparse Regression](http://arxiv.org/abs/1812.08808) — BU attributed
+- 2018: [Reducing Sampling Ratios and Increasing Number of Estimates Improve Bagging in Sparse Regression.](https://dblp.org/rec/journals/corr/abs-1812-08808) — broader bibliography
+- 2018: [Sound Signal Processing with Seq2Tree Network](https://doi.org/10.63317/4ze3sdpbibme) — BU attributed
+- 2018: [Sound Signal Processing with Seq2Tree Network.](https://dblp.org/rec/conf/lrec/Ma0NCL18) — broader bibliography
+- 2018: [Sparse Coding and Autoencoders.](https://dblp.org/rec/conf/isit/RangamaniMBAGCT18) — broader bibliography
+- 2018: [Tree Structured Multimedia Signal Modeling.](https://aaai.org/ocs/index.php/FLAIRS/FLAIRS18/paper/view/17675) — BU attributed
+- 2018: [Using Deep Learning to Extract Scenery Information in Real Time Spatiotemporal Compressed Sensing.](https://dblp.org/rec/conf/iscas/WangZXTCE18) — broader bibliography
+- 2018: [Widefield compressive multiphoton microscopy](https://openalex.org/W2808174571) — broader bibliography
+- 2017: [A Mathematical Analysis of Network Controllability Through Driver Nodes.](https://doi.org/10.1109/tcss.2017.2698725) — BU attributed
+- 2017: [A provable nonconvex model for factoring nonnegative matrices.](https://dblp.org/rec/conf/icassp/TranCT17) — broader bibliography
+- 2017: [Automatic Vertebra Labeling in Large-Scale 3D CT Using Deep Image-to-Image Network with Message Passing and Sparsity Regularization.](https://dblp.org/rec/conf/ipmi/YangXXHLZXPCTCM17) — broader bibliography
+- 2017: [Automatic Vertebra Labeling in Large-Scale 3D CT using Deep Image-to-Image Network with Message Passing and Sparsity Regularization.](https://dblp.org/rec/journals/corr/YangXXHLZXPCTCM17) — broader bibliography
+- 2017: [Automatic similarity detection and clustering of data](https://doi.org/10.1117/12.2267844) — BU attributed
+- 2017: [Critical Points Of An Autoencoder Can Provably Recover Sparsely Used Overcomplete Dictionaries.](https://dblp.org/rec/journals/corr/abs-1708-03735) — broader bibliography
+- 2017: [Deep Image-to-Image Recurrent Network with Shape Basis Learning for Automatic Vertebra Labeling in Large-Scale 3D CT Volumes.](https://dblp.org/rec/conf/miccai/YangXXZXCPGTCMC17) — broader bibliography
+- 2017: [Domain specific inpainting with concurrently pretrained generative adversarial networks.](https://doi.org/10.1109/globalsip.2017.8309148) — BU attributed
+- 2017: [Seq2Tree: A Tree-Structured Extension of LSTM Network](https://openalex.org/W2903442086) — broader bibliography
+- 2017: [Spatiotemporal compressed sensing for video compression.](https://dblp.org/rec/conf/mwscas/XiongRZTCTE17) — broader bibliography
+- 2016: [A Fully Integrated Wireless Compressed Sensing Neural Signal Acquisition System for Chronic Recording and Brain Machine Interface.](https://dblp.org/rec/journals/tbcas/LiuZXRLCETS16) — broader bibliography
+- 2016: [Compact all-CMOS spatiotemporal compressive sensing video camera with pixel-wise coded exposure](https://openalex.org/W2342293212) — broader bibliography
+- 2016: [Compressive coding via random replicate mirror.](https://doi.org/10.1109/globalsip.2016.7905821) — BU attributed
+- 2016: [Low-rank matrices recovery via entropy function.](https://dblp.org/rec/conf/icassp/TranHCT16) — broader bibliography
+- 2016: [Neuromorphic sampling on the SpiNNaker and parallella chip multiprocessors.](https://dblp.org/rec/conf/lascas/MendatCFA16) — broader bibliography
+- 2016: [Partial face recognition: A sparse representation-based approach.](https://dblp.org/rec/conf/icassp/LiuTC16) — broader bibliography
+- 2016: [Predicting local field potentials with recurrent neural networks.](https://doi.org/10.1109/embc.2016.7590824) — BU attributed
+- 2016: [Topological and statistical behavior classifiers for tracking applications.](https://doi.org/10.1109/taes.2016.160405) — BU attributed
+- 2016: [Wi(deband)-Fi](https://doi.org/10.1145/2989250.2989256) — BU attributed
+- 2016: [Wi(deband)-Fi: A Proposal for an Opportunistic Wideband Architecture based on Wi-Fi.](https://dblp.org/rec/conf/mobiwac/NoubirMC16) — broader bibliography

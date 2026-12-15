@@ -1,0 +1,243 @@
+# Yannis Paschalidis
+
+237 source-linked bibliography records; 113 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Bridging the Gap Between Average and Discounted TD Learning.](https://dblp.org/rec/journals/corr/abs-2605-02103) — broader bibliography
+- 2026: [Distributionally Robust Token Optimization in RLHF.](https://dblp.org/rec/journals/corr/abs-2604-08577) — broader bibliography
+- 2026: [Distributionally robust optimization for credible learning in predictive health applications](https://doi.org/10.1186/s12911-026-03789-3) — BU attributed
+- 2026: [IEEE Conference on Decision and Control in Rio de Janeiro, 9–12 December 2025 \[Conference Reports\]](https://openalex.org/W7163680159) — broader bibliography
+- 2026: [Network Epidemic Control via Model Predictive Control.](https://doi.org/10.1109/lcsys.2026.3707462) — BU attributed
+- 2026: [Network Epidemic Control via Model Predictive Control.](https://dblp.org/rec/journals/corr/abs-2604-13357) — broader bibliography
+- 2026: [PandemIQ Llama: A Domain-Adapted Foundation Model for Enhanced Pandemic Intelligence.](https://doi.org/10.1609/aaai.v40i46.41301) — BU attributed
+- 2026: [Predictive Models of Pregnancy Based on Male Partner Data From a Preconception Cohort Study](https://doi.org/10.1111/andr.70375) — BU attributed
+- 2026: [Preferential CDR masking in paired antibody language models improves binding affinity prediction](https://doi.org/10.1038/s44488-026-00010-2) — BU attributed
+- 2026: [Provably Efficient Off-Policy Adversarial Imitation Learning with Convergence Guarantees.](https://dblp.org/rec/journals/tmlr/ChenGQP26) — broader bibliography
+- 2026: [Resource-stratified machine learning framework for cognitive status classification and mild cognitive impairment to dementia progression prediction](https://doi.org/10.1186/s13195-026-02006-7) — BU attributed
+- 2026: [Robust Model Selection for Discovery of Latent Mechanistic Processes](http://arxiv.org/abs/2602.22062) — BU attributed
+- 2026: [Scaling In-Context Online Learning Capability of LLMs via Cross-Episode Meta-RL.](http://arxiv.org/abs/2602.04089) — BU attributed
+- 2026: [The myth of digital biomarkers in Alzheimer's disease: how to make them a reality](https://doi.org/10.1097/yco.0000000000001089) — BU attributed
+- 2026: [Towards General Preference Alignment: Diffusion Models at Nash Equilibrium.](https://arxiv.org/abs/2605.04494) — BU attributed
+- 2026: [When Less is Enough: Efficient Inference via Collaborative Reasoning.](https://arxiv.org/abs/2605.01111) — BU attributed
+- 2025: [A BEACON for Novel Disease Threats: Leveraging Artificial Intelligence for Informal Event-Based Outbreak Surveillance](https://doi.org/10.1093/infdis/jiaf642) — BU attributed
+- 2025: [A GPT-4o-powered framework for identifying cognitive impairment stages in electronic health records.](https://doi.org/10.1038/s41746-025-01834-5) — BU attributed
+- 2025: [A GPT‐4o‐Powered Framework for Identifying Cognitive Impairment Stages in Electronic Health Records](https://openalex.org/W7117321099) — broader bibliography
+- 2025: [Accounting for racial bias and social determinants of health in a model of hypertension control.](https://doi.org/10.1186/s12911-025-02873-4) — BU attributed
+- 2025: [Analysis of Value Iteration Through Absolute Probability Sequences.](https://dblp.org/rec/journals/corr/abs-2502-03244) — broader bibliography
+- 2025: [CCFC: Core & Core-Full-Core Dual-Track Defense for LLM Jailbreak Protection.](https://dblp.org/rec/journals/corr/abs-2508-14128) — broader bibliography
+- 2025: [DRO-Augment Framework: Robustness by Synergizing Wasserstein Distributionally Robust Optimization and Data Augmentation.](https://dblp.org/rec/journals/corr/abs-2506-17874) — broader bibliography
+- 2025: [Developing an accessible dementia assessment tool: Leveraging a residual network, the trail making test, and demographic data](https://doi.org/10.1177/13872877251359889) — BU attributed
+- 2025: [Distributed Economic Dispatch in Power Networks Incorporating Data Center Flexibility.](https://doi.org/10.1109/tsusc.2025.3538817) — BU attributed
+- 2025: [Distributionally Robust Learning in Survival Analysis.](https://dblp.org/rec/conf/chil/JinWP25) — broader bibliography
+- 2025: [Distributionally Robust Learning in Survival Analysis.](https://dblp.org/rec/journals/corr/abs-2506-01348) — broader bibliography
+- 2025: [Enhancing Diversity in Large Language Models via Determinantal Point Processes.](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cfeb1fa78c5fb06be27c0980aa8ee581-Abstract-Conference.html) — BU attributed
+- 2025: [Environment scan of generative AI infrastructure for clinical and translational science](https://doi.org/10.1038/s44401-024-00009-w) — BU attributed
+- 2025: [Generalized Policy Improvement Algorithms With Theoretically Supported Sample Reuse.](https://doi.org/10.1109/tac.2024.3454011) — BU attributed
+- 2025: [Geometric Re-Analysis of Classical MDP Solving Algorithms.](http://arxiv.org/abs/2503.04203) — BU attributed
+- 2025: [MDP Geometry, Normalization and Reward Balancing Solvers.](https://dblp.org/rec/conf/aistats/MustafinPOP25) — broader bibliography
+- 2025: [Multiple-policy Evaluation via Density Estimation.](https://dblp.org/rec/conf/icml/ChenPP25) — broader bibliography
+- 2025: [Network-Based Epidemic Control Through Optimal Travel and Quarantine Management.](https://doi.org/10.1109/tcns.2025.3590383) — BU attributed
+- 2025: [Visually Robust Adversarial Imitation Learning from Videos with Contrastive Learning.](https://doi.org/10.1109/icra55743.2025.11127595) — BU attributed
+- 2024: [A GPT-based EHR modeling system for unsupervised novel disease detection.](https://doi.org/10.1016/j.jbi.2024.104706) — BU attributed
+- 2024: [A Model-Based Approach for Improving Reinforcement Learning Efficiency Leveraging Expert Observations.](https://doi.org/10.1109/cdc56724.2024.10885921) — BU attributed
+- 2024: [A Model-Based Approach for Improving Reinforcement Learning Efficiency Leveraging Expert Observations.](https://dblp.org/rec/journals/corr/abs-2402-18836) — broader bibliography
+- 2024: [Adversarial Imitation Learning from Visual Observations using Latent Information.](https://dblp.org/rec/journals/tmlr/GiammarinoQP24) — broader bibliography
+- 2024: [Automating biomedical literature review for rapid drug discovery: Leveraging GPT-4 to expedite pandemic response.](https://doi.org/10.1016/j.ijmedinf.2024.105500) — BU attributed
+- 2024: [Closing the gap between SVRG and TD-SVRG with Gradient Splitting.](https://dblp.org/rec/journals/tmlr/MustafinOP24) — broader bibliography
+- 2024: [Combining imitation and deep reinforcement learning to human-level performance on a virtual foraging task.](https://doi.org/10.1177/10597123231201655) — BU attributed
+- 2024: [Conductor: A Collaboration Framework for Multi-Data-Center Demand Response.](http://dx.doi.org/10.1109/igsc64514.2024.00013) — BU attributed
+- 2024: [Data center and load aggregator coordination towards electricity demand response.](https://doi.org/10.1016/j.suscom.2024.100957) — BU attributed
+- 2024: [Distributed Economic Dispatch in Power Networks Harnessing Data Center Flexibility](https://hal.science/hal-04880278v1) — BU attributed
+- 2024: [Environment Scan of Generative AI Infrastructure for Clinical and Translational Science.](https://dblp.org/rec/journals/corr/abs-2410-12793) — broader bibliography
+- 2024: [From Normal Cognition to Dementia: Using Natural Language Processing to Identify Cognitive Stages from Clinical Notes](https://doi.org/10.1002/alz.089228) — BU attributed
+- 2024: [ITNR: Inversion Transformer-based Neural Ranking for cancer drug recommendations.](https://doi.org/10.1016/j.compbiomed.2024.108312) — BU attributed
+- 2024: [Improving Adaptive Online Learning Using Refined Discretization.](https://dblp.org/rec/conf/alt/ZhangYCP24) — broader bibliography
+- 2024: [Learning a Data Center Model for Efficient Demand Response](https://doi.org/10.1145/3727200.3727215) — BU attributed
+- 2024: [MDP Geometry, Normalization and Value Free Solvers.](http://arxiv.org/abs/2407.06712) — BU attributed
+- 2024: [Multi-Attribute Subset Selection enables prediction of representative phenotypes across microbial populations](https://doi.org/10.1038/s42003-024-06093-w) — BU attributed
+- 2024: [Multiple-policy Evaluation via Density Estimation.](http://arxiv.org/abs/2404.00195) — BU attributed
+- 2024: [Near-term ecological forecasting for climate change action](https://doi.org/10.1038/s41558-024-02182-0) — BU attributed
+- 2024: [Network-Based Epidemic Control Through Optimal Travel and Quarantine Management.](https://dblp.org/rec/journals/corr/abs-2407-19133) — broader bibliography
+- 2024: [On Value Iteration Convergence in Connected MDPs.](https://dblp.org/rec/journals/corr/abs-2406-09592) — broader bibliography
+- 2024: [One-Shot Averaging for Distributed TD (λ) Under Markov Sampling.](https://doi.org/10.1109/lcsys.2024.3412648) — BU attributed
+- 2024: [One-Shot Averaging for Distributed TD(λ) Under Markov Sampling.](https://dblp.org/rec/journals/corr/abs-2403-08896) — broader bibliography
+- 2024: [Optimal Transport Perturbations for Safe Reinforcement Learning with Robustness Guarantees.](https://dblp.org/rec/journals/tmlr/QueeneyOPC24) — broader bibliography
+- 2024: [Predicting polycystic ovary syndrome with machine learning algorithms from electronic health records](https://doi.org/10.3389/fendo.2024.1298628) — BU attributed
+- 2024: [Prediction of Alzheimer's disease progression within 6 years using speech: A novel approach leveraging language models](https://doi.org/10.1002/alz.13886) — BU attributed
+- 2024: [Prediction of deep molecular response in chronic myeloid leukemia using supervised machine learning models](https://doi.org/10.1016/j.leukres.2024.107502) — BU attributed
+- 2024: [Predictive models of miscarriage on the basis of data from a preconception cohort study](https://doi.org/10.1016/j.fertnstert.2024.04.007) — BU attributed
+- 2024: [Provably Efficient Off-Policy Adversarial Imitation Learning with Convergence Guarantees.](https://arxiv.org/abs/2405.16668) — BU attributed
+- 2024: [Reinforcement Learning-based Receding Horizon Control using Adaptive Control Barrier Functions for Safety-Critical Systems.](https://doi.org/10.1109/cdc56724.2024.10886217) — BU attributed
+- 2024: [Reinforcement Learning-based Receding Horizon Control using Adaptive Control Barrier Functions for Safety-Critical Systems.](https://dblp.org/rec/journals/corr/abs-2403-17338) — broader bibliography
+- 2024: [Reply of the authors: Enhancing women’s health management for predicting miscarriage risk: a call for broader inclusivity and holistic approaches](https://doi.org/10.1016/j.fertnstert.2024.08.329) — BU attributed
+- 2024: [Smooth Ranking SVM via Cutting-Plane Method.](http://arxiv.org/abs/2401.14388) — BU attributed
+- 2024: [Visually Robust Adversarial Imitation Learning from Videos with Contrastive Learning.](https://dblp.org/rec/journals/corr/abs-2407-12792) — broader bibliography
+- 2023: [A Distributed Optimization Framework to Regulate the Electricity Consumption of a Residential Neighborhood with Renewables](https://openalex.org/W4381383943) — broader bibliography
+- 2023: [A New Paradigm for Pandemic Preparedness](https://doi.org/10.1007/s40471-023-00336-w) — BU attributed
+- 2023: [A Spectral Method of Moments for Hierarchical Imitation Learning](https://doi.org/10.1016/j.ifacol.2023.10.881) — BU attributed
+- 2023: [A Stackelberg Game Approach to Control the Overall Load Consumption of a Residential Neighborhood.](http://dx.doi.org/10.1109/cdc49753.2023.10383468) — BU attributed
+- 2023: [Adversarial Imitation Learning from Visual Observations using Latent Information.](https://dblp.org/rec/journals/corr/abs-2309-17371) — broader bibliography
+- 2023: [An End-to-End HPC Framework for Dynamic Power Objectives.](https://doi.org/10.1145/3624062.3624262) — BU attributed
+- 2023: [Attention Hybrid Variational Net for Accelerated MRI Reconstruction.](https://dblp.org/rec/journals/corr/abs-2306-12365) — broader bibliography
+- 2023: [Attention hybrid variational net for accelerated MRI reconstruction](https://doi.org/10.1063/5.0165485) — BU attributed
+- 2023: [Convergence of Actor-Critic with Multi-Layer Neural Networks.](https://dblp.org/rec/conf/nips/TianOP23) — broader bibliography
+- 2023: [Distributionally Robust Image Classifiers for Stroke Diagnosis in Accelerated MRI.](https://doi.org/10.1007/978-3-031-43904-9_74) — BU attributed
+- 2023: [Distributionally Robust Multiclass Classification and Applications in Deep Image Classifiers.](https://doi.org/10.1109/icassp49357.2023.10095775) — BU attributed
+- 2023: [Distributionally robust learning-to-rank under the Wasserstein metric](https://doi.org/10.1371/journal.pone.0283574) — BU attributed
+- 2023: [Fusion of Low-Level Descriptors of Digital Voice Recordings for Dementia Assessment](https://doi.org/10.3233/jad-230560) — BU attributed
+- 2023: [Improved prediction of MHC-peptide binding using protein language models.](https://doi.org/10.3389/fbinf.2023.1207380) — BU attributed
+- 2023: [Improving Adaptive Online Learning Using Refined Discretization.](https://dblp.org/rec/journals/corr/abs-2309-16044) — broader bibliography
+- 2023: [Large Language Models in Neurology Research and Future Practice](https://doi.org/10.1212/wnl.0000000000207967) — BU attributed
+- 2023: [On the Performance of Temporal Difference Learning With Neural Networks.](https://dblp.org/rec/conf/iclr/TianPO23) — broader bibliography
+- 2023: [On the Performance of Temporal Difference Learning With Neural Networks.](https://hdl.handle.net/2144/48796) — BU attributed
+- 2023: [Opportunities and Challenges from Using Animal Videos in Reinforcement Learning for Navigation](https://doi.org/10.1016/j.ifacol.2023.10.136) — BU attributed
+- 2023: [Optimal Transport Perturbations for Safe Reinforcement Learning with Robustness Guarantees.](https://dblp.org/rec/journals/corr/abs-2301-13375) — broader bibliography
+- 2023: [Personalized hypertension treatment recommendations by a data-driven model.](https://doi.org/10.1186/s12911-023-02137-z) — BU attributed
+- 2023: [Predicting Transitions from Mild Cognitive Impairment to Dementia within 5‐years](https://doi.org/10.1002/alz.076873) — BU attributed
+- 2023: [Unconstrained Dynamic Regret via Sparse Coding.](https://dblp.org/rec/conf/nips/ZhangCP23) — broader bibliography
+- 2023: [Unconstrained Dynamic Regret via Sparse Coding.](https://dblp.org/rec/journals/corr/abs-2301-13349) — broader bibliography
+- 2022: [A Sharp Estimate on the Transient Time of Distributed Stochastic Gradient Descent.](https://doi.org/10.1109/tac.2021.3126253) — BU attributed
+- 2022: [Adversarial Tracking Control via Strongly Adaptive Online Learning with Memory.](https://dblp.org/rec/conf/aistats/0003CP22) — broader bibliography
+- 2022: [An AI‐based approach to detect cognitive impairment from digital voice recordings of neuropsychological assessments](https://doi.org/10.1002/alz.064029) — BU attributed
+- 2022: [Automated detection of mild cognitive impairment and dementia from voice recordings: A natural language processing approach](https://doi.org/10.1002/alz.12721) — BU attributed
+- 2022: [Closing the gap between SVRG and TD-SVRG with Gradient Splitting.](https://dblp.org/rec/journals/corr/abs-2211-16237) — broader bibliography
+- 2022: [Context-Aware Destination and Time-To-Destination Prediction Using Machine learning.](https://doi.org/10.1109/isc255366.2022.9922593) — BU attributed
+- 2022: [Development and validation of predictive models for COVID-19 outcomes in a safety-net hospital population.](https://doi.org/10.1093/jamia/ocac062) — BU attributed
+- 2022: [Generalized Policy Improvement Algorithms with Theoretically Supported Sample Reuse.](https://dblp.org/rec/journals/corr/abs-2206-13714) — broader bibliography
+- 2022: [HPC Data Center Participation in Demand Response: An Adaptive Policy With QoS Assurance.](https://doi.org/10.1109/tsusc.2021.3077254) — BU attributed
+- 2022: [Identification of cognitive resilience through neuropsychological tests in the Framingham Heart Study](https://doi.org/10.1002/alz.059082) — BU attributed
+- 2022: [Informative predictors of pregnancy after first IVF cycle using eIVF practice highway electronic health records](https://doi.org/10.1038/s41598-022-04814-x) — BU attributed
+- 2022: [Joint Data-Driven Estimation of Origin-Destination Demand and Travel Latency Functions in Multiclass Transportation Networks.](https://doi.org/10.1109/tcns.2022.3161200) — BU attributed
+- 2022: [Learning from humans: combining imitation and deep reinforcement learning to accomplish human-level performance on a virtual foraging task.](https://dblp.org/rec/journals/corr/abs-2203-06250) — broader bibliography
+- 2022: [Machine Learning for Pharmacogenomics and Personalized Medicine: A Ranking Model for Drug Sensitivity Prediction.](https://doi.org/10.1109/tcbb.2021.3084562) — BU attributed
+- 2022: [Optimal Comparator Adaptive Online Learning with Switching Cost.](https://dblp.org/rec/conf/nips/0003CP22) — broader bibliography
+- 2022: [Optimal Parameter-free Online Learning with Switching Cost.](https://dblp.org/rec/journals/corr/abs-2205-06846) — broader bibliography
+- 2022: [Optimizing Lane Reversals in Transportation Networks to Reduce Traffic Congestion](https://doi.org/10.1016/j.trc.2022.103840) — BU attributed
+- 2022: [PDE-Based Optimal Strategy for Unconstrained Online Learning.](https://dblp.org/rec/conf/icml/0003CP22) — broader bibliography
+- 2022: [Prediction of representative phenotypes using Multi-Attribute Subset Selection](https://doi.org/10.1101/2022.06.20.496733) — BU attributed
+- 2022: [Predictive models of pregnancy based on data from a preconception cohort study](https://doi.org/10.1093/humrep/deab280) — BU attributed
+- 2022: [Robust Grouped Variable Selection Using Distributionally Robust Optimization.](https://doi.org/10.1007/s10957-022-02065-4) — BU attributed
+- 2022: [Routing and Rebalancing Intermodal Autonomous Mobility-on-Demand Systems in Mixed Traffic.](https://doi.org/10.1109/tits.2021.3112106) — BU attributed
+- 2022: [Site-Wide HPC Data Center Demand Response.](https://doi.org/10.1109/hpec55821.2022.9926322) — BU attributed
+- 2022: [Social determinants of health and the prediction of missed breast imaging appointments](https://doi.org/10.1186/s12913-022-08784-8) — BU attributed
+- 2021: [A Data Center Demand Response Policy for Real-World Workload Scenarios in HPC.](https://doi.org/10.23919/date51398.2021.9474075) — BU attributed
+- 2021: [An Artificial Intelligence-Assisted Method for Dementia Detection Using Images from the Clock Drawing Test](https://doi.org/10.3233/jad-210299) — BU attributed
+- 2021: [An optimal transmission line switching and bus splitting heuristic incorporating AC and N-1 contingency constraints](https://doi.org/10.1016/j.ijepes.2021.107278) — BU attributed
+- 2021: [Communication-efficient SGD: From Local SGD to One-Shot Averaging](http://arxiv.org/abs/2106.04759) — BU attributed
+- 2021: [Communication-efficient SGD: From Local SGD to One-Shot Averaging.](https://dblp.org/rec/conf/nips/SpiridonoffOP21) — broader bibliography
+- 2021: [Detection of Dementia on Raw Voice Recordings Using Deep Learning: A Framingham Heart Study](https://doi.org/10.2139/ssrn.3788945) — BU attributed
+- 2021: [Detection of dementia on voice recordings using deep learning: a Framingham Heart Study](https://doi.org/10.1186/s13195-021-00888-3) — BU attributed
+- 2021: [Distributionally Robust Learning.](https://dblp.org/rec/journals/corr/abs-2108-08993) — broader bibliography
+- 2021: [Distributionally Robust Multi-Output Regression Ranking](http://arxiv.org/abs/2109.12803) — BU attributed
+- 2021: [Distributionally Robust Multi-Output Regression Ranking.](https://dblp.org/rec/journals/corr/abs-2109-12803) — broader bibliography
+- 2021: [Distributionally Robust Multiclass Classification and Applications in Deep CNN Image Classifiers.](https://dblp.org/rec/journals/corr/abs-2109-12772) — broader bibliography
+- 2021: [Distributionally Robust Multiclass Classification and Applications in Deep Image Classifiers](https://openalex.org/W4306815858) — broader bibliography
+- 2021: [Generalized Proximal Policy Optimization with Sample Reuse](https://hdl.handle.net/2144/44730) — BU attributed
+- 2021: [Generalized Proximal Policy Optimization with Sample Reuse.](https://dblp.org/rec/conf/nips/QueeneyPC21) — broader bibliography
+- 2021: [Improved cluster ranking in protein–protein docking using a regression approach](https://doi.org/10.1016/j.csbj.2021.04.028) — BU attributed
+- 2021: [Learning parametric policies and transition probability models of markov decision processes from data.](https://doi.org/10.1016/j.ejcon.2020.04.003) — BU attributed
+- 2021: [Online Baum-Welch algorithm for Hierarchical Imitation Learning.](https://doi.org/10.1109/cdc45484.2021.9683044) — BU attributed
+- 2021: [Online Baum-Welch algorithm for Hierarchical Imitation Learning.](https://dblp.org/rec/journals/corr/abs-2103-12197) — broader bibliography
+- 2021: [Optimal Operations Management of Mobility-on-Demand Systems](https://doi.org/10.3389/frsc.2021.681096) — BU attributed
+- 2021: [Optimizing Lane Reversals in Transportation Networks to Reduce Traffic Congestion](https://doi.org/10.2139/ssrn.3996754) — BU attributed
+- 2021: [Planning Strategies for Lane Reversals in Transportation Networks.](https://doi.org/10.1109/itsc48978.2021.9564808) — BU attributed
+- 2021: [Planning Strategies for Lane Reversals in Transportation Networks.](https://dblp.org/rec/journals/corr/abs-2107-06937) — broader bibliography
+- 2021: [Predicting Antimicrobial Resistance in the Intensive Care Unit](https://openalex.org/W3212282277) — broader bibliography
+- 2021: [Provable Hierarchical Imitation Learning via EM](http://arxiv.org/abs/2010.03133) — BU attributed
+- 2021: [Provable Hierarchical Imitation Learning via EM.](https://dblp.org/rec/conf/aistats/ZhangP21) — broader bibliography
+- 2021: [Redefining and Validating Digital Biomarkers as Fluid, Dynamic Multi-Dimensional Digital Signal Patterns.](https://doi.org/10.3389/fdgth.2021.751629) — BU attributed
+- 2021: [Remote diagnosis of dementia using AI methods on clock drawing images](https://doi.org/10.1002/alz.051911) — BU attributed
+- 2021: [Strongly Adaptive OCO with Memory.](https://dblp.org/rec/journals/corr/abs-2102-01623) — broader bibliography
+- 2021: [The impact of payer status on hospital admissions: evidence from an academic medical center](https://doi.org/10.1186/s12913-021-06886-3) — BU attributed
+- 2021: [Uncertainty-Aware Policy Optimization: A Robust, Adaptive Trust Region Approach](https://openalex.org/W3177232011) — broader bibliography
+- 2021: [Uncertainty-Aware Policy Optimization: A Robust, Adaptive Trust Region Approach.](https://doi.org/10.1609/aaai.v35i11.17130) — BU attributed
+- 2020: [A neural circuit model for a contextual association task inspired by recommender systems](https://doi.org/10.1002/hipo.23194) — BU attributed
+- 2020: [Asymptotic Network Independence in Distributed Stochastic Optimization for Machine Learning: Examining Distributed and Centralized Stochastic Gradient Descent.](https://doi.org/10.1109/msp.2020.2975212) — BU attributed
+- 2020: [Congestion-aware Routing and Rebalancing of Autonomous Mobility-on-Demand Systems in Mixed Traffic.](https://doi.org/10.1109/itsc45102.2020.9294258) — BU attributed
+- 2020: [Congestion-aware Routing and Rebalancing of Autonomous Mobility-on-Demand Systems in Mixed Traffic.](https://dblp.org/rec/journals/corr/abs-2003-04335) — broader bibliography
+- 2020: [Coordinated Demand Response By Data Centers Using Inverse Optimization.](https://doi.org/10.1109/smartgridcomm47815.2020.9302974) — BU attributed
+- 2020: [Distributionally Robust Learning.](https://doi.org/10.1561/2400000026) — BU attributed
+- 2020: [Early prediction of level-of-care requirements in patients with COVID-19](https://doi.org/10.7554/elife.60519) — BU attributed
+- 2020: [Enhancing Clinical BERT Embedding using a Biomedical Knowledge Base.](https://doi.org/10.18653/v1/2020.coling-main.57) — BU attributed
+- 2020: [Explainability of Intelligent Transportation Systems using Knowledge Compilation: a Traffic Light Controller Case.](https://doi.org/10.1109/itsc45102.2020.9294213) — BU attributed
+- 2020: [Explainability of Intelligent Transportation Systems using Knowledge Compilation: a Traffic Light Controller Case.](https://dblp.org/rec/journals/corr/abs-2007-04916) — broader bibliography
+- 2020: [Joint Pricing and Rebalancing of Autonomous Mobility-on-Demand Systems.](https://doi.org/10.1109/cdc42340.2020.9304517) — BU attributed
+- 2020: [Joint Pricing and Rebalancing of Autonomous Mobility-on-Demand Systems.](https://dblp.org/rec/journals/corr/abs-2003-13614) — broader bibliography
+- 2020: [Learning from animals: How to Navigate Complex Terrains.](https://doi.org/10.1371/journal.pcbi.1007452) — BU attributed
+- 2020: [Local SGD With a Communication Overhead Depending Only on the Number of Workers](http://arxiv.org/abs/2006.02582) — BU attributed
+- 2020: [Local SGD With a Communication Overhead Depending Only on the Number of Workers.](https://dblp.org/rec/journals/corr/abs-2006-02582) — broader bibliography
+- 2020: [Personalized predictive models for symptomatic COVID-19 patients using basic preconditions: Hospitalizations, mortality, and the need for an ICU or ventilator.](https://doi.org/10.1016/j.ijmedinf.2020.104258) — BU attributed
+- 2020: [Physiological and socioeconomic characteristics predict COVID-19 mortality and resource utilization in Brazil](https://doi.org/10.1371/journal.pone.0240346) — BU attributed
+- 2020: [Predictive Models of Mortality for Hospitalized Patients With COVID-19: Retrospective Cohort Study](https://doi.org/10.2196/21788) — BU attributed
+- 2020: [Prescriptive analytics for reducing 30-day hospital readmissions after general surgery](https://doi.org/10.1371/journal.pone.0238118) — BU attributed
+- 2020: [Provable Hierarchical Imitation Learning via EM.](https://dblp.org/rec/journals/corr/abs-2010-03133) — broader bibliography
+- 2020: [Robust Asynchronous Stochastic Gradient-Push: Asymptotically Optimal and Network-Independent Performance for Strongly Convex Functions.](https://arxiv.org/pdf/1811.03982.pdf) — BU attributed
+- 2020: [Robust Grouped Variable Selection Using Distributionally Robust Optimization.](https://dblp.org/rec/journals/corr/abs-2006-06094) — broader bibliography
+- 2020: [Robustified Multivariate Regression and Classification Using Distributionally Robust Optimization under the Wasserstein Metric](http://arxiv.org/abs/2006.06090) — BU attributed
+- 2020: [Robustified Multivariate Regression and Classification Using Distributionally Robust Optimization under the Wasserstein Metric.](https://dblp.org/rec/journals/corr/abs-2006-06090) — broader bibliography
+- 2020: [Uncertainty-Aware Policy Optimization: A Robust, Adaptive Trust Region Approach.](https://dblp.org/rec/journals/corr/abs-2012-10791) — broader bibliography
+- 2019: [A Distributionally Robust Optimization Approach for Multivariate Linear Regression under the Wasserstein Metric.](https://dblp.org/rec/conf/cdc/ChenP19) — broader bibliography
+- 2019: [A Hebbian learning algorithm for training a neural circuit to perform context-dependent associations of stimuli.](https://dblp.org/rec/conf/amcc/ZhuPH19) — broader bibliography
+- 2019: [A Non-Asymptotic Analysis of Network Independence for Distributed Stochastic Gradient Descent.](https://dblp.org/rec/journals/corr/abs-1906-02702) — broader bibliography
+- 2019: [Asymptotic Network Independence in Distributed Optimization for Machine Learning.](https://dblp.org/rec/journals/corr/abs-1906-12345) — broader bibliography
+- 2019: [Context-Driven Concept Annotation in Radiology Reports: Anatomical Phrase Labeling.](https://openalex.org/W3021834958) — broader bibliography
+- 2019: [Convergence of Parameter Estimates for Regularized Mixed Linear Regression Models.](https://dblp.org/rec/conf/cdc/WangP19) — broader bibliography
+- 2019: [Convergence of Parameter Estimates for Regularized Mixed Linear Regression Models.](https://dblp.org/rec/journals/corr/abs-1903-09235) — broader bibliography
+- 2019: [Data Center Demand Response Pricing Using Inverse Optimization.](https://dblp.org/rec/conf/eenergy/TsiligkaridisPC19) — broader bibliography
+- 2019: [Data Center Participation in Demand Response Programs with Quality-of-Service Guarantees.](https://dblp.org/rec/conf/eenergy/ZhangPC19) — broader bibliography
+- 2019: [Designing Metabolic Division of Labor in Microbial Communities](https://openalex.org/W2952708805) — broader bibliography
+- 2019: [Detection of unwarranted CT radiation exposure from patient and imaging protocol meta-data using regularized regression](https://openalex.org/W2950491211) — broader bibliography
+- 2019: [Distributed MPC for Coordinated Energy Efficiency Utilization in Microgrid Systems.](https://dblp.org/rec/journals/tsg/DuWLLP19) — broader bibliography
+- 2019: [Joint Estimation of OD Demands and Cost Functions in Transportation Networks from Data.](https://dblp.org/rec/conf/cdc/Wollenstein-Betech19) — broader bibliography
+- 2019: [Joint Estimation of OD Demands and Cost Functions in Transportation Networks from Data.](https://dblp.org/rec/journals/corr/abs-1909-00941) — broader bibliography
+- 2019: [Learning From Past Bids to Participate Strategically in Day-Ahead Electricity Markets.](https://dblp.org/rec/journals/tsg/ChenPCA19) — broader bibliography
+- 2019: [Learning Parameterized Prescription Policies and Disease Progression Dynamics using Markov Decision Processes.](https://dblp.org/rec/conf/amcc/ZhuXP19) — broader bibliography
+- 2019: [Learning Policies for Markov Decision Processes From Data.](https://dblp.org/rec/journals/tac/HanawalLZP19) — broader bibliography
+- 2019: [Learning models for writing better doctor prescriptions.](https://dblp.org/rec/conf/eucc/XuP19) — broader bibliography
+- 2019: [Prescriptive Cluster-Dependent Support Vector Machines with an Application to Reducing Hospital Readmissions.](https://dblp.org/rec/conf/eucc/WangP19) — broader bibliography
+- 2019: [Prescriptive Cluster-Dependent Support Vector Machines with an Application to Reducing Hospital Readmissions.](https://dblp.org/rec/journals/corr/abs-1903-09056) — broader bibliography
+- 2019: [Selecting Optimal Decisions via Distributionally Robust Nearest-Neighbor Regression.](https://dblp.org/rec/conf/nips/ChenP19) — broader bibliography
+- 2018: [A Distributionally Robust Optimization Approach for Outlier Detection.](https://dblp.org/rec/conf/cdc/ChenP18) — broader bibliography
+- 2018: [A Robust Learning Approach for Regression Models Based on Distributionally Robust Optimization.](https://dblp.org/rec/journals/jmlr/ChenP18) — broader bibliography
+- 2018: [Clinical Concept Extraction with Contextual Word Embedding](https://openalex.org/W2898355739) — broader bibliography
+- 2018: [Clinical Concept Extraction with Contextual Word Embedding.](https://dblp.org/rec/journals/corr/abs-1810-10566) — broader bibliography
+- 2018: [Federated learning of predictive models from federated Electronic Health Records.](https://dblp.org/rec/journals/ijmi/BrisimiCMOPS18) — broader bibliography
+- 2018: [Fully Asynchronous Push-Sum With Growing Intercommunication Intervals.](https://dblp.org/rec/conf/amcc/OlshevskyPS18) — broader bibliography
+- 2018: [Learning Optimal Personalized Treatment Rules Using Robust Regression Informed K-NN](https://openalex.org/W2901600159) — broader bibliography
+- 2018: [Learning Optimal Personalized Treatment Rules Using Robust Regression Informed K-NN.](https://dblp.org/rec/journals/corr/abs-1811-06083) — broader bibliography
+- 2018: [Neural circuits for learning context-dependent associations of stimuli.](https://dblp.org/rec/journals/nn/ZhuPH18) — broader bibliography
+- 2018: [Predicting Chronic Disease Hospitalizations from Electronic Health Records: An Interpretable Classification Approach.](https://dblp.org/rec/journals/pieee/BrisimiXWDAP18) — broader bibliography
+- 2018: [Predicting Chronic Disease Hospitalizations from Electronic Health Records: An Interpretable Classification Approach.](https://dblp.org/rec/journals/corr/abs-1801-01204) — broader bibliography
+- 2018: [Predicting diabetes-related hospitalizations based on electronic health records](https://openalex.org/W2903277834) — broader bibliography
+- 2018: [Protein docking refinement by convex underestimation in the low-dimensional subspace of encounter complexes](https://openalex.org/W2797906773) — broader bibliography
+- 2018: [Robust Asynchronous Stochastic Gradient-Push: Asymptotically Optimal and Network-Independent Performance for Strongly Convex Functions](https://openalex.org/W3026733282) — broader bibliography
+- 2018: [Statistical Anomaly Detection via Composite Hypothesis Testing for Markov Models.](https://dblp.org/rec/journals/tsp/ZhangP18) — broader bibliography
+- 2018: [The Price of Anarchy in Transportation Networks: Data-Driven Evaluation and Reduction Strategies.](https://dblp.org/rec/journals/pieee/ZhangPCP18) — broader bibliography
+- 2018: [The Second Symposium on the Control of Network Systems \[Conference Reports\]](https://openalex.org/W2792041847) — broader bibliography
+- 2017: [A Robust Learning Algorithm for Regression Models Using Distributionally Robust Optimization under the Wasserstein Metric](https://openalex.org/W2893687496) — broader bibliography
+- 2017: [An Actor-Critic Algorithm With Second-Order Actor and Critic.](https://dblp.org/rec/journals/tac/WangP17) — broader bibliography
+- 2017: [Botnet Detection Based on Anomaly and Community Detection.](https://dblp.org/rec/journals/tcns/WangP17) — broader bibliography
+- 2017: [Data-Driven Estimation of Travel Latency Cost Functions via Inverse Optimization in Multi-Class Transportation Networks.](https://dblp.org/rec/journals/corr/ZhangP17a) — broader bibliography
+- 2017: [Data-driven Estimation of Origin-Destination Demand and User Cost Functions for the Optimization of Transportation Networks](https://openalex.org/W2545553757) — broader bibliography
+- 2017: [Data-driven estimation of travel latency cost functions via inverse optimization in multi-class transportation networks.](https://dblp.org/rec/conf/cdc/ZhangP17) — broader bibliography
+- 2017: [Feature extraction in Q-learning using neural networks.](https://dblp.org/rec/conf/cdc/ZhuPH17) — broader bibliography
+- 2017: [Learning Policies for Markov Decision Processes from Data.](https://dblp.org/rec/journals/corr/HanawalLZP17) — broader bibliography
+- 2017: [Outlier Detection Using Robust Optimization with Uncertainty Sets Constructed from Risk Measures.](https://dblp.org/rec/journals/sigmetrics/ChenP17) — broader bibliography
+- 2017: [Sequential Dynamic Decision Making with Deep Neural Nets on a Test-Time Budget](https://openalex.org/W2618428124) — broader bibliography
+- 2017: [Sequential Dynamic Decision Making with Deep Neural Nets on a Test-Time Budget.](https://dblp.org/rec/journals/corr/ZhuNPS17) — broader bibliography
+- 2017: [Statistical Anomaly Detection via Composite Hypothesis Testing for Markov Models.](https://dblp.org/rec/journals/corr/ZhangP17) — broader bibliography
+- 2017: [Strategic equilibrium bidding for electricity suppliers in a day-ahead market using inverse optimization.](https://dblp.org/rec/conf/cdc/ChenPC17) — broader bibliography
+- 2016: [A joint sparse clustering and classification approach with applications to hospitalization prediction.](https://dblp.org/rec/conf/cdc/XuBWDP16) — broader bibliography
+- 2016: [Cooperative multi-quadrotor pursuit of an evader in an environment with no-fly zones.](https://dblp.org/rec/conf/icra/PiersonAPS16) — broader bibliography
+- 2016: [Data-driven Estimation of Origin-Destination Demand and User Cost Functions for the Optimization of Transportation Networks.](https://dblp.org/rec/journals/corr/ZhangPCP16a) — broader bibliography
+- 2016: [Focused grid-based resampling for protein docking and mapping.](https://dblp.org/rec/journals/jcc/MamonovMMZGBVPV16) — broader bibliography
+- 2016: [Learning parameterized policies for Markov decision processes through demonstrations.](https://dblp.org/rec/conf/cdc/HanawalLZP16) — broader bibliography
+- 2016: [Mapping the landscape of metabolic goals of a cell](https://openalex.org/W2394694036) — broader bibliography
+- 2016: [Optimal allocation of metabolic functions among organisms in a microbial ecosystem.](https://dblp.org/rec/conf/cdc/ZhaoSP16) — broader bibliography
+- 2016: [Provision of Regulation Service by Smart Buildings.](https://dblp.org/rec/journals/tsg/BilginCPC16) — broader bibliography
+- 2016: [Robust measurement-based buffer overflow probability estimators for QoS provisioning and traffic anomaly prediction applicationm](https://openalex.org/W4297736174) — broader bibliography
+- 2016: [Robust measurement-based buffer overflow probability estimators for QoS provisioning and traffic anomaly prediction applicationm.](https://dblp.org/rec/journals/corr/VassilarasP16) — broader bibliography
+- 2016: [Sensing and Classifying Roadway Obstacles in Smart Cities: The Street Bump System.](https://dblp.org/rec/journals/access/BrisimiCOPZ16) — broader bibliography
+- 2016: [The Price of Anarchy in Transportation Networks by Estimating User Cost Functions from Actual Traffic Data.](https://dblp.org/rec/journals/corr/ZhangPCP16) — broader bibliography
+- 2016: [The price of anarchy in transportation networks by estimating user cost functions from actual traffic data.](https://dblp.org/rec/conf/cdc/ZhangPCP16) — broader bibliography

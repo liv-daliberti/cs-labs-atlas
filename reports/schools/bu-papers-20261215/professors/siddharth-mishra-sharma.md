@@ -1,0 +1,62 @@
+# Siddharth Mishra-Sharma
+
+56 source-linked bibliography records; 8 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Scientific Human-Agent Reproduction Pipeline](https://arxiv.org/abs/2604.18752) — BU attributed
+- 2026: [AI-Assisted Development of a PDE Solver for CMB Spectral Distortions](https://arxiv.org/abs/2604.24838) — BU attributed
+- 2026: [Codebase release 1.0 for spectroxide](https://openalex.org/W7158167966) — broader bibliography
+- 2026: [Collider-Bench: Benchmarking AI Agents with Particle Physics Analysis Reproduction](https://arxiv.org/abs/2605.13950) — BU attributed
+- 2026: [Deep Learning for Astrophysics: An Open Textbook from the NASA Cosmic Origins AI/ML Science and Technology Interest Group](https://doi.org/10.3847/2515-5172/ae8cf8) — BU attributed
+- 2026: [DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking](https://arxiv.org/abs/2605.26087) — BU attributed
+- 2026: [High-dimensional inference for the $γ$-ray sky with differentiable programming](https://arxiv.org/abs/2604.08648) — BU attributed
+- 2026: [How DREAMS Are Made: Emulating Satellite Galaxy and Subhalo Populations with Diffusion Models and Point Clouds](https://openalex.org/W7126202061) — broader bibliography
+- 2026: [Program Synthesis for Simulation-Based Inference: Joint Model Selection and Parameter Estimation](https://arxiv.org/abs/2607.17540) — BU attributed
+- 2026: [spectroxide: A code package for computing cosmic microwave background spectral distortions](https://doi.org/10.48550/arxiv.2604.24838) — BU attributed
+- 2025: [A generative modeling approach to reconstructing 21 cm tomographic data](https://openalex.org/W4407090583) — broader bibliography
+- 2025: [Auditing language models for hidden objectives](https://openalex.org/W4416098779) — broader bibliography
+- 2025: [Cosmological parameter estimation with a joint-likelihood analysis of the cosmic microwave background and big bang nucleosynthesis](https://openalex.org/W4414264267) — broader bibliography
+- 2025: [Detecting model misspecification in cosmology with scale-dependent normalizing flows](https://openalex.org/W4414904281) — broader bibliography
+- 2025: [Emulating dark matter halo merger trees with graph generative models](https://openalex.org/W4414145443) — broader bibliography
+- 2025: [Fast, differentiable, and extensible big bang nucleosynthesis package](https://openalex.org/W4414281547) — broader bibliography
+- 2025: [Inferring the morphology of the Galactic Center excess with Gaussian processes](https://openalex.org/W4408783897) — broader bibliography
+- 2025: [Trial by FIRE: probing the dark matter density profile of dwarf galaxies with GraphNPE](https://openalex.org/W4412131692) — broader bibliography
+- 2024: [A Virtuous Cycle: Generative AI and Discovery in the Physical Sciences](https://openalex.org/W4402583654) — broader bibliography
+- 2024: [Full-shape analysis with simulation-based priors: Constraints on single field inflation from BOSS](https://openalex.org/W4402600810) — broader bibliography
+- 2024: [Low-Budget Simulation-Based Inference with Bayesian Neural Networks](https://openalex.org/W4402705204) — broader bibliography
+- 2024: [Maven: a multimodal foundation model for supernova science](https://openalex.org/W4404927449) — broader bibliography
+- 2024: [PAPERCLIP: Associating Astronomical Observations and Natural Language with Multi-Modal Models](https://openalex.org/W4392866812) — broader bibliography
+- 2024: [Point cloud approach to generative modeling for galaxy surveys at the field level](https://openalex.org/W4399872615) — broader bibliography
+- 2023: [Data compression and inference in cosmology with self-supervised machine learning](https://openalex.org/W4389068202) — broader bibliography
+- 2023: [Radio excess from stimulated dark matter decay](https://openalex.org/W4382751389) — broader bibliography
+- 2023: [Uncovering dark matter density profiles in dwarf galaxies with graph neural networks](https://openalex.org/W4319918997) — broader bibliography
+- 2022: [Inferring dark matter substructure with astrometric lensing beyond the power spectrum](https://openalex.org/W3202502572) — broader bibliography
+- 2022: [Inferring subhalo effective density slopes from strong lensing observations with neural likelihood-ratio estimation](https://openalex.org/W4306901866) — broader bibliography
+- 2022: [Machine Learning and Cosmology](https://openalex.org/W4226115298) — broader bibliography
+- 2022: [Neural simulation-based inference approach for characterizing the Galactic Center γ -ray excess](https://openalex.org/W4220740074) — broader bibliography
+- 2022: [Report of the Topical Group on Cosmic Probes of Dark Matter for Snowmass 2021](https://openalex.org/W4296555473) — broader bibliography
+- 2022: [Snowmass2021 theory frontier white paper: Astrophysical and cosmological probes of dark matter](https://openalex.org/W4283269348) — broader bibliography
+- 2022: [Snowmass2021: Vera C. Rubin Observatory as a Flagship Dark Matter Experiment](https://openalex.org/W4221162468) — broader bibliography
+- 2022: [Strong Lensing Source Reconstruction Using Continuous Neural Fields](https://openalex.org/W4283775672) — broader bibliography
+- 2021: [Edges and Endpoints in 21-cm Observations from Resonant Photon Production](https://openalex.org/W3083995714) — broader bibliography
+- 2021: [Harnessing the Population Statistics of Subhalos to Search for Annihilating Dark Matter](https://openalex.org/W3082914604) — broader bibliography
+- 2020: [Characterizing the nature of the unresolved point sources in the Galactic Center: An assessment of systematic uncertainties](https://openalex.org/W2971197048) — broader bibliography
+- 2020: [Dark Photon Oscillations in Our Inhomogeneous Universe](https://openalex.org/W3006208977) — broader bibliography
+- 2020: [Foreground mismodeling and the point source explanation of the Fermi Galactic Center excess](https://openalex.org/W3007134084) — broader bibliography
+- 2020: [Modeling dark photon oscillations in our inhomogeneous Universe](https://openalex.org/W3016929709) — broader bibliography
+- 2020: [Power of halometry](https://openalex.org/W3010312211) — broader bibliography
+- 2020: [Semi-parametric $γ$-ray modeling with Gaussian processes and variational inference](https://openalex.org/W4394639536) — broader bibliography
+- 2019: [Mining for Dark Matter Substructure: Inferring Subhalo Population Properties from Strong Lenses with Machine Learning](https://openalex.org/W2971647774) — broader bibliography
+- 2019: [Probing the Fundamental Nature of Dark Matter with the Large Synoptic Survey Telescope](https://openalex.org/W4293460200) — broader bibliography
+- 2018: [Extragalactic Searches for Dark Matter Annihilation](https://openalex.org/W2891896112) — broader bibliography
+- 2018: [Mapping extragalactic dark matter annihilation with galaxy surveys: A systematic study of stacked group searches](https://openalex.org/W2752698568) — broader bibliography
+- 2018: [Neutrino masses and beyond- ΛCDM cosmology with LSST and future CMB experiments](https://openalex.org/W2794196854) — broader bibliography
+- 2018: [Search for Dark Matter Annihilation in Galaxy Groups](https://openalex.org/W2750830033) — broader bibliography
+- 2018: [Search for dark matter annihilation in the Milky Way halo](https://openalex.org/W2797754335) — broader bibliography
+- 2018: [Statistical challenges in the search for dark matter](https://openalex.org/W2884654322) — broader bibliography
+- 2018: [銀河探査による銀河系外暗黒物質消滅のマッピング:積層群探索の系統的研究【JST・京大機械翻訳】](https://openalex.org/W3178344175) — broader bibliography
+- 2017: [LHC searches for dark sector showers](https://openalex.org/W2739179700) — broader bibliography
+- 2017: [Light weakly coupled axial forces: models, constraints, and projections](https://openalex.org/W2524175726) — broader bibliography
+- 2017: [NPTFit: A Code Package for Non-Poissonian Template Fitting](https://openalex.org/W2576131851) — broader bibliography
+- 2016: [DECIPHERING CONTRIBUTIONS TO THE EXTRAGALACTIC GAMMA-RAY BACKGROUND FROM 2 GeV TO 2 TeV](https://openalex.org/W2422317428) — broader bibliography

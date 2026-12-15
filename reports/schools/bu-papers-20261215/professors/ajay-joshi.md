@@ -1,0 +1,127 @@
+# Ajay Joshi
+
+121 source-linked bibliography records; 31 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [ELLMo: Packing- and Depth-Aware Encrypted Transformer Inference.](https://dblp.org/rec/journals/iacr/GuzelhanDAJKAKJ26) — broader bibliography
+- 2026: [FHECore: Rethinking GPU Microarchitecture for Fully Homomorphic Encryption.](https://arxiv.org/abs/2602.22229) — BU attributed
+- 2026: [PHAT: PHotonic Accelerator for TFHE](https://arxiv.org/abs/2609.11613) — BU attributed
+- 2026: [PhotoHDC: An Electro-Photonic Accelerator for Hyperdimensional Computing](https://doi.org/10.1145/3802583) — BU attributed
+- 2026: [Privacy-Preserving Data Center Demand Response Using Multi-party Computation.](https://doi.org/10.1007/978-3-032-35248-4_44) — BU attributed
+- 2026: [SCARLET: A Scalable OPCM-Based Accelerator for Transformer Inference with Tiled Crossbars.](https://doi.org/10.23919/date69613.2026.11539392) — BU attributed
+- 2025: [Communication-Centric UALink and NVLink Comparison for Large Scale AI Training.](https://dblp.org/rec/conf/hipc/VemuriJMSJSRST25) — broader bibliography
+- 2025: [EPiCarbon: A Carbon Modeling Tool for Electro-Photonic Accelerators.](https://doi.org/10.1109/iccad66269.2025.11240809) — BU attributed
+- 2025: [Evaluating CXL Memory Pooling for Scalable LLM Inference.](https://dblp.org/rec/conf/hipc/VemuriJJSMSRST25) — broader bibliography
+- 2025: [FIDESlib: A Fully-Fledged Open-Source FHE Library for Efficient CKKS on GPUs.](https://doi.org/10.1109/ispass64960.2025.00045) — BU attributed
+- 2025: [FIDESlib: A Fully-Fledged Open-Source FHE Library for Efficient CKKS on GPUs.](https://dblp.org/rec/journals/corr/abs-2507-04775) — broader bibliography
+- 2025: [PIMnet: A Domain-Specific Network for Efficient Collective Communication in Scalable PIM.](https://doi.org/10.1109/hpca61900.2025.00116) — BU attributed
+- 2025: [Photonics for sustainable AI](https://doi.org/10.1038/s42005-025-02300-0) — BU attributed
+- 2025: [Secure Machine Learning Hardware: Challenges and Progress \[Feature\]](https://doi.org/10.1109/mcas.2024.3509376) — BU attributed
+- 2025: [Systolic Array-based Accelerator for State-Space Models.](https://dblp.org/rec/journals/corr/abs-2507-21394) — broader bibliography
+- 2025: [TrioSim: A Lightweight Simulator for Large-Scale DNN Workloads on Multi-GPU Systems.](https://doi.org/10.1145/3695053.3731082) — BU attributed
+- 2025: [Waferscale Silicon Photonics Systems: A Cost-Benefit Analysis and Optimization.](https://dblp.org/rec/conf/iccad/BaoCCJBK25) — broader bibliography
+- 2024: [A Robot-Administered ICU Confusion Assessment with Brain-Computer Interface Control.](https://dblp.org/rec/conf/hri/JoshiBB24) — broader bibliography
+- 2024: [A blueprint for precise and fault-tolerant analog neural networks](https://doi.org/10.1038/s41467-024-49324-8) — BU attributed
+- 2024: [HEAP: A Fully Homomorphic Encryption Accelerator with Parallelized Bootstrapping.](https://doi.org/10.1109/isca59077.2024.00060) — BU attributed
+- 2024: [IOMMU Deferred Invalidation Vulnerability: Exploit and Defense.](http://dx.doi.org/10.23919/date58400.2024.10546528) — BU attributed
+- 2024: [Mirage: An RNS-Based Photonic Accelerator for DNN Training.](https://doi.org/10.1109/isca59077.2024.00016) — BU attributed
+- 2024: [NeuraChip: Accelerating GNN Computations with a Hash-based Decoupled Spatial Accelerator.](https://doi.org/10.1109/isca59077.2024.00073) — BU attributed
+- 2024: [NeuraChip: Accelerating GNN Computations with a Hash-based Decoupled Spatial Accelerator.](https://dblp.org/rec/journals/corr/abs-2404-15510) — broader bibliography
+- 2024: [PHOTONIC INTEGRATED CIRCUITS: GIANT LEAP IN COMPUTING TECHNOLOGY](https://openalex.org/W4403037511) — broader bibliography
+- 2024: [Photonics for Sustainable Computing.](http://arxiv.org/abs/2401.05121) — BU attributed
+- 2024: [SOPHIE: A Scalable Recurrent Ising Machine Using Optically Addressed Phase Change Memory.](https://doi.org/10.1109/micro61859.2024.00113) — BU attributed
+- 2024: [Scalability Limitations of Processing-in-Memory using Real System Evaluations](https://openalex.org/W4399688400) — broader bibliography
+- 2024: [Scalability Limitations of Processing-in-Memory using Real System Evaluations.](https://dblp.org/rec/conf/sigmetrics/Jonatan0SWLMSAJ24) — broader bibliography
+- 2024: [Scalability Limitations of Processing-in-Memory using Real System Evaluations.](https://doi.org/10.1145/3639046) — BU attributed
+- 2023: [A Blueprint for Precise and Fault-Tolerant Analog Neural Networks.](https://dblp.org/rec/journals/corr/abs-2309-10759) — broader bibliography
+- 2023: [Accelerating DNN Training With Photonics: A Residue Number System-Based Design.](https://dblp.org/rec/journals/corr/abs-2311-17323) — broader bibliography
+- 2023: [Accelerating Finite Field Arithmetic for Homomorphic Encryption on GPUs.](https://doi.org/10.1109/mm.2023.3253052) — BU attributed
+- 2023: [An Electro-Photonic System for Accelerating Deep Neural Networks.](https://doi.org/10.1145/3606949) — BU attributed
+- 2023: [Architectural Analysis of CKKS FHE Scheme](https://openalex.org/W4385211944) — broader bibliography
+- 2023: [Designing Computing Systems for CKKS FHE Scheme](https://openalex.org/W4385220379) — broader bibliography
+- 2023: [FAB: An FPGA-based Accelerator for Bootstrappable Fully Homomorphic Encryption.](https://doi.org/10.1109/hpca56546.2023.10070953) — BU attributed
+- 2023: [GME: GPU-based Microarchitectural Extensions to Accelerate Homomorphic Encryption.](https://doi.org/10.1145/3613424.3614279) — BU attributed
+- 2023: [GME: GPU-based Microarchitectural Extensions to Accelerate Homomorphic Encryption.](https://dblp.org/rec/journals/corr/abs-2309-11001) — broader bibliography
+- 2023: [Introduction](https://openalex.org/W4385201833) — broader bibliography
+- 2023: [Leveraging Residue Number System for Designing High-Precision Analog Deep Neural Network Accelerators.](http://arxiv.org/abs/2306.09481) — BU attributed
+- 2023: [MAD: Memory-Aware Design Techniques for Accelerating Fully Homomorphic Encryption.](https://doi.org/10.1145/3613424.3614302) — BU attributed
+- 2023: [On Architecting Fully Homomorphic Encryption-based Computing Systems](https://doi.org/10.1007/978-3-031-31754-5) — BU attributed
+- 2023: [Processing-in-Memory Using Optically-Addressed Phase Change Memory.](https://doi.org/10.1109/islped58423.2023.10244409) — BU attributed
+- 2023: [ProcessorFuzz: Processor Fuzzing with Control and Status Registers Guidance.](https://doi.org/10.1109/host55118.2023.10133714) — BU attributed
+- 2023: [Puppeteer: A Random Forest Based Manager for Hardware Prefetchers Across the Memory Hierarchy.](https://dblp.org/rec/journals/taco/ErisLEMJ23) — broader bibliography
+- 2023: [RISE: RISC-V SoC for En/Decryption Acceleration on the Edge for Homomorphic Encryption.](https://doi.org/10.1109/tvlsi.2023.3288754) — BU attributed
+- 2023: [RISE: RISC-V SoC for En/decryption Acceleration on the Edge for Homomorphic Encryption.](https://dblp.org/rec/journals/corr/abs-2302-07104) — broader bibliography
+- 2023: [SIGFuzz: A Framework for Discovering Microarchitectural Timing Side Channels.](https://doi.org/10.23919/date56975.2023.10136966) — BU attributed
+- 2023: [Summary](https://openalex.org/W4385220469) — broader bibliography
+- 2023: [The CKKS FHE Scheme](https://openalex.org/W4385201710) — broader bibliography
+- 2023: [Towards Efficient Hyperdimensional Computing Using Photonics.](http://arxiv.org/abs/2311.17801) — BU attributed
+- 2022: [Accelerating Polynomial Multiplication for Homomorphic Encryption on GPUs.](https://dblp.org/rec/conf/seed/ShivdikarJMLAJA22) — broader bibliography
+- 2022: [Accelerating Polynomial Multiplication for Homomorphic Encryption on GPUs.](https://dblp.org/rec/journals/corr/abs-2209-01290) — broader bibliography
+- 2022: [Architecting Optically Controlled Phase Change Memory.](https://dblp.org/rec/journals/taco/NarayanTVCJ22) — broader bibliography
+- 2022: [FAB: An FPGA-based Accelerator for Bootstrappable Fully Homomorphic Encryption.](https://dblp.org/rec/journals/corr/abs-2207-11872) — broader bibliography
+- 2022: [Hydra: A near hybrid memory accelerator for CNN inference.](https://dblp.org/rec/conf/date/DasJK22) — broader bibliography
+- 2022: [Interconnect and Integration Technology](https://openalex.org/W4285013973) — broader bibliography
+- 2022: [NaviSim: A Highly Accurate GPU Simulator for AMD RDNA GPUs.](https://dblp.org/rec/conf/IEEEpact/Bao0FSWABKJK22) — broader bibliography
+- 2022: [ProcessorFuzz: Guiding Processor Fuzzing using Control and Status Registers.](https://dblp.org/rec/journals/corr/abs-2209-01789) — broader bibliography
+- 2022: [Puppeteer: A Random Forest-based Manager for Hardware Prefetchers across the Memory Hierarchy.](https://dblp.org/rec/journals/corr/abs-2201-12027) — broader bibliography
+- 2022: [RACE: RISC-V SoC for En/decryption Acceleration on the Edge for Homomorphic Computation.](https://dblp.org/rec/conf/islped/AzadYAPTJ22) — broader bibliography
+- 2022: [TargetFuzz: Using DARTs to Guide Directed Greybox Fuzzers.](https://dblp.org/rec/conf/asiaccs/CanakciMGJE22) — broader bibliography
+- 2022: [Thermal Management of Silicon Photonic NoCs in Many-core Systems](https://openalex.org/W4307013792) — broader bibliography
+- 2021: [A Cautionary Tale About Detecting Malware Using Hardware Performance Counters and Machine Learning.](https://dblp.org/rec/journals/dt/ZhouGJEJ21) — broader bibliography
+- 2021: [AI Tax in Mobile SoCs: End-to-end Performance Analysis of Machine Learning in Smartphones.](https://dblp.org/rec/conf/ispass/BuchAJR21) — broader bibliography
+- 2021: [Accelerating Data-Parallel Neural Network Training with Weighted-Averaging Reparameterisation.](https://dblp.org/rec/journals/ppl/RamroachJ21) — broader bibliography
+- 2021: [An Electro-Photonic System for Accelerating Deep Neural Networks.](https://dblp.org/rec/journals/corr/abs-2109-01126) — broader bibliography
+- 2021: [Architecting Optically-Controlled Phase Change Memory.](https://dblp.org/rec/journals/corr/abs-2107-11516) — broader bibliography
+- 2021: [DirectFuzz: Automated Test Generation for RTL Designs using Directed Graybox Fuzzing.](https://dblp.org/rec/conf/dac/CanakciDETEJ21) — broader bibliography
+- 2021: [Does Fully Homomorphic Encryption Need Compute Acceleration?](https://dblp.org/rec/journals/iacr/CastroAYCVJJ21) — broader bibliography
+- 2021: [Does Fully Homomorphic Encryption Need Compute Acceleration?](https://openalex.org/W4200628863) — broader bibliography
+- 2021: [FlexFilt: Towards Flexible Instruction Filtering for Security.](https://dblp.org/rec/conf/acsac/DelshadtehraniC21) — broader bibliography
+- 2021: [GNNMark: A Benchmark Suite to Characterize Graph Neural Network Training on GPUs.](https://dblp.org/rec/conf/ispass/BaruahSDSMJAUJK21) — broader bibliography
+- 2021: [Hardware Acceleration for DBMS Machine Learning Scoring: Is It Worth the Overheads?](https://dblp.org/rec/conf/ispass/AzadSPJ21) — broader bibliography
+- 2021: [Hardware Trojan Detection Using Backside Optical Imaging.](https://dblp.org/rec/journals/tcad/ZhouAVATGUJ21) — broader bibliography
+- 2021: [Network-on-Chip Microarchitecture-based Covert Channel in GPUs.](https://dblp.org/rec/conf/micro/AhnKKJDSJK21) — broader bibliography
+- 2021: [SealPK: Sealable Protection Keys for RISC-V.](https://dblp.org/rec/conf/date/DelshadtehraniC21) — broader bibliography
+- 2021: [TAP-2.5D: A Thermally-Aware Chiplet Placement Methodology for 2.5D Systems.](https://dblp.org/rec/conf/date/MaDDAJ21) — broader bibliography
+- 2020: [Bandwidth Allocation in Silicon-Photonic Networks Using Application Instrumentation.](https://dblp.org/rec/conf/hpec/NarayanJC20) — broader bibliography
+- 2020: [BlackParrot: An Agile Open-Source RISC-V Multicore for Accelerator SoCs.](https://dblp.org/rec/journals/micro/PetriskoGWJDGZA20) — broader bibliography
+- 2020: [Cross-Layer Co-Optimization of Network Design and Chiplet Placement in 2.5-D Systems.](https://dblp.org/rec/journals/tcad/CoskunEJKMNS20) — broader bibliography
+- 2020: [Custom Tailored Suite of Random Forests for Prefetcher Adaptation](https://openalex.org/W3046570099) — broader bibliography
+- 2020: [Custom Tailored Suite of Random Forests for Prefetcher Adaptation.](https://dblp.org/rec/journals/corr/abs-2008-00176) — broader bibliography
+- 2020: [Efficient Context-Sensitive CFI Enforcement Through a Hardware Monitor.](https://dblp.org/rec/conf/dimva/CanakciDZJE20) — broader bibliography
+- 2020: [Efficient Sealable Protection Keys for RISC-V](https://openalex.org/W3113229168) — broader bibliography
+- 2020: [Efficient Sealable Protection Keys for RISC-V.](https://dblp.org/rec/journals/corr/abs-2012-02715) — broader bibliography
+- 2020: [Gate-Level Validation of Integrated Circuits With Structured-Illumination Read-Out of Embedded Optical Signatures.](https://dblp.org/rec/journals/access/ZaraeeZVSJU20) — broader bibliography
+- 2020: [Griffin: Hardware-Software Support for Efficient Page Migration in Multi-GPU Systems.](https://dblp.org/rec/conf/hpca/BaruahSDMAUJRKK20) — broader bibliography
+- 2020: [HALCONE : A Hardware-Level Timestamp-based Cache Coherence Scheme for Multi-GPU systems](https://openalex.org/W3040726395) — broader bibliography
+- 2020: [HALCONE : A Hardware-Level Timestamp-based Cache Coherence Scheme for Multi-GPU systems.](https://dblp.org/rec/journals/corr/abs-2007-04292) — broader bibliography
+- 2020: [LEAF-QA: Locate, Encode & Attend for Figure Question Answering.](https://dblp.org/rec/conf/wacv/ChaudhrySGMBJ20) — broader bibliography
+- 2020: [MGPU-TSM: A Multi-GPU System with Truly Shared Memory](https://openalex.org/W3047584033) — broader bibliography
+- 2020: [MGPU-TSM: A Multi-GPU System with Truly Shared Memory.](https://dblp.org/rec/journals/corr/abs-2008-02300) — broader bibliography
+- 2020: [PHMon: A Programmable Hardware Monitor and Its Security Use Cases.](https://dblp.org/rec/conf/uss/DelshadtehraniC20) — broader bibliography
+- 2020: [System-level Evaluation of Chip-Scale Silicon Photonic Networks for Emerging Data-Intensive Applications.](https://dblp.org/rec/conf/date/NarayanTVJC20) — broader bibliography
+- 2020: [Valkyrie: Leveraging Inter-TLB Locality to Enhance GPU Performance.](https://dblp.org/rec/conf/IEEEpact/BaruahSMAUJRKK20) — broader bibliography
+- 2019: [CUDA Optimized Neural Network Predicts Blood Glucose Control from Quantified Joint Mobility and Anthropometrics.](https://dblp.org/rec/conf/icisdm/RamroachDCJ19) — broader bibliography
+- 2019: [CUDA optimized Neural Network predicts blood glucose control from quantified joint mobility and anthropometrics.](https://dblp.org/rec/journals/corr/abs-1908-07847) — broader bibliography
+- 2019: [LEAF-QA: Locate, Encode & Attend for Figure Question Answering.](https://dblp.org/rec/journals/corr/abs-1907-12861) — broader bibliography
+- 2019: [MGPUSim: enabling multi-GPU performance modeling and optimization.](https://dblp.org/rec/conf/isca/SunBMDGTBHMZBZC19) — broader bibliography
+- 2019: [The BlackParrot Processor: An Open-Source Industrial-Strength RV64G Multicore Processor](https://openalex.org/W2966421733) — broader bibliography
+- 2019: [The efficacy of various machine learning models for multi-class classification of RNA-seq expression data.](https://dblp.org/rec/journals/corr/abs-1908-06817) — broader bibliography
+- 2018: [A cross-layer methodology for design and optimization of networks in 2.5D systems.](https://dblp.org/rec/conf/iccad/CoskunEJKMS18) — broader bibliography
+- 2018: [Hardware Performance Counters Can Detect Malware: Myth or Fact?](https://dblp.org/rec/conf/ccs/ZhouGJEJ18) — broader bibliography
+- 2018: [Leveraging thermally-aware chiplet organization in 2.5D systems to reclaim dark silicon.](https://dblp.org/rec/conf/date/ErisJKMMZ18) — broader bibliography
+- 2018: [MGSim + MGMark: A Framework for Multi-GPU System Research](https://openalex.org/W2899659640) — broader bibliography
+- 2018: [MGSim + MGMark: A Framework for Multi-GPU System Research.](https://dblp.org/rec/journals/corr/abs-1811-02884) — broader bibliography
+- 2018: [Nile: A Programmable Monitoring Coprocessor.](https://dblp.org/rec/journals/cal/DelshadtehraniE18) — broader bibliography
+- 2018: [Profiling DNN Workloads on a Volta-based DGX-1 System.](https://dblp.org/rec/conf/iiswc/MojumderLSZAKKJ18) — broader bibliography
+- 2017: [Adaptive Tuning of Photonic Devices in a Photonic NoC Through Dynamic Workload Allocation.](https://dblp.org/rec/journals/tcad/AbellanCGJJKKMR17) — broader bibliography
+- 2017: [Field of Groves: An Energy-Efficient Random Forest](https://openalex.org/W2607805646) — broader bibliography
+- 2017: [Field of Groves: An Energy-Efficient Random Forest.](https://dblp.org/rec/journals/corr/TakhirovWLSJ17) — broader bibliography
+- 2017: [High-performance low-energy implementation of cryptographic algorithms on a programmable SoC for IoT devices.](https://dblp.org/rec/conf/hpec/ZhouEJ17) — broader bibliography
+- 2017: [Using Machine Learning techniques for identification of Chronic Traumatic Encephalopathy related Spectroscopic Biomarkers.](https://dblp.org/rec/conf/aipr/LouisARL0KSSJL17) — broader bibliography
+- 2016: [Cross-layer floorplan optimization for silicon photonic NoCs in many-core systems.](https://dblp.org/rec/conf/date/CoskunGJJKKMRSZ16) — broader bibliography
+- 2016: [Designing Tunable Subthreshold Logic Circuits Using Adaptive Feedback Equalization.](https://dblp.org/rec/journals/tvlsi/ZangenehJ16) — broader bibliography
+- 2016: [Electro-Photonic NoC Designs for Kilocore Systems.](https://dblp.org/rec/journals/jetc/AbellanCJ16) — broader bibliography
+- 2016: [Energy-Efficient Adaptive Classifier Design for Mobile Systems.](https://dblp.org/rec/conf/islped/TakhirovWSJ16) — broader bibliography
+- 2016: [Rapid mapping of digital integrated circuit logic gates via multi-spectral backside imaging](https://openalex.org/W2415766129) — broader bibliography
+- 2016: [UMH: A Hardware-Based Unified Memory Hierarchy for Systems with Multiple Discrete GPUs.](https://dblp.org/rec/journals/taco/ZiabariSMSAUKJK16) — broader bibliography

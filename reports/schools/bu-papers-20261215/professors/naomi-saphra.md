@@ -1,0 +1,78 @@
+# Naomi Saphra
+
+72 source-linked bibliography records; 4 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Adversarial Concept Search: Predicting Compositional Errors From Feature Geometry.](https://arxiv.org/abs/2606.13934) — BU attributed
+- 2026: [Interpretability Can Be Actionable.](https://arxiv.org/abs/2605.11161) — BU attributed
+- 2026: [Position: Don't Just "Fix it in Post": A Science of AI Must Study Training Dynamics.](https://dblp.org/rec/journals/corr/abs-2606-06533) — broader bibliography
+- 2026: [Shared Circuits for Shared Grammar: Tracing Subject-Verb Agreement Across Languages](https://arxiv.org/abs/2608.18545) — BU attributed
+- 2026: [Why Larger Models Learn More: Effects of Capacity, Interference, and Rare-Task Retention.](https://dblp.org/rec/journals/corr/abs-2605-29548) — broader bibliography
+- 2025: [A Taxonomy of Transcendence.](https://dblp.org/rec/journals/corr/abs-2508-17669) — broader bibliography
+- 2025: [Can Interpretation Predict Behavior on Unseen Data?](https://dblp.org/rec/journals/corr/abs-2507-06445) — broader bibliography
+- 2025: [Data Drives Unstable Hierarchical Generalization in LMs.](https://dblp.org/rec/conf/emnlp/QinSA25) — broader bibliography
+- 2025: [Distributional Scaling Laws for Emergent Capabilities.](https://dblp.org/rec/journals/corr/abs-2502-17356) — broader bibliography
+- 2025: [Do Natural Language Descriptions of Model Activations Convey Privileged Information?](https://proceedings.mlr.press/v306/li26k.html) — BU attributed
+- 2025: [Hidden Breakthroughs in Language Model Training.](https://dblp.org/rec/journals/corr/abs-2506-15872) — broader bibliography
+- 2025: [Interpreting the Linear Structure of Vision-language Model Embedding Spaces.](https://dblp.org/rec/journals/corr/abs-2504-11695) — broader bibliography
+- 2025: [PolyPythias: Stability and Outliers across Fifty Language Model Pre-Training Runs.](https://dblp.org/rec/conf/iclr/WalLMSSZB25) — broader bibliography
+- 2025: [PolyPythias: Stability and Outliers across Fifty Language Model Pre-Training Runs.](https://dblp.org/rec/journals/corr/abs-2503-09543) — broader bibliography
+- 2025: [Recite, Reconstruct, Recollect: Memorization in LMs as a Multifaceted Phenomenon.](https://dblp.org/rec/conf/iclr/PrashanthDOVKBC25) — broader bibliography
+- 2025: [Understanding Electro-communication and Electro-sensing in Weakly Electric Fish using Multi-Agent Deep Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2511-08436) — broader bibliography
+- 2025: [Using Shapley interactions to understand how models use structure.](https://dblp.org/rec/conf/acl/SinghviMEJPS25) — broader bibliography
+- 2024: [Attribute Diversity Determines the Systematicity Gap in VQA.](https://dblp.org/rec/conf/emnlp/Berlot-AttwellA24) — broader bibliography
+- 2024: [Benchmarks as Microscopes: A Call for Model Metrology.](https://dblp.org/rec/journals/corr/abs-2407-16711) — broader bibliography
+- 2024: [ChatGPT Doesn't Trust Chargers Fans: Guardrail Sensitivity in Context.](https://dblp.org/rec/conf/emnlp/LiCS24) — broader bibliography
+- 2024: [ChatGPT Doesn't Trust Chargers Fans: Guardrail Sensitivity in Context.](https://dblp.org/rec/journals/corr/abs-2407-06866) — broader bibliography
+- 2024: [Dynamic Masking Rate Schedules for MLM Pretraining.](https://dblp.org/rec/conf/eacl/AnknerSBFL24) — broader bibliography
+- 2024: [Fast Forwarding Low-Rank Training.](https://dblp.org/rec/conf/emnlp/RahamimSKB24) — broader bibliography
+- 2024: [Fast Forwarding Low-Rank Training.](https://dblp.org/rec/journals/corr/abs-2409-04206) — broader bibliography
+- 2024: [First Tragedy, then Parse: History Repeats Itself in the New Era of Large Language Models.](https://dblp.org/rec/conf/naacl/SaphraFCL24) — broader bibliography
+- 2024: [Knowing Your Nonlinearities: Shapley Interactions Reveal the Underlying Structure of Data.](https://dblp.org/rec/journals/corr/abs-2403-13106) — broader bibliography
+- 2024: [Mechanistic?](https://dblp.org/rec/journals/corr/abs-2410-09087) — broader bibliography
+- 2024: [Recite, Reconstruct, Recollect: Memorization in LMs as a Multifaceted Phenomenon.](https://dblp.org/rec/journals/corr/abs-2406-17746) — broader bibliography
+- 2024: [Sometimes I am a Tree: Data Drives Unstable Hierarchical Generalization.](https://dblp.org/rec/journals/corr/abs-2412-04619) — broader bibliography
+- 2024: [Sudden Drops in the Loss: Syntax Acquisition, Phase Transitions, and Simplicity Bias in MLMs.](https://dblp.org/rec/conf/iclr/ChenSCLS24) — broader bibliography
+- 2024: [TRAM: Bridging Trust Regions and Sharpness Aware Minimization.](https://dblp.org/rec/conf/iclr/SherborneSD024) — broader bibliography
+- 2024: [Transcendence: Generative Models Can Outperform The Experts That Train Them.](https://dblp.org/rec/conf/nips/ZhangZSKETKM24) — broader bibliography
+- 2024: [Transcendence: Generative Models Can Outperform The Experts That Train Them.](https://dblp.org/rec/journals/corr/abs-2406-11741) — broader bibliography
+- 2023: [A taxonomy and review of generalization research in NLP.](https://dblp.org/rec/journals/natmi/HupkesGDAEPCLSSUSBSSKRFCJ23) — broader bibliography
+- 2023: [Attribute Diversity Determines the Systematicity Gap in VQA.](https://dblp.org/rec/journals/corr/abs-2311-08695) — broader bibliography
+- 2023: [Dynamic Masking Rate Schedules for MLM Pretraining.](https://dblp.org/rec/journals/corr/abs-2305-15096) — broader bibliography
+- 2023: [First Tragedy, then Parse: History Repeats Itself in the New Era of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2311-05020) — broader bibliography
+- 2023: [Latent State Models of Training Dynamics.](https://dblp.org/rec/journals/tmlr/HuCSC23) — broader bibliography
+- 2023: [Latent State Models of Training Dynamics.](https://dblp.org/rec/journals/corr/abs-2308-09543) — broader bibliography
+- 2023: [Linear Connectivity Reveals Generalization Strategies.](https://dblp.org/rec/conf/iclr/JunejaBCSS23) — broader bibliography
+- 2023: [Sudden Drops in the Loss: Syntax Acquisition, Phase Transitions, and Simplicity Bias in MLMs.](https://dblp.org/rec/journals/corr/abs-2309-07311) — broader bibliography
+- 2023: [TRAM: Bridging Trust Regions and Sharpness Aware Minimization.](https://dblp.org/rec/journals/corr/abs-2310-03646) — broader bibliography
+- 2023: [Towards out-of-distribution generalization in large-scale astronomical surveys: robust networks learn similar representations.](https://dblp.org/rec/journals/corr/abs-2311-18007) — broader bibliography
+- 2022: [Benchmarking Compositionality with Formal Languages.](https://dblp.org/rec/conf/coling/ValvodaSRWC22) — broader bibliography
+- 2022: [Learning Transductions to Test Systematic Compositionality.](https://dblp.org/rec/journals/corr/abs-2208-08195) — broader bibliography
+- 2022: [Linear Connectivity Reveals Generalization Strategies.](https://dblp.org/rec/journals/corr/abs-2205-12411) — broader bibliography
+- 2022: [One Venue, Two Conferences: The Separation of Chinese and American Citation Networks.](https://dblp.org/rec/journals/corr/abs-2211-12424) — broader bibliography
+- 2022: [State-of-the-art generalisation research in NLP: a taxonomy and review.](https://dblp.org/rec/journals/corr/abs-2210-03050) — broader bibliography
+- 2022: [The MultiBERTs: BERT Reproductions for Robustness Analysis.](https://dblp.org/rec/conf/iclr/SellamYTWSDLBTE22) — broader bibliography
+- 2021: [A Non-Linear Structural Probe.](https://dblp.org/rec/conf/naacl/WhitePSC21) — broader bibliography
+- 2021: [A Non-Linear Structural Probe.](https://dblp.org/rec/journals/corr/abs-2105-10185) — broader bibliography
+- 2021: [The MultiBERTs: BERT Reproductions for Robustness Analysis.](https://dblp.org/rec/journals/corr/abs-2106-16163) — broader bibliography
+- 2020: [LSTMS Compose - and Learn - Bottom-Up.](https://dblp.org/rec/conf/emnlp/SaphraL20) — broader bibliography
+- 2020: [LSTMs Compose (and Learn) Bottom-Up](https://openalex.org/W3105054070) — broader bibliography
+- 2020: [LSTMs Compose (and Learn) Bottom-Up.](https://dblp.org/rec/journals/corr/abs-2010-04650) — broader bibliography
+- 2020: [Pareto Probing: Trading Off Accuracy for Complexity.](https://dblp.org/rec/conf/emnlp/PimentelSWC20) — broader bibliography
+- 2020: [Pareto Probing: Trading Off Accuracy for Complexity.](https://dblp.org/rec/journals/corr/abs-2010-02180) — broader bibliography
+- 2020: [Understanding Privacy-Related Questions on Stack Overflow.](https://dblp.org/rec/conf/chi/TahaeiVS20) — broader bibliography
+- 2020: [Word Interdependence Exposes How LSTMs Compose Representations](https://openalex.org/W3023701719) — broader bibliography
+- 2020: [Word Interdependence Exposes How LSTMs Compose Representations.](https://dblp.org/rec/journals/corr/abs-2004-13195) — broader bibliography
+- 2019: [Do LSTMs Learn Compositionally](https://openalex.org/W2952420046) — broader bibliography
+- 2019: [How to Evaluate Word Representations of Informal Domain?](https://dblp.org/rec/journals/corr/abs-1911-04669) — broader bibliography
+- 2019: [How to Evaluate Word Representations of Informal Domain?](https://openalex.org/W2984904751) — broader bibliography
+- 2019: [Sparsity Emerges Naturally in Neural Language Models](https://openalex.org/W2965513417) — broader bibliography
+- 2019: [Sparsity Emerges Naturally in Neural Language Models.](https://dblp.org/rec/journals/corr/abs-1908-01817) — broader bibliography
+- 2019: [Understanding Learning Dynamics Of Language Models with SVCCA.](https://dblp.org/rec/conf/naacl/SaphraL19) — broader bibliography
+- 2018: [Language Models Learn POS First.](https://dblp.org/rec/conf/emnlp/SaphraL18) — broader bibliography
+- 2018: [Understanding Learning Dynamics Of Language Models with SVCCA.](https://dblp.org/rec/journals/corr/abs-1811-00225) — broader bibliography
+- 2017: [DyNet: The Dynamic Neural Network Toolkit](https://openalex.org/W2577255746) — broader bibliography
+- 2017: [DyNet: The Dynamic Neural Network Toolkit.](https://dblp.org/rec/journals/corr/NeubigDGMAABCCC17) — broader bibliography
+- 2016: [Evaluating Informal-Domain Word Representations With UrbanDictionary.](https://dblp.org/rec/conf/repeval/Saphra16) — broader bibliography
+- 2016: [Evaluating Informal-Domain Word Representations With UrbanDictionary.](https://dblp.org/rec/journals/corr/SaphraL16) — broader bibliography

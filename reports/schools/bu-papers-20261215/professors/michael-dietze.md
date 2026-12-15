@@ -1,0 +1,134 @@
+# Michael Dietze
+
+128 source-linked bibliography records; 39 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [An iterative subseasonal‐to‐interannual ecological forecast system for I xodes scapularis, the vector of Lyme disease](https://openalex.org/W4414819391) — broader bibliography
+- 2026: [Best practices in software development for robust and reproducible geoscientific models based on insights from the Global Carbon Budget's dynamic vegetation models](https://doi.org/10.5194/gmd-19-2407-2026) — BU attributed
+- 2026: [Continental Contrasts in Climate Extremes That Control Tree Fecundity](https://doi.org/10.1111/gcb.70738) — BU attributed
+- 2026: [Ecological Forecasting for Readiness, Resilience, and Response](https://doi.org/10.1175/bams-d-24-0271.1) — BU attributed
+- 2026: [Evolutionary history drives organ-specific variability in plant non-structural carbohydrates](https://doi.org/10.1038/s41559-026-03129-8) — BU attributed
+- 2026: [For a Future Informed by Science at the Climate‐Ecology Interface](https://doi.org/10.1002/met.70167) — BU attributed
+- 2026: [Harmonizing Terrestrial Carbon Cycle Observations Over CONUS NEON Sites: Assessing the Information Contributions of Multiple Data Constraints](https://doi.org/10.1111/gcb.70761) — BU attributed
+- 2026: [How to Accelerate Advances in Ecological Forecasting](https://doi.org/10.1029/2026eo260066) — BU attributed
+- 2026: [Mapping the North American Terrestrial Carbon Cycle: A Process-based Reanalysis Using State Data Assimilation (SDA)](https://doi.org/10.2139/ssrn.6504084) — BU attributed
+- 2026: [Mapping the North American Terrestrial Carbon Cycle: A Process-based Reanalysis Using State Data Assimilation (SDA)](https://doi.org/10.64898/2026.02.25.708030) — BU attributed
+- 2026: [Propagating Surrogate Uncertainty in Bayesian Inverse Problems](http://arxiv.org/abs/2601.03532) — BU attributed
+- 2026: [Soil Carbon Assimilation Effectively Constrains Carbon‐Cycle Model Forecasting](https://doi.org/10.1029/2026jg009935) — BU attributed
+- 2026: [Spatiotemporal uncertainties in carbon budget estimation: assessing the impact of autocorrelation on the portfolio effect](https://openalex.org/W7166507657) — broader bibliography
+- 2026: [Spatiotemporal uncertainties in carbon budget estimation: assessing the impact of autocorrelation on the portfolio effect](https://doi.org/10.22541/essoar.15005330/v1) — BU attributed
+- 2026: [Surrogate-Based Bayesian Inference: Uncertainty Quantification and Active Learning](http://arxiv.org/abs/2603.13646) — BU attributed
+- 2025: [Advances in Ecological Forecasting](https://openalex.org/W4412951247) — broader bibliography
+- 2025: [Drivers of forest productivity in two regions of the United States: Relative impacts of management and environmental variables](https://doi.org/10.1016/j.jenvman.2025.124040) — BU attributed
+- 2025: [Harvest legacies and climate change interact to shape forest structure and biomass through time](https://doi.org/10.1016/j.jenvman.2025.126272) — BU attributed
+- 2025: [Incorporating weather and host abundance in an iterative subseasonal-to-interannual ecological forecast system for Ixodes scapularis , the vector of Lyme disease](https://doi.org/10.1101/2025.10.02.677385) — BU attributed
+- 2025: [Insights Into Nature‐Based Climate Solutions: Managing Forests for Climate Resilience and Carbon Stability](https://doi.org/10.1029/2024jg008391) — BU attributed
+- 2025: [Mechanistic pathways of tick exposure risk in native and invaded plant communities](https://doi.org/10.1002/ecy.70233) — BU attributed
+- 2025: [Parameter Estimation in Land Surface Models: Challenges and Opportunities With Data Assimilation and Machine Learning](https://doi.org/10.1029/2024ms004733) — BU attributed
+- 2025: [Predicting disturbance probabilities and magnitudes during insect outbreaks: a test case in southern New England](https://doi.org/10.2139/ssrn.5406246) — BU attributed
+- 2025: [The uncertainty partitioning of the terrestrial C cycling over CONUS NEON sites using model-data fusion](https://doi.org/10.1101/2025.06.11.659109) — BU attributed
+- 2024: [A modified matrix model captures the population dynamics for the primary vector of Lyme disease in North America](https://doi.org/10.1002/ecs2.70022) — BU attributed
+- 2024: [California Cropland Carbon Monitoring and Modeling Framework](https://doi.org/10.5281/zenodo.13377117) — BU attributed
+- 2024: [Characterizing and communicating uncertainty: lessons from NASA’s Carbon Monitoring System](https://doi.org/10.1088/1748-9326/ad8be0) — BU attributed
+- 2024: [Forecasting the soil microbiome at a continental scale](https://doi.org/10.21203/rs.3.rs-5183308/v1) — BU attributed
+- 2024: [Insights for Nature-based Climate Solutions: Managing Forests for Climate Resilience and Carbon Stability](https://doi.org/10.21203/rs.3.rs-4713512/v1) — BU attributed
+- 2024: [Intact Amazon forests hit a record low gross primary productivity level in 2023-2024](https://openalex.org/W4393193203) — broader bibliography
+- 2024: [Intact Amazon forests hit a record low gross primary productivity level in 2023-2024](https://doi.org/10.21203/rs.3.rs-4161696/v1) — BU attributed
+- 2024: [Near-term ecological forecasting for climate change action](https://doi.org/10.1038/s41558-024-02182-0) — BU attributed
+- 2024: [The Relationship Between Maturation Size and Maximum Tree Size From Tropical to Boreal Climates](https://doi.org/10.1111/ele.14500) — BU attributed
+- 2024: [The impact of the 2023-2024 drought on intact Amazon forests’ productivity](https://doi.org/10.21203/rs.3.rs-4705191/v1) — BU attributed
+- 2023: [A community convention for ecological forecasting: Output files and metadata version 1.0](https://doi.org/10.1002/ecs2.4686) — BU attributed
+- 2023: [A trigger may not be necessary to cause senescence in deciduous broadleaf forests](https://doi.org/10.1101/2023.06.07.544057) — BU attributed
+- 2023: [Linking seed size and number to trait syndromes in trees](https://doi.org/10.1111/geb.13652) — BU attributed
+- 2023: [Masting is uncommon in trees that depend on mutualist dispersers in the context of global climate and fertility gradients](https://doi.org/10.1038/s41477-023-01446-5) — BU attributed
+- 2023: [Predicting Spring Phenology in Deciduous Broadleaf Forests: An Open Community Forecast Challenge](https://doi.org/10.2139/ssrn.4357147) — BU attributed
+- 2023: [Predicting spring phenology in deciduous broadleaf forests: NEON phenology forecasting community challenge](https://doi.org/10.1016/j.agrformet.2023.109810) — BU attributed
+- 2023: [Priorities for synthesis research in ecology and environmental science](https://doi.org/10.1002/ecs2.4342) — BU attributed
+- 2023: [The NEON Ecological Forecasting Challenge](https://doi.org/10.1002/fee.2616) — BU attributed
+- 2023: [Towards uninterrupted canopy-trait time-series: A Bayesian radiative transfer model inversion using multi-sourced satellite observations](https://doi.org/10.1016/j.rse.2023.113475) — BU attributed
+- 2022: [Alternative stable states of the forest mycobiome are maintained through positive feedbacks](https://openalex.org/W4213435344) — broader bibliography
+- 2022: [Development of an open-source regional data assimilation system in PEcAn v. 1.7.2: application to carbon cycle reanalysis across the contiguous US using SIPNET](https://openalex.org/W4224242170) — broader bibliography
+- 2022: [Ecological forecasting of tree growth: Regional fusion of tree‐ring and forest inventory data to quantify drivers and characterize uncertainty](https://openalex.org/W4205802899) — broader bibliography
+- 2022: [Globally, tree fecundity exceeds productivity gradients](https://openalex.org/W4224277468) — broader bibliography
+- 2022: [Issues in calibrating models with multiple unbalanced constraints: the significance of systematic model and data errors](https://openalex.org/W4308099255) — broader bibliography
+- 2022: [Limits to reproduction and seed size-number trade-offs that shape forest dominance and future recovery](https://openalex.org/W4225279953) — broader bibliography
+- 2022: [North American tree migration paced by climate in the West, lagging in the East](https://openalex.org/W4205828239) — broader bibliography
+- 2022: [The Terrestrial Biosphere Model Farm](https://openalex.org/W4206150306) — broader bibliography
+- 2022: [The power of forecasts to advance ecological theory](https://openalex.org/W4292790999) — broader bibliography
+- 2022: [Using near‐term forecasts and uncertainty partitioning to inform prediction of oligotrophic lake cyanobacterial density](https://openalex.org/W4220738022) — broader bibliography
+- 2021: [A reporting format for leaf-level gas exchange data and metadata](https://openalex.org/W3124042575) — broader bibliography
+- 2021: [Adding Tree Rings to North America's National Forest Inventories: An Essential Tool to Guide Drawdown of Atmospheric CO2](https://openalex.org/W4212922855) — broader bibliography
+- 2021: [Addressing data integration challenges to link ecological processes across scales](https://openalex.org/W3127075036) — broader bibliography
+- 2021: [Bridging the divide between ecological forecasts and environmental decision making](https://openalex.org/W4200107527) — broader bibliography
+- 2021: [Capturing site-to-site variability through Hierarchical Bayesian calibration of a process-based dynamic vegetation model](https://openalex.org/W3157190752) — broader bibliography
+- 2021: [Continent-wide tree fecundity driven by indirect climate effects](https://openalex.org/W3131719683) — broader bibliography
+- 2021: [Cutting out the middleman: calibrating and validating a dynamic vegetation model (ED2-PROSPECT5) using remotely sensed surface reflectance](https://openalex.org/W3093446924) — broader bibliography
+- 2021: [Ecological Forecasting Student Resource: Overview of Forecasting, Potential Careers, Helpful Courses](https://openalex.org/W3203608516) — broader bibliography
+- 2021: [Effects of the COVID-19 pandemic on noise pollution in three protected areas in metropolitan Boston (USA)](https://openalex.org/W3132843021) — broader bibliography
+- 2021: [Identifying Data Needed to Reduce Parameter Uncertainty in a Coupled Microbial Soil C and N Decomposition Model](https://openalex.org/W4225478174) — broader bibliography
+- 2021: [Improving the monitoring of deciduous broadleaf phenology using the Geostationary Operational Environmental Satellite (GOES) 16 and 17](https://openalex.org/W3085993487) — broader bibliography
+- 2021: [Liana optical traits increase tropical forest albedo and reduce ecosystem productivity](https://openalex.org/W3207542471) — broader bibliography
+- 2021: [Reanalysis in Earth System Science: Toward Terrestrial Ecosystem Reanalysis](https://openalex.org/W3187239567) — broader bibliography
+- 2021: [Soil microbiome predictability increases with spatial and taxonomic scale](https://openalex.org/W3154720376) — broader bibliography
+- 2021: [The National Ecological Observatory Network’s soil metagenomes: assembly and basic analysis](https://openalex.org/W3155662303) — broader bibliography
+- 2021: [Towards robust statistical inference for complex computer models](https://openalex.org/W3142679295) — broader bibliography
+- 2021: [Training macrosystems scientists requires both interpersonal and technical skills](https://openalex.org/W3128058859) — broader bibliography
+- 2020: [Benchmarking and parameter sensitivity of physiological and vegetation dynamics using the Functionally Assembled Terrestrial Ecosystem Simulator (FATES) at Barro Colorado Island, Panama](https://openalex.org/W2980812793) — broader bibliography
+- 2020: [Beyond ecosystem modeling: A roadmap to community cyberinfrastructure for ecological data‐model integration](https://openalex.org/W2999794056) — broader bibliography
+- 2020: [Carbon budget of the Harvard Forest Long‐Term Ecological Research site: pattern, process, and response to global change](https://openalex.org/W3047161383) — broader bibliography
+- 2020: [Does the leaf economic spectrum hold within plant functional types? A Bayesian multivariate trait meta‐analysis](https://openalex.org/W2996088085) — broader bibliography
+- 2020: [Forest responses to last‐millennium hydroclimate variability are governed by spatial variations in ecosystem sensitivity](https://openalex.org/W3116839108) — broader bibliography
+- 2020: [Pervasive shifts in forest dynamics in a changing world](https://openalex.org/W3028823434) — broader bibliography
+- 2020: [The PROFOUND Database for evaluating vegetation models and simulating climate impacts on European forests](https://openalex.org/W2954908520) — broader bibliography
+- 2020: [Towards understanding predictability in ecology: A forest gap model case study](https://openalex.org/W3106343515) — broader bibliography
+- 2020: [Unraveling the relative role of light and water competition between lianas and trees in tropical forests: A vegetation model analysis](https://openalex.org/W3096002318) — broader bibliography
+- 2019: [A Statistical Model for Estimating Midday NDVI from the Geostationary Operational Environmental Satellite (GOES) 16 and 17](https://openalex.org/W2982539588) — broader bibliography
+- 2019: [Ecological Forecasting in the Earth System I](https://openalex.org/W3009467658) — broader bibliography
+- 2019: [Ecological Forecasting in the Earth System II Posters](https://openalex.org/W2979994680) — broader bibliography
+- 2019: [Forecasting a bright future for ecology](https://openalex.org/W2912586799) — broader bibliography
+- 2019: [Global imprint of mycorrhizal fungi on whole-plant nutrient economics](https://openalex.org/W2982699620) — broader bibliography
+- 2019: [Scaling Contagious Disturbance: A Spatially-Implicit Dynamic Model](https://openalex.org/W2922994005) — broader bibliography
+- 2019: [Spatial vs. temporal controls over soil fungal community similarity at continental and global scales](https://openalex.org/W2940632987) — broader bibliography
+- 2019: [Targeting Extreme Events: Complementing Near-Term Ecological Forecasting With Rapid Experiments and Regional Surveys](https://openalex.org/W2990777376) — broader bibliography
+- 2019: [The biophysics, ecology, and biogeochemistry of functionally diverse, vertically and horizontally heterogeneous ecosystems: the Ecosystem Demography model, version 2.2 – Part 1: Model description](https://openalex.org/W2923376033) — broader bibliography
+- 2019: [The biophysics, ecology, and biogeochemistry of functionally diverse, vertically and horizontally heterogeneous ecosystems: the Ecosystem Demography model, version 2.2 – Part 2: Model evaluation for tropical South America](https://openalex.org/W2980224409) — broader bibliography
+- 2019: [The influence of canopy radiation parameter uncertainty on model projections of terrestrial carbon and energy cycling](https://openalex.org/W2964120199) — broader bibliography
+- 2018: [Assessing the probability of rare climate events](https://openalex.org/W2885248340) — broader bibliography
+- 2018: [Continental‐scale nitrogen pollution is shifting forest mycorrhizal associations and soil carbon stocks](https://openalex.org/W2883298364) — broader bibliography
+- 2018: [Declining Radial Growth Response of Coastal Forests to Hurricanes and Nor'easters](https://openalex.org/W2789527486) — broader bibliography
+- 2018: [Guidelines and considerations for designing field experiments simulating precipitation extremes in forest ecosystems](https://openalex.org/W2889879628) — broader bibliography
+- 2018: [Iterative near-term ecological forecasting: Needs, opportunities, and challenges](https://openalex.org/W2786425804) — broader bibliography
+- 2018: [Linking big models to big data: efficient ecosystem model calibration through Bayesian model emulation](https://openalex.org/W2789111786) — broader bibliography
+- 2018: [Toward a Social-Ecological Theory of Forest Macrosystems for Improved Ecosystem Management](https://openalex.org/W2798138467) — broader bibliography
+- 2018: [What Limits Predictive Certainty of Long‐Term Carbon Uptake?](https://openalex.org/W2901093331) — broader bibliography
+- 2018: [When tree rings go global: Challenges and opportunities for retro- and prospective insight](https://openalex.org/W2886976680) — broader bibliography
+- 2017: [1. Introduction](https://openalex.org/W4248741472) — broader bibliography
+- 2017: [10. Case Study: Natural Resources](https://openalex.org/W2613949233) — broader bibliography
+- 2017: [11. Propagating, Analyzing, and Reducing Uncertainty](https://openalex.org/W2612386569) — broader bibliography
+- 2017: [12. Case Study: Carbon Cycle](https://openalex.org/W2612032932) — broader bibliography
+- 2017: [13. Data Assimilation 1: Analytical Methods](https://openalex.org/W2611986061) — broader bibliography
+- 2017: [14. Data Assimilation 2: Monte Carlo Methods](https://openalex.org/W2612460206) — broader bibliography
+- 2017: [16. Assessing Model Performance](https://openalex.org/W2613934181) — broader bibliography
+- 2017: [17. Projection and Decision Support](https://openalex.org/W2612456845) — broader bibliography
+- 2017: [18. Final Thoughts](https://openalex.org/W2612098784) — broader bibliography
+- 2017: [2. From Models to Forecasts](https://openalex.org/W2612181476) — broader bibliography
+- 2017: [3. Data, Large and Small](https://openalex.org/W2612647616) — broader bibliography
+- 2017: [4. Scientific Workflows and the Informatics of Model- Data Fusion](https://openalex.org/W2613351511) — broader bibliography
+- 2017: [5. Introduction to Bayes](https://openalex.org/W2613176619) — broader bibliography
+- 2017: [6. Characterizing Uncertainty](https://openalex.org/W2612719245) — broader bibliography
+- 2017: [7. Case Study: Biodiversity, Populations, and Endangered Species](https://openalex.org/W2613226589) — broader bibliography
+- 2017: [8. Latent Variables and State- Space Models](https://openalex.org/W2612729299) — broader bibliography
+- 2017: [9. Fusing Data Sources](https://openalex.org/W2612099547) — broader bibliography
+- 2017: [BETYdb: a yield, trait, and ecosystem service database applied to second‐generation bioenergy feedstock production](https://openalex.org/W2570706905) — broader bibliography
+- 2017: [Climatic history of the northeastern United States during the past 3000 years](https://openalex.org/W2546651733) — broader bibliography
+- 2017: [Emergent climate and CO 2 sensitivities of net primary productivity in ecosystem models do not agree with empirical data in temperate forests of eastern North America](https://openalex.org/W2575491261) — broader bibliography
+- 2017: [Prediction in ecology: a first‐principles framework](https://openalex.org/W2648432042) — broader bibliography
+- 2017: [Probing the limits of predictability: data assimilation of chaotic dynamics in complex food webs](https://openalex.org/W2770096046) — broader bibliography
+- 2017: [Vegetation demographics in Earth System Models: A review of progress and priorities](https://openalex.org/W2755793808) — broader bibliography
+- 2016: [A roadmap for improving the representation of photosynthesis in Earth system models](https://openalex.org/W2557651103) — broader bibliography
+- 2016: [Benchmarking historical CMIP5 plant functional types across the Upper Midwest and Northeastern United States](https://openalex.org/W2340141447) — broader bibliography
+- 2016: [Carbon and energy fluxes in cropland ecosystems: a model-data comparison](https://openalex.org/W2473330229) — broader bibliography
+- 2016: [Novel and Lost Forests in the Upper Midwestern United States, from New Estimates of Settlement-Era Composition, Stem Density, and Biomass](https://openalex.org/W2560388558) — broader bibliography
+- 2016: [Quantifying Uncertainties and Merging Observations, Experiments, and Models for Improving Estimation, Mapping, and Forecasting of Terrestrial Ecosystem Dynamics III Posters](https://openalex.org/W3085423688) — broader bibliography
+- 2016: [Quantifying the influences of spectral resolution on uncertainty in leaf trait estimates through a Bayesian approach to RTM inversion](https://openalex.org/W2418464274) — broader bibliography

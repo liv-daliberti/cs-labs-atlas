@@ -1,0 +1,119 @@
+# Yannis Paschalidis
+
+113 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Distributionally robust optimization for credible learning in predictive health applications](https://doi.org/10.1186/s12911-026-03789-3) — BMC Medical Informatics and Decision Making
+- 2026: [Network Epidemic Control via Model Predictive Control](https://doi.org/10.1109/lcsys.2026.3707462) — IEEE Control Systems Letters
+- 2026: [PandemIQ Llama: A Domain-Adapted Foundation Model for Enhanced Pandemic Intelligence](https://doi.org/10.1609/aaai.v40i46.41301) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Post-training Large Language Models for Diverse High-Quality Responses](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cfeb1fa78c5fb06be27c0980aa8ee581-Abstract-Conference.html) — International Conference on Learning Representations
+- 2026: [Predictive Models of Pregnancy Based on Male Partner Data From a Preconception Cohort Study](https://doi.org/10.1111/andr.70375) — Andrology
+- 2026: [Preferential CDR masking in paired antibody language models improves binding affinity prediction](https://doi.org/10.1038/s44488-026-00010-2) — Communications AI & Computing
+- 2026: [Provably Efficient Off-Policy Adversarial Imitation Learning with Convergence Guarantees](https://arxiv.org/abs/2405.16668) — arXiv (Cornell University)
+- 2026: [Resource-stratified machine learning framework for cognitive status classification and mild cognitive impairment to dementia progression prediction](https://doi.org/10.1186/s13195-026-02006-7) — Alzheimer s Research & Therapy
+- 2026: [Robust Model Selection for Discovery of Latent Mechanistic Processes](http://arxiv.org/abs/2602.22062) — arXiv (Cornell University)
+- 2026: [Scaling In-Context Online Learning Capability of LLMs via Cross-Episode Meta-RL](http://arxiv.org/abs/2602.04089) — arXiv
+- 2026: [The myth of digital biomarkers in Alzheimer's disease: how to make them a reality](https://doi.org/10.1097/yco.0000000000001089) — Current Opinion in Psychiatry
+- 2026: [Towards General Preference Alignment: Diffusion Models at Nash Equilibrium](https://arxiv.org/abs/2605.04494) — arXiv
+- 2026: [When Less is Enough: Efficient Inference via Collaborative Reasoning](https://arxiv.org/abs/2605.01111) — arXiv (Cornell University)
+- 2025: [A BEACON for Novel Disease Threats: Leveraging Artificial Intelligence for Informal Event-Based Outbreak Surveillance](https://doi.org/10.1093/infdis/jiaf642) — The Journal of Infectious Diseases
+- 2025: [A GPT-4o-powered framework for identifying cognitive impairment stages in electronic health records](https://doi.org/10.1038/s41746-025-01834-5) — npj Digital Medicine
+- 2025: [Accounting for racial bias and social determinants of health in a model of hypertension control](https://doi.org/10.1186/s12911-025-02873-4) — BMC Medical Informatics and Decision Making
+- 2025: [Developing an accessible dementia assessment tool: Leveraging a residual network, the trail making test, and demographic data](https://doi.org/10.1177/13872877251359889) — Journal of Alzheimer s Disease
+- 2025: [Distributed Economic Dispatch in Power Networks Incorporating Data Center Flexibility](https://doi.org/10.1109/tsusc.2025.3538817) — IEEE Transactions on Sustainable Computing
+- 2025: [Environment scan of generative AI infrastructure for clinical and translational science](https://doi.org/10.1038/s44401-024-00009-w) — npj Health Systems
+- 2025: [Geometric Re-Analysis of Classical MDP Solving Algorithms](http://arxiv.org/abs/2503.04203) — arXiv
+- 2025: [MDP Geometry, Normalization and Reward Balancing Solvers](http://arxiv.org/abs/2407.06712) — arXiv (Cornell University)
+- 2025: [Multiple-policy Evaluation via Density Estimation](http://arxiv.org/abs/2404.00195) — arXiv (Cornell University)
+- 2025: [Network-Based Epidemic Control Through Optimal Travel and Quarantine Management](https://doi.org/10.1109/tcns.2025.3590383) — IEEE Transactions on Control of Network Systems
+- 2025: [Visually Robust Adversarial Imitation Learning from Videos with Contrastive Learning](https://doi.org/10.1109/icra55743.2025.11127595) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2024: [A GPT-based EHR modeling system for unsupervised novel disease detection](https://doi.org/10.1016/j.jbi.2024.104706) — Journal of Biomedical Informatics
+- 2024: [A Model-Based Approach for Improving Reinforcement Learning Efficiency Leveraging Expert Observations](https://doi.org/10.1109/cdc56724.2024.10885921) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2024: [Automating biomedical literature review for rapid drug discovery: Leveraging GPT-4 to expedite pandemic response](https://doi.org/10.1016/j.ijmedinf.2024.105500) — International Journal of Medical Informatics
+- 2024: [Conductor: A Collaboration Framework for Multi-Data-Center Demand Response](http://dx.doi.org/10.1109/igsc64514.2024.00013) — venue unavailable
+- 2024: [Data center and load aggregator coordination towards electricity demand response](https://doi.org/10.1016/j.suscom.2024.100957) — Sustainable Computing Informatics and Systems
+- 2024: [Distributed Economic Dispatch in Power Networks Harnessing Data Center Flexibility](https://hal.science/hal-04880278v1) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2024: [From Normal Cognition to Dementia: Using Natural Language Processing to Identify Cognitive Stages from Clinical Notes](https://doi.org/10.1002/alz.089228) — Alzheimer s & Dementia
+- 2024: [Generalized Policy Improvement Algorithms With Theoretically Supported Sample Reuse](https://doi.org/10.1109/tac.2024.3454011) — IEEE Transactions on Automatic Control
+- 2024: [Learning a Data Center Model for Efficient Demand Response](https://doi.org/10.1145/3727200.3727215) — ACM SIGEnergy Energy Informatics Review
+- 2024: [Multi-Attribute Subset Selection enables prediction of representative phenotypes across microbial populations](https://doi.org/10.1038/s42003-024-06093-w) — Communications Biology
+- 2024: [Near-term ecological forecasting for climate change action](https://doi.org/10.1038/s41558-024-02182-0) — Nature Climate Change
+- 2024: [One-Shot Averaging for Distributed TD (λ) Under Markov Sampling](https://doi.org/10.1109/lcsys.2024.3412648) — IEEE Control Systems Letters
+- 2024: [Predicting polycystic ovary syndrome with machine learning algorithms from electronic health records](https://doi.org/10.3389/fendo.2024.1298628) — Frontiers in Endocrinology
+- 2024: [Prediction of Alzheimer's disease progression within 6 years using speech: A novel approach leveraging language models](https://doi.org/10.1002/alz.13886) — Alzheimer s & Dementia
+- 2024: [Prediction of deep molecular response in chronic myeloid leukemia using supervised machine learning models](https://doi.org/10.1016/j.leukres.2024.107502) — Leukemia Research
+- 2024: [Predictive models of miscarriage on the basis of data from a preconception cohort study](https://doi.org/10.1016/j.fertnstert.2024.04.007) — Fertility and Sterility
+- 2024: [Reinforcement Learning-based Receding Horizon Control using Adaptive Control Barrier Functions for Safety-Critical Systems*](https://doi.org/10.1109/cdc56724.2024.10886217) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2024: [Reply of the authors: Enhancing women’s health management for predicting miscarriage risk: a call for broader inclusivity and holistic approaches](https://doi.org/10.1016/j.fertnstert.2024.08.329) — Fertility and Sterility
+- 2024: [Smooth Ranking SVM via Cutting-Plane Method](http://arxiv.org/abs/2401.14388) — arXiv (Cornell University)
+- 2023: [A New Paradigm for Pandemic Preparedness](https://doi.org/10.1007/s40471-023-00336-w) — Current Epidemiology Reports
+- 2023: [A Spectral Method of Moments for Hierarchical Imitation Learning](https://doi.org/10.1016/j.ifacol.2023.10.881) — IFAC-PapersOnLine
+- 2023: [A Stackelberg Game Approach to Control the Overall Load Consumption of a Residential Neighborhood](http://dx.doi.org/10.1109/cdc49753.2023.10383468) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2023: [An End-to-End HPC Framework for Dynamic Power Objectives](https://doi.org/10.1145/3624062.3624262) — venue unavailable
+- 2023: [Attention hybrid variational net for accelerated MRI reconstruction](https://doi.org/10.1063/5.0165485) — APL Machine Learning
+- 2023: [Combining imitation and deep reinforcement learning to human-level performance on a virtual foraging task](https://doi.org/10.1177/10597123231201655) — Adaptive Behavior
+- 2023: [Distributionally Robust Image Classifiers for Stroke Diagnosis in Accelerated MRI](https://doi.org/10.1007/978-3-031-43904-9_74) — Lecture notes in computer science
+- 2023: [Distributionally Robust Multiclass Classification and Applications in Deep Image Classifiers](https://doi.org/10.1109/icassp49357.2023.10095775) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2023: [Distributionally robust learning-to-rank under the Wasserstein metric](https://doi.org/10.1371/journal.pone.0283574) — PLoS ONE
+- 2023: [Fusion of Low-Level Descriptors of Digital Voice Recordings for Dementia Assessment](https://doi.org/10.3233/jad-230560) — Journal of Alzheimer s Disease
+- 2023: [ITNR: Inversion Transformer-based Neural Ranking for Cancer Drug Recommendations](https://doi.org/10.1016/j.compbiomed.2024.108312) — Computers in Biology and Medicine
+- 2023: [Improved prediction of MHC-peptide binding using protein language models](https://doi.org/10.3389/fbinf.2023.1207380) — Frontiers in Bioinformatics
+- 2023: [Large Language Models in Neurology Research and Future Practice](https://doi.org/10.1212/wnl.0000000000207967) — Neurology
+- 2023: [On the Performance of Temporal Difference Learning With Neural Networks](https://hdl.handle.net/2144/48796) — OpenBU (Boston University)
+- 2023: [Opportunities and Challenges from Using Animal Videos in Reinforcement Learning for Navigation](https://doi.org/10.1016/j.ifacol.2023.10.136) — IFAC-PapersOnLine
+- 2023: [Personalized hypertension treatment recommendations by a data-driven model](https://doi.org/10.1186/s12911-023-02137-z) — BMC Medical Informatics and Decision Making
+- 2023: [Predicting Transitions from Mild Cognitive Impairment to Dementia within 5‐years](https://doi.org/10.1002/alz.076873) — Alzheimer s & Dementia
+- 2022: [An AI‐based approach to detect cognitive impairment from digital voice recordings of neuropsychological assessments](https://doi.org/10.1002/alz.064029) — Alzheimer s & Dementia
+- 2022: [Automated detection of mild cognitive impairment and dementia from voice recordings: A natural language processing approach](https://doi.org/10.1002/alz.12721) — Alzheimer s & Dementia
+- 2022: [Context-Aware Destination and Time-To-Destination Prediction Using Machine learning](https://doi.org/10.1109/isc255366.2022.9922593) — IEEE International Smart Cities Conference (ISC2)
+- 2022: [Development and validation of predictive models for COVID-19 outcomes in a safety-net hospital population](https://doi.org/10.1093/jamia/ocac062) — Journal of the American Medical Informatics Association
+- 2022: [Identification of cognitive resilience through neuropsychological tests in the Framingham Heart Study](https://doi.org/10.1002/alz.059082) — Alzheimer s & Dementia
+- 2022: [Informative predictors of pregnancy after first IVF cycle using eIVF practice highway electronic health records](https://doi.org/10.1038/s41598-022-04814-x) — Scientific Reports
+- 2022: [Joint Data-Driven Estimation of Origin–Destination Demand and Travel Latency Functions in Multiclass Transportation Networks](https://doi.org/10.1109/tcns.2022.3161200) — IEEE Transactions on Control of Network Systems
+- 2022: [Optimizing lane reversals in transportation networks to reduce traffic congestion: A global optimization approach](https://doi.org/10.1016/j.trc.2022.103840) — Transportation Research Part C Emerging Technologies
+- 2022: [Prediction of representative phenotypes using Multi-Attribute Subset Selection](https://doi.org/10.1101/2022.06.20.496733) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Redefining and Validating Digital Biomarkers as Fluid, Dynamic Multi-Dimensional Digital Signal Patterns](https://doi.org/10.3389/fdgth.2021.751629) — Frontiers in Digital Health
+- 2022: [Robust Grouped Variable Selection Using Distributionally Robust Optimization](https://doi.org/10.1007/s10957-022-02065-4) — Journal of Optimization Theory and Applications
+- 2022: [Site-Wide HPC Data Center Demand Response](https://doi.org/10.1109/hpec55821.2022.9926322) — IEEE High Performance Extreme Computing Conference
+- 2022: [Social determinants of health and the prediction of missed breast imaging appointments](https://doi.org/10.1186/s12913-022-08784-8) — BMC Health Services Research
+- 2021: [A Data Center Demand Response Policy for Real-World Workload Scenarios in HPC](https://doi.org/10.23919/date51398.2021.9474075) — Design, Automation, and Test in Europe
+- 2021: [A Sharp Estimate on the Transient Time of Distributed Stochastic Gradient Descent](https://doi.org/10.1109/tac.2021.3126253) — IEEE Transactions on Automatic Control
+- 2021: [An Artificial Intelligence-Assisted Method for Dementia Detection Using Images from the Clock Drawing Test](https://doi.org/10.3233/jad-210299) — Journal of Alzheimer s Disease
+- 2021: [An optimal transmission line switching and bus splitting heuristic incorporating AC and N-1 contingency constraints](https://doi.org/10.1016/j.ijepes.2021.107278) — International Journal of Electrical Power & Energy Systems
+- 2021: [Communication-efficient SGD: From Local SGD to One-Shot Averaging](http://arxiv.org/abs/2106.04759) — arXiv (Cornell University)
+- 2021: [Detection of Dementia on Raw Voice Recordings Using Deep Learning: A Framingham Heart Study](https://doi.org/10.2139/ssrn.3788945) — SSRN Electronic Journal
+- 2021: [Detection of dementia on voice recordings using deep learning: a Framingham Heart Study](https://doi.org/10.1186/s13195-021-00888-3) — Alzheimer s Research & Therapy
+- 2021: [Distributionally Robust Multi-Output Regression Ranking](http://arxiv.org/abs/2109.12803) — arXiv
+- 2021: [Generalized Proximal Policy Optimization with Sample Reuse](https://hdl.handle.net/2144/44730) — OpenBU (Boston University)
+- 2021: [HPC Data Center Participation in Demand Response: An Adaptive Policy With QoS Assurance](https://doi.org/10.1109/tsusc.2021.3077254) — IEEE Transactions on Sustainable Computing
+- 2021: [Improved cluster ranking in protein–protein docking using a regression approach](https://doi.org/10.1016/j.csbj.2021.04.028) — Computational and Structural Biotechnology Journal
+- 2021: [Machine Learning for Pharmacogenomics and Personalized Medicine: A Ranking Model for Drug Sensitivity Prediction](https://doi.org/10.1109/tcbb.2021.3084562) — IEEE Transactions on Computational Biology and Bioinformatics
+- 2021: [Online Baum-Welch algorithm for Hierarchical Imitation Learning](https://doi.org/10.1109/cdc45484.2021.9683044) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2021: [Optimal Operations Management of Mobility-on-Demand Systems](https://doi.org/10.3389/frsc.2021.681096) — Frontiers in Sustainable Cities
+- 2021: [Optimizing Lane Reversals in Transportation Networks to Reduce Traffic Congestion](https://doi.org/10.2139/ssrn.3996754) — SSRN Electronic Journal
+- 2021: [Planning Strategies for Lane Reversals in Transportation Networks](https://doi.org/10.1109/itsc48978.2021.9564808) — venue unavailable
+- 2021: [Predictive models of pregnancy based on data from a preconception cohort study](https://doi.org/10.1093/humrep/deab280) — Human Reproduction
+- 2021: [Provable Hierarchical Imitation Learning via EM](http://arxiv.org/abs/2010.03133) — arXiv (Cornell University)
+- 2021: [Remote diagnosis of dementia using AI methods on clock drawing images](https://doi.org/10.1002/alz.051911) — Alzheimer s & Dementia
+- 2021: [Routing and Rebalancing Intermodal Autonomous Mobility-on-Demand Systems in Mixed Traffic](https://doi.org/10.1109/tits.2021.3112106) — IEEE Transactions on Intelligent Transportation Systems
+- 2021: [The impact of payer status on hospital admissions: evidence from an academic medical center](https://doi.org/10.1186/s12913-021-06886-3) — BMC Health Services Research
+- 2021: [Uncertainty-Aware Policy Optimization: A Robust, Adaptive Trust Region Approach](https://doi.org/10.1609/aaai.v35i11.17130) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [A neural circuit model for a contextual association task inspired by recommender systems](https://doi.org/10.1002/hipo.23194) — Hippocampus
+- 2020: [Asymptotic Network Independence in Distributed Stochastic Optimization for Machine Learning: Examining Distributed and Centralized Stochastic Gradient Descent](https://doi.org/10.1109/msp.2020.2975212) — IEEE Signal Processing Magazine
+- 2020: [Congestion-aware Routing and Rebalancing of Autonomous Mobility-on-Demand Systems in Mixed Traffic](https://doi.org/10.1109/itsc45102.2020.9294258) — IEEE International Conference on Intelligent Transportation Systems (ITSC)
+- 2020: [Coordinated Demand Response By Data Centers Using Inverse Optimization](https://doi.org/10.1109/smartgridcomm47815.2020.9302974) — IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)
+- 2020: [Distributionally Robust Learning](https://doi.org/10.1561/2400000026) — Foundations and Trends® in Optimization
+- 2020: [Early prediction of level-of-care requirements in patients with COVID-19](https://doi.org/10.7554/elife.60519) — eLife
+- 2020: [Enhancing Clinical BERT Embedding using a Biomedical Knowledge Base](https://doi.org/10.18653/v1/2020.coling-main.57) — International Conference on Computational Linguistics
+- 2020: [Explainability of Intelligent Transportation Systems using Knowledge Compilation: a Traffic Light Controller Case](https://doi.org/10.1109/itsc45102.2020.9294213) — IEEE International Conference on Intelligent Transportation Systems (ITSC)
+- 2020: [Joint Pricing and Rebalancing of Autonomous Mobility-on-Demand Systems](https://doi.org/10.1109/cdc42340.2020.9304517) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2020: [Learning from animals: How to Navigate Complex Terrains](https://doi.org/10.1371/journal.pcbi.1007452) — PLoS Computational Biology
+- 2020: [Learning parametric policies and transition probability models of markov decision processes from data](https://doi.org/10.1016/j.ejcon.2020.04.003) — European Journal of Control
+- 2020: [Local SGD With a Communication Overhead Depending Only on the Number of Workers](http://arxiv.org/abs/2006.02582) — arXiv (Cornell University)
+- 2020: [Personalized Predictive Models for Symptomatic COVID-19 Patients Using Basic Preconditions: Hospitalizations, Mortality, and the Need for an ICU or Ventilator](https://doi.org/10.1016/j.ijmedinf.2020.104258) — International Journal of Medical Informatics
+- 2020: [Physiological and socioeconomic characteristics predict COVID-19 mortality and resource utilization in Brazil](https://doi.org/10.1371/journal.pone.0240346) — PLoS ONE
+- 2020: [Predictive Models of Mortality for Hospitalized Patients With COVID-19: Retrospective Cohort Study](https://doi.org/10.2196/21788) — JMIR Medical Informatics
+- 2020: [Prescriptive analytics for reducing 30-day hospital readmissions after general surgery](https://doi.org/10.1371/journal.pone.0238118) — PLoS ONE
+- 2020: [Robust Asynchronous Stochastic Gradient-Push: Asymptotically Optimal and Network-Independent Performance for Strongly Convex Functions](https://arxiv.org/pdf/1811.03982.pdf) — arXiv (Cornell University)
+- 2020: [Robustified Multivariate Regression and Classification Using Distributionally Robust Optimization under the Wasserstein Metric](http://arxiv.org/abs/2006.06090) — arXiv

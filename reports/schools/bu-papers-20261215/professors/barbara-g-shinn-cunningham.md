@@ -1,0 +1,128 @@
+# Barbara G. Shinn-Cunningham
+
+122 source-linked bibliography records; 14 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Acoustic Salience Drives Pupillary Dynamics in an Interrupted, Reverberant Task](https://openalex.org/W7148523199) — broader bibliography
+- 2026: [Attention to Pseudotone Melodies Enhances Cortical But Not Brainstem Responses in Humans](https://openalex.org/W7148610153) — broader bibliography
+- 2026: [Effects of Task-Irrelevant Talker Identity and Continuity on Spatial Selective Attention Under Interruption](https://openalex.org/W7164485590) — broader bibliography
+- 2026: [Intelligible distracting speech disrupts early auditory attention](https://openalex.org/W7204150630) — broader bibliography
+- 2026: [Interaural Time and Level Differences Contribute Differently to Source Segregation and Spatial Selection](https://openalex.org/W4415757239) — broader bibliography
+- 2026: [Investigating bottlenose dolphin physiology using near-infrared spectroscopy](https://openalex.org/W7134921470) — broader bibliography
+- 2026: [Linking Attentional Modulation to Auditory Attention Decoding: Using Colocated Stimuli With a Fixed Temporal Structure](https://openalex.org/W7168409890) — broader bibliography
+- 2026: [Measurement prediction and power analysis for fNIRS and DOT](https://openalex.org/W7164372924) — broader bibliography
+- 2026: [Modality-dependent bottom-up attention and eye gaze direction affect auditory spatial discrimination](https://openalex.org/W7167842884) — broader bibliography
+- 2026: [Prediction from Statistical Learning Aids Auditory Scene Analysis](https://openalex.org/W7155388084) — broader bibliography
+- 2026: [Representational similarity analysis of EEG reveals multiple spatiotemporal dynamics of selective attention](https://openalex.org/W7165618579) — broader bibliography
+- 2026: [Reverberation exacerbates effects of interruption on auditory spatial selective attention](https://openalex.org/W7134248870) — broader bibliography
+- 2026: [Voice and linguistic features support early attentional filtering of irrelevant stimuli](https://openalex.org/W7213622320) — broader bibliography
+- 2025: [Auditory spatial cues influence cross-modal recruitment of visual prefrontal cortex](https://openalex.org/W4412439251) — broader bibliography
+- 2025: [Cat-astrophic update: What makes an interrupter more disruptive?](https://openalex.org/W4416416515) — broader bibliography
+- 2025: [Explainable and Generalizable Decoding of Auditory Selective Attention from Short, Single-trial EEG for Neurofeedback Training](https://openalex.org/W4411744190) — broader bibliography
+- 2025: [Head-related transfer function predictions reveal dominant sound propagation mechanisms to the dolphin ears](https://openalex.org/W4412104012) — broader bibliography
+- 2025: [How strong is the rhythm of perception? A registered replication of Hickok et al. (2015)](https://openalex.org/W4411163069) — broader bibliography
+- 2025: [Large-scale multi-site study shows no association between musical training and early auditory neural sound encoding](https://openalex.org/W4413056008) — broader bibliography
+- 2025: [Magnified interaural level differences enhance binaural unmasking in bilateral cochlear implant users](https://openalex.org/W4407350168) — broader bibliography
+- 2024: [Evaluating cognitive penetrability of perception across the senses](https://openalex.org/W4404469822) — broader bibliography
+- 2024: [Impact of reduced spectral resolution on temporal-coherence–based source segregation](https://openalex.org/W4405244274) — broader bibliography
+- 2024: [Monitoring Bottlenose Dolphin (Tursiops truncatus) Welfare During a Functional Neuroimaging Study](https://openalex.org/W4404304455) — broader bibliography
+- 2024: [Optimizing spatial accuracy in electroencephalography reconstruction through diffuse optical tomography priors in the auditory cortex](https://openalex.org/W4400818628) — broader bibliography
+- 2024: [Perceptual organization and task demands jointly shape auditory working memory capacity](https://openalex.org/W4393147101) — broader bibliography
+- 2024: [Sensory modality and information domain contribute jointly to dual-task interference between working memory and perceptual processing](https://openalex.org/W4393077861) — broader bibliography
+- 2023: [Auditory evoked potentials in adolescents with autism: An investigation of brain development, intellectual impairment, and neural encoding](https://openalex.org/W4386944134) — broader bibliography
+- 2023: [Brainstem Auditory Physiology in Children with Listening Difficulties](https://openalex.org/W4317568785) — broader bibliography
+- 2023: [Closed-Loop Current Stimulation Feedback Control of a Neural Mass Model Using Reservoir Computing](https://openalex.org/W4317206908) — broader bibliography
+- 2023: [Diffuse optical tomography spatial prior for EEG source localization in human visual cortex.](https://dblp.org/rec/journals/neuroimage/CaoBSGK23) — broader bibliography
+- 2023: [Evaluating feasibility of functional near-infrared spectroscopy in dolphins](https://openalex.org/W4384154436) — broader bibliography
+- 2023: [Induced alpha and beta electroencephalographic rhythms covary with single-trial speech intelligibility in competition](https://openalex.org/W4381800480) — broader bibliography
+- 2023: [Neural representation of spatial and non-spatial auditory attention in EEG signals](https://openalex.org/W4384407158) — broader bibliography
+- 2023: [Statistical learning across passive listening adjusts perceptual weights of speech input dimensions](https://openalex.org/W4377086856) — broader bibliography
+- 2023: [Transcranial magnetic stimulation to reveal causal contributions of executive networks to auditory selective attention](https://openalex.org/W4320897593) — broader bibliography
+- 2023: [Visual cortical regions carry information about auditory attention](https://openalex.org/W4386242665) — broader bibliography
+- 2022: [Alternating current stimulation entrains and connects cortical regions in a neural mass model.](https://dblp.org/rec/conf/embc/PeiS22) — broader bibliography
+- 2022: [Cat-astrophic effects of sudden interruptions on spatial auditory attention](https://openalex.org/W4280575034) — broader bibliography
+- 2022: [Defining attention from an auditory perspective](https://openalex.org/W4281644056) — broader bibliography
+- 2022: [Dimension-Based Statistical Learning in Older Adults.](https://dblp.org/rec/conf/cogsci/HodsonDSH22) — broader bibliography
+- 2022: [Effects of Broadband, Bandstop, and Amplitude-Modulated Alternating Current Stimulation on a Neural Mass Model*.](https://dblp.org/rec/conf/biocas/PeiS22) — broader bibliography
+- 2022: [Measuring EEG correlates of individual differences in visual and auditory top-down attention](https://openalex.org/W4311801225) — broader bibliography
+- 2022: [Near-Infrared Spectroscopy as a Tool for Marine Mammal Research and Care](https://openalex.org/W4205252015) — broader bibliography
+- 2022: [Statistical Learning Guides Auditory Attention.](https://dblp.org/rec/conf/cogsci/LuorDSH22) — broader bibliography
+- 2022: [Top-down auditory attention modulates neural responses more strongly in neurotypical than ADHD young adults](https://openalex.org/W4307905800) — broader bibliography
+- 2021: [Auditory oddball responses in Tursiops truncatus](https://openalex.org/W3196995072) — broader bibliography
+- 2021: [Calibration of Consonant Perception to Room Reverberation](https://openalex.org/W3186392328) — broader bibliography
+- 2021: [Cutting Through the Noise: Noise-Induced Cochlear Synaptopathy and Individual Differences in Speech Understanding Among Listeners With Normal Audiograms](https://openalex.org/W3213333062) — broader bibliography
+- 2021: [Decoding Music Attention from "EEG Headphones": A User-Friendly Auditory Brain-Computer Interface.](https://dblp.org/rec/conf/icassp/AnSGEJJCWCT21) — broader bibliography
+- 2021: [Decoding auditory attention from EEG using a convolutional neural network*.](https://dblp.org/rec/conf/embc/AnPNS21) — broader bibliography
+- 2021: [Expected and unexpected distractors in the Eriksen flanker task](https://openalex.org/W3197254099) — broader bibliography
+- 2021: [Extended Frontal Networks for Visual and Auditory Working Memory](https://openalex.org/W3196309890) — broader bibliography
+- 2021: [Gradual decay and sudden death of short-term memory for pitch](https://openalex.org/W3119621686) — broader bibliography
+- 2021: [Measuring auditory cortical responses in Tursiops truncatus](https://openalex.org/W3183547665) — broader bibliography
+- 2021: [Modulation masking and fine structure shape neural envelope coding to predict speech intelligibility across diverse listening conditions](https://openalex.org/W3201680390) — broader bibliography
+- 2021: [Patterns of information segregation during working memory and attention revealed by dual-task interference in behavior, pupillometry, and EEG](https://openalex.org/W3155379318) — broader bibliography
+- 2021: [Spatial alignment between faces and voices improves selective attention to audio-visual speech](https://openalex.org/W3209263064) — broader bibliography
+- 2021: [Speech Categorization Reveals the Role of Early-Stage Temporal-Coherence Processing in Auditory Scene Analysis](https://openalex.org/W3211904679) — broader bibliography
+- 2021: [Talker discontinuity disrupts attention to speech: Evidence from EEG and pupillometry](https://openalex.org/W3188626774) — broader bibliography
+- 2021: [Temporal fine structure influences voicing confusions for consonant identification in multi-talker babble](https://openalex.org/W3206745911) — broader bibliography
+- 2021: [What’s been hidden in hidden hearing loss](https://openalex.org/W3138772333) — broader bibliography
+- 2020: [Atypical Perception of Sounds in Minimally and Low Verbal Children and Adolescents With Autism as Revealed by Behavioral and Neural Measures](https://openalex.org/W3082175667) — broader bibliography
+- 2020: [Audio-visual spatial alignment improves integration in the presence of a competing audio-visual stimulus](https://openalex.org/W3036438531) — broader bibliography
+- 2020: [Benefits of Beamforming With Local Spatial-Cue Preservation for Speech Localization and Segregation](https://openalex.org/W2998767425) — broader bibliography
+- 2020: [Brain Mechanisms of Auditory Scene Analysis](https://openalex.org/W4312700000) — broader bibliography
+- 2020: [Brain networks enabling speech perception in everyday settings.](https://dblp.org/rec/conf/interspeech/Shinn-Cunningham20) — broader bibliography
+- 2020: [Decoding auditory attention from single-trial EEG for a high-efficiency brain-computer interface.](https://dblp.org/rec/conf/embc/AnPNS20) — broader bibliography
+- 2020: [Distractor probabilities modulate flanker task performance](https://openalex.org/W3097710578) — broader bibliography
+- 2020: [Effects of Visual Scene Complexity on Neural Signatures of Spatial Attention](https://openalex.org/W3013786194) — broader bibliography
+- 2020: [Neural Evidence for Speech Processing Deficits During a Cocktail Party Scenario in Minimally and Low Verbal Adolescents and Young Adults with Autism](https://openalex.org/W3080084208) — broader bibliography
+- 2020: [Nonspatial Features Reduce the Reliance on Sustained Spatial Auditory Attention](https://openalex.org/W3017340249) — broader bibliography
+- 2020: [On the utility of perceptual anchors during pure-tone frequency discrimination](https://openalex.org/W3003286066) — broader bibliography
+- 2020: [Shaping new sounds](https://openalex.org/W3006200208) — broader bibliography
+- 2020: [Spatial cues can support auditory figure-ground segregation](https://openalex.org/W3035497144) — broader bibliography
+- 2020: [Topographic specificity of alpha power during auditory spatial attention.](https://dblp.org/rec/journals/neuroimage/DengCS20) — broader bibliography
+- 2019: [Assessing Cochlear-Place Specific Temporal Coding Using Multi-Band Complex Tones to Measure Envelope-Following Responses](https://openalex.org/W2920507014) — broader bibliography
+- 2019: [Association of musical training with auditory and speech neural coding and perception](https://openalex.org/W2975853736) — broader bibliography
+- 2019: [Causal links between parietal alpha activity and spatial auditory attention](https://openalex.org/W2990086430) — broader bibliography
+- 2019: [Effects of talker continuity and speech rate on auditory working memory](https://openalex.org/W2914151201) — broader bibliography
+- 2019: [Electroencephalographic Signatures of the Neural Representation of Speech during Selective Attention](https://openalex.org/W2978943562) — broader bibliography
+- 2019: [Hemisphere-specific properties of the ventriloquism aftereffect](https://openalex.org/W2969385896) — broader bibliography
+- 2019: [Impoverished auditory cues fail to engage brain networks controlling spatial selective attention](https://openalex.org/W2914534258) — broader bibliography
+- 2019: [Impoverished auditory cues limit engagement of brain networks controlling spatial selective attention.](https://dblp.org/rec/journals/neuroimage/DengCSB19) — broader bibliography
+- 2019: [Investigating the Effect of Cochlear Synaptopathy on Envelope Following Responses Using a Model of the Auditory Nerve](https://openalex.org/W2898242559) — broader bibliography
+- 2019: [Non-Invasive Assays of Cochlear Synaptopathy – Candidates and Considerations](https://openalex.org/W2950629677) — broader bibliography
+- 2019: [Switching Streams Across Ears to Evaluate Informational Masking of Speech-on-Speech](https://openalex.org/W2946633732) — broader bibliography
+- 2019: [Visual-biased frontal structures are preferentially connected to multisensory working memory regions.](https://openalex.org/W2974302593) — broader bibliography
+- 2019: [Weak neural signatures of spatial selective auditory attention in hearing-impaired listeners](https://openalex.org/W2982217792) — broader bibliography
+- 2018: [A “Buildup” of Speech Intelligibility in Listeners With Normal Hearing and Hearing Loss](https://openalex.org/W2898608815) — broader bibliography
+- 2018: [But wait, there's more! Six bilateral sensory-biased regions in human frontal cortex.](https://openalex.org/W2893851857) — broader bibliography
+- 2018: [Dimension-based Attention in Learning and Understanding Spoken Language.](https://dblp.org/rec/conf/cogsci/DickHNSS18) — broader bibliography
+- 2018: [How Poor Spatial Hearing Impedes Communication](https://openalex.org/W2810493882) — broader bibliography
+- 2018: [Influence of talker discontinuity on cortical dynamics of auditory spatial attention.](https://dblp.org/rec/journals/neuroimage/MehraeiSD18) — broader bibliography
+- 2018: [Loudness Perception of Pure Tones in Parkinson's Disease](https://openalex.org/W2803345655) — broader bibliography
+- 2018: [Meta-analysis and systematic review of the literature characterizing auditory mismatch negativity in individuals with autism](https://openalex.org/W2790775071) — broader bibliography
+- 2018: [Sensorineural hearing loss degrades behavioral and physiological measures of human spatial selective auditory attention](https://openalex.org/W2790166265) — broader bibliography
+- 2017: [A Graphical Model for Online Auditory Scene Modulation Using EEG Evidence for Attention](https://doi.org/10.1109/tnsre.2017.2712419) — BU attributed
+- 2017: [Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias](https://doi.org/10.1073/pnas.1703247114) — BU attributed
+- 2017: [Auditory Object Formation and Selection](https://doi.org/10.1007/978-3-319-51662-2_2) — BU attributed
+- 2017: [Auditory brainstem response latency in forward masking, a marker of sensory deficits in listeners with normal hearing thresholds](https://doi.org/10.1016/j.heares.2017.01.016) — BU attributed
+- 2017: [Bi-directional audiovisual influences on temporal modulation discrimination](https://doi.org/10.1121/1.4979470) — BU attributed
+- 2017: [Cortical and Sensory Causes of Individual Differences in Selective Attention Ability Among Listeners With Normal Hearing Thresholds](https://doi.org/10.1044/2017_jslhr-h-17-0080) — BU attributed
+- 2017: [Hidden hearing loss with envelope following responses (EFRs): The off-frequency problem](https://orbit.dtu.dk/en/publications/af197e34-4ef4-42e3-a901-7b0f3d67f207) — BU attributed
+- 2017: [Individual Differences in Temporal Perception and Their Implications for Everyday Listening](https://doi.org/10.1007/978-3-319-47944-6_7) — BU attributed
+- 2017: [Influence of spatial and non-spatial feature continuity on cortical alpha oscillations](https://doi.org/10.1121/1.4987826) — BU attributed
+- 2017: [Modulation of alpha power reveals interaction between top-down and bottom-up effects during visual selective attention](https://doi.org/10.1167/17.10.668) — BU attributed
+- 2017: [Sensory-Biased and Multiple-Demand Processing in Human Lateral Frontal Cortex](https://doi.org/10.1523/jneurosci.0660-17.2017) — BU attributed
+- 2017: [Streaming and sound localization with a preceding distractor](https://doi.org/10.1121/1.4979167) — BU attributed
+- 2017: [Temporal processing deficits due to noise-induced synaptopathy studied using envelope following responses](https://orbit.dtu.dk/en/publications/0a4ea1f8-6874-4a12-99a0-1db79c75ddd6) — BU attributed
+- 2017: [Visual, spatial, or visuospatial? Disentangling sensory modality and task demands in frontal cortex.](https://doi.org/10.1167/17.10.1097) — BU attributed
+- 2016: [Auditory Brainstem Response Latency in Noise as a Marker of Cochlear Synaptopathy](https://openalex.org/W2320927083) — broader bibliography
+- 2016: [Catching Audiovisual Interactions With a First-Person Fisherman Video Game](https://openalex.org/W2577589571) — broader bibliography
+- 2016: [Contributions of Sensory Coding and Attentional Control to Individual Differences in Performance in Spatial Auditory Selective Attention Tasks](https://openalex.org/W2533201146) — broader bibliography
+- 2016: [EEG signatures accompanying auditory figure-ground segregation.](https://dblp.org/rec/journals/neuroimage/TothKHSSW16) — broader bibliography
+- 2016: [Frontal lobe contributions to auditory and visual working memory](https://openalex.org/W2570957166) — broader bibliography
+- 2016: [MVPA reveals specialization and generality of sensory-biased regions of frontal cortex](https://openalex.org/W2570342137) — broader bibliography
+- 2016: [Memory capacity is further limited when sensory modality and task are mismatched](https://openalex.org/W2568743757) — broader bibliography
+- 2016: [Sensory coding and cognitive processing of sound in Veterans with blast exposure](https://openalex.org/W2547246331) — broader bibliography
+- 2016: [Short-term memory stores organized by information domain](https://openalex.org/W2282656647) — broader bibliography
+- 2016: [Transformation of temporal sequences in the zebra finch auditory system](https://openalex.org/W2559335693) — broader bibliography
+- 2016: [When the Ears Interact with the Brain](https://openalex.org/W2594379777) — broader bibliography
+- 2016: [Your Brain Doesn't Know: A Visual P300 Experiment of "The Dress"](https://openalex.org/W2509041518) — broader bibliography

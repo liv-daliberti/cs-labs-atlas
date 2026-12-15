@@ -1,0 +1,72 @@
+# Wenchao Li
+
+66 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Mixed-Reality Testbed for Autonomous Vehicles](https://arxiv.org/abs/2606.19267) — arXiv (Cornell University)
+- 2026: [Enhancing Fine-Grained Spatial Grounding in 3D CT Report Generation via Discriminative Guidance](https://arxiv.org/abs/2604.10437) — arXiv (Cornell University)
+- 2026: [Multi-Robot Multi-Queue Control via Exhaustive Assignment Actor-Critic Learning](http://arxiv.org/abs/2604.03605) — arXiv (Cornell University)
+- 2026: [Names Don't Matter: Symbol-Invariant Transformer for Open-Vocabulary Learning](https://proceedings.mlr.press/v306/isik26a.html) — International Conference on Machine Learning
+- 2026: [Optimal and Scalable Black-Start Planning via Dynamically Factored Markov Decision Processes](https://doi.org/10.36227/techrxiv.177220109.93165743/v1) — venue unavailable
+- 2026: [SpecRLBench: A Benchmark for Generalization in Specification-Guided Reinforcement Learning](https://arxiv.org/abs/2604.24729) — arXiv (Cornell University)
+- 2026: [Trojans in Artificial Intelligence (TrojAI) Final Report](http://arxiv.org/abs/2602.07152) — arXiv
+- 2026: [VLM-UQBench: A Benchmark for Modality-Specific and Cross-Modality Uncertainties in Vision Language Models](https://arxiv.org/abs/2602.09214) — arXiv
+- 2025: [HMARL-CBF – Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems](https://doi.org/10.52202/085713-2754) — neural information processing systems
+- 2025: [Hierarchical Multi-Agent Reinforcement Learning with Control Barrier Functions for Safety-Critical Autonomous Systems](http://arxiv.org/abs/2507.14850) — arXiv
+- 2025: [One Subgoal at a Time: Zero-Shot Generalization to Arbitrary Linear Temporal Logic Requirements in Multi-Task Reinforcement Learning](https://doi.org/10.52202/085713-2599) — neural information processing systems
+- 2025: [Rethinking Robustness: A New Approach to Evaluating Feature Attribution Methods](http://arxiv.org/abs/2512.06665) — arXiv
+- 2025: [Robust and Safe Multi-Agent Reinforcement Learning with Communication for Autonomous Vehicles: From Simulation to Hardware](https://arxiv.org/abs/2506.00982) — arXiv (Cornell University)
+- 2025: [Safe and Secure Control of Connected and Automated Vehicles: An Event-Triggered Control Approach Using Trust-Aware Robust Control Barrier Functions](https://doi.org/10.1145/3776545) — ACM Transactions on Cyber-Physical Systems
+- 2025: [Safety Guaranteed Robust Multi-Agent Reinforcement Learning with Hierarchical Control for Connected and Automated Vehicles](https://doi.org/10.1109/icra55743.2025.11128447) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [Semantic Consistency-Based Uncertainty Quantification for Factuality in Radiology Report Generation](https://doi.org/10.18653/v1/2025.findings-naacl.95) — Findings of the Association for Computational Linguistics: NAACL
+- 2024: [DeLF: Designing Learning Environments with Foundation Models](http://arxiv.org/abs/2401.08936) — arXiv (Cornell University)
+- 2024: [HyQE: Ranking Contexts with Hypothetical Query Embeddings](https://doi.org/10.18653/v1/2024.findings-emnlp.761) — venue unavailable
+- 2024: [REGLO: Provable Neural Network Repair for Global Robustness Properties](https://doi.org/10.1609/aaai.v38i11.29094) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Reinforcement Learning-based Receding Horizon Control using Adaptive Control Barrier Functions for Safety-Critical Systems*](https://doi.org/10.1109/cdc56724.2024.10886217) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2024: [Rethinking Inverse Reinforcement Learning: from Data Alignment to Task Alignment](https://doi.org/10.52202/079017-0869) — neural information processing systems
+- 2024: [Secure Control of Connected and Automated Vehicles Using Trust-Aware Robust Event-Triggered Control Barrier Functions](https://doi.org/10.14722/vehiclesec.2024.23037) — venue unavailable
+- 2024: [Temporal Logic Specification-Conditioned Decision Transformer for Offline Safe Reinforcement Learning](https://proceedings.mlr.press/v235/guo24j.html) — International Conference on Machine Learning
+- 2023: [Byzantine Resilience at Swarm Scale: A Decentralized Blocklist Protocol from Inter-robot Accusations](https://doi.org/10.65109/axit8893) — Adaptive Agents and Multi-Agents Systems
+- 2023: [Dormant Neural Trojans](http://dx.doi.org/10.1109/icmla58977.2023.00271) — International Conference on Machine Learning and Applications
+- 2023: [Evaluations of Cyber Attacks on Cooperative Control of Connected and Autonomous Vehicles at Bottleneck Points](https://doi.org/10.14722/vehiclesec.2023.23082) — venue unavailable
+- 2023: [HoLA Robots: Mitigating Plan-Deviation Attacks in Multi-Robot Systems with Co-Observations and Horizon-Limiting Announcements](https://doi.org/10.65109/joyj5018) — Adaptive Agents and Multi-Agents Systems
+- 2023: [Merging Control in Mixed Traffic with Safety Guarantees: A Safe Sequencing Policy with Optimal Motion Control](https://doi.org/10.1109/itsc57777.2023.10422265) — IEEE International Conference on Intelligent Transportation Systems (ITSC)
+- 2023: [OVLA: Neural Network Ownership Verification using Latent Watermarks](http://arxiv.org/abs/2306.13215) — arXiv (Cornell University)
+- 2023: [Optimal Control of Connected Automated Vehicles with Event-Triggered Control Barrier Functions: a Test Bed for Safe Optimal Merging](https://doi.org/10.1109/ccta54093.2023.10253379) — IEEE Conference on Control Technology and Applications (CCTA)
+- 2023: [POLAR-Express: Efficient and Precise Formal Reachability Analysis of Neural-Network Controlled Systems](https://doi.org/10.1109/tcad.2023.3331215) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2023: [Safety-Assured Design and Adaptation of Connected and Autonomous Vehicles](https://doi.org/10.1007/978-3-031-28016-0_26) — Springer eBooks
+- 2023: [Trust-Aware Resilient Control and Coordination of Connected and Automated Vehicles](https://doi.org/10.1109/itsc57777.2023.10421858) — IEEE International Conference on Intelligent Transportation Systems (ITSC)
+- 2023: [Verification and Design of Robust and Safe Neural Network-enabled Autonomous Systems](https://doi.org/10.1109/allerton58177.2023.10313451) — Allerton Conference on Communication, Control, and Computing
+- 2022: [A Hierarchical Bayesian Approach to Inverse Reinforcement Learning with Symbolic Reward Machines](https://proceedings.mlr.press/v162/zhou22b.html) — International Conference on Machine Learning
+- 2022: [A Tool for Neural Network Global Robustness Certification and Training](http://arxiv.org/abs/2208.07289) — arXiv (Cornell University)
+- 2022: [ARCH-COMP22 Category Report: Artificial Intelligence and Neural Network Control Systems (AINNCS) for Continuous and Hybrid Systems Plants](https://doi.org/10.29007/wfgr) — EPiC series in computing
+- 2022: [DRIBO: Robust Deep Reinforcement Learning via Multi-View Information Bottleneck](http://arxiv.org/abs/2102.13268) — arXiv (Cornell University)
+- 2022: [Opportunistic Communication with Latency Guarantees for Intermittently-Powered Devices](https://doi.org/10.23919/date54114.2022.9774732) — Design, Automation, and Test in Europe
+- 2022: [POLAR: A Polynomial Arithmetic Framework for Verifying Neural-Network Controlled Systems](https://doi.org/10.1007/978-3-031-19992-9_27) — Lecture notes in computer science
+- 2022: [Programmatic Reward Design by Example](https://doi.org/10.1609/aaai.v36i8.20910) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Sound and Complete Neural Network Repair with Minimality and Locality Guarantees](http://arxiv.org/abs/2110.07682) — arXiv (Cornell University)
+- 2021: [Adversarial Training and Provable Robustness: A Tale of Two Objectives](https://doi.org/10.1609/aaai.v35i8.16904) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Cross-Layer Adaptation with Safety-Assured Proactive Task Job Skipping](https://doi.org/10.1145/3477031) — ACM Transactions on Embedded Computing Systems
+- 2021: [MISA: Online Defense of Trojaned Models using Misattributions](https://doi.org/10.1145/3485832.3485908) — Annual Computer Security Applications Conference
+- 2021: [Online Defense of Trojaned Models using Misattributions.](http://export.arxiv.org/pdf/2103.15918) — arXiv (Cornell University)
+- 2020: [Application-Aware Scheduling of Networked Applications over the Low-Power Wireless Bus](https://doi.org/10.23919/date48585.2020.9116206) — Design, Automation, and Test in Europe
+- 2020: [Divide and Slide: Layer-Wise Refinement for Output Range Analysis of Deep Neural Networks](https://doi.org/10.1109/tcad.2020.3013071) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [Know the Unknowns: Addressing Disturbances and Uncertainties in Autonomous Systems : Invited Paper](https://dblp.uni-trier.de/db/conf/iccad/iccad2020.html#0002LKXWWWLHFC20) — venue unavailable
+- 2020: [Know the unknowns](https://doi.org/10.1145/3400302.3415768) — venue unavailable
+- 2020: [Opportunistic Intermittent Control with Safety Guarantees for Autonomous Systems](https://doi.org/10.1109/dac18072.2020.9218742) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [ReachNN*: A Tool for Reachability Analysis of Neural-Network Controlled Systems](https://doi.org/10.1007/978-3-030-59152-6_30) — Lecture notes in computer science
+- 2020: [Runtime-Safety-Guided Policy Repair](https://doi.org/10.1007/978-3-030-60508-7_7) — Lecture notes in computer science
+- 2020: [TrojDRL: Evaluation of Backdoor Attacks on Deep Reinforcement Learning](https://doi.org/10.1109/dac18072.2020.9218663) — Proceedings - ACM IEEE Design Automation Conference
+- 2019: [Exploring weakly-hard paradigm for networked systems](https://doi.org/10.1145/3313151.3313165) — venue unavailable
+- 2019: [Formal verification of weakly-hard systems](https://doi.org/10.1145/3302504.3311811) — ACM International Conference on Hybrid Systems: Computation and Control (HSCC)
+- 2019: [Masquerade Attack Detection Through Observation Planning for Multi-Robot Systems](https://doi.org/10.65109/udam6768) — Adaptive Agents and Multi-Agents Systems
+- 2019: [ReachNN](https://doi.org/10.1145/3358228) — ACM Transactions on Embedded Computing Systems
+- 2019: [ReachNN: Reachability Analysis of Neural-Network Controlled Systems](http://arxiv.org/abs/1906.10654) — arXiv (Cornell University)
+- 2019: [Resilience of Multi-robot Systems to Physical Masquerade Attacks](https://doi.org/10.1109/spw.2019.00031) — IEEE Security and Privacy Workshops (SPW)
+- 2019: [Safety-Guided Deep Reinforcement Learning via Online Gaussian Process Estimation](https://hdl.handle.net/2144/40703) — OpenBU (Boston University)
+- 2019: [Towards Verification-Aware Knowledge Distillation for Neural-Network Controlled Systems: Invited Paper](https://doi.org/10.1109/iccad45719.2019.8942059) — venue unavailable
+- 2019: [TrojDRL: Trojan Attacks on Deep Reinforcement Learning Agents](http://arxiv.org/abs/1903.06638) — arXiv
+- 2018: [Safety-Aware Apprenticeship Learning](https://doi.org/10.1007/978-3-319-96145-3_38) — Lecture notes in computer science
+- 2017: [Delay-Aware Design, Analysis and Verification of Intelligent Intersection Management](https://doi.org/10.1109/smartcomp.2017.7946999) — IEEE International Conference on Smart Computing
+- 2017: [Extensibility-Driven Automotive In-Vehicle Architecture Design](https://doi.org/10.1145/3061639.3072956) — Proceedings - ACM IEEE Design Automation Conference

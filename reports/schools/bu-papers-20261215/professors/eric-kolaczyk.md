@@ -1,0 +1,91 @@
+# Eric Kolaczyk
+
+85 source-linked bibliography records; 13 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Autoregressive networks with dependent edges](https://openalex.org/W4395483127) — broader bibliography
+- 2026: [Beyond Go/No-Go Decisions: A Regional Selection Framework for Uncertainty-Aware Molecule Screening](https://openalex.org/W7162647911) — broader bibliography
+- 2026: [Consistent Identification of Top- K Nodes in Noisy Networks](https://openalex.org/W7162442236) — broader bibliography
+- 2026: [Dietary Pattern Analysis Adapted to High-Frequency Longitudinal Grocery Purchasing Data: Dynamic Multivariate Poisson Lognormal Network Model](https://openalex.org/W7170344122) — broader bibliography
+- 2026: [Hierarchical Clustering of Networks via Hierarchical Distance Matrices](https://openalex.org/W7172321319) — broader bibliography
+- 2026: [Inference for subgraph densities in noisy dynamic networks](https://openalex.org/W7201852120) — broader bibliography
+- 2026: [Isotonic Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2607-16675) — broader bibliography
+- 2026: [Who's Afraid of Coalition Talk? Mapping Polarization Among Northern Europe's Cabinets in a Coevolving Latent Space](https://openalex.org/W7155011716) — broader bibliography
+- 2025: [Accounting for edge uncertainty in stochastic actor-oriented models for dynamic network analysis.](https://dblp.org/rec/journals/netsci/ShappellKCK25) — broader bibliography
+- 2025: [An Integrated Data-Driven Model for Clinical Phenotyping of Tuberculosis Disease Severity](https://openalex.org/W4416754215) — broader bibliography
+- 2025: [High-Dimensional Privacy-Utility Dynamics of Noisy Stochastic Gradient Descent on Least Squares.](https://dblp.org/rec/journals/corr/abs-2510-16687) — broader bibliography
+- 2025: [Minority representation and fairness in network ranking: An application to school contact diary data](https://openalex.org/W4417182627) — broader bibliography
+- 2025: [Stochastic Gradient Descent-based Inference for Dynamic Network Models with Attractors.](https://dblp.org/rec/journals/jcgs/PanZCCSWK25) — broader bibliography
+- 2024: [A Spectral-Based Framework for Hypothesis Testing in Populations of Networks](https://openalex.org/W3109913895) — broader bibliography
+- 2024: [Differentially Private Linear Regression With Linked Data](https://openalex.org/W4400451566) — broader bibliography
+- 2024: [Differentially private confidence intervals for proportions under stratified random sampling](https://openalex.org/W4393169903) — broader bibliography
+- 2024: [Edge differentially private estimation in the β-model via jittering and method of moments](https://openalex.org/W4396770923) — broader bibliography
+- 2024: [Inferring bivariate associations with continuous data from studies using respondent-driven sampling](https://openalex.org/W4404709288) — broader bibliography
+- 2024: [Predicting Emission Wavelengths in Benzobisoxazole-Based OLEDs with Gradient Boosted Ensemble Models](https://openalex.org/W4400641604) — broader bibliography
+- 2024: [Stochastic gradient descent-based inference for dynamic network models with attractors.](https://dblp.org/rec/journals/corr/abs-2403-07124) — broader bibliography
+- 2023: [Assessing the impact of aircraft arrival on ambient ultrafine particle number concentrations in near-airport communities in Boston, Massachusetts](https://openalex.org/W4322753967) — broader bibliography
+- 2023: [Bayesian classification, anomaly detection, and survival analysis using network inputs with application to the microbiome](https://openalex.org/W3015969729) — broader bibliography
+- 2023: [Differentially Private Confidence Intervals for Proportions under Stratified Random Sampling.](https://dblp.org/rec/journals/corr/abs-2301-08324) — broader bibliography
+- 2023: [Differentially Private Linear Regression with Linked Data.](https://dblp.org/rec/journals/corr/abs-2308-00836) — broader bibliography
+- 2023: [Disentangling positive and negative partisanship in social media interactions using a coevolving latent space network with attractors model](https://openalex.org/W4321996638) — broader bibliography
+- 2023: [Distinguishing between different percolation regimes in noisy dynamic networks with an application to epileptic seizures.](https://dblp.org/rec/journals/ploscb/ZhuSKCK23) — broader bibliography
+- 2023: [Estimation of the Branching Factor in Noisy Networks.](https://dblp.org/rec/journals/tnse/LiSK23) — broader bibliography
+- 2023: [Modeling Narrative Revelation.](https://dblp.org/rec/conf/chr/PiperXK23) — broader bibliography
+- 2022: [Early Introduction and Rise of the Omicron Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Variant in Highly Vaccinated University Populations](https://openalex.org/W4281553239) — broader bibliography
+- 2022: [Estimation of heterogeneous instantaneous reproduction numbers with application to characterize SARS-CoV-2 transmission in Massachusetts counties.](https://dblp.org/rec/journals/ploscb/ZhouKTW22) — broader bibliography
+- 2022: [Estimation of local time-varying reproduction numbers in noisy surveillance data](https://openalex.org/W4291819153) — broader bibliography
+- 2022: [Projecting Quarantine Utilization During a Pandemic](https://openalex.org/W4210421033) — broader bibliography
+- 2022: [Quantifying Uncertainty for Temporal Motif Estimation in Graph Streams under Sampling](https://openalex.org/W4226145226) — broader bibliography
+- 2022: [ViLoN—a multi-layer network approach to data integration demonstrated for patient stratification](https://openalex.org/W4309361044) — broader bibliography
+- 2021: [Assessment of a COVID-19 Control Plan on an Urban University Campus During a Second Wave of the Pandemic](https://doi.org/10.1001/jamanetworkopen.2021.16425) — BU attributed
+- 2021: [Causal Inference under Network Interference with Noise](http://arxiv.org/abs/2105.04518) — BU attributed
+- 2021: [Dynamic Networks with Multi-scale Temporal Structure](https://doi.org/10.1007/s13171-021-00256-1) — BU attributed
+- 2021: [Network Recovery from Unlabeled Noisy Samples.](https://doi.org/10.1109/ieeeconf53345.2021.9723092) — BU attributed
+- 2021: [Rejoinder: Practice-Centric Learning—A Driver for Democratization of Data Science](https://openalex.org/W3135508427) — broader bibliography
+- 2021: [Sensor-based localization of epidemic sources on human mobility networks.](https://doi.org/10.1371/journal.pcbi.1008545) — BU attributed
+- 2021: [Statistics Practicum: Placing 'Practice' at the Center of Data Science Education](https://doi.org/10.1162/99608f92.2d65fc70) — BU attributed
+- 2021: [We Need a (Responsible!) Data Science Rapid Response Network](https://doi.org/10.1162/99608f92.2794e78d) — BU attributed
+- 2020: [Analysis of Network Flow Data](https://openalex.org/W4248267273) — broader bibliography
+- 2020: [Averages of unlabeled networks: Geometric characterization and asymptotic behavior](https://openalex.org/W2752212599) — broader bibliography
+- 2020: [Convex combination sequence kernel association test for rare‐variant studies](https://doi.org/10.1002/gepi.22287) — BU attributed
+- 2020: [Descriptive Analysis of Network Graph Characteristics](https://openalex.org/W4240350338) — broader bibliography
+- 2020: [Dynamic Networks](https://openalex.org/W4240332800) — broader bibliography
+- 2020: [Estimation of Subgraph Densities in Noisy Networks](https://doi.org/10.1080/01621459.2020.1778482) — BU attributed
+- 2020: [Estimation of the Epidemic Branching Factor in Noisy Contact Networks](http://arxiv.org/abs/2002.05763) — BU attributed
+- 2020: [Introduction](https://openalex.org/W4248495608) — broader bibliography
+- 2020: [Manipulating Network Data](https://openalex.org/W4231576006) — broader bibliography
+- 2020: [Mathematical Models for Network Graphs](https://openalex.org/W4244798569) — broader bibliography
+- 2020: [Modeling and Prediction for Processes on Network Graphs](https://openalex.org/W4242450105) — broader bibliography
+- 2020: [Network Topology Inference](https://openalex.org/W4253336640) — broader bibliography
+- 2020: [Networked Experiments](https://openalex.org/W4256353683) — broader bibliography
+- 2020: [OUP accepted manuscript](https://openalex.org/W3149821327) — broader bibliography
+- 2020: [Robust dynamic community detection with applications to human brain functional networks](https://doi.org/10.1038/s41467-020-16285-7) — BU attributed
+- 2020: [Statistical Analysis of Network Data with R](https://doi.org/10.1007/978-3-030-44129-6) — BU attributed
+- 2020: [Statistical Analysis of Network Data with R, 2nd Edition \[R package sand version 2.0.0\]](https://openalex.org/W3089181622) — broader bibliography
+- 2020: [Statistical Models for Network Graphs](https://openalex.org/W4256031008) — broader bibliography
+- 2020: [The in vivo genetic program of murine primordial lung epithelial progenitors](https://doi.org/10.1038/s41467-020-14348-3) — BU attributed
+- 2020: [Visualizing Network Data](https://openalex.org/W4238697529) — broader bibliography
+- 2019: [A paradigm for longitudinal complex network analysis over patient cohorts in neuroscience.](https://dblp.org/rec/journals/netsci/ShappellTKK19) — broader bibliography
+- 2019: [Boston University to Hold Symposium on Statistics and Life Sciences](https://openalex.org/W3015574077) — broader bibliography
+- 2019: [Feasibility, preliminary efficacy, and safety of a randomized clinical trial for Asian Women’s Action for Resilience and Empowerment (AWARE) intervention.](https://openalex.org/W2960567646) — broader bibliography
+- 2018: [A Bayesian Covariance Graph and Latent Position Model for Multivariate Financial Time Series](https://openalex.org/W2778292177) — broader bibliography
+- 2018: [A procedure to increase the power of Granger-causal analysis through temporal smoothing](https://openalex.org/W2883559763) — broader bibliography
+- 2018: [Approximation of the difference of two Poisson-like counts by Skellam.](https://dblp.org/rec/journals/jap/GanK18) — broader bibliography
+- 2018: [Detection of Multiple Perturbations in Multi-Omics Biological Networks](https://openalex.org/W2248867274) — broader bibliography
+- 2018: [Initial evaluation of the effects of an environmental‐focused problem‐solving intervention for transition‐age young people with developmental disabilities: Project TEAM](https://openalex.org/W2794401315) — broader bibliography
+- 2018: [Multiscale network analysis through tail-greedy bottom-up approximation, with applications in neuroscience](https://openalex.org/W2945638929) — broader bibliography
+- 2018: [Statistical Research in Networks: Looking Forward.](https://dblp.org/rec/reference/snam/Kolaczyk18) — broader bibliography
+- 2017: [An Application of Wavelet Shrinkage to Tomography](https://openalex.org/W2952863914) — broader bibliography
+- 2017: [Control of Huntington’s Disease-Associated Phenotypes by the Striatum-Enriched Transcription Factor Foxp2](https://openalex.org/W2772917713) — broader bibliography
+- 2017: [Estimation of Vertex Degrees in a Sampled Network](https://openalex.org/W2949951245) — broader bibliography
+- 2017: [Estimation of vertex degrees in a sampled network.](https://dblp.org/rec/conf/acssc/GangulyK17) — broader bibliography
+- 2017: [Hypothesis testing for network data in functional neuroimaging](https://openalex.org/W1860674568) — broader bibliography
+- 2017: [Multiscale network analysis through tail-greedy bottom-up approximation, with applications in neuroscience.](https://dblp.org/rec/conf/acssc/KangFCKK17) — broader bibliography
+- 2017: [On the Propagation of Low-Rate Measurement Error to Subgraph Counts in Large Networks.](https://dblp.org/rec/journals/jmlr/BalachandranKV17) — broader bibliography
+- 2016: [Comment](https://openalex.org/W4245314420) — broader bibliography
+- 2016: [Interactions across Multiple Stimulus Dimensions in Primary Auditory Cortex](https://openalex.org/W2513527038) — broader bibliography
+- 2016: [Meta-Analysis for Penalized Regression Methods with Multi-Cohort Genome-Wide Association Studies](https://openalex.org/W2562663291) — broader bibliography
+- 2016: [Percolation under noise: Detecting explosive percolation using the second-largest component](https://openalex.org/W1838562301) — broader bibliography
+- 2016: [Peripheral Blood Transcriptomic Signatures of Fasting Glucose and Insulin Concentrations](https://openalex.org/W2519039612) — broader bibliography
+- 2016: [Perturbation Detection Through Modeling of Gene Expression on a Latent Biological Pathway Network: A Bayesian Hierarchical Approach](https://openalex.org/W2285393462) — broader bibliography

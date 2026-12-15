@@ -10,6 +10,7 @@ import zlib
 from pathlib import Path
 
 import atlas_paths as P
+from pihier.papers import not_a_paper
 
 
 def title_key(title):
@@ -32,6 +33,7 @@ def main():
         attributed = [json.loads(line) for line in stream]
     by_pi = {p['pi']: {} for p in pis}
     by_author = collections.defaultdict(set)
+    excluded_nonpapers = collections.Counter()
 
     def add(pi, title, year, doi, url, source, bu=False):
         if not title or not 2016 <= (year or 0) <= 2026:
@@ -61,6 +63,12 @@ def main():
                     continue
                 # DBLP's CoRR entries are retained, identified by their record URL.
                 doi = next(iter(work.get('dois') or []), '')
+                view = dict(title=work.get('title'), venue=work.get('venue') or work.get('booktitle') or work.get('journal'),
+                            type='conference-paper' if work.get('type') == 'inproceedings' else work.get('type'),
+                            doi=doi, byline=list(work.get('authors') or []))
+                if reason := not_a_paper(view):
+                    excluded_nonpapers['DBLP:' + reason] += 1
+                    continue
                 add(pi, work.get('title'), work.get('year'), doi,
                     'https://dblp.org/rec/' + work['key'], 'DBLP:' + pid)
         blocked = set(p.get('notOpenAlex') or []) | set(p.get('mixedOpenAlex') or [])
@@ -72,7 +80,13 @@ def main():
         with sqlite3.connect(f'file:{path}?mode=ro', uri=True) as db:
             for body, in db.execute('select body from works'):
                 work = json.loads(zlib.decompress(body))
-                if work.get('type') not in {'article', 'preprint', 'proceedings-article', 'book-chapter'}:
+                if work.get('type') not in {'article', 'preprint', 'proceedings-article', 'book-chapter', 'review', 'letter'}:
+                    continue
+                venue = ((work.get('primary_location') or {}).get('source') or {}).get('display_name')
+                view = dict(title=work.get('title'), venue=venue, type=work.get('type'), doi=work.get('doi'),
+                            byline=[(a.get('author') or {}).get('display_name') for a in work.get('authorships') or []])
+                if reason := not_a_paper(view):
+                    excluded_nonpapers['OpenAlex:' + reason] += 1
                     continue
                 for a in work.get('authorships') or []:
                     aid = (a.get('author') or {}).get('id')
@@ -90,7 +104,7 @@ def main():
              '2016–2026 source-linked records for each of the 177 distinct professors. '
              'The broader bibliography includes work before or after a BU appointment and records with unconfirmed institutional attribution. '
              'The BU column counts only the separate native BU-attributed inventory. '
-             'These database and owned-source searches do not establish exhaustive publication coverage.', '',
+             'The native paper-kind rules exclude identified nonpapers. These database and owned-source searches do not establish exhaustive publication coverage.', '',
              '[All professor–paper associations (CSV)](professor-papers.csv) · '
              '[BU attribution evidence](papers-by-lab.md)', '',
              '| Professor | Bibliography records | BU-attributed records |', '|---|---:|---:|']
@@ -117,7 +131,7 @@ def main():
             writer.writerow(dict(rec, sources=json.dumps(rec['sources'], ensure_ascii=False),
                                  source_records=json.dumps(rec['source_records'], ensure_ascii=False)))
     (out / 'professor-papers.md').write_text('\n'.join(index) + '\n')
-    manifest = dict(professors=len(pis), professor_paper_associations=len(all_rows),
+    manifest = dict(excluded_nonpaper_source_observations=dict(sorted(excluded_nonpapers.items())), professors=len(pis), professor_paper_associations=len(all_rows),
                     distinct_title_records=len({title_key(r['title']) for r in all_rows}),
                     professors_with_records=sum(bool(v) for v in by_pi.values()),
                     professors_without_records=[k for k, v in by_pi.items() if not v],

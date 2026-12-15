@@ -1,0 +1,63 @@
+# Lubomir T. Chitkushev
+
+57 source-linked bibliography records; 22 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Financial Literacy–Generative AI-Powered Learning](https://doi.org/10.1007/978-3-032-33123-6_9) — BU attributed
+- 2026: [Global Insights and Collaborative Frameworks: Advancing International Security Through the Boston University-Korean National Police University Summer Study Abroad Program](https://openalex.org/W7143641019) — broader bibliography
+- 2026: [Rethinking NTN architecture: leveraging 6G-RUPA for scalable and energy-efficient LEO networks](https://doi.org/10.5281/zenodo.20916628) — BU attributed
+- 2026: [Taxonomy-Driven Analysis of Open-Source AI Risk Mitigation Tools](https://arxiv.org/abs/2608.07446) — BU attributed
+- 2026: [Topological Forwarding for LEO Constellations: A Scope-Specific Routing Policy in a Recursive User-Plane Architecture](https://doi.org/10.5281/zenodo.20920698) — BU attributed
+- 2026: [Topological forwarding for LEO constellations: A scope-specific routing policy in a recursive user-plane architecture](https://openalex.org/W7166040522) — broader bibliography
+- 2026: [When AI Fails, What Works? A Data-Driven Taxonomy of Real-World AI Risk Mitigation Strategies.](http://arxiv.org/abs/2603.04259) — BU attributed
+- 2025: [Balancing Public Safety and Privacy: A Media Analysis of Robotic Technology in Law Enforcement](https://doi.org/10.1080/19361610.2025.2530599) — BU attributed
+- 2025: [Global Insights and Collaborative Frameworks: Advancing International Security Through the Boston University-Korean National Police University Summer Study Abroad Program](https://doi.org/10.1080/10511253.2025.2485970) — BU attributed
+- 2025: [SeFS: A Secure and Efficient File Sharing Framework based on the Trusted Execution Environment](https://doi.org/10.4108/eetss.v9i1.2854) — BU attributed
+- 2024: [Navigating Global ESG Investment Regulations Using AI](http://dx.doi.org/10.1142/9789811297786_0006) — BU attributed
+- 2024: [PREDBL6: a system for predicting C57BL/6 mouse T-cell epitopes.](https://doi.org/10.1109/bibm62325.2024.10822330) — BU attributed
+- 2024: [XKidneyOnco: An Explainable Framework to Classify Renal Oncocytoma and Chromophobe Renal Cell Carcinoma with a Small Sample Size](http://dx.doi.org/10.1101/2024.01.23.576782) — BU attributed
+- 2023: [Deep Learning Models for Vaccinology: Predicting T-cell Epitopes in C57BL/6 Mice](https://doi.org/10.1007/978-3-031-44668-9_14) — BU attributed
+- 2023: [Protocol for Classification Single-Cell PBMC Types from Pathological Samples Using Supervised Machine Learning](https://doi.org/10.1007/978-1-0716-3239-0_4) — BU attributed
+- 2023: [Understanding Worldwide Natural Gas Trade Flow for 2017 to 2022: A Network-Based Approach.](https://doi.org/10.1007/978-3-031-54321-0_12) — BU attributed
+- 2023: [Using ML and Explainable AI to understand the interdependency networks between classical economic indicators and crypto-markets](https://doi.org/10.1016/j.physa.2023.128900) — BU attributed
+- 2022: [Bureau of Justice Assistance Student Computer and Digital Forensics Educational Opportunities Program](https://doi.org/10.34190/iccws.17.1.30) — BU attributed
+- 2022: [Challenges and Opportunities in ESG Investments](https://doi.org/10.1007/978-3-031-17292-2_14) — BU attributed
+- 2022: [EnShare: Sharing Files Securely and Efficiently in the Cloud using Enclave.](https://doi.org/10.1109/trustcom56396.2022.00040) — BU attributed
+- 2022: [Ethically Responsible Machine Learning in Fintech.](https://doi.org/10.1109/access.2022.3202889) — BU attributed
+- 2022: [Interdependency between Classical Economic Indicators and Crypto-Markets](https://doi.org/10.2139/ssrn.4196995) — BU attributed
+- 2022: [Pregnancy Outcomes in Women with Pregestational Diabetes](https://doi.org/10.1007/978-3-031-17292-2_10) — BU attributed
+- 2022: [Recursive InterNetwork Architecture, Investigating RINA as an Alternative to TCP/IP (IRATI)](https://doi.org/10.1201/9781003337447-19) — BU attributed
+- 2022: [Using Centrality Measures to Extract Knowledge from Cryptocurrencies' Interdependencies Networks.](https://dblp.org/rec/conf/ictinnovations/PeshovTMSRAVCT22) — broader bibliography
+- 2021: [Advances for Indoor Fitness Tracking, Coaching, and Motivation: A Review of Existing Technological Advances](https://openalex.org/W3123742557) — broader bibliography
+- 2021: [Applications of single cell profiles of PBMC: Improvements of cell type classification.](https://dblp.org/rec/conf/bibm/YangZMKZCRB21) — broader bibliography
+- 2021: [Artificial Neural Networks for classification of single cell gene expression](https://openalex.org/W3189741360) — broader bibliography
+- 2021: [Blockchain Technology in Healthcare: A Scientific and Technological Driving Force.](https://dblp.org/rec/conf/cbms/LiuZVCZGR21) — broader bibliography
+- 2021: [Correctness of Cell Labels in Public Single Cell Transcriptomics Datasets.](https://dblp.org/rec/conf/bibm/LinLZKCZB21) — broader bibliography
+- 2021: [CovidCTNet: an open-source deep learning approach to diagnose covid-19 using small cohort of CT images.](https://dblp.org/rec/journals/npjdm/JavaheriHARHALR21) — broader bibliography
+- 2021: [Examining Mental Illness Trends in the United States From 2006 to 2019.](https://dblp.org/rec/conf/bibm/OlsonVZNC21) — broader bibliography
+- 2021: [TANTIGEN 2.0: a knowledge base of tumor T cell antigens and epitopes.](https://dblp.org/rec/journals/bmcbi/ZhangCOKB21) — broader bibliography
+- 2020: [A Review of Telemedicine in time of COVID-19.](https://dblp.org/rec/conf/bibm/WuCZ20) — broader bibliography
+- 2020: [ARCFIRE: Experimentation with the Recursive InterNetwork Architecture.](https://dblp.org/rec/journals/computers/VrijdersSCGTMCM20) — broader bibliography
+- 2020: [Artificial Neural Network System for Cell Classification using Single Cell RNA Expression.](https://dblp.org/rec/conf/bibm/LinZLLKZBC20) — broader bibliography
+- 2020: [Classification of PBMC cell types using scRNAseq, ANN, and incremental learning.](https://dblp.org/rec/conf/bibm/ZhongSWLCCZKB20) — broader bibliography
+- 2020: [Classification of Paper Values Based on Citation Rank and PageRank.](https://dblp.org/rec/journals/jdis/SoumaVC20) — broader bibliography
+- 2020: [CovidCTNet: An Open-Source Deep Learning Approach to Identify Covid-19 Using CT Image.](https://dblp.org/rec/journals/corr/abs-2005-03059) — broader bibliography
+- 2020: [Evaluation of Sentiment Analysis in Finance: From Lexicons to Transformers.](https://dblp.org/rec/journals/access/MishevGVCT20) — broader bibliography
+- 2020: [Horizontal Gene Transfer: From Evolutionary Flexibility to Disease Progression](https://openalex.org/W3025727691) — broader bibliography
+- 2020: [IoT Architecture Based on RINA.](https://dblp.org/rec/conf/icin/Rizinski0C20) — broader bibliography
+- 2020: [Prediction of PBMC Cell Types Using scRNAseq Reference Profiles.](https://dblp.org/rec/conf/bibm/YangZMKZCB20a) — broader bibliography
+- 2020: [Single-cell mRNA Profiles in PBMC.](https://dblp.org/rec/conf/bibm/YangZMKZCB20) — broader bibliography
+- 2019: [Classification of Five Cell Types from PBMC Samples using Single Cell Transcriptomics and Artificial Neural Networks.](https://dblp.org/rec/conf/bibm/ShaikhZLLKZCB19) — broader bibliography
+- 2019: [Extraction of Immune Epitope Information.](https://dblp.org/rec/reference/bioinf/ZhangKC19) — broader bibliography
+- 2019: [New Measures of Journal Impact Based on Citation Network.](https://dblp.org/rec/conf/issi/SoumaVC19) — broader bibliography
+- 2019: [New Measures of Journal Impact Based on the Number of Citations and PageRank.](https://dblp.org/rec/journals/jdim/SoumaVC19) — broader bibliography
+- 2019: [Performance Evaluation of Word and Sentence Embeddings for Finance Headlines Sentiment Analysis.](https://dblp.org/rec/conf/ictinnovations/MishevGSMVCT19) — broader bibliography
+- 2019: [TANTIGEN 2.0: an online database and analysis platform for tumor T cell antigens.](https://dblp.org/rec/conf/bibm/ZhangCKB19) — broader bibliography
+- 2019: [Unifying Wi-Fi® and VLANs with the RINA Model.](https://dblp.org/rec/conf/icin/SmithCB0C19) — broader bibliography
+- 2018: [Mobility management in RINA networks: Experimental validation of architectural properties.](https://dblp.org/rec/conf/wcnc/GrasaBTLM0C18) — broader bibliography
+- 2017: [Antidote Application: An Educational System for Treatment of Common Toxin Overdose.](https://dblp.org/rec/conf/bcb/LongZBCZ17) — broader bibliography
+- 2017: [MCVdb: A database for knowledge discovery in Merkel cell polyomavirus with applications in T cell immunology and vaccinology.](https://dblp.org/rec/conf/bibm/ZhangKDWCB17) — broader bibliography
+- 2017: [Seamless network renumbering in RINA: Automate address changes without breaking flows!](https://dblp.org/rec/conf/eucnc/GrasaBTLDC17) — broader bibliography
+- 2016: [From protecting protocols to layers: Designing, implementing and experimenting with security policies in RINA.](https://dblp.org/rec/conf/icc/GrasaRLADC16) — broader bibliography
+- 2016: [Reducing the complexity of virtual machine networking.](https://dblp.org/rec/journals/cm/VrijdersMSSBGCP16) — broader bibliography

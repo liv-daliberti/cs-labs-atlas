@@ -1,0 +1,124 @@
+# Gianluca Stringhini
+
+118 attributed papers in the current Boston University build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Comparative Analysis of NVD, JVNDB and CNVD: Insights into Global and Regional Vulnerability Reporting](https://doi.org/10.1145/3779208.3806085) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2026: [Experience Paper: Is This the Real Life? Is This Just Fantasy? Hunting for Hallucinated References in Paper Submissions](https://doi.org/10.1109/spw72489.2026.00037) — venue unavailable
+- 2026: [Loki: Proactively discovering online scams by mining toxic search queries](https://doi.org/10.14722/ndss.2026.230184) — Network and Distributed System Security Symposium
+- 2026: [Praxium: Diagnosing Cloud Anomalies with AI-based Telemetry and Dependency Analysis](https://arxiv.org/abs/2603.23890) — arXiv (Cornell University)
+- 2026: [Protests and Radicalization in the Digital Age](https://doi.org/10.1017/9781009769204) — Cambridge University Press eBooks
+- 2026: [Revealing The Secret Power: How Algorithms Can Influence Content Visibility on Social Media](https://doi.org/10.14722/ndss.2026.230718) — Network and Distributed System Security Symposium
+- 2026: [SelfOp: An Optimization Algorithm for Self-Improving Security Agents](https://arxiv.org/abs/2609.22792) — arXiv (Cornell University)
+- 2026: [Silent Consent, Persistent Risk: Android Permission Groups and Custom Permissions](https://arxiv.org/abs/2605.27667) — arXiv (Cornell University)
+- 2026: [The Cost of Convenience: Identifying, Analyzing, and Mitigating Predatory Loan Applications on Android](https://doi.org/10.1145/3779208.3785263) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2025: [EasyCSPeasy: A Server-Side and Language-Agnostic XSS Mitigation by Devising and Ensuring Compliance with CSP](https://doi.org/10.1007/978-3-031-94455-0_15) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2025: [Evolving Hate Speech Online: An Adaptive Framework for Detection and Mitigation](http://arxiv.org/abs/2502.10921) — arXiv
+- 2025: [From CVE Entries to Verifiable Exploits: An Automated Multi-Agent Framework for Reproducing CVEs](http://arxiv.org/abs/2509.01835) — arXiv
+- 2025: [Lessons Learned from Anomaly Detection in Chameleon Cloud](https://doi.org/10.1109/ic2e65552.2025.00013) — IEEE International Conference on Cloud Engineering
+- 2025: [Mirror Mirror on the Wall, which APK Mirror Site is the Largest of Them All?](https://doi.org/10.1145/3730567.3764499) — ACM Internet Measurement Conference (IMC)
+- 2025: [ScanWars: (A Multi-network Approach to Detecting and Analyzing) The Rise of Scanning Activity](https://doi.org/10.1109/ecrime66972.2025.11327971) — APWG Symposium on Electronic Crime Research (eCrime)
+- 2025: [Timeliness Matters: Leveraging Reinforcement Learning on Social Media Data to Prioritize High-Risk Conversations for Promoting Youth Online Safety](https://doi.org/10.1609/icwsm.v19i1.35802) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2024: ["It was jerks on the Internet being jerks on the Internet": Understanding Zoombombing Through the Eyes of Its Victims](https://doi.org/10.1145/3688459.3688466) — European Symposium on Usable Security (EuroUSEC)
+- 2024: [Browser Polygraph: Efficient Deployment of Coarse-Grained Browser Fingerprints for Web-Scale Detection of Fraud Browsers](https://doi.org/10.1145/3646547.3688455) — venue unavailable
+- 2024: [Enabling Contextual Soft Moderation on Social Media through Contrastive Textual Deviation](https://hdl.handle.net/2144/49909) — OpenBU (Boston University)
+- 2024: [FirmDiff: Improving the Configuration of Linux Kernels Geared Towards Firmware Re-hosting](https://doi.org/10.14722/bar.2024.23012) — venue unavailable
+- 2024: [From Victims to Defenders: An Exploration of the Phishing Attack Reporting Ecosystem](https://doi.org/10.1145/3678890.3678926) — venue unavailable
+- 2024: [Introduction to the ACSAC’22 Special Issue](https://doi.org/10.1145/3659210) — Digital Threats Research and Practice
+- 2024: [LLMs Cannot Reliably Identify and Reason About Security Vulnerabilities (Yet?): A Comprehensive Evaluation, Framework, and Benchmarks](https://doi.org/10.1109/sp54263.2024.00210) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2024: [PraxiPaaS: A Decomposable Machine Learning System for Efficient Container Package Discovery](https://doi.org/10.1109/ic2e61754.2024.00027) — IEEE International Conference on Cloud Engineering
+- 2024: [Profiling the Offline and Online Risk Experiences of Youth to Develop Targeted Interventions for Online Safety](https://doi.org/10.1145/3637391) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Systemization of Knowledge (SoK): Creating a Research Agenda for Human-Centered Real-Time Risk Detection on Social Media Platforms](https://doi.org/10.1145/3613904.3642315) — CHI Conference on Human Factors in Computing Systems
+- 2024: [TUBERAIDER: Attributing Coordinated Hate Attacks on YouTube Videos to Their Source Communities](https://doi.org/10.1609/icwsm.v18i1.31394) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2024: [Unleashing Performance Insights with Online Probabilistic Tracing](https://doi.org/10.1109/ic2e61754.2024.00015) — IEEE International Conference on Cloud Engineering
+- 2024: [Unraveling the Web of Disinformation: Exploring the Larger Context of State-Sponsored Influence Campaigns on Twitter](https://doi.org/10.1145/3678890.3678911) — venue unavailable
+- 2024: [iDRAMA-Scored-2024: A Dataset of the Scored Social Media Platform from 2020 to 2023](https://doi.org/10.1609/icwsm.v18i1.31444) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2023: [A Data Donation Approach for Youth Online Safety](https://doi.org/10.2139/ssrn.4627341) — SSRN Electronic Journal
+- 2023: [Beyond Fish and Bicycles: Exploring the Varieties of Online Women’s Ideological Spaces](https://doi.org/10.1145/3578503.3583618) — ACM Web Science Conference (WebSci)
+- 2023: [Enabling Privacy-preserving Multidimensional Network Telemetry with Autoencoders](https://doi.org/10.1109/ic2e59103.2023.00036) — IEEE International Conference on Cloud Engineering
+- 2023: [Getting Meta: A Multimodal Approach for Detecting Unsafe Conversations within Instagram Direct Messages of Youth](https://doi.org/10.1145/3579608) — Proceedings of the ACM on Human-Computer Interaction
+- 2023: [Lambretta: Learning to Rank for Twitter Soft Moderation](https://doi.org/10.1109/sp46215.2023.10179392) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2023: [Non-polar Opposites: Analyzing the Relationship between Echo Chambers and Hostile Intergroup Interactions on Reddit](https://doi.org/10.1609/icwsm.v17i1.22138) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2023: [Poster Paper: Efficient Navigation of Cloud Performance with ’nuffTrace](http://dx.doi.org/10.1109/ic2e59103.2023.00035) — IEEE International Conference on Cloud Engineering
+- 2023: [Sliding into My DMs: Detecting Uncomfortable or Unsafe Sexual Risk Experiences within Instagram Direct Messages Grounded in the Perspective of Youth](https://doi.org/10.1145/3579522) — Proceedings of the ACM on Human-Computer Interaction
+- 2023: [SoK: Content Moderation in Social Media, from Guidelines to Enforcement, and Research to Practice](https://doi.org/10.1109/eurosp57164.2023.00056) — IEEE European Symposium on Security and Privacy
+- 2023: [Towards Automated Detection of Risky Images Shared by Youth on Social Media](https://doi.org/10.1145/3543873.3587607) — ACM Web Conference (WWW)
+- 2023: [Understanding the Use of Images to Spread COVID-19 Misinformation on Twitter](https://doi.org/10.1145/3579542) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [A Large-scale Temporal Measurement of Android Malicious Apps: Persistence, Migration, and Lessons Learned](http://arxiv.org/abs/2108.04754) — arXiv (Cornell University)
+- 2022: [Cerberus](https://doi.org/10.1145/3548606.3560580) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [Cerberus: Exploring Federated Prediction of Security Events](http://arxiv.org/abs/2209.03050) — arXiv (Cornell University)
+- 2022: [Feels Bad Man: Dissecting Automated Hateful Meme Detection Through the Lens of Facebook's Challenge](https://hdl.handle.net/2144/46013) — OpenBU (Boston University)
+- 2022: [Finding MNEMON](https://doi.org/10.1145/3548606.3559358) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [FirmSolo: Enabling dynamic analysis of binary Linux-based IoT kernel modules](https://www.usenix.org/conference/usenixsecurity23/presentation/angelakopoulos) — USENIX Security Symposium
+- 2022: [Instagram Data Donation: A Case Study on Collecting Ecologically Valid Social Media Data for the Purpose of Adolescent Online Risk Detection](https://doi.org/10.1145/3491101.3503569) — CHI Conference on Human Factors in Computing Systems Extended Abstracts
+- 2022: [Introduction to the ACSAC’20 Special Issue](https://doi.org/10.1145/3534708) — Digital Threats Research and Practice
+- 2022: [Shedding Light on the Targeted Victim Profiles of Malicious Downloaders](https://doi.org/10.1145/3538969.3544435) — International Conference on Availability, Reliability and Security (ARES)
+- 2022: [Slapping Cats, Bopping Heads, and Oreo Shakes: Understanding Indicators of Virality in TikTok Short Videos](https://doi.org/10.1145/3501247.3531551) — ACM Web Science Conference (WebSci)
+- 2022: [The Gospel according to Q: Understanding the QAnon Conspiracy from the Perspective of Canonical Information](https://doi.org/10.1609/icwsm.v16i1.19330) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2022: [TrollMagnifier: Detecting State-Sponsored Troll Accounts on Reddit](https://doi.org/10.1109/sp46214.2022.9833706) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2022: [Understanding the Digital Lives of Youth: Analyzing Media Shared within Safe Versus Unsafe Private Conversations on Instagram](https://doi.org/10.1145/3491102.3501969) — CHI Conference on Human Factors in Computing Systems
+- 2022: [Why So Toxic?](https://doi.org/10.1145/3548606.3560599) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [Why So Toxic? Measuring and Triggering Toxic Behavior in Open-Domain Chatbots](http://arxiv.org/abs/2209.03463) — arXiv (Cornell University)
+- 2022: [“It Is Just a Flu”: Assessing the Effect of Watch History on YouTube’s Pseudoscientific Video Recommendations](https://doi.org/10.1609/icwsm.v16i1.19329) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: ["How over is it?" Understanding the Incel Community on YouTube](https://doi.org/10.1145/3479556) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: ["I'm a Professor, which isn't usually a dangerous job": Internet-facilitated Harassment and Its Impact on Researchers](https://doi.org/10.1145/3476082) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [A First Look at Zoombombing](https://doi.org/10.1109/msec.2021.3127392) — IEEE Security & Privacy
+- 2021: [A Human-Centered Systematic Literature Review of Cyberbullying Detection Algorithms](https://doi.org/10.1145/3476066) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [A Human-Centered Systematic Literature Review of the Computational Approaches for Online Sexual Risk Detection](https://doi.org/10.1145/3479609) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [A Large Open Dataset from the Parler Social Network](https://doi.org/10.1609/icwsm.v15i1.18117) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [A Multi-Platform Analysis of Political News Discussion and Sharing on Web Communities](https://doi.org/10.1109/bigdata52589.2021.9671843) — IEEE International Conference on Big Data (BigData)
+- 2021: [ANDRuspex: Leveraging Graph Representation Learning to Predict Harmful App Installations on Mobile Devices](https://doi.org/10.1109/eurosp51992.2021.00044) — IEEE European Symposium on Security and Privacy
+- 2021: [An Early Look at the Gettr Social Network](http://arxiv.org/abs/2108.05876) — arXiv (Cornell University)
+- 2021: [An Early Look at the Parler Online Social Network](http://arxiv.org/abs/2101.03820) — arXiv (Cornell University)
+- 2021: [AppJitsu: Investigating the Resiliency of Android Applications](https://doi.org/10.1109/eurosp51992.2021.00038) — IEEE European Symposium on Security and Privacy
+- 2021: [Computational Methods to Understand and Mitigate Online Aggression](https://www.usenix.org/conference/enigma2021/presentation/stringhini) — venue unavailable
+- 2021: [Dissecting the Meme Magic: Understanding Indicators of Virality in Image Memes](https://doi.org/10.1145/3449155) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Do Platform Migrations Compromise Content Moderation? Evidence from r/The_Donald and r/Incels](https://doi.org/10.1145/3476057) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Instagram Data Donation: A Case for Partnering with Social Media Platforms to Protect Adolescents Online](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3851331) — SSRN Electronic Journal
+- 2021: [JABBIC Lookups: A Backend Telemetry-Based System for Malware Triage](https://doi.org/10.1007/978-3-030-90022-9_9) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2021: [MOSafely: Building an Open-Source HCAI Community to Make the Internet a Safer Place for Youth](https://doi.org/10.1145/3462204.3481731) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2021: [Marked for Disruption: Tracing the Evolution of Malware Delivery Operations Targeted for Takedown](https://doi.org/10.1145/3471621.3471844) — International Symposium on Research in Attacks, Intrusions and Defenses (RAID)
+- 2021: [SoK: Hate, Harassment, and the Changing Landscape of Online Abuse](https://doi.org/10.1109/sp40001.2021.00028) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2021: [SocialHEISTing: Understanding Stolen Facebook Accounts](https://hdl.handle.net/2144/44181) — OpenBU (Boston University)
+- 2021: [Soros, Child Sacrifices, and 5G: Understanding the Spread of Conspiracy Theories on Web Communities](http://arxiv.org/abs/2111.02187) — arXiv (Cornell University)
+- 2021: [Teens at the Margin: Artificially Intelligent Technology for Promoting Adolescent Online Safety](https://doi.org/10.2139/ssrn.3851317) — SSRN Electronic Journal
+- 2021: [The Evolution of the Manosphere across the Web](https://doi.org/10.1609/icwsm.v15i1.18053) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [The Great Awakening: An Exploratory Study of QAnon on Voat](https://www2021.thewebconf.org/program/papers-program/#41) — venue unavailable
+- 2021: [The shady economy: Understanding the difference in trading activity from underground forums in different layers of the Web](https://doi.org/10.1109/ecrime54498.2021.9738751) — APWG Symposium on Electronic Crime Research (eCrime)
+- 2021: [To Err.Is Human: Characterizing the Threat of Unintended URLs in Social Media](https://doi.org/10.14722/ndss.2021.24322) — Network and Distributed System Security Symposium
+- 2021: [Understanding Worldwide Private Information Collection on Android](https://doi.org/10.14722/ndss.2021.24076) — Network and Distributed System Security Symposium
+- 2021: [Understanding the Effect of Deplatforming on Social Networks](https://doi.org/10.1145/3447535.3462637) — ACM Web Science Conference (WebSci)
+- 2021: [Understanding the Use of Fauxtography on Social Media](https://doi.org/10.1609/icwsm.v15i1.18102) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [You Don't Know How I Feel: Insider-Outsider Perspective Gaps in Cyberbullying Risk Detection](https://doi.org/10.1609/icwsm.v15i1.18061) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [“Go eat a bat, Chang!”: On the Emergence of Sinophobic Behavior on Web Communities in the Face of COVID-19](https://doi.org/10.1145/3442381.3450024) — venue unavailable
+- 2021: [“Is it a Qoincidence?”: An Exploratory Study of QAnon on Voat](https://doi.org/10.1145/3442381.3450036) — venue unavailable
+- 2020: [A Measurement Study on the Advertisements Displayed to Web Users Coming from the Regular Web and from Tor](https://doi.org/10.1109/eurospw51379.2020.00072) — IEEE European Symposium on Security and Privacy Workshops (EuroS&PW)
+- 2020: [BOTection: Bot Detection by Building Markov Chain Models of Bots Network Behavior](https://doi.org/10.1145/3320269.3372202) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2020: [Characterizing the Use of Images in State-Sponsored Information Warfare Operations by Russian Trolls on Twitter](https://doi.org/10.1609/icwsm.v14i1.7342) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2020: [Disturbed YouTube for Kids: Characterizing and Detecting Inappropriate Videos Targeting Young Children](https://doi.org/10.1609/icwsm.v14i1.7320) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2020: [Eight Years of Rider Measurement in the Android Malware Ecosystem](https://doi.org/10.1109/tdsc.2020.2982635) — IEEE Transactions on Dependable and Secure Computing
+- 2020: [Libspector : Context-Aware Large-Scale Network Traffic Analysis of Android Applications](https://doi.org/10.1109/dsn48063.2020.00048) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2020: [Measuring and Characterizing Hate Speech on News Websites](https://doi.org/10.1145/3394231.3397902) — ACM Conference on Web Science (WebSci)
+- 2020: [Raiders of the Lost Kek: 3.5 Years of Augmented 4chan Posts from the Politically Incorrect Board](https://doi.org/10.1609/icwsm.v14i1.7354) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2020: [Studying the Privacy Issues of the Incorrect Use of the Feature Policy](https://doi.org/10.14722/madweb.2020.23014) — venue unavailable
+- 2019: ["You Know What to Do"](https://doi.org/10.1145/3359309) — Proceedings of the ACM on Human-Computer Interaction
+- 2019: ["You Know What to Do": Proactive Detection of YouTube Videos Targeted by Coordinated Hate Attacks](https://hdl.handle.net/2144/40283) — OpenBU (Boston University)
+- 2019: [A Qualitative Evaluation of Two Different Law Enforcement Approaches on Dark Net Markets](https://doi.org/10.1109/eurospw.2019.00057) — IEEE European Symposium on Security and Privacy Workshops (EuroS&PW)
+- 2019: [ATTACK2VEC: Leveraging Temporal Word Embeddings to Understand the Evolution of Cyberattacks](http://arxiv.org/abs/1905.12590) — arXiv (Cornell University)
+- 2019: [AndrEnsemble](https://doi.org/10.1145/3321705.3329854) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2019: [Automatically Dismantling Online Dating Fraud](https://doi.org/10.1109/tifs.2019.2930479) — IEEE Transactions on Information Forensics and Security
+- 2019: [BorderPatrol: Securing BYOD using Fine-Grained Contextual Information](https://doi.org/10.1109/dsn.2019.00054) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2019: [Detecting Cyberbullying and Cyberaggression in Social Media](https://doi.org/10.1145/3343484) — ACM Transactions on the Web
+- 2019: [Disinformation Warfare: Understanding State-Sponsored Trolls on Twitter and Their Influence on the Web](https://doi.org/10.1145/3308560.3316495) — venue unavailable
+- 2019: [Disturbed YouTube for Kids: Characterizing and Detecting Disturbing Content on YouTube](https://arxiv.org/pdf/1901.07046.pdf) — arXiv (Cornell University)
+- 2019: [Fatal attraction](https://doi.org/10.1145/3317549.3319726) — venue unavailable
+- 2019: [MaMaDroid](https://doi.org/10.1145/3313391) — ACM Transactions on Privacy and Security
+- 2019: [MaMaDroid: Detecting Android Malware by Building Markov Chains of Behavioral Models (Extended Version)](http://eprints.uwe.ac.uk/39734/1/31594279_File000007_778131745.pdf) — UWE Research Repository (UWE Bristol)
+- 2019: [Master of Sheets: A Tale of Compromised Cloud Documents](https://doi.org/10.1109/eurospw.2019.00053) — IEEE European Symposium on Security and Privacy Workshops (EuroS&PW)
+- 2019: [On the Perils of Leaking Referrers in Online Collaboration Services](https://doi.org/10.1007/978-3-030-22038-9_4) — Lecture notes in computer science
+- 2019: [PYTHIA](https://doi.org/10.1145/3308558.3313664) — venue unavailable
+- 2019: [Waves of Malice](https://doi.org/10.1145/3321705.3329807) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2019: [Who Let The Trolls Out?](https://doi.org/10.1145/3292522.3326016) — ACM Conference on Web Science (WebSci)
+- 2019: [Who Let The Trolls Out? Towards Understanding State-Sponsored Trolls](http://arxiv.org/abs/1811.03130) — arXiv (Cornell University)
+- 2019: [Who Watches the Watchmen: Exploring Complaints on the Web](https://doi.org/10.1145/3308558.3313438) — venue unavailable

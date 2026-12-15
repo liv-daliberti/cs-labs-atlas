@@ -1,0 +1,64 @@
+# Lei Guo
+
+58 source-linked bibliography records; 32 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Explicating the Time Factor in Media Agenda-Setting Research](https://openalex.org/W7126380718) — broader bibliography
+- 2026: [The Heart of the Interview: Al Tompkins on Teaching, Trust, and the Next Era of Broadcast Journalism Education](https://openalex.org/W7138877915) — broader bibliography
+- 2025: [Communicating About and Through Platform Values: Legitimizing Public Expression Regulation on X and Weibo 2007–2024](https://openalex.org/W4416609977) — broader bibliography
+- 2025: [Digital Journalism (Studies): An Agenda for the Future](https://openalex.org/W4408210125) — broader bibliography
+- 2025: [Exploring an Alternative Computational Approach for News Framing Analysis Through Community Detection in Framing Element Networks](https://openalex.org/W4409164674) — broader bibliography
+- 2025: [Setting the Agenda for a Social Movement: A New Approach to the Network Agenda Setting Model](https://openalex.org/W4410453223) — broader bibliography
+- 2024: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage.](https://dblp.org/rec/journals/corr/abs-2406-17213) — broader bibliography
+- 2024: [The Emotional Power of Partisan Media: A Computer Vision Analysis of the 2020 Democratic Party Presidential Primaries](https://openalex.org/W4400801259) — broader bibliography
+- 2024: [Uncivil for Civil Rights: A machine learning and qualitative analysis of incivility in the X-based conversation about Black Lives Matter](https://openalex.org/W4405854341) — broader bibliography
+- 2023: [Agenda Setting, Cross-cutting Effects, and Political Expression on Social Media: The Gun Violence Case](https://openalex.org/W4361287638) — broader bibliography
+- 2023: [Digital Rage: Testing “the Obama Effect” on Internet-Based Expressions of Racism](https://openalex.org/W4389896545) — broader bibliography
+- 2023: [Do News Frames Really Have Some Influence in the Real World? A Computational Analysis of Cumulative Framing Effects on Emotions and Opinions About Immigration](https://openalex.org/W4387407428) — broader bibliography
+- 2023: [Information flows from local to national: Evidence from 21 major US cities](https://openalex.org/W4316812922) — broader bibliography
+- 2023: [Nudging, Positive and Negative, on China’s Internet](https://doi.org/10.1007/978-3-031-26568-6_8) — BU attributed
+- 2023: [UNCIVIL FOR CIVIL RIGHTS: A MACHINE LEARNING AND QUALITATIVE ANALYSIS OF INCIVILITY IN THE TWITTER-BASED CONVERSATION ABOUT BLACK LIVES MATTER](https://doi.org/10.5210/spir.v2022i0.12999) — BU attributed
+- 2022: [An Unsupervised Approach to Discover Media Frames.](https://dblp.org/rec/conf/lrec/LaiJGBIW22) — broader bibliography
+- 2022: [BU-NEmo: an Affective Dataset of Gun Violence News](https://doi.org/10.63317/4vekz4obg3h6) — BU attributed
+- 2022: [BU-NEmo: an Affective Dataset of Gun Violence News.](https://dblp.org/rec/conf/lrec/ReardonPGPZ0BW22) — broader bibliography
+- 2022: [Prediction of People's Emotional Response towards Multi-modal News.](http://dx.doi.org/10.18653/v1/2022.aacl-main.29) — BU attributed
+- 2022: [Proposing an Open-Sourced Tool for Computational Framing Analysis of Multilingual Data](https://doi.org/10.1080/21670811.2022.2031241) — BU attributed
+- 2022: [Reflections on a Legacy: Thoughts from Scholars about Agenda-Setting Past and Future](https://doi.org/10.1080/15205436.2022.2067725) — BU attributed
+- 2021: [Demographic inequalities or personality differences? Exploring six types of social media usage divides in Mainland China](https://doi.org/10.1080/03623319.2020.1851952) — BU attributed
+- 2021: [Detecting Frames in News Headlines and Lead Images in U.S. Gun Violence Coverage.](https://doi.org/10.18653/v1/2021.findings-emnlp.339) — BU attributed
+- 2021: [OpenFraming: Open-sourced Tool for Computational Framing Analysis of Multilingual Data.](https://doi.org/10.18653/v1/2021.emnlp-demo.28) — BU attributed
+- 2021: [The Impact of Social Media on Civic Engagement in China: The Moderating Role of Citizenship Norms in the Citizen Communication Mediation Model](https://doi.org/10.1177/10776990211057139) — BU attributed
+- 2021: [What Makes Gun Violence a (Less) Prominent Issue? A Computational Analysis of Compelling Arguments and Selective Agenda Setting](https://doi.org/10.1080/15205436.2021.1898644) — BU attributed
+- 2020: [Benefits and risks of genetically modified mosquitoes: news and Twitter framing across issue-attention cycle](https://doi.org/10.1080/13669877.2020.1801808) — BU attributed
+- 2020: [China’s “Fake News” Problem: Exploring the Spread of Online Rumors in the Government-Controlled News Media](https://doi.org/10.1080/21670811.2020.1766986) — BU attributed
+- 2020: [Information Flow Within and Across Online Media Platforms: An Agenda-setting Analysis of Rumor Diffusion on News Websites, Weibo, and WeChat in China](https://doi.org/10.1080/1461670x.2020.1827012) — BU attributed
+- 2020: [Multi-Label and Multilingual News Framing Analysis.](https://doi.org/10.18653/v1/2020.acl-main.763) — BU attributed
+- 2020: [Network Agenda Setting, Partisan Selective Exposure, and Opinion Repertoire: The Effects of Pro- and Counter-Attitudinal Media in Hong Kong](https://doi.org/10.1093/joc/jqz042) — BU attributed
+- 2020: [OpenFraming: We brought the ML; you bring the data. Interact with your data and discover its frames.](https://dblp.org/rec/journals/corr/abs-2008-06974) — broader bibliography
+- 2020: [Performance Comparison of Crowdworkers and NLP Tools on Named-Entity Recognition and Sentiment Analysis of Political Tweets](http://arxiv.org/abs/2002.04181) — BU attributed
+- 2020: [Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets.](https://dblp.org/rec/journals/corr/abs-2002-04181) — broader bibliography
+- 2020: [Predictors of International News Flow: Exploring a Networked Global Media System](https://doi.org/10.1080/08838151.2020.1796391) — BU attributed
+- 2019: [Accurate, Fast, But Not Always Cheap: Evaluating “Crowdcoding” as an Alternative Approach to Analyze Social Media Data](https://doi.org/10.1177/1077699019891437) — BU attributed
+- 2019: [BUOCA: Budget-Optimized Crowd Worker Allocation](http://arxiv.org/abs/1901.06237) — BU attributed
+- 2019: [BUOCA: Budget-Optimized Crowd Worker Allocation.](https://dblp.org/rec/journals/corr/abs-1901-06237) — broader bibliography
+- 2019: [Detecting Frames in News Headlines and Its Application to Analyzing News Framing Trends Surrounding U.S. Gun Violence.](https://doi.org/10.18653/v1/k19-1047) — BU attributed
+- 2019: [Media Agenda Diversity and Intermedia Agenda Setting in a Controlled Media Environment: A Computational Analysis of China’s Online News](https://doi.org/10.1080/1461670x.2019.1601029) — BU attributed
+- 2019: [Расширенное представление об эффектах установления повестки дня. Изучение третьего уровня установления повестки дня](https://doi.org/10.17323/cmd.2019.9921) — BU attributed
+- 2019: [‘A battlefield for public opinion struggle': how does news consumption from different sources on social media influence government satisfaction in China?](https://doi.org/10.1080/1369118x.2019.1662073) — BU attributed
+- 2018: [Framing genetically modified mosquitoes in the online news and Twitter: Intermedia frame setting in the issue-attention cycle](https://doi.org/10.1177/0963662518799564) — BU attributed
+- 2018: [Ignorance or Uncertainty](https://openalex.org/W2914024746) — broader bibliography
+- 2018: [Media vs. reality: Who sets the public agenda on health?](https://doi.org/10.1075/asj.16020.guo) — BU attributed
+- 2018: [Who is responsible for Twitter’s echo chamber problem? Evidence from 2016 U.S. election networks](https://doi.org/10.1080/1369118x.2018.1499793) — BU attributed
+- 2018: [“Fake News” and Emerging Online Media Ecosystem: An Integrated Intermedia Agenda-Setting Analysis of the 2016 U.S. Presidential Election](https://doi.org/10.1177/0093650218777177) — BU attributed
+- 2017: [Beyond Salience Transmission: Linking Agenda Networks Between Media and Voters](https://doi.org/10.1177/0093650217697765) — BU attributed
+- 2017: [Global Intermedia Agenda Setting: A Big Data Analysis of International News Flow](https://doi.org/10.1111/jcom.12311) — BU attributed
+- 2017: [Setting the Intermedia Network Agenda: The Roles of Advertising, Fact-checking & Twitter in the ERPC2016 General Election](https://openalex.org/W7110510254) — broader bibliography
+- 2017: [The agenda-setting power of fake news: A big data analysis of the online media landscape from 2014 to 2016](https://doi.org/10.1177/1461444817712086) — BU attributed
+- 2017: [WeChat as a Semipublic Alternative Sphere: Exploring the Use of WeChat Among Chinese Older Adults](https://openalex.org/W2594624315) — broader bibliography
+- 2017: [Whose Story Wins on Twitter? Visualizing the South China Sea dispute](https://doi.org/10.1080/1461670x.2017.1399813) — BU attributed
+- 2016: [Big Social Data Analytics in Journalism and Mass Communication: Comparing Dictionary-Based Text Analysis and Unsupervised Topic Modeling](https://openalex.org/W2325650048) — broader bibliography
+- 2016: [Chinese “Tongzhi” community, civil society, and online activism](https://openalex.org/W2570416503) — broader bibliography
+- 2016: [Dynamic Allocation of Crowd Contributions for Sentiment Analysis during the 2016 U.S. Presidential Election](https://openalex.org/W2512947211) — broader bibliography
+- 2016: [Dynamic Allocation of Crowd Contributions for Sentiment Analysis during the 2016 U.S. Presidential Election.](https://dblp.org/rec/journals/corr/SamekiGMGB16) — broader bibliography
+- 2016: [Networks, Big Data, and Intermedia Agenda Setting: An Analysis of Traditional, Partisan, and Emerging Online U.S. News](https://openalex.org/W2578321610) — broader bibliography

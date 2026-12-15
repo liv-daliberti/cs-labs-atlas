@@ -1,0 +1,216 @@
+# Swathi Kiran
+
+210 source-linked bibliography records; 101 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A preliminary investigation of neural changes following a morphology-based naming therapy in aphasia](https://doi.org/10.1080/02687038.2026.2680450) — BU attributed
+- 2026: [Assessing Spoken Discourse in Aphasia Using Multimodal Artificial Intelligence: Development and Validation Study (Preprint)](https://openalex.org/W7214642021) — broader bibliography
+- 2026: [Assessing spoken discourse in aphasia using multimodal artificial intelligence](https://doi.org/10.64898/2026.09.27.26364108) — BU attributed
+- 2026: [Automated Macrolinguistic Discourse Analysis for Transdiagnostic Detection of Language Impairment](https://doi.org/10.64898/2026.05.19.26353614) — BU attributed
+- 2026: [Communication as a Two-Person Neural Process: fNIRS Hyperscanning in Adults with and without Post-Stroke Aphasia](https://doi.org/10.64898/2026.09.28.755138) — BU attributed
+- 2026: [Comprehension in chronic aphasia relies on the language network, not the Multiple Demand network](https://doi.org/10.64898/2026.03.16.26348460) — BU attributed
+- 2026: [Cortical activity during narrative discourse production in individuals with post-stroke aphasia and controls measured via functional near-infrared spectroscopy](https://doi.org/10.64898/2026.06.05.26354921) — BU attributed
+- 2026: [Cortical activity for conversational responses in young neurotypical individuals, older neurotypical individuals, and individuals with aphasia: A functional near-infrared spectroscopy study](https://doi.org/10.1162/imag.a.1125) — BU attributed
+- 2026: [Cross-Linguistic Insights From the Boston Naming Test: Structural Comparability and Performance Comparisons of English and Korean Speakers With Aphasia](https://doi.org/10.1044/2026_ajslp-25-00417) — BU attributed
+- 2026: [Cross-linguistic differences in the semantic networks for animal fluency between English and Korean speakers with and without aphasia](https://doi.org/10.1080/02687038.2026.2648119) — BU attributed
+- 2026: [Culture-Agnostic and Culture-Specific Analyses of Semantic Fluency in Korean and English Speakers With Alzheimer's Disease](https://doi.org/10.1044/2026_ajslp-25-00418) — BU attributed
+- 2026: [Diagnostic Accuracy of the Boston Criteria v2.0 in Memory Clinic Patients: An MRI-Neuropathology Validation Study](https://doi.org/10.1212/wnl.0000000000218314) — BU attributed
+- 2026: [Evidence for an integrated bilingual language system from discourse tasks in aphasia](https://doi.org/10.1080/02687038.2026.2624735) — BU attributed
+- 2026: [Evidence for impaired emotional reactivity in aphasia during naturalistic movie-viewing](https://openalex.org/W7124751964) — broader bibliography
+- 2026: [Gaining Insight into Brain Damage and Rehabilitation through Digital Twins](https://doi.org/10.29007/25m8) — BU attributed
+- 2026: [Machine Learning Driven ‘Therapy Calculator’ for Self-Managed Digital Speech-Language Therapy for Individuals with Post-stroke Aphasia](https://doi.org/10.64898/2026.01.22.26344656) — BU attributed
+- 2026: [Mental-state reasoning or downstream vascular burden? Theory of Mind task performance in post-stroke aphasia](https://doi.org/10.64898/2026.04.14.26350532) — BU attributed
+- 2026: [Network flexibility facilitates treatment-induced recovery in post-stroke aphasia](https://doi.org/10.1093/braincomms/fcag279) — BU attributed
+- 2026: [Network measures from the REWIRED simulation framework enhance prediction of post-stroke aphasia severity](https://doi.org/10.64898/2026.05.19.726069) — BU attributed
+- 2026: [Predicting bilingual aphasia treatment outcomes using digital twins: a double-blind randomized controlled trial.](https://doi.org/10.1038/s41746-026-02583-9) — BU attributed
+- 2026: [Preserved topography, lateralization, selectivity, and functional connectivity of the language network in older brains](https://doi.org/10.1038/s41467-026-76598-x) — BU attributed
+- 2026: [Rethinking anomia across the frontotemporal dementia spectrum: marker of language dysfunction or global cognitive decline?](https://doi.org/10.64898/2026.05.14.26353233) — BU attributed
+- 2026: [Simulating bilingual naming in laterally-connected self-organizing maps](https://doi.org/10.5281/zenodo.22640189) — BU attributed
+- 2026: [User profiles and digital engagement patterns in app based aphasia rehabilitation in a multilingual low resource setting](https://doi.org/10.1080/02687038.2026.2729378) — BU attributed
+- 2026: [Using Digital Twins to Predict Recovery and Decline in Neurological Disorders](https://doi.org/10.1109/tnsre.2026.3740549) — BU attributed
+- 2025: [Aphasia and Autism Spectrum Disorders](https://openalex.org/W4417258587) — broader bibliography
+- 2025: [Aphasia severity prediction using a multi-modal machine learning approach.](https://doi.org/10.1016/j.neuroimage.2025.121300) — BU attributed
+- 2025: [At the Crossroads of the Study of Language and Brain in Healthy Subjects and in Pathology: Deepening of the Analysis of Networks Crucial for Language Processing: Questions, Theory, Application](https://openalex.org/W7114896382) — broader bibliography
+- 2025: [Brain, Language, and Music](https://openalex.org/W4417258574) — broader bibliography
+- 2025: [Building Cognitive Brain Reserve and the Importance of Proficiency](https://openalex.org/W4417258611) — broader bibliography
+- 2025: [Cross-Linguistic and Multicultural Effects on Animal Fluency Performance in Persons With Aphasia](https://doi.org/10.1044/2025_ajslp-24-00398) — BU attributed
+- 2025: [Cross-language interaction during sequential anomia treatment in three languages: Evidence from a trilingual person with aphasia](https://doi.org/10.1016/j.cortex.2025.05.017) — BU attributed
+- 2025: [Cultural‐linguistic divergences in animal fluency performance between Korean‐ and English‐speaking older adults with Alzheimer's disease](https://doi.org/10.1002/alz70858_101960) — BU attributed
+- 2025: [Enhancing the quality and reproducibility of research: Preferred Evaluation of Cognitive and Neuropsychological Studies - The PECANS statement for human studies](https://openalex.org/W4410890886) — broader bibliography
+- 2025: [How the Stroop Effect Arises from Optimal Response Times in Laterally Connected Self-Organizing Maps.](https://dblp.org/rec/conf/cogsci/PrabhakaranGKM25) — broader bibliography
+- 2025: [How the Stroop Effect Arises from Optimal Response Times in Laterally Connected Self-Organizing Maps.](https://dblp.org/rec/journals/corr/abs-2502-02831) — broader bibliography
+- 2025: [Introduction: Theoretical Foundations of Language and Brain](https://doi.org/10.1017/9781009202336.001) — BU attributed
+- 2025: [Language and Cognitive Plasticity and Processing](https://openalex.org/W4417258854) — broader bibliography
+- 2025: [Machine Learning Predictions of Recovery in Bilingual Poststroke Aphasia: Aligning Insights With Clinical Evidence](https://doi.org/10.1161/strokeaha.124.047867) — BU attributed
+- 2025: [Measurement of cross-language and cross-domain generalization following semantic feature-based anomia treatment in bilingual aphasia](https://doi.org/10.1080/09602011.2025.2522196) — BU attributed
+- 2025: [Navigating the Complexity of Bilingual Aphasia: Current Insights and Future Directions](https://doi.org/10.3390/brainsci15090989) — BU attributed
+- 2025: [Neuroimaging Studies of Brain and Language](https://openalex.org/W7114925497) — broader bibliography
+- 2025: [New Directions and Perspectives](https://openalex.org/W4417258557) — broader bibliography
+- 2025: [Noisy-channel language comprehension in aphasia: A Bayesian mixture modeling approach](https://doi.org/10.3758/s13423-025-02639-z) — BU attributed
+- 2025: [Quantifying the impact of hair and skin characteristics on fNIRS signal quality for enhanced inclusivity](https://doi.org/10.1038/s41562-025-02274-7) — BU attributed
+- 2025: [Temporal Variability of Dynamic Functional Connectivity as a Predictor of Network Changes and Recovery in Post-stroke Aphasia (P4-4.005)](https://doi.org/10.1212/wnl.0000000000210687) — BU attributed
+- 2025: [The Efficacy and Utility of Constant Therapy in Poststroke Aphasia Rehabilitation](https://doi.org/10.1044/2025_persp-24-00260) — BU attributed
+- 2025: [The evolution of word retrieval errors during semantic feature-based therapy in bilingual aphasia](https://doi.org/10.1017/s1366728925100370) — BU attributed
+- 2025: [Using Digital Twins to Predict Language Treatment Outcomes in Spanish-English Bilingual Aphasia: A Double-Blind Randomized Controlled Trial](https://doi.org/10.2139/ssrn.5432082) — BU attributed
+- 2025: [Using unsupervised dimensionality reduction to identify lesion patterns predictive of post-stroke aphasia severity](https://doi.org/10.1016/j.cortex.2025.04.015) — BU attributed
+- 2025: [Variations of Language Representations in the Brain](https://openalex.org/W4417258637) — broader bibliography
+- 2024: [A Lesion-Aware Edge-Based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia.](https://doi.org/10.1007/978-3-031-78761-4_9) — BU attributed
+- 2024: [A Lesion-aware Edge-based Graph Neural Network for Predicting Language Ability in Patients with Post-stroke Aphasia.](https://dblp.org/rec/journals/corr/abs-2409-02303) — broader bibliography
+- 2024: [An Introduction to Machine Learning for Speech-Language Pathologists: Concepts, Terminology, and Emerging Applications](https://doi.org/10.1044/2024_persp-24-00037) — BU attributed
+- 2024: [Charting the Course of Aphasia Recovery: Factors, Trajectories, and Outcomes](https://doi.org/10.1146/annurev-linguistics-011724-121245) — BU attributed
+- 2024: [Connected Speech Fluency in Poststroke and Progressive Aphasia: A Scoping Review of Quantitative Approaches and Features](https://doi.org/10.1044/2024_ajslp-23-00208) — BU attributed
+- 2024: [Cross-Linguistic and Multicultural Considerations in Evaluating Bilingual Adults With Aphasia](https://doi.org/10.1044/2024_ajslp-23-00496) — BU attributed
+- 2024: [Disentangling neuroplasticity mechanisms in post-stroke language recovery](https://doi.org/10.1016/j.bandl.2024.105381) — BU attributed
+- 2024: [Evolution of word production errors after typicality-based semantic naming treatment in individuals with aphasia](https://doi.org/10.1080/02687038.2024.2377325) — BU attributed
+- 2024: [Further disentangling neuroplasticity mechanisms: Response to open peer commentaries](http://dx.doi.org/10.1016/j.bandl.2024.105484) — BU attributed
+- 2024: [Inclusivity in fNIRS Studies: Quantifying the Impact of Hair and Skin Characteristics on Signal Quality with Practical Recommendations for Improvement](https://doi.org/10.1101/2024.10.28.620644) — BU attributed
+- 2024: [Introduction: Clinical aspects of bilingualism research in adults](http://dx.doi.org/10.1017/s136672892400004x) — BU attributed
+- 2024: [Investigating silent pauses in connected speech: integrating linguistic, neuropsychological, and neuroanatomical perspectives across narrative tasks in post-stroke aphasia](https://doi.org/10.3389/fneur.2024.1347514) — BU attributed
+- 2024: [Measuring Impairment-Specific Gains in Individual Cognitive Rehabilitation Through a Systematic Therapy Protocol](https://doi.org/10.1044/2024_ajslp-23-00421) — BU attributed
+- 2024: [Pars Opercularis Underlies Efferent Predictions and Successful Auditory Feedback Processing in Speech: Evidence From Left-Hemisphere Stroke](https://doi.org/10.1162/nol_a_00139) — BU attributed
+- 2024: [Pars opercularis underlies feedback control of speech](https://openalex.org/W7112892530) — broader bibliography
+- 2024: [Quantifying Dosage in Self-Managed Speech-Language Therapy: Exploring Components of Cumulative Intervention Intensity in a Real-World Mobile Health Data Set](https://doi.org/10.1044/2024_ajslp-23-00285) — BU attributed
+- 2024: [Resting-state brain network connectivity is an independent predictor of responsiveness to language therapy in chronic post-stroke aphasia](https://doi.org/10.1016/j.cortex.2023.11.022) — BU attributed
+- 2024: [Teasing apart time reference-related encoding and retrieval deficits in aphasia: evidence from Greek, Russian, Italian and English](https://doi.org/10.1080/02687038.2024.2415927) — BU attributed
+- 2024: [The Active Ingredients of Semantic Naming Treatment: Evidence From Mandarin–English Bilingual Adults With Aphasia](https://doi.org/10.1044/2024_jslhr-23-00705) — BU attributed
+- 2024: [The language network ages well: Preserved topography, lateralization, selectivity, and within-network functional connectivity in older brains](https://doi.org/10.1101/2024.10.23.619954) — BU attributed
+- 2024: [What we mean when we say semantic: Toward a multidisciplinary semantic glossary](https://doi.org/10.3758/s13423-024-02556-7) — BU attributed
+- 2023: [65 Neuroscience in the Everyday World: Lateralization of Brain Activity During Dual-Task Walking](http://dx.doi.org/10.1017/s135561772300615x) — BU attributed
+- 2023: [Aphasia, Rehabilitation, and Second Language Neurocognition](https://openalex.org/W4389334851) — broader bibliography
+- 2023: [Association Between Social Determinants of Health and Communication Difficulties in Poststroke U.S. Hispanic and Non-Hispanic White Populations](http://dx.doi.org/10.1044/2023_ajslp-23-00232) — BU attributed
+- 2023: [Cerebral Small Vessel Disease Burden: An Independent Biomarker for Anomia Treatment Responsiveness in Chronic Stroke Patients With Aphasia](https://doi.org/10.1016/j.apmr.2023.05.008) — BU attributed
+- 2023: [Conclusion](https://openalex.org/W4386539021) — broader bibliography
+- 2023: [Consistent long-term practice leads to consistent improvement: Benefits of self-managed therapy for language and cognitive deficits using a digital therapeutic.](https://doi.org/10.3389/fdgth.2023.1095110) — BU attributed
+- 2023: [Fusion Approaches to Predict Post-stroke Aphasia Severity from Multimodal Neuroimaging Data.](https://doi.org/10.1109/iccvw60793.2023.00279) — BU attributed
+- 2023: [Fusion of Low-Level Descriptors of Digital Voice Recordings for Dementia Assessment](https://doi.org/10.3233/jad-230560) — BU attributed
+- 2023: [Impact of Bilingualism on the Cognitive Outcomes in Stroke Survivors: A Systematic Review (P4-12.005)](https://doi.org/10.1212/wnl.0000000000203584) — BU attributed
+- 2023: [Insights gained over 60 years on factors shaping post-stroke aphasia recovery: A commentary on Vignolo (1964)](https://doi.org/10.1016/j.cortex.2023.12.002) — BU attributed
+- 2023: [Measures of Language and Communication](https://openalex.org/W4385402264) — broader bibliography
+- 2023: [Modeling Bilingualism as a Dynamic Phenomenon in Healthy and Neurologically Affected Speakers Across the Lifespan: A Commentary on “Computational Modeling of Bilingual Language Learning: Current Models and Future Directions”](https://doi.org/10.1111/lang.12566) — BU attributed
+- 2023: [Multilevel factors predict treatment response following semantic feature-based intervention in bilingual aphasia](https://doi.org/10.1017/s1366728923000391) — BU attributed
+- 2023: [NinjaNIRS: An Open-Source Ecosystem for Wearable, Whole-Head and High Density fNIRS with EEG Co-Localization](https://doi.org/10.1364/brain.2023.bm2b.3) — BU attributed
+- 2023: [Noun and Verb Impairment in Single-Word Naming and Discourse Production in Mandarin-English Bilingual Adults with Aphasia](https://doi.org/10.1080/02687038.2023.2189994) — BU attributed
+- 2023: [Observability of Visual Working Memory Brain Circuitry With Functional Near-Infrared Spectroscopy](http://dx.doi.org/10.1167/jov.23.9.5841) — BU attributed
+- 2023: [The cognate facilitation effect on lexical access in bilingual aphasia: Evidence from the Boston Naming Test](https://doi.org/10.1017/s1366728923000251) — BU attributed
+- 2023: [Treatment-Induced Recovery Patterns Between Nouns and Verbs in Mandarin–English Bilingual Adults With Aphasia](https://doi.org/10.1044/2023_ajslp-22-00236) — BU attributed
+- 2023: [What We Mean When We Say Semantic: A multidiscilpinary semantic glossary](https://doi.org/10.31234/osf.io/xrnb2) — BU attributed
+- 2022: [Clinical perspectives and strategies for confronting disparities in social determinants of health for Hispanic bilinguals with aphasia](https://doi.org/10.1016/j.jcomdis.2022.106231) — BU attributed
+- 2022: [Constructing Individualized Computational Models for Dementia Patients.](https://dblp.org/rec/conf/cogsci/FidelmanGPSQKM22) — broader bibliography
+- 2022: [Dosage Frequency Effects on Treatment Outcomes Following Self-managed Digital Therapy: Retrospective Cohort Study](https://doi.org/10.2196/36135) — BU attributed
+- 2022: [Feature analysis and extraction for post aphasia recovery prediction](https://openalex.org/W7126339592) — broader bibliography
+- 2022: [Functional MRI evidence for reorganization of language networks after stroke](https://doi.org/10.1016/b978-0-12-823384-9.00007-4) — BU attributed
+- 2022: [How Much Attention Do We Pay to Attention Deficits in Poststroke Aphasia?](https://openalex.org/W4312113588) — broader bibliography
+- 2022: [LEX-BADAT: Language EXperience in Bilinguals With and Without Aphasia DATaset](https://doi.org/10.3389/fpsyg.2022.875928) — BU attributed
+- 2022: [Measuring communication as a core outcome in aphasia trials: Results of the ROMA‐2 international core outcome set development meeting](https://doi.org/10.1111/1460-6984.12840) — BU attributed
+- 2022: [Multi-level outcomes for young adults with acquired brain injury through a remote intensive cognitive rehabilitation approach: a pilot intervention study](https://doi.org/10.1080/02699052.2022.2034961) — BU attributed
+- 2022: [Multimodal Neural and Behavioral Data Predict Response to Rehabilitation in Chronic Poststroke Aphasia](https://doi.org/10.1161/strokeaha.121.036749) — BU attributed
+- 2022: [Operationalising treatment success in aphasia rehabilitation](https://doi.org/10.1080/02687038.2021.2016594) — BU attributed
+- 2022: [Perilesional Perfusion in Chronic Stroke-Induced Aphasia and Its Response to Behavioral Treatment Interventions](https://doi.org/10.1162/nol_a_00068) — BU attributed
+- 2022: [Stimulus- and Person-Level Variables Influence Word Production and Response to Anomia Treatment for Individuals With Chronic Poststroke Aphasia](https://doi.org/10.1044/2022_jslhr-21-00527) — BU attributed
+- 2022: [Structural disconnections associated with language impairments in chronic post-stroke aphasia using disconnectome maps](https://doi.org/10.1016/j.cortex.2022.06.016) — BU attributed
+- 2022: [Treatment-induced neural reorganization in aphasia is language-domain specific: Evidence from a large-scale fMRI study](https://doi.org/10.1016/j.cortex.2022.11.008) — BU attributed
+- 2022: [Understanding, facilitating and predicting aphasia recovery after rehabilitation](https://doi.org/10.1080/17549507.2022.2075036) — BU attributed
+- 2022: [White matter microstructural integrity pre- and post-treatment in individuals with chronic post-stroke aphasia](https://doi.org/10.1016/j.bandl.2022.105163) — BU attributed
+- 2022: [Young Adults With Acquired Brain Injury Show Longitudinal Improvements in Cognition After Intensive Cognitive Rehabilitation](https://doi.org/10.1044/2021_jslhr-21-00324) — BU attributed
+- 2021: [A Virtual, Randomized, Control Trial of a Digital Therapeutic for Speech, Language, and Cognitive Intervention in Post-stroke Persons With Aphasia](https://doi.org/10.3389/fneur.2021.626780) — BU attributed
+- 2021: [Abnormally weak functional connections get stronger in chronic stroke patients who benefit from naming therapy](https://doi.org/10.1016/j.bandl.2021.105042) — BU attributed
+- 2021: [Acquired Brain Injury in Adults: A Review of Pathophysiology, Recovery, and Rehabilitation](https://doi.org/10.1044/2021_persp-21-00013) — BU attributed
+- 2021: [An Exploration of Machine Learning Methods for Predicting Post-stroke Aphasia Recovery.](https://doi.org/10.1145/3453892.3461319) — BU attributed
+- 2021: [Cerebral Small Vessel Disease Burden: a Biomarker for Post-Stroke Aphasia Recovery](https://openalex.org/W3198160869) — broader bibliography
+- 2021: [Clustering and Switching in Verbal Fluency Across Varying Degrees of Cognitive Control Demands: Evidence From Healthy Bilinguals and Bilingual Patients With Aphasia](https://doi.org/10.1162/nol_a_00053) — BU attributed
+- 2021: [Common and distinct neural substrates of sentence production and comprehension.](https://dblp.org/rec/journals/neuroimage/LukicTBCBKRPC21) — broader bibliography
+- 2021: [Defining the Neurobiological Mechanisms of Action in Aphasia Therapies: Applying the Rehabilitation Treatment Specification System Framework to Research and Practice in Aphasia](https://doi.org/10.1016/j.apmr.2021.10.017) — BU attributed
+- 2021: [Demystifying the Complexity of Aphasia Treatment: Application of the Rehabilitation Treatment Specification Systemx](https://doi.org/10.1016/j.apmr.2021.08.025) — BU attributed
+- 2021: [Evaluating Cognitive-Linguistic Approaches to Interventions for Aphasia Within the Rehabilitation Treatment Specification System](https://doi.org/10.1016/j.apmr.2021.07.816) — BU attributed
+- 2021: [Executive Functioning White Matter Structures Supporting Language Recovery in Post-Stroke Aphasia](https://openalex.org/W3195768325) — broader bibliography
+- 2021: [Influence of Stimulus- and Patient-Level Factors on Naming Treatment Outcomes in Individuals with Aphasia](https://openalex.org/W3193418560) — broader bibliography
+- 2021: [Investigating Dosage Frequency Effects on Therapy Outcomes Following Self-Managed Telerehabilitation](https://openalex.org/W3198771164) — broader bibliography
+- 2021: [Investigating Language and Domain-General Processing in Neurotypicals and Individuals With Aphasia — A Functional Near-Infrared Spectroscopy Pilot Study](https://doi.org/10.3389/fnhum.2021.728151) — BU attributed
+- 2021: [Predicting language recovery in post-stroke aphasia using behavior and functional MRI](https://doi.org/10.1038/s41598-021-88022-z) — BU attributed
+- 2021: [Predicting language treatment response in bilingual aphasia using neural network-based patient models](https://openalex.org/W3162572179) — broader bibliography
+- 2021: [Prediction of post-stroke aphasia treatment outcomes is significantly improved by inclusion of local resting-state fMRI measures](https://openalex.org/W3196525214) — broader bibliography
+- 2021: [Representation of semantic typicality in brain activation in healthy adults and individuals with aphasia: A multi-voxel pattern analysis](https://doi.org/10.1016/j.neuropsychologia.2021.107893) — BU attributed
+- 2021: [Supportive Communication for Individuals with Aphasia](https://openalex.org/W3164266494) — broader bibliography
+- 2021: [Telerehabilitation for Word Retrieval Deficits in Bilinguals With Aphasia: Effectiveness and Reliability as Compared to In-person Language Therapy](https://doi.org/10.3389/fneur.2021.589330) — BU attributed
+- 2021: [The influence of multilevel factors on semantic-feature based naming outcomes in bilingual aphasia](https://openalex.org/W3198422693) — broader bibliography
+- 2021: [Toward Neuroscience of the Everyday World (NEW) using functional near-infrared spectroscopy](https://doi.org/10.1016/j.cobme.2021.100272) — BU attributed
+- 2020: [A machine learning approach for predicting post-stroke aphasia recovery: a pilot study.](https://dblp.org/rec/conf/petra/GuBBLBVBRPCTKB20) — broader bibliography
+- 2020: [Closing the Digital Divide in Speech, Language, and Cognitive Therapy: Cohort Study of the Factors Associated With Technology Usage for Rehabilitation](https://openalex.org/W2996492109) — broader bibliography
+- 2020: [Effect of Mandarin Verb Network Strengthening Treatment (VNeST) in Mandarin-English bilinguals with aphasia: A single-case experimental design](https://openalex.org/W3033379959) — broader bibliography
+- 2020: [Epilogue: Harnessing the experimental and clinical resources to address service imperatives in multiethnic aphasia caseloads](https://openalex.org/W3097045916) — broader bibliography
+- 2020: [Functional Near-Infrared Spectroscopy in the Study of Speech and Language Impairment Across the Life Span: A Systematic Review](https://openalex.org/W3041550148) — broader bibliography
+- 2020: [Investigating Gray and White Matter Structural Substrates of Sex Differences in the Narrative Abilities of Healthy Adults](https://openalex.org/W3003532614) — broader bibliography
+- 2020: [Is bilingualism protective for adults with aphasia?](https://openalex.org/W3002156497) — broader bibliography
+- 2020: [Pre-treatment graph measures of a functional semantic network are associated with naming therapy outcomes in chronic aphasia](https://openalex.org/W3033144073) — broader bibliography
+- 2020: [Predicting treatment outcomes for bilinguals with aphasia using computational modeling: Study protocol for the PROCoM randomised controlled trial](https://openalex.org/W3104989380) — broader bibliography
+- 2020: [Reliability of BOLD signals in chronic stroke‐induced aphasia](https://openalex.org/W3015394332) — broader bibliography
+- 2020: [Verbal fluency as a measure of lexical access and cognitive control in bilingual persons with aphasia](https://openalex.org/W3026028036) — broader bibliography
+- 2020: [Videoconference Administration of the Western Aphasia Battery–Revised: Feasibility and Validity](https://openalex.org/W3011808830) — broader bibliography
+- 2020: [White Matter Hyperintensities Predict Response to Language Treatment in Poststroke Aphasia](https://openalex.org/W3084648826) — broader bibliography
+- 2019: [A lesion and connectivity-based hierarchical model of chronic aphasia recovery dissociates patients and healthy controls](https://openalex.org/W2955490304) — broader bibliography
+- 2019: [BiLex: A computational approach to the effects of age of acquisition and language exposure on bilingual lexical access](https://openalex.org/W2955546764) — broader bibliography
+- 2019: [Comparison of Therapy Practice at Home and in the Clinic: A Retrospective Analysis of the Constant Therapy Platform Data Set](https://openalex.org/W2916935581) — broader bibliography
+- 2019: [Development of a Free Online Interactive Naming Therapy for Bilingual Aphasia](https://openalex.org/W2986863816) — broader bibliography
+- 2019: [Effect of Chinese Verb Network Strengthening Treatment in Mandarin-English Bilinguals with Aphasia](https://openalex.org/W2979636873) — broader bibliography
+- 2019: [Effect of word- and sentence-level interventions on language network re-organization in chronic aphasia: an fMRI study.](https://openalex.org/W2979832122) — broader bibliography
+- 2019: [Introduction to the 2018 Research Symposium Forum](https://openalex.org/W2990041555) — broader bibliography
+- 2019: [Neural Connectivity in Syntactic Movement Processing](https://openalex.org/W2913405800) — broader bibliography
+- 2019: [Neuroplasticity in Aphasia: A Proposed Framework of Language Recovery](https://openalex.org/W2990941412) — broader bibliography
+- 2019: [Neuroplasticity of Language Networks in Aphasia: Advances, Updates, and Future Challenges](https://openalex.org/W2925815564) — broader bibliography
+- 2019: [Nonlinguistic Cognitive Factors Predict Treatment-Induced Recovery in Chronic Poststroke Aphasia](https://openalex.org/W2910212440) — broader bibliography
+- 2019: [Perilesional perfusion in chronic stroke-induced aphasia before and after behavioral treatment interventions](https://openalex.org/W2979502230) — broader bibliography
+- 2019: [Recovery and Rehabilitation Patterns in Bilingual and Multilingual Aphasia](https://openalex.org/W2919391161) — broader bibliography
+- 2019: [Structural disconnection maps associated with language impairment in chronic aphasia](https://openalex.org/W2979398968) — broader bibliography
+- 2019: [The influence of prestroke proficiency on poststroke lexical-semantic performance in bilingual aphasia](https://openalex.org/W2973183196) — broader bibliography
+- 2019: [The utility of lesion classification in predicting language and treatment outcomes in chronic stroke-induced aphasia](https://openalex.org/W2946143049) — broader bibliography
+- 2019: [Treatment-related changes in neural activation vary according to treatment response and extent of spared tissue in patients with chronic aphasia](https://openalex.org/W2974836269) — broader bibliography
+- 2018: [A core outcome set for aphasia treatment research: The ROMA consensus statement](https://openalex.org/W2891107576) — broader bibliography
+- 2018: [A novel eye tracking paradigm for assessing semantic and phonologic activation in aphasia](https://openalex.org/W2903506329) — broader bibliography
+- 2018: [Adaptation to the noise in aphasic sentence comprehension](https://openalex.org/W2911938837) — broader bibliography
+- 2018: [Aphasia assessments: a survey of clinical and research settings](https://openalex.org/W2885542845) — broader bibliography
+- 2018: [Assessing speech correction abilities with acoustic analyses: Evidence of preserved online correction in persons with aphasia](https://openalex.org/W2898340709) — broader bibliography
+- 2018: [Benchmarks of Significant Change After Aphasia Rehabilitation](https://openalex.org/W2890104961) — broader bibliography
+- 2018: [Cognitive interference modulates speech acoustics in a vowel-modified Stroop task.](https://dblp.org/rec/conf/cogsci/NiziolekBK18) — broader bibliography
+- 2018: [Comprehenders model the nature of noise in the environment](https://openalex.org/W2786510014) — broader bibliography
+- 2018: [Functional networks, language impairment and recovery after treatment in aphasia](https://openalex.org/W2913198769) — broader bibliography
+- 2018: [Intensive cognitive-communication rehabilitation for college-bound young adults with brain injury](https://openalex.org/W2885677837) — broader bibliography
+- 2018: [Investigating the relationship between language and cognition in persons with aphasia as a function of semantic-based naming therapy](https://openalex.org/W2887480409) — broader bibliography
+- 2018: [Is resting state fMRI activity sensitive to the severity of acquired language impairments?](https://openalex.org/W2912016520) — broader bibliography
+- 2018: [Left frontotemporal effective connectivity during semantic feature judgments in patients with chronic aphasia and age-matched healthy controls](https://openalex.org/W2889480002) — broader bibliography
+- 2018: [Please don’t stop the music: Song completion in patients with aphasia](https://openalex.org/W2566457725) — broader bibliography
+- 2018: [Speech errors patterns in post-stroke aphasia: cross-linguistic evidence from two elicitation tasks](https://openalex.org/W2911963130) — broader bibliography
+- 2018: [The Intensive Cognitive-Communication Rehabilitation Program for Young Adults With Acquired Brain Injury](https://openalex.org/W2901893945) — broader bibliography
+- 2018: [The effect of task complexity on linguistic and non-linguistic control mechanisms in bilingual aphasia](https://openalex.org/W2789233000) — broader bibliography
+- 2018: [The influence of proficiency and language combination on bilingual lexical access](https://openalex.org/W2401635061) — broader bibliography
+- 2018: [The utility of lesion classification models in predicting language abilities and treatment outcomes in persons with aphasia](https://openalex.org/W2912219724) — broader bibliography
+- 2018: [Typicality-based semantic treatment for anomia results in multiple levels of generalisation](https://openalex.org/W2883406824) — broader bibliography
+- 2018: [Understanding the nature of bilingual aphasia: Diagnosis, assessment and rehabilitation](https://openalex.org/W2789467433) — broader bibliography
+- 2017: [A Systematic Review of Standardized Outcome Measures Used in Aphasia Rehabilitation, Including Meta-analyses](https://openalex.org/W2760217640) — broader bibliography
+- 2017: [Between-session and within-session intra-individual variability in attention in aphasia](https://openalex.org/W2522591455) — broader bibliography
+- 2017: [Can neuroimaging help aphasia researchers? Addressing generalizability, variability, and interpretability](https://openalex.org/W2774559876) — broader bibliography
+- 2017: [Cortical sensitivity to spoken acoustic variability in persons with aphasia: an MEG study](https://openalex.org/W2914608178) — broader bibliography
+- 2017: [Does Naming Therapy Make Ordering in a Restaurant Easier? Dynamics of Co-Occurring Change in Cognitive-Linguistic and Functional Communication Skills in Aphasia](https://openalex.org/W2587976479) — broader bibliography
+- 2017: [Effects of Lexical Stress on Noun and Verb Production in Aphasia](https://openalex.org/W2913438754) — broader bibliography
+- 2017: [Intrahemispheric Perfusion in Chronic Stroke-Induced Aphasia](https://openalex.org/W2593281755) — broader bibliography
+- 2017: [Is Home Based Therapy as Effective In-Clinic Therapy for Patients With Aphasia?](https://openalex.org/W2757838136) — broader bibliography
+- 2017: [Multi-step treatment for acquired alexia and agraphia (Part I): efficacy, generalisation, and identification of beneficial treatment steps](https://openalex.org/W2606751812) — broader bibliography
+- 2017: [Multi-step treatment for acquired alexia and agraphia (part II): a dual-route error scoring system](https://openalex.org/W2605608362) — broader bibliography
+- 2017: [Neuroimaging Evidence in the Treatment of Bilingual/Multilingual Adults With Aphasia](https://openalex.org/W2770801803) — broader bibliography
+- 2017: [Relationship between Self-Administered Cues and Rehabilitation Outcomes in Individuals with Aphasia: Understanding Individual Responsiveness to a Technology-Based Rehabilitation Program](https://openalex.org/W2585561733) — broader bibliography
+- 2017: [Right Hemisphere Grey Matter Volume and Language Functions in Stroke Aphasia](https://openalex.org/W2613532163) — broader bibliography
+- 2017: [THE ASSOCIATION BETWEEN LANGUAGE USE AND PROFICIENCY AND L2 PERFORMANCE IN BILINGUAL ADULTS WITH APHASIA](https://openalex.org/W2913910803) — broader bibliography
+- 2017: [Technology-Based Rehabilitation to Improve Communication after Acquired Brain Injury](https://openalex.org/W2737674149) — broader bibliography
+- 2017: [The multidimensional nature of aphasia: Using factors beyond language to predict treatment outcomes](https://openalex.org/W2911321383) — broader bibliography
+- 2016: [Behavioral and neural measures of error detection and correction in persons with aphasia](https://openalex.org/W2518313952) — broader bibliography
+- 2016: [Bilingualism and cognitive control](https://openalex.org/W3141698128) — broader bibliography
+- 2016: [Control mechanisms in aphasia](https://openalex.org/W2515440719) — broader bibliography
+- 2016: [Evaluating Treatment and Generalization Patterns of Two Theoretically Motivated Sentence Comprehension Therapies](https://openalex.org/W2561899394) — broader bibliography
+- 2016: [Frontotemporal effective connectivity during semantic feature judgments in patients with aphasia versus healthy controls](https://openalex.org/W2517597830) — broader bibliography
+- 2016: [How Does Severity of Aphasia Influence Individual Responsiveness to Rehabilitation? Using Big Data to Understand Theories of Aphasia Rehabilitation](https://openalex.org/W2341001543) — broader bibliography
+- 2016: [Multi-Step Treatment for Acquired Alexia and Agraphia: Treatment Effects, Generalization, and Response to Individual Therapy Tasks](https://openalex.org/W2516443714) — broader bibliography
+- 2016: [Multi-Step Treatment for Acquired Alexia and Agraphia: Two-Dimensional Analysis of Reading and Writing Errors](https://openalex.org/W2507286788) — broader bibliography
+- 2016: [Semantic fluency in aphasia: clustering and switching in the course of 1 minute](https://openalex.org/W2516096641) — broader bibliography
+- 2016: [The Relationship between Frontotemporal Effective Connectivity during Picture Naming, Behavior, and Preserved Cortical Tissue in Chronic Aphasia](https://openalex.org/W2332186078) — broader bibliography
+- 2016: [The relationships between the amount of spared tissue, percent signal change, and accuracy in semantic processing in aphasia](https://openalex.org/W2238156962) — broader bibliography
+- 2016: [To what extent does attention underlie language in aphasia?](https://openalex.org/W2531980594) — broader bibliography

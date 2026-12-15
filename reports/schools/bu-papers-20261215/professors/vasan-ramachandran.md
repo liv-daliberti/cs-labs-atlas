@@ -1,0 +1,703 @@
+# Vasan Ramachandran
+
+697 source-linked bibliography records; 157 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [ASSOCIATION ANALYSIS OF MITOCHONDRIAL HETEROPLASMIC VARIANTS AND CARDIOMETABOLIC TRAITS](https://openalex.org/W7125650150) — broader bibliography
+- 2026: [An integrated germline and somatic genomic model for coronary artery disease](https://openalex.org/W7140513001) — broader bibliography
+- 2026: [Aspirin use, lipoprotein(a), and calcific aortic valve disease: the Multi-ethnic Study of Atherosclerosis](https://openalex.org/W7130845931) — broader bibliography
+- 2026: [Association between single-pill combination therapy use and blood pressure control in the Systolic Blood Pressure Reduction Intervention Trial: a post hoc analysis](https://openalex.org/W7125249821) — broader bibliography
+- 2026: [Association between single-pill combination therapy use and blood pressure control in the systolic blood pressure intervention trial (SPRINT): A post hoc analysis](https://openalex.org/W7160495425) — broader bibliography
+- 2026: [Association of Accelerated Biological Age in Midlife with Cardiovascular Events, Dementia, and All-Cause Mortality in the Framingham Offspring Study](https://openalex.org/W7202075487) — broader bibliography
+- 2026: [Association of Cardiovascular Health and Genetic Risk for Left Ventricular Mass with Left Ventricular Structure, Function, and Incident Cardiovascular Outcomes](https://openalex.org/W7120022333) — broader bibliography
+- 2026: [Association of Sleep Quality With Arterial Stiffness Measures in a Community-Based Sample](https://openalex.org/W7123420566) — broader bibliography
+- 2026: [Association of physical activity with arterial stiffness and pulsatility in a community-based cohort](https://openalex.org/W7204803228) — broader bibliography
+- 2026: [Associations of Brain Structure and Neuropsychological Function With Artificial Intelligence Estimates of Biological Vascular Age](https://openalex.org/W7214158154) — broader bibliography
+- 2026: [Associations of Depressive Symptoms With COVID-19 Hospitalization or Death: The C4R Study](https://openalex.org/W7204956009) — broader bibliography
+- 2026: [Associations of Left Atrial Dimension and Ventricular Mass With Long-Term Health Outcomes: Framingham Heart Study](https://openalex.org/W7135020575) — broader bibliography
+- 2026: [Associations of Pre-Pandemic CKD With Acute and Post-Acute COVID-19: The C4R Study](https://openalex.org/W7166045185) — broader bibliography
+- 2026: [Associations of noninvasive measures of adiposity with aortic stiffness and microvascular function: The Jackson Heart Study](https://openalex.org/W7125581729) — broader bibliography
+- 2026: [Body Composition, Obesity, and Cardiorespiratory Fitness in the Community](https://openalex.org/W7203709981) — broader bibliography
+- 2026: [Community Screening for Undiagnosed Left Ventricular Systolic Dysfunction Using Single-Lead ECG-AI: The RURAL Cohort Study](https://openalex.org/W7169556002) — broader bibliography
+- 2026: [Correlates of C-reactive protein and its prognostic value for cardiovascular outcomes across the cardiovascular–kidney–metabolic spectrum and PREVENT™ risk: A Cross-Cohort Collaboration study](https://openalex.org/W7212591144) — broader bibliography
+- 2026: [Cross-cohort analysis of expression and splicing quantitative trait loci in TOPMed](https://openalex.org/W4407824443) — broader bibliography
+- 2026: [Development and Validation of the AI-HeartAge Model in Framingham and UK Biobank](https://openalex.org/W7139051579) — broader bibliography
+- 2026: [Fibrinogen-associated plasma metabolites and implications for coagulation, inflammation, and vascular diseases](https://openalex.org/W7119514104) — broader bibliography
+- 2026: [Genetic Architecture of N-Terminal Pro-B-Type Natriuretic Peptide in a Multiancestry Study Population](https://openalex.org/W7125949339) — broader bibliography
+- 2026: [Integrating Genomics and Proteomics to Identify Causal Proteins and Biologic Pathways for Incident Atrial Fibrillation in CKD](https://openalex.org/W7159769199) — broader bibliography
+- 2026: [Interrelations of aortic spring function, cardiovascular disease risk factors, and left ventricular diastolic function: The Framingham Heart Study](https://openalex.org/W4411848327) — broader bibliography
+- 2026: [Mid-life candidate vascular plasma biomarkers are associated with MRI markers of vascular brain injury and amyloid- and tau-PET in cognitively healthy adults](https://openalex.org/W7204831816) — broader bibliography
+- 2026: [Number of Live Births as a Protective Factor Against Clinical and Covert Brain Infarcts: The Framingham Heart Study](https://openalex.org/W7138925892) — broader bibliography
+- 2026: [Plasma Proteomics and Sensitive Imaging Biomarkers of Vascular Brain Injury](https://openalex.org/W7125381045) — broader bibliography
+- 2026: [Prospective Associations of Obesity and Obesity Severity With 9 Cardiovascular Outcomes: The Cross-Cohort Collaboration](https://openalex.org/W7128728825) — broader bibliography
+- 2026: [Proteomic signature of healthy dietary patterns and risk of cardiovascular disease in the framingham heart study](https://openalex.org/W7202347888) — broader bibliography
+- 2026: [Rationale, Design, and Performance of mHealth in the RURAL Cohort Study](https://openalex.org/W7164421098) — broader bibliography
+- 2026: [Relations of Life’s Essential 8 score with arterial and microvascular function: The Jackson Heart Study](https://openalex.org/W4412878247) — broader bibliography
+- 2026: [Relations of Menopause Timing With Pressure Pulsatility in the Framingham Study](https://openalex.org/W7212691424) — broader bibliography
+- 2026: [Risk Reclassification Beyond BMI by Waist Circumference and Waist-to-Hip Ratio Across 9 Cardiovascular Outcomes: Results From the Cross-Cohort Collaboration](https://openalex.org/W7202190609) — broader bibliography
+- 2026: [The LV-LA Health Score: A Novel Marker of Integrated Myocardial Structure and Function](https://openalex.org/W7163998562) — broader bibliography
+- 2026: [The Prognostic Value of Serum Interleukin-6 Concentrations for 9 Cardiovascular and Mortality Outcomes](https://openalex.org/W7162536652) — broader bibliography
+- 2026: [The association of gut microbiome composition with musculoskeletal features in middle-aged and older adults: A two-cohort joint study](https://openalex.org/W4407823156) — broader bibliography
+- 2026: [TorchGWAS2: Cost-Effective Phenome- and Genome-Wide Association Testing in Related Samples](https://openalex.org/W7213429021) — broader bibliography
+- 2025: [A statistical framework for multi-trait rare variant analysis in large-scale whole-genome sequencing studies](https://openalex.org/W4407235352) — broader bibliography
+- 2025: [ASSOCIATION OF CARDIOMETABOLIC DISEASE WITH SUBCLINICAL CARDIAC REMODELING IN MEN VS WOMEN IN THE FRAMINGHAM HEART STUDY](https://openalex.org/W4414439730) — broader bibliography
+- 2025: [ASSOCIATION OF CARDIOVASCULAR HEALTH AND POLYGENIC RISK WITH CARDIOVASCULAR OUTCOMES](https://openalex.org/W4408968163) — broader bibliography
+- 2025: [Adherence to Life’s Essential 8 enhances gut microbiota diversity and cognitive performance](https://openalex.org/W4411566955) — broader bibliography
+- 2025: [Altered gut microbiota mediates the association between APOE genotype and amyloid-β accumulation in middle-aged adults](https://openalex.org/W4414745464) — broader bibliography
+- 2025: [Association Between Cigarette Smoking and Subclinical Markers of Cardiovascular Harm](https://openalex.org/W4408278452) — broader bibliography
+- 2025: [Association between carotid-femoral pulse wave velocity and cardiovascular disease in individuals with moderate blood pressure: a systematic review and individual participant meta-analysis](https://openalex.org/W4417351150) — broader bibliography
+- 2025: [Association between cigarette smoking status, intensity, and cessation duration with long-term incidence of nine cardiovascular and mortality outcomes: The Cross-Cohort Collaboration (CCC)](https://openalex.org/W4416323391) — broader bibliography
+- 2025: [Association of Blood Lipoprotein Levels With Incident Alzheimer Disease in Community-Dwelling Individuals: The Framingham Heart Study](https://openalex.org/W4410883412) — broader bibliography
+- 2025: [Association of Pathogenic/Likely Pathogenic Inherited Cardiomyopathy Variants With Heart Failure: A TOPMed Multiancestry Analysis](https://openalex.org/W4413449945) — broader bibliography
+- 2025: [Association of Systemic Thromboxane Generation With Risk of Developing Heart Failure](https://openalex.org/W4406104991) — broader bibliography
+- 2025: [Association of Urine Uromodulin with CKD Progression in Children](https://openalex.org/W4415549341) — broader bibliography
+- 2025: [Association of obesity subphenotypes with indices of cardiac remodeling in the Framingham heart study](https://openalex.org/W4415340923) — broader bibliography
+- 2025: [Associations between potassium, arterial stiffness, and risk of cardiovascular disease in the Jackson Heart Study](https://openalex.org/W4408252120) — broader bibliography
+- 2025: [Associations of Pre-Pandemic Lung Function and Structure with COVID-19 Outcomes: The C4R Study.](https://openalex.org/W7154736701) — broader bibliography
+- 2025: [Associations of Prepandemic Lung Function and Structure with COVID-19 Outcomes: The C4R Study](https://openalex.org/W4409493329) — broader bibliography
+- 2025: [Associations of cardiovascular health with arterial health in adults free of cardiovascular disease](https://openalex.org/W4413452584) — broader bibliography
+- 2025: [Biomarker Panels for Discriminating Risk of CKD Progression in Children](https://openalex.org/W4406441132) — broader bibliography
+- 2025: [Blood Lipoprotein Concentrations and Risk of Alzheimer's Disease. The Framingham Heart Study](https://openalex.org/W7117291651) — broader bibliography
+- 2025: [Blood Pressure Responses During Exercise Were Associated With Average Home Blood Pressure and Home Blood Pressure Variability: The Electronic Framingham Heart Study](https://openalex.org/W4411000284) — broader bibliography
+- 2025: [Cigar, Pipe, and Smokeless Tobacco Use and Cardiovascular Outcomes From Cross Cohort Collaboration](https://openalex.org/W4406308297) — broader bibliography
+- 2025: [Circulating Proteins for Prediction of Kidney Disease Progression and Cardiovascular Outcomes: Individual Participant Data Meta-Analysis of Four Cohorts](https://openalex.org/W4411802563) — broader bibliography
+- 2025: [Community Perspectives on Factors That Improve Young Men's Participation in Rural Research.](https://openalex.org/W7150903040) — broader bibliography
+- 2025: [Cross-sectional and longitudinal associations of smoking behaviour with central arterial haemodynamic measures: the Framingham Heart Study](https://openalex.org/W4407190440) — broader bibliography
+- 2025: [Defining Kidney Health Dimensions and Their Associations with Adverse Outcomes in Persons with Diabetes and CKD](https://openalex.org/W4408422267) — broader bibliography
+- 2025: [Differential Associations of Cigar, Pipe, and Smokeless Tobacco Use Versus Combustible Cigarette Use With Subclinical Markers of Inflammation, Thrombosis, and Atherosclerosis: The Cross-Cohort Collaboration–Tobacco Working Group](https://openalex.org/W4406845882) — broader bibliography
+- 2025: [Elevated serum cortisol associated with early‐detected increase of brain amyloid deposition in Alzheimer's disease imaging biomarkers among menopausal women: The Framingham Heart Study](https://openalex.org/W4409771656) — broader bibliography
+- 2025: [GWAS of CRP response to statins further supports the role of APOE in statin response: A GIST consortium study](https://openalex.org/W4406212852) — broader bibliography
+- 2025: [Genetic architecture and analysis practices of circulating metabolites in the NHLBI Trans-Omics for Precision Medicine Program](https://openalex.org/W4414308755) — broader bibliography
+- 2025: [Genetic determinants and genomic consequences of non-leukemogenic somatic point mutations](https://openalex.org/W4415241727) — broader bibliography
+- 2025: [Genome-wide association study and multi-ancestry meta-analysis identify common variants associated with carotid artery intima-media thickness](https://openalex.org/W4409423701) — broader bibliography
+- 2025: [Gut Microbiome Diversity as a Mediator Between Life's Essential 8 Adherence and Cognitive Function](https://openalex.org/W7116920376) — broader bibliography
+- 2025: [Human plasma proteomic profile of clonal hematopoiesis](https://openalex.org/W4416767090) — broader bibliography
+- 2025: [Investigation of a targeted panel of gut microbiome–derived toxins in children with chronic kidney disease](https://openalex.org/W4406471321) — broader bibliography
+- 2025: [Long‐Term Incidence of Dementia Following Transient Ischemic Attack: A Longitudinal Cohort Study](https://openalex.org/W4412041799) — broader bibliography
+- 2025: [Midlife Steroid‐Binding Globulin Levels and In Vivo Neuroimaging Measures of Tau in Older Men and Women](https://openalex.org/W4411329459) — broader bibliography
+- 2025: [Physical Activity by Accelerometer Inversely Associated With Liver Fibrosis; Cross‐Sectional Analysis of a Longitudinal Cohort](https://openalex.org/W4414913476) — broader bibliography
+- 2025: [Plant-Based Diets and Cardiovascular Events: A Proteomics Approach to Examine the Underlying Pathways](https://openalex.org/W4409378543) — broader bibliography
+- 2025: [Prevalent Cardiovascular Disease and Atrial Fibrillation in Relation to Cerebral Small Vessel Disease Burden](https://openalex.org/W4412867362) — broader bibliography
+- 2025: [REGULAR ASPIRIN USE, LIPOPROTEIN(A), LDL-CHOLESTEROL AND INCIDENT AORTIC VALVE CALCIUM: THE MULTI-ETHNIC STUDY OF ATHEROSCLEROSIS](https://openalex.org/W4408977209) — broader bibliography
+- 2025: [Rare damaging CCR2 variants are associated with lower lifetime cardiovascular risk](https://openalex.org/W4408697783) — broader bibliography
+- 2025: [Rare damaging CCR2 variants are associated with lower lifetime cardiovascular risk](https://openalex.org/W7170046435) — broader bibliography
+- 2025: [Relations of AI-Vascular Age Estimated From a Peripheral Pressure Waveform With Incident Atrial Fibrillation: The Framingham Heart Study](https://openalex.org/W4415102107) — broader bibliography
+- 2025: [Relations of Artificial Intelligence Vascular Age With Cardiometabolic Disease Progression: The Framingham Heart Study](https://openalex.org/W4417190603) — broader bibliography
+- 2025: [Soluble Immune Checkpoint Protein and Lipid Network Associations with All-Cause Mortality Risk: Trans-Omics for Precision Medicine (TOPMed) Program](https://openalex.org/W4406204395) — broader bibliography
+- 2025: [THE ASSOCIATION OF HABITUAL PHYSICAL ACTIVITY ON BASELINE DIASTOLIC FUNCTION AMONG ADULTS IN THE COMMUNITY](https://openalex.org/W4408964919) — broader bibliography
+- 2025: [THE LONG-TERM PREDICTIVE VALUE OF SERUM INTERLEUKIN-6 LEVELS FOR NINE CARDIOVASCULAR OUTCOMES AND MORTALITY: THE CROSS COHORT COLLABORATION (CCC)](https://openalex.org/W4408968820) — broader bibliography
+- 2025: [The association between reproductive factors and neurocognitive and neuroimaging markers of brain aging](https://openalex.org/W4414084790) — broader bibliography
+- 2025: [The distal nephron biomarkers associate with diabetic kidney disease progression](https://openalex.org/W4411523947) — broader bibliography
+- 2025: [Trends in the Prevalence, Associated Risk Factors, and Health Burden of Heart Failure in the United States, 1988 to 2023](https://openalex.org/W4416697219) — broader bibliography
+- 2025: [Unveiling the Genetic Landscape of Coronary Artery Disease Through Common and Rare Structural Variants](https://openalex.org/W4407584721) — broader bibliography
+- 2025: [Uranium Exposure and Kidney Tubule Biomarkers in the Multi-Ethnic Study of Atherosclerosis (Mesa)](https://openalex.org/W4407196224) — broader bibliography
+- 2025: [VALVULAR HEART DISEASE IN RURAL COUNTIES: RESULTS FROM THE WILCOX AND OKTIBBEHA SITES OF THE RURAL COHORT STUDY](https://openalex.org/W4408966504) — broader bibliography
+- 2025: [Valvular Heart Disease Associations With Cardiac Biomarkers Using AI-Guided Echocardiography: The RURAL Cohort Study](https://openalex.org/W4417408975) — broader bibliography
+- 2025: [Whole genome sequencing analysis of body mass index identifies novel African ancestry-specific risk allele](https://openalex.org/W4409358444) — broader bibliography
+- 2025: [cellSTAAR: incorporating single-cell-sequencing-based functional data to boost power in rare variant association testing of noncoding regions](https://openalex.org/W7117662520) — broader bibliography
+- 2024: [Adenine Is a Marker and Potential Driver of Heart Failure in Cardiovascular-Kidney-Metabolic Syndrome](https://openalex.org/W4403830842) — broader bibliography
+- 2024: [Adjustment for Renal Function Improves the Prognostic Performance of Urinary Thromboxane Metabolites](https://openalex.org/W4392242888) — broader bibliography
+- 2024: [Agreement Between Apple Watch and Actical Step Counts in a Community Setting: Cross-Sectional Investigation From the Framingham Heart Study](https://openalex.org/W4399265643) — broader bibliography
+- 2024: [Association analysis of mitochondrial DNA heteroplasmic variants: Methods and application](https://openalex.org/W4402332560) — broader bibliography
+- 2024: [Association between change in heart rate over years and life span in the Paris Prospective 1, the Whitehall 1, and Framingham studies](https://openalex.org/W4402014107) — broader bibliography
+- 2024: [Association of Aortic Stiffness and Pressure Pulsatility With Noninvasive Estimates of Hepatic Steatosis and Fibrosis: The Framingham Heart Study](https://openalex.org/W4396962231) — broader bibliography
+- 2024: [Association of Arterial Stiffness With Mid- to Long-Term Home Blood Pressure Variability in the Electronic Framingham Heart Study: Cohort Study](https://openalex.org/W4392313281) — broader bibliography
+- 2024: [Association of Integrated Proteomic and Metabolomic Modules with Risk of Kidney Disease Progression](https://openalex.org/W4394952332) — broader bibliography
+- 2024: [Association of Smartwatch-Based Heart Rate and Physical Activity With Cardiorespiratory Fitness Measures in the Community: Cohort Study](https://openalex.org/W4399657072) — broader bibliography
+- 2024: [Cardiorespiratory Fitness Is Associated with Decreased Platelet Reactivity](https://openalex.org/W4399939267) — broader bibliography
+- 2024: [Cardiovascular Risk Factors and Genetic Risk in Transthyretin V142I Carriers](https://openalex.org/W4404100140) — broader bibliography
+- 2024: [Circulating adipokines and MRI markers of brain aging in middle-aged adults from the community](https://openalex.org/W4404704882) — broader bibliography
+- 2024: [Clinical Risk Assessment and Prediction in Congenital Heart Disease Across the Lifespan: JACC Scientific Statement](https://openalex.org/W4398147483) — broader bibliography
+- 2024: [Closing the Last Mile Gap in Access to Multimodality Imaging in Rural Settings: Design of the Imaging Core of the Risk Underlying Rural Areas Longitudinal Study](https://openalex.org/W4391983747) — broader bibliography
+- 2024: [Clusters of Multidimensional Exercise Response Patterns and Estimated Heart Failure Risk in the Framingham Heart Study](https://openalex.org/W4400159071) — broader bibliography
+- 2024: [Comparative CKD risk prediction using homocitrulline and carbamylated albumin: two circulating markers of protein carbamylation](https://openalex.org/W4399157020) — broader bibliography
+- 2024: [Consistency of metabolite associations with measured glomerular filtration rate in children and adults](https://openalex.org/W4395109342) — broader bibliography
+- 2024: [Defining Kidney Health Dimensions and Their Associations with Adverse Outcomes in Persons with Diabetes and CKD](https://openalex.org/W4403834621) — broader bibliography
+- 2024: [Dietary inflammatory index scores and cognitive aging: results from the Framingham heart Study offspring cohort](https://openalex.org/W4404866364) — broader bibliography
+- 2024: [Endogenous adenine is a potential driver of the cardiovascular-kidney-metabolic syndrome](https://openalex.org/W4401897886) — broader bibliography
+- 2024: [Epidemiologic Features of Recovery From SARS-CoV-2 Infection](https://openalex.org/W4399732671) — broader bibliography
+- 2024: [Familial Hypercholesterolemia Variant and Cardiovascular Risk in Individuals With Elevated Cholesterol](https://openalex.org/W4391384268) — broader bibliography
+- 2024: [Gut microbiome and metabolome profiling in Framingham heart study reveals cholesterol-metabolizing bacteria](https://openalex.org/W4393411172) — broader bibliography
+- 2024: [HYPERTENSION IN PREGNANCY AND CORONARY ARTERY CALCIUM AMONG WOMEN IN RURAL ALABAMA: INITIAL FINDINGS FROM THE RURAL COHORT STUDY](https://openalex.org/W4393997451) — broader bibliography
+- 2024: [Hepatic Steatosis and Fibrosis, Cardiorespiratory Fitness, and Metabolic Mediators in the Community](https://openalex.org/W4405391144) — broader bibliography
+- 2024: [Heterogeneity in elevated glucose and A1C as predictors of the prediabetes to diabetes transition: Framingham Heart Study, Multi-Ethnic Study on Atherosclerosis, Jackson Heart Study, and Atherosclerosis Risk In Communities](https://openalex.org/W4392967004) — broader bibliography
+- 2024: [Impairment of Cardiovascular Functional Capacity in Mild-to-Moderate Kidney Dysfunction](https://openalex.org/W4403382611) — broader bibliography
+- 2024: [Incident heart failure in chronic kidney disease: proteomics informs biology and risk stratification](https://openalex.org/W4397022057) — broader bibliography
+- 2024: [Leptin bioavailability and markers of brain atrophy and vascular injury in the middle age](https://openalex.org/W4401521554) — broader bibliography
+- 2024: [Life's Essential 8 Cardiovascular Health Score and Cardiorespiratory Fitness in the Community](https://openalex.org/W4396624515) — broader bibliography
+- 2024: [Longitudinal Plasma Metabolome Patterns and Relation to Kidney Function and Proteinuria in Pediatric CKD](https://openalex.org/W4396673599) — broader bibliography
+- 2024: [Metabolites Associated With Uremic Symptoms in Patients With CKD: Findings From the Chronic Renal Insufficiency Cohort (CRIC) Study](https://openalex.org/W4391115655) — broader bibliography
+- 2024: [Modifiable risk factors and risk of myocardial infarction in offspring with parental disease](https://openalex.org/W4396770503) — broader bibliography
+- 2024: [Physical Activity, Cardiovascular Status, Mortality, and Prediabetes in Hispanic and Non-Hispanic Adults](https://openalex.org/W4399381761) — broader bibliography
+- 2024: [Plasma Proteomics of Exercise Blood Pressure and Incident Hypertension](https://openalex.org/W4399578799) — broader bibliography
+- 2024: [Plasma proteins associated with plant-based diets: Results from the Atherosclerosis Risk in Communities (ARIC) study and Framingham Heart Study (FHS)](https://openalex.org/W4400612867) — broader bibliography
+- 2024: [Prognostic Value of Cardiovascular Biomarkers in the Population](https://openalex.org/W4396857361) — broader bibliography
+- 2024: [Proteomic Assessment of the Risk of Secondary Cardiovascular Events among Individuals with CKD](https://openalex.org/W4402899192) — broader bibliography
+- 2024: [Proteomics, Human Environmental Exposure, and Cardiometabolic Risk](https://openalex.org/W4395447617) — broader bibliography
+- 2024: [Serum and Urine Metabolites and Kidney Function](https://openalex.org/W4399446110) — broader bibliography
+- 2024: [Sex Differences in Hypertension and Its Management Throughout Life](https://openalex.org/W4402237325) — broader bibliography
+- 2024: [Sex Differences in Left Ventricular Function and Cardiac Mechanics](https://openalex.org/W4399389780) — broader bibliography
+- 2024: [Subclinical association of aortic stiffness with cardiac structure and function in African-Americans: The Jackson Heart Study](https://openalex.org/W4399913321) — broader bibliography
+- 2024: [The AORTA Gene score for detection and risk stratification of ascending aortic dilation](https://openalex.org/W4401517220) — broader bibliography
+- 2024: [The association between levels of brain‐derived neurotrophic factor and comorbid depression in patients with cardiovascular disease: The Framingham Heart Study](https://openalex.org/W4399388520) — broader bibliography
+- 2024: [The relationship between low levels of albuminuria and mortality among adults without major cardiovascular risk factors](https://openalex.org/W4399287723) — broader bibliography
+- 2024: [Urine Biomarkers of Kidney Tubule Health and Risk of Incident CKD in Persons Without Diabetes: The ARIC, MESA, and REGARDS Studies](https://openalex.org/W4395692400) — broader bibliography
+- 2024: [Use of e-cigarettes, traditional combustible cigarettes, and high sensitivity C-reactive protein: The Cross Cohort Collaboration](https://openalex.org/W4403714561) — broader bibliography
+- 2024: [Validation of human telomere length multi-ancestry meta-analysis association signals identifies POP5 and KBTBD6 as human telomere length regulation genes](https://openalex.org/W4398762777) — broader bibliography
+- 2023: [Aberrant activation of TCL1A promotes stem cell expansion in clonal haematopoiesis](https://openalex.org/W4365133704) — broader bibliography
+- 2023: [Arterial Stiffness and Cardiorespiratory Fitness Impairment in the Community](https://openalex.org/W4387728469) — broader bibliography
+- 2023: [Association Between Whole Blood–Derived Mitochondrial DNA Copy Number, Low‐Density Lipoprotein Cholesterol, and Cardiovascular Disease Risk](https://openalex.org/W4387425886) — broader bibliography
+- 2023: [Association of Initial and Longitudinal Changes in C-reactive Protein With the Risk of Cardiovascular Disease, Cancer, and Mortality](https://openalex.org/W4362587613) — broader bibliography
+- 2023: [Association of Kidney Tubule Biomarkers With Cardiac Structure and Function in the Multiethnic Study of Atherosclerosis](https://openalex.org/W4366608423) — broader bibliography
+- 2023: [Association of Life's Essential 8 With Cardiovascular Disease and Mortality: The Framingham Heart Study](https://openalex.org/W4389087492) — broader bibliography
+- 2023: [Association of Mitochondrial DNA Copy Number With Brain MRI Markers and Cognitive Function: A Meta-analysis of Community-Based Cohorts](https://openalex.org/W4327630032) — broader bibliography
+- 2023: [Association of Physical Inactivity with MRI Markers of Brain Aging: Assessing Mediation by Cardiometabolic and Epigenetic Factors](https://openalex.org/W4385665893) — broader bibliography
+- 2023: [Association of Rare Protein-Truncating DNA Variants in APOB or PCSK9 With Low-density Lipoprotein Cholesterol Level and Risk of Coronary Heart Disease](https://openalex.org/W4318754383) — broader bibliography
+- 2023: [Association of Severe Hypercholesterolemia and Familial Hypercholesterolemia Genotype With Risk of Coronary Heart Disease](https://openalex.org/W4376603327) — broader bibliography
+- 2023: [Association of Vascular Health Measures and Physical Function: A Prospective Analysis in the Framingham Heart Study](https://openalex.org/W4376573322) — broader bibliography
+- 2023: [Association of healthy dietary patterns and cardiorespiratory fitness in the community](https://openalex.org/W4376132026) — broader bibliography
+- 2023: [Association of urine and plasma ADMA with atherosclerotic risk in DKD cardiovascular disease risk in diabetic kidney disease: findings from the Chronic Renal Insufficiency Cohort (CRIC) study](https://openalex.org/W4378348558) — broader bibliography
+- 2023: [Associations of Biomarkers of Kidney Tubule Health, Injury, and Inflammation with Left Ventricular Hypertrophy in Children with CKD](https://openalex.org/W4380264534) — broader bibliography
+- 2023: [Cerebral small vessel disease burden is associated with decreased abundance of gut Barnesiella intestinihominis bacterium in the Framingham Heart Study](https://openalex.org/W4386026343) — broader bibliography
+- 2023: [Characterizing longitudinal change in accelerometry-based moderate-to-vigorous physical activity in the Hispanic Community Health Study/Study of Latinos and the Framingham Heart Study](https://openalex.org/W4386141198) — broader bibliography
+- 2023: [Circulating Metabolomic Associations with Neurocognitive Outcomes in Pediatric CKD](https://openalex.org/W4387867692) — broader bibliography
+- 2023: [Clonal Hematopoiesis of Indeterminate Potential (CHIP) and Incident Type 2 Diabetes Risk](https://openalex.org/W4387089734) — broader bibliography
+- 2023: [Clonal haematopoiesis and risk of chronic liver disease](https://openalex.org/W4365133685) — broader bibliography
+- 2023: [Expression quantitative trait methylation analysis elucidates gene regulatory effects of DNA methylation: the Framingham Heart Study](https://openalex.org/W4385723965) — broader bibliography
+- 2023: [Family History of Modifiable Risk Factors and Association With Future Cardiovascular Disease](https://openalex.org/W4323653688) — broader bibliography
+- 2023: [Genetic Effect on Body Mass Index and Cardiovascular Disease Across Generations](https://openalex.org/W4313488785) — broader bibliography
+- 2023: [Genetic control of mRNA splicing as a potential mechanism for incomplete penetrance of rare coding variants](https://openalex.org/W4381716438) — broader bibliography
+- 2023: [Genetic modification of inflammation- and clonal hematopoiesis–associated cardiovascular risk](https://openalex.org/W4385302461) — broader bibliography
+- 2023: [Identification of circulating proteins associated with general cognitive function among middle-aged and older adults](https://openalex.org/W4388283999) — broader bibliography
+- 2023: [Infertility and Subclinical Antecedents of Heart Failure With Preserved Ejection Fraction in the Framingham Heart Study](https://openalex.org/W4388766929) — broader bibliography
+- 2023: [Inflammatory Biomarkers and MRI Visible Perivascular Spaces: The Framingham Heart Study](https://openalex.org/W4323306175) — broader bibliography
+- 2023: [Integrated omics analysis of coronary artery calcifications and myocardial infarction: the Framingham Heart Study](https://openalex.org/W4389442029) — broader bibliography
+- 2023: [Investigating Gene–Diet Interactions Impacting the Association Between Macronutrient Intake and Glycemic Traits](https://openalex.org/W4320892357) — broader bibliography
+- 2023: [Longitudinal Hemodynamic Correlates of and Sex Differences in the Evolution of Blood Pressure Across the Adult Lifespan: The Framingham Heart Study](https://openalex.org/W4380730118) — broader bibliography
+- 2023: [Metabolomic Profiles, Ideal Cardiovascular Health, and Risk of Heart Failure and Atrial Fibrillation: Insights From the Framingham Heart Study](https://openalex.org/W4380201267) — broader bibliography
+- 2023: [Metabolomic Signatures of Sedentary Behavior and Cardiometabolic Traits in US Hispanics/Latinos: Results from HCHS/SOL](https://openalex.org/W4376225876) — broader bibliography
+- 2023: [Moderate alcohol consumption on the risk of stroke in the Million Veteran Program](https://openalex.org/W4389618022) — broader bibliography
+- 2023: [Mosaic chromosomal alterations in blood across ancestries using whole-genome sequencing](https://openalex.org/W4388019932) — broader bibliography
+- 2023: [Multiple Prior Live Births Are Associated With Cardiac Remodeling and Heart Failure Risk in Women](https://openalex.org/W4315471299) — broader bibliography
+- 2023: [Nonalcoholic fatty liver disease, liver fibrosis, and structural brain imaging: The Cross‐Cohort Collaboration](https://openalex.org/W4386252349) — broader bibliography
+- 2023: [Patterns, Prognostic Implications, and Rural-Urban Disparities in Optimal GDMT Following HFrEF Diagnosis Among Medicare Beneficiaries](https://openalex.org/W4388486608) — broader bibliography
+- 2023: [Plasma Biomarkers and Incident CKD Among Individuals Without Diabetes](https://openalex.org/W4386172008) — broader bibliography
+- 2023: [Plasma Metabolomics of Dietary Intake of Protein-Rich Foods and Kidney Disease Progression in Children](https://openalex.org/W4388493821) — broader bibliography
+- 2023: [Prevalence of Aortic Valve Calcium and the Long-Term Risk of Incident Severe Aortic Stenosis](https://openalex.org/W4376107005) — broader bibliography
+- 2023: [Prognostic Comparisons of Carbamylated Albumin and Homocitrulline-Two Circulating Markers of Protein Carbamylation in CKD](https://openalex.org/W4397041951) — broader bibliography
+- 2023: [Proteome Network Analysis Identifies Potential Biomarkers for Brain Aging](https://openalex.org/W4388967486) — broader bibliography
+- 2023: [Proteomic cardiovascular risk assessment in chronic kidney disease](https://openalex.org/W4362523663) — broader bibliography
+- 2023: [Proteomics and Precise Exercise Phenotypes in Heart Failure With Preserved Ejection Fraction: A Pilot Study](https://openalex.org/W4387966204) — broader bibliography
+- 2023: [Proteomics of CKD progression in the chronic renal insufficiency cohort](https://openalex.org/W4387503523) — broader bibliography
+- 2023: [Protocol of the Berlin Long-term Observation of Vascular Events (BeLOVE): a prospective cohort study with deep phenotyping and long-term follow up of cardiovascular high-risk patients](https://openalex.org/W4388072636) — broader bibliography
+- 2023: [Race as a Component of Cardiovascular Disease Risk Prediction Algorithms](https://openalex.org/W4385827664) — broader bibliography
+- 2023: [Sex-specific differences in the genetic and environmental effects on cardiac phenotypic variation assessed by echocardiography](https://openalex.org/W4362723378) — broader bibliography
+- 2023: [Social, Behavioral, and Metabolic Risk Factors and Racial Disparities in Cardiovascular Disease Mortality in U.S. Adults: An Observational Study](https://openalex.org/W4385800173) — broader bibliography
+- 2023: [Systemic Markers of Lung Function and Forced Expiratory Volume in 1 Second Decline across Diverse Cohorts](https://openalex.org/W4381715013) — broader bibliography
+- 2023: [The association of myocardial infarction with cancer incidence](https://openalex.org/W4379115182) — broader bibliography
+- 2023: [The genetic determinants of recurrent somatic mutations in 43,693 blood genomes](https://openalex.org/W4367059866) — broader bibliography
+- 2023: [Trends among platelet function, arterial calcium, and vascular function measures](https://openalex.org/W4386084731) — broader bibliography
+- 2023: [Type 2 Diabetes Modifies the Association of CAD Genomic Risk Variants With Subclinical Atherosclerosis](https://openalex.org/W4389089990) — broader bibliography
+- 2023: [Vascular Age Assessed From an Uncalibrated, Noninvasive Pressure Waveform by Using a Deep Learning Approach: The AI-VascularAge Model](https://openalex.org/W4388014506) — broader bibliography
+- 2023: [Whole Genome Analysis of Venous Thromboembolism: the Trans-Omics for Precision Medicine Program](https://openalex.org/W4360813422) — broader bibliography
+- 2023: [Whole-Genome Sequencing Analysis of Human Metabolome in Multi-Ethnic Populations](https://openalex.org/W4378781655) — broader bibliography
+- 2022: [A framework for detecting noncoding rare-variant associations of large-scale whole-genome sequencing studies](https://openalex.org/W4307838508) — broader bibliography
+- 2022: [A plasma metabolite score of three eicosanoids predicts incident type 2 diabetes: a prospective study in three independent cohorts](https://openalex.org/W4226521795) — broader bibliography
+- 2022: [Arsenic Exposure, Blood DNA Methylation, and Cardiovascular Disease](https://openalex.org/W4281694128) — broader bibliography
+- 2022: [Arterial Stiffness and Diabetes Risk in Framingham Heart Study and UK Biobank](https://openalex.org/W4292661294) — broader bibliography
+- 2022: [Arterial Stiffness and Long-Term Risk of Health Outcomes: The Framingham Heart Study](https://openalex.org/W4212858191) — broader bibliography
+- 2022: [Assessing the contribution of rare genetic variants to phenotypes of chronic obstructive pulmonary disease using whole-genome sequence data](https://openalex.org/W4283735302) — broader bibliography
+- 2022: [Association of Accelerometer-Measured Physical Activity and Sedentary Time with Epigenetic Markers of Aging](https://openalex.org/W4295901033) — broader bibliography
+- 2022: [Association of Aortic Stiffness and Pressure Pulsatility With Global Amyloid-β and Regional Tau Burden Among Framingham Heart Study Participants Without Dementia](https://openalex.org/W4281632536) — broader bibliography
+- 2022: [Association of Cardiometabolic Disease With Cancer in the Community](https://openalex.org/W4220945075) — broader bibliography
+- 2022: [Association of Red Blood Cell Omega-3 Fatty Acids With MRI Markers and Cognitive Function in Midlife: The Framingham Heart Study](https://openalex.org/W4302023492) — broader bibliography
+- 2022: [Association of Thromboxane Generation With Survival in Aspirin Users and Nonusers](https://openalex.org/W4281759299) — broader bibliography
+- 2022: [Association of Uremic Solutes With Cardiovascular Death in Diabetic Kidney Disease](https://openalex.org/W4220697586) — broader bibliography
+- 2022: [Association of orthostatic blood pressure response with incident heart failure: The Framingham Heart Study](https://openalex.org/W4224250734) — broader bibliography
+- 2022: [Associations of Pulmonary Function with MRI Brain Volumes: A Coordinated Multi-Study Analysis](https://openalex.org/W4300981025) — broader bibliography
+- 2022: [Biomarkers of Kidney Tubule Disease and Risk of End-Stage Kidney Disease in Persons With Diabetes and CKD](https://openalex.org/W4224235325) — broader bibliography
+- 2022: [Biomarkers of kidney tubule injury and dysfunction and risk of incident hypertension in community-living individuals: results from the multi-ethnic study of atherosclerosis](https://openalex.org/W4307515319) — broader bibliography
+- 2022: [Blood Pressure Responses During Exercise: Physiological Correlates and Clinical Implications](https://openalex.org/W4309246179) — broader bibliography
+- 2022: [Blood‐Based Fingerprint of Cardiorespiratory Fitness and Long‐Term Health Outcomes in Young Adulthood](https://openalex.org/W4294992024) — broader bibliography
+- 2022: [Body mass index across adulthood and the development of airflow obstruction and emphysema](https://openalex.org/W4308774823) — broader bibliography
+- 2022: [Cardiac microstructural alterations measured by echocardiography identify sex-specific risk for heart failure](https://openalex.org/W4282934559) — broader bibliography
+- 2022: [Circulating metabolite profile in young adulthood identifies long-term diabetes susceptibility: the Coronary Artery Risk Development in Young Adults (CARDIA) study](https://openalex.org/W4205668831) — broader bibliography
+- 2022: [Clinical correlates of plasma insulin levels over the life course and association with incident type 2 diabetes: the Framingham Heart Study](https://openalex.org/W4212901068) — broader bibliography
+- 2022: [Collaborative Cohort of Cohorts for COVID-19 Research (C4R) Study: Study Design](https://openalex.org/W4211013682) — broader bibliography
+- 2022: [Correlations between complex human phenotypes vary by genetic background, gender, and environment](https://openalex.org/W4311227832) — broader bibliography
+- 2022: [Cross‐Sectional Relationships of Proximal Aortic Stiffness and Left Ventricular Diastolic Function in Adults in the Community](https://openalex.org/W4312094920) — broader bibliography
+- 2022: [Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts](https://openalex.org/W4214876227) — broader bibliography
+- 2022: [Development of a Prediction Model for Ascending Aortic Diameter Among Asymptomatic Individuals](https://openalex.org/W4309066498) — broader bibliography
+- 2022: [Dietary metabolic signatures and cardiometabolic risk](https://openalex.org/W4310052042) — broader bibliography
+- 2022: [Elucidating the genetic architecture of DNA methylation to identify promising molecular mechanisms of disease](https://openalex.org/W4309412394) — broader bibliography
+- 2022: [Genetic determinants of telomere length from 109,122 ancestrally diverse whole-genome sequences in TOPMed](https://openalex.org/W4206392145) — broader bibliography
+- 2022: [Genome-wide association study reveals novel genetic loci: a new polygenic risk score for mitral valve prolapse](https://openalex.org/W4210709636) — broader bibliography
+- 2022: [Genomic and phenomic landscape of clonal hematopoiesis in over a million ancestrally diverse participants](https://openalex.org/W4289012842) — broader bibliography
+- 2022: [Identifying Blood Biomarkers for Dementia Using Machine Learning Methods in the Framingham Heart Study](https://openalex.org/W4225114792) — broader bibliography
+- 2022: [Incidence rates of dilated cardiomyopathy in adult first-degree relatives versus matched controls](https://openalex.org/W4281874591) — broader bibliography
+- 2022: [Insulin-Like Growth Factor, Inflammation, and MRI Markers of Alzheimer’s Disease in Predominantly Middle-Aged Adults](https://openalex.org/W4280562625) — broader bibliography
+- 2022: [Integrative Analysis of Circulating Metabolite Levels That Correlate With Physical Activity and Cardiorespiratory Fitness](https://openalex.org/W4280558860) — broader bibliography
+- 2022: [Lifetime Risk of Heart Failure Among Participants in the Framingham Study](https://openalex.org/W4205115960) — broader bibliography
+- 2022: [Longitudinal Metabolite Associations With Cardiovascular Comorbidity in Pediatric CKD](https://openalex.org/W4397047779) — broader bibliography
+- 2022: [Longitudinal multivariable trajectory risk clusters and sex-specific association with MRI-derived cardiac function and structure in a population-based sample](https://openalex.org/W4293585610) — broader bibliography
+- 2022: [Lymphocyte activation gene-3-associated protein networks are associated with HDL-cholesterol and mortality in the Trans-omics for Precision Medicine program](https://openalex.org/W4225273740) — broader bibliography
+- 2022: [Mendelian randomization supports bidirectional causality between telomere length and clonal hematopoiesis of indeterminate potential](https://openalex.org/W4224239770) — broader bibliography
+- 2022: [Meta-analysis of genome-wide association studies identifies ancestry-specific associations underlying circulating total tau levels](https://openalex.org/W4223470668) — broader bibliography
+- 2022: [Metabolite profiling of CKD progression in the chronic renal insufficiency cohort study](https://openalex.org/W4294052431) — broader bibliography
+- 2022: [Multi-system trajectories and the incidence of heart failure in the Framingham Offspring Study](https://openalex.org/W4281571415) — broader bibliography
+- 2022: [Newer Drugs to Reduce High Blood Pressure and Mitigate Hypertensive Target Organ Damage](https://openalex.org/W4213223699) — broader bibliography
+- 2022: [Notable paradoxical phenomena in associations between cardiovascular health score, subclinical and clinical cardiovascular disease in the community: The Framingham Heart Study](https://openalex.org/W4229077873) — broader bibliography
+- 2022: [Plasma Biomarkers as Risk Factors for Incident CKD](https://openalex.org/W4221116110) — broader bibliography
+- 2022: [Plasma Protein Biomarkers of Healthy Dietary Patterns: Results from the Atherosclerosis Risk in Communities Study and the Framingham Heart Study](https://openalex.org/W4312058663) — broader bibliography
+- 2022: [Plasma proteomic signature of decline in gait speed and grip strength](https://openalex.org/W4308255671) — broader bibliography
+- 2022: [Polygenic transcriptome risk scores for COPD and lung function improve cross-ethnic portability of prediction in the NHLBI TOPMed program](https://openalex.org/W4226476757) — broader bibliography
+- 2022: [Powerful, scalable and resource-efficient meta-analysis of rare variant associations in large whole genome sequencing studies](https://openalex.org/W4312181330) — broader bibliography
+- 2022: [Predictors of incident diabetes in two populations: framingham heart study and hispanic community health study / study of latinos](https://openalex.org/W4281560889) — broader bibliography
+- 2022: [Prevalence, Predictors, Progression, and Prognosis of Hypertension Subtypes in the Framingham Heart Study](https://openalex.org/W4220817383) — broader bibliography
+- 2022: [Prognostic importance of atrial fibrillation in heart failure according to time elapsed since diagnosis](https://openalex.org/W4229078630) — broader bibliography
+- 2022: [Prospective Association of Daily Steps With Cardiovascular Disease: A Harmonized Meta-Analysis](https://openalex.org/W4311963388) — broader bibliography
+- 2022: [Proteomics and Population Biology in the Cardiovascular Health Study (CHS): design of a study with mentored access and active data sharing](https://openalex.org/W4284678265) — broader bibliography
+- 2022: [Quantitative Comparison of Statistical Methods for Analyzing Human Metabolomics Data](https://openalex.org/W2762256789) — broader bibliography
+- 2022: [Rare coding variants in RCN3 are associated with blood pressure](https://openalex.org/W4212909422) — broader bibliography
+- 2022: [Rare genetic variants explain missing heritability in smoking](https://openalex.org/W4289783522) — broader bibliography
+- 2022: [Red Blood Cell DHA Is Inversely Associated with Risk of Incident Alzheimer’s Disease and All-Cause Dementia: Framingham Offspring Study](https://openalex.org/W4282840383) — broader bibliography
+- 2022: [Red blood cell fatty acid patterns from 7 countries: Focus on the Omega-3 index](https://openalex.org/W4221131425) — broader bibliography
+- 2022: [Relations of Metabolic Health and Obesity to Brain Aging in Young to Middle‐Aged Adults](https://openalex.org/W4214542672) — broader bibliography
+- 2022: [Relations of postural change in blood pressure with hypertension-mediated organ damage in middle-aged adults of the Framingham heart study: A cross-sectional study](https://openalex.org/W4308007037) — broader bibliography
+- 2022: [Response of circulating metabolites to an oral glucose challenge and risk of cardiovascular disease and mortality in the community](https://openalex.org/W4306292511) — broader bibliography
+- 2022: [Standardized measurement of abdominal muscle by computed tomography: association with cardiometabolic risk in the Framingham Heart Study](https://openalex.org/W4283771101) — broader bibliography
+- 2022: [Targeted Genome Sequencing Identifies Multiple Rare Variants in Caveolin-1 Associated with Obstructive Sleep Apnea](https://openalex.org/W4285084446) — broader bibliography
+- 2022: [Temporal Trends in Incidence of Premature Cardiovascular Disease Over the Past 7 Decades: The Framingham Heart Study](https://openalex.org/W4297964766) — broader bibliography
+- 2022: [Temporal Trends in the Remaining Lifetime Risk of Cardiovascular Disease Among Middle-Aged Adults Across 6 Decades: The Framingham Study](https://openalex.org/W4224024555) — broader bibliography
+- 2022: [Testican-2 Is Associated with Reduced Risk of Incident ESKD](https://openalex.org/W4307427350) — broader bibliography
+- 2022: [The Association of Protein Biomarkers With Incident Heart Failure With Preserved and Reduced Ejection Fraction](https://openalex.org/W4310940465) — broader bibliography
+- 2022: [The Value of Rare Genetic Variation in the Prediction of Common Obesity in European Ancestry Populations](https://openalex.org/W4225329111) — broader bibliography
+- 2022: [The association of lung function and pulmonary vasculature volume with cardiorespiratory fitness in the community](https://openalex.org/W4205877338) — broader bibliography
+- 2022: [The relationship between interstitial lung abnormalities, mortality, and multimorbidity: a cohort study](https://openalex.org/W4283749976) — broader bibliography
+- 2022: [Trans Fatty Acid Biomarkers and Incident Type 2 Diabetes: Pooled Analysis of 12 Prospective Cohort Studies in the Fatty Acids and Outcomes Research Consortium (FORCE)](https://openalex.org/W4210968404) — broader bibliography
+- 2022: [Trans-ethnic genome-wide association study of blood metabolites in the Chronic Renal Insufficiency Cohort (CRIC) study](https://openalex.org/W4210422824) — broader bibliography
+- 2022: [Transcriptional Dysregulation Underlies Both Monogenic Arrhythmia Syndrome and Common Modifiers of Cardiac Repolarization](https://openalex.org/W4313281258) — broader bibliography
+- 2022: [Using Machine Learning to Identify Metabolomic Signatures of Pediatric Chronic Kidney Disease Etiology](https://openalex.org/W4205171550) — broader bibliography
+- 2022: [Whole genome DNA and RNA sequencing of whole blood elucidates the genetic architecture of gene expression underlying a wide range of diseases](https://openalex.org/W4310057525) — broader bibliography
+- 2022: [Whole genome sequence analysis of blood lipid levels in >66,000 individuals](https://openalex.org/W4304193755) — broader bibliography
+- 2022: [Whole genome sequence association analysis of fasting glucose and fasting insulin levels in diverse cohorts from the NHLBI TOPMed program](https://openalex.org/W4288084674) — broader bibliography
+- 2022: [Whole-exome sequencing study identifies four novel gene loci associated with diabetic kidney disease](https://openalex.org/W4310362045) — broader bibliography
+- 2022: [Wnt Signaling Interactor WTIP (Wilms Tumor Interacting Protein) Underlies Novel Mechanism for Cardiac Hypertrophy](https://openalex.org/W4281756931) — broader bibliography
+- 2021: [A System for Phenotype Harmonization in the National Heart, Lung, and Blood Institute Trans-Omics for Precision Medicine (TOPMed) Program](https://openalex.org/W3154620011) — broader bibliography
+- 2021: [A framework for detecting noncoding rare variant associations of large-scale whole-genome sequencing studies](https://doi.org/10.1101/2021.11.05.467531) — BU attributed
+- 2021: [A high-resolution HLA reference panel capturing global population diversity enables multi-ancestry fine-mapping in HIV host response](https://doi.org/10.1038/s41588-021-00935-7) — BU attributed
+- 2021: [Abnormal hearing patterns are not associated with endothelium-dependent vasodilation and carotid intima–media thickness: The Framingham Heart Study](https://doi.org/10.1177/1358863x211025087) — BU attributed
+- 2021: [Accelerometer-Measured, Habitual Physical Activity and Circulating Brain-Derived Neurotrophic Factor: A Cross-Sectional Study](https://openalex.org/W3216215496) — broader bibliography
+- 2021: [Adiposity and Obesity-Related Metabolomics: The CRIC Study](http://dx.doi.org/10.1681/asn.20213210s137c) — BU attributed
+- 2021: [Age dependent associations of risk factors with heart failure: pooled population based cohort study](https://doi.org/10.1136/bmj.n461) — BU attributed
+- 2021: [Aortic Root Diameter and Arterial Stiffness: Conjoint Relations to the Incidence of Cardiovascular Disease in the Framingham Heart Study](https://doi.org/10.1161/hypertensionaha.121.17702) — BU attributed
+- 2021: [Arteriosclerosis, Atherosclerosis, and Cardiovascular Health: Joint Relations to the Incidence of Cardiovascular Disease](https://doi.org/10.1161/hypertensionaha.121.18075) — BU attributed
+- 2021: [Association of Blood Pressure and Heart Rate Responses to Submaximal Exercise With Incident Heart Failure: The Framingham Heart Study](https://doi.org/10.1161/jaha.120.019460) — BU attributed
+- 2021: [Association of Estimated Cardiorespiratory Fitness in Midlife With Cardiometabolic Outcomes and Mortality](https://doi.org/10.1001/jamanetworkopen.2021.31284) — BU attributed
+- 2021: [Association of Mildly Reduced Kidney Function With Cardiovascular Disease: The Framingham Heart Study](https://doi.org/10.1161/jaha.120.020301) — BU attributed
+- 2021: [Association of antecedent cardiovascular risk factor levels and trajectories with cardiovascular magnetic resonance-derived cardiac function and structure](https://doi.org/10.1186/s12968-020-00698-w) — BU attributed
+- 2021: [Association of clonal hematopoiesis with chronic obstructive pulmonary disease](https://doi.org/10.1182/blood.2021013531) — BU attributed
+- 2021: [Association of lung diffusion capacity with cardiac remodeling and risk of heart failure: The Framingham heart study](https://doi.org/10.1371/journal.pone.0246355) — BU attributed
+- 2021: [Association of mitochondrial DNA copy number with cardiometabolic diseases](https://doi.org/10.1016/j.xgen.2021.100006) — BU attributed
+- 2021: [Association of sex-specific differences in lipoprotein(a) concentrations with cardiovascular mortality in individuals with type 2 diabetes mellitus](https://doi.org/10.1186/s12933-021-01363-x) — BU attributed
+- 2021: [Associations of Plasma Biomarkers of Inflammation, Fibrosis, and Kidney Tubular Injury With Progression of Diabetic Kidney Disease: A Cohort Study](https://doi.org/10.1053/j.ajkd.2021.09.018) — BU attributed
+- 2021: [Associations of circulating dimethylarginines with the metabolic syndrome in the Framingham Offspring study](https://doi.org/10.1371/journal.pone.0254577) — BU attributed
+- 2021: [Associations of the Mediterranean-Dietary Approaches to Stop Hypertension Intervention for Neurodegenerative Delay diet with cardiac remodelling in the community: the Framingham Heart Study](https://doi.org/10.1017/s0007114521000660) — BU attributed
+- 2021: [BinomiRare: A robust test for association of a rare genetic variant with a binary outcome for mixed models and any case-control proportion](https://doi.org/10.1016/j.xhgg.2021.100040) — BU attributed
+- 2021: [Biological Pathways in Adolescent Aortic Stiffness](https://doi.org/10.1161/jaha.120.018419) — BU attributed
+- 2021: [Biomarkers representing key aging-related biological pathways are associated with subclinical atherosclerosis and all-cause mortality: The Framingham Study](https://doi.org/10.1371/journal.pone.0251308) — BU attributed
+- 2021: [Blood DNA Methylation and Incident Coronary Heart Disease: Evidence From the Strong Heart Study](https://doi.org/10.1001/jamacardio.2021.2704) — BU attributed
+- 2021: [Cardiac MRI shows an association of lower cardiorespiratory fitness with decreased myocardial mass and higher cardiac stiffness in the general population – The Sedentary's Heart](https://doi.org/10.1016/j.pcad.2021.09.003) — BU attributed
+- 2021: [Cardiovascular Risk Factors Are Associated With Future Cancer](https://doi.org/10.1016/j.jaccao.2020.12.003) — BU attributed
+- 2021: [Chromosome Xq23 is associated with lower atherogenic lipid concentrations and favorable cardiometabolic indices](https://doi.org/10.1038/s41467-021-22339-1) — BU attributed
+- 2021: [Circulating growth factors and cardiac remodeling in the community: The Framingham Heart Study](https://doi.org/10.1016/j.ijcard.2020.12.088) — BU attributed
+- 2021: [Comparison of proteomic methods in evaluating biomarker-AKI associations in cardiac surgery patients](https://doi.org/10.1016/j.trsl.2021.07.005) — BU attributed
+- 2021: [Conjoint Associations of Adherence to Physical Activity and Dietary Guidelines With Cardiometabolic Health: The Framingham Heart Study](https://doi.org/10.1161/jaha.120.019800) — BU attributed
+- 2021: [Coronary Artery Calcium Assessed Years Before Was Positively Associated With Subtle White Matter Injury of the Brain in Asymptomatic Middle-Aged Men: The Framingham Heart Study](https://doi.org/10.1161/circimaging.120.011753) — BU attributed
+- 2021: [Deep convolutional neural networks to predict cardiovascular risk from computed tomography](https://doi.org/10.1038/s41467-021-20966-2) — BU attributed
+- 2021: [Deep learning enables genetic analysis of the human thoracic aorta](https://doi.org/10.1038/s41588-021-00962-4) — BU attributed
+- 2021: [Determinants of penetrance and variable expressivity in monogenic metabolic conditions across 77,184 exomes](https://doi.org/10.1038/s41467-021-23556-4) — BU attributed
+- 2021: [Device-measured physical activity, adiposity and mortality: a harmonised meta-analysis of eight prospective cohort studies](https://doi.org/10.1136/bjsports-2021-104827) — BU attributed
+- 2021: [Diet Quality Scores Are Positively Associated with Whole Blood–Derived Mitochondrial DNA Copy Number in the Framingham Heart Study](https://doi.org/10.1093/jn/nxab418) — BU attributed
+- 2021: [Differences in estimates for 10-year risk of cardiovascular disease in Black versus White individuals with identical risk factor profiles using pooled cohort equations: an in silico cohort study](https://doi.org/10.1016/s2589-7500(21)00236-3) — BU attributed
+- 2021: [Digital Peripheral Arterial Tonometry and Cardiovascular Disease Events: The Framingham Heart Study](https://doi.org/10.1161/strokeaha.120.031102) — BU attributed
+- 2021: [Discrepancies in Observed and Predicted Longitudinal Change in Central Hemodynamic Measures: The Framingham Heart Study](https://doi.org/10.1161/hypertensionaha.121.17558) — BU attributed
+- 2021: [Epidemiology of Heart Failure Stages in Middle‐Aged Black People in the Community: Prevalence and Prognosis in the Atherosclerosis Risk in Communities Study](https://doi.org/10.1161/jaha.120.016524) — BU attributed
+- 2021: [Feasibility, Methodology, and Interpretation of Broad-Scale Assessment of Cardiorespiratory Fitness in a Large Community-Based Sample](https://doi.org/10.1016/j.amjcard.2021.07.020) — BU attributed
+- 2021: [Framingham Heart Study: JACC Focus Seminar, 1/8](https://doi.org/10.1016/j.jacc.2021.01.059) — BU attributed
+- 2021: [Genetic and environmental correlations between complex phenotypes differ by race/ethnicity and sex](https://doi.org/10.1101/2021.09.05.21263126) — BU attributed
+- 2021: [Genome sequencing unveils a regulatory landscape of platelet reactivity](https://doi.org/10.1038/s41467-021-23470-9) — BU attributed
+- 2021: [Genome-wide association summary statistics for plasma Lp(a) in the UK Biobank](https://zenodo.org/record/7554928) — BU attributed
+- 2021: [Heart failure risk estimation based on novel biomarkers](https://doi.org/10.1080/14737159.2021.1933446) — BU attributed
+- 2021: [Higher Dietary Inflammatory Index Scores Are Associated With Higher Concentrations of Inflammatory Markers in the Framingham Heart Study](https://doi.org/10.1093/cdn/nzab053_052) — BU attributed
+- 2021: [Hypertension-Mediated Organ Damage: Prevalence, Correlates, and Prognosis in the Community](https://doi.org/10.1161/hypertensionaha.121.18502) — BU attributed
+- 2021: [Identification of novel and rare variants associated with handgrip strength using whole genome sequence data from the NHLBI Trans-Omics in Precision Medicine (TOPMed) Program](https://doi.org/10.1371/journal.pone.0253611) — BU attributed
+- 2021: [Inclusion of Smoking Data in Cardiovascular Disease Risk Estimation](https://doi.org/10.1001/jamacardio.2021.4990) — BU attributed
+- 2021: [Inherited causes of clonal haematopoiesis in 97,691 whole genomes (vol 586 , pg 763, 2020)](https://openalex.org/W3164512392) — broader bibliography
+- 2021: [Intrinsic Frequencies of Carotid Pressure Waveforms Predict Heart Failure Events: The Framingham Heart Study](https://doi.org/10.1161/hypertensionaha.120.15632) — BU attributed
+- 2021: [Joint associations of accelerometer-measured physical activity and BMI with mortality: harmonized meta-analysis of cohort studies: Oral Presentation B12.7](https://hfjc.library.ubc.ca/index.php/HFJC/article/view/574) — BU attributed
+- 2021: [Kidney Function and Aortic Stiffness, Pulsatility, and Endothelial Function in African Americans: The Jackson Heart Study](https://doi.org/10.1016/j.xkme.2021.03.018) — BU attributed
+- 2021: [Lifetime Risk of Heart Failure and Trends in Incidence Rates Among Individuals With Type 2 Diabetes Between 1995 and 2018](https://doi.org/10.1161/jaha.121.021230) — BU attributed
+- 2021: [Matrix Gla Protein Levels Are Associated With Arterial Stiffness and Incident Heart Failure With Preserved Ejection Fraction](https://doi.org/10.1161/atvbaha.121.316664) — BU attributed
+- 2021: [Metabolic Cost of Exercise Initiation in Patients With Heart Failure With Preserved Ejection Fraction vs Community-Dwelling Adults](https://doi.org/10.1001/jamacardio.2021.0292) — BU attributed
+- 2021: [Metabolite Biomarkers of CKD Progression in Children](https://doi.org/10.2215/cjn.00220121) — BU attributed
+- 2021: [Metabolomic Profiles and Heart Failure Risk in Black Adults: Insights From the Jackson Heart Study](https://doi.org/10.1161/circheartfailure.120.007275) — BU attributed
+- 2021: [Mind Diet Adherence and Cognitive Performance in the Framingham Heart Study](https://doi.org/10.3233/jad-201238) — BU attributed
+- 2021: [Multiethnic genome-wide and HLA association study of total serum IgE level](https://doi.org/10.1016/j.jaci.2021.09.011) — BU attributed
+- 2021: [Multiomic Profiling in Black and White Populations Reveals Novel Candidate Pathways in Left Ventricular Hypertrophy and Incident Heart Failure Specific to Black Adults](https://openalex.org/W3162368775) — broader bibliography
+- 2021: [Physical activity and fitness in the community: the Framingham Heart Study](https://doi.org/10.1093/eurheartj/ehab580) — BU attributed
+- 2021: [Plasma EFEMP1 Is Associated with Brain Aging and Dementia: The Framingham Heart Study](https://doi.org/10.3233/jad-215053) — BU attributed
+- 2021: [Plasma Kidney Injury Molecule 1 in CKD: Findings From the Boston Kidney Biopsy Cohort and CRIC Studies](https://doi.org/10.1053/j.ajkd.2021.05.013) — BU attributed
+- 2021: [Plasma Metabolomic Signatures of Healthy Dietary Patterns in the Chronic Renal Insufficiency Cohort (CRIC) Study](https://doi.org/10.1093/jn/nxab203) — BU attributed
+- 2021: [Plasma Oxalate and Risk of Adverse Outcomes in CKD](http://dx.doi.org/10.1681/asn.20213210s1688c) — BU attributed
+- 2021: [Population sequencing data reveal a compendium of mutational processes in the human germ line](https://doi.org/10.1126/science.aba7408) — BU attributed
+- 2021: [Population study of the gut microbiome: associations with diet, lifestyle, and cardiometabolic disease](https://doi.org/10.1186/s13073-021-01007-5) — BU attributed
+- 2021: [Presence and transmission of mitochondrial heteroplasmic mutations in human populations of European and African ancestry](https://doi.org/10.1016/j.mito.2021.07.004) — BU attributed
+- 2021: [Prognostic Significance of Echocardiographic Measures of Cardiac Remodeling in the Community](https://doi.org/10.1007/s11886-021-01512-4) — BU attributed
+- 2021: [Progress and Research Priorities in Imaging Genomics for Heart and Lung Disease: Summary of an NHLBI Workshop](https://doi.org/10.1161/circimaging.121.012943) — BU attributed
+- 2021: [Proteomic profiling reveals biomarkers and pathways in type 2 diabetes risk](https://doi.org/10.1172/jci.insight.144392) — BU attributed
+- 2021: [Rare Coding Variants Associated With Electrocardiographic Intervals Identify Monogenic Arrhythmia Susceptibility Genes: A Multi-Ancestry Analysis](https://doi.org/10.1161/circgen.120.003300) — BU attributed
+- 2021: [Rare coding variants in 35 genes associate with circulating lipid levels—A multi-ancestry analysis of 170,000 exomes](https://doi.org/10.1016/j.ajhg.2021.11.021) — BU attributed
+- 2021: [Relations of arterial stiffness and endothelial dysfunction with incident venous thromboembolism](https://doi.org/10.1016/j.thromres.2021.06.012) — BU attributed
+- 2021: [Sequencing of 53,831 diverse genomes from the NHLBI TOPMed Program](https://doi.org/10.1038/s41586-021-03205-y) — BU attributed
+- 2021: [Sex Differences in the Associations of Visceral Adipose Tissue and Cardiometabolic and Cardiovascular Disease Risk: The Framingham Heart Study](https://doi.org/10.1161/jaha.120.019968) — BU attributed
+- 2021: [Sex-Specific Prevalence, Incidence, and Mortality Associated With Atrial Fibrillation in Heart Failure](https://doi.org/10.1016/j.jacep.2021.02.021) — BU attributed
+- 2021: [Shared Genetic and Environmental Architecture of Cardiac Phenotypes Assessed via Echocardiography: The Framingham Heart Study](https://doi.org/10.1161/circgen.120.003244) — BU attributed
+- 2021: [The Association of Aging Biomarkers, Interstitial Lung Abnormalities, and Mortality](https://openalex.org/W3094049770) — broader bibliography
+- 2021: [The Genomics of Heart Failure: Design and Rationale of the HERMES Consortium](https://doi.org/10.1002/ehf2.13517) — BU attributed
+- 2021: [The Molecular Basis of Predicting Atherosclerotic Cardiovascular Disease Risk](https://doi.org/10.1161/circresaha.120.315890) — BU attributed
+- 2021: [Urine Biomarkers of Kidney Tubule Health, Injury, and Inflammation are Associated with Progression of CKD in Children](https://doi.org/10.1681/asn.2021010094) — BU attributed
+- 2021: [Using an erythrocyte fatty acid fingerprint to predict risk of all-cause mortality: the Framingham Offspring Cohort](https://doi.org/10.1093/ajcn/nqab195) — BU attributed
+- 2021: [Variant-specific inflation factors for assessing population stratification at the phenotypic variance level](https://doi.org/10.1038/s41467-021-23655-2) — BU attributed
+- 2021: [Whole genome sequence analyses of eGFR in 23,732 people representing multiple ancestries in the NHLBI trans-omics for precision medicine (TOPMed) consortium](https://doi.org/10.1016/j.ebiom.2020.103157) — BU attributed
+- 2021: [Whole genome sequence analysis of platelet traits in the NHLBI Trans-Omics for Precision Medicine (TOPMed) initiative](https://doi.org/10.1093/hmg/ddab252) — BU attributed
+- 2021: [Whole-Genome Sequencing Association Analyses of Stroke and Its Subtypes in Ancestrally Diverse Populations From Trans-Omics for Precision Medicine Project](https://doi.org/10.1161/strokeaha.120.031792) — BU attributed
+- 2021: [Whole-genome association analyses of sleep-disordered breathing phenotypes in the NHLBI TOPMed program](https://doi.org/10.1186/s13073-021-00917-8) — BU attributed
+- 2021: [Whole-genome sequencing association analysis of quantitative red blood cell phenotypes: The NHLBI TOPMed program](https://doi.org/10.1016/j.ajhg.2021.04.003) — BU attributed
+- 2021: [Whole-genome sequencing in diverse subjects identifies genetic correlates of leukocyte traits: The NHLBI TOPMed program](https://doi.org/10.1016/j.ajhg.2021.08.007) — BU attributed
+- 2020: [A Contemporary Approach to Hypertensive Cardiomyopathy: Reversing Left Ventricular Hypertrophy](https://doi.org/10.1007/s11906-020-01092-8) — BU attributed
+- 2020: [ASSOCIATION OF BLOOD PRESSURE AND HEART RATE RESPONSES TO EXERCISE WITH INCIDENT HEART FAILURE: FRAMINGHAM HEART STUDY](https://openalex.org/W3011850396) — broader bibliography
+- 2020: [Accelerometer-assessed physical activity and incident diabetes in a population covering the adult life span: the Hispanic Community Health Study/Study of Latinos](https://doi.org/10.1093/ajcn/nqaa232) — BU attributed
+- 2020: [An Early-Onset Subgroup of Type 2 Diabetes: A Multigenerational, Prospective Analysis in the Framingham Heart Study](https://doi.org/10.2337/dc19-1758) — BU attributed
+- 2020: [An update on genetic risk scores for coronary artery disease: are they useful for predicting disease risk and guiding clinical decisions?](https://doi.org/10.1080/14779072.2020.1797489) — BU attributed
+- 2020: [Aptamer-Based Proteomic Platform Identifies Novel Protein Predictors of Incident Heart Failure and Echocardiographic Traits](https://doi.org/10.1161/circheartfailure.119.006749) — BU attributed
+- 2020: [Association of Blood Pressure Responses to Submaximal Exercise in Midlife With the Incidence of Cardiovascular Outcomes and All‐Cause Mortality: The Framingham Heart Study](https://doi.org/10.1161/jaha.119.015554) — BU attributed
+- 2020: [Association of Cardiorespiratory Fitness and Hemodynamic Responses to Submaximal Exercise Testing With the Incidence of Chronic Kidney Disease: The Framingham Heart Study](https://doi.org/10.1016/j.mayocp.2019.11.004) — BU attributed
+- 2020: [Association of Changes in Cardiovascular Health Metrics and Risk of Subsequent Cardiovascular Disease and Mortality](https://doi.org/10.1161/jaha.120.017458) — BU attributed
+- 2020: [Association of Circulating Metabolites in Plasma or Serum and Risk of Stroke: Meta-analysis From 7 Prospective Cohorts](https://doi.org/10.1212/wnl.0000000000011236) — BU attributed
+- 2020: [Association of Exhaled Carbon Monoxide With Ideal Cardiovascular Health, Circulating Biomarkers, and Incidence of Heart Failure in the Framingham Offspring Study](https://doi.org/10.1161/jaha.120.016762) — BU attributed
+- 2020: [Association of FADS1/2 Locus Variants and Polyunsaturated Fatty Acids With Aortic Stenosis](https://doi.org/10.1001/jamacardio.2020.0246) — BU attributed
+- 2020: [Association of Lower Plasma Homoarginine Concentrations with Greater Risk of All-Cause Mortality in the Community: The Framingham Offspring Study](https://doi.org/10.3390/jcm9062016) — BU attributed
+- 2020: [Association of Multiple Plasma Biomarker Concentrations with Progression of Prevalent Diabetic Kidney Disease: Findings from the Chronic Renal Insufficiency Cohort (CRIC) Study](https://doi.org/10.1681/asn.2020040487) — BU attributed
+- 2020: [Association of plasma EFEMP1 with brain aging and dementia](https://doi.org/10.1002/alz.041009) — BU attributed
+- 2020: [Association of subclinical atherosclerosis with echocardiographic indices of cardiac remodeling: The Framingham Study](https://doi.org/10.1371/journal.pone.0233321) — BU attributed
+- 2020: [Association of the Duration of Ideal Cardiovascular Health Through Adulthood With Cardiometabolic Outcomes and Mortality in the Framingham Offspring Study](https://doi.org/10.1001/jamacardio.2020.0109) — BU attributed
+- 2020: [Associations of accelerometer-measured physical activity and sedentary time with chronic kidney disease: The Framingham Heart Study](https://doi.org/10.1371/journal.pone.0234825) — BU attributed
+- 2020: [Associations of ω-3 Fatty Acids With Interstitial Lung Disease and Lung Imaging Abnormalities Among Adults](https://openalex.org/W3070752972) — broader bibliography
+- 2020: [Cardiovascular health, genetic risk, and risk of dementia in the Framingham Heart Study](https://doi.org/10.1212/wnl.0000000000010306) — BU attributed
+- 2020: [Cholesterol Metabolism by Uncultured Human Gut Bacteria Influences Host Cholesterol Level](https://doi.org/10.1016/j.chom.2020.05.013) — BU attributed
+- 2020: [Circulating ceramide ratios and risk of vascular brain aging and dementia](https://doi.org/10.1002/acn3.50973) — BU attributed
+- 2020: [Circulating testican-2 is a podocyte-derived marker of kidney health](https://doi.org/10.1073/pnas.2009606117) — BU attributed
+- 2020: [Clinical Associations of Vascular Stiffness, Microvascular Dysfunction, and Prevalent Cardiovascular Disease in a Black Cohort: The Jackson Heart Study](https://doi.org/10.1161/jaha.120.017018) — BU attributed
+- 2020: [Clinical Course After a First Episode of Heart Failure: Insights from the Framingham Heart Study](https://doi.org/10.1002/ejhf.1918) — BU attributed
+- 2020: [Clinical and Hemodynamic Associations and Prognostic Implications of Ventilatory Efficiency in Patients With Preserved Left Ventricular Systolic Function](https://doi.org/10.1161/circheartfailure.119.006729) — BU attributed
+- 2020: [Comprehensive Metabolic Phenotyping Refines Cardiovascular Risk in Young Adults](https://doi.org/10.1161/circulationaha.120.047689) — BU attributed
+- 2020: [Coronary Artery Calcium Score–Directed Primary Prevention With Statins on the Basis of the 2018 American College of Cardiology/American Heart Association/Multisociety Cholesterol Guidelines](https://doi.org/10.1161/jaha.120.018342) — BU attributed
+- 2020: [De novo mutations across 1,465 diverse genomes reveal mutational insights and reductions in the Amish founder population](https://openalex.org/W3001704276) — broader bibliography
+- 2020: [Diastolic dysfunction and cognitive impairment](https://doi.org/10.1002/alz.038487) — BU attributed
+- 2020: [Dietary Patterns, Ceramide Ratios, and Risk of All-Cause and Cause-Specific Mortality: The Framingham Offspring Study](https://doi.org/10.1093/jn/nxaa269) — BU attributed
+- 2020: [Discovery of rare variants associated with blood pressure regulation through meta-analysis of 1.3 million individuals](https://doi.org/10.1038/s41588-020-00713-x) — BU attributed
+- 2020: [Dynamic incorporation of multiple in silico functional annotations empowers rare variant association analysis of large whole-genome sequencing studies at scale](https://doi.org/10.1038/s41588-020-0676-4) — BU attributed
+- 2020: [EDEM3 Modulates Plasma Triglyceride Level through Its Regulation of LRP1 Expression](https://openalex.org/W3012326314) — broader bibliography
+- 2020: [Eicosanoid Inflammatory Mediators Are Robustly Associated With Blood Pressure in the General Population](https://doi.org/10.1161/jaha.120.017598) — BU attributed
+- 2020: [FIB-4 stage of liver fibrosis is associated with incident heart failure with preserved, but not reduced, ejection fraction among people with and without HIV or hepatitis C](https://doi.org/10.1016/j.pcad.2020.02.010) — BU attributed
+- 2020: [Familial Clustering of Aortic Size, Aneurysms, and Dissections in the Community](https://doi.org/10.1161/circulationaha.120.045990) — BU attributed
+- 2020: [Genetic Architecture of Circulating Very-Long-Chain (C24:0 and C22:0) Ceramide Concentrations](https://doi.org/10.12997/jla.2020.9.1.172) — BU attributed
+- 2020: [Genome-Wide Association Study Highlights APOH as a Novel Locus for Lipoprotein(a) Levels—Brief Report](https://doi.org/10.1161/atvbaha.120.314965) — BU attributed
+- 2020: [Genome-wide association and Mendelian randomisation analysis provide insights into the pathogenesis of heart failure](https://doi.org/10.1038/s41467-019-13690-5) — BU attributed
+- 2020: [Growth Differentiation Factor 15 and NT‐proBNP as Blood‐Based Markers of Vascular Brain Injury and Dementia](https://doi.org/10.1161/jaha.119.014659) — BU attributed
+- 2020: [High-throughput digitization of analog human echocardiography data](https://doi.org/10.1016/j.mex.2020.101159) — BU attributed
+- 2020: [How to Diagnose Heart Failure with Preserved Ejection Fraction: The HFA–PEFF Diagnostic Algorithm: A Consensus Recommendation from the Heart Failure Association (HFA) of the European Society of Cardiology (ESC)](https://doi.org/10.1002/ejhf.1741) — BU attributed
+- 2020: [Inherited causes of clonal haematopoiesis in 97,691 whole genomes](https://doi.org/10.1038/s41586-020-2819-2) — BU attributed
+- 2020: [Joint associations of accelerometer-measured physical activity and sedentary time with all-cause mortality: a harmonised meta-analysis in more than 44 000 middle-aged and older individuals](https://doi.org/10.1136/bjsports-2020-103270) — BU attributed
+- 2020: [Joint influences of obesity, diabetes, and hypertension on indices of ventricular remodeling: Findings from the community-based Framingham Heart Study](https://doi.org/10.1371/journal.pone.0243199) — BU attributed
+- 2020: [Left Ventricular Mass and Incident Chronic Kidney Disease](https://doi.org/10.1161/hypertensionaha.119.14258) — BU attributed
+- 2020: [Life Course Developmental Approach to Cardiovascular Health and Cardiovascular Disease Prevention](https://doi.org/10.1016/j.jacc.2020.10.011) — BU attributed
+- 2020: [Loss-of-function genomic variants highlight potential therapeutic targets for cardiovascular disease](https://doi.org/10.1038/s41467-020-20086-3) — BU attributed
+- 2020: [Lower Cardiorespiratory Fitness Is Associated With a Smaller and Stiffer Heart: The Sedentary's Heart](https://openalex.org/W3087648993) — broader bibliography
+- 2020: [Metabolic Architecture of Acute Exercise Response in Middle-Aged Adults in the Community](https://doi.org/10.1161/circulationaha.120.050281) — BU attributed
+- 2020: [Metabolomic Signatures of Cardiac Remodelling and Heart Failure Risk in the Community](https://doi.org/10.1002/ehf2.12923) — BU attributed
+- 2020: [Metabolomics Insights into Osteoporosis Through Association With Bone Mineral Density](https://doi.org/10.1002/jbmr.4240) — BU attributed
+- 2020: [Network analysis to identify proteomic markers for brain aging and dementia in healthy older adults](https://doi.org/10.1002/alz.037711) — BU attributed
+- 2020: [OXIDIZED PHOSPHOLIPID, LIPOPROTEIN(A), AND AORTIC VALVE CALCIFICATION: A POOLED ANALYSIS OF THE FRAMINGHAM HEART STUDY AND THE MULTI-ETHNIC STUDY OF ATHEROSCLEROSIS](https://openalex.org/W3010723110) — broader bibliography
+- 2020: [Pathophysiology of Hypertensive Heart Disease: Beyond Left Ventricular Hypertrophy](https://doi.org/10.1007/s11906-020-1017-9) — BU attributed
+- 2020: [Performance of the Pooled Cohort Equations to Estimate Atherosclerotic Cardiovascular Disease Risk by Body Mass Index](https://doi.org/10.1001/jamanetworkopen.2020.23242) — BU attributed
+- 2020: [Plasma Biomarkers of Tubular Injury and Inflammation Are Associated with CKD Progression in Children](https://doi.org/10.1681/asn.2019070723) — BU attributed
+- 2020: [Population sequencing data reveal a compendium of mutational processes in human germline](https://doi.org/10.1101/2020.01.10.893024) — BU attributed
+- 2020: [Predictors of coronary artery calcium among 20-30-year-olds: The Coronary Artery Calcium Consortium](https://doi.org/10.1016/j.atherosclerosis.2020.04.006) — BU attributed
+- 2020: [Preheart failure comorbidities and impact on prognosis in heart failure patients: a nationwide study](https://doi.org/10.1111/joim.13033) — BU attributed
+- 2020: [Premature Parental Cardiovascular Disease and Subclinical Disease Burden in the Offspring](https://doi.org/10.1161/jaha.119.015406) — BU attributed
+- 2020: [Prognosis of “pre-heart failure” clinical phenotypes](https://doi.org/10.1371/journal.pone.0231254) — BU attributed
+- 2020: [Proteomic Profiling in Biracial Cohorts Implicates DC-SIGN as a Mediator of Genetic Risk in COVID-19](https://doi.org/10.1101/2020.06.09.20125690) — BU attributed
+- 2020: [Proteomic Signatures of Lifestyle Risk Factors for Cardiovascular Disease: A Cross‐Sectional Analysis of the Plasma Proteome in the Framingham Heart Study](https://doi.org/10.1161/jaha.120.018020) — BU attributed
+- 2020: [Proteomic and Metabolomic Correlates of Healthy Dietary Patterns: The Framingham Heart Study](https://doi.org/10.3390/nu12051476) — BU attributed
+- 2020: [Radiomics of Coronary Artery Calcium in the Framingham Heart Study](https://doi.org/10.1148/ryct.2020190119) — BU attributed
+- 2020: [Rare Non-coding Variation Identified by Large Scale Whole Genome Sequencing Reveals Unexplained Heritability of Type 2 Diabetes](https://doi.org/10.1101/2020.11.13.20221812) — BU attributed
+- 2020: [Relations between plasma microRNAs, echocardiographic markers of atrial remodeling, and atrial fibrillation: Data from the Framingham Offspring study](https://doi.org/10.1371/journal.pone.0236960) — BU attributed
+- 2020: [Restarting Human Participant Research at Community‐based Observational Studies during the COVID‐19 Pandemic](https://openalex.org/W3090852218) — broader bibliography
+- 2020: [Risks of Incident Cardiovascular Disease Associated With Concomitant Elevations in Lipoprotein(a) and Low‐Density Lipoprotein Cholesterol—The Framingham Heart Study](https://doi.org/10.1161/jaha.119.014711) — BU attributed
+- 2020: [Searching for parent-of-origin effects on cardiometabolic traits in imprinted genomic regions](https://doi.org/10.1038/s41431-019-0568-1) — BU attributed
+- 2020: [Sex-Specific Associations of Cardiovascular Risk Factors and Biomarkers With Incident Heart Failure](https://doi.org/10.1016/j.jacc.2020.07.044) — BU attributed
+- 2020: [Systemic Biomarkers of Lung Function and FEV 1 Decline Across Multiple Cohorts](https://doi.org/10.2139/ssrn.3684473) — BU attributed
+- 2020: [The association of non‐alcoholic fatty liver disease and cardiac structure and function—Framingham Heart Study](https://doi.org/10.1111/liv.14600) — BU attributed
+- 2020: [The southern rural health and mortality penalty: A review of regional health inequities in the United States](https://doi.org/10.1016/j.socscimed.2020.113443) — BU attributed
+- 2020: [Whole genome sequence analysis of pulmonary function and COPD in 19,996 multi-ethnic participants](https://doi.org/10.1038/s41467-020-18334-7) — BU attributed
+- 2019: [70-year legacy of the Framingham Heart Study](https://openalex.org/W2944646092) — broader bibliography
+- 2019: [A Single Visualization Technique for Displaying Multiple Metabolite–Phenotype Associations](https://openalex.org/W2766453751) — broader bibliography
+- 2019: [A fully adjusted two‐stage procedure for rank‐normalization in genetic association studies](https://openalex.org/W2951406577) — broader bibliography
+- 2019: [ASSOCIATIONS OF OCCUPANT MOTOR VEHICLE CRASH WITH FUTURE HEART FAILURE AND ISCHEMIC STROKE IN OLDER ADULTS](https://openalex.org/W2945296795) — broader bibliography
+- 2019: [Accelerometer‐determined physical activity and cognitive function in middle‐aged and older adults from two generations of the Framingham Heart Study](https://openalex.org/W2980939000) — broader bibliography
+- 2019: [Application of non-HDL cholesterol for population-based cardiovascular risk stratification: results from the Multinational Cardiovascular Risk Consortium](https://openalex.org/W2991680466) — broader bibliography
+- 2019: [Association of Accelerometer-Measured Light-Intensity Physical Activity With Brain Volume: The Framingham Heart Study](https://openalex.org/W2935721701) — broader bibliography
+- 2019: [Association of Circulating Ceramides With Cardiac Structure and Function in the Community: The Framingham Heart Study](https://openalex.org/W2976599640) — broader bibliography
+- 2019: [Association of Circulating Tissue Inhibitor of Metalloproteinases‐1 and Procollagen Type III Aminoterminal Peptide Levels With Incident Heart Failure and Chronic Kidney Disease](https://openalex.org/W2924311683) — broader bibliography
+- 2019: [Association of Smoking Cessation With Subsequent Risk of Cardiovascular Disease](https://openalex.org/W2969436956) — broader bibliography
+- 2019: [Association of Variability in Body Mass Index and Metabolic Health With Cardiometabolic Disease Risk](https://openalex.org/W2923419479) — broader bibliography
+- 2019: [Associations of Blood Pressure and Cholesterol Levels During Young Adulthood With Later Cardiovascular Events](https://openalex.org/W2961871611) — broader bibliography
+- 2019: [Circulating IGFBP‐2: a novel biomarker for incident dementia](https://openalex.org/W2966054655) — broader bibliography
+- 2019: [Circulating fibroblast growth factor 23 levels and incident dementia: The Framingham heart study](https://openalex.org/W2920426414) — broader bibliography
+- 2019: [Circulating metabolites and general cognitive ability and dementia: Evidence from 11 cohort studies (vol 14, pg 707, 2018)](https://openalex.org/W2921745551) — broader bibliography
+- 2019: [Cumulative sugar-sweetened beverage consumption is associated with higher concentrations of circulating ceramides in the Framingham Offspring Cohort](https://openalex.org/W2996245189) — broader bibliography
+- 2019: [Directed Non-targeted Mass Spectrometry and Chemical Networking for Discovery of Eicosanoids and Related Oxylipins](https://openalex.org/W2910713597) — broader bibliography
+- 2019: [Divergent Temporal Trends in Morbidity and Mortality Related to Heart Failure and Atrial Fibrillation: Age, Sex, Race, and Geographic Differences in the United States, 1991–2015](https://openalex.org/W2937172237) — broader bibliography
+- 2019: [Dose-response associations between accelerometry measured physical activity and sedentary time and all cause mortality: systematic review and harmonised meta-analysis](https://openalex.org/W2963967346) — broader bibliography
+- 2019: [Efficient Variant Set Mixed Model Association Tests for Continuous and Binary Traits in Large-Scale Whole-Genome Sequencing Studies](https://openalex.org/W2952169426) — broader bibliography
+- 2019: [Endogenous circulating testosterone and sex hormone‐binding globulin levels and measures of myocardial structure and function: the Framingham Heart Study](https://openalex.org/W2912620061) — broader bibliography
+- 2019: [Exome sequencing of 20,791 cases of type 2 diabetes and 24,440 controls](https://openalex.org/W2945877977) — broader bibliography
+- 2019: [Familial Clustering of Cardiac Conduction Defects and Pacemaker Insertion](https://openalex.org/W2949942630) — broader bibliography
+- 2019: [Genome-wide meta-analysis of variant-by-diuretic interactions as modulators of lipid traits in persons of European and African ancestry](https://openalex.org/W2994565721) — broader bibliography
+- 2019: [Genome‐wide meta‐analysis of SNP and antihypertensive medication interactions on left ventricular traits in African Americans](https://openalex.org/W2967975550) — broader bibliography
+- 2019: [Glycoproteomic Profiling Provides Candidate Myocardial Infarction Predictors of Later Progression to Heart Failure](https://openalex.org/W2910776150) — broader bibliography
+- 2019: [How to diagnose heart failure with preserved ejection fraction: the HFA–PEFF diagnostic algorithm: a consensus recommendation from the Heart Failure Association (HFA) of the European Society of Cardiology (ESC)](https://openalex.org/W2971111962) — broader bibliography
+- 2019: [Impact of Rare and Common Genetic Variants on Diabetes Diagnosis by Hemoglobin A1c in Multi-Ancestry Cohorts: The Trans-Omics for Precision Medicine Program](https://openalex.org/W2975448719) — broader bibliography
+- 2019: [Integrated Multiomics Approach to Identify Genetic Underpinnings of Heart Failure and Its Echocardiographic Precursors: Framingham Heart Study](https://openalex.org/W3001598485) — broader bibliography
+- 2019: [Interrelations Between Arterial Stiffness, Target Organ Damage, and Cardiovascular Disease Outcomes](https://openalex.org/W2956803505) — broader bibliography
+- 2019: [Joint modeling with time-dependent treatment and heteroskedasticity: Bayesian analysis with application to the Framingham Heart Study](https://openalex.org/W2995363224) — broader bibliography
+- 2019: [Leveraging linkage evidence to identify low-frequency and rare variants on 16p13 associated with blood pressure using TOPMed whole genome sequencing data](https://openalex.org/W2913822366) — broader bibliography
+- 2019: [Objective physical activity and physical performance in middle-aged and older adults](https://openalex.org/W2912424376) — broader bibliography
+- 2019: [Omega-3 Fatty Acids and Genome-Wide Interaction Analyses Reveal DPP10– Pulmonary Function Association](https://openalex.org/W2890249169) — broader bibliography
+- 2019: [Prognostic Significance of Echocardiographic Measures of Cardiac Remodeling](https://openalex.org/W2980732509) — broader bibliography
+- 2019: [Proteomics Profiling and Risk of New‐Onset Atrial Fibrillation: Framingham Heart Study](https://openalex.org/W2922347496) — broader bibliography
+- 2019: [RISKS OF INCIDENT CARDIOVASCULAR DISEASE ASSOCIATED WITH CONCOMITANT ELEVATIONS IN LIPOPROTEIN(A) AND LOW-DENSITY LIPOPROTEIN CHOLESTEROL: THE FRAMINGHAM HEART STUDY](https://openalex.org/W2919072615) — broader bibliography
+- 2019: [Recovery of trait heritability from whole genome sequence data](https://openalex.org/W2972391824) — broader bibliography
+- 2019: [Relative Contributions of Pulse Pressure and Arterial Stiffness to Cardiovascular Disease: The Framingham Heart Study](https://openalex.org/W2910456986) — broader bibliography
+- 2019: [Revisit Population-based and Family-based Genotype Imputation](https://openalex.org/W2913024518) — broader bibliography
+- 2019: [Risk factor-based subphenotyping of heart failure in the community](https://openalex.org/W2980567171) — broader bibliography
+- 2019: [Risk of 90-day readmission in patients after firearm injury hospitalization: a nationally representative retrospective cohort study](https://openalex.org/W2913862446) — broader bibliography
+- 2019: [Self-Reported Physical Activity and Relations to Growth and Neurotrophic Factors in Diabetes Mellitus: The Framingham Offspring Study](https://openalex.org/W2909567037) — broader bibliography
+- 2019: [Sequencing Analysis at 8p23 Identifies Multiple Rare Variants in DLC1 Associated with Sleep-Related Oxyhemoglobin Saturation Level](https://openalex.org/W2981434476) — broader bibliography
+- 2019: [Serum Metabolomic Alterations Associated with Proteinuria in CKD](https://openalex.org/W2911722764) — broader bibliography
+- 2019: [The Consortium of Metabolomics Studies (COMETS): Metabolomics in 47 Prospective Cohort Studies](https://openalex.org/W2915293971) — broader bibliography
+- 2019: [The impact of APOE genotype on survival: Results of 38,537 participants from six population-based cohorts (E2-CHARGE)](https://openalex.org/W2965285787) — broader bibliography
+- 2019: [Trajectories of Blood Lipid Concentrations Over the Adult Life Course and Risk of Cardiovascular Disease and All‐Cause Mortality: Observations From the Framingham Study Over 35 Years](https://openalex.org/W2947263464) — broader bibliography
+- 2019: [Trajectories of Non–HDL Cholesterol Across Midlife: Implications for Cardiovascular Prevention](https://openalex.org/W2955955330) — broader bibliography
+- 2019: [Trans Fatty Acid Biomarkers and Incident Type 2 Diabetes: Pooled Analysis from 10 Prospective Cohort Studies in the Fatty Acids and Outcome Research Consortium (FORCE) (OR33-02-19)](https://openalex.org/W2951824953) — broader bibliography
+- 2019: [Windkessel Measures Derived From Pressure Waveforms Only: The Framingham Heart Study](https://openalex.org/W2956110660) — broader bibliography
+- 2018: [A Meta-Analysis of Genome-Wide Association Studies of Growth Differentiation Factor-15 Concentration in Blood](https://openalex.org/W2792771521) — broader bibliography
+- 2018: [ADP Platelet Hyperreactivity Predicts Cardiovascular Disease in the FHS (Framingham Heart Study)](https://openalex.org/W2793043942) — broader bibliography
+- 2018: [APOE and the Association of Fatty Acids With the Risk of Stroke, Coronary Heart Disease, and Mortality](https://openalex.org/W2899868482) — broader bibliography
+- 2018: [Association Between Titin Loss-of-Function Variants and Early-Onset Atrial Fibrillation](https://openalex.org/W2903835113) — broader bibliography
+- 2018: [Association of Cardiovascular Biomarkers With Incident Heart Failure With Preserved and Reduced Ejection Fraction](https://openalex.org/W2783147489) — broader bibliography
+- 2018: [Association of Circulating Adipokines With Echocardiographic Measures of Cardiac Structure and Function in a Community‐Based Cohort](https://openalex.org/W2809320190) — broader bibliography
+- 2018: [Association of Genetic Variation in Coronary Artery Disease–Related Loci With the Risk of Heart Failure With Preserved Versus Reduced Ejection Fraction](https://openalex.org/W2790030951) — broader bibliography
+- 2018: [Association of Left Atrial Function Index with Atrial Fibrillation and Cardiovascular Disease: The Framingham Offspring Study](https://openalex.org/W2794638207) — broader bibliography
+- 2018: [Association of branched‐chain amino acids and other circulating metabolites with risk of incident dementia and Alzheimer's disease: A prospective study in eight cohorts](https://openalex.org/W2791854398) — broader bibliography
+- 2018: [Associations of Circulating Extracellular RNAs With Myocardial Remodeling and Heart Failure](https://openalex.org/W2885893062) — broader bibliography
+- 2018: [Biological Variability of Estimated GFR and Albuminuria in CKD](https://openalex.org/W2884769104) — broader bibliography
+- 2018: [Ceramide Remodeling and Risk of Cardiovascular Events and Mortality](https://openalex.org/W2800320377) — broader bibliography
+- 2018: [Characteristics and prognosis of heart failure with improved compared with persistently reduced ejection fraction: A systematic review and meta-analyses](https://openalex.org/W2782559062) — broader bibliography
+- 2018: [Circulating Vascular Growth Factors and Magnetic Resonance Imaging Markers of Small Vessel Disease and Atrophy in Middle-Aged Adults](https://openalex.org/W2892155648) — broader bibliography
+- 2018: [Circulating cortisol and cognitive and structural brain measures: The Framingham Heart Study](https://openalex.org/W2898451626) — broader bibliography
+- 2018: [Circulating metabolites and general cognitive ability and dementia: Evidence from 11 cohort studies](https://openalex.org/W2781928680) — broader bibliography
+- 2018: [Clinical Correlates of Aortic Stiffness and Wave Amplitude in Black Men and Women in the Community](https://openalex.org/W2896870277) — broader bibliography
+- 2018: [Cohort profile: The MULTI sTUdy Diabetes rEsearch (MULTITUDE) consortium](https://openalex.org/W2800642330) — broader bibliography
+- 2018: [Comorbidities and Cardiometabolic Disease: Relationship With Longitudinal Changes in Diastolic Function](https://openalex.org/W2791850755) — broader bibliography
+- 2018: [Contribution of the neighborhood environment to cross-sectional variation in long-term CVD risk scores in the Framingham Heart Study](https://openalex.org/W2886375522) — broader bibliography
+- 2018: [Cross-Sectional Association of Frailty and Arterial Stiffness in Community-Dwelling Older Adults: The Framingham Heart Study](https://openalex.org/W2809054033) — broader bibliography
+- 2018: [Deep coverage whole genome sequences and plasma lipoprotein(a) in individuals of European and African ancestries](https://openalex.org/W2771559482) — broader bibliography
+- 2018: [Deep coverage whole genome sequences and plasma lipoprotein(a) in individuals of European and African ancestries (vol 9, 2606, 2018)](https://openalex.org/W2890367315) — broader bibliography
+- 2018: [Deep sequencing of the mitochondrial genome reveals common heteroplasmic sites in NADH dehydrogenase genes](https://openalex.org/W2788488851) — broader bibliography
+- 2018: [Deep-coverage whole genome sequences and blood lipids among 16,324 individuals](https://openalex.org/W2771599286) — broader bibliography
+- 2018: [Erythrocyte long-chain omega-3 fatty acid levels are inversely associated with mortality and with incident cardiovascular disease: The Framingham Heart Study](https://openalex.org/W2789096972) — broader bibliography
+- 2018: [Erythrocyte n-6 Fatty Acids and Risk for Cardiovascular Outcomes and Total Mortality in the Framingham Heart Study](https://openalex.org/W2899995325) — broader bibliography
+- 2018: [Familial clustering of hypertensive target organ damage in the community](https://openalex.org/W2790429505) — broader bibliography
+- 2018: [Genetic Reduction in Left Ventricular Protein Kinase C-α and Adverse Ventricular Remodeling in Human Subjects](https://openalex.org/W2792122070) — broader bibliography
+- 2018: [Genome-wide association study in 79,366 European-ancestry individuals informs the genetic architecture of 25-hydroxyvitamin D levels](https://openalex.org/W2783489228) — broader bibliography
+- 2018: [LDL‐Cholesterol Is Not the Only Clinically Relevant Biomarker for Coronary Artery Disease or Acute Coronary Syndrome](https://openalex.org/W2883813434) — broader bibliography
+- 2018: [LXR/RXR signaling and neutrophil phenotype following myocardial infarction classify sex differences in remodeling](https://openalex.org/W2888766363) — broader bibliography
+- 2018: [Left Ventricular Diastolic Dysfunction in the Community: Impact of Diagnostic Criteria on the Burden, Correlates, and Prognosis](https://openalex.org/W2805239475) — broader bibliography
+- 2018: [Lifetime Prevalence and Prognosis of Prediabetes Without Progression to Diabetes](https://openalex.org/W2799764331) — broader bibliography
+- 2018: [Lifetime Smoking History and Risk of Lung Cancer: Results From the Framingham Heart Study](https://openalex.org/W2803453147) — broader bibliography
+- 2018: [Liver Fat Is Associated With Markers of Inflammation and Oxidative Stress in Analysis of Data From the Framingham Heart Study](https://openalex.org/W2901047569) — broader bibliography
+- 2018: [Long- and short-term air pollution exposure and measures of arterial stiffness in the Framingham Heart Study](https://openalex.org/W2890053877) — broader bibliography
+- 2018: [Microsimulation model to predict incremental value of biomarkers added to prognostic models](https://openalex.org/W2898077028) — broader bibliography
+- 2018: [Multisystem Trajectories Over the Adult Life Course and Relations to Cardiovascular Disease and Death](https://openalex.org/W2898404813) — broader bibliography
+- 2018: [Natural History of Obesity Subphenotypes: Dynamic Changes Over Two Decades and Prognosis in the Framingham Heart Study](https://openalex.org/W2896299079) — broader bibliography
+- 2018: [Probing the Virtual Proteome to Identify Novel Disease Biomarkers](https://openalex.org/W2899328785) — broader bibliography
+- 2018: [Recent exposure to particle radioactivity and biomarkers of oxidative stress and inflammation: The Framingham Heart Study](https://openalex.org/W2898086380) — broader bibliography
+- 2018: [Relations of Microvascular Function, Cardiovascular Disease Risk Factors, and Aortic Stiffness in Blacks: The Jackson Heart Study](https://openalex.org/W2897603749) — broader bibliography
+- 2018: [Residual cardiovascular risk in individuals on lipid-lowering treatment: quantifying absolute and relative risk in the community](https://openalex.org/W2784590671) — broader bibliography
+- 2018: [Reversal of Aging‐Induced Increases in Aortic Stiffness by Targeting Cytoskeletal Protein‐Protein Interfaces](https://openalex.org/W2884070641) — broader bibliography
+- 2018: [Scientific Contributions of Population-Based Studies to Cardiovascular Epidemiology in the GWAS Era](https://openalex.org/W2806634623) — broader bibliography
+- 2018: [Sex‐differences in post‐discharge outcomes among patients hospitalized for atrial fibrillation](https://openalex.org/W2901519052) — broader bibliography
+- 2018: [Short-term exposure to ambient air pollution and circulating biomarkers of endothelial cell activation: The Framingham Heart Study](https://openalex.org/W2898439116) — broader bibliography
+- 2018: [Statistics in cardiovascular medicine: there is still gold in the old](https://openalex.org/W2810846867) — broader bibliography
+- 2018: [Temporal Trends in the Incidence of and Mortality Associated With Heart Failure With Preserved and Reduced Ejection Fraction](https://openalex.org/W2841694452) — broader bibliography
+- 2018: [The Association of Obesity and Cardiometabolic Traits With Incident HFpEF and HFrEF](https://openalex.org/W2848993374) — broader bibliography
+- 2018: [The aging heart](https://openalex.org/W2869995163) — broader bibliography
+- 2018: [Trajectories of Blood Pressure Elevation Preceding Hypertension Onset: An Analysis of the Framingham Heart Study Original Cohort](https://openalex.org/W2794092724) — broader bibliography
+- 2018: [Twenty‐Year Trends in the American Heart Association Cardiovascular Health Score and Impact on Subclinical and Clinical Cardiovascular Disease: The Framingham Offspring Study](https://openalex.org/W2803753149) — broader bibliography
+- 2018: [Variability of Two Metabolomic Platforms in CKD](https://openalex.org/W2906633482) — broader bibliography
+- 2017: [Age-Specific Trends in Incidence, Mortality, and Comorbidities of Heart Failure in Denmark, 1995 to 2012](https://openalex.org/W2587521302) — broader bibliography
+- 2017: [Analysis commons, a team approach to discovery in a big-data environment for genetic epidemiology](https://openalex.org/W2765868800) — broader bibliography
+- 2017: [Aortic Stiffness, Increased White Matter Free Water, and Altered Microstructural Integrity: A Continuum of Injury](https://openalex.org/W2610653416) — broader bibliography
+- 2017: [Aortic–Brachial Arterial Stiffness Gradient and Cardiovascular Risk in the Community: The Framingham Heart Study](https://openalex.org/W2746211107) — broader bibliography
+- 2017: [Association Between HIV Infection and the Risk of Heart Failure With Reduced Ejection Fraction and Preserved Ejection Fraction in the Antiretroviral Therapy Era: Results From the Veterans Aging Cohort Study](https://openalex.org/W2604509865) — broader bibliography
+- 2017: [Association Between Leukocyte Telomere Length and the Risk of Incident Atrial Fibrillation: The Framingham Heart Study](https://openalex.org/W2770923188) — broader bibliography
+- 2017: [Association of Multiorgan Computed Tomographic Phenomap With Adverse Cardiovascular Health Outcomes: The Framingham Heart Study](https://openalex.org/W2758966222) — broader bibliography
+- 2017: [Association of Nonalcoholic Fatty Liver Disease With Lower Brain Volume in Healthy Middle-aged Adults in the Framingham Study](https://openalex.org/W2770554136) — broader bibliography
+- 2017: [Association of Parental Obesity and Diabetes Mellitus With Circulating Adipokines in Nonobese Nondiabetic Offspring](https://openalex.org/W2735659670) — broader bibliography
+- 2017: [Association of Pregnancy Complications and Characteristics With Future Risk of Elevated Blood Pressure: The Västerbotten Intervention Program](https://openalex.org/W2587226852) — broader bibliography
+- 2017: [Association of amine biomarkers with incident dementia and Alzheimer's disease in the Framingham Study](https://openalex.org/W2623652145) — broader bibliography
+- 2017: [Association of descending thoracic aortic plaque with brain atrophy and white matter hyperintensities: The Framingham Heart Study](https://openalex.org/W2671844017) — broader bibliography
+- 2017: [Associations of objective physical activity with insulin sensitivity and circulating adipokine profile: the Framingham Heart Study](https://openalex.org/W2582844169) — broader bibliography
+- 2017: [Blood pressure from mid‐ to late life and risk of incident dementia](https://openalex.org/W2767297946) — broader bibliography
+- 2017: [Cardiometabolic Traits and Systolic Mechanics in the Community](https://openalex.org/W2893780105) — broader bibliography
+- 2017: [Cerebral Microbleeds as Predictors of Mortality: The Framingham Heart Study](https://openalex.org/W2583393583) — broader bibliography
+- 2017: [Clinical and Echocardiographic Correlates of Left Atrial Function Index: The Framingham Offspring Study](https://openalex.org/W2736807969) — broader bibliography
+- 2017: [Clinical and Environmental Correlates of Serum BDNF: A Descriptive Study with Plausible Implications for AD Research](https://openalex.org/W2589444584) — broader bibliography
+- 2017: [Detection of genetic loci associated with plasma fetuin-A: a meta-analysis of genome-wide association studies from the CHARGE Consortium](https://openalex.org/W2604405910) — broader bibliography
+- 2017: [Dimethylguanidino valeric acid is a marker of liver fat and predicts diabetes](https://openalex.org/W2765418108) — broader bibliography
+- 2017: [Epidemiology of Left Ventricular Systolic Dysfunction and Heart Failure in the Framingham Study: An Echocardiographic Study Over 3 Decades](https://openalex.org/W2763687967) — broader bibliography
+- 2017: [Epidemiology of cardiovascular disease in young individuals](https://openalex.org/W2764089896) — broader bibliography
+- 2017: [Gene Set Enrichment Analyses: lessons learned from the heart failure phenotype](https://openalex.org/W2617433515) — broader bibliography
+- 2017: [Genetic Architecture of the Cardiovascular Risk Proteome](https://openalex.org/W2778030995) — broader bibliography
+- 2017: [Genomewide meta-analysis identifies loci associated with IGF-I and IGEBP-3 levels with impact on age-related traits (vol 15, pg 811, 2016)](https://openalex.org/W2905429669) — broader bibliography
+- 2017: [Heritability and risks associated with early onset hypertension: multigenerational, prospective analysis in the Framingham Heart Study](https://openalex.org/W2613798345) — broader bibliography
+- 2017: [Heritability of Mitral Regurgitation: Observations From the Framingham Heart Study and Swedish Population](https://openalex.org/W2761505887) — broader bibliography
+- 2017: [Incidence of cardiovascular disease in individuals affected by recent changes to US blood pressure treatment guidelines](https://openalex.org/W2766311820) — broader bibliography
+- 2017: [Induced Pluripotent Stem Cell Differentiation Enables Functional Validation of GWAS Variants in Metabolic Disease](https://openalex.org/W2604490956) — broader bibliography
+- 2017: [Inter‐Relations of Orthostatic Blood Pressure Change, Aortic Stiffness, and Brain Structure and Function in Young Adults](https://openalex.org/W2748118114) — broader bibliography
+- 2017: [Metabolic Predictors of Change in Vascular Function: Prospective Associations From a Community-Based Cohort](https://openalex.org/W2777124428) — broader bibliography
+- 2017: [Metabolic Syndrome, Its Components, and Knee Osteoarthritis: The Framingham Osteoarthritis Study](https://openalex.org/W2783809603) — broader bibliography
+- 2017: [Metabolite profiling identifies anandamide as a biomarker of nonalcoholic steatohepatitis](https://openalex.org/W2611147501) — broader bibliography
+- 2017: [Overweight, Obesity, and Survival After Stroke in the Framingham Heart Study](https://openalex.org/W2716001625) — broader bibliography
+- 2017: [PCSK9 Loss-of-Function Variants, Low-Density Lipoprotein Cholesterol, and Risk of Coronary Heart Disease and Stroke: Data From 9 Studies of Blacks and Whites](https://openalex.org/W2980989947) — broader bibliography
+- 2017: [Pharmacogenomics study of thiazide diuretics and QT interval in multi-ethnic populations: the cohorts for heart and aging research in genomic epidemiology](https://openalex.org/W2738689332) — broader bibliography
+- 2017: [Plasma Nitrate and Incidence of Cardiovascular Disease and All‐Cause Mortality in the Community: The Framingham Offspring Study](https://openalex.org/W2768326924) — broader bibliography
+- 2017: [Plasma bradykinin and early diabetic nephropathy lesions in type 1 diabetes mellitus](https://openalex.org/W2735708922) — broader bibliography
+- 2017: [Predictors and Outcomes of Heart Failure with Mid-Range Ejection Fraction](https://openalex.org/W2771310329) — broader bibliography
+- 2017: [Prevalence, Correlates, and Prognosis of Healthy Vascular Aging in a Western Community-Dwelling Cohort: The Framingham Heart Study](https://openalex.org/W2763062395) — broader bibliography
+- 2017: [Prognosis of Prehypertension Without Progression to Hypertension](https://openalex.org/W2759615586) — broader bibliography
+- 2017: [Prospective Relation of Circulating Adipokines to Incident Metabolic Syndrome: The Framingham Heart Study](https://openalex.org/W2735183721) — broader bibliography
+- 2017: [Relation of Orthostatic Hypotension With New-Onset Atrial Fibrillation (From the Framingham Heart Study)](https://openalex.org/W2775118600) — broader bibliography
+- 2017: [Relations Between Aortic Stiffness and Left Ventricular Mechanical Function in the Community](https://openalex.org/W2569173153) — broader bibliography
+- 2017: [Relations of Arterial Stiffness With Postural Change in Mean Arterial Pressure in Middle-Aged Adults: The Framingham Heart Study](https://openalex.org/W2747905023) — broader bibliography
+- 2017: [Relations of Metabolically Healthy and Unhealthy Obesity to Digital Vascular Function in Three Community‐Based Cohorts: A Meta‐Analysis](https://openalex.org/W2591879558) — broader bibliography
+- 2017: [Relations of mitochondrial genetic variants to measures of vascular function](https://openalex.org/W2760879974) — broader bibliography
+- 2017: [Revised Framingham Stroke Risk Profile to Reflect Temporal Trends](https://openalex.org/W2584639343) — broader bibliography
+- 2017: [Risk for hypertension crosses generations in the community: a multi-generational cohort study](https://openalex.org/W2605955369) — broader bibliography
+- 2017: [Risk of ESRD and Mortality Associated With Change in Filtration Markers](https://openalex.org/W2676598516) — broader bibliography
+- 2017: [Serum Insulin-Like Growth Factor 1 and the Risk of Ischemic Stroke: The Framingham Study](https://openalex.org/W2621490222) — broader bibliography
+- 2017: [Short-Term Exposure to Ambient Air Pollution and Biomarkers of Systemic Inflammation: The Framingham Heart Study](https://openalex.org/W2741800441) — broader bibliography
+- 2017: [Sugar- and Artificially Sweetened Beverages and the Risks of Incident Stroke and Dementia: A Prospective Cohort Study](https://openalex.org/W2606797254) — broader bibliography
+- 2017: [Sugary beverage intake and preclinical Alzheimer's disease in the community](https://openalex.org/W2593873915) — broader bibliography
+- 2017: [The Association of Chronic Kidney Disease and Microalbuminuria with Heart Failure with Preserved vs. Reduced Ejection Fraction](https://openalex.org/W2589800099) — broader bibliography
+- 2017: [The association of endothelial function and tone by digital arterial tonometry with MRI left ventricular mass in African Americans: the Jackson Heart Study](https://openalex.org/W2598952015) — broader bibliography
+- 2017: [Urine Kidney Injury Biomarkers and Risks of Cardiovascular Disease Events and All-Cause Death: The CRIC Study](https://openalex.org/W2593373391) — broader bibliography
+- 2017: [Vascular risk factor burden and new-onset depression in the community](https://openalex.org/W2770434258) — broader bibliography
+- 2017: [Whole genome sequence analyses of brain imaging measures in the Framingham Study](https://openalex.org/W2775941375) — broader bibliography
+- 2016: [A Global View of the Relationships between the Main Behavioural and Clinical Cardiovascular Risk Factors in the GAZEL Prospective Cohort](https://openalex.org/W2520154016) — broader bibliography
+- 2016: [A genome-wide interaction analysis of tricyclic/tetracyclic antidepressants and RR and QT intervals: a pharmacogenomics study from the Cohorts for Heart and Aging Research in Genomic Epidemiology (CHARGE) consortium](https://openalex.org/W2566830466) — broader bibliography
+- 2016: [Adipose Tissue Depots and Their Cross‐Sectional Associations With Circulating Biomarkers of Metabolic Regulation](https://openalex.org/W2346812553) — broader bibliography
+- 2016: [Alcohol Consumption, Left Atrial Diameter, and Atrial Fibrillation](https://openalex.org/W2519124963) — broader bibliography
+- 2016: [An exome array study of the plasma metabolome](https://openalex.org/W2505992742) — broader bibliography
+- 2016: [Angiopoietin‐2, its soluble receptor T ie‐2, and metabolic syndrome components in a population‐based sample](https://openalex.org/W2516671395) — broader bibliography
+- 2016: [Aortic Stiffness and the Risk of Incident Mild Cognitive Impairment and Dementia](https://openalex.org/W2481784889) — broader bibliography
+- 2016: [Aptamer-Based Proteomic Profiling Reveals Novel Candidate Biomarkers and Pathways in Cardiovascular Disease](https://openalex.org/W2487286658) — broader bibliography
+- 2016: [Association of Aortic Stiffness With Cognition and Brain Aging in Young and Middle-Aged Adults: The Framingham Third Generation Cohort Study](https://openalex.org/W2234525684) — broader bibliography
+- 2016: [Association of Ideal Cardiovascular Health With Vascular Brain Injury and Incident Dementia](https://openalex.org/W2337772917) — broader bibliography
+- 2016: [Association of Parental Hypertension With Arterial Stiffness in Nonhypertensive Offspring: The Framingham Heart Study](https://openalex.org/W2586610670) — broader bibliography
+- 2016: [Association of Serum Vitamin D with the Risk of Incident Dementia and Subclinical Indices of Brain Aging: The Framingham Heart Study](https://openalex.org/W2294928618) — broader bibliography
+- 2016: [Association of arterial stiffness with progression of subclinical brain and cognitive disease](https://openalex.org/W2275637221) — broader bibliography
+- 2016: [Association of the IGF1 gene with fasting insulin levels](https://openalex.org/W2259070204) — broader bibliography
+- 2016: [Asymmetric dimethylarginine, related arginine derivatives, and incident atrial fibrillation](https://openalex.org/W2297609637) — broader bibliography
+- 2016: [Atrial Fibrillation Begets Heart Failure and Vice Versa: Temporal Associations and Differences in Preserved Versus Reduced Ejection Fraction](https://openalex.org/W2886678431) — broader bibliography
+- 2016: [Atrial fibrillation without comorbidities: Prevalence, incidence and prognosis (from the Framingham Heart Study)](https://openalex.org/W2345279276) — broader bibliography
+- 2016: [Biomarkers for the prediction of venous thromboembolism in the community](https://openalex.org/W2464649915) — broader bibliography
+- 2016: [Biomarkers in cardiovascular disease: Statistical assessment and section on key novel heart failure biomarkers](https://openalex.org/W2481602709) — broader bibliography
+- 2016: [Carotid Atherosclerosis and Cerebral Microbleeds: The Framingham Heart Study](https://openalex.org/W2310754451) — broader bibliography
+- 2016: [Circulating Estrogen Levels and Self-Reported Health and Mobility Limitation in Community-Dwelling Men of the Framingham Heart Study](https://openalex.org/W2538581564) — broader bibliography
+- 2016: [Circulating Galectin‐3 Is Associated With Cardiometabolic Disease in the Community](https://openalex.org/W2253916584) — broader bibliography
+- 2016: [Circulating Proneurotensin Concentrations and Cardiovascular Disease Events in the Community: The Framingham Heart Study](https://openalex.org/W2420194624) — broader bibliography
+- 2016: [Circulating Sex Steroids and Vascular Calcification in Community-Dwelling Men: The Framingham Heart Study](https://openalex.org/W2352738644) — broader bibliography
+- 2016: [Circulating biomarkers and incident ischemic stroke in the Framingham Offspring Study](https://openalex.org/W2508579994) — broader bibliography
+- 2016: [Circulating vascular endothelial growth factor and the risk of cardiovascular events](https://openalex.org/W2472471783) — broader bibliography
+- 2016: [Cross-Sectional Associations of Flow Reversal, Vascular Function, and Arterial Stiffness in the Framingham Heart Study](https://openalex.org/W2542104159) — broader bibliography
+- 2016: [Cross‐Sectional Associations of Computed Tomography (CT)‐Derived Adipose Tissue Density and Adipokines: The Framingham Heart Study](https://openalex.org/W2302722411) — broader bibliography
+- 2016: [Current Diagnostic and Treatment Strategies for Specific Dilated Cardiomyopathies: A Scientific Statement From the American Heart Association](https://openalex.org/W2548775624) — broader bibliography
+- 2016: [Development and Validation of Risk Prediction Models for Cardiovascular Events in Black Adults: The Jackson Heart Study Cohort](https://openalex.org/W2280582339) — broader bibliography
+- 2016: [Discovery of Genetic Variation on Chromosome 5q22 Associated with Mortality in Heart Failure](https://openalex.org/W2346985355) — broader bibliography
+- 2016: [Effects of Arterial Stiffness on Brain Integrity in Young Adults From the Framingham Heart Study](https://openalex.org/W2295537556) — broader bibliography
+- 2016: [Epidemiology of cardiovascular disease: recent novel outlooks on risk factors and clinical approaches](https://openalex.org/W2320773456) — broader bibliography
+- 2016: [Evolution of Mitral Valve Prolapse: Insights From the Framingham Heart Study](https://openalex.org/W2309990757) — broader bibliography
+- 2016: [Filtration Markers as Predictors of ESRD and Mortality: Individual Participant Data Meta-Analysis](https://openalex.org/W2552606128) — broader bibliography
+- 2016: [Genome-Wide Association Study for Incident Myocardial Infarction and Coronary Heart Disease in Prospective Cohort Studies: The CHARGE Consortium](https://openalex.org/W2296321737) — broader bibliography
+- 2016: [Genome-Wide Association Study for Incident Myocardial Infarction and Coronary Heart Disease in Prospective Cohort Studies: The CHARGE Consortium](https://openalex.org/W2801267792) — broader bibliography
+- 2016: [Genome-Wide Association Study for Incident Myocardial Infarction and Coronary Heart Disease in Prospective Cohort Studies: The CHARGE Consortium](https://openalex.org/W4298277541) — broader bibliography
+- 2016: [Genome-wide association reveals that common genetic variation in the kallikrein-kinin system is associated with serum L-arginine levels](https://openalex.org/W2426738056) — broader bibliography
+- 2016: [Genomewide meta‐analysis identifies loci associated with IGF ‐I and IGFBP ‐3 levels with impact on age‐related traits](https://openalex.org/W2461170015) — broader bibliography
+- 2016: [Intensive vs Standard Blood Pressure Control for Older Adults](https://openalex.org/W2556150904) — broader bibliography
+- 2016: [Keynote Address: The Future of Cardiovascular Epidemiology: Current Trends?](https://openalex.org/W2955362426) — broader bibliography
+- 2016: [Meta-analysis identifies common and rare variants influencing blood pressure and overlapping with metabolic trait loci](https://openalex.org/W2518986366) — broader bibliography
+- 2016: [Meta-analysis of genome-wide association studies of HDL cholesterol response to statins](https://openalex.org/W2508142392) — broader bibliography
+- 2016: [Metabolomic Profiles of Body Mass Index in the Framingham Heart Study Reveal Distinct Cardiometabolic Phenotypes](https://openalex.org/W2252854900) — broader bibliography
+- 2016: [Metabolomic Profiling in Relation to New-Onset Atrial Fibrillation (from the Framingham Heart Study)](https://openalex.org/W2515609721) — broader bibliography
+- 2016: [Microvascular Function Contributes to the Relation Between Aortic Stiffness and Cardiovascular Events: The Framingham Heart Study](https://openalex.org/W2567021276) — broader bibliography
+- 2016: [Midlife exercise blood pressure, heart rate, and fitness relate to brain volume 2 decades later](https://openalex.org/W2292357109) — broader bibliography
+- 2016: [O1‐02‐01: Non‐Alcoholic Fatty Liver Disease is Associated with Lower Brain Volume in Healthy Middle‐Aged Adults: the Framingham Study](https://openalex.org/W2539131261) — broader bibliography
+- 2016: [O2‐09‐01: Aortic Stiffness and the Risk of Incident Mild Cognitive Impairment and Dementia](https://openalex.org/W2535456040) — broader bibliography
+- 2016: [Phenotypic Characterization of Genetically Lowered Human Lipoprotein(a) Levels](https://openalex.org/W2564082722) — broader bibliography
+- 2016: [Physical Activity, Brain Volume, and Dementia Risk: The Framingham Study](https://openalex.org/W2468595961) — broader bibliography
+- 2016: [Plasma Fibroblast Growth Factor 23: Clinical Correlates and Association With Cardiovascular Disease and Mortality in the Framingham Heart Study](https://openalex.org/W2469578646) — broader bibliography
+- 2016: [Plasminogen activator inhibitor and the risk of cardiovascular disease: The Framingham Heart Study](https://openalex.org/W2254577386) — broader bibliography
+- 2016: [Predicting Heart Failure With Preserved and Reduced Ejection Fraction: The International Collaboration on Heart Failure Subtypes](https://openalex.org/W2556053991) — broader bibliography
+- 2016: [Predicting decline of kidney function in lupus nephritis using urine biomarkers](https://openalex.org/W2295569311) — broader bibliography
+- 2016: [Prevalence, Neurohormonal Correlates, and Prognosis of Heart Failure Stages in the Community](https://openalex.org/W2470304678) — broader bibliography
+- 2016: [Prognosis of Adults With Borderline Left Ventricular Ejection Fraction](https://openalex.org/W2413989283) — broader bibliography
+- 2016: [Racial Differences in Electrocardiographic Characteristics and Prognostic Significance in Whites Versus Asians](https://openalex.org/W2305891654) — broader bibliography
+- 2016: [Recent Update to the US Cholesterol Treatment Guidelines: A Comparison With International Guidelines](https://openalex.org/W2346332843) — broader bibliography
+- 2016: [Relations of Arterial Stiffness and Brachial Flow–Mediated Dilation With New-Onset Atrial Fibrillation: The Framingham Heart Study](https://openalex.org/W2489038557) — broader bibliography
+- 2016: [Relations of Central Hemodynamics and Aortic Stiffness with Left Ventricular Structure and Function: The Framingham Heart Study](https://openalex.org/W2309623753) — broader bibliography
+- 2016: [Relations of circulating GDF-15, soluble ST2, and troponin-I concentrations with vascular function in the community: The Framingham Heart Study](https://openalex.org/W2284214640) — broader bibliography
+- 2016: [Relationship of proximal tubular injury to chronic kidney disease as assessed by urinary kidney injury molecule-1 in five cohort studies](https://openalex.org/W2417354843) — broader bibliography
+- 2016: [Relative Contributions of Arterial Stiffness and Hypertension to Cardiovascular Disease: The Framingham Heart Study](https://openalex.org/W2545449909) — broader bibliography
+- 2016: [Reply](https://openalex.org/W2556586073) — broader bibliography
+- 2016: [Reply](https://openalex.org/W4253397087) — broader bibliography
+- 2016: [Response to Letter Regarding Article, “Atrial Fibrillation Begets Heart Failure and Vice Versa: Temporal Associations and Differences in Preserved Versus Reduced Ejection Fraction”](https://openalex.org/W2414971550) — broader bibliography
+- 2016: [Serum brain-derived neurotrophic factor and risk of atrial fibrillation](https://openalex.org/W2539441407) — broader bibliography
+- 2016: [Serum potassium is a predictor of incident diabetes in African Americans with normal aldosterone: the Jackson Heart Study ,](https://openalex.org/W2561807302) — broader bibliography
+- 2016: [Serum β-Trace Protein and β2-Microglobulin as Predictors of ESRD, Mortality, and Cardiovascular Disease in Adults With CKD in the Chronic Renal Insufficiency Cohort (CRIC) Study](https://openalex.org/W2291018248) — broader bibliography
+- 2016: [Short‐Term Exposure to Air Pollution and Biomarkers of Oxidative Stress: The Framingham Heart Study](https://openalex.org/W2343551935) — broader bibliography
+- 2016: [Six Novel Loci Associated with Circulating VEGF Levels Identified by a Meta-analysis of Genome-Wide Association Studies](https://openalex.org/W2276479479) — broader bibliography
+- 2016: [Submaximal Exercise Systolic Blood Pressure and Heart Rate at 20 Years of Follow‐up: Correlates in the Framingham Heart Study](https://openalex.org/W2398453686) — broader bibliography
+- 2016: [The Future of Cardiovascular Epidemiology](https://openalex.org/W2461134051) — broader bibliography
+- 2016: [The Future of Genetics and Genomics: Closing the Phenotype Gap in Precision Medicine](https://openalex.org/W2470647784) — broader bibliography
+- 2016: [Trajectories of Risk Factors and Risk of New-Onset Atrial Fibrillation in the Framingham Heart Study](https://openalex.org/W2474449513) — broader bibliography
+- 2016: [Trans-ancestry meta-analyses identify rare and common variants associated with blood pressure and hypertension](https://openalex.org/W2519483107) — broader bibliography
+- 2016: [Trans-ancestry meta-analyses identify rare and common variants associated with blood pressure and hypertension](https://openalex.org/W4300598941) — broader bibliography
+- 2016: [Trans-ancestry meta-analyses identify rare and common variants associated with blood pressure and hypertension.](https://openalex.org/W2808220596) — broader bibliography
+- 2016: [Transfer function-derived central pressure and cardiovascular disease events: the Framingham Heart Study](https://openalex.org/W2403506196) — broader bibliography
+- 2016: [Urine biomarkers of tubular injury do not improve on the clinical model predicting chronic kidney disease progression](https://openalex.org/W2545234811) — broader bibliography
+- 2016: [Variants in angiopoietin-2 (ANGPT2) contribute to variation in nocturnal oxyhaemoglobin saturation level](https://openalex.org/W2539184829) — broader bibliography

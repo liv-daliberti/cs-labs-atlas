@@ -1,0 +1,140 @@
+# Ayse Coskun
+
+134 source-linked bibliography records; 46 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [A Dynamic GPU Power Prediction Framework for Production HPC Applications](https://doi.org/10.23919/isc.2026.11520502) — BU attributed
+- 2026: [A Practical Two-Stage Framework for GPU Resource and Power Prediction in Heterogeneous HPC Systems.](http://arxiv.org/abs/2604.02158) — BU attributed
+- 2026: [Achieving net-zero for artificial intelligence: Big-tech's sustainability challenges from 2030 to 2050](https://doi.org/10.1016/j.jclepro.2026.149009) — BU attributed
+- 2026: [Beyond the carbon emissions of Artificial Intelligence (AI): A whole-systems energy and environmental sustainability analysis of datacenters in Denmark, Germany and Norway](https://doi.org/10.1016/j.erss.2026.104839) — BU attributed
+- 2026: [CarbonMeter: A Lightweight Framework for Achieving Sustainable and Cost-Efficient Data Centers.](https://doi.org/10.1109/tc.2026.3687473) — BU attributed
+- 2026: [Characterizing Job Power Elasticity for Power-Flexible AI Training](https://openalex.org/W7212287174) — broader bibliography
+- 2026: [From Cloud to Fog: Exploring the Rhetorical Visions and Sociotechnical Entanglements of Corporate Data Centres and Artificial Intelligence](https://openalex.org/W7214153499) — broader bibliography
+- 2026: [Investigating Power Consumption Flexibility of AI Data Centers for Demand Response Participation.](https://doi.org/10.1145/3744255.3798112) — BU attributed
+- 2026: [Making sustainability central to the data centers of the future](https://openalex.org/W7214386670) — broader bibliography
+- 2026: [Optimizing Workload Migration for Carbon and Cost Reductions Under Grid Constraints: New Insights and a Practical Evaluation Framework](https://doi.org/10.1109/esm.2025.3635119) — BU attributed
+- 2026: [PALS: Power-Aware LLM Serving for Mixture-of-Experts Models.](https://arxiv.org/abs/2605.21427) — BU attributed
+- 2026: [PHAT: PHotonic Accelerator for TFHE](https://arxiv.org/abs/2609.11613) — BU attributed
+- 2026: [Power-Flexible AI Data Centers: A New Paradigm for Grid-Responsive Compute.](https://dblp.org/rec/journals/corr/abs-2606-25098) — broader bibliography
+- 2026: [Praxium: Diagnosing Cloud Anomalies with AI-based Telemetry and Dependency Analysis.](https://arxiv.org/abs/2603.23890) — BU attributed
+- 2026: [Privacy-Preserving Data Center Demand Response Using Multi-party Computation.](https://doi.org/10.1007/978-3-032-35248-4_44) — BU attributed
+- 2026: [PrvTel: Lightweight Models for Private and Accurate Telemetry Data Retention.](https://dblp.org/rec/conf/nsdi/ZhouZWCAAL26) — broader bibliography
+- 2026: [SCARLET: A Scalable OPCM-Based Accelerator for Transformer Inference with Tiled Crossbars.](https://doi.org/10.23919/date69613.2026.11539392) — BU attributed
+- 2025: [AI data centres as grid-interactive assets](https://openalex.org/W4417031703) — broader bibliography
+- 2025: [Analyzing GPU Utilization in HPC Workloads: Insights from Large-Scale Systems.](https://doi.org/10.1145/3708035.3736010) — BU attributed
+- 2025: [Distributed Economic Dispatch in Power Networks Incorporating Data Center Flexibility.](https://doi.org/10.1109/tsusc.2025.3538817) — BU attributed
+- 2025: [Fast Chip Transient Temperature Simulation via Machine Learning.](https://doi.org/10.1109/mlcad65511.2025.11189189) — BU attributed
+- 2025: [Fast Machine Learning Based Prediction for Temperature Simulation Using Compact Models.](https://doi.org/10.23919/date64628.2025.10993231) — BU attributed
+- 2025: [Job Grouping Based Intelligent Resource Prediction Framework.](https://doi.org/10.1007/978-3-032-10507-3_2) — BU attributed
+- 2025: [Lessons Learned from Anomaly Detection in Chameleon Cloud.](https://doi.org/10.1109/ic2e65552.2025.00013) — BU attributed
+- 2025: [Refine: A Robust Approach to Unsupervised Anomaly Detection for Production HPC Systems](https://doi.org/10.23919/isc.2025.11018307) — BU attributed
+- 2025: [Refine: A Robust Approach to Unsupervised Anomaly Detection for Production HPC Systems.](https://dblp.org/rec/conf/supercomputer/SencanLCSLBKEC25) — broader bibliography
+- 2025: [Steady-State Temperature Prediction Based on Compact Thermal Models Using Machine Learning](https://doi.org/10.1109/itherm55376.2025.11235690) — BU attributed
+- 2025: [Turning AI Data Centers into Grid-Interactive Assets: Results from a Field Demonstration in Phoenix, Arizona.](https://dblp.org/rec/journals/corr/abs-2507-00909) — broader bibliography
+- 2025: [UniCoMTE: A Universal Counterfactual Framework for Explaining Time-Series Classifiers on ECG Data.](http://arxiv.org/abs/2512.17100) — BU attributed
+- 2025: [Why transparency matters for sustainable data centers and carbon-neutral artificial intelligence (AI)](https://doi.org/10.1016/j.isci.2025.113705) — BU attributed
+- 2024: [A New Dataflow Implementation to Improve Energy Efficiency of Monolithic 3D Systolic Arrays.](http://arxiv.org/abs/2401.03585) — BU attributed
+- 2024: [An Online Probabilistic Distributed Tracing System.](https://dblp.org/rec/journals/corr/abs-2405-15645) — broader bibliography
+- 2024: [Analysis of Power Consumption and GPU Power Capping for MILC.](https://doi.org/10.1109/scw63240.2024.00232) — BU attributed
+- 2024: [Compact Thermal Modeling of Emerging Cooling Technologies for Processors](https://doi.org/10.1142/9789811279379_0001) — BU attributed
+- 2024: [Conductor: A Collaboration Framework for Multi-Data-Center Demand Response.](http://dx.doi.org/10.1109/igsc64514.2024.00013) — BU attributed
+- 2024: [Data Center Demand Response for Sustainable Computing: Myth or Opportunity?](https://doi.org/10.23919/date58400.2024.10546839) — BU attributed
+- 2024: [Data center and load aggregator coordination towards electricity demand response.](https://doi.org/10.1016/j.suscom.2024.100957) — BU attributed
+- 2024: [Distributed Economic Dispatch in Power Networks Harnessing Data Center Flexibility](https://hal.science/hal-04880278v1) — BU attributed
+- 2024: [Energy-Efficient Dataflow Design for Monolithic 3D Systolic Arrays with Resistive RAM.](https://doi.org/10.1109/igsc64514.2024.00022) — BU attributed
+- 2024: [Enhanced Detection of Thermal Covert Channel Attacks in Multicore Processors.](http://dx.doi.org/10.1109/isqed60706.2024.10528679) — BU attributed
+- 2024: [LLMs Cannot Reliably Identify and Reason About Security Vulnerabilities (Yet?): A Comprehensive Evaluation, Framework, and Benchmarks.](https://doi.org/10.1109/sp54263.2024.00210) — BU attributed
+- 2024: [Learning a Data Center Model for Efficient Demand Response](https://doi.org/10.1145/3727200.3727215) — BU attributed
+- 2024: [PraxiPaaS: A Decomposable Machine Learning System for Efficient Container Package Discovery.](https://doi.org/10.1109/ic2e61754.2024.00027) — BU attributed
+- 2024: [Runtime Performance Anomaly Diagnosis in Production HPC Systems Using Active Learning.](https://doi.org/10.1109/tpds.2024.3365462) — BU attributed
+- 2024: [SOPHIE: A Scalable Recurrent Ising Machine Using Optically Addressed Phase Change Memory.](https://doi.org/10.1109/micro61859.2024.00113) — BU attributed
+- 2024: [Unleashing Performance Insights with Online Probabilistic Tracing.](https://doi.org/10.1109/ic2e61754.2024.00015) — BU attributed
+- 2023: [An End-to-End HPC Framework for Dynamic Power Objectives.](https://doi.org/10.1145/3624062.3624262) — BU attributed
+- 2023: [Can Large Language Models Identify And Reason About Security Vulnerabilities? Not Yet.](https://dblp.org/rec/journals/corr/abs-2312-12575) — broader bibliography
+- 2023: [Enabling Privacy-preserving Multidimensional Network Telemetry with Autoencoders.](https://doi.org/10.1109/ic2e59103.2023.00036) — BU attributed
+- 2023: [MicroFaaS on OpenFaaS: An Embedded Platform for Running Cloud Functions.](https://doi.org/10.1109/ic2e59103.2023.00037) — BU attributed
+- 2023: [Poster Paper: Efficient Navigation of Cloud Performance with 'nuffTrace.](http://dx.doi.org/10.1109/ic2e59103.2023.00035) — BU attributed
+- 2023: [Processing-in-Memory Using Optically-Addressed Phase Change Memory.](https://doi.org/10.1109/islped58423.2023.10244409) — BU attributed
+- 2023: [Prodigy: Towards Unsupervised Anomaly Detection in Production HPC Systems.](https://doi.org/10.1145/3581784.3607076) — BU attributed
+- 2023: [TREAD-M3D: Temperature-Aware DNN Accelerators for Monolithic 3-D Mobile Systems.](https://doi.org/10.1109/tcad.2023.3285039) — BU attributed
+- 2023: [Temperature-Aware Sizing of Multi-Chip Module Accelerators for Multi-DNN Workloads.](https://doi.org/10.23919/date56975.2023.10137047) — BU attributed
+- 2023: [Towards Practical Machine Learning Frameworks for Performance Diagnostics in Supercomputers](http://dx.doi.org/10.1145/3588982.3603609) — BU attributed
+- 2022: [ALBADross: Active Learning Based Anomaly Diagnosis for Production HPC Systems.](https://dblp.org/rec/conf/cluster/AksarSSALBKC22) — broader bibliography
+- 2022: [Architecting Optically Controlled Phase Change Memory.](https://dblp.org/rec/journals/taco/NarayanTVCJ22) — broader bibliography
+- 2022: [Guiding Hardware-Driven Turbo with Application Performance Awareness.](https://dblp.org/rec/conf/green/WilsonALJAEC22) — broader bibliography
+- 2022: [HPC Data Center Participation in Demand Response: An Adaptive Policy With QoS Assurance.](https://dblp.org/rec/journals/tsusc/ZhangWPC22) — broader bibliography
+- 2022: [High Bandwidth Thermal Covert Channel in 3-D-Integrated Multicore Processors.](https://dblp.org/rec/journals/tvlsi/DhananjayPCS22) — broader bibliography
+- 2022: [MicroFaaS: Energy-efficient Serverless on Bare-metal Single-board Computers.](https://dblp.org/rec/conf/date/ByrnePZNC22) — broader bibliography
+- 2022: [PACT: An Extensible Parallel Thermal Simulator for Emerging Integration and Cooling Technologies.](https://dblp.org/rec/journals/tcad/YuanSCNRC22) — broader bibliography
+- 2022: [Praxi: Cloud Software Discovery That Learns From Practice.](https://dblp.org/rec/journals/tcc/ByrneATPDNIC22) — broader bibliography
+- 2022: [Site-Wide HPC Data Center Demand Response.](https://dblp.org/rec/conf/hpec/WilsonPC22) — broader bibliography
+- 2022: [Temperature-Aware Monolithic 3D DNN Accelerators for Biomedical Applications.](https://dblp.org/rec/journals/corr/abs-2203-15874) — broader bibliography
+- 2022: [Thermal Management of Silicon Photonic NoCs in Many-core Systems](https://openalex.org/W4307013792) — broader bibliography
+- 2022: [VAIF: Variance-driven Automated Instrumentation Framework.](https://dblp.org/rec/journals/sigops/ToslaliAHZLPCS22) — broader bibliography
+- 2021: [A Data Center Demand Response Policy for Real-World Workload Scenarios in HPC.](https://dblp.org/rec/conf/date/0002WPC21) — broader bibliography
+- 2021: [Architecting Optically-Controlled Phase Change Memory.](https://dblp.org/rec/journals/corr/abs-2107-11516) — broader bibliography
+- 2021: [Automating instrumentation choices for performance problems in distributed applications with VAIF.](https://dblp.org/rec/conf/cloud/ToslaliAEZHLPCS21) — broader bibliography
+- 2021: [E2EWatch: An End-to-End Anomaly Diagnosis Framework for Production HPC Systems.](https://dblp.org/rec/conf/europar/AksarSALBEC21) — broader bibliography
+- 2021: [ECOGreen: Electricity Cost Optimization for Green Datacenters in Emerging Power Markets.](https://dblp.org/rec/journals/tsusc/PahlevanZCA21) — broader bibliography
+- 2021: [Introducing Application Awareness Into a Unified Power Management Stack.](https://dblp.org/rec/conf/ipps/WilsonJMBCGGLAM21) — broader bibliography
+- 2021: [Iter8: Online Experimentation in the Cloud.](https://dblp.org/rec/conf/cloud/Toslali0OHC21) — broader bibliography
+- 2021: [Monolithic 3D Integrated Circuits: Recent Trends and Future Prospects.](https://dblp.org/rec/journals/tcasII/DhananjaySPCS21) — broader bibliography
+- 2021: [Neural network-based cooling design for high-performance processors](https://openalex.org/W4200372017) — broader bibliography
+- 2021: [PROWAVES: Proactive Runtime Wavelength Selection for Energy-Efficient Photonic NoCs.](https://dblp.org/rec/journals/tcad/NarayanTVC21) — broader bibliography
+- 2021: [Proctor: A Semi-Supervised Performance Anomaly Diagnosis Framework for Production HPC Systems.](https://dblp.org/rec/conf/supercomputer/Aksar0ASALBEC21) — broader bibliography
+- 2021: [Temperature-Aware Optimization of Monolithic 3D Deep Neural Network Accelerators.](https://dblp.org/rec/conf/aspdac/ShuklaNPSC21) — broader bibliography
+- 2021: [Tritium: A Cross-layer Analytics System for Enhancing Microservice Rollouts in the Cloud.](https://dblp.org/rec/conf/middleware/AllenT0OC21) — broader bibliography
+- 2021: [Using Monitoring Data to Improve HPC Performance via Network-Data-Driven Allocation.](https://dblp.org/rec/conf/hpec/ZhangAASBLEC21) — broader bibliography
+- 2020: [A Learning-Based Thermal Simulation Framework for Emerging Two-Phase Cooling Technologies.](https://dblp.org/rec/conf/date/YuanVSLWRC20) — broader bibliography
+- 2020: [ACE: Just-in-time Serverless Software Component Discovery Through Approximate Concrete Execution.](https://dblp.org/rec/conf/middleware/ByrneNC20) — broader bibliography
+- 2020: [Bandwidth Allocation in Silicon-Photonic Networks Using Application Instrumentation.](https://dblp.org/rec/conf/hpec/NarayanJC20) — broader bibliography
+- 2020: [ConfEx: A Framework for Automating Text-based Software Configuration Analysis in the Cloud](https://openalex.org/W3058765766) — broader bibliography
+- 2020: [ConfEx: A Framework for Automating Text-based Software Configuration Analysis in the Cloud.](https://dblp.org/rec/journals/corr/abs-2008-08656) — broader bibliography
+- 2020: [Coordinated Demand Response By Data Centers Using Inverse Optimization.](https://dblp.org/rec/conf/smartgridcomm/TsiligkaridisPC20) — broader bibliography
+- 2020: [Counterfactual Explanations for Machine Learning on Multivariate Time Series Data.](https://dblp.org/rec/journals/corr/abs-2008-10781) — broader bibliography
+- 2020: [Cross-Layer Co-Optimization of Network Design and Chiplet Placement in 2.5-D Systems.](https://dblp.org/rec/journals/tcad/CoskunEJKMNS20) — broader bibliography
+- 2020: [JACKPOT: Online Experimentation of Cloud Microservices.](https://dblp.org/rec/conf/hotcloud/ToslaliPOC20) — broader bibliography
+- 2020: [LoCool: Fighting Hot Spots Locally for Improving System Energy Efficiency.](https://dblp.org/rec/journals/tcad/KaplanSRC20) — broader bibliography
+- 2020: [POPSTAR: a Robust Modular Optical NoC Architecture for Chiplet-based 3D Integrated Systems.](https://dblp.org/rec/conf/date/ThonnartBCBCTTC20) — broader bibliography
+- 2020: [Quantifying the impact of network congestion on application performance and network metrics.](https://dblp.org/rec/conf/cluster/0002G0WC20) — broader bibliography
+- 2020: [System-level Evaluation of Chip-Scale Silicon Photonic Networks for Emerging Data-Intensive Applications.](https://dblp.org/rec/conf/date/NarayanTVJC20) — broader bibliography
+- 2020: [Version Detection for Software Discovery in the Cloud.](https://dblp.org/rec/conf/middleware/AllenBC20) — broader bibliography
+- 2019: [An Overview of Thermal Challenges and Opportunities for Monolithic 3D ICs.](https://dblp.org/rec/conf/glvlsi/ShuklaCPS19) — broader bibliography
+- 2019: [An automated, cross-layer instrumentation framework for diagnosing performance problems in distributed applications.](https://dblp.org/rec/conf/cloud/AtesSTKMCS19) — broader bibliography
+- 2019: [CAPE: A cross-layer framework for accurate microprocessor power estimation.](https://dblp.org/rec/journals/integration/ZamanSCM19) — broader bibliography
+- 2019: [Data Center Demand Response Pricing Using Inverse Optimization.](https://dblp.org/rec/conf/eenergy/TsiligkaridisPC19) — broader bibliography
+- 2019: [Data Center Participation in Demand Response Programs with Quality-of-Service Guarantees.](https://dblp.org/rec/conf/eenergy/ZhangPC19) — broader bibliography
+- 2019: [EnergyQARE: QoS-Aware Data Center Participation in Smart Grid Regulation Service Reserve Provision.](https://dblp.org/rec/journals/tompecs/ChenZCC19) — broader bibliography
+- 2019: [HPAS: An HPC Performance Anomaly Suite for Reproducing Performance Variations.](https://dblp.org/rec/conf/icpp/AtesZABLEC19) — broader bibliography
+- 2019: [Maestro: Autonomous QoS Management for Mobile Applications Under Thermal Constraints.](https://dblp.org/rec/journals/tcad/SahinTC19) — broader bibliography
+- 2019: [Modeling and Optimization of Chip Cooling with Two-Phase Vapor Chambers.](https://dblp.org/rec/conf/islped/YuanVSRWC19) — broader bibliography
+- 2019: [Online Diagnosis of Performance Variation in HPC Systems Using Machine Learning.](https://dblp.org/rec/journals/tpds/TuncerAZTBLEC19) — broader bibliography
+- 2019: [Praxi: Cloud Software Discovery That Learns From Practice.](https://dblp.org/rec/conf/middleware/ByrneANC19) — broader bibliography
+- 2019: [RANDR: Record and Replay for Android Applications via Targeted Runtime Instrumentation.](https://dblp.org/rec/conf/kbse/SahinAMCE19) — broader bibliography
+- 2019: [Towards Practical Record and Replay for Mobile Applications.](https://dblp.org/rec/conf/dac/SahinAMCE19) — broader bibliography
+- 2019: [WAVES: Wavelength Selection for Power-Efficient 2.5D-Integrated Photonic NoCs.](https://dblp.org/rec/conf/date/NarayanTVTC19) — broader bibliography
+- 2018: [A cross-layer methodology for design and optimization of networks in 2.5D systems.](https://dblp.org/rec/conf/iccad/CoskunEJKMS18) — broader bibliography
+- 2018: [ConfEx: Towards Automating Software Configuration Analytics in the Cloud.](https://dblp.org/rec/conf/dsn/TuncerBDIC18) — broader bibliography
+- 2018: [Design Optimization of 3D Multi-Processor System-on-Chip with Integrated Flow Cell Arrays.](https://dblp.org/rec/conf/islped/AndreevKZCA18) — broader bibliography
+- 2018: [Level-Spread: A New Job Allocation Policy for Dragonfly Networks.](https://dblp.org/rec/conf/ipps/ZhangTKOLC18) — broader bibliography
+- 2018: [MOCA: Memory Object Classification and Allocation in Heterogeneous Memory Systems.](https://dblp.org/rec/conf/ipps/NarayanZANC18) — broader bibliography
+- 2018: [Proteus: Detecting Android Emulators from Instruction-Level Profiles.](https://dblp.org/rec/conf/raid/SahinCE18) — broader bibliography
+- 2018: [Report on DATE 2018 in Dresden, Germany.](https://dblp.org/rec/journals/dt/MadsenC18) — broader bibliography
+- 2018: [Tangram: Colocating HPC Applications with Oversubscription.](https://dblp.org/rec/conf/hpec/XiongAHC18) — broader bibliography
+- 2018: [Taxonomist: Application Detection Through Rich Monitoring Data.](https://dblp.org/rec/conf/europar/AtesTTLBEC18) — broader bibliography
+- 2018: [Towards a Cross-Layer Framework for Accurate Power Modeling of Microprocessor Designs.](https://dblp.org/rec/conf/patmos/ZamanSCM18) — broader bibliography
+- 2017: [Adaptive Tuning of Photonic Devices in a Photonic NoC Through Dynamic Workload Allocation.](https://dblp.org/rec/journals/tcad/AbellanCGJJKKMR17) — broader bibliography
+- 2017: [Diagnosing Performance Variations in HPC Applications Using Machine Learning.](https://dblp.org/rec/conf/supercomputer/TuncerAZTBLEC17) — broader bibliography
+- 2017: [Scale & Cap: Scaling-Aware Resource Management for Consolidated Multi-threaded Applications.](https://dblp.org/rec/journals/todaes/HankendiC17) — broader bibliography
+- 2017: [Thermal Modeling and Management for 3D Stacked Systems](https://openalex.org/W2953024686) — broader bibliography
+- 2017: [Unveiling the Interplay Between Global Link Arrangements and Network Management Algorithms on Dragonfly Networks.](https://dblp.org/rec/conf/ccgrid/KaplanTLHC17) — broader bibliography
+- 2017: [User-profile-based analytics for detecting cloud security breaches.](https://dblp.org/rec/conf/bigdataconf/TiwariTOOC17) — broader bibliography
+- 2016: [Adapt&Cap: Coordinating System- and Application-Level Adaptation for Power-Constrained Systems.](https://dblp.org/rec/journals/dt/HankendiCH16) — broader bibliography
+- 2016: [Automated system change discovery and management in the cloud.](https://dblp.org/rec/journals/ibmrd/ChenTDIC16) — broader bibliography
+- 2016: [Communication and cooling aware job allocation in data centers for communication-intensive workloads.](https://dblp.org/rec/journals/jpdc/MengLKZSHSC16) — broader bibliography
+- 2016: [Cross-layer floorplan optimization for silicon photonic NoCs in many-core systems.](https://dblp.org/rec/conf/date/CoskunGJJKKMRSZ16) — broader bibliography
+- 2016: [DeltaSherlock: Identifying changes in the cloud.](https://dblp.org/rec/conf/bigdataconf/TurkCBKDIC16) — broader bibliography
+- 2016: [Providing Sustainable Performance in Thermally Constrained Mobile Devices.](https://dblp.org/rec/conf/estimedia/SahinC16) — broader bibliography
+- 2016: [QScale: thermally-efficient QoS management on heterogeneous mobile platforms.](https://dblp.org/rec/conf/iccad/SahinC16) — broader bibliography
+- 2016: [Seeing into a Public Cloud: Monitoring the Massachusetts Open Cloud](https://openalex.org/W2334465072) — broader bibliography

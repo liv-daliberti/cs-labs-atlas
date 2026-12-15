@@ -1,0 +1,78 @@
+# Manos Athanassoulis
+
+72 source-linked bibliography records; 42 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Demonstrating Indexing for Near-Sorted Data](https://doi.org/10.14778/3827998.3828099) — BU attributed
+- 2026: [Rangereduce: Query-Driven LSM Compactions.](https://doi.org/10.1109/icde65706.2026.00194) — BU attributed
+- 2026: [ReStore-in-Action: Adaptive Multi-Tier Storage Management via Intelligent Data Migration Policy](https://doi.org/10.14778/3827998.3828101) — BU attributed
+- 2026: [ReStore: A Reinforcement Learning Approach for Data Migration in Multi-Tiered Storage.](https://doi.org/10.1145/3802104) — BU attributed
+- 2026: [Tensor Memory Engine: On-the-fly Data Reorganization for Ideal Locality.](https://arxiv.org/abs/2604.13319) — BU attributed
+- 2025: [ACE-in-Action: A Smart DBMS Bufferpool for SSDs.](https://doi.org/10.1145/3722212.3725077) — BU attributed
+- 2025: [AXE: A Task Decomposition Approach to Learned LSM Tuning](https://doi.org/10.14778/3773731.3773735) — BU attributed
+- 2025: [AXE: A Task Decomposition Approach to Learned LSM Tuning.](https://dblp.org/rec/journals/pvldb/HuynhSCA25) — broader bibliography
+- 2025: [Benchmarking, Analyzing, and Optimizing WA of Partial Compaction in RocksDB.](https://dblp.org/rec/conf/edbt/WeiZKZA25) — broader bibliography
+- 2025: [Eliminating the Hidden Cost of Zone Management in ZNS SSDs.](https://arxiv.org/abs/2511.04687) — BU attributed
+- 2025: [Exploring Wavelet Trees as Space-Efficient Physical-to-Sorted Mapping for Learned Indexes.](https://dblp.org/rec/conf/vldb/SahaRMA25) — broader bibliography
+- 2025: [Micro-architectural Exploration of the Relational Memory Engine (RME) in RISC-V and FireSim.](https://dblp.org/rec/conf/vldb/StricklerMSHMAY25) — broader bibliography
+- 2025: [Mnemosyne: Dynamic Workload-Aware BF Tuning via Accurate Statistics in LSM trees.](https://doi.org/10.1145/3725327) — BU attributed
+- 2025: [QuIT your B+-tree for the Quick Insertion Tree.](https://dblp.org/rec/conf/edbt/RamanKXOSA25) — broader bibliography
+- 2025: [RABIT: Efficient Range Queries with Bitmap Indexing.](https://doi.org/10.1145/3769819) — BU attributed
+- 2024: [Benchmarking Learned and LSM Indexes for Data Sortedness.](https://doi.org/10.1145/3662165.3662764) — BU attributed
+- 2024: [CAVE: Concurrency-Aware Graph Processing on SSDs.](https://doi.org/10.1145/3654928) — BU attributed
+- 2024: [CUBIT: Concurrent Updatable Bitmap Indexing (Extended Version).](http://arxiv.org/abs/2410.16929) — BU attributed
+- 2024: [CUBIT: Concurrent Updatable Bitmap Indexing.](https://doi.org/10.14778/3705829.3705854) — BU attributed
+- 2024: [Effortless Locality on Data Systems Using Relational Fabric.](https://doi.org/10.1109/tkde.2024.3386827) — BU attributed
+- 2024: [Front Matter.](https://dblp.org/rec/journals/pvldb/PalpanasT24c) — broader bibliography
+- 2024: [KVBench: A Key-Value Benchmarking Suite.](https://doi.org/10.1145/3662165.3662765) — BU attributed
+- 2024: [Towards flexibility and robustness of LSM trees.](https://doi.org/10.1007/s00778-023-00826-9) — BU attributed
+- 2023: [ACEing the Bufferpool Management Paradigm for Modern Storage Devices.](https://doi.org/10.1109/icde55515.2023.00106) — BU attributed
+- 2023: [Acheron: Persisting Tombstones in LSM Engines.](https://doi.org/10.1145/3555041.3589719) — BU attributed
+- 2023: [Data Structures for Data-Intensive Applications: Tradeoffs and Design Guidelines.](https://doi.org/10.1561/1900000059) — BU attributed
+- 2023: [Enabling Timely and Persistent Deletion in LSM-Engines.](https://doi.org/10.1145/3599724) — BU attributed
+- 2023: [Front Matter.](https://dblp.org/rec/journals/pvldb/Koutrika023f) — broader bibliography
+- 2023: [Indexing for Near-Sorted Data.](https://dblp.org/rec/conf/icde/RamanSOA23) — broader bibliography
+- 2023: [NOCAP: Near-Optimal Correlation-Aware Partitioning Joins.](https://doi.org/10.1145/3626739) — BU attributed
+- 2023: [NOCAP: Near-Optimal Correlation-Aware Partitioning Joins.](https://dblp.org/rec/journals/corr/abs-2310-03098) — broader bibliography
+- 2023: [On-the-fly Data Transformation in Action.](https://doi.org/10.14778/3611540.3611593) — BU attributed
+- 2023: [Relational Fabric: Transparent Data Transformation.](https://doi.org/10.1109/icde55515.2023.00297) — BU attributed
+- 2023: [Relational Memory: Native In-Memory Accesses on Rows and Columns.](https://dblp.org/rec/conf/edbt/RoozkhoshHMPSD023) — broader bibliography
+- 2023: [Software-Shaped Platforms.](https://doi.org/10.1145/3576914.3587546) — BU attributed
+- 2023: [The LSM Design Space and its Read Optimizations.](https://doi.org/10.1109/icde55515.2023.00273) — BU attributed
+- 2023: [Towards Flexibility and Robustness of LSM Trees.](https://dblp.org/rec/journals/corr/abs-2311-10005) — broader bibliography
+- 2022: [Artifacts Availability & Reproducibility (VLDB 2021 Round Table).](https://doi.org/10.1145/3552490.3552511) — BU attributed
+- 2022: [BoDS: A Benchmark on Data Sortedness.](https://doi.org/10.1007/978-3-031-29576-8_2) — BU attributed
+- 2022: [Building Deletion-Compliant Data Systems.](https://dblp.org/rec/journals/debu/AthanassoulisSP22) — broader bibliography
+- 2022: [Compactionary: A Dictionary for LSM Compactions.](https://doi.org/10.1145/3514221.3520169) — BU attributed
+- 2022: [Constructing and Analyzing the LSM Compaction Design Space (Updated Version).](https://dblp.org/rec/journals/corr/abs-2202-04522) — broader bibliography
+- 2022: [Dissecting, Designing, and Optimizing LSM-based Data Stores.](https://doi.org/10.1145/3514221.3522563) — BU attributed
+- 2022: [Endure: A Robust Tuning Paradigm for LSM Trees Under Workload Uncertainty.](https://doi.org/10.14778/3529337.3529345) — BU attributed
+- 2022: [LSM-Trees Under (Memory) Pressure.](https://dblp.org/rec/conf/adms/MunZRA22) — broader bibliography
+- 2022: [OSM-tree: A Sortedness-Aware Index](http://arxiv.org/abs/2202.04185) — BU attributed
+- 2022: [OSM-tree: A Sortedness-Aware Index.](https://dblp.org/rec/journals/corr/abs-2202-04185) — broader bibliography
+- 2022: [Query Language Support for Timely Data Deletion.](https://dblp.org/rec/conf/edbt/SarkarA22) — broader bibliography
+- 2022: [Telomere: Real-Time NAND Flash Storage.](https://doi.org/10.1145/3479157) — BU attributed
+- 2021: [A Parametric I/O Model for Modern Storage Devices.](https://doi.org/10.1145/3465998.3466003) — BU attributed
+- 2021: [Constructing and Analyzing the LSM Compaction Design Space.](https://doi.org/10.14778/3476249.3476274) — BU attributed
+- 2021: [Endure: A Robust Tuning Paradigm for LSM Trees Under Workload Uncertainty.](https://dblp.org/rec/journals/corr/abs-2110-13801) — broader bibliography
+- 2021: [Reducing Bloom Filter CPU Overhead in LSM-Trees on Modern Storage Devices.](https://doi.org/10.1145/3465998.3466002) — BU attributed
+- 2021: [Relational Memory: Native In-Memory Accesses on Rows and Columns](http://arxiv.org/abs/2109.14349) — BU attributed
+- 2021: [Relational Memory: Native In-Memory Accesses on Rows and Columns.](https://dblp.org/rec/journals/corr/abs-2109-14349) — broader bibliography
+- 2021: [The Need for a New I/O Model.](https://dblp.org/rec/conf/cidr/PaponA21) — broader bibliography
+- 2021: [Transparent Data Transformation: Can I have my Rows and eat my Columns too?](https://doi.org/10.1145/3484622.3484630) — BU attributed
+- 2020: [Adaptive partitioning and indexing for in situ query processing.](https://doi.org/10.1007/s00778-019-00580-x) — BU attributed
+- 2020: [Lethe: A Tunable Delete-Aware LSM Engine (Updated Version)](http://arxiv.org/abs/2006.04777) — BU attributed
+- 2020: [Lethe: A Tunable Delete-Aware LSM Engine (Updated Version).](https://dblp.org/rec/journals/corr/abs-2006-04777) — broader bibliography
+- 2020: [Lethe: A Tunable Delete-Aware LSM Engine.](https://doi.org/10.1145/3318464.3389757) — BU attributed
+- 2019: [Optimal Column Layout for Hybrid Workloads.](https://doi.org/10.14778/3358701.3358707) — BU attributed
+- 2018: [Optimal Bloom Filters and Adaptive Merging for LSM-Trees.](https://dblp.org/rec/journals/tods/DayanAI18) — broader bibliography
+- 2018: [The Periodic Table of Data Structures.](https://dblp.org/rec/journals/debu/IdreosZADHKGMQW18) — broader bibliography
+- 2017: [Access Path Selection in Main-Memory Optimized Data Systems: Should I Scan or Should I Probe?](https://dblp.org/rec/conf/sigmod/KesterAI17) — broader bibliography
+- 2017: [Monkey: Optimal Navigable Key-Value Store.](https://dblp.org/rec/conf/sigmod/DayanAI17) — broader bibliography
+- 2017: [Secure Data Systems and Performance: Friends or Foe?](https://dblp.org/rec/conf/cidr/Athanassoulis17) — broader bibliography
+- 2017: [Slalom: Coasting Through Raw Data via Adaptive Partitioning and Indexing.](https://dblp.org/rec/journals/pvldb/OlmaKAAA17) — broader bibliography
+- 2016: [Design Tradeoffs of Data Access Methods.](https://dblp.org/rec/conf/sigmod/AthanassoulisI16) — broader bibliography
+- 2016: [Designing Access Methods: The RUM Conjecture.](https://dblp.org/rec/conf/edbt/AthanassoulisKM16) — broader bibliography
+- 2016: [Past and Future Steps for Adaptive Storage Data Systems: From Shallow to Deep Adaptivity.](https://dblp.org/rec/conf/birte/IdreosADGKMZ16) — broader bibliography
+- 2016: [UpBit: Scalable In-Memory Updatable Bitmap Indexing.](https://dblp.org/rec/conf/sigmod/AthanassoulisYI16) — broader bibliography

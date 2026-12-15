@@ -1,0 +1,118 @@
+# Alex Olshevsky
+
+112 source-linked bibliography records; 21 BU-attributed records.
+
+Study window: 2016–2026. Broader records may predate or follow the BU appointment. A database association alone does not prove the professor’s BU affiliation on that paper.
+
+- 2026: [Bridging the Gap Between Average and Discounted TD Learning.](https://arxiv.org/abs/2605.02103) — BU attributed
+- 2026: [Data Deletion Can Help in Adaptive RL.](https://arxiv.org/abs/2605.00298) — BU attributed
+- 2026: [Interpretable gradient descent for the Kalman gain.](https://doi.org/10.1016/j.sysconle.2026.106487) — BU attributed
+- 2026: [Network Epidemic Control via Model Predictive Control.](https://doi.org/10.1109/lcsys.2026.3707462) — BU attributed
+- 2026: [Network Epidemic Control via Model Predictive Control.](https://dblp.org/rec/journals/corr/abs-2604-13357) — broader bibliography
+- 2026: [Sparsity in control problems: Recent trends and open challenges](https://arxiv.org/abs/2610.09787) — BU attributed
+- 2025: [Analysis of Value Iteration Through Absolute Probability Sequences.](http://arxiv.org/abs/2502.03244) — BU attributed
+- 2025: [Geometric Re-Analysis of Classical MDP Solving Algorithms.](http://arxiv.org/abs/2503.04203) — BU attributed
+- 2025: [Interpretable Gradient Descent for Kalman Gain.](https://dblp.org/rec/journals/corr/abs-2507-14354) — broader bibliography
+- 2025: [Interpretable Gradient Descent for the Kalman Gain](https://openalex.org/W4416831896) — broader bibliography
+- 2025: [MDP Geometry, Normalization and Reward Balancing Solvers.](https://dblp.org/rec/conf/aistats/MustafinPOP25) — broader bibliography
+- 2025: [Network-Based Epidemic Control Through Optimal Travel and Quarantine Management.](https://doi.org/10.1109/tcns.2025.3590383) — BU attributed
+- 2025: [Sample Complexity of Linear Quadratic Regulator Without Initial Stability.](https://dblp.org/rec/journals/corr/abs-2502-14210) — broader bibliography
+- 2025: [Sample Complexity of the Linear Quadratic Regulator: A Reinforcement Learning Lens.](https://dblp.org/rec/journals/jmlr/MoghaddamOG25) — broader bibliography
+- 2025: [Tree Search for Simultaneous Move Games via Equilibrium Approximation.](https://doi.org/10.1007/978-3-032-08064-6_1) — BU attributed
+- 2024: [Closing the gap between SVRG and TD-SVRG with Gradient Splitting.](https://dblp.org/rec/journals/tmlr/MustafinOP24) — broader bibliography
+- 2024: [Convex SGD: Generalization Without Early Stopping.](http://arxiv.org/abs/2401.04067) — BU attributed
+- 2024: [MDP Geometry, Normalization and Value Free Solvers.](http://arxiv.org/abs/2407.06712) — BU attributed
+- 2024: [Network-Based Epidemic Control Through Optimal Travel and Quarantine Management.](https://dblp.org/rec/journals/corr/abs-2407-19133) — broader bibliography
+- 2024: [On Value Iteration Convergence in Connected MDPs.](http://arxiv.org/abs/2406.09592) — BU attributed
+- 2024: [One-Shot Averaging for Distributed TD (λ) Under Markov Sampling.](https://doi.org/10.1109/lcsys.2024.3412648) — BU attributed
+- 2024: [One-Shot Averaging for Distributed TD(λ) Under Markov Sampling.](https://dblp.org/rec/journals/corr/abs-2403-08896) — broader bibliography
+- 2024: [Optimal Fixed Lockdown for Pandemic Control.](https://doi.org/10.1109/tac.2023.3340556) — BU attributed
+- 2024: [Sample Complexity of the Linear Quadratic Regulator: A Reinforcement Learning Lens.](https://dblp.org/rec/journals/corr/abs-2404-10851) — broader bibliography
+- 2024: [Tree Search for Simultaneous Move Games via Equilibrium Approximation.](https://dblp.org/rec/journals/corr/abs-2406-10411) — broader bibliography
+- 2023: [A Small Gain Analysis of Single Timescale Actor Critic.](https://doi.org/10.1137/22m1483335) — BU attributed
+- 2023: [Convergence of Actor-Critic with Multi-Layer Neural Networks](https://doi.org/10.52202/075280-0408) — BU attributed
+- 2023: [Convergence of Actor-Critic with Multi-Layer Neural Networks.](https://dblp.org/rec/conf/nips/TianOP23) — broader bibliography
+- 2023: [Distributed TD(0) With Almost No Communication.](https://doi.org/10.1109/lcsys.2023.3287952) — BU attributed
+- 2023: [Distributed TD(0) with Almost No Communication.](https://dblp.org/rec/journals/corr/abs-2305-16246) — broader bibliography
+- 2023: [On the Performance of Temporal Difference Learning With Neural Networks.](https://dblp.org/rec/conf/iclr/TianPO23) — broader bibliography
+- 2023: [On the Performance of Temporal Difference Learning With Neural Networks.](https://hdl.handle.net/2144/48796) — BU attributed
+- 2022: [A Sharp Estimate on the Transient Time of Distributed Stochastic Gradient Descent.](https://dblp.org/rec/journals/tac/PuOP22) — broader bibliography
+- 2022: [A Small Gain Analysis of Single Timescale Actor Critic.](https://dblp.org/rec/journals/corr/abs-2203-02591) — broader bibliography
+- 2022: [Asymptotic Network Independence and Step-Size for a Distributed Subgradient Method.](https://dblp.org/rec/journals/jmlr/Olshevsky22) — broader bibliography
+- 2022: [Closing the gap between SVRG and TD-SVRG with Gradient Splitting.](http://arxiv.org/abs/2211.16237) — BU attributed
+- 2022: [Nonasymptotic Concentration Rates in Cooperative Learning - Part II: Inference on Compact Hypothesis Sets.](https://doi.org/10.1109/tcns.2022.3140698) — BU attributed
+- 2022: [Nonasymptotic Concentration Rates in Cooperative Learning-Part I: Variational Non-Bayesian Social Learning.](https://doi.org/10.1109/tcns.2022.3140683) — BU attributed
+- 2021: [Asymptotic Convergence Rate of Alternating Minimization for Rank One Matrix Completion.](https://dblp.org/rec/journals/csysl/LiuO21) — broader bibliography
+- 2021: [Communication-efficient SGD: From Local SGD to One-Shot Averaging.](https://dblp.org/rec/conf/nips/SpiridonoffOP21) — broader bibliography
+- 2021: [Deterministic and Randomized Actuator Scheduling With Guaranteed Performance Bounds.](https://dblp.org/rec/journals/tac/SiamiOJ21) — broader bibliography
+- 2021: [Distributed TD(0) with Almost No Communication](https://openalex.org/W3152894662) — broader bibliography
+- 2021: [Distributed TD(0) with Almost No Communication.](https://dblp.org/rec/journals/corr/abs-2104-07855) — broader bibliography
+- 2021: [Optimal Vaccine Allocation for Pandemic Stabilization](https://openalex.org/W3200045093) — broader bibliography
+- 2021: [Temporal Difference Learning as Gradient Splitting.](https://dblp.org/rec/conf/icml/LiuO21) — broader bibliography
+- 2020: [Adversarial Crowdsourcing Through Robust Rank-One Matrix Completion.](https://dblp.org/rec/conf/nips/MaO20) — broader bibliography
+- 2020: [Asymptotic Convergence Rate of Alternating Minimization for Rank One Matrix Completion.](https://dblp.org/rec/journals/corr/abs-2008-04988) — broader bibliography
+- 2020: [Asymptotic Network Independence and Step-Size for A Distributed Subgradient Method](https://openalex.org/W3010988615) — broader bibliography
+- 2020: [Asymptotic Network Independence and Step-Size for A Distributed Subgradient Method.](https://dblp.org/rec/journals/corr/abs-2003-06739) — broader bibliography
+- 2020: [Asymptotic Network Independence in Distributed Stochastic Optimization for Machine Learning: Examining Distributed and Centralized Stochastic Gradient Descent.](https://dblp.org/rec/journals/spm/PuOP20) — broader bibliography
+- 2020: [Gradient Descent for Sparse Rank-One Matrix Completion for Crowd-Sourced Aggregation of Sparsely Interacting Workers.](https://dblp.org/rec/journals/jmlr/MaOSS20) — broader bibliography
+- 2020: [Local SGD With a Communication Overhead Depending Only on the Number of Workers](https://openalex.org/W3034013096) — broader bibliography
+- 2020: [Local SGD With a Communication Overhead Depending Only on the Number of Workers.](https://dblp.org/rec/journals/corr/abs-2006-02582) — broader bibliography
+- 2020: [Minimax Rank-$1$ Matrix Factorization.](https://dblp.org/rec/conf/aistats/SaligramaOH20) — broader bibliography
+- 2020: [Minimax Rate for Learning From Pairwise Comparisons in the BTL Model.](https://dblp.org/rec/conf/icml/HendrickxOS20) — broader bibliography
+- 2020: [On a Relaxation of Time-Varying Actuator Placement.](https://dblp.org/rec/journals/csysl/Olshevsky20) — broader bibliography
+- 2020: [Optimal Lockdown for Pandemic Stabilization](https://openalex.org/W3093829928) — broader bibliography
+- 2020: [Robust Asynchronous Stochastic Gradient-Push: Asymptotically Optimal and Network-Independent Performance for Strongly Convex Functions.](https://dblp.org/rec/journals/jmlr/SpiridonoffOP20) — broader bibliography
+- 2020: [Temporal Difference Learning as Gradient Splitting.](https://dblp.org/rec/journals/corr/abs-2010-14657) — broader bibliography
+- 2019: [A Non-Asymptotic Analysis of Network Independence for Distributed Stochastic Gradient Descent.](https://dblp.org/rec/journals/corr/abs-1906-02702) — broader bibliography
+- 2019: [Asymptotic Network Independence in Distributed Optimization for Machine Learning.](https://dblp.org/rec/journals/corr/abs-1906-12345) — broader bibliography
+- 2019: [Gradient Descent for Sparse Rank-One Matrix Completion for Crowd-Sourced Aggregation of Sparsely Interacting Workers.](https://dblp.org/rec/journals/corr/abs-1904-11608) — broader bibliography
+- 2019: [Graph Resistance and Learning from Pairwise Comparisons.](https://dblp.org/rec/conf/icml/HendrickxOS19) — broader bibliography
+- 2019: [Graph-Theoretic Analysis of Belief System Dynamics under Logic Constraints](https://openalex.org/W2895594331) — broader bibliography
+- 2019: [Leakage Certification Revisited: Bounding Model Errors in Side-Channel Security Evaluations.](https://dblp.org/rec/conf/crypto/BronchainHMOS19) — broader bibliography
+- 2019: [Leakage Certification Revisited: Bounding Model Errors in Side-Channel Security Evaluations.](https://dblp.org/rec/journals/iacr/BronchainHMOS19) — broader bibliography
+- 2019: [Minimal Reachability is Hard To Approximate.](https://dblp.org/rec/journals/tac/JadbabaieOPT19) — broader bibliography
+- 2019: [On A Relaxation of Time-Varying Actuator Placement.](https://dblp.org/rec/journals/corr/abs-1912-09454) — broader bibliography
+- 2019: [On the Inapproximability of the Discrete Witsenhausen Problem.](https://dblp.org/rec/journals/csysl/Olshevsky19) — broader bibliography
+- 2019: [On the Inapproximability of the Discrete Witsenhausen Problem.](https://dblp.org/rec/journals/corr/abs-1904-05701) — broader bibliography
+- 2019: [Scaling Laws for Consensus Protocols Subject to Noise.](https://dblp.org/rec/journals/tac/JadbabaieO19) — broader bibliography
+- 2018: [Decentralized Consensus Optimization and Resource Allocation](https://openalex.org/W2900368665) — broader bibliography
+- 2018: [Deterministic and Randomized Actuator Scheduling With Guaranteed Performance Bounds.](https://dblp.org/rec/journals/corr/abs-1805-00606) — broader bibliography
+- 2018: [Federated learning of predictive models from federated Electronic Health Records.](https://dblp.org/rec/journals/ijmi/BrisimiCMOPS18) — broader bibliography
+- 2018: [Fully Asynchronous Push-Sum With Growing Intercommunication Intervals.](https://dblp.org/rec/conf/amcc/OlshevskyPS18) — broader bibliography
+- 2018: [Gradient Descent for Sparse Rank-One Matrix Completion for Crowd-Sourced Aggregation of Sparsely Interacting Workers.](https://dblp.org/rec/conf/icml/MaOSS18) — broader bibliography
+- 2018: [Graph-Theoretic Analysis of Belief System Dynamics under Logic Constraints.](https://dblp.org/rec/journals/corr/abs-1810-02456) — broader bibliography
+- 2018: [Improved Convergence Rates for Distributed Resource Allocation.](https://dblp.org/rec/conf/cdc/NedicOS18) — broader bibliography
+- 2018: [Limitations and Tradeoffs in Minimum Input Selection Problems.](https://dblp.org/rec/conf/amcc/JadbabaieOS18) — broader bibliography
+- 2018: [Network Topology and Communication-Computation Tradeoffs in Decentralized Optimization.](https://dblp.org/rec/journals/pieee/NedicOR18) — broader bibliography
+- 2018: [On (Non)Supermodularity of Average Control Energy.](https://dblp.org/rec/journals/tcns/Olshevsky18) — broader bibliography
+- 2018: [QoS Multimedia Multicast Routing.](https://dblp.org/rec/books/tf/18/MandoiuOZ18) — broader bibliography
+- 2018: [Robust Asynchronous Stochastic Gradient-Push: Asymptotically Optimal and Network-Independent Performance for Strongly Convex Functions](https://openalex.org/W3026733282) — broader bibliography
+- 2017: [Achieving Geometric Convergence for Distributed Optimization Over Time-Varying Graphs.](https://dblp.org/rec/journals/siamjo/NedicOS17) — broader bibliography
+- 2017: [Crowdsourcing with Sparsely Interacting Workers](https://openalex.org/W2636291236) — broader bibliography
+- 2017: [Crowdsourcing with Sparsely Interacting Workers.](https://dblp.org/rec/journals/corr/MaOSS17) — broader bibliography
+- 2017: [Distributed Learning for Cooperative Inference](https://openalex.org/W2608734364) — broader bibliography
+- 2017: [Distributed Learning for Cooperative Inference.](https://dblp.org/rec/journals/corr/NedicOU17) — broader bibliography
+- 2017: [Distributed resource allocation on dynamic networks in quadratic time.](https://dblp.org/rec/journals/scl/DoanO17) — broader bibliography
+- 2017: [Fast Convergence Rates for Distributed Non-Bayesian Learning.](https://dblp.org/rec/journals/tac/NedicOU17) — broader bibliography
+- 2017: [Geometrically convergent distributed optimization with uncoordinated step-sizes.](https://dblp.org/rec/conf/amcc/NedicOSU17) — broader bibliography
+- 2017: [Improved Convergence Rates for Distributed Resource Allocation.](https://dblp.org/rec/journals/corr/NedicOS17) — broader bibliography
+- 2017: [Linear Time Average Consensus and Distributed Optimization on Fixed Graphs.](https://dblp.org/rec/journals/siamco/Olshevsky17) — broader bibliography
+- 2017: [Minimal Reachability is Hard To Approximate.](https://dblp.org/rec/journals/corr/abs-1710-10244) — broader bibliography
+- 2017: [Network Topology and Communication-Computation Tradeoffs in Decentralized Optimization.](https://dblp.org/rec/journals/corr/abs-1709-08765) — broader bibliography
+- 2016: [A Tutorial on Distributed (Non-Bayesian) Learning: Problem, Algorithms and Results.](https://dblp.org/rec/journals/corr/NedicOU16a) — broader bibliography
+- 2016: [A geometrically convergent method for distributed optimization over time-varying graphs.](https://dblp.org/rec/conf/cdc/NedichOS16) — broader bibliography
+- 2016: [A tutorial on distributed (non-Bayesian) learning: Problem, algorithms and results.](https://dblp.org/rec/conf/cdc/NedicOU16a) — broader bibliography
+- 2016: [Convergence Time of Quantized Metropolis Consensus Over Time-Varying Networks.](https://dblp.org/rec/journals/tac/BasarEO16) — broader bibliography
+- 2016: [Distributed Gaussian Learning over Time-varying Directed Graphs.](https://dblp.org/rec/journals/corr/NedicOU16b) — broader bibliography
+- 2016: [Distributed Gaussian learning over time-varying directed graphs.](https://dblp.org/rec/conf/acssc/NedicOU16) — broader bibliography
+- 2016: [Distributed Learning with Infinitely Many Hypotheses.](https://dblp.org/rec/journals/corr/NedicOU16) — broader bibliography
+- 2016: [Distributed learning with infinitely many hypotheses.](https://dblp.org/rec/conf/cdc/NedicOU16) — broader bibliography
+- 2016: [Eigenvalue clustering, control energy, and logarithmic capacity.](https://dblp.org/rec/journals/scl/Olshevsky16) — broader bibliography
+- 2016: [Fast algorithms for distributed optimization and hypothesis testing: A tutorial.](https://dblp.org/rec/conf/cdc/Olshevsky16) — broader bibliography
+- 2016: [Geometrically Convergent Distributed Optimization with Uncoordinated Step-Sizes.](https://dblp.org/rec/journals/corr/NedicOSU16) — broader bibliography
+- 2016: [Linearly convergent decentralized consensus optimization over directed networks.](https://dblp.org/rec/conf/globalsip/NedicOS16) — broader bibliography
+- 2016: [Network independent rates in distributed learning.](https://dblp.org/rec/conf/amcc/NedicOU16) — broader bibliography
+- 2016: [On (Non)Supermodularity of Average Control Energy.](https://dblp.org/rec/journals/corr/Olshevsky16) — broader bibliography
+- 2016: [On Symmetric Continuum Opinion Dynamics.](https://dblp.org/rec/journals/siamco/HendrickxO16) — broader bibliography
+- 2016: [On performance of consensus protocols subject to noise: Role of hitting times and network structure.](https://dblp.org/rec/conf/cdc/JadbabaieO16) — broader bibliography
+- 2016: [Stochastic Gradient-Push for Strongly Convex Functions on Time-Varying Directed Graphs.](https://dblp.org/rec/journals/tac/NedicO16) — broader bibliography
