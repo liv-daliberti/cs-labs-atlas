@@ -1685,11 +1685,12 @@ def reviewed_pi_basis(key):
                                     'advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility') and e.get('stage2_review') is True]
     student_proofs = []
     for e in entries:
+        from fudan_named_masters_adviser_point import FORMAT as FUDAN_MASTERS
         from cuhksz_joint_lab_point import FORMAT as CUHKSZ_JOINT_LAB
         from duke_named_grant_pi_point import FORMAT as DUKE_GRANT
         if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility'):
             from academic_research_responsibility import THESIS, GROUP, FUNDING, HTML_FUNDING, NAMED_GROUP_HEADER
-            expected_formats = {'advises_research_theses': {THESIS}, 'academic_research_group_leadership': {GROUP, NAMED_GROUP_HEADER, CUHKSZ_JOINT_LAB},
+            expected_formats = {'advises_research_theses': {THESIS, FUDAN_MASTERS}, 'academic_research_group_leadership': {GROUP, NAMED_GROUP_HEADER, CUHKSZ_JOINT_LAB},
                                 'personal_research_funding_responsibility': {FUNDING, HTML_FUNDING, DUKE_GRANT}}[e['kind']]
             if (e.get('academic_research_responsibility') or {}).get('format') not in expected_formats:
                 raise SystemExit('qualified academic research responsibility needs its exact distinct source proof')
@@ -2139,6 +2140,9 @@ def review(key):
             basis_label = 'reviewed joint academic-project leadership'
         if using_group and group_basis['kind'] == 'advises_research_theses':
             basis_label = 'reviewed qualified research-thesis advising'
+            from fudan_named_masters_adviser_point import FORMAT as FUDAN_MASTERS
+            if (group_basis.get('academic_research_responsibility') or {}).get('format') == FUDAN_MASTERS:
+                basis_label = "reviewed explicit academic master's-adviser role"
         if using_group and group_basis['kind'] == 'academic_research_group_leadership':
             basis_label = 'reviewed qualified academic research-group leadership'
         if using_group and group_basis['kind'] == 'personal_research_funding_responsibility':
