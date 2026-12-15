@@ -16,7 +16,8 @@ SHA = '7be5b7fa48e0fde56c04a2d0772d0870e1090b02f3a27e6c8aac0f3f378e78a4'
 SUBJECTS = {'김창헌': ('그래픽스', 'chkim@korea.ac.kr'),
             '이원규': ('정보.컴퓨팅', 'lee@inc.korea.ac.kr'),
             '차성덕': ('고신뢰소프트웨어', 'scha@korea.ac.kr'),
-            '김승룡': ('컴퓨터 비전 연구실', 'seungryong_kim@korea.ac.kr')}
+            '김승룡': ('컴퓨터 비전 연구실', 'seungryong_kim@korea.ac.kr'),
+            '유혁': ('운영체제', 'hxy@os.korea.ac.kr')}
 
 
 def flat(text):

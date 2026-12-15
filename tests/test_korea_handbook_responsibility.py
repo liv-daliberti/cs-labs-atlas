@@ -19,7 +19,8 @@ HEADER = ('Ⅱ. 교수진 및 연구실\n정보대학 대학원 컴퓨터학과\
 ROWS = ['그래픽스 김창헌 3199 chkim@korea.ac.kr 우정관 411 우정관 407B 3574',
         '정보.컴퓨팅 이원규 2391 lee@inc.korea.ac.kr',
         '고신뢰소프트웨어 차성덕 4844 scha@korea.ac.kr 과도관 617B 과도관 614B 3585',
-        '컴퓨터 비전 연구실 김승룡 4608 seungryong_kim@korea.ac.kr 과도관 404C 과도관 309C -']
+        '컴퓨터 비전 연구실 김승룡 4608 seungryong_kim@korea.ac.kr 과도관 404C 과도관 309C -',
+        '운영체제 유혁 3198 hxy@os.korea.ac.kr 우정관 310 우정관 308 3639']
 
 
 def case(monkeypatch, tmp_path):
