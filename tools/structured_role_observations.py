@@ -20,6 +20,13 @@ import school_config as S
 CAS_INSTITUTE_START = 'orcid_self_entered_cas_institute_department_employment_start'
 CAS_INSTITUTE_END = 'orcid_self_entered_cas_institute_department_employment_end'
 CAS_ISCAS_ROR_START = 'orcid_self_entered_cas_iscas_ror_employment_start'
+CAS_IIE_ROR_START = 'orcid_self_entered_cas_iie_ror_employment_start'
+CAS_SCOPED_ROR_STARTS = {
+    CAS_ISCAS_ROR_START: dict(source='ROR', identifier='https://ror.org/033dfsn42',
+                            charter_unit='ISCAS', charter_openalex='I4210128818'),
+    CAS_IIE_ROR_START: dict(source='ROR', identifier='https://ror.org/04r53se39',
+                          charter_unit='IIE', charter_openalex='I4210156404'),
+}
 CAS_INSTITUTES = {
     'ICT': 'Institute of Computing Technology',
     'ISCAS': 'Institute of Software',
@@ -107,7 +114,7 @@ def validate(entry, school, *, document, connection=None):
 
     fields = {'format', 'record_pointer', 'source_orcid', 'source_name', 'school_name_quote',
               'department_name_quote', 'date_field', 'date', 'precision', 'date_components'}
-    if isinstance(proof, dict) and proof.get('format') == CAS_ISCAS_ROR_START:
+    if isinstance(proof, dict) and proof.get('format') in CAS_SCOPED_ROR_STARTS:
         fields.add('scope_identifier')
     if (not isinstance(proof, dict) or set(proof) != fields
             or proof.get('format') not in {'orcid_self_entered_employment_end',
@@ -116,7 +123,7 @@ def validate(entry, school, *, document, connection=None):
                                           'orcid_self_entered_institution_employment_end',
                                           'orcid_self_entered_unmapped_department_employment_start',
                                           'orcid_self_entered_unmapped_department_employment_end',
-                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, PARTIAL_NAME_START}
+                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, PARTIAL_NAME_START}
             or any(field in entry for field in ('historical_appointment', 'dated_listing',
                    'dated_roster', 'dated_role_observation'))):
         fail('needs one supported structured observation, without another date mode or bounds')
@@ -124,7 +131,7 @@ def validate(entry, school, *, document, connection=None):
                            'orcid_self_entered_institution_employment_start',
                            'orcid_self_entered_unmapped_department_employment_start',
                            'orcid_self_entered_unmapped_department_employment_end',
-                           CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, PARTIAL_NAME_START} and any(
+                           CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, PARTIAL_NAME_START} and any(
             field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
                 'employment_start', 'employment_end', 'start_date', 'end_date',
                 'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
@@ -170,12 +177,12 @@ def validate(entry, school, *, document, connection=None):
         fail('literal role title must remain exactly the same original value')
     institution = proof.get('school_name_quote')
     cas_institute = proof['format'] in {CAS_INSTITUTE_START, CAS_INSTITUTE_END}
-    iscas_identifier = proof['format'] == CAS_ISCAS_ROR_START
-    if not iscas_identifier and 'scoped_institute_identifier_context_only' in entry:
+    scoped_identifier = proof['format'] in CAS_SCOPED_ROR_STARTS
+    if not scoped_identifier and 'scoped_institute_identifier_context_only' in entry:
         fail('identifier-only institute context requires its distinct bounded format')
     excluded = S.field(S.get(school), 'affiliation.excluded_regex', '')
     if (not isinstance(institution, str) or institution != value('affiliationName')
-            or (not (cas_institute or iscas_identifier) and not S.aff_rx(school).search(institution))
+            or (not (cas_institute or scoped_identifier) and not S.aff_rx(school).search(institution))
             or (excluded and re.search(excluded, institution, re.I))):
         fail('needs the named charter school in this same employment object')
     department = proof.get('department_name_quote')
@@ -183,15 +190,17 @@ def validate(entry, school, *, document, connection=None):
     units = {unit['code']: unit for unit in (charter.get('departments') or []) + (charter.get('affiliated_units') or [])}
     unit = units.get(entry.get('unit'))
     normalize = lambda text: re.sub(r'\W+', '', re.sub(r'\([^)]*\)', '', text)).casefold()
-    if iscas_identifier:
-        # The source's abbreviated institute is not expanded. Its original ROR
-        # must match the specific ISCAS identity already recorded in the charter.
-        identity = dict(source='ROR', identifier='https://ror.org/033dfsn42',
-                        charter_unit='ISCAS', charter_openalex='I4210128818')
+    if scoped_identifier:
+        # A bare institute label is retained literally. The same original ROR
+        # must identify this exact charter institute, never the CAS parent.
+        identity = CAS_SCOPED_ROR_STARTS[proof['format']]
+        expected = CAS_INSTITUTES[identity['charter_unit']]
+        note = (f"{expected} {identity['charter_openalex']} "
+                f"(ROR {identity['identifier'].rsplit('/', 1)[-1]};")
         original_department = record.get('departmentName')
-        if (school != 'cas' or entry.get('unit') != 'ISCAS' or unit is None
-                or normalize(unit.get('name') or '') != normalize(CAS_INSTITUTES['ISCAS'])
-                or institution != 'Institute of Software'
+        if (school != 'cas' or entry.get('unit') != identity['charter_unit'] or unit is None
+                or normalize(unit.get('name') or '') != normalize(expected)
+                or institution != expected
                 or proof.get('scope_identifier') != identity
                 or value('disambiguationSource') != identity['source']
                 or value('disambiguatedAffiliationSourceId') != identity['identifier']
@@ -199,23 +208,26 @@ def validate(entry, school, *, document, connection=None):
                 or not isinstance(original_department, dict) or 'value' not in original_department
                 or original_department['value'] is not None or department is not None
                 or identity['charter_openalex'] not in S.field(charter, 'ids.openalex', [])
-                or 'Institute of Software I4210128818 (ROR 033dfsn42;'
-                   not in S.field(charter, 'ids.ids_note', '')
+                or note not in S.field(charter, 'ids.ids_note', '')
                 or entry.get('scoped_institute_identifier_context_only') is not True
                 or any(field in entry for field in ('institution_context_only',
                     'unmapped_department_context_only', 'cas_institute_department_context_only'))):
-            fail('ISCAS identifier format needs the same-record literal institute/ROR and exact scoped charter identity')
+            fail('scoped identifier format needs the same-record literal institute/ROR and exact charter identity')
     elif cas_institute:
         # CAS is a scoped federation, not every institute or UCAS school. This
         # format accepts only its four named charter institutes, with the exact
         # parent academy and institute stored in this same employment object.
         expected = CAS_INSTITUTES.get(entry.get('unit'))
         institute_key = lambda text: re.sub(r'\W+', '', text).casefold()
+        department_matches = (isinstance(department, str) and expected is not None
+            and (institute_key(department) == institute_key(expected)
+                 or (entry.get('unit') == 'CASIA' and institute_key(department) == institute_key(
+                     'National Laboratory of Pattern Recognition, Institute of Automation'))))
         if (school != 'cas' or institution not in {'Chinese Academy of Sciences', '中国科学院'}
                 or expected is None or unit is None
                 or normalize(unit.get('name') or '') != normalize(expected)
                 or not isinstance(department, str) or department != value('departmentName')
-                or institute_key(department) != institute_key(expected)
+                or not department_matches
                 or entry.get('cas_institute_department_context_only') is not True
                 or any(field in entry for field in ('institution_context_only', 'unmapped_department_context_only'))):
             fail('CAS split-institute format needs the exact academy and named scoped charter institute in one record')
@@ -243,7 +255,7 @@ def validate(entry, school, *, document, connection=None):
         fail('needs the exact named charter unit in the same employment object')
     expected_field = ('startDate' if proof['format'] in {'orcid_self_entered_employment_start',
         'orcid_self_entered_institution_employment_start',
-        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START, CAS_ISCAS_ROR_START,
+        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START,
         PARTIAL_NAME_START} else 'endDate')
     if proof.get('date_field') != expected_field:
         fail('the explicit observation format must select its same original role date field')
