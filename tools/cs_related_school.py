@@ -1442,6 +1442,8 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    **({'dated_role_observation': role_point} if role_point else {}),
                                                                    **({'structured_role_observation': structured_point} if structured_point else {}),
                                                                    **({'research_group_leadership': leadership} if leadership else {}),
+                                                                   **({'source_role_observation_point': e['source_role_observation_point']}
+                                                                      if (leadership or {}).get('format') == 'korea_2022_department_handbook_named_lab_adviser_v1' else {}),
                                                                    **({'academic_project_leadership': project_leadership} if project_leadership else {}),
                                                                    **({k: e[k] for k in ('physical_page', 'pdf_x_bounds_points', 'pdf_y_bounds_points')}
                                                                       if project_leadership else {}),

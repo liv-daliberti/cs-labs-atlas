@@ -33,6 +33,7 @@ def case(monkeypatch, tmp_path):
     monkeypatch.setattr(K.subprocess, 'run', lambda *a, **kw:
         subprocess.CompletedProcess(a, 0, '\f'.join(pages).encode(), b''))
     con = sqlite3.connect(':memory:')
+    con.execute('create table captures(text text,sha256 text)')
     con.execute('create table live(url text,sha256 text,status int,raw_zlib blob,fetched_at text)')
     stamp = '2026-12-12T13:31:13'
     con.execute('insert into live values(?,?,?,?,?)', (K.URL, digest, 200, zlib.compress(raw), stamp))
@@ -56,6 +57,14 @@ def test_original_named_adviser_is_a2022_other_rank_point(monkeypatch, tmp_path)
     assert C.faculty_observed(entry) == '2022'
     assert C._group_role_match(dict(entry, hand=True), entry)
     assert entry == before
+
+
+def test_native_hand_reader_retains_validated_point_for_pi_basis_matching(monkeypatch, tmp_path):
+    entry, con, _, _ = case(monkeypatch, tmp_path)
+    result = C.hand_evidence('korea', con, entries=[entry])
+    faculty = next(iter(result.values()))[0]
+    assert faculty['source_role_observation_point'] == '2022'
+    assert C._group_role_match(faculty, entry)
 
 
 @pytest.mark.parametrize('name', list(K.SUBJECTS))
