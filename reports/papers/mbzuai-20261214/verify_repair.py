@@ -65,8 +65,9 @@ result['paper_population_sha256'] = hashlib.sha256(('\n'.join(sorted(json.dumps(
 result['native_hashes'] = {name: hashlib.sha256(P.data(name, 'mbzuai').read_bytes()).hexdigest()
                            for name in ['pis.json', 'students.json', 'lab_papers.jsonl.gz', 'report.json']}
 result['reviewed_hashes'] = {name: hashlib.sha256(P.data(name, 'mbzuai').read_bytes()).hexdigest()
-                             for name in ['publication-date-review.json', 'paper-claim-review.json', 'identity-bindings-school.json',
-                                          'census-overrides-school.json', 'faculty-periods.json', 'lab-websites.json']}
+                             for name in ['publication-date-review.json', 'paper-claim-review.json', 'publisher-publications.json',
+                                          'identity-bindings-school.json', 'census-overrides-school.json',
+                                          'faculty-periods.json', 'lab-websites.json', 'labpage-acceptance.json']}
 old_audit = json.loads(Path(__file__).with_name('independent-review').joinpath('paper-round1.json').read_text())
 critical, unrepaired = [], []
 for case in old_audit['cases']:
