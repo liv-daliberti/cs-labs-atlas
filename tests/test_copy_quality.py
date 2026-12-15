@@ -163,6 +163,7 @@ def test_collector_catalog_state_uses_actual_XML_body(tmp_path, monkeypatch, ful
     import ftp_common as F
     folder, db, w, a=store(tmp_path,article('<body><p>'+(TEXT if full else NOTICE)+'</p></body>'))
     monkeypatch.setattr(F,'FT',tmp_path)
+    monkeypatch.setattr(F.P, 'store', lambda school: tmp_path / school)
     state=F.catalog_state('mit',with_urls=False)
     assert (state['status']['w']=='fulltext_xml') is full
     assert ('w' in state['local']) is full

@@ -21,6 +21,7 @@ def reuse(monkeypatch):
 def test_school_selection_all_and_explicit(reuse, tmp_path, monkeypatch):
     import lr_common as L
     monkeypatch.setattr(L.F, 'FT', tmp_path)
+    monkeypatch.setattr(L.F.P, 'store', lambda school: tmp_path / school)
     monkeypatch.setattr(L.F.P, 'data', lambda name, school: tmp_path / school / name)
     for school in ('hit', 'michigan', 'uwashington'):
         p = tmp_path / school
@@ -109,6 +110,7 @@ def test_write_is_backed_up_locked_and_idempotent(reuse, tmp_path, monkeypatch):
     store = tmp_path / 'hit'
     store.mkdir()
     monkeypatch.setattr(reuse.F, 'FT', tmp_path)
+    monkeypatch.setattr(reuse.F.P, 'store', lambda school: tmp_path / school)
     db = sqlite3.connect(store / 'catalog.sqlite')
     db.executescript('''
         CREATE TABLE works(id TEXT PRIMARY KEY, status TEXT, file_path TEXT, sha256 TEXT,

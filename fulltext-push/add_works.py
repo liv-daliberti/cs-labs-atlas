@@ -75,7 +75,7 @@ def main():
         return
     stamp = datetime.now(timezone.utc).strftime('%Y%m%d%H%M')
     if school == 'princeton':
-        pkg = F.FT / 'princeton' / 'discovery' / f'claude-labpapers-newworks-{stamp}'
+        pkg = F.P.store('princeton') / 'discovery' / f'claude-labpapers-newworks-{stamp}'
         (pkg / 'evidence').mkdir(parents=True, exist_ok=True)
         ev = pkg / 'evidence' / 'lab-papers.json'
         ev.write_text(json.dumps(dict(rule=__doc__, created_at=F.now(), works=[w[3] for w in works]), ensure_ascii=False))
@@ -89,7 +89,7 @@ def main():
         (pkg / 'summary.json').write_text(json.dumps(dict(created_at=F.now(), new_works=len(works), associations=0, new_work_candidates=0, rules=__doc__), indent=1))
         print(json.dumps(dict(package=str(pkg), new_works=len(works))))
         return
-    disc = F.FT / school / 'discovery' / f'claude-{school}-labpapers' / 'evidence'
+    disc = F.P.store(school) / 'discovery' / f'claude-{school}-labpapers' / 'evidence'
     disc.mkdir(parents=True, exist_ok=True)
     wrows, nrows = [], []
     for i in range(0, len(works), 100):

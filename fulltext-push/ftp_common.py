@@ -275,7 +275,7 @@ def _works_rows(db, cols, n=5000):
 def catalog_state(school, with_urls=True):
     """Read-only, rowid-chunked: status {id: st}, doi {doi: id (a local one preferred)}, title {nt: id (local preferred)},
     local keys (ids, 'doi:..', 't:..' with a copy), urls {id: set(candidate and attempted urls)}."""
-    path = FT / school / 'catalog.sqlite'
+    path = P.store(school) / 'catalog.sqlite'
     st, doi, title, local, urls = {}, {}, {}, set(), defaultdict(set)
     if not path.exists():
         return dict(status=st, doi=doi, title=title, local=local, urls=urls, alias={})
@@ -283,7 +283,7 @@ def catalog_state(school, with_urls=True):
     db = sqlite3.connect(f'file:{path}?mode=ro', uri=True, timeout=120)
     alias = alias_map(db)   # ROADMAP #28: a sibling's rows and URLs belong to its canonical work
     for i, d, s, t in works_rows(db, 'id, doi, status, title'):
-        s, _ = CQ.catalog_status(db, FT / school, i, s)
+        s, _ = CQ.catalog_status(db, P.store(school), i, s)
         i = alias.get(i, i)
         if st.get(i) not in LOCAL:
             st[i] = s
@@ -339,7 +339,7 @@ def is_local(school, r, cs):
 
 
 def connect_rw(school):
-    return sqlite3.connect(str(FT / school / 'catalog.sqlite'), timeout=120)
+    return sqlite3.connect(str(P.store(school) / 'catalog.sqlite'), timeout=120)
 
 
 def write_batches(db, sql, rows, batch=BATCH):
@@ -355,8 +355,11 @@ def write_batches(db, sql, rows, batch=BATCH):
                         c += db.execute(sql, r).rowcount
                     db.commit()
                 n += c; break
-            except sqlite3.OperationalError:
-                db.rollback(); time.sleep(20)
+            except sqlite3.OperationalError as error:
+                db.rollback()
+                if not any(cause in str(error).lower() for cause in ('locked', 'busy')):
+                    raise
+                time.sleep(20)
         else:
             raise RuntimeError('catalog stayed locked')
         time.sleep(0.2)

@@ -96,6 +96,7 @@ def test_readers_resolve_through_the_alias_view(tmp_path, monkeypatch):
     A.apply(store, A.plan(A.load(db))['groups'])
     db.close()
     monkeypatch.setattr(F, 'FT', tmp_path)
+    monkeypatch.setattr(F.P, 'store', lambda school: tmp_path / school)
     # This fixture tests alias/DOI resolution, not physical assets (/f.pdf is a
     # placeholder). Actual-byte quality is covered by test_copy_quality.py.
     monkeypatch.setattr(F.CQ, 'catalog_status', lambda db, store, wid, st: (st, None))

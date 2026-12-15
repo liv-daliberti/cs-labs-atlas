@@ -209,6 +209,7 @@ def test_retry_transient_uncopied_takes_every_uncopied_catalog_work(tmp_path, mo
     db.executemany('INSERT INTO candidates VALUES (?,?)', [(w, u) for w, u in db.execute('SELECT work_id, url FROM attempts').fetchall()])
     db.commit(); db.close()
     monkeypatch.setattr(RT.F, 'FT', tmp_path)
+    monkeypatch.setattr(RT.F.P, 'store', lambda school: tmp_path / school)
     monkeypatch.setattr(RT.F.P, 'FT_LOGS', tmp_path)
     assert RT.uncopied_works(out) == {'w1', 'w2', 'w4'}
     RT.run('store', dry=True, uncopied=True)

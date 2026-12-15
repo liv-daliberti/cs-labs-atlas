@@ -17,6 +17,7 @@ def guard(tmp_path, monkeypatch):
     db.executemany('insert into works values (?,?)', [('a', 'queued'), ('b', 'downloaded')])
     db.commit(); db.close()
     monkeypatch.setattr(G.F, 'FT', tmp_path)
+    monkeypatch.setattr(G.F.P, 'store', lambda school: tmp_path / school)
     (tmp_path / 'x').mkdir(exist_ok=True)
     monkeypatch.setenv('GUARD_DIR', str(tmp_path / 'g'))
     monkeypatch.setattr(G.F, 'backup_catalog', lambda s, r: _backup(s))

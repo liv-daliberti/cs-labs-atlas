@@ -39,6 +39,7 @@ def out(doi, *links, dl=None):
 @pytest.fixture
 def store(tmp_path, monkeypatch):
     monkeypatch.setattr(F, 'FT', tmp_path)
+    monkeypatch.setattr(F.P, 'store', lambda school: tmp_path / school)
     monkeypatch.setattr(Q.F, 'FT', tmp_path)
     s = tmp_path / 't'
     s.mkdir()
