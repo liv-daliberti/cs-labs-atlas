@@ -22,7 +22,8 @@ def test_no_five_digit_year_substring(prefix):
     with pytest.raises(SystemExit): R.validate(entry(prefix + '2022年，担任PI组长'))
 
 
-@pytest.mark.parametrize('following', ['1月', '12月', ' 12月', '三月', ' 十二月', '〇三月', '月', '日'])
+@pytest.mark.parametrize('following', ['1月', '12月', ' 12月', '三月', ' 十二月', '〇三月', '月', '日',
+    '３月', ' ３月', '٣月', ' ٣月', '正月', '正 月', '腊月', '臘月', '冬月'])
 def test_year_cannot_be_clipped_from_more_precise_source_date(following):
     with pytest.raises(SystemExit): R.validate(entry('2022年' + following + '担任PI组长'))
 
@@ -52,3 +53,15 @@ def test_end_point_can_follow_Chinese_year_suffix_without_inventing_start():
     e['dated_role_observation']['kind'] = 'explicit_role_end'
     assert R.validate(e)['date'] == '2022'
     assert R._literal_date('2022年3月', role_endpoint=True) == '2022-03'
+
+
+@pytest.mark.parametrize('month', ['３', '٣'])
+def test_complete_Unicode_month_keeps_its_actual_month_precision(month):
+    e = entry('2022年' + month + '月，担任PI组长')
+    e['source_role_observation_point'] = '2022-03'
+    e['dated_role_observation'].update(date='2022-03', precision='month', date_quote='2022年' + month + '月')
+    assert R.validate(e)['date'] == '2022-03'
+
+
+def test_ordinary_Chinese_role_word_after_year_is_not_a_month():
+    assert R.validate(entry('2022年正式担任PI组长'))['date'] == '2022'

@@ -124,7 +124,7 @@ def validate(entry, *, original_texts=None):
             and re.fullmatch(r'\d{4}年', literal)):
         # Keep the complete Chinese year token. Neither a fifth year digit nor
         # a following numeric/Chinese-number month may be clipped to a year.
-        right = r'(?!\s*[0-9一二三四五六七八九十〇零年月日])'
+        right = r'(?!\s*(?:\d|[一二三四五六七八九十〇零年月日]|[正腊臘冬]\s*月))'
     elif re.fullmatch(r'\d{4}\.\d{1,2}', literal):
         # A dotted month must not be clipped from a longer numeric date.
         left, right = r'(?<![\w.])', r'(?![\w.]|\s*\.\s*\d)'
