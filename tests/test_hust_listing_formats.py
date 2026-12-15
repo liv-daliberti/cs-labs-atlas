@@ -67,6 +67,17 @@ def test_name_index_has_names_only():
     assert got[0]['division'] == '教师名录'
 
 
+def test_hust_placeholder_links_preserve_people_and_roles_without_person_pointers():
+    # The stored 2022 name index literally prints this href="#" for 熊正大.
+    index = '<div class="munu_js"><ul><li><a href="#" target="_blank">熊正大</a></li></ul></div>'
+    got = F.hust_cs_name_index(index)
+    assert [(e['name_listed'], e['titles'], e['profile']) for e in got] == [('熊正大', [], None)]
+    table = '<table><tr><td><a href="#">熊正大</a></td><td>讲师</td></tr></table>'
+    got = F.hust_cs_title_table(table)
+    assert [(e['name_listed'], e['titles'], e['profile']) for e in got] == [('熊正大', ['讲师'], None)]
+    assert got[0]['quote_parts'] == ['熊正大', '讲师']
+
+
 def test_cse_team_list_takes_rank_from_heading():
     got = F.hust_cse_team_list(CSE)
     assert [(e['name_listed'], e['titles'], e['quote_parts']) for e in got] == [

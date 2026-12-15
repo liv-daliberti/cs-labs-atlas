@@ -7654,7 +7654,7 @@ def hust_cs_title_table(h):
         if not name or not printed:
             continue
         out.append(dict(name_listed=name, quote_parts=[printed] + ([title] if title else []), titles=[title] if title else [],
-                        profile=a['href'].strip(), homepage=None, division=None))
+                        profile=None if a['href'].strip().startswith('#') else a['href'].strip(), homepage=None, division=None))
     return out
 
 
@@ -7670,7 +7670,9 @@ def hust_cs_name_index(h):
         for a in block.select('ul li a[href]'):
             name = ' '.join(a.get_text(' ', strip=True).split())
             if name:
-                out.append(dict(name_listed=name, quote_name=name, titles=[], profile=a['href'].strip(), homepage=None, division='教师名录'))
+                out.append(dict(name_listed=name, quote_name=name, titles=[],
+                                profile=None if a['href'].strip().startswith('#') else a['href'].strip(),
+                                homepage=None, division='教师名录'))
     return out
 
 
