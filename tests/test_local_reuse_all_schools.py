@@ -88,6 +88,7 @@ def test_target_share_imports_only_the_remaining_deficit(reuse, tmp_path, monkey
 
 
 def test_import_rejects_metadata_only_and_unconfirmed_identity(reuse, tmp_path, monkeypatch):
+    monkeypatch.setenv('TMPDIR', str(tmp_path))
     import collect_princeton_fulltext as base
     import hashlib
     p = tmp_path / 'paper.pdf'
