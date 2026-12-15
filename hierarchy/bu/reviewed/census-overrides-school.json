@@ -158,7 +158,7 @@
   "periods": [
    {
     "id": "override_period_gaps_bu_lubomir_t_chitkushev",
-    "start": "2022-01-01",
+    "start": "2022",
     "end": null,
     "asof": "2026-12-13",
     "datePrecision": "year",
@@ -637,6 +637,32 @@
     "quote": "Alan Zaoxing Liu Assistant Professor",
     "why": "Owned current faculty site names the full name; official UMD move announcement confirms former BU ECE appointment."
    }
+  ],
+  "periods": [
+   {
+    "id": "bu_alan_liu_2021_2023_move",
+    "start": "2021-01",
+    "end": "2023 (Fall)",
+    "datePrecision": "month/season",
+    "evidence": [
+     {
+      "url": "https://zaoxing.github.io/",
+      "sha256": "1750f8656295228825a640c1881be4054c77842055b94af92c184551a9466524",
+      "quote": "[01/2021] Started at Boston for a new adventure.",
+      "kind": "faculty_start",
+      "observed": "2026-12-15"
+     },
+     {
+      "url": "https://www.cs.umd.edu/node/23950",
+      "sha256": "98ceb515b6f899b6b3bc01d922dd24492401474c6e19a1fd48a47761ad60a18c",
+      "quote": "Liu joins UMD from Boston University, where he was an assistant professor of electrical and computer engineering and head of the FROOT lab",
+      "kind": "faculty_end_moved",
+      "observed": "2023-07-06"
+     }
+    ],
+    "reviewed": "codex-bu-s34-papers-20261215",
+    "note": "Owned news states January2021 Boston start; UMD explicitly announces the move for fall2023, confirmed by current owned UMD page. Seasonal uncertainty retained. This does not assert absence of any unobserved later courtesy appointment."
+   }
   ]
  },
  "Lei Guo": {
@@ -868,6 +894,33 @@
     "quote": "Jonathan H. Huggins | Department of Mathematics & Statistics and Faculty of Computing & Data Sciences, Boston University",
     "observed": "2026-04-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/bu/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "bu_huggins_january2020",
+    "start": "2020-01",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "month",
+    "evidence": [
+     {
+      "url": "https://www.bu.edu/provost/files/2019/11/Appointment-of-Four-New-Data-Science-Faculty-Fellows-at-Boston-University-10-7-19.pdf",
+      "sha256": "ff3b3107bf6ae5de2bf88368fb5bffefd5901f6583266e786ccdc98e29937369",
+      "quote": "Jonathan Huggins will formally join the Mathematics & Statistics faculty in January 2020",
+      "kind": "faculty_start",
+      "observed": "2019-10-07"
+     },
+     {
+      "url": "https://www.bu.edu/cds-faculty/profile/huggins/",
+      "sha256": "bca09b645a37e66f0297759144e0d67ba251af4732712c2382895a9e8685b9b4",
+      "quote": "Jonathan is also a Data Science Faculty Fellow and an affiliated faculty member of the Department of Computer Science, the BU URBAN Program, and the BU Program in Bioinformatics.",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+      "source_table": "live"
+     }
+    ],
+    "reviewed": "codex-bu-s34-papers-20261215",
+    "note": "Official appointment announcement specifies January 2020; current named faculty biography confirms continuing appointment. Earlier BU-coauthored works are not proof of BU faculty employment."
    }
   ]
  },
@@ -1849,7 +1902,7 @@
   "periods": [
    {
     "id": "override_period_gaps_bu_irena_vodenska",
-    "start": "2022-01-01",
+    "start": "2022",
     "end": null,
     "asof": "2026-12-13",
     "datePrecision": "year",
@@ -2431,8 +2484,8 @@
   "periods": [
    {
     "id": "bu_johnson_primary_faculty_cv_2011_2022",
-    "start": "2011-01-01",
-    "end": "2022-12-31",
+    "start": "2011",
+    "end": "2022",
     "datePrecision": "year",
     "evidence": [
      {
@@ -2495,6 +2548,19 @@
     "sha256": "4eac2ecf0e31355a8e663121b12e988e35bae1143bff51bffc312d503535e871",
     "quote": "Vasan S. Ramachandran MD Adjunct Professor, Preventive Medicine & Epidemiology Graduate Medical Sciences Educator and Mentor (Primary Mentor of Graduate Students) 72 E. Concord Street | (617) 358-1310 vasan@bu.edu Sections Preventive Medicine & Epidemiology Centers Whitaker Cardi",
     "why": "Official BU Medicine profile identifies FHS Director Vasan S. Ramachandran and vasan@bu.edu; dated official FHS protocol and the candidate cardiovascular publications use corresponding reversed name order."
+   }
+  ],
+  "openalex": [
+   "https://openalex.org/A5004656494"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Official BU Medicine profile SHA4eac2ecf0e31355a8e663121b12e988e35bae1143bff51bffc312d503535e871 identifies FHS Director Vasan S. Ramachandran and vasan@bu.edu, consistent with dated FHS protocol SHAae0131c2cbbd07b536d475830d0851708a5f4ddee6a3e3cdff329b397d6fd65e. The unique school author has full forms Ramachandran S. Vasan and Vasan S Ramachandran,814 BUworks2016–26 in Circulation/Hypertension. Medical identity agrees with source biography; no CS or medical namesake was selected solely by name.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4407824443",
+    "sha256": "388645515a3a72dcef5f5d7d9b75971e52987c1e4ce3e0f69b14930832aaa3cb",
+    "quote": "Ramachandran S. Vasan | Department of Medicine, School of Medicine, Boston University, Boston, MA, USA",
+    "observed": "2026-07-16",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/bu/openalex-sweep.sqlite)"
    }
   ]
  },
@@ -2861,7 +2927,7 @@
   "periods": [
    {
     "id": "bu_grossberg_wang_professor_cv_1989",
-    "start": "1989-01-01",
+    "start": "1989",
     "end": null,
     "asof": "2026-12-15",
     "datePrecision": "year",
@@ -3433,6 +3499,44 @@
     "observed": "2026-06-19",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/bu/openalex-sweep.sqlite)"
    }
+  ],
+  "aliases": [
+   "Gord Burtch"
+  ],
+  "aliases_evidence": [
+   {
+    "url": "https://gburtch.github.io/",
+    "sha256": "ae47f3452863a14f13387dc2fda8f88d419bd2c77e515f5a876cce1fb74ee1c0",
+    "quote": "Gord Burtch",
+    "why": "Same owned page names Gordon in biography and links Gordon Burtch CV with matching BU contact."
+   }
+  ],
+  "periods": [
+   {
+    "id": "bu_burtch_cv_2021",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://gburtch.github.io/files/Gordon_Burtch_CV/gb_cv.pdf",
+      "sha256": "92ff527b5b8e85fd85918e1e2577f66b06803800c9c24fdd015716369aa68a0f",
+      "quote": "Kelli Questrom Associate Professor in Information Systems Boston, MA Boston University – Questrom School of Business 2021–2024",
+      "kind": "owned_cv_appointment",
+      "observed": "2026-12-15"
+     },
+     {
+      "url": "https://gburtch.github.io/",
+      "sha256": "ae47f3452863a14f13387dc2fda8f88d419bd2c77e515f5a876cce1fb74ee1c0",
+      "quote": "Gordon",
+      "kind": "current_owned_faculty_biography",
+      "observed": "2026-12-15"
+     }
+    ],
+    "reviewed": "codex-bu-s34-papers-20261215",
+    "note": "CV explicitly lists BU Associate2021–2024 and current Professor2024–; owned current page confirms BU Questrom role. Start-day precision unknown."
+   }
   ]
  },
  "Gregg Jaeger": {
@@ -3505,7 +3609,7 @@
   "periods": [
    {
     "id": "override_period_gaps_bu_guanglan_zhang",
-    "start": "2022-01-01",
+    "start": "2022",
     "end": null,
     "asof": "2026-12-13",
     "datePrecision": "year",
@@ -4066,7 +4170,7 @@
   "periods": [
    {
     "id": "override_period_gaps_bu_reza_rawassizadeh",
-    "start": "2022-01-01",
+    "start": "2022",
     "end": null,
     "asof": "2026-12-13",
     "datePrecision": "year",
@@ -4222,7 +4326,7 @@
   "periods": [
    {
     "id": "override_period_gaps_bu_shengzhi_zhang",
-    "start": "2022-01-01",
+    "start": "2022",
     "end": null,
     "asof": "2026-12-13",
     "datePrecision": "year",
@@ -4546,10 +4650,10 @@
   "periods": [
    {
     "id": "bu_saphra_2026_owned_cv",
-    "start": "2026-01-01",
+    "start": "2026 (Fall)",
     "end": null,
     "asof": "2026-12-15",
-    "datePrecision": "year",
+    "datePrecision": "season",
     "evidence": [
      {
       "url": "https://nsaphra.net/uploads/academic_cv.pdf",
@@ -4560,10 +4664,76 @@
       "quote": "2026–Present Boston University, Assistant Professor, Boston, MA. Faculty of Computing & Data Sciences (CDS). 2023–2026 Harvard University, Kempner Research Fellow, Boston, MA. Kempner Institute for the Study of Natural and Artificial Intelligence.",
       "source_path": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/appointment-sources/81f98b4143e03bed1a9d12a1297a4daa6ec0ba1c68afdfa28f89bd82c41a550b.pdf",
       "supported_start_year": 2026
+     },
+     {
+      "url": "https://www.bu.edu/cds-faculty/2026/07/13/advancing-responsible-ai-naomi-saphra/",
+      "sha256": "232827e74c1f6b056e203fd5b2cdc1596a1a5ae0a69b0e3c4e56b6cb51f4ebe2",
+      "quote": "sistant Professor Naomi Saphra Boston University’s Faculty of Computing & Data Sciences is pleased to announce Naomi Saphra as an incoming Assistant Professor, starting in Fall 2026.",
+      "observed": "2026-07-13",
+      "kind": "dated_official_appointment_announcement"
      }
     ],
-    "note": "Owned CV explicitly BU2026–Present; precise start day unknown. The2025incoming directory observation is independently reviewed history, not appointment proof.",
+    "note": "Official BU announcement states Fall2026 start. Preserve native season bounds; exact start day unknown. The2025incoming observation remains source history, not appointment proof.",
     "reviewed": "codex-bu-s34-papers-20261215"
+   }
+  ]
+ },
+ "Marco Gaboardi": {
+  "periods": [
+   {
+    "id": "bu_gaboardi_owned_contiguous_promotions_2019",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://cs-people.bu.edu/gaboardi/",
+      "sha256": "f4c73bbe4339fb3b40bf6fb5d830f32e6288062143eee8dd39f0ea77a0696392",
+      "quote": "53-3971 Education and Employment: Professor - Boston Univ. (2025-now) Associate Professor - Boston Univ. (2021-2025) Assistant Professor - Boston Univ. (2019-2021) ",
+      "observedAt": "2026-12-15",
+      "observed": "2026-12-15"
+     }
+    ],
+    "note": "Owned employment list explicitly BU Assistant Professor2019–2021,Associate Professor2021–2025,Professor2025–now. Closed rank ranges are promotions, not departure; exact transition days unknown.",
+    "reviewed": "codex-bu-s34-papers-20261215"
+   }
+  ]
+ },
+ "Mark G. Karpovsky": {
+  "periods": [
+   {
+    "id": "bu_karpovsky_owned_resume_1983",
+    "start": "1983",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://sites.bu.edu/mark/resume/",
+      "sha256": "d6247bc133ff8a2e0e1004d490c94c59f36cac03de993be913fdc86e018f8302",
+      "quote": "1983 – Present Professor, Department of Electrical, Computers and Systems Engineering, Boston University, Boston, MA 02215. 1987 – Present Director, Reliable Computing Laboratory, Boston University, Boston, MA 02215.",
+      "observed": "2026-12-13",
+      "kind": "owned_cv_appointment"
+     }
+    ],
+    "note": "Owned resume states BUprofessor1983–Present and ownlaboratorydirector1987–Present. Currentdirectoryemeritusrole retained; this establishes faculty/researchappointment, not currentladderstatus. Exactstartdayunknown.",
+    "reviewed": "codex-bu-s34-papers-20261215"
+   }
+  ]
+ },
+ "Harry Eugene Stanley": {
+  "aliases": [
+   "Gene Stanley",
+   "Eugene Stanley",
+   "H. Eugene Stanley"
+  ],
+  "aliases_evidence": [
+   {
+    "url": "http://polymer.bu.edu/hes/",
+    "sha256": "c6f20ec291f350b3ee854a19d48509b0b3121c627f7ae6c19b45bb991b23cf6c",
+    "quote": "Gene Stanley's Home Page",
+    "why": "Owned page names Gene and H.Eugene Stanley and BU Physics contact; official HIC Eugene Stanley profile directly links this same page."
    }
   ]
  }

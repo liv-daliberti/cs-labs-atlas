@@ -1,0 +1,37 @@
+{
+ "school": "bu",
+ "rows": [
+  {
+   "person": "Gary Benson",
+   "url": "http://tandem.bu.edu/benson.html",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reviewer": "codex-bu-s34-papers-20261215",
+   "reviewed_on": "2026-12-15",
+   "reason": "The exact officially linked research homepage redirects through two empty refresh documents to https://tandem-test.bu.edu, whose expired TLS certificate prevents a readable response. Neither redirect stub is a verified person homepage. This is the documented access outcome; it establishes neither absence of other pages nor absence of archive captures.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20241009153212id_/https://www.bu.edu/cs/profiles/gary-benson/",
+     "sha256": "15738feb37cec18565555fb6fb3dec589bff959b445c69c087af459be05b469b",
+     "quote": "visit our research page",
+     "kind": "official_profile_link"
+    },
+    {
+     "url": "http://tandem.bu.edu/benson.html",
+     "sha256": "5ef7a2bfe2b42d7d09f44316b237c3c9ca34054de80ea0eccf8e2ca4a424149c",
+     "kind": "empty meta-refresh source"
+    },
+    {
+     "url": "https://tandem.bu.edu",
+     "sha256": "de532d0696d549c8681b00333f7aeca4bb629e83cf0aa96294c8d26f0ac294f7",
+     "kind": "87-byte empty meta-refresh source"
+    },
+    {
+     "url": "https://tandem-test.bu.edu",
+     "sha256": "4851a3ba60625c0e8301d70ad525dd0287112d4ef8479cc8735bfb5fe4e691bb",
+     "kind": "transport error; expired TLS certificate"
+    }
+   ]
+  }
+ ]
+}

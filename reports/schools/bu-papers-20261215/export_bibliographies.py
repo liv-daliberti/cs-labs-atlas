@@ -122,7 +122,7 @@ def main():
                     professors_with_records=sum(bool(v) for v in by_pi.values()),
                     professors_without_records=[k for k, v in by_pi.items() if not v],
                     original_sources={n: dict(path=str(P.data(n, school)), sha256=hashlib.sha256(P.data(n, school).read_bytes()).hexdigest())
-                                      for n in ['pis.json', 'dblp-dump-persons-school.json.gz', 'lab_papers.jsonl.gz']})
+                                      for n in ['pis.json', 'dblp-dump-persons-school.json.gz', 'pi-works.sqlite', 'lab_papers.jsonl.gz']})
     (out / 'bibliography-manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     print(json.dumps({k: v for k, v in manifest.items() if k != 'original_sources'}))
 
