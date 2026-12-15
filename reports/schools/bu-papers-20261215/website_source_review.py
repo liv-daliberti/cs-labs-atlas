@@ -164,8 +164,14 @@ def main(plan_file):
             assert case['reason_code'] in W.ABSENCE_REASONS
             if row.get('url'):
                 row['rejected_url'] = row['url']
-            for k in ['url', 'sha256', 'kind', 'verified', 'official_link_status', 'official_link_evidence', 'evidence_gaps', 'review_note', 'unverified_reason', 'people_page', 'alumni_page', 'pubs_page']:
+            if row.get('evidence'):
+                row['rejected_evidence'] = row['evidence']
+            for k in ['url', 'sha256', 'kind', 'verified', 'official_link_status', 'official_link_evidence', 'evidence_gaps', 'review_note', 'unverified_reason', 'people_page', 'alumni_page', 'pubs_page', 'evidence', 'verified_by', 'verification_quote', 'verified_via', 'found_via', 'listed_on', 'linked_site']:
                 row.pop(k, None)
+            row['students'] = dict(page_status='no_eligible_lab_site')
+            row['papers'] = dict(pubs_page_status='no_eligible_lab_site')
+            if case.get('rejected_candidate_url'):
+                row['rejected_candidate_url'] = case['rejected_candidate_url']
             row.update(coverage='reason', status='none_found', reason_code=case['reason_code'], reason_type=case['reason_type'], reason=case['why'])
             if case.get('linked_site'):
                 row['linked_site'] = case['linked_site']

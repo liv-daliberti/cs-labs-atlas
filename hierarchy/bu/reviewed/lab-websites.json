@@ -6273,7 +6273,7 @@
   {
    "pi": "Sofya Raskhodnikova",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason_code": "lab_site",
    "reason": "Owned BU page names Sofya Raskhodnikova and CS faculty role. Official CS profile prints malformed literal ttps://cs-people.bu.edu/sofya/; corrected HTTPS target verified from original bytes, without claiming the malformed href was valid.",
    "audited_at": "2026-12-15T20:44:16+00:00",
    "checks": [
@@ -6512,7 +6512,7 @@
    },
    "url": "https://cs-people.bu.edu/sofya/",
    "sha256": "0a1209262d73a5436caef15cdb77f00742f3055b49d3375c784a308f8639e245",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "verified": true,
    "verified_by": "source_review",
    "verification_quote": "sofya raskhodnikova professor of computer science college of arts and sciences boston university my",
@@ -6546,7 +6546,7 @@
    "retained_review": {
     "reviewer": "codex-bu-s34-papers-20261215",
     "reviewed_on": "2026-12-15",
-    "why": "Owned BU page names Sofya Raskhodnikova and CS faculty role. Official CS profile prints malformed literal ttps://cs-people.bu.edu/sofya/; corrected HTTPS target verified from original bytes, without claiming the malformed href was valid."
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    },
    "source_review": {
     "sources": [
@@ -6572,12 +6572,28 @@
      }
     ],
     "plan_sha256": "6d738e24890bbf6027ebd3b047bdb1619c69faae505fdb5c384a17a8028c7c92"
+   },
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "Sofya Raskhodnikova Courses Courses Taught at Penn State A Course Taught at Weizmann Professional activities Postdocs Current Ph.D. Students Alumni Publications Contact Information How To Pronounce My Name",
+    "source": {
+     "url": "https://cs-people.bu.edu/sofya/",
+     "actual_url": "https://cs-people.bu.edu/sofya/",
+     "status": 200,
+     "sha256": "0a1209262d73a5436caef15cdb77f00742f3055b49d3375c784a308f8639e245",
+     "at": "2026-12-15T17:00:35",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+     "source_table": "live"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    }
   },
   {
    "pi": "Adam Smith",
    "status": "none_found",
-   "reason_code": "lab_site",
+   "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured lab/group website.",
    "audited_at": "2026-12-15T20:50:01+00:00",
    "checks": [
@@ -6710,7 +6726,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://cs-people.bu.edu/ads22/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -6737,7 +6753,28 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "about adam smith skip to content adam smith about research teaching advising cv pdf adam smith p"
+   "verification_quote": "about adam smith skip to content adam smith about research teaching advising cv pdf adam smith p",
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "About · Adam D. Smith Adam D. Smith About me Announcements Contact",
+    "source": {
+     "url": "https://cs-people.bu.edu/ads22/",
+     "actual_url": "https://cs-people.bu.edu/ads22/",
+     "status": 200,
+     "sha256": "dcfebead57eb438ddabd76e7a333035f788291af71ab208c3e5444aa287453eb",
+     "at": "2026-12-15T15:49:49",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+     "source_table": "live"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   },
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   }
   },
   {
    "pi": "Mayank Varia",
@@ -6952,7 +6989,7 @@
   {
    "pi": "Emily Whiting",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason_code": "lab_site",
    "reason": "Official named faculty biography directly links this owned page; original target body verifies full PI identity and BU faculty affiliation.",
    "audited_at": "2026-12-15T20:44:20+00:00",
    "checks": [
@@ -7242,7 +7279,7 @@
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "url": "https://cs-people.bu.edu/whiting/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "found_via": "dblp_person_url",
    "listed_on": "https://www.bu.edu/cs/profiles/whiting/",
    "sha256": "6c65bb091bfc6047e66fb1f29151224336b669cf7b0478da3b1da54dd4005527",
@@ -7288,7 +7325,7 @@
    "retained_review": {
     "reviewer": "codex-bu-s34-papers-20261215",
     "reviewed_on": "2026-12-15",
-    "why": "Official named faculty biography directly links this owned page; original target body verifies full PI identity and BU faculty affiliation."
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    },
    "source_review": {
     "sources": [
@@ -7314,6 +7351,24 @@
      }
     ],
     "plan_sha256": "6d738e24890bbf6027ebd3b047bdb1619c69faae505fdb5c384a17a8028c7c92"
+   },
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "Emily Whiting Emily Whiting News Current Lab Members Alumni Recorded Talks Theses",
+    "source": {
+     "url": "https://cs-people.bu.edu/whiting/",
+     "actual_url": "http://cs-people.bu.edu/whiting/",
+     "final_url": "https://cs-people.bu.edu/whiting/",
+     "capture_url": null,
+     "status": 200,
+     "sha256": "6c65bb091bfc6047e66fb1f29151224336b669cf7b0478da3b1da54dd4005527",
+     "at": "2026-12-15T20:16:51+00:00",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    }
   },
   {
@@ -7500,9 +7555,9 @@
   },
   {
    "pi": "Derry Wijaya",
-   "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "status": "none_found",
+   "reason_code": "site_at_other_institution",
+   "reason": "Current own source explicitly places the primary appointment and Data and Democracy Research Hub at Monash, with BU Adjunct also stated. The joint BU appointment remains visible; this current Monash research site is not certified as a BU laboratory or BU student roster. Historical BU work remains separately attributed.",
    "audited_at": "2026-12-15T20:55:26+00:00",
    "checks": [
     {
@@ -7615,6 +7670,24 @@
      "result": "ok",
      "on": "https://derrywijaya.github.io/",
      "sha256": "7354cde05ccd11cbcc5fa706bbb340668a247d33ca50324a9ae5df6f07b28e9e"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://derrywijaya.github.io/",
+     "at": "2026-12-15T20:55:20+00:00",
+     "result": "ok",
+     "sha256": "c7f4211b0ad7f0722e7c0705c3c3b01f5bc1fb3ee7695b8bd41c3a8bd2adda1f",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://derrywijaya.github.io/",
+     "at": "2026-12-15T20:55:20+00:00",
+     "result": "ok",
+     "sha256": "c7f4211b0ad7f0722e7c0705c3c3b01f5bc1fb3ee7695b8bd41c3a8bd2adda1f",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "places_checked": [
@@ -7628,48 +7701,48 @@
     "school_profile:ok_wayback",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T20:55:26+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://derrywijaya.github.io/",
-   "kind": "lab_site",
-   "people_page": "https://derrywijaya.github.io/people/",
-   "alumni_page": null,
-   "pubs_page": "https://derrywijaya.github.io/publications/",
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.bu.edu/cs/profiles/derry-wijaya/",
-   "sha256": "c7f4211b0ad7f0722e7c0705c3c3b01f5bc1fb3ee7695b8bd41c3a8bd2adda1f",
-   "evidence": {
+   "coverage": "reason",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "institution_scope_note": "Own page explicitly states Monash primary and BU Adjunct roles. Retained as dual-affiliated PI homepage; Monash Data and Democracy Hub is not certified as a BU laboratory.",
+   "rejected_url": "https://derrywijaya.github.io/",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Documented source search/access outcome; not an assertion that no other website exists.",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Current own source explicitly places the primary appointment and Data and Democracy Research Hub at Monash, with BU Adjunct also stated. The joint BU appointment remains visible; this current Monash research site is not certified as a BU laboratory or BU student roster. Historical BU work remains separately attributed."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://derrywijaya.github.io/",
+      "actual_url": "https://derrywijaya.github.io/",
+      "final_url": "https://derrywijaya.github.io/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "c7f4211b0ad7f0722e7c0705c3c3b01f5bc1fb3ee7695b8bd41c3a8bd2adda1f",
+      "at": "2026-12-15T20:55:20+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   },
+   "rejected_evidence": {
     "url": "https://derrywijaya.github.io/",
     "sha256": "c7f4211b0ad7f0722e7c0705c3c3b01f5bc1fb3ee7695b8bd41c3a8bd2adda1f",
     "quote": "Derry Wijaya Toggle navigation about (current) publications projects cv"
    },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://derrywijaya.github.io/",
-     "at": "2026-12-15T20:55:16+00:00",
-     "result": "listed",
-     "anchor": "https://derrywijaya.github.io/",
-     "on": "https://www.bu.edu/cs/profiles/derry-wijaya/",
-     "field": true
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://derrywijaya.github.io/",
-     "at": "2026-12-15T20:55:16+00:00",
-     "result": "listed",
-     "anchor": "Homepage (printed URL)",
-     "on": "https://www.bu.edu/cs/profiles/derry-wijaya/",
-     "field": true
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "derry wijaya toggle navigation about current publications projects cv teaching people ctrl d"
+   "students": {
+    "page_status": "no_eligible_lab_site"
+   },
+   "papers": {
+    "pubs_page_status": "no_eligible_lab_site"
+   },
+   "linked_site": "https://derrywijaya.github.io/"
   },
   {
    "pi": "Simon Kasif",
@@ -8066,8 +8139,8 @@
   {
    "pi": "Francesco Orabona",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "site_at_other_institution",
+   "reason": "Current owned page explicitly states Associate Professor at KAUST and Boston University as a previous appointment. Linked CV dates every stated BU faculty/secondary role throughJune2023 and KAUST fromJuly2023. The current OPTIMAL Lab is not certified as a BU lab; historical BU appointments and papers remain separately attributed.",
    "audited_at": "2026-12-15T21:02:15+00:00",
    "checks": [
     {
@@ -8180,6 +8253,24 @@
      "result": "ok",
      "on": "https://francesco.orabona.com/",
      "sha256": "e59151b371b81b90fc437d11636f870cdb61b74f51b4e5292b1fd637b8b74547"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://francesco.orabona.com/",
+     "at": "2026-12-15T15:52:07",
+     "result": "ok",
+     "sha256": "1e21f7ba14fb67419f57a08c795e7d53dbba71bb1891e1a88ad0ecf40431baff",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+     "source_table": "live"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://francesco.orabona.com/",
+     "at": "2026-12-15T15:52:07",
+     "result": "ok",
+     "sha256": "1e21f7ba14fb67419f57a08c795e7d53dbba71bb1891e1a88ad0ecf40431baff",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+     "source_table": "live"
     }
    ],
    "places_checked": [
@@ -8193,38 +8284,45 @@
     "school_profile:ok_wayback",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T21:02:15+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "https://francesco.orabona.com/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": "https://francesco.orabona.com/pubs.html",
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "1e21f7ba14fb67419f57a08c795e7d53dbba71bb1891e1a88ad0ecf40431baff",
-   "evidence": {
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://francesco.orabona.com/",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Documented source search/access outcome; not an assertion that no other website exists.",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Current owned page explicitly states Associate Professor at KAUST and Boston University as a previous appointment. Linked CV dates every stated BU faculty/secondary role throughJune2023 and KAUST fromJuly2023. The current OPTIMAL Lab is not certified as a BU lab; historical BU appointments and papers remain separately attributed."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://francesco.orabona.com/",
+      "actual_url": "https://francesco.orabona.com/",
+      "status": 200,
+      "sha256": "1e21f7ba14fb67419f57a08c795e7d53dbba71bb1891e1a88ad0ecf40431baff",
+      "at": "2026-12-15T15:52:07",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+      "source_table": "live"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   },
+   "rejected_evidence": {
     "url": "https://francesco.orabona.com/",
     "sha256": "1e21f7ba14fb67419f57a08c795e7d53dbba71bb1891e1a88ad0ecf40431baff",
     "quote": "Francesco Orabona Home Research Publications Software About Me I am looking f"
    },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "http://francesco.orabona.com/",
-     "at": "2026-12-15T20:59:58+00:00",
-     "result": "listed",
-     "anchor": "http://francesco.orabona.com/",
-     "on": "https://www.bu.edu/cs/profiles/francesco-orabona/"
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "francesco orabona home research publications software about me am looking for post docs to work o"
+   "students": {
+    "page_status": "no_eligible_lab_site"
+   },
+   "papers": {
+    "pubs_page_status": "no_eligible_lab_site"
+   },
+   "linked_site": "https://francesco.orabona.com/"
   },
   {
    "pi": "Mark Bun",
@@ -8917,9 +9015,9 @@
   },
   {
    "pi": "Bryan Plummer",
-   "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "status": "none_found",
+   "reason_code": "site_at_other_institution",
+   "reason": "Current owned page explicitly states Amazon Senior Applied Scientist fromJune2026 and describes the BU Assistant Professor appointment as previous. It is retained as a current outside-institution source outcome; historical BU research/ladder faculty periods and papers are preserved, with the stated move bound at month precision.",
    "audited_at": "2026-12-15T21:02:28+00:00",
    "checks": [
     {
@@ -9026,6 +9124,24 @@
      "result": "ok",
      "on": "https://bryanplummer.com/",
      "sha256": "6fb15e93bbc47aea72492ba7d5b1a758902495d03f830cc83a790985b9c320dd"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://bryanplummer.com/",
+     "at": "2026-12-15T20:06:16+00:00",
+     "result": "ok",
+     "sha256": "1cef687671b8fc2b8a6f69871ea186da14a3c1601572b0d193cb869d9dab4f2c",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+     "source_table": "live"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://bryanplummer.com/",
+     "at": "2026-12-15T20:06:16+00:00",
+     "result": "ok",
+     "sha256": "1cef687671b8fc2b8a6f69871ea186da14a3c1601572b0d193cb869d9dab4f2c",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+     "source_table": "live"
     }
    ],
    "places_checked": [
@@ -9039,38 +9155,45 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T21:02:28+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://bryanplummer.com/",
-   "kind": "lab_site",
-   "people_page": "https://bryanplummer.com/people.html",
-   "alumni_page": null,
-   "pubs_page": "https://bryanplummer.com/publications.php",
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "1cef687671b8fc2b8a6f69871ea186da14a3c1601572b0d193cb869d9dab4f2c",
-   "evidence": {
+   "coverage": "reason",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "rejected_url": "https://bryanplummer.com/",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Documented source search/access outcome; not an assertion that no other website exists.",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Current owned page explicitly states Amazon Senior Applied Scientist fromJune2026 and describes the BU Assistant Professor appointment as previous. It is retained as a current outside-institution source outcome; historical BU research/ladder faculty periods and papers are preserved, with the stated move bound at month precision."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://bryanplummer.com/",
+      "actual_url": "https://bryanplummer.com/",
+      "status": 200,
+      "sha256": "1cef687671b8fc2b8a6f69871ea186da14a3c1601572b0d193cb869d9dab4f2c",
+      "at": "2026-12-15T20:06:16+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+      "source_table": "live"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   },
+   "rejected_evidence": {
     "url": "https://bryanplummer.com/",
     "sha256": "1cef687671b8fc2b8a6f69871ea186da14a3c1601572b0d193cb869d9dab4f2c",
     "quote": "B. Plummer Home People Teaching Publications Bryan A. Plummer Bryan A."
    },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "http://bryanplummer.com",
-     "at": "2026-12-15T21:02:24+00:00",
-     "result": "listed",
-     "anchor": "http://bryanplummer.com",
-     "on": "https://www.bu.edu/cs/profiles/bplum/"
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "plummer home people teaching publications bryan plummer bryan plummer senior applied scientist amazon email bplum at bu dot edu curricu"
+   "students": {
+    "page_status": "no_eligible_lab_site"
+   },
+   "papers": {
+    "pubs_page_status": "no_eligible_lab_site"
+   },
+   "linked_site": "https://bryanplummer.com/"
   },
   {
    "pi": "John Liagouris",
@@ -9221,7 +9344,7 @@
    "pi": "David Coker",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.bu.edu/cds-faculty/culture-community/faculty/: ok_wayback; department_listing_link https://www.bu.edu/cds-faculty/profile/david-coker/: listed; department_listing https://www.bu.edu/cds-faculty/people/faculty/: ok_wayback; department_listing_link https://www.bu.edu/cds-faculty/profile/david-coker/: listed; 2 further dated checks retained.",
+   "reason": "The named CDS biography links The Coker Group at a legacy Chemistry faculty address. Exact native reads show both legacy faculty paths redirect to a2014 NSF award news article, not an owned group homepage. No eligible own site was established by this bounded source ladder; this does not assert no other website exists.",
    "audited_at": "2026-12-15T21:02:30+00:00",
    "checks": [
     {
@@ -9292,6 +9415,33 @@
      "url": "https://openalex.org/A5032591549",
      "at": "2026-12-15T21:02:30+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/chemistry/faculty/coker/",
+     "at": "2026-12-15T17:34:15",
+     "result": "redirect_to_research_news",
+     "sha256": "11ec6f367cd2603b830ec0e9c050f39c1a8055e25704767744c8cea33b340e5e",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/late-sources/schools/bu/raw/school-captures.sqlite",
+     "source_table": "live"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/chemistry/people/faculty/coker/",
+     "at": "2026-12-15T17:36:51",
+     "result": "redirect_to_research_news",
+     "sha256": "ea08d9a20f1cf37a894121a926625081d1263fc09465f20f86504c76661bbc94",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/late-sources/schools/bu/raw/school-captures.sqlite",
+     "source_table": "live"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/chemistry/2014/07/30/coker-nsf-award-2014/",
+     "at": "2026-12-15T17:34:45",
+     "result": "research_news_not_homepage",
+     "sha256": "b39b9fe06965f948efde55dc636394c6f73b235b3a3662c00b7775f343a7eb33",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/late-sources/schools/bu/raw/school-captures.sqlite",
+     "source_table": "live"
     }
    ],
    "places_checked": [
@@ -9300,14 +9450,50 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T21:02:30+00:00",
+   "checked_at": "2026-12-15T22:38:43.246242+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "reason_scope": "Recorded bounded source search outcome; not site absence.",
+   "evidence_gaps": [],
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "The named CDS biography links The Coker Group at a legacy Chemistry faculty address. Exact native reads show both legacy faculty paths redirect to a2014 NSF award news article, not an owned group homepage. No eligible own site was established by this bounded source ladder; this does not assert no other website exists."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://www.bu.edu/chemistry/faculty/coker/",
+      "actual_url": "https://www.bu.edu/chemistry/faculty/coker/",
+      "status": 301,
+      "sha256": "11ec6f367cd2603b830ec0e9c050f39c1a8055e25704767744c8cea33b340e5e",
+      "at": "2026-12-15T17:34:15",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/late-sources/schools/bu/raw/school-captures.sqlite",
+      "source_table": "live"
+     },
+     {
+      "url": "https://www.bu.edu/chemistry/people/faculty/coker/",
+      "actual_url": "https://www.bu.edu/chemistry/people/faculty/coker/",
+      "status": 301,
+      "sha256": "ea08d9a20f1cf37a894121a926625081d1263fc09465f20f86504c76661bbc94",
+      "at": "2026-12-15T17:36:51",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/late-sources/schools/bu/raw/school-captures.sqlite",
+      "source_table": "live"
+     },
+     {
+      "url": "https://www.bu.edu/chemistry/2014/07/30/coker-nsf-award-2014/",
+      "actual_url": "https://www.bu.edu/chemistry/2014/07/30/coker-nsf-award-2014/",
+      "status": 200,
+      "sha256": "b39b9fe06965f948efde55dc636394c6f73b235b3a3662c00b7775f343a7eb33",
+      "at": "2026-12-15T17:34:45",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/late-sources/schools/bu/raw/school-captures.sqlite",
+      "source_table": "live"
+     }
+    ]
+   }
   },
   {
    "pi": "Stacey Dogan",
@@ -10451,8 +10637,8 @@
   {
    "pi": "Elaine Nsoesie",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The selected TWIML Episode396 is a third-party podcast interview, not an owned PI homepage or laboratory. The named SPH profile and retained candidate checks were reviewed; no eligible owned homepage was established by this bounded search. The interview remains a rejected source, not website ownership evidence.",
    "audited_at": "2026-12-15T20:43:58+00:00",
    "checks": [
     {
@@ -10575,6 +10761,42 @@
      "via": "school_profile_link",
      "sha256": "368cc3e5df9741ee54d83307d8f37b5d15540f30aeaf1138edb43bb4a7d91e50",
      "final_url": "https://twimlai.com/podcast/twimlai/machine-learning-epidemiology"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/sph/profile/elaine-nsoesie/",
+     "at": "2026-12-15T20:32:34+00:00",
+     "result": "ok",
+     "sha256": "13fef8e10474329f583e7589a2bb566e0ee8c2f43adc0ab484bd0dfa6fdbd6db",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://twimlai.com/twiml-talk-396-ml-and-epidemiology-with-elaine-nsoesie/",
+     "at": "2026-12-15T20:32:38+00:00",
+     "result": "ok",
+     "sha256": "368cc3e5df9741ee54d83307d8f37b5d15540f30aeaf1138edb43bb4a7d91e50",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/sph/profile/elaine-nsoesie/",
+     "at": "2026-12-15T20:32:34+00:00",
+     "result": "ok",
+     "sha256": "13fef8e10474329f583e7589a2bb566e0ee8c2f43adc0ab484bd0dfa6fdbd6db",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://twimlai.com/twiml-talk-396-ml-and-epidemiology-with-elaine-nsoesie/",
+     "at": "2026-12-15T20:32:38+00:00",
+     "result": "ok",
+     "sha256": "368cc3e5df9741ee54d83307d8f37b5d15540f30aeaf1138edb43bb4a7d91e50",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "places_checked": [
@@ -10585,38 +10807,58 @@
     "school_profile:ok_wayback",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T20:43:58+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://twimlai.com/twiml-talk-396-ml-and-epidemiology-with-elaine-nsoesie/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.bu.edu/sph/profile/elaine-nsoesie/",
-   "sha256": "368cc3e5df9741ee54d83307d8f37b5d15540f30aeaf1138edb43bb4a7d91e50",
-   "evidence": {
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://twimlai.com/twiml-talk-396-ml-and-epidemiology-with-elaine-nsoesie/",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Documented source search/access outcome; not an assertion that no other website exists.",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "The selected TWIML Episode396 is a third-party podcast interview, not an owned PI homepage or laboratory. The named SPH profile and retained candidate checks were reviewed; no eligible owned homepage was established by this bounded search. The interview remains a rejected source, not website ownership evidence."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://www.bu.edu/sph/profile/elaine-nsoesie/",
+      "actual_url": "https://www.bu.edu/sph/profile/elaine-nsoesie/",
+      "final_url": "https://www.bu.edu/sph/profile/elaine-nsoesie/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "13fef8e10474329f583e7589a2bb566e0ee8c2f43adc0ab484bd0dfa6fdbd6db",
+      "at": "2026-12-15T20:32:34+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     },
+     {
+      "url": "https://twimlai.com/twiml-talk-396-ml-and-epidemiology-with-elaine-nsoesie/",
+      "actual_url": "https://twimlai.com/twiml-talk-396-ml-and-epidemiology-with-elaine-nsoesie/",
+      "final_url": "https://twimlai.com/podcast/twimlai/machine-learning-epidemiology",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "368cc3e5df9741ee54d83307d8f37b5d15540f30aeaf1138edb43bb4a7d91e50",
+      "at": "2026-12-15T20:32:38+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   },
+   "rejected_evidence": {
     "url": "https://twimlai.com/twiml-talk-396-ml-and-epidemiology-with-elaine-nsoesie/",
     "sha256": "368cc3e5df9741ee54d83307d8f37b5d15540f30aeaf1138edb43bb4a7d91e50",
     "quote": "this Episode Today we continue our ICML series with Elaine Nsoesie, assistant professor at Boston University. Elaine presented"
    },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://twimlai.com/twiml-talk-396-ml-and-epidemiology-with-elaine-nsoesie/",
-     "at": "2026-12-15T20:43:58+00:00",
-     "result": "listed",
-     "anchor": "ML and Epidemiology with Elaine Nsoesie",
-     "on": "https://www.bu.edu/sph/profile/elaine-nsoesie/"
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "t about this episode today we continue our icml series with elaine nsoesie assistant professor at boston university elaine presented keynote talk at the m"
+   "students": {
+    "page_status": "no_eligible_lab_site"
+   },
+   "papers": {
+    "pubs_page_status": "no_eligible_lab_site"
+   },
+   "rejected_candidate_url": "https://twimlai.com/twiml-talk-396-ml-and-epidemiology-with-elaine-nsoesie/"
   },
   {
    "pi": "Yannis Paschalidis",
@@ -12761,8 +13003,8 @@
   {
    "pi": "Alan (Zaoxing) Liu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "site_at_other_institution",
+   "reason": "Current owned faculty page explicitly places Alan Zaoxing Liu and the FROOT laboratory at the University of Maryland. The BU appointment ended with the stated fall2023 move; the current outside-institution lab is not a BU lab. Historical BU appointment and papers remain separately attributed.",
    "audited_at": "2026-12-15T20:58:35+00:00",
    "checks": [
     {
@@ -12832,6 +13074,15 @@
      "result": "ok",
      "on": "https://zaoxing.github.io/",
      "sha256": "3a247535b179c21b965e06308f409f37f3906116a3581c978f2ede355273fdb7"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://zaoxing.github.io/",
+     "at": "2026-12-15T15:38:55",
+     "result": "ok",
+     "sha256": "1750f8656295228825a640c1881be4054c77842055b94af92c184551a9466524",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/final-website-review/schools/bu/raw/school-captures.sqlite",
+     "source_table": "live"
     }
    ],
    "places_checked": [
@@ -12842,43 +13093,47 @@
     "school_profile:ok_wayback",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T20:58:35+00:00",
+   "checked_at": "2026-12-15T22:37:43.293273+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "https://zaoxing.github.io/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": "https://zaoxing.github.io/publications/",
    "found_via": "school_profile_link",
    "listed_on": "https://www.bu.edu/cs/profiles/zaoxing/",
-   "sha256": "1750f8656295228825a640c1881be4054c77842055b94af92c184551a9466524",
    "evidence": {
     "url": "https://zaoxing.github.io/",
     "sha256": "1750f8656295228825a640c1881be4054c77842055b94af92c184551a9466524",
     "quote": "Alan Zaoxing Liu - Homepage - University of Maryland Future-Proof, Trustwort"
    },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://zaoxing.github.io/",
-     "at": "2026-12-15T20:58:29+00:00",
-     "result": "listed",
-     "anchor": "https://zaoxing.github.io/",
-     "on": "https://www.bu.edu/cs/profiles/zaoxing/"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "alan zaoxing liu homepage university of maryland you are using an outdated browser please upgrad"
+   "verification_quote": "alan zaoxing liu homepage university of maryland you are using an outdated browser please upgrad",
+   "rejected_url": "https://zaoxing.github.io/",
+   "reason_type": "search_no_eligible_site",
+   "linked_site": "https://zaoxing.github.io/",
+   "reason_scope": "Documented source search/access outcome; not an assertion that no other website exists.",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Current owned faculty page explicitly places Alan Zaoxing Liu and the FROOT laboratory at the University of Maryland. The BU appointment ended with the stated fall2023 move; the current outside-institution lab is not a BU lab. Historical BU appointment and papers remain separately attributed."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://zaoxing.github.io/",
+      "actual_url": "https://zaoxing.github.io/",
+      "status": 200,
+      "sha256": "1750f8656295228825a640c1881be4054c77842055b94af92c184551a9466524",
+      "at": "2026-12-15T15:38:55",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/final-website-review/schools/bu/raw/school-captures.sqlite",
+      "source_table": "live"
+     }
+    ],
+    "plan_sha256": "f1ce0c08b08c186f922b2a3d798b725375b496ce3b522763b2b9b96a2068d85c"
+   }
   },
   {
    "pi": "Eshed Ohn-Bar",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason_code": "lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T20:58:53+00:00",
    "checks": [
@@ -12990,7 +13245,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://eshed1.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://eshed1.github.io/#Team",
    "alumni_page": null,
    "pubs_page": "https://eshed1.github.io/#Publications",
@@ -13017,7 +13272,30 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "eshed ohn bar function googleanalyticsobject function push arguments new date createelement g"
+   "verification_quote": "eshed ohn bar function googleanalyticsobject function push arguments new date createelement g",
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "Eshed Ohn-Bar About News Team Past Members Publications 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 Professional Activity",
+    "source": {
+     "url": "https://eshed1.github.io/",
+     "actual_url": "https://eshed1.github.io/#Team",
+     "final_url": "https://eshed1.github.io/#Team",
+     "capture_url": null,
+     "status": 200,
+     "sha256": "5a1eb015429b1b26ed4ad0a29aece2274881fd99bfac75bb205d0bdf4215413e",
+     "at": "2026-12-15T20:58:50+00:00",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   },
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   }
   },
   {
    "pi": "Alex Olshevsky",
@@ -15482,7 +15760,7 @@
   {
    "pi": "Eran Tromer",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason_code": "lab_site",
    "reason": "Owned personal faculty page explicitly names Eran Tromer and current BU appointments; canonical BU address replaces the old Weizmann address.",
    "audited_at": "2026-12-15T20:43:59+00:00",
    "checks": [
@@ -15753,7 +16031,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
    "url": "https://cs-people.bu.edu/tromer/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "found_via": "dblp_person_url",
    "listed_on": null,
    "sha256": "440c70e835b56813b63bf0cf46ace3284a521bc626dd14a58ed321663509ba94",
@@ -15799,7 +16077,7 @@
    "retained_review": {
     "reviewer": "codex-bu-s34-papers-20261215",
     "reviewed_on": "2026-12-15",
-    "why": "Owned personal faculty page explicitly names Eran Tromer and current BU appointments; canonical BU address replaces the old Weizmann address."
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    },
    "source_review": {
     "sources": [
@@ -15823,6 +16101,22 @@
      }
     ],
     "plan_sha256": "6d738e24890bbf6027ebd3b047bdb1619c69faae505fdb5c384a17a8028c7c92"
+   },
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "Eran Tromer Eran Tromer (ערן טרומר)",
+    "source": {
+     "url": "https://cs-people.bu.edu/tromer/",
+     "actual_url": "https://cs-people.bu.edu/tromer/",
+     "status": 200,
+     "sha256": "440c70e835b56813b63bf0cf46ace3284a521bc626dd14a58ed321663509ba94",
+     "at": "2026-12-15T16:30:13",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+     "source_table": "live"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    }
   },
   {
@@ -16067,7 +16361,7 @@
   {
    "pi": "Deepti Ghadiyaram",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason_code": "lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T20:48:51+00:00",
    "checks": [
@@ -16171,7 +16465,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://deeptigp.github.io",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://deeptigp.github.io/prism/",
    "alumni_page": null,
    "pubs_page": null,
@@ -16198,7 +16492,30 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "deepti ghadiyaram deepti ghadiyaram short bio teaching cv invited talks research group email goog"
+   "verification_quote": "deepti ghadiyaram deepti ghadiyaram short bio teaching cv invited talks research group email goog",
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "Deepti Ghadiyaram My Research Group: PRISM News Invited Talks",
+    "source": {
+     "url": "https://deeptigp.github.io",
+     "actual_url": "https://deeptigp.github.io",
+     "final_url": "https://deeptigp.github.io/",
+     "capture_url": null,
+     "status": 200,
+     "sha256": "2e5abce1f99aa8512dfbcc9e8d1a637272d39060a21ed78e551d8178975ef44c",
+     "at": "2026-12-15T20:48:48+00:00",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   },
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   }
   },
   {
    "pi": "Boqing Gong",
@@ -17776,7 +18093,7 @@
   {
    "pi": "Alexander Poremba",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason_code": "lab_site",
    "reason": "Owned BU page explicitly names Alexander Poremba as Assistant Professor jointly affiliated with CS and Physics; official CS profile contains no own-site href.",
    "audited_at": "2026-12-15T20:44:36+00:00",
    "checks": [
@@ -18015,7 +18332,7 @@
    },
    "url": "https://scc1.bu.edu/poremba/",
    "sha256": "5acf8bd9cbbad34336fb4a996e50bdceb0d77cf0443bcf7565578a8d58cc9a3f",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "verified": true,
    "verified_by": "source_review",
    "verification_quote": "alexander poremba skip to main content alexander poremba about me news research cv teaching group",
@@ -18051,7 +18368,7 @@
    "retained_review": {
     "reviewer": "codex-bu-s34-papers-20261215",
     "reviewed_on": "2026-12-15",
-    "why": "Owned BU page explicitly names Alexander Poremba as Assistant Professor jointly affiliated with CS and Physics; official CS profile contains no own-site href."
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    },
    "source_review": {
     "sources": [
@@ -18077,6 +18394,22 @@
      }
     ],
     "plan_sha256": "6d738e24890bbf6027ebd3b047bdb1619c69faae505fdb5c384a17a8028c7c92"
+   },
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "Alexander Poremba Alexander Poremba Alexander Poremba Research Curriculum Vitae Teaching Research Group Research Papers Academic Services",
+    "source": {
+     "url": "https://scc1.bu.edu/poremba/",
+     "actual_url": "https://scc1.bu.edu/poremba/",
+     "status": 200,
+     "sha256": "5acf8bd9cbbad34336fb4a996e50bdceb0d77cf0443bcf7565578a8d58cc9a3f",
+     "at": "2026-12-15T16:51:15",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+     "source_table": "live"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    }
   },
   {
@@ -18819,7 +19152,8 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "nk to shinn cunningham this site is no longer being updated barbara shinn cunningham moved to carnegie mellon university in september of 2018 where she is now the d"
+   "verification_quote": "nk to shinn cunningham this site is no longer being updated barbara shinn cunningham moved to carnegie mellon university in september of 2018 where she is now the d",
+   "institution_scope_note": "Historical BU laboratory source only. Selected archive explicitly states the move to CMU inSeptember2018 and lack of subsequent updates. Do not infer current BU employment, membership or paper affiliation from it."
   },
   {
    "pi": "Bin Gu",
@@ -18937,9 +19271,9 @@
   },
   {
    "pi": "Calin Belta",
-   "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "status": "none_found",
+   "reason_code": "site_at_other_institution",
+   "reason": "Selected source currently presents the Belta Research Group at the University of Maryland. It also explicitly names the continuing BU Research Professor appointment, which is retained in faculty history. Under the documented joint-institution outcome, this current Maryland group is not certified as a BU laboratory or BU student roster.",
    "audited_at": "2026-12-15T21:03:21+00:00",
    "checks": [
     {
@@ -19019,6 +19353,24 @@
      "result": "ok",
      "on": "http://sites.bu.edu/hyness/calin/",
      "sha256": "b5b35ef51ebf691fe16085a2d0f42a6c91a94ff0520e3470aed4207d77ecd85b"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "http://sites.bu.edu/hyness/calin/",
+     "at": "2026-12-15T21:03:11+00:00",
+     "result": "ok",
+     "sha256": "0fe9d208402972aa9bfd4eab1f488dbb2bb51648f467da6ee9788db4803b8604",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "http://sites.bu.edu/hyness/calin/",
+     "at": "2026-12-15T21:03:11+00:00",
+     "result": "ok",
+     "sha256": "0fe9d208402972aa9bfd4eab1f488dbb2bb51648f467da6ee9788db4803b8604",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "places_checked": [
@@ -19032,38 +19384,48 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T21:03:21+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://sites.bu.edu/hyness/calin/",
-   "kind": "lab_site",
-   "people_page": "https://calinbelta.com/people/",
-   "alumni_page": null,
-   "pubs_page": "https://calinbelta.com/publications/books/",
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.bu.edu/cise/profile/calin-belta/",
-   "sha256": "0fe9d208402972aa9bfd4eab1f488dbb2bb51648f467da6ee9788db4803b8604",
-   "evidence": {
+   "coverage": "reason",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Selected source currently presents the Belta Research Group at the University of Maryland. It also explicitly names the continuing BU Research Professor appointment, which is retained in faculty history. Under the documented joint-institution outcome, this current Maryland group is not certified as a BU laboratory or BU student roster."
+   },
+   "institution_scope_note": "Named personal faculty page states both UMD endowed professorship and BU Research Professor role. Retain as the dual-affiliated PI homepage at its explicit named /calin/ path; the current Maryland research group roster is not certified as a BU lab or a BU student list.",
+   "source_review": {
+    "sources": [
+     {
+      "url": "http://sites.bu.edu/hyness/calin/",
+      "actual_url": "http://sites.bu.edu/hyness/calin/",
+      "final_url": "https://calinbelta.com",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "0fe9d208402972aa9bfd4eab1f488dbb2bb51648f467da6ee9788db4803b8604",
+      "at": "2026-12-15T21:03:11+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   },
+   "rejected_url": "http://sites.bu.edu/hyness/calin/",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Documented source search/access outcome; not an assertion that no other website exists.",
+   "rejected_evidence": {
     "url": "http://sites.bu.edu/hyness/calin/",
     "sha256": "0fe9d208402972aa9bfd4eab1f488dbb2bb51648f467da6ee9788db4803b8604",
     "quote": "Belta Research Group – University of Maryland Skip to content Sea"
    },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "http://sites.bu.edu/hyness/calin/",
-     "at": "2026-12-15T21:03:10+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.bu.edu/cise/profile/calin-belta/"
-    }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "lanning and control for heterogeneous robotic teams welcome calin belta is the brendan iribe endowed professor of electrical and computer engineering a"
+   "students": {
+    "page_status": "no_eligible_lab_site"
+   },
+   "papers": {
+    "pubs_page_status": "no_eligible_lab_site"
+   },
+   "linked_site": "http://sites.bu.edu/hyness/calin/"
   },
   {
    "pi": "Chen Yang",
@@ -19214,9 +19576,9 @@
   },
   {
    "pi": "Christos G. Cassandras",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason": "Official CISE biography directly links this owned personal-site root, whose original body names Christos G. Cassandras and BU academic roles. This replaces an articles-only subpage while preserving the actual owned publication links.",
    "audited_at": "2026-12-15T20:46:00+00:00",
    "checks": [
     {
@@ -19345,6 +19707,82 @@
      "url": "https://orcid.org/0000-0002-1625-7658/person.json",
      "at": "2026-12-15T20:46:00+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://christosgcassandras.org/",
+     "at": "2026-12-15T20:07:40+00:00",
+     "result": "ok",
+     "sha256": "020062751a71d535b87bb211766d125c87589f4c4b7a10f6a6731892d4f392e1",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/cise/profile/christos-cassandras/",
+     "at": "2026-12-15T20:44:02+00:00",
+     "result": "ok",
+     "sha256": "4ade7816c8df86c891c35e6c74ed23957be5d1ba2919eabccc317b22092478ad",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://christosgcassandras.org/",
+     "at": "2026-12-15T20:07:40+00:00",
+     "result": "ok",
+     "sha256": "020062751a71d535b87bb211766d125c87589f4c4b7a10f6a6731892d4f392e1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://christosgcassandras.org/",
+     "linked_url": "https://christosgcassandras.org/",
+     "on": "https://www.bu.edu/cise/profile/christos-cassandras/",
+     "at": "2026-12-15T20:44:02+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "source_sha256": "4ade7816c8df86c891c35e6c74ed23957be5d1ba2919eabccc317b22092478ad",
+     "source_capture_url": null,
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://christosgcassandras.org/",
+     "at": "2026-12-15T20:07:40+00:00",
+     "result": "ok",
+     "sha256": "020062751a71d535b87bb211766d125c87589f4c4b7a10f6a6731892d4f392e1",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/cise/profile/christos-cassandras/",
+     "at": "2026-12-15T20:44:02+00:00",
+     "result": "ok",
+     "sha256": "4ade7816c8df86c891c35e6c74ed23957be5d1ba2919eabccc317b22092478ad",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://christosgcassandras.org/",
+     "at": "2026-12-15T20:07:40+00:00",
+     "result": "ok",
+     "sha256": "020062751a71d535b87bb211766d125c87589f4c4b7a10f6a6731892d4f392e1"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://christosgcassandras.org/",
+     "linked_url": "https://christosgcassandras.org/",
+     "on": "https://www.bu.edu/cise/profile/christos-cassandras/",
+     "at": "2026-12-15T20:44:02+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "source_sha256": "4ade7816c8df86c891c35e6c74ed23957be5d1ba2919eabccc317b22092478ad",
+     "source_capture_url": null,
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "places_checked": [
@@ -19357,33 +19795,43 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T20:46:00+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://christosgcassandras.org/articles/",
+   "url": "https://christosgcassandras.org/",
    "kind": "pi_homepage",
    "found_via": "school_profile_link",
    "listed_on": "https://www.bu.edu/cise/profile/christos-cassandras/",
-   "sha256": "80846faad8579c5b611bfa6c6e38e6168497a108935c631ea0b0b962c8c87705",
+   "sha256": "020062751a71d535b87bb211766d125c87589f4c4b7a10f6a6731892d4f392e1",
    "evidence": {
-    "url": "https://christosgcassandras.org/articles/",
-    "sha256": "80846faad8579c5b611bfa6c6e38e6168497a108935c631ea0b0b962c8c87705",
-    "quote": null
+    "url": "https://christosgcassandras.org/",
+    "actual_url": "https://christosgcassandras.org/",
+    "final_url": "https://christosgcassandras.org/",
+    "capture_url": null,
+    "status": 200,
+    "sha256": "020062751a71d535b87bb211766d125c87589f4c4b7a10f6a6731892d4f392e1",
+    "at": "2026-12-15T20:07:40+00:00",
+    "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+    "source_table": "captures"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "school_profile_link",
-     "url": "https://christosgcassandras.org/articles/",
+     "url": "https://christosgcassandras.org/",
+     "linked_url": "https://christosgcassandras.org/",
+     "on": "https://www.bu.edu/cise/profile/christos-cassandras/",
      "at": "2026-12-15T20:44:02+00:00",
      "result": "listed",
-     "anchor": "published over 550 refereed papers",
-     "on": "https://www.bu.edu/cise/profile/christos-cassandras/"
+     "anchor": "Website",
+     "source_sha256": "4ade7816c8df86c891c35e6c74ed23957be5d1ba2919eabccc317b22092478ad",
+     "source_capture_url": null,
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "http://vita.bu.edu/cgc/",
     "replaced_sha256": "36e78104a21d07f5fbee27b5c2ba62f4cbd1ef3103fa6e56a62125a562497532",
@@ -19395,7 +19843,46 @@
     "pubs_page": null
    },
    "verified": true,
-   "verification_quote": "articles in journals and books christos cassandras home research codes laboratory research group members research projects phd stu"
+   "verification_quote": "christos cassandras boston university home research codes laboratory research group members researc",
+   "students": {
+    "page_status": "pending_review"
+   },
+   "papers": {
+    "pubs_page_status": "pending_review"
+   },
+   "verified_by": "source_review",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Official CISE biography directly links this owned personal-site root, whose original body names Christos G. Cassandras and BU academic roles. This replaces an articles-only subpage while preserving the actual owned publication links."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://christosgcassandras.org/",
+      "actual_url": "https://christosgcassandras.org/",
+      "final_url": "https://christosgcassandras.org/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "020062751a71d535b87bb211766d125c87589f4c4b7a10f6a6731892d4f392e1",
+      "at": "2026-12-15T20:07:40+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     },
+     {
+      "url": "https://www.bu.edu/cise/profile/christos-cassandras/",
+      "actual_url": "https://www.bu.edu/cise/profile/christos-cassandras/",
+      "final_url": "https://www.bu.edu/cise/profile/christos-cassandras/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "4ade7816c8df86c891c35e6c74ed23957be5d1ba2919eabccc317b22092478ad",
+      "at": "2026-12-15T20:44:02+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   }
   },
   {
    "pi": "David A. Castañón",
@@ -19547,7 +20034,7 @@
   {
    "pi": "Harry Eugene Stanley",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason_code": "lab_site",
    "reason": "Official HIC Eugene Stanley profile directly links this personal page. Owned page names Gene/H. Eugene Stanley, lists BU academic appointments and matching BU contact. The given-name variants are retained as sourced identity aliases.",
    "audited_at": "2026-12-15T20:46:01+00:00",
    "checks": [
@@ -19754,7 +20241,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
    "url": "http://polymer.bu.edu/hes/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://polymer.bu.edu/hes/articles/",
@@ -19796,7 +20283,7 @@
    "retained_review": {
     "reviewer": "codex-bu-s34-papers-20261215",
     "reviewed_on": "2026-12-15",
-    "why": "Official HIC Eugene Stanley profile directly links this personal page. Owned page names Gene/H. Eugene Stanley, lists BU academic appointments and matching BU contact. The given-name variants are retained as sourced identity aliases."
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    },
    "source_review": {
     "sources": [
@@ -19824,6 +20311,24 @@
      }
     ],
     "plan_sha256": "6d738e24890bbf6027ebd3b047bdb1619c69faae505fdb5c384a17a8028c7c92"
+   },
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "Gene Stanley's Home Page",
+    "source": {
+     "url": "http://polymer.bu.edu/hes/",
+     "actual_url": "http://polymer.bu.edu/hes/",
+     "final_url": "http://polymer.bu.edu/hes/",
+     "capture_url": null,
+     "status": 200,
+     "sha256": "c6f20ec291f350b3ee854a19d48509b0b3121c627f7ae6c19b45bb991b23cf6c",
+     "at": "2026-12-15T20:07:47+00:00",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
    }
   },
   {
@@ -24811,8 +25316,8 @@
   {
    "pi": "Shengzhi Zhang",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.bu.edu/met/faculty-research/faculty/: ok; department_listing_link https://www.bu.edu/met/profile/shengzhi-zhang/: listed; school_profile https://www.bu.edu/met/profile/shengzhi-zhang/: ok; school_profile_link https://www.theregister.com/2018/01/30/boffins_songs_ai_assistants/: listed; 1 further dated checks retained.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The Register candidate is a third-party2018 publicity/news article linked from the named MET profile. Its actual robots refusal is retained as a news-link access outcome; it does not establish a blocked owned homepage. The MET profile and recorded candidate sources do not establish an eligible owned PI site. This is a bounded search outcome, not website absence.",
    "audited_at": "2026-12-15T21:09:14+00:00",
    "checks": [
     {
@@ -24871,6 +25376,24 @@
      "at": "2026-12-15T21:09:14+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/met/profile/shengzhi-zhang/",
+     "at": "2026-12-15T21:09:14+00:00",
+     "result": "ok",
+     "sha256": "6548028e1045023bc9ebb383d86b2f76f852977bdc496b9f3db1d2a1d053f912",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/met/profile/shengzhi-zhang/",
+     "at": "2026-12-15T21:09:14+00:00",
+     "result": "ok",
+     "sha256": "6548028e1045023bc9ebb383d86b2f76f852977bdc496b9f3db1d2a1d053f912",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "places_checked": [
@@ -24880,14 +25403,41 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T21:09:14+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Documented source search/access outcome; not an assertion that no other website exists.",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "The Register candidate is a third-party2018 publicity/news article linked from the named MET profile. Its actual robots refusal is retained as a news-link access outcome; it does not establish a blocked owned homepage. The MET profile and recorded candidate sources do not establish an eligible owned PI site. This is a bounded search outcome, not website absence."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://www.bu.edu/met/profile/shengzhi-zhang/",
+      "actual_url": "https://www.bu.edu/met/profile/shengzhi-zhang/",
+      "final_url": "https://www.bu.edu/met/profile/shengzhi-zhang/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "6548028e1045023bc9ebb383d86b2f76f852977bdc496b9f3db1d2a1d053f912",
+      "at": "2026-12-15T21:09:14+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   },
+   "students": {
+    "page_status": "no_eligible_lab_site"
+   },
+   "papers": {
+    "pubs_page_status": "no_eligible_lab_site"
+   },
+   "rejected_candidate_url": "https://www.theregister.com/2018/01/30/boffins_songs_ai_assistants/"
   },
   {
    "pi": "Canan G. Corlu",
@@ -25032,7 +25582,8 @@
     "url": "https://sites.bu.edu/met-dslab/people/",
     "sha256": "c3e5eb72180ece68057865008abdfad60922145bf7e1facfb6878a4cd60cf211"
    },
-   "verification_quote": "ty bu today search search for faculty collaborators faculty canan gunes corlu professor administrative sciences department john maleyeff director dslab assoc"
+   "verification_quote": "ty bu today search search for faculty collaborators faculty canan gunes corlu professor administrative sciences department john maleyeff director dslab assoc",
+   "institution_scope_note": "The DSLab is a shared group: source names Corlu as Faculty and John Maleyeff as Director. Sole direction or automatic attribution of group students to Corlu is not asserted."
   },
   {
    "pi": "Vivek K Goyal",
@@ -25982,7 +26533,7 @@
   {
    "pi": "Alyssa Pierson",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason_code": "lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T20:56:13+00:00",
    "checks": [
@@ -26116,7 +26667,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://sites.bu.edu/pierson/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://sites.bu.edu/pierson/students/",
    "alumni_page": "https://sites.bu.edu/pierson/2024/09/01/alyssa-featured-in-robot-harmony/",
    "pubs_page": "https://sites.bu.edu/pierson/publications/",
@@ -26144,7 +26695,30 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "alyssa pierson skip to main content alyssa pierson search menu home research publications stud"
+   "verification_quote": "alyssa pierson skip to main content alyssa pierson search menu home research publications stud",
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "Alyssa Pierson Alyssa Pierson Collaborative Autonomy Group Recent News and Publications",
+    "source": {
+     "url": "https://sites.bu.edu/pierson/",
+     "actual_url": "https://sites.bu.edu/pierson/",
+     "final_url": "https://sites.bu.edu/pierson/",
+     "capture_url": null,
+     "status": 200,
+     "sha256": "bc2f7059b6017754fc3ed0410e95f54655257cbc2b8fd278771b6a8248b2afe4",
+     "at": "2026-12-15T20:56:04+00:00",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   },
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   }
   },
   {
    "pi": "Uri T. Eden",
@@ -26323,9 +26897,9 @@
   },
   {
    "pi": "Konstantinos Spiliopoulos",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason": "Actual own homepage, explicitly named by the official CISE profile. Original2026-08-09 archived body names the professor, BU appointment, own publications and advisees. The mathdl.github.io three-author book companion was rejected as a research-output project, not a PI homepage. Live availability is not asserted.",
    "audited_at": "2026-12-15T21:01:36+00:00",
    "checks": [
     {
@@ -26426,6 +27000,82 @@
      "via": "school_profile_link",
      "sha256": "d4591ea147de054f73e2ae501677b313265c7853b8260ce0d62f297a23b6a202",
      "final_url": "https://math.nyu.edu/dynamic/research/pages/applied-mathematics-seminar/"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "http://math.bu.edu/people/kspiliop/",
+     "at": "2026-12-15T21:01:29+00:00",
+     "result": "ok",
+     "sha256": "4e66c8608726bc5e6142f99ad6b687d8ffb8e350b3949690dcd70fbe29869da7",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+     "at": "2026-12-15T20:56:14+00:00",
+     "result": "ok",
+     "sha256": "25b2e5adb3895bc9dcaa55686908d0ca4148b0c8615e39581ee6949e95565fd3",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://math.bu.edu/people/kspiliop/",
+     "at": "2026-12-15T21:01:29+00:00",
+     "result": "ok",
+     "sha256": "4e66c8608726bc5e6142f99ad6b687d8ffb8e350b3949690dcd70fbe29869da7"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://math.bu.edu/people/kspiliop/",
+     "linked_url": "http://math.bu.edu/people/kspiliop/",
+     "on": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+     "at": "2026-12-15T20:56:14+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "source_sha256": "25b2e5adb3895bc9dcaa55686908d0ca4148b0c8615e39581ee6949e95565fd3",
+     "source_capture_url": null,
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "http://math.bu.edu/people/kspiliop/",
+     "at": "2026-12-15T21:01:29+00:00",
+     "result": "ok",
+     "sha256": "4e66c8608726bc5e6142f99ad6b687d8ffb8e350b3949690dcd70fbe29869da7",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+     "at": "2026-12-15T20:56:14+00:00",
+     "result": "ok",
+     "sha256": "25b2e5adb3895bc9dcaa55686908d0ca4148b0c8615e39581ee6949e95565fd3",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://math.bu.edu/people/kspiliop/",
+     "at": "2026-12-15T21:01:29+00:00",
+     "result": "ok",
+     "sha256": "4e66c8608726bc5e6142f99ad6b687d8ffb8e350b3949690dcd70fbe29869da7"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://math.bu.edu/people/kspiliop/",
+     "linked_url": "http://math.bu.edu/people/kspiliop/",
+     "on": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+     "at": "2026-12-15T20:56:14+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "source_sha256": "25b2e5adb3895bc9dcaa55686908d0ca4148b0c8615e39581ee6949e95565fd3",
+     "source_capture_url": null,
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "places_checked": [
@@ -26437,38 +27087,85 @@
     "school_profile:ok_wayback",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T21:01:36+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://mathdl.github.io/",
+   "url": "http://math.bu.edu/people/kspiliop/",
    "kind": "pi_homepage",
-   "people_page": "https://mathdl.github.io/",
-   "alumni_page": null,
-   "pubs_page": null,
    "found_via": "school_profile_link",
-   "listed_on": "http://math.bu.edu/people/kspiliop/",
-   "sha256": "33f90b564284308ef7a60fa5db60cd3332c563f044c1ad376664e4b28a24cb1b",
+   "listed_on": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+   "sha256": "4e66c8608726bc5e6142f99ad6b687d8ffb8e350b3949690dcd70fbe29869da7",
    "evidence": {
-    "url": "https://mathdl.github.io/",
-    "sha256": "33f90b564284308ef7a60fa5db60cd3332c563f044c1ad376664e4b28a24cb1b",
-    "quote": "he American Mathematical Society (AMS) in 2025 Konstantinos Spiliopoulos , Richard Sowers , Justin Sirignano [ Book Description | Bo"
+    "url": "http://math.bu.edu/people/kspiliop/",
+    "actual_url": "https://math.bu.edu/people/kspiliop/",
+    "final_url": "https://web.archive.org/web/20260809204640id_/https://math.bu.edu/people/kspiliop/",
+    "capture_url": "https://web.archive.org/web/20260809204640id_/https://math.bu.edu/people/kspiliop/",
+    "status": 200,
+    "sha256": "4e66c8608726bc5e6142f99ad6b687d8ffb8e350b3949690dcd70fbe29869da7",
+    "at": "2026-12-15T21:01:29+00:00",
+    "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+    "source_table": "captures"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "school_profile_link",
-     "url": "https://mathdl.github.io/",
-     "at": "2026-12-15T21:01:29+00:00",
+     "url": "http://math.bu.edu/people/kspiliop/",
+     "linked_url": "http://math.bu.edu/people/kspiliop/",
+     "on": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+     "at": "2026-12-15T20:56:14+00:00",
      "result": "listed",
-     "anchor": "Website and code accompanying the book",
-     "on": "http://math.bu.edu/people/kspiliop/"
+     "anchor": "Website",
+     "source_sha256": "25b2e5adb3895bc9dcaa55686908d0ca4148b0c8615e39581ee6949e95565fd3",
+     "source_capture_url": null,
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": " published by the american mathematical society ams in 2025 konstantinos spiliopoulos richard sowers justin sirignano book description book citation table of content"
+   "verification_quote": "konstantinos spiliopoulos homepage konstantinos spiliopoulos department of mathematics and statistics bos",
+   "students": {
+    "page_status": "pending_review"
+   },
+   "papers": {
+    "pubs_page_status": "pending_review"
+   },
+   "verified_by": "source_review",
+   "evidence_scope": "Historical source at the explicit capture URL/date; current live availability is not asserted.",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Actual own homepage, explicitly named by the official CISE profile. Original2026-08-09 archived body names the professor, BU appointment, own publications and advisees. The mathdl.github.io three-author book companion was rejected as a research-output project, not a PI homepage. Live availability is not asserted."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "http://math.bu.edu/people/kspiliop/",
+      "actual_url": "https://math.bu.edu/people/kspiliop/",
+      "final_url": "https://web.archive.org/web/20260809204640id_/https://math.bu.edu/people/kspiliop/",
+      "capture_url": "https://web.archive.org/web/20260809204640id_/https://math.bu.edu/people/kspiliop/",
+      "status": 200,
+      "sha256": "4e66c8608726bc5e6142f99ad6b687d8ffb8e350b3949690dcd70fbe29869da7",
+      "at": "2026-12-15T21:01:29+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     },
+     {
+      "url": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+      "actual_url": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+      "final_url": "https://www.bu.edu/cise/profile/konstantinos-spiliopoulos/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "25b2e5adb3895bc9dcaa55686908d0ca4148b0c8615e39581ee6949e95565fd3",
+      "at": "2026-12-15T20:56:14+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   }
   },
   {
    "pi": "Tommaso Ranzani",
@@ -27023,7 +27720,7 @@
   {
    "pi": "Douglas Densmore",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason_code": "lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T20:48:45+00:00",
    "checks": [
@@ -27097,7 +27794,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://www.cidarlab.org/doug-densmore",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://www.cidarlab.org/doug-densmore",
    "alumni_page": null,
    "pubs_page": null,
@@ -27125,7 +27822,30 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "douglas densmore cidar lab top of page home research microfluidics synthetic biology cyber secur"
+   "verification_quote": "douglas densmore cidar lab top of page home research microfluidics synthetic biology cyber secur",
+   "classification_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "on": "2026-12-15",
+    "rule": "lab_websites.site_kind",
+    "headings": "Douglas Densmore | CIDAR Lab Professor Douglas Densmore, PhD Boston University Mailing Address:",
+    "source": {
+     "url": "https://www.cidarlab.org/doug-densmore",
+     "actual_url": "https://www.cidarlab.org/doug-densmore",
+     "final_url": "https://www.cidarlab.org/doug-densmore",
+     "capture_url": null,
+     "status": 200,
+     "sha256": "e7b1405e86a611c75952608eca954f8353d4bd62570a598c9f81631f3f9cdbff",
+     "at": "2026-12-15T20:48:45+00:00",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   },
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Classification reviewed against original own headings and native personal-path/domain precedence. Group/member facts remain source-specific; no automatic BU student or paper attribution follows from this classification."
+   }
   },
   {
    "pi": "Archana Venkataraman",
@@ -27259,9 +27979,9 @@
   },
   {
    "pi": "Jinglong Zhao",
-   "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "none_found",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The selected Questrom address is an institutional faculty biography with office/contact/CV content, not an owned PI homepage. Its global Precarity navigation link is not the PI lab. Exact named Questrom and CISE biographies were read; this bounded search established no eligible owned homepage, without asserting universal website absence.",
    "audited_at": "2026-12-15T20:49:18+00:00",
    "checks": [
     {
@@ -27368,6 +28088,42 @@
      "result": "ok",
      "on": "https://sites.bu.edu/precarity/",
      "sha256": "aa3f199d10119a4e077941a50de75ea5de506a1d078f826874dec55e4e00cf98"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/questrom/profile/jinglong-zhao/",
+     "at": "2026-12-15T20:49:18+00:00",
+     "result": "ok",
+     "sha256": "d0fc3aad57f6159eba3bae899b76be314f3eb60c5b06fa5d6628f9c81bcb33af",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/cise/profile/jinglong-zhao/",
+     "at": "2026-12-15T20:49:15+00:00",
+     "result": "ok",
+     "sha256": "59d46f64744470898ccca4007cf12e7c165da59f6771cdd43ed95d2b4c6eac37",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/questrom/profile/jinglong-zhao/",
+     "at": "2026-12-15T20:49:18+00:00",
+     "result": "ok",
+     "sha256": "d0fc3aad57f6159eba3bae899b76be314f3eb60c5b06fa5d6628f9c81bcb33af",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/cise/profile/jinglong-zhao/",
+     "at": "2026-12-15T20:49:15+00:00",
+     "result": "ok",
+     "sha256": "59d46f64744470898ccca4007cf12e7c165da59f6771cdd43ed95d2b4c6eac37",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "places_checked": [
@@ -27379,10 +28135,10 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T20:49:18+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "website_note": {
     "replaced_url": "https://sites.bu.edu/precarity/",
@@ -27394,29 +28150,53 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "url": "https://www.bu.edu/questrom/profile/jinglong-zhao/",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.bu.edu/cise/profile/jinglong-zhao/",
-   "sha256": "d0fc3aad57f6159eba3bae899b76be314f3eb60c5b06fa5d6628f9c81bcb33af",
-   "evidence": {
+   "rejected_url": "https://www.bu.edu/questrom/profile/jinglong-zhao/",
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Documented source search/access outcome; not an assertion that no other website exists.",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "The selected Questrom address is an institutional faculty biography with office/contact/CV content, not an owned PI homepage. Its global Precarity navigation link is not the PI lab. Exact named Questrom and CISE biographies were read; this bounded search established no eligible owned homepage, without asserting universal website absence."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://www.bu.edu/questrom/profile/jinglong-zhao/",
+      "actual_url": "https://www.bu.edu/questrom/profile/jinglong-zhao/",
+      "final_url": "https://www.bu.edu/questrom/profiles/jinglong-zhao/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "d0fc3aad57f6159eba3bae899b76be314f3eb60c5b06fa5d6628f9c81bcb33af",
+      "at": "2026-12-15T20:49:18+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     },
+     {
+      "url": "https://www.bu.edu/cise/profile/jinglong-zhao/",
+      "actual_url": "https://www.bu.edu/cise/profile/jinglong-zhao/",
+      "final_url": "https://www.bu.edu/cise/profile/jinglong-zhao/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "59d46f64744470898ccca4007cf12e7c165da59f6771cdd43ed95d2b4c6eac37",
+      "at": "2026-12-15T20:49:15+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   },
+   "rejected_evidence": {
     "url": "https://www.bu.edu/questrom/profile/jinglong-zhao/",
     "sha256": "d0fc3aad57f6159eba3bae899b76be314f3eb60c5b06fa5d6628f9c81bcb33af",
     "quote": null
    },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://www.bu.edu/questrom/profile/jinglong-zhao/",
-     "at": "2026-12-15T20:49:15+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.bu.edu/cise/profile/jinglong-zhao/"
-    }
-   ],
-   "verified": true,
-   "verification_quote": "jinglong zhao boston university questrom skip to main content recruiters alumni donors news s"
+   "students": {
+    "page_status": "no_eligible_lab_site"
+   },
+   "papers": {
+    "pubs_page_status": "no_eligible_lab_site"
+   },
+   "rejected_candidate_url": "https://www.bu.edu/questrom/profile/jinglong-zhao/"
   },
   {
    "pi": "Daniel L. Sussman",
@@ -27736,7 +28516,7 @@
    "pi": "Andrew P. Sabelhaus",
    "status": "found",
    "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason": "Official CISE profile directly links the BU Soft Robotics Control Lab. Original lab root explicitly identifies Boston University and Prof. Andrew Sabelhaus as its leader. The old Google Sites link-only stub is replaced by its declared official lab website.",
    "audited_at": "2026-12-15T21:03:33+00:00",
    "checks": [
     {
@@ -27823,6 +28603,82 @@
      "skipped": [
       "orcid_researcher_url"
      ]
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://sites.bu.edu/srclab/",
+     "at": "2026-12-15T20:06:39+00:00",
+     "result": "ok",
+     "sha256": "b1390677c46a004d8a5b2836dc9ab237bdb51171bd0807b648390d3dc3682223",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/",
+     "at": "2026-12-15T21:03:30+00:00",
+     "result": "ok",
+     "sha256": "1c2105417331813d931b4a6b7d6e8c0c2dc9c46f9ad754eb86cbaf5996241ace",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sites.bu.edu/srclab/",
+     "at": "2026-12-15T20:06:39+00:00",
+     "result": "ok",
+     "sha256": "b1390677c46a004d8a5b2836dc9ab237bdb51171bd0807b648390d3dc3682223"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.bu.edu/srclab/",
+     "linked_url": "https://sites.bu.edu/srclab/",
+     "on": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/",
+     "at": "2026-12-15T21:03:30+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "source_sha256": "1c2105417331813d931b4a6b7d6e8c0c2dc9c46f9ad754eb86cbaf5996241ace",
+     "source_capture_url": null,
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://sites.bu.edu/srclab/",
+     "at": "2026-12-15T20:06:39+00:00",
+     "result": "ok",
+     "sha256": "b1390677c46a004d8a5b2836dc9ab237bdb51171bd0807b648390d3dc3682223",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/",
+     "at": "2026-12-15T21:03:30+00:00",
+     "result": "ok",
+     "sha256": "1c2105417331813d931b4a6b7d6e8c0c2dc9c46f9ad754eb86cbaf5996241ace",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://sites.bu.edu/srclab/",
+     "at": "2026-12-15T20:06:39+00:00",
+     "result": "ok",
+     "sha256": "b1390677c46a004d8a5b2836dc9ab237bdb51171bd0807b648390d3dc3682223"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://sites.bu.edu/srclab/",
+     "linked_url": "https://sites.bu.edu/srclab/",
+     "on": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/",
+     "at": "2026-12-15T21:03:30+00:00",
+     "result": "listed",
+     "anchor": "Website",
+     "source_sha256": "1c2105417331813d931b4a6b7d6e8c0c2dc9c46f9ad754eb86cbaf5996241ace",
+     "source_capture_url": null,
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "places_checked": [
@@ -27834,38 +28690,84 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-12-15T21:03:33+00:00",
+   "checked_at": "2026-12-15T22:52:27.325726+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://sites.google.com/site/apsabelhaus/soft-robotics-control-lab",
+   "url": "https://sites.bu.edu/srclab/",
    "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/",
-   "sha256": "f1851555e5271857755bce392018f89fabefca63d9e78deb1133d10aad330b63",
+   "sha256": "b1390677c46a004d8a5b2836dc9ab237bdb51171bd0807b648390d3dc3682223",
    "evidence": {
-    "url": "https://sites.google.com/site/apsabelhaus/soft-robotics-control-lab",
-    "sha256": "f1851555e5271857755bce392018f89fabefca63d9e78deb1133d10aad330b63",
-    "quote": "Andrew P. (Drew) Sabelhaus - Soft Robotics Control Lab Search this site Embedded Files"
+    "url": "https://sites.bu.edu/srclab/",
+    "actual_url": "https://sites.bu.edu/srclab/",
+    "final_url": "https://sites.bu.edu/srclab/",
+    "capture_url": null,
+    "status": 200,
+    "sha256": "b1390677c46a004d8a5b2836dc9ab237bdb51171bd0807b648390d3dc3682223",
+    "at": "2026-12-15T20:06:39+00:00",
+    "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+    "source_table": "captures"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "school_profile_link",
-     "url": "https://sites.google.com/site/apsabelhaus/soft-robotics-control-lab",
+     "url": "https://sites.bu.edu/srclab/",
+     "linked_url": "https://sites.bu.edu/srclab/",
+     "on": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/",
      "at": "2026-12-15T21:03:30+00:00",
      "result": "listed",
-     "anchor": "Soft Robotics Control Lab,",
-     "on": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/"
+     "anchor": "Website",
+     "source_sha256": "1c2105417331813d931b4a6b7d6e8c0c2dc9c46f9ad754eb86cbaf5996241ace",
+     "source_capture_url": null,
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+     "source_table": "captures"
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "andrew sabelhaus soft robotics control lab search this site embedded files skip to main content "
+   "verification_quote": "ce into soft and flexible robots the src lab is led by prof andrew sabelhaus our team seeks to combine the benefits of softer robots such as safer contact w",
+   "students": {
+    "page_status": "pending_review"
+   },
+   "papers": {
+    "pubs_page_status": "pending_review"
+   },
+   "verified_by": "source_review",
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "Official CISE profile directly links the BU Soft Robotics Control Lab. Original lab root explicitly identifies Boston University and Prof. Andrew Sabelhaus as its leader. The old Google Sites link-only stub is replaced by its declared official lab website."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://sites.bu.edu/srclab/",
+      "actual_url": "https://sites.bu.edu/srclab/",
+      "final_url": "https://sites.bu.edu/srclab/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "b1390677c46a004d8a5b2836dc9ab237bdb51171bd0807b648390d3dc3682223",
+      "at": "2026-12-15T20:06:39+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     },
+     {
+      "url": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/",
+      "actual_url": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/",
+      "final_url": "https://www.bu.edu/cise/profile/andrew-p-sabelhaus/",
+      "capture_url": null,
+      "status": 200,
+      "sha256": "1c2105417331813d931b4a6b7d6e8c0c2dc9c46f9ad754eb86cbaf5996241ace",
+      "at": "2026-12-15T21:03:30+00:00",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures"
+     }
+    ],
+    "plan_sha256": "69efb4e617cf477891523b84181838787cf3b2a4907620ae337babc24e41d819"
+   }
   },
   {
    "pi": "Naomi Caselli",
@@ -28745,7 +29647,7 @@
    "pi": "Chrysanthos Dellarocas",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.bu.edu/hic/people-2/directory/?num=8: ok.",
+   "reason": "The exact named Questrom biography was read, including its contact/CV and academic-role content. It contains no own-home or group-site href. Together with the recorded Hariri check, this is a bounded profile-only search outcome, not proof that no other website exists.",
    "audited_at": "2026-12-15T21:01:52+00:00",
    "checks": [
     {
@@ -28774,19 +29676,46 @@
      "url": "https://openalex.org/A5009541432",
      "at": "2026-12-15T21:01:52+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_primary_source",
+     "url": "https://www.bu.edu/questrom/profiles/chrysanthos-dellarocas/",
+     "at": "2026-12-13T11:53:43",
+     "result": "read_profile_no_own_href",
+     "sha256": "9e8799df0a24b40c0047f0a85743d222447115b5d100951c4a8012ae43afbcdf",
+     "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+     "source_table": "live"
     }
    ],
    "places_checked": [
     "department_listing:ok"
    ],
-   "checked_at": "2026-12-15T21:01:52+00:00",
+   "checked_at": "2026-12-15T22:38:43.246242+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "reason_scope": "Recorded bounded source search outcome; not site absence.",
+   "evidence_gaps": [],
+   "retained_review": {
+    "reviewer": "codex-bu-s34-papers-20261215",
+    "reviewed_on": "2026-12-15",
+    "why": "The exact named Questrom biography was read, including its contact/CV and academic-role content. It contains no own-home or group-site href. Together with the recorded Hariri check, this is a bounded profile-only search outcome, not proof that no other website exists."
+   },
+   "source_review": {
+    "sources": [
+     {
+      "url": "https://www.bu.edu/questrom/profiles/chrysanthos-dellarocas/",
+      "actual_url": "https://www.bu.edu/questrom/profiles/chrysanthos-dellarocas/",
+      "status": 200,
+      "sha256": "9e8799df0a24b40c0047f0a85743d222447115b5d100951c4a8012ae43afbcdf",
+      "at": "2026-12-13T11:53:43",
+      "source_db": "/n/fs/resemble/homogenizing-science/scratch/bu-s34-papers-20261215/private/school-data/bu/raw/school-captures.sqlite",
+      "source_table": "live"
+     }
+    ]
+   }
   },
   {
    "pi": "Lev B. Levitin",
