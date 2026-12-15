@@ -4,7 +4,7 @@ Canonical PI: Muhammad Abdul-Mageed.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person's own site(s) https://www.dlnlp.ai/, https://mageed.arts.ubc.ca/ (2026-12-12, robots honoured); the pages do not name MBZUAI or a post here, so they do not count under the website rule. The official profile https://web.archive.org/web/20240324161149id_/https://mbzuai.ac.ae/study/faculty/muhammad-abdul-mageed/ lists no other site.
 
@@ -43,19 +43,19 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person'
 - 2025: [Effective Self-Mining of In-Context Examples for Unsupervised Machine Translation with LLMs.](https://dblp.org/rec/conf/naacl/MekkiA25) [native school attribution held]
 - 2025: [JAWAHER: A Multidialectal Dataset of Arabic Proverbs for LLM Benchmarking.](https://dblp.org/rec/conf/naacl/MagdyKAASA25) [native school attribution held]
 - 2025: [Jawaher: A Multidialectal Dataset of Arabic Proverbs for LLM Benchmarking.](https://dblp.org/rec/journals/corr/abs-2503-00231)
-- 2025: [NADI 2025: The First Multidialectal Arabic Speech Processing Shared Task.](https://dblp.org/rec/conf/wanlp/TalafhaTSEJDZAAJHA25) [native school attribution held]
+- 2025: [NADI 2025: The First Multidialectal Arabic Speech Processing Shared Task.](https://dblp.org/rec/conf/wanlp/TalafhaTSEJDZAAJHA25)
 - 2025: [NADI 2025: The First Multidialectal Arabic Speech Processing Shared Task.](https://dblp.org/rec/journals/corr/abs-2509-02038)
 - 2025: [NileChat: Towards Linguistically Diverse and Culturally Aware LLMs for Local Communities](https://doi.org/10.48448/fmry-df15)
 - 2025: [NileChat: Towards Linguistically Diverse and Culturally Aware LLMs for Local Communities.](https://dblp.org/rec/conf/emnlp/MekkiANSA25)
 - 2025: [NileChat: Towards Linguistically Diverse and Culturally Aware LLMs for Local Communities.](https://dblp.org/rec/journals/corr/abs-2505-18383)
 - 2025: [On Barriers to Archival Audio Processing.](https://dblp.org/rec/journals/corr/abs-2507-08768)
 - 2025: [Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs.](https://dblp.org/rec/conf/acl/AlwajihMMENNAAN25)
-- 2025: [Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs.](https://dblp.org/rec/journals/corr/abs-2503-00151) [native school attribution held]
+- 2025: [Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs.](https://dblp.org/rec/journals/corr/abs-2503-00151)
 - 2025: [PalmX 2025: The First Shared Task on Benchmarking LLMs on Arabic and Islamic Culture.](https://dblp.org/rec/conf/wanlp/AlwajihMMHMA25)
 - 2025: [PalmX 2025: The First Shared Task on Benchmarking LLMs on Arabic and Islamic Culture.](https://dblp.org/rec/journals/corr/abs-2509-02550)
 - 2025: [Pearl: A Multimodal Culturally-Aware Arabic Instruction Dataset](https://doi.org/10.48448/4d9q-yh22)
 - 2025: [Pearl: A Multimodal Culturally-Aware Arabic Instruction Dataset.](https://dblp.org/rec/conf/emnlp/AlwajihMMNNAYLAAQASAAAa25)
-- 2025: [Pearl: A Multimodal Culturally-Aware Arabic Instruction Dataset.](https://dblp.org/rec/journals/corr/abs-2505-21979) [native school attribution held]
+- 2025: [Pearl: A Multimodal Culturally-Aware Arabic Instruction Dataset.](https://dblp.org/rec/journals/corr/abs-2505-21979)
 - 2025: [Reflection Pretraining Enables Token-Level Self-Correction in Biological Sequence Models.](https://dblp.org/rec/journals/corr/abs-2512-20954)
 - 2025: [Spar: Personalized Content-Based Recommendation Via Long Engagement Attention](https://doi.org/10.2139/ssrn.5167460)
 - 2025: [Surfacing Subtle Stereotypes: A Multilingual, Debate-Oriented Evaluation of Modern LLMs.](https://dblp.org/rec/journals/corr/abs-2511-01187)
@@ -65,7 +65,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person'
 - 2025: [Voice of a Continent: Mapping Africa's Speech Technology Frontier.](https://dblp.org/rec/journals/corr/abs-2505-18436)
 - 2025: [Voice of a Continent: Mapping Africa’s Speech Technology Frontier](https://doi.org/10.48448/ckm0-9f96)
 - 2025: [Where Are We? Evaluating LLM Performance on African Languages.](https://dblp.org/rec/conf/acl/AdebaraTGEA25)
-- 2025: [Where Are We? Evaluating LLM Performance on African Languages.](https://dblp.org/rec/journals/corr/abs-2502-19582) [native school attribution held]
+- 2025: [Where Are We? Evaluating LLM Performance on African Languages.](https://dblp.org/rec/journals/corr/abs-2502-19582)
 - 2025: [uDistil-Whisper: Label-Free Data Filtering for Knowledge Distillation in Low-Data Regimes.](https://dblp.org/rec/conf/naacl/WaheedKRA25)
 - 2025: [π-PrimeNovo: an accurate and efficient non-autoregressive deep learning model for de novo peptide sequencing](https://doi.org/10.1038/s41467-024-55021-3) [native school attribution held]
 - 2024: [Arabic Automatic Story Generation with Large Language Models.](https://dblp.org/rec/conf/wanlp/ElShangitiAA24) [native school attribution held]

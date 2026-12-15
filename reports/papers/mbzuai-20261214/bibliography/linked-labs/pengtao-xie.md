@@ -4,7 +4,7 @@ Canonical PI: Pengtao Xie.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-13): His own site https://pengtaoxie.github.io/ (read live 2026-12-13) lists only his UC San Diego posts and names the university solely as a June 2023 talk venue; Wayback copies of 2024-06-10 and 2025-11-05 (the site names no MBZUAI post in either). Web search for the name with MBZUAI found only third-party pages. The site therefore does not name a post here.
 

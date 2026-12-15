@@ -4,7 +4,7 @@ Canonical PI: Shangsong Liang.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: The retained candidate body is an HTTP200 Google Drive sign-in page, not a named scholarly page. This establishes a content-access wall only; ownership, institution, website absence and other archive availability remain unasserted.
 
@@ -39,7 +39,7 @@ Website review: The retained candidate body is an HTTP200 Google Drive sign-in p
 - 2024: [Active Learning for Multi-Class Drug-Drug Interactions Prediction.](https://dblp.org/rec/conf/bibm/LiuHWLL24)
 - 2024: [Bayesian Domain Adaptation with Gaussian Mixture Domain-Indexing](https://doi.org/10.52202/079017-2768)
 - 2024: [Bayesian Domain Adaptation with Gaussian Mixture Domain-Indexing.](https://dblp.org/rec/conf/nips/LingLLL24)
-- 2024: [CLEX: Continuous Length Extrapolation for Large Language Models](https://doi.org/10.48550/arxiv.2310.16450) [metadata conflict retained] [native school attribution held]
+- 2024: [CLEX: Continuous Length Extrapolation for Large Language Models](https://doi.org/10.48550/arxiv.2310.16450) [metadata conflict retained]
 - 2024: [CLEX: Continuous Length Extrapolation for Large Language Models.](https://dblp.org/rec/conf/iclr/Chen0MLB24)
 - 2024: [Contrastive Continual Learning with Importance Sampling and Prototype-Instance Relation Distillation.](https://dblp.org/rec/conf/aaai/LiALL24) [native school attribution held]
 - 2024: [Contrastive Continual Learning with Importance Sampling and Prototype-Instance Relation Distillation.](https://dblp.org/rec/journals/corr/abs-2403-04599)
@@ -50,8 +50,8 @@ Website review: The retained candidate body is an HTTP200 Google Drive sign-in p
 - 2024: [Elevating Spectral GNNs through Enhanced Band-pass Filter Approximation.](https://dblp.org/rec/journals/corr/abs-2404-15354)
 - 2024: [Enhancing Graph Neural Networks via Memorized Global Information.](https://dblp.org/rec/journals/tweb/ZengFLML24)
 - 2024: [Heterogeneous Graph Contrastive Learning With Metapath-Based Augmentations.](https://dblp.org/rec/journals/tetci/ChenWFML24) [metadata conflict retained]
-- 2024: [Heterogeneous biomedical entity representation learning for gene-disease association prediction.](https://dblp.org/rec/journals/bib/MengLLJM24) [native school attribution held]
-- 2024: [Improving human activity recognition via graph attention network with linear discriminant analysis and residual learning](https://doi.org/10.1016/j.bspc.2024.107053) [metadata conflict retained] [native school attribution held]
+- 2024: [Heterogeneous biomedical entity representation learning for gene-disease association prediction.](https://dblp.org/rec/journals/bib/MengLLJM24)
+- 2024: [Improving human activity recognition via graph attention network with linear discriminant analysis and residual learning](https://doi.org/10.1016/j.bspc.2024.107053) [metadata conflict retained]
 - 2024: [Improving the Expressiveness of K-hop Message-Passing GNNs by Injecting Contextualized Substructure Information.](https://dblp.org/rec/journals/corr/abs-2406-19244)
 - 2024: [KEIR @ ECIR 2024: The First Workshop on Knowledge-Enhanced Information Retrieval.](https://dblp.org/rec/conf/ecir/MengLXMKY24)
 - 2024: [Knowledge Graph Embedding: A Survey from the Perspective of Representation Spaces.](https://dblp.org/rec/journals/csur/CaoFML24) [native school attribution held]
@@ -60,12 +60,12 @@ Website review: The retained candidate body is an HTTP200 Google Drive sign-in p
 - 2024: [Multimodality Representation Learning: A Survey on Evolution, Pretraining and Its Applications.](https://dblp.org/rec/journals/tomccap/ManzoorAXMNL24) [metadata conflict retained]
 - 2024: [PASCL: Supervised Contrastive Learning with Perturbative Augmentation for Particle Decay Reconstruction.](https://dblp.org/rec/journals/corr/abs-2402-11538)
 - 2024: [PASCL: supervised contrastive learning with perturbative augmentation for particle decay reconstruction.](https://dblp.org/rec/journals/mlst/LuLKDGL24) [native school attribution held]
-- 2024: [ProTeM: Unifying Protein Function Prediction via Text Matching.](https://dblp.org/rec/conf/icann/QinLWLYWGLZD24) [native school attribution held]
+- 2024: [ProTeM: Unifying Protein Function Prediction via Text Matching.](https://dblp.org/rec/conf/icann/QinLWLYWGLZD24)
 - 2024: [SAFARI: Cross-lingual Bias and Factuality Detection in News Media and News Articles.](https://dblp.org/rec/conf/emnlp/AzizovMANL24) [native school attribution held]
 - 2024: [Spatial-Aware Multi-Directional Autoencoder For Pre-Training.](https://dblp.org/rec/journals/cj/YangLY24) [metadata conflict retained]
 - 2024: [Spectral GNN via Two-dimensional (2-D) Graph Convolution.](https://dblp.org/rec/journals/corr/abs-2404-04559)
 - 2024: [Towards Deep Generative Backmapping of Coarse-Grained Molecular Systems.](https://dblp.org/rec/conf/cvippr/LiML24)
-- 2024: [VAE*: A Novel Variational Autoencoder via Revisiting Positive and Negative Samples for Top-N Recommendation.](https://dblp.org/rec/journals/tkdd/LiuULZYLY24) [native school attribution held]
+- 2024: [VAE*: A Novel Variational Autoencoder via Revisiting Positive and Negative Samples for Top-N Recommendation.](https://dblp.org/rec/journals/tkdd/LiuULZYLY24)
 - 2024: [Variational Kernel Density Estimation Recommendation Algorithm for Users with Diverse Activity Levels.](https://dblp.org/rec/conf/dasfaa/LiuLZUYLY24) [metadata conflict retained]
 - 2024: [Weakly Supervised Deep Hyperspherical Quantization for Image Retrieval.](https://dblp.org/rec/journals/corr/abs-2404-04998)
 - 2023: [A Distribution Preserving Model for Molecular Graph Generation.](https://dblp.org/rec/conf/bibm/MaYLG23) [native school attribution held]
@@ -78,23 +78,23 @@ Website review: The retained candidate body is an HTTP200 Google Drive sign-in p
 - 2023: [Frank at ArAIEval Shared Task: Arabic Persuasion and Disinformation: The Power of Pretrained Models.](https://dblp.org/rec/conf/wanlp/AzizovLL23)
 - 2023: [Frank at CheckThat!-2023: Detecting the Political Bias of News Articles and News Media.](https://dblp.org/rec/conf/clef/AzizovNL23)
 - 2023: [Frank at NADI 2023 Shared Task: Trio-Based Ensemble Approach for Arabic Dialect Identification.](https://dblp.org/rec/conf/wanlp/AzizovLL23a)
-- 2023: [HMCDA: a novel method based on the heterogeneous graph neural network and metapath for circRNA-disease associations prediction.](https://dblp.org/rec/journals/bmcbi/LiangLSLZLLLW23) [native school attribution held]
-- 2023: [Heterogeneous Graph Contrastive Learning With Metapath-Based Augmentations](https://doi.org/10.1109/tetci.2023.3322341) [metadata conflict retained] [native school attribution held]
+- 2023: [HMCDA: a novel method based on the heterogeneous graph neural network and metapath for circRNA-disease associations prediction.](https://dblp.org/rec/journals/bmcbi/LiangLSLZLLLW23)
+- 2023: [Heterogeneous Graph Contrastive Learning With Metapath-Based Augmentations](https://doi.org/10.1109/tetci.2023.3322341) [metadata conflict retained]
 - 2023: [Improving the Expressiveness of K-hop Message-Passing GNNs by Injecting Contextualized Substructure Information.](https://dblp.org/rec/conf/kdd/YaoWZL23) [native school attribution held]
 - 2023: [Leveraging Relational Graph Neural Network for Transductive Model Ensemble.](https://dblp.org/rec/conf/kdd/HuZW0L23) [native school attribution held]
 - 2023: [Lotus at WojoodNER Shared Task: Multilingual Transformers: Unveiling Flat and Nested Entity Recognition.](https://dblp.org/rec/conf/wanlp/LiAAL23) [native school attribution held]
 - 2023: [Multimodality Representation Learning: A Survey on Evolution, Pretraining and Its Applications](https://doi.org/10.1145/3617833) [metadata conflict retained] [native school attribution held]
 - 2023: [Multimodality Representation Learning: A Survey on Evolution, Pretraining and Its Applications.](https://dblp.org/rec/journals/corr/abs-2302-00389)
-- 2023: [Revisiting Positive and Negative Samples in Variational Autoencoders for Top-N Recommendation.](https://dblp.org/rec/conf/dasfaa/LiuULZYLY23) [native school attribution held]
-- 2023: [Sequence pre-training-based graph neural network for predicting lncRNA-miRNA associations.](https://dblp.org/rec/journals/bib/WangLLMWL23) [native school attribution held]
+- 2023: [Revisiting Positive and Negative Samples in Variational Autoencoders for Top-N Recommendation.](https://dblp.org/rec/conf/dasfaa/LiuULZYLY23)
+- 2023: [Sequence pre-training-based graph neural network for predicting lncRNA-miRNA associations.](https://dblp.org/rec/journals/bib/WangLLMWL23)
 - 2023: [Spatial-Aware Multi-Directional Autoencoder For Pre-Training](https://doi.org/10.1093/comjnl/bxad063) [metadata conflict retained]
 - 2023: [Wasserstein Topology Transfer for Joint Distilling Embeddings of Knowledge Graph Entities and Relations.](https://dblp.org/rec/conf/acai2/YuWL23)
 - 2022: [A Normalizing Flow-Based Co-Embedding Model for Attributed Networks.](https://dblp.org/rec/journals/tkdd/LiangOM22) [metadata conflict retained]
 - 2022: [BotSpot++: A Hierarchical Deep Ensemble Model for Bots Install Fraud Detection in Mobile Advertising.](https://dblp.org/rec/journals/tois/ZhuWLYL22) [metadata conflict retained]
 - 2022: [Cross-Temporal Snapshot Alignment for Dynamic Multi-Relational Networks](https://doi.org/10.1088/1742-6596/2253/1/012038) [native school attribution held]
-- 2022: [Data-Hungry Issue in Personalized Product Search](https://doi.org/10.1007/978-3-030-96772-7_45) [metadata conflict retained] [native school attribution held]
+- 2022: [Data-Hungry Issue in Personalized Product Search](https://doi.org/10.1007/978-3-030-96772-7_45) [metadata conflict retained]
 - 2022: [Design Demand Trend Acquisition Method Based on Short Text Mining of User Comments in Shopping Websites.](https://dblp.org/rec/journals/information/XiongYYL22) [native school attribution held]
-- 2022: [Dynamic Co-Embedding Model for Temporal Attributed Networks](https://doi.org/10.1109/tnnls.2022.3193564) [metadata conflict retained] [native school attribution held]
+- 2022: [Dynamic Co-Embedding Model for Temporal Attributed Networks](https://doi.org/10.1109/tnnls.2022.3193564) [metadata conflict retained]
 - 2022: [Hyperspherical Variational Co-embedding for Attributed Networks.](https://dblp.org/rec/journals/tois/FangLMR22) [metadata conflict retained]
 - 2022: [Knowledge Graph Embedding: A Survey from the Perspective of Representation Spaces.](https://dblp.org/rec/journals/corr/abs-2211-03536)
 - 2022: [Latent Multi-view Subspace Clustering Based on Schatten-P Norm](https://doi.org/10.1007/978-3-030-96772-7_48) [metadata conflict retained]

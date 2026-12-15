@@ -4,12 +4,12 @@ Canonical PI: Abdulrahman Mahmoud.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://ma3mool.github.io](https://ma3mool.github.io).
 
 - 2026: [CASS: Nvidia to AMD Transpilation with Data, Models, and Benchmark.](https://dblp.org/rec/conf/acl/HeaklSHHRKKM26)
-- 2026: [RHODES: Robust Optimization for Uncertainty-Aware Design of CO2-Efficient Computing Systems.](https://dblp.org/rec/conf/isca/ElgamalMWBH26) [native school attribution held]
+- 2026: [RHODES: Robust Optimization for Uncertainty-Aware Design of CO2-Efficient Computing Systems.](https://dblp.org/rec/conf/isca/ElgamalMWBH26)
 - 2025: [CASS: Nvidia to AMD Transpilation with Data, Models, and Benchmark.](https://dblp.org/rec/journals/corr/abs-2505-16968)
 - 2025: [Datacenters in the Desert: Feasibility and Sustainability of LLM Inference in the Middle East.](https://dblp.org/rec/journals/corr/abs-2511-17683) [native school attribution held]
 - 2025: [Guaranteed Guess: A Language Modeling Approach for CISC-to-RISC Transpilation with Testing Guarantees.](https://dblp.org/rec/conf/emnlp/HeaklHALM25)

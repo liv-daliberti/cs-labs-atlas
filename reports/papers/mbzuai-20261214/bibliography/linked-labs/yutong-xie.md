@@ -4,7 +4,7 @@ Canonical PI: Yutong Xie.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://ytongxie.github.io/](https://ytongxie.github.io/).
 
@@ -17,39 +17,39 @@ Lab / PI page: [https://ytongxie.github.io/](https://ytongxie.github.io/).
 - 2026: [AURORA: Adaptive Unified Representation for Robust Ultrasound Analysis.](https://dblp.org/rec/journals/corr/abs-2603-19364)
 - 2026: [An expert-level generalist AI for abdominal CT diagnosis](https://doi.org/10.1126/science.aec6129) [native school attribution held]
 - 2026: [Attention-Based Prototype Calibration for Multi-Rater Few-Shot Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2606-16325)
-- 2026: [Attention-Based Prototype Calibration for Multi-rater Few-Shot Medical Image Segmentation](https://doi.org/10.1007/978-3-032-38085-2_4) [native school attribution held]
+- 2026: [Attention-Based Prototype Calibration for Multi-rater Few-Shot Medical Image Segmentation](https://doi.org/10.1007/978-3-032-38085-2_4)
 - 2026: [Aurora: Adaptive Unified Representation for Robust Ultrasound Analysis.](https://dblp.org/rec/conf/isbi/KhanTSSXBK26) [native school attribution held]
 - 2026: [Beyond the Foreground: FOV-Aware Polyp Image Synthesis via Lesion-Guided Adaptive Mucosal Context Propagation](https://doi.org/10.48550/arxiv.2609.19966) [native school attribution held]
 - 2026: [Beyond the Global Scores: Fine-Grained Token Grounding as a Robust Detector of LVLM Hallucinations.](https://dblp.org/rec/journals/corr/abs-2604-04863) [native school attribution held]
-- 2026: [Bidirectional Anatomy-Aware Post-Training for Longitudinal Chest X-Ray Progression Modeling](https://doi.org/10.1007/978-3-032-38172-9_8) [native school attribution held]
+- 2026: [Bidirectional Anatomy-Aware Post-Training for Longitudinal Chest X-Ray Progression Modeling](https://doi.org/10.1007/978-3-032-38172-9_8)
 - 2026: [CA-GCL: Cross-Anatomy Global-Local Contrastive Learning for Robust 3D Medical Image Understanding.](https://dblp.org/rec/journals/corr/abs-2605-13544) [native school attribution held]
-- 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation](https://doi.org/10.1007/978-3-032-38082-1_4) [native school attribution held]
+- 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation](https://doi.org/10.1007/978-3-032-38082-1_4)
 - 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation.](https://dblp.org/rec/journals/corr/abs-2602-22821)
-- 2026: [Can Experts Adapt Without Training? On Test-Time Modality Generalization in MVLMs](https://doi.org/10.1007/978-3-032-38072-2_7) [native school attribution held]
+- 2026: [Can Experts Adapt Without Training? On Test-Time Modality Generalization in MVLMs](https://doi.org/10.1007/978-3-032-38072-2_7)
 - 2026: [Can Experts Adapt Without Training? On Test-Time Modality Generalization in MVLMs.](https://dblp.org/rec/journals/corr/abs-2607-16726)
-- 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models](https://doi.org/10.1007/978-3-032-38062-3_11) [native school attribution held]
+- 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models](https://doi.org/10.1007/978-3-032-38062-3_11)
 - 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models.](https://dblp.org/rec/journals/corr/abs-2603-01124)
 - 2026: [Contact sensitization to hair care allergens in scalp seborrheic dermatitis: associations with disease severity and microbiota profiles](https://doi.org/10.3389/falgy.2026.1862176)
-- 2026: [Counterfactual Anatomy-Guided Spatial-Temporal Decoding for Annotation-Free Hallucination Mitigation in Medical VLMs](https://doi.org/10.1007/978-3-032-38059-3_9) [native school attribution held]
+- 2026: [Counterfactual Anatomy-Guided Spatial-Temporal Decoding for Annotation-Free Hallucination Mitigation in Medical VLMs](https://doi.org/10.1007/978-3-032-38059-3_9)
 - 2026: [DoAtlas-1: A Causal Compilation Paradigm for Clinical AI.](https://dblp.org/rec/journals/corr/abs-2602-19158)
 - 2026: [Efficacy and Facial Microbiome Modulation of 30% Supramolecular Salicylic Acid versus Topical Fusidic Acid in Mild-to-Moderate Acne Vulgaris: A Randomized Comparative Study](https://doi.org/10.21203/rs.3.rs-10247435/v1)
 - 2026: [Geographic environment drives region-specific skin microbiome remodeling associated with seborrheic dermatitis between plateau and plain regions in China](https://doi.org/10.1016/j.jid.2026.09.334)
 - 2026: [Grounding Isn't Knowing: Do VLMs Need Object Localization for Spatial Reasoning?](https://doi.org/10.48550/arxiv.2608.23074) [native school attribution held]
 - 2026: [Harnessing Text Insights With Visual Alignment for Medical Image Segmentation.](https://dblp.org/rec/journals/tmi/ZengLLXWZX26) [metadata conflict retained]
-- 2026: [Image-Guided Liver Tumor Synthesis](https://doi.org/10.1007/978-3-032-09513-8_59) [metadata conflict retained] [native school attribution held]
+- 2026: [Image-Guided Liver Tumor Synthesis](https://doi.org/10.1007/978-3-032-09513-8_59) [metadata conflict retained]
 - 2026: [MMCLIP: Cross-Modal Attention Masked Modelling for Medical Language-Image Pre-Training.](https://dblp.org/rec/conf/acl/WuXZPCCW26) [native school attribution held]
 - 2026: [MedCutMix: A Data-Centric Approach to Improve Radiology Vision-Language Pre-Training with Disease Awareness](https://doi.org/10.1109/icassp55912.2026.11462043) [native school attribution held]
 - 2026: [MedObvious: Exposing the Medical Moravec's Paradox in VLMs via Clinical Triage.](https://dblp.org/rec/journals/corr/abs-2603-23501) [native school attribution held]
 - 2026: [MedObvious: Exposing the Medical Moravec’s Paradox in VLMs via Clinical Triage](https://doi.org/10.1007/978-3-032-38059-3_33)
-- 2026: [Medical Knowledge-Guided Fusion of Holistic Hospital Data for Tumor Survival Analysis](https://doi.org/10.1007/978-3-032-38172-9_41) [native school attribution held]
-- 2026: [On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos](https://doi.org/10.1007/978-3-032-38233-7_32) [native school attribution held]
+- 2026: [Medical Knowledge-Guided Fusion of Holistic Hospital Data for Tumor Survival Analysis](https://doi.org/10.1007/978-3-032-38172-9_41)
+- 2026: [On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos](https://doi.org/10.1007/978-3-032-38233-7_32)
 - 2026: [SAM-Aware Test-Time Adaptation for Universal Medical Image Segmentation](https://doi.org/10.1109/tip.2026.3732647) [native school attribution held]
 - 2026: [See Fair, Speak Truth: Equitable Attention Improves Grounding and Reduces Hallucination in Vision-Language Alignment.](https://dblp.org/rec/journals/corr/abs-2604-09749) [native school attribution held]
-- 2026: [Stain-Aware Augmentation and Hybrid Loss for Domain-Generalized Atypical Mitosis Classification](https://doi.org/10.1007/978-3-032-25180-0_19) [metadata conflict retained] [native school attribution held]
+- 2026: [Stain-Aware Augmentation and Hybrid Loss for Domain-Generalized Atypical Mitosis Classification](https://doi.org/10.1007/978-3-032-25180-0_19) [metadata conflict retained]
 - 2026: [Super-Generalist: Towards Comprehensive and Accurate Medical Image Understanding via Generalist-Specialist Synergy.](https://dblp.org/rec/journals/corr/abs-2607-09135)
 - 2026: [TAGS: A Test-Time Generalist-Specialist Framework with Retrieval-Augmented Reasoning and Verification.](https://dblp.org/rec/conf/acl/WuTLHXJGXR26) [native school attribution held]
-- 2026: [Time-Grounded Clinical Prediction from Longitudinal Multimodal Patient Histories](https://doi.org/10.1007/978-3-032-38172-9_61) [native school attribution held]
-- 2026: [Towards Generalizable Clinical Knowledge Discovery for Radiology Report Generation](https://doi.org/10.1007/978-3-032-09513-8_37) [metadata conflict retained] [native school attribution held]
+- 2026: [Time-Grounded Clinical Prediction from Longitudinal Multimodal Patient Histories](https://doi.org/10.1007/978-3-032-38172-9_61)
+- 2026: [Towards Generalizable Clinical Knowledge Discovery for Radiology Report Generation](https://doi.org/10.1007/978-3-032-09513-8_37) [metadata conflict retained]
 - 2026: [TriALS: Triphasic-Aided Liver Lesion Segmentation Benchmark in Non-Contrast CT.](https://dblp.org/rec/journals/corr/abs-2605-16572) [native school attribution held]
 - 2026: [Unpaired multi-modal multi-label learning for detecting endometriosis signs.](https://dblp.org/rec/journals/artmed/ZhangWXTKLCAHC26) [native school attribution held]
 - 2025: [A Comprehensive Analysis of Mamba for 3D Volumetric Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2503-19308)
@@ -60,7 +60,7 @@ Lab / PI page: [https://ytongxie.github.io/](https://ytongxie.github.io/).
 - 2025: [A Multimodal and Multi-centric Head and Neck Cancer Dataset for Segmentation, Diagnosis and Outcome Prediction.](https://dblp.org/rec/journals/corr/abs-2509-00367) [native school attribution held]
 - 2025: [A Novel Perspective for Multi-Modal Multi-Label Skin Lesion Classification.](https://dblp.org/rec/conf/wacv/Zhang00AH025)
 - 2025: [A Smart Rehabilitation Glove Based on Shape-Memory Alloys for Stroke Recovery](https://doi.org/10.3390/app15137266)
-- 2025: [A comprehensive analysis of Mamba for 3D volumetric medical image segmentation](https://doi.org/10.1016/j.patcog.2025.112701) [metadata conflict retained] [native school attribution held]
+- 2025: [A comprehensive analysis of Mamba for 3D volumetric medical image segmentation](https://doi.org/10.1016/j.patcog.2025.112701) [metadata conflict retained]
 - 2025: [AI Behavioral Science](https://doi.org/10.2139/ssrn.5395006)
 - 2025: [ATR-Bench: A Federated Learning Benchmark for Adaptation, Trust, and Reasoning](https://doi.org/10.48550/arxiv.2505.16850) [native school attribution held]
 - 2025: [Advances in attention mechanisms for medical image segmentation.](https://dblp.org/rec/journals/csr/ZhangCYGCCWXX25)
@@ -70,7 +70,7 @@ Lab / PI page: [https://ytongxie.github.io/](https://ytongxie.github.io/).
 - 2025: [Consistency-Guided Differential Decoding for Enhancing Semi-Supervised Medical Image Segmentation.](https://dblp.org/rec/journals/tmi/ZengXLLZX25) [metadata conflict retained]
 - 2025: [Filling in the Missing Piece: Advancing Automated Radiology Report Generation with Clinical Insights.](https://dblp.org/rec/conf/dicta/WangCXW25) [native school attribution held]
 - 2025: [Geometric Imbalance in Semi-Supervised Node Classification.](https://dblp.org/rec/conf/nips/YanZLYYZDXH25)
-- 2025: [Harnessing Text Insights With Visual Alignment for Medical Image Segmentation](https://doi.org/10.1109/tmi.2025.3601359) [metadata conflict retained] [native school attribution held]
+- 2025: [Harnessing Text Insights With Visual Alignment for Medical Image Segmentation](https://doi.org/10.1109/tmi.2025.3601359) [metadata conflict retained]
 - 2025: [How Effectively Can Large Language Models Connect SNP Variants and ECG Phenotypes for Cardiovascular Risk Prediction?](https://dblp.org/rec/conf/bibm/MenonFLAXAR25) [native school attribution held]
 - 2025: [How Effectively Can Large Language Models Connect SNP Variants and ECG Phenotypes for Cardiovascular Risk Prediction?](https://dblp.org/rec/journals/corr/abs-2508-07127)
 - 2025: [Image-Guided Liver Tumor Synthesis.](https://dblp.org/rec/conf/mlmi-ws/YeCCX25) [metadata conflict retained]
@@ -89,7 +89,7 @@ Lab / PI page: [https://ytongxie.github.io/](https://ytongxie.github.io/).
 - 2025: [NavBench: Probing Multimodal Large Language Models for Embodied Navigation.](https://dblp.org/rec/journals/corr/abs-2506-01031)
 - 2025: [PICK: Predict and Mask for Semi-supervised Medical Image Segmentation.](https://dblp.org/rec/journals/ijcv/ZengLXX25)
 - 2025: [PathoHR: Breast Cancer Survival Prediction on High-Resolution Pathological Images.](https://dblp.org/rec/journals/corr/abs-2503-17970)
-- 2025: [PedCLIP: A Vision-Language Model for Pediatric X-Rays with Mixture of Body Part Experts.](https://dblp.org/rec/conf/miccai/HuySTXCNGLPFLGTHVLP25) [native school attribution held]
+- 2025: [PedCLIP: A Vision-Language Model for Pediatric X-Rays with Mixture of Body Part Experts.](https://dblp.org/rec/conf/miccai/HuySTXCNGLPFLGTHVLP25)
 - 2025: [Process-Aware Digital Twins by Deep Learning for DUV Photolithography and Plasma Etch](https://doi.org/10.1109/tsm.2025.3582194)
 - 2025: [Process-Aware Digital Twins for Nanofabrication Processes](https://doi.org/10.1109/asmc64512.2025.11010332)
 - 2025: [Robust Atypical Mitosis Classification with DenseNet121: Stain-Aware Augmentation and Hybrid Loss for Domain Generalization](https://doi.org/10.5281/zenodo.17022556) [native school attribution held]

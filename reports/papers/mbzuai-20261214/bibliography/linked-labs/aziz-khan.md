@@ -4,21 +4,21 @@ Canonical PI: Aziz Khan.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://khanlab.bio/](https://khanlab.bio/).
 
 - 2026: [A National Genomic Framework for Breast Cancer Risk Stratification in UAE](https://doi.org/10.64898/2026.02.16.26346446) [native school attribution held]
 - 2026: [A National Genomic Framework for Breast Cancer Risk Stratification in UAE](https://doi.org/10.21203/rs.3.rs-11056849/v1)
 - 2026: [Germline EGFR T790M mutation and lung cancer risk](https://doi.org/10.1126/science.aec0473)
-- 2026: [Temporal and spatial composition of the tumor microenvironment predicts response to immune checkpoint inhibition in metastatic TNBC](https://doi.org/10.1038/s43018-026-01114-5) [native school attribution held]
+- 2026: [Temporal and spatial composition of the tumor microenvironment predicts response to immune checkpoint inhibition in metastatic TNBC](https://doi.org/10.1038/s43018-026-01114-5)
 - 2025: [Abstract PS18-04: Tumor intrinsic and extrinsic characteristics of invasive lobular carcinomas](https://doi.org/10.1158/1557-3265.sabcs24-ps18-04)
 - 2025: [Complex rearrangements fuel ER+ and HER2+ breast tumours](https://doi.org/10.1038/s41586-024-08377-x)
 - 2025: [Evolutionary measures show that recurrence of DCIS is distinct from progression to breast cancer](https://doi.org/10.1186/s13058-025-01966-2)
-- 2025: [High-confidence structural predictions of extrachromosomal DNA with ecDNAInspector](https://doi.org/10.64898/2025.12.01.691649) [native school attribution held]
+- 2025: [High-confidence structural predictions of extrachromosomal DNA with ecDNAInspector](https://doi.org/10.64898/2025.12.01.691649)
 - 2025: [JASPAR 2026: expansion of transcription factor binding profiles and integration of deep learning models](https://doi.org/10.1093/nar/gkaf1209) [native school attribution held]
 - 2025: [Pathogenicity Reassessment and Novel Variant Discovery in Inherited Retinal Disease through Population-Scale Genomics in the United Arab Emirates](https://doi.org/10.1101/2025.10.14.25337784) [native school attribution held]
-- 2025: [Polyclonal origins of human premalignant colorectal lesions](https://doi.org/10.1038/s41586-025-09930-y) [native school attribution held]
+- 2025: [Polyclonal origins of human premalignant colorectal lesions](https://doi.org/10.1038/s41586-025-09930-y)
 - 2024: [Abstract GS03-11: Germline-mediated immunoediting sculpts breast cancer subtypes and metastatic proclivity](https://doi.org/10.1158/1538-7445.sabcs23-gs03-11)
 - 2024: [Germline-mediated immunoediting sculpts breast cancer subtypes and metastatic proclivity](https://doi.org/10.1126/science.adh8697)
 - 2024: [Multiomic analysis of familial adenomatous polyposis reveals molecular pathways associated with early tumorigenesis](https://doi.org/10.1038/s43018-024-00831-z)

@@ -4,7 +4,7 @@ Canonical PI: Sami Haddadin.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://sami-haddadin-et-al.github.io/webpage/milestones/](https://sami-haddadin-et-al.github.io/webpage/milestones/).
 
@@ -52,8 +52,8 @@ Lab / PI page: [https://sami-haddadin-et-al.github.io/webpage/milestones/](https
 - 2025: [APT*: Asymptotically Optimal Motion Planning via Adaptively Prolated Elliptical R-Nearest Neighbors.](https://dblp.org/rec/journals/corr/abs-2508-19790)
 - 2025: [Accelerating Discovery in Natural Science Laboratories with AI and Robotics: Perspectives and Challenges from the 2024 IEEE ICRA Workshop, Yokohama, Japan.](https://dblp.org/rec/journals/corr/abs-2501-06847)
 - 2025: [Accelerating discovery in natural science laboratories with AI and robotics: Perspectives and challenges.](https://dblp.org/rec/journals/scirobotics/CooperCDEFGGHHHHKPSSTVV25) [native school attribution held]
-- 2025: [Assist-as-Needed Framework for Robotic Rehabilitation: Adaptive Admittance Control With Passivity-Based Safety Features](https://doi.org/10.1109/tmrb.2025.3643943) [native school attribution held]
-- 2025: [Automated Muscle Path Calibration With Gradient-Specified Optimization Based on Moment Arm](https://doi.org/10.1109/tbme.2025.3620626) [metadata conflict retained] [native school attribution held]
+- 2025: [Assist-as-Needed Framework for Robotic Rehabilitation: Adaptive Admittance Control With Passivity-Based Safety Features](https://doi.org/10.1109/tmrb.2025.3643943)
+- 2025: [Automated Muscle Path Calibration With Gradient-Specified Optimization Based on Moment Arm](https://doi.org/10.1109/tbme.2025.3620626) [metadata conflict retained]
 - 2025: [Braking Control in Clutched-Elastic Robots: Coordinating the Underactuation-to-Actuation Transition.](https://dblp.org/rec/conf/iros/RakcevicOFYMH25) [native school attribution held]
 - 2025: [CIT: Context-Based Biased Batch-Sampling for Almost-Surely Asymptotically Optimal Motion Planning.](https://dblp.org/rec/conf/iros/ZhangWCBMWHK25)
 - 2025: [Categorizing robots by performance fitness into the tree of robots.](https://dblp.org/rec/journals/natmi/KirschnerKMH25) [native school attribution held]
@@ -71,7 +71,7 @@ Lab / PI page: [https://sami-haddadin-et-al.github.io/webpage/milestones/](https
 - 2025: [Estimated Informed Anytime Search for Sampling-Based Planning via Adaptive Sampler.](https://dblp.org/rec/journals/tase/ZhangCZBWWHK25)
 - 2025: [Estimated Informed Anytime Search for Sampling-Based Planning via Adaptive Sampler.](https://dblp.org/rec/journals/corr/abs-2508-21549)
 - 2025: [Evaluating Human-Robot Skill Gaps in Electrical Circuit Inspection: A New Electronic Task Board for Benchmarking Manipulation.](https://dblp.org/rec/conf/icra/SoSAH25) [native school attribution held]
-- 2025: [Exploring the Role of Parietal Transcranial Magnetic Stimulation on Embodiment-Related Processes During Virtual Prosthesis Control](https://doi.org/10.1109/tnsre.2025.3646109) [native school attribution held]
+- 2025: [Exploring the Role of Parietal Transcranial Magnetic Stimulation on Embodiment-Related Processes During Virtual Prosthesis Control](https://doi.org/10.1109/tnsre.2025.3646109)
 - 2025: [Frozen Triumph: Lessons from GARMI's Bimanual Trophy Handover at the Kandahar Ski World Cup - Shaping Current Research Directions.](https://dblp.org/rec/conf/iros/TrobingerNSH25) [native school attribution held]
 - 2025: [Geometrically-Aware One-Shot Skill Transfer of Category-Level Objects.](https://dblp.org/rec/journals/corr/abs-2503-15371)
 - 2025: [IBSA Joint: A Fully Integrated Bi-Stiffness Actuator Joint for Precise Energy Transfer Timing in Explosive Motion Tasks.](https://dblp.org/rec/conf/humanoids/YildirimFORSSMH25) [native school attribution held]
@@ -86,7 +86,7 @@ Lab / PI page: [https://sami-haddadin-et-al.github.io/webpage/milestones/](https
 - 2025: [Learning Wrist Policies for Anthropomorphic Soft Power Grasping in Handle and Door Manipulation.](https://dblp.org/rec/journals/trob/VoigtNH25) [native school attribution held]
 - 2025: [Learning a Shape-adaptive Assist-as-needed Rehabilitation Policy from Therapist-informed Input.](https://dblp.org/rec/journals/corr/abs-2510-04666)
 - 2025: [Loading of CAR‐T cells with magnetic nanoparticles for controlled targeting suppresses inflammatory cytokine release and switches tumor cell death mechanism](https://doi.org/10.1002/mco2.70039)
-- 2025: [Minimally-Back-Drivable Robots for Rehabilitation: Path-Adherent Permissiveness Control via Trajectory Adaptation.](https://dblp.org/rec/journals/ral/ShahriariLHH25) [native school attribution held]
+- 2025: [Minimally-Back-Drivable Robots for Rehabilitation: Path-Adherent Permissiveness Control via Trajectory Adaptation.](https://dblp.org/rec/journals/ral/ShahriariLHH25)
 - 2025: [Model Predictive Control for Cable-Driven Remote Actuation Systems with Friction and Compliance.](https://dblp.org/rec/conf/iros/ForouharSLH25) [native school attribution held]
 - 2025: [Model-Mediated Teleoperation with 3D Dynamic Environment Tracking (MMT-DET): A Comparative Study of Task Performance with Time-Domain Passivity Control.](https://dblp.org/rec/conf/iros/PradoCESRNHS25)
 - 2025: [MonLog: MONotonic-Constrained LOGistic Regressions for Automated Safety Curve Design.](https://dblp.org/rec/conf/icra/MeloneKMSH25) [native school attribution held]
@@ -110,7 +110,7 @@ Lab / PI page: [https://sami-haddadin-et-al.github.io/webpage/milestones/](https
 - 2025: [Stretchable Capacitive and Resistive Strain Sensors: Accessible Manufacturing Using Direct Ink Writing.](https://dblp.org/rec/journals/corr/abs-2502-18363)
 - 2025: [TacDiffusion: Force-Domain Diffusion Policy for Precise Tactile Manipulation.](https://dblp.org/rec/conf/icra/WuCWCZBSHK25) [native school attribution held]
 - 2025: [Tactile Sensor Elements Based on Commercial Components: An Experimental Comparison](https://doi.org/10.1109/jsen.2025.3606565) [native school attribution held]
-- 2025: [Task-Oriented Visual Object Pose Estimation for Robot Manipulation: A Modular Approach](https://doi.org/10.1007/978-3-031-89471-8_37) [native school attribution held]
+- 2025: [Task-Oriented Visual Object Pose Estimation for Robot Manipulation: A Modular Approach](https://doi.org/10.1007/978-3-031-89471-8_37)
 - 2025: [Tele-rehabilitation with online skill transfer and adaptation in $\mathbb{R}^3 \times \mathit{S}^3$](https://doi.org/10.48550/arxiv.2510.00770) [metadata conflict retained]
 - 2025: [Tele-rehabilitation with online skill transfer and adaptation in ℝ3 ⨉ S3.](https://dblp.org/rec/journals/corr/abs-2510-00770) [metadata conflict retained]
 - 2025: [Tension Dependent Twisted String Actuator Modelling and Efficacy Benchmarking in Force and Impedance Control.](https://dblp.org/rec/conf/icra/HernethCGH25) [native school attribution held]

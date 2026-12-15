@@ -4,7 +4,7 @@ Canonical PI: Timothy Baldwin.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://eltimster.github.io/www/](https://eltimster.github.io/www/).
 
@@ -95,7 +95,7 @@ Lab / PI page: [https://eltimster.github.io/www/](https://eltimster.github.io/ww
 - 2025: [Large Language Models Are Human-Like Internally.](https://dblp.org/rec/journals/corr/abs-2502-01615)
 - 2025: [Learning Robust Negation Text Representations.](https://dblp.org/rec/journals/corr/abs-2507-12782) [native school attribution held]
 - 2025: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/conf/naacl/LiHZMWZGLWSQWHY25)
-- 2025: [Loki: An Open-Source Tool for Fact Verification](https://doi.org/10.48550/arxiv.2410.01794) [metadata conflict retained] [native school attribution held]
+- 2025: [Loki: An Open-Source Tool for Fact Verification](https://doi.org/10.48550/arxiv.2410.01794) [metadata conflict retained]
 - 2025: [Loki: An Open-Source Tool for Fact Verification.](https://dblp.org/rec/conf/coling/0002HWWWXGZNB25)
 - 2025: [NAT: Enhancing Agent Tuning with Negative Samples.](https://dblp.org/rec/conf/naacl/WangHZBL25)
 - 2025: [On the Interplay between Human Label Variation and Model Fairness.](https://dblp.org/rec/journals/corr/abs-2510-12036)
@@ -112,9 +112,9 @@ Lab / PI page: [https://eltimster.github.io/www/](https://eltimster.github.io/ww
 - 2025: [The Gaps between Fine Tuning and In-context Learning in Bias Evaluation and Debiasing.](https://dblp.org/rec/conf/coling/KanekoBB25)
 - 2025: [Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models.](https://dblp.org/rec/conf/naacl/VazhentsevRLPPBS25)
 - 2025: [Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-14427)
-- 2025: [ToolGen: Unified Tool Retrieval and Calling via Generation](https://doi.org/10.48550/arxiv.2410.03439) [metadata conflict retained] [native school attribution held]
+- 2025: [ToolGen: Unified Tool Retrieval and Calling via Generation](https://doi.org/10.48550/arxiv.2410.03439) [metadata conflict retained]
 - 2025: [ToolGen: Unified Tool Retrieval and Calling via Generation.](https://dblp.org/rec/conf/iclr/WangHJWB025)
-- 2025: [Training and Evaluating with Human Label Variation: An Empirical Study](https://doi.org/10.1162/coli.a.578) [metadata conflict retained] [native school attribution held]
+- 2025: [Training and Evaluating with Human Label Variation: An Empirical Study](https://doi.org/10.1162/coli.a.578) [metadata conflict retained]
 - 2025: [Training and Evaluating with Human Label Variation: An Empirical Study.](https://dblp.org/rec/journals/corr/abs-2502-01891)
 - 2025: [Uncertainty-Aware Attention Heads: Efficient Unsupervised Uncertainty Quantification for LLMs.](https://dblp.org/rec/journals/corr/abs-2505-20045) [metadata conflict retained]
 - 2025: [Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models](https://doi.org/10.48448/f9fz-xx24)
@@ -208,12 +208,12 @@ Lab / PI page: [https://eltimster.github.io/www/](https://eltimster.github.io/ww
 - 2023: [Robustness Tests for Automatic Machine Translation Metrics with Adversarial Attacks.](https://dblp.org/rec/journals/corr/abs-2311-00508)
 - 2023: [Super-SCOTUS: A multi-sourced dataset for the Supreme Court of the US](https://doi.org/10.18653/v1/2023.nllp-1.20) [native school attribution held]
 - 2023: [Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?](https://dblp.org/rec/conf/ijcnlp/KuzminVSHSPPB23)
-- 2023: [Universals of Linguistic Idiosyncrasy in Multilingual Computational Linguistics](https://openalex.org/W7052981218) [native school attribution held]
+- 2023: [Universals of Linguistic Idiosyncrasy in Multilingual Computational Linguistics](https://openalex.org/W7052981218)
 - 2023: [Unsupervised Lexical Simplification with Context Augmentation.](https://dblp.org/rec/conf/emnlp/0001BL23) [native school attribution held]
 - 2023: [Unsupervised Lexical Simplification with Context Augmentation.](https://dblp.org/rec/journals/corr/abs-2311-00310)
 - 2023: [Unsupervised Paraphrasing of Multiword Expressions.](https://dblp.org/rec/conf/acl/00010BL23) [native school attribution held]
 - 2023: [Unsupervised Paraphrasing of Multiword Expressions.](https://dblp.org/rec/journals/corr/abs-2306-01443)
-- 2023: [Using natural language processing and patient journey clustering for temporal phenotyping of antimicrobial therapies for cat bite abscesses](https://doi.org/10.1016/j.prevetmed.2023.106112) [native school attribution held]
+- 2023: [Using natural language processing and patient journey clustering for temporal phenotyping of antimicrobial therapies for cat bite abscesses](https://doi.org/10.1016/j.prevetmed.2023.106112)
 - 2022: [Automatic Explanation Generation For Climate Science Claims.](https://dblp.org/rec/conf/acl-alta/XingBBL22)
 - 2022: [Balancing out Bias: Achieving Fairness Through Balanced Training.](https://dblp.org/rec/conf/emnlp/HanBC22) [native school attribution held]
 - 2022: [CULG: Commercial Universal Language Generation.](https://dblp.org/rec/conf/naacl/0003HG0ZBD22) [native school attribution held]
@@ -230,7 +230,7 @@ Lab / PI page: [https://eltimster.github.io/www/](https://eltimster.github.io/ww
 - 2022: [Improving negation detection with negation-focused pre-training.](https://dblp.org/rec/journals/corr/abs-2205-04012)
 - 2022: [Inferring Value: A Multiscalar Analysis of Landscape Character Assessments](https://doi.org/10.5334/bcs.i) [native school attribution held]
 - 2022: [LED down the rabbit hole: exploring the potential of global attention for biomedical multi-document summarisation.](https://dblp.org/rec/conf/coling/0001TBCVL22)
-- 2022: [LED down the rabbit hole: exploring the potential of global attention for biomedical multi-document summarisation.](https://dblp.org/rec/journals/corr/abs-2209-08698) [native school attribution held]
+- 2022: [LED down the rabbit hole: exploring the potential of global attention for biomedical multi-document summarisation.](https://dblp.org/rec/journals/corr/abs-2209-08698)
 - 2022: [LipKey: A Large-Scale News Dataset for Absent Keyphrases Generation and Abstractive Summarization.](https://dblp.org/rec/conf/coling/KotoBL22)
 - 2022: [M3: Multi-level dataset for Multi-document summarisation of Medical studies.](https://dblp.org/rec/conf/emnlp/0001VBJL22) [native school attribution held]
 - 2022: [MultiSpanQA: A Dataset for Multi-Span Question Answering.](https://dblp.org/rec/conf/naacl/0003TVB22)
@@ -239,7 +239,7 @@ Lab / PI page: [https://eltimster.github.io/www/](https://eltimster.github.io/ww
 - 2022: [Not another Negation Benchmark: The NaN-NLI Test Suite for Sub-clausal Negation.](https://dblp.org/rec/journals/corr/abs-2210-03256)
 - 2022: [NusaCrowd: Open Source Initiative for Indonesian NLP Resources.](https://dblp.org/rec/journals/corr/abs-2212-09648)
 - 2022: [NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages.](https://dblp.org/rec/journals/corr/abs-2205-15960)
-- 2022: [On the Effectiveness of Images in Multi-modal Text Classification: An Annotation Study](https://doi.org/10.1145/3565572) [metadata conflict retained] [native school attribution held]
+- 2022: [On the Effectiveness of Images in Multi-modal Text Classification: An Annotation Study](https://doi.org/10.1145/3565572) [metadata conflict retained]
 - 2022: [One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia.](https://dblp.org/rec/conf/acl/AjiWKCRMKMPBLR22) [native school attribution held]
 - 2022: [One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia.](https://dblp.org/rec/journals/corr/abs-2203-13357)
 - 2022: [Online Examinations in a Large Australian CS1 Course.](https://dblp.org/rec/conf/ace/JeffriesBZ22)
@@ -255,7 +255,7 @@ Lab / PI page: [https://eltimster.github.io/www/](https://eltimster.github.io/ww
 - 2022: [Towards Fair Dataset Distillation for Text Classification](https://doi.org/10.18653/v1/2022.sustainlp-1.13) [native school attribution held]
 - 2022: [Uncertainty Estimation and Reduction of Pre-trained Models for Text Regression.](https://dblp.org/rec/journals/tacl/WangBVB22)
 - 2022: [Unsupervised Lexical Substitution with Decontextualised Embeddings.](https://dblp.org/rec/conf/coling/0001B0L22)
-- 2022: [Unsupervised Lexical Substitution with Decontextualised Embeddings.](https://dblp.org/rec/journals/corr/abs-2209-08236) [native school attribution held]
+- 2022: [Unsupervised Lexical Substitution with Decontextualised Embeddings.](https://dblp.org/rec/journals/corr/abs-2209-08236)
 - 2022: [What does it take to bake a cake? The RecipeRef corpus and anaphora resolution in procedural text.](https://dblp.org/rec/conf/acl/FangBV22) [native school attribution held]
 - 2022: [fairlib: A Unified Framework for Assessing and Improving Classification Fairness.](https://dblp.org/rec/journals/corr/abs-2205-01876) [native school attribution held]
 - 2021: ['Just What do You Think You're Doing, Dave?' A Checklist for Responsible Data Use in NLP.](https://dblp.org/rec/conf/emnlp/RogersBL21)

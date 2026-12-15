@@ -4,7 +4,7 @@ Canonical PI: Steve Liu.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://cpil-lab.github.io/](https://cpil-lab.github.io/).
 
@@ -61,12 +61,12 @@ Lab / PI page: [https://cpil-lab.github.io/](https://cpil-lab.github.io/).
 - 2026: [Outcome-Aware Tool Selection for Semantic Routers: Latency-Constrained Learning Without LLM Inference.](https://dblp.org/rec/journals/corr/abs-2603-13426) [native school attribution held]
 - 2026: [Overview of FinMMEval 2026 Task 1: Multilingual Financial Multiple-Choice Question Answering.](https://dblp.org/rec/journals/corr/abs-2607-19856)
 - 2026: [Overview of FinMMEval 2026 Task 2: Multilingual Financial Short-Answer Question Answering.](https://dblp.org/rec/journals/corr/abs-2607-19867)
-- 2026: [Overview of FinMMEval 2026: Multilingual and Multimodal Financial Evaluation](https://doi.org/10.1007/978-3-032-39150-6_27) [native school attribution held]
+- 2026: [Overview of FinMMEval 2026: Multilingual and Multimodal Financial Evaluation](https://doi.org/10.1007/978-3-032-39150-6_27)
 - 2026: [Pedagogically-Inspired Data Synthesis for Language Model Knowledge Distillation.](https://dblp.org/rec/journals/corr/abs-2602-12172)
 - 2026: [Pixel-Level Tiling With End-to-End Neural Compression for Tile-Based Video Streaming](https://doi.org/10.1109/tcsvt.2026.3690578) [native school attribution held]
 - 2026: [Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization](https://doi.org/10.18653/v1/2026.acl-long.2205)
 - 2026: [Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization.](https://dblp.org/rec/journals/corr/abs-2604-22345)
-- 2026: [Privis: Towards Content-Aware Secure Volumetric Video Delivery](https://doi.org/10.48550/arxiv.2511.14005) [native school attribution held]
+- 2026: [Privis: Towards Content-Aware Secure Volumetric Video Delivery](https://doi.org/10.48550/arxiv.2511.14005)
 - 2026: [Privis: Towards Content-Aware Secure Volumetric Video Delivery.](https://dblp.org/rec/conf/icc/HuKJLHWL26)
 - 2026: [QUACK: Questioning, Understanding, and Auditing Communicated Knowledge in Multimodal Social Deduction Agents](https://doi.org/10.18653/2026.emnlp-main.687)
 - 2026: [QUACK: Questioning, Understanding, and Auditing Communicated Knowledge in Multimodal Social Deduction Agents.](https://dblp.org/rec/journals/corr/abs-2605-27068)
@@ -79,7 +79,7 @@ Lab / PI page: [https://cpil-lab.github.io/](https://cpil-lab.github.io/).
 - 2026: [Same Claim, Different Judgment: Benchmarking Scenario-Induced Bias in Multilingual Financial Misinformation Detection.](https://dblp.org/rec/journals/corr/abs-2601-05403)
 - 2026: [Search-R2: Enhancing Search-Integrated Reasoning via Actor-Refiner Collaboration.](https://dblp.org/rec/journals/corr/abs-2602-03647)
 - 2026: [Self-Refined Generative Foundation Models for Wireless Traffic Prediction.](https://dblp.org/rec/journals/tvt/HuZWCYL26) [metadata conflict retained]
-- 2026: [SoK of RWA Tokenization: A Systematization of Concepts, Architectures, and Legal Interoperability](https://doi.org/10.48550/arxiv.2604.06608) [native school attribution held]
+- 2026: [SoK of RWA Tokenization: A Systematization of Concepts, Architectures, and Legal Interoperability](https://doi.org/10.48550/arxiv.2604.06608)
 - 2026: [SoK of RWA Tokenization: A Systematization of Concepts, Architectures, and Legal Interoperability.](https://dblp.org/rec/conf/icbc2/LuoXLKLKT26)
 - 2026: [Support-Proximity Augmented Diffusion Estimation for Offline Black-Box Optimization.](https://dblp.org/rec/journals/corr/abs-2605-11246)
 - 2026: [The 1/W Law: An Analytical Study of Context-Length Routing Topology and GPU Generation Gains for LLM Inference Energy Efficiency.](https://dblp.org/rec/journals/corr/abs-2603-17280) [native school attribution held]
@@ -95,7 +95,8 @@ Lab / PI page: [https://cpil-lab.github.io/](https://cpil-lab.github.io/).
 - 2025: [3DMolFormer: A Dual-channel Framework for Structure-based Drug Discovery.](https://dblp.org/rec/conf/iclr/HuLCZZL25)
 - 2025: [3DMolFormer: A Dual-channel Framework for Structure-based Drug Discovery.](https://dblp.org/rec/journals/corr/abs-2502-05107)
 - 2025: [A Blockchain Framework for Equitable and Secure Task Allocation in Robot Swarms.](https://dblp.org/rec/journals/ral/ZhaoPBLDD25)
-- 2025: [A Survey on Large Language Model based Human-Agent Systems](https://doi.org/10.36227/techrxiv.174612962.26131807/v1) [native school attribution held]
+- 2025: [A Survey on Large Language Model based Human-Agent Systems](https://doi.org/10.36227/techrxiv.174612962.26131807/v2) [native school attribution held]
+- 2025: [A Survey on Large Language Model based Human-Agent Systems](https://doi.org/10.36227/techrxiv.174612962.26131807/v1)
 - 2025: [A Survey on Large Language Model based Human-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2505-00753)
 - 2025: [A clinical prediction model for postoperative delirium following surgical treatment of femoral fractures in older adult patients: development and validation study](https://doi.org/10.1186/s12871-025-03465-5)
 - 2025: [A deep image segmentation method with deep parameterized priors](https://doi.org/10.1117/12.3062361)
@@ -106,7 +107,7 @@ Lab / PI page: [https://cpil-lab.github.io/](https://cpil-lab.github.io/).
 - 2025: [CSPO: Cross-Market Synergistic Stock Price Movement Forecasting with Pseudo-volatility Optimization.](https://dblp.org/rec/conf/www/Lin0Q0CZLG25)
 - 2025: [CSPO: Cross-Market Synergistic Stock Price Movement Forecasting with Pseudo-volatility Optimization.](https://dblp.org/rec/journals/corr/abs-2503-22740)
 - 2025: [Coil-assisted N-butyl cyanoacrylate embolization vs covered stent implantation for delayed hemorrhage in hepatobiliary and pancreatic surgery](https://doi.org/10.4240/wjgs.v17.i10.109260)
-- 2025: [Decoding SEC Actions: Enforcement Trends through Analyzing Blockchain Litigation using LLM-based Thematic Factor Mapping.](https://dblp.org/rec/conf/icail/LuoXK025) [native school attribution held]
+- 2025: [Decoding SEC Actions: Enforcement Trends through Analyzing Blockchain Litigation using LLM-based Thematic Factor Mapping.](https://dblp.org/rec/conf/icail/LuoXK025)
 - 2025: [Deep learning-based data centre energy efficiency analysis and optimisation research](https://doi.org/10.1109/icesep66633.2025.11155658)
 - 2025: [Deep learning-based discovery of tetrahydrocarbazoles as broad-spectrum antitumor agents and click-activated strategy for targeted cancer therapy](https://doi.org/10.1016/j.apsb.2025.10.005)
 - 2025: [Design Editing for Offline Model-based Optimization.](https://dblp.org/rec/journals/tmlr/YuanZCWLLC025)

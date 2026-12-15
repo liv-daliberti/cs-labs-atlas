@@ -4,21 +4,21 @@ Canonical PI: Hao Li.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://www.hao-li.com/Hao_Li/Hao_Li_-_about_me.html](https://www.hao-li.com/Hao_Li/Hao_Li_-_about_me.html).
 
 - 2026: [AnyCrowd: Instance-Isolated Identity-Pose Binding for Arbitrary Multi-Character Animation](https://doi.org/10.48550/arxiv.2603.15415) [native school attribution held]
 - 2026: [FFAvatar: Few-Shot, Feed-Forward, and Generalizable Avatar Reconstruction](https://doi.org/10.48550/arxiv.2605.15320) [native school attribution held]
-- 2026: [From Masks to Pixels and Meaning: A New Taxonomy, Benchmark, and Metrics for VLM Image Tampering](https://doi.org/10.1007/978-3-032-37314-4_32) [native school attribution held]
-- 2026: [HairOrbit: Multi-View Aware 3D Hair Modeling from Single Portraits](https://doi.org/10.1007/978-3-032-37314-4_28) [native school attribution held]
+- 2026: [From Masks to Pixels and Meaning: A New Taxonomy, Benchmark, and Metrics for VLM Image Tampering](https://doi.org/10.1007/978-3-032-37314-4_32)
+- 2026: [HairOrbit: Multi-View Aware 3D Hair Modeling from Single Portraits](https://doi.org/10.1007/978-3-032-37314-4_28)
 - 2026: [HairOrbit: Multi-view Aware 3D Hair Modeling from Single Portraits.](https://dblp.org/rec/journals/corr/abs-2604-02867)
-- 2026: [InverseDraping: Recovering Sewing Patterns From 3D Garment Surfaces via BoxMesh Bridging.](https://dblp.org/rec/journals/tvcg/JinJYPHZL26) [native school attribution held]
+- 2026: [InverseDraping: Recovering Sewing Patterns From 3D Garment Surfaces via BoxMesh Bridging.](https://dblp.org/rec/journals/tvcg/JinJYPHZL26)
 - 2026: [InverseDraping: Recovering Sewing Patterns from 3D Garment Surfaces via BoxMesh Bridging.](https://dblp.org/rec/journals/corr/abs-2604-02764)
 - 2026: [Learned Universal Interoperable Virtual Try-ON.](https://dblp.org/rec/journals/tog/CaoCLZLLCL26) [native school attribution held]
 - 2026: [Learning Sewing Patterns via Latent Flow Matching of Implicit Fields.](https://dblp.org/rec/conf/siggraph/CaoLDL26) [native school attribution held]
 - 2026: [Learning Sewing Patterns via Latent Flow Matching of Implicit Fields.](https://dblp.org/rec/journals/corr/abs-2601-17740)
-- 2026: [Learning to Generate Rigid Body Interactions with Video Diffusion Models](https://doi.org/10.1007/978-3-032-37324-3_13) [native school attribution held]
+- 2026: [Learning to Generate Rigid Body Interactions with Video Diffusion Models](https://doi.org/10.1007/978-3-032-37324-3_13)
 - 2026: [Simple Domain Generalization for Strong Pixel-Level Image Tampering Detection in Modern VLMs](https://doi.org/10.48550/arxiv.2607.18230) [native school attribution held]
 - 2026: [Spatio-Temporal Garment Reconstruction Using Diffusion Mapping via Pattern Coordinates](https://doi.org/10.1109/tpami.2026.3728211) [native school attribution held]
 - 2026: [Spatio-Temporal Garment Reconstruction Using Diffusion Mapping via Pattern Coordinates.](https://dblp.org/rec/journals/corr/abs-2602-24043)

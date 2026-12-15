@@ -4,7 +4,7 @@ Canonical PI: Fajri Koto.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://www.fajrikoto.com/](https://www.fajrikoto.com/).
 
@@ -18,7 +18,7 @@ Lab / PI page: [https://www.fajrikoto.com/](https://www.fajrikoto.com/).
 - 2026: [Cultural Benchmarking of LLMs in Standard and Dialectal Arabic Dialogues.](https://dblp.org/rec/conf/acl/KautsarAAESAKHE26) [native school attribution held]
 - 2026: [Cultural Benchmarking of LLMs in Standard and Dialectal Arabic Dialogues.](https://dblp.org/rec/journals/corr/abs-2605-00119)
 - 2026: [CultureTalk-ID: A Multi-Task Dialogue Benchmark for Cultural Commonsense in Indonesian Local Languages.](https://dblp.org/rec/journals/corr/abs-2607-21016) [native school attribution held]
-- 2026: [Evaluating Vision-Language and Large Language Models for Automated Student Assessment in Indonesian Classrooms.](https://dblp.org/rec/conf/aied/AisyahKHCK26) [native school attribution held]
+- 2026: [Evaluating Vision-Language and Large Language Models for Automated Student Assessment in Indonesian Classrooms.](https://dblp.org/rec/conf/aied/AisyahKHCK26)
 - 2026: [Exploring Language-Agnosticity in Function Vectors: A Case Study in Machine Translation](https://doi.org/10.18653/2026.findings-emnlp.1126)
 - 2026: [Exploring Language-Agnosticity in Function Vectors: A Case Study in Machine Translation.](https://dblp.org/rec/journals/corr/abs-2604-19678)
 - 2026: [FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning](https://doi.org/10.48448/p301-e222)

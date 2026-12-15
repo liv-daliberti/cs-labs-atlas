@@ -4,7 +4,7 @@ Canonical PI: Le Song.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://dasongle.github.io](https://dasongle.github.io).
 
@@ -29,7 +29,7 @@ Lab / PI page: [https://dasongle.github.io](https://dasongle.github.io).
 - 2025: [Computational Protein Science in the Era of Large Language Models (LLMs).](https://dblp.org/rec/journals/corr/abs-2501-10282)
 - 2025: [Dimensional Collapse in VQVAEs: Evidence and Remedies](https://doi.org/10.52202/085713-5693) [native school attribution held]
 - 2025: [Dimensional Collapse in VQVAEs: Evidence and Remedies.](https://dblp.org/rec/conf/nips/ZhangSCSX25)
-- 2025: [From System 1 to System 2: A Survey of Reasoning Large Language Models](https://doi.org/10.1109/tpami.2025.3637037) [metadata conflict retained] [native school attribution held]
+- 2025: [From System 1 to System 2: A Survey of Reasoning Large Language Models](https://doi.org/10.1109/tpami.2025.3637037) [metadata conflict retained]
 - 2025: [From System 1 to System 2: A Survey of Reasoning Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-17419)
 - 2025: [Full-Atom Protein-Protein Interaction Prediction via Atomic Equivariant Attention Network.](https://dblp.org/rec/conf/cikm/WangYYSS25) [native school attribution held]
 - 2025: [GobletNet: Wavelet-Based High-Frequency Fusion Network for Semantic Segmentation of Electron Microscopy Images.](https://dblp.org/rec/journals/tmi/ZhouLWSY25)
@@ -64,7 +64,7 @@ Lab / PI page: [https://dasongle.github.io](https://dasongle.github.io).
 - 2024: [Balancing Locality and Reconstruction in Protein Structure Tokenizer](https://doi.org/10.1101/2024.12.02.626366) [native school attribution held]
 - 2024: [Evaluating the wisdom of scholar crowds from the perspective of knowledge diffusion.](https://dblp.org/rec/journals/scientometrics/SongZY24)
 - 2024: [Large-scale foundation model on single-cell transcriptomics](https://doi.org/10.1038/s41592-024-02305-7) [native school attribution held]
-- 2024: [MSAGPT: Neural Prompting Protein Structure Prediction via MSA Generative Pre-Training](https://doi.org/10.1101/2024.06.10.598380) [native school attribution held]
+- 2024: [MSAGPT: Neural Prompting Protein Structure Prediction via MSA Generative Pre-Training](https://doi.org/10.1101/2024.06.10.598380)
 - 2024: [MSAGPT: Neural Prompting Protein Structure Prediction via MSA Generative Pre-Training.](https://dblp.org/rec/conf/nips/0026BCL0S24)
 - 2024: [MSAGPT: Neural Prompting Protein Structure Prediction via MSA Generative Pre-Training.](https://dblp.org/rec/journals/corr/abs-2406-05347)
 - 2024: [Mixture of Experts Enable Efficient and Effective Protein Understanding and Design](https://doi.org/10.1101/2024.11.29.625425) [native school attribution held]
@@ -81,9 +81,9 @@ Lab / PI page: [https://dasongle.github.io](https://dasongle.github.io).
 - 2024: [Sound identification of abnormal pig vocalizations: Enhancing livestock welfare monitoring on smart farms.](https://dblp.org/rec/journals/ipm/XieWCYYLZKSG24)
 - 2024: [The Moment That The Driver Takes Over: Examining trust in full-self driving in a naturalistic and sequential approach.](https://dblp.org/rec/conf/ecscw/SongS24)
 - 2024: [Toward AI-Driven Digital Organism: Multiscale Foundation Models for Predicting, Simulating and Programming Biology at All Levels.](https://dblp.org/rec/journals/corr/abs-2412-06993) [native school attribution held]
-- 2024: [Training Compute-Optimal Protein Language Models](https://doi.org/10.1101/2024.06.06.597716) [native school attribution held]
+- 2024: [Training Compute-Optimal Protein Language Models](https://doi.org/10.1101/2024.06.06.597716)
 - 2024: [Training Compute-Optimal Protein Language Models.](https://dblp.org/rec/conf/nips/Cheng0LGTS24)
-- 2024: [Training Compute-Optimal Protein Language Models.](https://dblp.org/rec/journals/corr/abs-2411-02142)
+- 2024: [Training Compute-Optimal Protein Language Models.](https://dblp.org/rec/journals/corr/abs-2411-02142) [native school attribution held]
 - 2024: [Using a Pneumatic Tactile Steering Wheel to Enhance the Multi-Modal Takeover Request In Smart Vehicle.](https://dblp.org/rec/conf/socrob/ShangguanLSLT24)
 - 2024: [xTrimoPGLM: Unified 100B-Scale Pre-trained Transformer for Deciphering the Language of Protein.](https://dblp.org/rec/journals/corr/abs-2401-06199)
 - 2023: [A method for multiple-sequence-alignment-free protein structure prediction using a protein language model.](https://dblp.org/rec/journals/natmi/FangWLHLXZZWLS23)
@@ -95,14 +95,14 @@ Lab / PI page: [https://dasongle.github.io](https://dasongle.github.io).
 - 2023: [Scientific discovery in the age of artificial intelligence.](https://dblp.org/rec/journals/nature/WangFD0HLCLKDAB23) [native school attribution held]
 - 2023: [XNet: Wavelet-Based Low and High Frequency Fusion Networks for Fully- and Semi-Supervised Semantic Segmentation of Biomedical Images.](https://dblp.org/rec/conf/iccv/ZhouHWS023)
 - 2023: [xTrimoDock: Rigid Protein Docking via Cross-Modal Representation Learning and Spectral Algorithm](https://doi.org/10.1101/2023.02.06.527251) [native school attribution held]
-- 2023: [xTrimoGene: An Efficient and Scalable Representation Learner for Single-Cell RNA-Seq Data](https://doi.org/10.1101/2023.03.24.534055) [native school attribution held]
+- 2023: [xTrimoGene: An Efficient and Scalable Representation Learner for Single-Cell RNA-Seq Data](https://doi.org/10.1101/2023.03.24.534055)
 - 2023: [xTrimoGene: An Efficient and Scalable Representation Learner for Single-Cell RNA-Seq Data.](https://dblp.org/rec/conf/nips/GongHCZLMZWS23)
-- 2023: [xTrimoGene: An Efficient and Scalable Representation Learner for Single-Cell RNA-Seq Data.](https://dblp.org/rec/journals/corr/abs-2311-15156)
+- 2023: [xTrimoGene: An Efficient and Scalable Representation Learner for Single-Cell RNA-Seq Data.](https://dblp.org/rec/journals/corr/abs-2311-15156) [native school attribution held]
 - 2023: [xTrimoPGLM: Unified 100B-Scale Pre-trained Transformer for Deciphering the Language of Protein](https://doi.org/10.1101/2023.07.05.547496) [native school attribution held]
 - 2022: [Concentric Spherical Neural Network for 3D Representation Learning.](https://dblp.org/rec/conf/ijcnn/FoxZRRRS22) [native school attribution held]
 - 2022: [Evaluating tacit knowledge diffusion with algebra matrix algorithm based social networks.](https://dblp.org/rec/journals/amc/SongM22)
 - 2022: [Explaining Point Processes by Learning Interpretable Temporal Logic Rules.](https://dblp.org/rec/conf/iclr/LiFWECYS22)
-- 2022: [GNN is a Counter? Revisiting GNN for Question Answering](https://doi.org/10.48550/arxiv.2110.03192) [native school attribution held]
+- 2022: [GNN is a Counter? Revisiting GNN for Question Answering](https://doi.org/10.48550/arxiv.2110.03192)
 - 2022: [GNN is a Counter? Revisiting GNN for Question Answering.](https://dblp.org/rec/conf/iclr/WangZYSQ22)
 - 2022: [GRNUlar: A Deep Learning Framework for Recovering Single-Cell Gene Regulatory Networks.](https://dblp.org/rec/journals/jcb/ShrivastavaZSA22)
 - 2022: [Graph Condensation via Receptive Field Distribution Matching.](https://dblp.org/rec/journals/corr/abs-2206-13697)
@@ -124,7 +124,7 @@ Lab / PI page: [https://dasongle.github.io](https://dasongle.github.io).
 - 2022: [Uncovering the Structural Fairness in Graph Contrastive Learning.](https://dblp.org/rec/conf/nips/Wang0SS22)
 - 2022: [Uncovering the Structural Fairness in Graph Contrastive Learning.](https://dblp.org/rec/journals/corr/abs-2210-03011)
 - 2022: [xTrimoABFold: De novo Antibody Structure Prediction without MSA.](https://dblp.org/rec/journals/corr/abs-2212-00735) [native school attribution held]
-- 2021: [A Biased Graph Neural Network Sampler with Near-Optimal Regret](https://doi.org/10.48550/arxiv.2103.01089) [native school attribution held]
+- 2021: [A Biased Graph Neural Network Sampler with Near-Optimal Regret](https://doi.org/10.48550/arxiv.2103.01089)
 - 2021: [A Biased Graph Neural Network Sampler with Near-Optimal Regret.](https://dblp.org/rec/conf/nips/ZhangWGS21)
 - 2021: [A Competitive Particle Swarm Algorithm Based on Vector Angles for Multi-Objective Optimization.](https://dblp.org/rec/journals/access/DengSS21)
 - 2021: [A General Framework for Lifelong Localization and Mapping in Changing Environment.](https://dblp.org/rec/conf/iros/ZhaoGSQSLS21)
@@ -153,7 +153,7 @@ Lab / PI page: [https://dasongle.github.io](https://dasongle.github.io).
 - 2021: [Multi-task Learning of Order-Consistent Causal Graphs.](https://dblp.org/rec/conf/nips/ChenSEXS21)
 - 2021: [Orthogonal Over-Parameterized Training.](https://dblp.org/rec/conf/cvpr/LiuL0RP0SW21)
 - 2021: [ProTo: Program-Guided Transformer for Program-Guided Tasks.](https://dblp.org/rec/conf/nips/ZhaoSCS21)
-- 2021: [RoMA: Robust Model Adaptation for Offline Model-based Optimization](https://doi.org/10.48550/arxiv.2110.14188) [native school attribution held]
+- 2021: [RoMA: Robust Model Adaptation for Offline Model-based Optimization](https://doi.org/10.48550/arxiv.2110.14188)
 - 2021: [RoMA: Robust Model Adaptation for Offline Model-based Optimization.](https://dblp.org/rec/conf/nips/YuASS21)
 - 2021: [Scallop: From Probabilistic Deductive Databases to Scalable Differentiable Reasoning.](https://dblp.org/rec/conf/nips/HuangLCSNSS21)
 - 2021: [Speeding up Computational Morphogenesis with Online Neural Synthetic Gradients.](https://dblp.org/rec/conf/ijcnn/ZhangCCTMSP21)

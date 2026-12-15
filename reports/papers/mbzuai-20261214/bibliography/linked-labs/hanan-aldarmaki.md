@@ -4,12 +4,12 @@ Canonical PI: Hanan Aldarmaki.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://h-aldarmaki.github.io/about/](https://h-aldarmaki.github.io/about/).
 
-- 2026: [Aligning Stuttered-Speech Research with End-User Needs: Scoping Review, Survey, and Guidelines](https://doi.org/10.21437/interspeech.2026-1704)
-- 2026: [Aligning Stuttered-Speech Research with End-User Needs: Scoping Review, Survey, and Guidelines.](https://dblp.org/rec/journals/corr/abs-2604-20535) [native school attribution held]
+- 2026: [Aligning Stuttered-Speech Research with End-User Needs: Scoping Review, Survey, and Guidelines](https://doi.org/10.21437/interspeech.2026-1704) [native school attribution held]
+- 2026: [Aligning Stuttered-Speech Research with End-User Needs: Scoping Review, Survey, and Guidelines.](https://dblp.org/rec/journals/corr/abs-2604-20535)
 - 2026: [Are LLMs Good Text Diacritizers? An Arabic and Yoruba Case Study.](https://dblp.org/rec/conf/lrec/ToyinMA26) [native school attribution held]
 - 2026: [Code-Switching in End-to-End Automatic Speech Recognition: A Systematic Literature Review.](https://dblp.org/rec/conf/lrec/AgroKKTA26) [native school attribution held]
 - 2026: [Constrained CTC Decoding for Efficient Diacritic Restoration.](https://dblp.org/rec/journals/corr/abs-2607-18946) [native school attribution held]

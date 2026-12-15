@@ -4,11 +4,11 @@ Canonical PI: Alham Fikri Aji.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://afaji.github.io/](https://afaji.github.io/).
 
-- 2026: [A Survey of AI Misconception and Adoption Among Indonesian K-12 Teachers.](https://dblp.org/rec/conf/aied/AjiACPW26) [native school attribution held]
+- 2026: [A Survey of AI Misconception and Adoption Among Indonesian K-12 Teachers.](https://dblp.org/rec/conf/aied/AjiACPW26)
 - 2026: [A benchmark of expert-level academic questions to assess AI capabilities](https://doi.org/10.1038/s41586-025-09962-4) [native school attribution held]
 - 2026: [Afri-MCQA: Multimodal Cultural Question Answering for African Languages](https://doi.org/10.48448/9tw9-e625)
 - 2026: [Afri-MCQA: Multimodal Cultural Question Answering for African Languages.](https://dblp.org/rec/conf/acl/TonjaAVAAMYAOOA26)
@@ -36,7 +36,7 @@ Lab / PI page: [https://afaji.github.io/](https://afaji.github.io/).
 - 2026: [LinguDistill: Recovering Linguistic Ability in Vision-Language Models via Selective Cross-Modal Distillation.](https://dblp.org/rec/journals/corr/abs-2604-00829) [native school attribution held]
 - 2026: [Macaron: Controlled, Human-Written Benchmark for Multilingual and Multicultural Reasoning via Template-Filling](https://doi.org/10.48448/zgwe-3m56)
 - 2026: [Macaron: Controlled, Human-Written Benchmark for Multilingual and Multicultural Reasoning via Template-Filling.](https://dblp.org/rec/conf/acl/ElsetohyHWWWKA26)
-- 2026: [Macaron: Controlled, Human-Written Benchmark for Multilingual and Multicultural Reasoning via Template-Filling.](https://dblp.org/rec/journals/corr/abs-2602-10732) [native school attribution held]
+- 2026: [Macaron: Controlled, Human-Written Benchmark for Multilingual and Multicultural Reasoning via Template-Filling.](https://dblp.org/rec/journals/corr/abs-2602-10732)
 - 2026: [Mechanisms are Transferable: Data-Efficient Low-Resource Adaptation via Circuit-Targeted Supervised Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2601-08146)
 - 2026: [Multicultural Spyfall: Assessing LLMs through Dynamic Multilingual Social Deduction Game.](https://dblp.org/rec/journals/corr/abs-2601-09017)
 - 2026: [Multilinguality as Sense Adaptation](https://doi.org/10.18653/2026.findings-emnlp.95)
@@ -54,7 +54,7 @@ Lab / PI page: [https://afaji.github.io/](https://afaji.github.io/).
 - 2026: [Sparse Autoencoders Can Capture Language-Specific Concepts Across Diverse Languages](https://doi.org/10.18653/2026.aacl-long.23)
 - 2026: [TimpaTeks: Automatic In-place Text Sequence Modification via Diffusion Language Model Steering.](https://dblp.org/rec/journals/corr/abs-2606-08408)
 - 2025: [A Multi-Labeled Dataset for Indonesian Discourse: Examining Toxicity, Polarization, and Demographics Information.](https://dblp.org/rec/conf/acl/SusantoWPTAHIAW25)
-- 2025: [A Multi-Labeled Dataset for Indonesian Discourse: Examining Toxicity, Polarization, and Demographics Information.](https://dblp.org/rec/journals/corr/abs-2503-00417) [native school attribution held]
+- 2025: [A Multi-Labeled Dataset for Indonesian Discourse: Examining Toxicity, Polarization, and Demographics Information.](https://dblp.org/rec/journals/corr/abs-2503-00417)
 - 2025: [BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages.](https://dblp.org/rec/conf/acl/MuhammadOAWRBKS25)
 - 2025: [BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages.](https://dblp.org/rec/journals/corr/abs-2502-11926)
 - 2025: [Balanced Multi-Factor In-Context Learning for Multilingual Large Language Models](https://doi.org/10.48448/x56h-a090)
@@ -72,17 +72,17 @@ Lab / PI page: [https://afaji.github.io/](https://afaji.github.io/).
 - 2025: [Datasheets Aren't Enough: DataRubrics for Automated Quality Metrics and Accountability.](https://dblp.org/rec/journals/corr/abs-2506-01789) [native school attribution held]
 - 2025: [DialectalArabicMMLU: Benchmarking Dialectal Capabilities in Arabic and Multilingual Language Models.](https://dblp.org/rec/journals/corr/abs-2510-27543)
 - 2025: [Do Language Models Understand Honorific Systems in Javanese?](https://dblp.org/rec/conf/acl/FarhansyahDKWAW25)
-- 2025: [Do Language Models Understand Honorific Systems in Javanese?](https://dblp.org/rec/journals/corr/abs-2502-20864) [native school attribution held]
+- 2025: [Do Language Models Understand Honorific Systems in Javanese?](https://dblp.org/rec/journals/corr/abs-2502-20864)
 - 2025: [Enabling Natural Zero-Shot Prompting on Encoder Models via Statement-Tuning.](https://dblp.org/rec/conf/naacl/ElshabrawyHGA25) [native school attribution held]
 - 2025: [Entropy2Vec: Crosslingual Language Modeling Entropy as End-to-End Learnable Language Representations](https://doi.org/10.18653/v1/2025.mrl-main.29)
 - 2025: [Entropy2Vec: Crosslingual Language Modeling Entropy as End-to-End Learnable Language Representations.](https://dblp.org/rec/journals/corr/abs-2509-05060)
 - 2025: [Extracting General-use Transformers for Low-resource Languages via Knowledge Distillation.](https://dblp.org/rec/journals/corr/abs-2501-12660)
-- 2025: [From Multiple-Choice to Extractive QA: A Case Study for English and Arabic](https://doi.org/10.48550/arxiv.2404.17342) [metadata conflict retained] [native school attribution held]
+- 2025: [From Multiple-Choice to Extractive QA: A Case Study for English and Arabic](https://doi.org/10.48550/arxiv.2404.17342) [metadata conflict retained]
 - 2025: [From Multiple-Choice to Extractive QA: A Case Study for English and Arabic.](https://dblp.org/rec/conf/coling/LynnAMDLNSCANGR25)
 - 2025: [From Surveys to Narratives: Rethinking Cultural Value Adaptation in LLMs.](https://dblp.org/rec/conf/emnlp/AdilazuardaLGA25)
 - 2025: [From Surveys to Narratives: Rethinking Cultural Value Adaptation in LLMs.](https://dblp.org/rec/journals/corr/abs-2505-16408)
 - 2025: [GenAI Content Detection Task 1: English and Multilingual Machine-Generated Text Detection: AI vs. Human.](https://dblp.org/rec/conf/coling/WangSMTMXXG0AST25)
-- 2025: [GenAI Content Detection Task 1: English and Multilingual Machine-Generated Text Detection: AI vs. Human.](https://dblp.org/rec/journals/corr/abs-2501-11012) [native school attribution held]
+- 2025: [GenAI Content Detection Task 1: English and Multilingual Machine-Generated Text Detection: AI vs. Human.](https://dblp.org/rec/journals/corr/abs-2501-11012)
 - 2025: [How Individual Traits and Language Styles Shape Preferences In Open-ended User-LLM Interaction: A Preliminary Study.](https://dblp.org/rec/journals/corr/abs-2504-17083)
 - 2025: [Is Human-Like Text Liked by Humans? Multilingual Human Detection and Preference Against AI.](https://dblp.org/rec/journals/corr/abs-2502-11614)
 - 2025: [IteRABRe: Iterative Recovery-Aided Block Reduction.](https://dblp.org/rec/journals/corr/abs-2503-06291)
@@ -113,8 +113,8 @@ Lab / PI page: [https://afaji.github.io/](https://afaji.github.io/).
 - 2025: [Softpick: No Attention Sink, No Massive Activations with Rectified Softmax.](https://dblp.org/rec/journals/corr/abs-2504-20966)
 - 2025: [Sparse Autoencoders Can Capture Language-Specific Concepts Across Diverse Languages.](https://dblp.org/rec/journals/corr/abs-2507-11230) [native school attribution held]
 - 2025: [Statement-Tuning Enables Efficient Cross-lingual Generalization in Encoder-only Models.](https://dblp.org/rec/conf/acl/ElshabrawyNKFJS25)
-- 2025: [Statement-Tuning Enables Efficient Cross-lingual Generalization in Encoder-only Models.](https://dblp.org/rec/journals/corr/abs-2506-01592) [native school attribution held]
-- 2025: [Style Over Substance: Evaluation Biases for Large Language Models](https://doi.org/10.48550/arxiv.2307.03025) [metadata conflict retained] [native school attribution held]
+- 2025: [Statement-Tuning Enables Efficient Cross-lingual Generalization in Encoder-only Models.](https://dblp.org/rec/journals/corr/abs-2506-01592)
+- 2025: [Style Over Substance: Evaluation Biases for Large Language Models](https://doi.org/10.48550/arxiv.2307.03025) [metadata conflict retained]
 - 2025: [Style Over Substance: Evaluation Biases for Large Language Models.](https://dblp.org/rec/conf/coling/WuA25)
 - 2025: [TextGames: Learning to Self-Play Text-Based Puzzle Games via Language Model Reasoning.](https://dblp.org/rec/journals/corr/abs-2502-18431) [native school attribution held]
 - 2025: [Thank You, Stingray: Multilingual Large Language Models Can Not (Yet) Disambiguate Cross-Lingual Word Senses.](https://dblp.org/rec/conf/naacl/CahyawijayaZCLGNA25)
@@ -149,7 +149,7 @@ Lab / PI page: [https://afaji.github.io/](https://afaji.github.io/).
 - 2024: [From Multiple-Choice to Extractive QA: A Case Study for English and Arabic](https://doi.org/10.48550/arxiv.2404.17342) [metadata conflict retained]
 - 2024: [IndoToxic2024: A Demographically-Enriched Dataset of Hate Speech and Toxicity Types for Indonesian Language.](https://dblp.org/rec/journals/corr/abs-2406-19349) [native school attribution held]
 - 2024: [Kalahi: A handcrafted, grassroots cultural LLM evaluation suite for Filipino.](https://dblp.org/rec/conf/paclic/MontalanNLSRAT24)
-- 2024: [Kalahi: A handcrafted, grassroots cultural LLM evaluation suite for Filipino.](https://dblp.org/rec/journals/corr/abs-2409-15380) [native school attribution held]
+- 2024: [Kalahi: A handcrafted, grassroots cultural LLM evaluation suite for Filipino.](https://dblp.org/rec/journals/corr/abs-2409-15380)
 - 2024: [LLM-DetectAIve: a Tool for Fine-Grained Machine-Generated Text Detection.](https://dblp.org/rec/conf/emnlp/AbassyEATTAA0AX24)
 - 2024: [LLM-DetectAIve: a Tool for Fine-Grained Machine-Generated Text Detection.](https://dblp.org/rec/journals/corr/abs-2408-04284)
 - 2024: [LaMini-LM: A Diverse Herd of Distilled Models from Large-Scale Instructions.](https://dblp.org/rec/conf/eacl/WuWZAA24)
@@ -201,7 +201,7 @@ Lab / PI page: [https://afaji.github.io/](https://afaji.github.io/).
 - 2023: [Multilingual Large Language Models Are Not (Yet) Code-Switchers.](https://dblp.org/rec/conf/emnlp/ZhangCCWA23) [native school attribution held]
 - 2023: [Multilingual Large Language Models Are Not (Yet) Code-Switchers.](https://dblp.org/rec/journals/corr/abs-2305-14235)
 - 2023: [NIX-TTS: Lightweight and End-to-End Text-to-Speech Via Module-Wise Distillation](https://doi.org/10.1109/slt54892.2023.10023322) [metadata conflict retained]
-- 2023: [NusaCrowd: Open Source Initiative for Indonesian NLP Resources](https://doi.org/10.48550/arxiv.2212.09648) [metadata conflict retained] [native school attribution held]
+- 2023: [NusaCrowd: Open Source Initiative for Indonesian NLP Resources](https://doi.org/10.48550/arxiv.2212.09648) [metadata conflict retained]
 - 2023: [NusaCrowd: Open Source Initiative for Indonesian NLP Resources.](https://dblp.org/rec/conf/acl/CahyawijayaLAWW23)
 - 2023: [NusaWrites: Constructing High-Quality Corpora for Underrepresented and Extremely Low-Resource Languages.](https://dblp.org/rec/conf/ijcnlp/CahyawijayaLKADOALSCLWMWMAPF23)
 - 2023: [NusaWrites: Constructing High-Quality Corpora for Underrepresented and Extremely Low-Resource Languages.](https://dblp.org/rec/journals/corr/abs-2309-10661)

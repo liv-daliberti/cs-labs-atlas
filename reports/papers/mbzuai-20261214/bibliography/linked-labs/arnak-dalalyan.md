@@ -4,7 +4,7 @@ Canonical PI: Arnak Dalalyan.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: The cited candidate-host robots checks failed TLS and granted no usable permission. A retained archive exists but is a parked-domain page. Neither site death nor absence of qualifying historical archives is established.
 

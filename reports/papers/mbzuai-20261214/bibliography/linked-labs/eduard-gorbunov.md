@@ -4,7 +4,7 @@ Canonical PI: Eduard Gorbunov.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://eduardgorbunov.github.io](https://eduardgorbunov.github.io).
 
@@ -14,7 +14,7 @@ Lab / PI page: [https://eduardgorbunov.github.io](https://eduardgorbunov.github.
 - 2026: [Byzantine-Robust Optimization under (L0, L1)-Smoothness.](https://dblp.org/rec/journals/corr/abs-2603-12512)
 - 2026: [Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions.](https://dblp.org/rec/journals/corr/abs-2603-23472) [native school attribution held]
 - 2026: [Differentially Private Clipped-SGD: High-Probability Convergence with Arbitrary Clipping Level](https://doi.org/10.48550/arxiv.2507.23512) [metadata conflict retained] [native school attribution held]
-- 2026: [Fast Initial Convergence under ( L 0 , L 1 )-Smoothness: Gradient and Coordinate Methods](https://doi.org/10.1109/access.2026.3741944) [native school attribution held]
+- 2026: [Fast Initial Convergence under ( L 0 , L 1 )-Smoothness: Gradient and Coordinate Methods](https://doi.org/10.1109/access.2026.3741944)
 - 2026: [From Optimization to Generalization under Heavy-Tailed Data: The Role of Gradient Clipping](https://openalex.org/W7238639562)
 - 2026: [General Analysis of LMO-based Optimizers: Beyond Bounded Variance](https://openalex.org/W7238643240)
 - 2026: [High-Probability Bounds for the Last Iterate of Clipped SGD](https://openalex.org/W7236537531)
@@ -25,11 +25,11 @@ Lab / PI page: [https://eduardgorbunov.github.io](https://eduardgorbunov.github.
 - 2026: [On the Role of Batch Size in Stochastic Conditional Gradient Methods.](https://dblp.org/rec/journals/corr/abs-2603-21191) [native school attribution held]
 - 2026: [Selective Collaboration for Robust Federated Learning](https://openalex.org/W7238641635)
 - 2026: [What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2607-14731) [native school attribution held]
-- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed](https://doi.org/10.48550/arxiv.2406.04443) [metadata conflict retained] [native school attribution held]
+- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed](https://doi.org/10.48550/arxiv.2406.04443) [metadata conflict retained]
 - 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed.](https://dblp.org/rec/conf/icml/ChezhegovKSBGH025)
 - 2025: [Convergence of Clipped-SGD for Convex (L0,L1)-Smooth Optimization with Heavy-Tailed Noise.](https://dblp.org/rec/journals/corr/abs-2505-20817) [metadata conflict retained]
 - 2025: [Differentially Private Clipped-SGD: High-Probability Convergence with Arbitrary Clipping Level.](https://dblp.org/rec/journals/corr/abs-2507-23512) [metadata conflict retained]
-- 2025: [Distributed Learning with Compressed Gradient Differences](https://doi.org/10.48550/arxiv.1901.09269) [native school attribution held]
+- 2025: [Distributed Learning with Compressed Gradient Differences](https://doi.org/10.48550/arxiv.1901.09269)
 - 2025: [Distributed learning with compressed gradient differences.](https://dblp.org/rec/journals/oms/MishchenkoGTR25) [metadata conflict retained]
 - 2025: [Double Momentum and Error Feedback for Clipping with Fast Rates and Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2502-11682) [native school attribution held]
 - 2025: [EF21 with Bells & Whistles: Six Algorithmic Extensions of Modern Error Feedback.](https://dblp.org/rec/journals/jmlr/Fatkhullin0G0R25)
@@ -43,7 +43,7 @@ Lab / PI page: [https://eduardgorbunov.github.io](https://eduardgorbunov.github.
 - 2025: [Methods with Local Steps and Random Reshuffling for Generally Smooth Non-Convex Federated Optimization.](https://dblp.org/rec/conf/iclr/DemidovichOMH0R25)
 - 2025: [On the Interaction of Batch Noise, Adaptivity, and Compression, under $(L_0,L_1)$-Smoothness: An SDE Approach](https://doi.org/10.48550/arxiv.2506.00181) [metadata conflict retained] [native school attribution held]
 - 2025: [On the Interaction of Noise, Compression Role, and Adaptivity under (L0, L1)-Smoothness: An SDE-based Approach.](https://dblp.org/rec/journals/corr/abs-2506-00181) [metadata conflict retained]
-- 2025: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity](https://doi.org/10.48550/arxiv.2305.18285) [metadata conflict retained] [native school attribution held]
+- 2025: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity](https://doi.org/10.48550/arxiv.2305.18285) [metadata conflict retained]
 - 2025: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity.](https://dblp.org/rec/journals/tmlr/MishchenkoIGH25)
 - 2025: [Unified Analysis of SGD-Type Methods](https://doi.org/10.1007/978-3-030-54621-2_863-1)
 - 2024: [Breaking the Heavy-Tailed Noise Barrier in Stochastic Optimization Problems](https://doi.org/10.48550/arxiv.2311.04161) [metadata conflict retained]

@@ -4,12 +4,12 @@ Canonical PI: Kentaro Inui.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://kentaro-inui.github.io/](https://kentaro-inui.github.io/).
 
-- 2026: [Automatic Feedback Generation for Japanese Reading Comprehension Short-Answer Questions Using Discourse-Structure-based Answer Diagnostic Graphs.](https://dblp.org/rec/journals/jnlp/FuruhashiFMSIII26) [native school attribution held]
-- 2026: [Automatic Scoring of Japanese-English Sentence Translation Exercises for L2 Language Learning](https://doi.org/10.5715/jnlp.33.1392) [native school attribution held]
+- 2026: [Automatic Feedback Generation for Japanese Reading Comprehension Short-Answer Questions Using Discourse-Structure-based Answer Diagnostic Graphs.](https://dblp.org/rec/journals/jnlp/FuruhashiFMSIII26)
+- 2026: [Automatic Scoring of Japanese-English Sentence Translation Exercises for L2 Language Learning](https://doi.org/10.5715/jnlp.33.1392)
 - 2026: [CAT: A CounterArgument Tutoring System based on Logical Structure Analysis](https://doi.org/10.18653/2026.emnlp-demos.46)
 - 2026: [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs](https://doi.org/10.18653/2026.findings-emnlp.2369)
 - 2026: [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs.](https://dblp.org/rec/journals/corr/abs-2607-03936)
@@ -18,13 +18,13 @@ Lab / PI page: [https://kentaro-inui.github.io/](https://kentaro-inui.github.io/
 - 2026: [Disentangling the Effects of Unlearning in Measuring Parametric Faithfulness of Chain-of-Thought.](https://dblp.org/rec/conf/acl/MitsuhashiMNKIM26)
 - 2026: [Einstein World Models.](https://dblp.org/rec/journals/corr/abs-2606-26969) [native school attribution held]
 - 2026: [Hidden Failures in Robustness: Why Supervised Uncertainty Quantification Needs Better Evaluation.](https://dblp.org/rec/journals/corr/abs-2604-11662)
-- 2026: [How Well Does AI-Generated Feedback Work? Intrinsic and Extrinsic Evaluation Across More Than 20,000 EFL Essay Drafts](https://doi.org/10.1007/978-3-032-29788-4_35) [native school attribution held]
+- 2026: [How Well Does AI-Generated Feedback Work? Intrinsic and Extrinsic Evaluation Across More Than 20,000 EFL Essay Drafts](https://doi.org/10.1007/978-3-032-29788-4_35)
 - 2026: [How Well Does AI-Generated Feedback Work? Intrinsic and Extrinsic Evaluation across more than 20,000 EFL Essay Drafts.](https://dblp.org/rec/journals/corr/abs-2607-14591)
 - 2026: [LLMs Faithfully and Iteratively Compute Answers During CoT: A Systematic Analysis With Multi-step Arithmetics.](https://dblp.org/rec/conf/eacl/KudoAKSTBSI26)
 - 2026: [Language Models Compare Quantities Using Number-specific and Unit-specific Heuristics.](https://dblp.org/rec/journals/corr/abs-2606-03982) [native school attribution held]
 - 2026: [Linear Representations of Hierarchical Concepts in Language Models.](https://dblp.org/rec/journals/corr/abs-2604-07886) [native school attribution held]
 - 2026: [Measuring AI Reasoning: A Guide for Researchers.](https://dblp.org/rec/journals/corr/abs-2605-02442)
-- 2026: [Misconception-Aware Prompting Can Generate Authentic Analytical Multiple-Choice Questions.](https://dblp.org/rec/journals/access/ShimmeiUMIMM26) [native school attribution held]
+- 2026: [Misconception-Aware Prompting Can Generate Authentic Analytical Multiple-Choice Questions.](https://dblp.org/rec/journals/access/ShimmeiUMIMM26)
 - 2026: [Mitigating the Impact of Glitch Tokens via Targeted Retokenization](https://doi.org/10.18653/2026.aacl-short.13)
 - 2026: [Nodes Are Early, Edges Are Late: Probing Diagram Representations in Large Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2603-02865)
 - 2026: [Relation Geometry in Semantic Space of Language Models.](https://dblp.org/rec/journals/corr/abs-2607-26762)
@@ -39,15 +39,15 @@ Lab / PI page: [https://kentaro-inui.github.io/](https://kentaro-inui.github.io/
 - 2026: [Why Mean Pooling Works: Quantifying Second-Order Collapse in Text Embeddings.](https://dblp.org/rec/conf/acl/HaraKIIY26)
 - 2026: [Why Mean Pooling Works: Quantifying Second-Order Collapse in Text Embeddings.](https://dblp.org/rec/journals/corr/abs-2604-27398)
 - 2025: [ASR Models for Traditional Emirati Arabic: Challenges, Adaptations, and Performance Evaluation.](https://dblp.org/rec/conf/icnlsp/AlblookiIS25)
-- 2025: [Annotating Errors in English Learners' Written Language Production: Advancing Automated Written Feedback Systems.](https://dblp.org/rec/conf/aied/CoyneGSGZSI25) [native school attribution held]
+- 2025: [Annotating Errors in English Learners' Written Language Production: Advancing Automated Written Feedback Systems.](https://dblp.org/rec/conf/aied/CoyneGSGZSI25)
 - 2025: [Annotating Errors in English Learners' Written Language Production: Advancing Automated Written Feedback Systems.](https://dblp.org/rec/journals/corr/abs-2508-06810)
 - 2025: [Automatic Feedback Generation for Short Answer Questions using Answer Diagnostic Graphs.](https://dblp.org/rec/journals/corr/abs-2501-15777)
 - 2025: [Beyond Click to Cognition](https://doi.org/10.1145/3706598.3714243) [metadata conflict retained] [native school attribution held]
 - 2025: [Beyond Click to Cognition: Effective Interventions for Promoting Examination of False Beliefs in Misinformation.](https://dblp.org/rec/conf/chi/TanakaAITKII25) [metadata conflict retained]
 - 2025: [Can Language Models Handle a Non-Gregorian Calendar?](https://dblp.org/rec/journals/corr/abs-2509-04432) [metadata conflict retained]
-- 2025: [Can Language Models Handle a Non-Gregorian Calendar? The Case of the Japanese wareki](https://doi.org/10.48550/arxiv.2509.04432) [metadata conflict retained] [native school attribution held]
+- 2025: [Can Language Models Handle a Non-Gregorian Calendar? The Case of the Japanese wareki](https://doi.org/10.48550/arxiv.2509.04432) [metadata conflict retained]
 - 2025: [Can Language Models Handle a Non-Gregorian Calendar? The Case of the Japanese wareki.](https://dblp.org/rec/conf/ijcnlp/SasakiKTSISH25)
-- 2025: [Cross-prompt Pre-finetuning of Language Models for Short Answer Scoring.](https://dblp.org/rec/journals/aiedu/FunayamaMAMI25) [native school attribution held]
+- 2025: [Cross-prompt Pre-finetuning of Language Models for Short Answer Scoring.](https://dblp.org/rec/journals/aiedu/FunayamaMAMI25)
 - 2025: [Deterministic Compression of Word Embeddings.](https://dblp.org/rec/journals/access/NakamuraSII25)
 - 2025: [Do LLMs Need to Think in One Language? Correlation between Latent Language and Task Performance.](https://dblp.org/rec/journals/corr/abs-2505-21458) [native school attribution held]
 - 2025: [Emergence of Primacy and Recency Effect in Mamba: A Mechanistic Point of View.](https://dblp.org/rec/journals/corr/abs-2506-15156) [native school attribution held]
@@ -62,10 +62,10 @@ Lab / PI page: [https://kentaro-inui.github.io/](https://kentaro-inui.github.io/
 - 2025: [LLMs Can Compensate for Deficiencies in Visual Representations.](https://dblp.org/rec/conf/emnlp/TakishitaGMIK25)
 - 2025: [LLMs Can Compensate for Deficiencies in Visual Representations.](https://dblp.org/rec/journals/corr/abs-2506-05439)
 - 2025: [Large Language Models Are Human-Like Internally](https://doi.org/10.48448/khe7-ka02)
-- 2025: [Large Language Models Are Human-Like Internally.](https://dblp.org/rec/journals/tacl/KuribayashiOTIB25) [native school attribution held]
+- 2025: [Large Language Models Are Human-Like Internally.](https://dblp.org/rec/journals/tacl/KuribayashiOTIB25)
 - 2025: [Large Language Models Are Human-Like Internally.](https://dblp.org/rec/journals/corr/abs-2502-01615)
 - 2025: [Library-Like Behavior In Language Models is Enhanced by Self-Referencing Causal Cycles.](https://dblp.org/rec/conf/acl/NwadikeIAHHBA0I25)
-- 2025: [MQM-Chat: Multidimensional Quality Metrics for Chat Translation](https://doi.org/10.48550/arxiv.2408.16390) [metadata conflict retained] [native school attribution held]
+- 2025: [MQM-Chat: Multidimensional Quality Metrics for Chat Translation](https://doi.org/10.48550/arxiv.2408.16390) [metadata conflict retained]
 - 2025: [MQM-Chat: Multidimensional Quality Metrics for Chat Translation.](https://dblp.org/rec/conf/coling/Li0MAI25)
 - 2025: [Mechanistic Insights into Grokking from the Embedding Layer.](https://dblp.org/rec/journals/corr/abs-2505-15624) [native school attribution held]
 - 2025: [Number Representations in LLMs: A Computational Parallel to Human Perception.](https://dblp.org/rec/journals/corr/abs-2502-16147) [native school attribution held]
@@ -83,7 +83,7 @@ Lab / PI page: [https://kentaro-inui.github.io/](https://kentaro-inui.github.io/
 - 2025: [Spelling-out is not Straightforward: LLMs' Capability of Tokenization from Token to Characters.](https://dblp.org/rec/journals/corr/abs-2506-10641)
 - 2025: [Syntactic Learnability of Echo State Neural Language Models at Scale.](https://dblp.org/rec/journals/corr/abs-2503-01724) [native school attribution held]
 - 2025: [Tell Me Who Your Students Are: GPT Can Generate Valid Multiple-Choice Questions When Students' (Mis)Understanding Is Hinted.](https://dblp.org/rec/journals/corr/abs-2505-05815)
-- 2025: [Tell Me Who Your Students Are: GPT Can Generate Valid Multiple-Choice Questions When Students' (Mis)Understanding is Hinted.](https://dblp.org/rec/conf/aied/ShimmeiUMIMM25) [native school attribution held]
+- 2025: [Tell Me Who Your Students Are: GPT Can Generate Valid Multiple-Choice Questions When Students' (Mis)Understanding is Hinted.](https://dblp.org/rec/conf/aied/ShimmeiUMIMM25)
 - 2025: [The Geometry of Numerical Reasoning: Language Models Compare Numeric Properties in Linear Subspaces.](https://dblp.org/rec/conf/naacl/ElShangitiHAHI25)
 - 2025: [TopK Language Models.](https://dblp.org/rec/journals/corr/abs-2506-21468) [native school attribution held]
 - 2025: [Uncovering the Spectral Bias in Diagonal State Space Models](https://doi.org/10.52202/085713-1292) [native school attribution held]
@@ -102,12 +102,12 @@ Lab / PI page: [https://kentaro-inui.github.io/](https://kentaro-inui.github.io/
 - 2024: [An Investigation of Warning Erroneous Chat Translations in Cross-lingual Communication.](https://dblp.org/rec/journals/corr/abs-2408-15543)
 - 2024: [Analyzing Feed-Forward Blocks in Transformers through the Lens of Attention Maps](https://doi.org/10.48550/arxiv.2302.00456) [metadata conflict retained]
 - 2024: [Analyzing Feed-Forward Blocks in Transformers through the Lens of Attention Maps.](https://dblp.org/rec/conf/iclr/KobayashiKYI24)
-- 2024: [Construction and Evaluation of News Commentary Chat Corpus.](https://dblp.org/rec/journals/jnlp/NaritaSTI24) [native school attribution held]
+- 2024: [Construction and Evaluation of News Commentary Chat Corpus.](https://dblp.org/rec/journals/jnlp/NaritaSTI24)
 - 2024: [Designing Logic Pattern Templates for Counter-Argument Logical Structure Analysis.](https://dblp.org/rec/conf/emnlp/NaitoWRIGYCRPI24)
 - 2024: [First Heuristic Then Rational: Dynamic Use of Heuristics in Language Model Reasoning.](https://dblp.org/rec/conf/emnlp/AokiKKSTSI24)
 - 2024: [First Heuristic Then Rational: Dynamic Use of Heuristics in Language Model Reasoning.](https://dblp.org/rec/journals/corr/abs-2406-16078)
 - 2024: [Flee the Flaw: Annotating the Underlying Logic of Fallacious Arguments Through Templates and Slot-filling.](https://dblp.org/rec/conf/emnlp/RobbaniRPIGWNCI24)
-- 2024: [Flee the Flaw: Annotating the Underlying Logic of Fallacious Arguments Through Templates and Slot-filling.](https://dblp.org/rec/journals/corr/abs-2406-12402) [native school attribution held]
+- 2024: [Flee the Flaw: Annotating the Underlying Logic of Fallacious Arguments Through Templates and Slot-filling.](https://dblp.org/rec/journals/corr/abs-2406-12402)
 - 2024: [How Well Do Vision Models Encode Diagram Attributes?](https://dblp.org/rec/conf/acl/YoshidaKATSSI24)
 - 2024: [J-UniMorph: Japanese Morphological Annotation through the Universal Feature Schema](https://doi.org/10.18653/v1/2024.sigmorphon-1.2)
 - 2024: [J-UniMorph: Japanese Morphological Annotation through the Universal Feature Schema.](https://dblp.org/rec/journals/corr/abs-2402-14411)
@@ -120,7 +120,7 @@ Lab / PI page: [https://kentaro-inui.github.io/](https://kentaro-inui.github.io/
 - 2024: [Repetition Neurons: How Do Language Models Produce Repetitions?](https://dblp.org/rec/journals/corr/abs-2410-13497)
 - 2024: [Representational Analysis of Binding in Language Models.](https://dblp.org/rec/conf/emnlp/DaiHI24)
 - 2024: [Representational Analysis of Binding in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2409-05448)
-- 2024: [Take No Shortcuts! Stick to the Rubric: A Method for Building Trustworthy Short Answer Scoring Models](https://doi.org/10.1007/978-3-031-67351-1_23) [metadata conflict retained] [native school attribution held]
+- 2024: [Take No Shortcuts! Stick to the Rubric: A Method for Building Trustworthy Short Answer Scoring Models](https://doi.org/10.1007/978-3-031-67351-1_23) [metadata conflict retained]
 - 2024: [The Curse of Popularity: Popular Entities have Catastrophic Side Effects when Deleting Knowledge from Language Models.](https://dblp.org/rec/journals/corr/abs-2406-06032) [native school attribution held]
 - 2024: [The Geometry of Numerical Reasoning: Language Models Compare Numeric Properties in Linear Subspaces.](https://dblp.org/rec/journals/corr/abs-2410-13194)
 - 2024: [Think-to-Talk or Talk-to-Think? When LLMs Come Up with an Answer in Multi-Step Reasoning.](https://dblp.org/rec/journals/corr/abs-2412-01113)

@@ -4,7 +4,7 @@ Canonical PI: Gus Xia.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://www.musicxlab.com/members/gus/](https://www.musicxlab.com/members/gus/).
 
@@ -21,29 +21,29 @@ Lab / PI page: [https://www.musicxlab.com/members/gus/](https://www.musicxlab.co
 - 2026: [ViTex: Visual Texture Control for Multi-Track Symbolic Music Generation via Discrete Diffusion Models](https://doi.org/10.1109/icassp55912.2026.11463443) [native school attribution held]
 - 2026: [ViTex: Visual Texture Control for Multi-Track Symbolic Music Generation via Discrete Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2603-01984)
 - 2026: [YuE: Scaling Open Foundation Models for Long-Form Music Generation](https://doi.org/10.48550/arxiv.2503.08638) [metadata conflict retained]
-- 2025: [Automatic Melody Reduction via Shortest Path Finding.](https://dblp.org/rec/journals/corr/abs-2508-01571) [native school attribution held]
+- 2025: [Automatic Melody Reduction via Shortest Path Finding.](https://dblp.org/rec/journals/corr/abs-2508-01571)
 - 2025: [CLaMP 3: Universal Music Information Retrieval Across Unaligned Modalities and Unseen Languages.](https://dblp.org/rec/conf/acl/WuGYJDXNLY025)
 - 2025: [CLaMP 3: Universal Music Information Retrieval Across Unaligned Modalities and Unseen Languages.](https://dblp.org/rec/journals/corr/abs-2502-10362)
 - 2025: [CartoonSing: Unifying Human and Nonhuman Timbres in Singing Generation.](https://dblp.org/rec/journals/corr/abs-2511-21045) [native school attribution held]
 - 2025: [Do LLMs "Feel"? Emotion Circuits Discovery and Control.](https://dblp.org/rec/journals/corr/abs-2510-11328)
-- 2025: [EXPOTION: Facial Expression and Motion Control for Multimodal Music Generation.](https://dblp.org/rec/journals/corr/abs-2507-04955) [native school attribution held]
+- 2025: [EXPOTION: Facial Expression and Motion Control for Multimodal Music Generation.](https://dblp.org/rec/journals/corr/abs-2507-04955)
 - 2025: [Exploring GPT's Ability as a Judge in Music Understanding.](https://dblp.org/rec/journals/corr/abs-2501-13261) [metadata conflict retained]
 - 2025: [Function Alignment: A New Theory of Mind and Intelligence, Part I: Foundations.](https://dblp.org/rec/journals/corr/abs-2503-21106) [native school attribution held]
 - 2025: [Human-Centered LLM-Agent User Interface: A Position Paper](https://doi.org/10.1007/978-3-031-97254-6_18) [native school attribution held]
 - 2025: [Improvised Performance Following in Real Time for Automatic Accompaniment.](https://dblp.org/rec/conf/icassp/JiangMX25) [native school attribution held]
-- 2025: [Instruct-MusicGen: Unlocking Text-to-Music Editing for Music Language Models via Instruction Tuning](https://doi.org/10.48550/arxiv.2405.18386) [metadata conflict retained] [native school attribution held]
+- 2025: [Instruct-MusicGen: Unlocking Text-to-Music Editing for Music Language Models via Instruction Tuning](https://doi.org/10.48550/arxiv.2405.18386) [metadata conflict retained]
 - 2025: [Language Model Mapping in Multimodal Music Learning: A Grand Challenge Proposal.](https://dblp.org/rec/journals/corr/abs-2503-00427) [native school attribution held]
-- 2025: [MuPT: A Generative Symbolic Music Pretrained Transformer](https://doi.org/10.48550/arxiv.2404.06393) [metadata conflict retained] [native school attribution held]
+- 2025: [MuPT: A Generative Symbolic Music Pretrained Transformer](https://doi.org/10.48550/arxiv.2404.06393) [metadata conflict retained]
 - 2025: [MuPT: A Generative Symbolic Music Pretrained Transformer.](https://dblp.org/rec/conf/iclr/QuBMZLLYMLZDGLL25)
 - 2025: [MusiScene: Leveraging MU-LLaMA for Scene Imagination and Enhanced Video Background Music Generation.](https://dblp.org/rec/journals/corr/abs-2507-05894)
 - 2025: [Music for All: Exploring Multicultural Representations in Music Generation Models.](https://dblp.org/rec/journals/corr/abs-2502-07328)
 - 2025: [Music for All: Representational Bias and Cross-Cultural Adaptability of Music Generation Models.](https://dblp.org/rec/conf/naacl/MehtaCDKXC25)
-- 2025: [TOMI: Transforming and Organizing Music Ideas for Multi-Track Compositions with Full-Song Structure.](https://dblp.org/rec/journals/corr/abs-2506-23094) [native school attribution held]
+- 2025: [TOMI: Transforming and Organizing Music Ideas for Multi-Track Compositions with Full-Song Structure.](https://dblp.org/rec/journals/corr/abs-2506-23094)
 - 2025: [Unifying Symbolic Music Arrangement: Track-Aware Reconstruction and Structured Tokenization](https://doi.org/10.52202/085713-0496)
 - 2025: [Unifying Symbolic Music Arrangement: Track-Aware Reconstruction and Structured Tokenization.](https://dblp.org/rec/conf/nips/OuZWXLHW25)
 - 2025: [Unsupervised Disentanglement of Content and Style via Variance-Invariance Constraints](https://doi.org/10.48550/arxiv.2407.03824) [metadata conflict retained] [native school attribution held]
 - 2025: [Unsupervised Disentanglement of Content and Style via Variance-Invariance Constraints.](https://dblp.org/rec/conf/iclr/Wu0RX25)
-- 2025: [Versatile Symbolic Music-for-Music Modeling via Function Alignment.](https://dblp.org/rec/journals/corr/abs-2506-15548) [native school attribution held]
+- 2025: [Versatile Symbolic Music-for-Music Modeling via Function Alignment.](https://dblp.org/rec/journals/corr/abs-2506-15548)
 - 2025: [Who Gets Heard? Rethinking Fairness in AI for Music Systems.](https://dblp.org/rec/journals/corr/abs-2511-05953) [native school attribution held]
 - 2025: [YuE: Scaling Open Foundation Models for Long-Form Music Generation.](https://dblp.org/rec/journals/corr/abs-2503-08638) [metadata conflict retained]
 - 2024: [Arrange, Inpaint, and Refine: Steerable Long-term Music Audio Generation and Editing via Content-based Controls](https://doi.org/10.24963/ijcai.2024/851) [native school attribution held]
@@ -52,10 +52,10 @@ Lab / PI page: [https://www.musicxlab.com/members/gus/](https://www.musicxlab.co
 - 2024: [CalliffusionV2: Personalized Natural Calligraphy Generation with Flexible Multi-modal Control.](https://dblp.org/rec/journals/corr/abs-2410-03787) [native school attribution held]
 - 2024: [ChatMusician: Understanding and Generating Music Intrinsically with LLM.](https://dblp.org/rec/conf/acl/YuanLWTWSZWLZXM24)
 - 2024: [ChatMusician: Understanding and Generating Music Intrinsically with LLM.](https://dblp.org/rec/journals/corr/abs-2402-16153)
-- 2024: [Content-based Controls For Music Large Language Modeling](https://doi.org/10.48550/arxiv.2310.17162) [metadata conflict retained] [native school attribution held]
+- 2024: [Content-based Controls For Music Large Language Modeling](https://doi.org/10.48550/arxiv.2310.17162) [metadata conflict retained]
 - 2024: [Emergent Interpretable Symbols and Content-Style Disentanglement via Variance-Invariance Constraints.](https://dblp.org/rec/journals/corr/abs-2407-03824) [metadata conflict retained]
 - 2024: [Explainable AI for the Arts 2 (XAIxArts2).](https://dblp.org/rec/conf/candc/Bryan-Kinns0ZKC24) [native school attribution held]
-- 2024: [Exploring GPT's Ability as a Judge in Music Understanding](https://doi.org/10.48550/arxiv.2501.13261) [metadata conflict retained] [native school attribution held]
+- 2024: [Exploring GPT's Ability as a Judge in Music Understanding](https://doi.org/10.48550/arxiv.2501.13261) [metadata conflict retained]
 - 2024: [Foundation Models for Music: A Survey.](https://dblp.org/rec/journals/corr/abs-2408-14340) [native school attribution held]
 - 2024: [GPT-4 Driven Cinematic Music Generation Through Text Processing.](https://dblp.org/rec/conf/icassp/HaseebHX24) [native school attribution held]
 - 2024: [Human-Centered LLM-Agent User Interface: A Position Paper.](https://dblp.org/rec/journals/corr/abs-2405-13050)
@@ -76,7 +76,7 @@ Lab / PI page: [https://www.musicxlab.com/members/gus/](https://www.musicxlab.co
 - 2023: [AccoMontage-3: Full-Band Accompaniment Arrangement via Sequential Style Transfer and Multi-Track Function Prior.](https://dblp.org/rec/journals/corr/abs-2310-16334)
 - 2023: [CalliPaint: Chinese Calligraphy Inpainting with Diffusion Model.](https://dblp.org/rec/journals/corr/abs-2312-01536) [native school attribution held]
 - 2023: [Calliffusion: Chinese Calligraphy Generation and Style Transfer with Diffusion Modeling.](https://dblp.org/rec/conf/icccrea/LiaoXW23)
-- 2023: [Calliffusion: Chinese Calligraphy Generation and Style Transfer with Diffusion Modeling.](https://dblp.org/rec/journals/corr/abs-2305-19124) [native school attribution held]
+- 2023: [Calliffusion: Chinese Calligraphy Generation and Style Transfer with Diffusion Modeling.](https://dblp.org/rec/journals/corr/abs-2305-19124)
 - 2023: [Content-based Controls For Music Large Language Modeling.](https://dblp.org/rec/journals/corr/abs-2310-17162) [metadata conflict retained]
 - 2023: [Controllable Music Inpainting with Mixed-Level and Disentangled Representation.](https://dblp.org/rec/conf/icassp/WeiWGX23) [native school attribution held]
 - 2023: [EmoMusic: A New Fun and Interactive Way to Listen to Music 152-155.](https://dblp.org/rec/conf/iui/ShuklaX23)
@@ -91,25 +91,25 @@ Lab / PI page: [https://www.musicxlab.com/members/gus/](https://www.musicxlab.co
 - 2023: [MERT: Acoustic Music Understanding Model with Large-Scale Self-supervised Training.](https://dblp.org/rec/journals/corr/abs-2306-00107) [metadata conflict retained]
 - 2023: [Motif-Centric Representation Learning for Symbolic Music.](https://dblp.org/rec/journals/corr/abs-2309-10597) [native school attribution held]
 - 2023: [On the Effectiveness of Speech Self-supervised Learning for Music.](https://dblp.org/rec/journals/corr/abs-2307-05161)
-- 2023: [Polyffusion: A Diffusion Model for Polyphonic Score Generation with Internal and External Controls.](https://dblp.org/rec/journals/corr/abs-2307-10304) [native school attribution held]
-- 2023: [Q&A: Query-Based Representation Learning for Multi-Track Symbolic Music re-Arrangement.](https://dblp.org/rec/conf/ijcai/ZhaoXW23) [native school attribution held]
+- 2023: [Polyffusion: A Diffusion Model for Polyphonic Score Generation with Internal and External Controls.](https://dblp.org/rec/journals/corr/abs-2307-10304)
+- 2023: [Q&A: Query-Based Representation Learning for Multi-Track Symbolic Music re-Arrangement.](https://dblp.org/rec/conf/ijcai/ZhaoXW23)
 - 2023: [Q&A: Query-Based Representation Learning for Multi-Track Symbolic Music re-Arrangement.](https://dblp.org/rec/journals/corr/abs-2306-01635)
-- 2023: [Self-Supervised Hierarchical Metrical Structure Modeling.](https://dblp.org/rec/conf/icassp/JiangX23) [native school attribution held]
+- 2023: [Self-Supervised Hierarchical Metrical Structure Modeling.](https://dblp.org/rec/conf/icassp/JiangX23)
 - 2022: [A Computer-aided Multimodal Music Learning System with Curriculum: A Pilot Study.](https://dblp.org/rec/conf/nime/ChinX22)
 - 2022: [AccoMontage2: A Complete Harmonization and Accompaniment Arrangement System.](https://dblp.org/rec/conf/ismir/YiHZX22)
-- 2022: [AccoMontage2: A Complete Harmonization and Accompaniment Arrangement System.](https://dblp.org/rec/journals/corr/abs-2209-00353) [native school attribution held]
+- 2022: [AccoMontage2: A Complete Harmonization and Accompaniment Arrangement System.](https://dblp.org/rec/journals/corr/abs-2209-00353)
 - 2022: [Audio-To-Symbolic Arrangement Via Cross-Modal Music Representation Learning.](https://dblp.org/rec/conf/icassp/WangXXS22)
 - 2022: [Beat Transformer: Demixed Beat and Downbeat Tracking with Dilated Self-Attention.](https://dblp.org/rec/conf/ismir/ZhaoXW22)
-- 2022: [Beat Transformer: Demixed Beat and Downbeat Tracking with Dilated Self-Attention.](https://dblp.org/rec/journals/corr/abs-2209-07140) [native school attribution held]
+- 2022: [Beat Transformer: Demixed Beat and Downbeat Tracking with Dilated Self-Attention.](https://dblp.org/rec/journals/corr/abs-2209-07140)
 - 2022: [Domain Adversarial Training on Conditional Variational Auto-Encoder for Controllable Music Generation.](https://dblp.org/rec/conf/ismir/ZhaoXW22a)
-- 2022: [Domain Adversarial Training on Conditional Variational Auto-Encoder for Controllable Music Generation.](https://dblp.org/rec/journals/corr/abs-2209-07144) [native school attribution held]
+- 2022: [Domain Adversarial Training on Conditional Variational Auto-Encoder for Controllable Music Generation.](https://dblp.org/rec/journals/corr/abs-2209-07144)
 - 2022: [Interpreting Song Lyrics with an Audio-Informed Pre-trained Language Model.](https://dblp.org/rec/conf/ismir/ZhangJXD22)
-- 2022: [Interpreting Song Lyrics with an Audio-Informed Pre-trained Language Model.](https://dblp.org/rec/journals/corr/abs-2208-11671) [native school attribution held]
+- 2022: [Interpreting Song Lyrics with an Audio-Informed Pre-trained Language Model.](https://dblp.org/rec/journals/corr/abs-2208-11671)
 - 2022: [Learning Hierarchical Metrical Structure Beyond Measures.](https://dblp.org/rec/conf/ismir/JiangCZX22)
-- 2022: [Learning Hierarchical Metrical Structure Beyond Measures.](https://dblp.org/rec/journals/corr/abs-2209-10259) [native school attribution held]
+- 2022: [Learning Hierarchical Metrical Structure Beyond Measures.](https://dblp.org/rec/journals/corr/abs-2209-10259)
 - 2022: [Learning long-term music representations via hierarchical contextual constraints](https://doi.org/10.48550/arxiv.2202.06180)
 - 2022: [Learning long-term music representations via hierarchical contextual constraints.](https://dblp.org/rec/journals/corr/abs-2202-06180)
-- 2022: [Modeling Perceptual Loudness of Piano Tone: Theory and Applications.](https://dblp.org/rec/journals/corr/abs-2209-10674) [native school attribution held]
+- 2022: [Modeling Perceptual Loudness of Piano Tone: Theory and Applications.](https://dblp.org/rec/journals/corr/abs-2209-10674)
 - 2022: [Modeling perceptual loudness of piano tone: theory and applications.](https://dblp.org/rec/conf/ismir/QuQCQ0X22)
 - 2022: [Music Phrase Inpainting Using Long-Term Representation and Contrastive Loss.](https://dblp.org/rec/conf/icassp/WeiXZLG22)
 - 2022: [Self-Supervised Hierarchical Metrical Structure Modeling.](https://dblp.org/rec/journals/corr/abs-2210-17183)

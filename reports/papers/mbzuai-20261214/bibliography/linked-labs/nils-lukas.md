@@ -4,7 +4,7 @@ Canonical PI: Nils Lukas.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://nilslukas.github.io](https://nilslukas.github.io).
 
@@ -51,7 +51,7 @@ Lab / PI page: [https://nilslukas.github.io](https://nilslukas.github.io).
 - 2025: [Mask Image Watermarking.](https://dblp.org/rec/journals/corr/abs-2504-12739)
 - 2025: [Mitigating Watermark Forgery in Generative Models via Randomized Key Selection](https://doi.org/10.48550/arxiv.2507.07871) [metadata conflict retained]
 - 2025: [Mitigating Watermark Stealing Attacks in Generative Models via Multi-Key Watermarking.](https://dblp.org/rec/journals/corr/abs-2507-07871) [metadata conflict retained]
-- 2025: [Optimizing Adaptive Attacks against Watermarks for Language Models](https://doi.org/10.48550/arxiv.2410.02440) [metadata conflict retained] [native school attribution held]
+- 2025: [Optimizing Adaptive Attacks against Watermarks for Language Models](https://doi.org/10.48550/arxiv.2410.02440) [metadata conflict retained]
 - 2025: [Optimizing Adaptive Attacks against Watermarks for Language Models.](https://dblp.org/rec/conf/icml/DiaaAL25)
 - 2025: [Robust and Calibrated Detection of Authentic Multimedia Content.](https://dblp.org/rec/journals/corr/abs-2512-15182) [native school attribution held]
 - 2025: [SPIRIT: Patching Speech Language Models against Jailbreak Attacks](https://doi.org/10.48448/06bs-w345)

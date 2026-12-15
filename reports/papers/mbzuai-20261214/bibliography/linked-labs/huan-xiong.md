@@ -4,7 +4,7 @@ Canonical PI: Huan Xiong.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -43,9 +43,9 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2024: [MAST: Video Polyp Segmentation with a Mixture-Attention Siamese Transformer.](https://dblp.org/rec/journals/corr/abs-2401-12439) [native school attribution held]
 - 2024: [Messages are Never Propagated Alone: Collaborative Hypergraph Neural Network for Time-Series Forecasting.](https://dblp.org/rec/journals/pami/YinSXGCHLL24) [metadata conflict retained]
 - 2024: [NDOT: Neuronal Dynamics-based Online Training for Spiking Neural Networks.](https://dblp.org/rec/conf/icml/JiangMX024)
-- 2024: [New Insight of Variance reduce in Zero-Order Hard-Thresholding: Mitigating Gradient Error and Expansivity Contradictions](https://doi.org/10.48550/arxiv.2605.18035) [metadata conflict retained] [native school attribution held]
+- 2024: [New Insight of Variance reduce in Zero-Order Hard-Thresholding: Mitigating Gradient Error and Expansivity Contradictions](https://doi.org/10.48550/arxiv.2605.18035) [metadata conflict retained]
 - 2024: [New Insight of Variance reduce in Zero-Order Hard-Thresholding: Mitigating Gradient Error and Expansivity Contradictions.](https://dblp.org/rec/conf/iclr/YuanV0X24)
-- 2024: [On the Intrinsic Structures of Spiking Neural Networks](https://doi.org/10.48550/arxiv.2207.04876) [metadata conflict retained] [native school attribution held]
+- 2024: [On the Intrinsic Structures of Spiking Neural Networks](https://doi.org/10.48550/arxiv.2207.04876) [metadata conflict retained]
 - 2024: [On the Intrinsic Structures of Spiking Neural Networks.](https://dblp.org/rec/journals/jmlr/ZhangCWZX0Z24)
 - 2024: [On the Number of Linear Regions of Convolutional Neural Networks With Piecewise Linear Activations.](https://dblp.org/rec/journals/pami/Xiong0ZZX0S24) [native school attribution held]
 - 2024: [Perturbation diversity certificates robust generalization.](https://dblp.org/rec/journals/nn/QianZHWYGX24) [native school attribution held]
@@ -67,7 +67,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [Lower and upper bounds for numbers of linear regions of graph convolutional networks.](https://dblp.org/rec/journals/nn/ChenWX23)
 - 2023: [Memory-Aided Contrastive Consensus Learning for Co-salient Object Detection.](https://dblp.org/rec/conf/aaai/ZhengQWXX23) [native school attribution held]
 - 2023: [Memory-aided Contrastive Consensus Learning for Co-salient Object Detection.](https://dblp.org/rec/journals/corr/abs-2302-14485)
-- 2023: [Messages are Never Propagated Alone: Collaborative Hypergraph Neural Network for Time-Series Forecasting](https://doi.org/10.1109/tpami.2023.3331389) [metadata conflict retained] [native school attribution held]
+- 2023: [Messages are Never Propagated Alone: Collaborative Hypergraph Neural Network for Time-Series Forecasting](https://doi.org/10.1109/tpami.2023.3331389) [metadata conflict retained]
 - 2023: [Rethink Depth Separation with Intra-layer Links.](https://dblp.org/rec/journals/corr/abs-2305-07037)
 - 2023: [Rethinking Polyp Segmentation from an Out-of-Distribution Perspective.](https://dblp.org/rec/journals/corr/abs-2306-07792)
 - 2023: [Towards Zero-Shot Learning: A Brief Review and an Attention-Based Embedding Network.](https://dblp.org/rec/journals/tcsv/XieZXSL23) [metadata conflict retained]
@@ -79,7 +79,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2022: [Dynamic Prototype Convolution Network for Few-Shot Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/LiuBXXSG22) [native school attribution held]
 - 2022: [Dynamic Prototype Convolution Network for Few-Shot Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2204-10638)
 - 2022: [Face Attribute Analysis Method Based on Self-Supervised Siamese Network.](https://dblp.org/rec/conf/icmlc2/XiongDZ22)
-- 2022: [Fast and Low-GPU-memory abdomen CT organ segmentation: The FLARE challenge.](https://dblp.org/rec/journals/mia/MaZGAWGWZWXGTPS22) [native school attribution held]
+- 2022: [Fast and Low-GPU-memory abdomen CT organ segmentation: The FLARE challenge.](https://dblp.org/rec/journals/mia/MaZGAWGWZWXGTPS22)
 - 2022: [Implicit Motion Handling for Video Camouflaged Object Detection.](https://dblp.org/rec/conf/cvpr/ChengXFZHDG22) [native school attribution held]
 - 2022: [Implicit Motion Handling for Video Camouflaged Object Detection.](https://dblp.org/rec/journals/corr/abs-2203-07363)
 - 2022: [Lower and Upper Bounds for Numbers of Linear Regions of Graph Convolutional Networks.](https://dblp.org/rec/journals/corr/abs-2206-00228)
@@ -88,15 +88,15 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2022: [Zeroth-Order Negative Curvature Finding: Escaping Saddle Points Without Gradients](https://doi.org/10.52202/068431-2777)
 - 2022: [Zeroth-Order Negative Curvature Finding: Escaping Saddle Points without Gradients.](https://dblp.org/rec/conf/nips/ZhangX022)
 - 2022: [Zeroth-Order Negative Curvature Finding: Escaping Saddle Points without Gradients.](https://dblp.org/rec/journals/corr/abs-2210-01496)
-- 2021: [A Generalized Method for Binary Optimization: Convergence Analysis and Applications](https://doi.org/10.1109/tpami.2021.3070753) [metadata conflict retained] [native school attribution held]
+- 2021: [A Generalized Method for Binary Optimization: Convergence Analysis and Applications](https://doi.org/10.1109/tpami.2021.3070753) [metadata conflict retained]
 - 2021: [Dictionary-Based Classical Chinese Word Segmentation and Its Application on Imperial Edicts of Jin Dynasties.](https://dblp.org/rec/conf/hucc/XiongWXLZ21)
 - 2021: [Few-Shot Semantic Segmentation with Cyclic Memory Network.](https://dblp.org/rec/conf/iccv/XieXLY021)
 - 2021: [Scale-Aware Graph Neural Network for Few-Shot Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/XieLX021) [native school attribution held]
 - 2020: [Learning to Learn Variational Semantic Memory](https://doi.org/10.48550/arxiv.2010.10341) [native school attribution held]
 - 2020: [Learning to Learn Variational Semantic Memory.](https://dblp.org/rec/conf/nips/ZhenDXQS020)
-- 2020: [Learning to Learn with Variational Information Bottleneck for Domain Generalization.](https://dblp.org/rec/conf/eccv/DuXXQZS020) [native school attribution held]
+- 2020: [Learning to Learn with Variational Information Bottleneck for Domain Generalization.](https://dblp.org/rec/conf/eccv/DuXXQZS020)
 - 2020: [Learning to Learn with Variational Information Bottleneck for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2007-07645)
-- 2020: [On the Number of Linear Regions of Convolutional Neural Networks](https://doi.org/10.48550/arxiv.2006.00978) [native school attribution held]
+- 2020: [On the Number of Linear Regions of Convolutional Neural Networks](https://doi.org/10.48550/arxiv.2006.00978)
 - 2020: [On the Number of Linear Regions of Convolutional Neural Networks.](https://dblp.org/rec/conf/icml/XiongHY00020)
 - 2019: [Dynamic hypersphere SVDD without describing boundary for one-class classification.](https://dblp.org/rec/journals/nca/WangLQXZ19)
 - 2019: [Fast Large-Scale Discrete Optimization Based on Principal Coordinate Descent](https://doi.org/10.48550/arxiv.1909.07079)

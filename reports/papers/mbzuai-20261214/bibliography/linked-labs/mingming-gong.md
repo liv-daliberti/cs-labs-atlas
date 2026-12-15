@@ -4,7 +4,7 @@ Canonical PI: Mingming Gong.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://mingming-gong.github.io/](https://mingming-gong.github.io/).
 
@@ -32,7 +32,7 @@ Lab / PI page: [https://mingming-gong.github.io/](https://mingming-gong.github.i
 - 2026: [FedReLa: Imbalanced Federated Learning via Re-Labeling.](https://dblp.org/rec/journals/corr/abs-2606-26037)
 - 2026: [Frequency-domain enhancement and regional cross-modal fusion for long-range small object 3D detection.](https://dblp.org/rec/journals/pr/TianWLGS26)
 - 2026: [GuidedNav: Shaping Vision-Language Navigation Representations through Pre-action Attention and Spatial Guidance](https://doi.org/10.48550/arxiv.2610.13122) [native school attribution held]
-- 2026: [HUGE-Bench: A Benchmark for High-Level UAV Vision-Language-Action Tasks](https://doi.org/10.1007/978-3-032-37167-6_21) [native school attribution held]
+- 2026: [HUGE-Bench: A Benchmark for High-Level UAV Vision-Language-Action Tasks](https://doi.org/10.1007/978-3-032-37167-6_21)
 - 2026: [HUGE-Bench: A Benchmark for High-Level UAV Vision-Language-Action Tasks.](https://dblp.org/rec/journals/corr/abs-2603-19822)
 - 2026: [Hierarchical Collaborative Fusion for 3D Instance-aware Referring Expression Segmentation.](https://dblp.org/rec/journals/corr/abs-2603-06250) [native school attribution held]
 - 2026: [I Predict Therefore I Am: Is Next Token Prediction Enough to Learn Human-Interpretable Concepts from Data?](https://doi.org/10.48550/arxiv.2503.08980) [metadata conflict retained]
@@ -42,13 +42,13 @@ Lab / PI page: [https://mingming-gong.github.io/](https://mingming-gong.github.i
 - 2026: [KineVLA: Towards Kinematics-Aware Vision-Language-Action Models with Bi-Level Action Decomposition.](https://dblp.org/rec/journals/corr/abs-2603-17524) [metadata conflict retained]
 - 2026: [LightHarmony3D: Harmonizing Illumination and Shadows for Object Insertion in 3D Gaussian Splatting.](https://dblp.org/rec/journals/corr/abs-2603-29209) [metadata conflict retained]
 - 2026: [LightHarmony3D: Harmonizing Illumination and Shadows for Physically Based Object Insertion into Gaussian Splatting Scenes](https://doi.org/10.48550/arxiv.2603.29209) [metadata conflict retained]
-- 2026: [Mirage2Matter: A Physically Grounded Gaussian World Model from Video.](https://dblp.org/rec/journals/corr/abs-2602-00096) [native school attribution held]
+- 2026: [Mirage2Matter: A Physically Grounded Gaussian World Model from Video.](https://dblp.org/rec/journals/corr/abs-2602-00096)
 - 2026: [Mobile-VTON: High-Fidelity On-Device Virtual Try-On.](https://dblp.org/rec/journals/corr/abs-2603-00947) [native school attribution held]
 - 2026: [Multi-Turn Reasoning When Context Arrives in Pieces: Scalable Sharding and Memory-Augmented RL.](https://dblp.org/rec/journals/corr/abs-2606-12941)
 - 2026: [Observationally Informed Adaptive Causal Experimental Design](https://doi.org/10.1145/3770855.3817762)
 - 2026: [Observationally Informed Adaptive Causal Experimental Design.](https://dblp.org/rec/journals/corr/abs-2603-03785)
 - 2026: [On Parameters of Nonlinear Scalar Dynamics from Video: Invariants, Calibration, and Identifiability](https://doi.org/10.48550/arxiv.2609.38877) [native school attribution held]
-- 2026: [OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder](https://doi.org/10.1007/978-3-032-37372-4_6) [native school attribution held]
+- 2026: [OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder](https://doi.org/10.1007/978-3-032-37372-4_6)
 - 2026: [OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder.](https://dblp.org/rec/journals/corr/abs-2603-16099)
 - 2026: [Physics from Video: Identifiability of Time-Invariant Second-Order ODEs under Minimal Trajectory Conditions.](https://dblp.org/rec/journals/corr/abs-2606-00115) [native school attribution held]
 - 2026: [Probabilistic modeling of disparity uncertainty for robust and efficient stereo matching.](https://dblp.org/rec/journals/pr/CaiHYDFYG26)
@@ -65,7 +65,7 @@ Lab / PI page: [https://mingming-gong.github.io/](https://mingming-gong.github.i
 - 2025: [A Knowledge Distillation-empowered Adaptive Federated Reinforcement Learning Framework for Multi-Domain IoT Applications Scheduling.](https://dblp.org/rec/journals/corr/abs-2508-21328)
 - 2025: [A Partial Initialization Strategy to Mitigate the Overfitting Problem in CATE Estimation with Hidden Confounding.](https://dblp.org/rec/journals/corr/abs-2501-08888) [native school attribution held]
 - 2025: [A Robust Method to Discover Causal or Anticausal Relation.](https://dblp.org/rec/conf/iclr/YaoZHGZL25)
-- 2025: [A Skewness-Based Criterion for Addressing Heteroscedastic Noise in Causal Discovery](https://doi.org/10.48550/arxiv.2410.06407) [metadata conflict retained] [native school attribution held]
+- 2025: [A Skewness-Based Criterion for Addressing Heteroscedastic Noise in Causal Discovery](https://doi.org/10.48550/arxiv.2410.06407) [metadata conflict retained]
 - 2025: [A Skewness-Based Criterion for Addressing Heteroscedastic Noise in Causal Discovery.](https://dblp.org/rec/conf/iclr/LinHLDN0GMH25)
 - 2025: [A Two-Stage Pretraining-Finetuning Framework for Treatment Effect Estimation with Unmeasured Confounding.](https://dblp.org/rec/conf/kdd/ZhouLZZZLG25) [native school attribution held]
 - 2025: [A Unified Data Representation Learning for Non-parametric Two-sample Testing](https://doi.org/10.48550/arxiv.2412.00613) [metadata conflict retained]
@@ -181,13 +181,13 @@ Lab / PI page: [https://mingming-gong.github.io/](https://mingming-gong.github.i
 - 2024: [Identifiability Analysis of Linear ODE Systems with Hidden Confounders.](https://dblp.org/rec/journals/corr/abs-2410-21917)
 - 2024: [Identifiability and Asymptotics in Learning Homogeneous Linear ODE Systems from Discrete Observations.](https://dblp.org/rec/journals/jmlr/WangHGGL0T24)
 - 2024: [Identifiable Latent Neural Causal Models.](https://dblp.org/rec/journals/corr/abs-2403-15711) [metadata conflict retained]
-- 2024: [Identifiable Latent Polynomial Causal Models Through the Lens of Change](https://doi.org/10.48550/arxiv.2310.15580) [metadata conflict retained] [native school attribution held]
+- 2024: [Identifiable Latent Polynomial Causal Models Through the Lens of Change](https://doi.org/10.48550/arxiv.2310.15580) [metadata conflict retained]
 - 2024: [Identifiable Latent Polynomial Causal Models through the Lens of Change.](https://dblp.org/rec/conf/iclr/Liu0GGHH0S24)
 - 2024: [Improving Non-Transferable Representation Learning by Harnessing Content and Style.](https://dblp.org/rec/conf/iclr/HongW0YH0YGL24)
 - 2024: [In-N-Out: Lifting 2D Diffusion Prior for 3D Object Removal via Tuning-Free Latents Alignment](https://doi.org/10.52202/079017-1454)
 - 2024: [In-N-Out: Lifting 2D Diffusion Prior for 3D Object Removal via Tuning-Free Latents Alignment.](https://dblp.org/rec/conf/nips/HuFGPCLLG24)
 - 2024: [Interventional Fairness on Partially Known Causal Graphs: A Constrained Optimization Approach.](https://dblp.org/rec/conf/iclr/ZuoLWG24)
-- 2024: [Interventional Fairness on Partially Known Causal Graphs: A Constrained Optimization Approach.](https://dblp.org/rec/journals/corr/abs-2401-10632) [native school attribution held]
+- 2024: [Interventional Fairness on Partially Known Causal Graphs: A Constrained Optimization Approach.](https://dblp.org/rec/journals/corr/abs-2401-10632)
 - 2024: [LaVin-DiT: Large Vision Diffusion Transformer.](https://dblp.org/rec/journals/corr/abs-2411-11505)
 - 2024: [Learning Transferable Representations for Image Anomaly Localization Using Dense Pretraining.](https://dblp.org/rec/conf/wacv/HeEGK24)
 - 2024: [Neural Collapse Inspired Feature Alignment for Out-of-Distribution Generalization](https://doi.org/10.52202/079017-2970)
@@ -195,10 +195,10 @@ Lab / PI page: [https://mingming-gong.github.io/](https://mingming-gong.github.i
 - 2024: [On Causality in Domain Adaptation and Semi-Supervised Learning: an Information-Theoretic Analysis for Parametric Models.](https://dblp.org/rec/journals/jmlr/WuGMAZ24)
 - 2024: [On the Identification of Temporally Causal Representation with Instantaneous Dependence.](https://dblp.org/rec/journals/corr/abs-2405-15325) [metadata conflict retained]
 - 2024: [On the Recoverability of Causal Relations from Temporally Aggregated I.I.D. Data.](https://dblp.org/rec/conf/icml/FanG024)
-- 2024: [On the Recoverability of Causal Relations from Temporally Aggregated I.I.D. Data.](https://dblp.org/rec/journals/corr/abs-2406-02191) [native school attribution held]
+- 2024: [On the Recoverability of Causal Relations from Temporally Aggregated I.I.D. Data.](https://dblp.org/rec/journals/corr/abs-2406-02191)
 - 2024: [Open-Vocabulary Segmentation with Unpaired Mask-Text Supervision.](https://dblp.org/rec/journals/corr/abs-2402-08960)
 - 2024: [Optimal Kernel Choice for Score Function-based Causal Discovery.](https://dblp.org/rec/conf/icml/WangH0YL0G24)
-- 2024: [Optimal Kernel Choice for Score Function-based Causal Discovery.](https://dblp.org/rec/journals/corr/abs-2407-10132) [native school attribution held]
+- 2024: [Optimal Kernel Choice for Score Function-based Causal Discovery.](https://dblp.org/rec/journals/corr/abs-2407-10132)
 - 2024: [Part-Aware Unified Representation of Language and Skeleton for Zero-Shot Action Recognition.](https://dblp.org/rec/conf/cvpr/ZhuKG024)
 - 2024: [Part-aware Unified Representation of Language and Skeleton for Zero-shot Action Recognition.](https://dblp.org/rec/journals/corr/abs-2406-13327)
 - 2024: [Physics-Informed Knowledge Transfer for Underwater Monocular Depth Estimation.](https://dblp.org/rec/conf/eccv/YangGP24)

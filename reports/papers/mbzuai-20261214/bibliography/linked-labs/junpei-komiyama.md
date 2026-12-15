@@ -4,7 +4,7 @@ Canonical PI: Junpei Komiyama.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://jkomiyama.github.io/](https://jkomiyama.github.io/).
 
@@ -18,7 +18,8 @@ Lab / PI page: [https://jkomiyama.github.io/](https://jkomiyama.github.io/).
 - 2026: [Prefix-Denoising Consistency: Test-Time Verification for Diffusion Language Models](https://doi.org/10.48550/arxiv.2608.25311) [native school attribution held]
 - 2026: [Privileged Solutions or Context-Induced Teacher Behavior? Dissecting On-Policy Self-Distillation](https://doi.org/10.48550/arxiv.2608.09228) [native school attribution held]
 - 2026: [Regret Analysis of Retry-Based Bandits](https://doi.org/10.48550/arxiv.2605.20854) [native school attribution held]
-- 2026: [Reliable Chain-of-Thought via Prefix Consistency](https://doi.org/10.48550/arxiv.2605.07654) [native school attribution held]
+- 2026: [Reliable Chain-of-Thought via Prefix Consistency](https://openalex.org/W7160968614) [native school attribution held]
+- 2026: [Reliable Chain-of-Thought via Prefix Consistency](https://doi.org/10.48550/arxiv.2605.07654)
 - 2026: [Self-Adapting Group of Experts for Multi-Agent Reasoning](https://doi.org/10.48550/arxiv.2609.35412) [native school attribution held]
 - 2025: [Bootstrap False Discovery Control Under Dependence, with an Application to Portfolio Anomalies](https://doi.org/10.2139/ssrn.5935894)
 - 2025: [Correlated False Discoveries and Asset Pricing Anomalies](https://doi.org/10.2139/ssrn.5168511)

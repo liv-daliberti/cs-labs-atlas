@@ -4,7 +4,7 @@ Canonical PI: Samuel Horváth.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://sites.google.com/view/samuelhorvath](https://sites.google.com/view/samuelhorvath).
 
@@ -35,7 +35,7 @@ Lab / PI page: [https://sites.google.com/view/samuelhorvath](https://sites.googl
 - 2025: [Aequa: Fair Model Rewards in Collaborative Learning via Slimmable Networks.](https://dblp.org/rec/journals/corr/abs-2502-04850)
 - 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/tmlr/TastanHN25)
 - 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/corr/abs-2501-12344)
-- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed](https://doi.org/10.48550/arxiv.2406.04443) [metadata conflict retained] [native school attribution held]
+- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed](https://doi.org/10.48550/arxiv.2406.04443) [metadata conflict retained]
 - 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed.](https://dblp.org/rec/conf/icml/ChezhegovKSBGH025)
 - 2025: [Collaborative and Efficient Personalization with Mixtures of Adaptors](https://doi.org/10.48550/arxiv.2410.03497) [metadata conflict retained]
 - 2025: [Collaborative and Efficient Personalization with Mixtures of Adaptors.](https://dblp.org/rec/conf/cpal/AlmansooriHT25)
@@ -45,10 +45,10 @@ Lab / PI page: [https://sites.google.com/view/samuelhorvath](https://sites.googl
 - 2025: [Decentralized Personalized Federated Learning](https://doi.org/10.48550/arxiv.2406.06520) [metadata conflict retained]
 - 2025: [Differentially Private Clipped-SGD: High-Probability Convergence with Arbitrary Clipping Level.](https://dblp.org/rec/journals/corr/abs-2507-23512) [metadata conflict retained]
 - 2025: [Double Momentum and Error Feedback for Clipping with Fast Rates and Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2502-11682) [native school attribution held]
-- 2025: [FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training](https://doi.org/10.48550/arxiv.2411.07837) [metadata conflict retained] [native school attribution held]
+- 2025: [FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training](https://doi.org/10.48550/arxiv.2411.07837) [metadata conflict retained]
 - 2025: [FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training.](https://dblp.org/rec/conf/icml/ZmushkoB0H25)
 - 2025: [Faster Than SVD, Smarter Than SGD: The OPLoRA Alternating Update.](https://dblp.org/rec/journals/corr/abs-2509-19977)
-- 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning](https://doi.org/10.48550/arxiv.2410.03042) [metadata conflict retained] [native school attribution held]
+- 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning](https://doi.org/10.48550/arxiv.2410.03042) [metadata conflict retained]
 - 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning.](https://dblp.org/rec/conf/cpal/TastanHTN25)
 - 2025: [Fishing For Cheap And Efficient Pruners At Initialization.](https://dblp.org/rec/journals/corr/abs-2502-11450) [metadata conflict retained]
 - 2025: [Flashback: Understanding and Mitigating Forgetting in Federated Learning](https://doi.org/10.1109/flta67013.2025.11336384) [native school attribution held]
@@ -69,7 +69,7 @@ Lab / PI page: [https://sites.google.com/view/samuelhorvath](https://sites.googl
 - 2025: [Simple Stepsize for Quasi-Newton Methods with Global Convergence Guarantees.](https://dblp.org/rec/journals/corr/abs-2508-19712)
 - 2025: [Stochastic Self-Organization in Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2510-00685) [metadata conflict retained] [native school attribution held]
 - 2025: [Towards a Unified Framework for Split Learning.](https://dblp.org/rec/conf/euromlsys/RadovicCHPV25) [native school attribution held]
-- 2025: [Vanishing Feature: Diagnosing Model Merging and Beyond](https://doi.org/10.48550/arxiv.2402.05966) [metadata conflict retained] [native school attribution held]
+- 2025: [Vanishing Feature: Diagnosing Model Merging and Beyond](https://doi.org/10.48550/arxiv.2402.05966) [metadata conflict retained]
 - 2025: [Vanishing Feature: Diagnosing Model Merging and Beyond.](https://dblp.org/rec/conf/cpal/QuH25)
 - 2025: [Who to Trust? Aggregating Client Knowledge in Logit-Based Federated Learning.](https://dblp.org/rec/journals/corr/abs-2509-15147) [metadata conflict retained]
 - 2025: [Who to Trust? Aggregating Client Predictions in Federated Distillation](https://doi.org/10.48550/arxiv.2509.15147) [metadata conflict retained] [native school attribution held]
@@ -97,11 +97,11 @@ Lab / PI page: [https://sites.google.com/view/samuelhorvath](https://sites.googl
 - 2024: [Initialization using Update Approximation is a Silver Bullet for Extremely Efficient Low-Rank Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2411-19557) [native school attribution held]
 - 2024: [Low-Resource Machine Translation through the Lens of Personalized Federated Learning.](https://dblp.org/rec/conf/emnlp/MoskvoretskiiTB24)
 - 2024: [Low-Resource Machine Translation through the Lens of Personalized Federated Learning.](https://dblp.org/rec/journals/corr/abs-2406-12564)
-- 2024: [Maestro: Uncovering Low-Rank Structures via Trainable Decomposition](https://doi.org/10.48550/arxiv.2308.14929) [metadata conflict retained] [native school attribution held]
+- 2024: [Maestro: Uncovering Low-Rank Structures via Trainable Decomposition](https://doi.org/10.48550/arxiv.2308.14929) [metadata conflict retained]
 - 2024: [Maestro: Uncovering Low-Rank Structures via Trainable Decomposition.](https://dblp.org/rec/conf/icml/HorvathLR024)
 - 2024: [Methods for Convex (L0,L1)-Smooth Optimization: Clipping, Acceleration, and Adaptivity.](https://dblp.org/rec/journals/corr/abs-2409-14989) [metadata conflict retained]
 - 2024: [Methods with Local Steps and Random Reshuffling for Generally Smooth Non-Convex Federated Optimization.](https://dblp.org/rec/journals/corr/abs-2412-02781)
-- 2024: [PaDPaF: Partial Disentanglement with Partially-Federated GANs](https://doi.org/10.48550/arxiv.2212.03836) [metadata conflict retained] [native school attribution held]
+- 2024: [PaDPaF: Partial Disentanglement with Partially-Federated GANs](https://doi.org/10.48550/arxiv.2212.03836) [metadata conflict retained]
 - 2024: [PaDPaF: Partial Disentanglement with Partially-Federated GANs.](https://dblp.org/rec/journals/tmlr/AlmansooriH024)
 - 2024: [Redefining Contributions: Shapley-Driven Federated Learning](https://doi.org/10.24963/ijcai.2024/554) [native school attribution held]
 - 2024: [Redefining Contributions: Shapley-Driven Federated Learning.](https://dblp.org/rec/conf/ijcai/TastanFAHN24)
@@ -117,7 +117,7 @@ Lab / PI page: [https://sites.google.com/view/samuelhorvath](https://sites.googl
 - 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities.](https://dblp.org/rec/conf/nips/TupitsaAW0NHG23)
 - 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities.](https://dblp.org/rec/journals/corr/abs-2311-04611)
 - 2023: [Clip21: Error Feedback for Gradient Clipping.](https://dblp.org/rec/journals/corr/abs-2305-18929)
-- 2023: [Convergence of Proximal Point and Extragradient-Based Methods Beyond Monotonicity: the Case of Negative Comonotonicity](https://doi.org/10.48550/arxiv.2210.13831) [native school attribution held]
+- 2023: [Convergence of Proximal Point and Extragradient-Based Methods Beyond Monotonicity: the Case of Negative Comonotonicity](https://doi.org/10.48550/arxiv.2210.13831)
 - 2023: [Convergence of Proximal Point and Extragradient-Based Methods Beyond Monotonicity: the Case of Negative Comonotonicity.](https://dblp.org/rec/conf/icml/GorbunovTHG23)
 - 2023: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks.](https://dblp.org/rec/journals/corr/abs-2312-11230)
 - 2023: [Efficient Conformal Prediction under Data Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2312-15799) [metadata conflict retained]
@@ -131,7 +131,7 @@ Lab / PI page: [https://sites.google.com/view/samuelhorvath](https://sites.googl
 - 2023: [High-Probability Convergence for Composite and Distributed Stochastic Minimization and Variational Inequalities with Heavy-Tailed Noise.](https://dblp.org/rec/journals/corr/abs-2310-01860) [metadata conflict retained]
 - 2023: [Improving Performance of Private Federated Models in Medical Image Analysis.](https://dblp.org/rec/journals/corr/abs-2304-05127)
 - 2023: [Maestro: Uncovering Low-Rank Structures via Trainable Decomposition.](https://dblp.org/rec/journals/corr/abs-2308-14929) [metadata conflict retained]
-- 2023: [On Biased Compression for Distributed Learning](https://doi.org/10.48550/arxiv.2002.12410) [metadata conflict retained] [native school attribution held]
+- 2023: [On Biased Compression for Distributed Learning](https://doi.org/10.48550/arxiv.2002.12410) [metadata conflict retained]
 - 2023: [On Biased Compression for Distributed Learning.](https://dblp.org/rec/journals/jmlr/BeznosikovHRS23)
 - 2023: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2305-18285) [metadata conflict retained]
 - 2023: [Stochastic distributed learning with gradient quantization and double-variance reduction.](https://dblp.org/rec/journals/oms/HorvathKMRS23) [metadata conflict retained]
@@ -147,7 +147,7 @@ Lab / PI page: [https://sites.google.com/view/samuelhorvath](https://sites.googl
 - 2022: [FedShuffle: Recipes for Better Use of Local Work in Federated Learning.](https://dblp.org/rec/journals/tmlr/HorvathSXRR22)
 - 2022: [FedShuffle: Recipes for Better Use of Local Work in Federated Learning.](https://dblp.org/rec/journals/corr/abs-2204-13169) [native school attribution held]
 - 2022: [Granger Causality using Neural Networks.](https://dblp.org/rec/journals/corr/abs-2208-03703)
-- 2022: [Natural Compression for Distributed Deep Learning](https://doi.org/10.48550/arxiv.1905.10988) [metadata conflict retained] [native school attribution held]
+- 2022: [Natural Compression for Distributed Deep Learning](https://doi.org/10.48550/arxiv.1905.10988) [metadata conflict retained]
 - 2022: [Natural Compression for Distributed Deep Learning.](https://dblp.org/rec/conf/msml/HorvathHHSCR22)
 - 2022: [Optimal Client Sampling for Federated Learning.](https://dblp.org/rec/journals/tmlr/ChenHR22)
 - 2022: [Partial Disentanglement with Partially-Federated GANs (PaDPaF).](https://dblp.org/rec/journals/corr/abs-2212-03836) [metadata conflict retained]

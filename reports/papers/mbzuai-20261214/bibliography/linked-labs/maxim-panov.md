@@ -4,7 +4,7 @@ Canonical PI: Maxim Panov.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -33,7 +33,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Accuracy of Gaussian approximation for high-dimensional posterior distributions](https://doi.org/10.3150/21-bej1412) [native school attribution held]
 - 2025: [Adaptive Cumulative Mass Calibration with Conformal Prediction](https://doi.org/10.48550/arxiv.2505.15437) [metadata conflict retained] [native school attribution held]
 - 2025: [Adaptive Temperature Scaling with Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2505-15437) [metadata conflict retained]
-- 2025: [Automatic Adaptive Conformal Inference for Time Series Forecasting](https://doi.org/10.1007/978-3-031-88036-0_16) [metadata conflict retained] [native school attribution held]
+- 2025: [Automatic Adaptive Conformal Inference for Time Series Forecasting](https://doi.org/10.1007/978-3-031-88036-0_16) [metadata conflict retained]
 - 2025: [Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph.](https://dblp.org/rec/journals/tacl/VashurinFVRVTPXSGPBNPS25) [native school attribution held]
 - 2025: [CoCoA: A Generalized Approach to Uncertainty Quantification by Integrating Confidence and Consistency of LLM Outputs.](https://dblp.org/rec/journals/corr/abs-2502-04964) [metadata conflict retained]
 - 2025: [CoCoA: A Minimum Bayes Risk Framework Bridging Confidence and Consistency for Uncertainty Quantification in LLMs](https://doi.org/10.52202/085713-3546)
@@ -42,7 +42,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval Augmented Generation.](https://dblp.org/rec/journals/corr/abs-2505-21072)
 - 2025: [From Risk to Uncertainty: Generating Predictive Uncertainty Measures via Bayesian Estimation](https://doi.org/10.48550/arxiv.2402.10727) [metadata conflict retained] [native school attribution held]
 - 2025: [From Risk to Uncertainty: Generating Predictive Uncertainty Measures via Bayesian Estimation.](https://dblp.org/rec/conf/iclr/KotelevskiiK0MP25)
-- 2025: [Learning Confident Classifiers in the Presence of Label Noise.](https://dblp.org/rec/conf/sdm/HashmiZKAYP025) [native school attribution held]
+- 2025: [Learning Confident Classifiers in the Presence of Label Noise.](https://dblp.org/rec/conf/sdm/HashmiZKAYP025)
 - 2025: [Multidimensional Uncertainty Quantification via Optimal Transport.](https://dblp.org/rec/journals/corr/abs-2509-22380)
 - 2025: [Neural Optimal Transport Meets Multivariate Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2509-25444)
 - 2025: [Probabilistic Conformal Prediction with Approximate Conditional Validity](https://doi.org/10.48550/arxiv.2407.01794) [metadata conflict retained] [native school attribution held]
@@ -67,7 +67,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2024: [Conditionally valid Probabilistic Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2407-01794) [metadata conflict retained]
 - 2024: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks](https://doi.org/10.24963/ijcai.2024/788) [native school attribution held]
 - 2024: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks.](https://dblp.org/rec/conf/ijcai/KotelevskiiHN0P24)
-- 2024: [Distributed Bayesian Coresets](https://doi.org/10.1007/978-3-031-67008-4_21) [metadata conflict retained] [native school attribution held]
+- 2024: [Distributed Bayesian Coresets](https://doi.org/10.1007/978-3-031-67008-4_21) [metadata conflict retained]
 - 2024: [Efficient Conformal Prediction under Data Heterogeneity](https://doi.org/10.48550/arxiv.2312.15799) [metadata conflict retained]
 - 2024: [Efficient Conformal Prediction under Data Heterogeneity.](https://dblp.org/rec/conf/aistats/PlassierKRNVFH024)
 - 2024: [Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification.](https://dblp.org/rec/conf/acl/FadeevaRSPLMTKP24)

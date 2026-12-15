@@ -4,7 +4,7 @@ Canonical PI: Eric Xing.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://sailing-lab.github.io](https://sailing-lab.github.io).
 
@@ -54,14 +54,14 @@ Lab / PI page: [https://sailing-lab.github.io](https://sailing-lab.github.io).
 - 2025: [A call for built-in biosecurity safeguards for generative AI tools](https://doi.org/10.1038/s41587-025-02650-8) [native school attribution held]
 - 2025: [A foundation model of transcription across human cell types](https://doi.org/10.1038/s41586-024-08391-z) [native school attribution held]
 - 2025: [AIDO.Tissue: Spatial Cell-Guided Pretraining for Scalable Spatial Transcriptomics Foundation Model](https://doi.org/10.1101/2025.07.04.663102) [native school attribution held]
-- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained] [native school attribution held]
+- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained]
 - 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect.](https://dblp.org/rec/conf/coling/ShangAK0AEMRMNV25)
 - 2025: [Beyond the Black Box: Identifiable Interpretation and Control in Generative Models via Causal Minimality.](https://dblp.org/rec/journals/corr/abs-2512-10720)
 - 2025: [Bridging Streaming Continual Learning via In-Context Large Tabular Models.](https://dblp.org/rec/journals/corr/abs-2512-11668) [metadata conflict retained]
 - 2025: [CITER: Collaborative Inference for Efficient Large Language Model Decoding with Token-Level Routing.](https://dblp.org/rec/journals/corr/abs-2502-01976) [native school attribution held]
 - 2025: [CReLeRI: Explainable, Concept-centric, Representation, Learning, Reasoning, and Interaction Video Analysis System.](https://dblp.org/rec/conf/mm/PerezYZMTMSPKVW25)
-- 2025: [Causal Representation Learning from Multimodal Biomedical Observations](https://doi.org/10.48550/arxiv.2411.06518) [metadata conflict retained]
-- 2025: [Causal Representation Learning from Multimodal Biomedical Observations.](https://dblp.org/rec/conf/iclr/SunK0LL0ZZYSSXZ25) [native school attribution held]
+- 2025: [Causal Representation Learning from Multimodal Biomedical Observations](https://doi.org/10.48550/arxiv.2411.06518) [metadata conflict retained] [native school attribution held]
+- 2025: [Causal Representation Learning from Multimodal Biomedical Observations.](https://dblp.org/rec/conf/iclr/SunK0LL0ZZYSSXZ25)
 - 2025: [Critique of World Model](https://doi.org/10.48550/arxiv.2507.05169) [metadata conflict retained] [native school attribution held]
 - 2025: [Critiques of World Models.](https://dblp.org/rec/journals/corr/abs-2507-05169) [metadata conflict retained]
 - 2025: [Data Mixing Optimization for Supervised Fine-Tuning of Large Language Models.](https://dblp.org/rec/conf/icml/Li0X25)
@@ -76,7 +76,7 @@ Lab / PI page: [https://sailing-lab.github.io](https://sailing-lab.github.io).
 - 2025: [EvoLM: In Search of Lost Training Dynamics for Language Model Reasoning.](https://dblp.org/rec/conf/nips/QiNAZLDXKZ25)
 - 2025: [Faster Video Diffusion with Trainable Sparse Attention](https://doi.org/10.52202/085713-5099) [native school attribution held]
 - 2025: [Faster Video Diffusion with Trainable Sparse Attention.](https://dblp.org/rec/conf/nips/ZhangCHLLSXZ25)
-- 2025: [Follow My Instruction and Spill the Beans: Scalable Data Extraction from Retrieval-Augmented Generation Systems](https://doi.org/10.48550/arxiv.2402.17840) [metadata conflict retained] [native school attribution held]
+- 2025: [Follow My Instruction and Spill the Beans: Scalable Data Extraction from Retrieval-Augmented Generation Systems](https://doi.org/10.48550/arxiv.2402.17840) [metadata conflict retained]
 - 2025: [Follow My Instruction and Spill the Beans: Scalable Data Extraction from Retrieval-Augmented Generation Systems.](https://dblp.org/rec/conf/iclr/QiZXKL25)
 - 2025: [General Agentic Planning Through Simulative Reasoning with World Models](https://doi.org/10.48550/arxiv.2507.23773) [metadata conflict retained]
 - 2025: [Generative AI for Biosciences: Emerging Threats and Roadmap to Biosecurity.](https://dblp.org/rec/journals/corr/abs-2510-15975)
@@ -112,8 +112,9 @@ Lab / PI page: [https://sailing-lab.github.io](https://sailing-lab.github.io).
 - 2025: [Scaling Long Context Training Data by Long-Distance Referrals.](https://dblp.org/rec/conf/iclr/0001HY00X025)
 - 2025: [Scaling Structure Aware Virtual Screening to Billions of Molecules with SPRINT.](https://openalex.org/W4407800876) [native school attribution held]
 - 2025: [SimuRA: Towards General Goal-Oriented Agent via Simulative Reasoning Architecture with LLM-Based World Model.](https://dblp.org/rec/journals/corr/abs-2507-23773) [metadata conflict retained]
+- 2025: [SmartCLIP: Modular Vision-language Alignment with Identification Guarantees](https://openalex.org/W6979264245) [native school attribution held]
 - 2025: [SmartCLIP: Modular Vision-language Alignment with Identification Guarantees.](https://dblp.org/rec/conf/cvpr/XieL0Y0X0Z25)
-- 2025: [SmartCLIP: Modular Vision-language Alignment with Identification Guarantees.](https://dblp.org/rec/journals/corr/abs-2507-22264) [native school attribution held]
+- 2025: [SmartCLIP: Modular Vision-language Alignment with Identification Guarantees.](https://dblp.org/rec/journals/corr/abs-2507-22264)
 - 2025: [Step-Aware Policy Optimization for Reasoning in Diffusion Large Language Models.](https://dblp.org/rec/journals/corr/abs-2510-01544)
 - 2025: [Synthesizing Privacy-Preserving Text Data via Finetuning *without* Finetuning Billion-Scale LLMs.](https://dblp.org/rec/conf/icml/TanXXHW25)
 - 2025: [Synthesizing Privacy-Preserving Text Data via Finetuning without Finetuning Billion-Scale LLMs.](https://dblp.org/rec/journals/corr/abs-2503-12347) [native school attribution held]
@@ -167,13 +168,13 @@ Lab / PI page: [https://sailing-lab.github.io](https://sailing-lab.github.io).
 - 2024: [Iterative Graph Self-Distillation.](https://dblp.org/rec/journals/tkde/ZhangLLZTLX24) [metadata conflict retained]
 - 2024: [LMSYS-Chat-1M: A Large-Scale Real-World LLM Conversation Dataset](https://doi.org/10.48550/arxiv.2309.11998) [metadata conflict retained] [native school attribution held]
 - 2024: [LMSYS-Chat-1M: A Large-Scale Real-World LLM Conversation Dataset.](https://dblp.org/rec/conf/iclr/ZhengC0LZW00LXG24)
-- 2024: [LQ-LoRA: Low-rank Plus Quantized Matrix Decomposition for Efficient Language Model Finetuning](https://doi.org/10.48550/arxiv.2311.12023) [metadata conflict retained] [native school attribution held]
+- 2024: [LQ-LoRA: Low-rank Plus Quantized Matrix Decomposition for Efficient Language Model Finetuning](https://doi.org/10.48550/arxiv.2311.12023) [metadata conflict retained]
 - 2024: [LQ-LoRA: Low-rank plus Quantized Matrix Decomposition for Efficient Language Model Finetuning.](https://dblp.org/rec/conf/iclr/GuoGXK24)
 - 2024: [Learning Discrete Concepts in Latent Hierarchical Models](https://doi.org/10.52202/079017-1165)
 - 2024: [Learning Discrete Concepts in Latent Hierarchical Models.](https://dblp.org/rec/conf/nips/Kong0HXC024)
 - 2024: [Learning Discrete Concepts in Latent Hierarchical Models.](https://dblp.org/rec/journals/corr/abs-2406-00519)
 - 2024: [Learning to Prompt Segment Anything Models.](https://dblp.org/rec/journals/corr/abs-2401-04651) [native school attribution held]
-- 2024: [MixMask: Revisiting Masking Strategy for Siamese ConvNets](https://doi.org/10.48550/arxiv.2210.11456) [metadata conflict retained] [native school attribution held]
+- 2024: [MixMask: Revisiting Masking Strategy for Siamese ConvNets](https://doi.org/10.48550/arxiv.2210.11456) [metadata conflict retained]
 - 2024: [MixMask: Revisiting Masking Strategy for Siamese ConvNets.](https://dblp.org/rec/conf/bmvc/VishniakovXS24)
 - 2024: [Mixture of Experts Enable Efficient and Effective Protein Understanding and Design](https://doi.org/10.1101/2024.11.29.625425) [native school attribution held]
 - 2024: [MobiLlama: Towards Accurate and Lightweight Fully Transparent GPT.](https://dblp.org/rec/journals/corr/abs-2402-16840) [native school attribution held]
@@ -226,13 +227,13 @@ Lab / PI page: [https://sailing-lab.github.io](https://sailing-lab.github.io).
 - 2023: [DISTFLASHATTN: Distributed Memory-efficient Attention for Long-context LLMs Training](https://doi.org/10.48550/arxiv.2310.03294) [metadata conflict retained]
 - 2023: [Defending Against Malicious Behaviors in Federated Learning with Blockchain.](https://dblp.org/rec/journals/corr/abs-2307-00543)
 - 2023: [Does compressing activations help model parallel training?](https://dblp.org/rec/journals/corr/abs-2301-02654)
-- 2023: [Exploring Transformer Backbones for Heterogeneous Treatment Effect Estimation](https://doi.org/10.48550/arxiv.2202.01336) [native school attribution held]
+- 2023: [Exploring Transformer Backbones for Heterogeneous Treatment Effect Estimation](https://doi.org/10.48550/arxiv.2202.01336)
 - 2023: [Exploring Transformer Backbones for Heterogeneous Treatment Effect Estimation.](https://dblp.org/rec/journals/tmlr/ZhangZLLX23)
 - 2023: [FedNAR: Federated Optimization with Normalized Annealing Regularization](https://doi.org/10.52202/075280-3267)
 - 2023: [FedNAR: Federated Optimization with Normalized Annealing Regularization.](https://dblp.org/rec/conf/nips/LiLTHX023)
 - 2023: [FedNAR: Federated Optimization with Normalized Annealing Regularization.](https://dblp.org/rec/journals/corr/abs-2310-03163)
 - 2023: [Federated Learning as Variational Inference: A Scalable Expectation Propagation Approach.](https://dblp.org/rec/conf/iclr/GuoGWGKX23)
-- 2023: [Federated Learning as Variational Inference: A Scalable Expectation Propagation Approach.](https://dblp.org/rec/journals/corr/abs-2302-04228) [native school attribution held]
+- 2023: [Federated Learning as Variational Inference: A Scalable Expectation Propagation Approach.](https://dblp.org/rec/journals/corr/abs-2302-04228)
 - 2023: [Federated Partially Supervised Learning With Limited Decentralized Medical Images.](https://dblp.org/rec/journals/tmi/DongKVX23) [metadata conflict retained]
 - 2023: [Fusing Models with Complementary Expertise.](https://dblp.org/rec/journals/corr/abs-2310-01542) [metadata conflict retained]
 - 2023: [GLaMM: Pixel Grounding Large Multimodal Model.](https://dblp.org/rec/journals/corr/abs-2311-03356)
@@ -280,24 +281,25 @@ Lab / PI page: [https://sailing-lab.github.io](https://sailing-lab.github.io).
 - 2023: [Understanding Masked Autoencoders via Hierarchical Latent Variable Models.](https://dblp.org/rec/journals/corr/abs-2306-04898)
 - 2023: [Weakly Supervised 3D Open-vocabulary Segmentation](https://doi.org/10.52202/075280-2325)
 - 2023: [Weakly Supervised 3D Open-vocabulary Segmentation.](https://dblp.org/rec/conf/nips/LiuZZXYETXL23)
-- 2022: [A Fast Knowledge Distillation Framework for Visual Recognition.](https://dblp.org/rec/conf/eccv/ShenX22) [native school attribution held]
+- 2022: [A Fast Knowledge Distillation Framework for Visual Recognition.](https://dblp.org/rec/conf/eccv/ShenX22)
 - 2022: [AMP: Automatically Finding Model Parallel Strategies with Heterogeneity Awareness](https://doi.org/10.52202/068431-0480)
 - 2022: [AMP: Automatically Finding Model Parallel Strategies with Heterogeneity Awareness.](https://dblp.org/rec/conf/nips/LiWXZ22)
 - 2022: [AMP: Automatically Finding Model Parallel Strategies with Heterogeneity Awareness.](https://dblp.org/rec/journals/corr/abs-2210-07297)
 - 2022: [ASDOT: Any-Shot Data-to-Text Generation with Pretrained Language Models.](https://dblp.org/rec/conf/emnlp/Xiang0ZXH22) [native school attribution held]
 - 2022: [ASDOT: Any-Shot Data-to-Text Generation with Pretrained Language Models.](https://dblp.org/rec/journals/corr/abs-2210-04325)
-- 2022: [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning](https://doi.org/10.48550/arxiv.2201.12023) [native school attribution held]
+- 2022: [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning](https://doi.org/10.48550/arxiv.2201.12023)
 - 2022: [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning.](https://dblp.org/rec/conf/osdi/ZhengLZZCHWXZXG22)
 - 2022: [BertNet: Harvesting Knowledge Graphs from Pretrained Language Models.](https://dblp.org/rec/journals/corr/abs-2206-14268)
 - 2022: [Betty: An Automatic Differentiation Library for Multilevel Optimization.](https://dblp.org/rec/journals/corr/abs-2207-02849) [metadata conflict retained]
 - 2022: [Can Transformers be Strong Treatment Effect Estimators?](https://dblp.org/rec/journals/corr/abs-2202-01336)
 - 2022: [DNB: A Joint Learning Framework for Deep Bayesian Nonparametric Clustering.](https://dblp.org/rec/journals/tnn/WangNJWZX22) [metadata conflict retained]
-- 2022: [Data-Free Neural Architecture Search via Recursive Label Calibration.](https://dblp.org/rec/conf/eccv/LiuSLXCL22) [native school attribution held]
+- 2022: [Data-Free Neural Architecture Search via Recursive Label Calibration](https://doi.org/10.48550/arxiv.2112.02086) [native school attribution held]
+- 2022: [Data-Free Neural Architecture Search via Recursive Label Calibration.](https://dblp.org/rec/conf/eccv/LiuSLXCL22)
 - 2022: [Dropout as a Regularizer of Interaction Effects](https://doi.org/10.48550/arxiv.2007.00823)
 - 2022: [Dropout as a Regularizer of Interaction Effects.](https://dblp.org/rec/conf/aistats/LengerichXC22)
 - 2022: [Efficient (Soft) Q-Learning for Text Generation with Limited Good Data.](https://dblp.org/rec/conf/emnlp/GuoT0XH22) [native school attribution held]
 - 2022: [Expeditious Saliency-guided Mix-up through Random Gradient Thresholding.](https://dblp.org/rec/journals/corr/abs-2212-04875)
-- 2022: [Federated Partially Supervised Learning With Limited Decentralized Medical Images](https://doi.org/10.1109/tmi.2022.3231017) [metadata conflict retained] [native school attribution held]
+- 2022: [Federated Partially Supervised Learning With Limited Decentralized Medical Images](https://doi.org/10.1109/tmi.2022.3231017) [metadata conflict retained]
 - 2022: [Gene Set Priorization Guided by Regulatory Networks with p-values through Kernel Mixed Model.](https://dblp.org/rec/conf/recomb/WangLWX22)
 - 2022: [Kernel Mixed Model for Transcriptome Association Study.](https://dblp.org/rec/journals/jcb/WangLXW22) [native school attribution held]
 - 2022: [Learning from Mistakes - a Framework for Neural Architecture Search.](https://dblp.org/rec/conf/aaai/GargZSHXX22) [native school attribution held]
@@ -312,7 +314,7 @@ Lab / PI page: [https://sailing-lab.github.io](https://sailing-lab.github.io).
 - 2022: [Negational symmetry of quantum neural networks for binary pattern classification.](https://dblp.org/rec/journals/pr/DongKVX22) [native school attribution held]
 - 2022: [Nonuniform-to-Uniform Quantization: Towards Accurate Quantization via Generalized Straight-Through Estimation.](https://dblp.org/rec/conf/cvpr/LiuCHXS22) [native school attribution held]
 - 2022: [On Optimizing the Communication of Model Parallelism.](https://dblp.org/rec/journals/corr/abs-2211-05322)
-- 2022: [Prototypical Graph Contrastive Learning](https://doi.org/10.1109/tnnls.2022.3191086) [metadata conflict retained] [native school attribution held]
+- 2022: [Prototypical Graph Contrastive Learning](https://doi.org/10.1109/tnnls.2022.3191086) [metadata conflict retained]
 - 2022: [RLPrompt: Optimizing Discrete Text Prompts With Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2205-12548)
 - 2022: [RLPrompt: Optimizing Discrete Text Prompts with Reinforcement Learning.](https://dblp.org/rec/conf/emnlp/DengWHWGSSXH22) [native school attribution held]
 - 2022: [Rare Gems: Finding Lottery Tickets at Initialization](https://doi.org/10.52202/068431-1056)
@@ -321,7 +323,7 @@ Lab / PI page: [https://sailing-lab.github.io](https://sailing-lab.github.io).
 - 2022: [SDQ: Stochastic Differentiable Quantization with Mixed Precision.](https://dblp.org/rec/conf/icml/HuangS0LHWXC22)
 - 2022: [SDQ: Stochastic Differentiable Quantization with Mixed Precision.](https://dblp.org/rec/journals/corr/abs-2206-04459)
 - 2022: [Semantic-Aligned Matching for Enhanced DETR Convergence and Multi-Scale Feature Fusion.](https://dblp.org/rec/journals/corr/abs-2207-14172)
-- 2022: [Sliced Recursive Transformer.](https://dblp.org/rec/conf/eccv/ShenLX22) [native school attribution held]
+- 2022: [Sliced Recursive Transformer.](https://dblp.org/rec/conf/eccv/ShenLX22)
 - 2022: [Stochastic Neural Networks with Infinite Width are Deterministic](https://doi.org/10.48550/arxiv.2201.12724)
 - 2022: [Stochastic Neural Networks with Infinite Width are Deterministic.](https://dblp.org/rec/journals/corr/abs-2201-12724)
 - 2022: [Technology readiness levels for machine learning systems](https://doi.org/10.1038/s41467-022-33128-9)

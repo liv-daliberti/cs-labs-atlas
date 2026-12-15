@@ -4,7 +4,7 @@ Canonical PI: Abdalla Swikir.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://sites.google.com/view/swikir/home](https://sites.google.com/view/swikir/home).
 
@@ -29,17 +29,17 @@ Lab / PI page: [https://sites.google.com/view/swikir/home](https://sites.google.
 - 2025: [Enhanced Robotic Navigation in Deformable Environments using Learning from Demonstration and Dynamic Modulation.](https://dblp.org/rec/journals/corr/abs-2506-20376)
 - 2025: [Evaluating Human-Robot Skill Gaps in Electrical Circuit Inspection: A New Electronic Task Board for Benchmarking Manipulation.](https://dblp.org/rec/conf/icra/SoSAH25) [native school attribution held]
 - 2025: [IBSA Joint: A Fully Integrated Bi-Stiffness Actuator Joint for Precise Energy Transfer Timing in Explosive Motion Tasks.](https://dblp.org/rec/conf/humanoids/YildirimFORSSMH25) [native school attribution held]
-- 2025: [LLM-as-BT-Planner: Leveraging LLMs for Behavior Tree Generation in Robot Task Planning](https://doi.org/10.48550/arxiv.2409.10444) [metadata conflict retained] [native school attribution held]
+- 2025: [LLM-as-BT-Planner: Leveraging LLMs for Behavior Tree Generation in Robot Task Planning](https://doi.org/10.48550/arxiv.2409.10444) [metadata conflict retained]
 - 2025: [LLM-as-BT-Planner: Leveraging LLMs for Behavior Tree Generation in Robot Task Planning.](https://dblp.org/rec/conf/icra/AoWWSH25)
 - 2025: [MonLog: MONotonic-Constrained LOGistic Regressions for Automated Safety Curve Design.](https://dblp.org/rec/conf/icra/MeloneKMSH25) [native school attribution held]
-- 2025: [Reinforcement Learning for Legged Robots: Truncated Quantile Critics with Path Following Tracking](https://doi.org/10.1007/978-3-031-89471-8_42) [native school attribution held]
+- 2025: [Reinforcement Learning for Legged Robots: Truncated Quantile Critics with Path Following Tracking](https://doi.org/10.1007/978-3-031-89471-8_42)
 - 2025: [Safe and Stable Neural Network Dynamical Systems for Robot Motion Planning.](https://dblp.org/rec/journals/corr/abs-2511-20593)
 - 2025: [Scalable Learning of High-Dimensional Demonstrations with Composition of Linear Parameter Varying Dynamical Systems.](https://dblp.org/rec/conf/iros/AgrawalKCBJHS25) [native school attribution held]
 - 2025: [Scalable Learning of High-Dimensional Demonstrations with Composition of Linear Parameter Varying Dynamical Systems.](https://dblp.org/rec/journals/corr/abs-2507-03992)
 - 2025: [Stable Robot Motions on Manifolds: Learning Lyapunov-Constrained Neural Manifold ODEs.](https://dblp.org/rec/journals/corr/abs-2510-05707)
 - 2025: [StreamAgent: Towards Anticipatory Agents for Streaming Video Understanding.](https://dblp.org/rec/journals/corr/abs-2508-01875)
 - 2025: [TacDiffusion: Force-Domain Diffusion Policy for Precise Tactile Manipulation.](https://dblp.org/rec/conf/icra/WuCWCZBSHK25) [native school attribution held]
-- 2025: [Task-Oriented Visual Object Pose Estimation for Robot Manipulation: A Modular Approach](https://doi.org/10.1007/978-3-031-89471-8_37) [native school attribution held]
+- 2025: [Task-Oriented Visual Object Pose Estimation for Robot Manipulation: A Modular Approach](https://doi.org/10.1007/978-3-031-89471-8_37)
 - 2024: [A Novel Variable Stiffness Suspension System for Improved Stability and Control of Tactile Mobile Manipulators.](https://dblp.org/rec/conf/iros/KuhnYFKSH24)
 - 2024: [Autonomous and Teleoperation Control of a Drawing Robot Avatar.](https://dblp.org/rec/conf/icra/ChenNSHH24)
 - 2024: [Autonomous and Teleoperation Control of a Drawing Robot Avatar.](https://dblp.org/rec/journals/corr/abs-2407-20156)

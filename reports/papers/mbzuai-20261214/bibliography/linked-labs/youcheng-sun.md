@@ -4,7 +4,7 @@ Canonical PI: Youcheng Sun.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://theyoucheng.github.io/](https://theyoucheng.github.io/).
 
@@ -13,7 +13,7 @@ Lab / PI page: [https://theyoucheng.github.io/](https://theyoucheng.github.io/).
 - 2026: [Agentic Planning for Symbolic Execution](https://doi.org/10.48550/arxiv.2608.06397) [native school attribution held]
 - 2026: [CAAI-ST: Constraint-Aware AI-Guided Seed Generation and Mutation for CPS-UAV System Testing.](https://dblp.org/rec/conf/sbst/RiazZS26) [native school attribution held]
 - 2026: [Causal Explanations for Image Classifiers.](https://dblp.org/rec/journals/jair/ChocklerKKS26) [native school attribution held]
-- 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/conf/euromlsys/DuWLPLSX26) [native school attribution held]
+- 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/conf/euromlsys/DuWLPLSX26)
 - 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/journals/corr/abs-2602-22942)
 - 2026: [Compartmentalization-Aware Automated Program Repair.](https://dblp.org/rec/journals/corr/abs-2603-09544) [native school attribution held]
 - 2026: [Exposing Hidden Interfaces: LLM-Guided Type Inference for Reverse Engineering macOS Private Frameworks.](https://dblp.org/rec/journals/corr/abs-2601-01673) [native school attribution held]
@@ -50,7 +50,7 @@ Lab / PI page: [https://theyoucheng.github.io/](https://theyoucheng.github.io/).
 - 2025: [SaFliTe: Fuzzing Autonomous Systems via Large Language Models.](https://dblp.org/rec/conf/taros/ZhuSMKNES25) [native school attribution held]
 - 2025: [Tapas are free! Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments.](https://dblp.org/rec/journals/corr/abs-2508-11425)
 - 2025: [The 4/δ Bound: Designing Predictable LLM-Verifier Systems for Formal Method Guarantee.](https://dblp.org/rec/journals/corr/abs-2512-02080)
-- 2025: [Towards Large Language Model Guided Kernel Direct Fuzzing.](https://dblp.org/rec/conf/fase/LiYZSZ25) [native school attribution held]
+- 2025: [Towards Large Language Model Guided Kernel Direct Fuzzing.](https://dblp.org/rec/conf/fase/LiYZSZ25)
 - 2025: [Towards Large Language Model Guided Kernel Direct Fuzzing.](https://dblp.org/rec/journals/corr/abs-2503-02301)
 - 2025: [Worst-Case Symbolic Constraints Analysis and Generalisation with Large Language Models.](https://dblp.org/rec/journals/corr/abs-2506-08171)
 - 2024: [Causal Explanations for Image Classifiers.](https://dblp.org/rec/journals/corr/abs-2411-08875)

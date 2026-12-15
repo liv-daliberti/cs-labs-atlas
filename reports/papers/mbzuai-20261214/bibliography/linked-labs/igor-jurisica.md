@@ -4,23 +4,23 @@ Canonical PI: Igor Jurisica.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person's own site(s) https://www.cs.toronto.edu/~juris (2026-12-12, robots honoured); the pages do not name MBZUAI or a post here, so they do not count under the website rule. The official profile https://web.archive.org/web/20260815071014id_/https://mbzuai.ac.ae/study/faculty/igor-jurisica/ lists no other site.
 
-- 2026: [A Truncated Serpin D1 Variant Regulates Adseverin-Dependent Actin Severing and Is Required for Osteoclastogenesis](https://doi.org/10.3390/cells15171607) [native school attribution held]
+- 2026: [A Truncated Serpin D1 Variant Regulates Adseverin-Dependent Actin Severing and Is Required for Osteoclastogenesis](https://doi.org/10.3390/cells15171607)
 - 2026: [Altered Complement and Tubular Mitochondrial Proteins Are Linked to Graft Loss in DSA+ Antibody–Mediated Rejection](https://doi.org/10.1681/asn.0000001224)
 - 2026: [An oncostatin M receptor and chloride intracellular channel 1 crosstalk drives key oncogenic pathways in glioblastoma](https://doi.org/10.1038/s41392-026-02723-3)
 - 2026: [B cells drive CD4 T cell immunosenescence and age-associated health decline](https://doi.org/10.1126/sciimmunol.adv7615)
 - 2026: [Evaluation of a Flicker-Free Screen for Patients with Computer Screen Intolerance, a Persisting Concussion Symptom](https://doi.org/10.1177/2689288x261446230)
-- 2026: [Extracellular Vimentin signaling in periodontitis and rheumatoid arthritis with special focus on leucine-rich repeat containing 15 binding](https://doi.org/10.1016/j.cellsig.2026.112807) [native school attribution held]
+- 2026: [Extracellular Vimentin signaling in periodontitis and rheumatoid arthritis with special focus on leucine-rich repeat containing 15 binding](https://doi.org/10.1016/j.cellsig.2026.112807)
 - 2026: [Galectin-1 Modulates Cell Adhesions, Cavin-1 Phosphorylation, and Vascular Permeability in Kidney Endothelial Cells—Insights From Proteomics, Phosphoproteomics, and Functional Studies](https://doi.org/10.1016/j.mcpro.2026.101655)
-- 2026: [LENS: a transferable neuromuscular signature of musculoskeletal pain intensity](https://doi.org/10.64898/2026.09.08.750203) [native school attribution held]
+- 2026: [LENS: a transferable neuromuscular signature of musculoskeletal pain intensity](https://doi.org/10.64898/2026.09.08.750203)
 - 2026: [Platform and adaptive trial designs for multidomain psoriatic arthritis: a conceptual framework](https://doi.org/10.1016/s2665-9913(26)00282-1)
 - 2026: [Proteome-Wide Mendelian Randomization in Ankylosing Spondylitis](https://doi.org/10.3899/jrheum.2026-0447.16)
-- 2026: [Proteomic Analyses of Early Versus Advanced Primary Open-Angle Glaucoma Uncover Biochemical Signatures Associated With Disease Staging](https://doi.org/10.1016/j.mcpro.2026.101625) [native school attribution held]
+- 2026: [Proteomic Analyses of Early Versus Advanced Primary Open-Angle Glaucoma Uncover Biochemical Signatures Associated With Disease Staging](https://doi.org/10.1016/j.mcpro.2026.101625)
 - 2026: [Role of BHLHE40 in synovial fibrosis during osteoarthritis](https://doi.org/10.1016/j.joca.2026.01.456)
-- 2026: [Seven deadly sins in artificial intelligence for digital medicine](https://doi.org/10.1038/s41746-026-02607-4) [native school attribution held]
+- 2026: [Seven deadly sins in artificial intelligence for digital medicine](https://doi.org/10.1038/s41746-026-02607-4)
 - 2026: [Spatial Transcriptomic Analysis of Progressing Oral Epithelial Dysplasia Reveals Unique Differentially Expressed Genes and Microenvironmental Changes](https://doi.org/10.1158/1541-7786.mcr-26-0216)
 - 2026: [Synovial transcriptomic signature associated with secondary arthrofibrosis of the shoulder](https://doi.org/10.21203/rs.3.rs-10986699/v1)
 - 2026: [Transcriptomic profiling of a novel gastric implantation model identifies mechanisms and pathways that drive implantation into explanted human peritoneum](https://doi.org/10.1038/s41417-026-01048-1)

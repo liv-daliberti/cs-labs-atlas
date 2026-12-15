@@ -4,7 +4,7 @@ Canonical PI: Abdulmotaleb El Saddik.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: The retained robots permission check belongs to the cited robots document, not a candidate-page response. It did not grant permission for the target body. The metaverse target is a prior discovery lead; no literal link from the cited faculty-profile original is claimed. Only these bounded observations are asserted; other archive availability and website absence remain unknown.
 
@@ -236,12 +236,12 @@ Website review: The retained robots permission check belongs to the cited robots
 - 2023: [3D Open-vocabulary Segmentation with Foundation Models.](https://dblp.org/rec/journals/corr/abs-2305-14093)
 - 2023: [3D Semantic Segmentation in the Wild: Learning Generalized Models for Adverse-Condition Point Clouds.](https://dblp.org/rec/conf/cvpr/Xiao0XRLGELX23) [native school attribution held]
 - 2023: [3D Semantic Segmentation in the Wild: Learning Generalized Models for Adverse-Condition Point Clouds.](https://dblp.org/rec/journals/corr/abs-2304-00690)
-- 2023: [A Dual Channel Cyber–Physical Transportation Network for Detecting Traffic Incidents and Driver Emotion](https://doi.org/10.1109/tce.2023.3325335) [metadata conflict retained] [native school attribution held]
+- 2023: [A Dual Channel Cyber–Physical Transportation Network for Detecting Traffic Incidents and Driver Emotion](https://doi.org/10.1109/tce.2023.3325335) [metadata conflict retained]
 - 2023: [A Framework of Reconfigurable Transducer Nodes for Smart Home Environments.](https://dblp.org/rec/journals/corr/abs-2301-03413)
 - 2023: [A Hybrid Deep Learning Model for Human Activity Recognition and Fall Detection for the Elderly.](https://dblp.org/rec/conf/memea/KharratGKE23) [native school attribution held]
 - 2023: [A Multimodal Coupled Graph Attention Network for Joint Traffic Event Detection and Sentiment Classification.](https://dblp.org/rec/journals/tits/ZhangTZEH23) [metadata conflict retained]
 - 2023: [A Reusable AI-Enabled Defect Detection System for Railway Using Ensembled CNN.](https://dblp.org/rec/journals/corr/abs-2311-14824)
-- 2023: [AAD-Net: Advanced end-to-end signal processing system for human emotion detection & recognition using attention-based deep echo state network.](https://dblp.org/rec/journals/kbs/0001EAP23) [native school attribution held]
+- 2023: [AAD-Net: Advanced end-to-end signal processing system for human emotion detection & recognition using attention-based deep echo state network.](https://dblp.org/rec/journals/kbs/0001EAP23)
 - 2023: [ARTriViT: Automatic Face Recognition System Using ViT-Based Siamese Neural Networks with a Triplet Loss.](https://dblp.org/rec/conf/isie/KhanSEG23) [native school attribution held]
 - 2023: [Advances of machine learning in IoT-cloud for healthcare.](https://dblp.org/rec/journals/computing/HossainBTE23)
 - 2023: [An Efficient Violence Detection Approach for Smart Cities Surveillance System.](https://dblp.org/rec/conf/isc2/KhanGEMK23) [native school attribution held]
@@ -263,7 +263,7 @@ Website review: The retained robots permission check belongs to the cited robots
 - 2023: [Design and Development of Surface Based Air Pollution Measurement and Monitoring System for Climate Computing.](https://dblp.org/rec/conf/i2mtc/GassellerEBSKI23)
 - 2023: [Digital Twin Haptic Robotic Arms: Towards Handshakes in the Metaverse](https://doi.org/10.3390/electronics12122603) [native school attribution held]
 - 2023: [Digital Twin for Railway: A Comprehensive Survey.](https://dblp.org/rec/journals/access/GhabouraFLYE23) [native school attribution held]
-- 2023: [Digital Twin of Atmospheric Environment: Sensory Data Fusion for High-Resolution PM2.5 Estimation and Action Policies Recommendation.](https://dblp.org/rec/journals/access/AbutalipAE23) [native school attribution held]
+- 2023: [Digital Twin of Atmospheric Environment: Sensory Data Fusion for High-Resolution PM2.5 Estimation and Action Policies Recommendation.](https://dblp.org/rec/journals/access/AbutalipAE23)
 - 2023: [Distilled Meta-learning for Multi-Class Incremental Learning.](https://dblp.org/rec/journals/tomccap/LiuY000E23)
 - 2023: [Dual-Branch Hybrid Learning Network for Unbiased Scene Graph Generation](https://doi.org/10.1109/tcsvt.2023.3297842) [metadata conflict retained]
 - 2023: [EMHIFormer: An Enhanced Multi-Hypothesis Interaction Transformer for 3D human pose estimation in video.](https://dblp.org/rec/journals/jvcir/XiangZQE23)
@@ -276,16 +276,16 @@ Website review: The retained robots permission check belongs to the cited robots
 - 2023: [Human-Centric Resource Allocation for the Metaverse With Multiaccess Edge Computing.](https://dblp.org/rec/journals/iotj/LongDE23)
 - 2023: [Human-Centric Resource Allocation for the Metaverse With Multiaccess Edge Computing.](https://dblp.org/rec/journals/corr/abs-2312-15313)
 - 2023: [Improving Stain Invariance of CNNs for Segmentation by Fusing Channel Attention and Domain-Adversarial Training.](https://dblp.org/rec/conf/midl/AbutalipSKE23)
-- 2023: [Improving Stain Invariance of CNNs for Segmentation by Fusing Channel Attention and Domain-Adversarial Training.](https://dblp.org/rec/journals/corr/abs-2304-11445) [metadata conflict retained] [native school attribution held]
+- 2023: [Improving Stain Invariance of CNNs for Segmentation by Fusing Channel Attention and Domain-Adversarial Training.](https://dblp.org/rec/journals/corr/abs-2304-11445) [metadata conflict retained]
 - 2023: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse.](https://dblp.org/rec/journals/cem/AloqailyBKRE23) [metadata conflict retained]
 - 2023: [Intelligent digital twin reference architecture models for medical and healthcare industry](https://doi.org/10.1016/b978-0-32-399163-6.00010-x)
 - 2023: [Introduction](https://doi.org/10.1016/b978-0-32-399163-6.00006-8) [native school attribution held]
 - 2023: [InvFlow: Involution and multi-scale interaction for unsupervised learning of optical flow](https://doi.org/10.1016/j.patcog.2023.109918) [metadata conflict retained]
 - 2023: [Keynote Speaker: The Metaverse: AI-Powered Universe of Persistent Digital Twins.](https://dblp.org/rec/conf/mipr/ElSaddik23)
 - 2023: [Learning feature contexts by transformer and CNN hybrid deep network for weakly supervised person search](https://doi.org/10.1016/j.cviu.2023.103906) [metadata conflict retained]
-- 2023: [MSER: Multimodal speech emotion recognition using cross-attention with deep fusion](https://doi.org/10.1016/j.eswa.2023.122946) [metadata conflict retained] [native school attribution held]
+- 2023: [MSER: Multimodal speech emotion recognition using cross-attention with deep fusion](https://doi.org/10.1016/j.eswa.2023.122946) [metadata conflict retained]
 - 2023: [Metaverse Key Requirements and Platforms Survey.](https://dblp.org/rec/journals/access/AbilkaiyrkyzyELE23) [native school attribution held]
-- 2023: [Metaverse Key Technologies and Blockchains: Impacts & Considerations.](https://dblp.org/rec/conf/metacom/KhanEG23) [native school attribution held]
+- 2023: [Metaverse Key Technologies and Blockchains: Impacts & Considerations.](https://dblp.org/rec/conf/metacom/KhanEG23)
 - 2023: [Metaverse Services: The Way of Services Towards the Future.](https://dblp.org/rec/conf/icws/XuSBCGSS23)
 - 2023: [Metaverse through Blockchain and Intelligent Networking: A Comprehensive Survey.](https://dblp.org/rec/conf/bcca/JaafrehAOKE23) [native school attribution held]
 - 2023: [Multilevel Feature Representation for Hybrid Transformers-based Emotion Recognition](https://doi.org/10.1109/biosmart58455.2023.10162089) [native school attribution held]
@@ -294,13 +294,13 @@ Website review: The retained robots permission check belongs to the cited robots
 - 2023: [Pseudo-Stereo++: Cycled Generative Pseudo-Stereo for Monocular 3D Object Detection in Autonomous Driving.](https://dblp.org/rec/conf/iros/ElhagryDE23) [native school attribution held]
 - 2023: [RECOD: Resource-Efficient Camouflaged Object Detection for UAV-Based Smart Cities Applications.](https://dblp.org/rec/conf/isc2/KhanKGEMK23) [native school attribution held]
 - 2023: [SSIVD-Net: A Novel Salient Super Image Classification & Detection Technique for Weaponized Violence](https://doi.org/10.21203/rs.3.rs-3024402/v1) [native school attribution held]
-- 2023: [Simple Primitives With Feasibility- and Contextuality-Dependence for Open-World Compositional Zero-Shot Learning](https://doi.org/10.1109/tpami.2023.3323012) [metadata conflict retained] [native school attribution held]
+- 2023: [Simple Primitives With Feasibility- and Contextuality-Dependence for Open-World Compositional Zero-Shot Learning](https://doi.org/10.1109/tpami.2023.3323012) [metadata conflict retained]
 - 2023: [Spatial-Channel Enhanced Transformer for Visible-Infrared Person Re-Identification.](https://dblp.org/rec/journals/tmm/ZhaoWZYCE23) [metadata conflict retained]
 - 2023: [StyleRF: Zero-Shot 3D Style Transfer of Neural Radiance Fields.](https://dblp.org/rec/conf/cvpr/LiuZCZYELX23) [native school attribution held]
 - 2023: [StyleRF: Zero-shot 3D Style Transfer of Neural Radiance Fields.](https://dblp.org/rec/journals/corr/abs-2303-10598)
-- 2023: [Suitability of SDN and MEC to facilitate digital twin communication over LTE-A](https://doi.org/10.1016/j.dcan.2023.05.008) [metadata conflict retained] [native school attribution held]
+- 2023: [Suitability of SDN and MEC to facilitate digital twin communication over LTE-A](https://doi.org/10.1016/j.dcan.2023.05.008) [metadata conflict retained]
 - 2023: [Text-to-Metaverse: Towards a Digital Twin-Enabled Multimodal Conditional Generative Metaverse.](https://dblp.org/rec/conf/metacom/ElhagryE23) [native school attribution held]
-- 2023: [The Integration of ChatGPT With the Metaverse for Medical Consultations](https://doi.org/10.1109/mce.2023.3324978) [metadata conflict retained] [native school attribution held]
+- 2023: [The Integration of ChatGPT With the Metaverse for Medical Consultations](https://doi.org/10.1109/mce.2023.3324978) [metadata conflict retained]
 - 2023: [Trans-Msf: Monocular Scene Flow Estimation with Hierarchical Multi-Head](https://doi.org/10.2139/ssrn.4461830)
 - 2023: [Transformer-Based Feature Fusion Approach for Multimodal Visual Sentiment Recognition Using Tweets in the Wild.](https://dblp.org/rec/journals/access/AlZamzamiE23) [native school attribution held]
 - 2023: [Transpointflow: Learning Scene Flow from Point Clouds with Transformer.](https://dblp.org/rec/conf/icip/AbdeenXE23)
@@ -312,7 +312,7 @@ Website review: The retained robots permission check belongs to the cited robots
 - 2023: [uTalk: Bridging the Gap Between Humans and AI.](https://dblp.org/rec/journals/corr/abs-2310-02739)
 - 2022: [A Combined Approach Toward Consistent Reconstructions of Indoor Spaces Based on 6D RGB-D Odometry and KinectFusion.](https://dblp.org/rec/journals/corr/abs-2212-14772)
 - 2022: [A Detailed Analysis of Qualitative and Quantitative Factors in Realization of 6G Communication.](https://dblp.org/rec/conf/iotsms/JaafrehKAE22) [native school attribution held]
-- 2022: [A Multimodal Coupled Graph Attention Network for Joint Traffic Event Detection and Sentiment Classification](https://doi.org/10.1109/tits.2022.3205477) [metadata conflict retained] [native school attribution held]
+- 2022: [A Multimodal Coupled Graph Attention Network for Joint Traffic Event Detection and Sentiment Classification](https://doi.org/10.1109/tits.2022.3205477) [metadata conflict retained]
 - 2022: [AI-based Blockchain for the Metaverse: Approaches and Challenges.](https://dblp.org/rec/conf/bcca/BouachirAKE22) [native school attribution held]
 - 2022: [An Attention-Based ResNet Architecture for Acute Hemorrhage Detection and Classification: Toward a Health 4.0 Digital Twin Study.](https://dblp.org/rec/journals/access/HussainYIWAJE22)
 - 2022: [Building the Metaverse by Digital Twins at All Scales, State, Relation.](https://dblp.org/rec/journals/vrih/LvXLHE22) [metadata conflict retained]
@@ -322,18 +322,18 @@ Website review: The retained robots permission check belongs to the cited robots
 - 2022: [Deep learning in multimedia healthcare applications: a review.](https://dblp.org/rec/journals/mms/TobonHMBE22) [native school attribution held]
 - 2022: [Development of a Self-Calibrated Motion Capture System by Nonlinear Trilateration of Multiple Kinects v2.](https://dblp.org/rec/journals/corr/abs-2212-14771)
 - 2022: [Development of an automatic 3D human head scanning-printing system.](https://dblp.org/rec/journals/corr/abs-2212-14773)
-- 2022: [Digital twins for well-being: an overview](https://doi.org/10.12688/digitaltwin.17475.2) [metadata conflict retained] [native school attribution held]
+- 2022: [Digital twins for well-being: an overview](https://doi.org/10.12688/digitaltwin.17475.2) [metadata conflict retained]
 - 2022: [Dual-branch Hybrid Learning Network for Unbiased Scene Graph Generation.](https://dblp.org/rec/journals/corr/abs-2207-07913)
 - 2022: [EVM-CNN: Real-Time Contactless Heart Rate Estimation from Facial Video.](https://dblp.org/rec/journals/corr/abs-2212-13843)
 - 2022: [Evaluating and Improving the Depth Accuracy of Kinect for Windows v2.](https://dblp.org/rec/journals/corr/abs-2212-13844)
-- 2022: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse](https://doi.org/10.1109/mce.2022.3212570) [metadata conflict retained] [native school attribution held]
+- 2022: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse](https://doi.org/10.1109/mce.2022.3212570) [metadata conflict retained]
 - 2022: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse.](https://dblp.org/rec/journals/corr/abs-2210-04606)
 - 2022: [Interacting With New York City Data by HoloLens Through Remote Rendering.](https://dblp.org/rec/journals/cem/LongDE22) [native school attribution held]
 - 2022: [Interacting with New York City Data by HoloLens through Remote Rendering.](https://dblp.org/rec/journals/corr/abs-2212-10295)
 - 2022: [Learning to Estimate 3D Human Pose from Point Cloud.](https://dblp.org/rec/journals/corr/abs-2212-12910)
 - 2022: [Lifetime Learning-enabled Modelling Framework for Digital Twin.](https://dblp.org/rec/conf/case/YangFELLL22)
 - 2022: [MMSUM Digital Twins: A Multi-view Multi-modality Summarization Framework for Sporting Events.](https://dblp.org/rec/journals/tomccap/AloufiE22)
-- 2022: [Non-invasive Anemia Detection from Conjunctival Images.](https://dblp.org/rec/conf/icsm2/FerdousiMLEY22) [native school attribution held]
+- 2022: [Non-invasive Anemia Detection from Conjunctival Images.](https://dblp.org/rec/conf/icsm2/FerdousiMLEY22)
 - 2022: [RailTwin: A Digital Twin Framework For Railway.](https://dblp.org/rec/conf/case/FerdousiLYE22) [native school attribution held]
 - 2022: [Semi-Supervised Cross-Modal Salient Object Detection with U-Structure Networks.](https://dblp.org/rec/journals/corr/abs-2208-04361)
 - 2022: [Sitting Posture Recognition Using a Spiking Neural Network.](https://dblp.org/rec/journals/corr/abs-2212-12908)

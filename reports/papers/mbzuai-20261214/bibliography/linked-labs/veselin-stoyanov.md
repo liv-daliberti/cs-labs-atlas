@@ -4,7 +4,7 @@ Canonical PI: Veselin Stoyanov.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://vesstoyanov.com/](https://vesstoyanov.com/).
 
@@ -13,12 +13,12 @@ Lab / PI page: [https://vesstoyanov.com/](https://vesstoyanov.com/).
 - 2026: [Overview of FinMMEval 2026 Task 1: Multilingual Financial Multiple-Choice Question Answering.](https://dblp.org/rec/journals/corr/abs-2607-19856) [native school attribution held]
 - 2026: [Overview of FinMMEval 2026 Task 2: Multilingual Financial Short-Answer Question Answering.](https://dblp.org/rec/journals/corr/abs-2607-19867) [native school attribution held]
 - 2026: [Overview of FinMMEval 2026 Task 3: Live Financial Decision-Making Agents](https://openalex.org/W7221221691) [native school attribution held]
-- 2026: [Overview of FinMMEval 2026: Multilingual and Multimodal Financial Evaluation](https://doi.org/10.1007/978-3-032-39150-6_27) [native school attribution held]
+- 2026: [Overview of FinMMEval 2026: Multilingual and Multimodal Financial Evaluation](https://doi.org/10.1007/978-3-032-39150-6_27)
 - 2026: [SAHM: A Benchmark for Arabic Financial and Shari'ah-Compliant Reasoning.](https://dblp.org/rec/conf/acl/ElbadryAHBAAKWL26)
 - 2026: [SAHM: A Benchmark for Arabic Financial and Shari'ah-Compliant Reasoning.](https://dblp.org/rec/journals/corr/abs-2604-19098)
 - 2026: [SAHM: A Benchmark for Arabic Financial and Shari’ah-Compliant Reasoning](https://doi.org/10.48448/2p3d-s608)
-- 2026: [The CLEF-2026 FinMMEval Lab: Multilingual and Multimodal Evaluation of Financial AI Systems.](https://dblp.org/rec/conf/ecir/XieEZGPQHDJDGWKSN26) [native school attribution held]
-- 2026: [The CLEF-2026 FinMMEval Lab: Multilingual and Multimodal Evaluation of Financial AI Systems.](https://dblp.org/rec/journals/corr/abs-2602-10886)
+- 2026: [The CLEF-2026 FinMMEval Lab: Multilingual and Multimodal Evaluation of Financial AI Systems.](https://dblp.org/rec/conf/ecir/XieEZGPQHDJDGWKSN26)
+- 2026: [The CLEF-2026 FinMMEval Lab: Multilingual and Multimodal Evaluation of Financial AI Systems.](https://dblp.org/rec/journals/corr/abs-2602-10886) [native school attribution held]
 - 2025: [Evaluate Bias without Manual Test Sets: A Concept Representation Perspective for LLMs.](https://dblp.org/rec/journals/corr/abs-2505-15524) [native school attribution held]
 - 2025: [FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning.](https://dblp.org/rec/journals/corr/abs-2506-02515)
 - 2023: [Complementary Explanations for Effective In-Context Learning.](https://dblp.org/rec/conf/acl/Ye0CSDP23)

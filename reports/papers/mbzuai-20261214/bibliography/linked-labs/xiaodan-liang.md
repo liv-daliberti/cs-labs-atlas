@@ -4,7 +4,7 @@ Canonical PI: Xiaodan Liang.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person's own site(s) https://lemondan.github.io/ (2026-12-12, robots honoured); the pages do not name MBZUAI or a post here, so they do not count under the website rule. The official profile https://web.archive.org/web/20260813182105id_/https://mbzuai.ac.ae/study/faculty/xiaodan-liang/ lists no other site.
 
@@ -121,7 +121,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person'
 - 2025: [ORMind: A Cognitive-Inspired End-to-End Reasoning Framework for Operations Research.](https://dblp.org/rec/journals/corr/abs-2506-01326)
 - 2025: [OmniGen: Unified Multimodal Sensor Generation for Autonomous Driving.](https://dblp.org/rec/conf/mm/TangMZWYZZJLBYL25)
 - 2025: [OmniGen: Unified Multimodal Sensor Generation for Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2512-14225)
-- 2025: [OptiBench Meets ReSocratic: Measure and Improve LLMs for Optimization Modeling](https://doi.org/10.48550/arxiv.2407.09887) [metadata conflict retained] [native school attribution held]
+- 2025: [OptiBench Meets ReSocratic: Measure and Improve LLMs for Optimization Modeling](https://doi.org/10.48550/arxiv.2407.09887) [metadata conflict retained]
 - 2025: [OptiBench Meets ReSocratic: Measure and Improve LLMs for Optimization Modeling.](https://dblp.org/rec/conf/iclr/Yang0HGSHFSL025)
 - 2025: [PT-T2I/V: An Efficient Proxy-Tokenized Diffusion Transformer for Text-to-Image/Video-Task.](https://dblp.org/rec/conf/iclr/WangMFLYL25)
 - 2025: [PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly](https://doi.org/10.52202/085713-3670)
@@ -185,14 +185,14 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person'
 - 2024: [CatVTON: Concatenation Is All You Need for Virtual Try-On with Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2407-15886)
 - 2024: [ConsistentID: Portrait Generation with Multimodal Fine-Grained Identity Preserving.](https://dblp.org/rec/journals/corr/abs-2404-16771)
 - 2024: [Continual LLaVA: Continual Instruction Tuning in Large Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2411-02564) [native school attribution held]
-- 2024: [Contrastive Learning with Counterfactual Explanations for Radiology Report Generation.](https://dblp.org/rec/conf/eccv/LiLQLCEC24) [native school attribution held]
+- 2024: [Contrastive Learning with Counterfactual Explanations for Radiology Report Generation.](https://dblp.org/rec/conf/eccv/LiLQLCEC24)
 - 2024: [Contrastive Learning with Counterfactual Explanations for Radiology Report Generation.](https://dblp.org/rec/journals/corr/abs-2407-14474)
 - 2024: [CorNav: Autonomous Agent with Self-Corrected Planning for Zero-Shot Vision-and-Language Navigation.](https://dblp.org/rec/conf/acl/LiangM0HXML24)
 - 2024: [Correctable Landmark Discovery via Large Models for Vision-Language Navigation.](https://dblp.org/rec/journals/pami/LinNWZXMLL24)
 - 2024: [Correctable Landmark Discovery via Large Models for Vision-Language Navigation.](https://dblp.org/rec/journals/corr/abs-2405-18721)
 - 2024: [DNA Family: Boosting Weight-Sharing NAS With Block-Wise Supervisions.](https://dblp.org/rec/journals/pami/WangLYPXLCL24) [metadata conflict retained]
 - 2024: [DNA Family: Boosting Weight-Sharing NAS with Block-Wise Supervisions.](https://dblp.org/rec/journals/corr/abs-2403-01326)
-- 2024: [DQ-LoRe: Dual Queries with Low Rank Approximation Re-ranking for In-Context Learning](https://doi.org/10.48550/arxiv.2310.02954) [metadata conflict retained] [native school attribution held]
+- 2024: [DQ-LoRe: Dual Queries with Low Rank Approximation Re-ranking for In-Context Learning](https://doi.org/10.48550/arxiv.2310.02954) [metadata conflict retained]
 - 2024: [DQ-LoRe: Dual Queries with Low Rank Approximation Re-ranking for In-Context Learning.](https://dblp.org/rec/conf/iclr/XiongLZGYXYCWHT24)
 - 2024: [DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data.](https://dblp.org/rec/journals/corr/abs-2405-14333)
 - 2024: [DetCLIPv3: Towards Versatile Generative Open-Vocabulary Object Detection.](https://dblp.org/rec/conf/cvpr/YaoPHLXZLX24)
@@ -216,13 +216,13 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person'
 - 2024: [HiRes-LLaVA: Restoring Fragmentation Input in High-Resolution Large Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2407-08706)
 - 2024: [Holistic Autonomous Driving Understanding by Bird'View Injected Multi-Modal Large Models.](https://dblp.org/rec/conf/cvpr/DingHXLZ024)
 - 2024: [Holistic Autonomous Driving Understanding by Bird's-Eye-View Injected Multi-Modal Large Models.](https://dblp.org/rec/journals/corr/abs-2401-00988)
-- 2024: [HumanRefiner: Benchmarking Abnormal Human Generation and Refining with Coarse-to-Fine Pose-Reversible Guidance.](https://dblp.org/rec/conf/eccv/FangYGHJXLL24) [native school attribution held]
+- 2024: [HumanRefiner: Benchmarking Abnormal Human Generation and Refining with Coarse-to-Fine Pose-Reversible Guidance.](https://dblp.org/rec/conf/eccv/FangYGHJXLL24)
 - 2024: [HumanRefiner: Benchmarking Abnormal Human Generation and Refining with Coarse-to-fine Pose-Reversible Guidance.](https://dblp.org/rec/journals/corr/abs-2407-06937)
 - 2024: [InfiniteWorld: A Unified Scalable Simulation Framework for General Visual-Language Robot Interaction.](https://dblp.org/rec/journals/corr/abs-2412-05789) [native school attribution held]
 - 2024: [Ins-DetCLIP: Aligning Detection Model to Follow Human-Language Instruction.](https://dblp.org/rec/conf/iclr/PiYHL0X24)
 - 2024: [InstruGen: Automatic Instruction Generation for Vision-and-Language Navigation Via Large Multimodal Models.](https://dblp.org/rec/journals/corr/abs-2411-11394)
 - 2024: [Iterative Graph Self-Distillation.](https://dblp.org/rec/journals/tkde/ZhangLLZTLX24) [metadata conflict retained]
-- 2024: [LEGO-Prover: Neural Theorem Proving with Growing Libraries](https://doi.org/10.48550/arxiv.2310.00656) [metadata conflict retained] [native school attribution held]
+- 2024: [LEGO-Prover: Neural Theorem Proving with Growing Libraries](https://doi.org/10.48550/arxiv.2310.00656) [metadata conflict retained]
 - 2024: [LEGO-Prover: Neural Theorem Proving with Growing Libraries.](https://dblp.org/rec/conf/iclr/WangXZLCHXSX0LL24)
 - 2024: [Language-Driven Visual Consensus for Zero-Shot Semantic Segmentation](https://doi.org/10.1109/tcsvt.2024.3504816) [metadata conflict retained]
 - 2024: [Language-Driven Visual Consensus for Zero-Shot Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2403-08426)
@@ -292,7 +292,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person'
 - 2023: [CLIP2: Contrastive Language-Image-Point Pretraining from Real-World Point Cloud Data.](https://dblp.org/rec/conf/cvpr/ZengJMHYHYYLX23)
 - 2023: [CLIP2: Contrastive Language-Image-Point Pretraining from Real-World Point Cloud Data.](https://dblp.org/rec/journals/corr/abs-2303-12417)
 - 2023: [CLOMO: Counterfactual Logical Modification with Large Language Models.](https://dblp.org/rec/journals/corr/abs-2311-17438)
-- 2023: [CTP: Towards Vision-Language Continual Pretraining via Compatible Momentum Contrast and Topology Preservation.](https://dblp.org/rec/conf/iccv/ZhuWLZ023) [native school attribution held]
+- 2023: [CTP: Towards Vision-Language Continual Pretraining via Compatible Momentum Contrast and Topology Preservation.](https://dblp.org/rec/conf/iccv/ZhuWLZ023)
 - 2023: [CTP: Towards Vision-Language Continual Pretraining via Compatible Momentum Contrast and Topology Preservation.](https://dblp.org/rec/journals/corr/abs-2308-07146)
 - 2023: [CapDet: Unifying Dense Captioning and Open-World Detection Pretraining.](https://dblp.org/rec/conf/cvpr/LongWHXRZZL23) [native school attribution held]
 - 2023: [CapDet: Unifying Dense Captioning and Open-World Detection Pretraining.](https://dblp.org/rec/journals/corr/abs-2303-02489)
@@ -332,7 +332,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person'
 - 2023: [LEGO-Prover: Neural Theorem Proving with Growing Libraries.](https://dblp.org/rec/journals/corr/abs-2310-00656) [metadata conflict retained]
 - 2023: [Learning to Segment Every Referring Object Point by Point.](https://dblp.org/rec/conf/cvpr/Qu0WLL023) [native school attribution held]
 - 2023: [LiDAR-NeRF: Novel LiDAR View Synthesis via Neural Radiance Fields.](https://dblp.org/rec/journals/corr/abs-2304-10406)
-- 2023: [MARLlib: A Scalable and Efficient Multi-agent Reinforcement Learning Library](https://doi.org/10.48550/arxiv.2210.13708) [metadata conflict retained] [native school attribution held]
+- 2023: [MARLlib: A Scalable and Efficient Multi-agent Reinforcement Learning Library](https://doi.org/10.48550/arxiv.2210.13708) [metadata conflict retained]
 - 2023: [MARLlib: A Scalable and Efficient Multi-agent Reinforcement Learning Library.](https://dblp.org/rec/journals/jmlr/HuZGW0L0C023)
 - 2023: [MO-VLN: A Multi-Task Benchmark for Open-set Zero-Shot Vision-and-Language Navigation.](https://dblp.org/rec/journals/corr/abs-2306-10322)
 - 2023: [MixReorg: Cross-Modal Mixed Patch Reorganization is a Good Mask Learner for Open-World Semantic Segmentation.](https://dblp.org/rec/conf/iccv/CaiRZXLLWL23) [native school attribution held]
@@ -359,7 +359,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the person'
 - 2023: [Towards Medical Artificial General Intelligence via Knowledge-Enhanced Multimodal Pretraining.](https://dblp.org/rec/journals/corr/abs-2304-14204)
 - 2023: [UniDiff: Advancing Vision-Language Models with Generative and Discriminative Learning.](https://dblp.org/rec/journals/corr/abs-2306-00813)
 - 2023: [ViewCo: Discovering Text-Supervised Segmentation Masks via Multi-View Semantic Consistency.](https://dblp.org/rec/conf/iclr/RenLX0WLCL23)
-- 2023: [ViewCo: Discovering Text-Supervised Segmentation Masks via Multi-View Semantic Consistency.](https://dblp.org/rec/journals/corr/abs-2302-10307) [native school attribution held]
+- 2023: [ViewCo: Discovering Text-Supervised Segmentation Masks via Multi-View Semantic Consistency.](https://dblp.org/rec/journals/corr/abs-2302-10307)
 - 2023: [Vision Language Navigation with Knowledge-driven Environmental Dreamer.](https://dblp.org/rec/conf/ijcai/ZhuLCL23) [native school attribution held]
 - 2023: [Visual Exemplar Driven Task-Prompting for Unified Perception in Autonomous Driving.](https://dblp.org/rec/conf/cvpr/LiangNHXXL23)
 - 2023: [Visual Exemplar Driven Task-Prompting for Unified Perception in Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2303-01788)

@@ -4,7 +4,7 @@ Canonical PI: Haonan Li.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://haonan-li.github.io](https://haonan-li.github.io).
 
@@ -40,15 +40,15 @@ Lab / PI page: [https://haonan-li.github.io](https://haonan-li.github.io).
 - 2025: [LLM360 K2: Building a 65B 360-Open-Source Large Language Model from Scratch.](https://dblp.org/rec/journals/corr/abs-2501-07124)
 - 2025: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/conf/naacl/LiHZMWZGLWSQWHY25)
 - 2025: [Llama-3-Nanda-10B-Chat: An Open Generative Large Language Model for Hindi.](https://dblp.org/rec/journals/corr/abs-2504-06011)
-- 2025: [Loki: An Open-Source Tool for Fact Verification](https://doi.org/10.48550/arxiv.2410.01794) [metadata conflict retained] [native school attribution held]
+- 2025: [Loki: An Open-Source Tool for Fact Verification](https://doi.org/10.48550/arxiv.2410.01794) [metadata conflict retained]
 - 2025: [Loki: An Open-Source Tool for Fact Verification.](https://dblp.org/rec/conf/coling/0002HWWWXGZNB25)
 - 2025: [NAT: Enhancing Agent Tuning with Negative Samples.](https://dblp.org/rec/conf/naacl/WangHZBL25)
-- 2025: [Revisiting Reinforcement Learning for LLM Reasoning from A Cross-Domain Perspective](https://doi.org/10.52202/085713-4479)
+- 2025: [Revisiting Reinforcement Learning for LLM Reasoning from A Cross-Domain Perspective](https://doi.org/10.52202/085713-4479) [native school attribution held]
 - 2025: [Revisiting Reinforcement Learning for LLM Reasoning from A Cross-Domain Perspective.](https://dblp.org/rec/conf/nips/ChengHLZXYBDZZG25)
 - 2025: [Revisiting Reinforcement Learning for LLM Reasoning from A Cross-Domain Perspective.](https://dblp.org/rec/journals/corr/abs-2506-14965)
 - 2025: [RuozhiBench: Evaluating LLMs with Logical Fallacies and Misleading Premises.](https://dblp.org/rec/journals/corr/abs-2502-13125)
 - 2025: [SCALAR: Scientific Citation-based Live Assessment of Long-context Academic Reasoning.](https://dblp.org/rec/journals/corr/abs-2502-13753)
-- 2025: [ToolGen: Unified Tool Retrieval and Calling via Generation](https://doi.org/10.48550/arxiv.2410.03439) [metadata conflict retained] [native school attribution held]
+- 2025: [ToolGen: Unified Tool Retrieval and Calling via Generation](https://doi.org/10.48550/arxiv.2410.03439) [metadata conflict retained]
 - 2025: [ToolGen: Unified Tool Retrieval and Calling via Generation.](https://dblp.org/rec/conf/iclr/WangHJWB025)
 - 2024: [A Chinese Dataset for Evaluating the Safeguards in Large Language Models.](https://dblp.org/rec/conf/acl/WangZ0HLZZNB24)
 - 2024: [A Chinese Dataset for Evaluating the Safeguards in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2402-12193)

@@ -4,7 +4,7 @@ Canonical PI: Chaoyang Song.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://bionicdl.ancorasir.com](https://bionicdl.ancorasir.com).
 
@@ -16,7 +16,7 @@ Lab / PI page: [https://bionicdl.ancorasir.com](https://bionicdl.ancorasir.com).
 - 2026: [Multi-Layered Reasoning from a Single Viewpoint for Learning See-Through Grasping](https://doi.org/10.3724/ris-20260012)
 - 2026: [Multi-modal vision-based deformable perception for in-finger manipulation with soft active surfaces](https://doi.org/10.1016/j.birob.2026.100326) [native school attribution held]
 - 2026: [Multimodal Intention Recognition Combining Head Motion and Throat Vibration for Underwater Superlimbs.](https://dblp.org/rec/journals/tase/ZhangQQGDZYSAW26) [metadata conflict retained]
-- 2026: [One Fling to Goal: Environment-Aware Dynamics for Goal-Conditioned Fabric Flinging](https://doi.org/10.1007/978-3-032-09970-9_4) [native school attribution held]
+- 2026: [One Fling to Goal: Environment-Aware Dynamics for Goal-Conditioned Fabric Flinging](https://doi.org/10.1007/978-3-032-09970-9_4)
 - 2026: [Soft Robot Learning with Vision](https://doi.org/10.1007/978-981-95-0934-8_4) [native school attribution held]
 - 2026: [Topology-Optimized, Dual-Phase Gripper With Force Estimation for Underwater Operation.](https://dblp.org/rec/journals/ral/ZhongZYWZSL26) [native school attribution held]
 - 2026: [asRoBallet: Closing the Sim2Real Gap via Friction-Aware Reinforcement Learning for Underactuated Spherical Dynamics](https://doi.org/10.15607/rss.2026.xxii.105) [native school attribution held]
@@ -27,7 +27,7 @@ Lab / PI page: [https://bionicdl.ancorasir.com](https://bionicdl.ancorasir.com).
 - 2025: [ActiveSPN: Active Soft Polyhedral Networks With Pose Estimation for In-Finger Object Manipulation.](https://dblp.org/rec/journals/ral/LiDSW25)
 - 2025: [Anchoring Morphological Representations Unlocks Latent Proprioception in Soft Robots.](https://dblp.org/rec/journals/aisy/HanGXWS25)
 - 2025: [Bio-inspired rigid-Soft interaction for robust picking underwater](https://doi.org/10.1016/j.oceaneng.2025.123774)
-- 2025: [Lessons Learned From the euROBIN Manipulation Skill Versatility Challenge At IROS 2024](https://doi.org/10.1109/rap.2025.3648290) [native school attribution held]
+- 2025: [Lessons Learned From the euROBIN Manipulation Skill Versatility Challenge At IROS 2024](https://doi.org/10.1109/rap.2025.3648290)
 - 2025: [MagiClaw: A Dual-Use, Vision-Based Soft Gripper for Bridging the Human Demonstration to Robotic Deployment Gap.](https://dblp.org/rec/journals/corr/abs-2509-19169)
 - 2025: [Micropillar-enabled tough adhesion and enhanced sensing](https://doi.org/10.1016/j.matt.2025.102221)
 - 2025: [Multimodal Intention Recognition Combining Head Motion and Throat Vibration for Underwater Superlimbs](https://doi.org/10.1109/tase.2025.3554036) [metadata conflict retained]

@@ -4,14 +4,14 @@ Canonical PI: Jun Wen.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://jungel2star.github.io/](https://jungel2star.github.io/).
 
 - 2026: [A privacy-preserving data augmentation approach for credit card fraud detection](https://doi.org/10.1038/s41598-026-66541-x)
 - 2026: [Causal effects of Epstein–Barr virus antibodies on autoimmune neuroinflammatory diseases: A generalised summary data-based Mendelian randomisation study](https://doi.org/10.1097/md.0000000000048264)
 - 2026: [Estimate renal cell carcinoma recurrence rates using electronic health records](https://doi.org/10.1016/j.esmorw.2026.100695)
-- 2026: [Phenotypic prediction of missense variants via deep contrastive learning](https://doi.org/10.1038/s41551-026-01636-4) [native school attribution held]
+- 2026: [Phenotypic prediction of missense variants via deep contrastive learning](https://doi.org/10.1038/s41551-026-01636-4)
 - 2026: [Phenotypic prediction of missense variants via deep contrastive learning](https://doi.org/10.7490/f1000research.1120733.1)
 - 2026: [Predicting Transcriptional Responses to Unseen Compounds through Context Modeling and Multi-View Transfer](https://doi.org/10.64898/2026.11.05.764505)
 - 2026: [RADAR: Redundancy-Aware Diffusion for Multi-Agent Communication Structure Generation.](https://dblp.org/rec/journals/corr/abs-2605-09907) [native school attribution held]

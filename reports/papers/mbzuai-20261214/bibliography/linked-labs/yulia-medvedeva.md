@@ -4,7 +4,7 @@ Canonical PI: Yulia Medvedeva.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -16,7 +16,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Gel image of amplification of target sequences from native genomic loci compared with amplification from beta-globin locus with or without ChIP on H3K27ac.](https://doi.org/10.5256/f1000research.13441.d192774)
 - 2025: [Genetic and phenotypic heterogeneity of type 2 diabetes across Russian ancestry groups](https://doi.org/10.3389/fendo.2025.1672403)
 - 2025: [Integration of HiMoRNA and RNA-Chrom: Validation of the Functional Role of Long Non-coding RNAs in the Epigenetic Regulation of Human Genes Using RNA-Chromatin Interactome Data](https://doi.org/10.32607/actanaturae.27543)
-- 2025: [Knockdown of the long non-coding RNA DNAAF3-AS1 activates the p53 pathway and remodels the H3K36me3 landscape](https://doi.org/10.64898/2025.12.15.694275) [native school attribution held]
+- 2025: [Knockdown of the long non-coding RNA DNAAF3-AS1 activates the p53 pathway and remodels the H3K36me3 landscape](https://doi.org/10.64898/2025.12.15.694275)
 - 2025: [Sequences of the bins containing putative 'universal' TTSs.](https://doi.org/10.5256/f1000research.13522.d189753)
 - 2025: [Sequences of the seven queries as well as all the bins from the test and the validation sets.](https://doi.org/10.5256/f1000research.13522.d189751)
 - 2025: [Single-cell immune transcriptomics reveals an inflammatory-inhibitory set-point spectrum in autoimmune diabetes](https://doi.org/10.1172/jci.insight.199050)

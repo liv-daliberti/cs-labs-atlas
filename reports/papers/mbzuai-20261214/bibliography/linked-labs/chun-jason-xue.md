@@ -4,7 +4,7 @@ Canonical PI: Chun Jason Xue.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://mlab.hk/people/jasonxue/](https://mlab.hk/people/jasonxue/).
 
@@ -17,7 +17,7 @@ Lab / PI page: [https://mlab.hk/people/jasonxue/](https://mlab.hk/people/jasonxu
 - 2026: [CARE: Privacy-Compliant Agentic Reasoning with Evidence Discordance](https://doi.org/10.18653/2026.findings-emnlp.575)
 - 2026: [CARE: Privacy-Compliant Agentic Reasoning with Evidence Discordance.](https://dblp.org/rec/journals/corr/abs-2604-01113) [native school attribution held]
 - 2026: [Characterize LSM-tree Compaction Performance via On-Device LLM Inference.](https://dblp.org/rec/journals/corr/abs-2602-12669) [native school attribution held]
-- 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/conf/euromlsys/DuWLPLSX26) [native school attribution held]
+- 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/conf/euromlsys/DuWLPLSX26)
 - 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/journals/corr/abs-2602-22942)
 - 2026: [ColdCode: Cold Data Encoding for Enhanced Reliability and Lifetime in 3D NAND Flash.](https://dblp.org/rec/conf/eurosys/LiWWCZX26) [native school attribution held]
 - 2026: [ContiguousKV: Accelerating LLM Prefill with Granularity-Aligned KV Cache Management.](https://dblp.org/rec/journals/corr/abs-2601-13631)
@@ -29,7 +29,7 @@ Lab / PI page: [https://mlab.hk/people/jasonxue/](https://mlab.hk/people/jasonxu
 - 2026: [LAPS: A Length-Aware-Prefill LLM Serving System.](https://dblp.org/rec/journals/corr/abs-2601-11589)
 - 2026: [LOONG: Utilizing Long-Stride Reprogramming to Enhance the Performance of SSDs.](https://dblp.org/rec/conf/isca/GaoZYLCRWLXYXS26) [native school attribution held]
 - 2026: [LaPOD: Latency Prediction for Real-Time LiDAR Object Detection.](https://dblp.org/rec/conf/aspdac/XieRWXG26) [native school attribution held]
-- 2026: [Learning from Delay Distributions: A New Representation for Delay-Aware Reinforcement Learning](https://doi.org/10.65109/xdqu6782) [native school attribution held]
+- 2026: [Learning from Delay Distributions: A New Representation for Delay-Aware Reinforcement Learning](https://doi.org/10.65109/xdqu6782)
 - 2026: [Mode-as-Sequence: Translating Multimodal Motion Prediction into Unified Sequential Mode Modeling.](https://dblp.org/rec/journals/corr/abs-2605-24037) [native school attribution held]
 - 2026: [Nav-EE: Navigation-Guided Early Exiting for Efficient Vision-Language Models in Autonomous Driving](https://doi.org/10.1109/rtcsa71153.2026.00019) [native school attribution held]
 - 2026: [On-Demand Multi-Task Sparsity for Efficient Large-Model Deployment on Edge Devices](https://doi.org/10.1145/3770743.3804262) [native school attribution held]
@@ -64,7 +64,7 @@ Lab / PI page: [https://mlab.hk/people/jasonxue/](https://mlab.hk/people/jasonxu
 - 2025: [Device-Level Optimization Techniques for Solid-State Drives: A Survey.](https://dblp.org/rec/journals/corr/abs-2507-10573)
 - 2025: [Easz: An Agile Transformer-based Image Compression Framework for Resource-constrained IoTs.](https://dblp.org/rec/conf/dac/MaoLWXKGX25) [native school attribution held]
 - 2025: [Easz: An Agile Transformer-based Image Compression Framework for Resource-constrained IoTs.](https://dblp.org/rec/journals/corr/abs-2505-01742)
-- 2025: [EvoP: Robust LLM Inference via Evolutionary Pruning.](https://dblp.org/rec/conf/nlpcc/WuDXCKGX25) [native school attribution held]
+- 2025: [EvoP: Robust LLM Inference via Evolutionary Pruning.](https://dblp.org/rec/conf/nlpcc/WuDXCKGX25)
 - 2025: [EvoP: Robust LLM Inference via Evolutionary Pruning.](https://dblp.org/rec/journals/corr/abs-2502-14910)
 - 2025: [Experimental Quantum Error Correction below the Surface Code Threshold via All-Microwave Leakage Suppression](https://doi.org/10.1103/rqkg-dw31)
 - 2025: [FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference.](https://dblp.org/rec/conf/euromlsys/DuWKGX25) [native school attribution held]
@@ -74,7 +74,7 @@ Lab / PI page: [https://mlab.hk/people/jasonxue/](https://mlab.hk/people/jasonxu
 - 2025: [GHPFL: Advancing Personalized Edge-Based Learning Through Optimized Bandwidth Utilization.](https://dblp.org/rec/journals/tcc/MoLLXSX25)
 - 2025: [GM-Skip: Metric-Guided Transformer Block Skipping for Efficient Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2508-18227)
 - 2025: [GeneQuery: Generalized Gene Expression Prediction from Histology Images via Image-Gene QA.](https://dblp.org/rec/conf/bibm/XiongLCWLCX25) [native school attribution held]
-- 2025: [Grade Like a Human: Rethinking Automated Assessment with Large Language Models.](https://dblp.org/rec/conf/racs/XieNXG25) [native school attribution held]
+- 2025: [Grade Like a Human: Rethinking Automated Assessment with Large Language Models.](https://dblp.org/rec/conf/racs/XieNXG25)
 - 2025: [Inferring Likely Counting-related Atomicity Program Properties for Persistent Memory.](https://dblp.org/rec/conf/usenix/ZhangQ0X25)
 - 2025: [LLM-Driven Kernel Evolution: Automating Driver Updates in Linux.](https://dblp.org/rec/journals/corr/abs-2511-18924)
 - 2025: [LiDAR localization using position-encoded landmarks without point cloud maps.](https://dblp.org/rec/journals/jsa/XieRXWG25) [native school attribution held]
@@ -92,8 +92,8 @@ Lab / PI page: [https://mlab.hk/people/jasonxue/](https://mlab.hk/people/jasonxu
 - 2025: [Pervasive Indoor User Identification Leveraging Mobile Single-Station Localization.](https://dblp.org/rec/journals/iotj/NieLWDLLNXG25) [native school attribution held]
 - 2025: [RALAD: Bridging the Real-to-Sim Domain Gap in Autonomous Driving with Retrieval-Augmented Learning.](https://dblp.org/rec/conf/iros/ZuoHZCLWGWX25) [native school attribution held]
 - 2025: [RALAD: Bridging the Real-to-Sim Domain Gap in Autonomous Driving with Retrieval-Augmented Learning.](https://dblp.org/rec/journals/corr/abs-2501-12296)
-- 2025: [REMUS: Efficient Multi-Request Scheduling in Computational Storage Devices.](https://dblp.org/rec/conf/rtcsa/HuangBSYGKLX25)
-- 2025: [REMUS: Efficient Multirequest Scheduling in Computational Storage Devices](https://doi.org/10.1109/tcad.2025.3645196) [metadata conflict retained] [native school attribution held]
+- 2025: [REMUS: Efficient Multi-Request Scheduling in Computational Storage Devices.](https://dblp.org/rec/conf/rtcsa/HuangBSYGKLX25) [native school attribution held]
+- 2025: [REMUS: Efficient Multirequest Scheduling in Computational Storage Devices](https://doi.org/10.1109/tcad.2025.3645196) [metadata conflict retained]
 - 2025: [Rabbitail: A Tail Latency-Aware Scheduler for Deep Learning Recommendation Systems with Hierarchical Embedding Storage.](https://dblp.org/rec/conf/sac/00010B0KX25) [native school attribution held]
 - 2025: [Rethinking LSM-tree based Key-Value Stores: A Survey.](https://dblp.org/rec/journals/corr/abs-2507-09642)
 - 2025: [SolFS: An Operation-Log Versioning File System for Hash-free Efficient Mobile Cloud Backup.](https://dblp.org/rec/conf/usenix/Pan0LDKX25)
@@ -138,14 +138,14 @@ Lab / PI page: [https://mlab.hk/people/jasonxue/](https://mlab.hk/people/jasonxu
 - 2024: [Pre-processing matters: A segment search method for WSI classification.](https://dblp.org/rec/journals/corr/abs-2404-11161)
 - 2024: [RAEE: A Training-Free Retrieval-Augmented Early Exiting Framework for Efficient Inference.](https://dblp.org/rec/journals/corr/abs-2405-15198) [metadata conflict retained]
 - 2024: [RTiL: Real-Time Inference of Large Language Models on Memory-Constrained GPU Devices.](https://dblp.org/rec/conf/rtcsa/NiuZXG24) [native school attribution held]
-- 2024: [ReFusion: Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion](https://doi.org/10.48550/arxiv.2401.02993) [metadata conflict retained] [native school attribution held]
+- 2024: [ReFusion: Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion](https://doi.org/10.48550/arxiv.2401.02993) [metadata conflict retained]
 - 2024: [ReFusion: Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion.](https://dblp.org/rec/conf/iclr/WuXCLTKX24)
 - 2024: [Reliability Impacts Among Neighboring Wordlines on 3D QLC NAND Flash.](https://dblp.org/rec/conf/nvmsa/ZhuWDZY0X24) [native school attribution held]
 - 2024: [Retrieval-Augmented Generation for Natural Language Processing: A Survey.](https://dblp.org/rec/journals/corr/abs-2407-13193)
 - 2024: [SHAP-CAT: A interpretable multi-modal framework enhancing WSI classification via virtual staining and shapley-value-based multimodal fusion.](https://dblp.org/rec/journals/corr/abs-2410-01408)
 - 2024: [STEM: Streaming-Based FPGA Acceleration for Large-Scale Compactions in LSM KV.](https://dblp.org/rec/conf/icde/TangWMYKX24) [native school attribution held]
 - 2024: [Timely Fusion of Surround Radar/Lidar for Object Detection in Autonomous Driving Systems.](https://dblp.org/rec/conf/rtcsa/XieHLXXG24) [native school attribution held]
-- 2024: [Towards Building Private LLMs: Exploring Multi-Node Expert Parallelism on Apple Silicon for Mixture-of-Experts Large Language Model](https://doi.org/10.48550/arxiv.2506.23635) [metadata conflict retained] [native school attribution held]
+- 2024: [Towards Building Private LLMs: Exploring Multi-Node Expert Parallelism on Apple Silicon for Mixture-of-Experts Large Language Model](https://doi.org/10.48550/arxiv.2506.23635) [metadata conflict retained]
 - 2024: [Towards Building Private LLMs: Exploring Multi-Node Expert Parallelism on Apple Silicon for Mixture-of-Experts Large Language Model.](https://dblp.org/rec/conf/racs/ChenHKT0H24)
 - 2024: [When Compression Meets Model Compression: Memory-Efficient Double Compression for Large Language Models.](https://dblp.org/rec/conf/emnlp/WangMTDGX24) [native school attribution held]
 - 2024: [wearMeter: an Accurate Wear Metric for NAND Flash Memory.](https://dblp.org/rec/conf/aspdac/Ye0WKX24)

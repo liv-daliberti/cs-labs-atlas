@@ -4,7 +4,7 @@ Canonical PI: Guangyi Chen.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://chengy12.github.io](https://chengy12.github.io).
 
@@ -12,14 +12,14 @@ Lab / PI page: [https://chengy12.github.io](https://chengy12.github.io).
 - 2026: [A General Representation-Based Approach to Multi-Source Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2604-23790) [metadata conflict retained]
 - 2026: [Advancing Reasoning in Diffusion Language Models with Denoising Process Rewards.](https://dblp.org/rec/conf/acl/XieKSDCXZ26) [native school attribution held]
 - 2026: [Beyond Perplexity: A Behavioral Evaluation Framework for Deployment-Memory Claims in LLM Test-Time Training.](https://dblp.org/rec/journals/corr/abs-2607-00368) [native school attribution held]
-- 2026: [Beyond the Black Box: Identifiable Interpretation and Control in Generative Models via Causal Minimality](https://doi.org/10.1007/978-3-032-37592-6_5) [native school attribution held]
+- 2026: [Beyond the Black Box: Identifiable Interpretation and Control in Generative Models via Causal Minimality](https://doi.org/10.1007/978-3-032-37592-6_5)
 - 2026: [Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data](https://doi.org/10.48550/arxiv.2509.25800) [metadata conflict retained] [native school attribution held]
 - 2026: [Controllable Video Generation with Provable Disentanglement](https://doi.org/10.48550/arxiv.2502.02690) [metadata conflict retained] [native school attribution held]
 - 2026: [From Reasoning Traces to Reusable Modules: Understanding Compositional Generalization in Language Model Reasoning.](https://dblp.org/rec/journals/corr/abs-2606-18089)
 - 2026: [Hessian Rank Constraint for Learning Structure of Nonlinear Latent Variable Models](https://doi.org/10.48550/arxiv.2609.24241) [native school attribution held]
 - 2026: [Learning Task-Sufficient World Models by Synergizing Agentic Exploration and Structured Modeling.](https://dblp.org/rec/journals/corr/abs-2607-04409)
 - 2026: [MoVA: Learning Asymmetric Dual Projections for Modular Long Video-Text Alignment.](https://dblp.org/rec/journals/corr/abs-2607-00858)
-- 2026: [MoVA: Learning Asymmetric Dual Projections for Modular Long Video–Text Alignment](https://doi.org/10.1007/978-3-032-37044-0_21) [native school attribution held]
+- 2026: [MoVA: Learning Asymmetric Dual Projections for Modular Long Video–Text Alignment](https://doi.org/10.1007/978-3-032-37044-0_21)
 - 2026: [Multimodal LLMs under Pairwise Modalities.](https://dblp.org/rec/journals/corr/abs-2605-21059) [native school attribution held]
 - 2026: [Narrative Action Evaluation With Contrastive Text Generation](https://doi.org/10.1109/tpami.2026.3756994)
 - 2026: [PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits](https://doi.org/10.48550/arxiv.2509.11362) [metadata conflict retained] [native school attribution held]

@@ -4,7 +4,7 @@ Canonical PI: Qirong Ho.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://sites.google.com/site/hoqirong/home](https://sites.google.com/site/hoqirong/home).
 
@@ -35,7 +35,7 @@ Lab / PI page: [https://sites.google.com/site/hoqirong/home](https://sites.googl
 - 2023: [FedNAR: Federated Optimization with Normalized Annealing Regularization.](https://dblp.org/rec/journals/corr/abs-2310-03163)
 - 2023: [Multi-level Adaptive Contrastive Learning for Knowledge Internalization in Dialogue Generation.](https://dblp.org/rec/conf/emnlp/YangLWTPLHCW23) [native school attribution held]
 - 2023: [Multi-level Adaptive Contrastive Learning for Knowledge Internalization in Dialogue Generation.](https://dblp.org/rec/journals/corr/abs-2310-08943)
-- 2023: [On Optimizing the Communication of Model Parallelism](https://doi.org/10.48550/arxiv.2211.05322) [metadata conflict retained] [native school attribution held]
+- 2023: [On Optimizing the Communication of Model Parallelism](https://doi.org/10.48550/arxiv.2211.05322) [metadata conflict retained]
 - 2023: [On Optimizing the Communication of Model Parallelism.](https://dblp.org/rec/conf/mlsys/0001Z0XH0SZZ23)
 - 2022: [On Optimizing the Communication of Model Parallelism.](https://dblp.org/rec/journals/corr/abs-2211-05322) [metadata conflict retained]
 - 2022: [Unsupervised Image-To-Image Translation with Density Changing Regularization](https://doi.org/10.52202/068431-2069)

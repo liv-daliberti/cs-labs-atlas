@@ -4,7 +4,7 @@ Canonical PI: Fahad Khan.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.google.com/view/fahadkhans/home).
 
@@ -33,10 +33,10 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2026: [GCA Framework: A GCC Countries-Grounded Dataset and Agentic Pipeline for Climate Decision Support.](https://dblp.org/rec/journals/corr/abs-2604-12306)
 - 2026: [GCA Framework: A GCC Countries–Grounded Dataset and Agentic Pipeline for Climate Decision Support](https://doi.org/10.48448/kgqf-fm49)
 - 2026: [Gaussian-JEPA: Joint-Embedding Predictive Learning for 3D Gaussian Splats](https://doi.org/10.48550/arxiv.2608.15651) [native school attribution held]
-- 2026: [Ground3D-LMM: Fine-Grained 3D Point Grounding and Spatial Reasoning with LMM](https://doi.org/10.1007/978-3-032-37461-5_11) [native school attribution held]
+- 2026: [Ground3D-LMM: Fine-Grained 3D Point Grounding and Spatial Reasoning with LMM](https://doi.org/10.1007/978-3-032-37461-5_11)
 - 2026: [Ground3D-LMM: Fine-Grained 3D Point Grounding and Spatial Reasoning with LMM.](https://dblp.org/rec/journals/corr/abs-2607-05493)
 - 2026: [Hard Vision, Easy Vision: What GPT-6 Astra Reveals Across Computer Vision](https://doi.org/10.48550/arxiv.2609.35718) [native school attribution held]
-- 2026: [How Good Are Foundation Models in Longitudinal MRI Disease Progression Reasoning?](https://doi.org/10.1007/978-3-032-38172-9_30) [native school attribution held]
+- 2026: [How Good Are Foundation Models in Longitudinal MRI Disease Progression Reasoning?](https://doi.org/10.1007/978-3-032-38172-9_30)
 - 2026: [How Good is my Histopathology Vision-Language Foundation Model? A Holistic Benchmark](https://doi.org/10.2139/ssrn.5940884) [native school attribution held]
 - 2026: [LLM Post-Training: A Deep Dive Into Reasoning Large Language Models](https://doi.org/10.1109/tpami.2026.3720414) [native school attribution held]
 - 2026: [Learning Skills from Historical Action Trajectories: Action Experience Dictionary for World Action Models](https://doi.org/10.48550/arxiv.2609.40219) [native school attribution held]
@@ -49,13 +49,13 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2026: [MediX-R1: Open Ended Medical Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2602-23363) [native school attribution held]
 - 2026: [Mobile-O: Unified Multimodal Understanding and Generation on Mobile Device.](https://dblp.org/rec/journals/corr/abs-2602-20161)
 - 2026: [Not All Modalities Are Equal: Instruction-Aware Gating for Multimodal Videos.](https://dblp.org/rec/journals/corr/abs-2605-26232) [native school attribution held]
-- 2026: [OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents](https://doi.org/10.1007/978-3-032-37574-2_10) [native school attribution held]
+- 2026: [OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents](https://doi.org/10.1007/978-3-032-37574-2_10)
 - 2026: [OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents.](https://dblp.org/rec/journals/corr/abs-2602-17665)
 - 2026: [Paper Circle: An Open-source Multi-agent Research Discovery and Analysis Framework](https://doi.org/10.48448/s5wp-qs91)
 - 2026: [Paper Circle: An Open-source Multi-agent Research Discovery and Analysis Framework.](https://dblp.org/rec/conf/acl/KumarCKKC26)
 - 2026: [Paper Circle: An Open-source Multi-agent Research Discovery and Analysis Framework.](https://dblp.org/rec/journals/corr/abs-2604-06170)
 - 2026: [Paying More Attention to Visual Tokens in Self-Evolving Large Multimodal Models.](https://dblp.org/rec/journals/corr/abs-2606-27373)
-- 2026: [Paying More Attention to Visual Tokens in Self-evolving Large Multimodal Models](https://doi.org/10.1007/978-3-032-37464-6_3) [native school attribution held]
+- 2026: [Paying More Attention to Visual Tokens in Self-evolving Large Multimodal Models](https://doi.org/10.1007/978-3-032-37464-6_3)
 - 2026: [Real-time Breast Lesion Detection in Videos via Spatial-temporal Feature Aggregation](https://openalex.org/W7238683562)
 - 2026: [Revisiting the Efficient Architectures for Remote Sensing Change Detection](https://doi.org/10.48550/arxiv.2602.05882) [metadata conflict retained] [native school attribution held]
 - 2026: [SAB-LVLM: Significance-Aware Binarization for Large Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2607-01876)
@@ -70,7 +70,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2026: [Underwater visual tracking with a large scale dataset and image enhancement.](https://dblp.org/rec/journals/ijon/AlawodeJDUMKM26) [native school attribution held]
 - 2026: [VSCode-v2: Dynamic Prompt Learning for General Visual Salient and Camouflaged Object Detection With Two-Stage Optimization.](https://dblp.org/rec/journals/pami/LuoLYZFKH26) [metadata conflict retained]
 - 2026: [VideoMathQA: Benchmarking Mathematical Reasoning via Multimodal Understanding in Videos](https://doi.org/10.48550/arxiv.2506.05349) [metadata conflict retained] [native school attribution held]
-- 2026: [WorldCache: Content-Aware Caching for Accelerated Video World Models](https://doi.org/10.1007/978-3-032-37624-4_22) [native school attribution held]
+- 2026: [WorldCache: Content-Aware Caching for Accelerated Video World Models](https://doi.org/10.1007/978-3-032-37624-4_22)
 - 2026: [WorldCache: Content-Aware Caching for Accelerated Video World Models.](https://dblp.org/rec/journals/corr/abs-2603-22286)
 - 2026: [WorldGuide: Goal-Directed Video World Model for Procedural Task Execution](https://doi.org/10.48550/arxiv.2610.12459) [native school attribution held]
 - 2026: [Zero-Shot Domain Generalization via Domain Prompt Learning](https://doi.org/10.1007/s11263-026-03088-4)
@@ -79,7 +79,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2025: [A Benchmark for Omni-Modal Reasoning in Long Videos](https://doi.org/10.48550/arxiv.2512.16978) [metadata conflict retained] [native school attribution held]
 - 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model](https://doi.org/10.48448/vth7-cq04)
 - 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model.](https://dblp.org/rec/conf/emnlp/ShafiqueVMRDKHILRQFVMMB25)
-- 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model.](https://dblp.org/rec/journals/corr/abs-2506-07032) [native school attribution held]
+- 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model.](https://dblp.org/rec/journals/corr/abs-2506-07032)
 - 2025: [AI in Agriculture: A Survey of Deep Learning Techniques for Crops, Fisheries and Livestock.](https://dblp.org/rec/journals/corr/abs-2507-22101)
 - 2025: [AIN: The Arabic INclusive Large Multimodal Model.](https://dblp.org/rec/journals/corr/abs-2502-00094) [native school attribution held]
 - 2025: [ALOcc: Adaptive Lifting-Based 3D Semantic Occupancy and Cost Volume-Based Flow Predictions.](https://dblp.org/rec/conf/iccv/ChenFHCYXKS25) [native school attribution held]
@@ -87,7 +87,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2025: [AdaIR: Adaptive All-in-One Image Restoration via Frequency Mining and Modulation](https://doi.org/10.48550/arxiv.2403.14614) [metadata conflict retained] [native school attribution held]
 - 2025: [AdaIR: Adaptive All-in-One Image Restoration via Frequency Mining and Modulation.](https://dblp.org/rec/conf/iclr/0001ZKKSK25)
 - 2025: [Agent-X: Evaluating Deep Multimodal Reasoning in Vision-Centric Agentic Tasks.](https://dblp.org/rec/journals/corr/abs-2505-24876) [metadata conflict retained] [native school attribution held]
-- 2025: [AgriCLIP: Adapting CLIP for Agriculture and Livestock via Domain-Specialized Cross-Model Alignment](https://doi.org/10.48550/arxiv.2410.01407) [metadata conflict retained] [native school attribution held]
+- 2025: [AgriCLIP: Adapting CLIP for Agriculture and Livestock via Domain-Specialized Cross-Model Alignment](https://doi.org/10.48550/arxiv.2410.01407) [metadata conflict retained]
 - 2025: [AgriCLIP: Adapting CLIP for Agriculture and Livestock via Domain-Specialized Cross-Model Alignment.](https://dblp.org/rec/conf/coling/NawazAGNK0A25)
 - 2025: [AirCast: Improving Air Pollution Forecasting Through Multi-Variable Data Alignment.](https://dblp.org/rec/conf/icml/NedungadiMRSARKK25)
 - 2025: [AirCast: Improving Air Pollution Forecasting Through Multi-Variable Data Alignment.](https://dblp.org/rec/journals/corr/abs-2502-17919)
@@ -124,7 +124,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2025: [GeoVLM-R1: Reinforcement Fine-Tuning for Improved Remote Sensing Reasoning.](https://dblp.org/rec/journals/corr/abs-2509-25026) [native school attribution held]
 - 2025: [GroupMamba: Efficient Group-Based Visual State Space Model.](https://dblp.org/rec/conf/cvpr/ShakerW0GK25) [native school attribution held]
 - 2025: [Hierarchical Self-Supervised Adversarial Training for Robust Vision Models in Histopathology.](https://dblp.org/rec/journals/corr/abs-2503-10629)
-- 2025: [Hierarchical Self-supervised Adversarial Training for Robust Vision Models in Histopathology.](https://dblp.org/rec/conf/miccai/MalikKNKK25) [native school attribution held]
+- 2025: [Hierarchical Self-supervised Adversarial Training for Robust Vision Models in Histopathology.](https://dblp.org/rec/conf/miccai/MalikKNKK25)
 - 2025: [Hierarchical Visual Prompt Learning for Continual Video Instance Segmentation.](https://dblp.org/rec/conf/iccv/DongYLZDSKK25) [native school attribution held]
 - 2025: [Hierarchical Visual Prompt Learning for Continual Video Instance Segmentation.](https://dblp.org/rec/journals/corr/abs-2508-08612)
 - 2025: [How Good are Foundation Models in Step-by-Step Embodied Reasoning?](https://dblp.org/rec/journals/corr/abs-2509-15293) [native school attribution held]
@@ -147,7 +147,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2025: [LlamaV-o1: Rethinking Step-by-step Visual Reasoning in LLMs.](https://dblp.org/rec/journals/corr/abs-2501-06186)
 - 2025: [MATRIX: Multimodal Agent Tuning for Robust Tool-Use Reasoning](https://doi.org/10.48550/arxiv.2510.08567) [native school attribution held]
 - 2025: [MAVOS-DD: Multilingual Audio-Video Open-Set Deepfake Detection Benchmark.](https://dblp.org/rec/journals/corr/abs-2505-11109) [native school attribution held]
-- 2025: [MAviS: A Multimodal Conversational Assistant For Avian Species](https://doi.org/10.48550/arxiv.2603.07294) [metadata conflict retained] [native school attribution held]
+- 2025: [MAviS: A Multimodal Conversational Assistant For Avian Species](https://doi.org/10.48550/arxiv.2603.07294) [metadata conflict retained]
 - 2025: [MAviS: A Multimodal Conversational Assistant For Avian Species](https://doi.org/10.48448/11yx-j324)
 - 2025: [MAviS: A Multimodal Conversational Assistant For Avian Species.](https://dblp.org/rec/conf/emnlp/KryklyvetsKMZKAKC25)
 - 2025: [MPromer: A Unified Diffusion-Based Framework for Scalable and Generalizable Multi-Modal Medical Image Segmentation.](https://dblp.org/rec/conf/iccv/GhallabiDZKK25) [native school attribution held]
@@ -168,8 +168,8 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2025: [RAGNet: Large-scale Reasoning-based Affordance Segmentation Benchmark towards General Grasping.](https://dblp.org/rec/journals/corr/abs-2507-23734)
 - 2025: [RainDiff: End-to-end Precipitation Nowcasting Via Token-wise Attention Diffusion.](https://dblp.org/rec/journals/corr/abs-2510-14962)
 - 2025: [Robust-LLaVA: On the Effectiveness of Large-Scale Robust Image Encoders for Multi-modal Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-01576) [native school attribution held]
-- 2025: [SED++: A Simple Encoder-Decoder for Improved Open-Vocabulary Semantic Segmentation](https://doi.org/10.1109/tpami.2025.3626757) [metadata conflict retained] [native school attribution held]
-- 2025: [SPARTA: Spectral Prompt Agnostic Adversarial Attack on Medical Vision-Language Models.](https://dblp.org/rec/conf/miccai/HanifZKKA25) [native school attribution held]
+- 2025: [SED++: A Simple Encoder-Decoder for Improved Open-Vocabulary Semantic Segmentation](https://doi.org/10.1109/tpami.2025.3626757) [metadata conflict retained]
+- 2025: [SPARTA: Spectral Prompt Agnostic Adversarial Attack on Medical Vision-Language Models.](https://dblp.org/rec/conf/miccai/HanifZKKA25)
 - 2025: [StageVAR: Stage-Aware Acceleration for Visual Autoregressive Models.](https://dblp.org/rec/journals/corr/abs-2512-16483) [metadata conflict retained]
 - 2025: [Synergistic Neural Forecasting of Air Pollution with Stochastic Sampling.](https://dblp.org/rec/journals/corr/abs-2510-23977)
 - 2025: [TAViS: Text-bridged Audio-Visual Segmentation with Foundation Models.](https://dblp.org/rec/conf/iccv/LuoLYKACKH25) [native school attribution held]
@@ -183,7 +183,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2025: [Tracking Meets Large Multimodal Models for Driving Scenario Understanding.](https://dblp.org/rec/journals/corr/abs-2503-14498)
 - 2025: [VANE-Bench: Video Anomaly Evaluation Benchmark for Conversational LMMs.](https://dblp.org/rec/conf/naacl/GaniBNKK25)
 - 2025: [VLM2GeoVec: Toward Universal Multimodal Embeddings for Remote Sensing.](https://dblp.org/rec/journals/corr/abs-2512-11490) [native school attribution held]
-- 2025: [VSCode-v2: Dynamic Prompt Learning for General Visual Salient and Camouflaged Object Detection With Two-Stage Optimization](https://doi.org/10.1109/tpami.2025.3635136) [metadata conflict retained] [native school attribution held]
+- 2025: [VSCode-v2: Dynamic Prompt Learning for General Visual Salient and Camouflaged Object Detection With Two-Stage Optimization](https://doi.org/10.1109/tpami.2025.3635136) [metadata conflict retained]
 - 2025: [Video Instance Segmentation Without Using Mask and Identity Supervision.](https://dblp.org/rec/journals/tmm/LiCSAXKP25) [metadata conflict retained]
 - 2025: [Video Instance Segmentation in an Open-World.](https://dblp.org/rec/journals/ijcv/ThawakarNCAKLSK25) [metadata conflict retained]
 - 2025: [Video-CoM: Interactive Video Reasoning via Chain of Manipulations.](https://dblp.org/rec/journals/corr/abs-2511-23477) [native school attribution held]
@@ -198,24 +198,24 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2024: [AdaIR: Adaptive All-in-One Image Restoration via Frequency Mining and Modulation.](https://dblp.org/rec/journals/corr/abs-2403-14614) [metadata conflict retained]
 - 2024: [AgriCLIP: Adapting CLIP for Agriculture and Livestock via Domain-Specialized Cross-Model Alignment.](https://dblp.org/rec/journals/corr/abs-2410-01407) [metadata conflict retained]
 - 2024: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/journals/corr/abs-2411-16508)
-- 2024: [BAPLe: Backdoor Attacks on Medical Foundational Models Using Prompt Learning.](https://dblp.org/rec/conf/miccai/HanifSANKNKA24) [native school attribution held]
+- 2024: [BAPLe: Backdoor Attacks on Medical Foundational Models Using Prompt Learning.](https://dblp.org/rec/conf/miccai/HanifSANKNKA24)
 - 2024: [BAPLe: Backdoor Attacks on Medical Foundational Models using Prompt Learning.](https://dblp.org/rec/journals/corr/abs-2408-07440)
 - 2024: [BiMediX2: Bio-Medical EXpert LMM for Diverse Medical Modalities.](https://dblp.org/rec/journals/corr/abs-2412-07769)
 - 2024: [BiMediX: Bilingual Medical Mixture of Experts LLM.](https://dblp.org/rec/conf/emnlp/PieriMKAKBC24)
 - 2024: [BiMediX: Bilingual Medical Mixture of Experts LLM.](https://dblp.org/rec/journals/corr/abs-2402-13253)
 - 2024: [Bidirectional Reciprocative Information Communication for Few-Shot Semantic Segmentation.](https://dblp.org/rec/conf/icml/LiuHY0CALK24)
-- 2024: [Burst Image Restoration and Enhancement](https://doi.org/10.1109/tpami.2024.3356188) [metadata conflict retained] [native school attribution held]
+- 2024: [Burst Image Restoration and Enhancement](https://doi.org/10.1109/tpami.2024.3356188) [metadata conflict retained]
 - 2024: [CAMEL-Bench: A Comprehensive Arabic LMM Benchmark.](https://dblp.org/rec/journals/corr/abs-2410-18976)
 - 2024: [CDChat: A Large Multimodal Model for Remote Sensing Change Description.](https://dblp.org/rec/journals/corr/abs-2409-16261)
-- 2024: [CONDA: Condensed Deep Association Learning for Co-salient Object Detection.](https://dblp.org/rec/conf/eccv/LiLZLKACHK24) [native school attribution held]
+- 2024: [CONDA: Condensed Deep Association Learning for Co-salient Object Detection.](https://dblp.org/rec/conf/eccv/LiLZLKACHK24)
 - 2024: [CT-VOS: Cutout prediction and tagging for self-supervised video object segmentation.](https://dblp.org/rec/journals/cviu/KiniKKS24) [metadata conflict retained]
 - 2024: [Composed Video Retrieval via Enriched Context and Discriminative Embeddings.](https://dblp.org/rec/conf/cvpr/ThawakarNAKFSK24) [native school attribution held]
 - 2024: [Composed Video Retrieval via Enriched Context and Discriminative Embeddings.](https://dblp.org/rec/journals/corr/abs-2403-16997)
 - 2024: [Connecting Dreams with Visual Brainstorming Instruction.](https://dblp.org/rec/journals/corr/abs-2408-07317)
-- 2024: [Continual Learning and Unknown Object Discovery in 3D Scenes via Self-distillation.](https://dblp.org/rec/conf/eccv/BoudjoghraLCAKK24) [native school attribution held]
+- 2024: [Continual Learning and Unknown Object Discovery in 3D Scenes via Self-distillation.](https://dblp.org/rec/conf/eccv/BoudjoghraLCAKK24)
 - 2024: [Cross-Modal Self-Training: Aligning Images and Pointclouds to Learn Classification without Labels.](https://dblp.org/rec/journals/corr/abs-2404-10146)
 - 2024: [Cross-Modal Self-Training: Aligning Images and Pointclouds to learn Classification without Labels.](https://dblp.org/rec/conf/cvpr/DharmasiriNKK22) [native school attribution held]
-- 2024: [DB-SAM: Delving into High Quality Universal Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/QinCFKA24) [native school attribution held]
+- 2024: [DB-SAM: Delving into High Quality Universal Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/QinCFKA24)
 - 2024: [DB-SAM: Delving into High Quality Universal Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2410-04172)
 - 2024: [Deepfake Media Generation and Detection in the Generative AI Era: A Survey and Outlook.](https://dblp.org/rec/journals/corr/abs-2411-19537)
 - 2024: [Discriminative Image Generation with Diffusion Models for Zero-Shot Learning.](https://dblp.org/rec/journals/corr/abs-2412-17219) [native school attribution held]
@@ -240,34 +240,34 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2024: [GroupMamba: Parameter-Efficient and Accurate Group Visual State Space Model.](https://dblp.org/rec/journals/corr/abs-2407-13772)
 - 2024: [Guidance Through Surrogate: Toward a Generic Diagnostic Attack.](https://dblp.org/rec/journals/tnn/NaseerKPK24) [metadata conflict retained]
 - 2024: [Guided-attention and gated-aggregation network for medical image segmentation.](https://dblp.org/rec/journals/pr/FiazNCAHK24) [native school attribution held]
-- 2024: [Hierarchical Text-to-Vision Self Supervised Alignment for Improved Histopathology Representation Learning.](https://dblp.org/rec/conf/miccai/WatawanaRMNKK24) [native school attribution held]
+- 2024: [Hierarchical Text-to-Vision Self Supervised Alignment for Improved Histopathology Representation Learning.](https://dblp.org/rec/conf/miccai/WatawanaRMNKK24)
 - 2024: [Hierarchical Text-to-Vision Self Supervised Alignment for Improved Histopathology Representation Learning.](https://dblp.org/rec/journals/corr/abs-2403-14616)
 - 2024: [How Good is my Video LMM? Complex Video Reasoning and Robustness Evaluation Suite for Video-LMMs.](https://dblp.org/rec/journals/corr/abs-2405-03690)
 - 2024: [How to Continually Adapt Text-to-Image Diffusion Models for Flexible Customization?](https://dblp.org/rec/conf/nips/0001LLZCD0K24)
 - 2024: [How to Continually Adapt Text-to-Image Diffusion Models for Flexible Customization?](https://dblp.org/rec/journals/corr/abs-2410-17594)
 - 2024: [How to Continually Adapt Text-to-Image Diffusion Models for Flexible Customization?](https://doi.org/10.52202/079017-4132)
-- 2024: [Image colorization: A survey and dataset](https://doi.org/10.1016/j.inffus.2024.102720) [metadata conflict retained] [native school attribution held]
+- 2024: [Image colorization: A survey and dataset](https://doi.org/10.1016/j.inffus.2024.102720) [metadata conflict retained]
 - 2024: [Language Guided Domain Generalized Medical Image Segmentation.](https://dblp.org/rec/conf/isbi/KunhimonNKK24) [native school attribution held]
 - 2024: [Language Guided Domain Generalized Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2404-01272)
 - 2024: [Learnable weight initialization for volumetric medical image segmentation.](https://dblp.org/rec/journals/artmed/KunhimonSNKK24) [native school attribution held]
-- 2024: [Learning Camouflaged Object Detection from Noisy Pseudo Label.](https://dblp.org/rec/conf/eccv/ZhangZSCLK24) [native school attribution held]
+- 2024: [Learning Camouflaged Object Detection from Noisy Pseudo Label.](https://dblp.org/rec/conf/eccv/ZhangZSCLK24)
 - 2024: [Learning Camouflaged Object Detection from Noisy Pseudo Label.](https://dblp.org/rec/journals/corr/abs-2407-13157)
 - 2024: [Lightning fast video anomaly detection via multi-scale adversarial distillation.](https://dblp.org/rec/journals/cviu/CroitoruRDIKS24) [native school attribution held]
 - 2024: [Long-Tailed 3D Semantic Segmentation with Adaptive Weight Constraint and Sampling.](https://dblp.org/rec/conf/icra/LahoudKCAK24) [native school attribution held]
 - 2024: [Mask Factory: Towards High-quality Synthetic Data Generation for Dichotomous Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2412-19080)
 - 2024: [MaskFactory: Towards High-quality Synthetic Data Generation for Dichotomous Image Segmentation](https://doi.org/10.52202/079017-2126)
 - 2024: [MaskFactory: Towards High-quality Synthetic Data Generation for Dichotomous Image Segmentation.](https://dblp.org/rec/conf/nips/QianCLKJF24)
-- 2024: [MedContext: Learning Contextual Cues for Efficient Volumetric Medical Segmentation.](https://dblp.org/rec/conf/miccai/GaniNKK24) [native school attribution held]
+- 2024: [MedContext: Learning Contextual Cues for Efficient Volumetric Medical Segmentation.](https://dblp.org/rec/conf/miccai/GaniNKK24)
 - 2024: [MedContext: Learning Contextual Cues for Efficient Volumetric Medical Segmentation.](https://dblp.org/rec/journals/corr/abs-2402-17725)
 - 2024: [MineGAN++: Mining Generative Models for Efficient Knowledge Transfer to Limited Data Domains.](https://dblp.org/rec/journals/ijcv/WangGWHKJYW24) [metadata conflict retained]
 - 2024: [MobiLlama: Towards Accurate and Lightweight Fully Transparent GPT.](https://dblp.org/rec/journals/corr/abs-2402-16840) [native school attribution held]
-- 2024: [Modulate Your Spectrum in Self-Supervised Learning](https://doi.org/10.48550/arxiv.2305.16789) [metadata conflict retained] [native school attribution held]
+- 2024: [Modulate Your Spectrum in Self-Supervised Learning](https://doi.org/10.48550/arxiv.2305.16789) [metadata conflict retained]
 - 2024: [Modulate Your Spectrum in Self-Supervised Learning.](https://dblp.org/rec/conf/iclr/WengNS0A0KH24)
 - 2024: [Multi-Granularity Language-Guided Multi-Object Tracking.](https://dblp.org/rec/journals/corr/abs-2406-04844)
-- 2024: [ObjectCompose: Evaluating Resilience of Vision-Based Models on Object-to-Background Compositional Changes.](https://dblp.org/rec/conf/accv/MalikHNKK24) [native school attribution held]
+- 2024: [ObjectCompose: Evaluating Resilience of Vision-Based Models on Object-to-Background Compositional Changes.](https://dblp.org/rec/conf/accv/MalikHNKK24)
 - 2024: [ObjectCompose: Evaluating Resilience of Vision-Based Models on Object-to-Background Compositional Changes.](https://dblp.org/rec/journals/corr/abs-2403-04701)
 - 2024: [On Evaluating Adversarial Robustness of Volumetric Medical Segmentation Models.](https://dblp.org/rec/conf/bmvc/MalikSHNY0K24)
-- 2024: [On Evaluating Adversarial Robustness of Volumetric Medical Segmentation Models.](https://dblp.org/rec/journals/corr/abs-2406-08486) [native school attribution held]
+- 2024: [On Evaluating Adversarial Robustness of Volumetric Medical Segmentation Models.](https://dblp.org/rec/journals/corr/abs-2406-08486)
 - 2024: [Open-Vocabulary Temporal Action Localization using Multimodal Guidance.](https://dblp.org/rec/conf/bmvc/GuptaAN0KT24)
 - 2024: [Open-Vocabulary Temporal Action Localization using Multimodal Guidance.](https://dblp.org/rec/journals/corr/abs-2406-15556)
 - 2024: [Open-YOLO 3D: Towards Fast and Accurate Open-Vocabulary 3D Instance Segmentation.](https://dblp.org/rec/journals/corr/abs-2406-02548) [metadata conflict retained]
@@ -285,7 +285,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2024: [Self-Supervised Masked Convolutional Transformer Block for Anomaly Detection.](https://dblp.org/rec/journals/pami/MadanRINKMS24) [metadata conflict retained]
 - 2024: [Semi-supervised Open-World Object Detection.](https://dblp.org/rec/conf/aaai/MullappillyGAKC24) [native school attribution held]
 - 2024: [Semi-supervised Open-World Object Detection.](https://dblp.org/rec/journals/corr/abs-2402-16013)
-- 2024: [Sentence-level Prompts Benefit Composed Image Retrieval](https://doi.org/10.48550/arxiv.2310.05473) [metadata conflict retained] [native school attribution held]
+- 2024: [Sentence-level Prompts Benefit Composed Image Retrieval](https://doi.org/10.48550/arxiv.2310.05473) [metadata conflict retained]
 - 2024: [Sentence-level Prompts Benefit Composed Image Retrieval.](https://dblp.org/rec/conf/iclr/BaiX00KZGF24)
 - 2024: [Token Merging for Training-Free Semantic Binding in Text-to-Image Synthesis](https://doi.org/10.52202/079017-4372)
 - 2024: [Token Merging for Training-Free Semantic Binding in Text-to-Image Synthesis.](https://dblp.org/rec/conf/nips/HuL0GKYCWW24)
@@ -298,7 +298,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2024: [VANE-Bench: Video Anomaly Evaluation Benchmark for Conversational LMMs.](https://dblp.org/rec/journals/corr/abs-2406-10326)
 - 2024: [VSCode: General Visual Salient and Camouflaged Object Detection with 2D Prompt Learning.](https://dblp.org/rec/conf/cvpr/LuoLZYZFKH24) [native school attribution held]
 - 2024: [VURF: A General-purpose Reasoning and Self-refinement Framework for Video Understanding.](https://dblp.org/rec/journals/corr/abs-2403-14743)
-- 2024: [Video Instance Segmentation Without Using Mask and Identity Supervision](https://doi.org/10.1109/tmm.2024.3521668) [metadata conflict retained] [native school attribution held]
+- 2024: [Video Instance Segmentation Without Using Mask and Identity Supervision](https://doi.org/10.1109/tmm.2024.3521668) [metadata conflict retained]
 - 2024: [Video Instance Segmentation in an Open-World](https://doi.org/10.1007/s11263-024-02195-4) [metadata conflict retained] [native school attribution held]
 - 2024: [Video-ChatGPT: Towards Detailed Video Understanding via Large Vision and Language Models.](https://dblp.org/rec/conf/acl/0001RKK24)
 - 2024: [Video-GroundingDINO: Towards Open-Vocabulary Spatio-Temporal Video Grounding.](https://dblp.org/rec/journals/corr/abs-2401-00901)
@@ -314,13 +314,13 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2023: [3D Indoor Instance Segmentation in an Open-World.](https://dblp.org/rec/conf/nips/BoudjoghraKLCA023)
 - 2023: [3D Indoor Instance Segmentation in an Open-World.](https://dblp.org/rec/journals/corr/abs-2309-14338)
 - 2023: [3D Instance Segmentation via Enhanced Spatial and Semantic Supervision.](https://dblp.org/rec/conf/iccv/KhatibBLK23) [native school attribution held]
-- 2023: [3D Mitochondria Instance Segmentation with Spatio-Temporal Transformers.](https://dblp.org/rec/conf/miccai/ThawakarALRSK23) [native school attribution held]
+- 2023: [3D Mitochondria Instance Segmentation with Spatio-Temporal Transformers.](https://dblp.org/rec/conf/miccai/ThawakarALRSK23)
 - 2023: [3D Mitochondria Instance Segmentation with Spatio-Temporal Transformers.](https://dblp.org/rec/journals/corr/abs-2303-12073)
 - 2023: [3D-Aware Multi-Class Image-to-Image Translation with NeRFs.](https://dblp.org/rec/conf/cvpr/Li0WKLY23) [native school attribution held]
 - 2023: [3D-Aware Multi-Class Image-to-Image Translation with NeRFs.](https://dblp.org/rec/journals/corr/abs-2303-15012)
-- 2023: [A Spatial-Temporal Deformable Attention Based Framework for Breast Lesion Detection in Videos.](https://dblp.org/rec/conf/miccai/QinCFAK23) [native school attribution held]
+- 2023: [A Spatial-Temporal Deformable Attention Based Framework for Breast Lesion Detection in Videos.](https://dblp.org/rec/conf/miccai/QinCFAK23)
 - 2023: [A Spatial-Temporal Deformable Attention based Framework for Breast Lesion Detection in Videos.](https://dblp.org/rec/journals/corr/abs-2309-04702)
-- 2023: [Accelerated MRI Reconstruction via Dynamic Deformable Alignment Based Transformer.](https://dblp.org/rec/conf/mlmi-ws/GhallabiDZKK23) [native school attribution held]
+- 2023: [Accelerated MRI Reconstruction via Dynamic Deformable Alignment Based Transformer.](https://dblp.org/rec/conf/mlmi-ws/GhallabiDZKK23)
 - 2023: [Align Your Prompts: Test-Time Prompting with Distribution Alignment for Zero-Shot Generalization](https://doi.org/10.52202/075280-3525)
 - 2023: [Align Your Prompts: Test-Time Prompting with Distribution Alignment for Zero-Shot Generalization.](https://dblp.org/rec/conf/nips/SamadhGHKNK023)
 - 2023: [Align Your Prompts: Test-Time Prompting with Distribution Alignment for Zero-Shot Generalization.](https://dblp.org/rec/journals/corr/abs-2311-01459)
@@ -332,25 +332,25 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2023: [Bridging Precision and Confidence: A Train-Time Loss for Calibrating Object Detection.](https://dblp.org/rec/journals/corr/abs-2303-14404)
 - 2023: [Burstormer: Burst Image Restoration and Enhancement Transformer.](https://dblp.org/rec/conf/cvpr/DudhaneZ0K023) [native school attribution held]
 - 2023: [Burstormer: Burst Image Restoration and Enhancement Transformer.](https://dblp.org/rec/journals/corr/abs-2304-01194)
-- 2023: [CT-VOS: Cutout prediction and tagging for self-supervised video object segmentation](https://doi.org/10.1016/j.cviu.2023.103860) [metadata conflict retained] [native school attribution held]
+- 2023: [CT-VOS: Cutout prediction and tagging for self-supervised video object segmentation](https://doi.org/10.1016/j.cviu.2023.103860) [metadata conflict retained]
 - 2023: [Cal-DETR: Calibrated Detection Transformer](https://doi.org/10.52202/075280-3136)
 - 2023: [Cal-DETR: Calibrated Detection Transformer.](https://dblp.org/rec/conf/nips/Munir0KAK23)
 - 2023: [Cal-DETR: Calibrated Detection Transformer.](https://dblp.org/rec/journals/corr/abs-2311-03570)
-- 2023: [Cross-Modulated Few-Shot Image Generation for Colorectal Tissue Classification.](https://dblp.org/rec/conf/miccai/KumarBNCALK23) [native school attribution held]
+- 2023: [Cross-Modulated Few-Shot Image Generation for Colorectal Tissue Classification.](https://dblp.org/rec/conf/miccai/KumarBNCALK23)
 - 2023: [Cross-modulated Few-shot Image Generation for Colorectal Tissue Classification.](https://dblp.org/rec/journals/corr/abs-2304-01992)
 - 2023: [CyTran: A cycle-consistent transformer with multi-level consistency for non-contrast to contrast CT translation.](https://dblp.org/rec/journals/ijon/RisteaMSGVKI23) [native school attribution held]
-- 2023: [D3Former: Debiased Dual Distilled Transformer for Incremental Learning.](https://dblp.org/rec/conf/cvpr/MohamedGJKK23) [native school attribution held]
+- 2023: [D3Former: Debiased Dual Distilled Transformer for Incremental Learning.](https://dblp.org/rec/conf/cvpr/MohamedGJKK23)
 - 2023: [DFormer: Diffusion-guided Transformer for Universal Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2306-03437) [native school attribution held]
 - 2023: [Discriminative Co-Saliency and Background Mining Transformer for Co-Salient Object Detection.](https://dblp.org/rec/conf/cvpr/LiHZLKCAK23) [native school attribution held]
 - 2023: [Discriminative Co-Saliency and Background Mining Transformer for Co-Salient Object Detection.](https://dblp.org/rec/journals/corr/abs-2305-00514)
-- 2023: [Distilling Local Texture Features for Colorectal Tissue Classification in Low Data Regimes.](https://dblp.org/rec/conf/mlmi-ws/DemidovMKK23) [native school attribution held]
-- 2023: [EdgeNeXt: Efficiently Amalgamated CNN-Transformer Architecture for Mobile Vision Applications](https://doi.org/10.1007/978-3-031-25082-8_1) [metadata conflict retained] [native school attribution held]
+- 2023: [Distilling Local Texture Features for Colorectal Tissue Classification in Low Data Regimes.](https://dblp.org/rec/conf/mlmi-ws/DemidovMKK23)
+- 2023: [EdgeNeXt: Efficiently Amalgamated CNN-Transformer Architecture for Mobile Vision Applications](https://doi.org/10.1007/978-3-031-25082-8_1) [metadata conflict retained]
 - 2023: [Enhancing Novel Object Detection via Cooperative Foundational Models.](https://dblp.org/rec/journals/corr/abs-2311-12068)
-- 2023: [Fast Video Instance Segmentation via Recurrent Encoder-Based Transformers.](https://dblp.org/rec/conf/caip/ThawakarRAK23) [native school attribution held]
+- 2023: [Fast Video Instance Segmentation via Recurrent Encoder-Based Transformers.](https://dblp.org/rec/conf/caip/ThawakarRAK23)
 - 2023: [Faster Diffusion: Rethinking the Role of UNet Encoder in Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2312-09608)
 - 2023: [Fine-tuned CLIP Models are Efficient Video Learners.](https://dblp.org/rec/conf/cvpr/RasheedK0KK23) [native school attribution held]
 - 2023: [Foundational Models Defining a New Era in Vision: A Survey and Outlook.](https://dblp.org/rec/journals/corr/abs-2307-13721)
-- 2023: [Frequency Domain Adversarial Training for Robust Volumetric Medical Segmentation.](https://dblp.org/rec/conf/miccai/HanifNKSK23) [native school attribution held]
+- 2023: [Frequency Domain Adversarial Training for Robust Volumetric Medical Segmentation.](https://dblp.org/rec/conf/miccai/HanifNKSK23)
 - 2023: [Frequency Domain Adversarial Training for Robust Volumetric Medical Segmentation.](https://dblp.org/rec/journals/corr/abs-2307-07269)
 - 2023: [GLaMM: Pixel Grounding Large Multimodal Model.](https://dblp.org/rec/journals/corr/abs-2311-03356)
 - 2023: [Gated Multi-Resolution Transfer Network for Burst Restoration and Enhancement.](https://dblp.org/rec/conf/cvpr/MehtaDMZKK23) [native school attribution held]
@@ -372,22 +372,22 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2023: [Multi-grained Temporal Prototype Learning for Few-shot Video Object Segmentation.](https://dblp.org/rec/journals/corr/abs-2309-11160)
 - 2023: [Multimodal Multi-Head Convolutional Attention with Various Kernel Sizes for Medical Image Super-Resolution.](https://dblp.org/rec/conf/wacv/GeorgescuIMSRVK23) [native school attribution held]
 - 2023: [PG-Video-LLaVA: Pixel Grounding Large Video-Language Models.](https://dblp.org/rec/journals/corr/abs-2311-13435) [native school attribution held]
-- 2023: [PS-ARM: An End-to-End Attention-Aware Relation Mixer Network for Person Search](https://doi.org/10.1007/978-3-031-26348-4_14) [metadata conflict retained] [native school attribution held]
+- 2023: [PS-ARM: An End-to-End Attention-Aware Relation Mixer Network for Person Search](https://doi.org/10.1007/978-3-031-26348-4_14) [metadata conflict retained]
 - 2023: [Person Image Synthesis via Denoising Diffusion Model.](https://dblp.org/rec/conf/cvpr/BhuniaKCALSK23) [native school attribution held]
 - 2023: [PromptCAL: Contrastive Affinity Learning via Auxiliary Prompts for Generalized Novel Category Discovery.](https://dblp.org/rec/conf/cvpr/ZhangKSNCK23) [native school attribution held]
 - 2023: [PromptIR: Prompting for All-in-One Blind Image Restoration.](https://dblp.org/rec/journals/corr/abs-2306-13090)
 - 2023: [PromptIR: Prompting for All-in-One Image Restoration](https://doi.org/10.52202/075280-3121) [native school attribution held]
 - 2023: [PromptIR: Prompting for All-in-One Image Restoration.](https://dblp.org/rec/conf/nips/PotlapalliZ0K23)
 - 2023: [Remote Sensing Change Detection With Transformers Trained from Scratch.](https://dblp.org/rec/journals/corr/abs-2304-06710)
-- 2023: [Robust Perception and Precise Segmentation for Scribble-Supervised RGB-D Saliency Detection](https://doi.org/10.1109/tpami.2023.3324807) [metadata conflict retained] [native school attribution held]
+- 2023: [Robust Perception and Precise Segmentation for Scribble-Supervised RGB-D Saliency Detection](https://doi.org/10.1109/tpami.2023.3324807) [metadata conflict retained]
 - 2023: [SAT: Scale-Augmented Transformer for Person Search.](https://dblp.org/rec/conf/wacv/FiazCAK23) [native school attribution held]
 - 2023: [SED: A Simple Encoder-Decoder for Open-Vocabulary Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2311-15537)
 - 2023: [SSMTL++: Revisiting self-supervised multi-task learning for video anomaly detection.](https://dblp.org/rec/journals/cviu/BarbalauIGDRNKMS23) [native school attribution held]
 - 2023: [Salient Mask-Guided Vision Transformer for Fine-Grained Classification.](https://dblp.org/rec/conf/visapp/DemidovSACK23) [native school attribution held]
 - 2023: [Salient Mask-Guided Vision Transformer for Fine-Grained Classification.](https://dblp.org/rec/journals/corr/abs-2305-07102)
 - 2023: [Self-Distilled Masked Auto-Encoders are Efficient Video Anomaly Detectors.](https://dblp.org/rec/journals/corr/abs-2306-12041)
-- 2023: [Self-Supervised Masked Convolutional Transformer Block for Anomaly Detection](https://doi.org/10.1109/tpami.2023.3322604) [metadata conflict retained] [native school attribution held]
-- 2023: [Self-distilled Vision Transformer for Domain Generalization](https://doi.org/10.1007/978-3-031-26284-5_17) [metadata conflict retained] [native school attribution held]
+- 2023: [Self-Supervised Masked Convolutional Transformer Block for Anomaly Detection](https://doi.org/10.1109/tpami.2023.3322604) [metadata conflict retained]
+- 2023: [Self-distilled Vision Transformer for Domain Generalization](https://doi.org/10.1007/978-3-031-26284-5_17) [metadata conflict retained]
 - 2023: [Self-regulating Prompts: Foundational Model Adaptation without Forgetting.](https://dblp.org/rec/conf/iccv/KhattakWNK0K23) [native school attribution held]
 - 2023: [Self-regulating Prompts: Foundational Model Adaptation without Forgetting.](https://dblp.org/rec/journals/corr/abs-2307-06948)
 - 2023: [Sentence-level Prompts Benefit Composed Image Retrieval.](https://dblp.org/rec/journals/corr/abs-2310-05473) [metadata conflict retained]
@@ -399,7 +399,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2023: [Towards Realistic Zero-Shot Classification via Self Structural Semantic Alignment.](https://dblp.org/rec/journals/corr/abs-2308-12960)
 - 2023: [Transformers in Remote Sensing: A Survey.](https://dblp.org/rec/journals/remotesensing/AleissaeeKAKCXK23) [native school attribution held]
 - 2023: [Transformers in medical imaging: A survey.](https://dblp.org/rec/journals/mia/ShamshadKZKHKF23) [native school attribution held]
-- 2023: [Unsupervised Landmark Discovery Using Consistency Guided Bottleneck.](https://dblp.org/rec/journals/corr/abs-2309-10518) [native school attribution held]
+- 2023: [Unsupervised Landmark Discovery Using Consistency Guided Bottleneck.](https://dblp.org/rec/journals/corr/abs-2309-10518)
 - 2023: [Unsupervised Landmark Discovery Using Consistency-Guided Bottleneck.](https://dblp.org/rec/conf/bmvc/AwanKBW0KM23)
 - 2023: [VSCode: General Visual Salient and Camouflaged Object Detection with 2D Prompt Learning.](https://dblp.org/rec/journals/corr/abs-2311-15011)
 - 2023: [Video Instance Segmentation in an Open-World.](https://dblp.org/rec/journals/corr/abs-2304-01200)
@@ -414,37 +414,38 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2022: [3D Vision with Transformers: A Survey.](https://dblp.org/rec/journals/corr/abs-2208-04309)
 - 2022: [A Background-Agnostic Framework With Adversarial Training for Abnormal Event Detection in Video.](https://dblp.org/rec/journals/pami/GeorgescuIKPS22) [metadata conflict retained]
 - 2022: [AVisT: A Benchmark for Visual Object Tracking in Adverse Visibility.](https://dblp.org/rec/conf/bmvc/NomanGK0DDC0GK22)
-- 2022: [AVisT: A Benchmark for Visual Object Tracking in Adverse Visibility.](https://dblp.org/rec/journals/corr/abs-2208-06888) [native school attribution held]
+- 2022: [AVisT: A Benchmark for Visual Object Tracking in Adverse Visibility.](https://dblp.org/rec/journals/corr/abs-2208-06888)
 - 2022: [Adaptive Feature Consolidation Network for Burst Super-Resolution.](https://dblp.org/rec/conf/cvpr/MehtaDMZ0K22) [native school attribution held]
 - 2022: [Adversarial Pixel Restoration as a Pretext Task for Transferable Perturbations.](https://dblp.org/rec/conf/bmvc/MalikKN0K22)
-- 2022: [Adversarial Pixel Restoration as a Pretext Task for Transferable Perturbations.](https://dblp.org/rec/journals/corr/abs-2207-08803) [native school attribution held]
+- 2022: [Adversarial Pixel Restoration as a Pretext Task for Transferable Perturbations.](https://dblp.org/rec/journals/corr/abs-2207-08803)
 - 2022: [An Investigation into Whitening Loss for Self-Supervised Learning](https://doi.org/10.52202/068431-2157)
 - 2022: [An Investigation into Whitening Loss for Self-supervised Learning.](https://dblp.org/rec/conf/nips/WengHZA0K22)
 - 2022: [An Investigation into Whitening Loss for Self-supervised Learning.](https://dblp.org/rec/journals/corr/abs-2210-03586)
 - 2022: [Bridging the Gap Between Object and Image-Level Representations for Open-Vocabulary Detection](https://doi.org/10.52202/068431-2448)
 - 2022: [Bridging the Gap between Object and Image-level Representations for Open-Vocabulary Detection.](https://dblp.org/rec/conf/nips/Rasheed0K0K22)
-- 2022: [Bridging the Gap between Object and Image-level Representations for Open-Vocabulary Detection.](https://dblp.org/rec/journals/corr/abs-2207-03482) [native school attribution held]
-- 2022: [Burst Image Restoration and Enhancement.](https://dblp.org/rec/conf/cvpr/DudhaneZ0K022)
+- 2022: [Bridging the Gap between Object and Image-level Representations for Open-Vocabulary Detection.](https://dblp.org/rec/journals/corr/abs-2207-03482)
+- 2022: [Burst Image Restoration and Enhancement.](https://dblp.org/rec/conf/cvpr/DudhaneZ0K022) [native school attribution held]
 - 2022: [CLIP model is an Efficient Continual Learner.](https://dblp.org/rec/journals/corr/abs-2210-03114) [native school attribution held]
 - 2022: [CMR3D](https://doi.org/10.1145/3551626.3564938) [metadata conflict retained] [native school attribution held]
 - 2022: [CMR3D: Contextualized Multi-Stage Refinement for 3D Object Detection.](https://dblp.org/rec/conf/mmasia/GaddamLKAC22) [metadata conflict retained]
-- 2022: [CMR3D: Contextualized Multi-Stage Refinement for 3D Object Detection.](https://dblp.org/rec/journals/corr/abs-2209-06641) [native school attribution held]
+- 2022: [CMR3D: Contextualized Multi-Stage Refinement for 3D Object Detection.](https://dblp.org/rec/journals/corr/abs-2209-06641)
 - 2022: [COCOA: Context-Conditional Adaptation for Recognizing Unseen Classes in Unseen Domains.](https://dblp.org/rec/conf/wacv/ManglaCBK22) [native school attribution held]
-- 2022: [Class-Agnostic Object Detection with Multi-modal Transformer.](https://dblp.org/rec/conf/eccv/MaazR0KA022) [native school attribution held]
+- 2022: [Class-Agnostic Object Detection with Multi-modal Transformer.](https://dblp.org/rec/conf/eccv/MaazR0KA022)
 - 2022: [D3Former: Debiased Dual Distilled Transformer for Incremental Learning.](https://dblp.org/rec/journals/corr/abs-2208-00777)
-- 2022: [Dense Gaussian Processes for Few-Shot Segmentation.](https://dblp.org/rec/conf/eccv/JohnanderEFKD22) [native school attribution held]
+- 2022: [Dense Gaussian Processes for Few-Shot Segmentation.](https://dblp.org/rec/conf/eccv/JohnanderEFKD22)
 - 2022: [Distilled Siamese Networks for Visual Tracking.](https://dblp.org/rec/journals/pami/ShenLDLKH22) [metadata conflict retained]
-- 2022: [DoodleFormer: Creative Sketch Drawing with Transformers.](https://dblp.org/rec/conf/eccv/BhuniaKCAKLF22) [native school attribution held]
+- 2022: [DoodleFormer: Creative Sketch Drawing with Transformers.](https://dblp.org/rec/conf/eccv/BhuniaKCAKLF22)
 - 2022: [EdgeNeXt: Efficiently Amalgamated CNN-Transformer Architecture for Mobile Vision Applications.](https://dblp.org/rec/conf/eccv/MaazSCKZAK22) [metadata conflict retained]
 - 2022: [EdgeNeXt: Efficiently Amalgamated CNN-Transformer Architecture for Mobile Vision Applications.](https://dblp.org/rec/journals/corr/abs-2206-10589)
 - 2022: [Energy-based Latent Aligner for Incremental Learning.](https://dblp.org/rec/conf/cvpr/Joseph0KAB22) [native school attribution held]
 - 2022: [Energy-based Latent Aligner for Incremental Learning.](https://dblp.org/rec/journals/corr/abs-2203-14952)
 - 2022: [Fine-tuned CLIP Models are Efficient Video Learners.](https://dblp.org/rec/journals/corr/abs-2212-03640)
 - 2022: [From Handcrafted to Deep Features for Pedestrian Detection: A Survey.](https://dblp.org/rec/journals/pami/CaoPXKS22) [metadata conflict retained]
-- 2022: [Guidance Through Surrogate: Toward a Generic Diagnostic Attack](https://doi.org/10.1109/tnnls.2022.3186278) [metadata conflict retained] [native school attribution held]
+- 2022: [Guidance Through Surrogate: Toward a Generic Diagnostic Attack](https://doi.org/10.1109/tnnls.2022.3186278) [metadata conflict retained]
 - 2022: [Guidance Through Surrogate: Towards a Generic Diagnostic Attack.](https://dblp.org/rec/journals/corr/abs-2212-14875)
+- 2022: [Incremental Object Detection via Meta-Learning](https://openalex.org/W4205702529) [native school attribution held]
 - 2022: [Incremental Object Detection via Meta-Learning.](https://dblp.org/rec/journals/pami/JosephRKKB22) [metadata conflict retained]
-- 2022: [Learning Enriched Features for Fast Image Restoration and Enhancement](https://doi.org/10.1109/tpami.2022.3167175) [metadata conflict retained] [native school attribution held]
+- 2022: [Learning Enriched Features for Fast Image Restoration and Enhancement](https://doi.org/10.1109/tpami.2022.3167175) [metadata conflict retained]
 - 2022: [Learning Enriched Features for Fast Image Restoration and Enhancement.](https://dblp.org/rec/journals/corr/abs-2205-01649)
 - 2022: [Learning a Dynamic Cross-Modal Network for Multispectral Pedestrian Detection.](https://dblp.org/rec/conf/mm/0005ACNCLK22) [native school attribution held]
 - 2022: [Lightning Fast Video Anomaly Detection via Adversarial Knowledge Distillation.](https://dblp.org/rec/journals/corr/abs-2211-15597)
@@ -458,7 +459,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2022: [On Improving Adversarial Transferability of Vision Transformers.](https://dblp.org/rec/conf/iclr/NaseerR0KP22)
 - 2022: [On the Robustness of 3D Object Detectors.](https://dblp.org/rec/conf/mmasia/AlbreikiGLACK22) [native school attribution held]
 - 2022: [On the Robustness of 3D Object Detectors.](https://dblp.org/rec/journals/corr/abs-2207-10205)
-- 2022: [OpenLDN: Learning to Discover Novel Classes for Open-World Semi-Supervised Learning.](https://dblp.org/rec/conf/eccv/RizveKKKS22) [native school attribution held]
+- 2022: [OpenLDN: Learning to Discover Novel Classes for Open-World Semi-Supervised Learning.](https://dblp.org/rec/conf/eccv/RizveKKKS22)
 - 2022: [OpenLDN: Learning to Discover Novel Classes for Open-World Semi-Supervised Learning.](https://dblp.org/rec/journals/corr/abs-2207-02261)
 - 2022: [PS-ARM: An End-to-End Attention-Aware Relation Mixer Network for Person Search.](https://dblp.org/rec/conf/accv/FiazCNAK22) [metadata conflict retained]
 - 2022: [PS-ARM: An End-to-End Attention-aware Relation Mixer Network for Person Search.](https://dblp.org/rec/journals/corr/abs-2210-03433)
@@ -476,7 +477,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2022: [Self-supervised Video Transformer.](https://dblp.org/rec/conf/cvpr/RanasingheN0KR22) [native school attribution held]
 - 2022: [SepTr: Separable Transformer for Audio Spectrogram Processing.](https://dblp.org/rec/conf/interspeech/RisteaIK22)
 - 2022: [SepTr: Separable Transformer for Audio Spectrogram Processing.](https://dblp.org/rec/journals/corr/abs-2203-09581)
-- 2022: [SipMaskv2: Enhanced Fast Image and Video Instance Segmentation](https://doi.org/10.1109/tpami.2022.3180564) [metadata conflict retained] [native school attribution held]
+- 2022: [SipMaskv2: Enhanced Fast Image and Video Instance Segmentation](https://doi.org/10.1109/tpami.2022.3180564) [metadata conflict retained]
 - 2022: [Spatio-temporal Relation Modeling for Few-shot Action Recognition.](https://dblp.org/rec/conf/cvpr/ThatipelliN0AKG22) [native school attribution held]
 - 2022: [Stylized Adversarial Defense](https://doi.org/10.1109/tpami.2022.3207917) [metadata conflict retained] [native school attribution held]
 - 2022: [Towards Partial Supervision for Generic Object Counting in Natural Scenes.](https://dblp.org/rec/journals/pami/CholakkalSKKSG22) [metadata conflict retained]
@@ -485,14 +486,14 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2022: [Transformers in Vision: A Survey.](https://dblp.org/rec/journals/csur/KhanNHZKS22) [native school attribution held]
 - 2022: [UBnormal: New Benchmark for Supervised Open-Set Video Anomaly Detection.](https://dblp.org/rec/conf/cvpr/AcsintoaeFGMSIK22) [native school attribution held]
 - 2022: [UNETR++: Delving into Efficient and Accurate 3D Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2212-04497)
-- 2022: [Video Instance Segmentation via Multi-Scale Spatio-Temporal Split Attention Transformer.](https://dblp.org/rec/conf/eccv/ThawakarNCCAKKF22) [native school attribution held]
+- 2022: [Video Instance Segmentation via Multi-Scale Spatio-Temporal Split Attention Transformer.](https://dblp.org/rec/conf/eccv/ThawakarNCCAKKF22)
 - 2022: [Video Instance Segmentation via Multi-scale Spatio-temporal Split Attention Transformer.](https://dblp.org/rec/journals/corr/abs-2203-13253)
 - 2022: [Visual Attention Methods in Deep Learning: An In-Depth Survey.](https://dblp.org/rec/journals/corr/abs-2204-07756)
 - 2022: [Visual Object Tracking with Discriminative Filters and Siamese Networks: A Survey and Outlook](https://doi.org/10.1109/tpami.2022.3212594) [metadata conflict retained] [native school attribution held]
 - 2021: [A Background-Agnostic Framework with Adversarial Training for Abnormal Event Detection in Video](https://doi.org/10.1109/tpami.2021.3074805) [metadata conflict retained]
 - 2021: [Airline ticket price and demand prediction: A survey.](https://dblp.org/rec/journals/jksucis/AbdellaZSK21) [metadata conflict retained]
 - 2021: [Anomaly Detection in Video via Self-Supervised and Multi-Task Learning.](https://dblp.org/rec/conf/cvpr/GeorgescuBIKPS21) [native school attribution held]
-- 2021: [Any-Shot Object Detection](https://doi.org/10.1007/978-3-030-69535-4_6) [metadata conflict retained] [native school attribution held]
+- 2021: [Any-Shot Object Detection](https://doi.org/10.1007/978-3-030-69535-4_6) [metadata conflict retained]
 - 2021: [Burst Image Restoration and Enhancement.](https://dblp.org/rec/journals/corr/abs-2110-03680)
 - 2021: [Compact Deep Color Features for Remote Sensing Scene Classification.](https://dblp.org/rec/journals/npl/AnwerKL21)
 - 2021: [Context-Conditional Adaptation for Recognizing Unseen Classes in Unseen Domains.](https://dblp.org/rec/journals/corr/abs-2107-07497)
@@ -507,11 +508,11 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2021: [DoodleFormer: Creative Sketch Drawing with Transformers.](https://dblp.org/rec/journals/corr/abs-2112-03258)
 - 2021: [Exploring Complementary Strengths of Invariant and Equivariant Representations for Few-Shot Learning.](https://dblp.org/rec/conf/cvpr/Rizve0KS21) [native school attribution held]
 - 2021: [Exploring Complementary Strengths of Invariant and Equivariant Representations for Few-Shot Learning.](https://dblp.org/rec/journals/corr/abs-2103-01315)
-- 2021: [From Handcrafted to Deep Features for Pedestrian Detection: A Survey](https://doi.org/10.1109/tpami.2021.3076733) [metadata conflict retained] [native school attribution held]
+- 2021: [From Handcrafted to Deep Features for Pedestrian Detection: A Survey](https://doi.org/10.1109/tpami.2021.3076733) [metadata conflict retained]
 - 2021: [Generative Multi-Label Zero-Shot Learning.](https://dblp.org/rec/journals/corr/abs-2101-11606)
 - 2021: [Handwriting Transformers.](https://dblp.org/rec/conf/iccv/Bhunia0CAKS21) [native school attribution held]
 - 2021: [Handwriting Transformers.](https://dblp.org/rec/journals/corr/abs-2104-03964)
-- 2021: [Incremental Object Detection via Meta-Learning](https://doi.org/10.1109/tpami.2021.3124133) [metadata conflict retained] [native school attribution held]
+- 2021: [Incremental Object Detection via Meta-Learning](https://doi.org/10.1109/tpami.2021.3124133) [metadata conflict retained]
 - 2021: [Intriguing Properties of Vision Transformers](https://doi.org/10.48550/arxiv.2105.10497) [native school attribution held]
 - 2021: [Intriguing Properties of Vision Transformers.](https://dblp.org/rec/conf/nips/NaseerRKHKY21)
 - 2021: [Learning To Fuse Asymmetric Feature Maps in Siamese Trackers.](https://dblp.org/rec/conf/cvpr/HanDK0S21) [native school attribution held]
@@ -540,7 +541,7 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2021: [Restormer: Efficient Transformer for High-Resolution Image Restoration.](https://dblp.org/rec/journals/corr/abs-2111-09881)
 - 2021: [Rich Semantics Improve Few-Shot Learning](https://doi.org/10.5244/c.35.128)
 - 2021: [Rich Semantics Improve Few-Shot Learning.](https://dblp.org/rec/conf/bmvc/Afham0KNK21)
-- 2021: [Rich Semantics Improve Few-shot Learning](https://doi.org/10.48550/arxiv.2104.12709) [native school attribution held]
+- 2021: [Rich Semantics Improve Few-shot Learning](https://doi.org/10.48550/arxiv.2104.12709)
 - 2021: [Self-Supervised Predictive Convolutional Attentive Block for Anomaly Detection.](https://dblp.org/rec/journals/corr/abs-2111-09099)
 - 2021: [Self-supervised Knowledge Distillation for Few-shot Learning](https://doi.org/10.5244/c.35.240)
 - 2021: [Self-supervised Knowledge Distillation for Few-shot Learning.](https://dblp.org/rec/conf/bmvc/Rajasegaran0HKS21)
@@ -566,28 +567,28 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2020: [Any-Shot Object Detection.](https://dblp.org/rec/conf/accv/RahmanKBK20) [metadata conflict retained]
 - 2020: [Any-Shot Object Detection.](https://dblp.org/rec/journals/corr/abs-2003-07003)
 - 2020: [Confidence Propagation through CNNs for Guided Sparse Depth Regression.](https://dblp.org/rec/journals/pami/EldesokeyFK20) [metadata conflict retained]
-- 2020: [Count- and Similarity-Aware R-CNN for Pedestrian Detection.](https://dblp.org/rec/conf/eccv/XieCAKPSS20) [native school attribution held]
+- 2020: [Count- and Similarity-Aware R-CNN for Pedestrian Detection.](https://dblp.org/rec/conf/eccv/XieCAKPSS20)
 - 2020: [CycleISP: Real Image Restoration via Improved Data Synthesis.](https://dblp.org/rec/conf/cvpr/ZamirAKHK0020)
 - 2020: [CycleISP: Real Image Restoration via Improved Data Synthesis.](https://dblp.org/rec/journals/corr/abs-2003-07761)
 - 2020: [D2-Net: Weakly-Supervised Action Localization via Discriminative Embeddings and Denoised Activations.](https://dblp.org/rec/journals/corr/abs-2012-06440)
 - 2020: [D2Det: Towards High Quality Object Detection and Instance Segmentation.](https://dblp.org/rec/conf/cvpr/CaoCAKP020)
 - 2020: [Filling the Gaps in Atrous Convolution: Semantic Segmentation With a Better Context.](https://dblp.org/rec/journals/access/LiuPZKKS20) [metadata conflict retained]
 - 2020: [Fine-Grained Recognition: Accounting for Subtle Differences between Similar Classes.](https://dblp.org/rec/conf/aaai/SunCK0020)
-- 2020: [Fixing Localization Errors to Improve Image Classification.](https://dblp.org/rec/conf/eccv/SunKLCKG20) [native school attribution held]
+- 2020: [Fixing Localization Errors to Improve Image Classification.](https://dblp.org/rec/conf/eccv/SunKLCKG20)
 - 2020: [From Handcrafted to Deep Features for Pedestrian Detection: A Survey.](https://dblp.org/rec/journals/corr/abs-2010-00456)
 - 2020: [GPS-level accurate camera localization with HorizonNet.](https://dblp.org/rec/journals/jfr/GrelssonRFK20) [metadata conflict retained]
 - 2020: [Image Colorization: A Survey and Dataset.](https://dblp.org/rec/journals/corr/abs-2008-10774)
 - 2020: [Incremental Object Detection via Meta-Learning.](https://dblp.org/rec/journals/corr/abs-2003-08798)
-- 2020: [Latent Embedding Feedback and Discriminative Features for Zero-Shot Classification.](https://dblp.org/rec/conf/eccv/NarayanGKSS20) [native school attribution held]
+- 2020: [Latent Embedding Feedback and Discriminative Features for Zero-Shot Classification.](https://dblp.org/rec/conf/eccv/NarayanGKSS20)
 - 2020: [Latent Embedding Feedback and Discriminative Features for Zero-Shot Classification.](https://dblp.org/rec/journals/corr/abs-2003-07833)
-- 2020: [Learning Enriched Features for Real Image Restoration and Enhancement.](https://dblp.org/rec/conf/eccv/ZamirAKHKYS20) [native school attribution held]
+- 2020: [Learning Enriched Features for Real Image Restoration and Enhancement.](https://dblp.org/rec/conf/eccv/ZamirAKHKYS20)
 - 2020: [Learning Enriched Features for Real Image Restoration and Enhancement.](https://dblp.org/rec/journals/corr/abs-2003-06792)
 - 2020: [Learning Fast and Robust Target Models for Video Object Segmentation.](https://dblp.org/rec/conf/cvpr/RobinsonLDKF20)
 - 2020: [Learning Fast and Robust Target Models for Video Object Segmentation.](https://dblp.org/rec/journals/corr/abs-2003-00908)
 - 2020: [Learning Human-Object Interaction Detection Using Interaction Points.](https://dblp.org/rec/conf/cvpr/WangYDK0S20)
 - 2020: [Learning Human-Object Interaction Detection using Interaction Points.](https://dblp.org/rec/journals/corr/abs-2003-14023)
 - 2020: [Learning to Fuse Asymmetric Feature Maps in Siamese Trackers.](https://dblp.org/rec/journals/corr/abs-2012-02776)
-- 2020: [Mask-Guided Attention Network and Occlusion-Sensitive Hard Example Mining for Occluded Pedestrian Detection](https://doi.org/10.1109/tip.2020.3040854) [metadata conflict retained] [native school attribution held]
+- 2020: [Mask-Guided Attention Network and Occlusion-Sensitive Hard Example Mining for Occluded Pedestrian Detection](https://doi.org/10.1109/tip.2020.3040854) [metadata conflict retained]
 - 2020: [Meta-learning the Learning Trends Shared Across Tasks.](https://dblp.org/rec/journals/corr/abs-2010-09291)
 - 2020: [MineGAN: Effective Knowledge Transfer From GANs to Target Domains With Few Images.](https://dblp.org/rec/conf/cvpr/WangGBHK020)
 - 2020: [PSC-Net: Learning Part Spatial Co-occurence for Occluded Pedestrian Detection.](https://dblp.org/rec/journals/corr/abs-2001-09252)
@@ -595,12 +596,12 @@ Lab / PI page: [https://sites.google.com/view/fahadkhans/home](https://sites.goo
 - 2020: [Self-supervised Knowledge Distillation for Few-shot Learning.](https://dblp.org/rec/journals/corr/abs-2006-09785)
 - 2020: [Semi-Supervised Learning for Few-Shot Image-to-Image Translation.](https://dblp.org/rec/conf/cvpr/WangKG0K20)
 - 2020: [Semi-supervised Learning for Few-shot Image-to-Image Translation.](https://dblp.org/rec/journals/corr/abs-2003-13853)
-- 2020: [SipMask: Spatial Information Preservation for Fast Image and Video Instance Segmentation.](https://dblp.org/rec/conf/eccv/CaoACKP020) [native school attribution held]
+- 2020: [SipMask: Spatial Information Preservation for Fast Image and Video Instance Segmentation.](https://dblp.org/rec/conf/eccv/CaoACKP020)
 - 2020: [SipMask: Spatial Information Preservation for Fast Image and Video Instance Segmentation.](https://dblp.org/rec/journals/corr/abs-2007-14772)
 - 2020: [Stylized Adversarial Defense.](https://dblp.org/rec/journals/corr/abs-2007-14672)
 - 2020: [Synthesizing the Unseen for Zero-Shot Object Detection.](https://dblp.org/rec/conf/accv/HayatHRKZK20) [metadata conflict retained]
 - 2020: [Synthesizing the Unseen for Zero-shot Object Detection.](https://dblp.org/rec/journals/corr/abs-2010-09425)
-- 2020: [Towards Partial Supervision for Generic Object Counting in Natural Scenes](https://doi.org/10.1109/tpami.2020.3021025) [metadata conflict retained] [native school attribution held]
+- 2020: [Towards Partial Supervision for Generic Object Counting in Natural Scenes](https://doi.org/10.1109/tpami.2020.3021025) [metadata conflict retained]
 - 2020: [iTAML: An Incremental Task-Agnostic Meta-learning Approach.](https://dblp.org/rec/conf/cvpr/RajasegaranKHKS20)
 - 2020: [iTAML: An Incremental Task-Agnostic Meta-learning Approach.](https://dblp.org/rec/journals/corr/abs-2003-11652)
 - 2019: [3C-Net: Category Count and Center Loss for Weakly-Supervised Action Localization.](https://dblp.org/rec/conf/iccv/NarayanCK019)

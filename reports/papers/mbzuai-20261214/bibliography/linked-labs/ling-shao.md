@@ -4,7 +4,7 @@ Canonical PI: Ling Shao.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://ling-shao.github.io](https://ling-shao.github.io).
 
@@ -306,7 +306,7 @@ Lab / PI page: [https://ling-shao.github.io](https://ling-shao.github.io).
 - 2021: [A Bit More Bayesian: Domain-Invariant Learning with Uncertainty](https://doi.org/10.48550/arxiv.2105.04030)
 - 2021: [A Bit More Bayesian: Domain-Invariant Learning with Uncertainty.](https://dblp.org/rec/conf/icml/XiaoSZ0S21)
 - 2021: [A Coarse-to-Fine Facial Landmark Detection Method Based on Self-attention Mechanism.](https://dblp.org/rec/journals/tmm/GaoLXSL21) [metadata conflict retained]
-- 2021: [A Facial Landmark Detection Method Based on Deep Knowledge Transfer](https://doi.org/10.1109/tnnls.2021.3105247) [metadata conflict retained] [native school attribution held]
+- 2021: [A Facial Landmark Detection Method Based on Deep Knowledge Transfer](https://doi.org/10.1109/tnnls.2021.3105247) [metadata conflict retained]
 - 2021: [A Generalized Method for Binary Optimization: Convergence Analysis and Applications](https://doi.org/10.1109/tpami.2021.3070753) [metadata conflict retained]
 - 2021: [A novel weight initialization with adaptive hyper-parameters for deep semantic segmentation.](https://dblp.org/rec/journals/mta/HaqKRDSS21)
 - 2021: [A plug-in attribute correction module for generalized zero-shot learning.](https://dblp.org/rec/journals/pr/ZhangBLLS21) [metadata conflict retained]
@@ -408,7 +408,7 @@ Lab / PI page: [https://ling-shao.github.io](https://ling-shao.github.io).
 - 2021: [Learning Efficient Hash Codes for Fast Graph-Based Data Similarity Retrieval.](https://dblp.org/rec/journals/tip/WangXZLSS21)
 - 2021: [Learning Multi-Attention Context Graph for Group-Based Re-Identification.](https://dblp.org/rec/journals/corr/abs-2104-14236)
 - 2021: [Learning Multi-Granular Hypergraphs for Video-Based Person Re-Identification.](https://dblp.org/rec/journals/corr/abs-2104-14913)
-- 2021: [Learning Selective Mutual Attention and Contrast for RGB-D Saliency Detection](https://doi.org/10.1109/tpami.2021.3122139) [metadata conflict retained] [native school attribution held]
+- 2021: [Learning Selective Mutual Attention and Contrast for RGB-D Saliency Detection](https://doi.org/10.1109/tpami.2021.3122139) [metadata conflict retained]
 - 2021: [Learning To Fuse Asymmetric Feature Maps in Siamese Trackers.](https://dblp.org/rec/conf/cvpr/HanDK0S21)
 - 2021: [Learning digital camera pipeline for extreme low-light imaging.](https://dblp.org/rec/journals/ijon/ZamirAKKS21)
 - 2021: [Light Field Saliency Detection with Dual Local Graph Learning and Reciprocative Guidance.](https://dblp.org/rec/conf/iccv/LiuZZH021)
@@ -479,7 +479,7 @@ Lab / PI page: [https://ling-shao.github.io](https://ling-shao.github.io).
 - 2021: [Target-Aware Object Discovery and Association for Unsupervised Video Multi-Object Segmentation.](https://dblp.org/rec/conf/cvpr/ZhouLL021)
 - 2021: [Target-Aware Object Discovery and Association for Unsupervised Video Multi-Object Segmentation.](https://dblp.org/rec/journals/corr/abs-2104-04782)
 - 2021: [Target-targeted Domain Adaptation for Unsupervised Semantic Segmentation.](https://dblp.org/rec/conf/icra/ZhangZL0Y21)
-- 2021: [Task-Oriented High-Order Context Graph Networks for Few-Shot Human-Object Interaction Recognition](https://doi.org/10.1109/tsmc.2021.3125343) [metadata conflict retained] [native school attribution held]
+- 2021: [Task-Oriented High-Order Context Graph Networks for Few-Shot Human-Object Interaction Recognition](https://doi.org/10.1109/tsmc.2021.3125343) [metadata conflict retained]
 - 2021: [The Ninth Visual Object Tracking VOT2021 Challenge Results.](https://dblp.org/rec/conf/iccvw/KristanMLFPKCDZ21)
 - 2021: [TransMatcher: Deep Image Matching Through Transformers for Generalizable Person Re-identification](https://doi.org/10.48550/arxiv.2105.14432)
 - 2021: [TransMatcher: Deep Image Matching Through Transformers for Generalizable Person Re-identification.](https://dblp.org/rec/conf/nips/LiaoS21)
@@ -505,7 +505,7 @@ Lab / PI page: [https://ling-shao.github.io](https://ling-shao.github.io).
 - 2021: [When Liebig's Barrel Meets Facial Landmark Detection: A Practical Model.](https://dblp.org/rec/journals/corr/abs-2105-13150)
 - 2021: [You Never Cluster Alone.](https://dblp.org/rec/conf/nips/ShenSWQTS21)
 - 2021: [Zero-shot learning via a specific rank-controlled semantic autoencoder](https://doi.org/10.1016/j.patcog.2021.108237) [metadata conflict retained]
-- 2020: [$$\text {M}^2\text {Net}$$: Multi-modal Multi-channel Network for Overall Survival Time Prediction of Brain Tumor Patients](https://doi.org/10.1007/978-3-030-59713-9_22) [metadata conflict retained] [native school attribution held]
+- 2020: [$$\text {M}^2\text {Net}$$: Multi-modal Multi-channel Network for Overall Survival Time Prediction of Brain Tumor Patients](https://doi.org/10.1007/978-3-030-59713-9_22) [metadata conflict retained]
 - 2020: [2D Pose-Based Real-Time Human Action Recognition With Occlusion-Handling.](https://dblp.org/rec/journals/tmm/AngeliniFLSN20) [metadata conflict retained]
 - 2020: [3D IoU-Net: IoU Guided 3D Object Detector for Point Clouds](https://doi.org/10.48550/arxiv.2004.04962) [native school attribution held]
 - 2020: [3D IoU-Net: IoU Guided 3D Object Detector for Point Clouds.](https://dblp.org/rec/journals/corr/abs-2004-04962)
@@ -527,22 +527,22 @@ Lab / PI page: [https://ling-shao.github.io](https://ling-shao.github.io).
 - 2020: [Auto-Encoding Twin-Bottleneck Hashing.](https://dblp.org/rec/conf/cvpr/ShenQCY00S020)
 - 2020: [Auto-Encoding Twin-Bottleneck Hashing.](https://dblp.org/rec/journals/corr/abs-2002-11930)
 - 2020: [Automatic Polyp Segmentation via Parallel Reverse Attention Network.](https://dblp.org/rec/conf/mediaeval/JiF00F020)
-- 2020: [BBS-Net: RGB-D Salient Object Detection with a Bifurcated Backbone Strategy Network.](https://dblp.org/rec/conf/eccv/FanZBYS20) [native school attribution held]
+- 2020: [BBS-Net: RGB-D Salient Object Detection with a Bifurcated Backbone Strategy Network.](https://dblp.org/rec/conf/eccv/FanZBYS20)
 - 2020: [BBS-Net: RGB-D Salient Object Detection with a Bifurcated Backbone Strategy Network.](https://dblp.org/rec/journals/corr/abs-2007-02713)
 - 2020: [Box Guided Convolution for Pedestrian Detection.](https://dblp.org/rec/conf/mm/LiLJ020) [native school attribution held]
 - 2020: [Built-in Depth-Semantic Coupled Encoding for Scene Parsing, Vehicle Detection, and Road Segmentation](https://doi.org/10.1109/tits.2020.2987819) [metadata conflict retained]
-- 2020: [C4AV: Learning Cross-Modal Representations from Transformers.](https://dblp.org/rec/conf/eccv/LuoDSD20) [native school attribution held]
-- 2020: [CLNet: A Compact Latent Network for Fast Adjusting Siamese Trackers.](https://dblp.org/rec/conf/eccv/DongSSP20) [native school attribution held]
+- 2020: [C4AV: Learning Cross-Modal Representations from Transformers.](https://dblp.org/rec/conf/eccv/LuoDSD20)
+- 2020: [CLNet: A Compact Latent Network for Fast Adjusting Siamese Trackers.](https://dblp.org/rec/conf/eccv/DongSSP20)
 - 2020: [Camouflaged Object Detection.](https://dblp.org/rec/conf/cvpr/FanJSCS020)
-- 2020: [Commands for Autonomous Vehicles by Progressively Stacking Visual-Linguistic Representations.](https://dblp.org/rec/conf/eccv/DaiLDS20) [native school attribution held]
+- 2020: [Commands for Autonomous Vehicles by Progressively Stacking Visual-Linguistic Representations.](https://dblp.org/rec/conf/eccv/DaiLDS20)
 - 2020: [Community-Aware Photo Quality Evaluation by Deeply Encoding Human Perception](https://doi.org/10.1109/tcyb.2019.2937319) [metadata conflict retained]
 - 2020: [Compressive Sensing Multi-Layer Residual Coefficients for Image Coding.](https://dblp.org/rec/journals/tcsv/ChenHSGQHW20) [metadata conflict retained]
 - 2020: [Conditional Variational Image Deraining.](https://dblp.org/rec/journals/tip/DuXZCS20)
 - 2020: [Conditional Variational Image Deraining.](https://dblp.org/rec/journals/corr/abs-2004-11373)
-- 2020: [Context-Aware Block Net for Small Object Detection](https://doi.org/10.1109/tcyb.2020.3004636) [metadata conflict retained] [native school attribution held]
+- 2020: [Context-Aware Block Net for Small Object Detection](https://doi.org/10.1109/tcyb.2020.3004636) [metadata conflict retained]
 - 2020: [Controllable Orthogonalization in Training DNNs.](https://dblp.org/rec/conf/cvpr/Huang00WYL020)
 - 2020: [Controllable Orthogonalization in Training DNNs.](https://dblp.org/rec/journals/corr/abs-2004-00917)
-- 2020: [Count- and Similarity-Aware R-CNN for Pedestrian Detection.](https://dblp.org/rec/conf/eccv/XieCAKPSS20) [native school attribution held]
+- 2020: [Count- and Similarity-Aware R-CNN for Pedestrian Detection.](https://dblp.org/rec/conf/eccv/XieCAKPSS20)
 - 2020: [CycleISP: Real Image Restoration via Improved Data Synthesis.](https://dblp.org/rec/conf/cvpr/ZamirAKHK0020)
 - 2020: [CycleISP: Real Image Restoration via Improved Data Synthesis.](https://dblp.org/rec/journals/corr/abs-2003-07761)
 - 2020: [D2-Net: Weakly-Supervised Action Localization via Discriminative Embeddings and Denoised Activations.](https://dblp.org/rec/journals/corr/abs-2012-06440)
@@ -560,7 +560,7 @@ Lab / PI page: [https://ling-shao.github.io](https://ling-shao.github.io).
 - 2020: [Dual reference age synthesis.](https://dblp.org/rec/journals/ijon/ZhouHHGS20)
 - 2020: [Dual triplet network for image zero-shot learning.](https://dblp.org/rec/journals/ijon/JiWPS20) [metadata conflict retained]
 - 2020: [Dynamic Dual-Attentive Aggregation Learning for Visible-Infrared Person Re-Identification.](https://dblp.org/rec/journals/corr/abs-2007-09314)
-- 2020: [Dynamic Dual-Attentive Aggregation Learning for Visible-Infrared Person Re-identification.](https://dblp.org/rec/conf/eccv/YeSCSL20) [native school attribution held]
+- 2020: [Dynamic Dual-Attentive Aggregation Learning for Visible-Infrared Person Re-identification.](https://dblp.org/rec/conf/eccv/YeSCSL20)
 - 2020: [EF-Net: A novel enhancement and fusion network for RGB-D saliency detection](https://doi.org/10.1016/j.patcog.2020.107740) [metadata conflict retained]
 - 2020: [Efficient Locality-Sensitive Hashing Over High-Dimensional Data Streams.](https://dblp.org/rec/conf/icde/YangDS020)
 - 2020: [Exploring Learning Dynamics of DNNs via Layerwise Conditioning Analysis.](https://dblp.org/rec/journals/corr/abs-2002-10801)
@@ -591,37 +591,38 @@ Lab / PI page: [https://ling-shao.github.io](https://ling-shao.github.io).
 - 2020: [Inf-Net: Automatic COVID-19 Lung Infection Segmentation from CT Scans.](https://dblp.org/rec/journals/corr/abs-2004-14133) [native school attribution held]
 - 2020: [Infinitely Wide Graph Convolutional Networks: Semi-supervised Learning via Gaussian Processes](https://doi.org/10.48550/arxiv.2002.12168)
 - 2020: [Infinitely Wide Graph Convolutional Networks: Semi-supervised Learning via Gaussian Processes.](https://dblp.org/rec/journals/corr/abs-2002-12168)
-- 2020: [Interpretable Neural Network Decoupling.](https://dblp.org/rec/conf/eccv/LiJLZYWHS20) [native school attribution held]
-- 2020: [Interpretable and Generalizable Person Re-identification with Query-Adaptive Convolution and Temporal Lifting.](https://dblp.org/rec/conf/eccv/LiaoS20) [native school attribution held]
+- 2020: [Interpretable Neural Network Decoupling](https://doi.org/10.48550/arxiv.1906.01166) [native school attribution held]
+- 2020: [Interpretable Neural Network Decoupling.](https://dblp.org/rec/conf/eccv/LiJLZYWHS20)
+- 2020: [Interpretable and Generalizable Person Re-identification with Query-Adaptive Convolution and Temporal Lifting.](https://dblp.org/rec/conf/eccv/LiaoS20)
 - 2020: [Invariant Deep Compressible Covariance Pooling for Aerial Scene Categorization](https://doi.org/10.1109/tgrs.2020.3026221) [metadata conflict retained]
 - 2020: [Invariant Deep Compressible Covariance Pooling for Aerial Scene Categorization.](https://dblp.org/rec/journals/corr/abs-2011-05702)
-- 2020: [Invertible Zero-Shot Recognition Flows.](https://dblp.org/rec/conf/eccv/ShenQHL0020) [native school attribution held]
+- 2020: [Invertible Zero-Shot Recognition Flows.](https://dblp.org/rec/conf/eccv/ShenQHL0020)
 - 2020: [K-armed Bandit based Multi-Modal Network Architecture Search for Visual Question Answering.](https://dblp.org/rec/conf/mm/ZhouJSLHSD020) [native school attribution held]
 - 2020: [Label-activating framework for zero-shot learning.](https://dblp.org/rec/journals/nn/LiuGGHS20) [metadata conflict retained]
-- 2020: [Latent Embedding Feedback and Discriminative Features for Zero-Shot Classification.](https://dblp.org/rec/conf/eccv/NarayanGKSS20) [native school attribution held]
+- 2020: [Latent Embedding Feedback and Discriminative Features for Zero-Shot Classification.](https://dblp.org/rec/conf/eccv/NarayanGKSS20)
 - 2020: [Latent Embedding Feedback and Discriminative Features for Zero-Shot Classification.](https://dblp.org/rec/journals/corr/abs-2003-07833)
-- 2020: [Layer-Wise Conditioning Analysis in Exploring the Learning Dynamics of DNNs.](https://dblp.org/rec/conf/eccv/HuangQLZS20) [native school attribution held]
-- 2020: [Learning Attentive and Hierarchical Representations for 3D Shape Recognition.](https://dblp.org/rec/conf/eccv/ChenQSLZS20) [native school attribution held]
+- 2020: [Layer-Wise Conditioning Analysis in Exploring the Learning Dynamics of DNNs.](https://dblp.org/rec/conf/eccv/HuangQLZS20)
+- 2020: [Learning Attentive and Hierarchical Representations for 3D Shape Recognition.](https://dblp.org/rec/conf/eccv/ChenQSLZS20)
 - 2020: [Learning Compositional Neural Information Fusion for Human Parsing.](https://dblp.org/rec/journals/corr/abs-2001-06804)
 - 2020: [Learning Efficient GANs using Differentiable Masks and co-Attention Distillation.](https://dblp.org/rec/journals/corr/abs-2011-08382)
-- 2020: [Learning Enriched Features for Real Image Restoration and Enhancement.](https://dblp.org/rec/conf/eccv/ZamirAKHKYS20) [native school attribution held]
+- 2020: [Learning Enriched Features for Real Image Restoration and Enhancement.](https://dblp.org/rec/conf/eccv/ZamirAKHKYS20)
 - 2020: [Learning Enriched Features for Real Image Restoration and Enhancement.](https://dblp.org/rec/journals/corr/abs-2003-06792)
-- 2020: [Learning Multi-Attention Context Graph for Group-Based Re-Identification](https://doi.org/10.1109/tpami.2020.3032542) [metadata conflict retained] [native school attribution held]
+- 2020: [Learning Multi-Attention Context Graph for Group-Based Re-Identification](https://doi.org/10.1109/tpami.2020.3032542) [metadata conflict retained]
 - 2020: [Learning Multi-Granular Hypergraphs for Video-Based Person Re-Identification.](https://dblp.org/rec/conf/cvpr/YanQC0ZT020)
 - 2020: [Learning Selective Mutual Attention and Contrast for RGB-D Saliency Detection.](https://dblp.org/rec/journals/corr/abs-2010-05537)
 - 2020: [Learning discriminative domain-invariant prototypes for generalized zero shot learning.](https://dblp.org/rec/journals/kbs/WangZZLS20)
 - 2020: [Learning to Fuse Asymmetric Feature Maps in Siamese Trackers.](https://dblp.org/rec/journals/corr/abs-2012-02776)
-- 2020: [Learning to Learn Kernels with Variational Random Features](https://doi.org/10.48550/arxiv.2006.06707) [native school attribution held]
+- 2020: [Learning to Learn Kernels with Variational Random Features](https://doi.org/10.48550/arxiv.2006.06707)
 - 2020: [Learning to Learn Kernels with Variational Random Features.](https://dblp.org/rec/conf/icml/ZhenSDXY0S20)
 - 2020: [Learning to Learn Variational Semantic Memory](https://doi.org/10.48550/arxiv.2010.10341) [native school attribution held]
 - 2020: [Learning to Learn Variational Semantic Memory.](https://dblp.org/rec/conf/nips/ZhenDXQS020)
-- 2020: [Learning to Learn with Variational Information Bottleneck for Domain Generalization.](https://dblp.org/rec/conf/eccv/DuXXQZS020) [native school attribution held]
+- 2020: [Learning to Learn with Variational Information Bottleneck for Domain Generalization.](https://dblp.org/rec/conf/eccv/DuXXQZS020)
 - 2020: [Learning to Learn with Variational Information Bottleneck for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2007-07645)
 - 2020: [Lightweight group convolutional network for single image super-resolution.](https://dblp.org/rec/journals/isci/YangYJPS20) [metadata conflict retained]
 - 2020: [M2 Net: Multi-modal Multi-channel Network for Overall Survival Time Prediction of Brain Tumor Patients.](https://dblp.org/rec/conf/miccai/ZhouFZZLSS20) [metadata conflict retained]
 - 2020: [M2Net: Multi-modal Multi-channel Network for Overall Survival Time Prediction of Brain Tumor Patients.](https://dblp.org/rec/journals/corr/abs-2006-10135)
 - 2020: [MCMT-GAN: Multi-Task Coherent Modality Transferable GAN for 3D Brain Image Synthesis.](https://dblp.org/rec/journals/tip/HuangZCHSS20) [native school attribution held]
-- 2020: [Mask-Guided Attention Network and Occlusion-Sensitive Hard Example Mining for Occluded Pedestrian Detection](https://doi.org/10.1109/tip.2020.3040854) [metadata conflict retained] [native school attribution held]
+- 2020: [Mask-Guided Attention Network and Occlusion-Sensitive Hard Example Mining for Occluded Pedestrian Detection](https://doi.org/10.1109/tip.2020.3040854) [metadata conflict retained]
 - 2020: [MetaNER: Named Entity Recognition with Meta-Learning.](https://dblp.org/rec/conf/www/LiS020)
 - 2020: [Modality independent adversarial network for generalized zero shot image classification](https://doi.org/10.1016/j.neunet.2020.11.007) [metadata conflict retained]
 - 2020: [Modeling and Enhancing Low-Quality Retinal Fundus Images](https://doi.org/10.1109/tmi.2020.3043495) [metadata conflict retained]
@@ -647,39 +648,40 @@ Lab / PI page: [https://ling-shao.github.io](https://ling-shao.github.io).
 - 2020: [Pedestrian Detection: The Elephant In The Room.](https://dblp.org/rec/journals/corr/abs-2003-08799)
 - 2020: [Pixel-Aware Deep Function-Mixture Network for Spectral Super-Resolution.](https://dblp.org/rec/conf/aaai/0054LW0L0Z20)
 - 2020: [Pixel-In-Pixel Net: Towards Efficient Facial Landmark Detection in the Wild.](https://dblp.org/rec/journals/corr/abs-2003-03771)
-- 2020: [Pixel-Level Non-local Image Smoothing With Objective Evaluation](https://doi.org/10.1109/tmm.2020.3037535) [metadata conflict retained] [native school attribution held]
+- 2020: [Pixel-Level Non-local Image Smoothing With Objective Evaluation](https://doi.org/10.1109/tmm.2020.3037535) [metadata conflict retained]
 - 2020: [Pixelated Semantic Colorization.](https://dblp.org/rec/journals/ijcv/ZhaoHSS20) [metadata conflict retained]
-- 2020: [PraNet: Parallel Reverse Attention Network for Polyp Segmentation.](https://dblp.org/rec/conf/miccai/FanJZCFSS20) [native school attribution held]
+- 2020: [PraNet: Parallel Reverse Attention Network for Polyp Segmentation.](https://dblp.org/rec/conf/miccai/FanJZCFSS20)
 - 2020: [PraNet: Parallel Reverse Attention Network for Polyp Segmentation.](https://dblp.org/rec/journals/corr/abs-2006-11392)
 - 2020: [Preserving details in semantics-aware context for scene parsing.](https://dblp.org/rec/journals/chinaf/MaPPS20)
 - 2020: [Projection based weight normalization: Efficient method for optimization on oblique manifold in DNNs.](https://dblp.org/rec/journals/pr/HuangLQZLS20)
 - 2020: [Pyramidal Convolution: Rethinking Convolutional Neural Networks for Visual Recognition](https://doi.org/10.48550/arxiv.2006.11538)
 - 2020: [Pyramidal Convolution: Rethinking Convolutional Neural Networks for Visual Recognition.](https://dblp.org/rec/journals/corr/abs-2006-11538)
 - 2020: [RGB-D Salient Object Detection: A Survey.](https://dblp.org/rec/journals/corr/abs-2008-00230)
-- 2020: [Region Graph Embedding Network for Zero-Shot Learning.](https://dblp.org/rec/conf/eccv/Xie0ZZZYQ020) [native school attribution held]
+- 2020: [Region Graph Embedding Network for Zero-Shot Learning.](https://dblp.org/rec/conf/eccv/Xie0ZZZYQ020)
 - 2020: [SRSC: Selective, Robust, and Supervised Constrained Feature Representation for Image Classification.](https://dblp.org/rec/journals/tnn/XieZLZZSL20) [metadata conflict retained]
 - 2020: [STAR: A Structure and Texture Aware Retinex Model.](https://dblp.org/rec/journals/tip/XuHRLZYWS20) [native school attribution held]
 - 2020: [See More, Know More: Unsupervised Video Object Segmentation with Co-Attention Siamese Networks.](https://dblp.org/rec/journals/corr/abs-2001-06810)
 - 2020: [Semi-Heterogeneous Three-Way Joint Embedding Network for Sketch-Based Image Retrieval.](https://dblp.org/rec/journals/tcsv/LeiSPMSS20) [metadata conflict retained]
 - 2020: [Similarity learning with joint transfer constraints for person re-identification.](https://dblp.org/rec/journals/pr/ZhaoWZSSM20) [metadata conflict retained]
-- 2020: [SipMask: Spatial Information Preservation for Fast Image and Video Instance Segmentation.](https://dblp.org/rec/conf/eccv/CaoACKP020) [native school attribution held]
+- 2020: [SipMask: Spatial Information Preservation for Fast Image and Video Instance Segmentation.](https://dblp.org/rec/conf/eccv/CaoACKP020)
 - 2020: [SipMask: Spatial Information Preservation for Fast Image and Video Instance Segmentation.](https://dblp.org/rec/journals/corr/abs-2007-14772)
 - 2020: [Sparse graph based self-supervised hashing for scalable image retrieval](https://doi.org/10.1016/j.ins.2020.08.092) [metadata conflict retained]
-- 2020: [Structure Preserving Stain Normalization of Histopathology Images Using Self Supervised Semantic Guidance.](https://dblp.org/rec/conf/miccai/MahapatraBTS20) [native school attribution held]
+- 2020: [Structure Preserving Stain Normalization of Histopathology Images Using Self Supervised Semantic Guidance.](https://dblp.org/rec/conf/miccai/MahapatraBTS20)
+- 2020: [Structure Preserving Stain Normalization of Histopathology Images Using Self-Supervised Semantic Guidance](https://doi.org/10.48550/arxiv.2008.02101) [native school attribution held]
 - 2020: [Structure Preserving Stain Normalization of Histopathology Images Using Self-Supervised Semantic Guidance.](https://dblp.org/rec/journals/corr/abs-2008-02101)
 - 2020: [Super-Resolution and Inpainting with Degraded and Upgraded Generative Adversarial Networks.](https://dblp.org/rec/conf/ijcai/HuangZWJW020)
 - 2020: [Surpassing Real-World Source Training Data: Random 3D Characters for Generalizable Person Re-Identification.](https://dblp.org/rec/conf/mm/WangL020) [native school attribution held]
 - 2020: [Surpassing Real-World Source Training Data: Random 3D Characters for Generalizable Person Re-Identification.](https://dblp.org/rec/journals/corr/abs-2006-12774)
 - 2020: [Text Image Deblurring Using Kernel Sparsity Prior.](https://dblp.org/rec/journals/tcyb/FangZSJS20) [metadata conflict retained]
 - 2020: [Top-k term publish/subscribe for geo-textual data streams.](https://dblp.org/rec/journals/vldb/ChenSJXKYS20)
-- 2020: [Towards Partial Supervision for Generic Object Counting in Natural Scenes](https://doi.org/10.1109/tpami.2020.3021025) [metadata conflict retained] [native school attribution held]
+- 2020: [Towards Partial Supervision for Generic Object Counting in Natural Scenes](https://doi.org/10.1109/tpami.2020.3021025) [metadata conflict retained]
 - 2020: [UDenseNet: A Universal Dense Convolutional Network for Image Recognition.](https://dblp.org/rec/conf/prcv/WangZ0W20)
 - 2020: [Understanding More About Human and Machine Attention in Deep Neural Networks](https://doi.org/10.1109/tmm.2020.3007321) [metadata conflict retained]
 - 2020: [Understanding and Correcting Low-quality Retinal Fundus Images for Clinical Analysis.](https://dblp.org/rec/journals/corr/abs-2005-05594)
 - 2020: [Unsupervised Adaptation Learning for Hyperspectral Imagery Super-Resolution.](https://dblp.org/rec/conf/cvpr/0054N0ZL020)
-- 2020: [Unsupervised Domain Adaptation with Noise Resistible Mutual-Training for Person Re-identification.](https://dblp.org/rec/conf/eccv/ZhaoLXZZS20) [native school attribution held]
+- 2020: [Unsupervised Domain Adaptation with Noise Resistible Mutual-Training for Person Re-identification.](https://dblp.org/rec/conf/eccv/ZhaoLXZZS20)
 - 2020: [Video scene parsing: An overview of deep learning methods and datasets.](https://dblp.org/rec/journals/cviu/YanGJXZYS20) [native school attribution held]
-- 2020: [Visible-Infrared Person Re-Identification via Homogeneous Augmented Tri-Modal Learning](https://doi.org/10.1109/tifs.2020.3001665) [metadata conflict retained] [native school attribution held]
+- 2020: [Visible-Infrared Person Re-Identification via Homogeneous Augmented Tri-Modal Learning](https://doi.org/10.1109/tifs.2020.3001665) [metadata conflict retained]
 - 2020: [Visual Object Tracking by Hierarchical Attention Siamese Network.](https://dblp.org/rec/journals/tcyb/ShenTDS20) [metadata conflict retained]
 - 2020: [Visual-Depth Matching Network: Deep RGB-D Domain Adaptation With Unequal Categories](https://doi.org/10.1109/tcyb.2020.3032194) [metadata conflict retained]
 - 2020: [Weakly Supervised Complets Ranking for Deep Image Quality Modeling.](https://dblp.org/rec/journals/tnn/ZhangXYZS20)

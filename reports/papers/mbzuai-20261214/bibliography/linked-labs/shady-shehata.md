@@ -4,7 +4,7 @@ Canonical PI: Shady Shehata.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -25,7 +25,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Beyond Content: How Grammatical Gender Shapes Visual Representation in Text-to-Image Models.](https://dblp.org/rec/journals/corr/abs-2508-03199)
 - 2025: [Bridging ASR and LLMs for Dysarthric Speech Recognition: Benchmarking Self-Supervised and Generative Approaches.](https://dblp.org/rec/conf/interspeech/AboeittaSNS25)
 - 2025: [Bridging ASR and LLMs for Dysarthric Speech Recognition: Benchmarking Self-Supervised and Generative Approaches.](https://dblp.org/rec/journals/corr/abs-2508-08027)
-- 2025: [Exploring the Limitations of Detecting Machine-Generated Text](https://doi.org/10.48550/arxiv.2406.11073) [metadata conflict retained] [native school attribution held]
+- 2025: [Exploring the Limitations of Detecting Machine-Generated Text](https://doi.org/10.48550/arxiv.2406.11073) [metadata conflict retained]
 - 2025: [Exploring the Limitations of Detecting Machine-Generated Text.](https://dblp.org/rec/conf/coling/DoughmanATSNT25)
 - 2025: [JAWAHER: A Multidialectal Dataset of Arabic Proverbs for LLM Benchmarking.](https://dblp.org/rec/conf/naacl/MagdyKAASA25) [native school attribution held]
 - 2025: [Jawaher: A Multidialectal Dataset of Arabic Proverbs for LLM Benchmarking.](https://dblp.org/rec/journals/corr/abs-2503-00231)
@@ -38,7 +38,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs.](https://dblp.org/rec/journals/corr/abs-2503-00151)
 - 2025: [Pearl: A Multimodal Culturally-Aware Arabic Instruction Dataset](https://doi.org/10.48448/4d9q-yh22)
 - 2025: [Pearl: A Multimodal Culturally-Aware Arabic Instruction Dataset.](https://dblp.org/rec/conf/emnlp/AlwajihMMNNAYLAAQASAAAa25)
-- 2025: [Pearl: A Multimodal Culturally-Aware Arabic Instruction Dataset.](https://dblp.org/rec/journals/corr/abs-2505-21979) [native school attribution held]
+- 2025: [Pearl: A Multimodal Culturally-Aware Arabic Instruction Dataset.](https://dblp.org/rec/journals/corr/abs-2505-21979)
 - 2025: [Surfacing Subtle Stereotypes: A Multilingual, Debate-Oriented Evaluation of Modern LLMs.](https://dblp.org/rec/journals/corr/abs-2511-01187)
 - 2024: [Advances in Preference-based Reinforcement Learning: A Review.](https://dblp.org/rec/journals/corr/abs-2408-11943)
 - 2024: [AraOffence: Detecting Offensive Speech Across Dialects in Arabic Media.](https://dblp.org/rec/conf/interspeech/NafeaSTASN24)
@@ -51,9 +51,9 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2024: [Dynamic-Superb: Towards a Dynamic, Collaborative, and Comprehensive Instruction-Tuning Benchmark For Speech.](https://dblp.org/rec/conf/icassp/HuangLWHKWACSPS24) [native school attribution held]
 - 2024: [Exploring the Limitations of Detecting Machine-Generated Text.](https://dblp.org/rec/journals/corr/abs-2406-11073) [metadata conflict retained]
 - 2024: [From Nile Sands to Digital Hands: Machine Translation of Coptic Texts.](https://dblp.org/rec/conf/wanlp/SaeedMMSA24)
-- 2024: [GenLayNeRF: Generalizable Layered Representations with 3D Model Alignment for Human View Synthesis](https://doi.org/10.1007/978-3-031-54605-1_11) [metadata conflict retained] [native school attribution held]
+- 2024: [GenLayNeRF: Generalizable Layered Representations with 3D Model Alignment for Human View Synthesis](https://doi.org/10.1007/978-3-031-54605-1_11) [metadata conflict retained]
 - 2024: [What Does it Take to Generalize SER Model Across Datasets? A Comprehensive Benchmark.](https://dblp.org/rec/conf/interspeech/IbrahimSKMA24)
-- 2024: [What Does it Take to Generalize SER Model Across Datasets? A Comprehensive Benchmark.](https://dblp.org/rec/journals/corr/abs-2406-09933) [native school attribution held]
+- 2024: [What Does it Take to Generalize SER Model Across Datasets? A Comprehensive Benchmark.](https://dblp.org/rec/journals/corr/abs-2406-09933)
 - 2023: [AraDiaWER: An Explainable Metric For Dialectical Arabic ASR](https://doi.org/10.18653/v1/2023.fieldmatters-1.8) [native school attribution held]
 - 2023: [Arabic Dysarthric Speech Recognition Using Adversarial and Signal-Based Augmentation.](https://dblp.org/rec/conf/interspeech/BaaliASK23)
 - 2023: [Arabic Dysarthric Speech Recognition Using Adversarial and Signal-Based Augmentation.](https://dblp.org/rec/journals/corr/abs-2306-04368)
@@ -62,7 +62,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [Detecting Propaganda Techniques in Code-Switched Social Media Text.](https://dblp.org/rec/journals/corr/abs-2305-14534)
 - 2023: [Dynamic-SUPERB: Towards A Dynamic, Collaborative, and Comprehensive Instruction-Tuning Benchmark for Speech.](https://dblp.org/rec/journals/corr/abs-2309-09510)
 - 2023: [Enhancing Video-based Learning Using Knowledge Tracing: Personalizing Students' Learning Experience with ORBITS.](https://dblp.org/rec/conf/bea/ShehataCPT23)
-- 2023: [FairGauge: A Modularized Evaluation of Bias in Masked Language Models.](https://dblp.org/rec/conf/asunam/DoughmanSK23) [native school attribution held]
+- 2023: [FairGauge: A Modularized Evaluation of Bias in Masked Language Models.](https://dblp.org/rec/conf/asunam/DoughmanSK23)
 - 2023: [GenLayNeRF: Generalizable Layered Representations with 3D Model Alignment for Human View Synthesis.](https://dblp.org/rec/conf/dagm/AbdelkareemSK23) [metadata conflict retained]
 - 2023: [GenLayNeRF: Generalizable Layered Representations with 3D Model Alignment for Multi-Human View Synthesis.](https://dblp.org/rec/journals/corr/abs-2309-11627)
 - 2023: [Multi-Plane Neural Radiance Fields for Novel View Synthesis](https://doi.org/10.5121/csit.2023.131302) [native school attribution held]

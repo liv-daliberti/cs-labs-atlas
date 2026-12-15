@@ -4,7 +4,7 @@ Canonical PI: Xiuying Chen.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://iriscxy.github.io/](https://iriscxy.github.io/).
 
@@ -165,7 +165,7 @@ Lab / PI page: [https://iriscxy.github.io/](https://iriscxy.github.io/).
 - 2024: [Selecting Query-bag as Pseudo Relevance Feedback for Information-seeking Conversations.](https://dblp.org/rec/journals/corr/abs-2404-04272)
 - 2024: [Shaping the Safety Boundaries: Understanding and Defending Against Jailbreaks in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2412-17034)
 - 2024: [Think as People: Context-Driven Multi-Image News Captioning with Adaptive Dual Attention.](https://dblp.org/rec/conf/icassp/0015WC0024)
-- 2024: [Unified Multi-Scenario Summarization Evaluation and Explanation](https://doi.org/10.1109/tkde.2024.3509715) [metadata conflict retained] [native school attribution held]
+- 2024: [Unified Multi-Scenario Summarization Evaluation and Explanation](https://doi.org/10.1109/tkde.2024.3509715) [metadata conflict retained]
 - 2024: [Unify Graph Learning with Text: Unleashing LLM Potentials for Session Search.](https://dblp.org/rec/conf/www/WuTLXLZWC024)
 - 2024: [What Affects the Stability of Tool Learning? An Empirical Study on the Robustness of Tool Learning Frameworks.](https://dblp.org/rec/journals/corr/abs-2407-03007)
 - 2024: [Write Summary Step-by-Step: A Pilot Study of Stepwise Summarization.](https://dblp.org/rec/journals/taslp/ChenGLZGZ24)

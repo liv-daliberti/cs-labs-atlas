@@ -4,7 +4,7 @@ Canonical PI: Praneeth Vepakomma.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://praneeth.mit.edu/](https://praneeth.mit.edu/).
 
@@ -31,16 +31,16 @@ Lab / PI page: [https://praneeth.mit.edu/](https://praneeth.mit.edu/).
 - 2025: [Power Mechanism: Private Tabular Representation Release for Model Agnostic Consumption.](https://dblp.org/rec/journals/corr/abs-2510-05581)
 - 2025: [Safety Subspaces are Not Distinct: A Fine-Tuning Case Study.](https://dblp.org/rec/journals/corr/abs-2505-14185) [metadata conflict retained]
 - 2025: [Tackling Feature and Sample Heterogeneity in Decentralized Multi-Task Learning: A Sheaf-Theoretic Approach.](https://dblp.org/rec/journals/tmlr/IssaidVB25)
-- 2025: [Tackling Feature and Sample Heterogeneity in Decentralized Multi-Task Learning: A Sheaf-Theoretic Approach.](https://dblp.org/rec/journals/corr/abs-2502-01145) [native school attribution held]
+- 2025: [Tackling Feature and Sample Heterogeneity in Decentralized Multi-Task Learning: A Sheaf-Theoretic Approach.](https://dblp.org/rec/journals/corr/abs-2502-01145)
 - 2025: [Towards a Unified Framework for Split Learning.](https://dblp.org/rec/conf/euromlsys/RadovicCHPV25) [native school attribution held]
 - 2024: [A Roadmap for End-to-End Privacy and Security in Generative AI](https://doi.org/10.21428/e4baedd9.9af67664)
 - 2024: [DAVED: Data Acquisition via Experimental Design for Data Markets](https://doi.org/10.48550/arxiv.2403.13893) [metadata conflict retained] [native school attribution held]
 - 2024: [Data Acquisition via Experimental Design for Data Markets](https://doi.org/10.52202/079017-3750)
 - 2024: [Data Acquisition via Experimental Design for Data Markets.](https://dblp.org/rec/conf/nips/0001HKVJR24)
 - 2024: [Data Acquisition via Experimental Design for Decentralized Data Markets.](https://dblp.org/rec/journals/corr/abs-2403-13893) [metadata conflict retained]
-- 2024: [DecentNeRFs: Decentralized Neural Radiance Fields from Crowdsourced Images.](https://dblp.org/rec/conf/eccv/TasneemDSTVVR24) [native school attribution held]
+- 2024: [DecentNeRFs: Decentralized Neural Radiance Fields from Crowdsourced Images.](https://dblp.org/rec/conf/eccv/TasneemDSTVVR24)
 - 2024: [DecentNeRFs: Decentralized Neural Radiance Fields from Crowdsourced Images.](https://dblp.org/rec/journals/corr/abs-2403-13199)
-- 2024: [Effects of Privacy-Inducing Noise on Welfare and Influence of Referendum Systems.](https://dblp.org/rec/conf/forc/EvrenV24) [metadata conflict retained] [native school attribution held]
+- 2024: [Effects of Privacy-Inducing Noise on Welfare and Influence of Referendum Systems.](https://dblp.org/rec/conf/forc/EvrenV24) [metadata conflict retained]
 - 2024: [Exact Aggregation for Federated and Efficient Fine-Tuning of Foundation Models.](https://dblp.org/rec/journals/corr/abs-2410-09432) [metadata conflict retained]
 - 2024: [FedEx-LoRA: Exact Aggregation for Federated and Efficient Fine-Tuning of Foundation Models](https://doi.org/10.48550/arxiv.2410.09432) [metadata conflict retained] [native school attribution held]
 - 2024: [Initialization using Update Approximation is a Silver Bullet for Extremely Efficient Low-Rank Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2411-19557) [native school attribution held]

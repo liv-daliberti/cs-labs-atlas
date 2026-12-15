@@ -4,7 +4,7 @@ Canonical PI: Michalis Vazirgiannis.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/](https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/).
 
@@ -17,7 +17,7 @@ Lab / PI page: [https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/](ht
 - 2026: [Every Wrong Answer Counts: Option-Level Psychometrics for LLM Multiple-Choice Benchmarks](https://doi.org/10.48550/arxiv.2608.02966) [native school attribution held]
 - 2026: [Fast-Decoding Diffusion Language Models via Progress-Aware Confidence Schedules](https://doi.org/10.48448/2mgf-p728)
 - 2026: [Fast-Decoding Diffusion Language Models via Progress-Aware Confidence Schedules.](https://dblp.org/rec/conf/acl/MohamedZVS26a)
-- 2026: [Geometric Self-supervised Pretraining on 3D Protein Structures Using Subgraphs](https://doi.org/10.1007/978-3-032-38410-2_49) [native school attribution held]
+- 2026: [Geometric Self-supervised Pretraining on 3D Protein Structures Using Subgraphs](https://doi.org/10.1007/978-3-032-38410-2_49)
 - 2026: [GraViti: Graph-Level Variational Autoencoders with Relaxed Permutation Invariance.](https://dblp.org/rec/journals/corr/abs-2605-16668) [native school attribution held]
 - 2026: [GreekMMLU: A Native-Sourced Multitask Benchmark for Evaluating Language Models in Greek](https://doi.org/10.48448/ts1p-va74)
 - 2026: [GreekMMLU: A Native-Sourced Multitask Benchmark for Evaluating Language Models in Greek.](https://dblp.org/rec/conf/acl/ZhangKXDSNSSV26) [native school attribution held]
@@ -32,7 +32,7 @@ Lab / PI page: [https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/](ht
 - 2026: [Markovian Generation Chains in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2603-11228)
 - 2026: [On the theoretical expressive power of graph transformers for solving graph problems.](https://dblp.org/rec/journals/nn/NikolentzosKV26) [metadata conflict retained]
 - 2026: [PPI2Text: Captioning Protein-Protein Interactions with Coordinate-Aligned Pair-Map Decoding.](https://dblp.org/rec/journals/corr/abs-2605-08924) [native school attribution held]
-- 2026: [Refining Heuristic-Based Bitcoin Address Clustering with Graph Neural Networks](https://doi.org/10.2139/ssrn.7583173) [native school attribution held]
+- 2026: [Refining Heuristic-Based Bitcoin Address Clustering with Graph Neural Networks](https://doi.org/10.2139/ssrn.7583173)
 - 2026: [The Masked Advantage: Uncovering Local-Language Access to Cultural Knowledge in LLMs](https://doi.org/10.18653/2026.emnlp-main.1754) [native school attribution held]
 - 2026: [The Masked Advantage: Uncovering Local-Language Access to Cultural Knowledge in LLMs.](https://dblp.org/rec/journals/corr/abs-2606-07422)
 - 2026: [YaPO: Learnable Sparse Activation Steering Vectors for Domain Adaptation](https://doi.org/10.18653/2026.findings-aacl.240)
@@ -40,11 +40,11 @@ Lab / PI page: [https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/](ht
 - 2025: [A Greek Government Decisions Dataset for Public-Sector Analysis and Insight.](https://dblp.org/rec/journals/corr/abs-2512-05647)
 - 2025: [ADMP-GNN: Adaptive Depth Message Passing GNN.](https://dblp.org/rec/conf/cikm/AbbahaddouMLV25)
 - 2025: [ADMP-GNN: Adaptive Depth Message Passing GNN.](https://dblp.org/rec/journals/corr/abs-2509-01170)
-- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained] [native school attribution held]
+- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained]
 - 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect.](https://dblp.org/rec/conf/coling/ShangAK0AEMRMNV25)
 - 2025: [Beyond Random Sampling: Efficient Language Model Pretraining via Curriculum Learning.](https://dblp.org/rec/journals/corr/abs-2506-11300)
 - 2025: [Bias in the Mirror : Are LLMs opinions robust to their own adversarial attacks.](https://dblp.org/rec/conf/acl/RennardXV25) [native school attribution held]
-- 2025: [Bitcoin research with a transaction graph dataset](https://doi.org/10.1038/s41597-025-04684-8) [native school attribution held]
+- 2025: [Bitcoin research with a transaction graph dataset](https://doi.org/10.1038/s41597-025-04684-8)
 - 2025: [Cell2Text: Multimodal LLM for Generating Single-Cell Descriptions from RNA-Seq Data.](https://dblp.org/rec/journals/corr/abs-2509-24840) [native school attribution held]
 - 2025: [Efficient Data Selection for Training Genomic Perturbation Models.](https://dblp.org/rec/journals/corr/abs-2503-14571) [metadata conflict retained]
 - 2025: [Fast-Decoding Diffusion Language Models via Progress-Aware Confidence Schedules.](https://dblp.org/rec/journals/corr/abs-2512-02892)
@@ -62,7 +62,7 @@ Lab / PI page: [https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/](ht
 - 2025: [Nile-Chat: Egyptian Language Models for Arabic and Latin Scripts.](https://dblp.org/rec/journals/corr/abs-2507-04569)
 - 2025: [Obtaining Example-Based Explanations from Deep Neural Networks.](https://dblp.org/rec/conf/ida/DongBVB25)
 - 2025: [Obtaining Example-Based Explanations from Deep Neural Networks.](https://dblp.org/rec/journals/corr/abs-2502-19768)
-- 2025: [On the theoretical expressive power of graph transformers for solving graph problems](https://doi.org/10.1016/j.neunet.2025.108112) [metadata conflict retained] [native school attribution held]
+- 2025: [On the theoretical expressive power of graph transformers for solving graph problems](https://doi.org/10.1016/j.neunet.2025.108112) [metadata conflict retained]
 - 2025: [Prediction via Shapley Value Regression.](https://dblp.org/rec/conf/icml/AlkhatibBBV25)
 - 2025: [Prediction via Shapley Value Regression.](https://dblp.org/rec/journals/corr/abs-2505-04775)
 - 2025: [Prot2Text-V2: Protein Function Prediction with Multimodal Contrastive Alignment](https://doi.org/10.52202/085713-0883)
@@ -70,10 +70,10 @@ Lab / PI page: [https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/](ht
 - 2025: [Prot2Text-V2: Protein Function Prediction with Multimodal Contrastive Alignment.](https://dblp.org/rec/journals/corr/abs-2505-11194)
 - 2025: [Rolling Forward: Enhancing LightGCN with Causal Graph Convolution for Credit Bond Recommendation.](https://dblp.org/rec/journals/corr/abs-2503-14213)
 - 2025: [Shorter but not Worse: Frugal Reasoning via Easy Samples as Length Regularizers in Math RLVR.](https://dblp.org/rec/journals/corr/abs-2511-01937) [native school attribution held]
-- 2025: [Signed Graph Autoencoder for Explainable and Polarization-Aware Network Embeddings](https://doi.org/10.48550/arxiv.2409.10452) [metadata conflict retained] [native school attribution held]
+- 2025: [Signed Graph Autoencoder for Explainable and Polarization-Aware Network Embeddings](https://doi.org/10.48550/arxiv.2409.10452) [metadata conflict retained]
 - 2025: [Signed Graph Autoencoder for Explainable and Polarization-Aware Network Embeddings.](https://dblp.org/rec/conf/aistats/NakisKNCEV25)
 - 2025: [The Signed Two-Space Proximity Model for Learning Representations in Protein-Protein Interaction Networks.](https://dblp.org/rec/journals/corr/abs-2503-03904)
-- 2025: [The signed two-space proximity model for learning representations in protein-protein interaction networks.](https://dblp.org/rec/journals/bioinformatics/NakisKBCEV25) [native school attribution held]
+- 2025: [The signed two-space proximity model for learning representations in protein-protein interaction networks.](https://dblp.org/rec/journals/bioinformatics/NakisKBCEV25)
 - 2025: [What Do GNNs Actually Learn? Towards Understanding their Representations](https://doi.org/10.48550/arxiv.2304.10851) [metadata conflict retained]
 - 2024: [A Simple and Yet Fairly Effective Defense for Graph Neural Networks.](https://dblp.org/rec/conf/aaai/EnnadirALVB24)
 - 2024: [A Simple and Yet Fairly Effective Defense for Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2402-13987)
@@ -102,7 +102,7 @@ Lab / PI page: [https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/](ht
 - 2024: [Learning graph representations for influence maximization.](https://dblp.org/rec/journals/snam/PanagopoulosTVPM24)
 - 2024: [Leveraging Discourse Structure for Extractive Meeting Summarization.](https://dblp.org/rec/journals/corr/abs-2405-11055) [native school attribution held]
 - 2024: [Metrics to Detect Small-Scale and Large-Scale Citation Orchestration.](https://dblp.org/rec/journals/corr/abs-2406-19219) [native school attribution held]
-- 2024: [Neural Graph Generator: Feature-Conditioned Graph Generation using Latent Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2403-01535) [native school attribution held]
+- 2024: [Neural Graph Generator: Feature-Conditioned Graph Generation using Latent Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2403-01535)
 - 2024: [Post-Hoc Robustness Enhancement in Graph Neural Networks with Conditional Random Fields.](https://dblp.org/rec/journals/corr/abs-2411-05399)
 - 2024: [Prot2Text: Multimodal Protein's Function Generation with GNNs and Transformers.](https://dblp.org/rec/conf/aaai/AbdineCBV24)
 - 2024: [Rolling Forward: Enhancing LightGCN with Causal Graph Convolution for Credit Bond Recommendation.](https://dblp.org/rec/conf/icaif/GhiyeBCV24)

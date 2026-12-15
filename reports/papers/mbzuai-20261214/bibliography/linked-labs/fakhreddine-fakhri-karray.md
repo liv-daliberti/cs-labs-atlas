@@ -4,7 +4,7 @@ Canonical PI: Fakhreddine (Fakhri) Karray.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -33,7 +33,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2026: [Projected Gradient Unlearning for Text-to-Image Diffusion Models: Defending Against Concept Revival Attacks](https://doi.org/10.1109/smc63593.2026.11788727) [native school attribution held]
 - 2026: [Projected Gradient Unlearning for Text-to-Image Diffusion Models: Defending Against Concept Revival Attacks.](https://dblp.org/rec/journals/corr/abs-2604-21041)
 - 2026: [SEES: A Self-Evolving Embodied System via Failure-Guided VLA Policy Adaptation](https://doi.org/10.48550/arxiv.2609.32698) [native school attribution held]
-- 2026: [SPQR: A Multi-dimensional Benchmark for Safety Alignment Under Benign Model Adaptation](https://doi.org/10.1007/978-3-032-36969-7_4) [native school attribution held]
+- 2026: [SPQR: A Multi-dimensional Benchmark for Safety Alignment Under Benign Model Adaptation](https://doi.org/10.1007/978-3-032-36969-7_4)
 - 2026: [Scaling Multi-Agent Systems with Prospect-State Propagation](https://doi.org/10.18653/2026.findings-emnlp.1585)
 - 2026: [SetLLM: Set Large Language Model for Cold-Start Item Recommendation](https://doi.org/10.1145/3770855.3817707) [native school attribution held]
 - 2026: [The Blackwell Collective at StanceNakba Shared Task: PAST-TIDE: Prototype-Anchored Statement Tuning with Topic-Invariant Normalization for Stance Detection](https://doi.org/10.63317/4an3eqwpdtpf) [native school attribution held]
@@ -85,7 +85,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Temporal convolutional transformer for EEG based motor imagery decoding](https://doi.org/10.1038/s41598-025-16219-7) [native school attribution held]
 - 2025: [VSCBench: Bridging the Gap in Vision-Language Model Safety Calibration.](https://dblp.org/rec/conf/acl/GengLCWZXLCNK25) [native school attribution held]
 - 2025: [VSCBench: Bridging the Gap in Vision-Language Model Safety Calibration.](https://dblp.org/rec/journals/corr/abs-2505-20362)
-- 2025: [Vision Language Models for Dynamic Human Activity Recognition in Healthcare Settings.](https://dblp.org/rec/conf/iwbbio/AbidHK25) [native school attribution held]
+- 2025: [Vision Language Models for Dynamic Human Activity Recognition in Healthcare Settings.](https://dblp.org/rec/conf/iwbbio/AbidHK25)
 - 2025: [Vision Language Models for Dynamic Human Activity Recognition in Healthcare Settings.](https://dblp.org/rec/journals/corr/abs-2510-21424)
 - 2025: [Y-shaped Generative Flows.](https://dblp.org/rec/journals/corr/abs-2510-11955)
 - 2024: [Action Knowledge Graph for Violence Detection Using Audiovisual Features.](https://dblp.org/rec/conf/iccel/MustaqeemSKGEMK24) [native school attribution held]
@@ -100,8 +100,8 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2024: [Enhanced multimodal emotion recognition in healthcare analytics: A deep learning based model-level fusion approach.](https://dblp.org/rec/journals/bspc/IslamNKM24) [native school attribution held]
 - 2024: [FLARE up your data: Diffusion-based Augmentation Method in Astronomical Imaging.](https://dblp.org/rec/conf/bmvc/AlamIGK24)
 - 2024: [FLARE up your data: Diffusion-based Augmentation Method in Astronomical Imaging.](https://dblp.org/rec/journals/corr/abs-2405-13267)
-- 2024: [GenLayNeRF: Generalizable Layered Representations with 3D Model Alignment for Human View Synthesis](https://doi.org/10.1007/978-3-031-54605-1_11) [metadata conflict retained] [native school attribution held]
-- 2024: [Graph-Based Knowledge Driven Approach for Violence Detection](https://doi.org/10.1109/mce.2024.3446192) [metadata conflict retained] [native school attribution held]
+- 2024: [GenLayNeRF: Generalizable Layered Representations with 3D Model Alignment for Human View Synthesis](https://doi.org/10.1007/978-3-031-54605-1_11) [metadata conflict retained]
+- 2024: [Graph-Based Knowledge Driven Approach for Violence Detection](https://doi.org/10.1109/mce.2024.3446192) [metadata conflict retained]
 - 2024: [Improved binary differential evolution with dimensionality reduction mechanism and binary stochastic search for feature selection.](https://dblp.org/rec/journals/asc/AhadzadehASAMKGKA24) [metadata conflict retained]
 - 2024: [Influence of Regional Temperature Anomalies on Strawberry Yield: A Study Using Multivariate Copula Analysis](https://doi.org/10.3390/su16093523) [native school attribution held]
 - 2024: [Knowledge-Infused Learning for Fine-Grained Plant Disease Recognition.](https://dblp.org/rec/conf/icip/AhmadGEMK24) [native school attribution held]
@@ -130,13 +130,13 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [Digital twin for healthcare immersive services: fundamentals, architectures, and open issues](https://doi.org/10.1016/b978-0-32-399163-6.00008-1) [native school attribution held]
 - 2023: [Elements of Dimensionality Reduction and Manifold Learning](https://dblp.org/rec/books/sp/GhojoghCKG23)
 - 2023: [Enhanced Deep Learning Satellite-based Model for Yield Forecasting and Quality Assurance Using Metamorphic Testing.](https://dblp.org/rec/conf/ijcnn/NasrNKZ23)
-- 2023: [FairGauge: A Modularized Evaluation of Bias in Masked Language Models.](https://dblp.org/rec/conf/asunam/DoughmanSK23) [native school attribution held]
+- 2023: [FairGauge: A Modularized Evaluation of Bias in Masked Language Models.](https://dblp.org/rec/conf/asunam/DoughmanSK23)
 - 2023: [GenLayNeRF: Generalizable Layered Representations with 3D Model Alignment for Human View Synthesis.](https://dblp.org/rec/conf/dagm/AbdelkareemSK23) [metadata conflict retained]
 - 2023: [GenLayNeRF: Generalizable Layered Representations with 3D Model Alignment for Multi-Human View Synthesis.](https://dblp.org/rec/journals/corr/abs-2309-11627) [native school attribution held]
 - 2023: [HACER: An Integrated Remote Monitoring Platform for the Elderly.](https://dblp.org/rec/conf/imeta/AmmarHKG23) [native school attribution held]
 - 2023: [Harris Hawks Feature Selection in Distributed Machine Learning for Secure IoT Environments.](https://dblp.org/rec/conf/icc/HijaziAOKD23) [native school attribution held]
 - 2023: [Harris Hawks Feature Selection in Distributed Machine Learning for Secure IoT Environments.](https://dblp.org/rec/journals/corr/abs-2302-12205)
-- 2023: [Improved binary differential evolution with dimensionality reduction mechanism and binary stochastic search for feature selection](https://doi.org/10.1016/j.asoc.2023.111141) [metadata conflict retained] [native school attribution held]
+- 2023: [Improved binary differential evolution with dimensionality reduction mechanism and binary stochastic search for feature selection](https://doi.org/10.1016/j.asoc.2023.111141) [metadata conflict retained]
 - 2023: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse.](https://dblp.org/rec/journals/cem/AloqailyBKRE23) [metadata conflict retained]
 - 2023: [Internet of Behavior and Explainable AI Systems for Influencing IoT Behavior.](https://dblp.org/rec/journals/network/ElayanAKG23) [metadata conflict retained]
 - 2023: [Internet of Things: Device Capabilities, Architectures, Protocols, and Smart Applications in Healthcare Domain.](https://dblp.org/rec/journals/iotj/IslamNKM23) [metadata conflict retained]
@@ -146,7 +146,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [Multi-Plane Neural Radiance Fields for Novel View Synthesis.](https://dblp.org/rec/journals/corr/abs-2303-01736)
 - 2023: [Multi-level feature fusion for multimodal human activity recognition in Internet of Healthcare Things.](https://dblp.org/rec/journals/inffus/IslamNKM23) [native school attribution held]
 - 2023: [RECOD: Resource-Efficient Camouflaged Object Detection for UAV-Based Smart Cities Applications.](https://dblp.org/rec/conf/isc2/KhanKGEMK23) [native school attribution held]
-- 2023: [Secure Federated Learning With Fully Homomorphic Encryption for IoT Communications](https://doi.org/10.1109/jiot.2023.3302065) [metadata conflict retained] [native school attribution held]
+- 2023: [Secure Federated Learning With Fully Homomorphic Encryption for IoT Communications](https://doi.org/10.1109/jiot.2023.3302065) [metadata conflict retained]
 - 2023: [Towards a Computer Vision-Based Approach for Digital Twin Implementation.](https://dblp.org/rec/conf/imeta/CristofolettiEE23) [native school attribution held]
 - 2023: [UncertaintyFuseNet: Robust uncertainty-aware hierarchical feature fusion model with Ensemble Monte Carlo Dropout for COVID-19 detection.](https://dblp.org/rec/journals/inffus/AbdarSQLKHKAMN23) [metadata conflict retained]
 - 2022: [AI-based Blockchain for the Metaverse: Approaches and Challenges.](https://dblp.org/rec/conf/bcca/BouachirAKE22) [native school attribution held]
@@ -160,12 +160,12 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2022: [Human Activity Recognition Using Tools of Convolutional Neural Networks: A State of the Art Review, Data Sets, Challenges and Future Prospects.](https://dblp.org/rec/journals/corr/abs-2202-03274)
 - 2022: [Human activity recognition using tools of convolutional neural networks: A state of the art review, data sets, challenges, and future prospects.](https://dblp.org/rec/journals/cbm/IslamNKM22) [native school attribution held]
 - 2022: [Improving Time Series Generation of GANs through Soft Dynamic Time Warping Loss.](https://dblp.org/rec/conf/smc/YuK22)
-- 2022: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse](https://doi.org/10.1109/mce.2022.3212570) [metadata conflict retained] [native school attribution held]
+- 2022: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse](https://doi.org/10.1109/mce.2022.3212570) [metadata conflict retained]
 - 2022: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse.](https://dblp.org/rec/journals/corr/abs-2210-04606)
 - 2022: [Intelligent Blockchain-Enabled Communication and Services: Solutions for Moving Internet of Things Devices.](https://dblp.org/rec/journals/ram/RidhawiAK22) [native school attribution held]
-- 2022: [Internet of Behavior and Explainable AI Systems for Influencing IoT Behavior](https://doi.org/10.1109/mnet.009.2100500) [metadata conflict retained] [native school attribution held]
+- 2022: [Internet of Behavior and Explainable AI Systems for Influencing IoT Behavior](https://doi.org/10.1109/mnet.009.2100500) [metadata conflict retained]
 - 2022: [Internet of Things Device Capabilities, Architectures, Protocols, and Smart Applications in Healthcare Domain: A Review.](https://dblp.org/rec/journals/corr/abs-2204-05921)
-- 2022: [Internet of Things: Device Capabilities, Architectures, Protocols, and Smart Applications in Healthcare Domain](https://doi.org/10.1109/jiot.2022.3228795) [metadata conflict retained] [native school attribution held]
+- 2022: [Internet of Things: Device Capabilities, Architectures, Protocols, and Smart Applications in Healthcare Domain](https://doi.org/10.1109/jiot.2022.3228795) [metadata conflict retained]
 - 2022: [Multimodal Human Activity Recognition for Smart Healthcare Applications.](https://dblp.org/rec/conf/smc/IslamNK22) [native school attribution held]
 - 2022: [On Manifold Hypothesis: Hypersurface Submanifold Embedding Using Osculating Hyperspheres](https://doi.org/10.48550/arxiv.2202.01619)
 - 2022: [On Manifold Hypothesis: Hypersurface Submanifold Embedding Using Osculating Hyperspheres.](https://dblp.org/rec/journals/corr/abs-2202-01619)
@@ -178,7 +178,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2022: [TinyHAR: Benchmarking Human Activity Recognition Systems in Resource Constrained Devices.](https://dblp.org/rec/conf/wf-iot/NooruddinIK22) [native school attribution held]
 - 2022: [Towards Blockchain-based Hierarchical Federated Learning for Cyber-Physical Systems](https://doi.org/10.1109/balkancom55633.2022.9900546) [native school attribution held]
 - 2022: [Transfer Learning Framework for Forecasting Fresh Produce Yield and Price.](https://dblp.org/rec/conf/ijcnn/NasrNK22)
-- 2022: [UncertaintyFuseNet: Robust uncertainty-aware hierarchical feature fusion model with Ensemble Monte Carlo Dropout for COVID-19 detection](https://doi.org/10.1016/j.inffus.2022.09.023) [metadata conflict retained] [native school attribution held]
+- 2022: [UncertaintyFuseNet: Robust uncertainty-aware hierarchical feature fusion model with Ensemble Monte Carlo Dropout for COVID-19 detection](https://doi.org/10.1016/j.inffus.2022.09.023) [metadata conflict retained]
 - 2021: [A Review on Deep Learning Techniques for the Diagnosis of Novel Coronavirus (COVID-19).](https://dblp.org/rec/journals/access/IslamKAZ21)
 - 2021: [A comprehensive survey on multimodal medical signals fusion for smart healthcare systems.](https://dblp.org/rec/journals/inffus/MuhammadAKEAF21)
 - 2021: [A survey on vision-based driver distraction analysis.](https://dblp.org/rec/journals/jsa/LiHXKL21)

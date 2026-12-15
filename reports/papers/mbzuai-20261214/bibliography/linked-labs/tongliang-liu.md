@@ -4,7 +4,7 @@ Canonical PI: Tongliang Liu.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://tongliang-liu.github.io/index.html](https://tongliang-liu.github.io/index.html).
 
@@ -41,7 +41,7 @@ Lab / PI page: [https://tongliang-liu.github.io/index.html](https://tongliang-li
 - 2026: [Feature-Alteration Robustness for Out-of-Distribution Detection](https://doi.org/10.1109/tpami.2026.3723999)
 - 2026: [Forgetting: A New Mechanism Towards Better Large Language Model Fine-tuning.](https://dblp.org/rec/journals/tmlr/GhahrizjaniTWYMLH26)
 - 2026: [GUIC: Certified Graph Unlearning with Individual Fairness Guarantees.](https://dblp.org/rec/conf/aaai/WangLZ26)
-- 2026: [HUGE-Bench: A Benchmark for High-Level UAV Vision-Language-Action Tasks](https://doi.org/10.1007/978-3-032-37167-6_21) [native school attribution held]
+- 2026: [HUGE-Bench: A Benchmark for High-Level UAV Vision-Language-Action Tasks](https://doi.org/10.1007/978-3-032-37167-6_21)
 - 2026: [HUGE-Bench: A Benchmark for High-Level UAV Vision-Language-Action Tasks.](https://dblp.org/rec/journals/corr/abs-2603-19822)
 - 2026: [Hierarchical Collaborative Fusion for 3D Instance-aware Referring Expression Segmentation.](https://dblp.org/rec/journals/corr/abs-2603-06250) [native school attribution held]
 - 2026: [Immunizing 3D Gaussian Generative Models Against Unauthorized Fine-Tuning via Attribute-Space Traps.](https://dblp.org/rec/journals/corr/abs-2604-09688)
@@ -61,14 +61,14 @@ Lab / PI page: [https://tongliang-liu.github.io/index.html](https://tongliang-li
 - 2026: [MeGU: Machine-Guided Unlearning with Target Feature Disentanglement.](https://dblp.org/rec/journals/corr/abs-2602-17088)
 - 2026: [MedDCR: Learning to Design Agentic Workflows for Medical Coding](https://doi.org/10.48448/crt3-1948)
 - 2026: [MedDCR: Learning to Design Agentic Workflows for Medical Coding.](https://dblp.org/rec/conf/acl/ZhengNVZLLDL26)
-- 2026: [Mirage2Matter: A Physically Grounded Gaussian World Model from Video.](https://dblp.org/rec/journals/corr/abs-2602-00096) [native school attribution held]
+- 2026: [Mirage2Matter: A Physically Grounded Gaussian World Model from Video.](https://dblp.org/rec/journals/corr/abs-2602-00096)
 - 2026: [Mitigating Mismatch within Reference-based Preference Optimization.](https://dblp.org/rec/journals/corr/abs-2602-11902)
 - 2026: [Mobile-VTON: High-Fidelity On-Device Virtual Try-On.](https://dblp.org/rec/journals/corr/abs-2603-00947) [native school attribution held]
 - 2026: [NVS-SQA: Exploring Self-Supervised Quality Representation Learning for Neurally Synthesized Scenes Without References.](https://dblp.org/rec/journals/pami/QuSCCCL26) [metadata conflict retained]
 - 2026: [OmniLiDAR: A Unified Diffusion Framework for Multi-Domain 3D LiDAR Generation.](https://dblp.org/rec/journals/corr/abs-2605-13815)
 - 2026: [Omnimodal Dataset Distillation via High-order Proxy Alignment.](https://dblp.org/rec/journals/corr/abs-2604-10666)
 - 2026: [On the Thinking-Language Modeling Gap in Large Language Models](https://doi.org/10.48550/arxiv.2505.12896) [metadata conflict retained]
-- 2026: [OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder](https://doi.org/10.1007/978-3-032-37372-4_6) [native school attribution held]
+- 2026: [OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder](https://doi.org/10.1007/978-3-032-37372-4_6)
 - 2026: [OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder.](https://dblp.org/rec/journals/corr/abs-2603-16099)
 - 2026: [Privacy-Preserving Model Transcription With Differentially Private Synthetic Distillation.](https://dblp.org/rec/journals/pami/LiuGWLL26)
 - 2026: [Privacy-Preserving Model Transcription with Differentially Private Synthetic Distillation.](https://dblp.org/rec/journals/corr/abs-2601-19090)
@@ -234,7 +234,7 @@ Lab / PI page: [https://tongliang-liu.github.io/index.html](https://tongliang-li
 - 2025: [Trustworthy Machine Learning with Adversarial Examples](https://doi.org/10.1007/978-981-96-9396-2_3)
 - 2025: [Trustworthy Machine Learning with Noisy Labels](https://doi.org/10.1007/978-981-96-9396-2_2)
 - 2025: [Trustworthy Machine Learning with Out-of-Distribution Data](https://doi.org/10.1007/978-981-96-9396-2_4)
-- 2025: [Trustworthy Machine Learning: From Data to Models.](https://dblp.org/rec/journals/ftsec/HanYLLKL25) [native school attribution held]
+- 2025: [Trustworthy Machine Learning: From Data to Models.](https://dblp.org/rec/journals/ftsec/HanYLLKL25)
 - 2025: [Understanding and Enhancing the Transferability of Jailbreaking Attacks.](https://dblp.org/rec/conf/iclr/Lin0LL25)
 - 2025: [Unknown-Aware Bilateral Dependency Optimization for Defending Against Model Inversion Attacks.](https://dblp.org/rec/journals/pami/PengLWLLCH25)
 - 2025: [Unveiling Causal Reasoning in Large Language Models: Reality or Mirage?](https://dblp.org/rec/journals/corr/abs-2506-21215)
@@ -288,7 +288,7 @@ Lab / PI page: [https://tongliang-liu.github.io/index.html](https://tongliang-li
 - 2024: [Finding core labels for maximizing generalization of graph neural networks.](https://dblp.org/rec/journals/nn/FuMZYPLBM24)
 - 2024: [Generalizable Prompt Learning via Gradient Constrained Sharpness-Aware Minimization](https://doi.org/10.1109/tmm.2024.3521702) [metadata conflict retained]
 - 2024: [Going Deeper, Generalizing Better: An Information-Theoretic View for Deep Learning.](https://dblp.org/rec/journals/tnn/ZhangLT24) [metadata conflict retained]
-- 2024: [HCVP: Leveraging Hierarchical Contrastive Visual Prompt for Domain Generalization](https://doi.org/10.1109/tmm.2024.3521719) [metadata conflict retained] [native school attribution held]
+- 2024: [HCVP: Leveraging Hierarchical Contrastive Visual Prompt for Domain Generalization](https://doi.org/10.1109/tmm.2024.3521719) [metadata conflict retained]
 - 2024: [HCVP: Leveraging Hierarchical Contrastive Visual Prompt for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2401-09716)
 - 2024: [IDEAL: Influence-Driven Selective Annotations Empower In-Context Learners in Large Language Models](https://doi.org/10.48550/arxiv.2310.10873) [metadata conflict retained]
 - 2024: [IDEAL: Influence-Driven Selective Annotations Empower In-Context Learners in Large Language Models.](https://dblp.org/rec/conf/iclr/ZhangXWCLWL24)
@@ -319,7 +319,7 @@ Lab / PI page: [https://tongliang-liu.github.io/index.html](https://tongliang-li
 - 2024: [Model Inversion Attacks: A Survey of Approaches and Countermeasures.](https://dblp.org/rec/journals/corr/abs-2411-10023)
 - 2024: [Multi-scale Cooperative Multimodal Transformers for Multimodal Sentiment Analysis in Videos.](https://dblp.org/rec/conf/ausai/MaYLL24)
 - 2024: [Negative Label Guided OOD Detection with Pretrained Vision-Language Models.](https://dblp.org/rec/conf/iclr/Jiang000LZ024)
-- 2024: [Negative Label Guided OOD Detection with Pretrained Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2403-20078) [native school attribution held]
+- 2024: [Negative Label Guided OOD Detection with Pretrained Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2403-20078)
 - 2024: [Neural Auto-designer for Enhanced Quantum Kernels.](https://dblp.org/rec/conf/iclr/LeiDM0L24)
 - 2024: [Neural auto-designer for enhanced quantum kernels.](https://dblp.org/rec/journals/corr/abs-2401-11098)
 - 2024: [NoiseDiffusion: Correcting Noise for Image Interpolation with Diffusion Models beyond Spherical Linear Interpolation.](https://dblp.org/rec/conf/iclr/ZhengZ0LL024)
@@ -415,7 +415,7 @@ Lab / PI page: [https://tongliang-liu.github.io/index.html](https://tongliang-li
 - 2023: [Eliminating Catastrophic Overfitting Via Abnormal Adversarial Examples Regularization](https://doi.org/10.52202/075280-2968)
 - 2023: [Eliminating Catastrophic Overfitting Via Abnormal Adversarial Examples Regularization.](https://dblp.org/rec/conf/nips/LinYL23)
 - 2023: [Evolving Semantic Prototype Improves Generative Zero-Shot Learning.](https://dblp.org/rec/conf/icml/0002HHDSYLZ23)
-- 2023: [Evolving Semantic Prototype Improves Generative Zero-Shot Learning.](https://dblp.org/rec/journals/corr/abs-2306-06931) [native school attribution held]
+- 2023: [Evolving Semantic Prototype Improves Generative Zero-Shot Learning.](https://dblp.org/rec/journals/corr/abs-2306-06931)
 - 2023: [Exploit CAM by itself: Complementary Learning System for Weakly Supervised Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2303-02449) [metadata conflict retained]
 - 2023: [Exploring Model Dynamics for Accumulative Poisoning Discovery.](https://dblp.org/rec/conf/icml/ZhuGYDHYLWH23)
 - 2023: [Exploring Model Dynamics for Accumulative Poisoning Discovery.](https://dblp.org/rec/journals/corr/abs-2306-03726)
@@ -502,7 +502,7 @@ Lab / PI page: [https://tongliang-liu.github.io/index.html](https://tongliang-li
 - 2023: [Unicom: Universal and Compact Representation Learning for Image Retrieval.](https://dblp.org/rec/conf/iclr/AnDYLFG0L23)
 - 2023: [Unicom: Universal and Compact Representation Learning for Image Retrieval.](https://dblp.org/rec/journals/corr/abs-2304-05884)
 - 2023: [Unleashing Mask: Explore the Intrinsic Out-of-Distribution Detection Capability.](https://dblp.org/rec/conf/icml/ZhuLYLX023)
-- 2023: [Unleashing Mask: Explore the Intrinsic Out-of-Distribution Detection Capability.](https://dblp.org/rec/journals/corr/abs-2306-03715) [native school attribution held]
+- 2023: [Unleashing Mask: Explore the Intrinsic Out-of-Distribution Detection Capability.](https://dblp.org/rec/journals/corr/abs-2306-03715)
 - 2023: [Unleashing the Potential of Adaptation Models via Go-getting Domain Labels](https://doi.org/10.1007/978-3-031-25085-9_18) [metadata conflict retained]
 - 2023: [Unleashing the Potential of Regularization Strategies in Learning with Noisy Labels.](https://dblp.org/rec/journals/corr/abs-2307-05025)
 - 2023: [Which is Better for Learning with Noisy Labels: The Semi-supervised Method or Modeling Label Noise?](https://dblp.org/rec/conf/icml/YaoGDYHZL23)

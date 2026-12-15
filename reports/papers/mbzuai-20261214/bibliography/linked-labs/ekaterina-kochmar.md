@@ -4,7 +4,7 @@ Canonical PI: Ekaterina Kochmar.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://ekochmar.github.io/about/](https://ekochmar.github.io/about/).
 
@@ -17,7 +17,7 @@ Lab / PI page: [https://ekochmar.github.io/about/](https://ekochmar.github.io/ab
 - 2026: [Simulating Student-Tutor Interactions with LLMs for Multilingual Math Feedback](https://doi.org/10.18653/2026.mathnlp-main.16)
 - 2026: [Teaching Through Analogies: A Modular Pipeline for Educational Analogy Generation](https://doi.org/10.48448/yjav-2d60)
 - 2026: [Teaching Through Analogies: A Modular Pipeline for Educational Analogy Generation.](https://dblp.org/rec/conf/bea/BarakatK26)
-- 2026: [Teaching Through Analogies: A Modular Pipeline for Educational Analogy Generation.](https://dblp.org/rec/journals/corr/abs-2605-24211) [native school attribution held]
+- 2026: [Teaching Through Analogies: A Modular Pipeline for Educational Analogy Generation.](https://dblp.org/rec/journals/corr/abs-2605-24211)
 - 2026: [Towards Pedagogically Aligned LLM Tutors for Math Mistake Remediation](https://doi.org/10.48448/7w3w-rd97)
 - 2026: [Towards Pedagogically Aligned LLM Tutors for Math Mistake Remediation.](https://dblp.org/rec/conf/bea/PetukhovaNK26) [native school attribution held]
 - 2026: [Towards Pedagogically Aligned LLM Tutors for Math Mistake Remediation.](https://dblp.org/rec/journals/corr/abs-2606-21502)
@@ -41,20 +41,20 @@ Lab / PI page: [https://ekochmar.github.io/about/](https://ekochmar.github.io/ab
 - 2025: [Large Language Models for Education: Understanding the Needs of Stakeholders, Current Capabilities and the Path Forward.](https://dblp.org/rec/conf/bea/ChowdhuryDKMRSS25) [native school attribution held]
 - 2025: [Llama-3.1-Sherkala-8B-Chat: An Open Large Language Model for Kazakh.](https://dblp.org/rec/journals/corr/abs-2503-01493) [metadata conflict retained]
 - 2025: [Opportunities and Challenges of LLMs in Education: An NLP Perspective.](https://dblp.org/rec/journals/corr/abs-2507-22753)
-- 2025: [Pedagogy-Driven Evaluation of Generative AI-Powered Intelligent Tutoring Systems.](https://dblp.org/rec/conf/aied/MauryaK25) [native school attribution held]
+- 2025: [Pedagogy-Driven Evaluation of Generative AI-Powered Intelligent Tutoring Systems.](https://dblp.org/rec/conf/aied/MauryaK25)
 - 2025: [Pedagogy-driven Evaluation of Generative AI-powered Intelligent Tutoring Systems.](https://dblp.org/rec/journals/corr/abs-2510-22581)
 - 2025: [SelectLLM: Query-Aware Efficient Selection Algorithm for Large Language Models.](https://dblp.org/rec/conf/acl/MauryaSK25) [native school attribution held]
 - 2025: [Sherkala-Chat: Building a State-of-the-Art LLM for Kazakh in a Moderately Resourced Setting](https://doi.org/10.48550/arxiv.2503.01493) [metadata conflict retained] [native school attribution held]
 - 2025: [Simulating LLM-to-LLM Tutoring for Multilingual Math Feedback.](https://dblp.org/rec/journals/corr/abs-2506-04920)
 - 2025: [Tailored Tales: Enhancing Children's Reading Comprehension with Preference-Tuned Automatic Story Generation.](https://dblp.org/rec/conf/iccai/Shankarnarayanan25) [native school attribution held]
-- 2025: [Tales from the Algorithm: Enhancing Reading Comprehension Assessments with AI-Generated Arabic Stories](https://doi.org/10.1007/978-981-96-6935-6_24) [native school attribution held]
+- 2025: [Tales from the Algorithm: Enhancing Reading Comprehension Assessments with AI-Generated Arabic Stories](https://doi.org/10.1007/978-981-96-6935-6_24)
 - 2025: [UNVEILING: What Makes Linguistics Olympiad Puzzles Tricky for LLMs?](https://dblp.org/rec/journals/corr/abs-2508-11260)
 - 2025: [Unifying AI Tutor Evaluation: An Evaluation Taxonomy for Pedagogical Ability Assessment of LLM-Powered AI Tutors.](https://dblp.org/rec/conf/naacl/MauryaSPK25)
 - 2025: [UniversalCEFR: Enabling Open Multilingual Research on Language Proficiency Assessment](https://doi.org/10.48448/d4f4-p385)
 - 2025: [UniversalCEFR: Enabling Open Multilingual Research on Language Proficiency Assessment.](https://dblp.org/rec/conf/emnlp/ImperialBSWSGTKFJKRRSVV25) [native school attribution held]
 - 2025: [UniversalCEFR: Enabling Open Multilingual Research on Language Proficiency Assessment.](https://dblp.org/rec/journals/corr/abs-2506-01419)
 - 2025: [What Makes Cryptic Crosswords Challenging for LLMs?](https://dblp.org/rec/conf/coling/SadallahKK25)
-- 2025: [What Makes Cryptic Crosswords Challenging for LLMs?](https://doi.org/10.48550/arxiv.2412.09012) [metadata conflict retained] [native school attribution held]
+- 2025: [What Makes Cryptic Crosswords Challenging for LLMs?](https://doi.org/10.48550/arxiv.2412.09012) [metadata conflict retained]
 - 2024: [Are LLMs Good Cryptic Crossword Solvers?](https://dblp.org/rec/journals/corr/abs-2403-12094) [native school attribution held]
 - 2024: [Harnessing the Power of Multiple Minds: Lessons Learned from LLM Routing](https://doi.org/10.18653/v1/2024.insights-1.15) [native school attribution held]
 - 2024: [Harnessing the Power of Multiple Minds: Lessons Learned from LLM Routing.](https://dblp.org/rec/journals/corr/abs-2405-00467)
@@ -77,7 +77,7 @@ Lab / PI page: [https://ekochmar.github.io/about/](https://ekochmar.github.io/ab
 - 2023: [Automatic Readability Assessment for Closely Related Languages.](https://dblp.org/rec/journals/corr/abs-2305-13478)
 - 2023: [BasahaCorpus: An Expanded Linguistic Resource for Readability Assessment in Central Philippine Languages.](https://dblp.org/rec/conf/emnlp/ImperialK23) [native school attribution held]
 - 2023: [BasahaCorpus: An Expanded Linguistic Resource for Readability Assessment in Central Philippine Languages.](https://dblp.org/rec/journals/corr/abs-2310-11584)
-- 2023: [How Useful Are Educational Questions Generated by Large Language Models?](https://dblp.org/rec/conf/aied/ElkinsKSC23) [native school attribution held]
+- 2023: [How Useful Are Educational Questions Generated by Large Language Models?](https://dblp.org/rec/conf/aied/ElkinsKSC23)
 - 2023: [How Useful are Educational Questions Generated by Large Language Models?](https://dblp.org/rec/journals/corr/abs-2304-06638)
 - 2023: [The BEA 2023 Shared Task on Generating AI Teacher Responses in Educational Dialogues.](https://dblp.org/rec/conf/bea/TackK0BP23)
 - 2023: [The BEA 2023 Shared Task on Generating AI Teacher Responses in Educational Dialogues.](https://dblp.org/rec/journals/corr/abs-2306-06941)

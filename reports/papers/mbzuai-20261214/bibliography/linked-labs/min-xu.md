@@ -4,7 +4,7 @@ Canonical PI: Min Xu.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://xulabs.github.io/min-xu/](https://xulabs.github.io/min-xu/).
 
@@ -23,8 +23,8 @@ Lab / PI page: [https://xulabs.github.io/min-xu/](https://xulabs.github.io/min-x
 - 2026: [Domain-invariant Mixed-domain Semi-supervised Medical Image Segmentation with Clustered Maximum Mean Discrepancy Alignment.](https://dblp.org/rec/journals/corr/abs-2601-16954)
 - 2026: [DysUFMylation reprograms immunosuppressive neutrophils to potentiate anti-PD-1 therapy in hepatocellular carcinoma](https://doi.org/10.1016/j.canlet.2026.218395)
 - 2026: [ESC: Emotional Self-Correction for Reliable Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2607-02089)
-- 2026: [ESC: Emotional Self-correction for Reliable Vision Language Models](https://doi.org/10.1007/978-3-032-37016-7_26) [native school attribution held]
-- 2026: [Enhancing Micrograph Denoising via Semantic-Aware Knowledge Learning](https://doi.org/10.1007/978-3-032-31335-5_43) [native school attribution held]
+- 2026: [ESC: Emotional Self-correction for Reliable Vision Language Models](https://doi.org/10.1007/978-3-032-37016-7_26)
+- 2026: [Enhancing Micrograph Denoising via Semantic-Aware Knowledge Learning](https://doi.org/10.1007/978-3-032-31335-5_43)
 - 2026: [Enhancing weakly supervised 3D medical image segmentation through probabilistic-aware learning.](https://dblp.org/rec/journals/pr/JiangFWZHWHX26)
 - 2026: [Every architecture is an assumption about the world](https://doi.org/10.1038/s41592-026-03372-8)
 - 2026: [Evo: Autoregressive-Diffusion Large Language Models with Evolving Balance.](https://dblp.org/rec/journals/corr/abs-2603-06617)
@@ -87,12 +87,12 @@ Lab / PI page: [https://xulabs.github.io/min-xu/](https://xulabs.github.io/min-x
 - 2025: [Fetal-BCP: Addressing Empirical Distribution Gap in Semi-Supervised Fetal Ultrasound Segmentation.](https://dblp.org/rec/conf/isbi/PhamLNVDNLX25)
 - 2025: [First Demonstration of Symmetric Dual-Sided Vertical FET (DSVFET) for Energy Efficient Computing (EEC): From Processes and Devices to Circuits](https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11075018)
 - 2025: [GS_NeXt: Graph theory combining segment anything model for liver and tumor segmentation from CT](https://doi.org/10.3934/era.2025204)
-- 2025: [HGTDP-DTA: Hybrid Graph-Transformer with Dynamic Prompt for Drug-Target Binding Affinity Prediction](https://doi.org/10.1007/978-981-96-6585-3_24) [metadata conflict retained] [native school attribution held]
+- 2025: [HGTDP-DTA: Hybrid Graph-Transformer with Dynamic Prompt for Drug-Target Binding Affinity Prediction](https://doi.org/10.1007/978-981-96-6585-3_24) [metadata conflict retained]
 - 2025: [J-Invariant Volume Shuffle for Self-Supervised Cryo-Electron Tomogram Denoising on Single Noisy Volume.](https://dblp.org/rec/conf/wacv/LiuKXH25) [metadata conflict retained]
 - 2025: [Learning Disentangled Stain and Structural Representations for Semi-Supervised Histopathology Segmentation.](https://dblp.org/rec/journals/corr/abs-2507-03923) [metadata conflict retained]
 - 2025: [Localization of macromolecules in crowded cellular cryo-electron tomograms from extremely sparse labels.](https://dblp.org/rec/journals/bib/UddinATTAFX25)
 - 2025: [MASIV: Toward Material-Agnostic System Identification from Videos.](https://dblp.org/rec/journals/corr/abs-2508-01112)
-- 2025: [MDSN: Multi-stage Context-Aware Nuclei Detection-Segmentation Network](https://doi.org/10.1007/978-3-031-77786-8_13) [metadata conflict retained] [native school attribution held]
+- 2025: [MDSN: Multi-stage Context-Aware Nuclei Detection-Segmentation Network](https://doi.org/10.1007/978-3-031-77786-8_13) [metadata conflict retained]
 - 2025: [MVGFormer: Multi-view perspective with graph-guided transformer for cryo-ET segmentation.](https://dblp.org/rec/journals/kbs/LiLWSCZDBKSX25)
 - 2025: [Medical Graph RAG: Evidence-based Medical Large Language Model via Graph Retrieval-Augmented Generation.](https://dblp.org/rec/conf/acl/WuZQCXMJG25)
 - 2025: [Medical SAM adapter: Adapting segment anything model for medical image segmentation](https://doi.org/10.1016/j.media.2025.103547) [native school attribution held]
@@ -144,7 +144,7 @@ Lab / PI page: [https://xulabs.github.io/min-xu/](https://xulabs.github.io/min-x
 - 2024: [MDSN: Multi-stage Context-Aware Nuclei Detection-Segmentation Network.](https://dblp.org/rec/conf/miccai/AzzuniEYX24) [metadata conflict retained]
 - 2024: [MedSegDiff-V2: Diffusion-Based Medical Image Segmentation with Transformer.](https://dblp.org/rec/conf/aaai/Wu0FXJ024) [native school attribution held]
 - 2024: [Metric from Human: Zero-shot Monocular Metric Depth Estimation via Test-time Adaptation.](https://dblp.org/rec/conf/nips/ZhaoBCJQLYLC0RX24)
-- 2024: [Multi-dimensional Fusion and Consistency for Semi-supervised Medical Image Segmentation.](https://dblp.org/rec/conf/mmm/LuFX24) [native school attribution held]
+- 2024: [Multi-dimensional Fusion and Consistency for Semi-supervised Medical Image Segmentation.](https://dblp.org/rec/conf/mmm/LuFX24)
 - 2024: [Multimodal Generalized Category Discovery.](https://dblp.org/rec/journals/corr/abs-2409-11624)
 - 2024: [Not just Birds and Cars: Generic, Scalable and Explainable Models for Professional Visual Recognition.](https://dblp.org/rec/journals/corr/abs-2403-05703) [native school attribution held]
 - 2024: [One-Prompt to Segment All Medical Images](https://doi.org/10.1109/cvpr52733.2024.01074) [native school attribution held]
@@ -165,7 +165,7 @@ Lab / PI page: [https://xulabs.github.io/min-xu/](https://xulabs.github.io/min-x
 - 2023: [A Simulation Study of Junctionless Forksheet on Sub-2 nm Node Logic Applications](https://doi.org/10.1109/ted.2023.3274621)
 - 2023: [A Simulation Study of SiGe Shell Channel CFET for Sub-2-nm Technology Nodes](https://doi.org/10.1109/ted.2023.3238393)
 - 2023: [CoNIC Challenge: Pushing the Frontiers of Nuclear Detection, Segmentation, Classification and Counting.](https://dblp.org/rec/journals/corr/abs-2303-06274)
-- 2023: [CoNIC Challenge: Pushing the frontiers of nuclear detection, segmentation, classification and counting](https://doi.org/10.1016/j.media.2023.103047) [metadata conflict retained] [native school attribution held]
+- 2023: [CoNIC Challenge: Pushing the frontiers of nuclear detection, segmentation, classification and counting](https://doi.org/10.1016/j.media.2023.103047) [metadata conflict retained]
 - 2023: [Computational Methods Toward Unbiased Pattern Mining and Structure Determination in Cryo-Electron Tomography Data](https://doi.org/10.1016/j.jmb.2023.168068)
 - 2023: [DenseMP: Unsupervised Dense Pre-training for Few-shot Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2307-09604)
 - 2023: [Design of sustainable 3D printable polylactic acid composites with high lignin content](https://doi.org/10.1016/j.ijbiomac.2023.127264)

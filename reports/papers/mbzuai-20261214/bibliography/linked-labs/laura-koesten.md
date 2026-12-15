@@ -4,18 +4,18 @@ Canonical PI: Laura Koesten.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://laurakoesten.github.io/](https://laurakoesten.github.io/).
 
 - 2026: [A Multidimensional Assessment Method for Visualization Understanding (MdamV).](https://dblp.org/rec/journals/tvcg/SaskeKMSK26) [native school attribution held]
-- 2026: [Better Together? On the Design and Use of Explanations to Support Novices in Individual and Collective Deliberations About AI](https://doi.org/10.1080/10447318.2026.2650562) [native school attribution held]
+- 2026: [Better Together? On the Design and Use of Explanations to Support Novices in Individual and Collective Deliberations About AI](https://doi.org/10.1080/10447318.2026.2650562)
 - 2026: [Gen-lyph: A Human-AI Collaboration System for Creating Figurative Glyph-Based Visualizations](https://doi.org/10.1109/tvcg.2026.3730177)
-- 2026: [Humans-in-the-Contestability-Loop: Designing for Social Counselors to Understand and Challenge Algorithmic Decisions.](https://dblp.org/rec/conf/fat/SchmudePKMT26) [native school attribution held]
+- 2026: [Humans-in-the-Contestability-Loop: Designing for Social Counselors to Understand and Challenge Algorithmic Decisions.](https://dblp.org/rec/conf/fat/SchmudePKMT26)
 - 2026: [PLUTO: A Public Value Assessment Tool.](https://dblp.org/rec/journals/cga/KoestenGHJEEAMP26)
-- 2026: [Practitioners' Perspectives on Designing Data Visualizations for the General Public.](https://dblp.org/rec/conf/chi/SchusterGMK26) [native school attribution held]
+- 2026: [Practitioners' Perspectives on Designing Data Visualizations for the General Public.](https://dblp.org/rec/conf/chi/SchusterGMK26)
 - 2026: [Sensemaking and AI 2026: Uses, Behaviors, Design, and Recommendations.](https://dblp.org/rec/conf/chi/RussellKKS26) [native school attribution held]
-- 2026: [Staring at Tables: Exploring Conceptual Data Modeling as a Rich Collaborative Activity.](https://dblp.org/rec/conf/chi/KoestenMWF26) [native school attribution held]
+- 2026: [Staring at Tables: Exploring Conceptual Data Modeling as a Rich Collaborative Activity.](https://dblp.org/rec/conf/chi/KoestenMWF26)
 - 2026: [Untangling Rhetoric, Pathos, and Aesthetics in Data Visualization.](https://dblp.org/rec/journals/tvcg/PrantlMK26) [metadata conflict retained]
 - 2025: [A Composable Agentic System for Automated Visual Data Reporting.](https://dblp.org/rec/journals/corr/abs-2509-05721) [native school attribution held]
 - 2025: [Do Vision-Language Models See Visualizations Like Humans? Alignment in Chart Categorization.](https://dblp.org/rec/journals/corr/abs-2509-05718) [native school attribution held]
@@ -30,7 +30,7 @@ Lab / PI page: [https://laurakoesten.github.io/](https://laurakoesten.github.io/
 - 2025: [Perspectives on Human-Data Interaction.](https://dblp.org/rec/conf/btw/Koesten25)
 - 2025: [Structured Visualization Design Knowledge for Grounding Generative Reasoning and Situated Feedback.](https://dblp.org/rec/journals/corr/abs-2512-20306)
 - 2025: [The Gulf of Interpretation: From Chart to Message and Back Again.](https://dblp.org/rec/conf/chi/0004MGK25)
-- 2025: [Untangling Rhetoric, Pathos, and Aesthetics in Data Visualization](https://doi.org/10.1109/tvcg.2025.3628181) [metadata conflict retained] [native school attribution held]
+- 2025: [Untangling Rhetoric, Pathos, and Aesthetics in Data Visualization](https://doi.org/10.1109/tvcg.2025.3628181) [metadata conflict retained]
 - 2024: ["Being Simple on Complex Issues" - Accounts on Visual Data Communication About Climate Change.](https://dblp.org/rec/journals/tvcg/SchusterGMK24)
 - 2024: [Challenging the Human-in-the-loop in Algorithmic Decision-making.](https://dblp.org/rec/journals/corr/abs-2405-10706)
 - 2024: [Data Journeys in Popular Science: Producing Climate Change and COVID-19 Data Visualizations at Scientific American](https://doi.org/10.1162/99608f92.141c99cf)

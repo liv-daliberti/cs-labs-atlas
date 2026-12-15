@@ -4,7 +4,7 @@ Canonical PI: Ivan Laptev.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://www.di.ens.fr/~laptev/](https://www.di.ens.fr/~laptev/).
 
@@ -19,11 +19,11 @@ Lab / PI page: [https://www.di.ens.fr/~laptev/](https://www.di.ens.fr/~laptev/).
 - 2026: [Implicit Geometry Representations for Vision-and-Language Navigation from Web Videos.](https://dblp.org/rec/journals/corr/abs-2603-09259) [native school attribution held]
 - 2026: [InterPose: Learning to Generate Human-Object Interactions from Large-Scale Web Videos.](https://dblp.org/rec/conf/3dim/ZhangBVL26) [native school attribution held]
 - 2026: [Learning Skills from Historical Action Trajectories: Action Experience Dictionary for World Action Models](https://doi.org/10.48550/arxiv.2609.40219) [native school attribution held]
-- 2026: [Learning to Generate Rigid Body Interactions with Video Diffusion Models](https://doi.org/10.1007/978-3-032-37324-3_13) [native school attribution held]
+- 2026: [Learning to Generate Rigid Body Interactions with Video Diffusion Models](https://doi.org/10.1007/978-3-032-37324-3_13)
 - 2026: [Long Story Short: Story-level Video Understanding from 20K Short Films](https://doi.org/10.1007/s11263-026-02940-x) [native school attribution held]
 - 2026: [LongCoT: Benchmarking Long-Horizon Chain-of-Thought Reasoning.](https://dblp.org/rec/journals/corr/abs-2604-14140)
 - 2026: [ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation.](https://dblp.org/rec/journals/corr/abs-2603-28545) [native school attribution held]
-- 2026: [MessyKitchens: Contact-Rich Object-Level 3D Scene Reconstruction](https://doi.org/10.1007/978-3-032-37574-2_29) [native school attribution held]
+- 2026: [MessyKitchens: Contact-Rich Object-Level 3D Scene Reconstruction](https://doi.org/10.1007/978-3-032-37574-2_29)
 - 2026: [MessyKitchens: Contact-rich object-level 3D scene reconstruction.](https://dblp.org/rec/journals/corr/abs-2603-16868)
 - 2026: [Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation](https://doi.org/10.48550/arxiv.2610.02148) [native school attribution held]
 - 2026: [Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation](https://doi.org/10.18653/2026.findings-emnlp.2470)
@@ -39,8 +39,8 @@ Lab / PI page: [https://www.di.ens.fr/~laptev/](https://www.di.ens.fr/~laptev/).
 - 2026: [World2Act: Latent Action Post-Training from World Model Dynamics](https://doi.org/10.48550/arxiv.2603.10422) [metadata conflict retained]
 - 2026: [World2Act: Latent Action Post-Training via Skill-Compositional World Models.](https://dblp.org/rec/journals/corr/abs-2603-10422) [metadata conflict retained]
 - 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model](https://doi.org/10.48448/vth7-cq04)
-- 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model.](https://dblp.org/rec/conf/emnlp/ShafiqueVMRDKHILRQFVMMB25) [native school attribution held]
-- 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model.](https://dblp.org/rec/journals/corr/abs-2506-07032)
+- 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model.](https://dblp.org/rec/conf/emnlp/ShafiqueVMRDKHILRQFVMMB25)
+- 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model.](https://dblp.org/rec/journals/corr/abs-2506-07032) [native school attribution held]
 - 2025: [AGORA: Adversarial Generation Of Real-time Animatable 3D Gaussian Head Avatars.](https://dblp.org/rec/journals/corr/abs-2512-06438) [native school attribution held]
 - 2025: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/conf/cvpr/VayaniDWASTAHKK25) [native school attribution held]
 - 2025: [BLAZER: Bootstrapping LLM-based Manipulation Agents with Zero-Shot Data Generation.](https://dblp.org/rec/journals/corr/abs-2510-08572) [native school attribution held]

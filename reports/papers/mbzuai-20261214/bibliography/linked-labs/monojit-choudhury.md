@@ -4,7 +4,7 @@ Canonical PI: Monojit Choudhury.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -22,7 +22,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2026: [The Failure Happens Before the Drift: The Social Dynamics of Values in LLM Agent Societies](https://doi.org/10.1609/aies.v9i1.43141) [native school attribution held]
 - 2026: [To Generate or Discriminate? Methodological Considerations for Measuring Cultural Alignment in LLMs.](https://dblp.org/rec/journals/corr/abs-2601-02858)
 - 2026: [VAP-GameController at SemEval-2026 Task 2: Lexical-based and Emotion-Aware Approaches for Longtitudinal Emotion Prediction.](https://dblp.org/rec/conf/semeval/LePTNC26)
-- 2025: [Adapting Multilingual Models to Code-Mixed Tasks via Model Merging.](https://dblp.org/rec/conf/cods/KodaliSJCKS25) [native school attribution held]
+- 2025: [Adapting Multilingual Models to Code-Mixed Tasks via Model Merging.](https://dblp.org/rec/conf/cods/KodaliSJCKS25)
 - 2025: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/conf/cvpr/VayaniDWASTAHKK25) [native school attribution held]
 - 2025: [An Interdisciplinary Approach to Human-Centered Machine Translation.](https://dblp.org/rec/conf/emnlp/CarpuatABBBBCDDGGKKLMNO25) [native school attribution held]
 - 2025: [An Interdisciplinary Approach to Human-Centered Machine Translation.](https://dblp.org/rec/journals/corr/abs-2506-13468)

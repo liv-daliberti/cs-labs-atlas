@@ -4,7 +4,7 @@ Canonical PI: Imran Razzak.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://imranrazzak.github.io/](https://imranrazzak.github.io/).
 
@@ -26,23 +26,23 @@ Lab / PI page: [https://imranrazzak.github.io/](https://imranrazzak.github.io/).
 - 2026: [Building Production LLM Agents: An Evaluation-Driven Playbook](https://doi.org/10.1145/3799682.3839275)
 - 2026: [CALM: Culturally Self-Aware Language Models.](https://dblp.org/rec/journals/corr/abs-2601-03483)
 - 2026: [CARL: Preserving Causal Structure in Representation Learning](https://openalex.org/W7236555735)
-- 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation](https://doi.org/10.1007/978-3-032-38082-1_4) [native school attribution held]
+- 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation](https://doi.org/10.1007/978-3-032-38082-1_4)
 - 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation.](https://dblp.org/rec/journals/corr/abs-2602-22821)
 - 2026: [CNText2Sign and CNSign: Unified Chinese Sign Language Datasets for Bidirectional Accessibility.](https://dblp.org/rec/conf/kdd/LiZTHLXWCZDLWRS26) [native school attribution held]
 - 2026: [Causal-RetiGraph: Cross-Cohort Retinal Support and Same-Subject Pathway Analysis for Diabetic Retinopathy.](https://dblp.org/rec/journals/corr/abs-2607-05204) [native school attribution held]
-- 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models](https://doi.org/10.1007/978-3-032-38062-3_11) [native school attribution held]
+- 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models](https://doi.org/10.1007/978-3-032-38062-3_11)
 - 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models.](https://dblp.org/rec/journals/corr/abs-2603-01124)
 - 2026: [Clinically admissible counterfactual decoding for hallucination-robust medical vision–language models](https://doi.org/10.1016/j.media.2026.104411)
 - 2026: [Cluster-SCP: Similarity and Contrastive Learning to Enhance Pseudo Labels for Fine Tuning under Few Labels.](https://dblp.org/rec/journals/www/AlsuhaibaniARJWX26) [native school attribution held]
 - 2026: [CoME-VL: Scaling Complementary Multi-Encoder Vision-Language Learning](https://doi.org/10.1145/3767308.3836231) [native school attribution held]
 - 2026: [CoME-VL: Scaling Complementary Multi-Encoder Vision-Language Learning.](https://dblp.org/rec/journals/corr/abs-2604-03231)
-- 2026: [Counterfactual Anatomy-Guided Spatial-Temporal Decoding for Annotation-Free Hallucination Mitigation in Medical VLMs](https://doi.org/10.1007/978-3-032-38059-3_9) [native school attribution held]
+- 2026: [Counterfactual Anatomy-Guided Spatial-Temporal Decoding for Annotation-Free Hallucination Mitigation in Medical VLMs](https://doi.org/10.1007/978-3-032-38059-3_9)
 - 2026: [Cross-task Calibration for Asynchronous Federated Continual Learning](https://openalex.org/W7238664112)
 - 2026: [Data-Centric Sequential Recommendation with Relation-Augmented Generation.](https://dblp.org/rec/conf/aaai/LiTSWZRL26) [native school attribution held]
 - 2026: [DeLo: Dual Decomposed Low-Rank Experts Collaboration for Continual Missing Modality Learning](https://doi.org/10.48448/2shc-4s18)
 - 2026: [DeLo: Dual Decomposed Low-Rank Experts Collaboration for Continual Missing Modality Learning.](https://dblp.org/rec/conf/aaai/LiuLTR26) [native school attribution held]
 - 2026: [DeLo: Dual Decomposed Low-Rank Experts Collaboration for Continual Missing Modality Learning.](https://dblp.org/rec/journals/corr/abs-2603-01632)
-- 2026: [Decoding Multimodal Causality: End-to-End Multimodal Mediation Pathways Inference](https://doi.org/10.1007/978-3-032-37520-9_3) [native school attribution held]
+- 2026: [Decoding Multimodal Causality: End-to-End Multimodal Mediation Pathways Inference](https://doi.org/10.1007/978-3-032-37520-9_3)
 - 2026: [Deep Spatiotemporal Convolutional Network for Brain Reperfusion Prediction using Multiphase Computed Tomographic Angiography and Clinical Data](https://doi.org/10.37394/232014.2026.22.6) [native school attribution held]
 - 2026: [Depth-wise dense neural network for automatic COVID19 infection detection and diagnosis.](https://dblp.org/rec/journals/anor/QayyumRTK26) [metadata conflict retained]
 - 2026: [Divide by Question, Conquer by Agent: SPLIT-RAG with Question-driven graph partitioning](https://doi.org/10.18653/2026.emnlp-main.2110)
@@ -51,14 +51,14 @@ Lab / PI page: [https://imranrazzak.github.io/](https://imranrazzak.github.io/).
 - 2026: [DocAtlas: Multilingual Document Understanding Across 80+ Languages.](https://dblp.org/rec/journals/corr/abs-2605-12623)
 - 2026: [EmoCaustics: A Large-Scale Multi-Party Dialogue Benchmark for Large Language Models in Emotional Causality Reasoning](https://doi.org/10.1109/icme66108.2026.11790396)
 - 2026: [EnTrust: Modeling Inter-Modal Conflict for Trustworthy Multimodal Medical Image Analysis.](https://dblp.org/rec/journals/corr/abs-2606-21384) [native school attribution held]
-- 2026: [Enhancing Large Language Models for Arabic Dialects Using Knowledge-Based Rethinking and Contrastive Learning](https://doi.org/10.1007/978-3-032-14107-1_11) [metadata conflict retained] [native school attribution held]
+- 2026: [Enhancing Large Language Models for Arabic Dialects Using Knowledge-Based Rethinking and Contrastive Learning](https://doi.org/10.1007/978-3-032-14107-1_11) [metadata conflict retained]
 - 2026: [Ethical Risks and Lifecycle Governance of Large Language Models: A Cross-Domain Review of Responsible Deployment](https://doi.org/10.21203/rs.3.rs-11114525/v1)
 - 2026: [Evaluating LLM Personalization via Semantic Constraint Verification.](https://dblp.org/rec/journals/corr/abs-2606-16368) [native school attribution held]
 - 2026: [Exploring the Influence of Lifestyle, Social Health, and Demographic Factors on Psychological Well-being and Engagement Levels.](https://dblp.org/rec/conf/www/MenonIBJSR26) [native school attribution held]
 - 2026: [FedCD: Towards Consolidated Distillation for Heterogeneous Federated Learning.](https://dblp.org/rec/conf/aaai/LiSLYZXWR26) [native school attribution held]
 - 2026: [GatorSC: multi-scale cell and gene graphs with mixture-of-experts fusion for single-cell transcriptomics.](https://dblp.org/rec/journals/bib/LiuZQWSSCRLB26) [native school attribution held]
 - 2026: [Graph-of-Differences: Anatomy-Structured Difference Alignment for Medical Image Re-Identification.](https://dblp.org/rec/journals/corr/abs-2606-21368)
-- 2026: [Graph-of-Differences: Anatomy-Structured Difference Alignment for Medical Image Re-identification](https://doi.org/10.1007/978-3-032-38186-6_10) [native school attribution held]
+- 2026: [Graph-of-Differences: Anatomy-Structured Difference Alignment for Medical Image Re-identification](https://doi.org/10.1007/978-3-032-38186-6_10)
 - 2026: [Grounding Isn't Knowing: Do VLMs Need Object Localization for Spatial Reasoning?](https://doi.org/10.48550/arxiv.2608.23074) [native school attribution held]
 - 2026: [HiCAP: Hierarchical Cultural Adaptation via Personality for Dialogue Generation](https://doi.org/10.18653/2026.findings-aacl.46)
 - 2026: [Integrated oculomics and lipidomics characterise cross-sectional retinal–lipidomic associations in a generally healthy biobank population](https://doi.org/10.1038/s41598-026-74898-2) [native school attribution held]
@@ -77,34 +77,34 @@ Lab / PI page: [https://imranrazzak.github.io/](https://imranrazzak.github.io/).
 - 2026: [MVC-Bench: Benchmarking Calibration of Medical Vision-Language Models](https://doi.org/10.18653/2026.findings-emnlp.1691)
 - 2026: [MedMO: Grounding and Understanding Multimodal Large Language Model for Medical Images.](https://dblp.org/rec/journals/corr/abs-2602-06965) [native school attribution held]
 - 2026: [MedRoundsQA: A Persona and Difficulty Aware Evaluation for Multi-Turn Medical Consultations](https://doi.org/10.18653/2026.emnlp-main.103)
-- 2026: [MedTriage-LM: Anatomically Grounded Visual Phenotype Synthesis for Interpretable ED Triage](https://doi.org/10.1007/978-3-032-38059-3_36) [native school attribution held]
+- 2026: [MedTriage-LM: Anatomically Grounded Visual Phenotype Synthesis for Interpretable ED Triage](https://doi.org/10.1007/978-3-032-38059-3_36)
 - 2026: [Mitigating Preference Leakage via Strict Estimator Separation for Normative Generative Ranking.](https://dblp.org/rec/journals/corr/abs-2602-20800)
 - 2026: [Mitosis Detection in the Wild: Multi-Tumor and Context-Aware Generalization in the MIDOG 2025 Challenge.](https://dblp.org/rec/journals/corr/abs-2606-07368)
-- 2026: [On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos](https://doi.org/10.1007/978-3-032-38233-7_32) [native school attribution held]
+- 2026: [On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos](https://doi.org/10.1007/978-3-032-38233-7_32)
 - 2026: [PROCS: Uncertainty-Aware Knowledge Graph Embeddings via Conceptual Spaces](https://doi.org/10.1145/3799682.3839959)
-- 2026: [PROTON: Prototype-Based Test-Time Online OOD Detection for Medical VLMs](https://doi.org/10.1007/978-3-032-38062-3_49) [native school attribution held]
+- 2026: [PROTON: Prototype-Based Test-Time Online OOD Detection for Medical VLMs](https://doi.org/10.1007/978-3-032-38062-3_49)
 - 2026: [PROTON: Prototype-Based Test-Time Online OOD Detection for Medical VLMs.](https://dblp.org/rec/journals/corr/abs-2606-20913)
 - 2026: [Population-scale characterization of the oral microbiome and associations with metabolic health](https://doi.org/10.1038/s41467-026-72748-3) [native school attribution held]
 - 2026: [Population-scale dietary signatures of the oral microbiome](https://doi.org/10.64898/2026.10.28.762516)
 - 2026: [Prompt and Probe: Data-Efficient Adaptation of Black-Box Foundation Models via Unified Active Visual Prompting](https://doi.org/10.1007/978-3-032-38062-3_46)
-- 2026: [Proximity-Constrained Counterfactual Decoding for Hallucination-Robust Medical VQA](https://doi.org/10.1007/978-3-032-37335-9_23) [native school attribution held]
+- 2026: [Proximity-Constrained Counterfactual Decoding for Hallucination-Robust Medical VQA](https://doi.org/10.1007/978-3-032-37335-9_23)
 - 2026: [RC-FCL: Combating Asynchronous Concept Drift in Federated Continual Learning via Retrospective Calibration](https://openalex.org/W7238693782)
 - 2026: [RELOOP: Recursive Retrieval with Multi-Hop Reasoner and Planners for Heterogeneous QA](https://doi.org/10.18653/2026.findings-emnlp.1736)
 - 2026: [RetiSEM: Generalising Causal Models for Fragmented Biomedical Data.](https://dblp.org/rec/journals/corr/abs-2606-24488) [native school attribution held]
 - 2026: [RetiSEM: Pathway-Aware Causal Modeling for Retinal-Mediated Vascular Mechanisms](https://doi.org/10.2139/ssrn.6752708)
-- 2026: [Retinal–Lipidomics Associations as Candidate Biomarkers for Cardiovascular Health](https://doi.org/10.1007/978-981-95-7425-4_50) [native school attribution held]
+- 2026: [Retinal–Lipidomics Associations as Candidate Biomarkers for Cardiovascular Health](https://doi.org/10.1007/978-981-95-7425-4_50)
 - 2026: [Rhythm of Opinion: Interpretable Hawkes-Graph Networks for Hierarchical Opinion Propagation.](https://dblp.org/rec/conf/www/LiLGLZXLLWTZLRL26) [native school attribution held]
 - 2026: [S2D-PCR: Invertible Shape-Spatial Disentanglement for Unsupervised Point Cloud Registration](https://doi.org/10.1109/tmm.2026.3744090)
 - 2026: [SA-AVAE: A sex-Aware adversarial variational autoencoder network for biological brain age estimation in IoMT-Enabled multimodal neuroimages.](https://dblp.org/rec/journals/iot/RehmanRFLKRGLCU26) [native school attribution held]
 - 2026: [SAGE: Sustainable Agent-Guided Expert-tuning for Culturally Attuned Translation in Low-Resource Southeast Asia.](https://dblp.org/rec/conf/www/LuZLSNRSJ26)
-- 2026: [SAGE: Sustainable Agent-Guided Expert-tuning for Culturally Attuned Translation in Low-Resource Southeast Asia.](https://dblp.org/rec/journals/corr/abs-2603-19931) [native school attribution held]
+- 2026: [SAGE: Sustainable Agent-Guided Expert-tuning for Culturally Attuned Translation in Low-Resource Southeast Asia.](https://dblp.org/rec/journals/corr/abs-2603-19931)
 - 2026: [SAM-Aware Test-Time Adaptation for Universal Medical Image Segmentation](https://doi.org/10.1109/tip.2026.3732647) [native school attribution held]
 - 2026: [SAMAC: Collaborating with Multi-Disciplinary Team for Adaptive Medical Decision-Making](https://doi.org/10.18653/2026.findings-emnlp.874)
 - 2026: [See Fair, Speak Truth: Equitable Attention Improves Grounding and Reduces Hallucination in Vision-Language Alignment.](https://dblp.org/rec/journals/corr/abs-2604-09749) [native school attribution held]
 - 2026: [Seeing the Journey: Progressive Multi-modal Fusion Across the Clinical Timeline for Head-and-neck Cancer Prognosis](https://openalex.org/W7241685158)
-- 2026: [Stain-Aware Augmentation and Hybrid Loss for Domain-Generalized Atypical Mitosis Classification](https://doi.org/10.1007/978-3-032-25180-0_19) [metadata conflict retained] [native school attribution held]
+- 2026: [Stain-Aware Augmentation and Hybrid Loss for Domain-Generalized Atypical Mitosis Classification](https://doi.org/10.1007/978-3-032-25180-0_19) [metadata conflict retained]
 - 2026: [TAGS: A Test-Time Generalist-Specialist Framework with Retrieval-Augmented Reasoning and Verification.](https://dblp.org/rec/conf/acl/WuTLHXJGXR26) [native school attribution held]
-- 2026: [TAVR-VLM: Risk-Conditioned Causal Grounding for Hallucination-Resistant Report Generation](https://doi.org/10.1007/978-3-032-38059-3_57) [native school attribution held]
+- 2026: [TAVR-VLM: Risk-Conditioned Causal Grounding for Hallucination-Resistant Report Generation](https://doi.org/10.1007/978-3-032-38059-3_57)
 - 2026: [TAVR-VLM: Risk-Conditioned Causal Grounding for Hallucination-Resistant Report Generation.](https://dblp.org/rec/journals/corr/abs-2606-26874)
 - 2026: [TopoBrick: Agentic Topology Sampling of Exogenous Variables for Zero-Shot Building IoT Forecasting.](https://dblp.org/rec/journals/corr/abs-2607-06349) [native school attribution held]
 - 2026: [Towards Robust Heterogeneous Graph Explanations under Structural Perturbations.](https://dblp.org/rec/conf/www/LuJGZWGWR26) [native school attribution held]
@@ -184,7 +184,7 @@ Lab / PI page: [https://imranrazzak.github.io/](https://imranrazzak.github.io/).
 - 2025: [MERCI: A Multimodal Dataset for Personalised and Emotionally-Aware Dialogues.](https://dblp.org/rec/conf/cbmi/AlthubyaniMXCRPSK25) [native school attribution held]
 - 2025: [MMRC: A Large-Scale Benchmark for Understanding Multimodal Large Language Model in Real-World Conversation.](https://dblp.org/rec/conf/acl/XueTHLHLLXZF0RG25)
 - 2025: [MMRC: A Large-Scale Benchmark for Understanding Multimodal Large Language Model in Real-World Conversation.](https://dblp.org/rec/journals/corr/abs-2502-11903)
-- 2025: [MSWAL: 3D Multi-class Segmentation of Whole Abdominal Lesions Dataset.](https://dblp.org/rec/conf/miccai/WuZHLXJSWRGHQZTDS25) [native school attribution held]
+- 2025: [MSWAL: 3D Multi-class Segmentation of Whole Abdominal Lesions Dataset.](https://dblp.org/rec/conf/miccai/WuZHLXJSWRGHQZTDS25)
 - 2025: [MSWAL: 3D Multi-class Segmentation of Whole Abdominal Lesions Dataset.](https://dblp.org/rec/journals/corr/abs-2503-13560)
 - 2025: [Machine Learning Approaches for Vulnerability Detection in Smart Contracts](https://doi.org/10.21203/rs.3.rs-6691317/v1)
 - 2025: [Multi-encoder self-adaptive hard attention network with maximum intensity projections for lung nodule segmentation.](https://dblp.org/rec/journals/cbm/UsmanRRSKRCS25) [native school attribution held]
@@ -193,8 +193,8 @@ Lab / PI page: [https://imranrazzak.github.io/](https://imranrazzak.github.io/).
 - 2025: [Navigating loss manifolds via rigid body dynamics: A promising avenue for robustness and generalisation.](https://dblp.org/rec/journals/corr/abs-2505-19527) [metadata conflict retained]
 - 2025: [PAL: Probing Audio Encoders via LLMs - A Study of Information Transfer from Audio Encoders to LLMs.](https://dblp.org/rec/journals/corr/abs-2506-10423) [metadata conflict retained]
 - 2025: [PAL: Probing Audio Encoders via LLMs -- Audio Information Transfer into LLMs](https://doi.org/10.48550/arxiv.2506.10423) [metadata conflict retained] [native school attribution held]
-- 2025: [PERCY: Personal Emotional Robotic Conversational System.](https://dblp.org/rec/conf/ausai/MengAXRSBC25) [native school attribution held]
-- 2025: [PERCY: Personal Emotional Robotic Conversational System.](https://dblp.org/rec/journals/corr/abs-2503-16473)
+- 2025: [PERCY: Personal Emotional Robotic Conversational System.](https://dblp.org/rec/conf/ausai/MengAXRSBC25)
+- 2025: [PERCY: Personal Emotional Robotic Conversational System.](https://dblp.org/rec/journals/corr/abs-2503-16473) [native school attribution held]
 - 2025: [PG-SAM: A Fine-Grained Prior-Guided SAM Framework for Prompt-Free Medical Image Segmentation.](https://dblp.org/rec/conf/bibm/ZhongLLTHPHSGR25) [native school attribution held]
 - 2025: [PG-SAM: Prior-Guided SAM with Medical for Multi-organ Segmentation.](https://dblp.org/rec/journals/corr/abs-2503-18227)
 - 2025: [PRISM: A Personality-Driven Multi-Agent Framework for Social Media Simulation.](https://dblp.org/rec/journals/corr/abs-2512-19933) [native school attribution held]
@@ -210,7 +210,7 @@ Lab / PI page: [https://imranrazzak.github.io/](https://imranrazzak.github.io/).
 - 2025: [RipGAN: A GAN-Based Rip Current Data Augmentation Method.](https://dblp.org/rec/conf/icra/QianHRS25) [native school attribution held]
 - 2025: [Robust Atypical Mitosis Classification with DenseNet121: Stain-Aware Augmentation and Hybrid Loss for Domain Generalization](https://doi.org/10.5281/zenodo.17022556) [native school attribution held]
 - 2025: [Robust Atypical Mitosis Classification with DenseNet121: Stain-Aware Augmentation and Hybrid Loss for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2510-22630)
-- 2025: [Robust Multimodal Learning for Ophthalmic Disease Grading via Disentangled Representation.](https://dblp.org/rec/conf/miccai/WangWLTLHHHGR25) [native school attribution held]
+- 2025: [Robust Multimodal Learning for Ophthalmic Disease Grading via Disentangled Representation.](https://dblp.org/rec/conf/miccai/WangWLTLHHHGR25)
 - 2025: [Robust Multimodal Learning for Ophthalmic Disease Grading via Disentangled Representation.](https://dblp.org/rec/journals/corr/abs-2503-05319)
 - 2025: [Rolling Ball Optimizer: Learning by ironing out loss landscape wrinkles](https://doi.org/10.48550/arxiv.2505.19527) [metadata conflict retained]
 - 2025: [SAM-DCE: Addressing Token Uniformity and Semantic Over-Smoothing in Medical Segmentation.](https://dblp.org/rec/journals/corr/abs-2509-16886)

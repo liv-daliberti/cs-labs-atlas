@@ -4,7 +4,7 @@ Canonical PI: Eran Segal.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: The retained robots permission check belongs to the cited robots document, not a candidate-page response. It did not grant permission for the target body. The separate Weizmann archive has no MBZUAI tie. Only these bounded observations are asserted; other archive availability and website absence remain unknown.
 
@@ -75,8 +75,8 @@ Website review: The retained robots permission check belongs to the cited robots
 - 2025: [Artificial intelligence in metabolic research](https://doi.org/10.1038/s42255-025-01395-7) [native school attribution held]
 - 2025: [Bacterial strains in the human gut associate with host physiology](https://doi.org/10.1101/2025.11.30.691432)
 - 2025: [Baseline Characteristics of Weight-Loss Success in a Personalized Nutrition Intervention: A Secondary Analysis](https://doi.org/10.3390/nu17132178)
-- 2025: [Causal Representation Learning from Multimodal Biomedical Observations](https://doi.org/10.48550/arxiv.2411.06518) [metadata conflict retained]
-- 2025: [Causal Representation Learning from Multimodal Biomedical Observations.](https://dblp.org/rec/conf/iclr/SunK0LL0ZZYSSXZ25) [native school attribution held]
+- 2025: [Causal Representation Learning from Multimodal Biomedical Observations](https://doi.org/10.48550/arxiv.2411.06518) [metadata conflict retained] [native school attribution held]
+- 2025: [Causal Representation Learning from Multimodal Biomedical Observations.](https://dblp.org/rec/conf/iclr/SunK0LL0ZZYSSXZ25)
 - 2025: [Characterizing the metabolome of children with growth hormone deficiency](https://doi.org/10.1515/jpem-2025-0098)
 - 2025: [Clinical translation of microbiome research](https://doi.org/10.1038/s41591-025-03615-9)
 - 2025: [Comprehensive Survey of Gut Microbiome Associations with Health Conditions in the Human Phenotype Project](https://doi.org/10.1101/2025.06.26.661672) [native school attribution held]

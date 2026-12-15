@@ -4,7 +4,7 @@ Canonical PI: Ting Yu.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://tingyu-tyu.github.io](https://tingyu-tyu.github.io).
 
@@ -21,7 +21,7 @@ Lab / PI page: [https://tingyu-tyu.github.io](https://tingyu-tyu.github.io).
 - 2026: [Shedding Light on Shadows: Automatically Tracing Illicit Money Flows on EVM-Compatible Blockchains.](https://dblp.org/rec/conf/sigmetrics/HuoHZYWW26)
 - 2025: [Aspect-based Sentiment Analysis for COVID-19: A Heterogeneous Graph Convolutional Network Approach](https://doi.org/10.1145/3731758)
 - 2025: [DeBackdoor: A Deductive Framework for Detecting Backdoor Attacks on Deep Models with Limited Data.](https://dblp.org/rec/conf/uss/PopovicS0CK25)
-- 2025: [DeBackdoor: A Deductive Framework for Detecting Backdoor Attacks on Deep Models with Limited Data.](https://dblp.org/rec/journals/corr/abs-2503-21305) [native school attribution held]
+- 2025: [DeBackdoor: A Deductive Framework for Detecting Backdoor Attacks on Deep Models with Limited Data.](https://dblp.org/rec/journals/corr/abs-2503-21305)
 - 2025: [From Text to Actionable Intelligence: Automating STIX Entity and Relationship Extraction.](https://dblp.org/rec/conf/raid/LekssaysSY25) [native school attribution held]
 - 2025: [From Text to Actionable Intelligence: Automating STIX Entity and Relationship Extraction.](https://dblp.org/rec/journals/corr/abs-2507-16576)
 - 2025: [LLM for Efficient Ontology Construction in Petroleum Source Rock Evaluation](https://doi.org/10.1130/abs/2025am-9708)

@@ -4,7 +4,7 @@ Canonical PI: Ian Reid.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -16,7 +16,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2026: [Meta-Learned Modality-Weighted Knowledge Distillation for Robust Multi-Modal Learning with Missing Data](https://doi.org/10.53941/tgina.2026.100008)
 - 2026: [Mobile-O: Unified Multimodal Understanding and Generation on Mobile Device.](https://dblp.org/rec/journals/corr/abs-2602-20161)
 - 2026: [Motion Anything: Condition Guided Masking for Motion Generation](https://doi.org/10.1145/3829339.3847866) [native school attribution held]
-- 2026: [Order from Chaos: Physical World Understanding from Glitchy Gameplay Videos](https://doi.org/10.13140/rg.2.2.31495.25764) [native school attribution held]
+- 2026: [Order from Chaos: Physical World Understanding from Glitchy Gameplay Videos](https://doi.org/10.13140/rg.2.2.31495.25764)
 - 2026: [Order from Chaos: Physical World Understanding from Glitchy Gameplay Videos.](https://dblp.org/rec/journals/tmlr/CaoTZHLSCRL26)
 - 2026: [Order from Chaos: Physical World Understanding from Glitchy Gameplay Videos.](https://dblp.org/rec/journals/corr/abs-2601-16471)
 - 2026: [Self-supervised Video Depth Adaptation for Efficient Sparse-view NeRF](https://doi.org/10.1007/s11633-025-1592-y) [native school attribution held]
@@ -59,21 +59,21 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2024: [Category Level 6D Object Pose Estimation from a Single RGB Image using Diffusion.](https://dblp.org/rec/journals/corr/abs-2412-11420)
 - 2024: [Constraint-Aware Zero-Shot Vision-Language Navigation in Continuous Environments.](https://dblp.org/rec/journals/corr/abs-2412-10137)
 - 2024: [Continual LLaVA: Continual Instruction Tuning in Large Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2411-02564) [native school attribution held]
-- 2024: [Few and Fewer: Learning Better from Few Examples Using Fewer Base Classes.](https://dblp.org/rec/journals/corr/abs-2401-15834) [native school attribution held]
+- 2024: [Few and Fewer: Learning Better from Few Examples Using Fewer Base Classes.](https://dblp.org/rec/journals/corr/abs-2401-15834)
 - 2024: [GaussCtrl: Multi-View Consistent Text-Driven 3D Gaussian Splatting Editing.](https://dblp.org/rec/journals/corr/abs-2403-08733)
-- 2024: [GaussCtrl: Multi-view Consistent Text-Driven 3D Gaussian Splatting Editing.](https://dblp.org/rec/conf/eccv/WuBLWRTP24) [native school attribution held]
+- 2024: [GaussCtrl: Multi-view Consistent Text-Driven 3D Gaussian Splatting Editing.](https://dblp.org/rec/conf/eccv/WuBLWRTP24)
 - 2024: [GraspMamba: A Mamba-based Language-driven Grasp Detection Framework with Hierarchical Feature Learning.](https://dblp.org/rec/journals/corr/abs-2409-14403)
 - 2024: [Hi-SLAM: Scaling-up Semantics in SLAM with a Hierarchically Categorical Gaussian Splatting.](https://dblp.org/rec/journals/corr/abs-2409-12518)
 - 2024: [InfiniMotion: Mamba Boosts Memory in Transformer for Arbitrary Long Motion Generation.](https://dblp.org/rec/journals/corr/abs-2407-10061) [native school attribution held]
-- 2024: [ItTakesTwo: Leveraging Peer Representations for Semi-supervised LiDAR Semantic Segmentation.](https://dblp.org/rec/conf/eccv/LiuCWBRC24) [native school attribution held]
+- 2024: [ItTakesTwo: Leveraging Peer Representations for Semi-supervised LiDAR Semantic Segmentation.](https://dblp.org/rec/conf/eccv/LiuCWBRC24)
 - 2024: [ItTakesTwo: Leveraging Peer Representations for Semi-supervised LiDAR Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2407-07171)
 - 2024: [JRDB-PanoTrack: An Open-World Panoptic Segmentation and Tracking Robotic Dataset in Crowded Human Environments.](https://dblp.org/rec/conf/cvpr/LeGDS00R24) [native school attribution held]
 - 2024: [JRDB-PanoTrack: An Open-world Panoptic Segmentation and Tracking Robotic Dataset in Crowded Human Environments.](https://dblp.org/rec/journals/corr/abs-2404-01686)
 - 2024: [Learn 2 Rage: Experiencing The Emotional Roller Coaster That Is Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2410-18462)
 - 2024: [Motion Mamba: Efficient and Long Sequence Motion Generation with Hierarchical and Bidirectional Selective SSM.](https://dblp.org/rec/journals/corr/abs-2403-07487)
-- 2024: [Motion Mamba: Efficient and Long Sequence Motion Generation.](https://dblp.org/rec/conf/eccv/ZhangLRHZT24) [native school attribution held]
+- 2024: [Motion Mamba: Efficient and Long Sequence Motion Generation.](https://dblp.org/rec/conf/eccv/ZhangLRHZT24)
 - 2024: [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning.](https://dblp.org/rec/journals/tmlr/LafargueSVL0VG24)
-- 2024: [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning.](https://dblp.org/rec/journals/corr/abs-2409-02850) [native school attribution held]
+- 2024: [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning.](https://dblp.org/rec/journals/corr/abs-2409-02850)
 - 2024: [PhysGame: Uncovering Physical Commonsense Violations in Gameplay Videos.](https://dblp.org/rec/journals/corr/abs-2412-01800)
 - 2024: [PoIFusion: Multi-Modal 3D Object Detection via Fusion at Points of Interest.](https://dblp.org/rec/journals/corr/abs-2403-09212) [native school attribution held]
 - 2024: [Rethinking Weight-Averaged Model-merging.](https://dblp.org/rec/journals/corr/abs-2411-09263) [native school attribution held]

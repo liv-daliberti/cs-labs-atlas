@@ -4,13 +4,13 @@ Canonical PI: Dezhen Song.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://people.engr.tamu.edu/dzsong/index.html](https://people.engr.tamu.edu/dzsong/index.html).
 
 - 2026: [3D-CovDiffusion: 3D-Aware Diffusion Policy for Coverage Path Planning](https://doi.org/10.1109/iros61738.2026.11776079)
 - 2026: [A Unified Multi-Dynamics Framework for Perception-Oriented Modeling in Tendon-Driven Continuum Robots.](https://dblp.org/rec/journals/ral/AlsarrajWSSSWW26) [native school attribution held]
-- 2026: [CSR-Net: Crack-Aware Style Recomposition Network for Airport Runways.](https://dblp.org/rec/conf/icic/LiWLGS26) [native school attribution held]
+- 2026: [CSR-Net: Crack-Aware Style Recomposition Network for Airport Runways.](https://dblp.org/rec/conf/icic/LiWLGS26)
 - 2026: [Choose What to Observe: Task-Aware Semantic-Geometric Representations for Visuomotor Policy.](https://dblp.org/rec/journals/corr/abs-2603-07875) [metadata conflict retained]
 - 2026: [Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using A Feed-Forward 3D Model](https://doi.org/10.15607/rss.2026.xxii.047)
 - 2026: [Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using a Feed-Forward 3D Model.](https://dblp.org/rec/journals/corr/abs-2605-17327)
@@ -62,8 +62,8 @@ Lab / PI page: [https://people.engr.tamu.edu/dzsong/index.html](https://people.e
 - 2024: [Calibration System and Algorithm Design for a Soft Hinged Micro Scanning Mirror With a Triaxial Hall Effect Sensor.](https://dblp.org/rec/journals/ral/0020DYZS24) [native school attribution held]
 - 2024: [Coupled Active Perception and Manipulation Planning for a Mobile Manipulator in Precision Agriculture Applications.](https://dblp.org/rec/conf/icra/XieH0JBS24) [native school attribution held]
 - 2024: [Dynamic Intrinsic Parameter Rectification Network for Cameras with Optical Image Stabilization in Desktop Augmented Reality Applications.](https://dblp.org/rec/conf/case/Xie0YYS24) [native school attribution held]
-- 2024: [Learning 3D Matrix Algebra Using Virtual and Physical Manipulatives: Qualitative Analysis of the Efficacy of the AR-Classroom.](https://dblp.org/rec/conf/hci/AguilarBSMQMYLSY24) [native school attribution held]
-- 2024: [Learning 3D Matrix Algebra Using Virtual and Physical Manipulatives: Statistical Analysis of Quantitative Data Evaluating the Efficacy of the AR-Classroom.](https://dblp.org/rec/conf/hci/BurteASMQMYLSY24) [native school attribution held]
+- 2024: [Learning 3D Matrix Algebra Using Virtual and Physical Manipulatives: Qualitative Analysis of the Efficacy of the AR-Classroom.](https://dblp.org/rec/conf/hci/AguilarBSMQMYLSY24)
+- 2024: [Learning 3D Matrix Algebra Using Virtual and Physical Manipulatives: Statistical Analysis of Quantitative Data Evaluating the Efficacy of the AR-Classroom.](https://dblp.org/rec/conf/hci/BurteASMQMYLSY24)
 - 2024: [Road Boundary Estimation Using Sparse Automotive Radar Inputs.](https://dblp.org/rec/conf/iros/KingeryS24) [native school attribution held]
 - 2024: [Subsurface Feature-based Ground Robot/Vehicle Localization Using a Ground Penetrating Radar.](https://dblp.org/rec/conf/icra/0008GS24) [native school attribution held]
 - 2024: [TESGNN: Temporal Equivariant Scene Graph Neural Networks for Efficient and Robust Multi-View 3D Scene Understanding.](https://dblp.org/rec/journals/corr/abs-2411-10509) [metadata conflict retained]

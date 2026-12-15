@@ -4,7 +4,7 @@ Canonical PI: Muhammad Haris Khan.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 
@@ -50,16 +50,16 @@ Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 - 2026: [MedObvious: Exposing the Medical Moravec's Paradox in VLMs via Clinical Triage.](https://dblp.org/rec/journals/corr/abs-2603-23501) [native school attribution held]
 - 2026: [MedObvious: Exposing the Medical Moravec’s Paradox in VLMs via Clinical Triage](https://doi.org/10.1007/978-3-032-38059-3_33)
 - 2026: [Modality-Invariant Multimodal Learning to Handle Missing Modalities: A Single-Branch Approach](https://doi.org/10.1145/3840749.3841575) [native school attribution held]
-- 2026: [MorphJEPA: Morphology-Aware Latent Prediction for Hyperspectral Images](https://doi.org/10.1007/978-3-032-37595-7_38) [native school attribution held]
+- 2026: [MorphJEPA: Morphology-Aware Latent Prediction for Hyperspectral Images](https://doi.org/10.1007/978-3-032-37595-7_38)
 - 2026: [Not All Modalities Are Equal: Instruction-Aware Gating for Multimodal Videos.](https://dblp.org/rec/journals/corr/abs-2605-26232)
 - 2026: [Objects Before Words: Object-First Inductive Biases for Grounding Language in Child-View Video.](https://dblp.org/rec/journals/corr/abs-2606-12985)
-- 2026: [On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos](https://doi.org/10.1007/978-3-032-38233-7_32) [native school attribution held]
-- 2026: [OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents](https://doi.org/10.1007/978-3-032-37574-2_10) [native school attribution held]
+- 2026: [On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos](https://doi.org/10.1007/978-3-032-38233-7_32)
+- 2026: [OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents](https://doi.org/10.1007/978-3-032-37574-2_10)
 - 2026: [OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents.](https://dblp.org/rec/journals/corr/abs-2602-17665)
 - 2026: [Pixels Don't Lie (But Your Detector Might): Bootstrapping MLLM-as-a-Judge for Trustworthy Deepfake Detection and Reasoning Supervision.](https://dblp.org/rec/journals/corr/abs-2602-19715)
 - 2026: [PolyAlign: Conditional Human-Distribution Alignment.](https://dblp.org/rec/journals/corr/abs-2606-13227) [native school attribution held]
 - 2026: [Post‐Dengue Deep Vein Thrombosis Complicated by Pulmonary Embolism: A Case Report](https://doi.org/10.1002/ccr3.73642)
-- 2026: [Real-Time Source-Free Object Detection](https://doi.org/10.1007/978-3-032-37020-4_17) [native school attribution held]
+- 2026: [Real-Time Source-Free Object Detection](https://doi.org/10.1007/978-3-032-37020-4_17)
 - 2026: [Real-Time Source-Free Object Detection.](https://dblp.org/rec/journals/corr/abs-2606-31834)
 - 2026: [Rethinking Modality Balance: Strategic Asymmetry for Multimodal Domain Generalization](https://doi.org/10.1145/3767308.3836152)
 - 2026: [SPOTnet: weakly-supervised specular reflection detection and removal for minimally invasive surgery](https://doi.org/10.1038/s44484-026-00028-0)
@@ -67,7 +67,7 @@ Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 - 2026: [Seeing the Hivemind: A Consensus-Aware Interaction Technique for Mitigating AI Homogenization.](https://dblp.org/rec/journals/corr/abs-2606-09587)
 - 2026: [Sex-Based Differences in Clinical Outcomes Following Transcatheter Tricuspid Edge-to-Edge Repair: A Systematic Review and Meta-analysis](https://doi.org/10.1016/j.jacc.2026.09.876)
 - 2026: [Surgical Scene Understanding in the Era of Foundation AI Models: A Comprehensive Review](https://doi.org/10.1109/access.2026.3729436) [native school attribution held]
-- 2026: [SyncVL: Synchronizing Vision $$\Longleftrightarrow $$ Language Using Unsupervised Adaptation](https://doi.org/10.1007/978-3-032-37422-6_21) [native school attribution held]
+- 2026: [SyncVL: Synchronizing Vision $$\Longleftrightarrow $$ Language Using Unsupervised Adaptation](https://doi.org/10.1007/978-3-032-37422-6_21)
 - 2026: [Tell me Habibi, is it Real or Fake?](https://doi.org/10.48550/arxiv.2505.22581) [metadata conflict retained]
 - 2026: [TerraBench: Can Agents Reason Over Heterogeneous Earth-System Data?](https://dblp.org/rec/journals/corr/abs-2606-13148) [native school attribution held]
 - 2026: [TerraFM: A Scalable Foundation Model for Unified Multisensor Earth Observation](https://doi.org/10.48550/arxiv.2506.06281) [metadata conflict retained] [native school attribution held]
@@ -177,7 +177,7 @@ Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 - 2024: [Cancer as an Individual Risk Factor for Heart Failure: A Review of Literature](https://doi.org/10.7759/cureus.60592)
 - 2024: [Chameleon: Images Are What You Need For Multimodal Learning Robust To Missing Modalities.](https://dblp.org/rec/journals/corr/abs-2407-16243)
 - 2024: [DPA: Dual Prototypes Alignment for Unsupervised Adaptation of Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2408-08855)
-- 2024: [Depth Attention for Robust RGB Tracking.](https://dblp.org/rec/conf/accv/LiuMK24) [native school attribution held]
+- 2024: [Depth Attention for Robust RGB Tracking.](https://dblp.org/rec/conf/accv/LiuMK24)
 - 2024: [Depth Attention for Robust RGB Tracking.](https://dblp.org/rec/journals/corr/abs-2410-20395)
 - 2024: [Discrete Cycle-Consistency Based Unsupervised Deep Graph Matching.](https://dblp.org/rec/conf/aaai/TouraniKRS24) [native school attribution held]
 - 2024: [Divergent Domains, Convergent Grading: Enhancing Generalization in Diabetic Retinopathy Grading.](https://dblp.org/rec/journals/corr/abs-2411-02614)
@@ -187,7 +187,7 @@ Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 - 2024: [Face-voice Association in Multilingual Environments (FAME) Challenge 2024 Evaluation Plan.](https://dblp.org/rec/journals/corr/abs-2404-09342) [native school attribution held]
 - 2024: [Generalizing to Unseen Domains in Diabetic Retinopathy Classification.](https://dblp.org/rec/conf/wacv/GalappaththigeK24) [native school attribution held]
 - 2024: [How Effective are Self-Supervised Models for Contact Identification in Videos.](https://dblp.org/rec/journals/corr/abs-2408-00498)
-- 2024: [How Effective are Self-supervised Models for Contact Identification in Videos](https://doi.org/10.1007/978-981-97-9003-6_8) [native school attribution held]
+- 2024: [How Effective are Self-supervised Models for Contact Identification in Videos](https://doi.org/10.1007/978-981-97-9003-6_8)
 - 2024: [Improving Pseudo-Labelling and Enhancing Robustness for Semi-Supervised Domain Generalization.](https://dblp.org/rec/conf/visigrapp/KhanSK24) [native school attribution held]
 - 2024: [Improving Pseudo-labelling and Enhancing Robustness for Semi-Supervised Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2401-13965)
 - 2024: [Improving Single Domain-Generalized Object Detection: A Focus on Diversification and Alignment.](https://dblp.org/rec/conf/cvpr/DanishKMSA24) [native school attribution held]
@@ -199,13 +199,13 @@ Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 - 2024: [Modality Invariant Multimodal Learning to Handle Missing Modalities: A Single-Branch Approach.](https://dblp.org/rec/journals/corr/abs-2408-07445)
 - 2024: [Multi-Modal Medical Image Fusion for Non-Small Cell Lung Cancer Classification.](https://dblp.org/rec/conf/icip/HassanHMK24) [native school attribution held]
 - 2024: [Multi-modal Medical Image Fusion For Non-Small Cell Lung Cancer Classification.](https://dblp.org/rec/journals/corr/abs-2409-18715)
-- 2024: [Multiclass Alignment of Confidence and Certainty for Network Calibration](https://doi.org/10.1007/978-3-031-54605-1_38) [metadata conflict retained] [native school attribution held]
+- 2024: [Multiclass Alignment of Confidence and Certainty for Network Calibration](https://doi.org/10.1007/978-3-031-54605-1_38) [metadata conflict retained]
 - 2024: [Multimodal Cardiac Imaging Revisited by Artificial Intelligence: An Innovative Way of Assessment or Just an Aid?](https://doi.org/10.7759/cureus.64272)
 - 2024: [Musinger: Communication of Music over a Distance with Wearable Haptic Display and Touch Sensitive Surface.](https://dblp.org/rec/conf/robio/CabreraKA0TT24)
 - 2024: [Musinger: Communication of Music over a Distance with Wearable Haptic Display and Touch Sensitive Surface.](https://dblp.org/rec/journals/corr/abs-2410-16202)
-- 2024: [NT-VOT211: A Large-Scale Benchmark for Night-Time Visual Object Tracking.](https://dblp.org/rec/conf/accv/LiuMK24a) [native school attribution held]
+- 2024: [NT-VOT211: A Large-Scale Benchmark for Night-Time Visual Object Tracking.](https://dblp.org/rec/conf/accv/LiuMK24a)
 - 2024: [NT-VOT211: A Large-Scale Benchmark for Night-time Visual Object Tracking.](https://dblp.org/rec/journals/corr/abs-2410-20421)
-- 2024: [Noise-Tolerant Few-Shot Unsupervised Adapter for Vision-Language Models](https://doi.org/10.48550/arxiv.2309.14928) [native school attribution held]
+- 2024: [Noise-Tolerant Few-Shot Unsupervised Adapter for Vision-Language Models](https://doi.org/10.48550/arxiv.2309.14928)
 - 2024: [Noise-Tolerant Few-Shot Unsupervised Adapter for Vision-Language Models.](https://dblp.org/rec/conf/bmvc/AliK24)
 - 2024: [Outcomes of robotic versus laparoscopic-assisted surgery in patients with rectal cancer: a systematic review and meta-analysis](https://doi.org/10.1007/s00423-024-03460-3)
 - 2024: [PerSense: Personalized Instance Segmentation in Dense Images.](https://dblp.org/rec/journals/corr/abs-2405-13518) [metadata conflict retained]
@@ -233,9 +233,9 @@ Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 - 2023: [Cal-DETR: Calibrated Detection Transformer.](https://dblp.org/rec/journals/corr/abs-2311-03570)
 - 2023: [Domain Adaptive Object Detection via Balancing Between Self-Training and Adversarial Learning.](https://dblp.org/rec/journals/pami/MunirKSA23) [native school attribution held]
 - 2023: [Domain Adaptive Object Detection via Balancing Between Self-Training and Adversarial Learning.](https://dblp.org/rec/journals/corr/abs-2311-04815)
-- 2023: [Exploring the Transfer Learning Capabilities of CLIP in Domain Generalization for Diabetic Retinopathy.](https://dblp.org/rec/conf/mlmi-ws/BaliahMSK23) [native school attribution held]
+- 2023: [Exploring the Transfer Learning Capabilities of CLIP in Domain Generalization for Diabetic Retinopathy.](https://dblp.org/rec/conf/mlmi-ws/BaliahMSK23)
 - 2023: [Exploring the Transfer Learning Capabilities of CLIP in Domain Generalization for Diabetic Retinopathy.](https://dblp.org/rec/journals/corr/abs-2308-14212)
-- 2023: [Generalizing Across Domains in Diabetic Retinopathy via Variational Autoencoders.](https://dblp.org/rec/conf/miccai/ChokuwaK23) [native school attribution held]
+- 2023: [Generalizing Across Domains in Diabetic Retinopathy via Variational Autoencoders.](https://dblp.org/rec/conf/miccai/ChokuwaK23)
 - 2023: [Generalizing Across Domains in Diabetic Retinopathy via Variational Autoencoders.](https://dblp.org/rec/journals/corr/abs-2309-11301)
 - 2023: [Generalizing to Unseen Domains in Diabetic Retinopathy Classification.](https://dblp.org/rec/journals/corr/abs-2310-17255)
 - 2023: [MSI: Maximize Support-Set Information for Few-Shot Segmentation.](https://dblp.org/rec/conf/iccv/MoonSZY0KK23) [native school attribution held]
@@ -244,19 +244,19 @@ Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 - 2023: [Multiclass Confidence and Localization Calibration for Object Detection.](https://dblp.org/rec/conf/cvpr/PathirajaGK23) [native school attribution held]
 - 2023: [Multiclass Confidence and Localization Calibration for Object Detection.](https://dblp.org/rec/journals/corr/abs-2306-08271)
 - 2023: [Proactive environmental strategies and sustainable development: the role of green management in the high-tech manufacturing industry](https://doi.org/10.1504/ijewe.2023.132431)
-- 2023: [Self-distilled Vision Transformer for Domain Generalization](https://doi.org/10.1007/978-3-031-26284-5_17) [metadata conflict retained] [native school attribution held]
+- 2023: [Self-distilled Vision Transformer for Domain Generalization](https://doi.org/10.1007/978-3-031-26284-5_17) [metadata conflict retained]
 - 2023: [Single-branch Network for Multimodal Training.](https://dblp.org/rec/conf/icassp/SaeedNKZNYM23) [native school attribution held]
 - 2023: [Single-branch Network for Multimodal Training.](https://dblp.org/rec/journals/corr/abs-2303-06129)
 - 2023: [Transformers in medical imaging: A survey.](https://dblp.org/rec/journals/mia/ShamshadKZKHKF23) [native school attribution held]
 - 2023: [Unsupervised Deep Graph Matching Based on Cycle Consistency.](https://dblp.org/rec/journals/corr/abs-2307-08930) [native school attribution held]
-- 2023: [Unsupervised Landmark Discovery Using Consistency Guided Bottleneck.](https://dblp.org/rec/journals/corr/abs-2309-10518) [native school attribution held]
+- 2023: [Unsupervised Landmark Discovery Using Consistency Guided Bottleneck.](https://dblp.org/rec/journals/corr/abs-2309-10518)
 - 2023: [Unsupervised Landmark Discovery Using Consistency-Guided Bottleneck.](https://dblp.org/rec/conf/bmvc/AwanKBW0KM23)
 - 2023: [Visual Object Tracking With Discriminative Filters and Siamese Networks: A Survey and Outlook.](https://dblp.org/rec/journals/pami/JavedDKKFM23) [metadata conflict retained]
 - 2022: [Effects of Perinatal Stroke on Executive Functioning and Mathematics Performance in Children](https://doi.org/10.1177/08830738211063683)
 - 2022: [Fusion and Orthogonal Projection for Improved Face-Voice Association.](https://dblp.org/rec/conf/icassp/SaeedKNYB22) [native school attribution held]
 - 2022: [Generative Cooperative Learning for Unsupervised Video Anomaly Detection.](https://dblp.org/rec/conf/cvpr/ZaheerMKSYL22) [native school attribution held]
 - 2022: [Generative Cooperative Learning for Unsupervised Video Anomaly Detection.](https://dblp.org/rec/journals/corr/abs-2203-03962)
-- 2022: [HM: Hybrid Masking for Few-Shot Segmentation.](https://dblp.org/rec/conf/eccv/MoonSZYPKK22) [native school attribution held]
+- 2022: [HM: Hybrid Masking for Few-Shot Segmentation.](https://dblp.org/rec/conf/eccv/MoonSZYPKK22)
 - 2022: [HMFS: Hybrid Masking for Few-Shot Segmentation.](https://dblp.org/rec/journals/corr/abs-2203-12826)
 - 2022: [Learning Branched Fusion and Orthogonal Projection for Face-Voice Association.](https://dblp.org/rec/journals/corr/abs-2208-10238) [native school attribution held]
 - 2022: [MSI: Maximize Support-Set Information for Few-Shot Segmentation.](https://dblp.org/rec/journals/corr/abs-2212-04673)
@@ -267,7 +267,7 @@ Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 - 2022: [Towards Improving Calibration in Object Detection Under Domain Shift.](https://dblp.org/rec/conf/nips/MunirKSA22)
 - 2022: [Towards Improving Calibration in Object Detection Under Domain Shift.](https://dblp.org/rec/journals/corr/abs-2209-07601)
 - 2022: [Transformers in Medical Imaging: A Survey.](https://dblp.org/rec/journals/corr/abs-2201-09873)
-- 2022: [Video Instance Segmentation via Multi-Scale Spatio-Temporal Split Attention Transformer.](https://dblp.org/rec/conf/eccv/ThawakarNCCAKKF22) [native school attribution held]
+- 2022: [Video Instance Segmentation via Multi-Scale Spatio-Temporal Split Attention Transformer.](https://dblp.org/rec/conf/eccv/ThawakarNCCAKKF22)
 - 2022: [Video Instance Segmentation via Multi-scale Spatio-temporal Split Attention Transformer.](https://dblp.org/rec/journals/corr/abs-2203-13253)
 - 2022: [Visual Object Tracking with Discriminative Filters and Siamese Networks: A Survey and Outlook](https://doi.org/10.1109/tpami.2022.3212594) [metadata conflict retained] [native school attribution held]
 - 2021: [An Anomaly Detection System via Moving Surveillance Robots with Human Collaboration.](https://dblp.org/rec/conf/iccvw/ZaheerMKAL21) [native school attribution held]
@@ -281,14 +281,14 @@ Lab / PI page: [https://m-haris-khan.com/](https://m-haris-khan.com/).
 - 2021: [Mode-Guided Feature Augmentation for Domain Generalization.](https://dblp.org/rec/conf/bmvc/KhanZ0K21)
 - 2021: [Rich Semantics Improve Few-Shot Learning](https://doi.org/10.5244/c.35.128)
 - 2021: [Rich Semantics Improve Few-Shot Learning.](https://dblp.org/rec/conf/bmvc/Afham0KNK21)
-- 2021: [Rich Semantics Improve Few-shot Learning](https://doi.org/10.48550/arxiv.2104.12709) [native school attribution held]
+- 2021: [Rich Semantics Improve Few-shot Learning](https://doi.org/10.48550/arxiv.2104.12709)
 - 2021: [SSAL: Synergizing between Self-Training and Adversarial Learning for Domain Adaptive Object Detection.](https://dblp.org/rec/conf/nips/MunirKSA21)
 - 2021: [Synergizing between Self-Training and Adversarial Learning for Domain Adaptive Object Detection.](https://dblp.org/rec/journals/corr/abs-2110-00249)
 - 2021: [Uninterrupted versus interrupted direct oral anticoagulation for catheter ablation of atrial fibrillation: A systematic review and meta‐analysis](https://doi.org/10.1111/jce.15043)
 - 2021: [Visual Object Tracking with Discriminative Filters and Siamese Networks: A Survey and Outlook.](https://dblp.org/rec/journals/corr/abs-2112-02838)
 - 2020: [AnimalWeb: A Large-Scale Hierarchical Dataset of Annotated Animal Faces.](https://dblp.org/rec/conf/cvpr/KhanMKSAK0T20)
 - 2020: [Executive behavior and functional abilities in children with perinatal stroke and the associated caregiver impact](https://doi.org/10.1080/09297049.2020.1796953)
-- 2020: [Mask-Guided Attention Network and Occlusion-Sensitive Hard Example Mining for Occluded Pedestrian Detection](https://doi.org/10.1109/tip.2020.3040854) [metadata conflict retained] [native school attribution held]
+- 2020: [Mask-Guided Attention Network and Occlusion-Sensitive Hard Example Mining for Occluded Pedestrian Detection](https://doi.org/10.1109/tip.2020.3040854) [metadata conflict retained]
 - 2020: [The Canadian ALS Neuroimaging Consortium (CALSNIC) - a multicentre platform for standardized imaging and clinical studies in ALS](https://doi.org/10.1101/2020.07.10.20142679)
 - 2019: [AnimalWeb: A Large-Scale Hierarchical Dataset of Annotated Animal Faces.](https://dblp.org/rec/journals/corr/abs-1909-04951)
 - 2019: [Cross-Domain Transferability of Adversarial Perturbations](https://doi.org/10.48550/arxiv.1905.11736)

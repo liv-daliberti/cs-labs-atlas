@@ -4,15 +4,16 @@ Canonical PI: Karthik Nandakumar.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://www.cse.msu.edu/~nandakum/](https://www.cse.msu.edu/~nandakum/).
 
 - 2026: [Anti-Persona: Disrupting Unauthorized Identity Binding and Recognition in Personalized Vision--Language Models](https://doi.org/10.48550/arxiv.2610.01944) [native school attribution held]
-- 2026: [Class-Wise Contribution Estimation via Logit Maximization for Federated Learning](https://doi.org/10.1007/978-3-032-37196-6_8) [native school attribution held]
+- 2026: [Class-Wise Contribution Estimation via Logit Maximization for Federated Learning](https://doi.org/10.1007/978-3-032-37196-6_8)
+- 2026: [Class-wise Contribution Estimation via Logit Maximization for Federated Learning](https://doi.org/10.48550/arxiv.2605.18892) [metadata conflict retained] [native school attribution held]
 - 2026: [Continual Few-Shot Adaptation for Synthetic Fingerprint Detection.](https://dblp.org/rec/conf/iwbf/BenjaminJN26)
 - 2026: [Continual Few-shot Adaptation for Synthetic Fingerprint Detection.](https://dblp.org/rec/journals/corr/abs-2603-14632)
-- 2026: [Data-Free Client Contribution Estimation via Logit Maximization for Federated Learning.](https://dblp.org/rec/journals/corr/abs-2605-18892)
+- 2026: [Data-Free Client Contribution Estimation via Logit Maximization for Federated Learning.](https://dblp.org/rec/journals/corr/abs-2605-18892) [metadata conflict retained]
 - 2026: [Data-Free Contribution Estimation in Federated Learning using Gradient von Neumann Entropy.](https://dblp.org/rec/journals/corr/abs-2604-22562) [native school attribution held]
 - 2026: [GenMix: Effective data augmentation with generative diffusion model image editing.](https://dblp.org/rec/journals/eswa/IslamZMNA26) [native school attribution held]
 - 2026: [Intra-finger Variability of Diffusion-based Latent Fingerprint Generation.](https://dblp.org/rec/journals/corr/abs-2604-10040) [native school attribution held]
@@ -30,13 +31,13 @@ Lab / PI page: [https://www.cse.msu.edu/~nandakum/](https://www.cse.msu.edu/~nan
 - 2026: [Towards Calibrating Prompt Tuning of Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2602-19024) [native school attribution held]
 - 2026: [VFace: A Training-Free Approach for Diffusion-Based Video Face Swapping.](https://dblp.org/rec/conf/wacv/BaliahATMDNK26) [native school attribution held]
 - 2026: [VFace: A Training-Free Approach for Diffusion-Based Video Face Swapping.](https://dblp.org/rec/journals/corr/abs-2602-07835)
-- 2025: [A Federated Learning-Friendly Approach for Parameter-Efficient Fine-Tuning of SAM in 3D Segmentation](https://doi.org/10.1007/978-3-031-77610-6_21) [metadata conflict retained] [native school attribution held]
+- 2025: [A Federated Learning-Friendly Approach for Parameter-Efficient Fine-Tuning of SAM in 3D Segmentation](https://doi.org/10.1007/978-3-031-77610-6_21) [metadata conflict retained]
 - 2025: [A Framework for Double-Blind Federated Adaptation of Foundation Models.](https://dblp.org/rec/conf/iccv/TastanN25) [native school attribution held]
 - 2025: [A Framework for Double-Blind Federated Adaptation of Foundation Models.](https://dblp.org/rec/journals/corr/abs-2502-01289)
 - 2025: [Aequa: Fair Model Rewards in Collaborative Learning via Slimmable Networks.](https://dblp.org/rec/conf/icml/TastanHN25)
 - 2025: [Aequa: Fair Model Rewards in Collaborative Learning via Slimmable Networks.](https://dblp.org/rec/journals/corr/abs-2502-04850)
-- 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/tmlr/TastanHN25)
-- 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/corr/abs-2501-12344) [native school attribution held]
+- 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/tmlr/TastanHN25) [native school attribution held]
+- 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/corr/abs-2501-12344)
 - 2025: [Calibration-Aware Prompt Learning for Medical Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2509-15226) [native school attribution held]
 - 2025: [Chameleon: A Multimodal Learning Framework Robust to Missing Modalities.](https://dblp.org/rec/journals/ijmir/LiaqatNZSSSNKGS25) [native school attribution held]
 - 2025: [Efficient Parameter Adaptation for Multi-Modal Medical Image Segmentation and Prognosis.](https://dblp.org/rec/journals/corr/abs-2504-13645)
@@ -49,17 +50,17 @@ Lab / PI page: [https://www.cse.msu.edu/~nandakum/](https://www.cse.msu.edu/~nan
 - 2025: [FedSECA: Sign Election and Coordinate-Wise Aggregation of Gradients for Byzantine Tolerant Federated Learning](https://doi.org/10.1109/cvprw67362.2025.00165)
 - 2025: [FedSECA: Sign Election and Coordinate-wise Aggregation of Gradients for Byzantine Tolerant Federated Learning.](https://dblp.org/rec/conf/cvpr/BenjaminAYN25)
 - 2025: [First-Place Solution to NeurIPS 2024 Invisible Watermark Removal Challenge.](https://dblp.org/rec/journals/corr/abs-2508-21072)
-- 2025: [Forget-MI: Machine Unlearning for Forgetting Multimodal Information in Healthcare Settings.](https://dblp.org/rec/conf/miccai/HardanTENY25) [native school attribution held]
+- 2025: [Forget-MI: Machine Unlearning for Forgetting Multimodal Information in Healthcare Settings.](https://dblp.org/rec/conf/miccai/HardanTENY25)
 - 2025: [Forget-MI: Machine Unlearning for Forgetting Multimodal Information in Healthcare Settings.](https://dblp.org/rec/journals/corr/abs-2506-23145)
 - 2025: [FusedVision: A Knowledge-Infusing Approach for Practical Anomaly Detection in Real-World Surveillance Videos](https://doi.org/10.1109/cvprw67362.2025.00388)
 - 2025: [FusedVision: A Knowledge-Infusing Approach for Practical Anomaly Detection in Real-world Surveillance Videos.](https://dblp.org/rec/conf/cvpr/DawoudZ0NEK25)
 - 2025: [LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2505-21289) [metadata conflict retained] [native school attribution held]
 - 2025: [MOLM: Mixture of LoRA Markers.](https://dblp.org/rec/journals/corr/abs-2510-00293)
-- 2025: [Makeup-Guided Facial Privacy Protection via Untrained Neural Network Priors](https://doi.org/10.1007/978-3-031-92089-9_15) [metadata conflict retained] [native school attribution held]
+- 2025: [Makeup-Guided Facial Privacy Protection via Untrained Neural Network Priors](https://doi.org/10.1007/978-3-031-92089-9_15) [metadata conflict retained]
 - 2025: [Mitigating Watermark Forgery in Generative Models via Randomized Key Selection](https://doi.org/10.48550/arxiv.2507.07871) [metadata conflict retained]
 - 2025: [Mitigating Watermark Stealing Attacks in Generative Models via Multi-Key Watermarking.](https://dblp.org/rec/journals/corr/abs-2507-07871) [metadata conflict retained]
-- 2025: [Parameter-Efficient Multimodal Adaptation for Certified Robustness of Medical Vision-Language Models.](https://dblp.org/rec/conf/miua/ShamshadHN25) [native school attribution held]
-- 2025: [Probing the Efficacy of Federated Parameter-Efficient Fine-Tuning of Vision Transformers for Medical Image Classification](https://doi.org/10.1007/978-3-031-77610-6_22) [metadata conflict retained] [native school attribution held]
+- 2025: [Parameter-Efficient Multimodal Adaptation for Certified Robustness of Medical Vision-Language Models.](https://dblp.org/rec/conf/miua/ShamshadHN25)
+- 2025: [Probing the Efficacy of Federated Parameter-Efficient Fine-Tuning of Vision Transformers for Medical Image Classification](https://doi.org/10.1007/978-3-031-77610-6_22) [metadata conflict retained]
 - 2025: [Robust-LLaVA: On the Effectiveness of Large-Scale Robust Image Encoders for Multi-modal Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-01576)
 - 2025: [RobustA: Robust Anomaly Detection in Multimodal Data.](https://dblp.org/rec/journals/corr/abs-2511-07276)
 - 2025: [SPDMark: Selective Parameter Displacement for Robust Video Watermarking.](https://dblp.org/rec/journals/corr/abs-2512-12090) [native school attribution held]
@@ -76,7 +77,7 @@ Lab / PI page: [https://www.cse.msu.edu/~nandakum/](https://www.cse.msu.edu/~nan
 - 2024: [A Multi-Head Approach with Shuffled Segments for Weakly-Supervised Video Anomaly Detection.](https://dblp.org/rec/conf/wacv/AlMarriZN24) [native school attribution held]
 - 2024: [A Synopsis of FAME 2024 Challenge: Associating Faces with Voices in Multilingual Environments.](https://dblp.org/rec/conf/mm/SaeedNMDTZLKNYS24) [native school attribution held]
 - 2024: [Attack To Defend: Exploiting Adversarial Attacks for Detecting Poisoned Models.](https://dblp.org/rec/conf/cvpr/FaresN24) [native school attribution held]
-- 2024: [BAPLe: Backdoor Attacks on Medical Foundational Models Using Prompt Learning.](https://dblp.org/rec/conf/miccai/HanifSANKNKA24) [native school attribution held]
+- 2024: [BAPLe: Backdoor Attacks on Medical Foundational Models Using Prompt Learning.](https://dblp.org/rec/conf/miccai/HanifSANKNKA24)
 - 2024: [BAPLe: Backdoor Attacks on Medical Foundational Models using Prompt Learning.](https://dblp.org/rec/journals/corr/abs-2408-07440)
 - 2024: [Chameleon: Images Are What You Need For Multimodal Learning Robust To Missing Modalities.](https://dblp.org/rec/journals/corr/abs-2407-16243)
 - 2024: [Collaborative Learning of Anomalies with Privacy (CLAP) for Unsupervised Video Anomaly Detection: A New Baseline.](https://dblp.org/rec/conf/cvpr/Al-lahhamZTN24) [native school attribution held]
@@ -91,7 +92,7 @@ Lab / PI page: [https://www.cse.msu.edu/~nandakum/](https://www.cse.msu.edu/~nan
 - 2024: [FedRISE: Rating Induced Sign Election of Gradients for Byzantine Tolerant Federated Aggregation.](https://dblp.org/rec/journals/corr/abs-2411-03861)
 - 2024: [GenMix: Effective Data Augmentation with Generative Diffusion Model Image Editing.](https://dblp.org/rec/journals/corr/abs-2412-02366)
 - 2024: [Introducing SDICE: An Index for Assessing Diversity of Synthetic Medical Datasets.](https://dblp.org/rec/conf/bmvc/AlamIQUN24)
-- 2024: [Introducing SDICE: An Index for Assessing Diversity of Synthetic Medical Datasets.](https://dblp.org/rec/journals/corr/abs-2409-19436) [native school attribution held]
+- 2024: [Introducing SDICE: An Index for Assessing Diversity of Synthetic Medical Datasets.](https://dblp.org/rec/journals/corr/abs-2409-19436)
 - 2024: [Introduction to Biometrics](https://doi.org/10.1007/978-3-031-61675-4) [native school attribution held]
 - 2024: [Leveraging Self-Supervised Learning for Fetal Cardiac Planes Classification using Ultrasound Scan Videos.](https://dblp.org/rec/journals/corr/abs-2407-21738)
 - 2024: [Makeup-Guided Facial Privacy Protection via Untrained Neural Network Priors.](https://dblp.org/rec/conf/eccv/ShamshadNN24) [metadata conflict retained]
@@ -100,19 +101,19 @@ Lab / PI page: [https://www.cse.msu.edu/~nandakum/](https://www.cse.msu.edu/~nan
 - 2024: [Modality Invariant Multimodal Learning to Handle Missing Modalities: A Single-Branch Approach.](https://dblp.org/rec/journals/corr/abs-2408-07445)
 - 2024: [Multi-Attribute Vision Transformers are Efficient and Robust Learners.](https://dblp.org/rec/conf/icip/GaniSHN24) [native school attribution held]
 - 2024: [Multi-Attribute Vision Transformers are Efficient and Robust Learners.](https://dblp.org/rec/journals/corr/abs-2402-08070)
-- 2024: [PEMMA: Parameter-Efficient Multi-Modal Adaptation for Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/SaadiSYN24) [native school attribution held]
+- 2024: [PEMMA: Parameter-Efficient Multi-Modal Adaptation for Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/SaadiSYN24)
 - 2024: [PEMMA: Parameter-Efficient Multi-Modal Adaptation for Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2404-13704)
 - 2024: [Probing the Efficacy of Federated Parameter-Efficient Fine-Tuning of Vision Transformers for Medical Image Classification.](https://dblp.org/rec/conf/miccai/AlkhunaiziAANN24) [metadata conflict retained]
 - 2024: [Probing the Efficacy of Federated Parameter-Efficient Fine-Tuning of Vision Transformers for Medical Image Classification.](https://dblp.org/rec/journals/corr/abs-2407-11573)
-- 2024: [PromptSmooth: Certifying Robustness of Medical Vision-Language Models via Prompt Learning.](https://dblp.org/rec/conf/miccai/HusseinSNN24) [native school attribution held]
+- 2024: [PromptSmooth: Certifying Robustness of Medical Vision-Language Models via Prompt Learning.](https://dblp.org/rec/conf/miccai/HusseinSNN24)
 - 2024: [PromptSmooth: Certifying Robustness of Medical Vision-Language Models via Prompt Learning.](https://dblp.org/rec/journals/corr/abs-2408-16769)
 - 2024: [Redefining Contributions: Shapley-Driven Federated Learning](https://doi.org/10.24963/ijcai.2024/554) [native school attribution held]
 - 2024: [Redefining Contributions: Shapley-Driven Federated Learning.](https://dblp.org/rec/conf/ijcai/TastanFAHN24)
 - 2024: [Redefining Contributions: Shapley-Driven Federated Learning.](https://dblp.org/rec/journals/corr/abs-2406-00569)
 - 2024: [STEREO: Towards Adversarially Robust Concept Erasing from Text-to-Image Generation Models.](https://dblp.org/rec/journals/corr/abs-2408-16807)
-- 2024: [SurvCORN: Survival Analysis with Conditional Ordinal Ranking Neural Network.](https://dblp.org/rec/conf/miccai/RidzuanSMNY24) [native school attribution held]
+- 2024: [SurvCORN: Survival Analysis with Conditional Ordinal Ranking Neural Network.](https://dblp.org/rec/conf/miccai/RidzuanSMNY24)
 - 2024: [SurvCORN: Survival Analysis with Conditional Ordinal Ranking Neural Network.](https://dblp.org/rec/journals/corr/abs-2409-19901)
-- 2024: [SurvRNC: Learning Ordered Representations for Survival Prediction Using Rank-N-Contrast.](https://dblp.org/rec/conf/miccai/SaeedRMANY24) [native school attribution held]
+- 2024: [SurvRNC: Learning Ordered Representations for Survival Prediction Using Rank-N-Contrast.](https://dblp.org/rec/conf/miccai/SaeedRMANY24)
 - 2024: [SurvRNC: Learning Ordered Representations for Survival Prediction using Rank-N-Contrast.](https://dblp.org/rec/journals/corr/abs-2403-10603)
 - 2024: [Test-Time Low Rank Adaptation via Confidence Maximization for Zero-Shot Generalization of Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2407-15913)
 - 2024: [Towards Evaluating the Robustness of Visual State Space Models.](https://dblp.org/rec/journals/corr/abs-2406-09407)
@@ -131,11 +132,11 @@ Lab / PI page: [https://www.cse.msu.edu/~nandakum/](https://www.cse.msu.edu/~nan
 - 2023: [Evading Forensic Classifiers with Attribute-Conditioned Adversarial Faces.](https://dblp.org/rec/journals/corr/abs-2306-13091)
 - 2023: [FLIP: Cross-domain Face Anti-spoofing with Language Guidance.](https://dblp.org/rec/conf/iccv/SrivatsanNN23) [native school attribution held]
 - 2023: [FLIP: Cross-domain Face Anti-spoofing with Language Guidance.](https://dblp.org/rec/journals/corr/abs-2309-16649)
-- 2023: [FeSViBS: Federated Split Learning of Vision Transformer with Block Sampling.](https://dblp.org/rec/conf/miccai/AlmalikAAN23) [native school attribution held]
+- 2023: [FeSViBS: Federated Split Learning of Vision Transformer with Block Sampling.](https://dblp.org/rec/conf/miccai/AlmalikAAN23)
 - 2023: [FeSViBS: Federated Split Learning of Vision Transformer with Block Sampling.](https://dblp.org/rec/journals/corr/abs-2306-14638)
 - 2023: [FedSIS: Federated Split Learning with Intermediate Representation Sampling for Privacy-preserving Generalized Face Presentation Attack Detection.](https://dblp.org/rec/conf/icb/AlkhunaiziSAAN23) [native school attribution held]
 - 2023: [FedSIS: Federated Split Learning with Intermediate Representation Sampling for Privacy-preserving Generalized Face Presentation Attack Detection.](https://dblp.org/rec/journals/corr/abs-2308-10236)
-- 2023: [Leveraging Self-supervised Learning for Fetal Cardiac Planes Classification Using Ultrasound Scan Videos.](https://dblp.org/rec/conf/miccai/BenjaminAAADBNY23) [native school attribution held]
+- 2023: [Leveraging Self-supervised Learning for Fetal Cardiac Planes Classification Using Ultrasound Scan Videos.](https://dblp.org/rec/conf/miccai/BenjaminAAADBNY23)
 - 2023: [Lifelong Learning of Task-Parameter Relationships for Knowledge Transfer.](https://dblp.org/rec/conf/cvpr/SrivastavaYN23) [native school attribution held]
 - 2023: [On Self-Supervised Learning and Prompt Tuning of Vision Transformers for Cross-sensor Fingerprint Presentation Attack Detection.](https://dblp.org/rec/conf/icb/NadeemN23) [native school attribution held]
 - 2023: [On the Effects of Filtering Methods on Adversarial Timeseries Data.](https://dblp.org/rec/conf/geoprivacy/Abdu-AguyeN23) [native school attribution held]
@@ -155,17 +156,17 @@ Lab / PI page: [https://www.cse.msu.edu/~nandakum/](https://www.cse.msu.edu/~nan
 - 2022: [On the Importance of Image Encoding in Automated Chest X-Ray Report Generation.](https://dblp.org/rec/conf/bmvc/NazarovYN22)
 - 2022: [On the Importance of Image Encoding in Automated Chest X-Ray Report Generation.](https://dblp.org/rec/journals/corr/abs-2211-13465)
 - 2022: [PPDL - Privacy Preserving Deep Learning Using Homomorphic Encryption.](https://dblp.org/rec/conf/comad/JainNRPK22) [native school attribution held]
-- 2022: [Self-Ensembling Vision Transformer (SEViT) for Robust Medical Image Classification.](https://dblp.org/rec/conf/miccai/AlmalikYN22) [native school attribution held]
-- 2022: [Self-Ensembling Vision Transformer (SEViT) for Robust Medical Image Classification.](https://dblp.org/rec/journals/corr/abs-2208-02851)
+- 2022: [Self-Ensembling Vision Transformer (SEViT) for Robust Medical Image Classification.](https://dblp.org/rec/conf/miccai/AlmalikYN22)
+- 2022: [Self-Ensembling Vision Transformer (SEViT) for Robust Medical Image Classification.](https://dblp.org/rec/journals/corr/abs-2208-02851) [native school attribution held]
 - 2022: [Self-omics: A Self-supervised Learning Framework for Multi-omics Cancer Data](https://doi.org/10.1142/9789811270611_0025) [native school attribution held]
 - 2022: [Self-omics: A Self-supervised Learning Framework for Multi-omics Cancer Data.](https://dblp.org/rec/journals/corr/abs-2210-00825)
 - 2022: [SubOmiEmbed: Self-supervised Representation Learning of Multi-omics Data for Cancer Type Classification](https://doi.org/10.1109/icbcb55259.2022.9802478) [native school attribution held]
 - 2022: [SubOmiEmbed: Self-supervised Representation Learning of Multi-omics Data for Cancer Type Classification.](https://dblp.org/rec/journals/corr/abs-2202-01672)
-- 2022: [Suppressing Poisoning Attacks on Federated Learning for Medical Imaging.](https://dblp.org/rec/conf/miccai/AlkhunaiziKTN22) [native school attribution held]
+- 2022: [Suppressing Poisoning Attacks on Federated Learning for Medical Imaging.](https://dblp.org/rec/conf/miccai/AlkhunaiziKTN22)
 - 2022: [Suppressing Poisoning Attacks on Federated Learning for Medical Imaging.](https://dblp.org/rec/journals/corr/abs-2207-10804)
 - 2022: [Towards Building Text-To-Speech Systems for the Next Billion Users.](https://dblp.org/rec/journals/corr/abs-2211-09536)
 - 2021: [Cancelable Biometrics Vault: A Secure Key-Binding Biometric Cryptosystem based on Chaffing and Winnowing](https://doi.org/10.1109/icpr48806.2021.9412957) [metadata conflict retained] [native school attribution held]
-- 2021: [Continual Domain Incremental Learning for Chest X-Ray Classification in Low-Resource Clinical Settings.](https://dblp.org/rec/conf/miccai/SrivastavaYNGM21) [native school attribution held]
+- 2021: [Continual Domain Incremental Learning for Chest X-Ray Classification in Low-Resource Clinical Settings.](https://dblp.org/rec/conf/miccai/SrivastavaYNGM21)
 - 2021: [CryptInfer: Enabling Encrypted Inference on Skin Lesion Images for Melanoma Detection.](https://dblp.org/rec/conf/aiml2/JainNRPK21) [native school attribution held]
 - 2021: [Discovering Spatial Relationships by Transformers for Domain Generalization](https://doi.org/10.48550/arxiv.2108.10046)
 - 2021: [Discovering Spatial Relationships by Transformers for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2108-10046)

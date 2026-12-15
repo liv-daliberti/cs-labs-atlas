@@ -4,7 +4,7 @@ Canonical PI: Thamar Solorio.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://ritual-mbzuai.github.io/web/team/](https://ritual-mbzuai.github.io/web/team/).
 
@@ -28,7 +28,7 @@ Lab / PI page: [https://ritual-mbzuai.github.io/web/team/](https://ritual-mbzuai
 - 2026: [Towards Fast and Accurate Modeling for Cross-Lingual Label Projection.](https://dblp.org/rec/conf/acl/LeNLSN26)
 - 2026: [VMMU: A Vietnamese Multitask Multimodal Understanding and Reasoning Benchmark](https://doi.org/10.18653/2026.findings-aacl.44) [native school attribution held]
 - 2025: [A Survey of Code-switched Arabic NLP: Progress, Challenges, and Future Directions.](https://dblp.org/rec/conf/coling/HamedSAVSH25)
-- 2025: [A Survey of Code-switched Arabic NLP: Progress, Challenges, and Future Directions.](https://dblp.org/rec/journals/corr/abs-2501-13419) [native school attribution held]
+- 2025: [A Survey of Code-switched Arabic NLP: Progress, Challenges, and Future Directions.](https://dblp.org/rec/journals/corr/abs-2501-13419)
 - 2025: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/conf/cvpr/VayaniDWASTAHKK25) [native school attribution held]
 - 2025: [Beyond Understanding: Evaluating the Pragmatic Gap in LLMs' Cultural Processing of Figurative Language.](https://dblp.org/rec/journals/corr/abs-2510-23828)
 - 2025: [CS-FLEURS: A Massively Multilingual and Code-Switched Speech Dataset.](https://dblp.org/rec/conf/interspeech/YanHSLCITHPCKAP25)

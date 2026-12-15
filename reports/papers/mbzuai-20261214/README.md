@@ -1,30 +1,34 @@
-# MBZUAI: papers for every lab, Stages 3 and 4
+# MBZUAI: all 109 lab bibliographies, through Stage 4
 
-[Browse the lab bibliographies](bibliography/all-labs.md), download the
+[Browse every lab](bibliography/all-labs.md), download the
 [source citation CSV](bibliography/faculty-bibliography.csv), or inspect the
-[provisional native links](bibliography/native-lab-papers.csv).
+[held native links](bibliography/native-lab-papers.csv).
 
-The export contains **26,590 citation records across all 109 original PI labs**.
-Source bibliographies cover the
-2016–2026 window. They preserve an author's publications across institutions;
-MBZUAI affiliation and appointment years require separate evidence. Counts
-describe recovered citation records, with metadata variants retained and
-flagged. They do not establish an exhaustive inventory of every publication.
+The export contains **26,601 citation records across all 109 original PI labs**
+for 2016–2026. It preserves author bibliographies across institutions and
+metadata variants; neither school affiliation nor exhaustive lifetime
+publication coverage follows from a bibliography entry.
 
-The native package has **4,406 provisional PI–paper links** to **3,591 distinct
-works**, covering **98 PIs**. The other 11 PIs have source bibliographies but
-no admitted native school links; their Stage 5 yield findings remain open.
-The final source export verifies every native PI–work pair is preserved.
+The repaired native package has **3,543 PI–paper links to 2,895 distinct papers
+across 97 labs**, compared with zero canonical papers before recovery. All 109
+PIs have nonempty source bibliographies. The remaining 12 have open Stage 5
+yield findings; no no-papers waiver was introduced.
 
-The [independent paper20 audit](independent-review/paper-round1.md) **failed
-with 8.5 weighted errors** against a maximum of 1: seven wrong papers,
-three doubtful and ten correct. Errors include publication dates, omitted
-published editions and one primary-source affiliation mismatch (the PI's PDF
-credits only UBC). The exact 4,406-row population and original random sample
-remain frozen. `labpage-acceptance.json` explicitly holds the full native
-batch; the CSV status column and every lab page mark native attribution held.
-Whole-class rework, a rebuilt population and a fresh independent sample are
-required before acceptance. No Stage 7 or release completion is claimed.
+Final private job **32921801** completed successfully: **Stages 0–4 each pass
+with zero open findings**, all 109 PI identities and original canonical rows
+are conserved, and 16 emitted schemas have zero violations. Its exact paper
+population is recorded in [the verification receipt](VERIFICATION.md).
+
+The [original independent paper20 audit](independent-review/paper-round1.md)
+failed with 8.5 weighted errors. Its sample, failed decision and original
+4,406-row population remain frozen. The [whole-class repair](REPAIR.md)
+sealed 2,541 DOI responses, replayed 1,948 publisher date records, and reviewed
+published-edition and combined-affiliation classes. Every concrete failure
+in the original sample is now corrected or held. **The rebuilt population
+still awaits a fresh independent accuracy review**: this worker verification
+cannot grant acceptance. The original acceptance input remains unchanged;
+every native bibliography entry retains its hold label. Stage 7 and release
+are not complete. Forty new native student corroborations await Stage 6 review.
 
 ## Identity and source review
 
@@ -131,16 +135,16 @@ violations; 16 optional other-stage files were absent. No paper rows changed
 to resolve that verifier issue. `check.slurm` requires actual Stage 2/3/4
 pass/zero findings and compares the complete paper population with the
 independent paper freeze before the canonical rebuild repeats that comparison.
-Final private check `32901507` passed Stage 2, Stage 3 and Stage 4 with zero
+Predecessor private check `32901507` passed Stage 2, Stage 3 and Stage 4 with zero
 open findings, preserved the complete independently frozen paper population
 `24c01991492036547be9b1fdaaf255ec84f7732d86394e6185d4c8d6bfcdf344`,
 and exported all 109 nonempty lab bibliographies with the native hold labels.
 
 `export_bibliography.py` produces linked Markdown and CSV inventories from
 source-bound bibliographies, individual credits and provisional native rows.
-After landing and the full test gate, `canonical.slurm` backs up canonical
-data, conserves original capture keys, adopts the private raw stores and
-rebuilds the canonical package. The actual canonical gates and native counts
-are recorded in the school's `ALL-LAB-PAPERS-20261214.md` report and the run's
-`canonical-final-summary.json`; a source bibliography is never a Stage 7
-accuracy or release claim.
+After landing and the full test gate, `canonical_r2.slurm` backs up canonical
+data, conserves original capture keys, installs the exact verified source
+metadata and rebuilds through the native pipeline. Canonical PI, student and
+paper files must match the verified private package exactly. Its actual result
+is retained in `report/repair-r2/canonical-verification.json`; a source
+bibliography is never a Stage 7 accuracy or release claim.

@@ -4,14 +4,14 @@ Canonical PI: Chih-Jen Lin.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://www.csie.ntu.edu.tw/~cjlin/](https://www.csie.ntu.edu.tw/~cjlin/).
 
 - 2026: [A Geometry-Aware Efficient Algorithm for Compositional Entropic Risk Minimization.](https://dblp.org/rec/journals/corr/abs-2602-02877) [native school attribution held]
 - 2026: [NeuCLIP: Efficient Large-Scale CLIP Training with Neural Normalizer Optimization](https://doi.org/10.48550/arxiv.2511.08417) [metadata conflict retained]
 - 2026: [On the Influence of Hyperparameters in Tree-Based Linear Methods for Extreme Multi-Label Text Classification: Insights for Efficient and Effective Search](https://doi.org/10.1145/3799682.3840104)
-- 2026: [Probability Estimation in Tree-Based Linear Methods for Extreme Multi-label Learning](https://doi.org/10.1007/978-3-032-37667-1_17) [native school attribution held]
+- 2026: [Probability Estimation in Tree-Based Linear Methods for Extreme Multi-label Learning](https://doi.org/10.1007/978-3-032-37667-1_17)
 - 2025: [NeuCLIP: Efficient Large-Scale CLIP Training with Neural Normalizer Optimization.](https://dblp.org/rec/journals/corr/abs-2511-08417) [metadata conflict retained]
 - 2025: [One-Class SVM Probabilistic Outputs.](https://dblp.org/rec/journals/tnn/QueL25) [metadata conflict retained]
 - 2025: [Preserving Zero-shot Capability in Supervised Fine-tuning for Multi-label Text Classification.](https://dblp.org/rec/conf/naacl/ChenLL25) [native school attribution held]
@@ -22,7 +22,7 @@ Lab / PI page: [https://www.csie.ntu.edu.tw/~cjlin/](https://www.csie.ntu.edu.tw
 - 2024: [A Step-by-step Introduction to the Implementation of Automatic Differentiation.](https://dblp.org/rec/journals/corr/abs-2402-16020) [native school attribution held]
 - 2024: [Exploring Space Efficiency in a Tree-based Linear Model for Extreme Multi-label Classification.](https://dblp.org/rec/conf/emnlp/LinLL24) [native school attribution held]
 - 2024: [Exploring space efficiency in a tree-based linear model for extreme multi-label classification.](https://dblp.org/rec/journals/corr/abs-2410-09554)
-- 2024: [One-Class SVM Probabilistic Outputs](https://doi.org/10.1109/tnnls.2024.3395148) [metadata conflict retained] [native school attribution held]
+- 2024: [One-Class SVM Probabilistic Outputs](https://doi.org/10.1109/tnnls.2024.3395148) [metadata conflict retained]
 - 2024: [One-class Matrix Factorization: Point-Wise Regression-Based or Pair-Wise Ranking-Based?](https://dblp.org/rec/conf/recsys/0003L24)
 - 2024: [Random Label Forests: An Ensemble Method with Label Subsampling For Extreme Multi-Label Problems.](https://dblp.org/rec/conf/emnlp/0003L24) [native school attribution held]
 - 2023: [Linear Classifier: An Often-Forgotten Baseline for Text Classification.](https://dblp.org/rec/conf/acl/LinCLL23) [native school attribution held]

@@ -4,7 +4,7 @@ Canonical PI: Preslav Nakov.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -31,7 +31,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2026: [CLExEval: A Human-in-the-Loop Framework for Qualitative Evaluation of LLM Clinical Reasoning.](https://dblp.org/rec/journals/corr/abs-2606-31608) [native school attribution held]
 - 2026: [COMMUNITYNOTES: A Dataset for Exploring the Helpfulness of Fact-Checking Explanations](https://doi.org/10.48448/0gmv-6q42)
 - 2026: [COMMUNITYNOTES: A Dataset for Exploring the Helpfulness of Fact-Checking Explanations.](https://dblp.org/rec/conf/eacl/XingNBL26) [native school attribution held]
-- 2026: [CONSPIR ED: A Dataset for Cognitive Traits of Conspiracy Theories and Large Language Model Safety](https://doi.org/10.1162/tacl.a.794) [native school attribution held]
+- 2026: [CONSPIR ED: A Dataset for Cognitive Traits of Conspiracy Theories and Large Language Model Safety](https://doi.org/10.1162/tacl.a.794)
 - 2026: [Can Agentic Trading Systems Pay for Their Own Intelligence?](https://dblp.org/rec/journals/corr/abs-2607-10286) [native school attribution held]
 - 2026: [Can Agentic Trading Systems Pay for Their Own Intelligence?](https://doi.org/10.18653/2026.findings-emnlp.971)
 - 2026: [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs](https://doi.org/10.18653/2026.findings-emnlp.2369)
@@ -71,7 +71,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2026: [FinPersona-Bench: A Benchmark for Longitudinal Psychometric Stability of Autonomous Financial Agents.](https://dblp.org/rec/journals/corr/abs-2606-31522) [native school attribution held]
 - 2026: [FinReporting: An Agentic Workflow for Localized Reporting of Cross-Jurisdiction Financial Disclosure.](https://dblp.org/rec/conf/acl/ZhangSECWZZHDGG26)
 - 2026: [FinReporting: An Agentic Workflow for Localized Reporting of Cross-Jurisdiction Financial Disclosures.](https://dblp.org/rec/journals/corr/abs-2604-05966)
-- 2026: [Generic-Level Narratives Classification Scheme](https://doi.org/10.1007/978-3-032-30153-6_1) [native school attribution held]
+- 2026: [Generic-Level Narratives Classification Scheme](https://doi.org/10.1007/978-3-032-30153-6_1)
 - 2026: [Graph-based Fake News Detection in the Era of Large Language Models: A Survey](https://openalex.org/W7214261665) [native school attribution held]
 - 2026: [HALF: Harm-Aware LLM Fairness Evaluation Aligned with Deployment](https://doi.org/10.18653/2026.aacl-long.22)
 - 2026: [Health-ORSC-Bench: A Benchmark for Measuring Over-Refusal and Safety Completion in Health Context.](https://dblp.org/rec/conf/acl/ZhangHWNJN26) [native school attribution held]
@@ -98,18 +98,18 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2026: [Nanda Family: Open-Weights Generative Large Language Models for Hindi](https://doi.org/10.48448/cshb-5w38)
 - 2026: [Nanda Family: Open-Weights Generative Large Language Models for Hindi.](https://dblp.org/rec/conf/eacl/SinghBSCCDHLJACKBSGKPPP26) [native school attribution held]
 - 2026: [One More Turn, Less Regret: A Regret-Based Multi-Turn Benchmark for LLMs' Clarification Policies.](https://dblp.org/rec/journals/corr/abs-2607-21143) [native school attribution held]
-- 2026: [Overview of CheckThat! 2026: Advancing Multilingual Fact-Checking](https://doi.org/10.1007/978-3-032-39150-6_23) [native school attribution held]
+- 2026: [Overview of CheckThat! 2026: Advancing Multilingual Fact-Checking](https://doi.org/10.1007/978-3-032-39150-6_23)
 - 2026: [Overview of FinMMEval 2026 Task 1: Multilingual Financial Multiple-Choice Question Answering.](https://dblp.org/rec/journals/corr/abs-2607-19856) [native school attribution held]
 - 2026: [Overview of FinMMEval 2026 Task 2: Multilingual Financial Short-Answer Question Answering.](https://dblp.org/rec/journals/corr/abs-2607-19867) [native school attribution held]
 - 2026: [Overview of FinMMEval 2026 Task 3: Live Financial Decision-Making Agents](https://openalex.org/W7221221691) [native school attribution held]
-- 2026: [Overview of FinMMEval 2026: Multilingual and Multimodal Financial Evaluation](https://doi.org/10.1007/978-3-032-39150-6_27) [native school attribution held]
-- 2026: [Overview of ImageCLEF 2026: Multimodal Challenges in Medicine, Science, Agritech, and Security](https://doi.org/10.1007/978-3-032-39150-6_29) [native school attribution held]
+- 2026: [Overview of FinMMEval 2026: Multilingual and Multimodal Financial Evaluation](https://doi.org/10.1007/978-3-032-39150-6_27)
+- 2026: [Overview of ImageCLEF 2026: Multimodal Challenges in Medicine, Science, Agritech, and Security](https://doi.org/10.1007/978-3-032-39150-6_29)
 - 2026: [Overview of PAN 2026: Voight-Kampff Generative AI Detection, Text Watermarking, Multi-Author Writing Style Analysis, Generative Plagiarism Detection, and Reasoning Trajectory Detection.](https://dblp.org/rec/journals/corr/abs-2602-09147)
-- 2026: [Overview of PAN 2026: Voight-Kampff Generative AI Detection, Text Watermarking, Multi-author Writing Style Analysis, Generative Plagiarism Detection, and Reasoning Trajectory Detection](https://doi.org/10.1007/978-3-032-39150-6_33) [native school attribution held]
-- 2026: [Overview of PAN 2026: Voight-Kampff Generative AI Detection, Text Watermarking, Multi-author Writing Style Analysis, Generative Plagiarism Detection, and Reasoning Trajectory Detection.](https://dblp.org/rec/conf/ecir/BevendorffFGJMNPPSTWZ26)
+- 2026: [Overview of PAN 2026: Voight-Kampff Generative AI Detection, Text Watermarking, Multi-author Writing Style Analysis, Generative Plagiarism Detection, and Reasoning Trajectory Detection](https://doi.org/10.1007/978-3-032-39150-6_33)
+- 2026: [Overview of PAN 2026: Voight-Kampff Generative AI Detection, Text Watermarking, Multi-author Writing Style Analysis, Generative Plagiarism Detection, and Reasoning Trajectory Detection.](https://dblp.org/rec/conf/ecir/BevendorffFGJMNPPSTWZ26) [native school attribution held]
 - 2026: [Overview of the CLEF-2025 CheckThat! Lab: Subjectivity, Fact-Checking, Claim Normalization, and Retrieval](https://openalex.org/W7242712131)
 - 2026: [Overview of the Reasoning Trajectory Detection Task at PAN 2026](https://openalex.org/W7239495124)
-- 2026: [Persuasion Technique Detection in Bulgarian](https://doi.org/10.1007/978-3-032-30153-6_2) [native school attribution held]
+- 2026: [Persuasion Technique Detection in Bulgarian](https://doi.org/10.1007/978-3-032-30153-6_2)
 - 2026: [Promises and pitfalls of community moderation on social media](https://doi.org/10.1073/pnas.2518033123)
 - 2026: [ReDAct: Uncertainty-Aware Deferral for LLM Agents.](https://dblp.org/rec/journals/corr/abs-2604-07036) [native school attribution held]
 - 2026: [SAHM: A Benchmark for Arabic Financial and Shari'ah-Compliant Reasoning.](https://dblp.org/rec/conf/acl/ElbadryAHBAAKWL26)
@@ -127,10 +127,10 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2026: [SurgiQ: A Large-Scale Multi-Domain Benchmark for Evaluating Surgical Understanding in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2606-08071) [native school attribution held]
 - 2026: [TABVERSE: Benchmarking Cross-Format Table Understanding in LLMs and VLMs.](https://dblp.org/rec/journals/corr/abs-2606-09578) [native school attribution held]
 - 2026: [The CLEF-2026 CheckThat! Lab: Advancing Multilingual Fact-Checking](https://openalex.org/W7242686162)
-- 2026: [The CLEF-2026 CheckThat! Lab: Advancing Multilingual Fact-Checking.](https://dblp.org/rec/conf/ecir/StrussSDVSCNACHST26) [native school attribution held]
-- 2026: [The CLEF-2026 CheckThat! Lab: Advancing Multilingual Fact-Checking.](https://dblp.org/rec/journals/corr/abs-2602-09516)
-- 2026: [The CLEF-2026 FinMMEval Lab: Multilingual and Multimodal Evaluation of Financial AI Systems.](https://dblp.org/rec/conf/ecir/XieEZGPQHDJDGWKSN26) [native school attribution held]
-- 2026: [The CLEF-2026 FinMMEval Lab: Multilingual and Multimodal Evaluation of Financial AI Systems.](https://dblp.org/rec/journals/corr/abs-2602-10886)
+- 2026: [The CLEF-2026 CheckThat! Lab: Advancing Multilingual Fact-Checking.](https://dblp.org/rec/conf/ecir/StrussSDVSCNACHST26)
+- 2026: [The CLEF-2026 CheckThat! Lab: Advancing Multilingual Fact-Checking.](https://dblp.org/rec/journals/corr/abs-2602-09516) [native school attribution held]
+- 2026: [The CLEF-2026 FinMMEval Lab: Multilingual and Multimodal Evaluation of Financial AI Systems.](https://dblp.org/rec/conf/ecir/XieEZGPQHDJDGWKSN26)
+- 2026: [The CLEF-2026 FinMMEval Lab: Multilingual and Multimodal Evaluation of Financial AI Systems.](https://dblp.org/rec/journals/corr/abs-2602-10886) [native school attribution held]
 - 2026: [The Cylindrical Representation Hypothesis for Language Model Steering.](https://dblp.org/rec/journals/corr/abs-2605-01844) [native school attribution held]
 - 2026: [The FIL Hypothesis: Inductive Biases Help with Kernel Engineering.](https://dblp.org/rec/journals/corr/abs-2606-30442) [native school attribution held]
 - 2026: [The Geometry of Forgetting: Temporal Knowledge Drift as an Independent Axis in LLM Representations.](https://dblp.org/rec/journals/corr/abs-2605-09195) [metadata conflict retained] [native school attribution held]
@@ -163,7 +163,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Annotating the Annotators: Analysis, Insights and Modelling from an Annotation Campaign on Persuasion Techniques Detection.](https://dblp.org/rec/conf/acl/BassiDDAHMOTNM25) [native school attribution held]
 - 2025: [Arabic Dataset for LLM Safeguard Evaluation.](https://dblp.org/rec/conf/naacl/AshrafWGNB25)
 - 2025: [Aristotle: Mastering Logical Reasoning with A Logic-Complete Decompose-Search-Resolve Framework.](https://dblp.org/rec/conf/acl/Xu0L0PWNLH25) [native school attribution held]
-- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained] [native school attribution held]
+- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained]
 - 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect.](https://dblp.org/rec/conf/coling/ShangAK0AEMRMNV25)
 - 2025: [Atomic Reasoning for Scientific Table Claim Verification.](https://dblp.org/rec/journals/corr/abs-2506-06972) [native school attribution held]
 - 2025: [BALSAM: A Platform for Benchmarking Arabic Large Language Models](https://doi.org/10.18653/v1/2025.arabicnlp-main.21)
@@ -185,7 +185,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Community Moderation and the New Epistemology of Fact Checking on Social Media.](https://dblp.org/rec/journals/corr/abs-2505-20067) [native school attribution held]
 - 2025: [Con Instruction: Universal Jailbreaking of Multimodal Large Language Models via Non-Textual Modalities](https://doi.org/10.18653/v1/2025.acl-long.146) [metadata conflict retained] [native school attribution held]
 - 2025: [Con Instruction: Universal Jailbreaking of Multimodal Large Language Models via Non-Textual Modalities.](https://dblp.org/rec/journals/corr/abs-2506-00548)
-- 2025: [ConspirED: A Dataset for Cognitive Traits of Conspiracy Theories and Large Language Model Safety.](https://dblp.org/rec/journals/corr/abs-2508-20468)
+- 2025: [ConspirED: A Dataset for Cognitive Traits of Conspiracy Theories and Large Language Model Safety.](https://dblp.org/rec/journals/corr/abs-2508-20468) [native school attribution held]
 - 2025: [ContextDrift at ImageCLEF 2025 Multimodal Reasoning: Evaluating VLMs' Multimodal, Multilingual and Multidomain Reasoning Capabilities via Thinking Budget Variations and Textual Augmentation.](https://dblp.org/rec/conf/clef/KrazhevaMDKN25)
 - 2025: [Corpus Poisoning via Approximate Greedy Gradient Descent.](https://dblp.org/rec/conf/acl/SuNC25) [native school attribution held]
 - 2025: [Creating Frameworks and Datasets at the Intersection of AI Safety and Elections](https://doi.org/10.1007/978-3-031-89853-2_9) [native school attribution held]
@@ -202,15 +202,15 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [EngChain: A Symbolic Benchmark for Verifiable Multi-Step Reasoning in Engineering.](https://dblp.org/rec/journals/corr/abs-2511-01650) [metadata conflict retained]
 - 2025: [EngTrace: A Symbolic Benchmark for Verifiable Process Evaluation of Engineering Reasoning](https://doi.org/10.48550/arxiv.2511.01650) [metadata conflict retained]
 - 2025: [EngTrace: A Symbolic Benchmark for Verifiable Process Supervision of Engineering Reasoning](https://doi.org/10.48550/arxiv.2511.01650) [metadata conflict retained] [native school attribution held]
-- 2025: [Enhancing FEVER-Style Claim Fact-Checking Against Wikipedia: A Diagnostic Taxonomy and a Generative Framework.](https://dblp.org/rec/conf/ecir/ChernyavskiyIN25) [native school attribution held]
+- 2025: [Enhancing FEVER-Style Claim Fact-Checking Against Wikipedia: A Diagnostic Taxonomy and a Generative Framework.](https://dblp.org/rec/conf/ecir/ChernyavskiyIN25)
 - 2025: [Entity Framing and Role Portrayal in the News.](https://dblp.org/rec/conf/acl/MahmoudXD0SYSSS25) [native school attribution held]
 - 2025: [Entity Framing and Role Portrayal in the News.](https://dblp.org/rec/journals/corr/abs-2502-14718)
 - 2025: [ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability.](https://dblp.org/rec/journals/corr/abs-2502-11336)
 - 2025: [Explicit and Implicit Data Augmentation for Social Event Detection.](https://dblp.org/rec/conf/acl/MaW000QL0N25) [native school attribution held]
 - 2025: [Explicit and Implicit Data Augmentation for Social Event Detection.](https://dblp.org/rec/journals/corr/abs-2509-04202)
-- 2025: [Exploring Language Model Generalization in Low-Resource Extractive QA](https://doi.org/10.48550/arxiv.2409.18446) [metadata conflict retained] [native school attribution held]
+- 2025: [Exploring Language Model Generalization in Low-Resource Extractive QA](https://doi.org/10.48550/arxiv.2409.18446) [metadata conflict retained]
 - 2025: [Exploring Language Model Generalization in Low-Resource Extractive QA.](https://dblp.org/rec/conf/coling/Sengupta0N0W25)
-- 2025: [Exploring the Limitations of Detecting Machine-Generated Text](https://doi.org/10.48550/arxiv.2406.11073) [metadata conflict retained] [native school attribution held]
+- 2025: [Exploring the Limitations of Detecting Machine-Generated Text](https://doi.org/10.48550/arxiv.2406.11073) [metadata conflict retained]
 - 2025: [Exploring the Limitations of Detecting Machine-Generated Text.](https://dblp.org/rec/conf/coling/DoughmanATSNT25)
 - 2025: [FAID: Fine-grained AI-generated Text Detection using Multi-task Auxiliary and Multi-level Contrastive Learning.](https://dblp.org/rec/journals/corr/abs-2505-14271)
 - 2025: [FIRE: Fact-checking with Iterative Retrieval and Verification.](https://dblp.org/rec/conf/naacl/XieXWGISGN25)
@@ -220,15 +220,15 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning.](https://dblp.org/rec/journals/corr/abs-2506-02515)
 - 2025: [From Generation to Detection: A Multimodal Multi-Task Dataset for Benchmarking Health Misinformation.](https://dblp.org/rec/conf/emnlp/ZhangZZHRNN25) [native school attribution held]
 - 2025: [From Generation to Detection: A Multimodal Multi-Task Dataset for Benchmarking Health Misinformation.](https://dblp.org/rec/journals/corr/abs-2505-18685)
-- 2025: [From Multiple-Choice to Extractive QA: A Case Study for English and Arabic](https://doi.org/10.48550/arxiv.2404.17342) [metadata conflict retained] [native school attribution held]
+- 2025: [From Multiple-Choice to Extractive QA: A Case Study for English and Arabic](https://doi.org/10.48550/arxiv.2404.17342) [metadata conflict retained]
 - 2025: [From Multiple-Choice to Extractive QA: A Case Study for English and Arabic.](https://dblp.org/rec/conf/coling/LynnAMDLNSCANGR25)
 - 2025: [GenAI Content Detection Task 1: English and Multilingual Machine-Generated Text Detection: AI vs. Human.](https://dblp.org/rec/conf/coling/WangSMTMXXG0AST25)
-- 2025: [GenAI Content Detection Task 1: English and Multilingual Machine-Generated Text Detection: AI vs. Human.](https://dblp.org/rec/journals/corr/abs-2501-11012) [native school attribution held]
+- 2025: [GenAI Content Detection Task 1: English and Multilingual Machine-Generated Text Detection: AI vs. Human.](https://dblp.org/rec/journals/corr/abs-2501-11012)
 - 2025: [GenAI Content Detection Task 3: Cross-Domain Machine Generated Text Detection Challenge.](https://dblp.org/rec/conf/coling/DuganZANAC25)
 - 2025: [GenAI Content Detection Task 3: Cross-Domain Machine-Generated Text Detection Challenge.](https://dblp.org/rec/journals/corr/abs-2501-08913)
 - 2025: [Grounding Fallacies Misrepresenting Scientific Publications in Evidence.](https://dblp.org/rec/conf/naacl/GlocknerHNG25)
 - 2025: [HALF: Harm-Aware LLM Fairness Evaluation Aligned with Deployment.](https://dblp.org/rec/journals/corr/abs-2510-12217) [native school attribution held]
-- 2025: [ImageCLEF 2025: Multimedia Retrieval in Medical, Social Media and Content Recommendation Applications.](https://dblp.org/rec/conf/ecir/IonescuMSIRHASABLSMFSFS25) [native school attribution held]
+- 2025: [ImageCLEF 2025: Multimedia Retrieval in Medical, Social Media and Content Recommendation Applications.](https://dblp.org/rec/conf/ecir/IonescuMSIRHASABLSMFSFS25)
 - 2025: [Instruction Tuning on Public Government and Cultural Data for Low-Resource Language: a Case Study in Kazakh.](https://dblp.org/rec/conf/acl/LaiykOJGWNK25) [native school attribution held]
 - 2025: [Instruction Tuning on Public Government and Cultural Data for Low-Resource Language: a Case Study in Kazakh.](https://dblp.org/rec/journals/corr/abs-2502-13647)
 - 2025: [Is Human-Like Text Liked by Humans? Multilingual Human Detection and Preference Against AI.](https://dblp.org/rec/journals/corr/abs-2502-11614)
@@ -238,7 +238,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/conf/naacl/LiHZMWZGLWSQWHY25)
 - 2025: [Llama-3-Nanda-10B-Chat: An Open Generative Large Language Model for Hindi.](https://dblp.org/rec/journals/corr/abs-2504-06011) [native school attribution held]
 - 2025: [Llama-3.1-Sherkala-8B-Chat: An Open Large Language Model for Kazakh.](https://dblp.org/rec/journals/corr/abs-2503-01493) [metadata conflict retained]
-- 2025: [Loki: An Open-Source Tool for Fact Verification](https://doi.org/10.48550/arxiv.2410.01794) [metadata conflict retained] [native school attribution held]
+- 2025: [Loki: An Open-Source Tool for Fact Verification](https://doi.org/10.48550/arxiv.2410.01794) [metadata conflict retained]
 - 2025: [Loki: An Open-Source Tool for Fact Verification.](https://dblp.org/rec/conf/coling/0002HWWWXGZNB25)
 - 2025: [MALMM: Multi-Agent Large Language Models for Zero-Shot Robotic Manipulation.](https://dblp.org/rec/conf/iros/SinghDHNL25) [native school attribution held]
 - 2025: [MGM: Global Understanding of Audience Overlap Graphs for Predicting the Factuality and the Bias of News Media.](https://dblp.org/rec/conf/naacl/ManzoorZANL25) [native school attribution held]
@@ -246,28 +246,28 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [MuSLR: Multimodal Symbolic Logical Reasoning](https://doi.org/10.52202/085713-1727) [native school attribution held]
 - 2025: [MuSLR: Multimodal Symbolic Logical Reasoning.](https://dblp.org/rec/conf/nips/XuFZPHLNKWLH25)
 - 2025: [MuSLR: Multimodal Symbolic Logical Reasoning.](https://dblp.org/rec/journals/corr/abs-2509-25851)
-- 2025: [Multimodal Sentiment Analysis: Recognizing Sentiment in Memes](https://doi.org/10.1007/978-3-031-81542-3_1) [metadata conflict retained] [native school attribution held]
+- 2025: [Multimodal Sentiment Analysis: Recognizing Sentiment in Memes](https://doi.org/10.1007/978-3-031-81542-3_1) [metadata conflict retained]
 - 2025: [NarratEX Dataset: Explaining the Dominant Narratives in News Texts.](https://dblp.org/rec/conf/emnlp/GuimaraesSCJPDNYSSNPM25) [native school attribution held]
 - 2025: [Nile-Chat: Egyptian Language Models for Arabic and Latin Scripts](https://doi.org/10.18653/v1/2025.arabicnlp-main.25)
 - 2025: [Nile-Chat: Egyptian Language Models for Arabic and Latin Scripts.](https://dblp.org/rec/conf/wanlp/ShangACMABHNVX25)
 - 2025: [Nile-Chat: Egyptian Language Models for Arabic and Latin Scripts.](https://dblp.org/rec/journals/corr/abs-2507-04569)
 - 2025: [On the need to develop nuanced measures assessing attitudes towards AI and AI literacy in representative large-scale samples.](https://dblp.org/rec/journals/ais/MontagNA25) [metadata conflict retained]
-- 2025: [OpenFactCheck: Building, Benchmarking Customized Fact-Checking Systems and Evaluating the Factuality of Claims and LLMs](https://doi.org/10.48550/arxiv.2405.05583) [metadata conflict retained] [native school attribution held]
+- 2025: [OpenFactCheck: Building, Benchmarking Customized Fact-Checking Systems and Evaluating the Factuality of Claims and LLMs](https://doi.org/10.48550/arxiv.2405.05583) [metadata conflict retained]
 - 2025: [OpenFactCheck: Building, Benchmarking Customized Fact-Checking Systems and Evaluating the Factuality of Claims and LLMs.](https://dblp.org/rec/conf/coling/WangWIGGGN25)
 - 2025: [Overview of ImageCLEF 2025 - Multimodal Reasoning.](https://dblp.org/rec/conf/clef/DimitrovHXDAAPKN25)
-- 2025: [Overview of ImageCLEF 2025: Multimedia Retrieval in Medical, Social Media and Content Recommendation Applications.](https://dblp.org/rec/conf/clef/IonescuMSARPSCDKDRAHFBB25) [native school attribution held]
+- 2025: [Overview of ImageCLEF 2025: Multimedia Retrieval in Medical, Social Media and Content Recommendation Applications.](https://dblp.org/rec/conf/clef/IonescuMSARPSCDKDRAHFBB25)
 - 2025: [Overview of PAN 2025: Generative AI Detection, Multilingual Text Detoxification, Multi-author Writing Style Analysis, and Generative Plagiarism Detection](https://doi.org/10.1007/978-3-031-88720-8_64) [metadata conflict retained] [native school attribution held]
 - 2025: [Overview of PAN 2025: Generative AI Detection, Multilingual Text Detoxification, Multi-author Writing Style Analysis, and Generative Plagiarism Detection - Extended Abstract.](https://dblp.org/rec/conf/ecir/BevendorffDFGGKMNPPSSSW25) [metadata conflict retained]
-- 2025: [Overview of PAN 2025: Voight-Kampff Generative AI Detection, Multilingual Text Detoxification, Multi-author Writing Style Analysis, and Generative Plagiarism Detection.](https://dblp.org/rec/conf/clef/BevendorffDFGGKMNPPSSSW25) [native school attribution held]
+- 2025: [Overview of PAN 2025: Voight-Kampff Generative AI Detection, Multilingual Text Detoxification, Multi-author Writing Style Analysis, and Generative Plagiarism Detection.](https://dblp.org/rec/conf/clef/BevendorffDFGGKMNPPSSSW25)
 - 2025: [Overview of the "Voight-Kampff" Generative AI Authorship Verification Task at PAN and ELOQUENT 2025.](https://dblp.org/rec/conf/clef/BevendorffWKWFTSXAMXTEG25)
 - 2025: [Overview of the CLEF-2025 CheckThat! Lab Task 2 on Claim Normalization.](https://dblp.org/rec/conf/clef/SundriyalCN25)
-- 2025: [Overview of the CLEF-2025 CheckThat! Lab: Subjectivity, Fact-Checking, Claim Normalization, and Retrieval.](https://dblp.org/rec/conf/clef/AlamSCDHKMNRSSSTV25) [native school attribution held]
+- 2025: [Overview of the CLEF-2025 CheckThat! Lab: Subjectivity, Fact-Checking, Claim Normalization, and Retrieval.](https://dblp.org/rec/conf/clef/AlamSCDHKMNRSSSTV25)
 - 2025: [PTPP-Aware Adaptation Scaling Laws: Predicting Domain-Adaptation Performance at Unseen Pre-Training Budgets.](https://dblp.org/rec/journals/corr/abs-2510-23198) [native school attribution held]
 - 2025: [PolyNarrative: A Multilingual, Multilabel, Multi-domain Dataset for Narrative Extraction from News Articles.](https://dblp.org/rec/conf/acl/0004SSDYGSANMP25) [native school attribution held]
 - 2025: [Post-ocr text correction for Bulgarian historical documents.](https://dblp.org/rec/journals/jodl/BeshirovDDHKN25) [native school attribution held]
 - 2025: [Profiling News Media for Factuality and Bias Using LLMs and the Fact-Checking Methodology of Human Experts.](https://dblp.org/rec/conf/acl/MujahidAAN25) [native school attribution held]
 - 2025: [Profiling News Media for Factuality and Bias Using LLMs and the Fact-Checking Methodology of Human Experts.](https://dblp.org/rec/journals/corr/abs-2506-12552)
-- 2025: [PropaInsight: Toward Deeper Understanding of Propaganda in Terms of Techniques, Appeals, and Intent](https://doi.org/10.48550/arxiv.2409.18997) [metadata conflict retained] [native school attribution held]
+- 2025: [PropaInsight: Toward Deeper Understanding of Propaganda in Terms of Techniques, Appeals, and Intent](https://doi.org/10.48550/arxiv.2409.18997) [metadata conflict retained]
 - 2025: [PropaInsight: Toward Deeper Understanding of Propaganda in Terms of Techniques, Appeals, and Intent.](https://dblp.org/rec/conf/coling/LiuALKHFNHJ25)
 - 2025: [Qorgau: Evaluating LLM Safety in Kazakh-Russian Bilingual Contexts.](https://dblp.org/rec/journals/corr/abs-2502-13640)
 - 2025: [Qorǵau: Evaluating Safety in Kazakh-Russian Bilingual Contexts.](https://dblp.org/rec/conf/acl/GoloburdaLTWTMS25) [native school attribution held]
@@ -275,9 +275,9 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Shaping the Safety Boundaries: Understanding and Defending Against Jailbreaks in Large Language Models.](https://dblp.org/rec/conf/acl/GaoG0NC25)
 - 2025: [Sherkala-Chat: Building a State-of-the-Art LLM for Kazakh in a Moderately Resourced Setting](https://doi.org/10.48550/arxiv.2503.01493) [metadata conflict retained] [native school attribution held]
 - 2025: [TART: An Open-Source Tool-Augmented Framework for Explainable Table-based Reasoning.](https://dblp.org/rec/conf/naacl/LuPMNK25) [native school attribution held]
-- 2025: [TOP-Training: Target-Oriented Pretraining for Medical Extractive Question Answering](https://doi.org/10.48550/arxiv.2310.16995) [metadata conflict retained] [native school attribution held]
+- 2025: [TOP-Training: Target-Oriented Pretraining for Medical Extractive Question Answering](https://doi.org/10.48550/arxiv.2310.16995) [metadata conflict retained]
 - 2025: [TOP-Training: Target-Oriented Pretraining for Medical Extractive Question Answering.](https://dblp.org/rec/conf/coling/SenguptaH00NW25)
-- 2025: [The CLEF-2025 CheckThat! Lab: Subjectivity, Fact-Checking, Claim Normalization, and Retrieval.](https://dblp.org/rec/conf/ecir/AlamSCDHKMNRSSSTV25) [native school attribution held]
+- 2025: [The CLEF-2025 CheckThat! Lab: Subjectivity, Fact-Checking, Claim Normalization, and Retrieval.](https://dblp.org/rec/conf/ecir/AlamSCDHKMNRSSSTV25)
 - 2025: [The CLEF-2025 CheckThat! Lab: Subjectivity, Fact-Checking, Claim Normalization, and Retrieval.](https://dblp.org/rec/journals/corr/abs-2503-14828)
 - 2025: [Towards Truly Open, Language-Specific, Safe, Factual, and Specialized Large Language Models.](https://dblp.org/rec/conf/coling/Nakov25)
 - 2025: [Toxicity Red-Teaming: Benchmarking LLM Safety in Singapore's Low-Resource Languages.](https://dblp.org/rec/conf/emnlp/HuHNL25) [native school attribution held]
@@ -369,7 +369,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2024: [Overview of the CLEF-2024 CheckThat! Lab Task 1 on Check-Worthiness Estimation of Multigenre Content.](https://dblp.org/rec/conf/clef/HasanainSW0CZBN24) [native school attribution held]
 - 2024: [Overview of the CLEF-2024 CheckThat! Lab Task 2 on Subjectivity in News Articles.](https://dblp.org/rec/conf/clef/StrussRBADGPKNS24)
 - 2024: [Overview of the CLEF-2024 CheckThat! Lab Task 3 on Persuasion Techniques.](https://dblp.org/rec/conf/clef/PiskorskiSA0DJP24)
-- 2024: [Overview of the CLEF-2024 CheckThat! Lab: Check-Worthiness, Subjectivity, Persuasion, Roles, Authorities, and Adversarial Robustness.](https://dblp.org/rec/conf/clef/BarronCedenoASNCEPCMHHL24) [native school attribution held]
+- 2024: [Overview of the CLEF-2024 CheckThat! Lab: Check-Worthiness, Subjectivity, Persuasion, Roles, Authorities, and Adversarial Robustness.](https://dblp.org/rec/conf/clef/BarronCedenoASNCEPCMHHL24)
 - 2024: [Post-OCR Text Correction for Bulgarian Historical Documents.](https://dblp.org/rec/journals/corr/abs-2409-00527) [metadata conflict retained]
 - 2024: [PropaInsight: Toward Deeper Understanding of Propaganda in Terms of Techniques, Appeals, and Intent.](https://dblp.org/rec/journals/corr/abs-2409-18997) [metadata conflict retained]
 - 2024: [RISE: Robust Early-exiting Internal Classifiers for Suicide Risk Evaluation.](https://dblp.org/rec/conf/coling/SounNSAN24)
@@ -385,7 +385,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2024: [Shaping the Safety Boundaries: Understanding and Defending Against Jailbreaks in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2412-17034)
 - 2024: [TART: An Open-Source Tool-Augmented Framework for Explainable Table-based Reasoning.](https://dblp.org/rec/journals/corr/abs-2409-11724)
 - 2024: [Temporal dynamics of coordinated online behavior: Stability, archetypes, and influence](https://doi.org/10.1073/pnas.2307038121) [native school attribution held]
-- 2024: [The CLEF-2024 CheckThat! Lab: Check-Worthiness, Subjectivity, Persuasion, Roles, Authorities, and Adversarial Robustness.](https://dblp.org/rec/conf/ecir/BarronCedenoACENPSHHRSS24) [native school attribution held]
+- 2024: [The CLEF-2024 CheckThat! Lab: Check-Worthiness, Subjectivity, Persuasion, Roles, Authorities, and Adversarial Robustness.](https://dblp.org/rec/conf/ecir/BarronCedenoACENPSHHRSS24)
 - 2024: [Towards More Robust Retrieval-Augmented Generation: Evaluating RAG Under Adversarial Poisoning Attacks.](https://dblp.org/rec/journals/corr/abs-2412-16708) [native school attribution held]
 - 2024: [Unconditional Truthfulness: Learning Conditional Dependency for Uncertainty Quantification of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2408-10692)
 - 2024: [Unleashing the Power of Discourse-Enhanced Transformers for Propaganda Detection.](https://dblp.org/rec/conf/eacl/ChernyavskiyIN24) [native school attribution held]
@@ -404,7 +404,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [Challenging Misinformation on Social Media: Users' Perceptions and Misperceptions and their Impact on the Willingness to Challenge](https://doi.org/10.2139/ssrn.4440292) [native school attribution held]
 - 2023: [Characterizing the Entities in Harmful Memes: Who is the Hero, the Villain, the Victim?](https://dblp.org/rec/conf/eacl/SharmaKSMNAC23) [native school attribution held]
 - 2023: [Characterizing the Entities in Harmful Memes: Who is the Hero, the Villain, the Victim?](https://dblp.org/rec/journals/corr/abs-2301-11219)
-- 2023: [Considering the IMPACT framework to understand the AI-well-being-complex from an interdisciplinary perspective](https://doi.org/10.1016/j.teler.2023.100112) [native school attribution held]
+- 2023: [Considering the IMPACT framework to understand the AI-well-being-complex from an interdisciplinary perspective](https://doi.org/10.1016/j.teler.2023.100112)
 - 2023: [Deep active learning for misinformation detection using geometric deep learning.](https://dblp.org/rec/journals/osnm/BarnaboS00NMS23)
 - 2023: [DetectLLM: Leveraging Log Rank Information for Zero-Shot Detection of Machine-Generated Text.](https://dblp.org/rec/conf/emnlp/SuZ0N23) [native school attribution held]
 - 2023: [DetectLLM: Leveraging Log Rank Information for Zero-Shot Detection of Machine-Generated Text.](https://dblp.org/rec/journals/corr/abs-2306-05540)
@@ -417,7 +417,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [Enriched Pre-trained Transformers for Joint Slot Filling and Intent Detection](https://doi.org/10.26615/978-954-452-092-2_054)
 - 2023: [Enriched Pre-trained Transformers for Joint Slot Filling and Intent Detection.](https://dblp.org/rec/conf/ranlp/HardalovKN23)
 - 2023: [Fact-Checking Complex Claims with Program-Guided Reasoning.](https://dblp.org/rec/conf/acl/PanWLLWKN23)
-- 2023: [Fact-Checking Complex Claims with Program-Guided Reasoning.](https://dblp.org/rec/journals/corr/abs-2305-12744) [native school attribution held]
+- 2023: [Fact-Checking Complex Claims with Program-Guided Reasoning.](https://dblp.org/rec/journals/corr/abs-2305-12744)
 - 2023: [Factcheck-GPT: End-to-End Fine-Grained Document-Level Fact-Checking and Correction of LLM Output.](https://dblp.org/rec/journals/corr/abs-2311-09000)
 - 2023: [Factuality Challenges in the Era of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2310-05189) [native school attribution held]
 - 2023: [Fake News Detectors are Biased against Texts Generated by Large Language Models.](https://dblp.org/rec/journals/corr/abs-2309-08674) [native school attribution held]
@@ -425,7 +425,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [Frank at CheckThat!-2023: Detecting the Political Bias of News Articles and News Media.](https://dblp.org/rec/conf/clef/AzizovNL23)
 - 2023: [From Chaos to Clarity: Claim Normalization to Empower Fact-Checking.](https://dblp.org/rec/conf/emnlp/Sundriyal0N23) [native school attribution held]
 - 2023: [From Chaos to Clarity: Claim Normalization to Empower Fact-Checking.](https://dblp.org/rec/journals/corr/abs-2310-14338)
-- 2023: [Gpachov at CheckThat! 2023: A Diverse Multi-Approach Ensemble for Subjectivity Detection in News Articles.](https://dblp.org/rec/journals/corr/abs-2309-06844) [native school attribution held]
+- 2023: [Gpachov at CheckThat! 2023: A Diverse Multi-Approach Ensemble for Subjectivity Detection in News Articles.](https://dblp.org/rec/journals/corr/abs-2309-06844)
 - 2023: [Gpachov at CheckThat!-2023: A Diverse Multi-approach Ensemble for Subjectivity Detection in News Articles.](https://dblp.org/rec/conf/clef/PachovDKN23)
 - 2023: [Jais and Jais-chat: Arabic-Centric Foundation and Instruction-Tuned Open Generative Large Language Models.](https://dblp.org/rec/journals/corr/abs-2308-16149) [native school attribution held]
 - 2023: [LLM360: Towards Fully Transparent Open-Source LLMs.](https://dblp.org/rec/journals/corr/abs-2312-06550) [native school attribution held]
@@ -446,7 +446,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [Overview of the CLEF-2023 CheckThat! Lab Task 1 on Check-Worthiness in Multimodal and Multigenre Content.](https://dblp.org/rec/conf/clef/AlamBCSHHLMMZN23)
 - 2023: [Overview of the CLEF-2023 CheckThat! Lab Task 3 on Political Bias of News Articles and News Media.](https://dblp.org/rec/conf/clef/MartinoAHNAN23)
 - 2023: [Overview of the CLEF-2023 CheckThat! Lab Task 4 on Factuality of Reporting of News Media.](https://dblp.org/rec/conf/clef/NakovAMHANP23)
-- 2023: [Overview of the CLEF-2023 CheckThat! Lab on Checkworthiness, Subjectivity, Political Bias, Factuality, and Authority of News Articles and Their Source.](https://dblp.org/rec/conf/clef/BarronCedenoAGMNEACCHHKLRSZ23) [native school attribution held]
+- 2023: [Overview of the CLEF-2023 CheckThat! Lab on Checkworthiness, Subjectivity, Political Bias, Factuality, and Authority of News Articles and Their Source.](https://dblp.org/rec/conf/clef/BarronCedenoAGMNEACCHHKLRSZ23)
 - 2023: [Paper Bullets: Modeling Propaganda with the Help of Metaphor.](https://dblp.org/rec/conf/eacl/RodriguezDNS23)
 - 2023: [Partisan US News Media Representations of Syrian Refugees.](https://dblp.org/rec/conf/icwsm/ChenBSJSWDCH0KB23)
 - 2023: [QACHECK: A Demonstration System for Question-Guided Multi-Hop Fact-Checking.](https://dblp.org/rec/journals/corr/abs-2310-07609)
@@ -463,11 +463,11 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [Team TheSyllogist at SemEval-2023 Task 3: Language-Agnostic Framing Detection in Multi-Lingual Online News: A Zero-Shot Transfer Approach.](https://dblp.org/rec/conf/semeval/AfzalN23) [native school attribution held]
 - 2023: [Temporal Dynamics of Coordinated Online Behavior: Stability, Archetypes, and Influence.](https://dblp.org/rec/journals/corr/abs-2301-06774)
 - 2023: [Ten years after ImageNet: a 360° perspective on artificial intelligence](https://doi.org/10.1098/rsos.221414) [native school attribution held]
-- 2023: [The CLEF-2023 CheckThat! Lab: Checkworthiness, Subjectivity, Political Bias, Factuality, and Authority.](https://dblp.org/rec/conf/ecir/BarronCedenoACMEGHRSNCAN23) [native school attribution held]
+- 2023: [The CLEF-2023 CheckThat! Lab: Checkworthiness, Subjectivity, Political Bias, Factuality, and Authority.](https://dblp.org/rec/conf/ecir/BarronCedenoACMEGHRSNCAN23)
 - 2023: [US News and Social Media Framing Around Vaping](https://doi.org/10.1007/978-3-031-26303-3_17) [metadata conflict retained]
 - 2023: [Understanding Breast Cancer Survival: Using Causality and Language Models on Multi-omics Data.](https://dblp.org/rec/journals/corr/abs-2305-18410) [native school attribution held]
 - 2023: [What Do You MEME? Generating Explanations for Visual Semantic Role Labelling in Memes.](https://dblp.org/rec/conf/aaai/SharmaASNA023) [native school attribution held]
-- 2023: [Why do we not stand up to misinformation? Factors influencing the likelihood of challenging misinformation on social media and the role of demographics](https://doi.org/10.1016/j.techsoc.2023.102444) [native school attribution held]
+- 2023: [Why do we not stand up to misinformation? Factors influencing the likelihood of challenging misinformation on social media and the role of demographics](https://doi.org/10.1016/j.techsoc.2023.102444)
 - 2023: [bgGLUE: A Bulgarian General Language Understanding Evaluation Benchmark](https://openalex.org/W7132128469)
 - 2023: [bgGLUE: A Bulgarian General Language Understanding Evaluation Benchmark.](https://dblp.org/rec/conf/acl/HardalovAMASOSK23) [native school attribution held]
 - 2023: [bgGLUE: A Bulgarian General Language Understanding Evaluation Benchmark.](https://dblp.org/rec/journals/corr/abs-2306-02349)

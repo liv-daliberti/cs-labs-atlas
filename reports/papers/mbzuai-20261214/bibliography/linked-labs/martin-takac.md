@@ -4,7 +4,7 @@ Canonical PI: Martin Takáč.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 
@@ -38,7 +38,7 @@ Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 - 2026: [LionMuon: Alternating Spectral and Sign Descent for Efficient Training.](https://dblp.org/rec/journals/corr/abs-2605-19811) [native school attribution held]
 - 2026: [LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning](https://doi.org/10.48550/arxiv.2505.21289) [metadata conflict retained]
 - 2026: [MAGIC-CT: Multiorgan Annotation and Grounded Image Captioning in CT for Cancer](https://doi.org/10.21203/rs.3.rs-8777425/v1) [native school attribution held]
-- 2026: [MetaVFM: Meta-Learned Efficient Adaptation of Vision Foundation Models for Medical Imaging](https://doi.org/10.1007/978-3-032-38062-3_39) [native school attribution held]
+- 2026: [MetaVFM: Meta-Learned Efficient Adaptation of Vision Foundation Models for Medical Imaging](https://doi.org/10.1007/978-3-032-38062-3_39)
 - 2026: [Muon with Nesterov Momentum: Heavy-Tailed Noise and (Randomized) Inexact Polar Decomposition.](https://dblp.org/rec/journals/corr/abs-2605-06884) [native school attribution held]
 - 2026: [Neither Adversarial Training Nor Purification: Emergent Adversarial Robustness from Oscillatory Predictive Learning](https://doi.org/10.48550/arxiv.2609.08683) [native school attribution held]
 - 2026: [Newton Method Revisited: Global Convergence Rates up to $O(1/k^3)$ for Stepsize Schedules and Linesearch Procedures](https://openalex.org/W7236550962)
@@ -61,25 +61,25 @@ Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 - 2026: [Who to Trust? Aggregating Client Predictions in Federated Distillation](https://doi.org/10.48550/arxiv.2509.15147) [metadata conflict retained]
 - 2026: [Zero-Shot Off-Policy Learning.](https://dblp.org/rec/journals/corr/abs-2602-01962)
 - 2025: [Accelerated Adaptive Cubic Regularized Quasi-Newton Methods](https://doi.org/10.1007/s10957-025-02804-3) [metadata conflict retained] [native school attribution held]
-- 2025: [AdaBatchGrad : combining adaptive batch size and adaptive step size](https://doi.org/10.1093/imanum/draf081) [native school attribution held]
+- 2025: [AdaBatchGrad : combining adaptive batch size and adaptive step size](https://doi.org/10.1093/imanum/draf081)
 - 2025: [Broadening Discovery through Structural Models: Multimodal Combination of Local and Structural Properties for Predicting Chemical Features.](https://dblp.org/rec/journals/corr/abs-2502-17986)
-- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed](https://doi.org/10.48550/arxiv.2406.04443) [metadata conflict retained] [native school attribution held]
+- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed](https://doi.org/10.48550/arxiv.2406.04443) [metadata conflict retained]
 - 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed.](https://dblp.org/rec/conf/icml/ChezhegovKSBGH025)
 - 2025: [Collaborative and Efficient Personalization with Mixtures of Adaptors](https://doi.org/10.48550/arxiv.2410.03497) [metadata conflict retained]
 - 2025: [Collaborative and Efficient Personalization with Mixtures of Adaptors.](https://dblp.org/rec/conf/cpal/AlmansooriHT25)
 - 2025: [Cubic Regularized Newton Method with Variance Reduction for Finite-sum Non-convex Problems](https://doi.org/10.48550/arxiv.2510.08714) [native school attribution held]
 - 2025: [DNA methylation shapes transcription factor binding beyond canonical CpG contexts](https://doi.org/10.1073/pnas.2520814122) [native school attribution held]
 - 2025: [Deep Improvement Supervision.](https://dblp.org/rec/journals/corr/abs-2511-16886) [metadata conflict retained]
-- 2025: [Defending against Byzantine attacks by trust-based weighting of agents](https://doi.org/10.4213/rm10272e) [native school attribution held]
+- 2025: [Defending against Byzantine attacks by trust-based weighting of agents](https://doi.org/10.4213/rm10272e)
 - 2025: [Distributed learning with compressed gradient differences.](https://dblp.org/rec/journals/oms/MishchenkoGTR25) [metadata conflict retained]
 - 2025: [Enhancing BERT Fine-Tuning for Sentiment Analysis in Lower-Resourced Languages](https://doi.org/10.18653/v1/2025.ijcnlp-short.23)
 - 2025: [Ethic Duality: A Homological Framework for Primal-Dual Problems](https://doi.org/10.48550/arxiv.2512.17170) [native school attribution held]
 - 2025: [Expert or not? assessing data quality in offline reinforcement learning.](https://dblp.org/rec/journals/corr/abs-2510-12638)
 - 2025: [FLECS: a federated learning second-order framework via compression and sketching.](https://dblp.org/rec/journals/oms/AgafonovKTGT25) [native school attribution held]
-- 2025: [FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training](https://doi.org/10.48550/arxiv.2411.07837) [metadata conflict retained] [native school attribution held]
+- 2025: [FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training](https://doi.org/10.48550/arxiv.2411.07837) [metadata conflict retained]
 - 2025: [FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training.](https://dblp.org/rec/conf/icml/ZmushkoB0H25)
 - 2025: [Faster Than SVD, Smarter Than SGD: The OPLoRA Alternating Update.](https://dblp.org/rec/journals/corr/abs-2509-19977)
-- 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning](https://doi.org/10.48550/arxiv.2410.03042) [metadata conflict retained] [native school attribution held]
+- 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning](https://doi.org/10.48550/arxiv.2410.03042) [metadata conflict retained]
 - 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning.](https://dblp.org/rec/conf/cpal/TastanHTN25)
 - 2025: [Fishing For Cheap And Efficient Pruners At Initialization.](https://dblp.org/rec/journals/corr/abs-2502-11450) [metadata conflict retained]
 - 2025: [From Risk to Uncertainty: Generating Predictive Uncertainty Measures via Bayesian Estimation](https://doi.org/10.48550/arxiv.2402.10727)
@@ -87,11 +87,11 @@ Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 - 2025: [Knowledge Distillation from Large Language Models for Household Energy Modeling.](https://dblp.org/rec/journals/corr/abs-2502-03034)
 - 2025: [LLM-BABYBENCH: Understanding and Evaluating Grounded Planning and Reasoning in LLMs.](https://dblp.org/rec/journals/corr/abs-2505-12135) [metadata conflict retained]
 - 2025: [LLM-BabyBench: Can Language Models Plan in Worlds They Can Simulate?](https://doi.org/10.48550/arxiv.2505.12135) [metadata conflict retained] [native school attribution held]
-- 2025: [Learning Confident Classifiers in the Presence of Label Noise.](https://dblp.org/rec/conf/sdm/HashmiZKAYP025) [native school attribution held]
+- 2025: [Learning Confident Classifiers in the Presence of Label Noise.](https://dblp.org/rec/conf/sdm/HashmiZKAYP025)
 - 2025: [Library-Like Behavior In Language Models is Enhanced by Self-Referencing Causal Cycles.](https://dblp.org/rec/conf/acl/NwadikeIAHHBA0I25) [native school attribution held]
 - 2025: [LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2505-21289) [metadata conflict retained] [native school attribution held]
 - 2025: [Machine learning-driven discovery of hard magnetic materials using high-throughput computation and screening](https://doi.org/10.1016/j.actamat.2025.121347) [native school attribution held]
-- 2025: [MedNNS: Supernet-Based Medical Task-Adaptive Neural Network Search.](https://dblp.org/rec/conf/miccai/MecharbatATY25) [native school attribution held]
+- 2025: [MedNNS: Supernet-Based Medical Task-Adaptive Neural Network Search.](https://dblp.org/rec/conf/miccai/MecharbatATY25)
 - 2025: [MedNNS: Supernet-based Medical Task-Adaptive Neural Network Search.](https://dblp.org/rec/journals/corr/abs-2504-15865)
 - 2025: [Methods for Convex $(L_0,L_1)$-Smooth Optimization: Clipping, Acceleration, and Adaptivity](https://doi.org/10.48550/arxiv.2409.14989) [metadata conflict retained] [native school attribution held]
 - 2025: [Methods for Convex (L0, L1)-Smooth Optimization: Clipping, Acceleration, and Adaptivity.](https://dblp.org/rec/conf/iclr/GorbunovTCARH025)
@@ -118,7 +118,7 @@ Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 - 2025: [Who to Trust? Aggregating Client Knowledge in Logit-Based Federated Learning.](https://dblp.org/rec/journals/corr/abs-2509-15147) [metadata conflict retained]
 - 2025: [Who to Trust? Aggregating Client Predictions in Federated Distillation](https://doi.org/10.48550/arxiv.2509.15147) [metadata conflict retained] [native school attribution held]
 - 2025: [Y-shaped Generative Flows.](https://dblp.org/rec/journals/corr/abs-2510-11955)
-- 2025: [Защита от византийских атак через доверительное взвешивание устройств](https://doi.org/10.4213/rm10272) [native school attribution held]
+- 2025: [Защита от византийских атак через доверительное взвешивание устройств](https://doi.org/10.4213/rm10272)
 - 2024: [AdaBatchGrad: Combining Adaptive Batch Size and Adaptive Step Size.](https://dblp.org/rec/journals/corr/abs-2402-05264)
 - 2024: [Advancing the Lower Bounds: an Accelerated, Stochastic, Second-order Method with Optimal Adaptation to Inexactness.](https://dblp.org/rec/conf/iclr/AgafonovKGKAC024)
 - 2024: [Advancing the lower bounds: An accelerated, stochastic, second-order method with optimal adaptation to inexactness](https://doi.org/10.48550/arxiv.2309.01570)
@@ -151,7 +151,7 @@ Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 - 2024: [Methods for Convex (L0,L1)-Smooth Optimization: Clipping, Acceleration, and Adaptivity.](https://dblp.org/rec/journals/corr/abs-2409-14989) [metadata conflict retained]
 - 2024: [Methods with Local Steps and Random Reshuffling for Generally Smooth Non-Convex Federated Optimization.](https://dblp.org/rec/journals/corr/abs-2412-02781)
 - 2024: [MirrorCheck: Efficient Adversarial Defense for Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2406-09250) [native school attribution held]
-- 2024: [PaDPaF: Partial Disentanglement with Partially-Federated GANs](https://doi.org/10.48550/arxiv.2212.03836) [metadata conflict retained] [native school attribution held]
+- 2024: [PaDPaF: Partial Disentanglement with Partially-Federated GANs](https://doi.org/10.48550/arxiv.2212.03836) [metadata conflict retained]
 - 2024: [PaDPaF: Partial Disentanglement with Partially-Federated GANs.](https://dblp.org/rec/journals/tmlr/AlmansooriH024)
 - 2024: [Preconditioning meets biased compression for efficient distributed optimization.](https://dblp.org/rec/journals/cms/PirauBTMG24) [metadata conflict retained]
 - 2024: [Random-reshuffled SARAH does not need full gradient computations.](https://dblp.org/rec/journals/ol/BeznosikovT24) [metadata conflict retained]
@@ -169,7 +169,7 @@ Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 - 2024: [Stochastic Gradient Methods with Preconditioned Updates.](https://dblp.org/rec/journals/jota/SadievBAKTT24) [native school attribution held]
 - 2024: [Towards a Model of Associative Memory with Learned Distributed Representations](https://doi.org/10.1007/978-3-031-72332-2_16)
 - 2024: [ψDAG: Projected Stochastic Approximation Iteration for DAG Structure Learning.](https://dblp.org/rec/journals/corr/abs-2410-23862)
-- 2023: [AI-SARAH: Adaptive and Implicit Stochastic Recursive Gradient Methods](https://doi.org/10.48550/arxiv.2102.09700) [native school attribution held]
+- 2023: [AI-SARAH: Adaptive and Implicit Stochastic Recursive Gradient Methods](https://doi.org/10.48550/arxiv.2102.09700)
 - 2023: [AI-SARAH: Adaptive and Implicit Stochastic Recursive Gradient Methods.](https://dblp.org/rec/journals/tmlr/ShiSLRT23)
 - 2023: [Algorithm for Constrained Markov Decision Process with Linear Convergence](https://doi.org/10.48550/arxiv.2206.01666) [metadata conflict retained] [native school attribution held]
 - 2023: [Algorithm for Constrained Markov Decision Process with Linear Convergence.](https://dblp.org/rec/conf/aistats/GladinLZRG023)
@@ -189,15 +189,15 @@ Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 - 2023: [On the Study of Curriculum Learning for Inferring Dispatching Policies on the Job Shop Scheduling.](https://dblp.org/rec/conf/ijcai/IklassovMR023) [native school attribution held]
 - 2023: [Preconditioning meets biased compression for efficient distributed optimization](https://doi.org/10.1007/s10287-023-00496-6) [metadata conflict retained] [native school attribution held]
 - 2023: [Random-reshuffled SARAH does not need full gradient computations](https://doi.org/10.1007/s11590-023-02081-x) [metadata conflict retained] [native school attribution held]
-- 2023: [Regularization of the Policy Updates for Stabilizing Mean Field Games.](https://dblp.org/rec/conf/pakdd/AlgumaeiSAHDT23) [native school attribution held]
+- 2023: [Regularization of the Policy Updates for Stabilizing Mean Field Games.](https://dblp.org/rec/conf/pakdd/AlgumaeiSAHDT23)
 - 2023: [Regularization of the policy updates for stabilizing Mean Field Games.](https://dblp.org/rec/journals/corr/abs-2304-01547)
 - 2023: [Reinforcement Learning Approach to Stochastic Vehicle Routing Problem With Correlated Demands.](https://dblp.org/rec/journals/access/IklassovSST23) [native school attribution held]
 - 2023: [Reinforcement Learning for Solving Stochastic Vehicle Routing Problem.](https://dblp.org/rec/conf/acml/IklassovSS023)
-- 2023: [Reinforcement Learning for Solving Stochastic Vehicle Routing Problem.](https://dblp.org/rec/journals/corr/abs-2311-07708) [metadata conflict retained] [native school attribution held]
+- 2023: [Reinforcement Learning for Solving Stochastic Vehicle Routing Problem.](https://dblp.org/rec/journals/corr/abs-2311-07708) [metadata conflict retained]
 - 2023: [Review of: "Metacognitive Agents for Ethical Decision Support: Conceptual Model and Research Roadmap"](https://doi.org/10.32388/o1zanh)
 - 2023: [SANIA: Polyak-type Optimization Framework Leads to Scale Invariant Stochastic Algorithms.](https://dblp.org/rec/journals/corr/abs-2312-17369) [native school attribution held]
 - 2023: [SP2 : A Second Order Stochastic Polyak Method.](https://dblp.org/rec/conf/iclr/0003S0NG23)
-- 2023: [SP2: A Second Order Stochastic Polyak Method](https://doi.org/10.48550/arxiv.2207.08171) [metadata conflict retained] [native school attribution held]
+- 2023: [SP2: A Second Order Stochastic Polyak Method](https://doi.org/10.48550/arxiv.2207.08171) [metadata conflict retained]
 - 2023: [Similarity, Compression and Local Steps: Three Pillars of Efficient Communications for Distributed Variational Inequalities](https://doi.org/10.52202/075280-1246)
 - 2023: [Similarity, Compression and Local Steps: Three Pillars of Efficient Communications for Distributed Variational Inequalities.](https://dblp.org/rec/conf/nips/BeznosikovTG23)
 - 2023: [Stochastic Gradient Descent with Preconditioned Polyak Step-size.](https://dblp.org/rec/journals/corr/abs-2310-02093)
@@ -206,7 +206,7 @@ Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 - 2022: [A Deep Q-Network for the Beer Game: Deep Reinforcement Learning for Inventory Optimization.](https://dblp.org/rec/journals/msom/OroojlooyjadidN22) [metadata conflict retained]
 - 2022: [A deep neural network for oxidative coupling of methane trained on high-throughput experimental data](https://doi.org/10.1088/2515-7655/aca797) [native school attribution held]
 - 2022: [Algorithm for Constrained Markov Decision Process with Linear Convergence.](https://dblp.org/rec/journals/corr/abs-2206-01666) [metadata conflict retained]
-- 2022: [Classification-Aware Path Planning of Network of Robots](https://doi.org/10.1007/978-3-030-92790-5_23) [metadata conflict retained] [native school attribution held]
+- 2022: [Classification-Aware Path Planning of Network of Robots](https://doi.org/10.1007/978-3-030-92790-5_23) [metadata conflict retained]
 - 2022: [Decentralized personalized federated learning: Lower bounds and optimal algorithm for all personalization modes.](https://dblp.org/rec/journals/ejco/SadievBBDCTTG22) [native school attribution held]
 - 2022: [Distributed Learning With Sparsified Gradient Differences.](https://dblp.org/rec/journals/jstsp/ChenBTS22) [native school attribution held]
 - 2022: [Distributed Learning With Sparsified Gradient Differences.](https://dblp.org/rec/journals/corr/abs-2202-02491)
@@ -223,9 +223,9 @@ Lab / PI page: [https://mtakac.com/About_me/](https://mtakac.com/About_me/).
 - 2022: [Robustness Analysis of Classification Using Recurrent Neural Networks with Perturbed Sequential Input.](https://dblp.org/rec/journals/corr/abs-2203-05403) [native school attribution held]
 - 2022: [SP2: A Second Order Stochastic Polyak Method.](https://dblp.org/rec/journals/corr/abs-2207-08171) [metadata conflict retained]
 - 2022: [Stochastic Gradient Methods with Preconditioned Updates.](https://dblp.org/rec/journals/corr/abs-2206-00285)
-- 2022: [Suppressing Poisoning Attacks on Federated Learning for Medical Imaging.](https://dblp.org/rec/conf/miccai/AlkhunaiziKTN22) [native school attribution held]
+- 2022: [Suppressing Poisoning Attacks on Federated Learning for Medical Imaging.](https://dblp.org/rec/conf/miccai/AlkhunaiziKTN22)
 - 2022: [Suppressing Poisoning Attacks on Federated Learning for Medical Imaging.](https://dblp.org/rec/journals/corr/abs-2207-10804)
-- 2022: [The Power of First-Order Smooth Optimization for Black-Box Non-Smooth Problems](https://doi.org/10.48550/arxiv.2201.12289) [native school attribution held]
+- 2022: [The Power of First-Order Smooth Optimization for Black-Box Non-Smooth Problems](https://doi.org/10.48550/arxiv.2201.12289)
 - 2022: [The power of first-order smooth optimization for black-box non-smooth problems.](https://dblp.org/rec/conf/icml/GasnikovNNAKBTD22)
 - 2022: [Towards Practical Large Scale Non-Linear Semi-Supervised Learning with Balancing Constraints.](https://dblp.org/rec/conf/cikm/GaoWT022) [native school attribution held]
 - 2021: [A Deep Q-Network for the Beer Game: Deep Reinforcement Learning for Inventory Optimization](https://doi.org/10.1287/msom.2020.0939) [metadata conflict retained]

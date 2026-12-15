@@ -4,7 +4,7 @@ Canonical PI: Xiaosong Ma.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -24,10 +24,10 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Model Decomposition and Reassembly for Purified Knowledge Transfer in Personalized Federated Learning.](https://dblp.org/rec/journals/tmc/ZhangGMXZGHS25)
 - 2025: [Normalized Cut with Reinforcement Learning in Constrained Action Space.](https://dblp.org/rec/journals/corr/abs-2505-13986)
 - 2025: [Think How to Think: Mitigating Overthinking with Autonomous Difficulty Cognition in Large Reasoning Models.](https://dblp.org/rec/journals/corr/abs-2507-02663)
-- 2025: [Understanding Data Preprocessing for Effective End-to-End Training of DNN.](https://dblp.org/rec/conf/appt/GongMLMN25) [native school attribution held]
+- 2025: [Understanding Data Preprocessing for Effective End-to-End Training of DNN.](https://dblp.org/rec/conf/appt/GongMLMN25)
 - 2024: [Amend to Alignment: Decoupled Prompt Tuning for Mitigating Spurious Correlation in Vision-Language Models.](https://dblp.org/rec/conf/icml/0076M000TH24)
 - 2024: [Hiding Communication Cost in Distributed LLM Training via Micro-batch Co-execution.](https://dblp.org/rec/journals/corr/abs-2411-15871) [native school attribution held]
-- 2024: [PolyBase: Adapting to Data Affinity Changes in Geo-Replicated Database via Row-Level Consensus-Group Affiliation Re-Assignment](https://doi.org/10.14778/3712221.3712236) [metadata conflict retained] [native school attribution held]
+- 2024: [PolyBase: Adapting to Data Affinity Changes in Geo-Replicated Database via Row-Level Consensus-Group Affiliation Re-Assignment](https://doi.org/10.14778/3712221.3712236) [metadata conflict retained]
 - 2024: [PolyBase: Adapting to Data Affinity Changes in Geo-Replicated Database via Row-Level Paxos-Group Affiliation Re-Assignment.](https://dblp.org/rec/journals/pvldb/RuanZZLMCZLY24) [metadata conflict retained]
 - 2023: [End-to-end I/O Monitoring on Leading Supercomputers.](https://dblp.org/rec/journals/tos/YangXZLMWL23)
 - 2023: [FrozenHot Cache: Rethinking Cache Management for Modern Hardware.](https://dblp.org/rec/conf/eurosys/QiuYZLMCYX23)

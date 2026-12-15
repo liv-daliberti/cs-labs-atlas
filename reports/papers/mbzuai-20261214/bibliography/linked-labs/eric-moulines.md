@@ -4,7 +4,7 @@ Canonical PI: Eric Moulines.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
 
@@ -48,12 +48,12 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2026: [When Test-Time Guidance Is Enough: Fast Image and Video Editing with Diffusion Guidance.](https://dblp.org/rec/journals/corr/abs-2602-14157) [native school attribution held]
 - 2025: [A Mixture-Based Framework for Guiding Diffusion Models.](https://dblp.org/rec/conf/icml/JanatiMQDMO25)
 - 2025: [A Mixture-Based Framework for Guiding Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2502-03332)
-- 2025: [A Sharper Analysis of Scaffold on Quadratics](https://doi.org/10.1109/flta67013.2025.11336626) [native school attribution held]
+- 2025: [A Sharper Analysis of Scaffold on Quadratics](https://doi.org/10.1109/flta67013.2025.11336626)
 - 2025: [A hybrid approach for steady-state production optimization of a real oil and gas platform: Integrating physics-based models, machine learning techniques, and field monitoring signals.](https://dblp.org/rec/journals/cce/TrevisanSMMZ25)
 - 2025: [Accelerating Nash Learning from Human Feedback via Mirror Prox.](https://dblp.org/rec/journals/corr/abs-2505-19731) [metadata conflict retained]
 - 2025: [Adaptive Cumulative Mass Calibration with Conformal Prediction](https://doi.org/10.48550/arxiv.2505.15437) [metadata conflict retained] [native school attribution held]
 - 2025: [Adaptive Temperature Scaling with Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2505-15437) [metadata conflict retained]
-- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained] [native school attribution held]
+- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained]
 - 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect.](https://dblp.org/rec/conf/coling/ShangAK0AEMRMNV25)
 - 2025: [Briding Diffusion Posterior Sampling and Monte Carlo methods: a survey.](https://dblp.org/rec/journals/corr/abs-2510-14114)
 - 2025: [Conditional Diffusion Models with Classifier-Free Gibbs-like Guidance.](https://dblp.org/rec/journals/corr/abs-2505-21101) [native school attribution held]
@@ -68,7 +68,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Finite-Time High-Probability Bounds for Polyak-Ruppert Averaged Iterates of Linear Stochastic Approximation.](https://dblp.org/rec/journals/mor/DurmusMNS25) [metadata conflict retained]
 - 2025: [From Risk to Uncertainty: Generating Predictive Uncertainty Measures via Bayesian Estimation](https://doi.org/10.48550/arxiv.2402.10727) [native school attribution held]
 - 2025: [From Risk to Uncertainty: Generating Predictive Uncertainty Measures via Bayesian Estimation.](https://dblp.org/rec/conf/iclr/KotelevskiiK0MP25)
-- 2025: [Gaussian Approximation and Multiplier Bootstrap for Stochastic Gradient Descent.](https://dblp.org/rec/journals/corr/abs-2502-06719) [metadata conflict retained] [native school attribution held]
+- 2025: [Gaussian Approximation and Multiplier Bootstrap for Stochastic Gradient Descent.](https://dblp.org/rec/journals/corr/abs-2502-06719) [metadata conflict retained]
 - 2025: [Health-aware optimal charging of lithium-ion batteries using deep-neural networks-based explicit constrained model predictive control.](https://dblp.org/rec/journals/cce/ShokryQEM25)
 - 2025: [Improved Central Limit Theorem and Bootstrap Approximations for Linear Stochastic Approximation.](https://dblp.org/rec/journals/corr/abs-2510-12375)
 - 2025: [Improving French Synthetic Speech Quality via SSML Prosody Control.](https://dblp.org/rec/conf/icnlsp/OualiSBDHM25)
@@ -78,7 +78,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Learning Contracts in Hierarchical Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2501-19388) [metadata conflict retained]
 - 2025: [Multidimensional Uncertainty Quantification via Optimal Transport.](https://dblp.org/rec/journals/corr/abs-2509-22380)
 - 2025: [Neural Optimal Transport Meets Multivariate Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2509-25444)
-- 2025: [Nonasymptotic Analysis of Stochastic Gradient Descent with the Richardson-Romberg Extrapolation](https://doi.org/10.48550/arxiv.2410.05106) [metadata conflict retained] [native school attribution held]
+- 2025: [Nonasymptotic Analysis of Stochastic Gradient Descent with the Richardson-Romberg Extrapolation](https://doi.org/10.48550/arxiv.2410.05106) [metadata conflict retained]
 - 2025: [Nonasymptotic Analysis of Stochastic Gradient Descent with the Richardson-Romberg Extrapolation.](https://dblp.org/rec/conf/iclr/SheshukovaBDMNS25)
 - 2025: [On Global Convergence Rates for Federated Policy Gradient under Heterogeneous Environment.](https://dblp.org/rec/journals/corr/abs-2505-23459) [metadata conflict retained]
 - 2025: [On Global Convergence Rates for Federated Softmax Policy Gradient under Heterogeneous Environments](https://doi.org/10.48550/arxiv.2505.23459) [metadata conflict retained] [native school attribution held]
@@ -97,7 +97,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2025: [Refined Analysis of Constant Step Size Federated Averaging and Federated Richardson-Romberg Extrapolation.](https://dblp.org/rec/conf/aistats/MangoldDDSM25)
 - 2025: [Refined Analysis of Federated Averaging and Federated Richardson-Romberg](https://doi.org/10.48550/arxiv.2412.01389) [metadata conflict retained] [native school attribution held]
 - 2025: [Scaffold with Stochastic Gradients: New Analysis with Linear Speed-Up.](https://dblp.org/rec/conf/icml/MangoldDDM25)
-- 2025: [Scaffold with Stochastic Gradients: New Analysis with Linear Speed-Up.](https://dblp.org/rec/journals/corr/abs-2503-07594) [native school attribution held]
+- 2025: [Scaffold with Stochastic Gradients: New Analysis with Linear Speed-Up.](https://dblp.org/rec/journals/corr/abs-2503-07594)
 - 2025: [Statistical inference for Linear Stochastic Approximation with Markovian Noise](https://doi.org/10.52202/085713-5807) [native school attribution held]
 - 2025: [Statistical inference for Linear Stochastic Approximation with Markovian Noise.](https://dblp.org/rec/conf/nips/SamsonovSMN25)
 - 2025: [Statistical inference for Linear Stochastic Approximation with Markovian Noise.](https://dblp.org/rec/journals/corr/abs-2505-19102)
@@ -112,7 +112,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2024: [Central Limit Theorem for Bayesian Neural Network trained with Variational Inference.](https://dblp.org/rec/journals/corr/abs-2406-09048)
 - 2024: [Conditionally valid Probabilistic Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2407-01794) [metadata conflict retained]
 - 2024: [Deep Reinforcement Learning Algorithms for Hybrid V2X Communication: A Benchmarking Study.](https://dblp.org/rec/conf/icc/BoukhalfaAAMBL24)
-- 2024: [Demonstration-Regularized RL](https://doi.org/10.48550/arxiv.2310.17303) [metadata conflict retained] [native school attribution held]
+- 2024: [Demonstration-Regularized RL](https://doi.org/10.48550/arxiv.2310.17303) [metadata conflict retained]
 - 2024: [Demonstration-Regularized RL.](https://dblp.org/rec/conf/iclr/TiapkinBCMNPVM24)
 - 2024: [Diffusion Approximations and Control Variates for MCMC](https://doi.org/10.1134/s0965542524700167) [native school attribution held]
 - 2024: [Divide-and-Conquer Posterior Sampling for Denoising Diffusion Priors.](https://dblp.org/rec/journals/corr/abs-2403-11407)
@@ -147,7 +147,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2024: [Piecewise deterministic generative models.](https://dblp.org/rec/journals/corr/abs-2407-19448)
 - 2024: [Queuing dynamics of asynchronous Federated Learning.](https://dblp.org/rec/conf/aistats/LeconteJSM24)
 - 2024: [Queuing dynamics of asynchronous Federated Learning.](https://dblp.org/rec/journals/corr/abs-2405-00017)
-- 2024: [Rates of convergence for density estimation with generative adversarial networks](https://doi.org/10.48550/arxiv.2102.00199) [metadata conflict retained] [native school attribution held]
+- 2024: [Rates of convergence for density estimation with generative adversarial networks](https://doi.org/10.48550/arxiv.2102.00199) [metadata conflict retained]
 - 2024: [Rates of convergence for density estimation with generative adversarial networks.](https://dblp.org/rec/journals/jmlr/PuchkinSBMN24)
 - 2024: [ReALLM: A general framework for LLM compression and fine-tuning.](https://dblp.org/rec/journals/corr/abs-2405-13155)
 - 2024: [Refined Analysis of Federated Averaging's Bias and Federated Richardson-Romberg Extrapolation.](https://dblp.org/rec/journals/corr/abs-2412-01389) [metadata conflict retained]
@@ -164,7 +164,7 @@ Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the officia
 - 2023: [AskewSGD : An Annealed interval-constrained Optimisation method to train Quantized Neural Networks](https://doi.org/10.48550/arxiv.2211.03741) [metadata conflict retained]
 - 2023: [Balanced Training of Energy-Based Models with Adaptive Flow Sampling.](https://dblp.org/rec/journals/corr/abs-2306-00684)
 - 2023: [Conformal Prediction for Federated Uncertainty Quantification Under Label Shift.](https://dblp.org/rec/conf/icml/PlassierMRMP23)
-- 2023: [Conformal Prediction for Federated Uncertainty Quantification Under Label Shift.](https://dblp.org/rec/journals/corr/abs-2306-05131) [native school attribution held]
+- 2023: [Conformal Prediction for Federated Uncertainty Quantification Under Label Shift.](https://dblp.org/rec/journals/corr/abs-2306-05131)
 - 2023: [Deep Reinforcement Learning Algorithms for Hybrid V2X Communication: A Benchmarking Study.](https://dblp.org/rec/journals/corr/abs-2310-03767)
 - 2023: [Demonstration-Regularized RL.](https://dblp.org/rec/journals/corr/abs-2310-17303) [metadata conflict retained]
 - 2023: [Efficient Conformal Prediction under Data Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2312-15799) [metadata conflict retained]

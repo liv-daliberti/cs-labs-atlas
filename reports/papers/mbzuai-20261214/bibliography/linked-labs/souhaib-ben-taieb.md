@@ -4,7 +4,7 @@ Canonical PI: Souhaib Ben Taieb.
 
 Source-bound author citations; school affiliation and appointment years require separate evidence.
 
-Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+Native school-attribution batch held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error 8.5. [Failed accuracy audit](../../independent-review/paper-round1.md).
 
 Lab / PI page: [https://www.souhaib-bentaieb.com/](https://www.souhaib-bentaieb.com/).
 
@@ -31,7 +31,7 @@ Lab / PI page: [https://www.souhaib-bentaieb.com/](https://www.souhaib-bentaieb.
 - 2025: [RainDiff: End-to-end Precipitation Nowcasting Via Token-wise Attention Diffusion.](https://dblp.org/rec/journals/corr/abs-2510-14962)
 - 2025: [Rectifying Conformity Scores for Better Conditional Coverage.](https://dblp.org/rec/conf/icml/PlassierFDGTPM25)
 - 2025: [Rectifying Conformity Scores for Better Conditional Coverage.](https://dblp.org/rec/journals/corr/abs-2502-16336)
-- 2025: [Risk-Based Thresholding for Reliable Anomaly Detection in Concentrated Solar Power Plants.](https://dblp.org/rec/conf/pkdd/EstievenartPT25) [native school attribution held]
+- 2025: [Risk-Based Thresholding for Reliable Anomaly Detection in Concentrated Solar Power Plants.](https://dblp.org/rec/conf/pkdd/EstievenartPT25)
 - 2025: [Risk-Based Thresholding for Reliable Anomaly Detection in Concentrated Solar Power Plants.](https://dblp.org/rec/journals/corr/abs-2503-19146)
 - 2025: [Scores for Multivariate Distributions and Level Sets.](https://dblp.org/rec/journals/ior/MengTTL25) [metadata conflict retained]
 - 2025: [Segmentation-Guided CT Synthesis with Pixel-Wise Conformal Uncertainty Bounds.](https://dblp.org/rec/journals/corr/abs-2503-08515) [native school attribution held]
