@@ -36,7 +36,7 @@ original_canonical = read_rows(out / 'before-lab_papers.jsonl.gz')
 assert all(row in rows for row in original_canonical)
 original_failed = read_rows(repair / 'original-native-rows.jsonl.gz')
 assert hashlib.sha256((repair / 'original-native-rows.jsonl.gz').read_bytes()).hexdigest() == 'b53094f19815b8624b3aed6b0091434d3b2835886dd9a1409cd5cb7ad841c9db'
-plan = json.loads((repair / 'repair-plan.json').read_text())
+plan = json.loads(Path(os.environ.get('MBZUAI_REPAIR_PLAN', repair / 'repair-plan.json')).read_text())
 if os.environ.get('MBZUAI_REPAIR_PILOT') != '1':
     assert plan['summary']['complete_publisher_class'] and not plan['summary']['diagnostic_pilot']
 claims = json.loads(P.data('paper-claim-review.json', 'mbzuai').read_text())['decisions']

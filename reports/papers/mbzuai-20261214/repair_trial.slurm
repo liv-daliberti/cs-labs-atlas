@@ -21,8 +21,11 @@ export CS_ATLAS_LISTINGS="$MBZUAI_PRIVATE_ROOT/listings"
 args=(--write)
 if [[ "${MBZUAI_REPAIR_PILOT:-0}" == 1 ]]; then args+=(--pilot); fi
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/mbzuai-20261214/repair_review.py" "${args[@]}"
+export MBZUAI_REPAIR_PLAN="$MBZUAI_REPORT/repair-r2/repair-plan-$SLURM_JOB_ID.json"
+cp "$MBZUAI_REPORT/repair-r2/repair-plan.json" "$MBZUAI_REPAIR_PLAN"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/census_build.py" mbzuai
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/home_departments_school.py" mbzuai
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" mbzuai --force
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/stage_gate.py" mbzuai 0 1 2 3 4 --json
-"$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/validate.py" mbzuai --reviewed --json "$MBZUAI_REPORT/repair-r2/schema-$SLURM_JOB_ID.json"
+export MBZUAI_REPAIR_RESULT="${MBZUAI_REPAIR_RESULT:-verification-$SLURM_JOB_ID}"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/mbzuai-20261214/verify_repair.py"
