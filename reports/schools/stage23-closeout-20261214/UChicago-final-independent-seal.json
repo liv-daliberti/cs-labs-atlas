@@ -1,0 +1,70 @@
+{
+ "status": "PASS_INDEPENDENT_FINAL_FIXED50_WITH_TWO_SOURCE_VERIFIED_KIND_FIXES_IN_PLACE_NO_REDRAW",
+ "reviewer": "codex-uchicago-final-independent-20261214",
+ "worker": "codex-stage23-20261214",
+ "reviewed_at": "2026-12-15T01:29:16.539607+00:00",
+ "seed": "9c308e2a14c7",
+ "sample_hash": "14cf67560841429e",
+ "sample": 50,
+ "population": 141,
+ "original_pass": 48,
+ "original_fail": 2,
+ "failures_fixed": 2,
+ "unjudged": 0,
+ "exact_two_kind_fixes": [
+  {
+   "name": "Rebecca Willett",
+   "before_fullobject_sha256": "ef7bf09092c8a001d5eff5b66e23eef2d5c91ca27c910a9cc625082c249dc12c",
+   "after_fullobject_sha256": "ac239bdff00fa32bdaf9be9b2e8fc22b69a7ec17c118d5a6145bc034d94a569f",
+   "changed_fields": [
+    "kind",
+    "kind_review",
+    "reason",
+    "reason_code"
+   ],
+   "exact_source_sha256": "4d481d3032f6b5a584888cd39c6eaa393e09d00ab23a36f0da9bb6ce2b410fbc",
+   "kind": "pi_homepage",
+   "source_original": "/n/fs/resemble/homogenizing-science/scratch/stage23-independent-uchicago-20261214/raw/4d481d3032f6b5a584888cd39c6eaa393e09d00ab23a36f0da9bb6ce2b410fbc"
+  },
+  {
+   "name": "Lorenzo Orecchia",
+   "before_fullobject_sha256": "c8fce3a3a8265846140613b055b48338c75319a8dd2753ecb964cef8963f2137",
+   "after_fullobject_sha256": "a782b07050d68464f444c8f54622eb05f302f6da468f4bda705c24123878f3dc",
+   "changed_fields": [
+    "kind",
+    "kind_review",
+    "reason",
+    "reason_code"
+   ],
+   "exact_source_sha256": "2ab1b4adf4d291efd76eb3496b5cdd0a3bb056d2b69d879f4522a75643b9a0f6",
+   "kind": "lab_site",
+   "source_original": "/n/fs/resemble/homogenizing-science/scratch/stage23-independent-uchicago-20261214/raw/2ab1b4adf4d291efd76eb3496b5cdd0a3bb056d2b69d879f4522a75643b9a0f6"
+  }
+ ],
+ "all_other139_fullrows_and_all_register_outerfields_preserved": true,
+ "person_review_exact_original_reconstructed_and_only_two_kind_reviews_added": true,
+ "register_sha256": "0970b934c747bf98869accdee6af67a64bc9c5b84bebc7ef743dae5fee96e1ca",
+ "person_review_sha256": "c5700450e3c2e80bf2e3ac1d9a538061ba74ce2afae6ecf6864f03eb357b75a2",
+ "signed_audit_sha256": "19d98fea8b43a4a53449aba36802ed0c888b6c3d9e7cbe8480b57b7651513a8a",
+ "native_findings": [],
+ "native_counts": {
+  "audit_websites_rows": 141,
+  "audit_websites_sample": 50,
+  "audit_websites_failed": 2,
+  "audit_websites_seed": "9c308e2a14c7"
+ },
+ "original_signed_failed_audit": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-independent-uchicago-20261214/SIGNED-48PASS-2FAIL-AUDIT.json",
+  "sha256": "c9cb570127d8d108e46a868f6d48ed8571426ff4da886d24618fe05246e91dda"
+ },
+ "source_review_seal": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-independent-uchicago-20261214/INDEPENDENT-REVIEW-SEAL.json",
+  "sha256": "96d9c89ece2522b4c5c7afae6b68a6194024dc6e10db6322600c425cc0b170a6"
+ },
+ "five_positive_source_approval": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-independent-uchicago-20261214/FIVE-POSITIVE-SOURCE-APPROVAL.json",
+  "sha256": "f3fb26d413017cc3a4ced21d322500bd829161e3cc6122e6e9910b9116285ffe"
+ },
+ "source_authorship": false,
+ "canonical_mutations": false
+}
