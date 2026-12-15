@@ -166,6 +166,8 @@ def test_source_only_identity_cannot_gain_pi_status_from_rank_or_override(source
                        source_identity_status='source_record_only',
                        profile=None, quote='Known Source Professor')
     write('rows.json', rows + [observation])
+    write('dblp-ids.json', {observation['name']: dict(pid='https://dblp.org/pid/held',
+                                                   orcid=['0000-0000-0000-0001'], basis='school_affiliation')})
     cfg = dict(key='cas', name='Test school', window=[2016, 2026], census={},
                departments=[dict(code='IIE', coverage='full', listings=[])])
     monkeypatch.setattr(C.S, 'get', lambda key: cfg)
@@ -174,6 +176,7 @@ def test_source_only_identity_cannot_gain_pi_status_from_rank_or_override(source
     census = json.loads(path('census-faculty.json').read_text())['faculty']
     assert len(census) == 1 and not census[0]['is_pi']
     assert census[0]['source_record_only']
+    assert census[0]['dblp'] == [] and census[0]['orcid'] == []
     with pytest.raises(ValueError, match='resolved person identity'):
         merge_census_rows(census, {census[0]['name']: {'is_pi': True}}, Counter())
 

@@ -21,7 +21,7 @@ def fold_dblp_ids(additions, dblp_ids):
     out = []
     for a in additions:
         d_ = dblp_ids.get(a.get('name')) or {}
-        if not a.get('dblp') and d_.get('pid'):
+        if not a.get('source_record_only') and not a.get('dblp') and d_.get('pid'):
             a = dict(a, dblp=[d_['pid']], dblp_basis=d_.get('basis'),
                      dblp_evidence={k: d_[k] for k in ('url', 'dump', 'sha256', 'quote') if k in d_} or None,
                      orcid=a.get('orcid') or list(d_.get('orcid') or []))

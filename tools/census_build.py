@@ -683,8 +683,11 @@ def main(key):
         homepage = next((r['homepage'] for r in reversed(rs) if r.get('homepage')), None)
         profile_url = homepage or next((r['profile'] for r in reversed(rs) if r.get('profile')), None)
         forms = list(dict.fromkeys(g['names'] + [f for r in rs for f in r.get('reviewed_name_forms') or []]))
+        # An unresolved roster observation cannot acquire a physical person's
+        # bibliography merely because the resolver matched its printed initials.
+        d_ = {} if source_record_only else (dblp_ids.get(name) or {})
         census.append(dict(name=name, aliases=[a for a in forms if a != name and not TITLE_NAME.search(a)], collection_person_id=cid, structure_name=name,
-                           profile_url=profile_url, dblp=[d_['pid']] if (d_ := dblp_ids.get(name) or {}).get('pid') else [],
+                           profile_url=profile_url, dblp=[d_['pid']] if d_.get('pid') else [],
                            dblp_basis=d_.get('basis'), dblp_evidence={k: d_[k] for k in ('url', 'dump', 'sha256', 'quote') if k in d_} or None,
                            orcid=list(d_.get('orcid') or []), rank=best[max(best)], title_as_listed='; '.join(latest['titles']),
                            departments=depts, listed_in=depts,

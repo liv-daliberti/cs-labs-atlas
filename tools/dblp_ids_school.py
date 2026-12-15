@@ -40,8 +40,9 @@ NOTE_AFF = re.compile(r'<note[^>]*type="affiliation"[^>]*>(.*?)</note>', re.S)
 def select_pis(people, cov):
     """The census PIs plus the ladder faculty of affiliated departments. A source without a `kind` (legacy released schools' hand-composed
     census) belongs to no department and never makes its person an affiliated-ladder target."""
-    return [x for x in people if x.get('is_pi') or any(cov.get((s_.get('kind') or '').split(':')[-1]) == 'affiliated' and s_.get('rank') == 'ladder'
-                                                       for s_ in x.get('sources') or [])]
+    return [x for x in people if not x.get('source_record_only') and
+            (x.get('is_pi') or any(cov.get((s_.get('kind') or '').split(':')[-1]) == 'affiliated' and s_.get('rank') == 'ladder'
+                                  for s_ in x.get('sources') or []))]
 
 
 def identity_binds(identity_cfg, name, aliases, basis):
