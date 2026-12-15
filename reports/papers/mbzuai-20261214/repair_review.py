@@ -43,6 +43,7 @@ for row in rows:
 source_dir = P.store('mbzuai') / 'metadata/publication-date-sources'
 assert source_dir.parent.resolve().is_relative_to(private)
 source_dir.mkdir(exist_ok=True)
+assert source_dir.resolve().is_relative_to(private)
 today = datetime.date.today().isoformat()
 worker = os.environ.get('ATLAS_SESSION', 'codex-brown-stage4-20261214')
 decisions, findings, claims = [], [], {}
@@ -176,12 +177,24 @@ for row in rows:
 # Preserve those exact source findings and hold absent native publisher leads;
 # never relabel an arXiv row as an admitted journal/proceedings edition.
 old_audit = json.loads(Path(__file__).with_name('independent-review').joinpath('paper-round1.json').read_text())
+publisher_path = out / 'publisher-publications-proposal.json'
+publisher_doc = json.loads(publisher_path.read_text())
+publisher_replay = json.loads((out / 'publisher-publications-replay.json').read_text())
+assert publisher_replay['input_sha256'] == hashlib.sha256(publisher_path.read_bytes()).hexdigest()
+publisher_targets = {row['pi']: row['key'] for row in publisher_replay['projected']}
 for number in [10, 16]:
     case = old_audit['cases'][number - 1]
     row = next(r for r in rows if r['pi'] == case['native_row']['pi'] and r['oa'] == case['native_row']['oa'])
     source = next(s for s in case['primary_sources'] if ('isca-archive.org' in s['url'] if number == 10 else s['url'].endswith('2501.12344v2.pdf')))
     proof = dict(url=source['url'], sha256=source['sha256'], quote=case['own_PI_affiliation_primary_read'], source_kind='primary_pdf')
-    hold(row, 'The retained failed independent audit explicitly identified a published edition missing from this preprint lead. Keep the claim held until that exact full publisher edition independently passes ordinary native gates. ' + case['finding'], proof)
+    key = row['pi'], row['oa']
+    if key not in claims:
+        claims[key] = dict(id='mbzuai-r2-printed-edition-' + str(number), pi=row['pi'],
+            match=dict(oa=row['oa'], doi=row['doi']), decision='merge', into=dict(oa=publisher_targets[row['pi']]),
+            why='The retained failed audit identified this exact printed published edition. Prefer its complete separately source-bound publisher record only after ordinary native eligibility checks; hold the source if that full target is absent. No metadata is reconstructed from an edition pointer.',
+            reviewed_by=worker, reviewed_at=today, evidence=[proof])
+    else:
+        claims[key]['why'] += ' A separately source-bound printed publisher record is proposed; it cannot clear this other unresolved source issue.'
 
 # A known published edition cannot be replaced by a preferred-source label.
 # Bind complete owned DBLP bylines and original publisher metadata; ask native
@@ -235,7 +248,8 @@ summary = dict(complete_publisher_class=complete, publisher_receipts=len(receipt
                edition_statuses=dict(collections.Counter(r['status'] for r in edition_findings)))
 (out / 'repair-plan.json').write_text(json.dumps(dict(summary=summary, date_findings=findings, edition_findings=edition_findings), ensure_ascii=False, indent=2) + '\n')
 if options.write:
-    for name, doc in [('publication-date-review.json', date_doc), ('paper-claim-review.json', claim_doc)]:
+    for name, doc in [('publication-date-review.json', date_doc), ('paper-claim-review.json', claim_doc),
+                      ('publisher-publications.json', publisher_doc)]:
         destination = P.data_w(name, 'mbzuai')
         assert destination.resolve().is_relative_to(private)
         destination.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
