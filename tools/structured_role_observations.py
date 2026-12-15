@@ -23,6 +23,7 @@ CAS_INSTITUTE_END = 'orcid_self_entered_cas_institute_department_employment_end'
 CAS_ISCAS_ROR_START = 'orcid_self_entered_cas_iscas_ror_employment_start'
 CAS_IIE_ROR_START = 'orcid_self_entered_cas_iie_ror_employment_start'
 CAS_ICT_ROR_START = 'orcid_self_entered_cas_ict_ror_employment_start'
+CAS_ICT_GRID_START = 'orcid_self_entered_cas_ict_grid_employment_start'
 CAS_COMPLETE_HAN_START = 'orcid_self_entered_cas_complete_han_institute_employment_start'
 CAS_SCOPED_ROR_STARTS = {
     CAS_ISCAS_ROR_START: dict(source='ROR', identifier='https://ror.org/033dfsn42',
@@ -148,6 +149,68 @@ def complete_han_name_owner(entry, school, connection, fail):
         fail('complete Han name must exactly retain all public full-name fields without romanization')
 
 
+def validate_ict_grid_scope(entry, record, charter, unit, connection, fail):
+    """Retain an original GRID-labelled institution with its captured crosswalk."""
+    proof = entry['structured_role_observation']
+    identity = proof.get('scope_identifier')
+    fields = {'source', 'identifier', 'charter_unit', 'charter_openalex', 'mapping_original'}
+    expected = dict(source='GRID', identifier='grid.424936.e', charter_unit='ICT',
+                    charter_openalex='I4210090176')
+    ref = identity.get('mapping_original') if isinstance(identity, dict) else None
+    if (connection is None or not isinstance(identity, dict) or set(identity) != fields
+            or any(identity[k] != v for k, v in expected.items())
+            or not isinstance(ref, dict) or set(ref) != {'url', 'sha256', 'observed'}
+            or ref.get('url') != 'https://api.openalex.org/institutions/I4210090176'
+            or not isinstance(ref.get('sha256'), str) or not re.fullmatch(r'[0-9a-f]{64}', ref['sha256'])
+            or not isinstance(ref.get('observed'), str)):
+        fail('GRID scope needs its exact retained joint institution-identifier original')
+    def value(field):
+        item = record.get(field)
+        return item.get('value') if isinstance(item, dict) else None
+    department = value('departmentName')
+    source_key = lambda text: re.sub(r'\W+', '', text).casefold()
+    expected_name = 'Institute of Computing Technology'
+    note = 'Institute of Computing Technology I4210090176 (ROR 0090r4d87;'
+    if (entry.get('unit') != 'ICT' or unit is None or unit.get('coverage') != 'full'
+            or 'ICT' not in S.computing('cas')
+            or source_key(value('affiliationName') or '') != source_key(expected_name)
+            or source_key(re.sub(r'\([^)]*\)', '', unit.get('name') or '')) != source_key(expected_name)
+            or value('disambiguationSource') != 'GRID'
+            or value('disambiguatedAffiliationSourceId') != expected['identifier']
+            or value('city') != 'Beijing' or value('country') != 'CN'
+            or not isinstance(department, str) or not department.strip()
+            or proof.get('department_name_quote') != department
+            or re.search(S.field(charter, 'affiliation.excluded_regex', '') or r'(?!)', department, re.I)
+            or any(source_key(department) == source_key(name) for code, name in CAS_INSTITUTES.items() if code != 'ICT')
+            or expected['charter_openalex'] not in S.field(charter, 'ids.openalex', [])
+            or note not in S.field(charter, 'ids.ids_note', '')
+            or entry.get('scoped_institute_identifier_context_only') is not True
+            or any(field in entry for field in ('institution_context_only', 'unmapped_department_context_only',
+                'cas_institute_department_context_only', 'complete_han_institute_context_only'))):
+        fail('GRID scope needs the same-record ICT identifier and retained unmapped department')
+    row = connection.execute('select status,raw_zlib,fetched_at from live where url=? and sha256=?',
+                             (ref['url'], ref['sha256'])).fetchone()
+    if not row or row[0] != 200 or not row[1] or row[2] != ref['observed']:
+        fail('GRID mapping needs its exact successful original and retrieval receipt')
+    try:
+        raw = zlib.decompress(row[1])
+        if hashlib.sha256(raw).hexdigest() != ref['sha256']:
+            fail('GRID mapping original byte hash mismatch')
+        doc = json.loads(raw)
+        ids = doc['ids']
+        valid = (ids.get('grid') == expected['identifier']
+                 and ids.get('ror') == 'https://ror.org/0090r4d87'
+                 and ids.get('openalex') == 'https://openalex.org/I4210090176'
+                 and doc.get('id') == ids['openalex']
+                 and doc.get('display_name') == expected_name
+                 and doc.get('country_code') == 'CN' and doc['geo'].get('city') == 'Beijing'
+                 and set(doc['lineage']) == {'https://openalex.org/I19820366', ids['openalex']})
+    except (ValueError, TypeError, KeyError, zlib.error):
+        fail('GRID mapping needs its actual joint institute metadata fields')
+    if not valid:
+        fail('GRID mapping must jointly identify this charter institute, location and CAS lineage')
+
+
 def validate(entry, school, *, document, connection=None):
     proof = entry.get('structured_role_observation')
     if proof is None:
@@ -158,7 +221,7 @@ def validate(entry, school, *, document, connection=None):
 
     fields = {'format', 'record_pointer', 'source_orcid', 'source_name', 'school_name_quote',
               'department_name_quote', 'date_field', 'date', 'precision', 'date_components'}
-    if isinstance(proof, dict) and proof.get('format') in CAS_SCOPED_ROR_STARTS:
+    if isinstance(proof, dict) and proof.get('format') in {*CAS_SCOPED_ROR_STARTS, CAS_ICT_GRID_START}:
         fields.add('scope_identifier')
     if isinstance(proof, dict) and proof.get('format') == CAS_COMPLETE_HAN_START:
         fields.add('complete_han_identity')
@@ -169,7 +232,7 @@ def validate(entry, school, *, document, connection=None):
                                           'orcid_self_entered_institution_employment_end',
                                           'orcid_self_entered_unmapped_department_employment_start',
                                           'orcid_self_entered_unmapped_department_employment_end',
-                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_ICT_ROR_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START}
+                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_ICT_ROR_START, CAS_ICT_GRID_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START}
             or any(field in entry for field in ('historical_appointment', 'dated_listing',
                    'dated_roster', 'dated_role_observation'))):
         fail('needs one supported structured observation, without another date mode or bounds')
@@ -177,7 +240,7 @@ def validate(entry, school, *, document, connection=None):
                            'orcid_self_entered_institution_employment_start',
                            'orcid_self_entered_unmapped_department_employment_start',
                            'orcid_self_entered_unmapped_department_employment_end',
-                           CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_ICT_ROR_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START} and any(
+                           CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_ICT_ROR_START, CAS_ICT_GRID_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START} and any(
             field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
                 'employment_start', 'employment_end', 'start_date', 'end_date',
                 'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
@@ -226,7 +289,7 @@ def validate(entry, school, *, document, connection=None):
         fail('literal role title must remain exactly the same original value')
     institution = proof.get('school_name_quote')
     cas_institute = proof['format'] in {CAS_INSTITUTE_START, CAS_INSTITUTE_END}
-    scoped_identifier = proof['format'] in CAS_SCOPED_ROR_STARTS
+    scoped_identifier = proof['format'] in {*CAS_SCOPED_ROR_STARTS, CAS_ICT_GRID_START}
     if not scoped_identifier and 'scoped_institute_identifier_context_only' in entry:
         fail('identifier-only institute context requires its distinct bounded format')
     if not complete_han and 'complete_han_institute_context_only' in entry:
@@ -270,6 +333,10 @@ def validate(entry, school, *, document, connection=None):
                     'unmapped_department_context_only', 'cas_institute_department_context_only',
                     'scoped_institute_identifier_context_only'))):
             fail('complete Han institute point needs the literal scoped full computing institute and preserved source department')
+    elif proof['format'] == CAS_ICT_GRID_START:
+        if school != 'cas':
+            fail('ICT GRID scope is confined to the CAS charter')
+        validate_ict_grid_scope(entry, record, charter, unit, connection, fail)
     elif scoped_identifier:
         # A bare institute label is retained literally. The same original ROR
         # must identify this exact charter institute, never the CAS parent.
@@ -335,7 +402,7 @@ def validate(entry, school, *, document, connection=None):
         fail('needs the exact named charter unit in the same employment object')
     expected_field = ('startDate' if proof['format'] in {'orcid_self_entered_employment_start',
         'orcid_self_entered_institution_employment_start',
-        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_ICT_ROR_START, CAS_COMPLETE_HAN_START,
+        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_ICT_ROR_START, CAS_ICT_GRID_START, CAS_COMPLETE_HAN_START,
         PARTIAL_NAME_START} else 'endDate')
     if proof.get('date_field') != expected_field:
         fail('the explicit observation format must select its same original role date field')

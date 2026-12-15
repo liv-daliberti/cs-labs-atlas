@@ -154,3 +154,79 @@ def test_exact_ict_ror_point_never_borrows_a_parent_other_institute_or_grid(chan
     else:
         before = copy.deepcopy((entry, document))
         assert R.validate(entry, 'cas', document=document) == proof and (entry, document) == before
+
+
+def grid_example():
+    import hashlib, json, sqlite3, zlib
+    entry, document = example('iie')
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    proof = entry['structured_role_observation']
+    entry['name'] = proof['source_name'] = record['sourceName'] = 'Huawei Cao'
+    entry['unit'] = 'ICT'
+    record['affiliationName']['value'] = proof['school_name_quote'] = 'Institute Of Computing Technology'
+    record['departmentName']['value'] = proof['department_name_quote'] = 'High Throughput computing Center'
+    record['disambiguationSource']['value'] = 'GRID'
+    record['disambiguatedAffiliationSourceId']['value'] = 'grid.424936.e'
+    proof['format'] = R.CAS_ICT_GRID_START
+    metadata = dict(id='https://openalex.org/I4210090176', display_name='Institute of Computing Technology',
+        ids=dict(grid='grid.424936.e', ror='https://ror.org/0090r4d87', openalex='https://openalex.org/I4210090176'),
+        country_code='CN', geo=dict(city='Beijing'),
+        lineage=['https://openalex.org/I19820366', 'https://openalex.org/I4210090176'])
+    raw = json.dumps(metadata).encode()
+    ref = dict(url='https://api.openalex.org/institutions/I4210090176',
+        sha256=hashlib.sha256(raw).hexdigest(), observed='2026-12-10T23:22:54')
+    proof['scope_identifier'] = dict(source='GRID', identifier='grid.424936.e', charter_unit='ICT',
+        charter_openalex='I4210090176', mapping_original=ref)
+    db = sqlite3.connect(':memory:')
+    db.execute('create table live(url text, sha256 text,status integer,raw_zlib blob,fetched_at text)')
+    db.execute('insert into live values(?,?,?,?,?)', (ref['url'],ref['sha256'],200,zlib.compress(raw),ref['observed']))
+    return entry, document, metadata, db
+
+
+def test_grid_scope_preserves_source_identifier_department_and_one_role_point():
+    entry, document, _, db = grid_example()
+    before = copy.deepcopy((entry, document))
+    result = R.validate(entry, 'cas', document=document, connection=db)
+    assert (entry, document) == before and result == entry['structured_role_observation']
+    assert result['scope_identifier']['source'] == 'GRID'
+    assert result['department_name_quote'] == 'High Throughput computing Center'
+    assert 'home_department' not in result and C.faculty_observed(entry) == '20211031'
+
+
+@pytest.mark.parametrize('change', ['missing_connection','bad_hash','bad_receipt','bad_status','corrupt_body',
+    'wrong_grid','wrong_ror','wrong_openalex','wrong_parent','wrong_name','wrong_country','wrong_city',
+    'scope_grid','record_source','null_department','erased_department','foreign_qualifier','wrong_unit',
+    'other_institute_department','missing_context','wrong_school','interval','wrong_date','wrong_person'])
+def test_grid_scope_requires_the_actual_joint_mapping_and_same_record(change):
+    import hashlib, json, zlib
+    entry, document, metadata, db = grid_example()
+    proof = entry['structured_role_observation'];ref = proof['scope_identifier']['mapping_original']
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation'];school = 'cas'
+    if change == 'missing_connection':db = None
+    elif change == 'bad_hash':ref['sha256'] = '0' * 64
+    elif change == 'bad_receipt':ref['observed'] = '2026-12-11T23:22:54'
+    elif change == 'bad_status':db.execute('update live set status=403')
+    elif change == 'corrupt_body':db.execute('update live set raw_zlib=?',(zlib.compress(b'{}'),))
+    elif change == 'wrong_grid':metadata['ids']['grid'] = 'grid.other'
+    elif change == 'wrong_ror':metadata['ids']['ror'] = 'https://ror.org/033dfsn42'
+    elif change == 'wrong_openalex':metadata['ids']['openalex'] = 'https://openalex.org/I4210128818'
+    elif change == 'wrong_parent':metadata['lineage'] = ['https://openalex.org/I4210128818']
+    elif change == 'wrong_name':metadata['display_name'] = 'Shenyang Institute of Computing Technology'
+    elif change == 'wrong_country':metadata['country_code'] = 'US'
+    elif change == 'wrong_city':metadata['geo']['city'] = 'Shanghai'
+    elif change == 'scope_grid':proof['scope_identifier']['identifier'] = 'grid.other'
+    elif change == 'record_source':record['disambiguationSource']['value'] = 'ROR'
+    elif change == 'null_department':record['departmentName']['value'] = proof['department_name_quote'] = None
+    elif change == 'erased_department':proof['department_name_quote'] = None
+    elif change == 'foreign_qualifier':record['affiliationName']['value'] = proof['school_name_quote'] = 'Institute of Computing Technology (Shenyang)'
+    elif change == 'wrong_unit':entry['unit'] = 'ISCAS'
+    elif change == 'other_institute_department':record['departmentName']['value'] = proof['department_name_quote'] = 'Institute of Automation'
+    elif change == 'missing_context':del entry['scoped_institute_identifier_context_only']
+    elif change == 'wrong_school':school = 'hust'
+    elif change == 'interval':entry['periods'] = []
+    elif change == 'wrong_date':proof['date_components']['year'] = '2026'
+    else:record['sourceName'] = 'Another Person'
+    if change.startswith('wrong_') and change in {'wrong_grid','wrong_ror','wrong_openalex','wrong_parent','wrong_name','wrong_country','wrong_city'}:
+        raw = json.dumps(metadata).encode();ref['sha256'] = hashlib.sha256(raw).hexdigest()
+        db.execute('update live set sha256=?,raw_zlib=?',(ref['sha256'],zlib.compress(raw)))
+    with pytest.raises(SystemExit):R.validate(entry,school,document=document,connection=db)
