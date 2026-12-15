@@ -118,7 +118,7 @@ ROLE_START = re.compile(
     r'(?P<year>20\d{2}))\s*\)?(?:\s|$)', re.I)
 ROLE_SUFFIX = re.compile(
     r'[\s,]*(?:\(?Emerit\w+\)?|Adjunct|Affiliate\b|\(?Status[- ]only\)?|'
-    r'\(cross-appointed\)|Teaching[- ]Stream|CLTA|'
+    r'of\s+(?:the\s+)?Practice\b|\(cross-appointed\)|Teaching[- ]Stream|CLTA|'
     r'/\s*Post[ -]*Doctoral(?:\s*/\s*Presidential\s+Fellow)?)', re.I)
 ROLE_UNIT_TAIL = re.compile(
     r'(?:\s*[,–—-]?\s*(?:EECS|ECE|Electrical|Engineering|Computer|Science|Sciences|'
