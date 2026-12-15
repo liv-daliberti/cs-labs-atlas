@@ -1,0 +1,194 @@
+"""Replay complete publisher originals and propose exact date/edition repairs.
+
+Run with --write only after the entire source collection is sealed. Unresolved
+claims stay explicit holds, never invented dates, school affiliations or editions.
+The complete recovered batch remains unaccepted pending independent review.
+"""
+import argparse
+import collections
+import datetime
+import gzip
+import hashlib
+import json
+import os
+import re
+import shutil
+from pathlib import Path
+
+import atlas_paths as P
+from pihier import publication_dates as D
+from pihier.common import ndoi, norm_title
+from pihier.names import Name
+from pihier.source_metadata import digest, _source_names
+
+args = argparse.ArgumentParser()
+args.add_argument('--write', action='store_true')
+args.add_argument('--pilot', action='store_true', help='Private diagnostic build only; never canonical acceptance.')
+options = args.parse_args()
+out = Path(os.environ['MBZUAI_REPORT']) / 'repair-r2'
+private = Path(os.environ['MBZUAI_PRIVATE_ROOT']).resolve()
+assert P.CODE.resolve() == private and P.overlay_main() is not None
+receipt_path = Path(os.environ.get('MBZUAI_PUBLISHER_RECEIPTS', out / 'publisher-receipts.json'))
+receipts = json.loads(receipt_path.read_text())
+targets = json.loads((out / 'targets.json').read_text())
+complete = len(receipts) == len(targets) and {r['url'] for r in receipts} == {t['url'] for t in targets}
+if options.write:
+    assert complete or options.pilot, 'Finish and seal the complete publisher source class before writing final reviewed inputs.'
+sources = {r['doi']: r for r in receipts if r['status'] == 200}
+variants = json.load(gzip.open(out / 'all-native-source-variants.json.gz', 'rt'))
+rows = [json.loads(s) for s in gzip.open(out / 'original-native-rows.jsonl.gz', 'rt') if s.strip()]
+by_work = collections.defaultdict(list)
+for row in rows:
+    by_work[row['oa']].append(row)
+source_dir = P.store('mbzuai') / 'metadata/publication-date-sources'
+assert source_dir.parent.resolve().is_relative_to(private)
+source_dir.mkdir(exist_ok=True)
+today = datetime.date.today().isoformat()
+worker = os.environ.get('ATLAS_SESSION', 'codex-brown-stage4-20261214')
+decisions, findings, claims = [], [], {}
+
+
+def evidence(record, raw, message):
+    text = raw.decode('utf-8')
+    at = next((text.find('"' + field + '"') for field in ['published-online', 'published-print', 'published', 'issued']
+               if text.find('"' + field + '"') >= 0), 0)
+    quote = text[max(0, at):at + 220]
+    return dict(url=record['url'], sha256=record['sha256'], quote=quote,
+                source_kind='publisher_deposit', DOI=message['DOI'])
+
+
+def hold(row, reason, proof):
+    key = row['pi'], row['oa']
+    if key not in claims:
+        claims[key] = dict(id='mbzuai-r2-' + hashlib.sha256((row['pi'] + row['oa']).encode()).hexdigest()[:16],
+                           pi=row['pi'], match=dict(oa=row['oa'], **({'doi': row['doi']} if row.get('doi') else {})),
+                           decision='hold', why=reason, reviewed_by=worker, reviewed_at=today, evidence=[proof])
+    else:
+        claims[key]['why'] += ' ' + reason
+        if proof not in claims[key]['evidence']:
+            claims[key]['evidence'].append(proof)
+
+
+for identifier, group in sorted(by_work.items()):
+    raw_candidates = list(variants[identifier].values())
+    # The sweep is first, matching native selection precedence. Its complete
+    # source is frozen; an unexpected build-time preimage stops the build.
+    work = next((w for w in raw_candidates if _source_names(w) == group[0]['byline']), raw_candidates[0])
+    doi = ndoi(work.get('doi'))
+    record = sources.get(doi)
+    if record is None:
+        findings.append(dict(oa=identifier, status='source_pending_or_unavailable', doi=doi))
+        continue
+    raw = (out / 'originals' / record['source_file']).read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == record['sha256']
+    response = json.loads(raw)
+    if response.get('status') != 'ok' or response.get('message-type') != 'work':
+        findings.append(dict(oa=identifier, status='not_publisher_work_response'))
+        continue
+    message = response['message']
+    if ndoi(message.get('DOI')) != doi:
+        findings.append(dict(oa=identifier, status='wrong_source_doi'))
+        continue
+    proof = evidence(record, raw, message)
+    if work.get('type') != 'article':
+        findings.append(dict(oa=identifier, status='non_article_precision_route_not_requested'))
+        continue
+    field = next((key for key in ['published-online', 'published', 'published-print', 'issued'] if key in message), None)
+    if field is None:
+        findings.append(dict(oa=identifier, status='no_publication_date_field'))
+        continue
+    # With no electronic date, retain the most precise published/print/issued
+    # statement. These must agree at their common precision.
+    if field != 'published-online':
+        dates = [(key, D.precise_date(message[key]['date-parts'])) for key in ['published', 'published-print', 'issued'] if key in message]
+        if any(not (a.startswith(b) or b.startswith(a)) for _, a in dates for _, b in dates):
+            for row in group:
+                hold(row, 'Publisher publication fields disagree; date authority requires a primary edition review.', proof)
+            findings.append(dict(oa=identifier, status='conflicting_publisher_dates', fields=dates))
+            continue
+        field, date = max(dates, key=lambda pair: len(pair[1]))
+    else:
+        date = D.precise_date(message[field]['date-parts'])
+    previous = work.get('publication_date') or str(work.get('publication_year') or '')
+    if date[:4] != previous[:4] or date > today:
+        for row in group:
+            hold(row, f'Publisher publication date {date} conflicts with indexed {previous}; the same-year precision replay cannot adjudicate a year change or future publication.', proof)
+        findings.append(dict(oa=identifier, status='held_year_change_or_future', indexed_date=previous, publisher_date=date))
+        continue
+    review = dict(decision='correct_publication_date', match=dict(oa=identifier, doi=doi),
+                  title=work['title'], previous_date=previous, date=date, reviewed_by=worker, reviewed_on=today,
+                  why='Exact publisher deposit replaces unsupported index date precision or confirms the same date. No creation/registration/acceptance date is used; ordinary appointment, identity, affiliation and edition gates still run.',
+                  work_sha256=digest(work), source=dict(url=record['url'], sha256=record['sha256'], source_file=record['source_file'],
+                  captured=record['captured'], http_status=200, format='crossref_publication_precision_json', date_field=field))
+    destination = source_dir / record['source_file']
+    if destination.exists():
+        assert destination.read_bytes() == raw
+    else:
+        shutil.copy2(out / 'originals' / record['source_file'], destination)
+    try:
+        source_proof = D.publication_precision_original('mbzuai', review)
+        names = _source_names(work)
+        if len(names) != len(source_proof['ordered_byline']) or any(not Name([a]).match(b) for a, b in zip(names, source_proof['ordered_byline'])):
+            raise ValueError('publisher_index_byline_disagreement')
+    except (ValueError, KeyError, TypeError) as error:
+        findings.append(dict(oa=identifier, status='source_binding_needs_review', reason=str(error)))
+        if date != previous:
+            for row in group:
+                hold(row, 'Publisher date differs, but exact article/byline binding requires individual review: ' + str(error) + '.', proof)
+        continue
+    decisions.append(review)
+    findings.append(dict(oa=identifier, status='date_replayed', previous_date=previous, date=date, precision=source_proof['precision'], changed=date != previous))
+
+# A known published edition cannot be replaced by a preferred-source label.
+# Bind complete owned DBLP bylines and original publisher metadata; ask native
+# merge selection for that exact independently eligible DOI, holding a missing
+# target rather than manufacturing its authorship or appointment.
+edition_findings = []
+for item in json.loads((out / 'edition-inventory.json').read_text()):
+    row = next(r for r in by_work[item['oa']] if r['pi'] == item['pi'])
+    pubs = []
+    for pub in item['published']:
+        record = pub['record']
+        names = [re.sub(r'\s+\d{4}$', '', a[0]) for a in record.get('authors', [])]
+        if len(names) == len(row['byline']) and all(Name([a]).match(b) for a, b in zip(names, row['byline'])):
+            pubs.append(pub)
+    dois = sorted({ndoi(value) for pub in pubs for value in pub['record'].get('dois', [])
+                   if ndoi(value) and ndoi(value) != ndoi(row.get('doi'))})
+    if not pubs or len(dois) != 1 or dois[0] not in sources:
+        edition_findings.append(dict(pi=row['pi'], oa=row['oa'], status='published_edition_requires_individual_source_review', possible_dois=dois))
+        continue
+    record = sources[dois[0]]
+    raw = (out / 'originals' / record['source_file']).read_bytes()
+    message = json.loads(raw).get('message') or {}
+    names = [' '.join([a.get('given', ''), a.get('family', '')]).strip() for a in message.get('author', [])]
+    if (ndoi(message.get('DOI')) != dois[0] or len(names) != len(row['byline'])
+            or not all(Name([a]).match(b) for a, b in zip(names, row['byline']))
+            or [norm_title(t) for t in message.get('title', [])] != [norm_title(row['title'])]):
+        edition_findings.append(dict(pi=row['pi'], oa=row['oa'], status='publisher_edition_binding_requires_review', possible_dois=dois))
+        continue
+    key = row['pi'], row['oa']
+    proof = evidence(record, raw, message)
+    if key not in claims:
+        claims[key] = dict(id='mbzuai-r2-edition-' + hashlib.sha256((row['pi'] + row['oa']).encode()).hexdigest()[:16],
+                           pi=row['pi'], match=dict(oa=row['oa'], doi=row['doi']), decision='merge', into=dict(doi=dois[0]),
+                           why='Exact owned title and complete credited byline agree with the original publisher deposit. Prefer this separately eligible published DOI; if its full native record is absent, keep the source claim held. No target record or school affiliation is synthesized.',
+                           reviewed_by=worker, reviewed_at=today, evidence=[proof],
+                           owned_dblp=[dict(pid=p['pid'], key=p['record']['key'], record_sha256=digest(p['record'])) for p in pubs])
+    edition_findings.append(dict(pi=row['pi'], oa=row['oa'], status='preferred_published_target_requested', doi=dois[0]))
+
+date_doc = dict(version=1, school='mbzuai', decisions=decisions)
+claim_doc = dict(version=1, school='mbzuai', decisions=list(claims.values()))
+(out / 'publication-date-review-proposal.json').write_text(json.dumps(date_doc, ensure_ascii=False, indent=2) + '\n')
+(out / 'paper-claim-review-proposal.json').write_text(json.dumps(claim_doc, ensure_ascii=False, indent=2) + '\n')
+summary = dict(complete_publisher_class=complete, publisher_receipts=len(receipts), publisher_targets=len(targets),
+               diagnostic_pilot=options.pilot, receipts_sha256=hashlib.sha256(receipt_path.read_bytes()).hexdigest(),
+               date_reviews=len(decisions), date_statuses=dict(collections.Counter(r['status'] for r in findings)),
+               claim_decisions=dict(collections.Counter(d['decision'] for d in claims.values())),
+               edition_statuses=dict(collections.Counter(r['status'] for r in edition_findings)))
+(out / 'repair-plan.json').write_text(json.dumps(dict(summary=summary, date_findings=findings, edition_findings=edition_findings), ensure_ascii=False, indent=2) + '\n')
+if options.write:
+    for name, doc in [('publication-date-review.json', date_doc), ('paper-claim-review.json', claim_doc)]:
+        destination = P.data_w(name, 'mbzuai')
+        assert destination.resolve().is_relative_to(private)
+        destination.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
+print(json.dumps(summary), flush=True)
