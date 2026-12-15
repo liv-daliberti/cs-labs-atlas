@@ -1596,6 +1596,31 @@ def retained_listing_source(school, listing):
     return None
 
 
+def named_card_profile_links(kit, row, base, names):
+    """The enclosing link of one exactly named faculty-card heading.
+
+    A directory can put the person's name and a long appointment title inside
+    the same anchor. Match its explicit name element, never the title or a
+    neighbouring card. Distinct links for the same printed name stay pending.
+    """
+    from bs4 import BeautifulSoup
+    from lab_websites import capture_body_view
+
+    soup = BeautifulSoup(capture_body_view(row.get('content') or b''), 'html.parser')
+    found = {}
+    for node in soup.select('.profile-name'):
+        name = node.get_text(' ', strip=True)
+        if not name or not any(kit.names.match_one(name, n) for n in names):
+            continue
+        anchor = node.find_parent('a', href=True)
+        if anchor is None:
+            continue
+        url = urljoin(base, anchor['href'])
+        if urlsplit(url).scheme in ('http', 'https') and not social(url):
+            found.setdefault(url, name)
+    return list(found.items()) if len(found) == 1 else []
+
+
 def card_website_links(kit, row, base, names):
     """Links labelled 'Personal Website' / 'Homepage' ... inside the directory card of this PI. A card (CUHK ERG: div.people-wrap) carries the name as a
     plain element and the link text names no one, so the name-anchor scan of the listing misses it (CUHK 2026-11-25: 13 of 50 sampled websites
@@ -1917,7 +1942,9 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
         seen_l = set()
 
         def handle_cards(lu, r, base):
-            for href, txt in card_website_links(kit, r, base, names_) + embedded_roster_homepages(r.get('content') or b'', names_):
+            for href, txt in (named_card_profile_links(kit, r, base, names_)
+                              + card_website_links(kit, r, base, names_)
+                              + embedded_roster_homepages(r.get('content') or b'', names_)):
                 href = unwayback(href)
                 if social(href):
                     continue
@@ -1965,7 +1992,7 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
             profiles.append(prof_)
         for e in [e for q in p.get('periods') or [] for e in q.get('evidence') or []] + [p.get('piBasis') or {}]:
             u = unwayback(e.get('url') or '')
-            if re.search(dom, urlsplit(u).hostname or '') and re.search(r'/(people|faculty|profile|directory)/', u) and \
+            if re.search(dom, urlsplit(u).hostname or '') and re.search(r'/(people|faculty|profiles?|directory)/', u) and \
                     fam and fam.replace(' ', '-') in fold(u):
                 profiles.append(u)
             elif re.search(dom, urlsplit(u).hostname or '') and str(e.get('kind') or '').startswith('unit_listing') and unit_profile_path(u, names_):
@@ -2547,7 +2574,7 @@ def lab_profile_url(p):
             return None
         base = urlsplit(unwayback(ls[0]['url']))
         u = f'{base.scheme}://{base.netloc}{u}'
-    if re.search(r'/(people|faculty|profile|directory)/', u):
+    if re.search(r'/(people|faculty|profiles?|directory)/', u):
         return u
     # Some source-reviewed faculty directories link numeric CMS profile pages
     # (Beihang: /info/1131/3256.htm). The census already recorded this exact
