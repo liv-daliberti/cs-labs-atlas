@@ -21,6 +21,7 @@ def example(monkeypatch):
     receipt = dict(F.SOURCE, sha256=hashlib.sha256(raw).hexdigest())
     monkeypatch.setattr(F, 'SOURCE', receipt)
     db = sqlite3.connect(':memory:')
+    db.execute('create table captures(sha256 text,text text)')
     db.execute('create table live(url text,status int,sha256 text,raw_zlib blob,fetched_at text)')
     db.execute('insert into live values(?,200,?,?,?)',
                (receipt['url'], receipt['sha256'], zlib.compress(raw), receipt['observed']))
