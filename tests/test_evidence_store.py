@@ -214,8 +214,9 @@ def test_backup_loop_skips_a_recent_backup(root, flagged_aa, tmp_path, monkeypat
     bk = tmp_path / 'bk'
     monkeypatch.setattr(E, 'flagged', lambda schools=None: ['aa'])
     out = []
-    E.backup_loop(flagged_aa, bk, every_h=24, once=True, log=out.append)
-    E.backup_loop(flagged_aa, bk, every_h=24, once=True, log=out.append)
+    # This fixture checks backup recency, independent of the shared disk's free space.
+    E.backup_loop(flagged_aa, bk, every_h=24, min_free_gb=0, once=True, log=out.append)
+    E.backup_loop(flagged_aa, bk, every_h=24, min_free_gb=0, once=True, log=out.append)
     assert len(E.backups_of('aa', bk)) == 1 and 'backed_up' in out[0] and out[1:] == []
 
 
