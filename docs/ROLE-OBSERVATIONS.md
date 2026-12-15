@@ -52,3 +52,36 @@ faculty interval, current role, ordinary rank, sole ownership, home or calendar.
 All generic first-person/project/date guards remain unchanged. Full source/API
 material and the original WWW fragment remain private; public inputs retain
 only minimal literal facts and immutable source locators/hashes.
+
+
+# Abbreviated ISCAS institution with its exact scoped identifier
+
+`orcid_self_entered_cas_iscas_ror_employment_start` preserves Qing Xia's literal
+`Institute of Software`, null department, `Associate Professor`, and single
+2024-11-01 start point. The same self-entered employment record supplies ROR
+`033dfsn42`, Beijing and CN. The charter explicitly maps that identifier to
+ISCAS and OpenAlex `I4210128818`; neither the CAS parent nor a similar institute
+can supply this mapping. The distinct proof retains the identifier and checks
+the current charter's exact institute and lineage. No new ROR request is needed.
+Generic full-name, self-source, literal-role, date and interval guards remain.
+This source context supplies no current role from its blank end, faculty span,
+home department, roster calendar or bibliography namespace.
+
+
+# Current personal hosting of research funding
+
+`orcid_self_public_current_personal_research_funding_host_v1` supplies the
+distinct `personal_research_funding_responsibility` basis. Ning Yang's actual
+self-PUBLIC biography states a current CASIA Research Assistant Professor role
+and that she personally hosts two research fundings, naming their research
+topic and two funders. The exact original WWW account link, full public subject,
+source bytes and retrieval receipt bind both assertions to the same person.
+The proof preserves research rank and only the observed 2026 responsibility
+point. The collective laboratory website supplies no personal ownership.
+
+The funders and count are literal reviewed facts, not invented project IDs or
+grant dates. No PI title, sole ownership, own lab, advising, employment interval,
+ordinary rank, home or calendar follows. Past undated project responsibility
+does not establish a shared study-window point with a current research role.
+Existing project-PI, group, advising and historical-date guards stay unchanged;
+full API responses and original XML remain private behind exact source refs.
