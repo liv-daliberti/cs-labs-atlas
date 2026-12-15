@@ -27,6 +27,12 @@ GROUP = 'owned_html_research_group_leadership_v1'
 PROOF = 'academic_research_responsibility'
 THESIS_KIND = 'advises_research_theses'
 GROUP_KIND = 'academic_research_group_leadership'
+NAMED_GROUP_HEADER = 'owned_casia_named_academic_group_header_v1'
+NAMED_GROUP_HEADER_SHA = '114db07198e8a911ce0f6db02b3159ddd3a7649028c2cd0df92add4835e35381'
+NAMED_GROUP_PUBLIC_SHA = 'edfd1bad992f072cdbbce181039cdd6afdd5fac9a0db435c628d4213d262a0e0'
+NAMED_GROUP_EMP_SHA = '4e76e5c2c431c8bab30b06e328e3d5675afa2a0751839637fe3183822011f737'
+NAMED_GROUP_QUOTE = 'Neural Computation and Brain-Computer Interaction Group'
+NAMED_GROUP_LEADERSHIP_QUOTE = '——Leaded by Dr. Huiguang He'
 FUNDING = 'orcid_self_public_current_personal_research_funding_host_v1'
 FUNDING_KIND = 'personal_research_funding_responsibility'
 HTML_FUNDING = 'owned_html_current_personal_research_funding_host_v1'
@@ -348,6 +354,87 @@ def owned_html_personal_funding_host(key, entry, connection, proof):
     return copy.deepcopy(proof)
 
 
+def named_academic_group_header(key, entry, connection, proof):
+    """A named CASIA academic group header, not a doctorate alone or an interval."""
+    fields = {'format', 'source_name', 'ownership', 'group_selector', 'group_quote',
+              'leadership_selector', 'leadership_quote', 'school_context', 'point'}
+    oid = '0000-0002-0684-1711'
+    quote = NAMED_GROUP_QUOTE + ' ' + NAMED_GROUP_LEADERSHIP_QUOTE + ' CASIA'
+    if (key != 'cas' or not isinstance(proof, dict) or set(proof) != fields
+            or proof.get('format') != NAMED_GROUP_HEADER or proof['source_name'] != 'Huiguang He'
+            or entry.get('name') != proof['source_name'] or entry.get('unit') != 'CASIA'
+            or entry.get('role') != 'Dr.' or entry.get('ladder') is not False
+            or entry.get('appointment_rank') != 'other' or entry.get('quote') != quote
+            or proof['group_selector'] != '#header #logo > h3'
+            or proof['leadership_selector'] != '#header #logo > p'
+            or proof['group_quote'] != NAMED_GROUP_QUOTE
+            or proof['leadership_quote'] != NAMED_GROUP_LEADERSHIP_QUOTE
+            or any(k in entry for k in INTERVAL_FIELDS)
+            or entry.get('source_year') is not None or entry.get('years_listed') not in (None, [])
+            or any(k in entry for k in ('json_pointer', 'project_identifier', 'source_asserted_grant_period',
+                'appointment_overlap_supported_years', 'grant_start', 'grant_end', 'current_project_evidence',
+                'structured_role_observation', 'dated_role_observation', 'research_group_leadership',
+                'academic_project_leadership', 'qualified_academic_professorship', 'teaching_role_observation'))):
+        fail('named academic group header needs its literal same-person leadership and original rank other, without bounds')
+    if (entry.get('pi') is not None and (entry['pi'] != entry['name']
+            or entry.get('kind') != GROUP_KIND or entry.get('stage2_review') is not True)):
+        fail('named group basis must retain the same person and academic group responsibility kind')
+    receipt = {k: entry.get(k) for k in ('url', 'sha256', 'observed')}
+    if receipt != dict(url='http://nica.net.cn', sha256=NAMED_GROUP_HEADER_SHA,
+                       observed='2026-12-15T08:03:45'):
+        fail('named group header needs its exact successful original source receipt')
+    binding = proof['ownership']
+    if (not isinstance(binding, dict) or binding.get('source_orcid') != oid
+            or binding.get('source_name') != entry['name'] or binding.get('links') != []
+            or binding.get('public_record') != dict(url=f'https://orcid.org/{oid}/public-record.json',
+                sha256=NAMED_GROUP_PUBLIC_SHA, observed='2026-12-15T08:03:39')):
+        fail('named group header needs the same account\'s original self-PUBLIC literal website')
+    ownership(entry, connection, binding, key)
+    school_context = proof['school_context']
+    school_receipt = dict(url=f'https://orcid.org/{oid}/affiliationGroups.json',
+                          sha256=NAMED_GROUP_EMP_SHA, observed='2026-12-15T08:03:48')
+    if (not isinstance(school_context, dict) or set(school_context) != {'original', 'record_pointer'}
+            or school_context['original'] != school_receipt
+            or school_context['record_pointer'] != '/affiliationGroups/EMPLOYMENT/0/defaultAffiliation'):
+        fail('named group needs its exact same-account scoped institution context, never an employment calendar')
+    try:
+        public = json.loads(original(connection, binding['public_record']))
+        names = public['names']
+        job = json.loads(original(connection, school_receipt))['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+        value = lambda k: (job.get(k) or {}).get('value')
+        valid = (public.get('displayName') == 'Huiguang He' and names['visibility']['visibility'] == 'PUBLIC'
+                 and names['givenNames']['value'] == 'Huiguang' and names['familyName']['value'] == 'He'
+                 and job['source'] == oid and job['sourceName'] == 'Huiguang He'
+                 and job['visibility']['visibility'] == 'PUBLIC' and value('affiliationType') == 'employment'
+                 and value('affiliationName') == 'Institute of Automation' and value('roleTitle') is None
+                 and value('departmentName') is None and value('city') == 'Beijing' and value('country') == 'CN'
+                 and value('disambiguationSource') == 'ROR'
+                 and value('disambiguatedAffiliationSourceId') == 'https://ror.org/022c3hy66'
+                 and all((job.get(k) or {}).get(c) == '' for k in ('startDate', 'endDate') for c in ('year', 'month', 'day')))
+    except (ValueError, KeyError, IndexError, TypeError):
+        fail('named group same-subject institution context is absent or malformed')
+    units = [u for u in S.get(key).get('departments') or [] if u.get('code') == 'CASIA']
+    if (not valid or len(units) != 1 or units[0].get('name') != 'Institute of Automation (自动化研究所)'
+            or 'Institute of Automation I4210112150 (ROR 022c3hy66;' not in S.field(S.get(key), 'ids.ids_note', '')):
+        fail('named academic group must retain the exact scoped CASIA institution identity')
+    document = soup(original(connection, receipt))
+    group = one(document, proof['group_selector'])
+    leader = one(document, proof['leadership_selector'])
+    header = one(document, '#header')
+    anchors = {(a.get_text(' ', strip=True), a['href']) for a in header.select('a[href]')}
+    needed = {('CASIA', 'http://www.ia.cas.cn'), ('Research Staff', 'http://nica.net.cn/people#staff'),
+              ('Graduate Students', 'http://nica.net.cn/people#student'),
+              ('Publications', 'http://nica.net.cn/achievements?cat=publication')}
+    if (group.parent is not leader.parent or flat(group.get_text(' ', strip=True)) != NAMED_GROUP_QUOTE
+            or flat(leader.get_text(' ', strip=True)) != NAMED_GROUP_LEADERSHIP_QUOTE
+            or not needed <= anchors):
+        fail('same original header must bind the personally named academic research group, leader and scoped school')
+    checked = point(proof['point'], entry['observed'], flat(header.get_text(' ', strip=True)), current=True)
+    if entry.get('source_role_observation_point') != checked['date']:
+        fail('named academic group point must be its current header observation')
+    return copy.deepcopy(proof)
+
+
 def academic_role(key, entry, connection, role):
     if (not isinstance(role, dict) or set(role) != {'format', 'source', 'record_pointer',
             'role_quote', 'school_quote', 'context_selector', 'context_quote', 'qualification_start_observation',
@@ -413,6 +500,8 @@ def validate(key, entry, connection):
         return personal_funding_host(key, entry, connection, proof)
     if isinstance(proof, dict) and proof.get('format') == HTML_FUNDING:
         return owned_html_personal_funding_host(key, entry, connection, proof)
+    if isinstance(proof, dict) and proof.get('format') == NAMED_GROUP_HEADER:
+        return named_academic_group_header(key, entry, connection, proof)
     fields = {'format', 'ownership', 'point', 'context_selector', 'context_quote',
               'heading_selector', 'heading_quote', 'academic_role', 'thesis', 'group'}
     if (not isinstance(proof, dict) or set(proof) != fields or proof['format'] not in {THESIS, GROUP}

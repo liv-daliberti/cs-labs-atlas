@@ -95,3 +95,14 @@ rank and the observed 2026 point. The grant categories supply no count, project
 identifier or grant calendar. An August 2025 funding news item does not establish
 a 2025 CASIA role; Zhongguancun teaching and Huiguang He's laboratory remain
 separate. Existing project-PI, group, advising and dated-role rules are unchanged.
+
+`owned_casia_named_academic_group_header_v1` preserves Huiguang He's literal
+`Dr.` and rank `other`. His self-PUBLIC website's exact header names the Neural
+Computation and Brain-Computer Interaction Group and says `Leaded by Dr.
+Huiguang He`, with CASIA, research staff, graduate students and publications.
+The personally named academic research group establishes responsibility;
+the doctorate alone does not. Same-account institute/ROR facts confirm scope,
+while blank employment roles/dates provide no title or calendar. The proof
+returns only observed-2026 academic group responsibility. Copyright 2014 is
+not a role start or last-update date; no professor/researcher title, sole lab
+ownership, student entity, global identifier, home or roster year is inferred.

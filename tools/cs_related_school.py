@@ -1686,8 +1686,8 @@ def reviewed_pi_basis(key):
     student_proofs = []
     for e in entries:
         if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility'):
-            from academic_research_responsibility import THESIS, GROUP, FUNDING, HTML_FUNDING
-            expected_formats = {'advises_research_theses': {THESIS}, 'academic_research_group_leadership': {GROUP},
+            from academic_research_responsibility import THESIS, GROUP, FUNDING, HTML_FUNDING, NAMED_GROUP_HEADER
+            expected_formats = {'advises_research_theses': {THESIS}, 'academic_research_group_leadership': {GROUP, NAMED_GROUP_HEADER},
                                 'personal_research_funding_responsibility': {FUNDING, HTML_FUNDING}}[e['kind']]
             if (e.get('academic_research_responsibility') or {}).get('format') not in expected_formats:
                 raise SystemExit('qualified academic research responsibility needs its exact distinct source proof')
