@@ -13,6 +13,8 @@ export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/brown-paper-snapshots/${SLURM_JOB_ID:?}"
 trap snapshot_remove EXIT
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 : "${BROWN_REPORT:?}" "${BROWN_PRIVATE_ROOT:?}"
+export SQLITE_TMPDIR="$BROWN_REPORT/sqlite-temp-${SLURM_JOB_ID}"
+mkdir -p "$SQLITE_TMPDIR"
 recipe="$CS_ATLAS_SNAPSHOT/reports/papers/brown-20261214"
 export CS_ATLAS_CODE="$BROWN_PRIVATE_ROOT"
 export CS_ATLAS_HIERARCHY="$BROWN_PRIVATE_ROOT/hierarchy"
