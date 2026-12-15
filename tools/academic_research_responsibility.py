@@ -290,6 +290,8 @@ def validate(key, entry, connection):
                 or not re.search(r'(?i)research\s+group\s+leader|head of .{1,40}?group', group['role_quote'])
                 or not re.search(r'(?i)research|lab|hci|network', group['group_quote'])):
             fail('needs the actual same-block academic research-group leadership, unit and school')
+        if proof['point']['kind'] in {'explicit_role_start', 'explicit_role_end'} and not group['record_heading']:
+            fail('a historical group role needs its bounded original role-record heading')
         # A role record is bounded by its next peer heading; dates in adjacent jobs cannot qualify it.
         if group['record_heading']:
             headings = [n for n in context.find_all(re.compile(r'^h[1-6]$'))

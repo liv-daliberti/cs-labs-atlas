@@ -140,6 +140,17 @@ def test_adjacent_foreign_job_date_cannot_date_research_group_role(monkeypatch):
         A.validate('tudarmstadt', entry, connection)
 
 
+def test_historical_group_cannot_drop_record_heading_and_borrow_an_adjacent_foreign_date(monkeypatch):
+    entry, connection, _, _ = witness(monkeypatch, 'group')
+    proof = entry[A.PROOF]
+    proof['group']['record_heading'] = None
+    proof['context_quote'] += ' Professor at Elsewhere University May 2022 – Dec. 2025'
+    proof['point'].update(date='2025-12', date_quote='Dec. 2025')
+    entry['source_role_observation_point'] = '2025-12'
+    with pytest.raises(SystemExit, match='bounded original role-record heading'):
+        A.validate('tudarmstadt', entry, connection)
+
+
 def test_current_role_point_does_not_reuse_an_old_qualification_year(monkeypatch):
     entry, connection, _, _ = witness(monkeypatch, 'current')
     entry[A.PROOF]['point']['date'] = '2018'
