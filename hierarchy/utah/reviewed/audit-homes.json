@@ -2,10 +2,10 @@
  "school": "utah",
  "cls": "homes",
  "stage": "3",
- "drawn_at": "2026-12-12T15:07:44Z",
+ "drawn_at": "2026-12-15T22:36:23Z",
  "seed": "de35039e8733",
  "n": 50,
- "worker": "claude-s3-1212-homes-worker",
+ "worker": "codex-utah-s34-papers-20261215",
  "population": {
   "Rajeev Balasubramonian": "42718dffca8ba820",
   "Martin Berzins": "42718dffca8ba820",
@@ -92,7 +92,6 @@
   "Mark Gillespie": "42718dffca8ba820",
   "Yue Jiang": "42718dffca8ba820",
   "Jenny Lin": "42718dffca8ba820",
-  "Weiyu Liu": "ea1d756b45b152c4",
   "Fuheng Zhao": "42718dffca8ba820",
   "Joshua Levine": "42718dffca8ba820",
   "Benjie Wang": "42718dffca8ba820",
@@ -192,469 +191,519 @@
   "Shandian Zhe",
   "Shireen Elhabian",
   "Sneha Kasera",
+  "Srikumar Ramalingam",
   "Stephen A. Mascaro",
   "Tamara Denning",
   "Tom Henderson",
   "Tommaso Lenzi",
   "Valerio Pascucci",
-  "Vijay Nagarajan",
-  "Vivek Srikumar",
+  "Vineet Pandey",
   "Yi Zhou",
   "Yu Xiang"
  ],
- "sample_hash": "cfc18ee34ffb19b3",
- "reviewer": "claude-s3-1212-utah-homes-reviewer-r1",
+ "sample_hash": "7dddffe117a739a7",
+ "reviewer": "codex-utah-independent-role-final-audits-20261215",
  "verdicts": [
   {
    "name": "Anton Burtsev",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Anton Burtsev Associate Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Anton Burtsev with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Bao Wang",
    "verdict": "pass",
-   "evidence": "https://www.math.utah.edu/~bwang/ (sha af3821639ae4...) quote: 'looking for graduate students in mathematics and computer science and postdocs in mathematics'; and SCI listing https://web.archive.org/web/20260102215712id_/https://sci.utah.edu/people/ (sha 4ac5997629f9...) 'Dr. Bao Wang Assistant Professor in Mathematics'. His group page sits on math.utah.edu with a math address; Mathematics holds. No contrary source.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual SCI entry explicitly says Assistant Professor in Mathematics; SCI institute membership is not treated as the home department. Original source https://web.archive.org/web/20260102215712id_/https://sci.utah.edu/people/ | SHA256 4ac5997629f9bc2ae1ef67b5269fe251b714716f5764326679a563a93a877f9a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "016a17f421806152",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Behrouz Farhang-Boroujeny",
    "verdict": "pass",
-   "evidence": "https://www.ece.utah.edu/faculty/ (sha 0e473c988790...) quote verified with page.py quote: 'Behrouz Farhang Professor'. Entry in the unit's own faculty listing, matching the row's home department.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual ECE faculty roster names Behrouz Farhang,Professor,farhang@ece.utah.edu,MEB3240,within its own departmental roster. Original source https://www.ece.utah.edu/faculty/ | SHA256 0e473c988790879f0363c14af1fc33432ca05fa50b38525981ffa223f081d92d | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "8c462b4a45d5a6c3",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Blair Sullivan",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Blair Sullivan Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Blair Sullivan with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Bob Kessler",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20210415090130id_/https://www.cs.utah.edu/people/faculty/ (sha c76c2d85e718...) quote verified with page.py quote: 'Bob Kessler Professor'. Archived listing only; no longer on the current page, no contrary source, so the recorded home holds for their years.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual2021CSfaculty roster names BobKessler,Professor,kessler@cs.utah.edu,systems/softwareengineering. Historical source is read as dated evidence. Original source https://web.archive.org/web/20210415090130id_/https://www.cs.utah.edu/people/faculty/ | SHA256 c76c2d85e718b58f87a648d558e2ac4815443e15290344d6ee601487622a46b6 | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "495ff0aa4b67f93b",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Brian R. Baucom",
    "verdict": "pass",
-   "evidence": "https://psych.utah.edu/people/faculty/baucom-brian.php (sha a9dd34df88aa...) quote: 'BRIAN BAUCOM, PH.D. PROFESSOR, CLINICAL PSYCHOLOGY' on the Department of Psychology site; so Psychology.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual Psychology profile names Brian Baucom,Professor,Clinical Psychology,brian.baucom@utah.edu. Original source https://psych.utah.edu/people/faculty/baucom-brian.php | SHA256 a9dd34df88aac3f7f3959fa2d5ac0c6d2f804d7e902a9e8c3502c743dbb471cd | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "53e24599f5515431",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Bruce E. Bray",
    "verdict": "pass",
-   "evidence": "https://medicine.utah.edu/dbmi/people/faculty (sha 8fbc50cb37bc...) quote verified with page.py quote: 'Bruce E. Bray, MD Professor (Clinical) Emeritus'. He is on the DBMI faculty list as an emeritus clinical professor; home stays Biomedical Informatics.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual Biomedical Informatics faculty roster names Bruce E.Bray,Professor(Clinical)Emeritus; recorded department agrees with the page unit. Original source https://medicine.utah.edu/dbmi/people/faculty | SHA256 8fbc50cb37bc250223494d1087808318148a4a913ac6235c520f07d7706fe3d8 | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "e53511e7991866ef",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Carlos H. Mastrangelo",
    "verdict": "pass",
-   "evidence": "https://www.ece.utah.edu/faculty/ (sha 0e473c988790...) quote verified with page.py quote: 'Carlos Mastrangelo USTAR Professor'. Entry in the unit's own faculty listing, matching the row's home department.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual ECE roster names Carlos Mastrangelo,USTARProfessor,carlos.mastrangelo@utah.edu and microfabricatedsystems research. Original source https://web.archive.org/web/20200613223431id_/https://www.ece.utah.edu/faculty | SHA256 1688b0e36d9d2d70e08f368c2ee2ab9543aed9cf5b7e17a32ca84e562044150c | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "ffb749459972ba5c",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Charlene R. Weir",
    "verdict": "pass",
-   "evidence": "https://medicine.utah.edu/dbmi/people/faculty (sha 8fbc50cb37bc...) quote verified with page.py quote: 'Charlene R. Weir, PhD, RN, FACMI Research Professor Emeritus'. Listed on the DBMI faculty page as emeritus; home stays Biomedical Informatics.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual2016DBMI source explicitly says CharleneWeir is Associate Professor in the Department of Biomedical Informatics at Utah. Original source https://web.archive.org/web/20161111051117id_/http://medicine.utah.edu:80/dbmi/people/ | SHA256 86338703dfb4b1082ea7fbcd04e1059e9f70c1a25e9b2396c2b50124bb9c14b5 | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "09a9d51e06cb1d21",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Chenglu Li",
    "verdict": "pass",
-   "evidence": "https://profiles.faculty.utah.edu/u6053305 (sha c3b9b753f4b2...) quote: 'Assistant Professor Educational Psychology15 Aug 2023 - present' under Institutional Appointments; so Educational Psychology.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual named official profile explicitly gives Assistant Professor,Educational Psychology,chenglu.li@utah.edu. Original source https://profiles.faculty.utah.edu/u6053305 | SHA256 c3b9b753f4b2c500c84ac89c333a15b53636c8de52ef8af72321f5065b767543 | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "3ea0d504181448a6",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Christopher Johnson",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Christopher Johnson Distinguished Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Christopher Johnson with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Chun Yuan",
    "verdict": "pass",
-   "evidence": "https://www.bme.utah.edu/profile/?unid=u6004102 (sha c05db476afe5...) quote: 'Professor and Vice Chair for Research in the Department of Radiology and Imaging Sciences'. The same page heads him 'Adjunct Professor' (BME), so BME is secondary and Radiology is the ladder home.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual named BME-hosted profile explicitly locates his Professor/ViceChairforResearch appointment in Radiology and Imaging Sciences; host department is not substituted for that literal role. Original source https://www.bme.utah.edu/profile/?unid=u6004102 | SHA256 c05db476afe52d4d0c386609b77f9d88c5f5ec95f1015a59d0018711eadcf8fb | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "6c475f4525291c53",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Daniel Brown",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Daniel Brown Assistant Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Daniel Brown with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Eliane Wiese",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Eliane Wiese Assistant Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Eliane Wiese with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Eric Eide",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Eric Eide Research Associate Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Eric Eide with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Frédéric Noo",
    "verdict": "pass",
-   "evidence": "https://medicine.utah.edu/faculty/frederic-noo (sha 700514a6988b...) quote: 'Departments Primary - Radiology & Imaging Sciences' with 'Professor, Tenured' on the same page; so Radiology.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual named Medicine profile explicitly states Departments Primary-Radiology & Imaging Sciences,Professor,Tenured. Original source https://medicine.utah.edu/faculty/frederic-noo | SHA256 700514a6988b53d39af6248aab894bb879a8461e4c716a62bae2174f0cec2052 | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "13ebc18cd07c8f89",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Gianfranco Doretto",
    "verdict": "pass",
-   "evidence": "https://medicine.utah.edu/dbmi/people/faculty (sha 8fbc50cb37bc...) quote verified with page.py quote: 'Gianfranco Doretto, PhD Professor'. Also SCI listing 'Dr. Gianfranco Doretto Professor, Department of Biomedical Informatics'. Ladder home is the Biomedical Informatics faculty list.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual SCI entry explicitly states Professor,DepartmentofBiomedicalInformatics; SCI institute is not substituted for the stated home. Original source https://web.archive.org/web/20260102215712id_/https://sci.utah.edu/people/ | SHA256 4ac5997629f9bc2ae1ef67b5269fe251b714716f5764326679a563a93a877f9a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "0759d206e3db11cf",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Jeff Phillips",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Jeff Phillips Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Jeff Phillips with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "John Regehr",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'John Regehr Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names John Regehr with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Jun Xu",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Jun Xu Associate Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Jun Xu with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Kam K. Leang",
    "verdict": "pass",
-   "evidence": "https://www.mech.utah.edu/directory/faculty/ (sha d57a2fcecac6...) quote verified with page.py quote: 'Kam K. Leang Professor'. Entry in the unit's own faculty listing, matching the row's home department.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual MechanicalEngineering directory names KamK.Leang,Professor,kam.k.leang@utah.edu and DARC lab. Original source https://web.archive.org/web/20200921074825id_/https://www.mech.utah.edu/directory/faculty/ | SHA256 1f395f83501aa2cc12358265a4fcad4620e1f97be29a8bfe24f757303fe5b5cc | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "0bf6aef574043622",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Karen Eilbeck",
    "verdict": "pass",
-   "evidence": "https://medicine.utah.edu/dbmi/people/faculty (sha 8fbc50cb37bc...) quote verified with page.py quote: 'Karen Eilbeck, MSc, PhD, FACMI Professor'. Entry in the unit's own faculty listing, matching the row's home department.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual DBMI faculty roster names KarenEilbeck,MSc,PhD,FACMI,Professor within the Department of Biomedical Informatics. Original source https://medicine.utah.edu/dbmi/people/faculty | SHA256 8fbc50cb37bc250223494d1087808318148a4a913ac6235c520f07d7706fe3d8 | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "e53511e7991866ef",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Kenneth Marino",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Kenneth Marino Assistant Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "ActualSeptember2026CSfaculty card names KennethMarino,AssistantProfessor,kenneth.marino@utah.edu without incoming qualifier; earlier future cards are not the home proof. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Kensaku Kawamoto",
    "verdict": "pass",
-   "evidence": "https://medicine.utah.edu/dbmi/people/faculty (sha 8fbc50cb37bc...) quote verified with page.py quote: 'Kensaku Kawamoto, MD, PhD, MHS, FACMI, FAMIA Professor'. Entry in the unit's own faculty listing, matching the row's home department.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual DBMI faculty roster names KensakuKawamoto,MD,PhD,MHS,FACMI,FAMIA,Professor in that unit. Original source https://medicine.utah.edu/dbmi/people/faculty | SHA256 8fbc50cb37bc250223494d1087808318148a4a913ac6235c520f07d7706fe3d8 | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "e53511e7991866ef",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Luis Garcia",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Luis Garcia Assistant Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Luis Garcia with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Mary Hall",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Mary Hall Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Mary Hall with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Massood Tabib-Azar",
    "verdict": "pass",
-   "evidence": "https://www.ece.utah.edu/faculty/ (sha 0e473c988790...) quote verified with page.py quote: 'Massood Tabib-Azar USTAR Professor'. Entry in the unit's own faculty listing, matching the row's home department.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual ECE roster names MassoodTabib-Azar,USTARProfessor,azar.m@utah.edu,NEMSresearch. Original source https://web.archive.org/web/20200613223431id_/https://www.ece.utah.edu/faculty | SHA256 1688b0e36d9d2d70e08f368c2ee2ab9543aed9cf5b7e17a32ca84e562044150c | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "ffb749459972ba5c",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Michael S. Zhdanov",
    "verdict": "pass",
-   "evidence": "https://profiles.faculty.utah.edu/u0031366 (sha 57730f1bee44...) quote: 'MICHAEL ZHDANOV Distinguished Professor Geology & Geophysics'; so Geology and Geophysics.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual official profile explicitly names MichaelZhdanov,DistinguishedProfessor,Geology & Geophysics. Original source https://profiles.faculty.utah.edu/u0031366 | SHA256 57730f1bee449a75f777421eceb655a69a838f76c46223856f1cf1b9991a7f8e | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "3eaae99e77408b19",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Mingxi Liu",
    "verdict": "pass",
-   "evidence": "https://www.ece.utah.edu/faculty/ (sha 0e473c988790...) quote verified with page.py quote: 'Mingxi Liu Associate Professor'. Entry in the unit's own faculty listing, matching the row's home department.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual ECE faculty roster names MingxiLiu,AssistantProfessor,mingxi.liu@utah.edu,power/controlsystems. Original source https://web.archive.org/web/20200613223431id_/https://www.ece.utah.edu/faculty | SHA256 1688b0e36d9d2d70e08f368c2ee2ab9543aed9cf5b7e17a32ca84e562044150c | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "ffb749459972ba5c",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Morteza Fayazi",
    "verdict": "pass",
-   "evidence": "https://www.ece.utah.edu/faculty/ (sha 0e473c988790...) quote verified with page.py quote: 'Morteza Fayazi Assistant Professor'. Entry in the unit's own faculty listing, matching the row's home department.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual ECE faculty roster names MortezaFayazi,AssistantProfessor,m.fayazi@utah.edu and electronicdesignautomationresearch. Original source https://web.archive.org/web/20260122232812id_/https://www.ece.utah.edu/faculty/ | SHA256 9efe18d7de2d7c2e5c8181db6f79d73809eea4bf9edc4eb43434d66375a0f71c | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "ffab3bdfe60cc05a",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Olivia R. Liu Sheng",
    "verdict": "pass",
-   "evidence": "Only the archived page https://web.archive.org/web/20220122195820id_/https://faculty.utah.edu/u0358028-Olivia_Sheng/hm/index.hml (sha ae35e0819e14...) quote: 'Olivia Sheng Presidential Professor, Emma Eccles Jones President's Chair in Business, Department of Operations and Information Systems'. Live profile and Eccles team URLs I tried returned 404; nothing contradicts it.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained named Utah faculty profile states PresidentialProfessor/InformationSystemsChair at the DavidEcclesSchoolofBusiness and directsGKMC. It does not prove a different home from the recorded OperationsandInformationSystems unit. Original source https://web.archive.org/web/20220122195820id_/https://faculty.utah.edu/u0358028-Olivia_Sheng/hm/index.hml | SHA256 ae35e0819e145fee2f3b34f4f5330eb1098c92a3aa551838da51a130c6a4cd27 | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "0cbf6de0852347c1",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Paul Jen-Hwa Hu",
    "verdict": "pass",
-   "evidence": "https://eccles.utah.edu/team/paul-hu/ (sha 9793081b68bf...) quote: 'E.R. Dumke Jr. Presidential Endowed Chair in Business Department of Operations and Information Systems' plus 'Faculty, Tenure Track'; so Operations and Information Systems.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual Eccles profile explicitly states PaulJ.Hu is endowedChairProfessor in the DepartmentofOperationsandInformationSystems. Original source https://eccles.utah.edu/team/paul-hu/ | SHA256 9793081b68bf9a7119d7d961cc3c458f0169142e9ed17701a11805184365e7fb | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table live. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "a16e18dc7ef8af98",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Paul Rosen",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Paul Rosen Associate Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Paul Rosen with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Pavel Panchekha",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Pavel Panchekha Associate Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Pavel Panchekha with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Rajeev Balasubramonian",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Rajeev Balasubramonian Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Rajeev Balasubramonian with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Richard Brown",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Richard Brown Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retainedCSfaculty roster names RichardBrown,Professor,brown@utah.edu and circuit/sensorresearch. The source read does not prove another primary home; this pass is of recorded evidence,not a broader exclusive-primary claim. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Robert Ricci",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Robert Ricci Research Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Robert Ricci with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Ross M. Walker",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20200613223431id_/https://www.ece.utah.edu/faculty (sha 1688b0e36d9d...) quote verified with page.py quote: 'Ross Walker Associate Professor'. Archived listing only; no longer on the current page, no contrary source, so the recorded home holds for their years.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual ECE faculty roster names RossWalker,AssociateProfessor,ross.walker@utah.edu,mixed-signalcircuitresearch. Original source https://web.archive.org/web/20200613223431id_/https://www.ece.utah.edu/faculty | SHA256 1688b0e36d9d2d70e08f368c2ee2ab9543aed9cf5b7e17a32ca84e562044150c | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "ffb749459972ba5c",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Shandian Zhe",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Shandian Zhe Associate Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Shandian Zhe with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Shireen Elhabian",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Shireen Elhabian Associate Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Shireen Elhabian with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Sneha Kasera",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Sneha Kasera Director & Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Sneha Kasera with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
+  },
+  {
+   "name": "Srikumar Ramalingam",
+   "verdict": "pass",
+   "fixed": false,
+   "evidence": "Actual retainedCSfaculty source names SrikumarRamalingam in its AdjunctFaculty list. This is a read of the recorded institutional evidence,not an assertion of a current ladder appointment; it does not prove a different home unit. Original source https://web.archive.org/web/20250401110642id_/https://www.cs.utah.edu/people/faculty/ | SHA256 7f6ccf6c9a7b8aa180b53b2d3e301486109bdc32216af178b6f986504fec3655 | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "c2f9415bbd31ffab",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
+   "seed": "de35039e8733",
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Stephen A. Mascaro",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20200921074825id_/https://www.mech.utah.edu/directory/faculty/ (sha 1f395f83501a...) quote verified with page.py quote: 'Stephen Mascaro Associate Professor'. Archived listing only; no longer on the current page, no contrary source, so the recorded home holds for their years.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual MechanicalEngineering roster names StephenMascaro,AssociateProfessor,smascaro@eng.utah.edu,BioRobotics,MEKoffice/lab. Original source https://web.archive.org/web/20200921074825id_/https://www.mech.utah.edu/directory/faculty/ | SHA256 1f395f83501aa2cc12358265a4fcad4620e1f97be29a8bfe24f757303fe5b5cc | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "0bf6aef574043622",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Tamara Denning",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20220422120808id_/http://www.cs.utah.edu/people/faculty/ (sha be8596c2cbbb...) quote verified with page.py quote: 'Tamara Denning Assistant Professor'. Archived listing only; no longer on the current page, no contrary source, so the recorded home holds for their years.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual2022CSfaculty roster names TamaraDenning,AssistantProfessor,tdenning@cs.utah.edu,security/privacy. Historical source is not promoted to a current appointment. Original source https://web.archive.org/web/20220422120808id_/http://www.cs.utah.edu/people/faculty/ | SHA256 be8596c2cbbb938c8654be2a9a4a8bb96dc71ee5624b98f2be1d70b458ef77fb | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "6d73d9b21556447f",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Tom Henderson",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Tom Henderson Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Tom Henderson with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Tommaso Lenzi",
    "verdict": "pass",
-   "evidence": "https://www.mech.utah.edu/directory/faculty/ (sha d57a2fcecac6...) quote verified with page.py quote: 'Tommaso Lenzi Associate Professor'. Entry in the unit's own faculty listing, matching the row's home department.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual MechanicalEngineering roster names TommasoLenzi,AssistantProfessor,t.lenzi@utah.edu,BionicEngineeringLaboratory. Original source https://web.archive.org/web/20200921074825id_/https://www.mech.utah.edu/directory/faculty/ | SHA256 1f395f83501aa2cc12358265a4fcad4620e1f97be29a8bfe24f757303fe5b5cc | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "0bf6aef574043622",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Valerio Pascucci",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Valerio Pascucci Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Valerio Pascucci with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
-   "name": "Vijay Nagarajan",
+   "name": "Vineet Pandey",
    "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Vijay Nagarajan Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual retained Kahlert SchoolofComputing faculty roster names Vineet Pandey with the printed faculty role and institutional contact/research entry. The independently read page/unit context does not prove another home department. Original source https://web.archive.org/web/20260904085122id_/https://www.cs.utah.edu/people/faculty/ | SHA256 13f3537a16e7e4ca1c40ecf8f91dd2e2fa0b28a724f5bfef5be654df2cc3258a | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/listings/raw/captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "42718dffca8ba820",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
-  },
-  {
-   "name": "Vivek Srikumar",
-   "verdict": "pass",
-   "evidence": "https://www.cs.utah.edu/people/faculty/ (sha dc27f6e266cd...) quote verified with page.py quote: 'Vivek Srikumar Professor'. The person's own entry in the CS (Kahlert School of Computing) faculty listing; consistent with the row.",
-   "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
-   "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Yi Zhou",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20200613223431id_/https://www.ece.utah.edu/faculty (sha 1688b0e36d9d...) quote verified with page.py quote: 'Yi Zhou Assistant Professor'. Archived listing only; no longer on the current page, no contrary source, so the recorded home holds for their years.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual ECE faculty roster names YiZhou,AssistantProfessor,yi.zhou@utah.edu,ML/optimization/signalprocessing. Original source https://web.archive.org/web/20200613223431id_/https://www.ece.utah.edu/faculty | SHA256 1688b0e36d9d2d70e08f368c2ee2ab9543aed9cf5b7e17a32ca84e562044150c | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "ffb749459972ba5c",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   },
   {
    "name": "Yu Xiang",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20200613223431id_/https://www.ece.utah.edu/faculty (sha 1688b0e36d9d...) quote verified with page.py quote: 'Yu Xiang Assistant Professor'. Archived listing only; no longer on the current page, no contrary source, so the recorded home holds for their years.",
    "fixed": false,
-   "reviewed_by": "claude-s3-1212-utah-homes-reviewer-r1",
+   "evidence": "Actual ECE faculty roster names YuXiang,AssistantProfessor,yu.xiang@utah.edu,statisticalsignalprocessing/informationtheory. Original source https://web.archive.org/web/20200613223431id_/https://www.ece.utah.edu/faculty | SHA256 1688b0e36d9d2d70e08f368c2ee2ab9543aed9cf5b7e17a32ca84e562044150c | artifact /n/fs/resemble/homogenizing-science/scratch/utah-s34-papers-20261215/overlay-role-final/school-data/utah/raw/school-captures.sqlite table captures. Original bytes hash-verified before HTTPgzip decoding; full named entry and unit context read independently.",
+   "reviewed_row_fingerprint": "ffb749459972ba5c",
+   "reviewed_by": "codex-utah-independent-role-final-audits-20261215",
    "seed": "de35039e8733",
-   "sample_hash": "cfc18ee34ffb19b3"
+   "sample_hash": "7dddffe117a739a7"
   }
  ],
- "reviewed_at": "2026-12-12T15:13:17Z"
+ "reviewed_at": "2026-12-15T22:47:55Z"
 }
