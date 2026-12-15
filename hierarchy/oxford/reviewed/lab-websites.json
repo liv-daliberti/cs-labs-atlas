@@ -3789,8 +3789,8 @@
   {
    "pi": "Dan Olteanu",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:29+00:00",
    "checks": [
     {
@@ -3911,6 +3911,18 @@
      "at": "2026-11-10T03:54:22+00:00",
      "result": "ok_wayback",
      "sha256": "95be3ff8caf585f8329149abfe0cd9678eb11ba588ea0e09c0e126c19c1f42d6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20180903211336id_/http://www.cs.ox.ac.uk/dan.olteanu/team.html",
+     "at": "2026-12-15T22:38:43.389725+00:00",
+     "sha256": "4ebc7da32a53889e89daaecbca25450eb23511b6d457491f752aeefc9328651f",
+     "name_quote": "Dan Olteanu",
+     "tie_quote": "Department of Computer Science, University of Oxford",
+     "reviewer": "codex-ncsu-20261214",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The selected Cornell Database Group is a different institution and is not his Oxford group. Replace it with the actual retained2018 Oxford research-group team page; the historical snapshot belongs to this school window. The present Zurich FDB site is separately retained and is not certified as an Oxford group."
     }
    ],
    "places_checked": [
@@ -3929,11 +3941,11 @@
    "checked_at": "2026-11-10T03:54:22+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://www.cs.cornell.edu/bigreddata/index.php",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "url": "https://web.archive.org/web/20180903211336id_/http://www.cs.ox.ac.uk/dan.olteanu/team.html",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
    "listed_on": "http://www.cs.ox.ac.uk/people/Dan.Olteanu",
-   "sha256": "583639d309ba28976e0f3ab149b3e7a60d6beb043581f5d8d22c0c436d1b1403",
+   "sha256": "4ebc7da32a53889e89daaecbca25450eb23511b6d457491f752aeefc9328651f",
    "evidence": {
     "url": "http://www.cs.cornell.edu/bigreddata/index.php",
     "sha256": "583639d309ba28976e0f3ab149b3e7a60d6beb043581f5d8d22c0c436d1b1403",
@@ -3942,17 +3954,20 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.cs.cornell.edu/bigreddata/index.php",
-     "at": "2026-11-10T03:54:21+00:00",
-     "result": "listed",
-     "anchor": "Cornell Database Group",
-     "on": "http://www.cs.ox.ac.uk/people/Dan.Olteanu"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20180903211336id_/http://www.cs.ox.ac.uk/dan.olteanu/team.html",
+     "at": "2026-12-15T22:38:43.389725+00:00",
+     "sha256": "4ebc7da32a53889e89daaecbca25450eb23511b6d457491f752aeefc9328651f",
+     "name_quote": "Dan Olteanu",
+     "tie_quote": "Department of Computer Science, University of Oxford",
+     "reviewer": "codex-ncsu-20261214",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The selected Cornell Database Group is a different institution and is not his Oxford group. Replace it with the actual retained2018 Oxford research-group team page; the historical snapshot belongs to this school window. The present Zurich FDB site is separately retained and is not certified as an Oxford group."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "https://www.cs.ox.ac.uk/dan.olteanu/",
     "replaced_sha256": "810c6fa2f2b914b75d8aa94d76b924e8e6fe6a23904e7b31840ca76fbb4fa6c2",
@@ -3963,8 +3978,21 @@
     "alumni_page": null,
     "pubs_page": "http://www.cs.ox.ac.uk/dan.olteanu/publications.html"
    },
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The selected Cornell Database Group is a different institution and is not his Oxford group. Replace it with the actual retained2018 Oxford research-group team page; the historical snapshot belongs to this school window. The present Zurich FDB site is separately retained and is not certified as an Oxford group.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.cs.cornell.edu/bigreddata/index.php",
+    "rejected_url": null
+   },
+   "verification_quote": "department of computer science university of oxford dan olteanu team dan olteanu research group the past and current team in pictures current m",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "The selected Cornell Database Group is a different institution and is not his Oxford group. Replace it with the actual retained2018 Oxford research-group team page; the historical snapshot belongs to this school window. The present Zurich FDB site is separately retained and is not certified as an Oxford group."
+   }
   },
   {
    "pi": "Luke Ong",
@@ -7065,8 +7093,14 @@
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name.",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name."
+   }
   },
   {
    "pi": "Michael Bronstein",
@@ -7313,8 +7347,8 @@
   {
    "pi": "Ronnie Clark",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:05:46+00:00",
    "checks": [
     {
@@ -7352,7 +7386,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://pixl.cs.ox.ac.uk",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -7380,8 +7414,14 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The selected PIXL root explicitly says it is led by Ronald Clark at Oxford. The official Ronnie Clark profile gives his ronald.clark Oxford address and links this exact lab, establishing the Ronnie/Ronald binding.",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "The selected PIXL root explicitly says it is led by Ronald Clark at Oxford. The official Ronnie Clark profile gives his ronald.clark Oxford address and links this exact lab, establishing the Ronnie/Ronald binding."
+   }
   },
   {
    "pi": "Giuseppe De Giacomo",
@@ -9263,8 +9303,8 @@
   {
    "pi": "Antonis Papachristodoulou",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:06:03+00:00",
    "checks": [
     {
@@ -9391,7 +9431,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://sysos.eng.ox.ac.uk/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://sysos.eng.ox.ac.uk/our-group",
    "alumni_page": null,
    "pubs_page": null,
@@ -9425,8 +9465,14 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name.",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name."
+   }
   },
   {
    "pi": "Brent D. Mittelstadt",
@@ -9613,8 +9659,8 @@
   {
    "pi": "David De Roure",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-10T05:06:10+00:00",
    "checks": [
     {
@@ -9819,6 +9865,18 @@
      "at": "2026-11-10T01:02:41+00:00",
      "result": "ok_wayback",
      "sha256": "9175195ae2eb9f29f4b17e8497c300df186ec7530c40619be701cbbc287de45f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://davidderoure.github.io/",
+     "at": "2026-12-15T22:38:43.389725+00:00",
+     "sha256": "b80bbb14ca4bba46e93da3c67b2dbb02911e1f563f936bc3bd98ff759bddcb03",
+     "name_quote": "David De Roure",
+     "tie_quote": "David is Professor of e-Research at the University of Oxford",
+     "reviewer": "codex-ncsu-20261214",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Replace the AIMS doctoral-training centre, which is not his own lab, with his own named homepage. Its first-person professional description explicitly identifies the Oxford appointment and links his Oxford academic profile."
     }
    ],
    "places_checked": [
@@ -9840,14 +9898,14 @@
    "checked_at": "2026-11-10T01:02:41+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://aims.robots.ox.ac.uk/",
-   "kind": "lab_site",
+   "url": "https://davidderoure.github.io/",
+   "kind": "pi_homepage",
    "people_page": "https://aims.robots.ox.ac.uk/academics",
    "alumni_page": "https://aims.robots.ox.ac.uk/alumni",
    "pubs_page": "https://aims.robots.ox.ac.uk/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://eng.ox.ac.uk/people/david-de-roure",
-   "sha256": "d71cba5512f16d5b295daebc001d600cde1cf682f48b5b572f4037ca9176d1b3",
+   "sha256": "b80bbb14ca4bba46e93da3c67b2dbb02911e1f563f936bc3bd98ff759bddcb03",
    "evidence": {
     "url": "https://aims.robots.ox.ac.uk/",
     "sha256": "d71cba5512f16d5b295daebc001d600cde1cf682f48b5b572f4037ca9176d1b3",
@@ -9856,19 +9914,35 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://aims.robots.ox.ac.uk/",
-     "at": "2026-11-10T01:01:35+00:00",
-     "result": "listed",
-     "anchor": "Laboratory for AI Security Research",
-     "on": "https://eng.ox.ac.uk/people/david-de-roure"
+     "source": "web_search_reviewed",
+     "url": "https://davidderoure.github.io/",
+     "at": "2026-12-15T22:38:43.389725+00:00",
+     "sha256": "b80bbb14ca4bba46e93da3c67b2dbb02911e1f563f936bc3bd98ff759bddcb03",
+     "name_quote": "David De Roure",
+     "tie_quote": "David is Professor of e-Research at the University of Oxford",
+     "reviewer": "codex-ncsu-20261214",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Replace the AIMS doctoral-training centre, which is not his own lab, with his own named homepage. Its first-person professional description explicitly identifies the Oxford appointment and links his Oxford academic profile."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Replace the AIMS doctoral-training centre, which is not his own lab, with his own named homepage. Its first-person professional description explicitly identifies the Oxford appointment and links his Oxford academic profile.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://aims.robots.ox.ac.uk/",
+    "rejected_url": null
+   },
+   "verification_quote": "david de roure david de roure bassist researcher oxford ai live improvisation computational mu",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "Replace the AIMS doctoral-training centre, which is not his own lab, with his own named homepage. Its first-person professional description explicitly identifies the Oxford appointment and links his Oxford academic profile."
+   }
   },
   {
    "pi": "David Wallom",
@@ -11024,14 +11098,20 @@
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name. This is a historical group association within the school window. The official memorial establishes12June2026 as the appointment endpoint; the members page present-tense wording does not prove a later appointment.",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name. This is a historical group association within the school window. The official memorial establishes12June2026 as the appointment endpoint; the members page present-tense wording does not prove a later appointment."
+   }
   },
   {
    "pi": "Maurice Fallon",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-10T05:06:16+00:00",
    "checks": [
     {
@@ -11127,6 +11207,18 @@
      "capture_url": "https://web.archive.org/web/20201106203423id_/https://ori.ox.ac.uk/ori-people/maurice-fallon/",
      "sha256": "d4ec61cccd3dd8f26f9d35c8cc907c9c3d59fc1ce7e39777c6e619dd1fce1c68",
      "final_url": "https://web.archive.org/web/20201106203423id_/https://ori.ox.ac.uk/ori-people/maurice-fallon/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dynamic.robots.ox.ac.uk/",
+     "at": "2026-12-15T22:38:43.389725+00:00",
+     "sha256": "a9621ee74d83e68fb830f38baec74613f49539555dfc9639b37990cc6eeadc9b",
+     "name_quote": "Maurice Fallon",
+     "tie_quote": "part of University of Oxford’s Department of Engineering Science",
+     "reviewer": "codex-ncsu-20261214",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The previously selected Articulated Robotics Group identifies another leader. His actual DRS site names Oxford and his own linked faculty entry says he leads DRS; replace the mistaken group rather than certify it."
     }
    ],
    "places_checked": [
@@ -11142,11 +11234,11 @@
    "checked_at": "2026-11-10T03:54:38+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://ori.ox.ac.uk/groups/articulated-robotics-group",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "url": "https://dynamic.robots.ox.ac.uk/",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://eng.ox.ac.uk/people/maurice-fallon",
-   "sha256": "2dfca567d436ce62c908c12e7a13708b4741127494df262a32e9e3607013fa6e",
+   "sha256": "a9621ee74d83e68fb830f38baec74613f49539555dfc9639b37990cc6eeadc9b",
    "evidence": {
     "url": "https://ori.ox.ac.uk/groups/articulated-robotics-group",
     "sha256": "2dfca567d436ce62c908c12e7a13708b4741127494df262a32e9e3607013fa6e",
@@ -11155,17 +11247,20 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://ori.ox.ac.uk/groups/articulated-robotics-group",
-     "at": "2026-11-10T03:54:34+00:00",
-     "result": "listed",
-     "anchor": "Dynamic Robot Systems Group",
-     "on": "https://eng.ox.ac.uk/people/maurice-fallon"
+     "source": "web_search_reviewed",
+     "url": "https://dynamic.robots.ox.ac.uk/",
+     "at": "2026-12-15T22:38:43.389725+00:00",
+     "sha256": "a9621ee74d83e68fb830f38baec74613f49539555dfc9639b37990cc6eeadc9b",
+     "name_quote": "Maurice Fallon",
+     "tie_quote": "part of University of Oxford’s Department of Engineering Science",
+     "reviewer": "codex-ncsu-20261214",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The previously selected Articulated Robotics Group identifies another leader. His actual DRS site names Oxford and his own linked faculty entry says he leads DRS; replace the mistaken group rather than certify it."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "https://ori.ox.ac.uk/ori-people/maurice-fallon/",
     "replaced_sha256": "d4ec61cccd3dd8f26f9d35c8cc907c9c3d59fc1ce7e39777c6e619dd1fce1c68",
@@ -11176,8 +11271,21 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The previously selected Articulated Robotics Group identifies another leader. His actual DRS site names Oxford and his own linked faculty entry says he leads DRS; replace the mistaken group rather than certify it.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ori.ox.ac.uk/groups/articulated-robotics-group",
+    "rejected_url": null
+   },
+   "verification_quote": "ussed in this article 05 12 2025 rss senior area chair prof maurice fallon will serve as senior area chair for the 2026 robotics science and systems confe",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "The previously selected Articulated Robotics Group identifies another leader. His actual DRS site names Oxford and his own linked faculty entry says he leads DRS; replace the mistaken group rather than certify it."
+   }
   },
   {
    "pi": "Michael A. Osborne",
@@ -11374,8 +11482,14 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The original Oxford Maths personal homepage names Prof.Mike Giles and gives the same exact ORCID as the retained Michael Bryce Giles/Mike B.Giles registry. This is the documented Mike/Michael form, with a matching owned identifier, Oxford Maths host and professorial affiliation.",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "The original Oxford Maths personal homepage names Prof.Mike Giles and gives the same exact ORCID as the retained Michael Bryce Giles/Mike B.Giles registry. This is the documented Mike/Michael form, with a matching owned identifier, Oxford Maths host and professorial affiliation."
+   }
   },
   {
    "pi": "Min Chen",
@@ -13770,8 +13884,14 @@
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name.",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name."
+   }
   },
   {
    "pi": "Jens Rittscher",
@@ -14070,8 +14190,14 @@
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name. The retained Oxford profile expressly says he co-leads MRG alongside Paul Newman; the root redirects to the same group GitHub site whose people page names him.",
+   "ownership_source_review": {
+    "reviewer": "codex-ncsu-20261214",
+    "reviewed_on": "2026-12-15",
+    "reason": "Read the hash-verified selected group root, its own linked members page, and the same PI official Oxford profile. The group members page names the PI in a faculty/PI role; the official profile links the group. This verifies the group relationship, without claiming the root itself contains the full name. The retained Oxford profile expressly says he co-leads MRG alongside Paul Newman; the root redirects to the same group GitHub site whose people page names him."
+   }
   },
   {
    "pi": "Perla Maiolino",
