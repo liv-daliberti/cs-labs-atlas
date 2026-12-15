@@ -16,6 +16,12 @@ def title_key(title):
     return re.sub(r'\W+', '', title.casefold())
 
 
+def citation_key(title, year, doi):
+    if doi:
+        return 'doi:' + re.sub(r'^https?://(?:dx\.)?doi.org/', '', doi.lower())
+    return f'title:{year}:' + title_key(title)
+
+
 def main():
     school = 'bu'
     out = Path(__file__).resolve().parent
@@ -30,11 +36,14 @@ def main():
     def add(pi, title, year, doi, url, source, bu=False):
         if not title or not 2016 <= (year or 0) <= 2026:
             return
-        key = title_key(title)
+        key = citation_key(title, year, doi)
         rec = by_pi[pi].setdefault(key, dict(pi=pi, title=title, year=year,
-                                            doi=doi or '', url=url, sources=[], bu_attributed=False))
+                                            doi=doi or '', url=url, sources=[], source_records=[], bu_attributed=False))
         if source not in rec['sources']:
             rec['sources'].append(source)
+        original = dict(url=url, source=source, year=year, doi=doi or '')
+        if original not in rec['source_records']:
+            rec['source_records'].append(original)
         if doi and not rec['doi']:
             rec['doi'] = doi
         if bu:
@@ -75,7 +84,7 @@ def main():
             work.get('landing') or work['oa'], 'BU native attributed inventory', bu=True)
     directory = out / 'professors'
     directory.mkdir(exist_ok=True)
-    fields = ['pi', 'title', 'year', 'doi', 'url', 'bu_attributed', 'sources']
+    fields = ['pi', 'title', 'year', 'doi', 'url', 'bu_attributed', 'sources', 'source_records']
     all_rows = []
     index = ['# Boston University professor bibliographies', '',
              '2016–2026 source-linked records for each of the 177 distinct professors. '
@@ -105,7 +114,8 @@ def main():
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         for rec in all_rows:
-            writer.writerow(dict(rec, sources=json.dumps(rec['sources'], ensure_ascii=False)))
+            writer.writerow(dict(rec, sources=json.dumps(rec['sources'], ensure_ascii=False),
+                                 source_records=json.dumps(rec['source_records'], ensure_ascii=False)))
     (out / 'professor-papers.md').write_text('\n'.join(index) + '\n')
     manifest = dict(professors=len(pis), professor_paper_associations=len(all_rows),
                     distinct_title_records=len({title_key(r['title']) for r in all_rows}),
