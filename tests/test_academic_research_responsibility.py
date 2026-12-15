@@ -104,6 +104,18 @@ def test_website_must_be_same_person_public_self_assertion(monkeypatch, field, v
         A.validate('tudarmstadt', entry, connection)
 
 
+def test_own_page_outbound_colleague_link_does_not_transfer_ownership(monkeypatch):
+    entry, connection, save, _ = witness(monkeypatch)
+    root = entry['url']
+    colleague = 'https://colleague.example/own-research/'
+    origin = save(root, '<a href="' + colleague + '">Research colleague</a>')
+    own = entry[A.PROOF]['ownership']
+    own['links'] = [dict(source=origin, literal_href=colleague, target_url=colleague)]
+    entry['url'] = colleague
+    with pytest.raises(SystemExit, match='same origin'):
+        A.ownership(entry, connection, own)
+
+
 def test_original_bytes_and_retrieval_receipt_are_verified(monkeypatch):
     entry, connection, _, _ = witness(monkeypatch)
     connection.execute('update live set raw_zlib=? where url=?', (zlib.compress(b'changed source'), entry['url']))

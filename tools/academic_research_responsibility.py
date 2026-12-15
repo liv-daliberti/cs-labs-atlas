@@ -108,6 +108,9 @@ def ownership(entry, connection, binding):
         if (not isinstance(link, dict) or set(link) != {'source', 'literal_href', 'target_url'}
                 or link['source'].get('url') != url):
             fail('owned-page chain does not continue from its actual source')
+        if ((urlsplit(url).scheme, urlsplit(url).netloc)
+                != (urlsplit(link['target_url']).scheme, urlsplit(link['target_url']).netloc)):
+            fail('an owned-page child must remain on the same origin; an outbound colleague link transfers no ownership')
         document = soup(original(connection, link['source']))
         if (not any(a.get('href') == link['literal_href'] for a in document.select('a[href]'))
                 or urljoin(url, link['literal_href']) != link['target_url']):
