@@ -69,9 +69,9 @@
    ]
   },
   "date": {
-   "description": "Publication date YYYY-MM-DD, else YYYY (the venue year when dated_by).",
+   "description": "Publication date at supported day, month or year precision; partial dates never imply a first day.",
    "type": "string",
-   "pattern": "^\\d{4}(-\\d{2}-\\d{2})?$",
+   "pattern": "^\\d{4}(?:-\\d{2}){0,2}$",
    "x-rules": [
     "R-PAP-01",
     "R-PAP-26"
@@ -383,7 +383,9 @@
    ]
   },
   "dated_by": {
-   "description": "A date supported by the owned DBLP venue version or a reviewed original publisher issue.",
+   "description": "A date supported by an owned venue version or an exact reviewed original publisher source.",
+   "oneOf": [
+   {
    "type": "object",
    "properties": {
     "oa_date": {
@@ -424,6 +426,34 @@
     "dblp_key"
    ],
    "additionalProperties": false
+   },
+   {
+    "type": "object",
+    "required": ["kind", "oa_date", "source", "reviewed_by", "reviewed_on", "work_sha256"],
+    "properties": {
+     "kind": {"const": "reviewed_publisher_publication_precision"},
+     "oa_date": {"type": "string"},
+     "reviewed_by": {"type": "string", "minLength": 1},
+     "reviewed_on": {"type": "string", "format": "date"},
+     "work_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+     "source": {
+      "type": "object",
+      "required": ["url", "sha256", "source_file", "captured", "field", "ordered_byline", "precision"],
+      "properties": {
+       "url": {"type": "string", "format": "uri"},
+       "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+       "source_file": {"type": "string", "pattern": "^[0-9a-f]{64}\\.json$"},
+       "captured": {"type": "string"},
+       "field": {"type": "string", "pattern": "^message/(published-online|published-print|published|issued)/date-parts$"},
+       "ordered_byline": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+       "precision": {"enum": ["year", "month", "day"]}
+      },
+      "additionalProperties": false
+     }
+    },
+    "additionalProperties": false
+   }
+   ]
   },
   "page1_check": {
    "description": "Page-1 read for a paper entering through the unaffiliated-advisee route.",

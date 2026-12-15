@@ -117,7 +117,7 @@ One row per unique paper and lab (JSON lines, gzip): an OpenAlex work by the PI,
 | `doi` | string \| null | yes | Normalized DOI (lowercase, no resolver prefix); '' or null without one. | pattern `^(10\.\S+/\S*)?$` |  |
 | `title` | string \| null | yes | Title. |  |  |
 | `year` | integer | yes | Publication year, or the DBLP venue year for a deposit dated by its venue version. | 2016 to 2026 | R-PAP-26 |
-| `date` | string | yes | Publication date YYYY-MM-DD, else YYYY (the venue year when dated_by). | pattern `^\d{4}(-\d{2}-\d{2})?$` | R-PAP-01, R-PAP-26 |
+| `date` | string | yes | Publication date at supported day, month or year precision; partial dates never imply a first day. | pattern `^\d{4}(?:-\d{2}){0,2}$` | R-PAP-01, R-PAP-26 |
 | `type` | string | yes | OpenAlex work type; never a not-paper type (dataset, paratext, erratum, ...). Recovered rows are article. | pattern `^(?!(dataset\|paratext\|peer-review\|erratum\|supplementary-materials\|other\|grant\|standard\|retraction\|reference-entry\|libguides)$)[a-z-]+$`; e.g. `article`, `conference-paper`, `preprint`, `book-chapter` | R-PAP-17, R-PAP-18 |
 | `venue` | string \| null | yes | Primary location source name. |  |  |
 | `landing` | string \| null | yes | Landing page url (recovered rows: the evidence page). |  |  |
@@ -149,13 +149,26 @@ One row per unique paper and lab (JSON lines, gzip): an OpenAlex work by the PI,
 | `editions[].year` | integer \| null | yes | Year. |  |  |
 | `editions[].date` | string \| null | no | The existing native date of this edition, retained without inferring or changing its precision. Primary-source date corrections remain separately reviewed. |  |  |
 | `editions[].venue` | string \| null | yes | Venue. |  |  |
-| `dated_by` | object | no | A date supported by the owned DBLP venue version or a reviewed original publisher issue. | no other keys | R-PAP-26 |
+| `dated_by` | object | no | A date supported by an owned venue version or an exact reviewed original publisher source. |  |  |
 | `dated_by.oa_date` | string | yes | OpenAlex's own date. |  |  |
 | `dated_by.venue_year` | integer | yes | Venue or publisher issue year supported by the cited source. | at least 2016 |  |
 | `dated_by.dblp_key` | string | yes | DBLP record key. |  |  |
 | `dated_by.publisher_date_review` | string | no | ID of the independently source-bound publisher issue-date review. | non-empty |  |
 | `dated_by.publisher_sha256` | string | no | SHA-256 of the retained original publisher metadata used by the issue-date review. | pattern `^[0-9a-f]{64}$` |  |
 | `dated_by.printed_pdf_sha256` | string | no | SHA-256 of the retained original PDF whose printed issue date was verified. | pattern `^[0-9a-f]{64}$` |  |
+| `dated_by.kind` | any | yes |  | always `reviewed_publisher_publication_precision` |  |
+| `dated_by.oa_date` | string | yes |  |  |  |
+| `dated_by.reviewed_by` | string | yes |  | non-empty |  |
+| `dated_by.reviewed_on` | string | yes |  |  |  |
+| `dated_by.work_sha256` | string | yes |  | pattern `^[0-9a-f]{64}$` |  |
+| `dated_by.source` | object | yes |  | no other keys |  |
+| `dated_by.source.url` | string | yes |  |  |  |
+| `dated_by.source.sha256` | string | yes |  | pattern `^[0-9a-f]{64}$` |  |
+| `dated_by.source.source_file` | string | yes |  | pattern `^[0-9a-f]{64}\.json$` |  |
+| `dated_by.source.captured` | string | yes |  |  |  |
+| `dated_by.source.field` | string | yes |  | pattern `^message/(published-online\|published-print\|published\|issued)/date-parts$` |  |
+| `dated_by.source.ordered_byline` | array of string | yes |  | at least 1 item(s) |  |
+| `dated_by.source.precision` | any | yes |  | one of `year`, `month`, `day` |  |
 | `page1_check` | object | no | Page-1 read for a paper entering through the unaffiliated-advisee route. | no other keys | R-PAP-12, R-PAP-20 |
 | `page1_check.status` | string | yes | ok_* = page 1 read and kept; page1_unchecked = no page could be read. | one of `ok`, `ok_absent`, `ok_untied`, `page1_unchecked` |  |
 | `page1_check.url` | string \| null | yes | The page read. |  |  |

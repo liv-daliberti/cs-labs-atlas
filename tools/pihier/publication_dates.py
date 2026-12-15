@@ -12,11 +12,72 @@ import xml.etree.ElementTree as ET
 from urllib.parse import unquote, urlsplit
 
 import atlas_paths as P
-from .common import ndoi
+from .common import ndoi, norm_title
 from .source_metadata import digest as fingerprint, _source_names
 from .names import Name
 
 MAX_BYTES = 24 << 20
+
+
+def precise_date(parts):
+    """Keep the publisher's year/month/day precision, without padding a date."""
+    if (not isinstance(parts, list) or len(parts) != 1 or not isinstance(parts[0], list)
+            or not 1 <= len(parts[0]) <= 3 or any(type(v) is not int for v in parts[0])):
+        raise ValueError('invalid_publication_date_precision')
+    values = parts[0]
+    datetime.date(*(values + [1] * (3 - len(values))))
+    return '-'.join(str(v).zfill(4 if i == 0 else 2) for i, v in enumerate(values))
+
+
+def publication_precision_original(school, review):
+    """Replay an exact same-year publisher deposit, retaining its real precision.
+
+    Creation, registration, indexing and acceptance dates are never authorities.
+    The complete immutable indexed work is checked separately at selection time.
+    """
+    source = review['source']
+    sha = source['sha256']
+    url = urlsplit(source['url'])
+    if (source.get('http_status') != 200 or source.get('format') != 'crossref_publication_precision_json'
+            or not re.fullmatch('[0-9a-f]{64}', str(sha))
+            or source.get('source_file') != sha + '.json'
+            or url.scheme != 'https' or url.netloc != 'api.crossref.org' or url.query or url.fragment
+            or unquote(url.path).casefold() != '/works/' + ndoi(review['match']['doi'])):
+        raise ValueError('invalid_publication_precision_source')
+    datetime.datetime.fromisoformat(source['captured'])
+    path = P.store(school) / 'metadata/publication-date-sources' / source['source_file']
+    if not path.is_file() or path.stat().st_size > 2 << 20:
+        raise ValueError('missing_publication_precision_original')
+    raw = path.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != sha:
+        raise ValueError('publication_precision_original_changed')
+    response = json.loads(raw)
+    if response.get('status') != 'ok' or response.get('message-type') != 'work':
+        raise ValueError('not_crossref_work_response')
+    work = response['message']
+    if (work.get('type') not in {'journal-article', 'proceedings-article', 'book-chapter'}
+            or ndoi(work.get('DOI')) != ndoi(review['match']['doi'])
+            or [norm_title(t) for t in work.get('title', [])] != [norm_title(review['title'])]):
+        raise ValueError('publication_precision_wrong_article')
+    field = source.get('date_field')
+    if field not in {'published-online', 'published-print', 'published', 'issued'}:
+        raise ValueError('not_publication_date_field')
+    date = precise_date(work[field]['date-parts'])
+    if date != review['date'] or date[:4] != review['previous_date'][:4]:
+        raise ValueError('publication_precision_date_not_attested')
+    # If an electronic publication date exists, the issue/print date cannot
+    # replace it. Choosing between genuinely different editions is separate work.
+    if 'published-online' in work and field != 'published-online':
+        raise ValueError('publication_precision_ignores_online_date')
+    authors = work.get('author') or []
+    names = [' '.join((a.get('given', ''), a.get('family', ''))).strip() for a in authors]
+    if not names or any(len(n.split()) < 2 for n in names):
+        raise ValueError('publication_precision_incomplete_author_names')
+    if not re.fullmatch('[0-9a-f]{64}', str(review.get('work_sha256'))):
+        raise ValueError('publication_precision_needs_complete_preimage')
+    return dict(url=source['url'], sha256=sha, source_file=source['source_file'],
+                captured=source['captured'], field='message/' + field + '/date-parts',
+                ordered_byline=names, precision={4: 'year', 7: 'month', 10: 'day'}[len(date)])
 
 
 def text(node):
@@ -161,8 +222,15 @@ def prepare(ctx):
                     or not decision.get('why') or set(decision.get('match', {})) != {'oa', 'doi'}):
                 raise ValueError('unreviewed_publication_date')
             datetime.date.fromisoformat(decision['reviewed_on'])
+            precision = (decision.get('source') or {}).get('format') == 'crossref_publication_precision_json'
             for field in ('date', 'previous_date'):
-                datetime.date.fromisoformat(decision[field])
+                if precision:
+                    value = decision[field]
+                    if not isinstance(value, str) or not re.fullmatch(r'\d{4}(?:-\d{2}){0,2}', value):
+                        raise ValueError('invalid_reviewed_publication_date')
+                    precise_date([[int(v) for v in value.split('-')]])
+                else:
+                    datetime.date.fromisoformat(decision[field])
             deposit = (decision.get('source') or {}).get('format') == 'crossref_work_json'
             if not deposit and decision['date'][:4] != decision['previous_date'][:4]:
                 raise ValueError('publication_date_year_change_requires_review')
@@ -171,7 +239,7 @@ def prepare(ctx):
             key = decision['match']['oa']
             if not re.fullmatch(r'https://openalex.org/W\d+', key) or key in reviews:
                 raise ValueError('duplicate_or_invalid_publication_date_selector')
-            replay = deposited_original if deposit else original
+            replay = publication_precision_original if precision else deposited_original if deposit else original
             reviews[key] = dict(decision, proof=replay(ctx.school, decision))
     ctx._publication_date_reviews = reviews
     return reviews
@@ -183,6 +251,7 @@ def select(ctx, work):
     if review is None:
         return None
     deposit = review['source'].get('format') == 'crossref_work_json'
+    precision = review['source'].get('format') == 'crossref_publication_precision_json'
     expected_year = review['previous_date'][:4] if deposit else review['date'][:4]
     if (work.get('type') != 'article' or work.get('publication_year') != int(expected_year)
             or ndoi(work.get('doi')) != ndoi(review['match']['doi'])
@@ -191,6 +260,16 @@ def select(ctx, work):
         raise ValueError('publication_date_indexed_record_changed')
     if deposit:
         deposited_edition(ctx, work, review)
+    if precision:
+        source_names = _source_names(work)
+        names = review['proof']['ordered_byline']
+        if (fingerprint(work) != review['work_sha256'] or len(source_names) != len(names)
+                or any(not Name([a]).match(b) for a, b in zip(source_names, names))):
+            raise ValueError('publication_precision_source_preimage_or_byline_changed')
+        return review['date'], dict(kind='reviewed_publisher_publication_precision',
+                                   oa_date=review['previous_date'], source=review['proof'],
+                                   reviewed_by=review['reviewed_by'], reviewed_on=review['reviewed_on'],
+                                   work_sha256=review['work_sha256'])
     provenance = dict(kind='reviewed_publisher_publication_date',
                       oa_date=review['previous_date'], source=review['proof'],
                       reviewed_by=review['reviewed_by'], reviewed_on=review['reviewed_on'])
