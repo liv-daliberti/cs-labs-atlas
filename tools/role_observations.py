@@ -28,6 +28,9 @@ def _literal_date(text, *, role_endpoint=False):
     if numeric_month:
         return f'{numeric_month[2]}-{numeric_month[1]}'
     if role_endpoint:
+        chinese_year = re.fullmatch(r'(\d{4})年', text)
+        if chinese_year:
+            return chinese_year[1]
         month_of = re.fullmatch(r'([A-Za-z]+) of (\d{4})', text)
         if month_of and month_of[1].lower() in MONTHS:
             return f'{month_of[2]}-{MONTHS[month_of[1].lower()]:02d}'
@@ -117,7 +120,12 @@ def validate(entry, *, original_texts=None):
     # selected glyph mode; an ordinary fifth year digit is never accepted.
     right = r'(?!\w)'
     left = r'(?<!\d)'
-    if re.fullmatch(r'\d{4}\.\d{1,2}', literal):
+    if (proof['kind'] in {'explicit_role_start', 'explicit_role_end'}
+            and re.fullmatch(r'\d{4}年', literal)):
+        # Keep the complete Chinese year token. Neither a fifth year digit nor
+        # a following numeric/Chinese-number month may be clipped to a year.
+        right = r'(?!\s*[0-9一二三四五六七八九十〇零年月日])'
+    elif re.fullmatch(r'\d{4}\.\d{1,2}', literal):
         # A dotted month must not be clipped from a longer numeric date.
         left, right = r'(?<![\w.])', r'(?![\w.]|\s*\.\s*\d)'
     elif (proof['kind'] in {'explicit_role_start', 'explicit_role_end'}

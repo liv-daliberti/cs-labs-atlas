@@ -106,3 +106,9 @@ while blank employment roles/dates provide no title or calendar. The proof
 returns only observed-2026 academic group responsibility. Copyright 2014 is
 not a role start or last-update date; no professor/researcher title, sole lab
 ownership, student entity, global identifier, home or roster year is inferred.
+
+An explicit role endpoint printed as a complete Chinese year, such as `2022年`,
+retains year precision as `2022`. The suffix must remain in the actual role
+quote; a five-digit year or a following numeric/Chinese-number month cannot be
+clipped. This applies to explicit role-start/end points only, without a new
+publication date, employment interval, currentness or rank assertion.
