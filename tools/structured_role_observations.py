@@ -11,6 +11,16 @@ from urllib.parse import urlsplit
 import school_config as S
 
 
+CAS_INSTITUTE_START = 'orcid_self_entered_cas_institute_department_employment_start'
+CAS_INSTITUTE_END = 'orcid_self_entered_cas_institute_department_employment_end'
+CAS_INSTITUTES = {
+    'ICT': 'Institute of Computing Technology',
+    'ISCAS': 'Institute of Software',
+    'CASIA': 'Institute of Automation',
+    'IIE': 'Institute of Information Engineering',
+}
+
+
 def validate(entry, school, *, document):
     proof = entry.get('structured_role_observation')
     if proof is None:
@@ -27,14 +37,16 @@ def validate(entry, school, *, document):
                                           'orcid_self_entered_institution_employment_start',
                                           'orcid_self_entered_institution_employment_end',
                                           'orcid_self_entered_unmapped_department_employment_start',
-                                          'orcid_self_entered_unmapped_department_employment_end'}
+                                          'orcid_self_entered_unmapped_department_employment_end',
+                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END}
             or any(field in entry for field in ('historical_appointment', 'dated_listing',
                    'dated_roster', 'dated_role_observation'))):
         fail('needs one supported structured observation, without another date mode or bounds')
     if proof['format'] in {'orcid_self_entered_employment_start',
                            'orcid_self_entered_institution_employment_start',
                            'orcid_self_entered_unmapped_department_employment_start',
-                           'orcid_self_entered_unmapped_department_employment_end'} and any(
+                           'orcid_self_entered_unmapped_department_employment_end',
+                           CAS_INSTITUTE_START, CAS_INSTITUTE_END} and any(
             field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
                 'employment_start', 'employment_end', 'start_date', 'end_date',
                 'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
@@ -74,9 +86,10 @@ def validate(entry, school, *, document):
     if not isinstance(role, str) or not role.strip() or role != entry.get('quote') or role != entry.get('role'):
         fail('literal role title must remain exactly the same original value')
     institution = proof.get('school_name_quote')
+    cas_institute = proof['format'] in {CAS_INSTITUTE_START, CAS_INSTITUTE_END}
     excluded = S.field(S.get(school), 'affiliation.excluded_regex', '')
     if (not isinstance(institution, str) or institution != value('affiliationName')
-            or not S.aff_rx(school).search(institution)
+            or (not cas_institute and not S.aff_rx(school).search(institution))
             or (excluded and re.search(excluded, institution, re.I))):
         fail('needs the named charter school in this same employment object')
     department = proof.get('department_name_quote')
@@ -84,7 +97,21 @@ def validate(entry, school, *, document):
     units = {unit['code']: unit for unit in (charter.get('departments') or []) + (charter.get('affiliated_units') or [])}
     unit = units.get(entry.get('unit'))
     normalize = lambda text: re.sub(r'\W+', '', re.sub(r'\([^)]*\)', '', text)).casefold()
-    if proof['format'] in {'orcid_self_entered_institution_employment_end',
+    if cas_institute:
+        # CAS is a scoped federation, not every institute or UCAS school. This
+        # format accepts only its four named charter institutes, with the exact
+        # parent academy and institute stored in this same employment object.
+        expected = CAS_INSTITUTES.get(entry.get('unit'))
+        institute_key = lambda text: re.sub(r'\W+', '', text).casefold()
+        if (school != 'cas' or institution not in {'Chinese Academy of Sciences', '中国科学院'}
+                or expected is None or unit is None
+                or normalize(unit.get('name') or '') != normalize(expected)
+                or not isinstance(department, str) or department != value('departmentName')
+                or institute_key(department) != institute_key(expected)
+                or entry.get('cas_institute_department_context_only') is not True
+                or any(field in entry for field in ('institution_context_only', 'unmapped_department_context_only'))):
+            fail('CAS split-institute format needs the exact academy and named scoped charter institute in one record')
+    elif proof['format'] in {'orcid_self_entered_institution_employment_end',
                            'orcid_self_entered_institution_employment_start'}:
         # This separate format observes only the institution. It cannot supply
         # a department, fill an absent home unit or be used for a named unit.
@@ -108,7 +135,7 @@ def validate(entry, school, *, document):
         fail('needs the exact named charter unit in the same employment object')
     expected_field = ('startDate' if proof['format'] in {'orcid_self_entered_employment_start',
         'orcid_self_entered_institution_employment_start',
-        'orcid_self_entered_unmapped_department_employment_start'} else 'endDate')
+        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START} else 'endDate')
     if proof.get('date_field') != expected_field:
         fail('the explicit observation format must select its same original role date field')
     components = proof.get('date_components')

@@ -303,6 +303,131 @@ def institution_example(mode="end"):
     return entry, document
 
 
+def cas_institute_example(mode='end'):
+    entry, document = example()
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    record['affiliationName']['value'] = 'Chinese Academy of Sciences'
+    record['departmentName']['value'] = 'Institute of Computing Technology'
+    entry.update(unit='ICT', cas_institute_department_context_only=True)
+    entry['structured_role_observation'].update(format=R.CAS_INSTITUTE_END,
+        school_name_quote='Chinese Academy of Sciences', department_name_quote='Institute of Computing Technology')
+    if mode == 'start':
+        entry['structured_role_observation'].update(format=R.CAS_INSTITUTE_START,
+            date_field='startDate', date='2017-04', precision='month',
+            date_components=dict(year='2017', month='04', day=''))
+    return entry, document
+
+
+@pytest.mark.parametrize('mode', ['start', 'end'])
+@pytest.mark.parametrize('institution', ['Chinese Academy of Sciences', '中国科学院'])
+@pytest.mark.parametrize('unit,department', list(R.CAS_INSTITUTES.items()))
+def test_cas_split_parent_and_named_institute_supply_only_the_exact_role_point(mode, institution, unit, department):
+    entry, document = cas_institute_example(mode)
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    record['affiliationName']['value'] = entry['structured_role_observation']['school_name_quote'] = institution
+    record['departmentName']['value'] = entry['structured_role_observation']['department_name_quote'] = department
+    entry['unit'] = unit
+    before = copy.deepcopy((entry, document))
+    assert R.validate(entry, 'cas', document=document) == entry['structured_role_observation']
+    assert (entry, document) == before
+    assert C.faculty_observed(entry) == ('201704' if mode == 'start' else '201802')
+    assert set(C.dated_source_fields(entry)) == {'structured_role_observation', 'retrieved_at'}
+
+
+@pytest.mark.parametrize('institution', ['University of Chinese Academy of Sciences', 'CAS',
+    'Chinese Academy of Social Sciences', 'Chinese Academy of Sciences; MIT', 'Sun Yat-sen University'])
+def test_cas_split_format_cannot_expand_the_parent_institution(institution):
+    entry, document = cas_institute_example()
+    document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']['affiliationName']['value'] = institution
+    entry['structured_role_observation']['school_name_quote'] = institution
+    with pytest.raises(SystemExit, match='CAS split-institute'):
+        R.validate(entry, 'cas', document=document)
+
+
+@pytest.mark.parametrize('change', ['another_school', 'unknown_institute', 'ucas_school', 'foreign_institute', 'foreign_qualifier',
+    'wrong_unit', 'missing_institute', 'borrowed_institute', 'borrowed_date', 'different_person',
+    'different_self_source', 'private_role', 'role_qualification', 'no_context', 'competing_context'])
+@pytest.mark.parametrize('mode', ['start', 'end'])
+def test_cas_split_format_cannot_borrow_or_broaden_its_named_role_context(change, mode):
+    entry, document = cas_institute_example(mode)
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    proof = entry['structured_role_observation']
+    school = 'cas'
+    if change == 'another_school': school = 'hust'
+    elif change == 'unknown_institute': entry['unit'] = 'OTHER'
+    elif change == 'ucas_school':
+        entry['unit'] = 'UCASCS'
+        record['departmentName']['value'] = proof['department_name_quote'] = 'School of Computer Science and Technology, UCAS'
+    elif change == 'foreign_institute':
+        entry['unit'] = 'CASIA'
+        record['departmentName']['value'] = proof['department_name_quote'] = 'Shenyang Institute of Automation'
+    elif change == 'foreign_qualifier':
+        record['departmentName']['value'] = proof['department_name_quote'] = 'Institute of Computing Technology (Shanghai)'
+    elif change == 'wrong_unit': entry['unit'] = 'ISCAS'
+    elif change == 'missing_institute': record['departmentName']['value'] = None
+    elif change == 'borrowed_institute':
+        document['affiliationGroups']['EMPLOYMENT'].append(copy.deepcopy(document['affiliationGroups']['EMPLOYMENT'][0]))
+        record['departmentName']['value'] = 'Institute of Software'
+    elif change == 'borrowed_date':
+        other = 'endDate' if mode == 'start' else 'startDate'
+        proof.update(date_field=other, date_components=copy.deepcopy(record[other]))
+    elif change == 'different_person': record['sourceName'] = 'Someone Else'
+    elif change == 'different_self_source': record['source'] = '0000-0000-0000-0000'
+    elif change == 'private_role': record['visibility']['visibility'] = 'PRIVATE'
+    elif change == 'role_qualification': record['roleTitle']['value'] = 'Visiting Associate Professor'
+    elif change == 'no_context': entry.pop('cas_institute_department_context_only')
+    elif change == 'competing_context': entry['institution_context_only'] = True
+    with pytest.raises(SystemExit):
+        R.validate(entry, school, document=document)
+
+
+def test_cas_split_format_cannot_turn_an_added_charter_institute_into_scoped_cas(monkeypatch):
+    entry, document = cas_institute_example()
+    charter = copy.deepcopy(R.S.get('cas'))
+    unit = next(u for u in charter['departments'] if u['code'] == 'ICT')
+    unit['name'] = 'Shenyang Institute of Automation'
+    document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']['departmentName']['value'] = unit['name']
+    entry['structured_role_observation']['department_name_quote'] = unit['name']
+    monkeypatch.setattr(R.S, 'get', lambda school: charter)
+    with pytest.raises(SystemExit, match='CAS split-institute'):
+        R.validate(entry, 'cas', document=document)
+
+
+@pytest.mark.parametrize('mode', ['start', 'end'])
+@pytest.mark.parametrize('field', ['start', 'end', 'periods', 'employment_start', 'employment_end', 'faculty_period'])
+def test_cas_split_role_point_never_exports_an_interval(mode, field):
+    entry, document = cas_institute_example(mode)
+    entry[field] = [] if field == 'periods' else ''
+    with pytest.raises(SystemExit, match='cannot supply employment bounds'):
+        R.validate(entry, 'cas', document=document)
+
+
+def test_cas_split_hand_reader_replays_exact_original_receipt_and_preserves_role_qualifier():
+    entry, document = cas_institute_example()
+    role = 'Visiting Associate Professor'
+    document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']['roleTitle']['value'] = role
+    entry.update(role=role, quote=role, ladder=False, appointment_rank='visiting')
+    raw = json.dumps(document).encode()
+    entry['sha256'] = hashlib.sha256(raw).hexdigest()
+    db = sqlite3.connect(':memory:')
+    db.execute('create table captures (sha256 text,text text)')
+    db.execute('create table live (url text,status integer,sha256 text,raw_zlib blob,fetched_at text)')
+    db.execute('insert into live values(?,?,?,?,?)', (entry['url'], 200, entry['sha256'], zlib.compress(raw), entry['observed']))
+    checked = C.hand_evidence('cas', db, entries=[entry])['ming li'][0]
+    assert checked['quote'] == role and checked['appointment_rank'] == 'visiting' and checked['ladder'] is False
+    assert C.faculty_observed(checked) == '201802'
+    db.execute('update live set fetched_at=?', ('2026-12-13T00:00:00',))
+    with pytest.raises(SystemExit, match='retrieval must match'):
+        C.hand_evidence('cas', db, entries=[entry])
+
+
+def test_existing_named_unit_format_still_rejects_a_generic_cas_parent_field():
+    entry, document = cas_institute_example()
+    entry['structured_role_observation']['format'] = 'orcid_self_entered_employment_end'
+    with pytest.raises(SystemExit, match='named charter school'):
+        R.validate(entry, 'cas', document=document)
+
+
 @pytest.mark.parametrize('mode', ['start', 'end'])
 def test_explicit_institution_only_end_keeps_unknown_department_and_one_point(mode):
     entry, document = institution_example(mode)
