@@ -10497,10 +10497,11 @@ def beihang_faculty_embedded(h):
 
 
 def korea_professor_cards(h):
-    """Korea's department/category professor lists; individual ranks are absent.
+    """Retain the explicitly selected professor category, without inventing a subrank.
 
-    Keep the page's own heading in each quote, without guessing a personal rank
-    or assigning a department from another page's navigation menu.
+    A department heading alone supplies no role. The active Professor category
+    distinguishes the ordinary roster from its separate Professor Emeriti page;
+    security lists print their full-time, adjunct or visiting category directly.
     """
     soup = BeautifulSoup(h, 'html.parser')
     heading = soup.select_one('h3.content-h3-small')
@@ -10510,13 +10511,20 @@ def korea_professor_cards(h):
     if heading is None:
         return []
     label = ' '.join(heading.get_text(' ', strip=True).split())
+    category = label if label in {'Full-time Professors', 'Adjunct Professors', 'Visiting Professors', 'Professor Emeriti'} else None
+    if label in {'Dept of Computer science and Engineering', 'Dept of Artificial Intelligence'}:
+        active = [a for a in soup.select('a.active[href]') if a.get_text(' ', strip=True) == 'Professor'
+                  and a.get('href') == '/en_info/about/fulltime_computer.do']
+        if active:
+            category = 'Professor'
     out = []
     for dt in soup.select('div.pro_list > div > a > dl > dt'):
         name = ' '.join(dt.get_text(' ', strip=True).split())
         link = dt.find_parent('a')
         href = link.get('href') if link else None
         if name:
-            out.append(dict(name_listed=name, titles=[], quote_parts=[name, label], division=label,
+            out.append(dict(name_listed=name, titles=[category] if category else [],
+                            quote_parts=[name, label] + ([category] if category and category != label else []), division=label,
                             profile=href if href and not href.startswith('#') else None, homepage=None))
     return out
 

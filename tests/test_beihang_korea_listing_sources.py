@@ -111,6 +111,25 @@ def test_korea_no_personal_rank_is_guessed_from_the_directory_category():
     assert 'contact' not in str(row)
 
 
+def test_korea_explicit_active_professor_category_is_an_ordinary_role_without_subrank():
+    html = ('<a class="active" href="/en_info/about/fulltime_computer.do">Professor</a>'
+            '<a href="/en_info/about/honor.do">Professor Emeriti</a>' + korea('Dept of Artificial Intelligence'))
+    row, = F.korea_professor_cards(html)
+    assert row['titles'] == ['Professor'] and R.rank_of(row['titles']) == 'ladder'
+    assert row['quote_parts'] == ['Ada Able', 'Dept of Artificial Intelligence', 'Professor']
+    assert R.quote_of('Professor Professor Emeriti Dept of Artificial Intelligence Ada Able', row, html)
+    assert F.korea_professor_cards(html.replace('class="active"', 'class="inactive"'))[0]['titles'] == []
+    assert F.korea_professor_cards(html.replace('/en_info/about/fulltime_computer.do', '/en_info/about/honor.do'))[0]['titles'] == []
+
+
+@pytest.mark.parametrize('label,rank', [('Adjunct Professors', 'adjunct'), ('Visiting Professors', 'visiting'),
+                                      ('Professor Emeriti', 'emeritus')])
+def test_korea_qualified_roster_category_keeps_its_qualifier(label, rank):
+    row, = F.korea_professor_cards(korea(label))
+    assert row['titles'] == [label] and R.rank_of(row['titles']) == rank
+    assert row['quote_parts'] == ['Ada Able', label]
+
+
 def test_korea_offset_pager_requires_each_continuation():
     html = korea('Dept of Computer science and Engineering', total=5)
     assert F.is_paged(html)
