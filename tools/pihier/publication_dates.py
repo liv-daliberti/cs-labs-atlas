@@ -17,7 +17,7 @@ from .source_metadata import digest as fingerprint, _source_names
 from .names import Name
 
 MAX_BYTES = 24 << 20
-PRECISION_TYPES = {'article', 'conference-paper', 'book-chapter', 'review', 'data-paper'}
+PRECISION_TYPES = {'article', 'conference-paper', 'review', 'data-paper'}
 
 
 def precise_date(parts):
@@ -56,7 +56,7 @@ def publication_precision_original(school, review):
     if response.get('status') != 'ok' or response.get('message-type') != 'work':
         raise ValueError('not_crossref_work_response')
     work = response['message']
-    if (work.get('type') not in {'journal-article', 'proceedings-article', 'book-chapter'}
+    if (work.get('type') not in {'journal-article', 'proceedings-article'}
             or ndoi(work.get('DOI')) != ndoi(review['match']['doi'])
             or [norm_title(t) for t in work.get('title', [])] != [norm_title(review['title'])]):
         raise ValueError('publication_precision_wrong_article')

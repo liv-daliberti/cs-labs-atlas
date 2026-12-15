@@ -57,7 +57,7 @@ def test_source_precision_and_original_work_are_preserved(publication, parts, da
     assert proof['source']['precision'] == {1: 'year', 2: 'month', 3: 'day'}[len(parts)]
 
 
-@pytest.mark.parametrize('native,publisher', [('conference-paper', 'proceedings-article'), ('book-chapter', 'book-chapter'),
+@pytest.mark.parametrize('native,publisher', [('conference-paper', 'proceedings-article'),
                                             ('review', 'journal-article'), ('data-paper', 'journal-article')])
 def test_date_evidence_does_not_retype_a_conference_or_other_paper(publication, native, publisher):
     ctx, work, review, message, install = publication
@@ -68,6 +68,21 @@ def test_date_evidence_does_not_retype_a_conference_or_other_paper(publication, 
     before = deepcopy(work)
     assert papers.venue_version_date(work, {}, ctx)[0] == '2020-08'
     assert work == before and work['type'] == native
+
+
+def test_chapter_reprint_dating_cannot_be_overridden_by_a_new_issue_date(publication):
+    ctx, work, review, message, install = publication
+    work['type'] = 'book-chapter'
+    review['work_sha256'] = digest(work)
+    message['type'] = 'book-chapter'
+    install()
+    with pytest.raises(ValueError):
+        papers.venue_version_date(work, {}, ctx)
+    put(ctx.here, 'publication-date-review.json').unlink()
+    work.update(publication_year=2024, publication_date='2024-01-01')
+    clean = SimpleNamespace(school=SCHOOL, here=ctx.here)
+    date, proof = papers.venue_version_date(work, {papers.norm_title(work['title']): (2018, 'conf/example')}, clean)
+    assert date == '2018' and proof['venue_year'] == 2018
 
 
 def test_corrected_month_cannot_keep_a_paper_after_departure(publication, monkeypatch):
