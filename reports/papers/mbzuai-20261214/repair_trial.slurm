@@ -20,6 +20,10 @@ export CS_ATLAS_SCHOOLS_TREE="$MBZUAI_PRIVATE_ROOT/school-data"
 export CS_ATLAS_LISTINGS="$MBZUAI_PRIVATE_ROOT/listings"
 args=(--write)
 if [[ "${MBZUAI_REPAIR_PILOT:-0}" == 1 ]]; then args+=(--pilot); fi
+if [[ "${MBZUAI_REPAIR_PILOT:-0}" != 1 ]]; then
+  "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/mbzuai-20261214/seal_publisher_sources.py"
+  export MBZUAI_PUBLISHER_RECEIPTS="$MBZUAI_REPORT/repair-r2/publisher-receipts-final.json"
+fi
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/mbzuai-20261214/repair_review.py" "${args[@]}"
 export MBZUAI_REPAIR_PLAN="$MBZUAI_REPORT/repair-r2/repair-plan-$SLURM_JOB_ID.json"
 cp "$MBZUAI_REPORT/repair-r2/repair-plan.json" "$MBZUAI_REPAIR_PLAN"

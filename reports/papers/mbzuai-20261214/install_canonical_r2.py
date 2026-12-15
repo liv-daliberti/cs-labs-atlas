@@ -1,7 +1,7 @@
 """Install retained metadata after exact repaired reviewed inputs have landed.
 
 Native scientific packages are never copied here. The following native rebuild
-must match the independently frozen private outputs and repeat conservation.
+must match the verified frozen private outputs and repeat conservation.
 """
 import hashlib
 import json
