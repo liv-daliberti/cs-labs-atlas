@@ -12,5 +12,5 @@ export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/brown-paper-snapshots/${SLURM_JOB_ID:?}"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 trap snapshot_remove EXIT
 export PYTHONPATH="$CS_ATLAS_TOOLS"
-: "${BROWN_REPORT:?}"
+: "${BROWN_REPORT:?}" "${BROWN_PRIVATE_ROOT:?}"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/brown-20261214/check_owned.py"

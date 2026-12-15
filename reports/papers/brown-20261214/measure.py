@@ -29,7 +29,7 @@ result = dict(labs=len(pis), labs_with_papers=len(counts), lab_paper_links=len(r
               missing_original_links=[list(x) for x in sorted(old - new)],
               labs_without_papers=[p['pi'] for p in pis if not counts[p['pi']]],
               gates={str(stage): stage_gate.evaluate('brown', stage) for stage in range(6)})
-(out / 'trial-summary.json').write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n')
+(out / os.environ.get('BROWN_MEASUREMENT_NAME', 'trial-summary.json')).write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n')
 with (out / 'labs.csv').open('w') as stream:
     writer = csv.writer(stream)
     writer.writerow(['pi', 'paper_links', 'dblp', 'orcid', 'openalex'])
