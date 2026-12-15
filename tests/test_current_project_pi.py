@@ -88,3 +88,65 @@ def test_current_project_observation_cannot_be_relabelled(monkeypatch, tmp_path)
     entry['observed'] = '2025-12-13'
     with pytest.raises(SystemExit, match='actual source date'):
         C.validate('example', entry)
+
+
+def decra_fixture(monkeypatch, tmp_path, sole=False):
+    entry, db = fixture(monkeypatch, tmp_path)
+    name, path = ('Chentao Yue', '/chentao.yue?nsh') if sole else ('Adam Poulsen', '/adam.poulsen?nsh')
+    stamp = '2026-12-13T10:00:00'
+    def save(url, html):
+        raw = html.encode(); sha = hashlib.sha256(raw).hexdigest()
+        db.execute('insert into live values(?,?,?,?,?,?)', (url, sha, zlib.compress(raw), 200, stamp, 'text/html'))
+        return dict(url=url, sha256=sha, observed=stamp)
+    project = 'ARC DECRA' if sole else 'Sex technology to support sexuality for people with physical disability'
+    quote = ('ARC DECRA 2025–2027: I hold an Australian Research Council Discovery Early Career Researcher Award as Sole Investigator.'
+             if sole else "Adam's ARC DECRA project, " + project + ', examines co-design and ethical technology.')
+    role_quote = 'Dr ' + name + ' is an ARC DECRA Fellow at the University of Sydney.'
+    personal_url = 'https://chentaoyue.github.io/'
+    role = dict(save('https://profiles.sydney.edu.au' + path,
+        '<h1>Dr ' + name + '</h1><p>' + role_quote + '</p>' +
+        ('<a href="' + personal_url + '">Personal Webpage</a>' if sole else '<p>' + quote + '</p>')), quote=role_quote)
+    directory = save('https://profiles.sydney.edu.au/groups/177743/experts?perPage=100',
+        '<div id="person"><a href="' + path + '">Dr ' + name + '</a></div>')
+    own = dict(format='official_named_profile_literal_directory_link_v1', directory=directory,
+               card_selector='#person', name_selector='a', name_as_printed='Dr ' + name,
+               literal_href=path, heading_selector='h1', heading_quote='Dr ' + name)
+    if sole:
+        project_source = save(personal_url, '<h1>Chentao Yue</h1><p>ARC DECRA Fellow The University of Sydney</p><p>' + quote + '</p>')
+    else:
+        project_source = {k: role[k] for k in ('url', 'sha256', 'observed')}
+    proof = dict(format='official_linked_sole_investigator_award' if sole else 'official_profile_own_decra_project',
+                 person_name_as_printed=name, official_role_ownership=own)
+    if sole: proof['literal_profile_href'] = personal_url
+    entry.update(pi=name, project_identifier=project, quote=quote, **project_source,
+                 current_project_evidence=proof, faculty_role_evidence=role)
+    (tmp_path/'cs-related-hand.json').write_text(json.dumps([dict(name=name, unit='CS',
+        appointment_rank='research', ladder=False, **role)]))
+    return entry, db
+
+
+@pytest.mark.parametrize('sole', [False, True])
+def test_official_decra_responsibility_is_one_current_qualified_point(monkeypatch, tmp_path, sole):
+    entry, _ = decra_fixture(monkeypatch, tmp_path, sole)
+    result = C.validate('sydney', entry)
+    assert result['appointment_supported_years'] == [2026]
+    assert 'source_asserted_grant_period' not in result and 'lab_units' not in result
+
+
+@pytest.mark.parametrize('change', ['different_project', 'different_person', 'ordinary_rank', 'foreign_school', 'backfill'])
+def test_official_decra_does_not_transfer_an_award_or_invent_role_dates(monkeypatch, tmp_path, change):
+    entry, _ = decra_fixture(monkeypatch, tmp_path)
+    key = 'sydney'
+    if change == 'different_project': entry['project_identifier'] = 'Another project'
+    elif change == 'different_person': entry['current_project_evidence']['person_name_as_printed'] = 'Someone Else'
+    elif change == 'ordinary_rank': entry['appointment_rank'] = 'ladder'
+    elif change == 'foreign_school': key = 'elsewhere'
+    else: entry['appointment_supported_years'] = [2025, 2026]
+    with pytest.raises(SystemExit): C.validate(key, entry)
+
+
+def test_sole_investigator_requires_literal_official_link(monkeypatch, tmp_path):
+    entry, _ = decra_fixture(monkeypatch, tmp_path, True)
+    entry['current_project_evidence']['literal_profile_href'] = 'https://colleague.example/'
+    with pytest.raises(SystemExit, match='literal official-to-personal link'):
+        C.validate('sydney', entry)

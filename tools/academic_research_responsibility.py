@@ -79,7 +79,41 @@ def same_name(left, right):
     return len(a) >= 2 and a == b
 
 
-def ownership(entry, connection, binding):
+def official_profile_ownership(key, entry, connection, binding):
+    """An individually named official profile, reached from its own directory card."""
+    fields = {'format', 'directory', 'card_selector', 'name_selector', 'name_as_printed',
+              'literal_href', 'heading_selector', 'heading_quote'}
+    if (key != 'sydney' or not isinstance(binding, dict) or set(binding) != fields
+            or binding['format'] != 'official_named_profile_literal_directory_link_v1'):
+        fail('unsupported official individual-profile ownership proof')
+    directory_url = binding['directory'].get('url', '')
+    profile_url = entry['url']
+    directory_parts, profile_parts = urlsplit(directory_url), urlsplit(profile_url)
+    if (directory_parts.scheme != 'https' or profile_parts.scheme != 'https'
+            or directory_parts.netloc != 'profiles.sydney.edu.au'
+            or profile_parts.netloc != directory_parts.netloc
+            or not directory_parts.path.startswith('/groups/')
+            or not re.fullmatch(r'/[a-z]+(?:[.-][a-z]+)+', profile_parts.path)):
+        fail('official ownership needs this institution\'s directory and individual profile')
+    card = one(soup(original(connection, binding['directory'])), binding['card_selector'])
+    name = one(card, binding['name_selector'])
+    printed = binding['name_as_printed']
+    if (flat(name.get_text(' ', strip=True)) != printed or name.name != 'a'
+            or name.get('href') != binding['literal_href']
+            or urljoin(directory_url, binding['literal_href']) != profile_url
+            or not same_name(re.sub(r'^(?:Dr|Professor|Associate Professor)\s+', '', printed), entry['name'])):
+        fail('exact named directory card must link literally to this same person\'s profile')
+    document = soup(original(connection, {k: entry.get(k) for k in ('url', 'sha256', 'observed')}))
+    heading = one(document, binding['heading_selector'])
+    if (heading.name != 'h1' or flat(heading.get_text(' ', strip=True)) != binding['heading_quote']
+            or binding['heading_quote'] != printed):
+        fail('official profile must have this same individual as its own heading')
+    return None
+
+
+def ownership(entry, connection, binding, key=None):
+    if isinstance(binding, dict) and binding.get('format') == 'official_named_profile_literal_directory_link_v1':
+        return official_profile_ownership(key, entry, connection, binding)
     fields = {'format', 'source_orcid', 'source_name', 'public_record', 'website_index', 'links'}
     if (not isinstance(binding, dict) or set(binding) != fields
             or binding['format'] != 'orcid_self_public_literal_site_v1'
@@ -226,11 +260,16 @@ def validate(key, entry, connection):
                 'teaching_role_observation', 'source_asserted_grant_period', 'current_project_evidence'))):
         fail('needs its distinct exact owned-HTML proof and one qualified point without bounds')
     expected = THESIS_KIND if proof['format'] == THESIS else GROUP_KIND
+    if not isinstance(proof['ownership'], dict):
+        fail('needs an explicit original person-ownership proof')
+    if (proof['ownership'].get('format') == 'official_named_profile_literal_directory_link_v1'
+            and proof['format'] != GROUP):
+        fail('official-profile route is scoped to the reviewed academic research-program leadership')
     if (not isinstance(entry.get('name'), str) or len(toks(entry['name'])) < 2
             or entry.get('pi') is not None and (entry['pi'] != entry['name']
                 or entry.get('kind') != expected or entry.get('stage2_review') is not True)):
         fail('PI basis must bind the same full subject and exact responsibility kind')
-    ownership(entry, connection, proof['ownership'])
+    ownership(entry, connection, proof['ownership'], key)
     receipt = {k: entry.get(k) for k in ('url', 'sha256', 'observed')}
     document = soup(original(connection, receipt))
     context = one(document, proof['context_selector'])
@@ -282,6 +321,8 @@ def validate(key, entry, connection):
                 or entry.get('appointment_rank') not in {'other', 'research'}):
             fail('research-group leadership retains its distinct qualified rank and proof')
         group = proof['group']
+        official_program = (key == 'sydney' and proof['ownership'].get('format')
+                            == 'official_named_profile_literal_directory_link_v1')
         if (not isinstance(group, dict) or set(group) != {'role_quote', 'group_quote', 'school_quote', 'record_heading'}
                 or not all(isinstance(group.get(k), str) and group[k].strip()
                            for k in ('role_quote', 'group_quote', 'school_quote'))
@@ -290,9 +331,18 @@ def validate(key, entry, connection):
                 or group['role_quote'] != entry.get('role') or group['role_quote'] not in proof['context_quote']
                 or group['group_quote'] not in proof['context_quote'] or group['school_quote'] not in proof['context_quote']
                 or not S.aff_rx(key).search(group['school_quote'])
-                or not re.search(r'(?i)research\s+group\s+leader|head of .{1,40}?group', group['role_quote'])
-                or not re.search(r'(?i)research|lab|hci|network', group['group_quote'])):
+                or not official_program and (not re.search(r'(?i)research\s+group\s+leader|head of .{1,40}?group', group['role_quote'])
+                    or not re.search(r'(?i)research|lab|hci|network', group['group_quote']))):
             fail('needs the actual same-block academic research-group leadership, unit and school')
+        if official_program:
+            sentence = ('Dr ' + entry['name'] + ' is Program Lead of the Rio Tinto Sydney Innovation Hub '
+                        'in the Faculty of Engineering at the University of Sydney, where he leads multidisciplinary research programs')
+            if (entry['appointment_rank'] != 'other' or group['role_quote'] != 'Program Lead'
+                    or group['group_quote'] != 'Rio Tinto Sydney Innovation Hub'
+                    or group['school_quote'] != 'University of Sydney' or group['record_heading'] is not None
+                    or sentence not in proof['context_quote']
+                    or proof['point']['kind'] != 'observed_current_role'):
+                fail('official program role needs its same named academic research hub and explicit current research leadership')
         if proof['point']['kind'] in {'explicit_role_start', 'explicit_role_end'} and not group['record_heading']:
             fail('a historical group role needs its bounded original role-record heading')
         # A role record is bounded by its next peer heading; dates in adjacent jobs cannot qualify it.
@@ -318,10 +368,10 @@ def validate(key, entry, connection):
             if len(endpoints) != 2 or proof['point']['date_quote'] != selected_date:
                 fail('one selected original role endpoint must retain its complete printed precision')
         current = proof['point']['kind'] == 'observed_current_role'
-        if current and not re.search(re.escape(entry['name']) + r'\s+is\s+a\s+research group leader\b',
+        if current and not official_program and not re.search(re.escape(entry['name']) + r'\s+is\s+a\s+research group leader\b',
                                      proof['context_quote'], re.I):
             fail('a current point needs this named person\'s explicit present-tense leadership statement')
-        if entry['appointment_rank'] == 'other' and not re.search(r'(?i)research\s+group\s+leader', group['role_quote']):
+        if entry['appointment_rank'] == 'other' and not official_program and not re.search(r'(?i)research\s+group\s+leader', group['role_quote']):
             fail('other rank needs its explicit research-group-leader title, not an administrative group head')
         if entry['appointment_rank'] == 'research' and not re.search(r'(?i)postdoctoral researcher|research scientist|research fellow', group['role_quote']):
             fail('research rank cannot replace an unqualified group-head title')

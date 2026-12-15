@@ -81,6 +81,60 @@ def test_qualified_research_responsibility_retains_rank_point_and_unknown_studen
         assert result['thesis']['school_quote'] is None
 
 
+def official_program_witness(monkeypatch):
+    entry, connection, save, _ = witness(monkeypatch, 'current')
+    monkeypatch.setattr(A.S, 'aff_rx', lambda key: re.compile(r'University of Sydney'))
+    name, path = 'Andrew Hill', '/andrew.hill?nsh'
+    directory = save('https://profiles.sydney.edu.au/groups/177675/experts?perPage=100',
+                     '<div id="andrew"><a class="name" href="' + path + '">Dr Andrew Hill</a></div>')
+    sentence = ('Dr Andrew Hill is Program Lead of the Rio Tinto Sydney Innovation Hub in the Faculty of Engineering '
+                'at the University of Sydney, where he leads multidisciplinary research programs spanning robotics and sensing.')
+    receipt = save('https://profiles.sydney.edu.au' + path,
+                   '<h1>Dr Andrew Hill</h1><p id="bio">' + sentence + '</p>')
+    proof = entry[A.PROOF]
+    proof.update(ownership=dict(format='official_named_profile_literal_directory_link_v1', directory=directory,
+                                card_selector='#andrew', name_selector='a.name', name_as_printed='Dr Andrew Hill',
+                                literal_href=path, heading_selector='h1', heading_quote='Dr Andrew Hill'),
+                 context_selector='#bio', context_quote=sentence,
+                 group=dict(role_quote='Program Lead', group_quote='Rio Tinto Sydney Innovation Hub',
+                            school_quote='University of Sydney', record_heading=None))
+    entry.update(name=name, pi=name, unit='sydney', role='Program Lead', quote=sentence, **receipt)
+    return entry, connection, save
+
+
+def test_official_named_research_program_keeps_rank_and_current_point_without_own_lab_claim(monkeypatch):
+    entry, connection, _ = official_program_witness(monkeypatch)
+    before = copy.deepcopy(entry)
+    assert A.validate('sydney', entry, connection) == entry[A.PROOF]
+    assert entry == before
+    assert entry['appointment_rank'] == 'other'
+    assert entry['source_role_observation_point'] == '2026' and entry['years_listed'] == []
+
+
+@pytest.mark.parametrize('change', ['colleague', 'foreign_origin', 'wrong_heading', 'administrative_program',
+                                    'rank', 'past_point', 'school'])
+def test_official_program_rejects_transferred_identity_or_unqualified_leadership(monkeypatch, change):
+    entry, connection, save = official_program_witness(monkeypatch)
+    own = entry[A.PROOF]['ownership']
+    if change == 'colleague':
+        own['directory'] = save(own['directory']['url'],
+            '<div id="andrew"><a class="name" href="/andrew.hill?nsh">Dr Someone Else</a></div>')
+    elif change == 'foreign_origin':
+        entry['url'] = 'https://elsewhere.example/andrew.hill?nsh'
+    elif change == 'wrong_heading':
+        entry.update(save(entry['url'], '<h1>Dr Someone Else</h1><p id="bio">' + entry['quote'] + '</p>'))
+    elif change == 'administrative_program':
+        entry[A.PROOF]['group']['group_quote'] = 'administrative services hub'
+    elif change == 'rank':
+        entry['appointment_rank'] = 'ladder'
+    elif change == 'past_point':
+        entry[A.PROOF]['point']['date'] = '2020'
+    else:
+        entry[A.PROOF]['group']['school_quote'] = 'Elsewhere University'
+    with pytest.raises(SystemExit):
+        A.validate('sydney', entry, connection)
+
+
 @pytest.mark.parametrize('field,value', [('ladder', True), ('unit', 'elsewhere'), ('source_year', 2022),
                                        ('years_listed', [2022]), ('pi', 'Different Person'),
                                        ('appointment_rank', 'professor'), ('stage2_review', False),
