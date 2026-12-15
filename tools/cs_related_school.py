@@ -1685,9 +1685,10 @@ def reviewed_pi_basis(key):
                                     'advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility') and e.get('stage2_review') is True]
     student_proofs = []
     for e in entries:
+        from cuhksz_joint_lab_point import FORMAT as CUHKSZ_JOINT_LAB
         if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility'):
             from academic_research_responsibility import THESIS, GROUP, FUNDING, HTML_FUNDING, NAMED_GROUP_HEADER
-            expected_formats = {'advises_research_theses': {THESIS}, 'academic_research_group_leadership': {GROUP, NAMED_GROUP_HEADER},
+            expected_formats = {'advises_research_theses': {THESIS}, 'academic_research_group_leadership': {GROUP, NAMED_GROUP_HEADER, CUHKSZ_JOINT_LAB},
                                 'personal_research_funding_responsibility': {FUNDING, HTML_FUNDING}}[e['kind']]
             if (e.get('academic_research_responsibility') or {}).get('format') not in expected_formats:
                 raise SystemExit('qualified academic research responsibility needs its exact distinct source proof')

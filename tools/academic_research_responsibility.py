@@ -496,6 +496,9 @@ def validate(key, entry, connection):
     proof = entry.get(PROOF)
     if proof is None:
         return None
+    from cuhksz_joint_lab_point import FORMAT as CUHKSZ_JOINT_LAB, validate as cuhksz_joint_lab
+    if isinstance(proof, dict) and proof.get('format') == CUHKSZ_JOINT_LAB:
+        return cuhksz_joint_lab(key, entry, connection, proof)
     if isinstance(proof, dict) and proof.get('format') == FUNDING:
         return personal_funding_host(key, entry, connection, proof)
     if isinstance(proof, dict) and proof.get('format') == HTML_FUNDING:
