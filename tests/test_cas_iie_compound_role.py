@@ -126,3 +126,31 @@ def test_compound_department_does_not_expand_a_generic_parent_school():
     document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']['affiliationName']['value'] = institution
     entry['structured_role_observation']['school_name_quote'] = institution
     with pytest.raises(SystemExit): R.validate(entry, 'cas', document=document)
+
+
+@pytest.mark.parametrize('change', [None, 'other_institute', 'parent', 'grid', 'named_department',
+                                   'wrong_unit', 'wrong_proof'])
+def test_exact_ict_ror_point_never_borrows_a_parent_other_institute_or_grid(change):
+    entry, document = example('iie')
+    proof = entry['structured_role_observation']
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    entry['name'] = record['sourceName'] = proof['source_name'] = 'Sheng Sun'
+    entry['unit'] = 'ICT'
+    record['affiliationName']['value'] = proof['school_name_quote'] = 'Institute of Computing Technology'
+    proof['format'] = R.CAS_ICT_ROR_START
+    proof['scope_identifier'] = dict(source='ROR', identifier='https://ror.org/0090r4d87',
+                                     charter_unit='ICT', charter_openalex='I4210090176')
+    record['disambiguatedAffiliationSourceId']['value'] = 'https://ror.org/0090r4d87'
+    if change == 'other_institute': record['disambiguatedAffiliationSourceId']['value'] = 'https://ror.org/04r53se39'
+    elif change == 'parent': record['disambiguatedAffiliationSourceId']['value'] = 'https://ror.org/034t30j35'
+    elif change == 'grid':
+        record['disambiguationSource']['value'] = 'GRID'
+        record['disambiguatedAffiliationSourceId']['value'] = 'grid.424936.e'
+    elif change == 'named_department': record['departmentName']['value'] = proof['department_name_quote'] = 'High Throughput computing Center'
+    elif change == 'wrong_unit': entry['unit'] = 'IIE'
+    elif change == 'wrong_proof': proof['scope_identifier']['charter_openalex'] = 'I4210156404'
+    if change:
+        with pytest.raises(SystemExit): R.validate(entry, 'cas', document=document)
+    else:
+        before = copy.deepcopy((entry, document))
+        assert R.validate(entry, 'cas', document=document) == proof and (entry, document) == before

@@ -22,12 +22,15 @@ CAS_INSTITUTE_START = 'orcid_self_entered_cas_institute_department_employment_st
 CAS_INSTITUTE_END = 'orcid_self_entered_cas_institute_department_employment_end'
 CAS_ISCAS_ROR_START = 'orcid_self_entered_cas_iscas_ror_employment_start'
 CAS_IIE_ROR_START = 'orcid_self_entered_cas_iie_ror_employment_start'
+CAS_ICT_ROR_START = 'orcid_self_entered_cas_ict_ror_employment_start'
 CAS_COMPLETE_HAN_START = 'orcid_self_entered_cas_complete_han_institute_employment_start'
 CAS_SCOPED_ROR_STARTS = {
     CAS_ISCAS_ROR_START: dict(source='ROR', identifier='https://ror.org/033dfsn42',
                             charter_unit='ISCAS', charter_openalex='I4210128818'),
     CAS_IIE_ROR_START: dict(source='ROR', identifier='https://ror.org/04r53se39',
                           charter_unit='IIE', charter_openalex='I4210156404'),
+    CAS_ICT_ROR_START: dict(source='ROR', identifier='https://ror.org/0090r4d87',
+                          charter_unit='ICT', charter_openalex='I4210090176'),
 }
 CAS_INSTITUTES = {
     'ICT': 'Institute of Computing Technology',
@@ -166,7 +169,7 @@ def validate(entry, school, *, document, connection=None):
                                           'orcid_self_entered_institution_employment_end',
                                           'orcid_self_entered_unmapped_department_employment_start',
                                           'orcid_self_entered_unmapped_department_employment_end',
-                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START}
+                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_ICT_ROR_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START}
             or any(field in entry for field in ('historical_appointment', 'dated_listing',
                    'dated_roster', 'dated_role_observation'))):
         fail('needs one supported structured observation, without another date mode or bounds')
@@ -174,7 +177,7 @@ def validate(entry, school, *, document, connection=None):
                            'orcid_self_entered_institution_employment_start',
                            'orcid_self_entered_unmapped_department_employment_start',
                            'orcid_self_entered_unmapped_department_employment_end',
-                           CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START} and any(
+                           CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_ICT_ROR_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START} and any(
             field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
                 'employment_start', 'employment_end', 'start_date', 'end_date',
                 'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
@@ -332,7 +335,7 @@ def validate(entry, school, *, document, connection=None):
         fail('needs the exact named charter unit in the same employment object')
     expected_field = ('startDate' if proof['format'] in {'orcid_self_entered_employment_start',
         'orcid_self_entered_institution_employment_start',
-        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_COMPLETE_HAN_START,
+        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_ICT_ROR_START, CAS_COMPLETE_HAN_START,
         PARTIAL_NAME_START} else 'endDate')
     if proof.get('date_field') != expected_field:
         fail('the explicit observation format must select its same original role date field')
