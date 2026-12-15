@@ -33,9 +33,9 @@ def document_row(pages, source_name, lab, email):
             or '정보대학 대학원 컴퓨터학과' not in flat(page)
             or not re.search(r'연구실명\s+지도교수\s+구내번호\s+메일주소\s+교수연구실\s+학생연구실', page)):
         raise SystemExit('Korea handbook: wrong physical page, department or lab-adviser columns')
-    matches = [flat(line) for line in page.splitlines()
-               if re.fullmatch(re.escape(lab) + r'\s+' + re.escape(source_name)
-                               + r'\s+\d+\s+' + re.escape(email) + r'(?:\s+.*)?', line.strip())]
+    matches = [flat(match[1]) for line in page.splitlines()
+               if (match := re.fullmatch('(' + re.escape(lab) + r'\s+' + re.escape(source_name)
+                               + r'\s+\d+\s+' + re.escape(email) + r')(?:\s+.*)?', line.strip()))]
     if len(matches) != 1:
         raise SystemExit('Korea handbook: needs one same-row named lab, adviser and contact')
     return matches[0]
@@ -76,7 +76,7 @@ def validate(key, entry, connection, proof):
     pages = result.stdout.decode('utf-8').split('\f')
     quote = document_row(pages, proof['source_name'], proof['lab'], proof['email'])
     if entry.get('quote') != quote or entry.get('role') != quote:
-        fail('the role quote must be this complete literal source row')
+        fail('the role quote must be this same-row literal lab, adviser and contact')
     # This binds the exact source row; it grants no school-wide spelling alias.
     if entry.get('name') != proof['source_name']:
         path = P.data('census-name-aliases.json', key)

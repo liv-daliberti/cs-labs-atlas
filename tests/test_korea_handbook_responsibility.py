@@ -36,7 +36,8 @@ def case(monkeypatch, tmp_path):
     stamp = '2026-12-12T13:31:13'
     con.execute('insert into live values(?,?,?,?,?)', (K.URL, digest, 200, zlib.compress(raw), stamp))
     entry = dict(name='김승룡', pi='김승룡', unit='CSE', url=K.URL, sha256=digest, observed=stamp,
-        role=ROWS[3], quote=ROWS[3], appointment_rank='other', ladder=False, kind='own_group',
+        role=ROWS[3].split(' 과도관')[0], quote=ROWS[3].split(' 과도관')[0],
+        appointment_rank='other', ladder=False, kind='own_group',
         stage2_review=True, years_listed=[], source_year=None, source_role_observation_point='2022',
         dated_role_observation=dict(date='2022', date_quote='2022', precision='year', kind='institutional_snapshot',
             date_evidence_quote='2022. 8.', date_evidence_page=1),
@@ -60,6 +61,11 @@ def test_original_named_adviser_is_a2022_other_rank_point(monkeypatch, tmp_path)
 def test_four_exact_named_rows(name):
     lab, email = K.SUBJECTS[name]
     assert name in K.document_row([COVER, '', '', '', HEADER+'\n'+'\n'.join(ROWS)], name, lab, email)
+
+
+def test_wrapped_office_columns_do_not_enter_the_literal_role_quote():
+    assert K.document_row([COVER, '', '', '', HEADER+'\n'+ROWS[1]+' 1337'],
+        '이원규', *K.SUBJECTS['이원규']) == '정보.컴퓨팅 이원규 2391 lee@inc.korea.ac.kr'
 
 
 @pytest.mark.parametrize('change', ['cover', 'department', 'header', 'page', 'neighbor', 'duplicate'])
