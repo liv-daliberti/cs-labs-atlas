@@ -112,3 +112,32 @@ retains year precision as `2022`. The suffix must remain in the actual role
 quote; a five-digit year or a following numeric/Chinese-number month cannot be
 clipped. This applies to explicit role-start/end points only, without a new
 publication date, employment interval, currentness or rank assertion.
+
+# Complete Han names and other exact scoped institute identifiers
+
+`orcid_self_entered_cas_complete_han_institute_employment_start` retains the
+actual full Han source name. The same account's successful original PUBLIC
+record must have public family and given names whose concatenation exactly
+equals both its credit and display names and the self-entered employment name.
+The exact named charter institute must be a full computing unit; every literal
+source department remains intact. This supplies one role point, without a
+pinyin/Latin bibliography join, English-name expansion, home or roster calendar.
+
+The separate `orcid_self_entered_cas_iie_ror_employment_start` and
+`orcid_self_entered_cas_ict_ror_employment_start` formats preserve a bare named
+institute and original null department. Their same-record ROR must match the
+specific institute/identifier already declared in the charter, with Beijing/CN
+and exact public self-source, role and date. A CAS-parent identifier or another
+institute cannot provide that scope.
+
+`orcid_self_entered_cas_ict_grid_employment_start` instead preserves Huawei
+Cao's actual GRID identifier and literal `High Throughput computing Center`.
+The retained successful original institution metadata must jointly identify
+GRID `grid.424936.e`, ICT `I4210090176`, ROR `0090r4d87`, Beijing/CN and the
+reviewed CAS lineage. The original employment is not relabelled ROR, and its
+department is not erased or turned into a home. The proof contains the exact
+mapping original's URL, byte hash and receipt; full API payloads remain private.
+
+Selected source IDs retained in a decision's `cs_basis` provide native local
+coverage provenance. They do not populate the physical person's provider IDs
+or authorize adoption of an aggregate bibliography or namespace.
