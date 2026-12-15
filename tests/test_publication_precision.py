@@ -75,15 +75,22 @@ def test_month_precision_retains_both_sides_of_a_departure_boundary(publication)
     assert contains('2016', '2020-08-15', date) == 'boundary_unresolved'
 
 
-def test_emitted_month_and_provenance_conform_to_native_schema(publication):
+def test_emitted_month_and_provenance_conform_to_native_schema(publication, monkeypatch):
     from pathlib import Path
+    import provenance
     import schema_check
+    from pihier import build
     ctx, work, _, _, _ = publication
     write_school(ctx.here, sweep=[work])
-    row = rows_of(run_stages(ctx.here), 'Ada Lovelace')['Learning to Compute']
+    built = run_stages(ctx.here)
+    row = rows_of(built, 'Ada Lovelace')['Learning to Compute']
     schema = json.loads((Path(__file__).resolve().parents[1] / 'schemas/lab_papers.schema.json').read_text())
     assert row['date'] == '2020-08'
-    assert schema_check.validate(row, schema) == []
+    built.out = ctx.here / 'out'
+    built.out.mkdir()
+    monkeypatch.setattr(provenance, 'block', lambda school: {})
+    build.write(built)
+    assert schema_check.validate_file(built.out / 'lab_papers.jsonl.gz', schema) == []
 
 
 @pytest.mark.parametrize('failure', ['invent_day', 'created', 'accepted', 'different_year', 'wrong_doi',

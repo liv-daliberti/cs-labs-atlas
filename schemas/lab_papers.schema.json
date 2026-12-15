@@ -434,13 +434,13 @@
      "kind": {"const": "reviewed_publisher_publication_precision"},
      "oa_date": {"type": "string"},
      "reviewed_by": {"type": "string", "minLength": 1},
-     "reviewed_on": {"type": "string", "format": "date"},
+     "reviewed_on": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
      "work_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
      "source": {
       "type": "object",
       "required": ["url", "sha256", "source_file", "captured", "field", "ordered_byline", "precision"],
       "properties": {
-       "url": {"type": "string", "format": "uri"},
+       "url": {"type": "string", "pattern": "^https://api\\.crossref\\.org/works/[^\\s]+$"},
        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
        "source_file": {"type": "string", "pattern": "^[0-9a-f]{64}\\.json$"},
        "captured": {"type": "string"},

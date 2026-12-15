@@ -159,10 +159,10 @@ One row per unique paper and lab (JSON lines, gzip): an OpenAlex work by the PI,
 | `dated_by.kind` | any | yes |  | always `reviewed_publisher_publication_precision` |  |
 | `dated_by.oa_date` | string | yes |  |  |  |
 | `dated_by.reviewed_by` | string | yes |  | non-empty |  |
-| `dated_by.reviewed_on` | string | yes |  |  |  |
+| `dated_by.reviewed_on` | string | yes |  | pattern `^\d{4}-\d{2}-\d{2}$` |  |
 | `dated_by.work_sha256` | string | yes |  | pattern `^[0-9a-f]{64}$` |  |
 | `dated_by.source` | object | yes |  | no other keys |  |
-| `dated_by.source.url` | string | yes |  |  |  |
+| `dated_by.source.url` | string | yes |  | pattern `^https://api\.crossref\.org/works/[^\s]+$` |  |
 | `dated_by.source.sha256` | string | yes |  | pattern `^[0-9a-f]{64}$` |  |
 | `dated_by.source.source_file` | string | yes |  | pattern `^[0-9a-f]{64}\.json$` |  |
 | `dated_by.source.captured` | string | yes |  |  |  |
