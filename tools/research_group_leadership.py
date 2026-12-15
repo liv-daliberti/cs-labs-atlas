@@ -95,6 +95,9 @@ def validate(key, entry, connection):
     proof = entry.get('research_group_leadership')
     if proof is None:
         return None
+    if isinstance(proof, dict) and proof.get('format') == 'korea_2022_department_handbook_named_lab_adviser_v1':
+        from korea_handbook_responsibility import validate as handbook_responsibility
+        return handbook_responsibility(key, entry, connection, proof)
     if isinstance(proof, dict) and proof.get('format') == FOUNDING:
         return founding_point(key, entry, connection, proof)
 

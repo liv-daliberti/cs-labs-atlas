@@ -1586,6 +1586,10 @@ def _group_role_match(faculty, basis):
                       or (faculty['research_group_leadership'].get('format') == 'named_owned_group_founding_with_archived_academic_role_v1'
                           and (faculty.get('dated_role_observation') or {}).get('kind') == 'explicit_research_group_founding_record'
                           and all(faculty.get(k) == basis.get(k) for k in (
+                              'dated_role_observation', 'source_role_observation_point', 'url', 'sha256', 'quote', 'observed')))
+                      or (faculty['research_group_leadership'].get('format') == 'korea_2022_department_handbook_named_lab_adviser_v1'
+                          and (faculty.get('dated_role_observation') or {}).get('kind') == 'institutional_snapshot'
+                          and all(faculty.get(k) == basis.get(k) for k in (
                               'dated_role_observation', 'source_role_observation_point', 'url', 'sha256', 'quote', 'observed'))))
                  or basis.get('kind') == 'academic_project_leadership'
                  and bool(faculty.get('academic_project_leadership'))
