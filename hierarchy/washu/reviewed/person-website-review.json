@@ -22,20 +22,30 @@
    "role": "pi",
    "kind": "pi_home",
    "url": "http://www.arl.wustl.edu/~jst/",
-   "decision": "unresolved",
-   "reason": "page not readable now (Jon Turner's Home Page); stays hidden, queued for Wayback",
+   "decision": "verified",
+   "reason": "The original frameset title explicitly names Jon Turner; the retained exact official WashU Jon-Turner profile links its original ~jst address, and the fetch receipt retains the ~jon.turner final address. These establish ownership of the personal homepage. The frame contents remain unread: this is no finding about its research content, current availability, students or papers.",
    "reviewed_at": "2026-11-08",
-   "reviewer": "claude-websites-b"
+   "reviewer": "codex-stage23-all-20261215",
+   "preceding_decision": "unresolved",
+   "reviewed_on": "2026-12-15",
+   "sha256": "c11a2bd9566ee18f1375983a05f4a76f12f01e25c5b794b0c3afeac4d61e0ab9",
+   "name_quote": "Jon Turner's Home Page",
+   "tie_quote": "https://engineering.washu.edu/faculty/Jon-Turner.html"
   },
   {
    "person": "Chongjie Zhang",
    "role": "pi",
    "kind": "group",
    "url": "https://mig-ai.github.io/",
-   "decision": "unresolved",
-   "reason": "lab/home page that does not name the person in its text (title 'About'); stays hidden",
+   "decision": "verified",
+   "reason": "The official WashU profile links this exact Machine Intelligence Group root. Its own linked and captured people.html names Chongjie Zhang as faculty; the root itself need not repeat the name. Historical Tsinghua members and alumni remain separate and are not admitted to WashU.",
    "reviewed_at": "2026-11-08",
-   "reviewer": "claude-websites-b"
+   "reviewer": "codex-stage23-all-20261215",
+   "preceding_decision": "unresolved",
+   "reviewed_on": "2026-12-15",
+   "sha256": "36efa90ff3376c50e2fa6c102c6b374c7a3c476b8fff0253b73c1d6e62b9038e",
+   "name_quote": "Faculty Chongjie Zhang Associate Professor",
+   "tie_quote": "https://engineering.washu.edu/faculty/Chongjie-Zhang.html"
   },
   {
    "person": "Daniel Cher",
@@ -284,13 +294,13 @@
    "role": "pi",
    "kind": "lab_site",
    "url": "https://dcl.wustl.edu/",
-   "decision": "website_found",
+   "decision": "verified",
    "sha256": "f12ae0d10b119a71738c87938d366eea5146f6ac493d4df66e98719e93f42dd0",
-   "name_quote": "The Dynamic Cognition Laboratory is directed by Dr. Jeff Zacks in the Department of Psychological and Brain Sciences at Washington University in St. Louis",
-   "tie_quote": "The Dynamic Cognition Laboratory is directed by Dr. Jeff Zacks in the Department of Psychological and Brain Sciences at Washington University in St. Louis",
-   "reason": "websites audit 2026-12-02 fix (claude-stage3-1201; reviewer washu-websites-reviewer-s3-1201): his Dynamic Cognition Laboratory site names him as director in Psychological and Brain Sciences at WashU; the no_web_presence_found reason was false.",
-   "reviewer": "claude-stage3-1201",
-   "reviewed_on": "2026-12-02",
+   "name_quote": "The Dynamic Cognition Laboratory is directed by Dr. Jeff Zacks",
+   "tie_quote": "Washington University in St. Louis",
+   "reason": "The original explicitly names Jeff Zacks as director of the Dynamic Cognition Laboratory at Washington University in St. Louis. The existing independent audit fix is retained; Jeff is the source name variant.",
+   "reviewer": "codex-stage23-all-20261215",
+   "reviewed_on": "2026-12-15",
    "at": "2026-12-02T00:00:00+00:00",
    "sources": [
     {
@@ -298,7 +308,19 @@
      "sha256": "f12ae0d10b119a71738c87938d366eea5146f6ac493d4df66e98719e93f42dd0",
      "quote": "The Dynamic Cognition Laboratory is directed by Dr. Jeff Zacks in the Department of Psychological and Brain Sciences at Washington University in St. Louis"
     }
-   ]
+   ],
+   "preceding_decision": "website_found"
+  },
+  {
+   "person": "Aris Sotiras",
+   "url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+   "decision": "verified",
+   "reviewer": "codex-stage23-all-20261215",
+   "reviewed_on": "2026-12-15",
+   "sha256": "c8d60536a0e5cc80d146ed6b814b1cbfe41d8fd0f4a477dcc9013f8c4405d754",
+   "name_quote": "The lab, led by Aristeidis Sotiras, PhD",
+   "tie_quote": "WashU Medicine",
+   "reason": "The original WashU MIR Sotiras Lab page explicitly names Aristeidis Sotiras as its leader. The retained official profile links this exact lab URL; Aris is the census display name. No student, paper or appointment decision changes."
   }
  ]
 }

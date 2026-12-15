@@ -3801,8 +3801,18 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "page not readable now (Jon Turner's Home Page); stays hidden, queued for Wayback"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The original frameset title explicitly names Jon Turner; the retained exact official WashU Jon-Turner profile links its original ~jst address, and the fetch receipt retains the ~jon.turner final address. These establish ownership of the personal homepage. The frame contents remain unread: this is no finding about its research content, current availability, students or papers.",
+   "ownership_review": {
+    "reviewer": "codex-stage23-all-20261215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "http://www.arl.wustl.edu/~jst/",
+    "sha256": "c11a2bd9566ee18f1375983a05f4a76f12f01e25c5b794b0c3afeac4d61e0ab9",
+    "name_quote": "Jon Turner's Home Page",
+    "school_tie_quote_or_official_source": "https://engineering.washu.edu/faculty/Jon-Turner.html",
+    "scope": "Website ownership only; original URL, discovery, source capture, home, census and scientific records unchanged."
+   }
   },
   {
    "pi": "Ian Bogost",
@@ -4781,8 +4791,23 @@
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official WashU profile links this exact Machine Intelligence Group root. Its own linked and captured people.html names Chongjie Zhang as faculty; the root itself need not repeat the name. Historical Tsinghua members and alumni remain separate and are not admitted to WashU.",
+   "ownership_review": {
+    "reviewer": "codex-stage23-all-20261215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://mig-ai.github.io/",
+    "sha256": "36efa90ff3376c50e2fa6c102c6b374c7a3c476b8fff0253b73c1d6e62b9038e",
+    "name_quote": "Faculty Chongjie Zhang Associate Professor",
+    "school_tie_quote_or_official_source": "https://engineering.washu.edu/faculty/Chongjie-Zhang.html",
+    "scope": "Website ownership only; original URL, discovery, source capture, home, census and scientific records unchanged.",
+    "supporting_source": {
+     "url": "https://mig-ai.github.io/people.html",
+     "sha256": "f4cc42d7d70917098413b027b0f59645ecd786f34b6bf668a0617688df7d4d1f",
+     "quote": "Faculty Chongjie Zhang Associate Professor"
+    }
+   }
   },
   {
    "pi": "Gregory Kehne",
@@ -7419,16 +7444,24 @@
      "note": "websites audit 2026-12-02 fix (claude-stage3-1201; reviewer washu-websites-reviewer-s3-1201): his Dynamic Cognition Laboratory site names him as director in Psychological and Brain Sciences at WashU; the no_web_presence_found reason was false."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "websites audit 2026-12-02 fix (claude-stage3-1201; reviewer washu-websites-reviewer-s3-1201): his Dynamic Cognition Laboratory site names him as director in Psychological and Brain Sciences at WashU; the no_web_presence_found reason was false.",
+   "verification_reason": "The original explicitly names Jeff Zacks as director of the Dynamic Cognition Laboratory at Washington University in St. Louis. The existing independent audit fix is retained; Jeff is the source name variant.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "https://dcl.wustl.edu/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "ownership_review": {
+    "reviewer": "codex-stage23-all-20261215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://dcl.wustl.edu/",
+    "sha256": "f12ae0d10b119a71738c87938d366eea5146f6ac493d4df66e98719e93f42dd0",
+    "name_quote": "The Dynamic Cognition Laboratory is directed by Dr. Jeff Zacks",
+    "school_tie_quote_or_official_source": "Washington University in St. Louis",
+    "scope": "Website ownership only; original URL, discovery, source capture, home, census and scientific records unchanged."
+   }
   },
   {
    "pi": "Thomas Kannampallil",
@@ -8679,8 +8712,18 @@
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The original WashU MIR Sotiras Lab page explicitly names Aristeidis Sotiras as its leader. The retained official profile links this exact lab URL; Aris is the census display name. No student, paper or appointment decision changes.",
+   "ownership_review": {
+    "reviewer": "codex-stage23-all-20261215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.mir.wustl.edu/research/research-centers/computational-imaging-research-center-circ/labs/sotiras-lab/",
+    "sha256": "c8d60536a0e5cc80d146ed6b814b1cbfe41d8fd0f4a477dcc9013f8c4405d754",
+    "name_quote": "The lab, led by Aristeidis Sotiras, PhD",
+    "school_tie_quote_or_official_source": "WashU Medicine",
+    "scope": "Website ownership only; original URL, discovery, source capture, home, census and scientific records unchanged."
+   }
   }
  ],
  "pi_keys": [
