@@ -319,6 +319,34 @@ The source-real Ryan regression binds original recovery2018 (mixed journal OA W2
 
 This review corrects scientific metadata only. A catalog claiming the actual2019 conference bytes as the complete2022 journal requires a separate compare-and-swap asset identity correction; no catalog or stored object is changed by the builder. Neither private local availability nor a publication source implies redistribution permission.
 
+### Printed publisher records missing from the indexes
+
+The separate `publisher-publications.json` consumer also accepts two finite
+printed date proofs: `printed_proceedings_year` retains a proceedings year from
+an exact, bounded physical running-header region (`printed_header_bbox`, first
+page, top 18%, at most 70 points high); `printed_journal_publication_statement`
+retains the month in the leading literal `Published in JOURNAL (MM/YYYY)`.
+Neither a conference start day nor an arXiv revision timestamp becomes the
+publication date. Complete credited bylines, a named faculty identity, the PI's
+own school evidence and ordinary native appointment/genre/edition gates remain
+required. Original PDF bytes and hashes are replayed; provider records stay intact.
+
+An individual `printed_affiliation_marker` needs a reviewed first-page name box
+and institution box, each at most 30 points high, disjoint and wholly inside the
+page. The exact name plus numeric marker and the same marker plus the exact
+school must be the only material in their boxes. This proves only this PI's
+school assignment and cannot populate other authors' school flags. Ordinary
+single-affiliation and individual-author-block proofs retain their contracts.
+
+A journal paper without a DOI may use a literal printed OpenReview forum URL
+as `publisher_url_identifier` only with the explicit published-journal statement.
+The URL must be HTTPS on `openreview.net/forum`, with one exact `id` query and no
+fragment. Whitespace in the printed URI may be removed, preserving every actual
+URI character. Its `publisher:` identity derives from that URL; no DOI or
+OpenAlex identifier is fabricated. Reading an author-posted published PDF does
+not authorize an OpenReview request or waive any access policy. The corpus still
+requires its ordinary independent accuracy review.
+
 ## 7. Exact source titles before grouping (archived as `SOURCE-METADATA-REVIEW.md`)
 
 `paper-source-review.json` is an optional school-reviewed input, version1, distinct from `paper-title-review.json`.

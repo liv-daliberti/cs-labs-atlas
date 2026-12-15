@@ -7,6 +7,7 @@ are required. The ordinary appointment, genre and edition gates run afterward.
 import datetime
 import hashlib
 import json
+import math
 import re
 import subprocess
 import unicodedata
@@ -15,6 +16,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urljoin, urlsplit
 
 from bs4 import BeautifulSoup
+import pymupdf
 
 import atlas_paths as P
 import school_config as S
@@ -108,13 +110,25 @@ def publication_date(pub, cache):
     It yields year precision only; ordinary appointment/window gates still run.
     """
     date = str(pub['date'])
-    if not re.fullmatch(r'\d{4}(?:-\d{2}-\d{2})?', date) or type(pub['year']) is not int or int(date[:4]) != pub['year']:
+    if not re.fullmatch(r'\d{4}(?:-\d{2}){0,2}', date) or type(pub['year']) is not int or int(date[:4]) != pub['year']:
         raise ValueError('invalid_publication_date')
-    if len(date) == 10:
-        datetime.date.fromisoformat(date)
+    datetime.date(*(list(map(int, date.split('-'))) + [1] * (3 - len(date.split('-')))))
     source = pub['source']
     date_quote = quote(source, pub['publication_quote'], cache)
     basis = pub.get('publication_date_basis', 'explicit_publication_label')
+    if basis in {'printed_proceedings_year', 'printed_journal_publication_statement'}:
+        if source['format'] != 'pdf':
+            raise ValueError('printed_publication_header_unproven')
+        if basis == 'printed_proceedings_year':
+            if (pub['type'] != 'conference-paper' or date != str(pub['year'])
+                    or not date_quote.startswith(pub['venue']) or not re.search(r'\b' + date + r'\b', pub['venue'])
+                    or printed_header(pub) != date_quote):
+                raise ValueError('printed_proceedings_year_unproven')
+        elif (pub['type'] != 'article' or len(date) != 7
+              or date_quote != f'Published in {pub["venue"]} ({date[5:]}/{date[:4]})'
+              or not capture(source, cache).startswith(date_quote)):
+            raise ValueError('printed_journal_publication_statement_unproven')
+        return date
     if basis == 'arxiv_first_submission':
         page = urlsplit(source['url'])
         identifier = re.fullmatch(r'/abs/(\d{4}\.\d{4,5})(?:v1)?', page.path)
@@ -172,6 +186,58 @@ def publication_date(pub, cache):
     if compact(pub['title']) not in first or any(compact(name) not in first for name in pub['byline']):
         raise ValueError('printed_issue_other_article')
     return date
+
+
+def printed_header(publication):
+    """A publisher's physical running header can follow the body in text order."""
+    source = publication['source']
+    raw = Path(source['source_file']).read_bytes()
+    if len(raw) > MAX_BYTES or not raw.startswith(b'%PDF') or hashlib.sha256(raw).hexdigest() != source['sha256']:
+        raise ValueError('printed_header_original_changed')
+    box = publication.get('printed_header_bbox')
+    with pymupdf.open(stream=raw, filetype='pdf') as doc:
+        page = doc[0]
+        if (not isinstance(box, list) or len(box) != 4 or any(type(v) not in (int, float) or not math.isfinite(v) for v in box)
+                or not (0 <= box[0] < box[2] <= page.rect.width and 0 <= box[1] < box[3] <= page.rect.height * .18)
+                or box[3] - box[1] > 70):
+            raise ValueError('invalid_printed_header_region')
+        return normalize(page.get_text(clip=pymupdf.Rect(box)))
+
+
+def printed_marker(publication, school):
+    """Replay one reviewed physical name-marker and institution-marker pair.
+
+    This supplies only this PI's own school evidence, never other authors' flags.
+    Two small, nonoverlapping boxes must contain only their declared material.
+    """
+    proof = school['marker_review']
+    if publication['source']['format'] != 'pdf' or school['source']['sha256'] != publication['source']['sha256']:
+        raise ValueError('printed_marker_not_the_publication_original')
+    marker = proof.get('marker')
+    if not isinstance(marker, str) or not re.fullmatch(r'[1-9][0-9]?', marker) or proof.get('page') != 0:
+        raise ValueError('invalid_printed_marker')
+    raw = Path(publication['source']['source_file']).read_bytes()
+    if (len(raw) > MAX_BYTES or not raw.startswith(b'%PDF')
+            or hashlib.sha256(raw).hexdigest() != publication['source']['sha256']):
+        raise ValueError('printed_marker_original_changed')
+    with pymupdf.open(stream=raw, filetype='pdf') as doc:
+        page = doc[0]
+        regions = []
+        for field in ['name_bbox', 'affiliation_bbox']:
+            box = proof.get(field)
+            if (not isinstance(box, list) or len(box) != 4 or any(type(v) not in (int, float) or not math.isfinite(v) for v in box)
+                    or not (0 <= box[0] < box[2] <= page.rect.width and 0 <= box[1] < box[3] <= page.rect.height)
+                    or box[3] - box[1] > 30):
+                raise ValueError('invalid_printed_marker_region')
+            regions.append(pymupdf.Rect(box))
+        if regions[0].intersects(regions[1]):
+            raise ValueError('overlapping_printed_marker_regions')
+        name, affiliation = [normalize(page.get_text(clip=box)) for box in regions]
+    if (name != normalize(proof['name_quote']) or affiliation != normalize(proof['affiliation_quote'])
+            or not re.fullmatch(re.escape(school['name']) + r'(?:\s+ID)?\s*' + re.escape(marker), name)
+            or not re.fullmatch(re.escape(marker) + r'\s*' + re.escape(school['affiliation']) + r'[;,]?', affiliation)):
+        raise ValueError('printed_individual_school_marker_unproven')
+    return True
 
 
 def linked_arxiv(publication, school, cache):
@@ -241,7 +307,9 @@ def project(ctx, review, cache):
             or not own_school(ctx.school, affiliation)
             or excluded_school_only(dict(raw_affiliation_strings=[affiliation], institutions=[]), ctx.school)):
         raise ValueError('pi_own_school_authorship_unproven')
-    if school.get('assignment') == 'all_authors_single_affiliation':
+    if school.get('assignment') == 'printed_affiliation_marker':
+        printed_marker(pub, school)
+    elif school.get('assignment') == 'all_authors_single_affiliation':
         if any(n not in school_quote for n in byline) or school.get('single_affiliation_reviewed') is not True:
             raise ValueError('shared_affiliation_assignment_unproven')
     elif school.get('assignment') != 'individual_author_block' or any(n != name and n in school_quote for n in byline):
@@ -264,9 +332,16 @@ def project(ctx, review, cache):
         if isbn not in re.sub(r'[^0-9X]', '', identifier):
             raise ValueError('book_isbn_not_attested')
     elif not doi or doi not in identifier.lower():
-        raise ValueError('publication_doi_not_attested')
+        forum = pub.get('publisher_url_identifier')
+        page = urlsplit(forum or '')
+        if (doi or pub.get('publication_date_basis') != 'printed_journal_publication_statement'
+                or page.scheme != 'https' or page.netloc != 'openreview.net' or page.path != '/forum'
+                or not re.fullmatch(r'id=[A-Za-z0-9_-]{6,40}', page.query) or page.fragment
+                or re.sub(r'\s+', '', identifier) != forum):
+            raise ValueError('publication_doi_not_attested')
     # A real source identifier, never a fabricated provider record or a lab-page citation.
-    key = 'publisher:' + hashlib.sha1((('doi:' + doi) if doi else ('isbn:' + isbn)).encode()).hexdigest()
+    identity = ('doi:' + doi) if doi else ('isbn:' + isbn) if isbn else 'url:' + pub['publisher_url_identifier']
+    key = 'publisher:' + hashlib.sha1(identity.encode()).hexdigest()
     return dict(pi=p['pi'], key=key, title=pub['title'], year=pub['year'], date=date, doi=doi or None, type=pub['type'],
                 venue=pub['venue'], byline=list(byline), evidence=dict(basis='reviewed_primary_publisher', url=source['url'],
                 sha256=source['sha256'], school_via=['primary publisher [' + school['source']['sha256'] + '] '

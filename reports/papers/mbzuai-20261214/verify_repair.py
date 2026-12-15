@@ -29,7 +29,8 @@ for pi in before_pis:
             assert pi[field] == by_pi[pi['pi']].get(field), (pi['pi'], field)
 students = json.loads(P.data('students.json', 'mbzuai').read_text())
 before_students = json.loads((out / 'before-students.json').read_text())
-assert students == before_students
+assert all(row in students.get(pi, []) for pi, group in before_students.items() for row in group)
+new_student_rows = [(pi, row) for pi, group in students.items() for row in group if row not in before_students.get(pi, [])]
 rows = read_rows(P.data('lab_papers.jsonl.gz', 'mbzuai'))
 original_canonical = read_rows(out / 'before-lab_papers.jsonl.gz')
 assert all(row in rows for row in original_canonical)
@@ -55,6 +56,8 @@ for row in original_failed:
 result = dict(pis=len(pis), labs_with_papers=len({r['pi'] for r in rows}), pi_paper_links=len(rows),
               unique_papers=len({r.get('work') or r['oa'] for r in rows}),
               original_canonical_papers_conserved=len(original_canonical), original_student_rows_conserved=True,
+              newly_native_corroborated_student_rows=len(new_student_rows),
+              new_student_rows_pending_stage6_review=True,
               failed_population_preserved=True, removed_failed_claims=removed, unexplained_removed_claims=unexplained,
               gates={str(stage): stage_gate.evaluate('mbzuai', stage) for stage in range(6)},
               source_class_summary=plan['summary'], paper_accuracy_accepted=False)
