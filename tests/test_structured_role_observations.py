@@ -99,6 +99,34 @@ def test_school_only_department_point_cannot_drop_or_adopt_source_unit(change):
     with pytest.raises(SystemExit): R.validate(entry, 'sysu', document=document)
 
 
+def unmapped_end_example():
+    entry, document = unmapped_example()
+    entry['structured_role_observation'].update(format='orcid_self_entered_unmapped_department_employment_end',
+        date_field='endDate', date='2018-02', precision='month',
+        date_components=dict(year='2018', month='02', day=''))
+    return entry, document
+
+
+def test_unmapped_end_retains_one_exact_month_point_and_source_department():
+    entry, document = unmapped_end_example()
+    before = copy.deepcopy((entry, document))
+    assert R.validate(entry, 'sysu', document=document) == entry['structured_role_observation']
+    assert (entry, document) == before
+    assert C.faculty_observed(entry) == '201802'
+
+
+@pytest.mark.parametrize('change', ['wrong_date_field', 'wrong_unit', 'drop_department', 'invent_department',
+    'start', 'end', 'periods', 'valid_from', 'employment_start', 'faculty_period'])
+def test_unmapped_end_cannot_invent_dates_or_adopt_a_unit_or_interval(change):
+    entry, document = unmapped_end_example()
+    if change == 'wrong_date_field': entry['structured_role_observation']['date_field'] = 'startDate'
+    elif change == 'wrong_unit': entry['unit'] = 'SEIT'
+    elif change == 'drop_department': entry['structured_role_observation']['department_name_quote'] = None
+    elif change == 'invent_department': entry['structured_role_observation']['department_name_quote'] = 'School of Computing'
+    else: entry[change] = [] if change == 'periods' else '2026'
+    with pytest.raises(SystemExit): R.validate(entry, 'sysu', document=document)
+
+
 @pytest.mark.parametrize('change', ['date_field', 'end_components', 'format', 'person', 'unit',
     'source', 'role', 'calendar', 'precision', 'future', 'before_window', 'missing_record'])
 def test_start_point_cannot_borrow_a_different_role_person_unit_date_or_precision(change):

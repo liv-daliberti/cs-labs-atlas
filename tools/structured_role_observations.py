@@ -33,11 +33,12 @@ def validate(entry, school, *, document):
         fail('needs one supported structured observation, without another date mode or bounds')
     if proof['format'] in {'orcid_self_entered_employment_start',
                            'orcid_self_entered_institution_employment_start',
-                           'orcid_self_entered_unmapped_department_employment_start'} and any(
+                           'orcid_self_entered_unmapped_department_employment_start',
+                           'orcid_self_entered_unmapped_department_employment_end'} and any(
             field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
                 'employment_start', 'employment_end', 'start_date', 'end_date',
                 'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
-        fail('a start observation cannot supply employment bounds or an interval')
+        fail('this role observation cannot supply employment bounds or an interval')
     pointer = proof.get('record_pointer')
     match = re.fullmatch(r'/affiliationGroups/EMPLOYMENT/(0|[1-9]\d*)/defaultAffiliation', pointer or '')
     if not match or pointer != entry.get('json_pointer'):
