@@ -105,16 +105,22 @@ for identifier, group in sorted(by_work.items()):
         continue
     # With no electronic date, retain the most precise published/print/issued
     # statement. These must agree at their common precision.
-    if field != 'published-online':
-        dates = [(key, D.precise_date(message[key]['date-parts'])) for key in ['published', 'published-print', 'issued'] if key in message]
-        if any(not (a.startswith(b) or b.startswith(a)) for _, a in dates for _, b in dates):
-            for row in group:
-                hold(row, 'Publisher publication fields disagree; date authority requires a primary edition review.', proof)
-            findings.append(dict(oa=identifier, status='conflicting_publisher_dates', fields=dates))
-            continue
-        field, date = max(dates, key=lambda pair: len(pair[1]))
-    else:
-        date = D.precise_date(message[field]['date-parts'])
+    try:
+        if field != 'published-online':
+            dates = [(key, D.precise_date(message[key]['date-parts'])) for key in ['published', 'published-print', 'issued'] if key in message]
+            if any(not (a.startswith(b) or b.startswith(a)) for _, a in dates for _, b in dates):
+                for row in group:
+                    hold(row, 'Publisher publication fields have different date intervals; selecting the proper edition/date authority requires primary review.', proof)
+                findings.append(dict(oa=identifier, status='conflicting_publisher_dates', fields=dates))
+                continue
+            field, date = max(dates, key=lambda pair: len(pair[1]))
+        else:
+            date = D.precise_date(message[field]['date-parts'])
+    except (ValueError, KeyError, TypeError) as error:
+        for row in group:
+            hold(row, 'Publisher publication date is incomplete or malformed and needs individual source review; no replacement date is invented.', proof)
+        findings.append(dict(oa=identifier, status='publisher_date_needs_review', reason=str(error)))
+        continue
     previous = work.get('publication_date') or str(work.get('publication_year') or '')
     if date[:4] != previous[:4] or date > today:
         for row in group:
@@ -235,7 +241,7 @@ for item in json.loads((out / 'edition-inventory.json').read_text()):
     record = sources[dois[0]]
     raw = (out / 'originals' / record['source_file']).read_bytes()
     message = json.loads(raw).get('message') or {}
-    names = [' '.join([a.get('given', ''), a.get('family', '')]).strip() for a in message.get('author', [])]
+    names = [' '.join([a.get('given') or '', a.get('family') or '']).strip() for a in message.get('author', [])]
     if (ndoi(message.get('DOI')) != dois[0] or len(names) != len(row['byline'])
             or not all(Name([a]).match(b) for a, b in zip(names, row['byline']))
             or [norm_title(t) for t in message.get('title', [])] != [norm_title(row['title'])]):
