@@ -10,6 +10,7 @@ MONTHS = {part.lower(): i for i, name in enumerate((
 MONTHS['sept'] = 9
 LOCAL_ROLE_KINDS = frozenset(('explicit_role_start', 'explicit_role_end',
                               'explicit_research_supervision_record',
+                              'explicit_research_project_record',
                               'explicit_research_group_founding_record'))
 
 
@@ -78,6 +79,10 @@ def validate(entry, *, original_texts=None):
             and (entry.get('research_group_leadership') or {}).get('format')
                 != 'named_owned_group_founding_with_archived_academic_role_v1'):
         fail('group-founding date needs its distinct named academic research responsibility proof')
+    if proof.get('kind') == 'explicit_research_project_record':
+        from duke_named_grant_pi_point import FORMAT as DUKE_GRANT
+        if (entry.get('academic_research_responsibility') or {}).get('format') != DUKE_GRANT:
+            fail('project-record date needs its distinct named qualified research grant proof')
     point, literal = proof.get('date'), proof.get('date_quote')
     if (not isinstance(point, str) or not re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?', point)
             or not isinstance(literal, str) or not literal.strip()

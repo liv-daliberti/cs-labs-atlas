@@ -1686,10 +1686,11 @@ def reviewed_pi_basis(key):
     student_proofs = []
     for e in entries:
         from cuhksz_joint_lab_point import FORMAT as CUHKSZ_JOINT_LAB
+        from duke_named_grant_pi_point import FORMAT as DUKE_GRANT
         if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility'):
             from academic_research_responsibility import THESIS, GROUP, FUNDING, HTML_FUNDING, NAMED_GROUP_HEADER
             expected_formats = {'advises_research_theses': {THESIS}, 'academic_research_group_leadership': {GROUP, NAMED_GROUP_HEADER, CUHKSZ_JOINT_LAB},
-                                'personal_research_funding_responsibility': {FUNDING, HTML_FUNDING}}[e['kind']]
+                                'personal_research_funding_responsibility': {FUNDING, HTML_FUNDING, DUKE_GRANT}}[e['kind']]
             if (e.get('academic_research_responsibility') or {}).get('format') not in expected_formats:
                 raise SystemExit('qualified academic research responsibility needs its exact distinct source proof')
         if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or not (e.get('appointment_rank') in NONLADDER_PI_RANKS
