@@ -1,0 +1,36 @@
+{
+ "status": "PASS_INDEPENDENT_CODE_AND_ACTUAL_SIX_SOURCE_REPLAY",
+ "reviewer": "codex-stage23-20261214",
+ "worker": "codex-tud-finish-20261214",
+ "commit": "3dabfdbfd3fd7ccd3495e4b34a1666d31ea8d6c5",
+ "code_sha256": {
+  "tools/academic_research_responsibility.py": "9bcad82d9f35df67dab8bcdc373c7c7ff3d440361f5fbdc74b467e5777a878eb",
+  "tools/cs_related_school.py": "5b086d2a3aaaac8e50c92aa7b2afbe227df96caab5e58f7ac2253acd6c79e5f8",
+  "tools/census_build.py": "df0bdd3033d3f6bb7d97418563935b7d37083d240ed3656c6a940b1e2e4294a1",
+  "tests/test_academic_research_responsibility.py": "1064acbe491007fe5aeff59fe8fb3a321d46fa4c97e0b3c23bec89402ad90b05"
+ },
+ "independent_focused_tests": 49,
+ "independent_actual_sources": 16,
+ "independent_actual_cases": 6,
+ "witness": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-tud-finish-20261214/actual-six-witnesses.json",
+  "sha256": "7f138ae39e4301eb8dbe8b74031204c65f4fca5925135f29e58bea5ffc9b264b"
+ },
+ "guards": [
+  "Same named PUBLIC own-ORCID literal website; no colleague ownership transfer",
+  "Exact original URL/body hash/HTTP/timestamp and literal child link",
+  "Qualified research staff/group role retained",
+  "Supervision title/date/degree on actual own source; unknown student institution preserved",
+  "Historical group dates require bounded original job record",
+  "Qualification endpoints constrain supervision point; blank endpoints remain unknown"
+ ],
+ "source_cases": [
+  "Alexander Hück",
+  "Leonardo Solis-Vasquez",
+  "Martin Schmitz",
+  "Bastian Bloessl",
+  "Tolga Arul",
+  "Anna-Katharina Wickert"
+ ],
+ "source_class_aftermap_or_final_audit_not_yet_approved": true
+}
