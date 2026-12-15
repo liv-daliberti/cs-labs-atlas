@@ -3,7 +3,6 @@ import hashlib
 import json
 import sys
 import zlib
-from pathlib import Path
 
 import atlas_paths as P
 import school_web as W
