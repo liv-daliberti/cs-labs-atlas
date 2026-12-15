@@ -104,7 +104,7 @@ unit_wayback_years = [2016, 2019, 2022]
 computing_departments = ["CS", "CYBER"]
 center_units = []
 home_units = {"Computer Science and Technology" = '^(?:School of )?Computer Science (?:and|&) Technology$|^计算机科学与技术学院$|^计算机学院$', "Cyber Science and Engineering" = '^(?:School of )?Cyber Science (?:and|&) Engineering$|^网络空间安全学院$', "Software Engineering" = '^(?:School of )?Software Engineering$|^软件学院$', "Electronic Information and Communications" = '^(?:School of )?Electronic Information (?:and|&) Communications$|^电子信息与通信学院$', "Artificial Intelligence and Automation" = '^(?:School of )?Artificial Intelligence (?:and|&) Automation$|^人工智能与自动化学院$'}
-rank_words = {ladder = '教授|(?<![助副理后])研究员', research = '助理研究员|副研究员|博士后', emeritus = '退休|荣休', teaching = '\b讲师\b|\bsenior\s+lecturer\b', adjunct = '\b兼职\b|\b客座\b|\bvisiting\s+professor\b'}
+rank_words = {ladder = '教授(?!/研究员|/副研究员)|(?<![助副理后/])研究员', research = '助理研究员|(?<!/)副研究员|博士后', emeritus = '退休|荣休', teaching = '\b讲师\b|\bsenior\s+lecturer\b', adjunct = '\b兼职\b|\b客座\b|\bvisiting\s+professor\b'}
 
 [sweep_check]
 exceptions = []
@@ -531,3 +531,9 @@ host = "faculty.hust.edu.cn"
 use = "none"
 purpose = "University faculty personal-page platform (robots.txt unreachable at the probe, 2026-12-09: not fetched; profile cards are discovery-only through other sources)"
 probe = "https://faculty.hust.edu.cn/"
+
+[[affiliated_units]]
+code = "MECH"
+name = "School of Mechanical Science and Engineering"
+listings = []
+note = "Literal unit in independently source-reviewed self-entered PUBLIC employment; context only, no home assignment or invented unit homepage."
