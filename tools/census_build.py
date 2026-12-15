@@ -671,6 +671,10 @@ def main(key):
                 basis.update({k: e[k] for k in ('academic_research_responsibility', 'source_role_observation_point')})
             if e.get('kind') == 'independent_project_pi':
                 basis.update({k: e[k] for k in ('project_identifier', 'source_asserted_grant_period', 'appointment_overlap_supported_years')})
+                if e.get('owned_cv_project_pi') is not None:
+                    basis.update({k: e[k] for k in ('owned_cv_project_pi', 'dated_role_observation', 'source_role_observation_point')})
+                    basis['retrieved_at'] = e['observed']
+                    basis['observed'] = e['source_role_observation_point'].replace('-', '')
         if (corrections.get(name) or {}).get('pi_basis'):
             basis = dict(corrections[name]['pi_basis'])
         if basis is None and why_not is None:

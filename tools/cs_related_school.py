@@ -1373,6 +1373,7 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
             raise SystemExit(f"{label}: JSON pointer needs saved JSON bytes for {e['name']}")
         if not any(' '.join(t.split()).find(' '.join(e['quote'].split())) >= 0 for t in texts if t):
             raise SystemExit(f"{label}: the quote of {e['name']} is not in the stored page {e['sha256'][:12]} (re-run `profile`)")
+        owned_project = independent_project_basis(key, e, c) if e.get('owned_cv_project_pi') is not None else None
         historical = historical_appointment(key, e)
         from role_observations import validate as role_observation
         role_point = role_observation(e, original_texts=texts)
@@ -1445,6 +1446,8 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    **({'historical_appointment': historical} if historical else {}),
                                                                    **({'dated_role_observation': role_point} if role_point else {}),
                                                                    **({'structured_role_observation': structured_point} if structured_point else {}),
+                                                                   **(owned_project or {}),
+                                                                   **({'source_role_observation_point': e['source_role_observation_point']} if owned_project else {}),
                                                                    **({'research_group_leadership': leadership} if leadership else {}),
                                                                    **({'source_role_observation_point': e['source_role_observation_point']}
                                                                       if (leadership or {}).get('format') in {
@@ -1464,8 +1467,162 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
     return out
 
 
-def independent_project_basis(key, entry):
+OWNED_CV_PROJECT = 'named_owned_cv_numeric_historical_project_pi_v1'
+OWNED_CV_PROJECT_HTML_SHA = '84f2288052a95f0bd0bea8ba717b87ad4661bb78b9c4c1df6b6640da5d4fefef'
+OWNED_CV_PROJECT_XML_SHA = '5be30d9b07205b1bc4f4759407c9b393c7b7e3d0ed001b58715654ec3e656d5d'
+OWNED_CV_PROJECT_PUBLIC_SHA = '9be587f9f71105caf9584bfd73ab79c21ff73af682ac185902e3d7dc802bc508'
+OWNED_CV_PROJECT_EMP_SHA = '59e75685120b1b6027775fb54dd8b1dd5842cce70764d27f526dfa81471f7c6d'
+
+
+def owned_cv_project_basis(key, entry, connection=None):
+    """One owned numeric CV record; grant overlap never becomes a faculty period."""
+    from bs4 import BeautifulSoup
+
+    def fail(reason):
+        raise SystemExit('owned CV project PI: ' + reason)
+
+    proof = entry.get('owned_cv_project_pi')
+    fields = {'format', 'selected_person_record', 'original_WWW', 'same_account_PUBLIC',
+              'same_account_EMP', 'qualification_record_quote', 'project_record_quote',
+              'source_endpoint_assertions', 'responsibility_point', 'common_scoped_years'}
+    if (not isinstance(proof, dict) or set(proof) != fields or proof.get('format') != OWNED_CV_PROJECT
+            or key != 'cas' or entry.get('unit') != 'ISCAS'
+            or entry.get('name') != 'Ernst Moritz Hahn'
+            or entry.get('appointment_rank') != 'research' or entry.get('ladder') is not False
+            or entry.get('url') != 'https://emhahn.de/'
+            or entry.get('sha256') != OWNED_CV_PROJECT_HTML_SHA
+            or entry.get('observed') != '2026-12-15T01:08:19'
+            or entry.get('role') != 'PI of the project'
+            or any(k in entry for k in ('historical_appointment', 'dated_listing', 'dated_roster',
+                'structured_role_observation', 'start', 'end', 'periods', 'valid_from', 'valid_to',
+                'employment_start', 'employment_end', 'start_date', 'end_date', 'faculty_period',
+                'faculty_periods', 'appointment_start', 'appointment_end', 'qualified_academic_professorship'))
+            or entry.get('years_listed') not in (None, []) or entry.get('source_year') is not None
+            or entry.get('pi') is not None and (entry['pi'] != entry['name']
+                or entry.get('kind') != 'independent_project_pi' or entry.get('stage2_review') is not True)):
+        fail('needs its exact qualified research source subject and one bounded responsibility point')
+    units = [u for u in (S.get(key).get('departments') or []) if u.get('code') == 'ISCAS']
+    if len(units) != 1 or not (units[0].get('name') or '').startswith('Institute of Software'):
+        fail('needs the literal scoped ISCAS charter unit')
+    if (proof['selected_person_record'] != 'https://dblp.org/pid/78/6159'
+            or proof['responsibility_point'] != '2016-12'
+            or proof['common_scoped_years'] != [2016]
+            or proof['source_endpoint_assertions'] != dict(cv_role_end='2017-10',
+                self_EMP_role_end='2017-02-28', grant_end='2016-12')):
+        fail('must retain both differing role endpoints and the common 2016 responsibility')
+    xml = proof['original_WWW']
+    if (not isinstance(xml, dict) or set(xml) != {'path', 'sha256'}
+            or xml.get('sha256') != OWNED_CV_PROJECT_XML_SHA or not isinstance(xml.get('path'), str)):
+        fail('needs the exact private original WWW reference')
+    try:
+        path = Path(xml['path']).resolve(strict=True)
+        if not path.is_relative_to(P.SCRATCH.resolve()) or path.stat().st_size > 8192:
+            fail('original WWW must remain a bounded immutable private source')
+        raw = path.read_bytes()
+    except OSError as exc:
+        fail(f'original WWW cannot be read: {exc}')
+    if (hashlib.sha256(raw).hexdigest() != OWNED_CV_PROJECT_XML_SHA
+            or b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper()):
+        fail('original WWW hash differs or declares entities')
+    # DBLP fragments contain HTML named-character entities in affiliation notes.
+    # HTMLParser decodes these without loading a DTD or resolving external XML.
+    www = BeautifulSoup(raw, 'html.parser')
+    nodes = www.find_all('www', recursive=False)
+    oid = '0000-0002-9348-7684'
+    if (len(nodes) != 1 or nodes[0].get('key') != 'homepages/78/6159'
+            or [a.get_text() for a in nodes[0].find_all('author')] != ['Ernst Moritz Hahn']
+            or 'https://emhahn.de/' not in [u.get_text() for u in nodes[0].find_all('url')]
+            or f'https://orcid.org/{oid}' not in [u.get_text() for u in nodes[0].find_all('url')]):
+        fail('needs the selected WWW subject and literal same-owned CV/account links')
+    connection = connection or W.con(key)
+
+    def original(source, expected_url, expected_sha, expected_at):
+        if (not isinstance(source, dict) or set(source) != {'url', 'sha256', 'observed'}
+                or source != dict(url=expected_url, sha256=expected_sha, observed=expected_at)):
+            fail('original endpoint/hash/retrieval locator differs')
+        row = connection.execute('select status,raw_zlib,fetched_at from live where url=?and sha256=?',
+                                 (source['url'], source['sha256'])).fetchone()
+        if not row or row[0] != 200 or not row[1] or row[2] != source['observed']:
+            fail('needs each exact successful original and receipt')
+        try:
+            raw = zlib.decompress(row[1])
+        except zlib.error:
+            fail('original source bytes are invalid')
+        if hashlib.sha256(raw).hexdigest() != source['sha256']:
+            fail('original source byte hash mismatch')
+        return raw
+
+    raw = original({k: entry[k] for k in ('url', 'sha256', 'observed')},
+                   'https://emhahn.de/', OWNED_CV_PROJECT_HTML_SHA, '2026-12-15T01:08:19')
+    dom = BeautifulSoup(raw, 'html.parser')
+    flat = lambda node: ' '.join(node.get_text(' ', strip=True).split())
+    record_text = lambda node: W.flat(W.extract.blocks(str(node).encode(), 'text/html', entry['url']))
+    if dom.title is None or flat(dom.title) != entry['name'] or [flat(h) for h in dom.find_all('h1')] != [entry['name']]:
+        fail('owned CV must have its exact individual title and heading')
+    job_quote = proof['qualification_record_quote']
+    expected_job = ('6/2013 - 10/2017: Research Associate Professor, State Key Laboratory of Computer Science, '
+                    'Institute of Software, Chinese Academy of Sciences')
+    jobs = [n for n in dom.find_all('li') if record_text(n) == job_quote and not n.find('li')]
+    if (job_quote != expected_job or len(jobs) != 1
+            or jobs[0].find_previous('h2') is None
+            or flat(jobs[0].find_previous('h2')) != 'Professional Appointments'):
+        fail('needs one bounded same-CV qualified ISCAS appointment record')
+    title = 'Model Checking of Complex and Hybrid Stochastic Systems'
+    titles = [n for n in dom.select('span.funding-title') if flat(n) == title]
+    record = titles[0].find_parent('li') if len(titles) == 1 else None
+    quote = ('12/2013 - 12/2016: PI of the project “' + title
+             + '”, Grant No. 61350110518, 61450110461, 61550110506 of Research Fund for International Young Scientists')
+    if (record is None or record.find('li') or record.find_previous('h2') is None
+            or flat(record.find_previous('h2')) != 'Funding'
+            or not record_text(record).startswith(quote) or proof['project_record_quote'] != quote
+            or entry.get('quote') != quote or entry.get('project_identifier') != '61350110518'
+            or entry.get('source_asserted_grant_period') != dict(start='2013-12', end='2016-12',
+                datePrecision='month', start_quote='12/2013', end_quote='12/2016')
+            or entry.get('appointment_overlap_supported_years') != [2016]
+            or entry.get('source_role_observation_point') != '2016-12'
+            or entry.get('dated_role_observation') != dict(kind='explicit_role_end',
+                date='2016-12', precision='month', date_quote='12/2016')):
+        fail('needs the exact single PI/project/grant record and its literal numeric endpoint')
+    try:
+        public = json.loads(original(proof['same_account_PUBLIC'], f'https://orcid.org/{oid}/public-record.json',
+            OWNED_CV_PROJECT_PUBLIC_SHA, '2026-12-15T01:08:32'))
+        names = public['names']
+        if (public.get('displayName') != entry['name'] or names['visibility']['visibility'] != 'PUBLIC'
+                or names['givenNames']['value'] != 'Ernst Moritz' or names['familyName']['value'] != 'Hahn'):
+            fail('same PUBLIC account must retain the literal full subject name')
+        employment = proof['same_account_EMP']
+        if not isinstance(employment, dict) or set(employment) != {'url', 'sha256', 'observed', 'record_pointer'}:
+            fail('needs the exact self-entered research-employment record locator')
+        if employment['record_pointer'] != '/affiliationGroups/EMPLOYMENT/2/defaultAffiliation':
+            fail('cannot borrow an adjacent foreign employment record')
+        document = json.loads(original({k: employment[k] for k in ('url', 'sha256', 'observed')},
+            f'https://orcid.org/{oid}/affiliationGroups.json', OWNED_CV_PROJECT_EMP_SHA, '2026-12-15T01:08:38'))
+        job = document['affiliationGroups']['EMPLOYMENT'][2]['defaultAffiliation']
+        values = {k: (job.get(k) or {}).get('value') for k in ('affiliationType', 'roleTitle', 'affiliationName', 'departmentName')}
+        if (job.get('source') != oid or job.get('sourceName') != entry['name']
+                or job['visibility']['visibility'] != 'PUBLIC'
+                or values != dict(affiliationType='employment', roleTitle='Research Associate Professor',
+                    affiliationName='Institute of Software Chinese Academy of Sciences', departmentName='Computer Science')
+                or any(job['startDate'].get(k) != v for k, v in dict(year='2013', month='06', day='01').items())
+                or any(job['endDate'].get(k) != v for k, v in dict(year='2017', month='02', day='28').items())):
+            fail('must retain the same PUBLIC self-entered research rank and differing endpoint')
+    except (ValueError, KeyError, IndexError, TypeError):
+        fail('original same-account qualification records are absent or malformed')
+    # Both explicit research records cover 2016, as does the closed grant.
+    # Nothing here writes CO periods, a current role, home or roster calendar.
+    bounds = [('2013-06', '2017-10'), ('2013-06', '2017-02'), ('2013-12', '2016-12')]
+    low, high = max(x[0] for x in bounds), min(x[1] for x in bounds)
+    common = list(range(max(2016, int(low[:4])), min(2026, int(high[:4])) + 1))
+    if common != proof['common_scoped_years']:
+        fail('the actual scoped research and PI records do not share the asserted study year')
+    return {k: entry[k] for k in ('project_identifier', 'source_asserted_grant_period',
+                                  'appointment_overlap_supported_years', 'owned_cv_project_pi')}
+
+
+def independent_project_basis(key, entry, connection=None):
     """A person's explicit research-PI evidence, never a project-as-lab or faculty period."""
+    if entry.get('owned_cv_project_pi') is not None:
+        return owned_cv_project_basis(key, entry, connection)
     project = entry.get('project_identifier')
     period = entry.get('source_asserted_grant_period') or {}
     if (not isinstance(project, str) or not project.strip() or project not in entry.get('quote', '')
@@ -1578,6 +1735,12 @@ def reviewed_pi_basis(key):
 
 
 def _group_role_match(faculty, basis):
+    if basis.get('owned_cv_project_pi') is not None:
+        return (basis.get('kind') == 'independent_project_pi' and faculty['unit'] == basis['unit'] == 'ISCAS'
+                and not faculty['ladder'] and faculty.get('appointment_rank') == basis['appointment_rank'] == 'research'
+                and all(faculty.get(k) == basis.get(k) for k in ('owned_cv_project_pi', 'project_identifier',
+                    'source_asserted_grant_period', 'appointment_overlap_supported_years', 'dated_role_observation',
+                    'source_role_observation_point', 'url', 'sha256', 'quote', 'observed')))
     if basis.get('doctoral_research_mentorship') is not None:
         return (basis.get('kind') == 'advises_phd' and faculty['unit'] == basis['unit']
                 and not faculty['ladder'] and faculty.get('appointment_rank') == basis['appointment_rank'] == 'teaching'
