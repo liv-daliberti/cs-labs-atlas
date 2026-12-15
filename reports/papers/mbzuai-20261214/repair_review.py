@@ -47,6 +47,7 @@ assert source_dir.resolve().is_relative_to(private)
 today = datetime.date.today().isoformat()
 worker = os.environ.get('ATLAS_SESSION', 'codex-brown-stage4-20261214')
 decisions, findings, claims = [], [], {}
+bindings = json.loads(P.data('identity-bindings-school.json', 'mbzuai').read_text())
 
 
 def evidence(record, raw, message):
@@ -92,6 +93,10 @@ for identifier, group in sorted(by_work.items()):
         continue
     proof = evidence(record, raw, message)
     if work.get('type') not in D.PRECISION_TYPES:
+        if (work.get('type') == 'preprint' and message.get('type') in {'journal-article', 'proceedings-article'}
+                and [norm_title(t) for t in message.get('title', [])] == [norm_title(work['title'])]):
+            for row in group:
+                hold(row, 'This exact publisher DOI is deposited as a published article, while the indexed native lead remains a preprint. A complete published source representation requires review; no automatic retyping is performed.', proof)
         findings.append(dict(oa=identifier, status='source_type_precision_route_not_requested'))
         continue
     field = next((key for key in ['published-online', 'published', 'published-print', 'issued'] if key in message), None)
@@ -206,6 +211,14 @@ for number in [10, 16]:
 edition_findings = []
 for item in json.loads((out / 'edition-inventory.json').read_text()):
     row = next(r for r in by_work[item['oa']] if r['pi'] == item['pi'])
+    pub = item['published'][0]
+    identity_sources = bindings[row['pi']].get('dblp_identity_review', {}).get('evidence', [])
+    normalize_pid = lambda value: str(value or '').replace('http://', 'https://').removesuffix('.xml').rstrip('/')
+    owned_source = next((e for e in identity_sources if normalize_pid(e.get('url')) == normalize_pid(pub['pid']) and e.get('sha256')), None)
+    assert owned_source is not None, (row['pi'], pub['pid'], 'retain the original owned profile before recording an edition hold')
+    owned_proof = dict(url=owned_source['url'], sha256=owned_source['sha256'], quote=pub['record']['title'],
+                       source_kind='retained_dblp_profile_xml', publication_key=pub['record']['key'],
+                       publication_record_sha256=digest(pub['record']), quote_kind='literal_decoded_publication_title_field')
     pubs = []
     for pub in item['published']:
         record = pub['record']
@@ -215,6 +228,8 @@ for item in json.loads((out / 'edition-inventory.json').read_text()):
     dois = sorted({ndoi(value) for pub in pubs for value in pub['record'].get('dois', [])
                    if ndoi(value) and ndoi(value) != ndoi(row.get('doi'))})
     if not pubs or len(dois) != 1 or dois[0] not in sources:
+        if (row['pi'], row['oa']) not in claims or claims[row['pi'], row['oa']]['decision'] != 'merge':
+            hold(row, 'The owned bibliography identifies a possible published counterpart. Its exact complete edition/byline or stable publisher identifier still needs review; the preprint cannot silently substitute for a missing preferred published lead.', owned_proof)
         edition_findings.append(dict(pi=row['pi'], oa=row['oa'], status='published_edition_requires_individual_source_review', possible_dois=dois))
         continue
     record = sources[dois[0]]
@@ -224,6 +239,8 @@ for item in json.loads((out / 'edition-inventory.json').read_text()):
     if (ndoi(message.get('DOI')) != dois[0] or len(names) != len(row['byline'])
             or not all(Name([a]).match(b) for a, b in zip(names, row['byline']))
             or [norm_title(t) for t in message.get('title', [])] != [norm_title(row['title'])]):
+        if (row['pi'], row['oa']) not in claims or claims[row['pi'], row['oa']]['decision'] != 'merge':
+            hold(row, 'The owned published counterpart and publisher deposit need an exact complete byline/edition reconciliation before this preprint lead is accepted.', owned_proof)
         edition_findings.append(dict(pi=row['pi'], oa=row['oa'], status='publisher_edition_binding_requires_review', possible_dois=dois))
         continue
     key = row['pi'], row['oa']
