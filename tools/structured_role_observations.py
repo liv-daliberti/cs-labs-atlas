@@ -8,6 +8,7 @@ import datetime
 import hashlib
 import json
 import re
+import unicodedata
 import zlib
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -21,6 +22,7 @@ CAS_INSTITUTE_START = 'orcid_self_entered_cas_institute_department_employment_st
 CAS_INSTITUTE_END = 'orcid_self_entered_cas_institute_department_employment_end'
 CAS_ISCAS_ROR_START = 'orcid_self_entered_cas_iscas_ror_employment_start'
 CAS_IIE_ROR_START = 'orcid_self_entered_cas_iie_ror_employment_start'
+CAS_COMPLETE_HAN_START = 'orcid_self_entered_cas_complete_han_institute_employment_start'
 CAS_SCOPED_ROR_STARTS = {
     CAS_ISCAS_ROR_START: dict(source='ROR', identifier='https://ror.org/033dfsn42',
                             charter_unit='ISCAS', charter_openalex='I4210128818'),
@@ -104,6 +106,45 @@ def partial_name_owner(entry, school, connection, fail):
         fail('partial-name format is limited to its exact same-record HUST role start point')
 
 
+def complete_han_name_owner(entry, school, connection, fail):
+    """Literal family+given+credit identity, not a Latin or bibliography binding."""
+    proof = entry['structured_role_observation']
+    identity = proof.get('complete_han_identity')
+    oid = proof.get('source_orcid')
+    if (school != 'cas' or entry.get('unit') != 'CASIA' or connection is None
+            or not isinstance(identity, dict) or set(identity) != {'format', 'public_record'}
+            or identity['format'] != 'same_account_public_complete_han_name_v1'):
+        fail('complete Han name needs its exact same-account public full-name source')
+    ref = identity['public_record']
+    if (not isinstance(ref, dict) or set(ref) != {'url', 'sha256', 'observed'}
+            or ref['url'] != f'https://orcid.org/{oid}/public-record.json'
+            or not isinstance(ref['sha256'], str) or not re.fullmatch(r'[0-9a-f]{64}', ref['sha256'])
+            or not isinstance(ref['observed'], str)):
+        fail('complete Han name needs the original same-account PUBLIC locator and receipt')
+    row = connection.execute('select status,raw_zlib,fetched_at from live where url=? and sha256=?',
+                             (ref['url'], ref['sha256'])).fetchone()
+    if not row or row[0] != 200 or not row[1] or row[2] != ref['observed']:
+        fail('complete Han name needs the exact successful PUBLIC original')
+    try:
+        raw = zlib.decompress(row[1])
+        if hashlib.sha256(raw).hexdigest() != ref['sha256']:
+            fail('complete Han PUBLIC original byte hash mismatch')
+        document = json.loads(raw)
+        names = document['names']
+        family, given, credit = (names[field]['value'] for field in ('familyName', 'givenNames', 'creditName'))
+        def han(value):
+            return isinstance(value, str) and bool(value) and all(
+                unicodedata.name(char, '').startswith(('CJK UNIFIED IDEOGRAPH-', 'CJK COMPATIBILITY IDEOGRAPH-'))
+                for char in value)
+        valid = (names['visibility']['visibility'] == 'PUBLIC' and han(family) and han(given)
+                 and credit == family + given and document.get('displayName') == credit
+                 and proof['source_name'] == credit and entry.get('name') == credit)
+    except (ValueError, TypeError, KeyError, zlib.error):
+        fail('complete Han name needs actual public family, given, credit and display fields')
+    if not valid:
+        fail('complete Han name must exactly retain all public full-name fields without romanization')
+
+
 def validate(entry, school, *, document, connection=None):
     proof = entry.get('structured_role_observation')
     if proof is None:
@@ -116,6 +157,8 @@ def validate(entry, school, *, document, connection=None):
               'department_name_quote', 'date_field', 'date', 'precision', 'date_components'}
     if isinstance(proof, dict) and proof.get('format') in CAS_SCOPED_ROR_STARTS:
         fields.add('scope_identifier')
+    if isinstance(proof, dict) and proof.get('format') == CAS_COMPLETE_HAN_START:
+        fields.add('complete_han_identity')
     if (not isinstance(proof, dict) or set(proof) != fields
             or proof.get('format') not in {'orcid_self_entered_employment_end',
                                           'orcid_self_entered_employment_start',
@@ -123,7 +166,7 @@ def validate(entry, school, *, document, connection=None):
                                           'orcid_self_entered_institution_employment_end',
                                           'orcid_self_entered_unmapped_department_employment_start',
                                           'orcid_self_entered_unmapped_department_employment_end',
-                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, PARTIAL_NAME_START}
+                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START}
             or any(field in entry for field in ('historical_appointment', 'dated_listing',
                    'dated_roster', 'dated_role_observation'))):
         fail('needs one supported structured observation, without another date mode or bounds')
@@ -131,7 +174,7 @@ def validate(entry, school, *, document, connection=None):
                            'orcid_self_entered_institution_employment_start',
                            'orcid_self_entered_unmapped_department_employment_start',
                            'orcid_self_entered_unmapped_department_employment_end',
-                           CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, PARTIAL_NAME_START} and any(
+                           CAS_INSTITUTE_START, CAS_INSTITUTE_END, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_COMPLETE_HAN_START, PARTIAL_NAME_START} and any(
             field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
                 'employment_start', 'employment_end', 'start_date', 'end_date',
                 'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
@@ -162,12 +205,15 @@ def validate(entry, school, *, document, connection=None):
 
     name = proof.get('source_name')
     partial = proof['format'] == PARTIAL_NAME_START
+    complete_han = proof['format'] == CAS_COMPLETE_HAN_START
+    if complete_han:
+        complete_han_name_owner(entry, school, connection, fail)
     if partial:
         partial_name_owner(entry, school, connection, fail)
     elif 'partial_name_www_ownership' in entry:
         fail('partial-name ownership proof requires its distinct bounded format')
     visibility = record.get('visibility')
-    if (not isinstance(name, str) or (not partial and len(name.split()) < 2) or name != entry.get('name')
+    if (not isinstance(name, str) or (not (partial or complete_han) and len(name.split()) < 2) or name != entry.get('name')
             or record.get('sourceName') != name or record.get('source') != oid
             or not isinstance(visibility, dict) or visibility.get('visibility') != 'PUBLIC'
             or value('affiliationType') != 'employment'):
@@ -180,6 +226,8 @@ def validate(entry, school, *, document, connection=None):
     scoped_identifier = proof['format'] in CAS_SCOPED_ROR_STARTS
     if not scoped_identifier and 'scoped_institute_identifier_context_only' in entry:
         fail('identifier-only institute context requires its distinct bounded format')
+    if not complete_han and 'complete_han_institute_context_only' in entry:
+        fail('complete Han institute context requires its distinct bounded format')
     excluded = S.field(S.get(school), 'affiliation.excluded_regex', '')
     if (not isinstance(institution, str) or institution != value('affiliationName')
             or (not (cas_institute or scoped_identifier) and not S.aff_rx(school).search(institution))
@@ -190,7 +238,22 @@ def validate(entry, school, *, document, connection=None):
     units = {unit['code']: unit for unit in (charter.get('departments') or []) + (charter.get('affiliated_units') or [])}
     unit = units.get(entry.get('unit'))
     normalize = lambda text: re.sub(r'\W+', '', re.sub(r'\([^)]*\)', '', text)).casefold()
-    if scoped_identifier:
+    if complete_han:
+        original_department = record.get('departmentName')
+        institutions = {'Institute of Automation Chinese Academy of Sciences',
+                        'Chinese Academy of Sciences Institute of Automation', '中国科学院自动化研究所'}
+        if (school != 'cas' or entry.get('unit') != 'CASIA' or unit is None
+                or unit.get('coverage') != 'full' or 'CASIA' not in S.computing(school)
+                or normalize(unit.get('name') or '') != normalize(CAS_INSTITUTES['CASIA'])
+                or normalize(institution) not in {normalize(name) for name in institutions}
+                or not isinstance(original_department, dict) or 'value' not in original_department
+                or original_department['value'] is not None or department is not None
+                or entry.get('complete_han_institute_context_only') is not True
+                or any(field in entry for field in ('institution_context_only',
+                    'unmapped_department_context_only', 'cas_institute_department_context_only',
+                    'scoped_institute_identifier_context_only'))):
+            fail('complete Han institute point needs the literal scoped full computing institute and null department')
+    elif scoped_identifier:
         # A bare institute label is retained literally. The same original ROR
         # must identify this exact charter institute, never the CAS parent.
         identity = CAS_SCOPED_ROR_STARTS[proof['format']]
@@ -255,7 +318,7 @@ def validate(entry, school, *, document, connection=None):
         fail('needs the exact named charter unit in the same employment object')
     expected_field = ('startDate' if proof['format'] in {'orcid_self_entered_employment_start',
         'orcid_self_entered_institution_employment_start',
-        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START,
+        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START, CAS_ISCAS_ROR_START, CAS_IIE_ROR_START, CAS_COMPLETE_HAN_START,
         PARTIAL_NAME_START} else 'endDate')
     if proof.get('date_field') != expected_field:
         fail('the explicit observation format must select its same original role date field')
