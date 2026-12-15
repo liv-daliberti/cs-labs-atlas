@@ -68,6 +68,13 @@ result['reviewed_hashes'] = {name: hashlib.sha256(P.data(name, 'mbzuai').read_by
                              for name in ['publication-date-review.json', 'paper-claim-review.json', 'publisher-publications.json',
                                           'identity-bindings-school.json', 'census-overrides-school.json',
                                           'faculty-periods.json', 'lab-websites.json', 'labpage-acceptance.json']}
+if P.overlay_main() is None:
+    expected = json.loads((repair / 'final-private-verification.json').read_text())
+    for name in ['pis.json', 'students.json', 'lab_papers.jsonl.gz']:
+        assert result['native_hashes'][name] == expected['native_hashes'][name], (name, 'canonical rebuild differs from the verified private package')
+    assert result['reviewed_hashes'] == expected['reviewed_hashes']
+    assert result['paper_population_sha256'] == expected['paper_population_sha256']
+    result['canonical_matches_verified_private_package'] = True
 old_audit = json.loads(Path(__file__).with_name('independent-review').joinpath('paper-round1.json').read_text())
 critical, unrepaired = [], []
 for case in old_audit['cases']:

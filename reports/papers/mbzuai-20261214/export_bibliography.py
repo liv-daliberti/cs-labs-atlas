@@ -25,6 +25,10 @@ websites = {r['pi']: r for r in json.loads(P.data('lab-websites.json', 'mbzuai')
 paper_audit = json.loads((Path(__file__).parent / 'independent-review/paper-round1.json').read_text())
 assert paper_audit['accepted'] is False
 hold = f"held: independent paper20 weighted error {paper_audit['weighted_error']} exceeds {paper_audit['scoring']['maximum_accepted_weight']}"
+if os.environ.get('MBZUAI_REPAIRED_EXPORT') == '1':
+    verification = json.loads((out / 'repair-r2/final-private-verification.json').read_text())
+    assert not verification['paper_accuracy_accepted'] and not verification['unrepaired_prior_failed_cases']
+    hold = 'held: rebuilt population awaits fresh independent accuracy review; predecessor paper20 failed with weighted error ' + str(paper_audit['weighted_error'])
 inventory = Path(os.environ.get('MBZUAI_INVENTORY_ROOT') or out)
 persons = json.load(gzip.open(inventory / 'dblp-persons.json.gz', 'rt'))['persons']
 with gzip.open(P.data('lab_papers.jsonl.gz', 'mbzuai'), 'rt') as stream:
