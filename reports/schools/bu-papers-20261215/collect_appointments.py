@@ -24,6 +24,7 @@ out.mkdir(exist_ok=True)
 c = W.con('bu')
 manifest=out/os.environ.get('APPOINTMENT_MANIFEST','manifest.json')
 results=json.loads(manifest.read_text()) if manifest.exists() else []
+redirect_depth = dict.fromkeys(urls, 0)
 for url in urls:
     response=W.live(c,url,same_origin=True,min_delay=15)
     row=c.execute('select status,sha256,raw_zlib,content_type from live where url=?',(url,)).fetchone()
@@ -42,3 +43,12 @@ for url in urls:
     results.append(result)
     manifest.write_text(json.dumps(results,indent=2)+'\n')
     print(json.dumps(result),flush=True)
+    if os.environ.get('FOLLOW_OWNED_SAME_HOST') == '1' and redirect_depth[url] < 3:
+        from profile_websites_school import same_host_redirect
+        target = same_host_redirect(c, url)
+        if target and target not in redirect_depth:
+            # The native helper checks the retained Location and same host
+            # (www and scheme variants included). Each hop rechecks policy,
+            # robots, TLS and pacing through W.live; no refusal is bypassed.
+            redirect_depth[target] = redirect_depth[url] + 1
+            urls.append(target)
