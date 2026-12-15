@@ -144,8 +144,8 @@
   {
    "pi": "陈红",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): The official profile gives bi.ruc.edu.cn/chen/index.html as the personal homepage. The host answers only with a redirect and no readable robots.txt, and the Wayback index holds no copy for 2016-2026.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-ownership-reviewer-1215, 2026-12-15): The official profile gives bi.ruc.edu.cn/chen/index.html as the personal homepage. The host name resolves to the campus WebVPN gateway (webvpn.ruc.edu.cn); its robots.txt request answers 302 to a WebVPN login page, so the page is behind a login and not readable. The kit refused the fetch, and the Wayback index holds no 200 capture of that URL for 2016-2026.",
    "audited_at": "2026-12-14T23:45:03+00:00",
    "checks": [
     {
@@ -189,8 +189,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/418462431bfb4a8280359068cb470e88.htm",
-     "at": "2026-12-15T01:10:54+00:00",
-     "result": "reviewed_site_dead_no_wayback",
+     "at": "2026-12-15T20:39:35+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "830701ac90e824a5e63f73d9abd4abb181632f83383463e2e7518accf9284ebe",
      "quote": "个人主页：bi.ruc.edu.cn/chen/index.html"
     }
@@ -205,14 +205,22 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official profile gives bi.ruc.edu.cn/chen/index.html as the personal homepage. The host answers only with a redirect and no readable robots.txt, and the Wayback index holds no copy for 2016-2026.",
+   "rejected_reason": "The official profile gives bi.ruc.edu.cn/chen/index.html as the personal homepage. The host name resolves to the campus WebVPN gateway (webvpn.ruc.edu.cn); its robots.txt request answers 302 to a WebVPN login page, so the page is behind a login and not readable. The kit refused the fetch, and the Wayback index holds no 200 capture of that URL for 2016-2026.",
    "review_sources": [
     {
      "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/418462431bfb4a8280359068cb470e88.htm",
      "sha256": "830701ac90e824a5e63f73d9abd4abb181632f83383463e2e7518accf9284ebe",
      "quote": "个人主页：bi.ruc.edu.cn/chen/index.html"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_dead_no_wayback",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "杜小勇",
@@ -3139,8 +3147,8 @@
   {
    "pi": "许伟",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): The official profile gives lisa.ruc.edu.cn as the personal homepage. The host fails TLS verification (self-signed certificate) and the Wayback index holds no copy for 2016-2026.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-ownership-reviewer-1215, 2026-12-15): The official profile gives lisa.ruc.edu.cn as the personal homepage. The host name resolves to the campus WebVPN gateway (webvpn.ruc.edu.cn); https fails TLS verification (self-signed certificate), http gives no answer within 25 s, the kit refused the fetch, and the Wayback index holds no 200 capture of http://lisa.ruc.edu.cn/ for 2016-2026.",
    "audited_at": "2026-12-14T23:53:59+00:00",
    "checks": [
     {
@@ -3183,8 +3191,8 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/2d290100ef644d59838c602d85769ae8.htm",
-     "at": "2026-12-15T01:10:54+00:00",
-     "result": "reviewed_site_dead_no_wayback",
+     "at": "2026-12-15T20:39:35+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "45de8c73d65b9b900cbac1fa1de2f1d616d2d1bf816424fe6f0db64cc9f2388c",
      "quote": "个人主页：lisa.ruc.edu.cn"
     }
@@ -3200,14 +3208,22 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official profile gives lisa.ruc.edu.cn as the personal homepage. The host fails TLS verification (self-signed certificate) and the Wayback index holds no copy for 2016-2026.",
+   "rejected_reason": "The official profile gives lisa.ruc.edu.cn as the personal homepage. The host name resolves to the campus WebVPN gateway (webvpn.ruc.edu.cn); https fails TLS verification (self-signed certificate), http gives no answer within 25 s, the kit refused the fetch, and the Wayback index holds no 200 capture of http://lisa.ruc.edu.cn/ for 2016-2026.",
    "review_sources": [
     {
      "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/2d290100ef644d59838c602d85769ae8.htm",
      "sha256": "45de8c73d65b9b900cbac1fa1de2f1d616d2d1bf816424fe6f0db64cc9f2388c",
      "quote": "个人主页：lisa.ruc.edu.cn"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_dead_no_wayback",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "宋睿华",
@@ -7954,8 +7970,8 @@
   {
    "pi": "游伟",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index1.htm: ok; dblp_person_url https://dblp.org/pid/87/6465-1: person_not_in_dump_extract.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T00:25:52+00:00",
    "checks": [
     {
@@ -7984,6 +8000,18 @@
      "url": null,
      "at": "2026-12-15T00:25:52+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.youwei.site",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "2733330c8d407718479431436f4123f9a8a351a07c814fac2ef19923ac4ef658",
+     "name_quote": "Wei You Professor School of Information Renmin University of China",
+     "tie_quote": "postdoctoral researcher in Department of Computer Science at Purdue University",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Site gives the name only as Wei You (pinyin). The official School of Information profile of 游伟 prints 个人主页 and links the anchor http://www.youwei.site/ (href the same), and both pages give the same career (Purdue postdoc 2017-2019, RUC PhD 2016). The profile also lists a team site https://rucsesec.github.io (团队主页), not read here."
     }
    ],
    "places_checked": [
@@ -7993,11 +8021,59 @@
    "checked_at": "2026-12-15T00:25:52+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.youwei.site",
+   "sha256": "2733330c8d407718479431436f4123f9a8a351a07c814fac2ef19923ac4ef658",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.youwei.site",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "2733330c8d407718479431436f4123f9a8a351a07c814fac2ef19923ac4ef658",
+     "name_quote": "Wei You Professor School of Information Renmin University of China",
+     "tie_quote": "postdoctoral researcher in Department of Computer Science at Purdue University",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Site gives the name only as Wei You (pinyin). The official School of Information profile of 游伟 prints 个人主页 and links the anchor http://www.youwei.site/ (href the same), and both pages give the same career (Purdue postdoc 2017-2019, RUC PhD 2016). The profile also lists a team site https://rucsesec.github.io (团队主页), not read here."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Site gives the name only as Wei You (pinyin). The official School of Information profile of 游伟 prints 个人主页 and links the anchor http://www.youwei.site/ (href the same), and both pages give the same career (Purdue postdoc 2017-2019, RUC PhD 2016). The profile also lists a team site https://rucsesec.github.io (团队主页), not read here.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.youwei.site",
+    "sha256": "2733330c8d407718479431436f4123f9a8a351a07c814fac2ef19923ac4ef658",
+    "name_quote": "Wei You Professor School of Information Renmin University of China",
+    "tie_quote": "postdoctoral researcher in Department of Computer Science at Purdue University",
+    "binding_source": {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/06a81e52c1ff45e0b6e3958095998058.htm",
+     "sha256": "6f9812932f2d97083d295cdbf8ea519ad29ad07821873dc60517d4c27c23c09f",
+     "quote": "个人主页：http://www.youwei.site,/"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "why": "Site gives the name only as Wei You (pinyin). The official School of Information profile of 游伟 prints 个人主页 and links the anchor http://www.youwei.site/ (href the same), and both pages give the same career (Purdue postdoc 2017-2019, RUC PhD 2016). The profile also lists a team site https://rucsesec.github.io (团队主页), not read here.",
+    "selected_url": "https://www.youwei.site",
+    "selected_sha256": "2733330c8d407718479431436f4123f9a8a351a07c814fac2ef19923ac4ef658"
+   }
   },
   {
    "pi": "李彤",
@@ -9009,8 +9085,8 @@
   {
    "pi": "易鸣洋",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T00:26:04+00:00",
    "checks": [
     {
@@ -9039,6 +9115,18 @@
      "url": null,
      "at": "2026-12-15T00:26:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mingyangyi.github.io",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "fdddb94069834bc051d2c4d28b01cc542bdcacb5d66bba1aad214477d9689c83",
+     "name_quote": "Mingyang Yi Assistant Professor of Renmin University of China",
+     "tie_quote": "researcher at AI Theory Group of Huawei Noah’s Ark Lab",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Pinyin-only name on the site. The official School of Information profile of 易鸣洋 gives 个人主页 https://mingyangyi.github.io/ and links it (anchor 科研成果（更多成果见个人主页 https://mingyangyi.github.io/ ）). Same career on both (Huawei Noah Ark Lab, CAS AMSS PhD)."
     }
    ],
    "places_checked": [
@@ -9047,11 +9135,59 @@
    "checked_at": "2026-12-15T00:26:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mingyangyi.github.io",
+   "sha256": "fdddb94069834bc051d2c4d28b01cc542bdcacb5d66bba1aad214477d9689c83",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mingyangyi.github.io",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "fdddb94069834bc051d2c4d28b01cc542bdcacb5d66bba1aad214477d9689c83",
+     "name_quote": "Mingyang Yi Assistant Professor of Renmin University of China",
+     "tie_quote": "researcher at AI Theory Group of Huawei Noah’s Ark Lab",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Pinyin-only name on the site. The official School of Information profile of 易鸣洋 gives 个人主页 https://mingyangyi.github.io/ and links it (anchor 科研成果（更多成果见个人主页 https://mingyangyi.github.io/ ）). Same career on both (Huawei Noah Ark Lab, CAS AMSS PhD)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Pinyin-only name on the site. The official School of Information profile of 易鸣洋 gives 个人主页 https://mingyangyi.github.io/ and links it (anchor 科研成果（更多成果见个人主页 https://mingyangyi.github.io/ ）). Same career on both (Huawei Noah Ark Lab, CAS AMSS PhD).",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://mingyangyi.github.io",
+    "sha256": "fdddb94069834bc051d2c4d28b01cc542bdcacb5d66bba1aad214477d9689c83",
+    "name_quote": "Mingyang Yi Assistant Professor of Renmin University of China",
+    "tie_quote": "researcher at AI Theory Group of Huawei Noah’s Ark Lab",
+    "binding_source": {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/0f48e176163240c787c01dd85d4cde40.htm",
+     "sha256": "aa09d534f08b8befe25e5be08f22411b5d182b65be74cc0a2b4d0bddea1306e0",
+     "quote": "个人主页：https://mingyangyi.github.io/"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "why": "Pinyin-only name on the site. The official School of Information profile of 易鸣洋 gives 个人主页 https://mingyangyi.github.io/ and links it (anchor 科研成果（更多成果见个人主页 https://mingyangyi.github.io/ ）). Same career on both (Huawei Noah Ark Lab, CAS AMSS PhD).",
+    "selected_url": "https://mingyangyi.github.io",
+    "selected_sha256": "fdddb94069834bc051d2c4d28b01cc542bdcacb5d66bba1aad214477d9689c83"
+   }
   },
   {
    "pi": "张心怡",
@@ -9143,8 +9279,8 @@
   {
    "pi": "张超",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T00:29:51+00:00",
    "checks": [
     {
@@ -9173,6 +9309,18 @@
      "url": null,
      "at": "2026-12-15T00:29:51+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://rucchao.github.io/",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "4791eb5d456e5c0aeb7ebd75429f3b0658eb34c616725e4422f85754c281e3c9",
+     "name_quote": "Chao Zhang Associate Professor@RUC Follow Renmin University, Beijing",
+     "tie_quote": "I did my postdoc with Prof. Guoliang Li at Database group, Tsinghua University",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Common pinyin name, so the binding is the official profile, not the name. The official School of Information profile of 张超 (副教授) prints 个人主页 rucchao.github.io (as text, with commas for slashes) and gives PhD Helsinki / postdoc Tsinghua (quote 芬兰赫尔辛基大学博士、清华大学博士后); the site says PhD University of Helsinki and postdoc with Guoliang Li at Tsinghua. Also the site names HTAP/benchmark work matching the profile research (云原生数据库、HTAP)."
     }
    ],
    "places_checked": [
@@ -9181,11 +9329,59 @@
    "checked_at": "2026-12-15T00:29:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://rucchao.github.io/",
+   "sha256": "4791eb5d456e5c0aeb7ebd75429f3b0658eb34c616725e4422f85754c281e3c9",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://rucchao.github.io/",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "4791eb5d456e5c0aeb7ebd75429f3b0658eb34c616725e4422f85754c281e3c9",
+     "name_quote": "Chao Zhang Associate Professor@RUC Follow Renmin University, Beijing",
+     "tie_quote": "I did my postdoc with Prof. Guoliang Li at Database group, Tsinghua University",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Common pinyin name, so the binding is the official profile, not the name. The official School of Information profile of 张超 (副教授) prints 个人主页 rucchao.github.io (as text, with commas for slashes) and gives PhD Helsinki / postdoc Tsinghua (quote 芬兰赫尔辛基大学博士、清华大学博士后); the site says PhD University of Helsinki and postdoc with Guoliang Li at Tsinghua. Also the site names HTAP/benchmark work matching the profile research (云原生数据库、HTAP)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Common pinyin name, so the binding is the official profile, not the name. The official School of Information profile of 张超 (副教授) prints 个人主页 rucchao.github.io (as text, with commas for slashes) and gives PhD Helsinki / postdoc Tsinghua (quote 芬兰赫尔辛基大学博士、清华大学博士后); the site says PhD University of Helsinki and postdoc with Guoliang Li at Tsinghua. Also the site names HTAP/benchmark work matching the profile research (云原生数据库、HTAP).",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://rucchao.github.io/",
+    "sha256": "4791eb5d456e5c0aeb7ebd75429f3b0658eb34c616725e4422f85754c281e3c9",
+    "name_quote": "Chao Zhang Associate Professor@RUC Follow Renmin University, Beijing",
+    "tie_quote": "I did my postdoc with Prof. Guoliang Li at Database group, Tsinghua University",
+    "binding_source": {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/a9287227910c408a87af5b30b5fd0f4f.htm",
+     "sha256": "c1f4a2ca234e260eac06918e3ce79d2b590efeec249235be981c413c921dc57c",
+     "quote": "个人主页：https:,,rucchao.github.io,"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "why": "Common pinyin name, so the binding is the official profile, not the name. The official School of Information profile of 张超 (副教授) prints 个人主页 rucchao.github.io (as text, with commas for slashes) and gives PhD Helsinki / postdoc Tsinghua (quote 芬兰赫尔辛基大学博士、清华大学博士后); the site says PhD University of Helsinki and postdoc with Guoliang Li at Tsinghua. Also the site names HTAP/benchmark work matching the profile research (云原生数据库、HTAP).",
+    "selected_url": "https://rucchao.github.io/",
+    "selected_sha256": "4791eb5d456e5c0aeb7ebd75429f3b0658eb34c616725e4422f85754c281e3c9"
+   }
   },
   {
    "pi": "张琨",
@@ -9463,8 +9659,8 @@
   {
    "pi": "周季蕾",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T00:26:07+00:00",
    "checks": [
     {
@@ -9493,6 +9689,18 @@
      "url": null,
      "at": "2026-12-15T00:26:07+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jileizhou.github.io/",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "d03ef13c8110072a6c4cac4d322e15ec9b99962da2b04d4f8139d878076c6671",
+     "name_quote": "Jilei Zhou Assistant Professor Follow Beijing, China Renmin University of China",
+     "tie_quote": "Guanghua School of Management, Peking University in 2020",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Checked the official link that nobody had checked: the School of Information profile of 周季蕾 prints 个人主页 jileizhou.github.io (text, commas for slashes, followed by stray <,p>). Same career on both: Peking University Guanghua School of Management PhD 2020 (profile 2015.09-2020.07 光华管理学院), business intelligence / healthcare IT, RUC School of Information. The site header says Assistant Professor, its text says associate professor (profile: 副教授 since 2024)."
     }
    ],
    "places_checked": [
@@ -9501,17 +9709,65 @@
    "checked_at": "2026-12-15T00:26:04+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jileizhou.github.io/",
+   "sha256": "d03ef13c8110072a6c4cac4d322e15ec9b99962da2b04d4f8139d878076c6671",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jileizhou.github.io/",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "d03ef13c8110072a6c4cac4d322e15ec9b99962da2b04d4f8139d878076c6671",
+     "name_quote": "Jilei Zhou Assistant Professor Follow Beijing, China Renmin University of China",
+     "tie_quote": "Guanghua School of Management, Peking University in 2020",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Checked the official link that nobody had checked: the School of Information profile of 周季蕾 prints 个人主页 jileizhou.github.io (text, commas for slashes, followed by stray <,p>). Same career on both: Peking University Guanghua School of Management PhD 2020 (profile 2015.09-2020.07 光华管理学院), business intelligence / healthcare IT, RUC School of Information. The site header says Assistant Professor, its text says associate professor (profile: 副教授 since 2024)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Checked the official link that nobody had checked: the School of Information profile of 周季蕾 prints 个人主页 jileizhou.github.io (text, commas for slashes, followed by stray <,p>). Same career on both: Peking University Guanghua School of Management PhD 2020 (profile 2015.09-2020.07 光华管理学院), business intelligence / healthcare IT, RUC School of Information. The site header says Assistant Professor, its text says associate professor (profile: 副教授 since 2024).",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://jileizhou.github.io/",
+    "sha256": "d03ef13c8110072a6c4cac4d322e15ec9b99962da2b04d4f8139d878076c6671",
+    "name_quote": "Jilei Zhou Assistant Professor Follow Beijing, China Renmin University of China",
+    "tie_quote": "Guanghua School of Management, Peking University in 2020",
+    "binding_source": {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/af235780c3074c0c9056e16a9dd4879b.htm",
+     "sha256": "f0e5581d9564680e7fc759bbe6758919d2b29f461662ea11a20927f5e539e7d2",
+     "quote": "个人主页：https:,,jileizhou.github.io,"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "why": "Checked the official link that nobody had checked: the School of Information profile of 周季蕾 prints 个人主页 jileizhou.github.io (text, commas for slashes, followed by stray <,p>). Same career on both: Peking University Guanghua School of Management PhD 2020 (profile 2015.09-2020.07 光华管理学院), business intelligence / healthcare IT, RUC School of Information. The site header says Assistant Professor, its text says associate professor (profile: 副教授 since 2024).",
+    "selected_url": "https://jileizhou.github.io/",
+    "selected_sha256": "d03ef13c8110072a6c4cac4d322e15ec9b99962da2b04d4f8139d878076c6671"
+   }
   },
   {
    "pi": "吴云乘",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index2.htm: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T00:17:36+00:00",
    "checks": [
     {
@@ -9540,6 +9796,18 @@
      "url": null,
      "at": "2026-12-15T00:17:36+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lemonviv.github.io/",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "98ba1c5248bbf7a72769a3a1ccccbf90c46e51729dab2a319d2295cbac9bac1d",
+     "name_quote": "Yuncheng Wu Associate Professor School of Information, Renmin University of China",
+     "tie_quote": "research assistant professor in School of Computing (SoC), National University of Singapore",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Checked the official link that nobody had checked: the School of Information profile of 吴云乘 prints 个人主页 https://lemonviv.github.io and links to it again as 【更多论文请访问个人主页https://lemonviv.github.io…. Same career on both (RUC PhD, NUS research assistant professor 2021-2024, RUC associate professor from 2024). Name is pinyin-only on the site."
     }
    ],
    "places_checked": [
@@ -9548,11 +9816,59 @@
    "checked_at": "2026-12-15T00:17:33+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://lemonviv.github.io/",
+   "sha256": "98ba1c5248bbf7a72769a3a1ccccbf90c46e51729dab2a319d2295cbac9bac1d",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lemonviv.github.io/",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "98ba1c5248bbf7a72769a3a1ccccbf90c46e51729dab2a319d2295cbac9bac1d",
+     "name_quote": "Yuncheng Wu Associate Professor School of Information, Renmin University of China",
+     "tie_quote": "research assistant professor in School of Computing (SoC), National University of Singapore",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Checked the official link that nobody had checked: the School of Information profile of 吴云乘 prints 个人主页 https://lemonviv.github.io and links to it again as 【更多论文请访问个人主页https://lemonviv.github.io…. Same career on both (RUC PhD, NUS research assistant professor 2021-2024, RUC associate professor from 2024). Name is pinyin-only on the site."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Checked the official link that nobody had checked: the School of Information profile of 吴云乘 prints 个人主页 https://lemonviv.github.io and links to it again as 【更多论文请访问个人主页https://lemonviv.github.io…. Same career on both (RUC PhD, NUS research assistant professor 2021-2024, RUC associate professor from 2024). Name is pinyin-only on the site.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://lemonviv.github.io/",
+    "sha256": "98ba1c5248bbf7a72769a3a1ccccbf90c46e51729dab2a319d2295cbac9bac1d",
+    "name_quote": "Yuncheng Wu Associate Professor School of Information, Renmin University of China",
+    "tie_quote": "research assistant professor in School of Computing (SoC), National University of Singapore",
+    "binding_source": {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/635d950335c446d186224d02965519fd.htm",
+     "sha256": "c7ee920ec218bc1d06f33cc1d4dad2c68c5ee4a8f7d5b91a8e67b66fd6111bf1",
+     "quote": "个人主页：https://lemonviv.github.io"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "why": "Checked the official link that nobody had checked: the School of Information profile of 吴云乘 prints 个人主页 https://lemonviv.github.io and links to it again as 【更多论文请访问个人主页https://lemonviv.github.io…. Same career on both (RUC PhD, NUS research assistant professor 2021-2024, RUC associate professor from 2024). Name is pinyin-only on the site.",
+    "selected_url": "https://lemonviv.github.io/",
+    "selected_sha256": "98ba1c5248bbf7a72769a3a1ccccbf90c46e51729dab2a319d2295cbac9bac1d"
+   }
   },
   {
    "pi": "张立峰",
@@ -10428,8 +10744,8 @@
   {
    "pi": "Feng Zhou",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): Read the official School of Statistics English profile of Feng Zhou (text and every link): it carries no homepage, lab or group site link. No ORCID, no DBLP homepage and no OpenAlex homepage field is recorded for this person.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T00:03:48+00:00",
    "checks": [
     {
@@ -10457,23 +10773,83 @@
      "result": "reviewed_no_web_presence_found",
      "sha256": "04edbdcb5df9d342d00f458f7f5e81ef31fba764d650ff966b6f1405358b3fd3",
      "quote": "Feng Zhou 返回列表"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhoufeng6288.github.io/",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "2b7cbcdcb84eec66d40dd42c94f7d7190fb6ddf7242cf85dc187b2dc24e0459b",
+     "name_quote": "Zhou, Feng (周峰，中国人民大学，统计学院) Associate Professor Center for Applied Statistics and School of Statistics, Renmin University of China",
+     "tie_quote": "I conducted postdoctoral research at Tsinghua University with Professor Jun Zhu",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The register says no website; this is the person. The site is headed \"Zhou, Feng (周峰，中国人民大学，统计学院)\" (name order reversed, with the Chinese name and the unit). Binding by an official fact, not a name match: the School of Statistics English profile gives Email feng.zhou@ruc.edu.cn, and the site gives feng.zhou[@]ruc[DOT]edu[DOT]cn; the profile lists UNSW PhD 2016-2020 and Tsinghua postdoc 2020-2022 and the site says UNSW PhD (co-supervised by Fang Chen) and Tsinghua postdoc with Jun Zhu. The profile says Assistant Professor (Young Talents) and the site Associate Professor, a later promotion. The profile page has no link to the site, so the proof is the shared email plus career."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the official School of Statistics English profile of Feng Zhou (text and every link): it carries no homepage, lab or group site link. No ORCID, no DBLP homepage and no OpenAlex homepage field is recorded for this person.",
-   "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Data_Science_and_Big_Data_Analytics/ba4bf564f7e7462e8766f24a50db6a85.htm",
      "sha256": "04edbdcb5df9d342d00f458f7f5e81ef31fba764d650ff966b6f1405358b3fd3",
      "quote": "Feng Zhou 返回列表"
     }
-   ]
+   ],
+   "url": "https://zhoufeng6288.github.io/",
+   "sha256": "2b7cbcdcb84eec66d40dd42c94f7d7190fb6ddf7242cf85dc187b2dc24e0459b",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhoufeng6288.github.io/",
+     "at": "2026-12-15T20:39:35+00:00",
+     "sha256": "2b7cbcdcb84eec66d40dd42c94f7d7190fb6ddf7242cf85dc187b2dc24e0459b",
+     "name_quote": "Zhou, Feng (周峰，中国人民大学，统计学院) Associate Professor Center for Applied Statistics and School of Statistics, Renmin University of China",
+     "tie_quote": "I conducted postdoctoral research at Tsinghua University with Professor Jun Zhu",
+     "reviewer": "claude-s3-ownership-reviewer-1215",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The register says no website; this is the person. The site is headed \"Zhou, Feng (周峰，中国人民大学，统计学院)\" (name order reversed, with the Chinese name and the unit). Binding by an official fact, not a name match: the School of Statistics English profile gives Email feng.zhou@ruc.edu.cn, and the site gives feng.zhou[@]ruc[DOT]edu[DOT]cn; the profile lists UNSW PhD 2016-2020 and Tsinghua postdoc 2020-2022 and the site says UNSW PhD (co-supervised by Fang Chen) and Tsinghua postdoc with Jun Zhu. The profile says Assistant Professor (Young Talents) and the site Associate Professor, a later promotion. The profile page has no link to the site, so the proof is the shared email plus career."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The register says no website; this is the person. The site is headed \"Zhou, Feng (周峰，中国人民大学，统计学院)\" (name order reversed, with the Chinese name and the unit). Binding by an official fact, not a name match: the School of Statistics English profile gives Email feng.zhou@ruc.edu.cn, and the site gives feng.zhou[@]ruc[DOT]edu[DOT]cn; the profile lists UNSW PhD 2016-2020 and Tsinghua postdoc 2020-2022 and the site says UNSW PhD (co-supervised by Fang Chen) and Tsinghua postdoc with Jun Zhu. The profile says Assistant Professor (Young Talents) and the site Associate Professor, a later promotion. The profile page has no link to the site, so the proof is the shared email plus career.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://zhoufeng6288.github.io/",
+    "sha256": "2b7cbcdcb84eec66d40dd42c94f7d7190fb6ddf7242cf85dc187b2dc24e0459b",
+    "name_quote": "Zhou, Feng (周峰，中国人民大学，统计学院) Associate Professor Center for Applied Statistics and School of Statistics, Renmin University of China",
+    "tie_quote": "I conducted postdoctoral research at Tsinghua University with Professor Jun Zhu",
+    "binding_source": {
+     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Data_Science_and_Big_Data_Analytics/ba4bf564f7e7462e8766f24a50db6a85.htm",
+     "sha256": "04edbdcb5df9d342d00f458f7f5e81ef31fba764d650ff966b6f1405358b3fd3",
+     "quote": "Email: feng.zhou@ruc.edu.cn"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215",
+    "reviewed_on": "2026-12-15",
+    "why": "The register says no website; this is the person. The site is headed \"Zhou, Feng (周峰，中国人民大学，统计学院)\" (name order reversed, with the Chinese name and the unit). Binding by an official fact, not a name match: the School of Statistics English profile gives Email feng.zhou@ruc.edu.cn, and the site gives feng.zhou[@]ruc[DOT]edu[DOT]cn; the profile lists UNSW PhD 2016-2020 and Tsinghua postdoc 2020-2022 and the site says UNSW PhD (co-supervised by Fang Chen) and Tsinghua postdoc with Jun Zhu. The profile says Assistant Professor (Young Talents) and the site Associate Professor, a later promotion. The profile page has no link to the site, so the proof is the shared email plus career.",
+    "selected_url": "https://zhoufeng6288.github.io/",
+    "selected_sha256": "2b7cbcdcb84eec66d40dd42c94f7d7190fb6ddf7242cf85dc187b2dc24e0459b"
+   }
   },
   {
    "pi": "Jingxiao Zhang",
