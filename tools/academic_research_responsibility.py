@@ -29,6 +29,11 @@ THESIS_KIND = 'advises_research_theses'
 GROUP_KIND = 'academic_research_group_leadership'
 FUNDING = 'orcid_self_public_current_personal_research_funding_host_v1'
 FUNDING_KIND = 'personal_research_funding_responsibility'
+HTML_FUNDING = 'owned_html_current_personal_research_funding_host_v1'
+HTML_FUNDING_SHA = '32a9ef9019ec58cdc857a91025783e14a5b4a5ad54aab4df9a7577003d145330'
+HTML_FUNDING_PUBLIC_SHA = '0dfab5d60e0f3e72a213b128d40a387d3c45d163a1d63846b5a60bf1d29340b9'
+HTML_FUNDING_ROLE_QUOTE = '中国科学院自动化研究所副研究员，北京中关村学院兼职导师，国家级青年人才，小米青年学者。'
+HTML_FUNDING_QUOTE = '主持国家自然科学基金青年基金（B类）(原国家优青)，面上项目、专项项目，国家科技重大专项子课题等项目。'
 FUNDING_PUBLIC_SHA = 'cd56ec5300b0a10efe158a11254e1910886a25e3261d4ca8561d9d9ae61b8f3d'
 FUNDING_XML_SHA = 'fd086fb3e4340d85398ad2455f75e5bf4571237f7e35926c7e4872c023a4f244'
 FUNDING_ROLE_QUOTE = ('Ning Yang has been a research assistant professor at the Institute of Automation, '
@@ -274,6 +279,75 @@ def personal_funding_host(key, entry, connection, proof):
     return copy.deepcopy(proof)
 
 
+def owned_html_personal_funding_host(key, entry, connection, proof):
+    """One owned personal biography's research funding responsibility, as observed.
+
+    The literal grant categories provide no count, identifiers or calendar.
+    Research rank and the separate outside teaching role are retained.
+    """
+    fields = {'format', 'source_name', 'ownership', 'heading_selector', 'heading_quote',
+              'context_selector', 'role_quote', 'funding_quote', 'point'}
+    if (key != 'cas' or not isinstance(proof, dict) or set(proof) != fields
+            or proof.get('format') != HTML_FUNDING or proof['source_name'] != 'Changde Du'
+            or entry.get('name') != proof['source_name'] or entry.get('unit') != 'CASIA'
+            or entry.get('role') != '副研究员' or entry.get('ladder') is not False
+            or entry.get('appointment_rank') != 'research'
+            or entry.get('quote') != HTML_FUNDING_ROLE_QUOTE
+            or proof['role_quote'] != HTML_FUNDING_ROLE_QUOTE
+            or proof['funding_quote'] != HTML_FUNDING_QUOTE
+            or proof['heading_selector'] != 'h3.author__name'
+            or proof['heading_quote'] != 'Changde Du (杜长德)'
+            or proof['context_selector'] != 'section.page__content > p:first-of-type'
+            or any(k in entry for k in INTERVAL_FIELDS)
+            or entry.get('source_year') is not None or entry.get('years_listed') not in (None, [])
+            or any(k in entry for k in ('json_pointer', 'project_identifier', 'source_asserted_grant_period',
+                'appointment_overlap_supported_years', 'grant_start', 'grant_end', 'current_project_evidence',
+                'structured_role_observation', 'dated_role_observation', 'research_group_leadership',
+                'academic_project_leadership', 'qualified_academic_professorship', 'teaching_role_observation'))):
+        fail('owned personal funding needs its exact named research-role point without grant or appointment bounds')
+    if (entry.get('pi') is not None and (entry['pi'] != entry['name']
+            or entry.get('kind') != FUNDING_KIND or entry.get('stage2_review') is not True)):
+        fail('owned personal funding basis must retain the same person and distinct responsibility kind')
+    receipt = {k: entry.get(k) for k in ('url', 'sha256', 'observed')}
+    if receipt != dict(url='https://changdedu.github.io/', sha256=HTML_FUNDING_SHA,
+                       observed='2026-12-15T08:21:52'):
+        fail('owned personal funding needs its exact successful original profile receipt')
+    binding = proof['ownership']
+    if (not isinstance(binding, dict) or binding.get('source_orcid') != '0000-0002-0084-433X'
+            or binding.get('source_name') != entry['name'] or binding.get('links') != []
+            or binding.get('public_record') != dict(
+                url='https://orcid.org/0000-0002-0084-433X/public-record.json',
+                sha256=HTML_FUNDING_PUBLIC_SHA, observed='2026-12-15T08:21:48')):
+        fail('owned personal funding needs its same-account original literal self-PUBLIC website')
+    ownership(entry, connection, binding, key)
+    try:
+        public = json.loads(original(connection, binding['public_record']))
+        names = public['names']
+        valid = (public.get('displayName') == 'Changde Du'
+                 and names['visibility']['visibility'] == 'PUBLIC'
+                 and names['givenNames']['value'] == 'Changde' and names['familyName']['value'] == 'Du')
+    except (ValueError, KeyError, TypeError):
+        fail('owned personal funding needs its exact full public subject')
+    if not valid:
+        fail('owned personal funding cannot borrow another account or name')
+    document = soup(original(connection, receipt))
+    heading = one(document, proof['heading_selector'])
+    context = one(document, proof['context_selector'])
+    title = one(document, 'h1.page__title')
+    text = flat(context.get_text(' ', strip=True))
+    if (flat(heading.get_text(' ', strip=True)) != proof['heading_quote']
+            or flat(title.get_text(' ', strip=True)) != 'About me'
+            or title.parent.parent is not context.parent.parent
+            or not text.startswith(HTML_FUNDING_ROLE_QUOTE)
+            or HTML_FUNDING_QUOTE not in [s.strip() for s in re.split(r'(?<=。)', text)]
+            or not S.aff_rx(key).search(HTML_FUNDING_ROLE_QUOTE)):
+        fail('same bounded personal biography must show the scoped research role and personal funding hosting')
+    checked = point(proof['point'], entry['observed'], text, current=True)
+    if entry.get('source_role_observation_point') != checked['date']:
+        fail('owned personal funding point differs from its current source observation')
+    return copy.deepcopy(proof)
+
+
 def academic_role(key, entry, connection, role):
     if (not isinstance(role, dict) or set(role) != {'format', 'source', 'record_pointer',
             'role_quote', 'school_quote', 'context_selector', 'context_quote', 'qualification_start_observation',
@@ -337,6 +411,8 @@ def validate(key, entry, connection):
         return None
     if isinstance(proof, dict) and proof.get('format') == FUNDING:
         return personal_funding_host(key, entry, connection, proof)
+    if isinstance(proof, dict) and proof.get('format') == HTML_FUNDING:
+        return owned_html_personal_funding_host(key, entry, connection, proof)
     fields = {'format', 'ownership', 'point', 'context_selector', 'context_quote',
               'heading_selector', 'heading_quote', 'academic_role', 'thesis', 'group'}
     if (not isinstance(proof, dict) or set(proof) != fields or proof['format'] not in {THESIS, GROUP}

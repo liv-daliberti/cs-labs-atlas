@@ -85,3 +85,13 @@ ordinary rank, home or calendar follows. Past undated project responsibility
 does not establish a shared study-window point with a current research role.
 Existing project-PI, group, advising and historical-date guards stay unchanged;
 full API responses and original XML remain private behind exact source refs.
+
+`owned_html_current_personal_research_funding_host_v1` separately represents
+Changde Du's owned personal biography: the same bounded About-me paragraph
+prints a CASIA `副研究员` role and personal `主持` research-funding responsibility.
+Exact self-PUBLIC website ownership, original receipts, individual heading and
+literal qualified role and funding sentences are required. This keeps research
+rank and the observed 2026 point. The grant categories supply no count, project
+identifier or grant calendar. An August 2025 funding news item does not establish
+a 2025 CASIA role; Zhongguancun teaching and Huiguang He's laboratory remain
+separate. Existing project-PI, group, advising and dated-role rules are unchanged.
