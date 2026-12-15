@@ -25,6 +25,14 @@ def copy_file(source, destination):
 
 shutil.copytree(old, new, symlinks=True, copy_function=copy_file,
                 ignore=shutil.ignore_patterns('*.sqlite-wal', '*.sqlite-shm', '*.sqlite-journal'))
+# Overlay placement has an absolute school-data/reviewed link. Rebase every
+# internal absolute link before a writer could reach the old frozen candidate.
+for path in new.rglob('*'):
+    if path.is_symlink():
+        target = Path(os.readlink(path))
+        if target.is_absolute() and target.is_relative_to(old):
+            path.unlink()
+            path.symlink_to(new / target.relative_to(old))
 # The ordinary overlay exposes main's full-text store read-only. This trial
 # needs its own publisher-original directory; make that namespace local before
 # any metadata install. Other store entries remain explicitly read-only links.
