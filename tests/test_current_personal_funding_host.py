@@ -155,3 +155,66 @@ def test_funding_proof_cannot_replace_existing_HTML_thesis_or_group_modes(tmp_pa
     entry[A.PROOF]['format'] = A.THESIS
     with pytest.raises(SystemExit, match='distinct exact owned-HTML'):
         A.validate('cas', entry, db)
+
+
+@pytest.mark.parametrize('with_basis', [True, False])
+def test_native_review_sourcecard_preserves_the_qualifying_funding_proof(tmp_path, monkeypatch, with_basis):
+    entry, _, db = example(tmp_path, monkeypatch)
+    basis = dict(entry, pi='Ning Yang', kind=A.FUNDING_KIND, stage2_review=True)
+    pid = 'https://dblp.org/pid/67/1751-5'
+    files = {'cs-related-candidates.json': [dict(name='Ning Yang', aliases=[], source='dblp_affiliation', dblp=pid)],
+        'dblp-affiliated.json': dict(persons=[dict(pid=pid, n_window=51,
+            affiliations=[dict(text='Institute of Automation, Chinese Academy of Sciences')])]),
+        'census-faculty.json': dict(faculty=[]), 'cs-related-hand.json': [entry],
+        'pi-basis-evidence.json': [basis] if with_basis else []}
+    for name, value in files.items(): (tmp_path / name).write_text(json.dumps(value))
+    monkeypatch.setattr(C.P, 'data', lambda name, key=None: tmp_path / name)
+    monkeypatch.setattr(C.P, 'data_w', lambda name, key=None: tmp_path / name)
+    monkeypatch.setattr(C.W, 'con', lambda key: db)
+    monkeypatch.setattr(C, 'units_current', lambda key: True)
+    monkeypatch.setattr(C, 'unit_pages', lambda key: [])
+    monkeypatch.setattr(C.CO, 'section', lambda key: {})
+    monkeypatch.setattr(C, 'oa_stats', lambda key: None)
+    C.review('cas')
+    decision = json.loads((tmp_path / 'cs-related-review.json').read_text())['decisions'][0]
+    additions = json.loads((tmp_path / 'census-additions.json').read_text())
+    assert decision['decision'] == ('accepted' if with_basis else 'research_or_other_rank')
+    if not with_basis:
+        assert additions == []
+        return
+    card = additions[0]
+    assert card['rank'] == 'research' and card['is_pi']
+    assert card['pi_basis']['kind'] == A.FUNDING_KIND
+    assert card['pi_basis'][A.PROOF] == entry[A.PROOF]
+    assert card['pi_basis']['source_role_observation_point'] == '2026'
+    assert 'personal academic research-funding responsibility' in decision['reason']
+    assert 'own-group' not in decision['reason']
+    assert card['years_listed'] == [2026] and card['lab_units'] == []
+    assert not any(k in card['pi_basis'] for k in ('project_identifier', 'source_asserted_grant_period',
+        'historical_appointment', 'current_project_evidence', 'grant_start', 'grant_end', 'employment_start', 'employment_end'))
+
+
+def test_native_census_preserves_qualified_funding_proof_and_source_point(tmp_path, monkeypatch):
+    import census_build as B
+    entry, _, db = example(tmp_path, monkeypatch)
+    basis = dict(entry, pi='Ning Yang', kind=A.FUNDING_KIND, stage2_review=True)
+    monkeypatch.setattr(C.P, 'data', lambda name, key=None: tmp_path / name)
+    monkeypatch.setattr(C.P, 'data_w', lambda name, key=None: tmp_path / name)
+    monkeypatch.setattr(C.W, 'con', lambda key: db)
+    monkeypatch.setattr(B, 'reviewed_profile_names', lambda key, rows: rows)
+    row = dict(name='Ning Yang', observed='20261215000000', year=2026, half='H2', dept='CASIA', rank='research',
+        titles=['research assistant professor'], dept_title=['research assistant professor'], kind='main', slot='research',
+        homepage=None, profile=entry['url'], capture_url='https://example.org/roster', sha256='a' * 64,
+        quote=entry['quote'])
+    for name, value in [('rows.json', [row]), ('cs-related-hand.json', [entry]), ('pi-basis-evidence.json', [basis])]:
+        (tmp_path / name).write_text(json.dumps(value))
+    B.main('cas')
+    person = json.loads((tmp_path / 'census-faculty.json').read_text())['faculty'][0]
+    assert person['rank'] == 'research' and person['is_pi']
+    assert person['pi_basis']['kind'] == A.FUNDING_KIND
+    assert person['pi_basis'][A.PROOF] == entry[A.PROOF]
+    assert person['pi_basis']['source_role_observation_point'] == '2026'
+    assert 2020 not in person['years_listed']
+    assert not any(k in person['pi_basis'] for k in ('project_identifier', 'source_asserted_grant_period',
+        'historical_appointment', 'grant_start', 'grant_end', 'employment_start', 'employment_end'))
+    assert not (tmp_path / 'census-overrides-school.json').exists()

@@ -2248,7 +2248,8 @@ def review(key):
                                                        **({'academic_research_responsibility': basis['academic_research_responsibility'],
                                                            'source_role_observation_point': basis['source_role_observation_point']}
                                                           if using_group and basis['kind'] in ('advises_research_theses',
-                                                              'academic_research_group_leadership') else {}),
+                                                              'academic_research_group_leadership',
+                                                              'personal_research_funding_responsibility') else {}),
                                                        **dated_source_fields(basis),
                                                        **({'doctoral_research_mentorship': basis['doctoral_research_mentorship'],
                                                            'source_role_observation_point': basis['source_role_observation_point']}
