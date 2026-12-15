@@ -16591,8 +16591,8 @@
   {
    "pi": "Radu Negulescu",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (site_unavailable): department_listing https://cs.gmu.edu/people/faculty?page=4: ok_wayback; department_listing https://cs.gmu.edu/directory/: ok_wayback; department_listing_link https://cs.gmu.edu/directory/detail/190/: listed; school_profile https://cs.gmu.edu/profiles/rnegules: ok_wayback; 1 further dated checks retained.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Independently audited correction: read the actual named official profile and every outgoing anchor. It identifies Radu Negulescu, Associate Professor(Teaching), Department of Computer Science, and rnegules@gmu.edu. Its links are contact and institutional navigation; no personal homepage or owned lab is linked. The404 at obsolete /directory/detail/190/ does not prove a dead personal site or no Wayback captures. This is a bounded observed profile-only outcome; no exhaustive archive absence is asserted.",
    "audited_at": "2026-12-14T19:13:50+00:00",
    "checks": [
     {
@@ -16658,6 +16658,14 @@
      "result": "http_404",
      "via": "department_listing_link",
      "sha256": "ced96ffe2f3f1f87bab10ff27bf94254d329f29801abd6db81a82ecc61fdbfff"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cs.gmu.edu/profiles/rnegules",
+     "at": "2026-12-15T19:57:22.579051+00:00",
+     "sha256": "4e6dd2abcae0fb8f5179ca6dde54fdd6052ccb3f258f7d39318e65f1f117dae9",
+     "result": "reviewed_profile_only_no_homepage",
+     "quote": "Radu Negulescu Titles and Organizations Associate Professor (Teaching), Department of Computer Science Contact Information Office: Research 364 Phone: 703-993-6836 Email: rnegules@gmu.edu"
     }
    ],
    "places_checked": [
@@ -16671,9 +16679,26 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "site_unavailable",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "evidence_gaps": [],
+   "audit_fix_prior_reason": {
+    "reason_code": "site_dead_no_wayback",
+    "reason": "No eligible website established for this school from the recorded checks (site_unavailable): department_listing https://cs.gmu.edu/people/faculty?page=4: ok_wayback; department_listing https://cs.gmu.edu/directory/: ok_wayback; department_listing_link https://cs.gmu.edu/directory/detail/190/: listed; school_profile https://cs.gmu.edu/profiles/rnegules: ok_wayback; 1 further dated checks retained."
+   },
+   "review_sources": [
+    {
+     "url": "https://cs.gmu.edu/profiles/rnegules",
+     "capture_url": "https://web.archive.org/web/20260117002019id_/https://cs.gmu.edu/profiles/rnegules",
+     "sha256": "4e6dd2abcae0fb8f5179ca6dde54fdd6052ccb3f258f7d39318e65f1f117dae9",
+     "quote": "Radu Negulescu Titles and Organizations Associate Professor (Teaching), Department of Computer Science Contact Information Office: Research 364 Phone: 703-993-6836 Email: rnegules@gmu.edu"
+    }
+   ],
+   "retained_review": {
+    "reviewer": "codex-gmu-20261214",
+    "reviewed_on": "2026-12-15",
+    "why": "Independently audited correction: read the actual named official profile and every outgoing anchor. It identifies Radu Negulescu, Associate Professor(Teaching), Department of Computer Science, and rnegules@gmu.edu. Its links are contact and institutional navigation; no personal homepage or owned lab is linked. The404 at obsolete /directory/detail/190/ does not prove a dead personal site or no Wayback captures. This is a bounded observed profile-only outcome; no exhaustive archive absence is asserted."
+   }
   },
   {
    "pi": "Michael Reep",
