@@ -19,6 +19,7 @@ from structured_role_observations import validate as structured_role
 
 FORMAT = 'orcid_self_entered_research_leadership_v1'
 FOUNDING = 'named_owned_group_founding_with_archived_academic_role_v1'
+HISTORICAL_DOCTORAL = 'named_owned_historical_doctoral_group_with_academic_qualification_v1'
 ROLES = frozenset(('Research Group Leader', 'Group Head'))
 # This actual unit's research context was independently read with the original
 # Group Head record. A "lab" or "research" substring cannot admit administration.
@@ -91,6 +92,91 @@ def founding_point(key, entry, connection, proof):
     return copy.deepcopy(proof)
 
 
+def historical_doctoral_point(key, entry, connection, proof):
+    """One former doctoral completion, not an appointment or current group claim."""
+    def fail(reason):
+        raise SystemExit('historical doctoral group: ' + reason)
+
+    institution = 'Huazhong University of Science and Technology'
+    heading = "Faculty Members from EPIC Lab (Prof. Min Chen's former Ph.D Students and Post-docs)"
+    record = 'Long Hu (Ph.D 2014-2017)'
+    group_quote = ('He was the director of Embedded and Pervasive Computing (EPIC) Lab at '
+                   + institution + '.')
+    quoted = heading + ' ' + record
+    point = dict(date='2017', date_quote='2017', precision='year',
+                 kind='explicit_research_supervision_record')
+    fields = {'format', 'group', 'institution', 'person_heading', 'group_institution_quote',
+              'former_doctoral_heading', 'doctoral_record_quote', 'year', 'academic_role_source'}
+    if (key != 'hust' or set(proof) != fields or entry.get('name') != 'Min Chen'
+            or entry.get('url') != 'https://people.ece.ubc.ca/~minchen/'
+            or entry.get('unit') != 'hust' or entry.get('appointment_rank') != 'other'
+            or entry.get('ladder') is not False
+            or entry.get('pi') is not None and (entry['pi'] != entry['name']
+                or entry.get('kind') != 'own_group' or entry.get('stage2_review') is not True)
+            or proof['group'] != 'EPIC Lab' or proof['institution'] != institution
+            or proof['person_heading'] != "Prof. Min Chen's Home Page"
+            or proof['group_institution_quote'] != group_quote
+            or proof['former_doctoral_heading'] != heading
+            or proof['doctoral_record_quote'] != record or proof['year'] != '2017'
+            or entry.get('quote') != quoted or entry.get('role') != quoted
+            or entry.get('dated_role_observation') != point
+            or entry.get('source_role_observation_point') != '2017'
+            or entry.get('structured_role_observation') is not None
+            or entry.get('qualified_academic_professorship') is not None
+            or entry.get('years_listed') not in (None, []) or entry.get('source_year') is not None
+            or any(field in entry for field in INTERVAL_FIELDS)):
+        fail('needs this named former doctoral group, original rank other and only its2017 point')
+
+    from academic_research_responsibility import original, soup, flat
+    document = soup(original(connection, {k: entry.get(k) for k in ('url', 'sha256', 'observed')}))
+    import school_web as W
+    def native_text(node):
+        return W.flat(W.extract.blocks(str(node).encode(), 'text/html', entry['url']))
+    if (document.title is None or flat(document.title.get_text(' ', strip=True)) != proof['person_heading']
+            or group_quote not in flat(document.get_text(' ', strip=True))):
+        fail('same owned person must explicitly connect this historical research group to the school')
+    headers = [node for node in document.select('td')
+               if native_text(node) == heading]
+    if len(headers) != 1 or headers[0].parent.name != 'tr':
+        fail('needs the exact bounded former doctoral section, not a colleague heading')
+    next_row = headers[0].parent.find_next_sibling('tr')
+    rows = next_row.find_all('div') if next_row is not None else []
+    if (len(rows) != 1 or not native_text(rows[0]).startswith(record + ' - ')
+            or rows[0].find('strong') is None
+            or flat(rows[0].find('strong').get_text(' ', strip=True)) != 'Long Hu'):
+        fail('the named PhD completion must be in this group section, before the graduate\'s later title')
+
+    academic = proof['academic_role_source']
+    academic_fields = {'url', 'sha256', 'observed', 'record_pointer', 'source_orcid', 'source_name',
+                       'literal_role', 'institution_quote', 'department_quote', 'start_date_components',
+                       'qualification_context_only'}
+    oid = '0000-0002-0960-4447'
+    if (not isinstance(academic, dict) or set(academic) != academic_fields
+            or academic['url'] != 'https://orcid.org/' + oid + '/affiliationGroups.json'
+            or academic['record_pointer'] != '/affiliationGroups/EMPLOYMENT/0/defaultAffiliation'
+            or academic['source_orcid'] != oid or academic['source_name'] != 'Min Chen'
+            or academic['literal_role'] != 'Professor' or academic['institution_quote'] != institution
+            or academic['department_quote'] != 'School of Computer Science and Technology'
+            or academic['start_date_components'] != dict(year='2012', month='02', day='01')
+            or academic['qualification_context_only'] is not True):
+        fail('needs the same person\'s explicit2012 academic qualification, never a2017 appointment')
+    try:
+        source = json.loads(original(connection, {k: academic[k] for k in ('url', 'sha256', 'observed')}))
+        job = source['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+        values = dict(source_orcid=job['source'], source_name=job['sourceName'],
+                      literal_role=job['roleTitle']['value'], institution_quote=job['affiliationName']['value'],
+                      department_quote=job['departmentName']['value'],
+                      start_date_components={k: job['startDate'][k] for k in ('year', 'month', 'day')})
+        public = job['visibility']['visibility']
+    except (ValueError, KeyError, IndexError, TypeError):
+        fail('exact original academic qualification record is absent')
+    if public != 'PUBLIC' or any(academic[k] != value for k, value in values.items()):
+        fail('qualification must retain the actual named self-entered PUBLIC role and date components')
+    from role_observations import validate as role_point
+    role_point(entry, original_texts=[flat(document.get_text(' ', strip=True))])
+    return copy.deepcopy(proof)
+
+
 def validate(key, entry, connection):
     proof = entry.get('research_group_leadership')
     if proof is None:
@@ -100,6 +186,8 @@ def validate(key, entry, connection):
         return handbook_responsibility(key, entry, connection, proof)
     if isinstance(proof, dict) and proof.get('format') == FOUNDING:
         return founding_point(key, entry, connection, proof)
+    if isinstance(proof, dict) and proof.get('format') == HISTORICAL_DOCTORAL:
+        return historical_doctoral_point(key, entry, connection, proof)
 
     def fail(reason):
         raise SystemExit('research group leadership: ' + reason)

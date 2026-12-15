@@ -16,6 +16,112 @@ FIXTURES = Path(__file__).parent / 'fixtures/tudarmstadt-research-leadership'
 WITNESSES = json.loads((FIXTURES / 'witnesses.json').read_text())
 
 
+def historical_doctoral_case(*, source_change=None, qualification_change=None):
+    """Synthetic bounded rows retain the actual source format without API caches."""
+    heading = "Faculty Members from EPIC Lab (Prof. Min Chen's former Ph.D Students and Post-docs)"
+    record = 'Long Hu (Ph.D 2014-2017)'
+    group = ('He was the director of Embedded and Pervasive Computing (EPIC) Lab at '
+             'Huazhong University of Science and Technology.')
+    title = "Prof. Min Chen's Home Page"
+    printed_heading, printed_record = heading, record
+    if source_change == 'colleague_group': printed_heading = heading.replace('Min Chen', 'Someone Else')
+    elif source_change == 'postdoc': printed_record = record.replace('Ph.D', 'Postdoc')
+    elif source_change == 'foreign_group': group = group.replace('Huazhong University of Science and Technology', 'Foreign University')
+    elif source_change == 'wrong_person': title = "Prof. Someone Else's Home Page"
+    elif source_change == 'adjacent_year': printed_record = 'Long Hu (Ph.D 2014-2016)'
+    rows = '<tr><td>' + printed_heading + '</td></tr>'
+    doctoral_row = '<tr><td><div><strong>Long Hu</strong>' + printed_record[len('Long Hu'):] + ' - Associate Professor, Foreign University</div></td></tr>'
+    if source_change == 'other_table':
+        rows += '</table><table>'
+    elif source_change == 'intervening_section':
+        rows += '<tr><td>Visiting colleagues</td></tr>'
+    rows += doctoral_row + '<tr><td>Someone Else ( Ph.D 2017 )</td></tr>'
+    raw = ('<title>' + title + '</title><p>' + group + '</p><table>' + rows + '</table>').encode()
+    job = dict(source='0000-0002-0960-4447', sourceName='Min Chen', visibility=dict(visibility='PUBLIC'),
+               roleTitle=dict(value='Professor'), affiliationName=dict(value='Huazhong University of Science and Technology'),
+               departmentName=dict(value='School of Computer Science and Technology'),
+               startDate=dict(year='2012', month='02', day='01'))
+    if qualification_change == 'student': job['roleTitle']['value'] = 'PhD Student'
+    elif qualification_change == 'foreign_school': job['affiliationName']['value'] = 'Foreign University'
+    elif qualification_change == 'another_person': job['sourceName'] = 'Long Hu'
+    elif qualification_change == 'app_source': job['source'] = 'APP-EXTERNAL'
+    elif qualification_change == 'private': job['visibility']['visibility'] = 'PRIVATE'
+    elif qualification_change == 'wrong_date': job['startDate']['year'] = '2017'
+    document = dict(affiliationGroups=dict(EMPLOYMENT=[dict(defaultAffiliation=job)]))
+    encoded = json.dumps(document).encode()
+    url = 'https://people.ece.ubc.ca/~minchen/'; stamp = '2026-12-15T00:31:19'
+    emp_url = 'https://orcid.org/0000-0002-0960-4447/affiliationGroups.json'
+    connection = sqlite3.connect(':memory:')
+    connection.execute('create table live(url text,sha256 text,status int,raw_zlib blob,fetched_at text)')
+    for source_url, payload in [(url, raw), (emp_url, encoded)]:
+        connection.execute('insert into live values(?,?,?,?,?)',
+                           (source_url, hashlib.sha256(payload).hexdigest(), 200, zlib.compress(payload), stamp))
+    proof = dict(format=L.HISTORICAL_DOCTORAL, group='EPIC Lab', institution='Huazhong University of Science and Technology',
+                 person_heading="Prof. Min Chen's Home Page", group_institution_quote=(
+                     'He was the director of Embedded and Pervasive Computing (EPIC) Lab at Huazhong University of Science and Technology.'),
+                 former_doctoral_heading=heading, doctoral_record_quote=record, year='2017',
+                 academic_role_source=dict(url=emp_url, sha256=hashlib.sha256(encoded).hexdigest(), observed=stamp,
+                     record_pointer='/affiliationGroups/EMPLOYMENT/0/defaultAffiliation', source_orcid='0000-0002-0960-4447',
+                     source_name='Min Chen', literal_role='Professor', institution_quote='Huazhong University of Science and Technology',
+                     department_quote='School of Computer Science and Technology',
+                     start_date_components=dict(year='2012', month='02', day='01'), qualification_context_only=True))
+    entry = dict(name='Min Chen', pi='Min Chen', unit='hust', url=url, sha256=hashlib.sha256(raw).hexdigest(), observed=stamp,
+                 quote=heading + ' ' + record, role=heading + ' ' + record, appointment_rank='other', ladder=False,
+                 kind='own_group', stage2_review=True, years_listed=[], source_year=None,
+                 source_role_observation_point='2017', research_group_leadership=proof,
+                 dated_role_observation=dict(date='2017', date_quote='2017', precision='year',
+                                             kind='explicit_research_supervision_record'))
+    return entry, connection
+
+
+def test_historical_doctoral_group_is_only_one2017_other_rank_point():
+    entry, connection = historical_doctoral_case()
+    before = copy.deepcopy(entry)
+    assert L.validate('hust', entry, connection) == entry['research_group_leadership']
+    assert C.faculty_observed(entry) == '2017'
+    assert C._group_role_match(dict(entry, hand=True), entry)
+    assert entry == before
+    assert 'Associate Professor' not in entry['quote']
+
+
+@pytest.mark.parametrize('change', ['colleague_group', 'postdoc', 'foreign_group', 'wrong_person',
+                                    'adjacent_year', 'other_table', 'intervening_section'])
+def test_historical_doctoral_group_cannot_borrow_adjacent_context(change):
+    entry, connection = historical_doctoral_case(source_change=change)
+    with pytest.raises(SystemExit): L.validate('hust', entry, connection)
+
+
+@pytest.mark.parametrize('change', ['student', 'foreign_school', 'another_person', 'app_source', 'private', 'wrong_date'])
+def test_historical_doctoral_group_requires_its_exact_academic_qualification(change):
+    entry, connection = historical_doctoral_case(qualification_change=change)
+    with pytest.raises(SystemExit): L.validate('hust', entry, connection)
+
+
+@pytest.mark.parametrize('change', ['current', 'start', 'ladder', 'research_rank', 'faculty_title',
+                                    'period', 'calendar', 'school_unit', 'retrieval', 'hash'])
+def test_historical_doctoral_group_cannot_create_current_ordinary_role_or_interval(change):
+    entry, connection = historical_doctoral_case()
+    if change == 'current': entry['dated_role_observation'].update(date='2026', kind='observed_current_role')
+    elif change == 'start': entry['dated_role_observation']['kind'] = 'explicit_role_start'
+    elif change == 'ladder': entry['ladder'] = True
+    elif change == 'research_rank': entry['appointment_rank'] = 'research'
+    elif change == 'faculty_title': entry['role'] = 'Associate Professor'
+    elif change == 'period': entry['employment_start'] = '2012'
+    elif change == 'calendar': entry['years_listed'] = [2017]
+    elif change == 'school_unit': entry['unit'] = 'CS'
+    elif change == 'retrieval': entry['observed'] = '2026-12-14T00:31:19'
+    elif change == 'hash': entry['sha256'] = '0' * 64
+    with pytest.raises(SystemExit): L.validate('hust', entry, connection)
+
+
+def test_historical_group_matching_requires_identical_proof_and_point():
+    entry, _ = historical_doctoral_case()
+    for field, value in [('source_role_observation_point', '2012'), ('quote', 'Someone else'),
+                         ('sha256', '0' * 64), ('dated_role_observation', dict(date='2026'))]:
+        changed = dict(entry, **{field: value})
+        assert not C._group_role_match(changed, entry)
+
+
 def founding_case(monkeypatch, tmp_path, *, category='Academics', owned_heading='Dr Caren Han'):
     quoted = ('After my Ph.D.(in 2017), I started working at the University of Sydney and '
               'established the USYDNLP group in 2019 with Dr. Josiah Poon.')

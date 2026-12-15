@@ -1447,7 +1447,9 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    **({'structured_role_observation': structured_point} if structured_point else {}),
                                                                    **({'research_group_leadership': leadership} if leadership else {}),
                                                                    **({'source_role_observation_point': e['source_role_observation_point']}
-                                                                      if (leadership or {}).get('format') == 'korea_2022_department_handbook_named_lab_adviser_v1' else {}),
+                                                                      if (leadership or {}).get('format') in {
+                                                                          'korea_2022_department_handbook_named_lab_adviser_v1',
+                                                                          'named_owned_historical_doctoral_group_with_academic_qualification_v1'} else {}),
                                                                    **({'academic_project_leadership': project_leadership} if project_leadership else {}),
                                                                    **({k: e[k] for k in ('physical_page', 'pdf_x_bounds_points', 'pdf_y_bounds_points')}
                                                                       if project_leadership else {}),
@@ -1598,8 +1600,13 @@ def _group_role_match(faculty, basis):
                  and (bool(faculty.get('structured_role_observation'))
                       and all(faculty.get(k) == basis.get(k) for k in (
                           'structured_role_observation', 'url', 'sha256', 'json_pointer', 'quote', 'observed'))
-                      or (faculty['research_group_leadership'].get('format') == 'named_owned_group_founding_with_archived_academic_role_v1'
-                          and (faculty.get('dated_role_observation') or {}).get('kind') == 'explicit_research_group_founding_record'
+                      or (dict(named_owned_group_founding_with_archived_academic_role_v1='explicit_research_group_founding_record',
+                               named_owned_historical_doctoral_group_with_academic_qualification_v1='explicit_research_supervision_record')
+                          .get(faculty['research_group_leadership'].get('format'))
+                          == (faculty.get('dated_role_observation') or {}).get('kind')
+                          and faculty['research_group_leadership'].get('format') in {
+                              'named_owned_group_founding_with_archived_academic_role_v1',
+                              'named_owned_historical_doctoral_group_with_academic_qualification_v1'}
                           and all(faculty.get(k) == basis.get(k) for k in (
                               'dated_role_observation', 'source_role_observation_point', 'url', 'sha256', 'quote', 'observed')))
                       or (faculty['research_group_leadership'].get('format') == 'korea_2022_department_handbook_named_lab_adviser_v1'
