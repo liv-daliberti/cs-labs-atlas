@@ -1580,9 +1580,13 @@ def _group_role_match(faculty, basis):
                  and faculty['qualified_academic_professorship'] == basis.get('qualified_academic_professorship')
                  or bool(faculty.get('research_group_leadership'))
                  and faculty['research_group_leadership'] == basis.get('research_group_leadership')
-                 and bool(faculty.get('structured_role_observation'))
-                 and all(faculty.get(k) == basis.get(k) for k in (
-                     'structured_role_observation', 'url', 'sha256', 'json_pointer', 'quote', 'observed'))
+                 and (bool(faculty.get('structured_role_observation'))
+                      and all(faculty.get(k) == basis.get(k) for k in (
+                          'structured_role_observation', 'url', 'sha256', 'json_pointer', 'quote', 'observed'))
+                      or (faculty['research_group_leadership'].get('format') == 'named_owned_group_founding_with_archived_academic_role_v1'
+                          and (faculty.get('dated_role_observation') or {}).get('kind') == 'explicit_research_group_founding_record'
+                          and all(faculty.get(k) == basis.get(k) for k in (
+                              'dated_role_observation', 'source_role_observation_point', 'url', 'sha256', 'quote', 'observed'))))
                  or basis.get('kind') == 'academic_project_leadership'
                  and bool(faculty.get('academic_project_leadership'))
                  and all(faculty.get(k) == basis.get(k) for k in ('academic_project_leadership',

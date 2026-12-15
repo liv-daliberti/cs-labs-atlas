@@ -9,7 +9,8 @@ MONTHS = {part.lower(): i for i, name in enumerate((
     for part in (name, name[:3])}
 MONTHS['sept'] = 9
 LOCAL_ROLE_KINDS = frozenset(('explicit_role_start', 'explicit_role_end',
-                              'explicit_research_supervision_record'))
+                              'explicit_research_supervision_record',
+                              'explicit_research_group_founding_record'))
 
 
 def _valid_ordinal(day, suffix):
@@ -70,6 +71,10 @@ def validate(entry, *, original_texts=None):
         fail('needs one observation, not employment bounds or another date mode')
     if proof.get('kind') not in {'publication', 'institutional_snapshot'} | LOCAL_ROLE_KINDS:
         fail('needs an explicit reviewed source-date kind')
+    if (proof.get('kind') == 'explicit_research_group_founding_record'
+            and (entry.get('research_group_leadership') or {}).get('format')
+                != 'named_owned_group_founding_with_archived_academic_role_v1'):
+        fail('group-founding date needs its distinct named academic research responsibility proof')
     point, literal = proof.get('date'), proof.get('date_quote')
     if (not isinstance(point, str) or not re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?', point)
             or not isinstance(literal, str) or not literal.strip()

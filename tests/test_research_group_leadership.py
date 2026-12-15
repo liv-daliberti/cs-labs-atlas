@@ -16,6 +16,62 @@ FIXTURES = Path(__file__).parent / 'fixtures/tudarmstadt-research-leadership'
 WITNESSES = json.loads((FIXTURES / 'witnesses.json').read_text())
 
 
+def founding_case(monkeypatch, tmp_path, *, category='Academics', owned_heading='Dr Caren Han'):
+    quoted = ('After my Ph.D.(in 2017), I started working at the University of Sydney and '
+              'established the USYDNLP group in 2019 with Dr. Josiah Poon.')
+    raw = ('<h1>' + owned_heading + '</h1><p>' + quoted + '</p>').encode()
+    stamp = '2026-12-14T12:00:00';url = 'https://drcarenhan.github.io/'
+    connection = sqlite3.connect(':memory:')
+    connection.execute('create table live(url text,sha256 text,status int,raw_zlib blob,fetched_at text)')
+    digest = hashlib.sha256(raw).hexdigest()
+    connection.execute('insert into live values(?,?,?,?,?)', (url, digest, 200, zlib.compress(raw), stamp))
+    archive = ('<h3>' + category + '</h3><h4>AI and machine learning</h4>'
+               '<p>Dr Caren Han</p><p>Dr Josiah Poon</p><h3>Professional staff</h3><p>Someone Else</p>').encode()
+    archived_url = ('https://web.archive.org/web/20190916000255id_/https://sydney.edu.au/'
+                    'engineering/about/school-of-computer-science/school-staff.html')
+    path = tmp_path/'archived.sqlite'
+    with sqlite3.connect(path) as saved:
+        saved.execute('create table captures(capture_url text,http_status int,sha256 text,raw_zlib blob,wayback_timestamp text)')
+        saved.execute('insert into captures values(?,?,?,?,?)', (archived_url, 200,
+            hashlib.sha256(archive).hexdigest(), zlib.compress(archive), '20190916000255'))
+    monkeypatch.setattr(L.P, 'data', lambda name, key: path)
+    proof = dict(format=L.FOUNDING, founding_quote=quoted, group='USYDNLP', cofounder='Josiah Poon', year='2019',
+        academic_role_source=dict(capture_url=archived_url, sha256=hashlib.sha256(archive).hexdigest(),
+            wayback_timestamp='20190916000255', academic_name='Dr Caren Han', category='Academics',
+            research_area='AI and machine learning', cofounder_name='Dr Josiah Poon'))
+    entry = dict(name='Caren Han', pi='Caren Han', unit='CS', url=url, sha256=digest, observed=stamp,
+        quote=quoted, role=quoted, appointment_rank='other', ladder=False, kind='own_group', stage2_review=True,
+        years_listed=[], source_year=None, source_role_observation_point='2019', research_group_leadership=proof,
+        dated_role_observation=dict(date='2019', date_quote='2019', precision='year', kind='explicit_research_group_founding_record'))
+    return entry, connection
+
+
+def test_named_owned_founding_is_one2019_other_rank_point_not_current_supervision(monkeypatch, tmp_path):
+    entry, connection = founding_case(monkeypatch, tmp_path)
+    before = copy.deepcopy(entry)
+    assert L.validate('sydney', entry, connection) == entry['research_group_leadership']
+    assert entry == before
+    assert C.faculty_observed(entry) == '2019'
+    assert C._group_role_match(dict(entry, hand=True), entry)
+    assert not any(key in entry for key in ('start', 'end', 'structured_role_observation', 'research_student_supervision'))
+
+
+@pytest.mark.parametrize('change', ['professional_staff', 'wrong_heading', 'current_year', 'employment_start',
+                                    'adjunct_backfill', 'period', 'different_group', 'different_person', 'wrong_roster_year'])
+def test_founding_cannot_borrow_qualified_role_or_relabel_an_employment_period(monkeypatch, tmp_path, change):
+    entry, connection = founding_case(monkeypatch, tmp_path,
+        category='Professional staff' if change == 'professional_staff' else 'Academics',
+        owned_heading='Dr Someone Else' if change == 'wrong_heading' else 'Dr Caren Han')
+    if change == 'current_year': entry['dated_role_observation']['date'] = '2026'
+    elif change == 'employment_start': entry['dated_role_observation']['kind'] = 'explicit_role_start'
+    elif change == 'adjunct_backfill': entry['appointment_rank'] = 'adjunct'
+    elif change == 'period': entry['start'] = '2017'
+    elif change == 'different_group': entry['research_group_leadership']['group'] = 'AD-NLP'
+    elif change == 'different_person': entry['name'] = 'Josiah Poon'
+    elif change == 'wrong_roster_year': entry['research_group_leadership']['academic_role_source']['wayback_timestamp'] = '20260916000255'
+    with pytest.raises(SystemExit): L.validate('sydney', entry, connection)
+
+
 @pytest.fixture
 def charter(monkeypatch):
     original = copy.deepcopy(C.S.get('tudarmstadt'))
