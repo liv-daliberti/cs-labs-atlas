@@ -10,7 +10,7 @@ import pi_fulltext_affiliation as F
 def main():
     review = json.loads(P.data('openalex-identity-review.json', 'bu').read_text())
     ids = sorted({aid.rsplit('/', 1)[-1] for r in review['decisions'].values()
-                  if r.get('auto') is False for aid in r['openalex']})
+                  if r.get('auto') is not True for aid in r['openalex']})
     cache = P.SCRATCH / 'bu-s34-papers-20261215' / 'author-work-source-records.sqlite'
     source = sqlite3.connect(cache)
     native = F.db('bu')
