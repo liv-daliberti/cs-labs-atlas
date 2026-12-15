@@ -543,7 +543,11 @@ def main(key):
     if not isinstance(rows, list) or not rows:
         raise SystemExit(f'Faculty listing rows are empty or invalid: {rows_path}; existing census outputs were preserved')
     rows, source_groups, source_partition = SIG.partition(key, rows)
-    review = {r['name']: r for r in read(P.data('cs-related-review.json', key), {}).get('decisions', [])} \
+    # A separately admitted physical source context does not resolve a roster
+    # person's computing scope merely because their literal names coincide.
+    # Keep the roster's own decision even if a later source context has that name.
+    review = {r['name']: r for r in read(P.data('cs-related-review.json', key), {}).get('decisions', [])
+              if (r.get('cs_basis') or {}).get('physical_source_only') is not True} \
         if isinstance(read(P.data('cs-related-review.json', key), {}), dict) else {}
     basis_ev = {r['pi']: r for r in read(P.data('pi-basis-evidence.json', key), [])}
     qualified_responsibility = [e for e in basis_ev.values()
