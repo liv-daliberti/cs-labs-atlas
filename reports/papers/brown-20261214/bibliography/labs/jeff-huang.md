@@ -1,0 +1,69 @@
+# Jeff Huang
+
+63 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [A Mixed‐Methods Analysis of Trauma‐Exposed Adolescents' Gastrointestinal Symptoms as Captured in Online Social Communication](https://doi.org/10.1111/nmo.70326) — Neurogastroenterology & Motility
+- 2026: [Attract & Engage Visitors for Tabular Data Maintenance: a Longitudinal Naturalistic Field Study](https://doi.org/10.1145/3816901) — Proceedings of the ACM on Human-Computer Interaction
+- 2026: [SVGraffiti: Remixing the Web with Vector Illustrations](https://doi.org/10.1145/3800645.3812830) — Designing Interactive Systems Conference
+- 2026: [Therapy as an NLP Task: Comparing LLMs and Human Peers Behaviors in CBT Sessions](https://doi.org/10.1145/3817112) — Proceedings of the ACM on Human-Computer Interaction
+- 2026: [Understanding the interplay of social context and physiology on psychological outcomes in trauma-exposed adolescents: a protocol and baseline data report](https://doi.org/10.1080/20008066.2026.2649711) — European Journal of Psychotraumatology
+- 2025: [Beyond the Circadian Rhythm: Variable Cycles of Regularity Found in Long-Term Sleep Tracking](https://doi.org/10.1145/3706598.3713868) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Designing Systems for Long-term Sensemaking](https://doi.org/10.1145/3714394.3750547) — venue unavailable
+- 2025: [Dynamic impacts of sleep disruption on ecologically assessed affective, behavioral, and cognitive risk factors for suicide: a study protocol](https://doi.org/10.1093/sleepadvances/zpaf008) — SLEEP Advances
+- 2025: [EyeDraw: Investigating the Perceived Effects of Shared Gaze on Remote Collaborative Drawing](https://doi.org/10.1145/3701196) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [How LLM Counselors Violate Ethical Standards in Mental Health Practice: A Practitioner-Informed Framework](https://doi.org/10.1609/aies.v8i2.36632) — Proceedings of the AAAI/ACM Conference on AI Ethics and Society
+- 2025: [IRCHIVER: An Information-Centric Personal Web Archive for Revisiting Past Online Sensemaking Tasks](https://doi.org/10.1145/3698204.3716459) — ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR)
+- 2025: [InfoVids: Reimagining the Viewer Experience with Alternative Visualization-Presenter Relationships](http://arxiv.org/abs/2505.03164) — arXiv (Cornell University)
+- 2025: [L.ink: Illustrating Controllable Surprise with L-System Based Strokes](https://doi.org/10.1145/3706599.3720069) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [L.ink: Procedural Ink Growth for Controllable Surprise](https://doi.org/10.1145/3746059.3747702) — ACM Symposium on User Interface Software and Technology (UIST)
+- 2025: [Online Social Networking as a Social Zeitgeber](https://doi.org/10.1007/s11920-025-01618-4) — Current Psychiatry Reports
+- 2025: [Tone Indicators: Designing Accessible CMC Cues for Neurodiverse Users](https://doi.org/10.1145/3757677) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Towards Fair and Equitable Incentives to Motivate Paid and Unpaid Crowd Contributions](https://doi.org/10.1145/3706598.3714195) — CHI Conference on Human Factors in Computing Systems
+- 2025: [VidSTR: Automatic Spatiotemporal Retargeting of Speech-Driven Video Compositions](https://doi.org/10.1145/3706598.3713857) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Chirp: The Impact of Private Online Self-Disclosure on Perceived Social Support](https://doi.org/10.1145/3686966) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Epigraphics: Message-Driven Infographics Authoring](https://doi.org/10.1145/3613904.3642172) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Machine and Human Understanding of Empathy in Online Peer Support: A Cognitive Behavioral Approach](https://doi.org/10.1145/3613904.3642034) — CHI Conference on Human Factors in Computing Systems
+- 2024: [PortalInk: 2.5D Visual Storytelling with SVG Parallax and Waypoint Transitions](https://doi.org/10.1145/3654777.3676376) — ACM Symposium on User Interface Software and Technology (UIST)
+- 2023: [FocalPoint](https://doi.org/10.1145/3580856) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2023: [Negotiating Dyadic Interactions through the Lens of Augmented Reality Glasses](https://doi.org/10.1145/3563657.3595967) — ACM Designing Interactive Systems Conference (DIS)
+- 2023: [Understanding the Needs of Enterprise Users in Collaborative Python Notebooks](https://doi.org/10.1145/3544549.3573843) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2023: [filtered.ink: Creating Dynamic Illustrations with SVG Filters](https://doi.org/10.1145/3544548.3581051) — CHI Conference on Human Factors in Computing Systems
+- 2023: [irchiver: A Full-Resolution Personal Web Archive for Users and Researchers](https://doi.org/10.1145/3576840.3578286) — Conference on Human Information Interaction and Retrieval
+- 2022: [Bridging the Social Distance: Offline to Online Social Support during the COVID-19 Pandemic](https://doi.org/10.1145/3555530) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Days with and without self‐injurious thoughts and behaviors: Impact of childhood maltreatment on adolescent online social networking](https://doi.org/10.1002/jad.12060) — Journal of Adolescence
+- 2022: [Dually Noted: Layout-Aware Annotations with Smartphone Augmented Reality](https://doi.org/10.1145/3491102.3502026) — CHI Conference on Human Factors in Computing Systems
+- 2022: [Increased sleep duration and delayed sleep timing during the COVID-19 pandemic](https://doi.org/10.1038/s41598-022-14782-x) — Scientific Reports
+- 2022: [Personalized Font Recommendations: Combining ML and Typographic Guidelines to Optimize Readability](https://doi.org/10.1145/3532106.3533457) — Designing Interactive Systems Conference
+- 2022: [Towards Individuated Reading Experiences: Different Fonts Increase Reading Speed for Different Individuals](https://doi.org/10.1145/3502222) — ACM Transactions on Computer-Human Interaction
+- 2021: [Case Studies on the Motivation and Performance of Contributors Who Verify and Maintain In-Flux Tabular Datasets](https://doi.org/10.1145/3479592) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Portalware: Exploring Free-Hand AR Drawing with a Dual-Display Smartphone-Wearable Paradigm](https://doi.org/10.1145/3461778.3462098) — Designing Interactive Systems Conference
+- 2021: [Scalable Scalable Vector Graphics: Automatic Translation of Interactive SVGs to a Multithread VDOM for Fast Rendering](https://doi.org/10.1109/tvcg.2021.3059294) — IEEE Transactions on Visualization and Computer Graphics
+- 2021: [Self-E: Smartphone-Supported Guidance for Customizable Self-Experimentation](https://doi.org/10.1145/3411764.3445100) — CHI Conference on Human Factors in Computing Systems
+- 2021: [The UX Factor: Using Comparative Peer Review to Evaluate Designs through User Preferences](https://doi.org/10.1145/3479863) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Accelerating Adult Readers with Typeface: A Study of Individual Preferences and Effectiveness](https://doi.org/10.1145/3334480.3382985) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [Evaluation of intervention components to maximize outcomes of behavioral obesity treatment delivered online: A factorial experiment following the multiphase optimization strategy framework](https://doi.org/10.1016/j.cct.2020.106217) — Contemporary Clinical Trials
+- 2020: [Individual Differences in Font Preference & Effectiveness as Applied to Interlude Reading in the Digital Age](https://doi.org/10.1167/jov.20.11.412) — Journal of Vision
+- 2020: [Insights into Adolescent Online Conflict through Qualitative Analysis of Online Messages](https://doi.org/10.24251/hicss.2020.467) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2020: [Portalware: A Smartphone-Wearable Dual-Display System for Expanding the Free-Hand Interaction Region in Augmented Reality](https://doi.org/10.1145/3334480.3383079) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [Sketchy: Drawing Inspiration from the Crowd](https://doi.org/10.1145/3415243) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [SleepBandits: Guided Flexible Self-Experiments for Sleep](https://doi.org/10.1145/3313831.3376584) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Sochiatrist](https://doi.org/10.1145/3415182) — Proceedings of the ACM on Human-Computer Interaction
+- 2019: [EasyPZ.js: Interaction Binding for Pan and Zoom Visualizations](https://doi.org/10.1109/visual.2019.8933747) — IEEE Visualization Conference (VIS)
+- 2019: [Evaluating Pan and Zoom Timelines and Sliders](https://doi.org/10.1145/3290605.3300786) — CHI Conference on Human Factors in Computing Systems
+- 2019: [Portal-ble: Intuitive Free-hand Manipulation in Unbounded Smartphone-based Augmented Reality](https://doi.org/10.1145/3332165.3347904) — ACM Symposium on User Interface Software and Technology (UIST)
+- 2018: [Investigating the Effectiveness of Cohort-Based Sleep Recommendations](https://doi.org/10.1145/3264911) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2018: [Mobile Health Intervention Development Principles: Lessons from an Adolescent Cyberbullying Intervention](https://doi.org/10.24251/hicss.2018.422) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2018: [Remotion](https://doi.org/10.1145/3214280) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2018: [Rewind](https://doi.org/10.1145/3287069) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2018: [SEEDE: simultaneous execution and editing in a development environment](https://doi.org/10.1145/3238147.3238182) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2018: [The eye of the typer](https://doi.org/10.1145/3204493.3204552) — ACM Symposium on Eye Tracking Research & Applications (ETRA)
+- 2017: [An Analysis of Automated Visual Analysis Classification: Interactive Visualization Task Inference of Cancer Genomics Domain Experts](https://doi.org/10.1109/tvcg.2017.2734659) — IEEE Transactions on Visualization and Computer Graphics
+- 2017: [Drafty: Enlisting Users To Be Editors Who Maintain Structured Data](https://doi.org/10.1609/hcomp.v5i1.13300) — Proceedings of the AAAI Conference on Human Computation and Crowdsourcing
+- 2017: [Lessons Learned from Two Cohorts of Personal Informatics Self-Experiments](https://doi.org/10.1145/3130911) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2017: [Master Maker: Understanding Gaming Skill Through Practice and Habit From Gameplay Behavior](https://doi.org/10.1111/tops.12251) — Topics in Cognitive Science
+- 2017: [SearchGazer](https://doi.org/10.1145/3020165.3020170) — venue unavailable
+- 2016: [Gameplay data plays nicer when divided into cohorts](https://doi.org/10.1016/b978-0-12-804206-9.00016-7) — Elsevier eBooks
+- 2016: [SleepCoacher](https://doi.org/10.1145/2984511.2984534) — venue unavailable
+- 2016: [Strokes of insight: User intent detection and kinematic compression of mouse cursor trails](https://doi.org/10.1016/j.ipm.2016.04.005) — Information Processing & Management

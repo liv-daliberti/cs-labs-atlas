@@ -1,0 +1,70 @@
+# Zhicheng Jiao
+
+64 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [Balancing privacy and performance: the impact of facial defacing on AI in medical imaging](https://doi.org/10.1016/j.ebiom.2026.106457) — EBioMedicine
+- 2026: [BrainANet: an Anatomical Brain Representation Network with Large-scale Self-supervised Learning for Brain Disease Diagnosis](https://doi.org/10.1109/jbhi.2026.3734496) — IEEE Journal of Biomedical and Health Informatics
+- 2026: [Confidence-gated cloud-edge cascade triage via variational risk minimization for medical imaging](https://doi.org/10.1016/j.smhl.2026.100689) — Smart Health
+- 2026: [Mitigating bias in chest X-ray disease diagnosis via de-biased disentangled representation learning](https://doi.org/10.1016/j.artmed.2026.103446) — Artificial Intelligence in Medicine
+- 2026: [Self-Supervised Contrastive Learning for Cardiac MR Sequence Classification](https://arxiv.org/abs/2605.24789) — arXiv (Cornell University)
+- 2026: [miRNA liquid biopsy combined with MRI radiomics for improved outcome prediction in glioblastoma: integrated machine learning analysis of longitudinal data from 73 patients](https://doi.org/10.1093/noajnl/vdag131) — Neuro-Oncology Advances
+- 2025: [A Unified Platform for Radiology Report Generation and Clinician-Centered AI Evaluation](https://doi.org/10.1101/2025.07.07.25331018) — medRxiv
+- 2025: [AI Model Integrating Imaging and Clinical Data for Predicting CSF Diversion in Neonatal Hydrocephalus: A Preliminary Study](https://doi.org/10.1002/hbm.70363) — Human Brain Mapping
+- 2025: [Abn-BLIP: Abnormality-aligned Bootstrapping Language-Image Pre-training for pulmonary embolism diagnosis and report generation from CTPA](https://doi.org/10.1016/j.media.2025.103786) — Medical Image Analysis
+- 2025: [Advancing AI for Predicting Lung Cancer–Related Immunotherapy Complications](https://doi.org/10.1200/cci-25-00037) — JCO Clinical Cancer Informatics
+- 2025: [Artificial Intelligence-Driven Wireless Sensing for Health Management](https://doi.org/10.3390/bioengineering12030244) — Bioengineering
+- 2025: [Attention-based multimodal deep learning for interpretable and generalizable prediction of pathological complete response in breast cancer](https://doi.org/10.1186/s12967-025-06617-w) — Journal of Translational Medicine
+- 2025: [Automated deep learning-assisted early detection of radiation-induced temporal lobe injury on MRI: a multicenter retrospective analysis](https://doi.org/10.1007/s00330-025-11470-y) — European Radiology
+- 2025: [Craniosynostosis: Quantifying Differences in Skull Architecture](https://doi.org/10.1177/10556656241297526) — The Cleft Palate-Craniofacial Journal
+- 2025: [Enhanced Contrastive Learning with Multi-view Longitudinal Data for Chest X-ray Report Generation](https://doi.org/10.1109/cvpr52734.2025.00968) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Fine-grained knowledge fusion for retrieval-augmented medical visual question answering](https://doi.org/10.1016/j.inffus.2025.103059) — Information Fusion
+- 2025: [Large language model-based multi-source integration pipeline for automated diagnostic classification and zero-shot prognoses for brain tumor](https://doi.org/10.1016/j.metrad.2025.100150) — Meta-Radiology
+- 2025: [Optimizing prompt strategies for SAM: advancing lesion segmentation across diverse medical imaging modalities](https://doi.org/10.1088/1361-6560/adfc20) — Physics in Medicine and Biology
+- 2025: [Prediction of Motor Symptom Progression of Parkinson’s Disease Through Multimodal Imaging-Based Machine Learning](https://doi.org/10.1007/s10278-025-01583-7) — Journal of Imaging Informatics in Medicine
+- 2025: [Pulmonary Embolism Survival Prediction Using Multimodal Learning Based on Computed Tomography Angiography and Clinical Data](https://doi.org/10.1097/rti.0000000000000831) — Journal of Thoracic Imaging
+- 2025: [Risk-RAM: An Interpretable Deep Survival Prediction Model for COVID-19 Prognosis Using Chest X-Ray Images](https://doi.org/10.1109/isbi60581.2025.10980664) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2025: [SegMIC: A universal model for medical image segmentation through in-context learning](https://doi.org/10.1016/j.patcog.2025.112179) — Pattern Recognition
+- 2025: [Uncertainty-Driven Expert Control: Enhancing the Reliability of Medical Vision-Language Models](https://doi.org/10.1109/iccv51701.2025.01964) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Vision-language model for report generation and outcome prediction in CT pulmonary angiogram](https://doi.org/10.1038/s41746-025-01807-8) — npj Digital Medicine
+- 2024: [A novel approach correlating pathologic complete response with digital pathology and radiomics in triple-negative breast cancer](https://doi.org/10.1007/s12282-024-01544-y) — Breast Cancer
+- 2024: [A radiomics-based brain network in T1 images: construction, attributes, and applications](https://doi.org/10.1093/cercor/bhae016) — Cerebral Cortex
+- 2024: [Active Learning in Brain Tumor Segmentation with Uncertainty Sampling and Annotation Redundancy Restriction](https://doi.org/10.1007/s10278-024-01037-6) — Journal of Imaging Informatics in Medicine
+- 2024: [An Automated Deep Learning-Based Framework for Uptake Segmentation and Classification on PSMA PET/CT Imaging of Patients with Prostate Cancer](https://doi.org/10.1007/s10278-024-01104-y) — Journal of Imaging Informatics in Medicine
+- 2024: [Artificial intelligence in radiology: where are we going?](https://doi.org/10.1016/j.ebiom.2024.105435) — EBioMedicine
+- 2024: [Brain-driven facial image reconstruction via StyleGAN inversion with improved identity consistency](https://doi.org/10.1016/j.patcog.2024.110331) — Pattern Recognition
+- 2024: [De-Biased Disentanglement Learning for Pulmonary Embolism Survival Prediction on Multimodal Data](https://doi.org/10.1109/jbhi.2024.3384848) — IEEE Journal of Biomedical and Health Informatics
+- 2024: [Deep Learning-Based Lesion Characterization and Outcome Prediction of Prostate Cancer on \[18f\]DCFPyL PSMA Imaging](https://doi.org/10.21203/rs.3.rs-5243056/v1) — Research Square
+- 2024: [Leveraging Coarse-to-Fine Grained Representations in Contrastive Learning for Differential Medical Visual Question Answering](https://doi.org/10.1007/978-3-031-72086-4_39) — Lecture notes in computer science
+- 2024: [MindSemantix: Deciphering Brain Visual Experiences with a Brain-Language Model](http://arxiv.org/abs/2405.18812) — arXiv (Cornell University)
+- 2024: [Predicting Survival and Recurrence of Lung Ablation Patients Using Deep Learning-Based Automatic Segmentation and Radiomics Analysis](https://doi.org/10.1007/s00270-024-03912-9) — CardioVascular and Interventional Radiology
+- 2024: [Pulmonary Embolism Mortality Prediction Using Multimodal Learning Based on Computed Tomography Angiography and Clinical Data](http://arxiv.org/abs/2406.01302) — arXiv (Cornell University)
+- 2024: [Region-specific Risk Quantification for Interpretable Prognosis of COVID-19](http://arxiv.org/abs/2405.02815) — arXiv (Cornell University)
+- 2024: [Structural Entities Extraction and Patient Indications Incorporation for Chest X-Ray Report Generation](https://doi.org/10.1007/978-3-031-72384-1_41) — Lecture notes in computer science
+- 2023: [A gradient mapping guided explainable deep neural network for extracapsular extension identification in 3D head and neck cancer computed tomography images](https://doi.org/10.1002/mp.16680) — Medical Physics
+- 2023: [AC-E Network: Attentive Context-Enhanced Network for Liver Segmentation](https://doi.org/10.1109/jbhi.2023.3278079) — IEEE Journal of Biomedical and Health Informatics
+- 2023: [An Implicit-Explicit Prototypical Alignment Framework for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/jbhi.2023.3330667) — IEEE Journal of Biomedical and Health Informatics
+- 2023: [Application of artificial intelligence in predicting lymph node metastasis in breast cancer](https://doi.org/10.3389/fradi.2023.928639) — Frontiers in Radiology
+- 2023: [Brain Tumor Segmentation for Multi-Modal MRI with Missing Information](https://doi.org/10.1007/s10278-023-00860-7) — Journal of Imaging Informatics in Medicine
+- 2023: [Cross-supervised Dual Classifiers for Semi-supervised Medical Image Segmentation](http://arxiv.org/abs/2305.16216) — arXiv (Cornell University)
+- 2023: [Deep Clustering Survival Machines with Interpretable Expert Distributions](https://doi.org/10.1109/isbi53787.2023.10230844) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2023: [Head and neck tumor segmentation convolutional neural network robust to missing PET/CT modalities using channel dropout](https://doi.org/10.1088/1361-6560/accac9) — Physics in Medicine and Biology
+- 2023: [Improving Outcome Prediction of Pulmonary Embolism by De-biased Multi-modality Model](https://doi.org/10.1007/978-3-031-43904-9_50) — Lecture notes in computer science
+- 2023: [Radiation hematologic toxicity prediction for locally advanced rectal cancer using dosimetric and radiomics features](https://doi.org/10.1002/mp.16308) — Medical Physics
+- 2023: [Reconstructing controllable faces from brain activity with hierarchical multiview representations](https://doi.org/10.1016/j.neunet.2023.07.016) — Neural Networks
+- 2023: [SMC-UDA: Structure-Modal Constraint for Unsupervised Cross-Domain Renal Segmentation](http://arxiv.org/abs/2306.08213) — arXiv (Cornell University)
+- 2023: [Self-aware and Cross-Sample Prototypical Learning for Semi-supervised Medical Image Segmentation](https://doi.org/10.1007/978-3-031-43895-0_18) — Lecture notes in computer science
+- 2022: [An automated COVID-19 triage pipeline using artificial intelligence based on chest radiographs and clinical data](https://doi.org/10.1038/s41746-021-00546-w) — npj Digital Medicine
+- 2022: [Automated machine learning for differentiation of hepatocellular carcinoma from intrahepatic cholangiocarcinoma on multiphasic MRI](https://doi.org/10.1038/s41598-022-11997-w) — Scientific Reports
+- 2022: [COVID-19 mortality prediction in the intensive care unit with deep learning based on longitudinal chest X-rays and clinical data](https://doi.org/10.1007/s00330-022-08588-8) — European Radiology
+- 2022: [Common feature learning for brain tumor MRI synthesis by context-aware generative adversarial network](https://doi.org/10.1016/j.media.2022.102472) — Medical Image Analysis
+- 2022: [Deep Learning for Natural Language Processing of Neuro-Oncology Imaging Reports](https://doi.org/10.2139/ssrn.4167846) — SSRN Electronic Journal
+- 2022: [Discriminative error prediction network for semi-supervised colon gland segmentation](https://doi.org/10.1016/j.media.2022.102458) — Medical Image Analysis
+- 2022: [Dynamic prototypical feature representation learning framework for semi-supervised skin lesion segmentation](https://doi.org/10.1016/j.neucom.2022.08.039) — Neurocomputing
+- 2022: [MGL: Mutual Graph Learning for Camouflaged Object Detection](https://doi.org/10.1109/tip.2022.3223216) — IEEE Transactions on Image Processing
+- 2022: [Parameter-Free Latent Space Transformer for Zero-Shot Bidirectional Cross-modality Liver Segmentation](https://doi.org/10.1007/978-3-031-16440-8_59) — Lecture notes in computer science
+- 2022: [Prediction of lung malignancy progression and survival with machine learning based on pre-treatment FDG-PET/CT](https://doi.org/10.1016/j.ebiom.2022.104127) — EBioMedicine
+- 2022: [Translatability Analysis of National Institutes of Health–Funded Biomedical Research That Applies Artificial Intelligence](https://doi.org/10.1001/jamanetworkopen.2021.44742) — JAMA Network Open
+- 2021: [Collaborative boundary-aware context encoding networks for error map prediction](https://doi.org/10.1016/j.patcog.2021.108515) — Pattern Recognition
+- 2021: [Radiomics-based machine learning analysis and characterization of breast lesions with multiparametric diffusion-weighted MR](https://doi.org/10.1186/s12967-021-03117-5) — Journal of Translational Medicine

@@ -1,0 +1,73 @@
+# James Tompkin
+
+67 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [Anchored, Not Graded: Vision-Language Models Fail at Slant-from-Texture Perception](https://doi.org/10.1007/978-3-032-37393-9_18) — Lecture notes in computer science
+- 2026: [GHOST in the Robots: Real-Time Exocentric Dual-Robot VR Teleoperation From Onboard Cameras](https://doi.org/10.1109/lra.2026.3726328) — IEEE Robotics and Automation Letters
+- 2026: [MotionSplicer: Part-Based Motion Editing for 4D Volumetric Videos](https://doi.org/10.1007/978-3-032-36969-7_30) — Lecture notes in computer science
+- 2026: [Splat-based Gradient-Domain Fusion for Seamless View Transition](https://doi.org/10.1109/3dv69130.2026.00116) — International Conference on 3D Vision (3DV)
+- 2026: [The Sterkfontein Caves Dataset: A Novel View Synthesis Challenge from the Cradle of Humankind](https://doi.org/10.1007/978-3-032-37044-0_9) — Lecture notes in computer science
+- 2026: [TreeDGS: Aerial Gaussian Splatting for Distant DBH Measurement](https://doi.org/10.3390/rs18060867) — Remote Sensing
+- 2026: [niiv: Interactive Self-supervised Neural Implicit Isotropic Volume Reconstruction](https://doi.org/10.1007/978-3-032-13961-0_26) — Lecture notes in computer science
+- 2025: [Efficient Object Reconstruction with Differentiable Area Light Shading](https://doi.org/10.1145/3757377.3763865) — SIGGRAPH Asia Conference Papers
+- 2025: [GauFRe: Gaussian Deformation Fields for Real-Time Dynamic Novel View Synthesis](https://doi.org/10.1109/wacv61041.2025.00262) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2025: [InfoVids: Reimagining the Viewer Experience with Alternative Visualization-Presenter Relationships](http://arxiv.org/abs/2505.03164) — arXiv (Cornell University)
+- 2025: [Time of the Flight of the Gaussians: Optimizing Depth Indirectly in Dynamic Radiance Fields](https://doi.org/10.1109/cvpr52734.2025.01958) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Zero-Shot Monocular Scene Flow Estimation in the Wild](https://doi.org/10.1109/cvpr52734.2025.01959) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Active Appearance and Spatial Variation Can Improve Visibility in Area Labels for Augmented Reality](https://doi.org/10.1109/vis55277.2024.00049) — IEEE Visualization and Visual Analytics (VIS)
+- 2024: [Are Multi-view Edges Incomplete for Depth Estimation?](https://doi.org/10.1007/s11263-023-01890-y) — International Journal of Computer Vision
+- 2024: [Flowed Time of Flight Radiance Fields](https://doi.org/10.1007/978-3-031-73033-7_21) — Lecture notes in computer science
+- 2024: [Learning physically based material and lighting decompositions for face editing](https://doi.org/10.1007/s41095-022-0309-1) — Computational Visual Media
+- 2024: [Local Gaussian Density Mixtures for Unstructured Lumigraph Rendering](https://doi.org/10.1145/3680528.3687659) — SIGGRAPH Asia Conference Papers
+- 2024: [OmniSDF: Scene Reconstruction Using Omnidirectional Signed Distance Functions and Adaptive Binoctrees](https://doi.org/10.1109/cvpr52733.2024.01912) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Removing the Quality Tax in Controllable Face Generation](http://dx.doi.org/10.1109/wacv57701.2024.00528) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2023: ['Tax-free' 3DMM Conditional Face Generation](http://arxiv.org/abs/2305.13460) — arXiv (Cornell University)
+- 2023: [How Can Deep Neural Networks Aid Visualization Perception Research?](https://doi.org/10.31219/osf.io/u3n5f) — venue unavailable
+- 2023: [How Can Deep Neural Networks Aid Visualization Perception Research? Three Studies on Correlation Judgments in Scatterplots](https://doi.org/10.1145/3544548.3581111) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Learning Vector Quantized Shape Code for Amodal Blastomere Instance Segmentation](https://doi.org/10.1109/isbi53787.2023.10230774) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2023: [Neural Fields for Structured Lighting](https://doi.org/10.1109/iccv51070.2023.00325) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Neural Fields for Visual Computing: SIGGRAPH 2023 Course](https://doi.org/10.1145/3587423.3595477) — ACM SIGGRAPH Courses
+- 2023: [On Human-like Biases in Convolutional Neural Networks for the Perception of Slant from Texture](https://doi.org/10.1145/3613451) — ACM Transactions on Applied Perception
+- 2023: [ScaNeRF: Scalable Bundle-Adjusting Neural Radiance Fields for Large-Scale Scene Rendering](https://doi.org/10.1145/3618369) — ACM Transactions on Graphics
+- 2023: [Semantic Attention Flow Fields for Monocular Dynamic Scene Decomposition](https://doi.org/10.1109/iccv51070.2023.01992) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2022: [Differentiable Appearance Acquisition from a Flash/No-flash RGB-D Pair](https://doi.org/10.1109/iccp54855.2022.9887646) — IEEE International Conference on Computational Photography (ICCP)
+- 2022: [Dually Noted: Layout-Aware Annotations with Smartphone Augmented Reality](https://doi.org/10.1145/3491102.3502026) — CHI Conference on Human Factors in Computing Systems
+- 2022: [Dynamic scene novel view synthesis via deferred spatio-temporal consistency](https://doi.org/10.1016/j.cag.2022.07.019) — Computers & Graphics
+- 2022: [FloatingFusion: Depth from ToF and Image-Stabilized Stereo Cameras](https://doi.org/10.1007/978-3-031-19769-7_35) — Lecture notes in computer science
+- 2022: [Neural Fields in Visual Computing and Beyond](https://doi.org/10.1111/cgf.14505) — Computer Graphics Forum
+- 2022: [Scalable neural indoor scene rendering](https://doi.org/10.1145/3528223.3530153) — ACM Transactions on Graphics
+- 2022: [Visual Cue Effects on a Classification Accuracy Estimation Task in Immersive Scatterplots](https://doi.org/10.1109/tvcg.2022.3192364) — IEEE Transactions on Visualization and Computer Graphics
+- 2022: [YouMVOS: An Actor-centric Multi-shot Video Object Segmentation Dataset](https://doi.org/10.1109/cvpr52688.2022.02037) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Differentiable Diffusion for Dense Depth Estimation from Multi-view Images](https://doi.org/10.1109/cvpr46437.2021.00880) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Improving Remote Environment Visualization through 360 6DoF Multi-sensor Fusion for VR Telerobotics](https://doi.org/10.1145/3434074.3447198) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2021: [Scalable Scalable Vector Graphics: Automatic Translation of Interactive SVGs to a Multithread VDOM for Fast Rendering](https://doi.org/10.1109/tvcg.2021.3059294) — IEEE Transactions on Visualization and Computer Graphics
+- 2021: [Testing using Privileged Information by Adapting Features with Statistical Dependence](https://doi.org/10.1109/iccv48922.2021.00927) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [TöRF: Time-of-Flight Radiance Fields for Dynamic Scene View Synthesis](http://arxiv.org/abs/2109.15271) — arXiv (Cornell University)
+- 2020: [Capture, Reconstruction, and Representation of the Visual Real World for Virtual Reality](https://doi.org/10.1007/978-3-030-41816-8_1) — Lecture notes in computer science
+- 2020: [Channel Embedding for Informative Protein Identification from Highly Multiplexed Images](https://doi.org/10.1007/978-3-030-59722-1_1) — Lecture notes in computer science
+- 2020: [Generating Handwriting via Decoupled Style Descriptors](https://doi.org/10.1007/978-3-030-58610-2_45) — Lecture notes in computer science
+- 2020: [MatryODShka: Real-time 6DoF Video View Synthesis Using Multi-sphere Images](https://doi.org/10.1007/978-3-030-58452-8_26) — Lecture notes in computer science
+- 2020: [Shape from Tracing: Towards Reconstructing 3D Object Geometry and SVBRDF Material from Images via Differentiable Path Tracing](https://doi.org/10.1109/3dv50981.2020.00129) — International Conference on 3D Vision (3DV)
+- 2020: [Towards Untrusted Social Video Verification to Combat Deepfakes via Face Geometry Consistency](https://doi.org/10.1109/cvprw50498.2020.00335) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2020: [View-consistent 4D Light Field Depth Estimation](https://doi.org/10.5244/c.34.103) — British Machine Vision Conference (BMVC)
+- 2020: [VisConnect: Distributed Event Synchronization for Collaborative Visualization](https://doi.org/10.1109/tvcg.2020.3030366) — IEEE Transactions on Visualization and Computer Graphics
+- 2019: [Communicating Robot Arm Motion Intent Through Mixed Reality Head-Mounted Displays](https://doi.org/10.1007/978-3-030-28619-4_26) — Springer proceedings in advanced robotics
+- 2019: [EasyPZ.js: Interaction Binding for Pan and Zoom Visualizations](https://doi.org/10.1109/visual.2019.8933747) — IEEE Visualization Conference (VIS)
+- 2019: [Evaluating Pan and Zoom Timelines and Sliders](https://doi.org/10.1145/3290605.3300786) — CHI Conference on Human Factors in Computing Systems
+- 2019: [OmniMR: Omnidirectional Mixed Reality with Spatially-Varying Environment Reflections from Moving 360° Video Cameras](https://doi.org/10.1109/vr.2019.8798067) — IEEE Conference on Virtual Reality and 3D User Interfaces (VR)
+- 2019: [Portal-ble: Intuitive Free-hand Manipulation in Unbounded Smartphone-based Augmented Reality](https://doi.org/10.1145/3332165.3347904) — ACM Symposium on User Interface Software and Technology (UIST)
+- 2019: [Real-time Virtual Object Insertion for Moving 360° Videos](https://doi.org/10.1145/3359997.3365708) — ACM SIGGRAPH International Conference on Virtual-Reality Continuum and its Applications in Industry (VRCAI)
+- 2019: [View-Consistent 4D Light Field Superpixel Segmentation](https://doi.org/10.1109/iccv.2019.00790) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2018: [Evaluating ‘Graphical Perception’ with CNNs](https://doi.org/10.1109/tvcg.2018.2865138) — IEEE Transactions on Visualization and Computer Graphics
+- 2018: [Guided Proofreading of Automatic Segmentations for Connectomics](https://doi.org/10.1109/cvpr.2018.00971) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [High-Order Tensor Regularization with Application to Attribute Ranking](https://doi.org/10.1109/cvpr.2018.00457) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [Improving Shape Deformation in Unsupervised Image-to-Image Translation](https://doi.org/10.1007/978-3-030-01258-8_40) — Lecture notes in computer science
+- 2018: [The eye of the typer](https://doi.org/10.1145/3204493.3204552) — ACM Symposium on Eye Tracking Research & Applications (ETRA)
+- 2018: [Unsupervised Attention-guided Image to Image Translation](http://arxiv.org/abs/1806.02311) — arXiv (Cornell University)
+- 2017: [Consistent Video Filtering for Camera Arrays](https://doi.org/10.1111/cgf.13135) — Computer Graphics Forum
+- 2017: [Piggybacking Robots](https://doi.org/10.1145/2909824.3020211) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2017: [Predictor Combination at Test Time](https://doi.org/10.1109/iccv.2017.384) — IEEE International Conference on Computer Vision (ICCV)
+- 2017: [Scalable Interactive Visualization for Connectomics](https://doi.org/10.3390/informatics4030029) — Informatics
+- 2017: [Video for virtual reality](https://doi.org/10.1145/3084873.3084894) — ACM SIGGRAPH Courses

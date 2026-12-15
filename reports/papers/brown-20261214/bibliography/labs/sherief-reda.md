@@ -1,0 +1,99 @@
+# Sherief Reda
+
+93 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [A Multi-Dimensional Audit of Politically Aligned Large Language Models](https://arxiv.org/abs/2604.24429) — arXiv (Cornell University)
+- 2026: [Agentic CPU-GPU Scheduling for Heterogeneous AI Workloads](https://arxiv.org/abs/2607.22242) — arXiv (Cornell University)
+- 2026: [CovR: Coverage-Aware Hardware Verification via Reasoning-Guided Reinforcement Learning](https://arxiv.org/abs/2609.19189) — arXiv (Cornell University)
+- 2026: [Large Language Models in K-12 Education: Alignment with State Curriculum Standards and Student Personas](https://arxiv.org/abs/2606.04846) — arXiv (Cornell University)
+- 2026: [RobuMTL: Enhancing Multi-Task Learning Robustness Against Weather Conditions](https://doi.org/10.1109/wacv61042.2026.00542) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2025: [ChipXplore: Natural Language Exploration of Hardware Designs and Libraries](https://doi.org/10.1109/iclad65226.2025.00036) — venue unavailable
+- 2025: [FF-INT8: Efficient Forward-Forward DNN Training on Edge Devices with INT8 Precision](https://doi.org/10.1109/dac63849.2025.11133061) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [Fast Chip Transient Temperature Simulation via Machine Learning](https://doi.org/10.1109/mlcad65511.2025.11189189) — venue unavailable
+- 2025: [Fast Machine Learning Based Prediction for Temperature Simulation Using Compact Models](https://doi.org/10.23919/date64628.2025.10993231) — venue unavailable
+- 2025: [HaShiFlex: A High-Throughput Hardened Shifter DNN Accelerator with Fine-Tuning Flexibility](http://arxiv.org/abs/2512.12847) — arXiv (Cornell University)
+- 2025: [MetRex: A Benchmark for Verilog Code Metric Reasoning Using LLMs](https://doi.org/10.1145/3658617.3697625) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2025: [Pluto: A Benchmark for Evaluating Efficiency of LLM-generated Hardware Code](http://arxiv.org/abs/2510.14756) — arXiv (Cornell University)
+- 2025: [Steady-State Temperature Prediction Based on Compact Thermal Models Using Machine Learning](https://doi.org/10.1109/itherm55376.2025.11235690) — I-THERM :/I-THERM - Intersociety Conference on Thermal Phenomena in Electronic Systems
+- 2024: [Compact Thermal Modeling of Emerging Cooling Technologies for Processors](https://doi.org/10.1142/9789811279379_0001) — WSPC series in advanced integration and packaging
+- 2024: [Electrical Capacitance Tomography of Cell Cultures on a CMOS Microelectrode Array](https://doi.org/10.1109/tbcas.2024.3415360) — IEEE Transactions on Biomedical Circuits and Systems
+- 2024: [FairCIM: Fair Interference Mitigation by DNN Switching for Latency-Sensitive Inference Jobs](https://doi.org/10.1109/acsos61780.2024.00025) — IEEE International Conference on Autonomic Computing and Self-Organizing Systems (ACSOS)
+- 2024: [MTLoRA: A Low-Rank Adaptation Approach for Efficient Multi-Task Learning](https://doi.org/10.1109/cvpr52733.2024.01533) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [MediatorDNN: Contention Mitigation for Co-Located DNN Inference Jobs](http://dx.doi.org/10.1109/cloud62652.2024.00063) — IEEE ... International Conference on Cloud Computing
+- 2024: [PikeLPN: Mitigating Overlooked Inefficiencies of Low-Precision Neural Networks](https://doi.org/10.1109/cvpr52733.2024.01514) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [PoliTune: Analyzing the Impact of Data Selection and Fine-Tuning on Economic and Political Biases in Large Language Models](https://doi.org/10.1609/aies.v7i1.31612) — Proceedings of the AAAI/ACM Conference on AI Ethics and Society
+- 2024: [pH-Controlled enzymatic computing for digital circuits and neural networks](http://dx.doi.org/10.1039/d4cp02039a) — Physical Chemistry Chemical Physics
+- 2024: [torchmSAT: A GPU-Accelerated Approximation To The Maximum Satisfiability Problem](http://arxiv.org/abs/2402.03640) — arXiv (Cornell University)
+- 2023: [AdaMTL: Adaptive Input-dependent Inference for Efficient Multi-Task Learning](http://dx.doi.org/10.1109/cvprw59228.2023.00501) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2023: [Automatic MILP solver configuration by learning problem similarities](https://doi.org/10.1007/s10479-023-05508-x) — Annals of Operations Research
+- 2023: [Digital circuits and neural networks based on acid-base chemistry implemented by robotic fluid handling](https://doi.org/10.1038/s41467-023-36206-8) — Nature Communications
+- 2023: [GraPhSyM: Graph Physical Synthesis Model](https://doi.org/10.1109/iccad57390.2023.10323774) — venue unavailable
+- 2023: [Microscale 3-D Capacitance Tomography with a CMOS Sensor Array](http://dx.doi.org/10.1109/biocas58349.2023.10388576) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2023: [RUCA](https://doi.org/10.1145/3566097.3567888) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2023: [Throughput Maximization of DNN Inference: Batching or Multi-Tenancy?](http://arxiv.org/abs/2308.13803) — arXiv (Cornell University)
+- 2023: [WeNet: Configurable Neural Network with Dynamic Weight-Enabling for Efficient Inference](https://doi.org/10.1109/islped58423.2023.10244723) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2022: [ARBench: Augmented Reality Benchmark For Mobile Devices](https://doi.org/10.1109/ispass55109.2022.00035) — IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)
+- 2022: [Alternating Blind Identification of Power Sources for Mobile SoCs](https://doi.org/10.1145/3489525.3511676) — ACM/SPEC International Conference on Performance Engineering (ICPE)
+- 2022: [Coordinated Batching and DVFS for DNN Inference on GPU Accelerators](https://doi.org/10.1109/tpds.2022.3144614) — IEEE Transactions on Parallel and Distributed Systems
+- 2021: [AdaCon: Adaptive Context-Aware Object Detection for Resource-Constrained Embedded Devices](https://doi.org/10.1109/iccad51958.2021.9643479) — venue unavailable
+- 2021: [Approximate Logic Synthesis Using Boolean Matrix Factorization](https://doi.org/10.1109/tcad.2021.3054603) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2021: [BatchSizer](https://doi.org/10.1145/3394885.3431535) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2021: [BayesTuner: Leveraging Bayesian Optimization For DNN Inference Configuration Selection](https://doi.org/10.1109/lca.2021.3123695) — IEEE Computer Architecture Letters
+- 2021: [CasCon: Cascaded Thermal and Electrical Current Throttling for Mobile Devices](https://doi.org/10.1109/les.2021.3079707) — IEEE Embedded Systems Letters
+- 2021: [Characterizing and Optimizing EDA Flows for the Cloud](https://doi.org/10.1109/tcad.2021.3120534) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2021: [Implementing parallel arithmetic via acetylation and its application to chemical image processing](https://doi.org/10.1098/rspa.2020.0899) — Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2021: [Leveraging autocatalytic reactions for chemical domain image classification](https://doi.org/10.1039/d0sc05860b) — Chemical Science
+- 2021: [Low Power Current-Mode Relaxation Oscillators for Temperature and Supply Voltage Monitoring](https://doi.org/10.1007/978-3-030-81641-4_3) — IFIP advances in information and communication technology
+- 2021: [PACT: An Extensible Parallel Thermal Simulator for Emerging Integration and Cooling Technologies](https://doi.org/10.1109/tcad.2021.3079166) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2021: [Workload- and User-aware Battery Lifetime Management for Mobile SoCs](https://doi.org/10.23919/date51398.2021.9474111) — Design, Automation, and Test in Europe
+- 2020: [A Learning-Based Thermal Simulation Framework for Emerging Two-Phase Cooling Technologies](https://doi.org/10.23919/date48585.2020.9116480) — Design, Automation, and Test in Europe
+- 2020: [AdaSense: Adaptive Low-Power Sensing and Activity Recognition for Wearable Devices](https://doi.org/10.1109/dac18072.2020.9218568) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [ApproxDNN: Incentivizing DNN Approximation in Cloud](https://doi.org/10.1109/ccgrid49817.2020.00-29) — IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing (CCGrid)
+- 2020: [Approximate Logic Synthesis: A Survey](https://doi.org/10.1109/jproc.2020.3014430) — Proceedings of the IEEE
+- 2020: [Coordinated Self-Tuning Thermal Management Controller for Mobile Devices](https://doi.org/10.1109/mdat.2020.2977075) — IEEE Design and Test
+- 2020: [DRiLLS: Deep Reinforcement Learning for Logic Synthesis](https://doi.org/10.1109/asp-dac47756.2020.9045559) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2020: [Dual-precision fixed-point arithmetic for low-power ray-triangle intersections](https://doi.org/10.1016/j.cag.2020.01.006) — Computers & Graphics
+- 2020: [Multicomponent molecular memory](https://doi.org/10.1038/s41467-020-14455-1) — Nature Communications
+- 2020: [PowerCoord: Power capping coordination for multi-CPU/GPU servers using reinforcement learning](https://doi.org/10.1016/j.suscom.2020.100412) — Sustainable Computing Informatics and Systems
+- 2020: [Principles of Information Storage in Small-Molecule Mixtures](https://doi.org/10.1109/tnb.2020.2977304) — IEEE Transactions on NanoBioscience
+- 2020: [Simultaneous Estimation of Temperature and Voltage from Digital Delay Diversity](https://doi.org/10.1109/vlsi-soc46417.2020.9344107) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2020: [Temperature and Supply Voltage Monitoring with Current-mode Relaxation Oscillators](https://doi.org/10.1109/vlsi-soc46417.2020.9344099) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2019: [A Resource-Efficient Embedded Iris Recognition System Using Fully Convolutional Networks](https://doi.org/10.1145/3357796) — ACM Journal on Emerging Technologies in Computing Systems
+- 2019: [Coordinated DVFS and Precision Control for Deep Neural Networks](https://doi.org/10.1109/lca.2019.2942020) — IEEE Computer Architecture Letters
+- 2019: [Generalized Matrix Factorization Techniques for Approximate Logic Synthesis](https://doi.org/10.23919/date.2019.8715274) — Design, Automation, and Test in Europe
+- 2019: [LoCool: Fighting Hot Spots Locally for Improving System Energy Efficiency](https://doi.org/10.1109/tcad.2019.2902355) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2019: [Modeling and Optimization of Chip Cooling with Two-Phase Vapor Chambers](https://doi.org/10.1109/islped.2019.8824965) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2019: [Toward an Open-Source Digital Flow](https://doi.org/10.1145/3316781.3326334) — Proceedings - ACM IEEE Design Automation Conference
+- 2019: [Two-Phase Vapor Chambers with Micropillar Evaporators: A New Approach to Remove Heat from Future High-Performance Chips](https://doi.org/10.1109/itherm.2019.8757412) — I-THERM :/I-THERM - Intersociety Conference on Thermal Phenomena in Electronic Systems
+- 2018: [Approximate Computing for Biometric Security Systems: A Case Study on Iris Scanning](https://doi.org/10.23919/date.2018.8342029) — Design, Automation, and Test in Europe
+- 2018: [Approximate Computing for Iris Recognition Systems](https://doi.org/10.1007/978-3-319-99322-5_16) — Springer eBooks
+- 2018: [Approximate Multipliers and Dividers Using Dynamic Bit Selection](https://doi.org/10.1007/978-3-319-99322-5_2) — Springer eBooks
+- 2018: [BLASYS](https://doi.org/10.1145/3195970.3196001) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [BLASYS: Approximate Logic Synthesis Using Boolean Matrix Factorization](https://doi.org/10.1109/dac.2018.8465702) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [Computing with Chemicals: Perceptrons Using Mixtures of Small Molecules](https://doi.org/10.1109/isit.2018.8437814) — IEEE International Symposium on Information Theory (ISIT)
+- 2018: [Flexible Deep Neural Network Processing](http://arxiv.org/abs/1801.07353) — arXiv (Cornell University)
+- 2018: [Implications of Integrated CPU-GPU Processors on Thermal and Power Management Techniques](http://arxiv.org/abs/1808.09651) — arXiv (Cornell University)
+- 2018: [Lightweight Deep Neural Network Accelerators Using Approximate SW/HW Techniques](https://doi.org/10.1007/978-3-319-99322-5_14) — Springer eBooks
+- 2018: [QoR-aware power capping for approximate big data processing](https://doi.org/10.23919/date.2018.8342013) — Design, Automation, and Test in Europe
+- 2018: [Scale-Out vs Scale-Up](https://doi.org/10.1145/3232162) — ACM Transactions on Modeling and Performance Evaluation of Computing Systems
+- 2018: [Understanding the Sources of Power Consumption in Mobile SoCs](https://doi.org/10.1109/igcc.2018.8752140) — International Green and Sustainable Computing Conference
+- 2017: [3D integration advances computing](https://doi.org/10.1038/547038a) — Nature
+- 2017: [Blind Identification of Thermal Models and Power Sources From Thermal Measurements](https://doi.org/10.1109/jsen.2017.2774704) — IEEE Sensors Journal
+- 2017: [Blind identification of power sources in processors](https://doi.org/10.23919/date.2017.7927274) — Design, Automation, and Test in Europe
+- 2017: [Fast Decentralized Power Capping for Server Clusters](https://doi.org/10.1109/hpca.2017.49) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2017: [Fast thermal modeling of liquid, thermoelectric, and hybrid cooling](https://doi.org/10.1109/itherm.2017.7992558) — I-THERM :/I-THERM - Intersociety Conference on Thermal Phenomena in Electronic Systems
+- 2017: [Hardware-Software Codesign of Accurate, Multiplier-free Deep Neural Networks](https://doi.org/10.1145/3061639.3062259) — Proceedings - ACM IEEE Design Automation Conference
+- 2017: [LACore: A Supercomputing-Like Linear Algebra Accelerator for SoC-Based Designs](https://doi.org/10.1109/iccd.2017.29) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2017: [Understanding the Role of GPGPU-Accelerated SoC-Based ARM Clusters](https://doi.org/10.1109/cluster.2017.86) — Proceedings
+- 2017: [Understanding the impact of precision quantization on the accuracy and energy of neural networks](https://doi.org/10.23919/date.2017.7927224) — Design, Automation, and Test in Europe
+- 2016: [A low-power dynamic divider for approximate applications](https://doi.org/10.1145/2897937.2897965) — Proceedings - ACM IEEE Design Automation Conference
+- 2016: [Automated High-Level Generation of Low-Power Approximate Computing Circuits](https://doi.org/10.1109/tetc.2016.2598283) — IEEE Transactions on Emerging Topics in Computing
+- 2016: [CARB: A C-State Power Management Arbiter for Latency-Critical Workloads](https://doi.org/10.1109/lca.2016.2537802) — IEEE Computer Architecture Letters
+- 2016: [Creating Soft Heterogeneity in Clusters Through Firmware Re-configuration](https://doi.org/10.1109/ccgrid.2016.92) — IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)
+- 2016: [Hardware acceleration of feature detection and description algorithms on low-power embedded platforms](https://doi.org/10.1109/fpl.2016.7577310) — International Conference on Field Programmable Logic and Applications (FPL)
+- 2016: [Power-aware characterization and mapping of workloads on CPU-GPU processors](https://doi.org/10.1109/iiswc.2016.7581285) — IEEE International Symposium on Workload Characterization
+- 2016: [Runtime configurable deep neural networks for energy-accuracy trade-off](https://doi.org/10.1145/2968456.2968458) — IEEE/ACM/IFIP International Conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)
+- 2016: [Scheduling Challenges and Opportunities in Integrated CPU+GPU Processors](https://doi.org/10.1145/2993452.2994307) — venue unavailable
+- 2016: [Workload-Aware Power Gating Design and Run-Time Management for Massively Parallel GPGPUs](https://doi.org/10.1109/isvlsi.2016.60) — IEEE Computer Society Annual Symposium on VLSI

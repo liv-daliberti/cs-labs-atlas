@@ -1,0 +1,67 @@
+# Carsten Eickhoff
+
+61 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2023: [80: Transfer Learning Boosts Performance Of Deep Learning Model Prediction of In-Hospital Mortality In Patients Treated With Extracorporeal Membrane Oxygenation](http://dx.doi.org/10.1097/01.mat.0000990620.72996.11) — ASAIO Journal
+- 2023: [A feasibility study on AI-controlled closed-loop electrical stimulation implants](https://doi.org/10.1038/s41598-023-36384-x) — Scientific Reports
+- 2023: [Delirium detection using wearable sensors and machine learning in patients with intracerebral hemorrhage](https://doi.org/10.3389/fneur.2023.1135472) — Frontiers in Neurology
+- 2023: [Interpretable machine learning-based predictive modeling of patient outcomes following cardiac surgery](https://doi.org/10.1016/j.jtcvs.2023.11.034) — Journal of Thoracic and Cardiovascular Surgery
+- 2023: [Outlier Dimensions Encode Task Specific Knowledge](http://dx.doi.org/10.18653/v1/2023.emnlp-main.901) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Parameter-efficient Modularised Bias Mitigation via AdapterFusion](https://doi.org/10.18653/v1/2023.eacl-main.201) — Conference of the European Chapter of the Association for Computational Linguistics
+- 2023: [Risk Factors for Pediatric Sepsis in the Emergency Department](https://doi.org/10.1097/pec.0000000000002893) — Pediatric Emergency Care
+- 2023: [Transcriptional profiles of pulmonary artery endothelial cells in pulmonary hypertension](https://doi.org/10.1038/s41598-023-48077-6) — Scientific Reports
+- 2023: [Utilizing Machine Learning to Predict Neurological Injury in Venovenous Extracorporeal Membrane Oxygenation Patients: An Extracorporeal Life Support Organization Registry Analysis](http://dx.doi.org/10.21203/rs.3.rs-3779429/v1) — Research Square
+- 2022: [ACQuA: Anomaly Classification with Quasi-Attractors](https://doi.org/10.22489/cinc.2022.201) — Computing in cardiology
+- 2022: [ACQuA: Arrhythmia Classification with Quasi-Attractors](https://doi.org/10.1101/2022.08.31.22279436) — medRxiv
+- 2022: [An automated COVID-19 triage pipeline using artificial intelligence based on chest radiographs and clinical data](https://doi.org/10.1038/s41746-021-00546-w) — npj Digital Medicine
+- 2022: [CODER: An efficient framework for improving retrieval through COntextual Document Embedding Reranking](https://doi.org/10.18653/v1/2022.emnlp-main.727) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [COVID-19 mortality prediction in the intensive care unit with deep learning based on longitudinal chest X-rays and clinical data](https://doi.org/10.1007/s00330-022-08588-8) — European Radiology
+- 2022: [Garden Path Traversal in GPT-2](http://dx.doi.org/10.18653/v1/2022.blackboxnlp-1.25) — BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP)
+- 2022: [Inconsistent Ranking Assumptions in Medical Search and Their Downstream Consequences](https://doi.org/10.1145/3477495.3531898) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [IsoScore: Measuring the Uniformity of Embedding Space Utilization](https://doi.org/10.18653/v1/2022.findings-acl.262) — Findings of the Association for Computational Linguistics: ACL 2022
+- 2022: [Mitigating Bias in Search Results Through Contextual Document Reranking and Neutrality Regularization](https://doi.org/10.1145/3477495.3531891) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [Multimodal attention-based deep learning for Alzheimer’s disease diagnosis](https://doi.org/10.1093/jamia/ocac168) — Journal of the American Medical Informatics Association
+- 2022: [NEWTS: A Corpus for News Topic-Focused Summarization](https://doi.org/10.18653/v1/2022.findings-acl.42) — Findings of the Association for Computational Linguistics: ACL 2022
+- 2022: [Unsupervised Multivariate Time-Series Transformers for Seizure Identification on EEG](https://doi.org/10.1109/icmla55696.2022.00208) — IEEE International Conference on Machine Learning and Applications (ICMLA)
+- 2022: [When BERT Fails -- The Limits of EHR Classification](http://arxiv.org/abs/2208.10245) — arXiv (Cornell University)
+- 2021: [A Modern Perspective on Query Likelihood with Deep Generative Retrieval Models](https://doi.org/10.1145/3471158.3472229) — ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)
+- 2021: [A Novel Corpus of Discourse Structure in Humans and Computers](http://arxiv.org/abs/2111.05940) — arXiv (Cornell University)
+- 2021: [A Transformer-based Framework for Multivariate Time Series Representation Learning](https://doi.org/10.1145/3447548.3467401) — venue unavailable
+- 2021: [Advancing health equity with artificial intelligence](https://doi.org/10.1057/s41271-021-00319-5) — Journal of Public Health Policy
+- 2021: [Benchmarking Modern Named Entity Recognition Techniques for Free-text Health Record De-identification](https://pubmed.ncbi.nlm.nih.gov/34457124) — PubMed
+- 2021: [CATS: Customizable Abstractive Topic-based Summarization](https://doi.org/10.1145/3464299) — ACM Transactions on Information Systems
+- 2021: [Can computers tell a story? Discourse Structure in Computer-generated Text and Humans](https://escholarship.org/uc/item/2276k59j) — eScholarship (California Digital Library)
+- 2021: [Image-Like Graph Representations for Improved Molecular Property Prediction](http://arxiv.org/abs/2111.10695) — arXiv (Cornell University)
+- 2021: [Narratives of Consensus: a Decade of Reddit Discourse on Marijuana Legalization](https://escholarship.org/uc/item/6cs7m36w) — eScholarship (California Digital Library)
+- 2021: [Not All Relevance Scores are Equal: Efficient Uncertainty and Calibration Modeling for Deep Retrieval Models](https://doi.org/10.1145/3404835.3462951) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [SOCCER: An Information-Sparse Discourse State Tracking Collection in the Sports Commentary Domain](https://doi.org/10.18653/v1/2021.naacl-main.342) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [Self-Supervised Neural Topic Modeling](https://doi.org/10.18653/v1/2021.findings-emnlp.284) — venue unavailable
+- 2021: [The Anatomy of Discourse: Linguistic Predictors of Narrative and Argument Quality](https://escholarship.org/uc/item/9gv973m7) — eScholarship (California Digital Library)
+- 2021: [Towards Objective Quantification of Hand Tremors and Bradykinesia Using Contactless Sensors: A Systematic Review](https://doi.org/10.3389/fnagi.2021.716102) — Frontiers in Aging Neuroscience
+- 2021: [TripClick: The Log Files of a Large Health Web Search Engine](https://doi.org/10.1145/3404835.3463242) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [Weakly supervised pneumonia localization in chest X‐rays using generative adversarial networks](https://doi.org/10.1002/mp.15185) — Medical Physics
+- 2020: [Are “Undocumented Workers” the Same as “Illegal Aliens”? Disentangling Denotation and Connotation in Vector Spaces](https://doi.org/10.18653/v1/2020.emnlp-main.335) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [Deep-learning-based real-time prediction of acute kidney injury outperforms human predictive performance](https://doi.org/10.1038/s41746-020-00346-8) — npj Digital Medicine
+- 2020: [Detecting Large Vessel Occlusion at Multiphase CT Angiography by Using a Deep Convolutional Neural Network](https://doi.org/10.1148/radiol.2020200334) — Radiology
+- 2020: [Development of a Deep Learning Network to Classify Inferior Vena Cava Collapse to Predict Fluid Responsiveness](https://doi.org/10.1002/jum.15527) — Journal of Ultrasound in Medicine
+- 2020: [Drug–drug interaction prediction with Wasserstein Adversarial Autoencoder-based knowledge graph embeddings](https://doi.org/10.1093/bib/bbaa256) — Briefings in Bioinformatics
+- 2020: [Extracting Angina Symptoms from Clinical Notes Using Pre-Trained Transformer Architectures](https://pubmed.ncbi.nlm.nih.gov/33936414) — PubMed
+- 2020: [Machine learning to predict hemorrhage and thrombosis during extracorporeal membrane oxygenation](https://doi.org/10.1186/s13054-020-03403-6) — Critical Care
+- 2020: [Mining Misdiagnosis Patterns from Biomedical Literature](https://pubmed.ncbi.nlm.nih.gov/32477656) — PubMed
+- 2020: [Report on CLEF 2020](https://doi.org/10.1145/3483382.3483396) — ACM SIGIR Forum
+- 2020: [Search Result Explanations Improve Efficiency and Trust](https://doi.org/10.1145/3397271.3401279) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2019: [Artificial intelligence-assisted care in medicine: a revolution or yet another blunt weapon?](https://doi.org/10.1093/eurheartj/ehz701) — European Heart Journal
+- 2019: [Brown University at TREC Deep Learning 2019](http://arxiv.org/abs/2009.04016) — arXiv (Cornell University)
+- 2019: [Brown University at TREC Precision Medicine 2019.](https://trec.nist.gov/pubs/trec28/papers/Brown.PM.pdf) — Text REtrieval Conference
+- 2019: [Categorization of free-text drug orders using character-level recurrent neural networks](https://doi.org/10.1016/j.ijmedinf.2019.05.020) — International Journal of Medical Informatics
+- 2019: [DC3 -- A Diagnostic Case Challenge Collection for Clinical Decision Support](https://doi.org/10.1145/3341981.3344239) — ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)
+- 2019: [Enriching Word Embeddings for Patent Retrieval with Global Context](https://doi.org/10.1007/978-3-030-15712-8_57) — Lecture notes in computer science
+- 2019: [Generative Adversarial Networks in Precision Oncology](https://doi.org/10.1145/3341981.3344238) — ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)
+- 2019: [On the Effect of Low-Frequency Terms on Neural-IR Models](https://doi.org/10.1145/3331184.3331344) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2018: [Dynamic compression schemes for graph coloring](https://doi.org/10.1093/bioinformatics/bty632) — Bioinformatics
+- 2018: [Embedding Electronic Health Records for Clinical Information Retrieval](http://arxiv.org/abs/1811.05402) — arXiv (Cornell University)
+- 2018: [Machine learning for real-time prediction of complications in critical care: a retrospective study](https://doi.org/10.1016/s2213-2600(18)30300-x) — The Lancet Respiratory Medicine
+- 2018: [Overview of ImageCLEF 2018: Challenges, Datasets and Evaluation](https://doi.org/10.1007/978-3-319-98932-7_28) — Lecture notes in computer science
+- 2018: [Overview of the ImageCLEF 2018 Caption Prediction Tasks](http://arodes.hes-so.ch/record/2777) — ArODES (HES-SO (https://www.hes-so.ch/))

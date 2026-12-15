@@ -1,0 +1,70 @@
+# Ritambhara Singh
+
+64 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [A Geometric View of Counterfactual Behavior: Interaction of Boundary Proximity and Local Support](https://arxiv.org/abs/2606.04209) — arXiv (Cornell University)
+- 2026: [A Multimodal Neural Network Model for Early Recurrence Prediction in Lung Adenocarcinoma](https://doi.org/10.64898/2026.05.14.725244) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [An snRNA-seq aging clock for the fruit fly head sheds light on sex-biased aging](https://doi.org/10.1038/s41598-026-48613-0) — Scientific Reports
+- 2026: [Cell type-specific gene regulatory network inference from single cell transcriptomics with ctOTVelo](https://doi.org/10.64898/2026.03.11.711174) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Diffusion-based representation integration for foundation models improves spatial transcriptomics analysis](https://doi.org/10.1093/bioinformatics/btag259) — Bioinformatics
+- 2026: [Identifying and timing patient outcomes in clinician notes using large language models](https://doi.org/10.1016/j.artmed.2026.103408) — Artificial Intelligence in Medicine
+- 2026: [In-depth characterization of the DNA methylation aging landscape links epigenetic noise and genotype-specific epigenetic aging to inflammaging](https://doi.org/10.21203/rs.3.rs-10584417/v1) — Research Square
+- 2026: [Is There Knowledge Left to Extract? Evidence of Fragility in Medically Fine-Tuned Vision-Language Models](https://arxiv.org/abs/2604.09841) — arXiv (Cornell University)
+- 2026: [Mechanisms of Prompt-Induced Hallucination in Vision–Language Models](https://doi.org/10.18653/v1/2026.acl-long.1941) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [Systematic clustering alignment and feature characterization for single-cell omics using ACE-OF-Clust](https://doi.org/10.64898/2026.03.09.710668) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [UbuntuGuard: A Culturally-Grounded Policy Benchmark for Equitable AI Safety in African Languages.](https://doi.org/10.18653/v1/2026.findings-acl.1663) — venue unavailable
+- 2026: [scWeave: A deep learning model that bidirectionally translates between gene expression and chromatin structure at single-cell resolution](https://doi.org/10.64898/2026.07.13.738265) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [A deep learning model to predict glioma recurrence using integrated genomic and clinical data](https://doi.org/10.1038/s43856-025-01083-3) — Communications Medicine
+- 2025: [BetaExplainer: A Probabilistic Method to Explain Graph Neural Networks](https://doi.org/10.1007/s44199-025-00118-x) — Journal of Statistical Theory and Applications
+- 2025: [Forgotten Polygons: Multimodal Large Language Models are Shape-Blind](https://doi.org/10.18653/v1/2025.findings-acl.620) — venue unavailable
+- 2025: [From Circles to Signals: Representation Learning on Ultra-Long Extrachromosomal Circular DNA](https://doi.org/10.1101/2025.11.22.689941) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Histone mark age of human tissues and cell types](https://doi.org/10.1126/sciadv.adk9373) — Science Advances
+- 2025: [HypoAD: volumetric and single-cell analysis reveals changes in the human hypothalamus in aging and Alzheimer’s disease](https://doi.org/10.1101/2025.10.08.681270) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Improved Spatial Transcriptomics Clustering with Nested Graph Neural Networks](https://doi.org/10.1145/3765612.3767241) — ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)
+- 2025: [Inferring the regulation dynamics of oscillatory networks from scRNA-seq data](https://doi.org/10.1101/2025.11.08.687360) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [K-Paths: Reasoning over Graph Paths for Drug Repurposing and Drug Interaction Prediction](https://doi.org/10.1145/3711896.3737011) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Machine learning on multiple epigenetic features reveals H3K27Ac as a driver of gene expression prediction across patients with glioblastoma](https://doi.org/10.1371/journal.pcbi.1012272) — PLoS Computational Biology
+- 2025: [Optimal transport reveals dynamic gene regulatory networks via gene velocity estimation](https://doi.org/10.1371/journal.pcbi.1012476) — PLoS Computational Biology
+- 2025: [Pixels Versus Priors: Controlling Knowledge Priors in Vision-Language Models through Visual Counterfacts](https://doi.org/10.18653/v1/2025.emnlp-main.1262) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [SCOT+: a comprehensive software suite for single-cell alignment using optimal transport](https://doi.org/10.1093/bioadv/vbaf314) — Bioinformatics Advances
+- 2025: [Single-cell genomics of the mouse olfactory cortex reveals contrasts with neocortex and ancestral signatures of cell type evolution](https://doi.org/10.1038/s41593-025-01924-3) — Nature Neuroscience
+- 2025: [Widespread sex-biased gene expression reflects female-biased longevity in a species with environmental sex determination](https://doi.org/10.1101/2025.11.26.690843) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [scContrast: A contrastive learning based approach for encoding single-cell gene expression data](https://doi.org/10.1101/2025.04.07.647292) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [GrapHiC: An Integrative Graph Based Approach for Imputing Missing Hi-C Reads](https://doi.org/10.1109/tcbb.2024.3477909) — IEEE Transactions on Computational Biology and Bioinformatics
+- 2024: [One-Versus-Others Attention: Scalable Multimodal Integration for Biomedical Data](https://doi.org/10.1142/9789819807024_0041) — Pacific Symposium on Biocomputing (PSB)
+- 2024: [Predicting A/B compartments from histone modifications using deep learning](https://doi.org/10.1016/j.isci.2024.109570) — iScience
+- 2024: [Private information leakage from single-cell count matrices](https://doi.org/10.1016/j.cell.2024.09.012) — Cell
+- 2024: [Retrieval Augmented Zero-Shot Text Classification](https://doi.org/10.1145/3664190.3672514) — ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)
+- 2024: [Retrieval-Based Diagnostic Decision Support: Mixed Methods Study](https://doi.org/10.2196/50209) — JMIR Medical Informatics
+- 2024: [scGrapHiC: deep learning-based graph deconvolution for Hi-C using single cell gene expression](https://doi.org/10.1093/bioinformatics/btae223) — Bioinformatics
+- 2024: [scMultiNODE: Recovering Developmental Dynamics in Weakly Resolved Modalities through Multi-Modal Integration](https://doi.org/10.1101/2024.10.27.620531) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [scNODE : generative model for temporal single cell transcriptomic data prediction](https://doi.org/10.1093/bioinformatics/btae393) — Bioinformatics
+- 2023: [A Comprehensive Evaluation of Generalizability of Deep Learning-Based Hi-C Resolution Improvement Methods](https://doi.org/10.3390/genes15010054) — Genes
+- 2023: [CellBiAge: Improved single-cell age classification using data binarization](https://doi.org/10.1016/j.celrep.2023.113500) — Cell Reports
+- 2023: [Chi3l1 Is a Modulator of Glioma Stem Cell States and a Therapeutic Target in Glioblastoma](https://doi.org/10.1158/0008-5472.can-21-3629) — Cancer Research
+- 2023: [Clinical capability of modern brain tumor segmentation models](https://doi.org/10.1002/mp.16321) — Medical Physics
+- 2023: [EVALUATING THE COMPLEXITY OF GENE COEXPRESSION ESTIMATION FOR SINGLE-CELL DATA](https://doi.org/10.1615/jmachlearnmodelcomput.2023047230) — Journal of Machine Learning for Modeling and Computing
+- 2023: [Histone mark age of human tissues and cells](https://doi.org/10.1101/2023.08.21.554165) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2023: [Learning to Make Rare and Complex Diagnoses With Generative AI Assistance: Qualitative Study of Popular Large Language Models](https://doi.org/10.2196/51391) — JMIR Medical Education
+- 2023: [Revisiting invariances and introducing priors in Gromov-Wasserstein distances](http://arxiv.org/abs/2307.10093) — arXiv (Cornell University)
+- 2023: [Unbalanced CO-optimal Transport](https://doi.org/10.1609/aaai.v37i8.26193) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [A Joint Graph and Image Convolution Network for Automatic Brain Tumor Segmentation](https://doi.org/10.1007/978-3-031-08999-2_30) — Lecture notes in computer science
+- 2022: [A pan-tissue DNA-methylation epigenetic clock based on deep learning](https://doi.org/10.1038/s41514-022-00085-y) — npj Aging
+- 2022: [An automated COVID-19 triage pipeline using artificial intelligence based on chest radiographs and clinical data](https://doi.org/10.1038/s41746-021-00546-w) — npj Digital Medicine
+- 2022: [Integrating Long-Range Regulatory Interactions to Predict Gene Expression Using Graph Convolutional Networks](https://doi.org/10.1089/cmb.2021.0316) — Journal of Computational Biology
+- 2022: [Jointly aligning cells and genomic features of single-cell multi-omics data with co-optimal transport](https://doi.org/10.1101/2022.11.09.515883) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Multimodal attention-based deep learning for Alzheimer’s disease diagnosis](https://doi.org/10.1093/jamia/ocac168) — Journal of the American Medical Informatics Association
+- 2022: [SCOT: Single-Cell Multi-Omics Alignment with Optimal Transport](https://doi.org/10.1089/cmb.2021.0446) — Journal of Computational Biology
+- 2022: [SCOTv2: Single-Cell Multiomic Alignment with Disproportionate Cell-Type Representation](https://doi.org/10.1089/cmb.2022.0270) — Journal of Computational Biology
+- 2022: [Single-Cell Multiomics Integration by SCOT](https://doi.org/10.1089/cmb.2021.0477) — Journal of Computational Biology
+- 2022: [Unsupervised Integration of Single-Cell Multi-omics Datasets with Disproportionate Cell-Type Representation](https://doi.org/10.1007/978-3-031-04749-7_1) — Lecture notes in computer science
+- 2021: [Chi3l1 is a modulator of glioma stem cell states and a therapeutic vulnerability for glioblastoma](https://doi.org/10.1101/2021.10.01.462786) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [Exploring Graph-Based Neural Networks for Automatic Brain Tumor Segmentation](https://doi.org/10.1007/978-3-030-70650-0_2) — Lecture notes in computer science
+- 2021: [Machine learning for profile prediction in genomics](https://doi.org/10.1016/j.cbpa.2021.04.008) — Current Opinion in Chemical Biology
+- 2021: [Single-cell landscape of nuclear configuration and gene expression during stem cell differentiation and X inactivation](https://doi.org/10.1186/s13059-021-02432-w) — Genome biology
+- 2021: [TIMEOR: a web-based tool to uncover temporal regulatory mechanisms from multi-omics data](https://doi.org/10.1093/nar/gkab384) — Nucleic Acids Research
+- 2021: [Unsupervised integration of single-cell multi-omics datasets with disparities in cell-type representation](https://doi.org/10.1101/2021.11.09.467903) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2020: [FastSK: fast sequence analysis with gapped string kernels](https://doi.org/10.1093/bioinformatics/btaa817) — Bioinformatics
+- 2020: [Unsupervised manifold alignment for single-cell multi-omics data](https://doi.org/10.1145/3388440.3412410) — ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)

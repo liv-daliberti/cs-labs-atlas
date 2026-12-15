@@ -1,0 +1,231 @@
+# Chi-Wang Shu
+
+225 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [A Cell-Average Non-Separable Progressive Multivariate WENO Method for Image Processing Applications](https://doi.org/10.48550/arxiv.2603.04633) — arXiv (Cornell University)
+- 2026: [A Lax-Wendroff type theorem of doubly conservative schemes for degenerate convection-diffusion equations](https://doi.org/10.1090/mcom/4167) — Mathematics of Computation
+- 2026: [A Positivity-Preserving Relaxation Algorithm](http://arxiv.org/abs/2604.02308) — arXiv (Cornell University)
+- 2026: [A Structure-Preserving Solver for Particle-Wave Interaction in Non-uniform Magnetized Plasmas](https://doi.org/10.1007/978-3-032-00094-1_66) — Springer aerospace technology
+- 2026: [A high-order bound-preserving finite difference multi-resolution WENO method for high-dimensional Richards equation](https://doi.org/10.1016/j.advwatres.2026.105324) — Advances in Water Resources
+- 2026: [A high-order, conservative and positivity-preserving intersection-based remapping method between meshes with isoparametric curvilinear cells](https://doi.org/10.1016/j.jcp.2026.114669) — Journal of Computational Physics
+- 2026: [A positivity preserving and entropy stable nodal discontinuous Galerkin scheme for ideal MHD](https://arxiv.org/abs/2604.23885) — arXiv (Cornell University)
+- 2026: [A sweeping positivity-preserving high-order finite difference WENO scheme for Euler equations](https://doi.org/10.1007/s40687-026-00621-2) — Research in the Mathematical Sciences
+- 2026: [An efficient high-order bound-preserving explicit–implicit-null time integration for the Richards’ equation in unsaturated geotechnical media](https://doi.org/10.1016/j.compgeo.2026.108315) — Computers and Geotechnics
+- 2026: [Capturing stochastic variabilities in pedestrian flows: A dynamic continuum modeling approach](https://doi.org/10.1016/j.trb.2026.103405) — Transportation Research Part B Methodological
+- 2026: [DG = FEM + flat elements, Part I: Diffusion](https://arxiv.org/abs/2605.19037) — arXiv (Cornell University)
+- 2026: [Efficient Admissible Set Projection in Optimization-based Invariant-Domain-Preserving Limiters for Ideal MHD](https://arxiv.org/abs/2605.10929) — arXiv (Cornell University)
+- 2026: [Efficient optimization-based invariant-domain-preserving limiters in solving gas dynamics equations](https://doi.org/10.1016/j.jcp.2026.114839) — Journal of Computational Physics
+- 2026: [Exact Total Variation Minimizers as Non-Oscillatory Limiters in High-Order Methods for Conservation Laws](https://arxiv.org/abs/2607.27416) — arXiv (Cornell University)
+- 2026: [High-Order Finite Difference AWENO Lagrangian Scheme for the Multidimensional Compressible Euler Equations in Curvilinear Coordinates](https://doi.org/10.1137/25m1816310) — SIAM Journal on Scientific Computing
+- 2026: [Local Discontinuous Galerkin method for the prescribed mean curvature equation](https://doi.org/10.1051/m2an/2026041) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2026: [Numerical simulations of non-Fourier heat transfer in longitudinal fin using local discontinuous Galerkin methods](https://doi.org/10.1016/j.applthermaleng.2026.130547) — Applied Thermal Engineering
+- 2026: [Physical Constraint Preserving Alternative Finite-Difference WENO Scheme for Hyperbolic Systems with Non-conservative Products](https://doi.org/10.1007/s10915-026-03191-1) — Journal of Scientific Computing
+- 2026: [Post-Processing Reduced-Order Models for Transport-Dominated Problems by Gegenbauer Reconstruction](https://arxiv.org/abs/2607.01619) — arXiv (Cornell University)
+- 2026: [Stability analysis and error estimates of a class of spectral volume methods for hyperbolic equations over unstructured quadrilateral meshes](https://doi.org/10.1051/m2an/2026046) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2026: [Stability and error analysis of a third order fully discrete local discontinuous Galerkin method for one-dimensional high order wave equations](https://doi.org/10.1007/s11425-024-2461-7) — Science China Mathematics
+- 2026: [The error estimate of entropy-stable discontinuous Galerkin methods for hyperbolic conservation laws](https://arxiv.org/abs/2608.06642) — arXiv (Cornell University)
+- 2026: [Third-Order Hybrid Finite Volume WENO Method with a Multilayer Perceptron Troubled-cell Indicator for Hyperbolic Conservation Laws](https://doi.org/10.1007/s10915-026-03193-z) — Journal of Scientific Computing
+- 2026: [Two-stage two-derivative fourth order bound-preserving schemes for hyperbolic conservation laws: Bound-preserving cell averages with unmodulated DG/DDG methods](https://doi.org/10.1016/j.jcp.2026.114932) — Journal of Computational Physics
+- 2025: [$$L^2$$-Stability Of Explicit Second Order Runge-Kutta Discontinuous Galerkin Method For Nonlinear Conservation Laws](https://doi.org/10.1007/s10915-025-03036-3) — Journal of Scientific Computing
+- 2025: [A High Order Block Finite Difference, Error Inhibiting Scheme for the Transport Equation](https://doi.org/10.1007/978-3-031-76988-7_11) — Lecture notes in computational science and engineering
+- 2025: [A Second-Order Bound-Preserving Exponential Scheme for Degenerate Parabolic Equations](https://doi.org/10.1137/24m1634060) — SIAM Journal on Scientific Computing
+- 2025: [A high order Lagrangian type discontinuous Galerkin scheme for the compressible Euler equations on straight-edge meshes](https://doi.org/10.1007/s10915-025-03107-5) — Journal of Scientific Computing
+- 2025: [A two-stage two-derivative fourth order positivity-preserving discontinuous Galerkin method for hyperbolic conservation laws](https://doi.org/10.1016/j.jcp.2025.113912) — Journal of Computational Physics
+- 2025: [A well-balanced conservative high-order alternative finite difference WENO (A-WENO) method for the shallow water equations](https://doi.org/10.1016/j.advwatres.2025.104898) — Advances in Water Resources
+- 2025: [An Alternative Finite Difference WENO-Like Scheme with Physical Constraint Preservation for Divergence-Preserving Hyperbolic Systems](https://doi.org/10.1007/s42967-025-00517-y) — Communications on Applied Mathematics and Computation
+- 2025: [An entropy stable essentially oscillation-free discontinuous Galerkin method for solving ideal magnetohydrodynamic equations](https://doi.org/10.1016/j.jcp.2025.113911) — Journal of Computational Physics
+- 2025: [Finite difference alternative WENO schemes with Riemann invariant-based local characteristic decompositions for compressible Euler equations](https://doi.org/10.1016/j.jcp.2025.114104) — Journal of Computational Physics
+- 2025: [High-order implicit maximum-principle-preserving local discontinuous Galerkin methods for convection–diffusion equations](https://doi.org/10.1016/j.cam.2025.116660) — Journal of Computational and Applied Mathematics
+- 2025: [High-order inverse Lax-Wendroff procedure for compressible fluid-structure interaction problems](https://doi.org/10.1016/j.jcp.2025.113942) — Journal of Computational Physics
+- 2025: [Interface preserving mesh optimization method for multi-material simulations](https://doi.org/10.1016/j.jcp.2025.114389) — Journal of Computational Physics
+- 2025: [Multi-element probabilistic collocation solution for dynamic continuum pedestrian models with random inputs](https://doi.org/10.1016/j.trc.2025.105104) — Transportation Research Part C Emerging Technologies
+- 2025: [Numerical simulations of non-Fourier heat transfer using local discontinuous Galerkin methods](https://doi.org/10.1016/j.applthermaleng.2025.128676) — Applied Thermal Engineering
+- 2025: [On the convergence of the discontinuous Galerkin scheme for Einstein-scalar equations](https://doi.org/10.1090/mcom/4077) — Mathematics of Computation
+- 2025: [Optimal Error Estimate of a Discontinuous Galerkin Method for One-Dimensional Linear Hyperbolic Equation with Degenerate Points Moving Along Space-Time Curves](https://doi.org/10.1007/s10915-025-02917-x) — Journal of Scientific Computing
+- 2025: [The ultraweak-local discontinuous Galerkin method for extended Fisher–Kolmogorov equations](https://doi.org/10.1016/j.cam.2025.117023) — Journal of Computational and Applied Mathematics
+- 2024: [A High-Order Well-Balanced Discontinuous Galerkin Method for Hyperbolic Balance Laws Based on the Gauss-Lobatto Quadrature Rules](https://doi.org/10.1007/s10915-024-02661-8) — Journal of Scientific Computing
+- 2024: [A new type of simplified inverse Lax-Wendroff boundary treatment I: Hyperbolic conservation laws](https://doi.org/10.1016/j.jcp.2024.113259) — Journal of Computational Physics
+- 2024: [A non-separable progressive multivariate WENO-2r point value](https://doi.org/10.1016/j.apnum.2024.05.025) — Applied Numerical Mathematics
+- 2024: [An Entropy Stable Essentially Oscillation-Free Discontinuous Galerkin Method for Hyperbolic Conservation Laws](https://doi.org/10.1137/22m1524151) — SIAM Journal on Scientific Computing
+- 2024: [Analysis of Local Discontinuous Galerkin Methods with Implicit-Explicit Time Marching for Linearized KdV Equations](https://doi.org/10.1137/24m1635818) — SIAM Journal on Numerical Analysis
+- 2024: [Analysis of a class of spectral volume methods for linear scalar hyperbolic conservation laws](https://doi.org/10.1002/num.23126) — Numerical Methods for Partial Differential Equations
+- 2024: [Analysis of the boundary conditions for the ultraweak-local discontinuous Galerkin method of time-dependent linear fourth-order problems](https://doi.org/10.1090/mcom/3955) — Mathematics of Computation
+- 2024: [Boundedly rational departure time choice in a dynamic continuum user equilibrium model for an urban city](https://doi.org/10.1016/j.trb.2024.103038) — Transportation Research Part B Methodological
+- 2024: [Efficient Alternative Finite Difference WENO Schemes for Hyperbolic Conservation Laws](https://doi.org/10.1007/s42967-023-00360-z) — Communications on Applied Mathematics and Computation
+- 2024: [Efficient Alternative Finite Difference WENO Schemes for Hyperbolic Systems with Non-conservative Products](https://doi.org/10.1007/s42967-024-00374-1) — Communications on Applied Mathematics and Computation
+- 2024: [Energy-conserving discontinuous Galerkin methods for the Vlasov-Ampère system with Dougherty-Fokker-Planck collision operator](https://doi.org/10.1016/j.jcp.2024.113219) — Journal of Computational Physics
+- 2024: [Error inhibiting methods for finite elements](https://doi.org/10.1051/m2an/2024084) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2024: [High Order Compact Hermite Reconstructions and Their Application in the Improved Two-Stage Fourth Order Time-Stepping Framework for Hyperbolic Problems: Two-Dimensional Case](https://doi.org/10.4208/cicp.oa-2024-0023) — Communications in Computational Physics
+- 2024: [High order conservative Lagrangian schemes for two-dimensional radiation hydrodynamics equations in the equilibrium-diffusion limit](https://doi.org/10.1016/j.jcp.2024.112840) — Journal of Computational Physics
+- 2024: [High order conservative finite difference WENO scheme for three-temperature radiation hydrodynamics](https://doi.org/10.1016/j.jcp.2024.113304) — Journal of Computational Physics
+- 2024: [High order finite difference scheme with explicit-implicit-null time-marching for the compressible Navier-Stokes equations](https://doi.org/10.1016/j.jcp.2024.113626) — Journal of Computational Physics
+- 2024: [Inverse Lax-Wendroff Boundary Treatment of Discontinuous Galerkin Method for 1D Conservation Laws](https://doi.org/10.1007/s42967-024-00391-0) — Communications on Applied Mathematics and Computation
+- 2024: [Letter to Editor: Regarding the numerical results in “A novel finite-difference converged ENO scheme for steady-state simulations of Euler equations”, by Tian Liang and Lin Fu, Journal of Computational Physics, 519 (2024), 113386](https://doi.org/10.1016/j.jcp.2024.113620) — Journal of Computational Physics
+- 2024: [Local Characteristic Decomposition–Free High-Order Finite Difference WENO Schemes for Hyperbolic Systems Endowed with a Coordinate System of Riemann Invariants](https://doi.org/10.1137/22m1536479) — SIAM Journal on Scientific Computing
+- 2024: [Modelling crowd pressure and turbulence through a mixed-type continuum approach](http://dx.doi.org/10.1080/21680566.2024.2328774) — Transportmetrica B Transport Dynamics
+- 2024: [Second order conservative Lagrangian DG schemes for compressible flow and their application in preserving spherical symmetry in two-dimensional cylindrical geometry](https://doi.org/10.1016/j.jcp.2024.113530) — Journal of Computational Physics
+- 2024: [Stability Analysis and Error Estimate of the Explicit Single-Step Time-Marching Discontinuous Galerkin Methods with Stage-Dependent Numerical Flux Parameters for a Linear Hyperbolic Equation in One Dimension](https://doi.org/10.1007/s10915-024-02621-2) — Journal of Scientific Computing
+- 2024: [The High-Order Variable-Coefficient Explicit-Implicit-Null Method for Diffusion and Dispersion Equations](https://doi.org/10.1007/s42967-023-00359-6) — Communications on Applied Mathematics and Computation
+- 2023: [A High Order Moving Interface Treatment for Fluid-Structure Interaction in Compressible Flow](https://doi.org/10.2139/ssrn.4479913) — SSRN Electronic Journal
+- 2023: [A High Order Positivity-Preserving Discontinuous Galerkin Remapping Method Based on a Moving Mesh Solver for ALE Simulation of the Compressible Fluid Flow](https://doi.org/10.4208/cicp.oa-2023-0083) — Communications in Computational Physics
+- 2023: [A Primal-Dual Approach for Solving Conservation Laws with Implicit in Time Approximations](https://doi.org/10.2139/ssrn.4179238) — SSRN Electronic Journal
+- 2023: [Approximated decompositions for computational continuum mechanics](https://doi.org/10.1016/j.jcp.2023.112576) — Journal of Computational Physics
+- 2023: [Bilevel optimization of a housing allocation and traffic emission problem in a predictive dynamic continuum transportation system](http://dx.doi.org/10.1111/mice.13007) — Computer-Aided Civil and Infrastructure Engineering
+- 2023: [Efficient Finite Difference WENO Scheme for Hyperbolic Systems with Non-conservative Products](https://doi.org/10.1007/s42967-023-00275-9) — Communications on Applied Mathematics and Computation
+- 2023: [Enhancing reproducibility of research papers in SISC, JSC and JCP](https://doi.org/10.1016/j.jcp.2023.112088) — Journal of Computational Physics
+- 2023: [High order conservative Lagrangian scheme for three-temperature radiation hydrodynamics](https://doi.org/10.1016/j.jcp.2023.112595) — Journal of Computational Physics
+- 2023: [On the conservation property of positivity-preserving discontinuous Galerkin methods for stationary hyperbolic equations](https://doi.org/10.1016/j.jcp.2023.112304) — Journal of Computational Physics
+- 2023: [On the stability of strong-stability-preserving modified Patankar–Runge–Kutta schemes](https://doi.org/10.1051/m2an/2023005) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2023: [Provably Positive Central Discontinuous Galerkin Schemes via Geometric Quasilinearization for Ideal MHD Equations](https://doi.org/10.1137/22m1486996) — SIAM Journal on Numerical Analysis
+- 2023: [RKDG Methods with Multi-resolution WENO Limiters for Solving Steady-State Problems on Triangular Meshes](https://doi.org/10.1007/s42967-023-00272-y) — Communications on Applied Mathematics and Computation
+- 2023: [Stability of Spectral Collocation Schemes with Explicit-Implicit-Null Time-Marching for Convection-Diffusion and Convection-Dispersion Equations](https://doi.org/10.4208/eajam.2022-271.090123) — East Asian Journal on Applied Mathematics
+- 2023: [Uniform stability for local discontinuous Galerkin methods with implicit-explicit Runge-Kutta time discretizations for linear convection-diffusion equation](https://doi.org/10.1090/mcom/3842) — Mathematics of Computation
+- 2023: [Verification and Validation of High-Resolution Inviscid and Viscous Conical Nozzle Flows](https://doi.org/10.1007/s42967-023-00271-z) — Communications on Applied Mathematics and Computation
+- 2022: [A Fixed-Point Fast Sweeping WENO Method with Inverse Lax-Wendroff Boundary Treatment for Steady State of Hyperbolic Conservation Laws](https://doi.org/10.1007/s42967-021-00179-6) — Communications on Applied Mathematics and Computation
+- 2022: [A high order moving boundary treatment for convection-diffusion equations](https://doi.org/10.1016/j.jcp.2022.111752) — Journal of Computational Physics
+- 2022: [A high order positivity-preserving conservative WENO remapping method based on a moving mesh solver](https://doi.org/10.1016/j.jcp.2022.111754) — Journal of Computational Physics
+- 2022: [A high order positivity-preserving conservative WENO remapping method on 3D tetrahedral meshes](https://doi.org/10.1016/j.cma.2022.115037) — Computer Methods in Applied Mechanics and Engineering
+- 2022: [A high order positivity-preserving polynomial projection remapping method](https://doi.org/10.1016/j.jcp.2022.111826) — Journal of Computational Physics
+- 2022: [An improved simple WENO limiter for discontinuous Galerkin methods solving hyperbolic systems on unstructured meshes](https://doi.org/10.1016/j.jcp.2022.111424) — Journal of Computational Physics
+- 2022: [Celebrating AWM’s Fiftieth Anniversary: Mentoring PhD Students](https://doi.org/10.1007/978-3-030-82658-1_49) — Association for Women in Mathematics series
+- 2022: [Development and analysis of two new finite element schemes for a time-domain carpet cloak model](https://doi.org/10.1007/s10444-022-09948-0) — Advances in Computational Mathematics
+- 2022: [Discontinuous Galerkin methods for stochastic Maxwell equations with multiplicative noise](https://doi.org/10.1051/m2an/2022084) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2022: [Effects of Air Quality on Housing Location: A Predictive Dynamic Continuum User-Optimal Approach](https://doi.org/10.1287/trsc.2021.1116) — Transportation Science
+- 2022: [Entropy Stable Galerkin Methods with Suitable Quadrature Rules for Hyperbolic Systems with Random Inputs](https://doi.org/10.1007/s10915-022-01866-z) — Journal of Scientific Computing
+- 2022: [High order conservative positivity-preserving discontinuous Galerkin method for stationary hyperbolic equations](https://doi.org/10.1016/j.jcp.2022.111410) — Journal of Computational Physics
+- 2022: [High order entropy stable and positivity-preserving discontinuous Galerkin method for the nonlocal electron heat transport model](https://doi.org/10.1016/j.jcp.2022.110945) — Journal of Computational Physics
+- 2022: [High order numerical methods for flows with hysteretic fluxes](https://doi.org/10.1016/j.apnum.2022.10.002) — Applied Numerical Mathematics
+- 2022: [High-resolution ILW outflow boundary treatment for the Navier–Stokes equations](https://doi.org/10.1016/j.compfluid.2022.105506) — Computers & Fluids
+- 2022: [Inverse Lax-Wendroff Boundary Treatment: A Survey](https://doi.org/10.4208/cmr.2022-0015) — Communications in Mathematical Research
+- 2022: [Local discontinuous Galerkin methods for diffusive–viscous wave equations](https://doi.org/10.1016/j.cam.2022.114690) — Journal of Computational and Applied Mathematics
+- 2022: [Local discontinuous Galerkin methods for the carpet cloak model](https://doi.org/10.4310/amsa.2022.v7.n1.a4) — Annals of Mathematical Sciences and Applications
+- 2022: [Moment-Based Multi-Resolution HWENO Scheme for Hyperbolic Conservation Laws](https://doi.org/10.4208/cicp.oa-2022-0030) — Communications in Computational Physics
+- 2022: [Multi-symplectic discontinuous Galerkin methods for the stochastic Maxwell equations with additive noise](https://doi.org/10.1016/j.jcp.2022.111199) — Journal of Computational Physics
+- 2022: [On the approximation of derivative values using a WENO algorithm with progressive order of accuracy close to discontinuities](https://doi.org/10.1007/s40314-022-02004-z) — Computational and Applied Mathematics
+- 2022: [On the existence and uniqueness properties of the Hoogendoorn–Bovy pedestrian flow model](https://doi.org/10.1080/21680566.2022.2146022) — Transportmetrica B Transport Dynamics
+- 2022: [Optimal error estimates to smooth solutions of the central discontinuous Galerkin methods for nonlinear scalar conservation laws](https://doi.org/10.1051/m2an/2022037) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2022: [Provably Positive Central DG Schemes via Geometric Quasilinearization for Ideal MHD Equations](http://arxiv.org/abs/2203.14853) — arXiv (Cornell University)
+- 2022: [Stability of high order finite difference and local discontinuous Galerkin schemes with explicit-implicit-null time-marching for high order dissipative and dispersive equations](https://doi.org/10.1016/j.jcp.2022.111314) — Journal of Computational Physics
+- 2022: [Third order maximum-principle-satisfying and positivity-preserving Lax-Wendroff discontinuous Galerkin methods for hyperbolic conservation laws](https://doi.org/10.1016/j.jcp.2022.111591) — Journal of Computational Physics
+- 2021: [A high order conservative finite difference scheme for compressible two-medium flows](https://doi.org/10.1016/j.jcp.2021.110597) — Journal of Computational Physics
+- 2021: [Cell-average WENO with progressive order of accuracy close to discontinuities with applications to signal processing](https://doi.org/10.1016/j.amc.2021.126131) — Applied Mathematics and Computation
+- 2021: [Dissipative and Conservative Local Discontinuous Galerkin Methods for the Fornberg-Whitham Type Equations](https://doi.org/10.4208/cicp.oa-2020-0027) — Communications in Computational Physics
+- 2021: [Enforcing Strong Stability of Explicit Runge-Kutta Methods with Superviscosity](https://doi.org/10.1007/s42967-020-00098-y) — Communications on Applied Mathematics and Computation
+- 2021: [High-Order Runge-Kutta Discontinuous Galerkin Methods with a New Type of Multi-Resolution WENO Limiters on Tetrahedral Meshes](https://doi.org/10.4208/cicp.oa-2020-0096) — Communications in Computational Physics
+- 2021: [High-Resolution Viscous Terms Discretization and ILW Solid Wall Boundary Treatment for the Navier–Stokes Equations](https://doi.org/10.1007/s11831-021-09657-9) — Archives of Computational Methods in Engineering
+- 2021: [High-order Runge-Kutta discontinuous Galerkin methods with multi-resolution WENO limiters for solving steady-state problems](https://doi.org/10.1016/j.apnum.2021.03.011) — Applied Numerical Mathematics
+- 2021: [Multi-layer Perceptron Estimator for the Total Variation Bounded Constant in Limiters for Discontinuous Galerkin Methods](https://doi.org/10.1007/s44007-021-00004-9) — La Matematica
+- 2021: [Multi-resolution HWENO schemes for hyperbolic conservation laws](https://doi.org/10.1016/j.jcp.2021.110653) — Journal of Computational Physics
+- 2021: [Provably physical-constraint-preserving discontinuous Galerkin methods for multidimensional relativistic MHD equations](https://doi.org/10.1007/s00211-021-01209-4) — Numerische Mathematik
+- 2021: [Stability analysis of inverse Lax–Wendroff boundary treatment of high order compact difference schemes for parabolic equations](https://doi.org/10.1016/j.cam.2021.113711) — Journal of Computational and Applied Mathematics
+- 2021: [Sub-Optimal Convergence of Discontinuous Galerkin Methods with Central Fluxes for Linear Hyperbolic Equations with Even Degree Polynomial Approximations](https://doi.org/10.4208/jcm.2002-m2019-0305) — Journal of Computational Mathematics
+- 2020: [75 Years of Mathematics of Computation](https://doi.org/10.1090/conm/754) — Contemporary mathematics - American Mathematical Society
+- 2020: [A New WENO-2$r$ Algorithm with Progressive Order of Accuracy Close to Discontinuities](https://doi.org/10.1137/20m1337090) — SIAM Journal on Numerical Analysis
+- 2020: [A Sequel of Inverse Lax–Wendroff High Order Wall Boundary Treatment for Conservation Laws](https://doi.org/10.1007/s11831-020-09454-w) — Archives of Computational Methods in Engineering
+- 2020: [A discontinuous Galerkin method and its error estimate for nonlinear fourth-order wave equations](https://doi.org/10.1016/j.cam.2020.113230) — Journal of Computational and Applied Mathematics
+- 2020: [A high order positivity-preserving conservative WENO remapping method on 2D quadrilateral meshes](https://doi.org/10.1016/j.cma.2020.113497) — Computer Methods in Applied Mechanics and Engineering
+- 2020: [A local discontinuous Galerkin method for nonlinear parabolic SPDEs](https://doi.org/10.1051/m2an/2020026) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2020: [An Ultra-Weak Discontinuous Galerkin Method with Implicit–Explicit Time-Marching for Generalized Stochastic KdV Equations](https://doi.org/10.1007/s10915-020-01162-8) — Journal of Scientific Computing
+- 2020: [An inverse Lax-Wendroff procedure for hyperbolic conservation laws with changing wind direction on the boundary](https://doi.org/10.1016/j.jcp.2020.109940) — Journal of Computational Physics
+- 2020: [An ultraweak-local discontinuous Galerkin method for PDEs with high order spatial derivatives](https://doi.org/10.1090/mcom/3562) — Mathematics of Computation
+- 2020: [Analysis of optimal superconvergence of an ultraweak-local discontinuous Galerkin method for a time dependent fourth-order equation](https://doi.org/10.1051/m2an/2020023) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2020: [Central discontinuous Galerkin methods on overlapping meshes for wave equations](https://doi.org/10.1051/m2an/2020069) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2020: [Error analysis of Runge--Kutta discontinuous Galerkin methods for linear time-dependent partial differential equations](http://arxiv.org/abs/2001.00971) — arXiv (Cornell University)
+- 2020: [Essentially non-oscillatory and weighted essentially non-oscillatory schemes](https://doi.org/10.1017/s0962492920000057) — Acta Numerica
+- 2020: [High order conservative Lagrangian schemes for one-dimensional radiation hydrodynamics equations in the equilibrium-diffusion limit](https://doi.org/10.1016/j.jcp.2020.109724) — Journal of Computational Physics
+- 2020: [High-order Runge-Kutta discontinuous Galerkin methods with a new type of multi-resolution WENO limiters on triangular meshes](https://doi.org/10.1016/j.apnum.2020.03.013) — Applied Numerical Mathematics
+- 2020: [On New Strategies to Control the Accuracy of WENO Algorithm Close to Discontinuities II: Cell Averages and Multiresolution](https://doi.org/10.4208/jcm.1903-m2019-0125) — Journal of Computational Mathematics
+- 2020: [On a class of splines free of Gibbs phenomenon](https://doi.org/10.1051/m2an/2020021) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2020: [On a new WENO algorithm of order 2r with improved accuracy close to discontinuities](https://doi.org/10.1016/j.aml.2020.106298) — Applied Mathematics Letters
+- 2020: [On a new centered strategy to control the accuracy of weighted essentially non oscillatory algorithm for conservation laws close to discontinuities](https://doi.org/10.1002/num.22524) — Numerical Methods for Partial Differential Equations
+- 2020: [On moving mesh WENO schemes with characteristic boundary conditions for Hamilton-Jacobi equations](https://doi.org/10.1016/j.compfluid.2020.104582) — Computers & Fluids
+- 2020: [On the conservation of finite difference WENO schemes in non-rectangular domains using the inverse Lax-Wendroff boundary treatments](https://doi.org/10.1016/j.jcp.2020.109516) — Journal of Computational Physics
+- 2020: [Review of Entropy Stable Discontinuous Galerkin Methods for Systems of Conservation Laws on Unstructured Simplex Meshes](https://doi.org/10.4208/csiam-am.2020-0003) — CSIAM Transactions on Applied Mathematics
+- 2020: [Superconvergence Analysis of the Runge–Kutta Discontinuous Galerkin Methods for a Linear Hyperbolic Equation](https://doi.org/10.1007/s10915-020-01274-1) — Journal of Scientific Computing
+- 2020: [Weighted ghost fluid discontinuous Galerkin method for two-medium problems](https://doi.org/10.1016/j.jcp.2020.109956) — Journal of Computational Physics
+- 2020: [Well-Balanced Finite-Volume Schemes for Hydrodynamic Equations with General Free Energy](https://doi.org/10.1137/18m1230050) — Multiscale Modeling and Simulation
+- 2019: [A brief review on the convergence to steady state solutions of Euler equations with high-order WENO schemes](https://doi.org/10.1186/s42774-019-0019-2) — Advances in Aerodynamics
+- 2019: [A new type of multi-resolution WENO schemes with increasingly higher order of accuracy on triangular meshes](https://doi.org/10.1016/j.jcp.2019.04.027) — Journal of Computational Physics
+- 2019: [A new type of third-order finite volume multi-resolution WENO schemes on tetrahedral meshes](https://doi.org/10.1016/j.jcp.2019.109212) — Journal of Computational Physics
+- 2019: [Assessment of aeroacoustic resolution properties of DG schemes and comparison with DRP schemes](https://doi.org/10.1016/j.jcp.2019.108960) — Journal of Computational Physics
+- 2019: [Bounded and compact weighted essentially nonoscillatory limiters for discontinuous Galerkin schemes: Triangular elements](https://doi.org/10.1016/j.jcp.2019.06.023) — Journal of Computational Physics
+- 2019: [Certified Offline-Free Reduced Basis (COFRB) Methods for Stochastic Differential Equations Driven by Arbitrary Types of Noise](https://doi.org/10.1007/s10915-019-00976-5) — Journal of Scientific Computing
+- 2019: [Completed repeated Richardson extrapolation for compressible fluid flows](https://doi.org/10.1016/j.apm.2019.07.024) — Applied Mathematical Modelling
+- 2019: [Convergence to Steady-State Solutions of the New Type of High-Order Multi-resolution WENO Schemes: a Numerical Study](https://doi.org/10.1007/s42967-019-00044-7) — Communications on Applied Mathematics and Computation
+- 2019: [Exponential Scaling and the Time Growth of the Error of DG for Advection-Reaction Problems](https://doi.org/10.1007/978-3-319-96415-7_91) — Lecture notes in computational science and engineering
+- 2019: [High Order Arbitrary Lagrangian-Eulerian Finite Difference WENO Scheme for Hamilton-Jacobi Equations](https://doi.org/10.4208/cicp.2019.js60.15) — Communications in Computational Physics
+- 2019: [High Order Discontinuous Galerkin Method and Applications (Final Technical Report)](https://doi.org/10.2172/1499046) — venue unavailable
+- 2019: [High order finite difference hermite WENO schemes for the Hamilton–Jacobi equations on unstructured meshes](https://doi.org/10.1016/j.compfluid.2019.02.010) — Computers & Fluids
+- 2019: [High-order Runge-Kutta discontinuous Galerkin methods with a new type of multi-resolution WENO limiters](https://doi.org/10.1016/j.jcp.2019.109105) — Journal of Computational Physics
+- 2019: [Implicit–Explicit Local Discontinuous Galerkin Methods with Generalized Alternating Numerical Fluxes for Convection–Diffusion Problems](https://doi.org/10.1007/s10915-019-01072-4) — Journal of Scientific Computing
+- 2019: [Local discontinuous Galerkin methods with explicit-implicit-null time discretizations for solving nonlinear diffusion problems](https://doi.org/10.1007/s11425-018-9524-x) — Science China Mathematics
+- 2019: [On New Strategies to Control the Accuracy of WENO Algorithms Close to Discontinuities](https://doi.org/10.1137/18m1214937) — SIAM Journal on Numerical Analysis
+- 2019: [Optimal energy-conserving discontinuous Galerkin methods for linear symmetric hyperbolic systems](https://doi.org/10.1016/j.jcp.2019.05.050) — Journal of Computational Physics
+- 2019: [Optimal error estimates of the semidiscrete discontinuous Galerkin methods for two dimensional hyperbolic equations on Cartesian meshes using Pk elements](https://doi.org/10.1051/m2an/2019080) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2019: [Provably positive high-order schemes for ideal magnetohydrodynamics: analysis on general meshes](https://doi.org/10.1007/s00211-019-01042-w) — Numerische Mathematik
+- 2019: [Stability analysis and error estimates of arbitrary Lagrangian–Eulerian discontinuous Galerkin method coupled with Runge–Kutta time-marching for linear conservation laws](https://doi.org/10.1051/m2an/2018069) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2019: [Strong Stability of Explicit Runge--Kutta Time Discretizations](https://doi.org/10.1137/18m122892x) — SIAM Journal on Numerical Analysis
+- 2019: [Superconvergence of Energy-Conserving Discontinuous Galerkin Methods for Linear Hyperbolic Equations](https://doi.org/10.1007/s42967-019-0006-y) — Communications on Applied Mathematics and Computation
+- 2018: [A Foreword to the Special Issue in Honor of Professor Bernardo Cockburn on His 60th Birthday: A Life Time of Discontinuous Schemings](https://doi.org/10.1007/s10915-018-0845-0) — Journal of Scientific Computing
+- 2018: [A Third-Order Unconditionally Positivity-Preserving Scheme for Production–Destruction Equations with Applications to Non-equilibrium Flows](https://doi.org/10.1007/s10915-018-0881-9) — Journal of Scientific Computing
+- 2018: [A new type of multi-resolution WENO schemes with increasingly higher order of accuracy](https://doi.org/10.1016/j.jcp.2018.09.003) — Journal of Computational Physics
+- 2018: [Accuracy Consideration by DRP Schemes for DNS and LES of Compressible Flows](https://ntrs.nasa.gov/api/citations/20200002889/downloads/20200002889.pdf) — NASA Technical Reports Server (NASA)
+- 2018: [An energy-conserving ultra-weak discontinuous Galerkin method for the generalized Korteweg–de Vries equation](https://doi.org/10.1016/j.cam.2018.09.021) — Journal of Computational and Applied Mathematics
+- 2018: [Bound-Preserving High-Order Schemes for Hyperbolic Equations: Survey and Recent Developments](https://doi.org/10.1007/978-3-319-91548-7_44) — Springer proceedings in mathematics & statistics
+- 2018: [Bound-preserving modified exponential Runge–Kutta discontinuous Galerkin methods for scalar hyperbolic equations with stiff source terms](https://doi.org/10.1016/j.jcp.2018.01.051) — Journal of Computational Physics
+- 2018: [Conservative High Order Positivity-Preserving Discontinuous Galerkin Methods for Linear Hyperbolic and Radiative Transfer Equations](https://doi.org/10.1007/s10915-018-0700-3) — Journal of Scientific Computing
+- 2018: [Discontinuous Galerkin methods for Maxwell’s equations in Drude metamaterials on unstructured meshes](https://doi.org/10.1016/j.cam.2018.04.011) — Journal of Computational and Applied Mathematics
+- 2018: [Discontinuous Galerkin methods for a kinetic model of self-organized dynamics](https://doi.org/10.1142/s0218202518500318) — Mathematical Models and Methods in Applied Sciences
+- 2018: [Modeling and simulation of urban air pollution from the dispersion of vehicle exhaust: A continuum modeling approach](https://doi.org/10.1080/15568318.2018.1510563) — International Journal of Sustainable Transportation
+- 2018: [Numerical solutions of stochastic PDEs driven by arbitrary type of noise](https://doi.org/10.1007/s40072-018-0120-2) — Stochastic Partial Differential Equations Analysis and Computations
+- 2018: [Numerical study on the convergence to steady-state solutions of a new class of finite volume WENO schemes: triangular meshes](https://doi.org/10.1007/s00193-018-0833-1) — Shock Waves
+- 2018: [On the time growth of the error of the DG method for advective problems](https://doi.org/10.1093/imanum/dry013) — IMA Journal of Numerical Analysis
+- 2018: [Positivity-Preserving Time Discretizations for Production–Destruction Equations with Applications to Non-equilibrium Flows](https://doi.org/10.1007/s10915-018-0852-1) — Journal of Scientific Computing
+- 2018: [Reprint of: Positivity-preserving and symmetry-preserving Lagrangian schemes for compressible Euler equations in cylindrical coordinates](https://doi.org/10.1016/j.compfluid.2018.03.049) — Computers & Fluids
+- 2018: [Third order implicit–explicit Runge–Kutta local discontinuous Galerkin methods with suitable boundary treatment for convection–diffusion problems with Dirichlet boundary conditions](https://doi.org/10.1016/j.cam.2018.04.004) — Journal of Computational and Applied Mathematics
+- 2017: [A Simple Bound-Preserving Sweeping Technique for Conservative Numerical Approximations](https://doi.org/10.1007/s10915-017-0395-x) — Journal of Scientific Computing
+- 2017: [A discontinuous Galerkin method for nonlinear parabolic equations and gradient flow problems with interaction potentials](https://doi.org/10.1016/j.jcp.2017.09.050) — Journal of Computational Physics
+- 2017: [A new troubled-cell indicator for discontinuous Galerkin methods for hyperbolic conservation laws](https://doi.org/10.1016/j.jcp.2017.06.046) — Journal of Computational Physics
+- 2017: [A phase-based interior penalty discontinuous Galerkin method for the Helmholtz equation with spatially varying wavenumber](https://doi.org/10.1016/j.cma.2017.01.032) — Computer Methods in Applied Mechanics and Engineering
+- 2017: [A second-order asymptotic-preserving and positivity-preserving discontinuous Galerkin scheme for the Kerr–Debye model](https://doi.org/10.1142/s0218202517500099) — Mathematical Models and Methods in Applied Sciences
+- 2017: [Bound-Preserving High Order Finite Volume Schemes for Conservation Laws and Convection-Diffusion Equations](https://doi.org/10.1007/978-3-319-57397-7_1) — Springer proceedings in mathematics & statistics
+- 2017: [Discontinuous Galerkin deterministic solvers for a Boltzmann–Poisson model of hot electron transport by averaged empirical pseudopotential band structures](https://doi.org/10.1016/j.cma.2017.03.003) — Computer Methods in Applied Mechanics and Engineering
+- 2017: [Entropy stable high order discontinuous Galerkin methods for ideal compressible MHD on structured meshes](https://doi.org/10.1016/j.jcp.2017.10.043) — Journal of Computational Physics
+- 2017: [Entropy stable high order discontinuous Galerkin methods with suitable quadrature rules for hyperbolic conservation laws](https://doi.org/10.1016/j.jcp.2017.05.025) — Journal of Computational Physics
+- 2017: [Finite difference Hermite WENO schemes for the Hamilton–Jacobi equations](https://doi.org/10.1016/j.jcp.2017.02.033) — Journal of Computational Physics
+- 2017: [IMEX time marching for discontinuous Galerkin methods](https://doi.org/10.1063/1.4992152) — AIP conference proceedings
+- 2017: [Local Discontinuous Galerkin Method for the Keller-Segel Chemotaxis Model](https://doi.org/10.1007/s10915-016-0354-y) — Journal of Scientific Computing
+- 2017: [Local discontinuous Galerkin methods with implicit-explicit time-marching for time-dependent incompressible fluid flow](https://doi.org/10.1090/mcom/3312) — Mathematics of Computation
+- 2017: [Numerical study on the convergence to steady state solutions of a new class of high order WENO schemes](https://doi.org/10.1016/j.jcp.2017.08.012) — Journal of Computational Physics
+- 2017: [On local conservation of numerical methods for conservation laws](https://doi.org/10.1016/j.compfluid.2017.06.018) — Computers & Fluids
+- 2017: [Optimal non-dissipative discontinuous Galerkin methods for Maxwell’s equations in Drude metamaterials](https://doi.org/10.1016/j.camwa.2017.02.018) — Computers & Mathematics with Applications
+- 2017: [Positivity-preserving and symmetry-preserving Lagrangian schemes for compressible Euler equations in cylindrical coordinates](https://doi.org/10.1016/j.compfluid.2017.08.029) — Computers & Fluids
+- 2017: [Runge-Kutta Discontinuous Galerkin Method with a Simple and Compact Hermite WENO Limiter on Unstructured Meshes](https://doi.org/10.4208/cicp.221015.160816a) — Communications in Computational Physics
+- 2017: [Runge-Kutta and Lax-Wendroff discontinuous Galerkin methods for linear conservation laws](https://doi.org/10.1063/1.4992491) — AIP conference proceedings
+- 2017: [Stability analysis and error estimates of local discontinuous Galerkin methods with implicit-explicit time-marching for the time-dependent fourth order PDEs](https://doi.org/10.1051/m2an/2017017) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2017: [Stability of the fourth order Runge–Kutta method for time-dependent partial differential equations](https://doi.org/10.4310/amsa.2017.v2.n2.a3) — Annals of Mathematical Sciences and Applications
+- 2017: [Superconvergence of discontinuous Galerkin methods for 1-D linear hyperbolic equations with degenerate variable coefficients](https://doi.org/10.1051/m2an/2017026) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2017: [Unconditional Energy Stability Analysis of a Second Order Implicit–Explicit Local Discontinuous Galerkin Method for the Cahn–Hilliard Equation](https://doi.org/10.1007/s10915-017-0497-5) — Journal of Scientific Computing
+- 2016: [A High Order Stable Conservative Method for Solving Hyperbolic Conservation Laws on Arbitrarily Distributed Point Clouds](https://doi.org/10.1137/16m1060583) — SIAM Journal on Scientific Computing
+- 2016: [An efficient class of WENO schemes with adaptive order](https://doi.org/10.1016/j.jcp.2016.09.009) — Journal of Computational Physics
+- 2016: [Bound-preserving discontinuous Galerkin methods for relativistic hydrodynamics](https://doi.org/10.1016/j.jcp.2016.02.079) — Journal of Computational Physics
+- 2016: [Discontinuous Galerkin Methods for Time-Dependent Convection Dominated Problems: Basics, Recent Developments and Comparison with Other Methods](https://doi.org/10.1007/978-3-319-41640-3_12) — Lecture notes in computational science and engineering
+- 2016: [ENO and WENO Schemes](https://doi.org/10.1016/bs.hna.2016.09.009) — Handbook of numerical analysis
+- 2016: [Error estimates to smooth solutions of semi‐discrete discontinuous Galerkin methods with quadrature rules for scalar conservation laws](https://doi.org/10.1002/num.22089) — Numerical Methods for Partial Differential Equations
+- 2016: [H(div) conforming and DG methods for incompressible Euler’s equations](https://doi.org/10.1093/imanum/drw054) — IMA Journal of Numerical Analysis
+- 2016: [High Order Fixed-Point Sweeping WENO Methods for Steady State of Hyperbolic Conservation Laws and Its Convergence Study](https://doi.org/10.4208/cicp.130715.010216a) — Communications in Computational Physics
+- 2016: [High order WENO and DG methods for time-dependent convection-dominated PDEs: A brief survey of several recent developments](https://doi.org/10.1016/j.jcp.2016.04.030) — Journal of Computational Physics
+- 2016: [Inverse Lax–Wendroff Procedure for Numerical Boundary Treatment of Hyperbolic Equations](https://doi.org/10.1016/bs.hna.2016.10.001) — Handbook of numerical analysis
+- 2016: [Inverse Lax–Wendroff procedure for numerical boundary conditions of convection–diffusion equations](https://doi.org/10.1016/j.jcp.2016.04.059) — Journal of Computational Physics
+- 2016: [Maximum-principle-satisfying space-time conservation element and solution element scheme applied to compressible multifluids](https://doi.org/10.1016/j.jcp.2016.10.036) — Journal of Computational Physics
+- 2016: [Positivity-preserving cell-centered Lagrangian schemes for multi-material compressible flows: From first-order to high-orders. Part I: The one-dimensional case](https://doi.org/10.1016/j.jcp.2016.02.027) — Journal of Computational Physics
+- 2016: [Positivity-preserving cell-centered Lagrangian schemes for multi-material compressible flows: From first-order to high-orders. Part II: The two-dimensional case](https://doi.org/10.1016/j.jcp.2016.01.037) — Journal of Computational Physics
+- 2016: [Runge-Kutta Discontinuous Galerkin Method with a Simple and Compact Hermite WENO Limiter](https://doi.org/10.4208/cicp.070215.200715a) — Communications in Computational Physics
+- 2016: [Spatial Evolution of Large Scale Structures in Supersonic Shear Layers](https://doi.org/10.2514/6.2016-4397) — AIAA Fluid Dynamics Conference
+- 2016: [Stability Analysis of the Inverse Lax–Wendroff Boundary Treatment for High Order Central Difference Schemes for Diffusion Equations](https://doi.org/10.1007/s10915-016-0258-x) — Journal of Scientific Computing
+- 2016: [Stability analysis and error estimates of Lax–Wendroff discontinuous Galerkin methods for linear conservation laws](https://doi.org/10.1051/m2an/2016049) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2016: [Supersonic Film Cooling Simulation with a DG Method](https://doi.org/10.2514/6.2016-3336) — AIAA Fluid Dynamics Conference
+- 2016: [Three-dimensional ghost-fluid large-scale numerical investigation on air explosion](https://doi.org/10.1016/j.compfluid.2016.07.015) — Computers & Fluids
+- 2016: [Turbulence in the Inter-galactic Medium: Solenoidal and Dilatational Motions, and the Impact of Numerical Viscosity](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.764.3696) — venue unavailable

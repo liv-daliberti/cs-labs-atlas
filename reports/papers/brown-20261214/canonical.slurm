@@ -21,6 +21,8 @@ export BROWN_MEASUREMENT_NAME=canonical-summary.json
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/census_build.py" brown
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" brown --force
 "$CS_ATLAS_PY" -u "$recipe/measure.py"
+export BROWN_VERIFICATION_NAME=canonical-verification.json
+"$CS_ATLAS_PY" -u "$recipe/verify.py"
 export BROWN_EXPORT="$BROWN_REPORT/canonical-bibliography"
 "$CS_ATLAS_PY" -u "$recipe/export.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/stage_gate.py" brown 0 1 2 3 4 --record --json

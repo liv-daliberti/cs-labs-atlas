@@ -1,0 +1,454 @@
+# George Karniadakis
+
+448 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [A Mathematical Model for Predicting Complex Dynamic Systems Using Hybrid Computational Approaches](https://doi.org/10.61667/j3am6077) — Global Synthesis in Education Journal
+- 2026: [A digital twin for diesel engines: Operator-infused physics-informed neural networks with transfer learning for engine health monitoring](https://doi.org/10.1016/j.engappai.2026.114052) — Engineering Applications of Artificial Intelligence
+- 2026: [A multifaceted approach for obstructive sleep apnea classification from ECG signal using deep learning](https://doi.org/10.1038/s44323-026-00101-4) — npj Biological Timing and Sleep
+- 2026: [A multiscale signaling–biophysical framework reveals mechanisms of macrophage-mediated RBC clearance in sickle cell and gaucher disease](https://doi.org/10.1093/pnasnexus/pgag348) — PNAS Nexus
+- 2026: [A variational framework for residual-based adaptivity in neural PDE solvers and operator learning](https://doi.org/10.1038/s44387-026-00084-4) — npj Artificial Intelligence
+- 2026: [AI-enabled cardiac shape reconstruction from routine magnetic resonance imaging](http://arxiv.org/abs/2603.27003) — arXiv (Cornell University)
+- 2026: [Adjoint method versus physics-informed neural networks in PDE-constrained inverse problems](https://doi.org/10.1016/j.cma.2026.119472) — Computer Methods in Applied Mechanics and Engineering
+- 2026: [AgenticSciML: collaborative multi-agent systems for emergent discovery in scientific machine learning](https://doi.org/10.1038/s44387-026-00102-5) — npj Artificial Intelligence
+- 2026: [An AI-enabled tool for quantifying overlapping red blood cell sickling dynamics in microfluidic assays](https://doi.org/10.1039/d6lc00108d) — Lab on a Chip
+- 2026: [Automatic discovery of optimal meta-solvers for time-dependent nonlinear PDEs](https://doi.org/10.1016/j.jcp.2026.115313) — Journal of Computational Physics
+- 2026: [Automatic discovery of optimal meta-solvers via multi-objective optimization](https://doi.org/10.1016/j.jcp.2026.115015) — Journal of Computational Physics
+- 2026: [Automatic selection of the best neural architecture for time series forecasting](https://doi.org/10.1038/s41467-026-73687-9) — Nature Communications
+- 2026: [Crack Path Prediction With Operator Learning Using Discrete Particle System Data Generation](https://doi.org/10.1002/nme.70220) — International Journal for Numerical Methods in Engineering
+- 2026: [DeepONet Surrogate Modeling for Continuum Mechanics in Unbounded Domains: Bypassing BEM Scalability via Operator Learning](https://doi.org/10.55592/cilamce2025.v5i.14349) — Anais do ... Congresso Ibero-Latino-Americano de Métodos Computacionais em Engenharia
+- 2026: [Equilibrium conserving neural operators for super-resolution operator learning in mechanics of materials](https://doi.org/10.1016/j.cma.2026.119223) — Computer Methods in Applied Mechanics and Engineering
+- 2026: [Fixed and Adaptive Topological DeepONets: Functional Measurements on Hausdorff Locally Convex Spaces](https://arxiv.org/abs/2608.06428) — arXiv (Cornell University)
+- 2026: [From LIF to QIF: Toward differentiable spiking neurons for scientific machine learning](https://doi.org/10.1038/s44387-026-00121-2) — npj Artificial Intelligence
+- 2026: [GIMLET: Generalizable and InterpretableModel Learning through Embedded Thermodynamics](https://doi.org/10.2139/ssrn.6211972) — SSRN Electronic Journal
+- 2026: [GRAFT-ATHENA: Self-Improving Agentic Teams for Autonomous Discovery and Evolutionary Numerical Algorithms](https://doi.org/10.5281/zenodo.20130615) — Zenodo (CERN European Organization for Nuclear Research)
+- 2026: [H3PC: Hypersonic, high-order, high-performance code with adaptive mesh refinement and real chemistry](https://doi.org/10.1016/j.jcp.2026.115394) — Journal of Computational Physics
+- 2026: [Hybrid Iterative Solvers With Geometry‐Aware Neural Preconditioners for Parametric PDEs](https://doi.org/10.1002/nme.70393) — International Journal for Numerical Methods in Engineering
+- 2026: [Improving thermodynamic nudging in the E3SM Atmosphere Model version 2 (EAMv2): strategy and hindcast skills on weather systems](https://doi.org/10.5194/gmd-19-1937-2026) — Geoscientific model development
+- 2026: [In silico postscreening study of antisickling agents to treat sickle cell disease](https://doi.org/10.1016/j.brci.2026.100081) — Blood Red Cells & Iron
+- 2026: [Inception UNet (IUNet) and Multi-scale Multi-branch (M&M) UNet Plug-In Neural Operators for Online Bias Correction in E3SM](https://doi.org/10.2139/ssrn.6203458) — SSRN Electronic Journal
+- 2026: [Inception UNet (IUNet) and multi-scale multi-branch (M&M) UNet plug-in neural operators for online bias correction in E3SM atmosphere model](https://doi.org/10.1016/j.jcp.2026.115294) — Journal of Computational Physics
+- 2026: [Learning Nonlinear Responses in PET Bottle Buckling With a Hybrid DeepONet–Transolver Framework](https://doi.org/10.1002/nme.70420) — International Journal for Numerical Methods in Engineering
+- 2026: [Learning turbulent flows with generative models for super resolution and sparse flow reconstruction](https://doi.org/10.1038/s41467-026-70145-4) — Nature Communications
+- 2026: [MR-AIV reveals in vivo brain-wide fluid flow with physics-informed AI](https://doi.org/10.1126/sciadv.aeb0404) — Science Advances
+- 2026: [NSPOD: Accelerating Krylov solvers via DeepONet-learned POD subspaces](https://arxiv.org/abs/2605.07828) — arXiv (Cornell University)
+- 2026: [PI-SONet: A Physics-Informed Symplectic Operator Network for Real-Time Optimal Control of Multi-Agent Systems](https://doi.org/10.21203/rs.3.rs-9869255/v1) — Research Square
+- 2026: [Patient-specific deep offline artificial pancreas for blood glucose regulation in type 1 diabetes](https://doi.org/10.1016/j.smhl.2026.100633) — Smart Health
+- 2026: [Physics-Informed Machine Learning in Biomedical Science and Engineering](https://doi.org/10.1146/annurev-bioeng-110824-124907) — Annual Review of Biomedical Engineering
+- 2026: [Physics-informed Kolmogorov–Arnold networks (PIKANs) for noise-robust reconstruction of boiling heat flux from infrared measurements](https://doi.org/10.1016/j.cma.2026.119459) — Computer Methods in Applied Mechanics and Engineering
+- 2026: [Physics-informed laplace neural operator for solving partial differential equations](https://doi.org/10.1016/j.jcp.2026.115291) — Journal of Computational Physics
+- 2026: [Probabilistic predictions of process-induced deformation in carbon/epoxy composites using a Deep Operator Network](https://doi.org/10.1016/j.compositesb.2026.113952) — Composites Part B Engineering
+- 2026: [Process-informed forecasting of complex thermal dynamics in pharmaceutical manufacturing](https://doi.org/10.1016/j.engappai.2026.115575) — Engineering Applications of Artificial Intelligence
+- 2026: [Randomized forward mode gradient for spiking neural networks in scientific machine learning](https://doi.org/10.1016/j.neunet.2026.108978) — Neural Networks
+- 2026: [Safe Cross-Entropy importance sampling for extremely small failure probabilities](https://doi.org/10.1016/j.ress.2026.112839) — Reliability Engineering & System Safety
+- 2026: [Score-fPINN: Fractional Score-Based Physics-Informed Neural Networks for High-Dimensional Fokker-Planck-Lévy Equations](https://doi.org/10.4208/cicp.oa-2024-0201) — Communications in Computational Physics
+- 2026: [Spectrally Safe Neural Operator Warm-Starts for Large-Scale Newton Solvers](https://arxiv.org/abs/2606.21828) — arXiv (Cornell University)
+- 2026: [Spiking Neural Operators for Scientific Machine Learning](https://doi.org/10.4208/cicp.oa-2023-0134) — Communications in Computational Physics
+- 2026: [The Seville synthesis: Unifying disciplines to tackle global challenges](https://doi.org/10.1016/j.matt.2026.102856) — Matter
+- 2026: [Translating Mechanistic Insights Into Action and Revealing New Pathways: Machine Learning Approaches in Heart Failure With Preserved Ejection Fraction](https://doi.org/10.1161/jaha.125.043617) — Journal of the American Heart Association
+- 2026: [Turbulence closure in Reynolds-averaged Navier–Stokes and flow inference around a cylinder using physics-informed neural networks and sparse experimental data](https://doi.org/10.1017/jfm.2026.11471) — Journal of Fluid Mechanics
+- 2026: [Uncertainty Quantification in PINNs for Turbulent Flows: Bayesian Inference and Repulsive Ensembles](https://doi.org/10.48550/arxiv.2604.17156) — arXiv (Cornell University)
+- 2026: [Well-posedness of neural turbulence closures and tangent dissipation](https://arxiv.org/abs/2609.19647) — arXiv (Cornell University)
+- 2025: [A Time-Dependent Symplectic Network for Nonconvex Path Planning Problems with Linear and Nonlinear Dynamics](https://doi.org/10.1137/24m1682993) — SIAM Journal on Scientific Computing
+- 2025: [AIVT: Inference of turbulent thermal convection from measured 3D velocity data by physics-informed Kolmogorov-Arnold networks](https://doi.org/10.1126/sciadv.ads5236) — Science Advances
+- 2025: [Addendum: DeepSeek vs. ChatGPT vs. Claude: A comparative study for scientific computing and scientific machine learning tasks](https://doi.org/10.1016/j.taml.2025.100610) — Theoretical and Applied Mechanics Letters
+- 2025: [Artificial intelligence-assisted multiscale lung modeling to predict alveolar septal wall stress](https://doi.org/10.1016/j.actbio.2025.11.030) — Acta Biomaterialia
+- 2025: [Artificial to Spiking Neural Networks Conversion with Calibration in Scientific Machine Learning](https://doi.org/10.1137/24m1643232) — SIAM Journal on Scientific Computing
+- 2025: [Bias-Variance Trade-Off in Physics-Informed Neural Networks with Randomized Smoothing for High-Dimensional PDEs](https://doi.org/10.1137/23m1621356) — SIAM Journal on Scientific Computing
+- 2025: [Characterization and Inverse Design of Stochastic Mechanical Metamaterials Using Neural Operators](https://doi.org/10.1002/adma.202420063) — Advanced Materials
+- 2025: [Characterization and Inverse Design of Stochastic Mechanical Metamaterials Using Neural Operators (Adv. Mater. 29/2025)](https://doi.org/10.1002/adma.202570198) — Advanced Materials
+- 2025: [Clot treatment via spinning-induced fibrin microstructure densification and clot volume reduction](https://doi.org/10.1016/j.eml.2025.102391) — Extreme Mechanics Letters
+- 2025: [DeepOMamba: State-space model for spatio-temporal PDE neural operator learning](https://doi.org/10.1016/j.jcp.2025.114272) — Journal of Computational Physics
+- 2025: [DeepONet Based Preconditioning Strategies for Solving Parametric Linear Systems of Equations](https://doi.org/10.1137/24m162861x) — SIAM Journal on Scientific Computing
+- 2025: [DeepSeek vs. ChatGPT vs. Claude: A comparative study for scientific computing and scientific machine learning tasks](https://doi.org/10.1016/j.taml.2025.100583) — Theoretical and Applied Mechanics Letters
+- 2025: [DeepVIVONet: Using deep neural operators to optimize sensor locations with application to vortex-induced vibrations](http://arxiv.org/abs/2501.04105) — arXiv (Cornell University)
+- 2025: [DeepVIVONet: Using deep neural operators to optimize the location of sensors with application to vortex-induced vibrations](https://doi.org/10.1016/j.jfluidstructs.2025.104330) — Journal of Fluids and Structures
+- 2025: [FMEnets: Flow, material, and energy networks for non-ideal plug flow reactor design](https://doi.org/10.1016/j.ces.2025.122348) — Chemical Engineering Science
+- 2025: [Fast meta-solvers for 3D complex-shape scatterers using neural operators trained on a non-scattering problem](https://doi.org/10.1016/j.cma.2025.118231) — Computer Methods in Applied Mechanics and Engineering
+- 2025: [From PINNs to PIKANs: recent advances in physics-informed machine learning](https://doi.org/10.1007/s44379-025-00015-1) — Machine learning for computational science and engineering
+- 2025: [Fusion-DeepONet: A data-efficient neural operator for geometry-dependent hypersonic and supersonic flows](https://doi.org/10.1016/j.jcp.2025.114432) — Journal of Computational Physics
+- 2025: [Importance of localized dilatation and distensibility in identifying determinants of thoracic aortic aneurysm with neural operators](https://doi.org/10.1371/journal.pcbi.1013550) — PLoS Computational Biology
+- 2025: [In Silico Post-screening of Anti-polymerization Agents to Treat Sickle Cell Disease](https://doi.org/10.1101/2025.10.25.684554) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [In silico biophysics and rheology of blood and red blood cells in Gaucher Disease](https://doi.org/10.1371/journal.pcbi.1012705) — PLoS Computational Biology
+- 2025: [Integrating neural operators with diffusion models improves spectral representation in turbulence modelling](https://doi.org/10.1098/rspa.2024.0819) — Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2025: [KKANs: Kurková-Kolmogorov-Arnold networks and their learning dynamics](https://doi.org/10.1016/j.neunet.2025.107831) — Neural Networks
+- 2025: [Learning and discovering multiple solutions using physics-informed neural networks with random initialization and deep ensemble](https://doi.org/10.1098/rspa.2025.0205) — Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2025: [Learning in PINNs: Phase transition, diffusion equilibrium, and generalization](https://doi.org/10.1016/j.neunet.2025.107983) — Neural Networks
+- 2025: [Leveraging Operator Learning to Accelerate Convergence of the Preconditioned Conjugate Gradient Method: DeepONet-based deflation for Conjugate Gradient Method](https://hal.science/hal-05195052) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2025: [Leveraging operator learning to accelerate convergence of the preconditioned conjugate gradient method](https://doi.org/10.1007/s44379-025-00039-7) — Machine learning for computational science and engineering
+- 2025: [Mitigating spectral bias in neural operators via high-frequency scaling for physical systems](https://doi.org/10.1016/j.neunet.2025.108027) — Neural Networks
+- 2025: [Multi-resolution learning with DeepONets and long short-term memory neural networks](https://doi.org/10.1016/j.neucom.2025.131154) — Neurocomputing
+- 2025: [Non‐Invasive Diagnosis of Chronic Myocardial Infarction via Composite In‐Silico‐Human Data Learning](https://doi.org/10.1002/advs.202406933) — Advanced Science
+- 2025: [Onset of cavitation and vapor bubble development over hydrophilic and hydrophobic surfaces](https://doi.org/10.1073/pnas.2503033122) — Proceedings of the National Academy of Sciences
+- 2025: [Operator learning for reconstructing flow fields from sparse measurements: An energy transformer approach](https://doi.org/10.1016/j.jcp.2025.114148) — Journal of Computational Physics
+- 2025: [Optimizing the optimizer for physics-informed neural networks and Kolmogorov-Arnold networks](https://doi.org/10.1016/j.cma.2025.118308) — Computer Methods in Applied Mechanics and Engineering
+- 2025: [Physics-Informed machine learning for solar-thermal power systems](https://doi.org/10.1016/j.enconman.2025.119542) — Energy Conversion and Management
+- 2025: [Physics-based Neural Super-resolution: Training high resolution models using low resolution data](https://doi.org/10.2172/3363980) — venue unavailable
+- 2025: [Predicting crack nucleation and propagation in brittle materials using Deep Operator Networks with diverse trunk architectures](https://doi.org/10.1016/j.cma.2025.117984) — Computer Methods in Applied Mechanics and Engineering
+- 2025: [Quantification of total uncertainty in the physics-informed reconstruction of CVSim-6 physiology](https://doi.org/10.1098/rsta.2024.0221) — Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2025: [Real-time inference and extrapolation with Time-Conditioned UNet: Applications in hypersonic flows, incompressible flows, and global temperature forecasting](https://doi.org/10.1016/j.cma.2025.117982) — Computer Methods in Applied Mechanics and Engineering
+- 2025: [Representation meets optimization: Training PINNs and PIKANs for gray-box discovery in systems pharmacology](https://doi.org/10.1016/j.compbiomed.2025.111393) — Computers in Biology and Medicine
+- 2025: [Safe Physics-Informed Machine Learning for Optimal Predefined-Time Stabilization: A Lyapunov-Based Approach](https://doi.org/10.1109/tnnls.2025.3554713) — IEEE Transactions on Neural Networks and Learning Systems
+- 2025: [Scalable Bayesian Physics-Informed Kolmogorov-Arnold Networks](https://doi.org/10.1137/25m1729253) — SIAM/ASA Journal on Uncertainty Quantification
+- 2025: [Score-Based Physics-Informed Neural Networks for High-Dimensional Fokker–Planck Equations](https://doi.org/10.1137/24m1638768) — SIAM Journal on Scientific Computing
+- 2025: [State-space models are accurate and efficient neural operators for dynamical systems](https://doi.org/10.1016/j.neunet.2025.108496) — Neural Networks
+- 2025: [Synergistic learning with multi-task DeepONet for efficient PDE problem solving](https://www.sciencedirect.com/science/article/pii/S0893608024010426/pdf) — Neural Networks
+- 2025: [Tensor neural networks for high-dimensional Fokker–Planck equations](https://doi.org/10.1016/j.neunet.2025.107165) — Neural Networks
+- 2025: [Towards Non-invasive Estimation of Myocardial Scar Stiffness from Cardiac Strains Using Deep Learning](https://doi.org/10.1007/978-3-031-94559-5_38) — Lecture notes in computer science
+- 2025: [Two-Scale Neural Networks for Partial Differential Equations with Small Parameters](https://doi.org/10.4208/cicp.oa-2024-0040) — Communications in Computational Physics
+- 2025: [Two-level overlapping additive Schwarz preconditioner for training scientific machine learning applications](https://doi.org/10.1016/j.cma.2025.118400) — Computer Methods in Applied Mechanics and Engineering
+- 2025: [Which Optimizer Works Best for Physics-Informed Neural Networks and Kolmogorov-Arnold Networks?](https://doi.org/10.2139/ssrn.5261377) — SSRN Electronic Journal
+- 2024: [A Comprehensive and Fair Comparison between Mlp and Kan Representations for Differential Equations and Operator Networks](https://doi.org/10.2139/ssrn.4858126) — SSRN Electronic Journal
+- 2024: [AI-Aristotle: A physics-informed framework for systems biology gray-box identification](https://doi.org/10.1371/journal.pcbi.1011916) — PLoS Computational Biology
+- 2024: [AI-Lorenz: A physics-data-driven framework for Black-Box and Gray-Box identification of chaotic systems with symbolic regression](https://doi.org/10.1016/j.chaos.2024.115538) — Chaos Solitons & Fractals
+- 2024: [Biomechanics of phagocytosis of red blood cells by macrophages in the human spleen](https://doi.org/10.1073/pnas.2414437121) — Proceedings of the National Academy of Sciences
+- 2024: [Blending neural operators and relaxation methods in PDE numerical solvers](https://doi.org/10.1038/s42256-024-00910-x) — Nature Machine Intelligence
+- 2024: [Bridging Scales in Multiscale Bubble Growth Dynamics with Correlated Fluctuations Using Neural Operator Learning](https://doi.org/10.2139/ssrn.4768800) — SSRN Electronic Journal
+- 2024: [CMINNs: Compartment model informed neural networks — Unlocking drug dynamics](https://doi.org/10.1016/j.compbiomed.2024.109392) — Computers in Biology and Medicine
+- 2024: [Characterization of partial wetting by CMAS droplets using multiphase many-body dissipative particle dynamics and data-driven discovery based on PINNs](https://doi.org/10.1017/jfm.2024.270) — Journal of Fluid Mechanics
+- 2024: [ChatGPT-Enhanced ROC Analysis (CERA): A shiny web tool for finding optimal cutoff points in biomarker analysis](https://doi.org/10.1371/journal.pone.0289141) — PLoS ONE
+- 2024: [Correcting Model Misspecification in Physics-Informed Neural Networks (Pinns)](https://doi.org/10.2139/ssrn.4617802) — SSRN Electronic Journal
+- 2024: [Deep operator learning-based surrogate models for aerothermodynamic analysis of AEDC hypersonic waverider](http://arxiv.org/abs/2405.13234) — arXiv (Cornell University)
+- 2024: [Enhancing Training of Physics-Informed Neural Networks Using Domain Decomposition–Based Preconditioning Strategies](https://doi.org/10.1137/23m1583375) — SIAM Journal on Scientific Computing
+- 2024: [Enhancing severe hypoglycemia prediction in type 2 diabetes mellitus through multi-view co-training machine learning model for imbalanced dataset](https://doi.org/10.1038/s41598-024-69844-z) — Scientific Reports
+- 2024: [FIRSTLING-DIGIMAR, a Pilot Scale Digital Twin of a Marine Riser for Field Use](https://doi.org/10.4043/35371-ms) — Offshore Technology Conference
+- 2024: [GMC-PINNs: A new general Monte Carlo PINNs method for solving fractional partial differential equations on irregular domains](https://doi.org/10.1016/j.cma.2024.117189) — Computer Methods in Applied Mechanics and Engineering
+- 2024: [GPT VS. HUMAN FOR SCIENTIFIC REVIEWS: A DUAL SOURCE REVIEW ON APPLICATIONS OF CHATGPT IN SCIENCE](https://doi.org/10.1615/jmachlearnmodelcomput.2024052432) — Journal of Machine Learning for Modeling and Computing
+- 2024: [Grand Challenges at the Interface of Engineering and Medicine](https://doi.org/10.1109/ojemb.2024.3351717) — IEEE Open Journal of Engineering in Medicine and Biology
+- 2024: [Hutchinson Trace Estimation for high-dimensional and high-order Physics-Informed Neural Networks](https://doi.org/10.1016/j.cma.2024.116883) — Computer Methods in Applied Mechanics and Engineering
+- 2024: [Hypersonic Boundary Layer Transition and Heat Loading](http://arxiv.org/abs/2407.02311) — arXiv (Cornell University)
+- 2024: [Inferring in vivo murine cerebrospinal fluid flow using artificial intelligence velocimetry with moving boundaries and uncertainty quantification](https://doi.org/10.1098/rsfs.2024.0030) — Interface Focus
+- 2024: [Laplace neural operator for solving differential equations](https://doi.org/10.1038/s42256-024-00844-4) — Nature Machine Intelligence
+- 2024: [Large Scale Scattering Using Fast Solvers Based on Neural Operators](https://doi.org/10.2139/ssrn.4835482) — SSRN Electronic Journal
+- 2024: [Learning characteristic parameters and dynamics of centrifugal pumps under multiphase flow using physics-informed neural networks](https://doi.org/10.1016/j.engappai.2024.109378) — Engineering Applications of Artificial Intelligence
+- 2024: [Learning nonlinear operators in latent spaces for real-time predictions of complex dynamics in physical systems](https://doi.org/10.1038/s41467-024-49411-w) — Nature Communications
+- 2024: [Learning thermoacoustic interactions in combustors using a physics-informed neural network](https://doi.org/10.1016/j.engappai.2024.109388) — Engineering Applications of Artificial Intelligence
+- 2024: [Leveraging Multitime Hamilton–Jacobi PDEs for Certain Scientific Machine Learning Problems](https://doi.org/10.1137/23m1561397) — SIAM Journal on Scientific Computing
+- 2024: [Leveraging Viscous Hamilton–Jacobi PDEs for Uncertainty Quantification in Scientific Machine Learning](https://doi.org/10.1137/24m1646455) — SIAM/ASA Journal on Uncertainty Quantification
+- 2024: [ML-GAP: machine learning-enhanced genomic analysis pipeline using autoencoders and data augmentation](https://doi.org/10.3389/fgene.2024.1442759) — Frontiers in Genetics
+- 2024: [Multi-Head Physics-Informed Neural Networks for Learning Functional Priors and Uncertainty Quantification](https://doi.org/10.1016/j.jcp.2025.113947) — Journal of Computational Physics
+- 2024: [Multi-Modality Deep Infarct: Non-invasive identification of infarcted myocardium using composite in-silico-human data learning](https://doi.org/10.1101/2024.05.31.596513) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [Multiscale modeling framework of a constrained fluid with complex boundaries using twin neural networks](http://arxiv.org/abs/2408.03263) — arXiv (Cornell University)
+- 2024: [Neural Operator Learning for Long-Time Integration in Dynamical Systems with Recurrent Neural Networks](https://doi.org/10.1109/ijcnn60899.2024.10650331) — venue unavailable
+- 2024: [Neural operator surrogates for ice-sheet models to accelerate probabilistic projections of sea-level rise](https://doi.org/10.2172/3378145) — venue unavailable
+- 2024: [NeuralUQ: A Comprehensive Library for Uncertainty Quantification in Neural Differential Equations and Operators](https://doi.org/10.1137/22m1518189) — SIAM Review
+- 2024: [Neurosem: A Hybrid Framework for Simulating Multiphysics Problems by Coupling Pinns and Spectral Elements](https://doi.org/10.2139/ssrn.4912094) — SSRN Electronic Journal
+- 2024: [PINNs4Drops: Video-conditioned physics-informed neural networks for two-phase flow reconstruction](http://arxiv.org/abs/2411.15949) — arXiv (Cornell University)
+- 2024: [Peripheral arterial pathology and osteoarthritis of the knee: US examination of arterial wall stiffness, thickness, and flow characteristics](https://doi.org/10.1016/j.ocarto.2024.100537) — Osteoarthritis and Cartilage Open
+- 2024: [Pharmacometrics Modeling via Physics-Informed Neural Networks: Integrating Time-Variant Absorption Rates and Fractional Calculus for Enhancing Prediction Accuracy](http://arxiv.org/abs/2412.21076) — arXiv (Cornell University)
+- 2024: [Physics-Informed Computer Vision: A Review and Perspectives](https://doi.org/10.1145/3689037) — ACM Computing Surveys
+- 2024: [Physics-Informed Neural Networks Enhanced Particle Tracking Velocimetry: An Example for Turbulent Jet Flow](https://doi.org/10.1109/tim.2024.3398068) — IEEE Transactions on Instrumentation and Measurement
+- 2024: [Physics-Informed Neural Networks and Extensions](http://arxiv.org/abs/2408.16806) — arXiv (Cornell University)
+- 2024: [Red Blood Cell Passage Through Deformable Interendothelial Slits in the Spleen: Insights into Splenic Filtration and Hemodynamics](https://doi.org/10.1016/j.compbiomed.2024.109198) — Computers in Biology and Medicine
+- 2024: [Residual-based attention in physics-informed neural networks](https://doi.org/10.1016/j.cma.2024.116805) — Computer Methods in Applied Mechanics and Engineering
+- 2024: [Rethinking materials simulations: Blending direct numerical simulations with neural operators](https://doi.org/10.1038/s41524-024-01319-1) — npj Computational Materials
+- 2024: [Rethinking skip connections in Spiking Neural Networks with Time-To-First-Spike coding](https://doi.org/10.3389/fnins.2024.1346805) — Frontiers in Neuroscience
+- 2024: [RiemannONets: Interpretable neural operators for Riemann problems](https://doi.org/10.1016/j.cma.2024.116996) — Computer Methods in Applied Mechanics and Engineering
+- 2024: [SMS: Spiking marching scheme for efficient long time integration of differential equations](https://doi.org/10.1016/j.jcp.2024.113363) — Journal of Computational Physics
+- 2024: [Signaling-biophysical modeling unravels mechanistic control of red blood cell phagocytosis by macrophages in sickle cell disease](https://doi.org/10.1093/pnasnexus/pgae031) — PNAS Nexus
+- 2024: [Sound propagation in realistic interactive 3D scenes with parameterized sources using deep neural operators](https://doi.org/10.1073/pnas.2312159120) — Proceedings of the National Academy of Sciences
+- 2024: [Spectral and Spectral Element Methods for Fractional Ordinary and Partial Differential Equations](https://doi.org/10.1017/9781108867160) — Cambridge University Press eBooks
+- 2024: [Spiking Physics-Informed Neural Networks on Loihi 2](https://doi.org/10.1109/nice61972.2024.10548180) — venue unavailable
+- 2024: [Splitting Physics-Informed Neural Networks for Inferring the Dynamics of Integer- and Fractional-Order Neuron Models](https://doi.org/10.4208/cicp.oa-2023-0121) — Communications in Computational Physics
+- 2024: [SympGNNs: Symplectic Graph Neural Networks for identifiying high-dimensional Hamiltonian systems and node classification](http://arxiv.org/abs/2408.16698) — arXiv (Cornell University)
+- 2024: [SympGNNs: Symplectic Graph Neural Networks for identifying high-dimensional Hamiltonian systems and node classification](https://doi.org/10.1016/j.neunet.2025.107397) — Neural Networks
+- 2024: [Tackling the curse of dimensionality in fractional and tempered fractional PDEs with physics-informed neural networks](https://doi.org/10.1016/j.cma.2024.117448) — Computer Methods in Applied Mechanics and Engineering
+- 2024: [Tackling the curse of dimensionality with physics-informed neural networks](https://doi.org/10.1016/j.neunet.2024.106369) — Neural Networks
+- 2024: [Theoretical foundations of physics-informed neural networks and deep neural operators](https://doi.org/10.1016/bs.hna.2024.05.008) — Handbook of numerical analysis
+- 2024: [Transformerg2g: Adaptive Time-Stepping for Learning Temporal Graph Embeddings Using Transformers](https://doi.org/10.2139/ssrn.4506773) — SSRN Electronic Journal
+- 2024: [Transformers as neural operators for solutions of differential equations with finite regularity](https://doi.org/10.1016/j.cma.2024.117560) — Computer Methods in Applied Mechanics and Engineering
+- 2024: [Two-component macrophage model for active phagocytosis with pseudopod formation](https://doi.org/10.1016/j.bpj.2024.03.026) — Biophysical Journal
+- 2024: [Two-stage initial-value iterative physics-informed neural networks for simulating solitary waves of nonlinear wave equations](https://doi.org/10.1016/j.jcp.2024.112917) — Journal of Computational Physics
+- 2024: [Ultra-Fast Meta-Solvers for 3d Scattering Problems Using Neural Operators Trained as Foundation Models](https://doi.org/10.2139/ssrn.5054726) — SSRN Electronic Journal
+- 2024: [Uncertainty Quantification for Noisy Inputs-Outputs in Physics-Informed Neural Networks and Neural Operators](https://doi.org/10.2139/ssrn.4819879) — SSRN Electronic Journal
+- 2024: [ViTO: Vision Transformer-Operator](https://doi.org/10.1016/j.cma.2024.117109) — Computer Methods in Applied Mechanics and Engineering
+- 2023: [A Generative Modeling Framework for Inferring Families of Biomechanical Constitutive Laws in Data-Sparse Regimes](https://doi.org/10.1016/j.jmps.2023.105424) — Journal of the Mechanics and Physics of Solids
+- 2023: [A Unified Scalable Framework for Causal Sweeping Strategies for Physics-Informed Neural Networks (Pinns) and Their Temporal Decompositions](https://doi.org/10.1016/j.jcp.2023.112464) — Journal of Computational Physics
+- 2023: [A combined computational and experimental investigation of the filtration function of splenic macrophages in sickle cell disease](https://doi.org/10.1371/journal.pcbi.1011223) — PLoS Computational Biology
+- 2023: [A framework based on symbolic regression coupled with eXtended Physics-Informed Neural Networks for gray-box learning of equations of motion from data](https://doi.org/10.1016/j.cma.2023.116258) — Computer Methods in Applied Mechanics and Engineering
+- 2023: [A hybrid deep neural operator/finite element method for ice-sheet modeling](https://doi.org/10.1016/j.jcp.2023.112428) — Journal of Computational Physics
+- 2023: [An enrichment approach for enhancing the expressivity of neural operators with applications to seismology](http://arxiv.org/abs/2306.04096) — arXiv (Cornell University)
+- 2023: [Analysis of biologically plausible neuron models for regression with spiking neural networks](http://arxiv.org/abs/2401.00369) — arXiv (Cornell University)
+- 2023: [Artificial intelligence velocimetry reveals in vivo flow rates, pressure gradients, and shear stresses in murine perivascular flows](https://doi.org/10.1073/pnas.2217744120) — Proceedings of the National Academy of Sciences
+- 2023: [Artificial to Spiking Neural Networks Conversion for Scientific Machine Learning](http://arxiv.org/abs/2308.16372) — arXiv (Cornell University)
+- 2023: [Augmented Physics-Informed Neural Networks (APINNs): A gating network-based soft domain decomposition methodology](https://doi.org/10.1016/j.engappai.2023.107183) — Engineering Applications of Artificial Intelligence
+- 2023: [Bi-Orthogonal fPINN: A Physics-Informed Neural Network Method for Solving Time-Dependent Stochastic Fractional PDEs](https://doi.org/10.4208/cicp.oa-2023-0075) — Communications in Computational Physics
+- 2023: [Circulating cellular clusters are associated with thrombotic complications and clinical outcomes in COVID-19](https://doi.org/10.1016/j.isci.2023.107202) — iScience
+- 2023: [DON-LSTM: Multi-Resolution Learning with DeepONets and Long Short-Term Memory Neural Networks](http://arxiv.org/abs/2310.02491) — arXiv (Cornell University)
+- 2023: [DYNAMIC SPREADING AND INFILTRATION OF A MOLTEN SAND DROPLET ON A POROUS SURFACE](https://doi.org/10.1615/tfec2023.mnm.045977) — Proceeding of Second Thermal and Fluids Engineering  Conference
+- 2023: [Deep neural operators as accurate surrogates for shape optimization](https://doi.org/10.1016/j.engappai.2023.107615) — Engineering Applications of Artificial Intelligence
+- 2023: [Deep neural operators can predict the real-time response of floating offshore structures under irregular waves](https://doi.org/10.1016/j.compstruc.2023.107228) — Computers & Structures
+- 2023: [Deep reinforcement transfer learning of active control for bluff body flows at high Reynolds number](https://doi.org/10.1017/jfm.2023.637) — Journal of Fluid Mechanics
+- 2023: [Discovering a reaction–diffusion model for Alzheimer’s disease by combining PINNs with symbolic regression](https://doi.org/10.1016/j.cma.2023.116647) — Computer Methods in Applied Mechanics and Engineering
+- 2023: [ERROR ESTIMATES OF RESIDUAL MINIMIZATION USING NEURAL NETWORKS FOR LINEAR PDES](https://doi.org/10.1615/jmachlearnmodelcomput.2023050411) — Journal of Machine Learning for Modeling and Computing
+- 2023: [En-DeepONet: An enrichment approach for enhancing the expressivity of neural operators with applications to seismology](https://doi.org/10.1016/j.cma.2023.116681) — Computer Methods in Applied Mechanics and Engineering
+- 2023: [HOW IMPORTANT ARE ACTIVATION FUNCTIONS IN REGRESSION AND CLASSIFICATION? A SURVEY, PERFORMANCE COMPARISON, AND FUTURE DIRECTIONS](https://doi.org/10.1615/jmachlearnmodelcomput.2023047367) — Journal of Machine Learning for Modeling and Computing
+- 2023: [High-order methods for hypersonic flows with strong shocks and real chemistry](https://doi.org/10.1016/j.jcp.2023.112310) — Journal of Computational Physics
+- 2023: [In silico and in vitro study of the adhesion dynamics of erythrophagocytosis in sickle cell disease](https://doi.org/10.1016/j.bpj.2023.05.022) — Biophysical Journal
+- 2023: [Instability-wave prediction in hypersonic boundary layers with physics-informed neural operators](https://doi.org/10.1016/j.jocs.2023.102120) — Journal of Computational Science
+- 2023: [Introducing Barlow Twins deep operator networks as a proxy for geologic carbon storage](http://doi.org/10.2172/2431224) — venue unavailable
+- 2023: [LNO: Laplace Neural Operator for Solving Differential Equations](http://arxiv.org/abs/2303.10528) — arXiv (Cornell University)
+- 2023: [Learning Stiff Chemical Kinetics Using Extended Deep Neural Operators](https://doi.org/10.2139/ssrn.4545863) — SSRN Electronic Journal
+- 2023: [Learning bias corrections for climate models using deep neural operators](http://arxiv.org/abs/2302.03173) — arXiv (Cornell University)
+- 2023: [Long-term Prediction of Severe Hypoglycemia in Type 2 Diabetes Based on Multi-view Co-training](http://dx.doi.org/10.1101/2023.08.08.23293518) — medRxiv
+- 2023: [MYCRUNCHGPT: A LLM ASSISTED FRAMEWORK FOR SCIENTIFIC MACHINE LEARNING](https://doi.org/10.1615/jmachlearnmodelcomput.2023049518) — Journal of Machine Learning for Modeling and Computing
+- 2023: [Mechanical Characterization and Inverse Design of Stochastic Architected Metamaterials Using Neural Operators](http://arxiv.org/abs/2311.13812) — arXiv (Cornell University)
+- 2023: [Microfluidic study of retention and elimination of abnormal red blood cells by human spleen with implications for sickle cell disease](https://doi.org/10.1073/pnas.2217607120) — Proceedings of the National Academy of Sciences
+- 2023: [Multifidelity deep operator networks for data-driven and physics-informed problems](https://doi.org/10.1016/j.jcp.2023.112462) — Journal of Computational Physics
+- 2023: [MyCrunchGPT: A chatGPT assisted framework for scientific machine learning](http://arxiv.org/abs/2306.15551) — arXiv (Cornell University)
+- 2023: [On the geometry transferability of the hybrid iterative numerical solver for differential equations](https://doi.org/10.1007/s00466-023-02271-5) — Computational Mechanics
+- 2023: [On the influence of over-parameterization in manifold based surrogates and deep neural operators](https://doi.org/10.1016/j.jcp.2023.112008) — Journal of Computational Physics
+- 2023: [Physics-Informed Deep Neural Operator Networks](https://doi.org/10.1007/978-3-031-36644-4_6) — Computational methods in engineering & the sciences
+- 2023: [Physics-informed neural networks for predicting gas flow dynamics and unknown parameters in diesel engines](https://doi.org/10.1038/s41598-023-39989-4) — Scientific Reports
+- 2023: [Real-time prediction of gas flow dynamics in diesel engines using a deep neural operator framework](https://doi.org/10.1007/s10489-023-05178-z) — Applied Intelligence
+- 2023: [Reliable Extrapolation of Deep Neural Operators Informed by Physics or Sparse Observations](https://doi.org/10.1016/j.cma.2023.116064) — Computer Methods in Applied Mechanics and Engineering
+- 2023: [Residual-Based Attention in Pinns](https://doi.org/10.2139/ssrn.4586276) — SSRN Electronic Journal
+- 2023: [Systems Biology: Identifiability Analysis and Parameter Identification via Systems-Biology-Informed Neural Networks](https://doi.org/10.1007/978-1-0716-3008-2_4) — Methods in molecular biology
+- 2023: [Uncertainty quantification in scientific machine learning: Methods, metrics, and comparisons](https://doi.org/10.1016/j.jcp.2022.111902) — Journal of Computational Physics
+- 2022: [A comprehensive and fair comparison of two neural operators (with practical extensions) based on FAIR data](https://doi.org/10.1016/j.cma.2022.114778) — Computer Methods in Applied Mechanics and Engineering
+- 2022: [A physics-informed variational DeepONet for predicting crack path in quasi-brittle materials](https://doi.org/10.1016/j.cma.2022.114587) — Computer Methods in Applied Mechanics and Engineering
+- 2022: [A spectral method for stochastic fractional PDEs using dynamically-orthogonal/bi-orthogonal decomposition](https://doi.org/10.1016/j.jcp.2022.111213) — Journal of Computational Physics
+- 2022: [AOSLO-net: A Deep Learning-Based Method for Automatic Segmentation of Retinal Microaneurysms From Adaptive Optics Scanning Laser Ophthalmoscopy Images](https://doi.org/10.1167/tvst.11.8.7) — Translational Vision Science & Technology
+- 2022: [Accelerating Gradient Descent and Adam Via Fractional Gradients](https://doi.org/10.1016/j.neunet.2023.01.002) — Neural Networks
+- 2022: [Analyses of internal structures and defects in materials using physics-informed neural networks](https://doi.org/10.1126/sciadv.abk0644) — Science Advances
+- 2022: [Approximation rates of DeepONets for learning operators arising from advection–diffusion equations](https://doi.org/10.1016/j.neunet.2022.06.019) — Neural Networks
+- 2022: [Bayesian Physics Informed Neural Networks for real-world nonlinear dynamical systems](https://doi.org/10.1016/j.cma.2022.115346) — Computer Methods in Applied Mechanics and Engineering
+- 2022: [Circulating cell clusters aggravate the hemorheological abnormalities in COVID-19](https://doi.org/10.1016/j.bpj.2022.08.031) — Biophysical Journal
+- 2022: [Computational investigation of blood cell transport in retinal microaneurysms](https://doi.org/10.1371/journal.pcbi.1009728) — PLoS Computational Biology
+- 2022: [Convergence analysis of the time-stepping numerical methods for time-fractional nonlinear subdiffusion equations](https://doi.org/10.1007/s13540-022-00022-6) — Fractional Calculus and Applied Analysis
+- 2022: [Deep learning of inverse water waves problems using multi-fidelity data: Application to Serre–Green–Naghdi equations](https://doi.org/10.1016/j.oceaneng.2022.110775) — Ocean Engineering
+- 2022: [Deep transfer operator learning for partial differential equations under conditional shift](https://doi.org/10.1038/s42256-022-00569-2) — Nature Machine Intelligence
+- 2022: [Discovering and forecasting extreme events via active learning in neural operators](https://doi.org/10.1038/s43588-022-00376-0) — Nature Computational Science
+- 2022: [DynG2G: An Efficient Stochastic Graph Embedding Method for Temporal Graphs](https://doi.org/10.1109/tnnls.2022.3178706) — IEEE Transactions on Neural Networks and Learning Systems
+- 2022: [Efficient and Accurate Numerical Methods Using the Accelerated Spectral Deferred Correction for Solving Fractional Differential Equations](https://doi.org/10.4208/nmtma.oa-2022-0012s) — Numerical Mathematics Theory Methods and Applications
+- 2022: [Error estimates for DeepONets: a deep learning framework in infinite dimensions](https://doi.org/10.1093/imatrm/tnac001) — Transactions of Mathematics and Its Applications
+- 2022: [Fractional Buffer Layers: Absorbing Boundary Conditions for Wave Propagation](https://doi.org/10.4208/cicp.oa-2021-0063) — Communications in Computational Physics
+- 2022: [Fractional SEIR model and data-driven predictions of COVID-19 dynamics of Omicron variant](https://doi.org/10.1063/5.0099450) — Chaos An Interdisciplinary Journal of Nonlinear Science
+- 2022: [G2Φnet: Relating genotype and biomechanical phenotype of tissues with deep learning](https://doi.org/10.1371/journal.pcbi.1010660) — PLoS Computational Biology
+- 2022: [GFINNs: GENERIC formalism informed neural networks for deterministic and stochastic dynamical systems](https://doi.org/10.1098/rsta.2021.0207) — Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2022: [Generative Ensemble Regression: Learning Particle Dynamics from Observations of Ensembles with Physics-informed Deep Generative Models](https://doi.org/10.1137/21m1413018) — SIAM Journal on Scientific Computing
+- 2022: [Gradient-enhanced physics-informed neural networks for forward and inverse PDE problems](https://doi.org/10.1016/j.cma.2022.114823) — Computer Methods in Applied Mechanics and Engineering
+- 2022: [Interfacing finite elements with deep neural operators for fast multiscale modeling of mechanics problems](https://doi.org/10.1016/j.cma.2022.115027) — Computer Methods in Applied Mechanics and Engineering
+- 2022: [Learning Poisson Systems and Trajectories of Autonomous Systems via Poisson Neural Networks](https://doi.org/10.1109/tnnls.2022.3148734) — IEEE Transactions on Neural Networks and Learning Systems
+- 2022: [Learning functional priors and posteriors from data and physics](https://doi.org/10.1016/j.jcp.2022.111073) — Journal of Computational Physics
+- 2022: [Learning two-phase microstructure evolution using neural operators and autoencoder architectures](https://doi.org/10.1038/s41524-022-00876-7) — npj Computational Materials
+- 2022: [Meta-learning PINN loss functions](https://doi.org/10.1016/j.jcp.2022.111121) — Journal of Computational Physics
+- 2022: [Multiphysics and multiscale modeling of microthrombosis in COVID-19](https://doi.org/10.1371/journal.pcbi.1009892) — PLoS Computational Biology
+- 2022: [Neural operator learning of heterogeneous mechanobiological insults contributing to aortic aneurysms](https://doi.org/10.1098/rsif.2022.0410) — Journal of The Royal Society Interface
+- 2022: [Neural operator prediction of linear instability waves in high-speed boundary layers](https://doi.org/10.1016/j.jcp.2022.111793) — Journal of Computational Physics
+- 2022: [Physics-Informed Neural Networks for Inverse Problems in Supersonic Flows](https://doi.org/10.1016/j.jcp.2022.111402) — Journal of Computational Physics
+- 2022: [Physics‐Informed Neural Networks (PINNs) for Wave Propagation and Full Waveform Inversions](https://doi.org/10.1029/2021jb023120) — Journal of Geophysical Research Solid Earth
+- 2022: [Quantifying the dynamic spreading of a molten sand droplet using multiphase mesoscopic simulations](https://doi.org/10.1103/physrevfluids.7.103602) — Physical Review Fluids
+- 2022: [Scalable algorithms for physics-informed neural and graph networks](https://doi.org/10.1017/dce.2022.24) — Data-Centric Engineering
+- 2022: [Simulating progressive intramural damage leading to aortic dissection using DeepONet: an operator–regression neural network](https://doi.org/10.1098/rsif.2021.0670) — Journal of The Royal Society Interface
+- 2022: [SympOCnet: Solving optimal control problems with applications to high-dimensional multi-agent path planning problems](http://arxiv.org/abs/2201.05475) — arXiv (Cornell University)
+- 2022: [Theory and simulation of electrokinetic fluctuations in electrolyte solutions at the mesoscale](https://doi.org/10.1017/jfm.2022.377) — Journal of Fluid Mechanics
+- 2022: [When Do Extended Physics-Informed Neural Networks (XPINNs) Improve Generalization?](https://doi.org/10.1137/21m1447039) — SIAM Journal on Scientific Computing
+- 2021: [A Physics-Informed Neural Network for Quantifying the Microstructural Properties of Polycrystalline Nickel Using Ultrasound Data: A promising approach for solving inverse problems](https://doi.org/10.1109/msp.2021.3118904) — IEEE Signal Processing Magazine
+- 2021: [A comprehensive and fair comparison of two neural operators (with practical extensions) based on $\mathrm{FAIR}$ data](http://arxiv.org/abs/2111.05512) — arXiv (Cornell University)
+- 2021: [A fast multi-fidelity method with uncertainty quantification for complex data correlations: Application to vortex-induced vibrations of marine risers](https://doi.org/10.1016/j.cma.2021.114212) — Computer Methods in Applied Mechanics and Engineering
+- 2021: [A large-eddy simulation study on the similarity between free vibrations of a flexible cylinder and forced vibrations of a rigid cylinder](https://doi.org/10.1016/j.jfluidstructs.2021.103223) — Journal of Fluids and Structures
+- 2021: [A phase-field method for boiling heat transfer](https://doi.org/10.1016/j.jcp.2021.110239) — Journal of Computational Physics
+- 2021: [A seamless multiscale operator neural network for inferring bubble dynamics](https://doi.org/10.1017/jfm.2021.866) — Journal of Fluid Mechanics
+- 2021: [AOSLO-net: A deep learning-based method for automatic segmentation of retinal microaneurysms from adaptive optics scanning laser ophthalmoscope images](http://arxiv.org/abs/2106.02800) — arXiv (Cornell University)
+- 2021: [An integrated framework for building trustworthy data-driven epidemiological models: Application to the COVID-19 outbreak in New York City](https://doi.org/10.1371/journal.pcbi.1009334) — PLoS Computational Biology
+- 2021: [Artificial intelligence velocimetry and microaneurysm-on-a-chip for three-dimensional analysis of blood flow in physiology and disease](https://doi.org/10.1073/pnas.2100697118) — Proceedings of the National Academy of Sciences
+- 2021: [Computational modeling of biomechanics and biorheology of heated red blood cells](https://doi.org/10.1016/j.bpj.2021.09.038) — Biophysical Journal
+- 2021: [Data-driven physics-informed constitutive metamodeling of complex fluids: A multifidelity neural network (MFNN) framework](https://doi.org/10.1122/8.0000138) — Journal of Rheology
+- 2021: [Deep Kronecker neural networks: A general framework for neural networks with adaptive activation functions](https://doi.org/10.1016/j.neucom.2021.10.036) — Neurocomputing
+- 2021: [Deep transfer learning and data augmentation improve glucose levels prediction in type 2 diabetes patients](https://doi.org/10.1038/s41746-021-00480-x) — npj Digital Medicine
+- 2021: [DeepM&Mnet for hypersonics: Predicting the coupled flow and finite-rate chemistry behind a normal shock using neural-network approximation of operators](http://arxiv.org/abs/2011.03349) — arXiv (Cornell University)
+- 2021: [DeepM&Mnet: Inferring the electroconvection multiphysics fields based on operator approximation by neural networks](https://doi.org/10.1016/j.jcp.2021.110296) — Journal of Computational Physics
+- 2021: [DeepONet prediction of linear instability waves in high-speed boundary layers](http://arxiv.org/abs/2105.08697) — arXiv (Cornell University)
+- 2021: [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://doi.org/10.1137/19m1274067) — SIAM Review
+- 2021: [Flow over an espresso cup: inferring 3-D velocity and pressure fields from tomographic background oriented Schlieren via physics-informed neural networks](https://doi.org/10.1017/jfm.2021.135) — Journal of Fluid Mechanics
+- 2021: [Fluid-structure interactions in a flexible pipe conveying two-phase flow](https://doi.org/10.1016/j.ijmultiphaseflow.2021.103667) — International Journal of Multiphase Flow
+- 2021: [Forecasting solar-thermal systems performance under transient operation using a data-driven machine learning approach based on the deep operator network architecture](https://doi.org/10.1016/j.enconman.2021.115063) — Energy Conversion and Management
+- 2021: [From Data to Assessment Models, Demonstrated through a Digital Twin of Marine Risers](https://doi.org/10.4043/30985-ms) — Offshore Technology Conference
+- 2021: [How the spleen reshapes and retains young and old red blood cells: A computational investigation](https://doi.org/10.1371/journal.pcbi.1009516) — PLoS Computational Biology
+- 2021: [Identifiability and predictability of integer- and fractional-order epidemiological models using physics-informed neural networks](https://doi.org/10.1038/s43588-021-00158-0) — Nature Computational Science
+- 2021: [In silico biophysics and hemorheology of blood hyperviscosity syndrome](https://doi.org/10.1016/j.bpj.2021.05.013) — Biophysical Journal
+- 2021: [Integrating blood cell mechanics, platelet adhesive dynamics and coagulation cascade for modelling thrombus formation in normal and diabetic blood](https://doi.org/10.1098/rsif.2020.0834) — Journal of The Royal Society Interface
+- 2021: [Learning functionals via LSTM neural networks for predicting vessel dynamics in extreme sea states](https://doi.org/10.1098/rspa.2019.0897) — Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2021: [Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators](https://doi.org/10.1038/s42256-021-00302-5) — Nature Machine Intelligence
+- 2021: [Measure-conditional Discriminator with Stationary Optimum for GANs and Statistical Distance Surrogates](http://arxiv.org/abs/2101.06802) — arXiv (Cornell University)
+- 2021: [Multi-fidelity Bayesian neural networks: Algorithms and applications](https://doi.org/10.1016/j.jcp.2021.110361) — Journal of Computational Physics
+- 2021: [Multiscale parareal algorithm for long-time mesoscopic simulations of microvascular blood flow in zebrafish](https://doi.org/10.1007/s00466-021-02062-w) — Computational Mechanics
+- 2021: [Operator learning for predicting multiscale bubble growth dynamics](https://doi.org/10.1063/5.0041203) — The Journal of Chemical Physics
+- 2021: [Parallel physics-informed neural networks via domain decomposition](https://doi.org/10.1016/j.jcp.2021.110683) — Journal of Computational Physics
+- 2021: [Physics-Informed Learning for Predictive Multi-Scale Modeling of Water Cycle and Extreme Events](https://doi.org/10.2172/1769761) — venue unavailable
+- 2021: [Physics-Informed Neural Networks for Heat Transfer Problems](https://doi.org/10.1115/1.4050542) — ASME Journal of Heat and Mass Transfer
+- 2021: [Physics-informed machine learning](https://doi.org/10.1038/s42254-021-00314-5) — Nature Reviews Physics
+- 2021: [Physics-informed neural networks (PINNs) for fluid mechanics: a review](https://doi.org/10.1007/s10409-021-01148-1) — Acta Mechanica Sinica
+- 2021: [Physics-informed neural networks for solving forward and inverse flow problems via the Boltzmann-BGK formulation](http://arxiv.org/abs/2010.09147) — arXiv (Cornell University)
+- 2021: [Solving Inverse Stochastic Problems from Discrete Particle Observations Using the Fokker--Planck Equation and Physics-Informed Neural Networks](https://doi.org/10.1137/20m1360153) — SIAM Journal on Scientific Computing
+- 2021: [Towards a Unified theory of Fractional and Nonlocal Vector Calculus](https://doi.org/10.1515/fca-2021-0057) — Fractional Calculus and Applied Analysis
+- 2021: [Two-point stress–strain-rate correlation structure and non-local eddy viscosity in turbulent flows](https://doi.org/10.1017/jfm.2020.977) — Journal of Fluid Mechanics
+- 2021: [Variable-Order Fractional Models for Wall-Bounded Turbulent Flows](https://doi.org/10.3390/e23060782) — Entropy
+- 2021: [nn-PINNs: Non-Newtonian physics-informed neural networks for complex fluid modeling](https://doi.org/10.1039/d1sm01298c) — Soft Matter
+- 2020: [A Multifidelity Framework and Uncertainty Quantification for Sea Surface Temperature in the Massachusetts and Cape Cod Bays](https://doi.org/10.1029/2019ea000954) — Earth and Space Science
+- 2020: [A Phase Field Method for Numerical Simulation of Boiling Heat Transfer](https://doi.org/10.1115/fedsm2020-20176) — venue unavailable
+- 2020: [A Unified Theory of Fractional Nonlocal and Weighted Nonlocal Vector Calculus](https://doi.org/10.2172/1618398) — venue unavailable
+- 2020: [A fast solver for spectral elements applied to fractional differential equations using hierarchical matrix approximation](https://doi.org/10.1016/j.cma.2020.113053) — Computer Methods in Applied Mechanics and Engineering
+- 2020: [A three-dimensional phase-field model for multiscale modeling of thrombus biomechanics in blood vessels](https://doi.org/10.1371/journal.pcbi.1007709) — PLoS Computational Biology
+- 2020: [Active- and transfer-learning applied to microscale-macroscale coupling to simulate viscoelastic flows](https://doi.org/10.1016/j.jcp.2020.110069) — Journal of Computational Physics
+- 2020: [An open-source parallel code for computing the spectral fractional Laplacian on 3D complex geometry domains](https://doi.org/10.1016/j.cpc.2020.107695) — Computer Physics Communications
+- 2020: [B-PINNs: Bayesian physics-informed neural networks for forward and inverse PDE problems with noisy data](https://doi.org/10.1016/j.jcp.2020.109913) — Journal of Computational Physics
+- 2020: [Conservative physics-informed neural networks on discrete domains for conservation laws: Applications to forward and inverse problems](https://doi.org/10.1016/j.cma.2020.113028) — Computer Methods in Applied Mechanics and Engineering
+- 2020: [Controlled release of entrapped nanoparticles from thermoresponsive hydrogels with tunable network characteristics](https://doi.org/10.1039/d0sm00207k) — Soft Matter
+- 2020: [Dying ReLU and Initialization: Theory and Numerical Examples](https://doi.org/10.4208/cicp.oa-2020-0165) — Communications in Computational Physics
+- 2020: [Extended Physics-Informed Neural Networks (XPINNs): A Generalized Space-Time Domain Decomposition Based Deep Learning Framework for Nonlinear Partial Differential Equations](https://doi.org/10.4208/cicp.oa-2020-0164) — Communications in Computational Physics
+- 2020: [Extraction of mechanical properties of materials through deep learning from instrumented indentation](https://doi.org/10.1073/pnas.1922210117) — Proceedings of the National Academy of Sciences
+- 2020: [Heat Transfer Prediction With Unknown Thermal Boundary Conditions Using Physics-Informed Neural Networks](https://doi.org/10.1115/fedsm2020-20159) — venue unavailable
+- 2020: [Hidden fluid mechanics: Learning velocity and pressure fields from flow visualizations](https://doi.org/10.1126/science.aaw4741) — Science
+- 2020: [Learning and meta-learning of stochastic advection–diffusion–reaction systems from sparse measurements](https://doi.org/10.1017/s0956792520000169) — European Journal of Applied Mathematics
+- 2020: [Learning in Modal Space: Solving Time-Dependent Stochastic PDEs Using Physics-Informed Neural Networks](https://doi.org/10.1137/19m1260141) — SIAM Journal on Scientific Computing
+- 2020: [Locally adaptive activation functions with slope recovery for deep and physics-informed neural networks](https://doi.org/10.1098/rspa.2020.0334) — Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2020: [Multiscale Modeling Meets Machine Learning: What Can We Learn?](https://doi.org/10.1007/s11831-020-09405-5) — Archives of Computational Methods in Engineering
+- 2020: [Multiscale Modeling of Diseases: Overview](https://doi.org/10.1007/978-3-319-44680-6_62) — Springer eBooks
+- 2020: [NSFnets (Navier-Stokes flow nets): Physics-informed neural networks for the incompressible Navier-Stokes equations](https://doi.org/10.1016/j.jcp.2020.109951) — Journal of Computational Physics
+- 2020: [Non-invasive inference of thrombus material properties with physics-informed neural networks](https://doi.org/10.1016/j.cma.2020.113603) — Computer Methods in Applied Mechanics and Engineering
+- 2020: [Nonlocal Physics-Informed Neural Networks - A Unified Theoretical and Computational Framework for Nonlocal Models.](https://www.osti.gov/servlets/purl/1772713) — OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)
+- 2020: [On the Convergence of Physics Informed Neural Networks for Linear Second-Order Elliptic and Parabolic Type PDEs](https://doi.org/10.4208/cicp.oa-2020-0193) — Communications in Computational Physics
+- 2020: [PPINN: Parareal physics-informed neural network for time-dependent PDEs](https://doi.org/10.1016/j.cma.2020.113250) — Computer Methods in Applied Mechanics and Engineering
+- 2020: [Physics-Informed Generative Adversarial Networks for Stochastic Differential Equations](https://doi.org/10.1137/18m1225409) — SIAM Journal on Scientific Computing
+- 2020: [Physics-Informed Learning Machines for Partial Differential Equations: Gaussian Processes Versus Neural Networks](https://doi.org/10.1007/978-3-030-44992-6_14) — Nonlinear systems and complexity
+- 2020: [Physics-Informed Neural Network for Ultrasound Nondestructive Quantification of Surface Breaking Cracks](https://doi.org/10.1007/s10921-020-00705-1) — Journal of Nondestructive Evaluation
+- 2020: [Physics-Informed Neural Networks for Nonhomogeneous Material Identification in Elasticity Imaging](http://arxiv.org/abs/2009.04525) — arXiv (Cornell University)
+- 2020: [Physics-informed semantic inpainting: Application to geostatistical modeling](https://doi.org/10.1016/j.jcp.2020.109676) — Journal of Computational Physics
+- 2020: [Potential Flow Generator With L 2 Optimal Transport Regularity for Generative Models](https://doi.org/10.1109/tnnls.2020.3028042) — IEEE Transactions on Neural Networks and Learning Systems
+- 2020: [Predictive modelling of thrombus formation in diabetic retinal microaneurysms](https://doi.org/10.1098/rsos.201102) — Royal Society Open Science
+- 2020: [Quantifying Fibrinogen-Dependent Aggregation of Red Blood Cells in Type 2 Diabetes Mellitus](https://doi.org/10.1016/j.bpj.2020.07.026) — Biophysical Journal
+- 2020: [Quantifying the generalization error in deep learning in terms of data distribution and neural network smoothness](http://arxiv.org/abs/1905.11427) — arXiv (Cornell University)
+- 2020: [Reinforcement learning for bluff body active flow control in experiments and simulations](https://doi.org/10.1073/pnas.2004939117) — Proceedings of the National Academy of Sciences
+- 2020: [SympNets: Intrinsic structure-preserving symplectic networks for identifying Hamiltonian systems](https://doi.org/10.1016/j.neunet.2020.08.017) — Neural Networks
+- 2020: [Systems biology informed deep learning for inferring parameters and hidden dynamics](https://doi.org/10.1371/journal.pcbi.1007575) — PLoS Computational Biology
+- 2020: [TRAINABILITY OF ReLU NETWORKS AND DATA-DEPENDENT INITIALIZATION](https://doi.org/10.1615/jmachlearnmodelcomput.2020034126) — Journal of Machine Learning for Modeling and Computing
+- 2020: [hp-VPINNs: Variational physics-informed neural networks with domain decomposition](https://doi.org/10.1016/j.cma.2020.113547) — Computer Methods in Applied Mechanics and Engineering
+- 2020: [nPINNs: nonlocal Physics-Informed Neural Networks for a parametrized nonlocal universal Laplacian operator. Algorithms and Applications](https://doi.org/10.2172/1614899) — venue unavailable
+- 2019: [A composite neural network that learns from multi-fidelity data: Application to function approximation and inverse PDE problems](https://doi.org/10.1016/j.jcp.2019.109020) — Journal of Computational Physics
+- 2019: [A computational mechanics special issue on: data-driven modeling and simulation—theory, methods, and applications](https://doi.org/10.1007/s00466-019-01741-z) — Computational Mechanics
+- 2019: [A robotic Intelligent Towing Tank for learning complex fluid-structure dynamics](https://doi.org/10.1126/scirobotics.aay5063) — Science Robotics
+- 2019: [A stabilized phase-field method for two-phase flow at high Reynolds number and large density/viscosity ratio](https://doi.org/10.1016/j.jcp.2019.07.031) — Journal of Computational Physics
+- 2019: [A stabilized semi-implicit Fourier spectral method for nonlinear space-fractional reaction-diffusion equations](https://doi.org/10.1016/j.jcp.2019.109141) — Journal of Computational Physics
+- 2019: [Adaptive activation functions accelerate convergence in deep and physics-informed neural networks](https://doi.org/10.1016/j.jcp.2019.109136) — Journal of Computational Physics
+- 2019: [Concurrent coupling of atomistic simulation and mesoscopic hydrodynamics for flows over soft multi-functional surfaces](https://doi.org/10.1039/c8sm02170h) — Soft Matter
+- 2019: [Density-dependent finite system-size effects in equilibrium molecular dynamics estimation of shear viscosity: Hydrodynamic and configurational study](https://doi.org/10.1063/1.5113751) — The Journal of Chemical Physics
+- 2019: [Discovering a universal variable-order fractional model for turbulent Couette flow using a physics-informed neural network.](https://doi.org/10.1515/fca-2019-0086) — Fractional Calculus and Applied Analysis
+- 2019: [Efficient Multistep Methods for Tempered Fractional Calculus: Algorithms and Simulations](https://doi.org/10.1137/18m1230153) — SIAM Journal on Scientific Computing
+- 2019: [Fractional Gray–Scott model: Well-posedness, discretization, and simulations](https://doi.org/10.1016/j.cma.2019.01.002) — Computer Methods in Applied Mechanics and Engineering
+- 2019: [Highly-scalable, Physics-Informed GANs for Learning Solutions of Stochastic PDEs](https://doi.org/10.1109/dls49591.2019.00006) — venue unavailable
+- 2019: [Integrating machine learning and multiscale modeling—perspectives, challenges, and opportunities in the biological, biomedical, and behavioral sciences](https://doi.org/10.1038/s41746-019-0193-y) — npj Digital Medicine
+- 2019: [Linking Gaussian process regression with data-driven manifold embeddings for nonlinear data fusion](https://doi.org/10.1098/rsfs.2018.0083) — Interface Focus
+- 2019: [Mapping the properties of the vortex-induced vibrations of flexible cylinders in uniform oncoming flow](https://doi.org/10.1017/jfm.2019.738) — Journal of Fluid Mechanics
+- 2019: [Multi-domain spectral collocation method for variable-order nonlinear fractional differential equations](https://doi.org/10.1016/j.cma.2019.01.040) — Computer Methods in Applied Mechanics and Engineering
+- 2019: [Near-Wall Turbulence in a Localized Puff in a Pipe](https://doi.org/10.1007/978-3-030-22196-6_3) — Springer proceedings in physics
+- 2019: [Neural-net-induced Gaussian process regression for function approximation and PDE solution](https://doi.org/10.1016/j.jcp.2019.01.045) — Journal of Computational Physics
+- 2019: [Nonlocal Flocking Dynamics: Learning the Fractional Order of PDEs from Particle Simulations](https://doi.org/10.1007/s42967-019-00031-y) — Communications on Applied Mathematics and Computation
+- 2019: [One-dimensional modeling of fractional flow reserve in coronary artery disease: Uncertainty quantification and Bayesian optimization](https://doi.org/10.1016/j.cma.2019.05.005) — Computer Methods in Applied Mechanics and Engineering
+- 2019: [Parametric Gaussian process regression for big data](https://doi.org/10.1007/s00466-019-01711-5) — Computational Mechanics
+- 2019: [Physics-informed neural networks for high-speed flows](https://doi.org/10.1016/j.cma.2019.112789) — Computer Methods in Applied Mechanics and Engineering
+- 2019: [Quantifying total uncertainty in physics-informed neural networks for solving forward and inverse stochastic problems](https://doi.org/10.1016/j.jcp.2019.07.048) — Journal of Computational Physics
+- 2019: [Quantitative prediction of erythrocyte sickling for the development of advanced sickle cell therapies](https://doi.org/10.1126/sciadv.aax3905) — Science Advances
+- 2019: [Self-Cleaning of Hydrophobic Rough Surfaces by Coalescence-Induced Wetting Transition](https://doi.org/10.1021/acs.langmuir.8b03664) — Langmuir
+- 2019: [Supervised parallel-in-time algorithm for long-time Lagrangian simulations of stochastic dynamics: Application to hydrodynamics](https://doi.org/10.1016/j.jcp.2019.05.016) — Journal of Computational Physics
+- 2019: [Turbulence in a Localized Puff in a Pipe](https://doi.org/10.1007/s10494-018-0002-8) — Flow Turbulence and Combustion
+- 2019: [What is the fractional Laplacian? A comparative review with new results](https://doi.org/10.1016/j.jcp.2019.109009) — Journal of Computational Physics
+- 2018: [A New Class of Semi-Implicit Methods with Linear Complexity for Nonlinear Fractional Differential Equations](https://doi.org/10.1137/18m1168169) — SIAM Journal on Scientific Computing
+- 2018: [A fast solver for spectral element approximation applied to fractional differential equations using hierarchical matrix approximation](https://arxiv.org/abs/1808.02937) — arXiv (Cornell University)
+- 2018: [A partitioned coupling framework for peridynamics and classical theory: Analysis and simulations](https://doi.org/10.1016/j.cma.2018.06.008) — Computer Methods in Applied Mechanics and Engineering
+- 2018: [A probabilistic framework for multidisciplinary design: Application to the hydrostructural optimization of supercavitating hydrofoils](https://doi.org/10.1002/nme.5923) — International Journal for Numerical Methods in Engineering
+- 2018: [A spectral-element/Fourier smoothed profile method for large-eddy simulations of complex VIV problems](https://doi.org/10.1016/j.compfluid.2018.06.022) — Computers & Fluids
+- 2018: [Active learning of constitutive relation from mesoscopic dynamics for macroscopic modeling of non-Newtonian flows](https://doi.org/10.1016/j.jcp.2018.02.039) — Journal of Computational Physics
+- 2018: [An atomistic fingerprint algorithm for learning ab initio molecular force fields](https://doi.org/10.1063/1.5008630) — The Journal of Chemical Physics
+- 2018: [An entropy-viscosity large eddy simulation study of turbulent flow in a flexible pipe](https://doi.org/10.1017/jfm.2018.808) — Journal of Fluid Mechanics
+- 2018: [Analytical and Computational Studies of Correlations of Hydrodynamic Fluctuations in Shear Flow](https://doi.org/10.4208/cicp.oa-2017-0051) — Communications in Computational Physics
+- 2018: [Bi-directional coupling between a PDE-domain and an adjacent Data-domain equipped with multi-fidelity sensors](https://doi.org/10.1016/j.jcp.2018.07.039) — Journal of Computational Physics
+- 2018: [Cytoskeleton Remodeling Induces Membrane Stiffness and Stability Changes of Maturing Reticulocytes](https://doi.org/10.1016/j.bpj.2018.03.004) — Biophysical Journal
+- 2018: [Data-driven Modeling of Hemodynamics and its Role on Thrombus Size and Shape in Aortic Dissections](https://doi.org/10.1038/s41598-018-20603-x) — Scientific Reports
+- 2018: [Deep learning of vortex-induced vibrations](https://doi.org/10.1017/jfm.2018.872) — Journal of Fluid Mechanics
+- 2018: [Fractional magneto-hydrodynamics: Algorithms and applications](https://doi.org/10.1016/j.jcp.2018.10.047) — Journal of Computational Physics
+- 2018: [Hidden Fluid Mechanics: A Navier-Stokes Informed Deep Learning Framework for Assimilating Flow Visualization Data](http://arxiv.org/abs/1808.04327) — arXiv (Cornell University)
+- 2018: [Improving SWATH Seakeeping Performance using Multi-Fidelity Gaussian Process and Bayesian Optimization](https://doi.org/10.5957/josr.11170069) — Journal of Ship Research
+- 2018: [Mechanics of diseased red blood cells in human spleen and consequences for hereditary blood disorders](https://doi.org/10.1073/pnas.1806501115) — Proceedings of the National Academy of Sciences
+- 2018: [Modeling Mesoscale Processes of Scalable Synthesis Final Scientific/Technical Report](https://doi.org/10.2172/1418821) — venue unavailable
+- 2018: [Molecular hydrodynamics: Vortex formation and sound wave propagation](https://doi.org/10.1063/1.5011992) — The Journal of Chemical Physics
+- 2018: [Moving toward realistic models](https://doi.org/10.1016/j.plrev.2018.06.012) — Physics of Life Reviews
+- 2018: [Multi-Disciplinary Risk-Adaptive Design of Super-Cavitating Hydrofoil](https://doi.org/10.2514/6.2018-1177) — AIAA Non-Deterministic Approaches Conference
+- 2018: [Multistep Neural Networks for Data-driven Discovery of Nonlinear Dynamical Systems](https://arxiv.org/abs/1801.01236) — arXiv (Cornell University)
+- 2018: [Nature of intrinsic uncertainties in equilibrium molecular dynamics estimation of shear viscosity for simple and complex fluids](https://doi.org/10.1063/1.5035119) — The Journal of Chemical Physics
+- 2018: [Numerical Gaussian Processes for Time-Dependent and Nonlinear Partial Differential Equations](https://doi.org/10.1137/17m1120762) — SIAM Journal on Scientific Computing
+- 2018: [Omics, big data and machine learning as tools to propel understanding of biological mechanisms and to discover novel diagnostics and therapeutics](https://doi.org/10.1016/j.metabol.2018.08.002) — Metabolism
+- 2018: [Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations](https://doi.org/10.1016/j.jcp.2018.10.045) — Journal of Computational Physics
+- 2018: [Publisher’s Note: “Construction of non-Markovian coarse-grained models employing the Mori–Zwanzig formalism and iterative Boltzmann inversion” \[J. Chem. Phys. 147, 244110 (2017)\]](https://doi.org/10.1063/1.5023012) — The Journal of Chemical Physics
+- 2018: [Quantifying Platelet Margination in Diabetic Blood Flow](https://doi.org/10.1016/j.bpj.2018.08.031) — Biophysical Journal
+- 2018: [Quantifying Shear-Induced Deformation and Detachment of Individual Adherent Sickle Red Blood Cells](https://doi.org/10.1016/j.bpj.2018.12.008) — Biophysical Journal
+- 2018: [Simultaneous polymerization and adhesion under hypoxia in sickle cell disease](https://doi.org/10.1073/pnas.1807405115) — Proceedings of the National Academy of Sciences
+- 2018: [Understanding the Twisted Structure of Amyloid Fibrils via Molecular Simulations](https://doi.org/10.1021/acs.jpcb.8b07255) — The Journal of Physical Chemistry B
+- 2017: [A General Shear-Dependent Model for Thrombus Formation](https://doi.org/10.1371/journal.pcbi.1005291) — PLoS Computational Biology
+- 2017: [A Petrov--Galerkin Spectral Method of Linear Complexity for Fractional Multiterm ODEs on the Half Line](https://doi.org/10.1137/17m1113060) — SIAM Journal on Scientific Computing
+- 2017: [A Petrov–Galerkin spectral element method for fractional elliptic problems](https://doi.org/10.1016/j.cma.2017.06.006) — Computer Methods in Applied Mechanics and Engineering
+- 2017: [A deep convolutional neural network for classification of red blood cells in sickle cell anemia](https://doi.org/10.1371/journal.pcbi.1005746) — PLoS Computational Biology
+- 2017: [A dissipative particle dynamics method for arbitrarily complex geometries](https://doi.org/10.1016/j.jcp.2017.11.014) — Journal of Computational Physics
+- 2017: [A general CFD framework for fault-resilient simulations based on multi-resolution information fusion](https://doi.org/10.1016/j.jcp.2017.06.044) — Journal of Computational Physics
+- 2017: [A multi-fidelity framework for investigating the performance of super-cavitating hydrofoils under uncertain flow conditions](https://doi.org/10.2514/6.2017-1328) — AIAA Non-Deterministic Approaches Conference
+- 2017: [A resilient and efficient CFD framework: Statistical learning tools for multi-fidelity and heterogeneous information fusion](https://doi.org/10.1016/j.jcp.2017.05.021) — Journal of Computational Physics
+- 2017: [A robust bi-orthogonal/dynamically-orthogonal method using the covariance pseudo-inverse with application to stochastic flow problems](https://doi.org/10.1016/j.jcp.2017.04.057) — Journal of Computational Physics
+- 2017: [A tunable finite difference method for fractional differential equations with non-smooth solutions](https://doi.org/10.1016/j.cma.2017.01.020) — Computer Methods in Applied Mechanics and Engineering
+- 2017: [Adaptive finite element method for fractional differential equations using hierarchical matrices](https://doi.org/10.1016/j.cma.2017.06.017) — Computer Methods in Applied Mechanics and Engineering
+- 2017: [Anisotropic single-particle dissipative particle dynamics model](https://doi.org/10.1016/j.jcp.2017.01.033) — Journal of Computational Physics
+- 2017: [Computing the non-Markovian coarse-grained interactions derived from the Mori–Zwanzig formalism in molecular systems: Application to polymer melts](https://doi.org/10.1063/1.4973347) — The Journal of Chemical Physics
+- 2017: [Construction of non-Markovian coarse-grained models employing the Mori–Zwanzig formalism and iterative Boltzmann inversion](https://doi.org/10.1063/1.5009041) — The Journal of Chemical Physics
+- 2017: [Direct numerical simulations of two-phase flow in an inclined pipe](https://doi.org/10.1017/jfm.2017.417) — Journal of Fluid Mechanics
+- 2017: [Discovering variable fractional orders of advection–dispersion equations from field data using multi-fidelity Bayesian optimization](https://doi.org/10.1016/j.jcp.2017.07.052) — Journal of Computational Physics
+- 2017: [Dissipative Particle Dynamics: Foundation, Evolution, Implementation, and Applications](https://doi.org/10.1007/978-3-319-60282-0_5) — Advances in mathematical fluid mechanics
+- 2017: [Fractional Burgers equation with nonlinear non-locality: Spectral vanishing viscosity and local discontinuous Galerkin methods](https://doi.org/10.1016/j.jcp.2017.01.048) — Journal of Computational Physics
+- 2017: [Fractional spectral vanishing viscosity method: Application to the quasi-geostrophic equation](https://doi.org/10.1016/j.chaos.2017.03.052) — Chaos Solitons & Fractals
+- 2017: [GPU-accelerated red blood cells simulations with transport dissipative particle dynamics](https://doi.org/10.1016/j.cpc.2017.03.016) — Computer Physics Communications
+- 2017: [Hidden physics models: Machine learning of nonlinear partial differential equations](https://doi.org/10.1016/j.jcp.2017.11.039) — Journal of Computational Physics
+- 2017: [Inferring solutions of differential equations using noisy multi-fidelity data](https://doi.org/10.1016/j.jcp.2017.01.060) — Journal of Computational Physics
+- 2017: [Machine learning of linear differential equations using Gaussian processes](https://doi.org/10.1016/j.jcp.2017.07.050) — Journal of Computational Physics
+- 2017: [Mesoscopic Adaptive Resolution Scheme toward Understanding of Interactions between Sickle Cell Fibers](https://doi.org/10.1016/j.bpj.2017.05.050) — Biophysical Journal
+- 2017: [Modeling of Biomechanics and Biorheology of Red Blood Cells in Type 2 Diabetes Mellitus](https://doi.org/10.1016/j.bpj.2017.06.015) — Biophysical Journal
+- 2017: [Mori-Zwanzig Approach to Uncertainty Quantification](https://doi.org/10.1007/978-3-319-12385-1_28) — Springer eBooks
+- 2017: [Multi-Fidelity Bayesian Optimization of SWATH Vessels for Improving Seakeeping Performance](https://onepetro.org/SNAMESMC/proceedings/SMC17/2-SMC17/D023S002R004/3625) — SNAME Maritime Convention
+- 2017: [Multi-fidelity Gaussian process regression for prediction of random fields](https://doi.org/10.1016/j.jcp.2017.01.047) — Journal of Computational Physics
+- 2017: [Multi-fidelity optimization of super-cavitating hydrofoils](https://doi.org/10.1016/j.cma.2017.12.009) — Computer Methods in Applied Mechanics and Engineering
+- 2017: [Nonlinear information fusion algorithms for data-efficient multi-fidelity modelling](https://doi.org/10.1098/rspa.2016.0751) — Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2017: [Numerical Methods for High-Dimensional Kinetic Equations](https://doi.org/10.1007/978-3-319-67110-9_3) — SEMA SIMAI Springer series
+- 2017: [Numerical Methods for Stochastic Partial Differential Equations with White Noise](https://doi.org/10.1007/978-3-319-57511-7) — Applied mathematical sciences
+- 2017: [OpenRBC: A Fast Simulator of Red Blood Cells at Protein Resolution](https://doi.org/10.1016/j.bpj.2017.04.020) — Biophysical Journal
+- 2017: [Patient-specific modeling of individual sickle cell behavior under transient hypoxia](https://doi.org/10.1371/journal.pcbi.1005426) — PLoS Computational Biology
+- 2017: [Petrov--Galerkin and Spectral Collocation Methods for Distributed Order Differential Equations](https://doi.org/10.1137/16m1073121) — SIAM Journal on Scientific Computing
+- 2017: [Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations](https://arxiv.org/abs/1711.10561) — arXiv (Cornell University)
+- 2017: [Physics Informed Deep Learning (Part II): Data-driven Discovery of Nonlinear Partial Differential Equations](https://arxiv.org/abs/1711.10566) — arXiv (Cornell University)
+- 2017: [Seamless Multiscale Modeling of Coagulation Using Dissipative Particle Dynamics](https://doi.org/10.1101/181099) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2017: [Second-order numerical methods for multi-term fractional differential equations: Smooth and non-smooth solutions](https://doi.org/10.1016/j.cma.2017.08.029) — Computer Methods in Applied Mechanics and Engineering
+- 2016: [111 years of Brownian motion](https://doi.org/10.1039/c6sm01153e) — Soft Matter
+- 2016: [A Tunably-Accurate Laguerre Petrov-Galerkin Spectral Method for Multi-Term Fractional Differential Equations on the Half Line](https://arxiv.org/abs/1607.08579) — arXiv (Cornell University)
+- 2016: [A comparative study of coarse-graining methods for polymeric fluids: Mori-Zwanzig vs. iterative Boltzmann inversion vs. stochastic parametric optimization](https://doi.org/10.1063/1.4959121) — The Journal of Chemical Physics
+- 2016: [A discrete mesoscopic particle model of the mechanics of a multi-constituent arterial wall](https://doi.org/10.1098/rsif.2015.0964) — Journal of The Royal Society Interface
+- 2016: [A fractional phase-field model for two-phase flows with tunable sharpness: Algorithms and simulations](https://doi.org/10.1016/j.cma.2016.03.018) — Computer Methods in Applied Mechanics and Engineering
+- 2016: [A phase-field/ALE method for simulating fluid–structure interactions in two-phase flow](https://doi.org/10.1016/j.cma.2016.04.035) — Computer Methods in Applied Mechanics and Engineering
+- 2016: [Analysis of hydrodynamic fluctuations in heterogeneous adjacent multidomains in shear flow](https://doi.org/10.1103/physreve.93.033312) — Physical review. E
+- 2016: [Biomechanics and biorheology of red blood cells in sickle cell anemia](https://doi.org/10.1016/j.jbiomech.2016.11.022) — Journal of Biomechanics
+- 2016: [Biomechanics of red blood cells in human spleen and consequences for physiology and disease](https://doi.org/10.1073/pnas.1606751113) — Proceedings of the National Academy of Sciences
+- 2016: [Computational Biomechanics of Human Red Blood Cells in Hematological Disorders](https://doi.org/10.1115/1.4035120) — Journal of Biomechanical Engineering
+- 2016: [Computational models of blood disorders](https://doi.org/10.1016/j.ddmod.2016.01.001) — Drug Discovery Today Disease Models
+- 2016: [Efficient two-dimensional simulations of the fractional Szabo equation with different time-stepping schemes](https://doi.org/10.1016/j.camwa.2016.11.018) — Computers & Mathematics with Applications
+- 2016: [Fractional modeling of viscoelasticity in 3D cerebral arteries and aneurysms](https://doi.org/10.1016/j.jcp.2016.06.038) — Journal of Computational Physics
+- 2016: [Fractional-order uniaxial visco-elasto-plastic models for structural analysis](https://doi.org/10.1016/j.cma.2016.05.030) — Computer Methods in Applied Mechanics and Engineering
+- 2016: [Implicit-Explicit Difference Schemes for Nonlinear Fractional Differential Equations with Nonsmooth Solutions](https://doi.org/10.1137/16m1070323) — SIAM Journal on Scientific Computing
+- 2016: [MD/DPD Multiscale Framework for Predicting Morphology and Stresses of Red Blood Cells in Health and Disease](https://doi.org/10.1371/journal.pcbi.1005173) — PLoS Computational Biology
+- 2016: [Model inversion via multi-fidelity Bayesian optimization: a new paradigm for parameter estimation in haemodynamics, and beyond](https://doi.org/10.1098/rsif.2015.1107) — Journal of The Royal Society Interface
+- 2016: [Modeling Soft Tissue Damage and Failure Using a Combined Particle/Continuum Approach](https://doi.org/10.1007/s10237-016-0814-1) — Biomechanics and Modeling in Mechanobiology
+- 2016: [Multi-fidelity modelling of mixed convection based on experimental correlations and numerical simulations](https://doi.org/10.1017/jfm.2016.718) — Journal of Fluid Mechanics
+- 2016: [Multifidelity Information Fusion Algorithms for High-Dimensional Systems and Massive Data sets](https://doi.org/10.1137/15m1055164) — SIAM Journal on Scientific Computing
+- 2016: [Multiscale modeling and simulation of brain blood flow](https://doi.org/10.1063/1.4941315) — Physics of Fluids
+- 2016: [Non-Equilibrium Dynamics of Vesicles and Micelles by Self-Assembly of Block Copolymers with Double Thermoresponsivity](https://doi.org/10.1021/acs.macromol.6b00365) — Macromolecules
+- 2016: [Probing the Twisted Structure of Sickle Hemoglobin Fibers via Particle Simulations](https://doi.org/10.1016/j.bpj.2016.04.002) — Biophysical Journal
+- 2016: [Sub-cellular modeling of platelet transport in blood flow through microchannels with constriction](https://doi.org/10.1039/c6sm00154h) — Soft Matter
+- 2016: [Systematic parameter inference in stochastic mesoscopic modeling](https://doi.org/10.1016/j.jcp.2016.10.029) — Journal of Computational Physics
+- 2016: [The flow dynamics of the garden-hose instability](https://doi.org/10.1017/jfm.2016.364) — Journal of Fluid Mechanics
+- 2016: [cDPD: A new dissipative particle dynamics method for modeling electrokinetic phenomena at the mesoscale](https://doi.org/10.1063/1.4964628) — The Journal of Chemical Physics

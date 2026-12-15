@@ -1,0 +1,81 @@
+# Shriram Krishnamurthi
+
+75 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [A Design Space Exploration of Async/Await](https://doi.org/10.1145/3839519) — Proceedings of the ACM on Programming Languages
+- 2026: [Diagramming Program Values by Spatial Refinement](https://doi.org/10.1145/3808275) — Proceedings of the ACM on Programming Languages
+- 2026: [Type-Error Ablation and AI Coding Agents](https://arxiv.org/abs/2606.01522) — arXiv (Cornell University)
+- 2025: [A Misconception-Driven Adaptive Tutor for Linear Temporal Logic](https://doi.org/10.1007/978-3-031-98685-7_9) — Lecture notes in computer science
+- 2025: [An Interactive Debugger for Rust Trait Errors](https://doi.org/10.1145/3729302) — Proceedings of the ACM on Programming Languages
+- 2025: [Lightweight Diagramming for Lightweight Formal Methods: A Grounded Language Design](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECOOP.2025.26) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2025: [Porpoise: An LLM-Based Sandbox for Novices to Practice Writing Purpose Statements](https://doi.org/10.1145/3758317.3759683) — venue unavailable
+- 2025: [Sharing Is Scaring: Linking Cloud File-Sharing to Programming Language Semantics](https://doi.org/10.1145/3759429.3762621) — ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward!)
+- 2024: [A Core Calculus for Documents: Or, Lambda: The Ultimate Document](https://doi.org/10.1145/3632865) — Proceedings of the ACM on Programming Languages
+- 2024: [Expanding Models for Physics Teaching: A Framework for the Integration of Computational Modeling](https://doi.org/10.3390/educsci14080861) — Education Sciences
+- 2024: [Forge: A Tool and Language for Teaching Formal Methods](https://doi.org/10.1145/3649833) — Proceedings of the ACM on Programming Languages
+- 2024: [Functional Data Science for Secondary-School Students](https://doi.org/10.15388/infedu.2024.24) — Informatics in Education
+- 2024: [Grounded Language Design for Lightweight Diagramming for Formal Methods](http://arxiv.org/abs/2412.03310) — arXiv (Cornell University)
+- 2024: [Identifying and Correcting Programming Language Behavior Misconceptions](https://doi.org/10.1145/3649823) — Proceedings of the ACM on Programming Languages
+- 2024: [Iterative Student Program Planning using Transformer-Driven Feedback](https://doi.org/10.1145/3649217.3653607) — venue unavailable
+- 2024: [Misconceptions in Finite-Trace and Infinite-Trace Linear Temporal Logic](https://doi.org/10.1007/978-3-031-71162-6_30) — Lecture notes in computer science
+- 2024: [Observations on the Design of Program Planning Notations for Students](https://doi.org/10.1145/3626252.3630901) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2024: [Privacy-Respecting Type Error Telemetry at Scale](https://doi.org/10.22152/programming-journal.org/2024/8/12) — The Art Science and Engineering of Programming
+- 2024: [Profiling Programming Language Learning](https://doi.org/10.1145/3649812) — Proceedings of the ACM on Programming Languages
+- 2023: [A Grounded Conceptual Model for Ownership Types in Rust](https://doi.org/10.1145/3622841) — Proceedings of the ACM on Programming Languages
+- 2023: [Conceptual Mutation Testing for Student Programming Misconceptions](https://doi.org/10.22152/programming-journal.org/2024/8/7) — The Art Science and Engineering of Programming
+- 2023: [Dependently Typing R Vectors, Arrays, and Matrices](http://arxiv.org/abs/2304.04265) — arXiv (Cornell University)
+- 2023: [Generating Programs Trivially: Student Use of Large Language Models](https://doi.org/10.1145/3576882.3617921) — venue unavailable
+- 2023: [What Happens When Students Switch (Functional) Languages (Experience Report)](https://doi.org/10.1145/3607857) — Proceedings of the ACM on Programming Languages
+- 2022: [Applying cognitive principles to model-finding output: the positive value of negative information](https://doi.org/10.1145/3527323) — Proceedings of the ACM on Programming Languages
+- 2022: [Gradual Soundness: Lessons from Static Python](https://doi.org/10.22152/programming-journal.org/2023/7/2) — The Art Science and Engineering of Programming
+- 2022: [Integrated Data Science for Secondary Schools](https://doi.org/10.1145/3478431.3499311) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2022: [Little Tricky Logic: Misconceptions in the Understanding of LTL](https://doi.org/10.22152/programming-journal.org/2023/7/7) — The Art Science and Engineering of Programming
+- 2022: [Making Hay from Wheats: A Classsourcing Method to Identify Misconceptions](https://doi.org/10.1145/3564721.3564726) — Koli Calling International Conference on Computing Education Research
+- 2022: [Plan Composition Using Higher-Order Functions](https://doi.org/10.1145/3501385.3543965) — ACM Conference on International Computing Education Research (ICER)
+- 2022: [Problematic and Persistent Post-Secondary Program Performance Preconceptions](https://doi.org/10.1145/3564721.3564722) — Koli Calling International Conference on Computing Education Research
+- 2022: [Structural versus pipeline composition of higher-order functions (experience report)](https://doi.org/10.1145/3547633) — Proceedings of the ACM on Programming Languages
+- 2022: [Towards a Notional Machine for Runtime Stacks and Scope: When Stacks Don’t Stack Up](https://doi.org/10.1145/3501385.3543961) — ACM Conference on International Computing Education Research (ICER)
+- 2021: [Automated, Targeted Testing of Property-Based Testing Predicates](https://doi.org/10.22152/programming-journal.org/2022/6/10) — The Art Science and Engineering of Programming
+- 2021: [Developing Behavioral Concepts of Higher-Order Functions](https://doi.org/10.1145/3446871.3469739) — ACM Conference on International Computing Education Research (ICER)
+- 2021: [Early Post-Secondary Student Performance of Adversarial Thinking](https://doi.org/10.1145/3446871.3469743) — ACM Conference on International Computing Education Research (ICER)
+- 2021: [Evolving a K-12 Curriculum for Integrating Computer Science into Mathematics](https://doi.org/10.1145/3408877.3432546) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2021: [Prototyping Formal Methods Tools: A Protocol Analysis Case Study](https://doi.org/10.1007/978-3-030-91631-2_22) — Lecture notes in computer science
+- 2021: [Reading Between the Lines:Student Help-Seeking for (Un)Specified Behaviors](https://doi.org/10.1145/3488042.3488072) — Koli Calling International Conference on Computing Education Research
+- 2021: [Types for Tables: A Language Design Benchmark](https://doi.org/10.22152/programming-journal.org/2022/6/8) — The Art Science and Engineering of Programming
+- 2021: [Vision: Computing and Authentication Practicesin Global Oil and Gas Fields](https://doi.org/10.1145/3481357.3481524) — European Symposium on Usable Security (EuroUSEC)
+- 2021: [What is an education paper?](https://doi.org/10.1017/s0956796821000150) — Journal of Functional Programming
+- 2020: [Adapting Student IDEs for Blind Programmers](https://doi.org/10.1145/3428029.3428051) — venue unavailable
+- 2020: [Solver-Aided Multi-Party Configuration](https://doi.org/10.1145/3422604.3425944) — ACM Workshop on Hot Topics in Networks (HotNets)
+- 2020: [The behavior of gradual types: a user study](https://doi.org/10.1145/3393673.3276947) — ACM SIGPLAN Notices
+- 2020: [Using Design Alternatives to Learn About Data Organizations](https://doi.org/10.1145/3372782.3406267) — ACM Conference on International Computing Education Research (ICER)
+- 2020: [Using Relational Problems to Teach Property-Based Testing](https://doi.org/10.22152/programming-journal.org/2021/5/9) — The Art Science and Engineering of Programming
+- 2020: [Will Students Write Tests Early Without Coercion?✱](https://doi.org/10.1145/3428029.3428060) — venue unavailable
+- 2019: [Accessible AST-Based Programming for Visually-Impaired Programmers](https://doi.org/10.1145/3287324.3287499) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2019: [Event Loops as First-Class Values: A Case Study in Pedagogic Language Design](https://doi.org/10.22152/programming-journal.org/2019/3/11) — The Art Science and Engineering of Programming
+- 2019: [Executable Examples for Programming Problem Comprehension](https://doi.org/10.1145/3291279.3339416) — ACM Conference on International Computing Education Research (ICER)
+- 2019: [Harnessing the Wisdom of the Classes](https://doi.org/10.1145/3287324.3287504) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2019: [Synthesizing Mutable Configurations: Setting up Systems for Success](https://doi.org/10.1109/asew.2019.00034) — venue unavailable
+- 2019: [The Human in Formal Methods](https://doi.org/10.1007/978-3-030-30942-8_1) — Lecture notes in computer science
+- 2019: [What Help Do Students Seek in TA Office Hours?](https://doi.org/10.1145/3291279.3339418) — ACM Conference on International Computing Education Research (ICER)
+- 2018: [A programmable programming language](https://doi.org/10.1145/3127323) — Communications of the ACM
+- 2018: [Assessing Bootstrap](https://doi.org/10.1145/3159450.3159498) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2018: [CompoSAT: Specification-Guided Coverage for Model Finding](https://doi.org/10.1007/978-3-319-95582-7_34) — Lecture notes in computer science
+- 2018: [Creativity, Customization, and Ownership](https://doi.org/10.1145/3159450.3159471) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2018: [Evaluating the Tracing of Recursion in the Substitution Notional Machine](https://doi.org/10.1145/3159450.3159479) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2018: [Inferring type rules for syntactic sugar](https://doi.org/10.1145/3192366.3192398) — Proceedings of the ACM SIGPLAN Conference on Programming Language Design and Implementation
+- 2018: [P4K: A Formal Semantics of P4 and Applications](http://arxiv.org/abs/1804.01468) — arXiv (Cornell University)
+- 2018: [Putting in all the stops: execution control for JavaScript](https://doi.org/10.1145/3296979.3192370) — ACM SIGPLAN Notices
+- 2018: [Who Tests the Testers?](https://doi.org/10.1145/3230977.3230999) — ACM Conference on International Computing Education Research (ICER)
+- 2017: [Assessing and Teaching Scope, Mutation, and Aliasing in Upper-Level Undergraduates](https://doi.org/10.1145/3017680.3017777) — venue unavailable
+- 2017: [Can we crowdsource language design?](https://doi.org/10.1145/3133850.3133863) — ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward!)
+- 2017: [Error messages are classifiers: a process to design and evaluate error messages](https://doi.org/10.1145/3133850.3133862) — ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward!)
+- 2017: [Inferring scope through syntactic sugar](https://doi.org/10.1145/3110288) — Proceedings of the ACM on Programming Languages
+- 2017: [The impact of a single lecture on program plans in first-year CS](https://doi.org/10.1145/3141880.3141897) — Koli Calling International Conference on Computing Education Research
+- 2017: [The power of "why" and "why not": enriching scenario exploration with provenance](https://doi.org/10.1145/3106237.3106272) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2017: [User Studies of Principled Model Finder Output](https://doi.org/10.1007/978-3-319-66197-1_11) — Lecture notes in computer science
+- 2016: [Modernizing Plan-Composition Studies](https://doi.org/10.1145/2839509.2844556) — venue unavailable
+- 2016: [On a (Per)Mission](https://doi.org/10.1145/2994459.2994466) — venue unavailable
+- 2016: [Switches are Monitors Too!](https://doi.org/10.1145/3005745.3005755) — ACM Workshop on Hot Topics in Networks (HotNets)
+- 2016: [The Sweep](https://doi.org/10.1145/2839509.2844626) — venue unavailable

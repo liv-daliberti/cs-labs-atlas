@@ -1,0 +1,71 @@
+# Arto Nurmikko
+
+65 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [Distributed implantable microchips as wireless networks for neural sensing and stimulation](https://doi.org/10.3389/fnins.2026.1855768) — Frontiers in Neuroscience
+- 2026: [Neuromorphic Optical Tracking and Imaging of Randomly Moving Targets Through Dynamic Dense Scattering Media](https://doi.org/10.1002/advs.77082) — Advanced Science
+- 2026: [Wireless Power Transfer Study for a Subdural Distributed Spinal Cord Stimulator Array](https://doi.org/10.23919/nrsm68586.2026.11550801) — United States National Committee of URSI National Radio Science Meeting
+- 2025: [End-to-end neuromorphic reconstruction of moving targets in dense scattering media using event-driven sensing and spiking neural networks](https://doi.org/10.1117/12.3058174) — venue unavailable
+- 2025: [Event-Based Tracking and Imaging of Randomly Moving Objects in Dense Dynamical Scattering Media](https://doi.org/10.1109/cvprw67362.2025.00507) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2025: [Imaging dynamic targets through scattering media with chip-scale ultra-high density diffuse optical tomography](https://doi.org/10.1117/12.3058177) — venue unavailable
+- 2025: [Metamaterial Antenna Design to Enhance Near Field Inductive Coupling for Biomedical Implants](https://doi.org/10.23919/usnc-ursinrsm66067.2025.10907121) — United States National Committee of URSI National Radio Science Meeting
+- 2025: [Neuromorphic Optical Tracking and Imaging of Randomly Moving Targets through Strongly Scattering Media](http://arxiv.org/abs/2501.03874) — arXiv (Cornell University)
+- 2025: [Richard Chang and Bugs — A Random Reminiscence](https://doi.org/10.1142/9789819803255_0130) — WORLD SCIENTIFIC eBooks
+- 2025: [Shielded Relay Coil design to Optimize WPT and SAR for Distributed Wireless Brain Implants *](https://doi.org/10.1109/embc58623.2025.11253961) — venue unavailable
+- 2025: [Tracking and Neuromorphic Optical Imaging of Randomly Moving Targets through Strongly Scattering Media](https://doi.org/10.1364/cleo_at.2025.aa137_6) — venue unavailable
+- 2024: [An asynchronous wireless network for capturing event-driven data from large populations of autonomous sensors](https://doi.org/10.1038/s41928-024-01134-y) — Nature Electronics
+- 2024: [Analysis of Wireless Power Transfer Efficiency and Specific Absorption Rate for a Distributed Brain Implant System](https://doi.org/10.1109/bsn63547.2024.10780624) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2024: [Brain-inspired optical imaging: a neuromorphic computing approach for image reconstruction of dynamic targets obscured by dense turbid media](http://dx.doi.org/10.1117/12.3000089) — venue unavailable
+- 2024: [Patterned electrical brain stimulation by a wireless network of implantable microdevices](https://doi.org/10.1038/s41467-024-54542-1) — Nature Communications
+- 2023: [Asynchronous Wireless Network for Transmission of Neural Data from Thousands of Autonomous Microimplants](http://dx.doi.org/10.1109/biocas58349.2023.10388891) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2023: [Challenges for Large-Scale Brain-Machine Interfaces](https://doi.org/10.1007/978-981-16-5540-1_103) — Handbook of Neuroengineering
+- 2023: [Combining a Dynamic Vision Sensor with Neuromorphic Computing for Imaging in Turbid Media](https://doi.org/10.1364/cosi.2023.ctu2b.4) — Optica Imaging Congress
+- 2023: [Event-Driven Imaging in Turbid Media: A Confluence of Optoelectronics and Neuromorphic Computation](http://arxiv.org/abs/2309.06652) — arXiv (Cornell University)
+- 2023: [Improving Wireless Power Transfer Efficiency for Distributed Brain Implants using Auto-Tune OVP](https://doi.org/10.1109/biocas58349.2023.10388685) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2023: [Minimally Invasive Subdermal Wireless EEG Sensor Arrays for Home Monitoring of Epilepsy](http://dx.doi.org/10.1109/biocas58349.2023.10388992) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2023: [Versatile On‐Chip Programming of Circuit Hardware for Wearable and Implantable Biomedical Microdevices](https://doi.org/10.1002/advs.202306111) — Advanced Science
+- 2022: [Grasp-squeeze adaptation to changes in object compliance leads to dynamic beta-band communication between primary somatosensory and motor cortices](https://doi.org/10.1038/s41598-022-10871-z) — Scientific Reports
+- 2022: [Sub-mm resolution tomographic imaging in turbid media by an ultra-high density multichannel approach](https://doi.org/10.1364/boe.470724) — Biomedical Optics Express
+- 2022: [Ultra-High Density Diffuse Optical Tomography for Dynamical High-Resolution Imaging in Thick Turbid Media](https://doi.org/10.1364/brain.2022.bm2c.3) — Biophotonics Congress: Biomedical Optics
+- 2022: [VCSEL Arrays as Chip Scale Sources for Ultra-High Density Diffuse Optical Tomography](https://doi.org/10.1109/ipc53466.2022.9975480) — IEEE Photonics Conference
+- 2021: [A Distributed Ensemble of wireless Intracortical Microdevices for Charge-balanced Photovoltaic Current Stimulation](https://doi.org/10.1109/ner49283.2021.9441202) — International IEEE/EMBS Conference on Neural Engineering
+- 2021: [Neural recording and stimulation using wireless networks of microimplants](https://doi.org/10.1038/s41928-021-00631-8) — Nature Electronics
+- 2021: [Next Generation Microscale Wireless Implant System for High-Density, Multi-areal, Closed-Loop Brain Computer Interfaces](https://doi.org/10.1007/978-3-030-60460-8_4) — Springer briefs in electrical and computer engineering
+- 2021: [Wireless Addressable Cortical Microstimulators Powered by Near-Infrared Harvesting](https://doi.org/10.1021/acssensors.1c00813) — ACS Sensors
+- 2020: [A Scalable and Low Stress Post-CMOS Processing Technique for Implantable Microsensors](https://doi.org/10.3390/mi11100925) — Micromachines
+- 2020: [A method for large-scale implantation of 3D microdevice ensembles into brain and soft tissue](https://doi.org/10.1038/s41378-020-00210-5) — Microsystems & Nanoengineering
+- 2020: [Challenges for Large-Scale Cortical Interfaces](https://doi.org/10.1016/j.neuron.2020.10.015) — Neuron
+- 2020: [Wireless Ensembles of Sub-mm Microimplants Communicating as a Network near 1 GHz in a Neural Application](https://doi.org/10.1101/2020.09.11.293829) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [A Distributed Wireless Network of Implantable Sub-mm Cortical Microstimulators for Brain-Computer Interfaces](https://doi.org/10.1109/embc.2019.8857217) — venue unavailable
+- 2019: [A shape-memory and spiral light-emitting device for precise multisite stimulation of nerve bundles](https://doi.org/10.1038/s41467-019-10418-3) — Nature Communications
+- 2019: [An Implantable Wireless Network of Distributed Microscale Sensors for Neural Applications](https://doi.org/10.1109/ner.2019.8717023) — International IEEE/EMBS Conference on Neural Engineering
+- 2019: [Decoding Complex Sounds Using Broadband Population Recordings from Secondary Auditory Cortex of Macaques](https://doi.org/10.1101/614248) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [Decoding speech from spike-based neural population recordings in secondary auditory cortex of non-human primates](https://doi.org/10.1038/s42003-019-0707-9) — Communications Biology
+- 2019: [Development of nanopore-based near ultraviolet vertical-cavity surface emitting lasers](https://doi.org/10.1117/12.2510269) — venue unavailable
+- 2019: [Distributed Microscale Brain Implants with Wireless Power Transfer and Mbps Bi-directional Networked Communications](https://doi.org/10.1109/cicc.2019.8780289) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2019: [Future of Neural Interfaces](https://doi.org/10.1007/978-981-13-2050-7_9) — Advances in experimental medicine and biology
+- 2018: [A 0.01-mm 2 Mostly Digital Capacitor-Less AFE for Distributed Autonomous Neural Sensor Nodes](https://doi.org/10.1109/lssc.2019.2894932) — IEEE Solid-State Circuits Letters
+- 2018: [A CMOS Distributed Sensor System for High-Density Wireless Neural Implants for Brain-Machine Interfaces](https://doi.org/10.1109/esscirc.2018.8494335) — Proceedings of ESSCIRC
+- 2018: [A Software-Defined Radio for Wireless Brain Implants Network](https://doi.org/10.1145/3241539.3267727) — Proceedings of the 28th Annual International Conference on Mobile Computing And Networking
+- 2018: [Approaches to large scale neural recording by chronic implants for mobile BCIs](https://doi.org/10.1109/iww-bci.2018.8311503) — International Conference on Brain-Computer Interface (BCI)
+- 2018: [Conformal Hermetic Sealing of Wireless Microelectronic Implantable Chiplets by Multilayered Atomic Layer Deposition (ALD)](https://doi.org/10.1002/adfm.201806440) — Advanced Functional Materials
+- 2018: [Excitonic gain and laser emission from mixed-cation halide perovskite thin films](https://doi.org/10.1364/optica.5.001141) — Optica
+- 2018: [FPGA implementation of deep-learning recurrent neural networks with sub-millisecond real-time latency for BCI-decoding of large-scale neural sensors (104 nodes)](https://doi.org/10.1109/embc.2018.8512415) — venue unavailable
+- 2018: [Mixed-Cation Organic-Inorganic Halide Perovskite Thin Film Surface-Emitting Laser Enabled by Excitonic Gain](https://doi.org/10.1364/cleo_si.2018.sf1g.6) — Conference on Lasers and Electro-Optics
+- 2018: [Multi-coil High Efficiency Wireless Charger System for Hermetically Sealed Biomedical Implants](https://doi.org/10.1109/biocas.2018.8584726) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2018: [Wireless Power and Data Link for Ensembles of Sub-mm scale Implantable Sensors near 1GHz](https://doi.org/10.1109/biocas.2018.8584725) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2017: [Coherent Light Emitters From Solution Chemistry: Inorganic II–VI Nanocrystals and Organometallic Perovskites](https://doi.org/10.1109/jstqe.2017.2713638) — IEEE Journal of Selected Topics in Quantum Electronics
+- 2017: [Green Vertical-Cavity Surface-Emitting Laser from Perovskite (CH(NH2)2PbBr3) Thin Films](https://doi.org/10.1364/cleo_si.2017.sm4n.5) — Conference on Lasers and Electro-Optics
+- 2017: [High‐ Q , Low‐Threshold Monolithic Perovskite Thin‐Film Vertical‐Cavity Lasers](https://doi.org/10.1002/adma.201604781) — Advanced Materials
+- 2017: [Optically Active 3-Dimensional Semiconductor Quantum Dot Assemblies in Heterogeneous Nanoscale Hosts](https://doi.org/10.2172/1355658) — venue unavailable
+- 2017: [Optogenetics-based neuromodulation for the treatment of Parkinson's disease](https://doi.org/10.1109/iciibms.2017.8279731) — International Conference on Intelligent Informatics and Biomedical Sciences (ICIIBMS)
+- 2017: [Spontaneous dynamics of neural networks in deep layers of prefrontal cortex](https://doi.org/10.1152/jn.00295.2016) — Journal of Neurophysiology
+- 2017: [Stable Green Perovskite Vertical-Cavity Surface-Emitting Lasers on Rigid and Flexible Substrates](https://doi.org/10.1021/acsphotonics.7b00713) — ACS Photonics
+- 2017: [Widespread functional opsin transduction in the rat cortex via convection-enhanced delivery optimized for horizontal spread](https://doi.org/10.1016/j.jneumeth.2017.08.008) — Journal of Neuroscience Methods
+- 2016: [A Photonic Crystal Laser from Solution Based Organo-Lead Iodide Perovskite Thin Films](https://doi.org/10.1021/acsnano.5b08153) — ACS Nano
+- 2016: [Hybrid Perovskite Vertical-Cavity Surface-Emitting Laser Deploying Nanoporous GaN Dielectric Reflector Technology](https://doi.org/10.1364/cleo_si.2016.sw1m.2) — Conference on Lasers and Electro-Optics
+- 2016: [Microwave communication links for brain interface applications](https://doi.org/10.1109/sirf.2016.7445472) — IEEE Topical Meeting on Silicon Monolithic Integrated Circuits in RF Systems (SiRF)
+- 2016: [On Multifunctional optoelectronic Probes for the Brain](https://doi.org/10.1364/brain.2016.bm2d.3) — venue unavailable
+- 2016: [Spectroscopy of optical gain in low threshold colloidal quantum dot laser media: dominance of single-exciton states at room temperature](https://doi.org/10.1364/ome.6.003776) — Optical Materials Express

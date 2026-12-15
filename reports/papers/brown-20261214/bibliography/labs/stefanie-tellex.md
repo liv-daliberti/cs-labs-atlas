@@ -1,0 +1,73 @@
+# Stefanie Tellex
+
+67 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [GHOST in the Robots: Real-Time Exocentric Dual-Robot VR Teleoperation From Onboard Cameras](https://doi.org/10.1109/lra.2026.3726328) — IEEE Robotics and Automation Letters
+- 2026: [LEGS-POMDP: Language and Gesture-Guided Object Search in Partially Observable Environments](https://doi.org/10.1145/3757279.3785585) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2026: [Language Model as Planner and Formalizer under Constraints](https://doi.org/10.18653/v1/2026.acl-long.624) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [Pragmatic Embodied Spoken Instruction Following in Human-Robot Collaboration with Theory of Mind](https://doi.org/10.1109/icra57385.2026.11696198) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2026: [Task and Skill Planning: Hierarchical Robot Planning with Black-Box Skills](https://doi.org/10.1109/icra57385.2026.11697062) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2026: [When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning](https://doi.org/10.15607/rss.2026.xxii.153) — venue unavailable
+- 2025: [Accelerating Residual Reinforcement Learning With Uncertainty Estimation](https://doi.org/10.1109/lra.2025.3636808) — IEEE Robotics and Automation Letters
+- 2025: [Learning Efficient and Robust Language-Conditioned Manipulation Using Textual-Visual Relevancy and Equivariant Language Mapping](https://doi.org/10.1109/lra.2025.3583614) — IEEE Robotics and Automation Letters
+- 2025: [Verifiably Following Complex Robot Instructions with Foundation Models](https://doi.org/10.1109/icra55743.2025.11127418) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [λ: A Benchmark for Data-Efficiency in Long-Horizon Indoor Mobile Manipulation Robotics](https://doi.org/10.1109/iros60139.2025.11246789) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2024: [A Survey of Robotic Language Grounding: Tradeoffs between Symbols and Embeddings](https://doi.org/10.24963/ijcai.2024/885) — venue unavailable
+- 2024: [CAPE: Corrective Actions from Precondition Errors using Large Language Models](https://doi.org/10.1109/icra57147.2024.10611376) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2024: [Dialogue with Robots: Proposals for Broadening Participation and Research in the SLIVAR Community](http://arxiv.org/abs/2404.01158) — arXiv (Cornell University)
+- 2024: [Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models](https://doi.org/10.1109/iros58592.2024.10802696) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2024: [Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents](https://doi.org/10.1109/icra57147.2024.10611447) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2024: [Skill Transfer for Temporal Task Specification](https://doi.org/10.1109/icra57147.2024.10611432) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2023: [A System for Generalized 3D Multi-Object Search](https://doi.org/10.1109/icra48891.2023.10161387) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2023: [Improved Inference of Human Intent by Combining Plan Recognition and Language Feedback](https://doi.org/10.1109/iros55552.2023.10342380) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2023: [RLang: A Declarative Language for Describing Partial World Knowledge to Reinforcement Learning Agents](http://arxiv.org/abs/2208.06448) — arXiv (Cornell University)
+- 2023: [Skill Generalization with Verbs](http://dx.doi.org/10.1109/iros55552.2023.10341472) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2022: [Generalizing to New Domains by Mapping Natural Language to Lifted LTL](https://doi.org/10.1109/icra46639.2022.9812169) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2022: [Hierarchical planning with state abstractions for temporal task specifications](https://doi.org/10.1007/s10514-022-10043-y) — Autonomous Robots
+- 2022: [Towards Optimal Correlational Object Search](https://doi.org/10.1109/icra46639.2022.9812252) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2022: [Using Language to Generate State Abstractions for Long-Range Planning in Outdoor Environments](https://doi.org/10.1109/icra46639.2022.9812355) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2021: [Affordance-based robot object retrieval](https://doi.org/10.1007/s10514-021-10008-7) — Autonomous Robots
+- 2021: [Bootstrapping Motor Skill Learning with Motion Planning](https://doi.org/10.1109/iros51168.2021.9636661) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2021: [Improving Remote Environment Visualization through 360 6DoF Multi-sensor Fusion for VR Telerobotics](https://doi.org/10.1145/3434074.3447198) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2021: [Learning to Detect Multi-Modal Grasps for Dexterous Grasping in Dense Clutter](https://doi.org/10.1109/iros51168.2021.9636876) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2021: [Multi-Resolution POMDP Planning for Multi-Object Search in 3D](https://doi.org/10.1109/iros51168.2021.9636737) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2021: [Spatial Language Understanding for Object Search in Partially Observed City-scale Environments](https://doi.org/10.1109/ro-man50785.2021.9515426) — venue unavailable
+- 2021: [Spoken language interaction with robots: Recommendations for future research](https://doi.org/10.1016/j.csl.2021.101255) — Computer Speech & Language
+- 2021: [Where were my keys? -- Aggregating Spatial-Temporal Instances of Objects for Efficient Retrieval over Long Periods of Time](http://arxiv.org/abs/2110.13061) — arXiv (Cornell University)
+- 2020: [Building Plannable Representations with Mixed Reality](https://doi.org/10.1109/iros45743.2020.9341627) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2020: [Generating Handwriting via Decoupled Style Descriptors](https://doi.org/10.1007/978-3-030-58610-2_45) — Lecture notes in computer science
+- 2020: [Grounding Language to Landmarks in Arbitrary Outdoor Environments](https://doi.org/10.1109/icra40945.2020.9197068) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2020: [Grounding Language to Non-Markovian Tasks with No Supervision of Task Specifications](https://doi.org/10.15607/rss.2020.xvi.016) — venue unavailable
+- 2020: [Mixed Reality as a Bidirectional Communication Interface for Human-Robot Interaction](https://doi.org/10.1109/iros45743.2020.9340822) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2020: [Robot Object Retrieval with Contextual Natural Language Queries](http://arxiv.org/abs/2006.13253) — arXiv (Cornell University)
+- 2020: [Robots That Use Language](https://doi.org/10.1146/annurev-control-101119-071628) — Annual Review of Control Robotics and Autonomous Systems
+- 2020: [Simultaneously Learning Transferable Symbols and Language Groundings from Perceptual Data for Instruction Following](https://doi.org/10.15607/rss.2020.xvi.102) — venue unavailable
+- 2020: [Steps Towards Best Practices For Robot Videos](http://arxiv.org/abs/2007.06218) — arXiv (Cornell University)
+- 2020: [Task Scoping for Efficient Planning in Open Worlds (Student Abstract)](https://doi.org/10.1609/aaai.v34i10.7195) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Task Scoping: Generating Task-Specific Abstractions for Planning in Open-Scope Models](http://arxiv.org/abs/2010.08869) — arXiv (Cornell University)
+- 2020: [pomdp_py: A Framework to Build and Solve POMDP Problems](http://arxiv.org/abs/2004.10099) — arXiv (Cornell University)
+- 2019: [Advanced Autonomy on a Low-Cost Educational Drone Platform](https://doi.org/10.1109/iros40897.2019.8967595) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2019: [Communicating Robot Arm Motion Intent Through Mixed Reality Head-Mounted Displays](https://doi.org/10.1007/978-3-030-28619-4_26) — Springer proceedings in advanced robotics
+- 2019: [Comparing Robot Grasping Teleoperation Across Desktop and Virtual Reality with ROS Reality](https://doi.org/10.1007/978-3-030-28619-4_28) — Springer proceedings in advanced robotics
+- 2019: [End-User Robot Programming Using Mixed Reality](https://doi.org/10.1109/icra.2019.8793988) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [Flight, Camera, Action! Using Natural Language and Mixed Reality to Control a Drone](https://doi.org/10.1109/icra.2019.8794200) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [Grounding Language Attributes to Objects using Bayesian Eigenobjects](https://doi.org/10.1109/iros40897.2019.8968603) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2019: [Multi-Object Search using Object-Oriented POMDPs](https://doi.org/10.1109/icra.2019.8793888) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [Planning with State Abstractions for Non-Markovian Task Specifications](https://doi.org/10.15607/rss.2019.xv.059) — venue unavailable
+- 2019: [RoboMem: Giving Long Term Memory to Robots](http://arxiv.org/abs/2003.10553) — arXiv (Cornell University)
+- 2019: [Scanning the Internet for ROS: A View of Security in Robotics Research](https://doi.org/10.1109/icra.2019.8794451) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [Teaching Robots To Draw](https://doi.org/10.1109/icra.2019.8793484) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2018: [Deep Abstract Q-Networks](https://doi.org/10.65109/zpmm4618) — Adaptive Agents and Multi-Agents Systems
+- 2018: [Estimation for Quadrotors](https://arxiv.org/abs/1809.00037) — arXiv (Cornell University)
+- 2018: [Grounding natural language instructions to semantic goal representations for abstraction and generalization](https://doi.org/10.1007/s10514-018-9792-8) — Autonomous Robots
+- 2018: [Learning to Parse Natural Language to Grounded Reward Functions with Weak Supervision](https://doi.org/10.1109/icra.2018.8460937) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2018: [ROS Reality: A Virtual Reality Framework Using Consumer-Grade Hardware for ROS-Enabled Robots](https://doi.org/10.1109/iros.2018.8593513) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2018: [Sequence-to-Sequence Language Grounding of Non-Markovian Task Specifications](https://doi.org/10.15607/rss.2018.xiv.067) — venue unavailable
+- 2017: [A Tale of Two DRAGGNs: A Hybrid Approach for Interpreting Action-Oriented and Goal-Oriented Instructions](https://doi.org/10.18653/v1/w17-2809) — venue unavailable
+- 2017: [Accurately and Efficiently Interpreting Human-Robot Instructions of Varying Granularities](https://doi.org/10.15607/rss.2017.xiii.056) — venue unavailable
+- 2017: [Autonomously Acquiring Instance-Based Object Models from Experience](https://doi.org/10.1007/978-3-319-60916-4_5) — Springer proceedings in advanced robotics
+- 2017: [Planning with Abstract Markov Decision Processes](https://doi.org/10.1609/icaps.v27i1.13867) — Proceedings of the International Conference on Automated Planning and Scheduling
+- 2017: [Reducing errors in object-fetching interactions through social feedback](https://doi.org/10.1109/icra.2017.7989121) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2016: [Interpreting multimodal referring expressions in real time](https://doi.org/10.1109/icra.2016.7487507) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings

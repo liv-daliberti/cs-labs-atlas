@@ -1,0 +1,96 @@
+# Ellie Pavlick
+
+90 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [From lectures to learning outcomes: meaningful integration of AI-generated content in pre-clerkship medical training](https://doi.org/10.1186/s12909-026-09975-1) — BMC Medical Education
+- 2026: [Linguistic Context Recodes Visual Representations in Vision-Language Models](https://arxiv.org/abs/2608.00035) — arXiv (Cornell University)
+- 2026: [Ownership in AI-Assisted Everyday Tasks](https://arxiv.org/abs/2609.20658) — arXiv (Cornell University)
+- 2026: [Slow to See, Slow to Suppress: Understanding the Effects of Modality in Context-Memory Conflicts](https://arxiv.org/abs/2609.00293) — arXiv (Cornell University)
+- 2026: [Source-Modality Monitoring in Vision-Language Models](https://arxiv.org/abs/2604.22038) — arXiv (Cornell University)
+- 2026: [Transformer Mechanisms Mimic Frontostriatal Gating Operations When Trained on Human Working Memory Tasks](https://doi.org/10.1162/jocn.a.2679) — Journal of Cognitive Neuroscience
+- 2026: [Whither symbols in the era of advanced neural networks?](https://doi.org/10.1016/j.tics.2026.02.003) — Trends in Cognitive Sciences
+- 2025: [A Knapsack by Any Other Name: Presentation impacts LLM performance on NP-hard problems](https://doi.org/10.18653/v1/2025.findings-emnlp.352) — venue unavailable
+- 2025: [Born a Transformer -- Always a Transformer? On the Effect of Pretraining on Architectural Abilities](https://doi.org/10.52202/085713-3191) — neural information processing systems
+- 2025: [Can LLMs subtract numbers?](http://arxiv.org/abs/2511.02795) — arXiv (Cornell University)
+- 2025: [Deep neural networks can learn generalizable same-different visual relations](https://doi.org/10.32470/njlegbg) — venue unavailable
+- 2025: [Does Training on Synthetic Data Make Models Less Robust?](https://doi.org/10.18653/v1/2025.insights-1.8) — venue unavailable
+- 2025: [Dual Process Learning: Controlling Use of In-Context vs. In-Weights Strategies with Weight Forgetting](http://arxiv.org/abs/2406.00053) — arXiv (Cornell University)
+- 2025: [Evaluation of an Artificial Intelligence Conversational Chatbot to Enhance HIV Preexposure Prophylaxis Uptake: Development and Usability Internal Testing](https://doi.org/10.2196/79671) — Journal of Medical Internet Research
+- 2025: [From prediction to understanding: Will AI foundation models transform brain science?](https://doi.org/10.1016/j.neuron.2025.09.039) — Neuron
+- 2025: [How Do Language Models Compose Functions?](https://arxiv.org/abs/2510.01685) — arXiv (Cornell University)
+- 2025: [Is This Just Fantasy? Language Model Representations Reflect Human Judgments of Event Plausibility](https://arxiv.org/abs/2507.12553) — arXiv (Cornell University)
+- 2025: [LLMs as models for analogical reasoning](https://doi.org/10.1016/j.jml.2025.104676) — Journal of Memory and Language
+- 2025: [LLMs model how humans induce logically structured rules](https://doi.org/10.1016/j.jml.2025.104675) — Journal of Memory and Language
+- 2025: [Learning imposes a bottleneck beyond anatomical constraints: a computational investigation into the nature of WM capacity limits](https://escholarship.org/uc/item/22w6s7xx) — eScholarship (California Digital Library)
+- 2025: [Parallel trade-offs in human cognition and neural networks: The dynamic interplay between in-context and in-weight learning](https://doi.org/10.1073/pnas.2510270122) — Proceedings of the National Academy of Sciences
+- 2025: [Step-by-step analogical reasoning in humans and neural networks](https://escholarship.org/uc/item/1n6366h7) — eScholarship (California Digital Library)
+- 2025: [The Same But Different: Structural Similarities and Differences in Multilingual Language Modeling](http://arxiv.org/abs/2410.09223) — arXiv (Cornell University)
+- 2025: [The promise and pitfalls of generative AI](https://doi.org/10.1038/s44159-024-00402-0) — Nature Reviews Psychology
+- 2025: [Transferring Linear Features Across Language Models With Model Stitching](https://doi.org/10.52202/085713-1621) — neural information processing systems
+- 2025: [What is an “Abstract Reasoner”? Revisiting Experiments and Arguments about Large Language Models](https://doi.org/10.18653/v1/2025.conll-1.11) — Conference on Computational Natural Language Learning
+- 2024: [$100K or 100 Days: Trade-offs when Pre-Training with Academic Resources](http://arxiv.org/abs/2410.23261) — arXiv (Cornell University)
+- 2024: [Are LLMs Models of Distributional Semantics? A Case Study on Quantifiers](http://arxiv.org/abs/2410.13984) — arXiv (Cornell University)
+- 2024: [Bayesian Preference Elicitation with Language Models](http://arxiv.org/abs/2403.05534) — arXiv (Cornell University)
+- 2024: [Beyond the Doors of Perception: Vision Transformers Represent Relations Between Objects](https://doi.org/10.52202/079017-4180) — neural information processing systems
+- 2024: [Circuit Component Reuse Across Tasks in Transformer Language Models](http://arxiv.org/abs/2310.08744) — arXiv (Cornell University)
+- 2024: [Does CLIP Bind Concepts? Probing Compositionality in Large Image Models](https://doi.org/10.18653/v1/2024.findings-eacl.101) — Findings of the Association for Computational Linguistics: EACL
+- 2024: [How Can Deep Neural Networks Inform Theory in Psychological Science?](https://doi.org/10.1177/09637214241268098) — Current Directions in Psychological Science
+- 2024: [Is human compositionality meta-learned?](https://doi.org/10.1017/s0140525x24000189) — Behavioral and Brain Sciences
+- 2024: [Language Models Implement Simple Word2Vec-style Vector Arithmetic](https://doi.org/10.18653/v1/2024.naacl-long.281) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2024: [Lessons from the Trenches on Reproducible Evaluation of Language Models](https://arxiv.org/abs/2405.14782) — arXiv (Cornell University)
+- 2024: [Testing Causal Models of Word Meaning in LLMs](https://escholarship.org/uc/item/0wc4315w) — eScholarship (California Digital Library)
+- 2024: [mOthello: When Do Cross-Lingual Representation Alignment and Cross-Lingual Transfer Emerge in Multilingual Models?](https://doi.org/10.18653/v1/2024.findings-naacl.103) — Findings of the Association for Computational Linguistics: NAACL
+- 2023: [Analyzing Modular Approaches for Visual Question Decomposition](http://dx.doi.org/10.18653/v1/2023.emnlp-main.157) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Are Language Models Worse than Humans at Following Prompts? It’s Complicated](https://doi.org/10.18653/v1/2023.findings-emnlp.514) — venue unavailable
+- 2023: [Break It Down: Evidence for Structural Compositionality in Neural Networks](http://arxiv.org/abs/2301.10884) — arXiv (Cornell University)
+- 2023: [Characterizing Mechanisms for Factual Recall in Language Models](https://doi.org/10.18653/v1/2023.emnlp-main.615) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Comparing Trajectory and Vision Modalities for Verb Representation](http://arxiv.org/abs/2303.12737) — arXiv (Cornell University)
+- 2023: [Do Vision-Language Pretrained Models Learn Composable Primitive Concepts?](http://arxiv.org/abs/2203.17271) — arXiv (Cornell University)
+- 2023: [Emergence of Abstract State Representations in Embodied Sequence Modeling](http://dx.doi.org/10.18653/v1/2023.emnlp-main.749) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Instilling Inductive Biases with Subnetworks](http://arxiv.org/abs/2310.10899) — arXiv (Cornell University)
+- 2023: [Learning Groundings In-context with LLMs](https://osf.io/h3yc4) — venue unavailable
+- 2023: [NeuroSurgeon: A Toolkit for Subnetwork Analysis](http://arxiv.org/abs/2309.00244) — arXiv (Cornell University)
+- 2023: [Properties of LoTs: The footprints or the bear itself?](https://doi.org/10.1017/s0140525x23001863) — Behavioral and Brain Sciences
+- 2023: [Simfluence: Modeling the Influence of Individual Training Examples by Simulating Training Runs](http://arxiv.org/abs/2303.08114) — arXiv (Cornell University)
+- 2023: [Symbols and grounding in large language models](https://doi.org/10.1098/rsta.2022.0041) — Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2023: [Testing Causal Models of Word Meaning in GPT-3 and -4](http://arxiv.org/abs/2305.14630) — arXiv (Cornell University)
+- 2023: [Training Priors Predict Text-To-Image Model Performance](http://arxiv.org/abs/2306.01755) — arXiv (Cornell University)
+- 2023: [Uncovering Intermediate Variables in Transformers using Circuit Probing](http://arxiv.org/abs/2311.04354) — arXiv (Cornell University)
+- 2022: [Do Prompt-Based Models Really Understand the Meaning of Their Prompts?](https://doi.org/10.18653/v1/2022.naacl-main.167) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2022: [Do Trajectories Encode Verb Meaning?](https://doi.org/10.18653/v1/2022.naacl-main.206) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2022: [Hierarchical planning with state abstractions for temporal task specifications](https://doi.org/10.1007/s10514-022-10043-y) — Autonomous Robots
+- 2022: [Unit Testing for Concepts in Neural Networks](https://doi.org/10.1162/tacl_a_00514) — Transactions of the Association for Computational Linguistics
+- 2021: [A Novel Corpus of Discourse Structure in Humans and Computers](http://arxiv.org/abs/2111.05940) — arXiv (Cornell University)
+- 2021: [AND does not mean OR: Using Formal Languages to Study Language Models’ Representations](https://doi.org/10.18653/v1/2021.acl-short.21) — venue unavailable
+- 2021: [Affordance-based robot object retrieval](https://doi.org/10.1007/s10514-021-10008-7) — Autonomous Robots
+- 2021: [Are Rotten Apples Edible? Challenging Commonsense Inference Ability with Exceptions](https://doi.org/10.18653/v1/2021.findings-acl.181) — venue unavailable
+- 2021: [Can Language Models Encode Perceptual Structure Without Grounding? A Case Study in Color](https://doi.org/10.18653/v1/2021.conll-1.9) — Conference on Computational Natural Language Learning
+- 2021: [Can computers tell a story? Discourse Structure in Computer-generated Text and Humans](https://escholarship.org/uc/item/2276k59j) — eScholarship (California Digital Library)
+- 2021: [Does Vision-and-Language Pretraining Improve Lexical Grounding?](https://doi.org/10.18653/v1/2021.findings-emnlp.370) — venue unavailable
+- 2021: [Frequency Effects on Syntactic Rule Learning in Transformers](https://doi.org/10.18653/v1/2021.emnlp-main.72) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2021: [Semantic Structure in Deep Learning](https://doi.org/10.1146/annurev-linguistics-031120-122924) — Annual Review of Linguistics
+- 2021: [Spatial Language Understanding for Object Search in Partially Observed City-scale Environments](https://doi.org/10.1109/ro-man50785.2021.9515426) — venue unavailable
+- 2021: [The Anatomy of Discourse: Linguistic Predictors of Narrative and Argument Quality](https://escholarship.org/uc/item/9gv973m7) — eScholarship (California Digital Library)
+- 2021: [Which Linguist Invented the Lightbulb? Presupposition Verification for Question-Answering](https://doi.org/10.18653/v1/2021.acl-long.304) — venue unavailable
+- 2021: [“Was it “stated” or was it “claimed”?: How linguistic bias affects generative language models](https://doi.org/10.18653/v1/2021.emnlp-main.790) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [A Visuospatial Dataset for Naturalistic Verb Learning](http://arxiv.org/abs/2010.15225) — arXiv (Cornell University)
+- 2020: [Are “Undocumented Workers” the Same as “Illegal Aliens”? Disentangling Denotation and Connotation in Vector Spaces](https://doi.org/10.18653/v1/2020.emnlp-main.335) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [Grounding Language to Landmarks in Arbitrary Outdoor Environments](https://doi.org/10.1109/icra40945.2020.9197068) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2020: [Grounding Language to Non-Markovian Tasks with No Supervision of Task Specifications](https://doi.org/10.15607/rss.2020.xvi.016) — venue unavailable
+- 2020: [Robot Object Retrieval with Contextual Natural Language Queries](http://arxiv.org/abs/2006.13253) — arXiv (Cornell University)
+- 2020: [SNAP judgments into the digital age: Reporting on food stamps varies significantly with time, publication type, and political leaning](https://doi.org/10.1371/journal.pone.0229180) — PLoS ONE
+- 2020: [Self-play for Data Efficient Language Acquisition](http://arxiv.org/abs/2010.04872) — arXiv (Cornell University)
+- 2020: [Sochiatrist](https://doi.org/10.1145/3415182) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [What Happens To BERT Embeddings During Fine-tuning?](https://doi.org/10.18653/v1/2020.blackboxnlp-1.4) — BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP)
+- 2019: [BERT Rediscovers the Classical NLP Pipeline](https://doi.org/10.18653/v1/p19-1452) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Can You Tell Me How to Get Past Sesame Street? Sentence-Level Pretraining Beyond Language Modeling](https://doi.org/10.18653/v1/p19-1439) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Generative Neural Information Retrieval Models](http://api.osf.io/v2/nodes/ar9gq/) — OSF Preprints (OSF Preprints)
+- 2019: [How well do NLI models capture verb veridicality?](https://doi.org/10.18653/v1/d19-1228) — venue unavailable
+- 2019: [Inherent Disagreements in Human Textual Inferences](https://doi.org/10.1162/tacl_a_00293) — Transactions of the Association for Computational Linguistics
+- 2019: [Planning with State Abstractions for Non-Markovian Task Specifications](https://doi.org/10.15607/rss.2019.xv.059) — venue unavailable
+- 2019: [Probing What Different NLP Tasks Teach Machines about Function Word Comprehension](https://doi.org/10.18653/v1/s19-1026) — Joint Conference on Lexical and Computational Semantics
+- 2019: [Right for the Wrong Reasons: Diagnosing Syntactic Heuristics in Natural Language Inference](https://doi.org/10.18653/v1/p19-1334) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [What do you learn from context? Probing for sentence structure in contextualized word representations](http://arxiv.org/abs/1905.06316) — arXiv (Cornell University)
+- 2018: [Collecting Diverse Natural Language Inference Problems for Sentence Representation Evaluation](https://doi.org/10.18653/v1/d18-1007) — Conference on Empirical Methods in Natural Language Processing (EMNLP)

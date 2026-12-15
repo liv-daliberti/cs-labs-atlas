@@ -1,0 +1,62 @@
+# Jacob Rosenstein
+
+56 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [Label-free all-electrical tracking of individual and collective cell migration on a megapixel CMOS capacitance sensor](https://doi.org/10.1039/d6lc00530f) — Lab on a Chip
+- 2025: [A Burst-mode Cryogenic Thermal Imager Readout IC with Spatial and Temporal Compression](https://doi.org/10.1109/iscas56072.2025.11044039) — IEEE International Symposium on Circuits and Systems proceedings
+- 2025: [ChipXplore: Natural Language Exploration of Hardware Designs and Libraries](https://doi.org/10.1109/iclad65226.2025.00036) — venue unavailable
+- 2025: [Fibrin/MoS 2 -nanosheet conductive hydrogels with programmed time scales and pathways for bioresorption](https://doi.org/10.1039/d5na00377f) — Nanoscale Advances
+- 2025: [Non-optical, label-free electrical capacitance imaging of microorganisms](https://doi.org/10.1128/mbio.01676-25) — mBio
+- 2025: [Pluto: A Benchmark for Evaluating Efficiency of LLM-generated Hardware Code](http://arxiv.org/abs/2510.14756) — arXiv (Cornell University)
+- 2024: [A 5,000,000 Frame/Sec Burst-Mode Cryogenic Thermal Imager With On-Chip Frame Memory](https://doi.org/10.1109/lssc.2024.3443744) — IEEE Solid-State Circuits Letters
+- 2024: [Electrical Capacitance Tomography of Cell Cultures on a CMOS Microelectrode Array](https://doi.org/10.1109/tbcas.2024.3415360) — IEEE Transactions on Biomedical Circuits and Systems
+- 2024: [Repurposing Waste Chemicals for Sustainable and Durable Molecular Data Storage](https://doi.org/10.1021/acsomega.3c09234) — ACS Omega
+- 2024: [pH-Controlled enzymatic computing for digital circuits and neural networks](http://dx.doi.org/10.1039/d4cp02039a) — Physical Chemistry Chemical Physics
+- 2023: [All-electrical imaging of cultured cells with semiconductor sensor arrays](https://doi.org/10.1016/j.bpj.2022.11.2924) — Biophysical Journal
+- 2023: [Digital circuits and neural networks based on acid-base chemistry implemented by robotic fluid handling](https://doi.org/10.1038/s41467-023-36206-8) — Nature Communications
+- 2023: [Live-Cell Imaging with Integrated Capacitive Sensor Arrays](http://dx.doi.org/10.1109/iedm45741.2023.10413778) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2023: [Microscale 3-D Capacitance Tomography with a CMOS Sensor Array](http://dx.doi.org/10.1109/biocas58349.2023.10388576) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2022: [A 13.1mm2 512 × 256 Multimodal CMOS Array for Spatiochemical Imaging of Bacterial Biofilms](https://doi.org/10.1109/cicc53496.2022.9772787) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2022: [Coordination between multiple bacterial communities using potassium ion signaling](https://doi.org/10.1016/j.bpj.2021.11.736) — Biophysical Journal
+- 2022: [Microscale electrochemical imaging of bacterial biofilms with CMOS sensor arrays](https://doi.org/10.1016/j.bpj.2021.11.641) — Biophysical Journal
+- 2022: [Programmable Electrochemical Stimulation on a Large-Scale CMOS Microelectrode Array](https://doi.org/10.1109/biocas54905.2022.9948674) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2022: [Super-Resolution Electrochemical Impedance Imaging With a 512 × 256 CMOS Sensor Array](https://doi.org/10.1109/tbcas.2022.3183856) — IEEE Transactions on Biomedical Circuits and Systems
+- 2021: [A Fringe Field Shaping CMOS Capacitive Imaging Array](https://doi.org/10.1109/sensors47087.2021.9639495) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2021: [A Large-Scale Multimodal CMOS Biosensor Array With 131,072 Pixels and Code-Division Multiplexed Readout](https://doi.org/10.1109/lssc.2021.3056515) — IEEE Solid-State Circuits Letters
+- 2021: [CMOS Electrochemical Imaging Arrays for the Detection and Classification of Microorganisms](https://doi.org/10.1109/iscas51556.2021.9401471) — IEEE International Symposium on Circuits and Systems proceedings
+- 2021: [Implementing parallel arithmetic via acetylation and its application to chemical image processing](https://doi.org/10.1098/rspa.2020.0899) — Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2021: [Leveraging autocatalytic reactions for chemical domain image classification](https://doi.org/10.1039/d0sc05860b) — Chemical Science
+- 2021: [Low Power Current-Mode Relaxation Oscillators for Temperature and Supply Voltage Monitoring](https://doi.org/10.1007/978-3-030-81641-4_3) — IFIP advances in information and communication technology
+- 2021: [Secret messaging with endogenous chemistry](https://doi.org/10.1038/s41598-021-92987-2) — Scientific Reports
+- 2021: [Super-Resolution Electrochemical Impedance Imaging with a 100 × 100 CMOS Sensor Array](https://doi.org/10.1109/biocas49922.2021.9644965) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2020: [A Segmented SAR/SS ADC with Digital Error Correction and Programmable Resolution for Column-Parallel Sensor Arrays](https://doi.org/10.1109/iscas45731.2020.9180940) — IEEE International Symposium on Circuits and Systems proceedings
+- 2020: [High-Dimensional Time Series Feature Extraction for Low-Cost Machine Olfaction](https://doi.org/10.1109/jsen.2020.3022966) — IEEE Sensors Journal
+- 2020: [Multicomponent molecular memory](https://doi.org/10.1038/s41467-020-14455-1) — Nature Communications
+- 2020: [Principles of Information Storage in Small-Molecule Mixtures](https://doi.org/10.1109/tnb.2020.2977304) — IEEE Transactions on NanoBioscience
+- 2020: [Radio-Frequency Electrochemical Sensor Arrays for Biological Imaging](https://doi.org/10.1016/j.bpj.2019.11.3353) — Biophysical Journal
+- 2020: [Simultaneous Estimation of Temperature and Voltage from Digital Delay Diversity](https://doi.org/10.1109/vlsi-soc46417.2020.9344107) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2020: [Temperature and Supply Voltage Monitoring with Current-mode Relaxation Oscillators](https://doi.org/10.1109/vlsi-soc46417.2020.9344099) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2019: [A Language for Molecular Computation](https://doi.org/10.1016/j.chempr.2019.11.007) — Chem
+- 2019: [Encoding information in synthetic metabolomes](https://doi.org/10.1371/journal.pone.0217364) — PLoS ONE
+- 2019: [High Frequency Dielectric Spectroscopy Array with Code Division Multiplexing for Biological Imaging](https://doi.org/10.1109/biocas.2019.8919173) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2019: [Low Noise CMOS ISFETs Using In-Pixel Chopping](https://doi.org/10.1109/biocas.2019.8919025) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2019: [Time Series Feature Extraction for Machine Olfaction](https://doi.org/10.1109/sensors43011.2019.8956519) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2018: [Advances and Open Challenges for Integrated Circuits Detecting Bio-Molecules](https://doi.org/10.1109/icecs.2018.8617989) — IEEE International Conference on Electronics, Circuits and Systems (ICECS)
+- 2018: [CMOS-Integrated Low-Noise Junction Field-Effect Transistors for Bioelectronic Applications](https://doi.org/10.1109/led.2018.2844545) — IEEE Electron Device Letters
+- 2018: [Computing with Chemicals: Perceptrons Using Mixtures of Small Molecules](https://doi.org/10.1109/isit.2018.8437814) — IEEE International Symposium on Information Theory (ISIT)
+- 2018: [Correlated Transmission and Detection of Concentration-Modulated Chemical Vapor Plumes](https://doi.org/10.1109/jsen.2018.2850150) — IEEE Sensors Journal
+- 2018: [High Speed Chemical Vapor Communication Using Photoionization Detectors](https://doi.org/10.1109/glocom.2018.8647736) — Globecom
+- 2018: [High Speed Chemical Vapor Communication Using Photoionization Detectors in Turbulent Flow](https://doi.org/10.1109/tmbmc.2019.2926722) — IEEE Transactions on Molecular Biological and Multi-Scale Communications
+- 2018: [High throughput Characterization of Dielectric Breakdown Nanopore Sensors in a Meniscus Contact Platform](https://doi.org/10.1016/j.bpj.2017.11.1009) — Biophysical Journal
+- 2018: [Nanopore Fabrication in Ultrathin HFO2 Membranes for Nanopore-Based DNA Sequencing](https://doi.org/10.1016/j.bpj.2017.11.999) — Biophysical Journal
+- 2018: [Probing the nucleation, growth, and evolution of hydrogen nanobubbles at single catalytic sites](https://doi.org/10.1016/j.electacta.2018.07.063) — Electrochimica Acta
+- 2018: [Quasi-reference electrodes in confined electrochemical cells can result in in situ production of metallic nanoparticles](https://doi.org/10.1038/s41598-018-20412-2) — Scientific Reports
+- 2018: [Spatiotemporal information preservation in turbulent vapor plumes](https://doi.org/10.1063/1.5037710) — Applied Physics Letters
+- 2018: [TruffleBot: Low-Cost Multi-Parametric Machine Olfaction](https://doi.org/10.1109/biocas.2018.8584767) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2017: [A 15-V Bidirectional Current Clamp Circuit for Integrated Patch Clamp Electrophysiology](https://doi.org/10.1109/tcsii.2017.2647899) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2017: [A microwatt front end and asynchronous ADC for sparse biopotential acquisition](https://doi.org/10.1109/mwscas.2017.8052970) — Conference proceedings
+- 2017: [In Situ Nanopore Fabrication and Single-Molecule Sensing with Microscale Liquid Contacts](https://doi.org/10.1021/acsnano.7b01519) — ACS Nano
+- 2016: [A 155-dB Dynamic Range Current Measurement Front End for Electrochemical Biosensing](https://doi.org/10.1109/tbcas.2016.2612581) — IEEE Transactions on Biomedical Circuits and Systems
+- 2016: [Measurement of DNA Translocation Dynamics in a Solid-State Nanopore at 100 ns Temporal Resolution](https://doi.org/10.1021/acs.nanolett.6b01661) — Nano Letters

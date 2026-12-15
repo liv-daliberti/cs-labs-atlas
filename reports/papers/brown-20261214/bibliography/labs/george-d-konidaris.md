@@ -1,0 +1,101 @@
+# George D Konidaris
+
+95 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [Characterizing Replay Retention Under Dynamics Shift in Model-Based Reinforcement Learning](https://arxiv.org/abs/2609.18167) — arXiv (Cornell University)
+- 2026: [Deform360: A Massive Multi-view Visuotactile Dataset for Deformable World Models](https://doi.org/10.1007/978-3-032-37447-9_9) — Lecture notes in computer science
+- 2026: [Deliberate Practice: Learning Robot Skills under a Budget](https://arxiv.org/abs/2608.13415) — arXiv (Cornell University)
+- 2026: [Effective Task Planning with Missing Objects using Learning-Informed Object Search](http://arxiv.org/abs/2602.11468) — arXiv (Cornell University)
+- 2026: [From Ticks to Flows: Dynamics of Neural Reinforcement Learning in Continuous Environments](https://arxiv.org/abs/2606.04275) — arXiv (Cornell University)
+- 2026: [Going Beyond State-Reaching: Learning Abstractions for Intrinsically Motivated Option Discovery](https://arxiv.org/abs/2609.36473) — arXiv (Cornell University)
+- 2026: [JAXenstein: Accelerated Benchmarking for First-Person Environments](https://arxiv.org/abs/2605.19926) — arXiv (Cornell University)
+- 2026: [NovaFlow: Zero-Shot Manipulation via Actionable Flow from Generated Videos](https://doi.org/10.1109/icra57385.2026.11696411) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2026: [One-Shot Cross-Geometry Skill Transfer through Part Decomposition](https://doi.org/10.1109/icra57385.2026.11697363) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2026: [Simplifying Planning Tasks with Fact-Level Relevance Analysis](https://doi.org/10.1609/icaps.v36i1.42808) — Proceedings of the International Conference on Automated Planning and Scheduling
+- 2026: [Task and Skill Planning: Hierarchical Robot Planning with Black-Box Skills](https://doi.org/10.1109/icra57385.2026.11697062) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [Accelerating Residual Reinforcement Learning With Uncertainty Estimation](https://doi.org/10.1109/lra.2025.3636808) — IEEE Robotics and Automation Letters
+- 2025: [Automating Curriculum Learning for Reinforcement Learning using a Skill-Based Bayesian Network](https://doi.org/10.65109/ltnu1598) — Adaptive Agents and Multi-Agents Systems
+- 2025: [Bootstrapping Object-Level Planning with Large Language Models](https://doi.org/10.1109/icra55743.2025.11127365) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [Discovering Options That Minimize Average Planning Time](https://doi.org/10.1609/aaai.v39i17.33932) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Learning Parameterized Skills from Demonstrations](https://doi.org/10.52202/085713-1264) — neural information processing systems
+- 2025: [Least Commitment Planning for the Object Scouting Problem](https://doi.org/10.1109/iros60139.2025.11246625) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2025: [Optimal Interactive Learning on the Job via Facility Location Planning](https://doi.org/10.15607/rss.2025.xxi.087) — venue unavailable
+- 2025: [Skill-Driven Neurosymbolic State Abstractions](https://doi.org/10.52202/085713-0358) — neural information processing systems
+- 2025: [Verifiably Following Complex Robot Instructions with Foundation Models](https://doi.org/10.1109/icra55743.2025.11127418) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [Visual Theory of Mind Enables the Invention of Proto-Writing](http://arxiv.org/abs/2502.01568) — arXiv (Cornell University)
+- 2024: [Composable Interaction Primitives: A Structured Policy Class for Efficiently Learning Sustained-Contact Manipulation Skills](https://doi.org/10.1109/icra57147.2024.10610846) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2024: [EPO: Hierarchical LLM Agents with Environment Preference Optimization](https://doi.org/10.18653/v1/2024.emnlp-main.367) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models](https://doi.org/10.1109/iros58592.2024.10802696) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2024: [Language-guided Skill Learning with Temporal Variational Inference](http://arxiv.org/abs/2402.16354) — arXiv (Cornell University)
+- 2024: [Latent-Predictive Empowerment: Measuring Empowerment without a Simulator](http://arxiv.org/abs/2410.11155) — arXiv (Cornell University)
+- 2024: [Learning Abstract World Model for Value-preserving Planning with Options](http://arxiv.org/abs/2406.15850) — arXiv (Cornell University)
+- 2024: [Model-based Reinforcement Learning for Parameterized Action Spaces](http://arxiv.org/abs/2404.03037) — arXiv (Cornell University)
+- 2024: [Robot Task Planning Under Local Observability](https://doi.org/10.1109/icra57147.2024.10610876) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2024: [Skill Transfer for Temporal Task Specification](https://doi.org/10.1109/icra57147.2024.10611432) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2023: [A domain-agnostic approach for characterization of lifelong learning systems](https://doi.org/10.1016/j.neunet.2023.01.007) — Neural Networks
+- 2023: [Automatic encoding and repair of reactive high-level tasks with learned abstract representations](https://doi.org/10.1177/02783649231167207) — The International Journal of Robotics Research
+- 2023: [Constrained Dynamic Movement Primitives for Collision Avoidance in Novel Environments](https://doi.org/10.1109/iros55552.2023.10341839) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2023: [Exploiting Contextual Structure to Generate Useful Auxiliary Tasks](http://arxiv.org/abs/2303.05038) — arXiv (Cornell University)
+- 2023: [Flipping Coins to Estimate Pseudocounts for Exploration in Reinforcement Learning](http://arxiv.org/abs/2306.03186) — arXiv (Cornell University)
+- 2023: [Improved Inference of Human Intent by Combining Plan Recognition and Language Feedback](https://doi.org/10.1109/iros55552.2023.10342380) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2023: [Q-functionals for Value-Based Continuous Control](https://doi.org/10.1609/aaai.v37i7.26073) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [RLang: A Declarative Language for Describing Partial World Knowledge to Reinforcement Learning Agents](http://arxiv.org/abs/2208.06448) — arXiv (Cornell University)
+- 2023: [Skill Generalization with Verbs](http://dx.doi.org/10.1109/iros55552.2023.10341472) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2022: [Adaptive Online Value Function Approximation with Wavelets](http://arxiv.org/abs/2204.11842) — arXiv (Cornell University)
+- 2022: [Characterizing the Action-Generalization Gap in Deep Q-Learning](http://arxiv.org/abs/2205.05588) — arXiv (Cornell University)
+- 2022: [Generalizing to New Domains by Mapping Natural Language to Lifted LTL](https://doi.org/10.1109/icra46639.2022.9812169) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2022: [IKFlow: Generating Diverse Inverse Kinematics Solutions](https://doi.org/10.1109/lra.2022.3181374) — IEEE Robotics and Automation Letters
+- 2022: [Innovation Paths for Machine Learning in Robotics \[Industry Activities\]](https://doi.org/10.1109/mra.2022.3213205) — IEEE Robotics & Automation Magazine
+- 2022: [Learning Abstract and Transferable Representations for Planning](http://arxiv.org/abs/2205.02092) — arXiv (Cornell University)
+- 2022: [Learning to Infer Kinematic Hierarchies for Novel Object Instances](https://doi.org/10.1109/icra46639.2022.9811968) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2022: [Optimistic Initialization for Exploration in Continuous Control](https://doi.org/10.1609/aaai.v36i7.20727) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [RMPs for Safe Impedance Control in Contact-Rich Manipulation](https://doi.org/10.1109/icra46639.2022.9811986) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2022: [Towards Optimal Correlational Object Search](https://doi.org/10.1109/icra46639.2022.9812252) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2022: [Using Language to Generate State Abstractions for Long-Range Planning in Outdoor Environments](https://doi.org/10.1109/icra46639.2022.9812355) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2021: [A Review of Robot Learning for Manipulation: Challenges, Representations, and Algorithms](http://arxiv.org/abs/1907.03146) — arXiv (Cornell University)
+- 2021: [Bootstrapping Motor Skill Learning with Motion Planning](https://doi.org/10.1109/iros51168.2021.9636661) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2021: [Deep Radial-Basis Value Functions for Continuous Control](https://doi.org/10.1609/aaai.v35i8.16828) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Efficient Black-Box Planning Using Macro-Actions with Focused Effects](https://doi.org/10.24963/ijcai.2021/554) — venue unavailable
+- 2021: [Guided Policy Search for Parameterized Skills using Adverbs](http://arxiv.org/abs/2110.15799) — arXiv (Cornell University)
+- 2021: [Learning Markov State Abstractions for Deep Reinforcement Learning](http://arxiv.org/abs/2106.04379) — arXiv (Cornell University)
+- 2021: [Learning to Detect Multi-Modal Grasps for Dexterous Grasping in Dense Clutter](https://doi.org/10.1109/iros51168.2021.9636876) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2021: [Multi-Resolution POMDP Planning for Multi-Object Search in 3D](https://doi.org/10.1109/iros51168.2021.9636737) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2021: [Robustly Learning Composable Options in Deep Reinforcement Learning](https://doi.org/10.24963/ijcai.2021/298) — venue unavailable
+- 2021: [Visual Transfer For Reinforcement Learning Via Wasserstein Domain Confusion](https://doi.org/10.1609/aaai.v35i11.17139) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Building Plannable Representations with Mixed Reality](https://doi.org/10.1109/iros45743.2020.9341627) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2020: [Exploration in Reinforcement Learning with Deep Covering Options](https://openreview.net/pdf?id=SkeIyaVtwB) — International Conference on Learning Representations
+- 2020: [Learning Portable Representations for High-Level Planning](http://arxiv.org/abs/1905.12006) — arXiv (Cornell University)
+- 2020: [Optical Coherence Tomography-Guided Robotic Ophthalmic Microsurgery via Reinforcement Learning from Demonstration](https://doi.org/10.1109/tro.2020.2980158) — IEEE Transactions on Robotics
+- 2020: [Option Discovery using Deep Skill Chaining](https://www.openreview.net/pdf?id=B1gqipNYwH) — International Conference on Learning Representations
+- 2020: [Roadmap Subsampling for Changing Environments](https://doi.org/10.1109/iros45743.2020.9341431) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2020: [Simultaneously Learning Transferable Symbols and Language Groundings from Perceptual Data for Instruction Following](https://doi.org/10.15607/rss.2020.xvi.102) — venue unavailable
+- 2020: [Task Scoping for Efficient Planning in Open Worlds (Student Abstract)](https://doi.org/10.1609/aaai.v34i10.7195) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Task Scoping: Generating Task-Specific Abstractions for Planning in Open-Scope Models](http://arxiv.org/abs/2010.08869) — arXiv (Cornell University)
+- 2019: [A Programmable Architecture for Robot Motion Planning Acceleration](https://doi.org/10.1109/asap.2019.000-4) — IEEE International Conference on Application-specific Systems, Architectures and Processors (ASAP)
+- 2019: [Bounded-Error LQR-Trees](https://doi.org/10.1109/iros40897.2019.8967750) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2019: [Communicating Robot Arm Motion Intent Through Mixed Reality Head-Mounted Displays](https://doi.org/10.1007/978-3-030-28619-4_26) — Springer proceedings in advanced robotics
+- 2019: [Comparing Robot Grasping Teleoperation Across Desktop and Virtual Reality with ROS Reality](https://doi.org/10.1007/978-3-030-28619-4_28) — Springer proceedings in advanced robotics
+- 2019: [DeepMellow: Removing the Need for a Target Network in Deep Q-Learning](https://doi.org/10.24963/ijcai.2019/379) — International Joint Conference on Artificial Intelligence
+- 2019: [End-User Robot Programming Using Mixed Reality](https://doi.org/10.1109/icra.2019.8793988) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [Finding Options that Minimize Planning Time.](http://proceedings.mlr.press/v97/jinnai19a/jinnai19a.pdf) — International Conference on Machine Learning
+- 2019: [Grounding Language Attributes to Objects using Bayesian Eigenobjects](https://doi.org/10.1109/iros40897.2019.8968603) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2019: [Learning Multi-Level Hierarchies with Hindsight](http://arxiv.org/abs/1712.00948) — arXiv (Cornell University)
+- 2019: [Modeling and Planning with Macro-Actions in Decentralized POMDPs](https://doi.org/10.1613/jair.1.11418) — Journal of Artificial Intelligence Research
+- 2019: [Probabilistic Category-Level Pose Estimation via Segmentation and Predicted-Shape Priors](http://arxiv.org/abs/1905.12079) — arXiv (Cornell University)
+- 2019: [Removing the Target Network from Deep Q-Networks with the Mellowmax Operator](https://doi.org/10.65109/crtc3506) — Adaptive Agents and Multi-Agents Systems
+- 2019: [Scanning the Internet for ROS: A View of Security in Robotics Research](https://doi.org/10.1109/icra.2019.8794451) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2018: [From Skills to Symbols: Learning Symbolic Representations for Abstract High-Level Planning](https://doi.org/10.1613/jair.5575) — Journal of Artificial Intelligence Research
+- 2018: [Hybrid Bayesian Eigenobjects: Combining Linear Subspace and Deep Network Methods for 3D Robot Vision](https://doi.org/10.1109/iros.2018.8593795) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2018: [Learning Symbolic Representations for Planning with Parameterized Skills](https://doi.org/10.1109/iros.2018.8594313) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2018: [On the necessity of abstraction](https://doi.org/10.1016/j.cobeha.2018.11.005) — Current Opinion in Behavioral Sciences
+- 2018: [Policy and Value Transfer in Lifelong Reinforcement Learning](http://proceedings.mlr.press/v80/abel18b/abel18b.pdf) — International Conference on Machine Learning
+- 2018: [Representing, learning, and controlling complex object interactions](https://doi.org/10.1007/s10514-018-9740-7) — Autonomous Robots
+- 2017: [Active Exploration for Learning Symbolic Representations](https://pubmed.ncbi.nlm.nih.gov/31656387) — PubMed
+- 2017: [An Analysis of Monte Carlo Tree Search](https://doi.org/10.1609/aaai.v31i1.11028) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [Bayesian Eigenobjects: A Unified Framework for 3D Robot Perception](http://doi.org/10.15607/rss.2017.xiii.011) — venue unavailable
+- 2017: [Handedness and Reach-to-Place Kinematics in Adults: Left-Handers Are Not Reversed Right-Handers](https://doi.org/10.1080/00222895.2017.1363698) — Journal of Motor Behavior
+- 2017: [Mean Actor Critic](http://arxiv.org/abs/1709.00503) — arXiv (Cornell University)
+- 2017: [Robust and Efficient Transfer Learning with Hidden Parameter Markov Decision Processes](https://doi.org/10.1609/aaai.v31i1.11065) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2016: [Policy search for multi-robot coordination under uncertainty](https://doi.org/10.1177/0278364916679611) — The International Journal of Robotics Research

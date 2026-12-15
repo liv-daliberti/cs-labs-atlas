@@ -1,0 +1,82 @@
+# Maurice P Herlihy
+
+76 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [Accord approché cross-blockchain tolérant les fautes Byzantines](https://hal.science/hal-05603674v1) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2026: [Byzantine Approximate Agreement Cross-chain Task](https://doi.org/10.1007/978-3-032-26465-7_24) — Lecture notes in computer science
+- 2026: [Byzantine reliable broadcast and tendermint consensus with trusted components](https://doi.org/10.1016/j.tcs.2026.115763) — Theoretical Computer Science
+- 2026: [Defensive Rebalancing for Automated Market Makers](https://arxiv.org/abs/2601.19950) — arXiv (Cornell University)
+- 2025: [Asynchronous Byzantine Consensus with Trusted Monotonic Counters](https://doi.org/10.1007/978-3-031-91736-3_2) — Lecture notes in computer science
+- 2025: [Blockchain Transaction Conflicts: A Historical Perspective](https://arxiv.org/abs/2505.05358) — arXiv (Cornell University)
+- 2025: [Brief Announcement: Cross-Chain Consensus](https://doi.org/10.1007/978-3-032-11127-2_19) — Lecture notes in computer science
+- 2025: [Conthereum: Concurrent Ethereum Optimized Transaction Scheduling for Multi-Core Execution](https://doi.org/10.1109/brains67003.2025.11302903) — venue unavailable
+- 2025: [SoK: Concurrency in Blockchain -- A Systematic Literature Review and the Unveiling of a Misconception](http://arxiv.org/abs/2506.01885) — arXiv (Cornell University)
+- 2025: [The Smart Contract Model](http://arxiv.org/abs/2502.05280) — arXiv (Cornell University)
+- 2024: [Byzantine Reliable Broadcast with One Trusted Monotonic Counter](https://doi.org/10.1007/978-3-031-74498-3_26) — Lecture notes in computer science
+- 2024: [Expiring Assets in Automated Market Makers](http://arxiv.org/pdf/2401.04289) — RePEc: Research Papers in Economics
+- 2024: [Invited Paper: Further Decentralizing Decentralized Finance: Loss vs Rebalancing Without a Shared Reference Market](http://dx.doi.org/10.1109/brains63024.2024.10732462) — Conference on Blockchain Research & Applications for Innovative Networks and Services (BRAINS)
+- 2024: [Invited Paper: The Smart Contract Model](https://doi.org/10.1007/978-3-031-74498-3_4) — Lecture notes in computer science
+- 2023: [Distributed runtime verification of metric temporal properties](https://doi.org/10.1016/j.jpdc.2023.104801) — Journal of Parallel and Distributed Computing
+- 2023: [Invited Paper: Fault-tolerant and Expressive Cross-Chain Swaps](https://doi.org/10.1145/3571306.3571388) — International Conference on Distributed Computing and Networking (ICDCN)
+- 2023: [Methods to Encrypt and Authenticate Digital Files in Distributed Networks and Zero-Trust Environments](https://doi.org/10.3390/axioms12060531) — Axioms
+- 2022: [Cross-Chain State Machine Replication](http://arxiv.org/abs/2206.07042) — arXiv (Cornell University)
+- 2022: [Distributed Runtime Verification of Metric Temporal Properties for Cross-Chain Protocols](https://doi.org/10.1109/icdcs54860.2022.00012) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2022: [Flexible Scheduling of Transactional Memory on Trees](https://doi.org/10.1007/978-3-031-21017-4_10) — Lecture notes in computer science
+- 2022: [HybriDS](https://doi.org/10.1145/3490148.3538591) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2022: [Invited Paper: Cross-Chain State Machine Replication](https://doi.org/10.1007/978-3-031-21017-4_4) — Lecture notes in computer science
+- 2022: [Towards Hardware Accelerated Garbage Collection with Near-Memory Processing](https://doi.org/10.1109/hpec55821.2022.9926323) — IEEE High Performance Extreme Computing Conference
+- 2021: [Adversarial Cross-Chain Commerce](https://doi.org/10.1007/978-3-031-01807-7_5) — Synthesis lectures on computer science
+- 2021: [Brief Announcement: Linearizability: A Typo](https://doi.org/10.1145/3465084.3467944) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2021: [Clairvoyant state machine replication](https://doi.org/10.1016/j.ic.2021.104701) — Information and Computation
+- 2021: [Composing networks of automated market makers](https://doi.org/10.1145/3479722.3480987) — venue unavailable
+- 2021: [Cross-chain deals and adversarial commerce](https://doi.org/10.1007/s00778-021-00686-1) — The VLDB Journal
+- 2021: [Cryptoasset Competition and Market Concentration in the Presence of Network Effects](http://arxiv.org/abs/2101.06210) — arXiv (Cornell University)
+- 2021: [Cryptocurrency Competition and Market Concentration in the Presence of Network Effects](https://doi.org/10.5195/ledger.2021.226) — Ledger
+- 2021: [Cryptocurrency Market Structure and Concentration in the Presence of Network Effects](https://doi.org/10.2139/ssrn.3756480) — SSRN Electronic Journal
+- 2021: [Dynamic scheduling in distributed transactional memory](https://doi.org/10.1007/s00446-021-00410-w) — Distributed Computing
+- 2021: [Failure is (literally) an Option: Atomic Commitment vs Optionality in Decentralized Finance](https://doi.org/10.1007/978-3-030-91081-5_5) — Lecture notes in computer science
+- 2021: [Hedging Against Sore Loser Attacks in Cross-Chain Transactions](https://doi.org/10.1145/3465084.3467904) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2021: [Invited Paper: Failure is (literally) an Option: Atomic Commitment vs Optionality in Decentralized Finance](http://arxiv.org/abs/2109.12167) — arXiv (Cornell University)
+- 2021: [Load balanced distributed directories](https://doi.org/10.1016/j.ic.2021.104700) — Information and Computation
+- 2021: [Presentation and Publication: Loss and Slippage in Networks of Automated Market Makers](http://arxiv.org/abs/2110.09872) — arXiv (Cornell University)
+- 2021: [Principles of Blockchain Systems](https://doi.org/10.2200/s01102ed1v01y202105csl014) — Synthesis lectures on computer science
+- 2021: [VBR: Version Based Reclamation](https://doi.org/10.1145/3409964.3461817) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2020: [Blockchain: From Technology to Marketplaces](https://doi.org/10.1109/mc.2020.2990776) — Computer
+- 2020: [FFT-based Gradient Sparsification for the Distributed Training of Deep Neural Networks](https://doi.org/10.1145/3369583.3392681) — ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC)
+- 2020: [Fast Scheduling in Distributed Transactional Memory](https://doi.org/10.1007/s00224-020-10008-7) — Theory of Computing Systems
+- 2020: [OASIcs, Vol. 71, Tokenomics 2019, Complete Volume](https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.Tokenomics.2019) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2020: [Privacy-Preserving Cross-Chain Atomic Swaps](https://doi.org/10.1007/978-3-030-54455-3_38) — Lecture notes in computer science
+- 2020: [The Art of Multiprocessor Programming](https://doi.org/10.1016/c2011-0-06993-4) — Elsevier eBooks
+- 2019: [Adding concurrency to smart contracts](https://doi.org/10.1007/s00446-019-00357-z) — Distributed Computing
+- 2019: [An Empirical Study of Speculative Concurrency in Ethereum Smart Contracts](http://arxiv.org/abs/1901.01376) — arXiv (Cornell University)
+- 2019: [Attacking memory-hard scrypt with near-data-processing](https://doi.org/10.1145/3357526.3357570) — International Symposium on Memory Systems (MEMSYS)
+- 2019: [Blockchains from a distributed computing perspective](https://doi.org/10.1145/3209623) — Communications of the ACM
+- 2019: [CUDA-DTM: Distributed Transactional Memory for GPU Clusters](https://doi.org/10.1007/978-3-030-31277-0_12) — Lecture notes in computer science
+- 2019: [Concurrent Data Structures with Near-Data-Processing](https://doi.org/10.1145/3323165.3323191) — venue unavailable
+- 2019: [Conflict Abstractions and Shadow Speculation for Optimistic Transactional Objects](https://doi.org/10.1007/978-3-030-34175-6_16) — Lecture notes in computer science
+- 2019: [Encrypted Databases for Differential Privacy](https://doi.org/10.2478/popets-2019-0042) — Proceedings on Privacy Enhancing Technologies
+- 2019: [Proof-Carrying Smart Contracts](https://doi.org/10.1007/978-3-662-58820-8_22) — Lecture notes in computer science
+- 2018: [A persistent lock-free queue for non-volatile memory](https://doi.org/10.1145/3178487.3178490) — ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+- 2018: [An algorithmic approach to the asynchronous computability theorem](https://doi.org/10.1007/s41468-018-0014-4) — Journal of Applied and Computational Topology
+- 2018: [Atomic Cross-Chain Swaps](https://doi.org/10.1145/3212734.3212736) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2018: [Authenticated modular maps in Haskell](https://doi.org/10.1145/3240719.3241790) — venue unavailable
+- 2018: [Clairvoyant State Machine Replications](https://doi.org/10.1007/978-3-030-03232-6_17) — Lecture notes in computer science
+- 2018: [Hardware Transactional Memory Exploration in Coherence-Free Many-Core Architectures](https://doi.org/10.1007/s10766-018-0569-7) — International Journal of Parallel Programming
+- 2018: [Improving Parallelism in Hardware Transactional Memory](https://doi.org/10.1145/3177962) — ACM Transactions on Architecture and Code Optimization
+- 2017: [Brief Announcement](https://doi.org/10.1145/3087801.3087866) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2017: [Brief Announcement: A Persistent Lock-Free Queue for Non-Volatile Memory](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2017.50) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2017: [Concurrent Data Structures for Near-Memory Computing](https://doi.org/10.1145/3087556.3087582) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2017: [Edge-TM](https://doi.org/10.1145/3126556) — ACM Transactions on Embedded Computing Systems
+- 2017: [From wait-free to arbitrary concurrent solo executions in colorless distributed computing](https://doi.org/10.1016/j.tcs.2017.04.007) — Theoretical Computer Science
+- 2017: [POSTER](https://doi.org/10.1145/3018743.3019026) — ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+- 2017: [The Teleportation Design Pattern for Hardware Transactional Memory](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2017.10) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2017: [Thrifty-malloc : un gestionnaire dynamique de mémoire pour systèmes embarqués multicoeurs avec mémoire transactionnelle matérielle](https://hal.science/hal-01912787) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2017: [Time-communication impossibility results for distributed transactional memory](https://doi.org/10.1007/s00446-017-0318-y) — Distributed Computing
+- 2016: [Asynchronous Computability Theorems for t-Resilient Systems](https://doi.org/10.1007/978-3-662-53426-7_31) — Lecture notes in computer science
+- 2016: [Blockchains and the Logic of Accountability](https://doi.org/10.1145/2933575.2934579) — Proceedings - Symposium on Logic in Computer Science
+- 2016: [Fast and Robust Memory Reclamation for Concurrent Data Structures](https://doi.org/10.1145/2935764.2935790) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2016: [Fast non-intrusive memory reclamation for highly-concurrent data structures](https://doi.org/10.1145/2926697.2926699) — ACM SIGPLAN International Symposium on Memory Management (ISMM)
+- 2016: [Thrifty-malloc](https://doi.org/10.1145/2968455.2968513) — International Conference on Compilers, Architectures and Synthesis for Embedded Systems (CASES)
+- 2016: [Well-Structured Futures and Cache Locality](https://doi.org/10.1145/2858650) — ACM Transactions on Parallel Computing

@@ -1,0 +1,84 @@
+# Michael Littman
+
+78 attributed papers in the current Brown native build.
+
+Paper and accuracy audits remain open. See the CSV for identity, affiliation and appointment evidence.
+
+- 2026: [Learning Persistence & Resistance from History & SIGCSE Reads](https://doi.org/10.1145/3770761.3777128) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2026: [Preparing medical students for the future of AI in medicine](https://doi.org/10.1016/j.amjmed.2026.02.025) — The American Journal of Medicine
+- 2025: [Enabling End Users to Program Robots Using Reinforcement Learning](https://doi.org/10.1109/hri61500.2025.10974035) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2025: [How Humans Communicate Programming Tasks in Natural Language and Implications For End-User Programming with LLMs](https://doi.org/10.1145/3706598.3713271) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Planetarium: A Rigorous Benchmark for Translating Text to Structured Planning Languages](https://doi.org/10.18653/v1/2025.naacl-long.560) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2023: [A domain-agnostic approach for characterization of lifelong learning systems](https://doi.org/10.1016/j.neunet.2023.01.007) — Neural Networks
+- 2023: [Computably Continuous Reinforcement-Learning Objectives Are PAC-Learnable](https://doi.org/10.1609/aaai.v37i9.26273) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Designing Rewards for Fast Learning](http://arxiv.org/abs/2205.15400) — arXiv (Cornell University)
+- 2022: [Does DQN really learn? Exploring adversarial training schemes in Pong](http://arxiv.org/abs/2203.10614) — arXiv (Cornell University)
+- 2022: [Explaining Why: How Instructions and User Interfaces Impact Annotator Rationales When Labeling Text Data](https://doi.org/10.18653/v1/2022.naacl-main.38) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2022: [Helping Users Debug Trigger-Action Programs](https://doi.org/10.1145/3569506) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2022: [On the (In)Tractability of Reinforcement Learning for LTL Objectives](https://doi.org/10.24963/ijcai.2022/507) — International Joint Conference on Artificial Intelligence
+- 2022: [On the Expressivity of Markov Reward (Extended Abstract)](https://doi.org/10.24963/ijcai.2022/730) — International Joint Conference on Artificial Intelligence
+- 2022: [People construct simplified mental representations to plan](https://doi.org/10.1038/s41586-022-04743-9) — Nature
+- 2022: [Reward-Predictive Clustering](http://arxiv.org/abs/2211.03281) — arXiv (Cornell University)
+- 2022: [Selecting Context Clozes for Lightweight Reading Compliance](https://doi.org/10.18653/v1/2022.bea-1.21) — Workshop on Innovative Use of NLP for Building Educational Applications
+- 2021: [Bad-Policy Density: A Measure of Reinforcement Learning Hardness](http://arxiv.org/abs/2110.03424) — arXiv (Cornell University)
+- 2021: [Brittle AI, Causal Confusion, and Bad Mental Models: Challenges and Successes in the XAI Program](http://arxiv.org/abs/2106.05506) — arXiv (Cornell University)
+- 2021: [Deep Radial-Basis Value Functions for Continuous Control](https://doi.org/10.1609/aaai.v35i8.16828) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Learning Finite Linear Temporal Logic Specifications with a Specialized Neural Operator](http://arxiv.org/abs/2111.04147) — arXiv (Cornell University)
+- 2021: [Learning Generalizable Behavior via Visual Rewrite Rules](http://arxiv.org/abs/2112.05218) — arXiv (Cornell University)
+- 2021: [Lipschitz Lifelong Reinforcement Learning](https://doi.org/10.1609/aaai.v35i9.17006) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Measuring and characterizing generalization in deep reinforcement learning](https://doi.org/10.1002/ail2.45) — Applied AI Letters
+- 2021: [On the Expressivity of Markov Reward](http://arxiv.org/abs/2111.00876) — arXiv (Cornell University)
+- 2021: [Towards Sample Efficient Agents through Algorithmic Alignment (Student Abstract)](https://doi.org/10.1609/aaai.v35i18.17910) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Understanding Trigger-Action Programs Through Novel Visualizations of Program Differences](https://doi.org/10.1145/3411764.3445567) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Applying prerequisite structure inference to adaptive testing](https://doi.org/10.1145/3375462.3375541) — International Conference on Learning Analytics & Knowledge (LAK)
+- 2020: [Context-Driven Satirical News Generation](https://doi.org/10.18653/v1/2020.figlang-1.5) — Workshop on Figurative Language Processing (FigLang)
+- 2020: [Learning State Abstractions for Transfer in Continuous Control](http://arxiv.org/abs/2002.05518) — arXiv (Cornell University)
+- 2020: [People Do Not Just Plan,They Plan to Plan](https://doi.org/10.1609/aaai.v34i02.5485) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Reward-predictive representations generalize across tasks in reinforcement learning](https://doi.org/10.1371/journal.pcbi.1008317) — PLoS Computational Biology
+- 2020: [Task Scoping for Efficient Planning in Open Worlds (Student Abstract)](https://doi.org/10.1609/aaai.v34i10.7195) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Task Scoping: Generating Task-Specific Abstractions for Planning in Open-Scope Models](http://arxiv.org/abs/2010.08869) — arXiv (Cornell University)
+- 2020: [Teaching a Robot Tasks of Arbitrary Complexity via Human Feedback](https://doi.org/10.1145/3319502.3374824) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2020: [Towards Sample Efficient Agents through Algorithmic Alignment](http://arxiv.org/abs/2008.03229) — arXiv (Cornell University)
+- 2020: [Trace2TAP](https://doi.org/10.1145/3411838) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2020: [Value Preserving State-Action Abstractions](http://proceedings.mlr.press/v108/abel20a/abel20a.pdf) — International Conference on Artificial Intelligence and Statistics
+- 2019: [Decision trees](https://doi.org/10.1145/3350749) — ACM Inroads
+- 2019: [DeepMellow: Removing the Need for a Target Network in Deep Q-Learning](https://doi.org/10.24963/ijcai.2019/379) — International Joint Conference on Artificial Intelligence
+- 2019: [Evidence Humans Provide When Explaining Data-Labeling Decisions](https://doi.org/10.1007/978-3-030-29387-1_22) — Lecture notes in computer science
+- 2019: [Finding Options that Minimize Planning Time.](http://proceedings.mlr.press/v97/jinnai19a/jinnai19a.pdf) — International Conference on Machine Learning
+- 2019: [How Users Interpret Bugs in Trigger-Action Programming](https://doi.org/10.1145/3290605.3300782) — CHI Conference on Human Factors in Computing Systems
+- 2019: [Individual predictions matter: Assessing the effect of data ordering in training fine-tuned CNNs for medical imaging](http://arxiv.org/abs/1912.03606) — arXiv (Cornell University)
+- 2019: [Interactive Learning of Environment Dynamics for Sequential Tasks](http://arxiv.org/abs/1907.08478) — arXiv (Cornell University)
+- 2019: [Optimal planning to plan: People partially plan based on plan specificity](https://doi.org/10.32470/ccn.2019.1423-0) — Conference on Cognitive Computational Neuroscience (CCN)
+- 2019: [People teach with rewards and punishments as communication, not reinforcements.](https://doi.org/10.1037/xge0000569) — Journal of Experimental Psychology General
+- 2019: [ReNeg and Backseat Driver: Learning from Demonstration with Continuous Human Feedback](http://arxiv.org/abs/1901.05101) — arXiv (Cornell University)
+- 2019: [Removing the Target Network from Deep Q-Networks with the Mellowmax Operator](https://doi.org/10.65109/crtc3506) — Adaptive Agents and Multi-Agents Systems
+- 2019: [Stackelberg Punishment and Bully-Proofing Autonomous Vehicles](https://doi.org/10.1007/978-3-030-35888-4_34) — Lecture notes in computer science
+- 2019: [State Abstraction as Compression in Apprenticeship Learning](https://doi.org/10.1609/aaai.v33i01.33013134) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [The Expected-Length Model of Options](https://doi.org/10.24963/ijcai.2019/270) — International Joint Conference on Artificial Intelligence
+- 2019: [The value of abstraction](https://doi.org/10.1016/j.cobeha.2019.05.001) — Current Opinion in Behavioral Sciences
+- 2019: [Theory of Minds: Understanding Behavior in Groups through Inverse Planning](https://doi.org/10.1609/aaai.v33i01.33016163) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [Bandit-Based Solar Panel Control](https://doi.org/10.1609/aaai.v32i1.11415) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [Curriculum Design for Machine Learners in Sequential Decision Tasks](https://doi.org/10.1109/tetci.2018.2829980) — IEEE Transactions on Emerging Topics in Computational Intelligence
+- 2018: [Evolutionary huffman encoding](https://doi.org/10.1145/3182186) — ACM Inroads
+- 2018: [Lipschitz Continuity in Model-based Reinforcement Learning](http://arxiv.org/abs/1804.07193) — arXiv (Cornell University)
+- 2018: [Policy and Value Transfer in Lifelong Reinforcement Learning](http://proceedings.mlr.press/v80/abel18b/abel18b.pdf) — International Conference on Machine Learning
+- 2018: [State Abstractions for Lifelong Reinforcement Learning](http://proceedings.mlr.press/v80/abel18a/abel18a.pdf) — International Conference on Machine Learning
+- 2018: [Towards a Simple Approach to Multi-step Model-based Reinforcement Learning](http://arxiv.org/abs/1811.00128) — arXiv (Cornell University)
+- 2017: [An Alternative Softmax Operator for Reinforcement Learning](http://arxiv.org/abs/1612.05628) — arXiv (Cornell University)
+- 2017: [Ask Me Anything About MOOCs](https://doi.org/10.1609/aimag.v38i2.2729) — AI Magazine
+- 2017: [Evolution of flexibility and rigidity in retaliatory punishment](https://doi.org/10.1073/pnas.1704032114) — Proceedings of the National Academy of Sciences
+- 2017: [Initial Progress Toward Development of a Voice-Based Computer-Delivered Motivational Intervention for Heavy Drinking College Students: An Experimental Study](https://doi.org/10.2196/mental.7571) — JMIR Mental Health
+- 2017: [Interactive Learning from Policy-Dependent Human Feedback](http://arxiv.org/abs/1701.06049) — arXiv (Cornell University)
+- 2017: [Learning Approximate Stochastic Transition Models](http://arxiv.org/abs/1710.09718) — arXiv (Cornell University)
+- 2017: [Mean Actor Critic](http://arxiv.org/abs/1709.00503) — arXiv (Cornell University)
+- 2017: [Modeling Latent Attention Within Neural Networks](http://arxiv.org/abs/1706.00536) — arXiv (Cornell University)
+- 2017: [Planning with Abstract Markov Decision Processes](https://doi.org/10.1609/icaps.v27i1.13867) — Proceedings of the International Conference on Automated Planning and Scheduling
+- 2017: [Social is special: A normative framework for teaching with and learning from evaluative feedback](https://doi.org/10.31234/osf.io/2dba4) — venue unavailable
+- 2016: [A Need for Speed: Adapting Agent Action Speed to Improve Task Learning from Non-Expert Humans](https://doi.org/10.65109/dwcg3683) — Adaptive Agents and Multi-Agents Systems
+- 2016: [Learning User's Preferred Household Organization via Collaborative Filtering Methods.](http://ceur-ws.org/Vol-1679/paper8.pdf) — Conference on Recommender Systems
+- 2016: [Making the Intelligent Home Smart Through Touch-Control Trigger-Action Programming](https://doi.org/10.1007/978-3-319-49622-1_9) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2016: [Near Optimal Behavior via Approximate State Abstraction](http://arxiv.org/abs/1701.04113) — arXiv (Cornell University)
+- 2016: [Showing versus doing: Teaching by demonstration](https://papers.nips.cc/paper/6413-showing-versus-doing-teaching-by-demonstration.pdf) — neural information processing systems
+- 2016: [Towards Behavior-Aware Model Learning from Human-Generated Trajectories.](https://dblp.uni-trier.de/db/conf/aaaifs/aaaifs2016.html#LoftinMPTLR16) — National Conference on Artificial Intelligence
+- 2016: [Trigger-Action Programming in the Wild](https://doi.org/10.1145/2858036.2858556) — CHI Conference on Human Factors in Computing Systems
+- 2016: [Who speaks for AI?](https://doi.org/10.1145/2847557.2847559) — AI Matters
