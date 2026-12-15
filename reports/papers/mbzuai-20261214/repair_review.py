@@ -139,6 +139,50 @@ for identifier, group in sorted(by_work.items()):
     decisions.append(review)
     findings.append(dict(oa=identifier, status='date_replayed', previous_date=previous, date=date, precision=source_proof['precision'], changed=date != previous))
 
+# Retain the complete primary-source class read separately from the independent
+# audit. Unresolved combined PI affiliations are exact holds, not declarations
+# that the person or the paper lacks a school connection.
+affiliation = json.loads((out / 'affiliation-class-worker-review.json').read_text())
+assert affiliation['independent'] is False
+assert affiliation['source_collection_sha256'] == hashlib.sha256((out / 'affiliation-receipts.json').read_bytes()).hexdigest()
+primary_sources = {r['source_number']: r for r in affiliation['source_reviews']}
+for item in affiliation['claim_reviews']:
+    if item['decision'] != 'hold_pending_individual_primary_mapping':
+        continue
+    row = next(r for r in by_work[item['oa']] if r['pi'] == item['pi'])
+    proof = dict(url=item['oa'], sha256=item['work_sha256'],
+                 quote=item['raw_affiliation'] or row['title'], source_kind='retained_indexed_work_json',
+                 hash_basis='Canonical retained complete source-work JSON fingerprint, not an HTTP-body hash.')
+    hold(row, item['why'], proof)
+
+def primary_evidence(number):
+    source = primary_sources[number]
+    return dict(url=source['url'], sha256=source['sha256'], quote=source['header_quote'], source_kind='primary_pdf')
+
+
+# A named printed counterexample requires an exact flag hold even while a
+# broader source-backed uncertainty policy withholds unreviewed large maps.
+nadi = next(r for r in rows if r['pi'] == 'Hanan Aldarmaki' and r['oa'] == 'https://openalex.org/W4416037633')
+if (nadi['pi'], nadi['oa']) not in claims:
+    claims[nadi['pi'], nadi['oa']] = dict(id='mbzuai-r2-nadi-2025-school-flags', pi=nadi['pi'],
+        match=dict(oa=nadi['oa'], doi=nadi['doi']), decision='hold_derived_school_flags', scope='derived_school_flags_only',
+        why='The complete primary header gives Muhammad Abdul-Mageed only lambda=UBC while xi=MBZUAI belongs to other authors. The whole derived coauthor school list remains unknown until a complete primary mapping is accepted; Hanan own school authorship is supported.',
+        reviewed_by=worker, reviewed_at=today, evidence=[primary_evidence(44)])
+for row in rows:
+    if row['pi'] == 'Timothy Baldwin' and row['oa'] == 'https://openalex.org/W7052981218':
+        hold(row, 'The complete primary document explicitly labels itself a Dagstuhl seminar report. Research-paper genre requires separate review; no non-paper classification is invented.', primary_evidence(18))
+
+# The two sampled published editions have already been independently read.
+# Preserve those exact source findings and hold absent native publisher leads;
+# never relabel an arXiv row as an admitted journal/proceedings edition.
+old_audit = json.loads(Path(__file__).with_name('independent-review').joinpath('paper-round1.json').read_text())
+for number in [10, 16]:
+    case = old_audit['cases'][number - 1]
+    row = next(r for r in rows if r['pi'] == case['native_row']['pi'] and r['oa'] == case['native_row']['oa'])
+    source = next(s for s in case['primary_sources'] if ('isca-archive.org' in s['url'] if number == 10 else s['url'].endswith('2501.12344v2.pdf')))
+    proof = dict(url=source['url'], sha256=source['sha256'], quote=case['own_PI_affiliation_primary_read'], source_kind='primary_pdf')
+    hold(row, 'The retained failed independent audit explicitly identified a published edition missing from this preprint lead. Keep the claim held until that exact full publisher edition independently passes ordinary native gates. ' + case['finding'], proof)
+
 # A known published edition cannot be replaced by a preferred-source label.
 # Bind complete owned DBLP bylines and original publisher metadata; ask native
 # merge selection for that exact independently eligible DOI, holding a missing
@@ -177,7 +221,11 @@ for item in json.loads((out / 'edition-inventory.json').read_text()):
     edition_findings.append(dict(pi=row['pi'], oa=row['oa'], status='preferred_published_target_requested', doi=dois[0]))
 
 date_doc = dict(version=1, school='mbzuai', decisions=decisions)
-claim_doc = dict(version=1, school='mbzuai', decisions=list(claims.values()))
+policy = dict(version=1, school='mbzuai', mode='hold_unmapped_large_collaboration_flags', scope='derived_school_flags_only',
+              min_authorships=2, min_institution_ids=3,
+              why='Direct reads of three distinct original author headers show combined provider institution strings assigning unrelated coauthors to MBZUAI. Unmapped records with at least two authors and three source institution IDs have uncertain derived school flags. This conservative class does not assert all flags false or certify smaller maps; PI-paper admission remains unchanged and complete accepted primary maps retain precedence.',
+              reviewed_by=worker, reviewed_at=today, evidence=[primary_evidence(n) for n in [1, 4, 7]])
+claim_doc = dict(version=1, school='mbzuai', decisions=list(claims.values()), derived_school_flags_policy=policy)
 (out / 'publication-date-review-proposal.json').write_text(json.dumps(date_doc, ensure_ascii=False, indent=2) + '\n')
 (out / 'paper-claim-review-proposal.json').write_text(json.dumps(claim_doc, ensure_ascii=False, indent=2) + '\n')
 summary = dict(complete_publisher_class=complete, publisher_receipts=len(receipts), publisher_targets=len(targets),
