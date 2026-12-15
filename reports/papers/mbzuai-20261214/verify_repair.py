@@ -67,6 +67,31 @@ result['native_hashes'] = {name: hashlib.sha256(P.data(name, 'mbzuai').read_byte
 result['reviewed_hashes'] = {name: hashlib.sha256(P.data(name, 'mbzuai').read_bytes()).hexdigest()
                              for name in ['publication-date-review.json', 'paper-claim-review.json', 'identity-bindings-school.json',
                                           'census-overrides-school.json', 'faculty-periods.json', 'lab-websites.json']}
+old_audit = json.loads(Path(__file__).with_name('independent-review').joinpath('paper-round1.json').read_text())
+critical, unrepaired = [], []
+for case in old_audit['cases']:
+    if not case['error_weight']:
+        continue
+    old = case['native_row']
+    selector = dict(doi=old['doi']) if case['sample_number'] == 5 else dict(oa=old['oa'])
+    matches = [r for r in rows if r['pi'] == old['pi'] and reviewed_claims.matches(r, selector)]
+    status = 'held_or_removed_from_native_claims'
+    if matches:
+        if case['sample_number'] in [10, 16]:
+            fixed = all(r['type'] != 'preprint' and r['oa'] != old['oa'] for r in matches)
+            status = 'published_edition_leads' if fixed else 'unrepaired_published_edition'
+        elif case['sample_number'] == 5:
+            fixed = False
+            status = 'unrepaired_primary_attribution'
+        else:
+            editions = [e for r in matches for e in [r] + list(r.get('editions') or []) if e.get('oa') == old['oa']]
+            fixed = bool(editions) and all(e.get('date') != old['date'] for e in editions)
+            status = 'publication_date_or_precision_repaired' if fixed else 'unrepaired_date'
+        if not fixed:
+            unrepaired.append(case['sample_number'])
+    critical.append(dict(sample_number=case['sample_number'], pi=old['pi'], oa=old['oa'], outcome=status))
+result['prior_failed_case_outcomes'] = critical
+result['unrepaired_prior_failed_cases'] = unrepaired
 acceptance = json.loads(P.data('labpage-acceptance.json', 'mbzuai').read_text())
 assert acceptance['papers']['accepted'] is False
 assert acceptance['papers']['population_sha256'] == '24c01991492036547be9b1fdaaf255ec84f7732d86394e6185d4c8d6bfcdf344'
@@ -74,5 +99,7 @@ prefix = os.environ.get('MBZUAI_REPAIR_RESULT', 'verification')
 (repair / (prefix + '.json')).write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 assert all(result['gates'][str(stage)]['gate'] == 'pass' for stage in range(5)), 'Stages 0–4 must pass on the actual repaired package.'
 assert not unexplained, 'Account for every removed failed-population claim before canonical adoption.'
+if os.environ.get('MBZUAI_REPAIR_PILOT') != '1':
+    assert not unrepaired, 'Every concrete failure in the retained independent sample must be repaired or held.'
 subprocess.run([str(P.PY), str(P.TOOLS / 'validate.py'), 'mbzuai', '--reviewed', '--json', str(repair / (prefix + '-schema.json'))], check=True)
 print(json.dumps({k: result[k] for k in ['pis', 'labs_with_papers', 'pi_paper_links', 'unique_papers', 'paper_population_sha256', 'paper_accuracy_accepted']}), flush=True)

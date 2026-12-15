@@ -164,6 +164,9 @@ def primary_evidence(number):
 # A named printed counterexample requires an exact flag hold even while a
 # broader source-backed uncertainty policy withholds unreviewed large maps.
 nadi = next(r for r in rows if r['pi'] == 'Hanan Aldarmaki' and r['oa'] == 'https://openalex.org/W4416037633')
+wrong_nadi = next(r for r in rows if r['pi'] == 'Muhammad Abdul-Mageed' and r['oa'] == nadi['oa'])
+hold(wrong_nadi, 'The printed publisher header assigns this PI only lambda=UBC, while xi=MBZUAI belongs to other authors. Hold this DOI across index aliases pending a legitimate ordinary attribution route.', primary_evidence(44))
+claims[wrong_nadi['pi'], wrong_nadi['oa']]['match'] = dict(doi=wrong_nadi['doi'])
 if (nadi['pi'], nadi['oa']) not in claims:
     claims[nadi['pi'], nadi['oa']] = dict(id='mbzuai-r2-nadi-2025-school-flags', pi=nadi['pi'],
         match=dict(oa=nadi['oa'], doi=nadi['doi']), decision='hold_derived_school_flags', scope='derived_school_flags_only',
