@@ -1,6 +1,7 @@
 """Retain primary BU appointment sources with the project's polite fetcher."""
 import hashlib
 import json
+import os
 import sys
 import zlib
 
@@ -21,7 +22,7 @@ urls = sys.argv[1:] or [
 out = P.SCRATCH / 'bu-s34-papers-20261215' / 'appointment-sources'
 out.mkdir(exist_ok=True)
 c = W.con('bu')
-manifest=out/'manifest.json'
+manifest=out/os.environ.get('APPOINTMENT_MANIFEST','manifest.json')
 results=json.loads(manifest.read_text()) if manifest.exists() else []
 for url in urls:
     response=W.live(c,url,same_origin=True,min_delay=15)
@@ -39,5 +40,5 @@ for url in urls:
         path.with_suffix('.txt').write_text(text)
         result.update(path=str(path),sha256=row[1],characters=len(text))
     results.append(result)
-    (out/'manifest.json').write_text(json.dumps(results,indent=2)+'\n')
+    manifest.write_text(json.dumps(results,indent=2)+'\n')
     print(json.dumps(result),flush=True)
