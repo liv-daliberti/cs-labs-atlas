@@ -653,10 +653,11 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
 
     Evidence that was FETCHED now (school_web.live, table `live`) but PRINTS a past date: a live past unit outline, a live copy of a past catalog edition,
     a PDF annual report. Each source: dept, slot, source_kind, url, sha256, fetched_at (the receipt of the stored page), evidence_date ({year, half} or
-    {year, academic_year}), date_text (text that proves the date: it must occur in the page text or its URL), entries [{name, title?, quote}], and
+    {year, academic_year}), date_text (text that proves the date: it must occur in the page text or its URL), entries [{name, title?, quote, profile?}], and
     complete + expected_entries when the source is a whole roster. Every quote must be verbatim in the stored page, hold the name and title, and
     the stored bytes must hash to sha256. Rows carry the source_kind, observed = the evidence date, fetched_at apart; coverage is
-    'partial: <source_kind> (N names)' unless every source of the half is complete (then 'ok'). flat_of(raw_zlib, content_type, url) -> page text.
+    'partial: <source_kind> (N names)' unless every source of the half is complete (then 'ok'). An explicit profile:null keeps a collective document
+    from becoming a personal identity pointer; omission retains the legacy source-URL pointer. flat_of(raw_zlib, content_type, url) -> page text.
     """
     rows, cov, counts = [], [], collections.Counter()
     groups = collections.defaultdict(lambda: dict(names=set(), complete=True))
@@ -706,6 +707,9 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
         norm = lambda t: ' '.join((t or '').split())  # noqa: E731
         for e in entries:
             name, title, quote = norm(e.get('name')), norm(e.get('title')), norm(e.get('quote'))
+            profile = e.get('profile', url)
+            if profile is not None and profile != url:
+                raise ValueError(f'dated evidence profile must be null or the receipted source URL: {where}')
             parts = e.get('quote_parts')
             if parts is not None:
                 if (quote or not isinstance(parts, list) or not parts
@@ -731,7 +735,7 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
                 extra = dict(fetched_at=saved[0], date_text=norm(src['date_text']), **cap_extra, **({'academic_year': ay} if ay else {}),
                              **({'source_encoding': encoding} if encoding else {}))
                 row = evidence_row(dept, src['slot'], y, h, observed, name, titles, dt, listing_rank(titles, dt, 'main', rank_words, None, y),
-                                   url, url, saved[2], public_quote(quote), kind, f'{kind}: evidence date {ay or str(y) + h}, fetched {saved[0][:10]}', **extra)
+                                   profile, url, saved[2], public_quote(quote), kind, f'{kind}: evidence date {ay or str(y) + h}, fetched {saved[0][:10]}', **extra)
                 if given_first:   # the listing formats' normalisation: 'Last, First' -> 'First Last' (name_listed keeps the printed form)
                     row['name'] = given_first(name)
                 if ordered:

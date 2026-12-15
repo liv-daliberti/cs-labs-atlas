@@ -390,6 +390,28 @@ def test_dated_evidence_rows_keep_evidence_date_and_fetch_date_apart():
     assert dated(c, src)[1][0][3] == 'ok'
 
 
+def test_collective_dated_document_keeps_receipt_without_person_pointer():
+    c, src = dated_env()
+    legacy = dated(c, src)[0][0]
+    assert legacy['profile'] == src['url']
+    src['entries'][0]['profile'] = None
+    row = dated(c, src)[0][0]
+    assert row['profile'] is None
+    assert {k: v for k, v in row.items() if k != 'profile'} == {k: v for k, v in legacy.items() if k != 'profile'}
+    # Removing an invented document pointer is not authority to merge opaque names.
+    import census_build as C
+    a = dict(row, name='이성환')
+    b = dict(a, observed='20210101', year=2021, url='https://www.example.edu/handbook/2021')
+    assert len(C.merge_people([a, b])) == 2
+
+
+def test_dated_document_cannot_invent_an_unreceipted_person_pointer():
+    c, src = dated_env()
+    src['entries'][0]['profile'] = 'https://www.example.edu/people/ali'
+    with pytest.raises(ValueError, match='profile must be null or the receipted source URL'):
+        dated(c, src)
+
+
 @pytest.mark.parametrize('change,msg', [(dict(sha256='0' * 64), 'receipt'), (dict(fetched_at='2026-12-11T00:00:00'), 'receipt'),
                                         (dict(date_text='Semester 2, 2020'), 'date_text'), (dict(evidence_date=dict(year=2020)), 'exactly one of'),
                                         (dict(entries=[dict(name='Ali Anaissi', quote='Coordinator Someone Else')]), 'not verbatim'),
