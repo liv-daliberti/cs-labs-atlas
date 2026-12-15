@@ -230,3 +230,35 @@ def test_grid_scope_requires_the_actual_joint_mapping_and_same_record(change):
         raw = json.dumps(metadata).encode();ref['sha256'] = hashlib.sha256(raw).hexdigest()
         db.execute('update live set sha256=?,raw_zlib=?',(ref['sha256'],zlib.compress(raw)))
     with pytest.raises(SystemExit):R.validate(entry,school,document=document,connection=db)
+
+
+@pytest.mark.parametrize('change', [None,'parent_ror','other_ror','null_department','erased_department',
+    'other_institute_department','excluded_department','wrong_unit','wrong_source','wrong_city',
+    'borrowed_context','date','interval'])
+def test_casia_ror_with_literal_unmapped_laboratory_never_supplies_a_home(change):
+    entry, document = example('iie')
+    proof = entry['structured_role_observation'];record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    entry['name'] = proof['source_name'] = record['sourceName'] = 'Chuang Wang'
+    entry['unit'] = 'CASIA';proof['format'] = R.CAS_CASIA_ROR_START
+    record['affiliationName']['value'] = proof['school_name_quote'] = 'Institute of Automation'
+    record['departmentName']['value'] = proof['department_name_quote'] = 'State Key Laboratory of Multimodal Artificial Intelligence Systems'
+    record['disambiguatedAffiliationSourceId']['value'] = 'https://ror.org/022c3hy66'
+    proof['scope_identifier'] = dict(source='ROR',identifier='https://ror.org/022c3hy66',charter_unit='CASIA',charter_openalex='I4210112150')
+    if change == 'parent_ror':record['disambiguatedAffiliationSourceId']['value'] = 'https://ror.org/034t30j35'
+    elif change == 'other_ror':record['disambiguatedAffiliationSourceId']['value'] = 'https://ror.org/0090r4d87'
+    elif change == 'null_department':record['departmentName']['value'] = proof['department_name_quote'] = None
+    elif change == 'erased_department':proof['department_name_quote'] = None
+    elif change == 'other_institute_department':record['departmentName']['value'] = proof['department_name_quote'] = 'Institute of Computing Technology'
+    elif change == 'excluded_department':record['departmentName']['value'] = proof['department_name_quote'] = 'Shenyang Institute of Automation'
+    elif change == 'wrong_unit':entry['unit'] = 'ICT'
+    elif change == 'wrong_source':record['disambiguationSource']['value'] = 'GRID'
+    elif change == 'wrong_city':record['city']['value'] = 'Shenyang'
+    elif change == 'borrowed_context':entry['unmapped_department_context_only'] = True
+    elif change == 'date':proof['date_components']['year'] = '2026'
+    elif change == 'interval':entry['periods'] = []
+    if change:
+        with pytest.raises(SystemExit):R.validate(entry,'cas',document=document)
+    else:
+        before = copy.deepcopy((entry,document));assert R.validate(entry,'cas',document=document) == proof
+        assert (entry,document) == before and proof['department_name_quote'] == record['departmentName']['value']
+        assert 'home_department' not in proof and C.faculty_observed(entry) == '20211031'
