@@ -5,9 +5,15 @@ The hand reader supplies the exact successful URL/hash-verified JSON document.
 """
 import copy
 import datetime
+import hashlib
+import json
 import re
+import zlib
+from pathlib import Path
 from urllib.parse import urlsplit
+from xml.etree import ElementTree
 
+import atlas_paths as P
 import school_config as S
 
 
@@ -19,9 +25,78 @@ CAS_INSTITUTES = {
     'CASIA': 'Institute of Automation',
     'IIE': 'Institute of Information Engineering',
 }
+PARTIAL_NAME_START = 'orcid_self_entered_www_owned_partial_name_unmapped_department_employment_start'
+# One independently inspectable source format, not a general relaxation of the
+# ordinary full-name guard. The WWW spells the fuller name; ORCID does not.
+PARTIAL_NAME_XML_SHA = '04f4e3f49b392aade57a5e540faecb27c02ff2b749ba8bc0f1fe7b43b6bc4770'
+PARTIAL_NAME_PUBLIC_SHA = '952faabc83fcbcd4ce68de2cc3cf96380c39e87c708b5a172df67733a53cac4d'
 
 
-def validate(entry, school, *, document):
+def partial_name_owner(entry, school, connection, fail):
+    proof = entry.get('partial_name_www_ownership')
+    fields = {'format', 'selected_person_record', 'original_xml', 'public_record'}
+    if (school != 'hust' or entry.get('name') != 'Peng' or connection is None
+            or not isinstance(proof, dict) or set(proof) != fields
+            or proof['format'] != 'selected_original_www_to_same_public_partial_name_v1'
+            or proof['selected_person_record'] != 'https://dblp.org/pid/95/4442-41'):
+        fail('partial name needs its selected original WWW and same-account PUBLIC proof')
+    xml = proof['original_xml']
+    public = proof['public_record']
+    oid = '0000-0002-6595-0950'
+    if (not isinstance(xml, dict) or set(xml) != {'path', 'sha256'}
+            or xml.get('sha256') != PARTIAL_NAME_XML_SHA
+            or not isinstance(xml.get('path'), str)
+            or not isinstance(public, dict) or set(public) != {'url', 'sha256', 'observed'}
+            or public.get('url') != f'https://orcid.org/{oid}/public-record.json'
+            or public.get('sha256') != PARTIAL_NAME_PUBLIC_SHA
+            or public.get('observed') != '2026-12-15T00:40:01'):
+        fail('partial name needs its exact original WWW and PUBLIC locators')
+    try:
+        path = Path(xml['path']).resolve(strict=True)
+        if not path.is_relative_to(P.SCRATCH.resolve()) or path.stat().st_size > 8192:
+            fail('partial-name original XML must be a bounded immutable private source')
+        raw = path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != PARTIAL_NAME_XML_SHA:
+            fail('partial-name original WWW byte hash mismatch')
+        if b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper():
+            fail('partial-name original WWW cannot declare XML entities')
+        www = ElementTree.fromstring(raw)
+    except (OSError, ValueError, ElementTree.ParseError) as exc:
+        fail(f'partial-name original WWW cannot be read: {exc}')
+    if (www.tag != 'www' or www.get('key') != 'homepages/95/4442-41'
+            or [n.text for n in www.findall('author')] != ['Peng Wang 0041']
+            or [n.text for n in www.findall('url')] != [f'https://orcid.org/{oid}']
+            or [n.text for n in www.findall('title')] != ['Home Page']):
+        fail('partial name needs the exact selected WWW author and literal same-account ownership link')
+    row = connection.execute('select status,raw_zlib,fetched_at from live where url=? and sha256=?',
+                             (public['url'], public['sha256'])).fetchone()
+    if not row or row[0] != 200 or not row[1] or row[2] != public['observed']:
+        fail('partial name needs the exact successful PUBLIC original and retrieval receipt')
+    try:
+        raw = zlib.decompress(row[1])
+        if hashlib.sha256(raw).hexdigest() != PARTIAL_NAME_PUBLIC_SHA:
+            fail('partial-name PUBLIC original byte hash mismatch')
+        document = json.loads(raw)
+        names = document['names']
+        valid = (document.get('displayName') == 'Peng '
+                 and names['visibility']['visibility'] == 'PUBLIC'
+                 and names['givenNames']['value'] == 'Peng'
+                 and names.get('familyName') is None and names.get('creditName') is None)
+    except (ValueError, TypeError, KeyError, zlib.error):
+        fail('partial name needs the original public literal partial-name fields')
+    if not valid:
+        fail('partial name must preserve the literal PUBLIC name without filling a family name')
+    role = entry['structured_role_observation']
+    if (role.get('source_orcid') != oid or role.get('source_name') != 'Peng'
+            or role.get('record_pointer') != '/affiliationGroups/EMPLOYMENT/1/defaultAffiliation'
+            or role.get('school_name_quote') != 'Huazhong University of Science and Technology'
+            or role.get('department_name_quote') != 'State Key Laboratory of coal combustion'
+            or role.get('date') != '2019-12-15' or role.get('date_field') != 'startDate'
+            or entry.get('role') != 'Associate Professor'):
+        fail('partial-name format is limited to its exact same-record HUST role start point')
+
+
+def validate(entry, school, *, document, connection=None):
     proof = entry.get('structured_role_observation')
     if proof is None:
         return None
@@ -38,7 +113,7 @@ def validate(entry, school, *, document):
                                           'orcid_self_entered_institution_employment_end',
                                           'orcid_self_entered_unmapped_department_employment_start',
                                           'orcid_self_entered_unmapped_department_employment_end',
-                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END}
+                                          CAS_INSTITUTE_START, CAS_INSTITUTE_END, PARTIAL_NAME_START}
             or any(field in entry for field in ('historical_appointment', 'dated_listing',
                    'dated_roster', 'dated_role_observation'))):
         fail('needs one supported structured observation, without another date mode or bounds')
@@ -46,7 +121,7 @@ def validate(entry, school, *, document):
                            'orcid_self_entered_institution_employment_start',
                            'orcid_self_entered_unmapped_department_employment_start',
                            'orcid_self_entered_unmapped_department_employment_end',
-                           CAS_INSTITUTE_START, CAS_INSTITUTE_END} and any(
+                           CAS_INSTITUTE_START, CAS_INSTITUTE_END, PARTIAL_NAME_START} and any(
             field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
                 'employment_start', 'employment_end', 'start_date', 'end_date',
                 'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
@@ -76,8 +151,13 @@ def validate(entry, school, *, document):
         return obj.get('value') if isinstance(obj, dict) else None
 
     name = proof.get('source_name')
+    partial = proof['format'] == PARTIAL_NAME_START
+    if partial:
+        partial_name_owner(entry, school, connection, fail)
+    elif 'partial_name_www_ownership' in entry:
+        fail('partial-name ownership proof requires its distinct bounded format')
     visibility = record.get('visibility')
-    if (not isinstance(name, str) or len(name.split()) < 2 or name != entry.get('name')
+    if (not isinstance(name, str) or (not partial and len(name.split()) < 2) or name != entry.get('name')
             or record.get('sourceName') != name or record.get('source') != oid
             or not isinstance(visibility, dict) or visibility.get('visibility') != 'PUBLIC'
             or value('affiliationType') != 'employment'):
@@ -122,7 +202,7 @@ def validate(entry, school, *, document):
                 or entry.get('institution_context_only') is not True):
             fail('institution-only format needs the explicit original null department and school-only context')
     elif proof['format'] in {'orcid_self_entered_unmapped_department_employment_start',
-                            'orcid_self_entered_unmapped_department_employment_end'}:
+                            'orcid_self_entered_unmapped_department_employment_end', PARTIAL_NAME_START}:
         # Preserve a literal source department without inventing a charter-unit
         # mapping. This school-level point must not erase the original unit.
         if (entry.get('unit') != school or entry.get('unmapped_department_context_only') is not True
@@ -135,7 +215,8 @@ def validate(entry, school, *, document):
         fail('needs the exact named charter unit in the same employment object')
     expected_field = ('startDate' if proof['format'] in {'orcid_self_entered_employment_start',
         'orcid_self_entered_institution_employment_start',
-        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START} else 'endDate')
+        'orcid_self_entered_unmapped_department_employment_start', CAS_INSTITUTE_START,
+        PARTIAL_NAME_START} else 'endDate')
     if proof.get('date_field') != expected_field:
         fail('the explicit observation format must select its same original role date field')
     components = proof.get('date_components')

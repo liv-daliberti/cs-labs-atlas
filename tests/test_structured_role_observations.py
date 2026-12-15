@@ -542,3 +542,142 @@ def test_institution_start_hand_reader_binds_exact_original_receipt_and_preserve
     db.execute('update live set url=?', ('https://example.org/same-bytes',))
     with pytest.raises(SystemExit, match='exact successful original URL/hash'):
         C.hand_evidence('sysu', db, entries=[entry])
+
+
+@pytest.fixture
+def partial_name_example(tmp_path, monkeypatch):
+    oid = '0000-0002-6595-0950'
+    xml = (b'<www key="homepages/95/4442-41"><author>Peng Wang 0041</author>'
+           b'<title>Home Page</title><url>https://orcid.org/0000-0002-6595-0950</url></www>')
+    public = dict(displayName='Peng ', names=dict(visibility=dict(visibility='PUBLIC'),
+                  givenNames=dict(value='Peng'), familyName=None, creditName=None))
+    raw = json.dumps(public).encode()
+    xml_path = tmp_path / 'original-www.xml'
+    xml_path.write_bytes(xml)
+    monkeypatch.setattr(R.P, 'SCRATCH', tmp_path)
+    monkeypatch.setattr(R, 'PARTIAL_NAME_XML_SHA', hashlib.sha256(xml).hexdigest())
+    monkeypatch.setattr(R, 'PARTIAL_NAME_PUBLIC_SHA', hashlib.sha256(raw).hexdigest())
+    pointer = '/affiliationGroups/EMPLOYMENT/1/defaultAffiliation'
+    parts = dict(year='2019', month='12', day='15')
+    record = dict(source=oid, sourceName='Peng', visibility=dict(visibility='PUBLIC'),
+                  affiliationType=dict(value='employment'), roleTitle=dict(value='Associate Professor'),
+                  affiliationName=dict(value='Huazhong University of Science and Technology'),
+                  departmentName=dict(value='State Key Laboratory of coal combustion'), startDate=parts)
+    document = dict(affiliationGroups=dict(EMPLOYMENT=[dict(defaultAffiliation={}), dict(defaultAffiliation=record)]))
+    entry = dict(name='Peng', unit='hust', url=f'https://orcid.org/{oid}/affiliationGroups.json',
+        observed='2026-12-15T00:40:07', quote='Associate Professor', role='Associate Professor',
+        ladder=True, appointment_rank='ladder', json_pointer=pointer, unmapped_department_context_only=True,
+        source_role_observation_point='2019-12-15', structured_role_observation=dict(
+            format=R.PARTIAL_NAME_START, record_pointer=pointer, source_orcid=oid, source_name='Peng',
+            school_name_quote=record['affiliationName']['value'], department_name_quote=record['departmentName']['value'],
+            date_field='startDate', date='2019-12-15', precision='day', date_components=copy.deepcopy(parts)),
+        partial_name_www_ownership=dict(format='selected_original_www_to_same_public_partial_name_v1',
+            selected_person_record='https://dblp.org/pid/95/4442-41',
+            original_xml=dict(path=str(xml_path), sha256=R.PARTIAL_NAME_XML_SHA),
+            public_record=dict(url=f'https://orcid.org/{oid}/public-record.json',
+                               sha256=R.PARTIAL_NAME_PUBLIC_SHA, observed='2026-12-15T00:40:01')))
+    db = sqlite3.connect(':memory:')
+    db.execute('create table live (url text,status integer,sha256 text,raw_zlib blob,fetched_at text)')
+    source = entry['partial_name_www_ownership']['public_record']
+    db.execute('insert into live values(?,?,?,?,?)', (source['url'], 200, source['sha256'], zlib.compress(raw), source['observed']))
+    yield entry, document, db, public, xml_path
+    db.close()
+
+
+def test_partial_self_name_preserved_with_original_www_ownership_and_public_account(partial_name_example):
+    entry, document, db, _, _ = partial_name_example
+    before = copy.deepcopy((entry, document))
+    result = R.validate(entry, 'hust', document=document, connection=db)
+    assert result['source_name'] == 'Peng' and entry['name'] == 'Peng'
+    assert result['date'] == '2019-12-15' and C.faculty_observed(entry) == '20191215'
+    assert (entry, document) == before
+
+
+@pytest.mark.parametrize('change', ['account', 'name', 'source_name', 'record', 'date', 'role', 'school',
+    'unit', 'department', 'www_ref', 'www_sha', 'public_sha', 'receipt', 'status', 'bytes',
+    'missing_proof', 'old_format', 'no_connection', 'outside_scratch', 'interval'])
+def test_partial_name_cannot_borrow_another_actor_role_or_original(partial_name_example, change, tmp_path):
+    entry, document, db, _, xml_path = partial_name_example
+    point = entry['structured_role_observation']
+    proof = entry['partial_name_www_ownership']
+    if change == 'account': point['source_orcid'] = '0000-0002-1111-1111'
+    elif change == 'name': entry['name'] = 'Peng Wang'
+    elif change == 'source_name': point['source_name'] = 'Peng Wang'
+    elif change == 'record': point['record_pointer'] = entry['json_pointer'] = '/affiliationGroups/EMPLOYMENT/0/defaultAffiliation'
+    elif change == 'date':
+        point.update(date='2020-12-15', date_components=dict(year='2020', month='12', day='15'))
+        document['affiliationGroups']['EMPLOYMENT'][1]['defaultAffiliation']['startDate']['year'] = '2020'
+    elif change == 'role': entry['role'] = entry['quote'] = 'Professor'
+    elif change == 'school': point['school_name_quote'] = 'Another University'
+    elif change == 'unit': entry['unit'] = 'CS'
+    elif change == 'department': point['department_name_quote'] = 'Computer Science'
+    elif change == 'www_ref': proof['selected_person_record'] = 'https://dblp.org/pid/95/4442-42'
+    elif change == 'www_sha': proof['original_xml']['sha256'] = '0' * 64
+    elif change == 'public_sha': proof['public_record']['sha256'] = '0' * 64
+    elif change == 'receipt': db.execute("update live set fetched_at='2026-12-14T00:00:00'")
+    elif change == 'status': db.execute('update live set status=404')
+    elif change == 'bytes': xml_path.write_bytes(xml_path.read_bytes() + b' ')
+    elif change == 'missing_proof': entry.pop('partial_name_www_ownership')
+    elif change == 'old_format': point['format'] = 'orcid_self_entered_unmapped_department_employment_start'
+    elif change == 'no_connection': db = None
+    elif change == 'outside_scratch': proof['original_xml']['path'] = str(tmp_path.parent / 'not-private.xml')
+    else: entry['end'] = '2026'
+    with pytest.raises(SystemExit): R.validate(entry, 'hust', document=document, connection=db)
+
+
+@pytest.mark.parametrize('change', ['author', 'link', 'key', 'duplicate_author', 'not_www', 'invalid_xml', 'entity'])
+def test_partial_name_checks_xml_semantics_even_for_a_hash_verified_fragment(partial_name_example, monkeypatch, change):
+    entry, document, db, _, path = partial_name_example
+    raw = path.read_bytes()
+    if change == 'author': raw = raw.replace(b'Peng Wang 0041', b'Another Person')
+    elif change == 'link': raw = raw.replace(b'6595-0950', b'6595-0951')
+    elif change == 'key': raw = raw.replace(b'4442-41', b'4442-42')
+    elif change == 'duplicate_author': raw = raw.replace(b'</author>', b'</author><author>Other Person</author>')
+    elif change == 'not_www': raw = raw.replace(b'www', b'article')
+    elif change == 'invalid_xml': raw = raw[:-3]
+    else: raw = b'<!DOCTYPE www [<!ENTITY actor "Peng">]>' + raw
+    path.write_bytes(raw)
+    digest = hashlib.sha256(raw).hexdigest()
+    monkeypatch.setattr(R, 'PARTIAL_NAME_XML_SHA', digest)
+    entry['partial_name_www_ownership']['original_xml']['sha256'] = digest
+    with pytest.raises(SystemExit): R.validate(entry, 'hust', document=document, connection=db)
+
+
+@pytest.mark.parametrize('change', ['given_name', 'family_name', 'display', 'private', 'missing_names', 'invalid_json', 'hash_mismatch'])
+def test_partial_name_checks_public_literal_fields_and_original_bytes(partial_name_example, monkeypatch, change):
+    entry, document, db, public, _ = partial_name_example
+    if change == 'given_name': public['names']['givenNames']['value'] = 'Another'
+    elif change == 'family_name': public['names']['familyName'] = dict(value='Wang')
+    elif change == 'display': public['displayName'] = 'Peng Wang'
+    elif change == 'private': public['names']['visibility']['visibility'] = 'PRIVATE'
+    elif change == 'missing_names': public.pop('names')
+    raw = b'not JSON' if change == 'invalid_json' else json.dumps(public).encode()
+    if change == 'hash_mismatch': raw += b' '
+    else:
+        digest = hashlib.sha256(raw).hexdigest()
+        monkeypatch.setattr(R, 'PARTIAL_NAME_PUBLIC_SHA', digest)
+        entry['partial_name_www_ownership']['public_record']['sha256'] = digest
+        db.execute('update live set sha256=?', (digest,))
+    db.execute('update live set raw_zlib=?', (zlib.compress(raw),))
+    with pytest.raises(SystemExit): R.validate(entry, 'hust', document=document, connection=db)
+
+
+def test_partial_name_new_mode_runs_through_native_hand_reader(partial_name_example):
+    entry, document, db, _, _ = partial_name_example
+    raw = json.dumps(document).encode()
+    entry['sha256'] = hashlib.sha256(raw).hexdigest()
+    db.execute('create table captures (sha256 text,text text)')
+    db.execute('insert into live values(?,?,?,?,?)', (entry['url'], 200, entry['sha256'], zlib.compress(raw), entry['observed']))
+    checked = C.hand_evidence('hust', db, entries=[entry])['peng'][0]
+    assert checked['quote'] == 'Associate Professor'
+    assert checked['structured_role_observation']['source_name'] == 'Peng'
+    assert C.faculty_observed(checked) == '20191215'
+    assert not any(k in checked for k in ('start', 'end', 'years_listed', 'home_department'))
+
+
+def test_generic_format_still_rejects_single_token_without_any_ownership_exception(partial_name_example):
+    entry, document, db, _, _ = partial_name_example
+    entry['structured_role_observation']['format'] = 'orcid_self_entered_unmapped_department_employment_start'
+    entry.pop('partial_name_www_ownership')
+    with pytest.raises(SystemExit, match='same explicitly named public self-entered'):
+        R.validate(entry, 'hust', document=document, connection=db)

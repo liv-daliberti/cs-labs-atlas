@@ -1392,7 +1392,7 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                 document = json.loads(raw)
             except (ValueError, UnicodeError) as exc:
                 raise SystemExit(f"{e['name']}: structured role date needs original JSON") from exc
-            structured_point = structured_role_observation(e, key, document=document)
+            structured_point = structured_role_observation(e, key, document=document, connection=c)
         leadership = None
         if e.get('research_group_leadership') is not None:
             from research_group_leadership import validate as research_group_leadership
