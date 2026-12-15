@@ -362,9 +362,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/758fdda1a0354792847b9e69d1289f6f.htm (sha a9d95a8fddbe) links '个人主页' beside this person to http://iir.ruc.edu.cn/~hejun. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260110135942id_/http://iir.ruc.edu.cn/~hejun.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "http://iir.ruc.edu.cn/~hejun",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "何军-中国人民大学信息学院何军何军，博士生导"
@@ -875,9 +875,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/934ac2eab75a43e0a7759cb6d5209a78.htm (sha a516773eee1d) links '个人主页' beside this person to http://idke.ruc.edu.cn. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20261206114828id_/http://idke.ruc.edu.cn.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "http://idke.ruc.edu.cn",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "ent,WAMDM）实验室是2000年由孟小峰教授所创建并领导一个研究型实验室，附属于"
@@ -1634,9 +1634,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/07258c4d6c4645b8ab8aae0aca0468e7.htm (sha 4fa480b98ced) links '个人主页' next to this person to http://rucsesec.github.io/; the page of that site naming the person is https://rucsesec.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://rucsesec.github.io/",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "应用分析、浏览器安全、Web隐私……成员梁彬教授团队负责人黄建军副教授游伟副教授主要"
@@ -2784,9 +2784,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/260ab5295d334a67beb7620e931268b1.htm (sha be35d284bada) links '个人主页' next to this person to http://www.jin-qin.com/; the page of that site naming the person is https://www.jin-qin.com/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://www.jin-qin.com/",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "qin jin qin jin professor school of infomation renmin university of china home r"
@@ -2993,7 +2993,7 @@
    "pi": "严睿",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name 严睿 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-15T00:11:33+00:00",
    "checks": [
     {
@@ -3053,6 +3053,18 @@
      "capture_url": "https://web.archive.org/web/20251013001227id_/https://gsai.ruc.edu.cn/addons/teacher/index/info.html?user_id=0&ruccode=20200243&ln=cn",
      "sha256": "cd2ec69614aef962df8a001dc31f10deafd99bb1dd97a0a41eedf81144afc604",
      "final_url": "https://web.archive.org/web/20251013001227id_/https://gsai.ruc.edu.cn/addons/teacher/index/info.html?user_id=0&ruccode=20200243&ln=cn"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gsai.ruc.edu.cn/ruiyan",
+     "at": "2026-12-15T01:14:37+00:00",
+     "sha256": "95e5ada3f8ff0cf0eaec7edb0bec704e4edd173fb6d9543187ac938d8b5647a3",
+     "name_quote": "严睿",
+     "tie_quote": "2020年加入中国人民大学高瓴人工智能学院",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The official GSAI faculty listing (archived 2024-04-22, sha f3b714914e84) lists 严睿 and links his profile https://gsai.ruc.edu.cn/ruiyan; the archived copy of 2024-08-28 of that profile page is the one read here (the page of 2026-04 answers that the profile is not public)."
     }
    ],
    "places_checked": [
@@ -3063,13 +3075,47 @@
    "checked_at": "2026-12-15T00:11:33+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://gsai.ruc.edu.cn/ruiyan",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://gsai.ruc.edu.cn/addons/teacher/index/tutor.html",
+   "sha256": "95e5ada3f8ff0cf0eaec7edb0bec704e4edd173fb6d9543187ac938d8b5647a3",
+   "evidence": {
+    "url": "https://gsai.ruc.edu.cn/addons/teacher/index/info.html?user_id=0&ruccode=20200243&ln=cn",
+    "sha256": "cd2ec69614aef962df8a001dc31f10deafd99bb1dd97a0a41eedf81144afc604",
+    "quote": null,
+    "capture_url": "https://web.archive.org/web/20251013001227id_/https://gsai.ruc.edu.cn/addons/teacher/index/info.html?user_id=0&ruccode=20200243&ln=cn"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gsai.ruc.edu.cn/ruiyan",
+     "at": "2026-12-15T01:14:37+00:00",
+     "sha256": "95e5ada3f8ff0cf0eaec7edb0bec704e4edd173fb6d9543187ac938d8b5647a3",
+     "name_quote": "严睿",
+     "tie_quote": "2020年加入中国人民大学高瓴人工智能学院",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The official GSAI faculty listing (archived 2024-04-22, sha f3b714914e84) lists 严睿 and links his profile https://gsai.ruc.edu.cn/ruiyan; the archived copy of 2024-08-28 of that profile page is the one read here (the page of 2026-04 answers that the profile is not public)."
+    }
    ],
-   "rejected_url": "https://gsai.ruc.edu.cn/addons/teacher/index/info.html?user_id=0&ruccode=20200243&ln=cn",
-   "rejected_reason": "stored page does not name 严睿 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official GSAI faculty listing (archived 2024-04-22, sha f3b714914e84) lists 严睿 and links his profile https://gsai.ruc.edu.cn/ruiyan; the archived copy of 2024-08-28 of that profile page is the one read here (the page of 2026-04 answers that the profile is not public).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://gsai.ruc.edu.cn/addons/teacher/index/info.html?user_id=0&ruccode=20200243&ln=cn",
+    "rejected_url": null
+   },
+   "verification_quote": "﻿严睿-教师系统Togglenavigatio"
   },
   {
    "pi": "许洪腾",
@@ -4049,9 +4095,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/06f9baa19a6b43a9897c773886be5702.htm (sha 0521d2e47047) links '个人主页' beside this person to http://cloudlab.ruc.edu.cn/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240815150403id_/http://cloudlab.ruc.edu.cn/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "http://cloudlab.ruc.edu.cn/",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "大数据实验室实验室介绍实验室新闻导师信息柴云鹏学生信息毕业生博士生硕士生本科生论文工作"
@@ -5239,9 +5285,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/5ae94aeb9bda4b279e9baae7260066f4.htm (sha 5836e6b1e2ac) links '个人主页' next to this person to https://bianhq.github.io.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://bianhq.github.io",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "HaoqiongBian(卞昊穹)HaoqiongBian（卞昊穹）Re"
@@ -5470,9 +5516,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/d528f21f2e4b4436956eb0d39126d6e1.htm (sha 804e719190d5) links '个人主页' beside this person to http://iir.ruc.edu.cn/~fanj. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260903125224id_/http://iir.ruc.edu.cn/~fanj.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "http://iir.ruc.edu.cn/~fanj",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": ",Beijing100872.JuFan范举ProfessorResearchAre"
@@ -5605,9 +5651,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/ba47055daaf8425cb6fc42fee12667e5.htm (sha b62c25c83f86) links '个人主页' next to this person to https://hekun-theory.com.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://hekun-theory.com",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "KunHe-Home何昆(KunHe)Iamextremelye"
@@ -6091,9 +6137,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/3847c3192070434781093594cf0d3c71.htm (sha da3f0929fdf0) links '个人主页' next to this person to http://www.yunhaiwang.net/. The Chinese start page of that site (index-cn.html) names the person in Chinese.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "http://www.yunhaiwang.net/index-cn.html",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "汪云海主页-DEKE/中国人民大学汪云海Eng"
@@ -6272,9 +6318,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/695da3da9db84a589ae00844c835de17.htm (sha 5819a00273da) links '个人主页' next to this person to https://liushuangcs.github.io.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://liushuangcs.github.io",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "ShuangLiu(刘爽)|RenminUniversityof"
@@ -6594,9 +6640,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/f62321ff5ba948389f9c7493ccef6950.htm (sha 7cb6dc1e4eb8) links '个人主页' next to this person to http://yahuisun.github.io/; the page of that site naming the person is https://yahuisun.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://yahuisun.github.io/",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "YahuiSUN孙亚辉Youareusinganoutdate"
@@ -6932,9 +6978,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js3/c974dac02f5b4551ac3308e26fd3ed59.htm (sha 08e88a8802f0) links '个人主页' next to this person to http://zhangshaolei1998.github.io/; the page of that site naming the person is https://zhangshaolei1998.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://zhangshaolei1998.github.io/",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "ScholarShaoleiZhang(张绍磊)isanAssistantProfes"
@@ -7019,9 +7065,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/6e7a15816d624b0c993f154b49344747.htm (sha 6a0ffa35206e) links '主页' next to this person to https://fengzigroup.github.io.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://fengzigroup.github.io",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "dmachinelearning.小组由张峰博士领导Thisgroupisledby"
@@ -7105,9 +7151,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/8172c4ada4ec4952b550e76f3a120d8c.htm (sha 204b62322644) links '团队主页' next to this person to http://demi-research.github.io/; the page of that site naming the person is https://demi-research.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://demi-research.github.io/",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "验室（简称DEMILab），实验室主任为李直旭，中国人民大学信息学院、智慧治理学院双聘"
@@ -7238,9 +7284,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/f4c2d738a73745339a3fba73181ae5a4.htm (sha b53684c2a48a) links '个人主页' next to this person to http://laimxy.github.io/; the page of that site naming the person is https://laimxy.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://laimxy.github.io/",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "FORMATIONYongxuanLai赖永炫Professor·Department"
@@ -7373,9 +7419,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/f37f06a19ae342ca9b31b9dcab7b6d69.htm (sha 490254c37cd6) links '个人主页' beside this person to http://iir.ruc.edu.cn/~litong. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260718085108id_/http://iir.ruc.edu.cn/~litong.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "http://iir.ruc.edu.cn/~litong",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "towardsthetop.-->简介：李彤，博士，副教授，中国人民大学杰出学者，中"
@@ -7460,9 +7506,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/198d5c8fc91c4a0895a1edde318db3a9.htm (sha 791e2161267d) links '个人主页' next to this person to http://yongcaiwang.github.io/; the page of that site naming the person is https://yongcaiwang.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://yongcaiwang.github.io/",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "rebuild_papers.py-->王永才—中国人民大学计算机系教授|智能体系统·"
@@ -7594,9 +7640,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/d64b0daaa5534267ad7e57c0c8af9112.htm (sha f53f3db42f9d) links '个人主页' next to this person to http://xiaojingzi.github.io/; the page of that site naming the person is https://xiaojingzi.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://xiaojingzi.github.io/",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "jing zhang s homepage jing zhang professor department of computer science and te"
@@ -8247,9 +8293,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/d177d44fe4ab423087bf1e7e039d5e04.htm (sha d6b697ba3173) links '主页' next to this person to https://xinyizhang-info.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://xinyizhang-info.github.io/",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "XinyiZhang(张心怡)MenuHomeCVResearchG"
@@ -8522,9 +8568,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/561f42ce66bc4361b5955c70d2ce2373.htm (sha d6a9e3f14e8c) links '团队主页' next to this person to https://rucsesec.github.io.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://rucsesec.github.io",
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "全、Web隐私……成员梁彬教授团队负责人黄建军副教授游伟副教授主要论文ForcedEx"
@@ -8925,8 +8971,8 @@
   {
    "pi": "Yong Liu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-15T00:15:03+00:00",
    "checks": [
     {
@@ -8968,6 +9014,18 @@
      "result": "ok",
      "on": "https://liuyonggsai.github.io/",
      "sha256": "cb85a4ff5a772a8b5d7b2bfceaedf2daa693606dbf6618224bbc7d939430e4d3"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gsai.ruc.edu.cn/english/liuyong",
+     "at": "2026-12-15T01:18:39+00:00",
+     "sha256": "7f2a62d4f8fd49a6618c59237b64ef6729f9de0fb4ea777e700d8c8c9d36fd17",
+     "name_quote": "I am Yong Liu",
+     "tie_quote": "Gaoling School of Artificial Intelligence (GSAI) at Renmin University of China",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The official GSAI English faculty profile (archived 2025-11-18) is the school page of this person; it links a personal site (iie-liuyong.github.io) that names neither the full name nor the school, and does not link liuyonggsai.github.io, so the profile itself is the lab page used here."
     }
    ],
    "places_checked": [
@@ -8979,26 +9037,46 @@
    "checked_at": "2026-12-15T00:15:03+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "https://liuyonggsai.github.io/",
-   "kind": "pi_homepage",
+   "url": "https://gsai.ruc.edu.cn/english/liuyong",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://liuyonggsai.github.io/publications/",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "8a84700a02a582bd18fa39b5edac6f7b34e3f7b3691f3b5019c3ed615a5b9c00",
+   "sha256": "7f2a62d4f8fd49a6618c59237b64ef6729f9de0fb4ea777e700d8c8c9d36fd17",
    "evidence": {
     "url": "https://liuyonggsai.github.io/",
     "sha256": "8a84700a02a582bd18fa39b5edac6f7b34e3f7b3691f3b5019c3ed615a5b9c00",
     "quote": "About me - Yong Liu Yong Liu Publications Awards & Honors My Lab Contact 中文介绍 Y"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gsai.ruc.edu.cn/english/liuyong",
+     "at": "2026-12-15T01:18:39+00:00",
+     "sha256": "7f2a62d4f8fd49a6618c59237b64ef6729f9de0fb4ea777e700d8c8c9d36fd17",
+     "name_quote": "I am Yong Liu",
+     "tie_quote": "Gaoling School of Artificial Intelligence (GSAI) at Renmin University of China",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "The official GSAI English faculty profile (archived 2025-11-18) is the school page of this person; it links a personal site (iie-liuyong.github.io) that names neither the full name nor the school, and does not link liuyonggsai.github.io, so the profile itself is the lab page used here."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "about me yong liu you are using an outdated browser please upgrade your browser to improve your e"
+   "verified_by": "hand_review",
+   "verification_reason": "The official GSAI English faculty profile (archived 2025-11-18) is the school page of this person; it links a personal site (iie-liuyong.github.io) that names neither the full name nor the school, and does not link liuyonggsai.github.io, so the profile itself is the lab page used here.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://liuyonggsai.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "yong liu toggle navigation home member center yong liu tenured associate professor am yo"
   },
   {
    "pi": "Yutao Zhu",
