@@ -505,6 +505,9 @@ def validate(key, entry, connection):
     from duke_named_grant_pi_point import FORMAT as DUKE_GRANT, validate as duke_grant
     if isinstance(proof, dict) and proof.get('format') == DUKE_GRANT:
         return duke_grant(key, entry, connection, proof)
+    from ucsb_research_directorship_point import FORMAT as UCSB_DIRECTOR, validate as ucsb_director
+    if isinstance(proof, dict) and proof.get('format') == UCSB_DIRECTOR:
+        return ucsb_director(key, entry, connection, proof)
     if isinstance(proof, dict) and proof.get('format') == FUNDING:
         return personal_funding_host(key, entry, connection, proof)
     if isinstance(proof, dict) and proof.get('format') == HTML_FUNDING:
