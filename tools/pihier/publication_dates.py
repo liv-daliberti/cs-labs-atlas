@@ -17,6 +17,7 @@ from .source_metadata import digest as fingerprint, _source_names
 from .names import Name
 
 MAX_BYTES = 24 << 20
+PRECISION_TYPES = {'article', 'conference-paper', 'book-chapter', 'review', 'data-paper'}
 
 
 def precise_date(parts):
@@ -253,7 +254,8 @@ def select(ctx, work):
     deposit = review['source'].get('format') == 'crossref_work_json'
     precision = review['source'].get('format') == 'crossref_publication_precision_json'
     expected_year = review['previous_date'][:4] if deposit else review['date'][:4]
-    if (work.get('type') != 'article' or work.get('publication_year') != int(expected_year)
+    eligible_type = work.get('type') in PRECISION_TYPES if precision else work.get('type') == 'article'
+    if (not eligible_type or work.get('publication_year') != int(expected_year)
             or ndoi(work.get('doi')) != ndoi(review['match']['doi'])
             or normalized(work.get('title')) != normalized(review['title'])
             or work.get('publication_date') != review['previous_date']):

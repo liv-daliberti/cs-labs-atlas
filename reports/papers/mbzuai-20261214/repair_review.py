@@ -91,8 +91,8 @@ for identifier, group in sorted(by_work.items()):
         findings.append(dict(oa=identifier, status='wrong_source_doi'))
         continue
     proof = evidence(record, raw, message)
-    if work.get('type') != 'article':
-        findings.append(dict(oa=identifier, status='non_article_precision_route_not_requested'))
+    if work.get('type') not in D.PRECISION_TYPES:
+        findings.append(dict(oa=identifier, status='source_type_precision_route_not_requested'))
         continue
     field = next((key for key in ['published-online', 'published', 'published-print', 'issued'] if key in message), None)
     if field is None:

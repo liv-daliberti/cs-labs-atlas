@@ -57,6 +57,19 @@ def test_source_precision_and_original_work_are_preserved(publication, parts, da
     assert proof['source']['precision'] == {1: 'year', 2: 'month', 3: 'day'}[len(parts)]
 
 
+@pytest.mark.parametrize('native,publisher', [('conference-paper', 'proceedings-article'), ('book-chapter', 'book-chapter'),
+                                            ('review', 'journal-article'), ('data-paper', 'journal-article')])
+def test_date_evidence_does_not_retype_a_conference_or_other_paper(publication, native, publisher):
+    ctx, work, review, message, install = publication
+    work['type'] = native
+    review['work_sha256'] = digest(work)
+    message['type'] = publisher
+    install()
+    before = deepcopy(work)
+    assert papers.venue_version_date(work, {}, ctx)[0] == '2020-08'
+    assert work == before and work['type'] == native
+
+
 def test_corrected_month_cannot_keep_a_paper_after_departure(publication, monkeypatch):
     import test_build_rules as fixture
     _, work, _, _, _ = publication
