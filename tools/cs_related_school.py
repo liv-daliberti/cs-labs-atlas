@@ -1682,12 +1682,13 @@ def reviewed_pi_basis(key):
     """Source-checked research responsibility; preserve the original appointment rank."""
     entries = [e for e in read(P.data('pi-basis-evidence.json', key), [])
                if e.get('kind') in ('own_group', 'advises_phd', 'advises_students', 'independent_project_pi', 'current_project_pi', 'academic_project_leadership',
-                                    'advises_research_theses', 'academic_research_group_leadership') and e.get('stage2_review') is True]
+                                    'advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility') and e.get('stage2_review') is True]
     student_proofs = []
     for e in entries:
-        if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership'):
-            from academic_research_responsibility import THESIS, GROUP
-            expected_format = THESIS if e['kind'] == 'advises_research_theses' else GROUP
+        if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility'):
+            from academic_research_responsibility import THESIS, GROUP, FUNDING
+            expected_format = {'advises_research_theses': THESIS, 'academic_research_group_leadership': GROUP,
+                               'personal_research_funding_responsibility': FUNDING}[e['kind']]
             if (e.get('academic_research_responsibility') or {}).get('format') != expected_format:
                 raise SystemExit('qualified academic research responsibility needs its exact distinct source proof')
         if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or not (e.get('appointment_rank') in NONLADDER_PI_RANKS
@@ -1747,7 +1748,7 @@ def _group_role_match(faculty, basis):
                 and bool(faculty.get('doctoral_research_mentorship'))
                 and all(faculty.get(k) == basis.get(k) for k in ('doctoral_research_mentorship',
                     'dated_role_observation', 'source_role_observation_point', 'url', 'sha256', 'quote', 'observed')))
-    if basis.get('kind') in ('advises_research_theses', 'academic_research_group_leadership'):
+    if basis.get('kind') in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility'):
         return (faculty['unit'] == basis['unit'] and not faculty['ladder']
                 and faculty.get('appointment_rank') == basis['appointment_rank']
                 and bool(faculty.get('academic_research_responsibility'))
@@ -2138,6 +2139,8 @@ def review(key):
             basis_label = 'reviewed qualified research-thesis advising'
         if using_group and group_basis['kind'] == 'academic_research_group_leadership':
             basis_label = 'reviewed qualified academic research-group leadership'
+        if using_group and group_basis['kind'] == 'personal_research_funding_responsibility':
+            basis_label = 'reviewed personal academic research-funding responsibility'
         if using_group:
             comp['pi_basis_review'] = {k: group_basis[k] for k in ('kind', 'url', 'sha256', 'quote', 'unit', 'appointment_rank')}
             if group_basis['kind'] == 'independent_project_pi':
@@ -2146,7 +2149,7 @@ def review(key):
                 comp['pi_basis_review'].update(current_project_basis(key, group_basis))
             elif group_basis['kind'] == 'academic_project_leadership':
                 comp['pi_basis_review']['academic_project_leadership'] = group_basis['academic_project_leadership']
-            elif group_basis['kind'] in ('advises_research_theses', 'academic_research_group_leadership'):
+            elif group_basis['kind'] in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility'):
                 comp['pi_basis_review']['academic_research_responsibility'] = group_basis['academic_research_responsibility']
             if group_basis.get('doctoral_research_mentorship') is not None:
                 comp['pi_basis_review']['doctoral_research_mentorship'] = group_basis['doctoral_research_mentorship']

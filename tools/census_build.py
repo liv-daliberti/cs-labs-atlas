@@ -547,7 +547,7 @@ def main(key):
         if isinstance(read(P.data('cs-related-review.json', key), {}), dict) else {}
     basis_ev = {r['pi']: r for r in read(P.data('pi-basis-evidence.json', key), [])}
     qualified_responsibility = [e for e in basis_ev.values()
-                                if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership')
+                                if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility')
                                 or e.get('doctoral_research_mentorship') is not None]
     if qualified_responsibility:
         if any(e.get('stage2_review') is not True for e in qualified_responsibility):
@@ -667,7 +667,7 @@ def main(key):
             if e.get('kind') == 'academic_project_leadership':
                 basis.update({k: e[k] for k in ('academic_project_leadership', 'dated_role_observation',
                                                'source_role_observation_point')})
-            if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership'):
+            if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility'):
                 basis.update({k: e[k] for k in ('academic_research_responsibility', 'source_role_observation_point')})
             if e.get('kind') == 'independent_project_pi':
                 basis.update({k: e[k] for k in ('project_identifier', 'source_asserted_grant_period', 'appointment_overlap_supported_years')})

@@ -10,11 +10,14 @@ import hashlib
 import json
 import re
 import zlib
+from pathlib import Path
 from urllib.parse import urljoin, urlsplit
+from xml.etree import ElementTree
 
 from bs4 import BeautifulSoup
 
 import school_config as S
+import atlas_paths as P
 from pi_hierarchy import toks
 from research_group_leadership import INTERVAL_FIELDS
 from role_observations import _literal_date
@@ -24,6 +27,14 @@ GROUP = 'owned_html_research_group_leadership_v1'
 PROOF = 'academic_research_responsibility'
 THESIS_KIND = 'advises_research_theses'
 GROUP_KIND = 'academic_research_group_leadership'
+FUNDING = 'orcid_self_public_current_personal_research_funding_host_v1'
+FUNDING_KIND = 'personal_research_funding_responsibility'
+FUNDING_PUBLIC_SHA = 'cd56ec5300b0a10efe158a11254e1910886a25e3261d4ca8561d9d9ae61b8f3d'
+FUNDING_XML_SHA = 'fd086fb3e4340d85398ad2455f75e5bf4571237f7e35926c7e4872c023a4f244'
+FUNDING_ROLE_QUOTE = ('Ning Yang has been a research assistant professor at the Institute of Automation, '
+                      'Chinese Academy of Sciences (CASIA) from 2020.10 to now.')
+FUNDING_QUOTE = ('In addition, she hosts two fundings about operational research with reinforcement learning '
+                 'supported by the Beijing Municipal Natural Science Foundation and the National Science and Technology Ministry.')
 RESEARCH_ROLES = ('postdoctoral researcher', 'postdoctoral research associate',
                   'research associate', 'researcher', 'research scientist', 'research fellow')
 
@@ -188,6 +199,81 @@ def point(proof, observed, text, *, current=False):
     return copy.deepcopy(proof)
 
 
+def personal_funding_host(key, entry, connection, proof):
+    """One self-PUBLIC personal funding-host assertion, retaining research rank.
+
+    The two funders are source facts, never project identifiers or a grant
+    calendar. The collective laboratory website transfers no ownership.
+    """
+    fields = {'format', 'source_orcid', 'source_name', 'selected_person_record', 'original_WWW',
+              'point', 'role_quote', 'funding_quote', 'funding_count', 'funders', 'research_topic'}
+    oid = '0000-0003-2316-3526'
+    if (key != 'cas' or entry.get('unit') != 'CASIA' or not isinstance(proof, dict)
+            or set(proof) != fields or proof.get('format') != FUNDING
+            or entry.get('name') != proof.get('source_name') or proof['source_name'] != 'Ning Yang'
+            or proof['source_orcid'] != oid or entry.get('appointment_rank') != 'research'
+            or entry.get('ladder') is not False or entry.get('role') != 'research assistant professor'
+            or entry.get('quote') != FUNDING_ROLE_QUOTE or proof['role_quote'] != FUNDING_ROLE_QUOTE
+            or entry.get('json_pointer') != '/biography/biography/value'
+            or any(k in entry for k in INTERVAL_FIELDS)
+            or entry.get('source_year') is not None or entry.get('years_listed') not in (None, [])
+            or any(k in entry for k in ('project_identifier', 'source_asserted_grant_period',
+                'appointment_overlap_supported_years', 'grant_start', 'grant_end', 'current_project_evidence',
+                'structured_role_observation', 'dated_role_observation', 'research_group_leadership',
+                'academic_project_leadership', 'qualified_academic_professorship', 'teaching_role_observation'))):
+        fail('personal funding host needs its distinct same-person qualified research point without grant or appointment bounds')
+    if (entry.get('pi') is not None and (entry['pi'] != entry['name']
+            or entry.get('kind') != FUNDING_KIND or entry.get('stage2_review') is not True)):
+        fail('personal funding basis must bind the same person and distinct responsibility kind')
+    receipt = {k: entry.get(k) for k in ('url', 'sha256', 'observed')}
+    if receipt != dict(url=f'https://orcid.org/{oid}/public-record.json', sha256=FUNDING_PUBLIC_SHA,
+                       observed='2026-12-15T05:40:30'):
+        fail('personal funding host needs its exact original self-PUBLIC endpoint and receipt')
+    try:
+        public = json.loads(original(connection, receipt))
+        names = public['names']
+        biography = public['biography']
+        text = biography['biography']['value']
+        valid = (public.get('displayName') == entry['name']
+                 and names['visibility']['visibility'] == 'PUBLIC'
+                 and names['givenNames']['value'] == 'Ning' and names['familyName']['value'] == 'Yang'
+                 and biography['visibility']['visibility'] == 'PUBLIC'
+                 and isinstance(text, str) and FUNDING_ROLE_QUOTE in text and FUNDING_QUOTE in text)
+    except (ValueError, KeyError, TypeError):
+        fail('personal funding host needs the original fully named public biography')
+    if (not valid or not S.aff_rx(key).search(FUNDING_ROLE_QUOTE)
+            or proof['funding_quote'] != FUNDING_QUOTE or type(proof['funding_count']) is not int
+            or proof['funding_count'] != 2
+            or proof['funders'] != ['Beijing Municipal Natural Science Foundation',
+                                    'National Science and Technology Ministry']
+            or proof['research_topic'] != 'operational research with reinforcement learning'):
+        fail('the same personal biography must preserve the current research role and literal hosting/funders/count')
+    xml = proof['original_WWW']
+    if (proof['selected_person_record'] != 'https://dblp.org/pid/67/1751-5'
+            or not isinstance(xml, dict) or set(xml) != {'path', 'sha256'}
+            or xml.get('sha256') != FUNDING_XML_SHA or not isinstance(xml.get('path'), str)):
+        fail('personal funding ownership needs its selected original WWW receipt')
+    try:
+        path = Path(xml['path']).resolve(strict=True)
+        if not path.is_relative_to(P.SCRATCH.resolve()) or path.stat().st_size > 8192:
+            fail('personal funding WWW must remain a bounded immutable private original')
+        raw = path.read_bytes()
+        if (hashlib.sha256(raw).hexdigest() != FUNDING_XML_SHA
+                or b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper()):
+            fail('personal funding original WWW differs or declares entities')
+        www = ElementTree.fromstring(raw)
+    except (OSError, ValueError, ElementTree.ParseError) as exc:
+        fail(f'personal funding original WWW cannot be read: {exc}')
+    if (www.tag != 'www' or www.get('key') != 'homepages/67/1751-5'
+            or [n.text for n in www.findall('author')] != ['Ning Yang 0005']
+            or f'https://orcid.org/{oid}' not in [n.text for n in www.findall('url')]):
+        fail('personal funding source must belong to this exact WWW subject and account')
+    checked = point(proof['point'], entry['observed'], text, current=True)
+    if entry.get('source_role_observation_point') != checked['date']:
+        fail('personal funding source and entry current point differ')
+    return copy.deepcopy(proof)
+
+
 def academic_role(key, entry, connection, role):
     if (not isinstance(role, dict) or set(role) != {'format', 'source', 'record_pointer',
             'role_quote', 'school_quote', 'context_selector', 'context_quote', 'qualification_start_observation',
@@ -249,6 +335,8 @@ def validate(key, entry, connection):
     proof = entry.get(PROOF)
     if proof is None:
         return None
+    if isinstance(proof, dict) and proof.get('format') == FUNDING:
+        return personal_funding_host(key, entry, connection, proof)
     fields = {'format', 'ownership', 'point', 'context_selector', 'context_quote',
               'heading_selector', 'heading_quote', 'academic_role', 'thesis', 'group'}
     if (not isinstance(proof, dict) or set(proof) != fields or proof['format'] not in {THESIS, GROUP}
