@@ -24,9 +24,10 @@ acceptance dates supply no publication authority.
 
 The original preprint population has 227 PI-paper claims with possible
 published counterparts in owned bibliographies. Every candidate receives an
-explicit outcome: 17 request an ordinary independently eligible publisher DOI;
-205 need individual edition review; five need byline/edition reconciliation.
-Two additional failed-sample editions have complete printed-source records:
+explicit outcome from owned-DOI reconciliation: 17 request a separately
+eligible publisher DOI; 205 cannot be bound by that route; five need
+byline/edition reconciliation. Two failed-sample editions unresolved by that
+route have complete separately retained printed-source records:
 Hanan Aldarmaki's Interspeech paper retains publication year 2026, and Karthik
 Nandakumar's TMLR paper retains the printed month 2025-08. The original
 preprints survive as aliases when their complete published targets qualify.
