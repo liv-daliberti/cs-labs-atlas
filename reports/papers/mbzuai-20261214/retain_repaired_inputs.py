@@ -37,15 +37,14 @@ path = branch / P.reviewed_rel('mbzuai', 'labpage-acceptance.json')
 acceptance = json.loads(path.read_text())
 assert acceptance['papers']['accepted'] is False
 assert acceptance['papers']['population_sha256'] == '24c01991492036547be9b1fdaaf255ec84f7732d86394e6185d4c8d6bfcdf344'
-acceptance['papers']['repair'] = dict(population_sha256=verification['paper_population_sha256'],
+assert path.read_bytes() == P.data('labpage-acceptance.json', 'mbzuai').read_bytes()
+repair_hold = dict(population_sha256=verification['paper_population_sha256'],
     status='rebuilt_after_source_class_rework_awaiting_fresh_independent_review',
     at_utc=datetime.datetime.now(datetime.UTC).isoformat(), pis=verification['pis'],
     pi_paper_links=verification['pi_paper_links'], distinct_papers=verification['unique_papers'],
     known_prior_failures_repaired_or_held=True, source_class_summary=verification['source_class_summary'])
-path.write_text(json.dumps(acceptance, ensure_ascii=False, indent=2) + '\n')
-private_acceptance = P.data('labpage-acceptance.json', 'mbzuai')
-assert private_acceptance.resolve().is_relative_to(private)
-shutil.copy2(path, private_acceptance)
+(out / 'repair-accuracy-hold.json').write_text(json.dumps(dict(original_failed_audit=acceptance,
+    repaired_population=repair_hold, accepted=False), ensure_ascii=False, indent=2) + '\n')
 (out / 'retained-branch-inputs.json').write_text(json.dumps(dict(reviewed_hashes=copied,
     acceptance_held=True, preserved_failed_population_sha256=acceptance['papers']['population_sha256'],
     repaired_population_sha256=verification['paper_population_sha256']), indent=2) + '\n')
