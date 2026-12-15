@@ -25,12 +25,15 @@ def validate(entry, school, *, document):
             or proof.get('format') not in {'orcid_self_entered_employment_end',
                                           'orcid_self_entered_employment_start',
                                           'orcid_self_entered_institution_employment_start',
-                                          'orcid_self_entered_institution_employment_end'}
+                                          'orcid_self_entered_institution_employment_end',
+                                          'orcid_self_entered_unmapped_department_employment_start',
+                                          'orcid_self_entered_unmapped_department_employment_end'}
             or any(field in entry for field in ('historical_appointment', 'dated_listing',
                    'dated_roster', 'dated_role_observation'))):
         fail('needs one supported structured observation, without another date mode or bounds')
     if proof['format'] in {'orcid_self_entered_employment_start',
-                           'orcid_self_entered_institution_employment_start'} and any(
+                           'orcid_self_entered_institution_employment_start',
+                           'orcid_self_entered_unmapped_department_employment_start'} and any(
             field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
                 'employment_start', 'employment_end', 'start_date', 'end_date',
                 'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
@@ -90,11 +93,21 @@ def validate(entry, school, *, document):
                 or department is not None or entry.get('unit') != school
                 or entry.get('institution_context_only') is not True):
             fail('institution-only format needs the explicit original null department and school-only context')
+    elif proof['format'] in {'orcid_self_entered_unmapped_department_employment_start',
+                            'orcid_self_entered_unmapped_department_employment_end'}:
+        # Preserve a literal source department without inventing a charter-unit
+        # mapping. This school-level point must not erase the original unit.
+        if (entry.get('unit') != school or entry.get('unmapped_department_context_only') is not True
+                or not isinstance(department, str) or not department.strip()
+                or department != value('departmentName')
+                or any(normalize(department) == normalize(u.get('name') or '') for u in units.values())):
+            fail('unmapped-department format needs the literal unregistered department and school-only context')
     elif (not isinstance(department, str) or not department.strip() or department != value('departmentName')
           or unit is None or normalize(department) != normalize(unit.get('name') or '')):
         fail('needs the exact named charter unit in the same employment object')
     expected_field = ('startDate' if proof['format'] in {'orcid_self_entered_employment_start',
-        'orcid_self_entered_institution_employment_start'} else 'endDate')
+        'orcid_self_entered_institution_employment_start',
+        'orcid_self_entered_unmapped_department_employment_start'} else 'endDate')
     if proof.get('date_field') != expected_field:
         fail('the explicit observation format must select its same original role date field')
     components = proof.get('date_components')

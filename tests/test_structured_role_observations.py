@@ -64,6 +64,41 @@ def test_explicit_start_is_one_exact_point_without_extending_missing_end(compone
     assert set(C.dated_source_fields(entry)) == {'structured_role_observation', 'retrieved_at'}
 
 
+def unmapped_example():
+    entry, document = start_example()
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    record['departmentName']['value'] = 'Department of Biomedical Information Research'
+    entry.update(unit='sysu', unmapped_department_context_only=True)
+    entry['structured_role_observation'].update(format='orcid_self_entered_unmapped_department_employment_start',
+        department_name_quote=record['departmentName']['value'])
+    return entry, document
+
+
+def test_unmapped_department_is_retained_without_a_charter_unit_or_role_interval():
+    entry, document = unmapped_example()
+    before = copy.deepcopy((entry, document))
+    result = R.validate(entry, 'sysu', document=document)
+    assert (entry, document) == before
+    assert result['department_name_quote'] == 'Department of Biomedical Information Research'
+    assert result['date'] == '2017-04'
+    assert set(C.dated_source_fields(entry)) == {'structured_role_observation', 'retrieved_at'}
+
+
+@pytest.mark.parametrize('change', ['drop_department', 'invent_department', 'adopt_unit', 'drop_context', 'known_unit', 'fill_end'])
+def test_school_only_department_point_cannot_drop_or_adopt_source_unit(change):
+    entry, document = unmapped_example()
+    if change == 'drop_department': entry['structured_role_observation']['department_name_quote'] = None
+    elif change == 'invent_department': entry['structured_role_observation']['department_name_quote'] = 'Computer Science'
+    elif change == 'adopt_unit': entry['unit'] = 'SEIT'
+    elif change == 'drop_context': entry.pop('unmapped_department_context_only')
+    elif change == 'known_unit':
+        unit = 'School of Electronics and Information Technology'
+        document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']['departmentName']['value'] = unit
+        entry['structured_role_observation']['department_name_quote'] = unit
+    else: entry['end'] = '2026'
+    with pytest.raises(SystemExit): R.validate(entry, 'sysu', document=document)
+
+
 @pytest.mark.parametrize('change', ['date_field', 'end_components', 'format', 'person', 'unit',
     'source', 'role', 'calendar', 'precision', 'future', 'before_window', 'missing_record'])
 def test_start_point_cannot_borrow_a_different_role_person_unit_date_or_precision(change):
