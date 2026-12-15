@@ -55,7 +55,7 @@ def test_printed_month_and_own_author_marker_keep_a_real_url_identifier(printed)
 
 
 @pytest.mark.parametrize('fault', ['wrong_marker', 'other_author_box', 'other_institution_box', 'changed_quote',
-                                  'overlap', 'oversize', 'nan', 'wrong_page', 'borrowed_source',
+                                  'overlap', 'oversize', 'nan', 'wrong_page', 'boolean_page', 'borrowed_source',
                                   'wrong_forum', 'nonpublisher_url', 'invent_day', 'wrong_month',
                                   'wrong_venue', 'unpublished_type', 'changed_original'])
 def test_printed_source_cannot_grant_an_unproven_mapping_or_precision(printed, fault):
@@ -70,6 +70,7 @@ def test_printed_source_cannot_grant_an_unproven_mapping_or_precision(printed, f
     elif fault == 'oversize': proof['name_bbox'][3] = 160
     elif fault == 'nan': proof['name_bbox'][0] = float('nan')
     elif fault == 'wrong_page': proof['page'] = 1
+    elif fault == 'boolean_page': proof['page'] = False
     elif fault == 'borrowed_source': school['source'] = dict(pub['source'], sha256='0' * 64)
     elif fault == 'wrong_forum': pub['publisher_url_identifier'] = 'https://openreview.net/forum?id=other123'
     elif fault == 'nonpublisher_url': pub['publisher_url_identifier'] = 'https://elsewhere.example/forum?id=qwerty123'

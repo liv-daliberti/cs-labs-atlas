@@ -214,7 +214,8 @@ def printed_marker(publication, school):
     if publication['source']['format'] != 'pdf' or school['source']['sha256'] != publication['source']['sha256']:
         raise ValueError('printed_marker_not_the_publication_original')
     marker = proof.get('marker')
-    if not isinstance(marker, str) or not re.fullmatch(r'[1-9][0-9]?', marker) or proof.get('page') != 0:
+    if (not isinstance(marker, str) or not re.fullmatch(r'[1-9][0-9]?', marker)
+            or type(proof.get('page')) is not int or proof['page'] != 0):
         raise ValueError('invalid_printed_marker')
     raw = Path(publication['source']['source_file']).read_bytes()
     if (len(raw) > MAX_BYTES or not raw.startswith(b'%PDF')
