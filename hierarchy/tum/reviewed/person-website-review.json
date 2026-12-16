@@ -337,13 +337,37 @@
    "person": "Claudia Eckert",
    "url": "https://www.sec.in.tum.de/i20/",
    "decision": "website_found",
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T17:04:03+00:00",
-   "sha256": "18f75a2a3b6f438b6b29a7230992b8cb0264540f2ed34a1516c0c90bfa3d9574",
-   "name_quote": "Claudia Eckert",
-   "tie_quote": "Chair of Software and System Security TUM School of Computation, Information and Technology",
-   "reason": "The official page https://www.cit.tum.de/en/cit/school/organization/chairs-professorships/ (sha 81426f1a42eb) links 'IT Security' next to this person to https://www.sec.in.tum.de/i20/."
+   "reviewer": "codex-tum-stage3-author-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-16T05:41:54+00:00",
+   "sha256": "7f05c7c9383aa2e405555a3dc92a60d0c1b1ea52efc4861fb4cc1c31b9b9349d",
+   "name_quote": "Head of the chair is Prof. Dr. Claudia Eckert",
+   "tie_quote": "Technical University of Munich",
+   "reason": "Actual archived 2025-12-13 TUM Chair of IT Security homepage explicitly names Prof. Dr. Claudia Eckert as head. This dated own-chair source replaces the 2026 current page that explicitly names Prof. Dr. Boenisch; Eckert news on that current page is not a present ownership proof. Preserve the actual archive/fetch dates, Fraunhofer collaboration and later succession. No appointment interval, current roster or paper eligibility is inferred.",
+   "review_history": [
+    {
+     "person": "Claudia Eckert",
+     "url": "https://www.sec.in.tum.de/i20/",
+     "decision": "website_found",
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-06",
+     "at": "2026-12-06T17:04:03+00:00",
+     "sha256": "18f75a2a3b6f438b6b29a7230992b8cb0264540f2ed34a1516c0c90bfa3d9574",
+     "name_quote": "Claudia Eckert",
+     "tie_quote": "Chair of Software and System Security TUM School of Computation, Information and Technology",
+     "reason": "The official page https://www.cit.tum.de/en/cit/school/organization/chairs-professorships/ (sha 81426f1a42eb) links 'IT Security' next to this person to https://www.sec.in.tum.de/i20/."
+    }
+   ],
+   "kind": "group",
+   "note": "group heading: Chair of IT Security. Actual own-chair leadership explicitly names Claudia Eckert in the2025archived source; current Boenisch page is historical succession evidence only.",
+   "ownership_source": {
+    "url": "https://www.sec.in.tum.de/i20/",
+    "final_url": "https://web.archive.org/web/20251213032435id_/https://www.sec.in.tum.de/i20/",
+    "capture_url": "https://web.archive.org/web/20251213032435id_/https://www.sec.in.tum.de/i20/",
+    "fetched_at": "2026-12-16T05:41:54+00:00",
+    "sha256": "7f05c7c9383aa2e405555a3dc92a60d0c1b1ea52efc4861fb4cc1c31b9b9349d",
+    "copied_from": null
+   }
   },
   {
    "person": "Cristina Piazza",
@@ -1319,122 +1343,312 @@
    "url": "https://cvg.cit.tum.de/",
    "decision": "absence",
    "reason_code": "host_blocked_by_robots",
-   "reason": "Daniel Cremers has a page on the TUM Computer Vision Group site: vision.in.tum.de forwards to cvg.cit.tum.de, whose robots.txt names ClaudeBot and disallows everything, so neither the site nor its archived copies were read.",
+   "reason": "The actual saved cvg.cit.tum.de robots.txt from2026-12-06 names ClaudeBot and disallows /. This is a recorded access refusal: site and archive content were not retried. No conclusion that the own site or archived copies do not exist is made.",
    "sources": [
     {
      "url": "https://cvg.cit.tum.de/robots.txt",
      "sha256": "463af0f37ecb0db0e84993b6ad5ae18fa0d66a0957684dba245eb868e7d01d4b",
-     "quote": "User-agent: ClaudeBot Disallow: /"
+     "quote": "User-agent: ClaudeBot Disallow: /",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "robots",
+     "fetched_at": "2026-12-06T13:34:59",
+     "source_status": 200,
+     "capture_url": null
     }
    ],
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T18:55:13+00:00"
+   "reviewer": "codex-tum-stage3-author-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-06T18:55:13+00:00",
+   "review_history": [
+    {
+     "person": "Daniel Cremers",
+     "url": "https://cvg.cit.tum.de/",
+     "decision": "absence",
+     "reason_code": "host_blocked_by_robots",
+     "reason": "Daniel Cremers has a page on the TUM Computer Vision Group site: vision.in.tum.de forwards to cvg.cit.tum.de, whose robots.txt names ClaudeBot and disallows everything, so neither the site nor its archived copies were read.",
+     "sources": [
+      {
+       "url": "https://cvg.cit.tum.de/robots.txt",
+       "sha256": "463af0f37ecb0db0e84993b6ad5ae18fa0d66a0957684dba245eb868e7d01d4b",
+       "quote": "User-agent: ClaudeBot Disallow: /"
+      }
+     ],
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-06",
+     "at": "2026-12-06T18:55:13+00:00"
+    }
+   ],
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "person": "Rudolph Triebel",
    "url": "https://cvg.cit.tum.de/",
    "decision": "absence",
    "reason_code": "host_blocked_by_robots",
-   "reason": "Rudolph Triebel has a page on the TUM Computer Vision Group site: vision.in.tum.de forwards to cvg.cit.tum.de, whose robots.txt names ClaudeBot and disallows everything, so neither the site nor its archived copies were read.",
+   "reason": "The actual saved cvg.cit.tum.de robots.txt from2026-12-06 names ClaudeBot and disallows /. This is a recorded access refusal: site and archive content were not retried. No conclusion that the own site or archived copies do not exist is made.",
    "sources": [
     {
      "url": "https://cvg.cit.tum.de/robots.txt",
      "sha256": "463af0f37ecb0db0e84993b6ad5ae18fa0d66a0957684dba245eb868e7d01d4b",
-     "quote": "User-agent: ClaudeBot Disallow: /"
+     "quote": "User-agent: ClaudeBot Disallow: /",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "robots",
+     "fetched_at": "2026-12-06T13:34:59",
+     "source_status": 200,
+     "capture_url": null
     }
    ],
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T18:55:13+00:00"
+   "reviewer": "codex-tum-stage3-author-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-06T18:55:13+00:00",
+   "review_history": [
+    {
+     "person": "Rudolph Triebel",
+     "url": "https://cvg.cit.tum.de/",
+     "decision": "absence",
+     "reason_code": "host_blocked_by_robots",
+     "reason": "Rudolph Triebel has a page on the TUM Computer Vision Group site: vision.in.tum.de forwards to cvg.cit.tum.de, whose robots.txt names ClaudeBot and disallows everything, so neither the site nor its archived copies were read.",
+     "sources": [
+      {
+       "url": "https://cvg.cit.tum.de/robots.txt",
+       "sha256": "463af0f37ecb0db0e84993b6ad5ae18fa0d66a0957684dba245eb868e7d01d4b",
+       "quote": "User-agent: ClaudeBot Disallow: /"
+      }
+     ],
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-06",
+     "at": "2026-12-06T18:55:13+00:00"
+    }
+   ],
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "person": "V. Spors",
    "url": "https://www.professoren.tum.de/spors-velvet",
    "decision": "absence",
    "reason_code": "new_arrival_no_site_yet",
-   "reason": "Welcomed as a new TUM professor on 17 June 2026; the TUM professor profile links no site, and a web search found only a page at the former group in Tampere.",
+   "reason": "The retained official TUM professor card names Prof. Dr. Velvet Spors and contains no own homepage link. The retained TUM welcome article is dated17.06.2026; its publication date is not treated as an appointment start. These actual sources establish no eligible own research homepage, without claiming an exhaustive search.",
    "sources": [
     {
      "url": "https://www.professoren.tum.de/spors-velvet",
      "sha256": "db8123b2ec0f2182cfff86135def8358c27dba93b45eaa1ea73c99c4c7c12f57",
-     "quote": "Prof. Dr. Velvet Spors Professur Human-Centered Digital Design"
+     "quote": "Prof. Dr. Velvet Spors Professur Human-Centered Digital Design",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "live",
+     "fetched_at": "2026-12-06T12:22:23",
+     "source_status": 200,
+     "capture_url": null
     },
     {
      "url": "https://www.cit.tum.de/cit/aktuelles/article/velvet-spors/",
      "sha256": "cb5981e6c6338562231da67760a648ba3f5be05b43d2ed1bacc3fa4465c84364",
-     "quote": "Willkommen, Prof. Velvet Spors New@CIT | 17.06.2026"
+     "quote": "Willkommen, Prof. Velvet Spors New@CIT | 17.06.2026",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "live",
+     "fetched_at": "2026-12-06T13:33:33",
+     "source_status": 200,
+     "capture_url": null
     }
    ],
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T18:55:13+00:00"
+   "reviewer": "codex-tum-stage3-author-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-06T18:55:13+00:00",
+   "review_history": [
+    {
+     "person": "V. Spors",
+     "url": "https://www.professoren.tum.de/spors-velvet",
+     "decision": "absence",
+     "reason_code": "new_arrival_no_site_yet",
+     "reason": "Welcomed as a new TUM professor on 17 June 2026; the TUM professor profile links no site, and a web search found only a page at the former group in Tampere.",
+     "sources": [
+      {
+       "url": "https://www.professoren.tum.de/spors-velvet",
+       "sha256": "db8123b2ec0f2182cfff86135def8358c27dba93b45eaa1ea73c99c4c7c12f57",
+       "quote": "Prof. Dr. Velvet Spors Professur Human-Centered Digital Design"
+      },
+      {
+       "url": "https://www.cit.tum.de/cit/aktuelles/article/velvet-spors/",
+       "sha256": "cb5981e6c6338562231da67760a648ba3f5be05b43d2ed1bacc3fa4465c84364",
+       "quote": "Willkommen, Prof. Velvet Spors New@CIT | 17.06.2026"
+      }
+     ],
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-06",
+     "at": "2026-12-06T18:55:13+00:00"
+    }
+   ],
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "person": "Alexandros Hollender",
    "url": "https://www.professoren.tum.de/hollender-alexandros",
    "decision": "absence",
    "reason_code": "new_arrival_no_site_yet",
-   "reason": "First listed at TUM in 2026; the TUM professor profile links no site, the earlier All Souls College (Oxford) profile links only DBLP, ORCID and Google Scholar, and a web search found no homepage.",
+   "reason": "The retained official TUM professor card names Alexandros Hollender and links no own homepage. The retained All Souls College source is an external institutional profile with research-index links. These dated sources establish no eligible own TUM research homepage, without claiming an exhaustive search or appointment start.",
    "sources": [
     {
      "url": "https://www.professoren.tum.de/hollender-alexandros",
      "sha256": "ee99dd781ac5e624b0b6b1a853b80918a0e7db91f2fc89b39006510b25a7ed29",
-     "quote": "Prof. Dr. Alexandros Hollender Professur Logik, Automaten und Spieltheorie in der Informatik"
+     "quote": "Prof. Dr. Alexandros Hollender Professur Logik, Automaten und Spieltheorie in der Informatik",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "live",
+     "fetched_at": "2026-12-04T19:04:49",
+     "source_status": 200,
+     "capture_url": null
     },
     {
      "url": "https://www.asc.ox.ac.uk/people/dr-alexandros-hollender",
      "sha256": "3145a0401c8f515bdf277a2c1a2267506956decb7d22d1b82d8c7752a4e4e1d0",
-     "quote": "Hollender"
+     "quote": "Hollender",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "live",
+     "fetched_at": "2026-12-06T13:54:18",
+     "source_status": 200,
+     "capture_url": null
     }
    ],
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T18:55:13+00:00"
+   "reviewer": "codex-tum-stage3-author-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-06T18:55:13+00:00",
+   "review_history": [
+    {
+     "person": "Alexandros Hollender",
+     "url": "https://www.professoren.tum.de/hollender-alexandros",
+     "decision": "absence",
+     "reason_code": "new_arrival_no_site_yet",
+     "reason": "First listed at TUM in 2026; the TUM professor profile links no site, the earlier All Souls College (Oxford) profile links only DBLP, ORCID and Google Scholar, and a web search found no homepage.",
+     "sources": [
+      {
+       "url": "https://www.professoren.tum.de/hollender-alexandros",
+       "sha256": "ee99dd781ac5e624b0b6b1a853b80918a0e7db91f2fc89b39006510b25a7ed29",
+       "quote": "Prof. Dr. Alexandros Hollender Professur Logik, Automaten und Spieltheorie in der Informatik"
+      },
+      {
+       "url": "https://www.asc.ox.ac.uk/people/dr-alexandros-hollender",
+       "sha256": "3145a0401c8f515bdf277a2c1a2267506956decb7d22d1b82d8c7752a4e4e1d0",
+       "quote": "Hollender"
+      }
+     ],
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-06",
+     "at": "2026-12-06T18:55:13+00:00"
+    }
+   ],
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "person": "Markus Götz",
    "url": "https://www.professoren.tum.de/goetz-markus",
    "decision": "absence",
    "reason_code": "new_arrival_no_site_yet",
-   "reason": "Assistant professor at TUM from September 2026; the TUM professor profile links no group site, and a web search found only the staff page at the former employer KIT.",
+   "reason": "The retained official TUM professor card names Markus Götz but links no own group homepage. The retained KIT source is an external staff/research profile. These dated sources establish no eligible own TUM lab site; no new-arrival interval, historical absence or external membership is inferred.",
    "sources": [
     {
      "url": "https://www.professoren.tum.de/goetz-markus",
      "sha256": "3501aa43018ac8f3db8bd9912dccef30c2c05b6687397f108b119c045661eafa",
-     "quote": "sowie ab 09/2026"
+     "quote": "sowie ab 09/2026",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "live",
+     "fetched_at": "2026-12-04T19:05:39",
+     "source_status": 200,
+     "capture_url": null
     },
     {
      "url": "https://www.scc.kit.edu/personen/11452.php",
      "sha256": "6cb515f7f83bf9864ba1701bd2d19e5389c41d2ce589c7ee1a62d3525f12dc57",
-     "quote": "Dr. Markus Götz Gruppenleiter Helmholtz AI Consultants Energy"
+     "quote": "Dr. Markus Götz Gruppenleiter Helmholtz AI Consultants Energy",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "live",
+     "fetched_at": "2026-12-06T13:35:25",
+     "source_status": 200,
+     "capture_url": null
     }
    ],
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T18:55:13+00:00"
+   "reviewer": "codex-tum-stage3-author-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-06T18:55:13+00:00",
+   "review_history": [
+    {
+     "person": "Markus Götz",
+     "url": "https://www.professoren.tum.de/goetz-markus",
+     "decision": "absence",
+     "reason_code": "new_arrival_no_site_yet",
+     "reason": "Assistant professor at TUM from September 2026; the TUM professor profile links no group site, and a web search found only the staff page at the former employer KIT.",
+     "sources": [
+      {
+       "url": "https://www.professoren.tum.de/goetz-markus",
+       "sha256": "3501aa43018ac8f3db8bd9912dccef30c2c05b6687397f108b119c045661eafa",
+       "quote": "sowie ab 09/2026"
+      },
+      {
+       "url": "https://www.scc.kit.edu/personen/11452.php",
+       "sha256": "6cb515f7f83bf9864ba1701bd2d19e5389c41d2ce589c7ee1a62d3525f12dc57",
+       "quote": "Dr. Markus Götz Gruppenleiter Helmholtz AI Consultants Energy"
+      }
+     ],
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-06",
+     "at": "2026-12-06T18:55:13+00:00"
+    }
+   ],
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "person": "Claudia Plant",
    "url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
    "decision": "absence",
    "reason_code": "pi_left_school_site_moved",
-   "reason": "Junior group leader at TUM Informatics on the 2016 list only, where the name links to the database chair front page; now heads the Data Mining and Machine Learning group at the University of Vienna.",
+   "reason": "The actual2016archived TUM faculty listing names Claudia Plant and links Lehrstuhl III. The retained University of Vienna team page names her as Head of its Data Mining and Machine Learning group. That external group is not a TUM lab source; no eligible own TUM site is established by these dated observations, and no membership is borrowed.",
    "sources": [
     {
      "url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
      "sha256": "4ef0177c6be1a63a1404696fd21df4d2128e89edd25b80396ef66536f9e1bb8a",
-     "quote": "Dr. Claudia Plant Lehrstuhl III"
+     "quote": "Dr. Claudia Plant Lehrstuhl III",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/listings/raw/captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-03T00:11:29",
+     "source_status": 200,
+     "capture_url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html"
     },
     {
      "url": "https://dm.cs.univie.ac.at/about-us/team/",
      "sha256": "cfe07d62f77cff9518e0cb42f5044160684b47cc7557ef55e987e4b44c5645ed",
-     "quote": "Head Univ.-Prof. Dipl.-Inform.Univ. Dr. Claudia Plant"
+     "quote": "Head Univ.-Prof. Dipl.-Inform.Univ. Dr. Claudia Plant",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "live",
+     "fetched_at": "2026-12-06T13:42:00",
+     "source_status": 200,
+     "capture_url": null
     }
    ],
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T18:55:13+00:00"
+   "reviewer": "codex-tum-stage3-author-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-06T18:55:13+00:00",
+   "review_history": [
+    {
+     "person": "Claudia Plant",
+     "url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+     "decision": "absence",
+     "reason_code": "pi_left_school_site_moved",
+     "reason": "Junior group leader at TUM Informatics on the 2016 list only, where the name links to the database chair front page; now heads the Data Mining and Machine Learning group at the University of Vienna.",
+     "sources": [
+      {
+       "url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+       "sha256": "4ef0177c6be1a63a1404696fd21df4d2128e89edd25b80396ef66536f9e1bb8a",
+       "quote": "Dr. Claudia Plant Lehrstuhl III"
+      },
+      {
+       "url": "https://dm.cs.univie.ac.at/about-us/team/",
+       "sha256": "cfe07d62f77cff9518e0cb42f5044160684b47cc7557ef55e987e4b44c5645ed",
+       "quote": "Head Univ.-Prof. Dipl.-Inform.Univ. Dr. Claudia Plant"
+      }
+     ],
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-06",
+     "at": "2026-12-06T18:55:13+00:00"
+    }
+   ],
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "person": "Christian Prehofer",
@@ -1494,22 +1708,57 @@
    "url": "https://web.archive.org/web/20210917103131id_/http://www.helmholtz-muenchen.de/icb/research/groups/genetic-and-epigenetic-gene-regulation/staff/staff/ma/4158/Dr.-Heinig/index.html",
    "decision": "absence",
    "reason_code": "site_at_other_institution",
-   "reason": "The TUM Informatics lists link this junior group leader to a group at Helmholtz Zentrum München (Heinig Lab, Institute of Computational Biology); no page at TUM was found.",
+   "reason": "The actual2017archived TUM faculty listing names Matthias Heinig. The actual2021archived Helmholtz München profile names him Junior Group Leader at that external institution. These dated sources establish no own TUM lab site; external group membership and appointment intervals are not inferred.",
    "sources": [
     {
      "url": "https://web.archive.org/web/20170408080710id_/http://www.in.tum.de:80/metanavigation/personen-services/professorinnen-professoren.html",
      "sha256": "71850549c6b23c5ff4e52edac30257f665a5c7b27ea1bb237596a83402f4c55d",
-     "quote": "Dr. Matthias Heinig"
+     "quote": "Dr. Matthias Heinig",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/listings/raw/captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-03T00:15:29",
+     "source_status": 200,
+     "capture_url": "https://web.archive.org/web/20170408080710id_/http://www.in.tum.de:80/metanavigation/personen-services/professorinnen-professoren.html"
     },
     {
      "url": "https://web.archive.org/web/20210917103131id_/http://www.helmholtz-muenchen.de/icb/research/groups/genetic-and-epigenetic-gene-regulation/staff/staff/ma/4158/Dr.-Heinig/index.html",
      "sha256": "116a0fa6808ba0c58ce4357877b16e02f1cb6cd2d9351e38a8dc4dbcd35dcc82",
-     "quote": "Dr. Matthias Heinig Junior Group Leader"
+     "quote": "Dr. Matthias Heinig Junior Group Leader",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-06T13:45:04",
+     "source_status": 200,
+     "capture_url": "https://web.archive.org/web/20210917103131id_/http://www.helmholtz-muenchen.de/icb/research/groups/genetic-and-epigenetic-gene-regulation/staff/staff/ma/4158/Dr.-Heinig/index.html"
     }
    ],
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T18:55:13+00:00"
+   "reviewer": "codex-tum-stage3-author-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-06T18:55:13+00:00",
+   "review_history": [
+    {
+     "person": "Matthias Heinig",
+     "url": "https://web.archive.org/web/20210917103131id_/http://www.helmholtz-muenchen.de/icb/research/groups/genetic-and-epigenetic-gene-regulation/staff/staff/ma/4158/Dr.-Heinig/index.html",
+     "decision": "absence",
+     "reason_code": "site_at_other_institution",
+     "reason": "The TUM Informatics lists link this junior group leader to a group at Helmholtz Zentrum München (Heinig Lab, Institute of Computational Biology); no page at TUM was found.",
+     "sources": [
+      {
+       "url": "https://web.archive.org/web/20170408080710id_/http://www.in.tum.de:80/metanavigation/personen-services/professorinnen-professoren.html",
+       "sha256": "71850549c6b23c5ff4e52edac30257f665a5c7b27ea1bb237596a83402f4c55d",
+       "quote": "Dr. Matthias Heinig"
+      },
+      {
+       "url": "https://web.archive.org/web/20210917103131id_/http://www.helmholtz-muenchen.de/icb/research/groups/genetic-and-epigenetic-gene-regulation/staff/staff/ma/4158/Dr.-Heinig/index.html",
+       "sha256": "116a0fa6808ba0c58ce4357877b16e02f1cb6cd2d9351e38a8dc4dbcd35dcc82",
+       "quote": "Dr. Matthias Heinig Junior Group Leader"
+      }
+     ],
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-06",
+     "at": "2026-12-06T18:55:13+00:00"
+    }
+   ],
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "person": "Alfons Kemper",
@@ -3657,7 +3906,12 @@
     {
      "url": "https://web.archive.org/web/20250210033023id_/https://www.cs.cit.tum.de/tcs/personen/mikhail-raskin/",
      "sha256": "20b20d77ae604b1d3fc850b65e3d60d50b6654ef12784756376e6904cd63dcda",
-     "quote": "Startseite Personen Mikhail Raskin Inaktiv"
+     "quote": "Startseite Personen Mikhail Raskin Inaktiv",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-06T12:48:54",
+     "source_status": 200,
+     "capture_url": "https://web.archive.org/web/20250210033023id_/https://www.cs.cit.tum.de/tcs/personen/mikhail-raskin/"
     }
    ],
    "decision": "absence",
@@ -3681,9 +3935,27 @@
      "reviewer": "claude-cohort-stage3-1204",
      "reviewed_on": "2026-12-06",
      "at": "2026-12-06T20:50:47+00:00"
+    },
+    {
+     "person": "Mikhail Raskin",
+     "url": "https://web.archive.org/web/20250210033023id_/https://www.cs.cit.tum.de/tcs/personen/mikhail-raskin/",
+     "reason_code": "profile_only_no_homepage",
+     "reason": "The actual archived 2025 TUM theoretical computer science source is an inactive staff card under the Javier Esparza chair, with no own research homepage body. No eligible own site is established by the retained checked sources. The earlier assertion that the former www7 personal address has no archived copy is not carried forward; no global archive-absence claim is made.",
+     "sources": [
+      {
+       "url": "https://web.archive.org/web/20250210033023id_/https://www.cs.cit.tum.de/tcs/personen/mikhail-raskin/",
+       "sha256": "20b20d77ae604b1d3fc850b65e3d60d50b6654ef12784756376e6904cd63dcda",
+       "quote": "Startseite Personen Mikhail Raskin Inaktiv"
+      }
+     ],
+     "decision": "absence",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "at": "2026-12-06T20:50:47+00:00",
+     "note": "Actual source-bounded profile outcome; no global archive absence or retirement-based scientific exclusion."
     }
    ],
-   "note": "Actual source-bounded profile outcome; no global archive absence or retirement-based scientific exclusion."
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "person": "Rolf Witzmann",
@@ -3694,7 +3966,12 @@
     {
      "url": "https://www.professoren.tum.de/witzmann-rolf",
      "sha256": "80b72178e4781012d1b8605a81301158246de915c45dd266e6fd41b0561d8f04",
-     "quote": "Professor im Ruhestand seit 01.10.2023"
+     "quote": "Professor im Ruhestand seit 01.10.2023",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "live",
+     "fetched_at": "2026-12-03T18:15:56",
+     "source_status": 200,
+     "capture_url": null
     }
    ],
    "decision": "absence",
@@ -3718,31 +3995,84 @@
      "reviewer": "claude-cohort-stage3-1204",
      "reviewed_on": "2026-12-06",
      "at": "2026-12-06T20:50:47+00:00"
+    },
+    {
+     "person": "Rolf Witzmann",
+     "url": "https://www.professoren.tum.de/witzmann-rolf",
+     "reason_code": "profile_only_no_homepage",
+     "reason": "The actual official TUM professor profile states retirement since 01.10.2023 and is an institutional profile carrier, not an own lab or extended personal research homepage. No eligible own site is established by the retained checked sources. Retirement supplies no inference about historical membership, paper eligibility or absence of a former lab.",
+     "sources": [
+      {
+       "url": "https://www.professoren.tum.de/witzmann-rolf",
+       "sha256": "80b72178e4781012d1b8605a81301158246de915c45dd266e6fd41b0561d8f04",
+       "quote": "Professor im Ruhestand seit 01.10.2023"
+      }
+     ],
+     "decision": "absence",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "at": "2026-12-06T20:50:47+00:00",
+     "note": "Actual source-bounded profile outcome; no global archive absence or retirement-based scientific exclusion."
     }
    ],
-   "note": "Actual source-bounded profile outcome; no global archive absence or retirement-based scientific exclusion."
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "person": "Anne Brüggemann-Klein",
    "url": "https://www.professoren.tum.de/brueggemann-klein-anne",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The archived 2023 faculty listing links only the official professor profile beside this person, and that profile is now gone (404). Four likely addresses of the former professorship site (Programmierung und Anwendung verteilter Systeme) were tried, live and archived, without finding a page that names this person; a web search found no own site.",
+   "reason": "The actual archived 2023 TUM faculty listing names Anne Brüggemann-Klein and links the official professor profile. The retained 2026-12-06 request to that profile returned HTTP404. These sources establish no eligible own research homepage; no global search or archive-absence conclusion is made.",
    "sources": [
     {
      "url": "https://web.archive.org/web/20230328072221id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/",
      "sha256": "72221dcd379f929a0501c11b6915a09e979a344d0dd5ed221878813a2f236fa6",
-     "quote": "Prof. Dr. Anne Brüggemann-Klein Extraordinaria"
+     "quote": "Prof. Dr. Anne Brüggemann-Klein Extraordinaria",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-03T00:40:15",
+     "source_status": 200,
+     "capture_url": "https://web.archive.org/web/20230328072221id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/"
     },
     {
      "url": "https://www.professoren.tum.de/brueggemann-klein-anne",
      "sha256": "2070eddf8552118314a8f3588d427f1a202f662b3da3795e6900a43c3abad0e7",
-     "quote": "404 Page Not Found"
+     "quote": "404 Page Not Found",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "live",
+     "fetched_at": "2026-12-06T12:12:33",
+     "source_status": 404,
+     "capture_url": null
     }
    ],
    "decision": "absence",
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T20:50:47+00:00"
+   "reviewer": "codex-tum-stage3-author-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-06T20:50:47+00:00",
+   "review_history": [
+    {
+     "person": "Anne Brüggemann-Klein",
+     "url": "https://www.professoren.tum.de/brueggemann-klein-anne",
+     "reason_code": "profile_only_no_homepage",
+     "reason": "The archived 2023 faculty listing links only the official professor profile beside this person, and that profile is now gone (404). Four likely addresses of the former professorship site (Programmierung und Anwendung verteilter Systeme) were tried, live and archived, without finding a page that names this person; a web search found no own site.",
+     "sources": [
+      {
+       "url": "https://web.archive.org/web/20230328072221id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/",
+       "sha256": "72221dcd379f929a0501c11b6915a09e979a344d0dd5ed221878813a2f236fa6",
+       "quote": "Prof. Dr. Anne Brüggemann-Klein Extraordinaria"
+      },
+      {
+       "url": "https://www.professoren.tum.de/brueggemann-klein-anne",
+       "sha256": "2070eddf8552118314a8f3588d427f1a202f662b3da3795e6900a43c3abad0e7",
+       "quote": "404 Page Not Found"
+      }
+     ],
+     "decision": "absence",
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-06",
+     "at": "2026-12-06T20:50:47+00:00"
+    }
+   ],
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims."
   },
   {
    "decision": "absence",
@@ -3757,12 +4087,32 @@
     {
      "url": "http://www6.in.tum.de/Main/Smagt",
      "sha256": "568712d6578257c62683ba1d2e7bee6bce666405b1db84f7e0ee876f80a91ccc",
-     "quote": "Homepage http://www.brml.de/people/smagt/"
+     "quote": "Homepage http://www.brml.de/people/smagt/",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-06T12:56:52",
+     "source_status": 200,
+     "capture_url": "https://web.archive.org/web/20170819114528id_/http://www6.in.tum.de/Main/Smagt"
     },
     {
      "url": "https://web.archive.org/web/20231210043115id_/http://www.brml.de/",
      "sha256": "8a43c37620bd8037982daa71b403f5c335855877c78a7d85df072efefde37455",
-     "quote": "The domain name brml.de is for sale!"
+     "quote": "The domain name brml.de is for sale!",
+     "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-06T15:33:21",
+     "source_status": 200,
+     "capture_url": "https://web.archive.org/web/20231210043115id_/http://www.brml.de/"
+    },
+    {
+     "url": "https://argmax.org/",
+     "sha256": "0f454a6d776954bcf713689b44e2009c4df6bc1bb20b0e51dcdf3dbe0c1e1e9d",
+     "quote": "Patrick van der Smagt - Publications",
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-16T04:29:19+00:00",
+     "source_status": 200,
+     "capture_url": null
     }
    ],
    "review_history": [
@@ -3787,9 +4137,50 @@
        "quote": "The domain name brml.de is for sale!"
       }
      ]
+    },
+    {
+     "decision": "absence",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "at": "2026-12-06T20:50:47+00:00",
+     "person": "P. van der Smagt",
+     "url": "http://www.brml.de/people/smagt/",
+     "reason_code": "profile_only_no_homepage",
+     "reason": "The retained dated TUM card gives the former BRML homepage. The retained2023BRMLroot is a domain-sale page, and the actual2026-12-16robots request redirects to a Sedo sale endpoint rather than a policy file. The literal argmax canonical-host candidate was fetched through the native guard on2026-12-16 and contains only the named publication list, not an eligible personal/lab homepage. No eligible own TUM site was established by these recorded sources. No conclusion about global archive absence is made.",
+     "sources": [
+      {
+       "url": "http://www6.in.tum.de/Main/Smagt",
+       "sha256": "568712d6578257c62683ba1d2e7bee6bce666405b1db84f7e0ee876f80a91ccc",
+       "quote": "Homepage http://www.brml.de/people/smagt/"
+      },
+      {
+       "url": "https://web.archive.org/web/20231210043115id_/http://www.brml.de/",
+       "sha256": "8a43c37620bd8037982daa71b403f5c335855877c78a7d85df072efefde37455",
+       "quote": "The domain name brml.de is for sale!"
+      }
+     ],
+     "note": "Source-bounded outcome; earlier global no-Wayback assertion is not carried forward.",
+     "additional_sources": [
+      {
+       "url": "https://argmax.org/",
+       "final_url": "https://argmax.org/",
+       "capture_url": null,
+       "fetched_at": "2026-12-16T04:29:19+00:00",
+       "sha256": "0f454a6d776954bcf713689b44e2009c4df6bc1bb20b0e51dcdf3dbe0c1e1e9d",
+       "copied_from": null
+      },
+      {
+       "school": "tum",
+       "url": "http://www.brml.de/robots.txt",
+       "status": 301,
+       "location": "https://sedo.com/search/details/?domain=www.brml.de&campaignId=329145&origin=sales_lander_15",
+       "checked_at": "2026-12-16T04:25:27+00:00",
+       "result": "redirect_held_unchecked_destination"
+      }
+     ]
     }
    ],
-   "note": "Source-bounded outcome; earlier global no-Wayback assertion is not carried forward.",
+   "note": "Operative outcome is limited to actual retained dated source/status observations. Earlier search prose and upstream_audit_reason are historical metadata, not current absence, identity, appointment, membership or paper claims.",
    "additional_sources": [
     {
      "url": "https://argmax.org/",
