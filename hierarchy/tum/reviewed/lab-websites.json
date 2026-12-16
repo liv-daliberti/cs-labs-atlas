@@ -5252,7 +5252,7 @@
    "pi": "Lawrence C. Paulson",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason": "The actual TUM honorary-affiliation bio literally links this own Cambridge personal homepage, with the actual native redirect from /users/lcp/ to /~lp15/. The selected source has substantial own automated-theorem-proving research, academic career, CV, books and publications and explicitly states the Distinguished Affiliated Professor role at TUM. Preserve its Cambridge emeritus role, retirement and inability to take new PhD students; no current TUM lab/roster, ordinary appointment, identity or interval claim is made.",
    "audited_at": "2026-12-04T20:19:51+00:00",
    "checks": [
     {
@@ -5337,6 +5337,27 @@
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-06",
      "note": "The official page https://web.archive.org/web/20200927080432id_/https://www.in.tum.de/en/the-department/people-services/professors/ (sha 21fe35d3af2a) links \"Professor's Profile\" beside this person to http://www21.in.tum.de/~paulson/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/."
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cl.cam.ac.uk/~lp15/",
+     "sha256": "837ade7d48c7afffe6ead1c2eb1df77d38d4cf003e89789682028b842093843f",
+     "at": "2026-12-16T06:08:25+00:00",
+     "name_quote": "Lawrence C. Paulson",
+     "tie_quote": "I am now the Distinguished Affiliated Professor for Logic in Informatics at TUM, honouring my long-standing relationship with that institution.",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "result": "primary_owned_page_read",
+     "note": "Actual retained primary original reread; this marker records a hand-reviewed primary proof, not an asserted new web search. The actual TUM honorary-affiliation bio literally links this own Cambridge personal homepage, with the actual native redirect from /users/lcp/ to /~lp15/. The selected source has substantial own automated-theorem-proving research, academic career, CV, books and publications and explicitly states the Distinguished Affiliated Professor role at TUM. Preserve its Cambridge emeritus role, retirement and inability to take new PhD students; no current TUM lab/roster, ordinary appointment, identity or interval claim is made.",
+     "official_honorary_bio_bridge": {
+      "url": "http://www21.in.tum.de/~paulson/",
+      "final_url": "https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/",
+      "capture_url": "https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/",
+      "fetched_at": "2026-12-06T12:55:23",
+      "sha256": "7c819485b68f0668abc9e4d25d4818e54ae93c2cb08a3065f44c83c9e5aafce8",
+      "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite:captures",
+      "literal_owned_link": "http://www.cl.cam.ac.uk/users/lcp/"
+     }
     }
    ],
    "places_checked": [
@@ -5347,38 +5368,234 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-12-04T20:19:51+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
    "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "http://www21.in.tum.de/~paulson/",
+   "url": "https://www.cl.cam.ac.uk/~lp15/",
    "kind": "pi_homepage",
-   "sha256": "7c819485b68f0668abc9e4d25d4818e54ae93c2cb08a3065f44c83c9e5aafce8",
-   "found_via": "web_search_reviewed",
+   "sha256": "837ade7d48c7afffe6ead1c2eb1df77d38d4cf003e89789682028b842093843f",
+   "found_via": "literal_TUM_honorary_bio_to_own_research_homepage",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "http://www21.in.tum.de/~paulson/",
-     "at": "2026-12-06T17:55:25+00:00",
-     "sha256": "7c819485b68f0668abc9e4d25d4818e54ae93c2cb08a3065f44c83c9e5aafce8",
+     "url": "https://www.cl.cam.ac.uk/~lp15/",
+     "sha256": "837ade7d48c7afffe6ead1c2eb1df77d38d4cf003e89789682028b842093843f",
+     "at": "2026-12-16T06:08:25+00:00",
      "name_quote": "Lawrence C. Paulson",
-     "tie_quote": "Professor of the Department of Informatics at TUM. He is only the second recipient of this honorary",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-06",
-     "note": "The official page https://web.archive.org/web/20200927080432id_/https://www.in.tum.de/en/the-department/people-services/professors/ (sha 21fe35d3af2a) links \"Professor's Profile\" beside this person to http://www21.in.tum.de/~paulson/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/."
+     "tie_quote": "I am now the Distinguished Affiliated Professor for Logic in Informatics at TUM, honouring my long-standing relationship with that institution.",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "result": "primary_owned_page_read",
+     "note": "Actual retained primary original reread; this marker records a hand-reviewed primary proof, not an asserted new web search. The actual TUM honorary-affiliation bio literally links this own Cambridge personal homepage, with the actual native redirect from /users/lcp/ to /~lp15/. The selected source has substantial own automated-theorem-proving research, academic career, CV, books and publications and explicitly states the Distinguished Affiliated Professor role at TUM. Preserve its Cambridge emeritus role, retirement and inability to take new PhD students; no current TUM lab/roster, ordinary appointment, identity or interval claim is made.",
+     "official_honorary_bio_bridge": {
+      "url": "http://www21.in.tum.de/~paulson/",
+      "final_url": "https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/",
+      "capture_url": "https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/",
+      "fetched_at": "2026-12-06T12:55:23",
+      "sha256": "7c819485b68f0668abc9e4d25d4818e54ae93c2cb08a3065f44c83c9e5aafce8",
+      "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite:captures",
+      "literal_owned_link": "http://www.cl.cam.ac.uk/users/lcp/"
+     }
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://web.archive.org/web/20200927080432id_/https://www.in.tum.de/en/the-department/people-services/professors/ (sha 21fe35d3af2a) links \"Professor's Profile\" beside this person to http://www21.in.tum.de/~paulson/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/.",
+   "verification_reason": "The actual TUM honorary-affiliation bio literally links this own Cambridge personal homepage, with the actual native redirect from /users/lcp/ to /~lp15/. The selected source has substantial own automated-theorem-proving research, academic career, CV, books and publications and explicitly states the Distinguished Affiliated Professor role at TUM. Preserve its Cambridge emeritus role, retirement and inability to take new PhD students; no current TUM lab/roster, ordinary appointment, identity or interval claim is made.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "host_access_blocked",
     "url": null,
     "rejected_url": null
+   },
+   "source_selection_history": [
+    {
+     "pi": "Lawrence C. Paulson",
+     "status": "none_found",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "audited_at": "2026-12-04T20:19:51+00:00",
+     "checks": [
+      {
+       "source": "department_listing",
+       "url": "https://www.cit.tum.de/cit/school/personen/professuren/",
+       "at": "2026-12-04T20:08:27+00:00",
+       "result": "ok",
+       "sha256": "990881d278d62e97739a3040178e58be0361e81b9667fba6295dfe1f5323b8fc"
+      },
+      {
+       "source": "department_listing",
+       "url": "https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/",
+       "at": "2026-12-04T20:08:27+00:00",
+       "result": "ok_wayback",
+       "capture_url": "https://web.archive.org/web/20230328072221id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/",
+       "sha256": "f5e41b937a783672b0df162c999307236fb475e9d8b25840812e64fd82b78b94"
+      },
+      {
+       "source": "school_profile",
+       "url": "https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/#c3152",
+       "at": "2026-12-04T20:16:29+00:00",
+       "result": "ok_wayback",
+       "capture_url": "https://web.archive.org/web/20230328072221id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/",
+       "sha256": "f5e41b937a783672b0df162c999307236fb475e9d8b25840812e64fd82b78b94"
+      },
+      {
+       "source": "school_profile_link",
+       "url": "http://socvm1.cit.tum.de",
+       "at": "2026-12-04T20:16:30+00:00",
+       "result": "listed",
+       "anchor": "Research Group Social Computing",
+       "on": "https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/#c3152"
+      },
+      {
+       "source": "school_profile_link",
+       "url": "http://www21.in.tum.de/~paulson/",
+       "at": "2026-12-04T20:16:30+00:00",
+       "result": "listed",
+       "anchor": "Zum Professorenprofil",
+       "on": "https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/#c3152"
+      },
+      {
+       "source": "dblp_person_url",
+       "url": null,
+       "at": "2026-12-04T20:16:30+00:00",
+       "result": "no_dblp_person"
+      },
+      {
+       "source": "orcid_researcher_urls",
+       "url": null,
+       "at": "2026-12-04T20:16:30+00:00",
+       "result": "no_orcid"
+      },
+      {
+       "source": "openalex_author",
+       "url": null,
+       "at": "2026-12-04T20:16:30+00:00",
+       "result": "no_homepage_field_in_schema"
+      },
+      {
+       "source": "candidate_site",
+       "url": "http://socvm1.cit.tum.de",
+       "at": "2026-12-04T20:18:10+00:00",
+       "result": "robots_unknown",
+       "via": "school_profile_link"
+      },
+      {
+       "source": "candidate_site",
+       "url": "http://www21.in.tum.de/~paulson/",
+       "at": "2026-12-04T20:19:51+00:00",
+       "result": "robots_unknown",
+       "via": "school_profile_link"
+      },
+      {
+       "source": "web_search_reviewed",
+       "url": "http://www21.in.tum.de/~paulson/",
+       "at": "2026-12-06T17:55:25+00:00",
+       "sha256": "7c819485b68f0668abc9e4d25d4818e54ae93c2cb08a3065f44c83c9e5aafce8",
+       "name_quote": "Lawrence C. Paulson",
+       "tie_quote": "Professor of the Department of Informatics at TUM. He is only the second recipient of this honorary",
+       "reviewer": "claude-cohort-stage3-1204",
+       "result": "primary_page_names_pi_and_uw",
+       "reviewed_on": "2026-12-06",
+       "note": "The official page https://web.archive.org/web/20200927080432id_/https://www.in.tum.de/en/the-department/people-services/professors/ (sha 21fe35d3af2a) links \"Professor's Profile\" beside this person to http://www21.in.tum.de/~paulson/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/."
+      }
+     ],
+     "places_checked": [
+      "candidate_site:robots_unknown",
+      "department_listing:ok",
+      "department_listing:ok_wayback",
+      "school_profile:ok_wayback",
+      "school_profile_link:listed"
+     ],
+     "checked_at": "2026-12-04T20:19:51+00:00",
+     "students_page_status": "no_lab_page",
+     "papers_page_status": "no_lab_page",
+     "coverage": "website",
+     "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
+     "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+     "url": "http://www21.in.tum.de/~paulson/",
+     "kind": "pi_homepage",
+     "sha256": "7c819485b68f0668abc9e4d25d4818e54ae93c2cb08a3065f44c83c9e5aafce8",
+     "found_via": "web_search_reviewed",
+     "official_link_status": "recorded",
+     "official_link_evidence": [
+      {
+       "source": "web_search_reviewed",
+       "url": "http://www21.in.tum.de/~paulson/",
+       "at": "2026-12-06T17:55:25+00:00",
+       "sha256": "7c819485b68f0668abc9e4d25d4818e54ae93c2cb08a3065f44c83c9e5aafce8",
+       "name_quote": "Lawrence C. Paulson",
+       "tie_quote": "Professor of the Department of Informatics at TUM. He is only the second recipient of this honorary",
+       "reviewer": "claude-cohort-stage3-1204",
+       "result": "primary_page_names_pi_and_uw",
+       "reviewed_on": "2026-12-06",
+       "note": "The official page https://web.archive.org/web/20200927080432id_/https://www.in.tum.de/en/the-department/people-services/professors/ (sha 21fe35d3af2a) links \"Professor's Profile\" beside this person to http://www21.in.tum.de/~paulson/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/."
+      }
+     ],
+     "verified": true,
+     "verified_by": "hand_review",
+     "verification_reason": "The official page https://web.archive.org/web/20200927080432id_/https://www.in.tum.de/en/the-department/people-services/professors/ (sha 21fe35d3af2a) links \"Professor's Profile\" beside this person to http://www21.in.tum.de/~paulson/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/.",
+     "review_prior": {
+      "coverage": "reason",
+      "reason_code": "host_access_blocked",
+      "url": null,
+      "rejected_url": null
+     }
+    }
+   ],
+   "verification_quote": "Lawrence C. Paulson",
+   "source_purpose_review": {
+    "purpose": "own_extended_research_homepage_with_literal_TUM_honorary_role",
+    "reviewer": "codex-tum-stage3-author-20261215",
+    "reviewed_on": "2026-12-16",
+    "source_url": "https://www.cl.cam.ac.uk/~lp15/",
+    "source_sha256": "837ade7d48c7afffe6ead1c2eb1df77d38d4cf003e89789682028b842093843f",
+    "source_fetched_at": "2026-12-16T06:08:25+00:00",
+    "actual_TUM_role_quote": "I am now the Distinguished Affiliated Professor for Logic in Informatics at TUM, honouring my long-standing relationship with that institution.",
+    "official_honorary_bio_bridge": {
+     "url": "http://www21.in.tum.de/~paulson/",
+     "final_url": "https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/",
+     "capture_url": "https://web.archive.org/web/20250814210544id_/http://www21.in.tum.de/~paulson/",
+     "fetched_at": "2026-12-06T12:55:23",
+     "sha256": "7c819485b68f0668abc9e4d25d4818e54ae93c2cb08a3065f44c83c9e5aafce8",
+     "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite:captures",
+     "literal_owned_link": "http://www.cl.cam.ac.uk/users/lcp/"
+    },
+    "actual_live_redirect": {
+     "requested_url": "http://www.cl.cam.ac.uk/users/lcp/",
+     "final_url": "https://www.cl.cam.ac.uk/~lp15/",
+     "sha256": "837ade7d48c7afffe6ead1c2eb1df77d38d4cf003e89789682028b842093843f"
+    },
+    "qualifiers": [
+     "Emeritus Professor of Computational Logic at Cambridge",
+     "I am retired, so I unfortunately cannot take on new PhD students"
+    ],
+    "note": "The actual TUM honorary-affiliation bio literally links this own Cambridge personal homepage, with the actual native redirect from /users/lcp/ to /~lp15/. The selected source has substantial own automated-theorem-proving research, academic career, CV, books and publications and explicitly states the Distinguished Affiliated Professor role at TUM. Preserve its Cambridge emeritus role, retirement and inability to take new PhD students; no current TUM lab/roster, ordinary appointment, identity or interval claim is made."
+   },
+   "evidence": {
+    "url": "https://www.cl.cam.ac.uk/~lp15/",
+    "sha256": "837ade7d48c7afffe6ead1c2eb1df77d38d4cf003e89789682028b842093843f",
+    "fetched_at": "2026-12-16T06:08:25+00:00",
+    "capture_url": null,
+    "quote": "Lawrence C. Paulson",
+    "quote_scope": "actual_selected_raw_source_literal",
+    "source_receipt": {
+     "url": "http://www.cl.cam.ac.uk/users/lcp/",
+     "final_url": "https://www.cl.cam.ac.uk/~lp15/",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T06:08:25+00:00",
+     "sha256": "837ade7d48c7afffe6ead1c2eb1df77d38d4cf003e89789682028b842093843f",
+     "copied_from": null
+    }
+   },
+   "retained_review": {
+    "reviewer": "codex-tum-stage3-author-20261215",
+    "reviewed_on": "2026-12-16",
+    "url": "https://www.cl.cam.ac.uk/~lp15/",
+    "sha256": "837ade7d48c7afffe6ead1c2eb1df77d38d4cf003e89789682028b842093843f",
+    "why": "Exact source-specific manual ownership/purpose decision from actual retained raw source and separately bound official/supplemental proofs. This preserves the authored classification through refresh; independent final class review remains pending. The actual TUM honorary-affiliation bio literally links this own Cambridge personal homepage, with the actual native redirect from /users/lcp/ to /~lp15/. The selected source has substantial own automated-theorem-proving research, academic career, CV, books and publications and explicitly states the Distinguished Affiliated Professor role at TUM. Preserve its Cambridge emeritus role, retirement and inability to take new PhD students; no current TUM lab/roster, ordinary appointment, identity or interval claim is made."
    }
   },
   {
@@ -5542,8 +5759,8 @@
   {
    "pi": "Harald Räcke",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured individual PI homepage. Individual research/CV/biographical profile at the selected named-person leaf or personal ~ URL; shared chair chrome and recruitment or past supervision do not change this page purpose.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The actual selected Räcke leaf contains only his name and contact details. Its research/news navigation and chair footer belong to Prof. Susanne Albers and are not Räcke own lab evidence. The retained official TUM professor card names him but supplies no own homepage/CV link. These actual dated observations establish no eligible own research homepage; no global absence, research-role, student, paper or period inference is made.",
    "audited_at": "2026-12-04T19:08:55+00:00",
    "checks": [
     {
@@ -5632,31 +5849,9 @@
    "checked_at": "2026-12-04T19:08:55+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "http://www14.in.tum.de/personen/raecke/",
-   "kind": "pi_homepage",
-   "sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
-   "found_via": "web_search_reviewed",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "http://www14.in.tum.de/personen/raecke/",
-     "at": "2026-12-06T17:46:02+00:00",
-     "sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
-     "name_quote": "Harald Räcke",
-     "tie_quote": "Algorithmen und Komplexität Institut für Informatik Technische Universität München Boltzmannstr. 3 D-85748 Garching Raum: 03.09.044",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-06",
-     "note": "The official page https://web.archive.org/web/20220528040908id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/ (sha 2f192c823ebd) links 'Zum Professorenprofil' beside this person to http://www14.in.tum.de/personen/raecke/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/."
-    }
-   ],
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "The official page https://web.archive.org/web/20220528040908id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/ (sha 2f192c823ebd) links 'Zum Professorenprofil' beside this person to http://www14.in.tum.de/personen/raecke/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/.",
+   "reason_scope": "Source-bounded actual contact-only and official-profile observations; no exhaustive search claim.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "host_access_blocked",
@@ -5671,40 +5866,216 @@
     }
    ],
    "source_purpose_review": {
-    "purpose": "individual_research_or_biographical_page",
+    "purpose": "contact_only_subject_under_other_chair_chrome",
     "reviewer": "codex-tum-stage3-author-20261215",
     "reviewed_on": "2026-12-16",
     "source_url": "http://www14.in.tum.de/personen/raecke/",
     "source_sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
-    "source_fetched_at": "2026-12-06T12:46:01",
-    "source_capture_url": "https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/",
-    "page_title": "Harald Räcke",
-    "note": "Individual research/CV/biographical profile at the selected named-person leaf or personal ~ URL; shared chair chrome and recruitment or past supervision do not change this page purpose.",
-    "supplemental_sources": [],
-    "admissions": "Website classification only; no student, paper, rank, identity or period admission."
+    "subject_text": "Harald Räcke Email: raecke@informatik.tu-muenchen.de Telefon: +49-89-289-17709 Fax: +49-89-289-17707 Adresse: Lehrstuhl für Algorithmen und Komplexität Institut für Informatik Technische Universität München Boltzmannstr. 3 D-85748 Garching Raum: 03.09.044",
+    "other_chair_owner": "Prof. Dr. Susanne Albers",
+    "note": "The actual selected Räcke leaf contains only his name and contact details. Its research/news navigation and chair footer belong to Prof. Susanne Albers and are not Räcke own lab evidence. The retained official TUM professor card names him but supplies no own homepage/CV link. These actual dated observations establish no eligible own research homepage; no global absence, research-role, student, paper or period inference is made."
    },
-   "evidence": {
-    "url": "http://www14.in.tum.de/personen/raecke/",
-    "sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
-    "fetched_at": "2026-12-06T12:46:01",
-    "capture_url": "https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/",
-    "quote": "Harald Räcke",
-    "quote_scope": "actual_selected_raw_source_literal",
-    "source_receipt": {
+   "source_selection_history": [
+    {
+     "pi": "Harald Räcke",
+     "status": "none_found",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured individual PI homepage. Individual research/CV/biographical profile at the selected named-person leaf or personal ~ URL; shared chair chrome and recruitment or past supervision do not change this page purpose.",
+     "audited_at": "2026-12-04T19:08:55+00:00",
+     "checks": [
+      {
+       "source": "department_listing",
+       "url": "https://www.cit.tum.de/cit/school/personen/professuren/",
+       "at": "2026-12-04T19:00:55+00:00",
+       "result": "ok",
+       "sha256": "990881d278d62e97739a3040178e58be0361e81b9667fba6295dfe1f5323b8fc"
+      },
+      {
+       "source": "department_listing",
+       "url": "https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/",
+       "at": "2026-12-04T19:00:55+00:00",
+       "result": "ok_wayback",
+       "capture_url": "https://web.archive.org/web/20230328072221id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/",
+       "sha256": "f5e41b937a783672b0df162c999307236fb475e9d8b25840812e64fd82b78b94"
+      },
+      {
+       "source": "school_profile",
+       "url": "https://campus.tum.de/tumonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/visitenkarte.show_vcard?$ctx=design=ca2;header=max;lang=de&pPersonenGruppe=3&pPersonenId=7B1A2E9A458135E3",
+       "at": "2026-12-04T19:00:56+00:00",
+       "result": "off_limits"
+      },
+      {
+       "source": "school_profile",
+       "url": "https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/#c3154",
+       "at": "2026-12-04T19:07:15+00:00",
+       "result": "ok_wayback",
+       "capture_url": "https://web.archive.org/web/20230328072221id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/",
+       "sha256": "f5e41b937a783672b0df162c999307236fb475e9d8b25840812e64fd82b78b94"
+      },
+      {
+       "source": "school_profile_link",
+       "url": "http://socvm1.cit.tum.de",
+       "at": "2026-12-04T19:07:15+00:00",
+       "result": "listed",
+       "anchor": "Research Group Social Computing",
+       "on": "https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/#c3154"
+      },
+      {
+       "source": "dblp_person_url",
+       "url": null,
+       "at": "2026-12-04T19:07:15+00:00",
+       "result": "no_dblp_person"
+      },
+      {
+       "source": "orcid_researcher_urls",
+       "url": null,
+       "at": "2026-12-04T19:07:15+00:00",
+       "result": "no_orcid"
+      },
+      {
+       "source": "openalex_author",
+       "url": null,
+       "at": "2026-12-04T19:07:15+00:00",
+       "result": "no_homepage_field_in_schema"
+      },
+      {
+       "source": "candidate_site",
+       "url": "http://socvm1.cit.tum.de",
+       "at": "2026-12-04T19:08:55+00:00",
+       "result": "robots_unknown",
+       "via": "school_profile_link"
+      },
+      {
+       "source": "web_search_reviewed",
+       "url": "http://www14.in.tum.de/personen/raecke/",
+       "at": "2026-12-06T17:46:02+00:00",
+       "sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
+       "name_quote": "Harald Räcke",
+       "tie_quote": "Algorithmen und Komplexität Institut für Informatik Technische Universität München Boltzmannstr. 3 D-85748 Garching Raum: 03.09.044",
+       "reviewer": "claude-cohort-stage3-1204",
+       "result": "primary_page_names_pi_and_uw",
+       "reviewed_on": "2026-12-06",
+       "note": "The official page https://web.archive.org/web/20220528040908id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/ (sha 2f192c823ebd) links 'Zum Professorenprofil' beside this person to http://www14.in.tum.de/personen/raecke/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/."
+      }
+     ],
+     "places_checked": [
+      "candidate_site:robots_unknown",
+      "department_listing:ok",
+      "department_listing:ok_wayback",
+      "school_profile:off_limits",
+      "school_profile:ok_wayback",
+      "school_profile_link:listed"
+     ],
+     "checked_at": "2026-12-04T19:08:55+00:00",
+     "students_page_status": "no_lab_page",
+     "papers_page_status": "no_lab_page",
+     "coverage": "website",
+     "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
+     "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
      "url": "http://www14.in.tum.de/personen/raecke/",
-     "final_url": "https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/",
-     "capture_url": "https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/",
-     "fetched_at": "2026-12-06T12:46:01",
+     "kind": "pi_homepage",
      "sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
-     "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite:captures"
+     "found_via": "web_search_reviewed",
+     "official_link_status": "recorded",
+     "official_link_evidence": [
+      {
+       "source": "web_search_reviewed",
+       "url": "http://www14.in.tum.de/personen/raecke/",
+       "at": "2026-12-06T17:46:02+00:00",
+       "sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
+       "name_quote": "Harald Räcke",
+       "tie_quote": "Algorithmen und Komplexität Institut für Informatik Technische Universität München Boltzmannstr. 3 D-85748 Garching Raum: 03.09.044",
+       "reviewer": "claude-cohort-stage3-1204",
+       "result": "primary_page_names_pi_and_uw",
+       "reviewed_on": "2026-12-06",
+       "note": "The official page https://web.archive.org/web/20220528040908id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/ (sha 2f192c823ebd) links 'Zum Professorenprofil' beside this person to http://www14.in.tum.de/personen/raecke/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/."
+      }
+     ],
+     "verified": true,
+     "verified_by": "hand_review",
+     "verification_reason": "The official page https://web.archive.org/web/20220528040908id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/ (sha 2f192c823ebd) links 'Zum Professorenprofil' beside this person to http://www14.in.tum.de/personen/raecke/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/.",
+     "review_prior": {
+      "coverage": "reason",
+      "reason_code": "host_access_blocked",
+      "url": null,
+      "rejected_url": null
+     },
+     "source_kind_history": [
+      {
+       "kind": "lab_site",
+       "reason_code": "lab_site",
+       "reason": "Captured lab/group website."
+      }
+     ],
+     "source_purpose_review": {
+      "purpose": "individual_research_or_biographical_page",
+      "reviewer": "codex-tum-stage3-author-20261215",
+      "reviewed_on": "2026-12-16",
+      "source_url": "http://www14.in.tum.de/personen/raecke/",
+      "source_sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
+      "source_fetched_at": "2026-12-06T12:46:01",
+      "source_capture_url": "https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/",
+      "page_title": "Harald Räcke",
+      "note": "Individual research/CV/biographical profile at the selected named-person leaf or personal ~ URL; shared chair chrome and recruitment or past supervision do not change this page purpose.",
+      "supplemental_sources": [],
+      "admissions": "Website classification only; no student, paper, rank, identity or period admission."
+     }
     }
+   ],
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "http://www14.in.tum.de/personen/raecke/",
+     "sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
+     "quote": "Harald Räcke Email:",
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-06T12:46:01",
+     "source_status": 200,
+     "capture_url": "https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/"
+    },
+    {
+     "url": "https://www.professoren.tum.de/raecke-harald",
+     "sha256": "a8198ccd1f9e20cec0abc8b50a3d6305ceeb74830fd441b45cbe93fa8e6bbca1",
+     "quote": "Harald Räcke",
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-04T19:05:30",
+     "source_status": 200,
+     "capture_url": null
+    }
+   ],
+   "source_outcome_review": {
+    "reviewer": "codex-tum-stage3-author-20261215",
+    "reviewed_on": "2026-12-16",
+    "proofs": [
+     {
+      "url": "http://www14.in.tum.de/personen/raecke/",
+      "sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
+      "quote": "Harald Räcke Email:",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+      "source_table": "captures",
+      "fetched_at": "2026-12-06T12:46:01",
+      "source_status": 200,
+      "capture_url": "https://web.archive.org/web/20260616093017id_/http://www14.in.tum.de/personen/raecke/"
+     },
+     {
+      "url": "https://www.professoren.tum.de/raecke-harald",
+      "sha256": "a8198ccd1f9e20cec0abc8b50a3d6305ceeb74830fd441b45cbe93fa8e6bbca1",
+      "quote": "Harald Räcke",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+      "source_table": "captures",
+      "fetched_at": "2026-12-04T19:05:30",
+      "source_status": 200,
+      "capture_url": null
+     }
+    ],
+    "scope": "The actual selected Räcke leaf contains only his name and contact details. Its research/news navigation and chair footer belong to Prof. Susanne Albers and are not Räcke own lab evidence. The retained official TUM professor card names him but supplies no own homepage/CV link. These actual dated observations establish no eligible own research homepage; no global absence, research-role, student, paper or period inference is made."
    },
    "retained_review": {
     "reviewer": "codex-tum-stage3-author-20261215",
     "reviewed_on": "2026-12-16",
-    "url": "http://www14.in.tum.de/personen/raecke/",
-    "sha256": "7cc027ce0d0edec80990515974101994f34b6ffd1717e0a387e2066d9e364f54",
-    "why": "Exact source-specific manual ownership/purpose decision from actual retained raw source and separately bound official/supplemental proofs. This preserves the authored classification through refresh; independent final class review remains pending. Captured individual PI homepage. Individual research/CV/biographical profile at the selected named-person leaf or personal ~ URL; shared chair chrome and recruitment or past supervision do not change this page purpose."
+    "why": "Source-specific bounded negative outcome with actual original receipt/status proofs; no global absence claim. The actual selected Räcke leaf contains only his name and contact details. Its research/news navigation and chair footer belong to Prof. Susanne Albers and are not Räcke own lab evidence. The retained official TUM professor card names him but supplies no own homepage/CV link. These actual dated observations establish no eligible own research homepage; no global absence, research-role, student, paper or period inference is made."
    }
   },
   {
@@ -6023,8 +6394,8 @@
   {
    "pi": "J. Schlichter",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Actual2017archived former Schlichter chair site states retirement since2016, explicitly separates the successor group, and describes its own cooperative/distributed-systems research. Actual2016 TUM faculty anchor Prof. J. Schlichter links his exact named Johann Schlichter leaf, whose literal Startseite links this own-chair root. This replaces the contact/retirement-only leaf. Preserve former/historical scope and the separate successor group; no current roster, appointment interval, paper or identity admission.",
    "audited_at": "2026-12-04T18:45:30+00:00",
    "checks": [
     {
@@ -6072,44 +6443,255 @@
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-06",
      "note": "The official page https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html (sha 4ef0177c6be1) links 'Prof. J. Schlichter' beside this person to http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/."
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://wwwschlichter.informatik.tu-muenchen.de/",
+     "sha256": "0b6116268788749ecc564423d6dd36d2d392eb44398f9d8349cc21f966f0aacb",
+     "at": "2026-12-06T15:27:27",
+     "name_quote": "Herr Prof. Schlichter ist seit 2016 im Ruhestand.",
+     "tie_quote": "Lehrstuhl für Angewandte Informatik - Kooperative Systeme",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "result": "primary_owned_page_read",
+     "note": "Actual retained primary original reread; this marker records a hand-reviewed primary proof, not an asserted new web search. Actual2017archived former Schlichter chair site states retirement since2016, explicitly separates the successor group, and describes its own cooperative/distributed-systems research. Actual2016 TUM faculty anchor Prof. J. Schlichter links his exact named Johann Schlichter leaf, whose literal Startseite links this own-chair root. This replaces the contact/retirement-only leaf. Preserve former/historical scope and the separate successor group; no current roster, appointment interval, paper or identity admission.",
+     "official_literal_link_chain": [
+      {
+       "url": "www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+       "final_url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+       "capture_url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+       "fetched_at": "2026-12-03T00:11:29",
+       "sha256": "4ef0177c6be1a63a1404696fd21df4d2128e89edd25b80396ef66536f9e1bb8a",
+       "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/listings/raw/captures.sqlite:captures",
+       "anchor": "Prof. J. Schlichter",
+       "literal_link": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/"
+      },
+      {
+       "url": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+       "final_url": "https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+       "capture_url": "https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+       "fetched_at": "2026-12-06T12:47:22",
+       "sha256": "cfc6ac6bd3df31ddff5f64a487abffda9429d7f337f346619b52ca16554a4f55",
+       "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite:captures",
+       "name_quote": "Johann Schlichter",
+       "anchor": "Startseite",
+       "literal_link": "http://wwwschlichter.informatik.tu-muenchen.de/"
+      }
+     ]
     }
    ],
    "places_checked": [
     "department_listing:ok_wayback"
    ],
    "checked_at": "2026-12-04T18:45:30+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
    "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
-   "kind": "pi_homepage",
-   "sha256": "cfc6ac6bd3df31ddff5f64a487abffda9429d7f337f346619b52ca16554a4f55",
-   "found_via": "web_search_reviewed",
+   "url": "http://wwwschlichter.informatik.tu-muenchen.de/",
+   "kind": "lab_site",
+   "sha256": "0b6116268788749ecc564423d6dd36d2d392eb44398f9d8349cc21f966f0aacb",
+   "found_via": "literal_own_former_chair_research_site",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
-     "at": "2026-12-06T17:47:24+00:00",
-     "sha256": "cfc6ac6bd3df31ddff5f64a487abffda9429d7f337f346619b52ca16554a4f55",
-     "name_quote": "Johann Schlichter",
-     "tie_quote": "Adresse (Büro): TUM Institut für Informatik Lehrstuhl Prof. Dr. Schlichter",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-06",
-     "note": "The official page https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html (sha 4ef0177c6be1) links 'Prof. J. Schlichter' beside this person to http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/."
+     "url": "http://wwwschlichter.informatik.tu-muenchen.de/",
+     "sha256": "0b6116268788749ecc564423d6dd36d2d392eb44398f9d8349cc21f966f0aacb",
+     "at": "2026-12-06T15:27:27",
+     "name_quote": "Herr Prof. Schlichter ist seit 2016 im Ruhestand.",
+     "tie_quote": "Lehrstuhl für Angewandte Informatik - Kooperative Systeme",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "result": "primary_owned_page_read",
+     "note": "Actual retained primary original reread; this marker records a hand-reviewed primary proof, not an asserted new web search. Actual2017archived former Schlichter chair site states retirement since2016, explicitly separates the successor group, and describes its own cooperative/distributed-systems research. Actual2016 TUM faculty anchor Prof. J. Schlichter links his exact named Johann Schlichter leaf, whose literal Startseite links this own-chair root. This replaces the contact/retirement-only leaf. Preserve former/historical scope and the separate successor group; no current roster, appointment interval, paper or identity admission.",
+     "official_literal_link_chain": [
+      {
+       "url": "www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+       "final_url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+       "capture_url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+       "fetched_at": "2026-12-03T00:11:29",
+       "sha256": "4ef0177c6be1a63a1404696fd21df4d2128e89edd25b80396ef66536f9e1bb8a",
+       "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/listings/raw/captures.sqlite:captures",
+       "anchor": "Prof. J. Schlichter",
+       "literal_link": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/"
+      },
+      {
+       "url": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+       "final_url": "https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+       "capture_url": "https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+       "fetched_at": "2026-12-06T12:47:22",
+       "sha256": "cfc6ac6bd3df31ddff5f64a487abffda9429d7f337f346619b52ca16554a4f55",
+       "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite:captures",
+       "name_quote": "Johann Schlichter",
+       "anchor": "Startseite",
+       "literal_link": "http://wwwschlichter.informatik.tu-muenchen.de/"
+      }
+     ]
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html (sha 4ef0177c6be1) links 'Prof. J. Schlichter' beside this person to http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/.",
+   "verification_reason": "Actual2017archived former Schlichter chair site states retirement since2016, explicitly separates the successor group, and describes its own cooperative/distributed-systems research. Actual2016 TUM faculty anchor Prof. J. Schlichter links his exact named Johann Schlichter leaf, whose literal Startseite links this own-chair root. This replaces the contact/retirement-only leaf. Preserve former/historical scope and the separate successor group; no current roster, appointment interval, paper or identity admission.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "emeritus_or_admin_no_lab",
     "url": null,
     "rejected_url": null
+   },
+   "source_selection_history": [
+    {
+     "pi": "J. Schlichter",
+     "status": "none_found",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "audited_at": "2026-12-04T18:45:30+00:00",
+     "checks": [
+      {
+       "source": "department_listing",
+       "url": "https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/emeritierte-professoren/",
+       "at": "2026-12-04T18:33:41+00:00",
+       "result": "ok_wayback",
+       "capture_url": "https://web.archive.org/web/20230401041532id_/https://www.in.tum.de/in/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/emeritierte-professoren/",
+       "sha256": "1c01c1cb184675641c87e63664f6b90ddfdc5e0704be7aab1c9d456736b2f31e"
+      },
+      {
+       "source": "department_listing",
+       "url": "https://www.in.tum.de/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/emeritierte-professoren/",
+       "at": "2026-12-04T18:45:30+00:00",
+       "result": "ok_wayback",
+       "capture_url": "https://web.archive.org/web/20220127015624id_/https://www.in.tum.de/die-fakultaet/personen-lehrstuehle/professorinnen-und-professoren/emeritierte-professoren/",
+       "sha256": "fe48be13041881f9601d8dcdd67efaf623df4f678a8fe1028e1ed0a699f1859f"
+      },
+      {
+       "source": "dblp_person_url",
+       "url": null,
+       "at": "2026-12-04T18:45:30+00:00",
+       "result": "no_dblp_person"
+      },
+      {
+       "source": "orcid_researcher_urls",
+       "url": null,
+       "at": "2026-12-04T18:45:30+00:00",
+       "result": "no_orcid"
+      },
+      {
+       "source": "openalex_author",
+       "url": null,
+       "at": "2026-12-04T18:45:30+00:00",
+       "result": "no_homepage_field_in_schema"
+      },
+      {
+       "source": "web_search_reviewed",
+       "url": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+       "at": "2026-12-06T17:47:24+00:00",
+       "sha256": "cfc6ac6bd3df31ddff5f64a487abffda9429d7f337f346619b52ca16554a4f55",
+       "name_quote": "Johann Schlichter",
+       "tie_quote": "Adresse (Büro): TUM Institut für Informatik Lehrstuhl Prof. Dr. Schlichter",
+       "reviewer": "claude-cohort-stage3-1204",
+       "result": "primary_page_names_pi_and_uw",
+       "reviewed_on": "2026-12-06",
+       "note": "The official page https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html (sha 4ef0177c6be1) links 'Prof. J. Schlichter' beside this person to http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/."
+      }
+     ],
+     "places_checked": [
+      "department_listing:ok_wayback"
+     ],
+     "checked_at": "2026-12-04T18:45:30+00:00",
+     "students_page_status": "no_lab_page",
+     "papers_page_status": "no_lab_page",
+     "coverage": "website",
+     "upstream_audit_reason": "emeritus appointment, no lab site",
+     "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+     "url": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+     "kind": "pi_homepage",
+     "sha256": "cfc6ac6bd3df31ddff5f64a487abffda9429d7f337f346619b52ca16554a4f55",
+     "found_via": "web_search_reviewed",
+     "official_link_status": "recorded",
+     "official_link_evidence": [
+      {
+       "source": "web_search_reviewed",
+       "url": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+       "at": "2026-12-06T17:47:24+00:00",
+       "sha256": "cfc6ac6bd3df31ddff5f64a487abffda9429d7f337f346619b52ca16554a4f55",
+       "name_quote": "Johann Schlichter",
+       "tie_quote": "Adresse (Büro): TUM Institut für Informatik Lehrstuhl Prof. Dr. Schlichter",
+       "reviewer": "claude-cohort-stage3-1204",
+       "result": "primary_page_names_pi_and_uw",
+       "reviewed_on": "2026-12-06",
+       "note": "The official page https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html (sha 4ef0177c6be1) links 'Prof. J. Schlichter' beside this person to http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/."
+      }
+     ],
+     "verified": true,
+     "verified_by": "hand_review",
+     "verification_reason": "The official page https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html (sha 4ef0177c6be1) links 'Prof. J. Schlichter' beside this person to http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/.",
+     "review_prior": {
+      "coverage": "reason",
+      "reason_code": "emeritus_or_admin_no_lab",
+      "url": null,
+      "rejected_url": null
+     }
+    }
+   ],
+   "verification_quote": "Herr Prof. Schlichter ist seit 2016 im Ruhestand.",
+   "source_purpose_review": {
+    "purpose": "dated_own_former_chair_research_site",
+    "reviewer": "codex-tum-stage3-author-20261215",
+    "reviewed_on": "2026-12-16",
+    "source_url": "http://wwwschlichter.informatik.tu-muenchen.de/",
+    "source_sha256": "0b6116268788749ecc564423d6dd36d2d392eb44398f9d8349cc21f966f0aacb",
+    "source_fetched_at": "2026-12-06T15:27:27",
+    "source_capture_url": "https://web.archive.org/web/20171114163649id_/http://wwwschlichter.informatik.tu-muenchen.de/",
+    "retirement_quote": "Herr Prof. Schlichter ist seit 2016 im Ruhestand.",
+    "own_research_quote": "Unsere Forschungsschwerpunkte umfassen kontext-adaptive mobile Systeme, Social Software und soziale Netze, Wissensmanagement, Groupware, Communityware, Web Anwendungen/Web Services.",
+    "official_literal_link_chain": [
+     {
+      "url": "www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+      "final_url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+      "capture_url": "https://web.archive.org/web/20160402045017id_/http://www.in.tum.de/metanavigation/personen-services/professorinnen-professoren.html",
+      "fetched_at": "2026-12-03T00:11:29",
+      "sha256": "4ef0177c6be1a63a1404696fd21df4d2128e89edd25b80396ef66536f9e1bb8a",
+      "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/listings/raw/captures.sqlite:captures",
+      "anchor": "Prof. J. Schlichter",
+      "literal_link": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/"
+     },
+     {
+      "url": "http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+      "final_url": "https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+      "capture_url": "https://web.archive.org/web/20170322060447id_/http://wwwschlichter.informatik.tu-muenchen.de/lehrstuhl/personen/schlichter/",
+      "fetched_at": "2026-12-06T12:47:22",
+      "sha256": "cfc6ac6bd3df31ddff5f64a487abffda9429d7f337f346619b52ca16554a4f55",
+      "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite:captures",
+      "name_quote": "Johann Schlichter",
+      "anchor": "Startseite",
+      "literal_link": "http://wwwschlichter.informatik.tu-muenchen.de/"
+     }
+    ],
+    "note": "Actual2017archived former Schlichter chair site states retirement since2016, explicitly separates the successor group, and describes its own cooperative/distributed-systems research. Actual2016 TUM faculty anchor Prof. J. Schlichter links his exact named Johann Schlichter leaf, whose literal Startseite links this own-chair root. This replaces the contact/retirement-only leaf. Preserve former/historical scope and the separate successor group; no current roster, appointment interval, paper or identity admission."
+   },
+   "evidence": {
+    "url": "http://wwwschlichter.informatik.tu-muenchen.de/",
+    "sha256": "0b6116268788749ecc564423d6dd36d2d392eb44398f9d8349cc21f966f0aacb",
+    "fetched_at": "2026-12-06T15:27:27",
+    "capture_url": "https://web.archive.org/web/20171114163649id_/http://wwwschlichter.informatik.tu-muenchen.de/",
+    "quote": "Herr Prof. Schlichter ist seit 2016 im Ruhestand.",
+    "quote_scope": "actual_selected_raw_source_literal",
+    "source_receipt": {
+     "url": "http://wwwschlichter.informatik.tu-muenchen.de/",
+     "final_url": "https://web.archive.org/web/20171114163649id_/http://wwwschlichter.informatik.tu-muenchen.de/",
+     "capture_url": "https://web.archive.org/web/20171114163649id_/http://wwwschlichter.informatik.tu-muenchen.de/",
+     "fetched_at": "2026-12-06T15:27:27",
+     "sha256": "0b6116268788749ecc564423d6dd36d2d392eb44398f9d8349cc21f966f0aacb",
+     "copied_from": "school-captures.sqlite"
+    }
+   },
+   "retained_review": {
+    "reviewer": "codex-tum-stage3-author-20261215",
+    "reviewed_on": "2026-12-16",
+    "url": "http://wwwschlichter.informatik.tu-muenchen.de/",
+    "sha256": "0b6116268788749ecc564423d6dd36d2d392eb44398f9d8349cc21f966f0aacb",
+    "why": "Exact source-specific manual ownership/purpose decision from actual retained raw source and separately bound official/supplemental proofs. This preserves the authored classification through refresh; independent final class review remains pending. Actual2017archived former Schlichter chair site states retirement since2016, explicitly separates the successor group, and describes its own cooperative/distributed-systems research. Actual2016 TUM faculty anchor Prof. J. Schlichter links his exact named Johann Schlichter leaf, whose literal Startseite links this own-chair root. This replaces the contact/retirement-only leaf. Preserve former/historical scope and the separate successor group; no current roster, appointment interval, paper or identity admission."
    }
   },
   {
@@ -8156,6 +8738,19 @@
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-06",
      "note": "The 2016 TUM Informatics professor list (4ef0177c6be1) links \"Dr. Bernhard Schätz\" to this page, read from the Internet Archive copy."
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www4.in.tum.de/~schaetz/",
+     "sha256": "0fed57e2d2d00f93a8c72d92210870e6f1476aa96a17ad2336488ed39629f82b",
+     "at": "2026-12-06T13:32:33",
+     "name_quote": "Bernhard Schätz",
+     "tie_quote": "Institut für Informatik Technische Universität München",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "result": "primary_owned_page_read",
+     "note": "Actual retained primary original reread; this marker records a hand-reviewed primary proof, not an asserted new web search. Actual own extended research homepage names Bernhard Schätz and TUM, states fields of interest and links his own projects/publications. Preserve literal Currently on leave at the fortiss Innovation Center. The existing qualified PI key B. Schätz is unchanged; this source-specific ownership proof does not introduce a name, rank or interval rule.",
+     "supplemental_sources": []
     }
    ],
    "places_checked": [
@@ -8176,24 +8771,49 @@
     {
      "source": "web_search_reviewed",
      "url": "http://www4.in.tum.de/~schaetz/",
-     "at": "2026-12-06T18:55:13+00:00",
      "sha256": "0fed57e2d2d00f93a8c72d92210870e6f1476aa96a17ad2336488ed39629f82b",
+     "at": "2026-12-06T13:32:33",
      "name_quote": "Bernhard Schätz",
      "tie_quote": "Institut für Informatik Technische Universität München",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-06",
-     "note": "The 2016 TUM Informatics professor list (4ef0177c6be1) links \"Dr. Bernhard Schätz\" to this page, read from the Internet Archive copy."
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "result": "primary_owned_page_read",
+     "note": "Actual retained primary original reread; this marker records a hand-reviewed primary proof, not an asserted new web search. Actual own extended research homepage names Bernhard Schätz and TUM, states fields of interest and links his own projects/publications. Preserve literal Currently on leave at the fortiss Innovation Center. The existing qualified PI key B. Schätz is unchanged; this source-specific ownership proof does not introduce a name, rank or interval rule.",
+     "supplemental_sources": []
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The 2016 TUM Informatics professor list (4ef0177c6be1) links \"Dr. Bernhard Schätz\" to this page, read from the Internet Archive copy.",
+   "verification_reason": "Actual own extended research homepage names Bernhard Schätz and TUM, states fields of interest and links his own projects/publications. Preserve literal Currently on leave at the fortiss Innovation Center. The existing qualified PI key B. Schätz is unchanged; this source-specific ownership proof does not introduce a name, rank or interval rule.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "verification_quote": "Bernhard Schätz",
+   "evidence": {
+    "url": "http://www4.in.tum.de/~schaetz/",
+    "sha256": "0fed57e2d2d00f93a8c72d92210870e6f1476aa96a17ad2336488ed39629f82b",
+    "fetched_at": "2026-12-06T13:32:33",
+    "capture_url": "https://web.archive.org/web/20170824115435id_/http://www4.in.tum.de/~schaetz/",
+    "quote": "Bernhard Schätz",
+    "quote_scope": "actual_selected_raw_source_literal",
+    "source_receipt": {
+     "url": "http://www4.in.tum.de/~schaetz/",
+     "final_url": "https://web.archive.org/web/20170824115435id_/http://www4.in.tum.de/~schaetz/",
+     "capture_url": "https://web.archive.org/web/20170824115435id_/http://www4.in.tum.de/~schaetz/",
+     "fetched_at": "2026-12-06T13:32:33",
+     "sha256": "0fed57e2d2d00f93a8c72d92210870e6f1476aa96a17ad2336488ed39629f82b",
+     "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite:captures"
+    }
+   },
+   "retained_review": {
+    "reviewer": "codex-tum-stage3-author-20261215",
+    "reviewed_on": "2026-12-16",
+    "url": "http://www4.in.tum.de/~schaetz/",
+    "sha256": "0fed57e2d2d00f93a8c72d92210870e6f1476aa96a17ad2336488ed39629f82b",
+    "why": "Exact source-specific manual ownership/purpose decision from actual retained raw source and separately bound official/supplemental proofs. This preserves the authored classification through refresh; independent final class review remains pending. Captured PI homepage used as the lab-page fallback."
    }
   },
   {
@@ -22752,6 +23372,30 @@
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-06",
      "note": "Linked from their TUM professor profile https://www.professoren.tum.de/koutsourelakis-phaedon-stelios."
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.epc.ed.tum.de/ddmm/home/",
+     "sha256": "ff7ed07c2fd1afce0ea19a41319f00693b75b47eb398cead8b3f8d5ae700ca44",
+     "at": "2026-12-06T12:30:01",
+     "name_quote": "Prof. Faidon-Stelios Koutsourelakis",
+     "tie_quote": "Technische Universität München",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "result": "primary_owned_page_read",
+     "note": "Actual retained primary original reread; this marker records a hand-reviewed primary proof, not an asserted new web search. Actual own DDMM chair homepage names Prof. Faidon-Stelios Koutsourelakis. The exact individually named official TUM professor profile says Prof. Phaedon-Stelios Koutsourelakis, Ph.D. and literally links this selected chair URL. Preserve both source spellings in their own source quotes without changing the qualified PI key or any identity, rank, scientific or period decision.",
+     "supplemental_sources": [
+      {
+       "url": "https://www.professoren.tum.de/koutsourelakis-phaedon-stelios",
+       "final_url": "https://www.professoren.tum.de/koutsourelakis-phaedon-stelios",
+       "capture_url": null,
+       "fetched_at": "2026-12-04T18:49:14",
+       "sha256": "3a95ff3cc06c5d831f2642d3ec5fff99c484d2af21ae0251216af238154f50e7",
+       "copied_from": "school-captures.sqlite",
+       "name_quote": "Prof. Phaedon-Stelios Koutsourelakis, Ph.D.",
+       "literal_owned_url": "https://www.epc.ed.tum.de/ddmm/home/"
+      }
+     ]
     }
    ],
    "places_checked": [
@@ -22772,24 +23416,60 @@
     {
      "source": "web_search_reviewed",
      "url": "https://www.epc.ed.tum.de/ddmm/home/",
-     "at": "2026-12-06T18:08:02+00:00",
      "sha256": "ff7ed07c2fd1afce0ea19a41319f00693b75b47eb398cead8b3f8d5ae700ca44",
-     "name_quote": "Stelios Koutsourelakis",
-     "tie_quote": "Professur für Data-driven Materials Modeling TUM School of Engineering and Design Technische Universität",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-06",
-     "note": "Linked from their TUM professor profile https://www.professoren.tum.de/koutsourelakis-phaedon-stelios."
+     "at": "2026-12-06T12:30:01",
+     "name_quote": "Prof. Faidon-Stelios Koutsourelakis",
+     "tie_quote": "Technische Universität München",
+     "reviewer": "codex-tum-stage3-author-20261215",
+     "reviewed_on": "2026-12-16",
+     "result": "primary_owned_page_read",
+     "note": "Actual retained primary original reread; this marker records a hand-reviewed primary proof, not an asserted new web search. Actual own DDMM chair homepage names Prof. Faidon-Stelios Koutsourelakis. The exact individually named official TUM professor profile says Prof. Phaedon-Stelios Koutsourelakis, Ph.D. and literally links this selected chair URL. Preserve both source spellings in their own source quotes without changing the qualified PI key or any identity, rank, scientific or period decision.",
+     "supplemental_sources": [
+      {
+       "url": "https://www.professoren.tum.de/koutsourelakis-phaedon-stelios",
+       "final_url": "https://www.professoren.tum.de/koutsourelakis-phaedon-stelios",
+       "capture_url": null,
+       "fetched_at": "2026-12-04T18:49:14",
+       "sha256": "3a95ff3cc06c5d831f2642d3ec5fff99c484d2af21ae0251216af238154f50e7",
+       "copied_from": "school-captures.sqlite",
+       "name_quote": "Prof. Phaedon-Stelios Koutsourelakis, Ph.D.",
+       "literal_owned_url": "https://www.epc.ed.tum.de/ddmm/home/"
+      }
+     ]
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Linked from their TUM professor profile https://www.professoren.tum.de/koutsourelakis-phaedon-stelios.",
+   "verification_reason": "Actual own DDMM chair homepage names Prof. Faidon-Stelios Koutsourelakis. The exact individually named official TUM professor profile says Prof. Phaedon-Stelios Koutsourelakis, Ph.D. and literally links this selected chair URL. Preserve both source spellings in their own source quotes without changing the qualified PI key or any identity, rank, scientific or period decision.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "verification_quote": "Prof. Faidon-Stelios Koutsourelakis",
+   "evidence": {
+    "url": "https://www.epc.ed.tum.de/ddmm/home/",
+    "sha256": "ff7ed07c2fd1afce0ea19a41319f00693b75b47eb398cead8b3f8d5ae700ca44",
+    "fetched_at": "2026-12-06T12:30:01",
+    "capture_url": null,
+    "quote": "Prof. Faidon-Stelios Koutsourelakis",
+    "quote_scope": "actual_selected_raw_source_literal",
+    "source_receipt": {
+     "url": "https://www.epc.ed.tum.de/ddmm/home/",
+     "final_url": "https://www.epc.ed.tum.de/ddmm/home/",
+     "capture_url": null,
+     "fetched_at": "2026-12-06T12:30:01",
+     "sha256": "ff7ed07c2fd1afce0ea19a41319f00693b75b47eb398cead8b3f8d5ae700ca44",
+     "copied_from": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite:live"
+    }
+   },
+   "retained_review": {
+    "reviewer": "codex-tum-stage3-author-20261215",
+    "reviewed_on": "2026-12-16",
+    "url": "https://www.epc.ed.tum.de/ddmm/home/",
+    "sha256": "ff7ed07c2fd1afce0ea19a41319f00693b75b47eb398cead8b3f8d5ae700ca44",
+    "why": "Exact source-specific manual ownership/purpose decision from actual retained raw source and separately bound official/supplemental proofs. This preserves the authored classification through refresh; independent final class review remains pending. Captured lab/group website."
    }
   },
   {
