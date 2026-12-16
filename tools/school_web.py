@@ -55,6 +55,21 @@ _last = {}
 _blocked = set()
 
 
+def labpage_challenge_pattern(legacy):
+    """Use contextual Incapsula checks while retaining the toolkit's other signatures.
+
+    An ordinary page can embed the Incapsula resource script. The shared reader
+    already distinguishes that resource from an iframe, incident or empty shell.
+    """
+    strict = legacy.pattern.replace(rb'|_Incapsula_Resource', b'')
+    return re.compile(b'(?:' + strict + b')|(?:' + CHALLENGE.pattern.encode() + b')', legacy.flags)
+
+
+def labpage_resource_false_positive(legacy, contextual, status, body):
+    """Recognize only a retained HTTP-200 resource-script false positive."""
+    return bool(status == 200 and body and legacy.search(body) and not contextual.search(body))
+
+
 APACHE_PERMISSION_403 = re.compile(rb"(?is)<title>\s*403 Forbidden\s*</title>.{0,400}?(?:don't|do not) have permission to access (?:this resource|/\S* on this server).{0,300}?<address>\s*Apache")
 APACHE_PERMISSION_MINIMAL = re.compile(
     rb'''(?is)\s*<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2\.0//EN">\s*<html><head>\s*'''

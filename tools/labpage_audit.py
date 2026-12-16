@@ -1008,6 +1008,28 @@ def cached_archive_only(lpcap, school, url, deferred):
     deferred.add(url)
     return {'url': url, 'capture_url': None, 'status': None, 'error': 'archive-deferred-live-first', 'content': b''}
 
+def configure_labpage_challenges(lpcap):
+    """Align new and retained challenge judgments without editing saved outcomes.
+
+    A fresh toolkit process can re-read a full HTTP-200 page that was previously
+    mislabeled solely for its embedded Incapsula resource. Genuine host stops,
+    existing in-memory stops, response bytes and capture rows remain untouched.
+    """
+    import school_web as SW
+    if not hasattr(lpcap, '_atlas_legacy_challenges'):
+        lpcap._atlas_legacy_challenges = (lpcap.CHALLENGE_RX, lpcap.challenge_host)
+    legacy, original_host = lpcap._atlas_legacy_challenges
+    contextual = SW.labpage_challenge_pattern(legacy)
+    lpcap.CHALLENGE_RX = contextual
+
+    def challenge_host(host, final_url, status, body):
+        if SW.labpage_resource_false_positive(legacy, contextual, status, body):
+            return None
+        return original_host(host, final_url, status, body)
+
+    lpcap.challenge_host = challenge_host
+
+
 class Kit:
     """hierarchy/labpage-tools-princeton-mit loaded for one school: lpcap (fetch + store), lpev (capture lookup and quote
     checks), autom (member extraction), pubx (publication extraction), names (matching). New captures go to
@@ -1068,6 +1090,7 @@ class Kit:
         lpcap.GAPS['archive.org'] = WAYBACK_GAP
         lpcap.GAPS['api.openalex.org'] = max(lpcap.GAPS.get('api.openalex.org', 0), 1.05)
         import school_web as SW
+        configure_labpage_challenges(lpcap)
         lpcap.NO_RULES_BY_RULING = set(SW.robots_ruled_hosts())
         orig = lpcap.robots_allowed
         self.robots_log = {}
