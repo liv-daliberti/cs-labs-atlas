@@ -4196,7 +4196,7 @@
    "pi": "Mohammed El-Kebir",
    "status": "found",
    "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Personally headed owned root states the Illinois associate-professor appointment, and its literal own People page lists the group roster with explicit former, co-advised and project qualifiers. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported.",
    "audited_at": "2026-11-24T07:31:09+00:00",
    "checks": [
     {
@@ -4283,6 +4283,22 @@
       "orcid_researcher_url",
       "school_profile_link"
      ]
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://www.el-kebir.net",
+     "on": "https://siebelschool.illinois.edu/about/people/department-faculty/melkebir",
+     "at": "2026-11-24T07:31:02+00:00",
+     "result": "listed",
+     "anchor": "https://www.el-kebir.net"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://www.el-kebir.net",
+     "at": "2026-11-24T07:31:05+00:00",
+     "result": "ok",
+     "sha256": "769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a",
+     "final_url": "https://www.el-kebir.net/"
     }
    ],
    "places_checked": [
@@ -4293,38 +4309,231 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-24T07:31:09+00:00",
+   "checked_at": "2026-12-16T09:33:27.341449+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "https://cancer.illinois.edu/among-the-wild-edges-of-biology-and-ai-mohammed-el-kebir-hunts-for-cancers-evolutionary-trees/",
+   "url": "https://www.el-kebir.net",
    "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://siebelschool.illinois.edu/about/people/department-faculty/melkebir",
-   "sha256": "bd109ebc135dd58b982cb2202b8cd1c677e38b97756d838404eb1b905adbcf93",
-   "evidence": {
-    "url": "https://cancer.illinois.edu/among-the-wild-edges-of-biology-and-ai-mohammed-el-kebir-hunts-for-cancers-evolutionary-trees/",
-    "sha256": "bd109ebc135dd58b982cb2202b8cd1c677e38b97756d838404eb1b905adbcf93",
-    "quote": "Among the Wild Edges of Biology and AI, Mohammed El-Kebir Hunts for Cancer’s Evolutionary Trees | Cancer Center at Il"
-   },
+   "sha256": "769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "school_profile_link",
-     "url": "https://cancer.illinois.edu/among-the-wild-edges-of-biology-and-ai-mohammed-el-kebir-hunts-for-cancers-evolutionary-trees/",
+     "url": "https://www.el-kebir.net",
      "at": "2026-11-24T07:31:02+00:00",
      "result": "listed",
-     "anchor": "CS professor Mohammed El-Kebir uses AI to hunt for cancer's evolutionary trees",
+     "anchor": "https://www.el-kebir.net",
      "on": "https://siebelschool.illinois.edu/about/people/department-faculty/melkebir"
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
+   "upstream_audit_reason": "Historical audit metadata belongs to prior_website_selection; the newly selected owned website and roster sections are not certified as student/paper audits.",
    "verified": true,
-   "verification_quote": "among the wild edges of biology and ai mohammed el kebir hunts for cancer s evolutionary trees cancer center at illinois office of "
+   "verification_quote": "About · Mohammed El-Kebir",
+   "prior_website_selection": {
+    "url": "https://cancer.illinois.edu/among-the-wild-edges-of-biology-and-ai-mohammed-el-kebir-hunts-for-cancers-evolutionary-trees/",
+    "sha256": "bd109ebc135dd58b982cb2202b8cd1c677e38b97756d838404eb1b905adbcf93",
+    "kind": "lab_site",
+    "status": "found",
+    "reason_code": "lab_site",
+    "reason": "Captured lab/group website.",
+    "audited_at": "2026-11-24T07:31:09+00:00",
+    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+    "students_page_status": "pending_review",
+    "papers_page_status": "pending_review",
+    "people_page": null,
+    "alumni_page": null,
+    "pubs_page": null,
+    "evidence": {
+     "url": "https://cancer.illinois.edu/among-the-wild-edges-of-biology-and-ai-mohammed-el-kebir-hunts-for-cancers-evolutionary-trees/",
+     "sha256": "bd109ebc135dd58b982cb2202b8cd1c677e38b97756d838404eb1b905adbcf93",
+     "quote": "Among the Wild Edges of Biology and AI, Mohammed El-Kebir Hunts for Cancer’s Evolutionary Trees | Cancer Center at Il"
+    },
+    "found_via": "school_profile_link",
+    "official_link_evidence": [
+     {
+      "source": "school_profile_link",
+      "url": "https://cancer.illinois.edu/among-the-wild-edges-of-biology-and-ai-mohammed-el-kebir-hunts-for-cancers-evolutionary-trees/",
+      "at": "2026-11-24T07:31:02+00:00",
+      "result": "listed",
+      "anchor": "CS professor Mohammed El-Kebir uses AI to hunt for cancer's evolutionary trees",
+      "on": "https://siebelschool.illinois.edu/about/people/department-faculty/melkebir"
+     }
+    ]
+   },
+   "upstream_audit_scope": "Historical audit metadata belongs to prior_website_selection; newly selected source sections remain unaudited.",
+   "verified_by": "hand_review",
+   "verification_reason": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Personally headed owned root states the Illinois associate-professor appointment, and its literal own People page lists the group roster with explicit former, co-advised and project qualifiers. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported.",
+   "evidence": {
+    "url": "https://www.el-kebir.net",
+    "sha256": "769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a",
+    "quote": "About · Mohammed El-Kebir"
+   },
+   "people_page": "https://www.el-kebir.net/people.html",
+   "alumni_page": null,
+   "pubs_page": null,
+   "source_capture_observation": {
+    "id": 123,
+    "url": "https://www.el-kebir.net",
+    "final_url": "https://www.el-kebir.net/",
+    "capture_url": null,
+    "fetched_at": "2026-11-24T07:31:05+00:00",
+    "status": 200,
+    "sha256": "769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a",
+    "content_type": "text/html; charset=utf-8",
+    "error": null,
+    "copied_from": null
+   },
+   "reviewed_kind": {
+    "sha256": "769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a",
+    "reviewer": "codex-stage2-resume-20261215",
+    "reviewed_on": "2026-12-16",
+    "note": "group heading: ; lists members: True",
+    "qualification": "Native nonpersonal owned root with physically read own Members/People source; no individual membership adoption.",
+    "owned_members_source": {
+     "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/uiuc-v3/uiuc/originals/97300a8a5073692d52266a321b637c857b315e62e7afc4366ab61f7d43e566b8.original",
+     "sha256": "97300a8a5073692d52266a321b637c857b315e62e7afc4366ab61f7d43e566b8"
+    },
+    "owned_members_url": "https://www.el-kebir.net/people.html",
+    "owned_members_sha256": "97300a8a5073692d52266a321b637c857b315e62e7afc4366ab61f7d43e566b8"
+   },
+   "retained_review": {
+    "reviewer": "codex-stage2-resume-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Personally headed owned root states the Illinois associate-professor appointment, and its literal own People page lists the group roster with explicit former, co-advised and project qualifiers. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported."
+   },
+   "stage3_source_review": {
+    "reviewed_by": "codex-stage2-resume-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Personally headed owned root states the Illinois associate-professor appointment, and its literal own People page lists the group roster with explicit former, co-advised and project qualifiers. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported.",
+    "sources": [
+     {
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/384dc77a0594c2b04e1203a869b10d62c5cc89469fabd3bacac180f2217ebdf4.original",
+      "sha256": "384dc77a0594c2b04e1203a869b10d62c5cc89469fabd3bacac180f2217ebdf4",
+      "observations": [
+       {
+        "database": "/n/fs/resemble/homogenizing-science/schools/uiuc/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "metadata": {
+         "id": 116,
+         "url": "https://siebelschool.illinois.edu/about/people/department-faculty/melkebir",
+         "final_url": "https://siebelschool.illinois.edu/about/people/department-faculty/melkebir",
+         "capture_url": null,
+         "fetched_at": "2026-11-24T07:31:02+00:00",
+         "status": 200,
+         "sha256": "384dc77a0594c2b04e1203a869b10d62c5cc89469fabd3bacac180f2217ebdf4",
+         "content_type": "text/html",
+         "error": null,
+         "copied_from": null
+        },
+        "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/384dc77a0594c2b04e1203a869b10d62c5cc89469fabd3bacac180f2217ebdf4.original",
+        "sha256": "384dc77a0594c2b04e1203a869b10d62c5cc89469fabd3bacac180f2217ebdf4",
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/384dc77a0594c2b04e1203a869b10d62c5cc89469fabd3bacac180f2217ebdf4.txt",
+        "title": "Mohammed El-Kebir | Siebel School of Computing and Data Science | Illinois",
+        "headings": [
+         "About",
+         "Admissions",
+         "Academics",
+         "Research",
+         "News & Events",
+         "Student Life",
+         "Broadening Participation",
+         "Give",
+         "Mohammed El-Kebir",
+         "For More Information",
+         "Education",
+         "Biography",
+         "Academic Positions",
+         "Research Interests",
+         "Research Areas",
+         "Selected Articles in Journals",
+         "Articles in Conference Proceedings",
+         "Journal Editorships",
+         "Conferences Organized or Chaired",
+         "Professional Societies",
+         "Other Outside Service",
+         "Teaching Honors",
+         "Research Honors",
+         "Improvement Activities",
+         "Recent Courses Taught"
+        ],
+        "actual_view": {
+         "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/384dc77a0594c2b04e1203a869b10d62c5cc89469fabd3bacac180f2217ebdf4.txt",
+         "sha256": "828da430141c1f21db4bf40875c0d64854907045c67c2dac54c75c018de7c654",
+         "format": "html_or_text",
+         "method": "decoded original HTML/text view; source bytes preserved"
+        }
+       }
+      ],
+      "quote": null,
+      "literal_owned_href": "https://www.el-kebir.net"
+     },
+     {
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a.original",
+      "sha256": "769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a",
+      "observations": [
+       {
+        "database": "/n/fs/resemble/homogenizing-science/schools/uiuc/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "metadata": {
+         "id": 123,
+         "url": "https://www.el-kebir.net",
+         "final_url": "https://www.el-kebir.net/",
+         "capture_url": null,
+         "fetched_at": "2026-11-24T07:31:05+00:00",
+         "status": 200,
+         "sha256": "769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a",
+         "content_type": "text/html; charset=utf-8",
+         "error": null,
+         "copied_from": null
+        },
+        "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a.original",
+        "sha256": "769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a",
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a.txt",
+        "title": "About · Mohammed El-Kebir",
+        "headings": [
+         "Mohammed El-Kebir",
+         "About",
+         "News"
+        ],
+        "actual_view": {
+         "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/769e39d570ace896704e4ffa372617c3974527a63dfa3973ac2f593d64848e0a.txt",
+         "sha256": "954b081ff318447ad26b0fabbd81073476af5fd80de6082bf97d5f6a493fd49f",
+         "format": "html_or_text",
+         "method": "decoded original HTML/text view; source bytes preserved"
+        }
+       }
+      ],
+      "quote": null,
+      "literal_owned_href": null
+     },
+     {
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/uiuc-v3/uiuc/originals/97300a8a5073692d52266a321b637c857b315e62e7afc4366ab61f7d43e566b8.original",
+      "sha256": "97300a8a5073692d52266a321b637c857b315e62e7afc4366ab61f7d43e566b8",
+      "observations": [
+       {
+        "id": 1850,
+        "url": "https://www.el-kebir.net/people.html",
+        "final_url": "https://www.el-kebir.net/people.html",
+        "capture_url": null,
+        "status": 200,
+        "http_status": 200,
+        "sha256": "97300a8a5073692d52266a321b637c857b315e62e7afc4366ab61f7d43e566b8",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "cached": false,
+        "retry_after": null,
+        "fetched_at": "2026-12-16T09:27:16+00:00",
+        "copied_from": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/uiuc-v3/network-school-data/uiuc/raw/labpage-audit-captures.sqlite"
+       }
+      ],
+      "quote": "Mohammed El-Kebir",
+      "literal_owned_href": null
+     }
+    ]
+   }
   },
   {
    "pi": "Jeff Erickson",
@@ -47227,7 +47436,7 @@
    "pi": "Naresh R. Shanbhag",
    "status": "found",
    "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Personally headed owned Illinois ECE root is exactly linked as the named faculty home page; its literal own Students page supplies the separate own-group roster. Preserve all source-time role and former/student qualifiers. The CSL director appointment news remains dated auxiliary context, never the owned site. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported.",
    "audited_at": "2026-11-24T08:18:36+00:00",
    "checks": [
     {
@@ -47315,6 +47524,22 @@
      "skipped": [
       "orcid_researcher_url"
      ]
+    },
+    {
+     "source": "school_profile_link",
+     "url": "http://shanbhag.ece.illinois.edu",
+     "on": "https://ece.illinois.edu/about/directory/faculty/shanbhag",
+     "at": "2026-11-24T08:18:29+00:00",
+     "result": "listed",
+     "anchor": "Naresh Shanbhag's home page"
+    },
+    {
+     "source": "candidate_site",
+     "url": "http://shanbhag.ece.illinois.edu",
+     "at": "2026-11-24T08:18:35+00:00",
+     "result": "ok",
+     "sha256": "4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252",
+     "final_url": "http://shanbhag.ece.illinois.edu/"
     }
    ],
    "places_checked": [
@@ -47325,38 +47550,235 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-24T08:18:36+00:00",
+   "checked_at": "2026-12-16T09:33:29.475639+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "https://csl.illinois.edu/news-and-media/shanbhag-named-12-th-coordinated-science-laboratory-director",
+   "url": "http://shanbhag.ece.illinois.edu",
    "kind": "lab_site",
-   "people_page": "https://csl.illinois.edu/news-and-media/shanbhag-named-12-th-coordinated-science-laboratory-director",
-   "alumni_page": null,
-   "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://ece.illinois.edu/about/directory/faculty/shanbhag",
-   "sha256": "ede20de2815a3a0562832ff9f7b4d5beb88a1b041b17ad46bbfd38f802edca82",
-   "evidence": {
-    "url": "https://csl.illinois.edu/news-and-media/shanbhag-named-12-th-coordinated-science-laboratory-director",
-    "sha256": "ede20de2815a3a0562832ff9f7b4d5beb88a1b041b17ad46bbfd38f802edca82",
-    "quote": "Shanbhag named 12th Coordinated Science Laboratory Director | Coordi"
-   },
+   "sha256": "4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "school_profile_link",
-     "url": "https://csl.illinois.edu/news-and-media/shanbhag-named-12-th-coordinated-science-laboratory-director",
+     "url": "http://shanbhag.ece.illinois.edu",
      "at": "2026-11-24T08:18:29+00:00",
      "result": "listed",
-     "anchor": "Shanbhag named 12th Coordinated Science Laboratory Director",
+     "anchor": "Naresh Shanbhag's home page",
      "on": "https://ece.illinois.edu/about/directory/faculty/shanbhag"
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
+   "upstream_audit_reason": "Historical audit metadata belongs to prior_website_selection; the newly selected owned website and roster sections are not certified as student/paper audits.",
    "verified": true,
-   "verification_quote": "shanbhag named 12th coordinated science laboratory director coordinated science "
+   "verification_quote": "Naresh R. Shanbhag",
+   "prior_website_selection": {
+    "url": "https://csl.illinois.edu/news-and-media/shanbhag-named-12-th-coordinated-science-laboratory-director",
+    "sha256": "ede20de2815a3a0562832ff9f7b4d5beb88a1b041b17ad46bbfd38f802edca82",
+    "kind": "lab_site",
+    "status": "found",
+    "reason_code": "lab_site",
+    "reason": "Captured lab/group website.",
+    "audited_at": "2026-11-24T08:18:36+00:00",
+    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+    "students_page_status": "pending_review",
+    "papers_page_status": "pending_review",
+    "people_page": "https://csl.illinois.edu/news-and-media/shanbhag-named-12-th-coordinated-science-laboratory-director",
+    "alumni_page": null,
+    "pubs_page": null,
+    "evidence": {
+     "url": "https://csl.illinois.edu/news-and-media/shanbhag-named-12-th-coordinated-science-laboratory-director",
+     "sha256": "ede20de2815a3a0562832ff9f7b4d5beb88a1b041b17ad46bbfd38f802edca82",
+     "quote": "Shanbhag named 12th Coordinated Science Laboratory Director | Coordi"
+    },
+    "found_via": "school_profile_link",
+    "official_link_evidence": [
+     {
+      "source": "school_profile_link",
+      "url": "https://csl.illinois.edu/news-and-media/shanbhag-named-12-th-coordinated-science-laboratory-director",
+      "at": "2026-11-24T08:18:29+00:00",
+      "result": "listed",
+      "anchor": "Shanbhag named 12th Coordinated Science Laboratory Director",
+      "on": "https://ece.illinois.edu/about/directory/faculty/shanbhag"
+     }
+    ]
+   },
+   "upstream_audit_scope": "Historical audit metadata belongs to prior_website_selection; newly selected source sections remain unaudited.",
+   "verified_by": "hand_review",
+   "verification_reason": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Personally headed owned Illinois ECE root is exactly linked as the named faculty home page; its literal own Students page supplies the separate own-group roster. Preserve all source-time role and former/student qualifiers. The CSL director appointment news remains dated auxiliary context, never the owned site. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported.",
+   "evidence": {
+    "url": "http://shanbhag.ece.illinois.edu",
+    "sha256": "4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252",
+    "quote": "Naresh R. Shanbhag"
+   },
+   "people_page": "http://shanbhag.ece.illinois.edu/students.html",
+   "alumni_page": null,
+   "pubs_page": null,
+   "source_capture_observation": {
+    "id": 1716,
+    "url": "http://shanbhag.ece.illinois.edu",
+    "final_url": "http://shanbhag.ece.illinois.edu/",
+    "capture_url": null,
+    "fetched_at": "2026-11-24T08:18:35+00:00",
+    "status": 200,
+    "sha256": "4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252",
+    "content_type": "text/html",
+    "error": null,
+    "copied_from": null
+   },
+   "reviewed_kind": {
+    "sha256": "4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252",
+    "reviewer": "codex-stage2-resume-20261215",
+    "reviewed_on": "2026-12-16",
+    "note": "group heading: ; lists members: True",
+    "qualification": "Native nonpersonal owned root with physically read own Members/People source; no individual membership adoption.",
+    "owned_members_source": {
+     "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/uiuc-v3/uiuc/originals/26dc2b07321275de547f93214caa1ab980bfb3c29ce32478fa8333424fa08a87.original",
+     "sha256": "26dc2b07321275de547f93214caa1ab980bfb3c29ce32478fa8333424fa08a87"
+    },
+    "owned_members_url": "http://shanbhag.ece.illinois.edu/students.html",
+    "owned_members_sha256": "26dc2b07321275de547f93214caa1ab980bfb3c29ce32478fa8333424fa08a87"
+   },
+   "retained_review": {
+    "reviewer": "codex-stage2-resume-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Personally headed owned Illinois ECE root is exactly linked as the named faculty home page; its literal own Students page supplies the separate own-group roster. Preserve all source-time role and former/student qualifiers. The CSL director appointment news remains dated auxiliary context, never the owned site. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported."
+   },
+   "stage3_source_review": {
+    "reviewed_by": "codex-stage2-resume-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Personally headed owned Illinois ECE root is exactly linked as the named faculty home page; its literal own Students page supplies the separate own-group roster. Preserve all source-time role and former/student qualifiers. The CSL director appointment news remains dated auxiliary context, never the owned site. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported.",
+    "sources": [
+     {
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/fa4d2cef12c7cab926edd75446b5f406e1167c699ea5574add22bf95fe976bf0.original",
+      "sha256": "fa4d2cef12c7cab926edd75446b5f406e1167c699ea5574add22bf95fe976bf0",
+      "observations": [
+       {
+        "database": "/n/fs/resemble/homogenizing-science/schools/uiuc/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "metadata": {
+         "id": 1713,
+         "url": "https://ece.illinois.edu/about/directory/faculty/shanbhag",
+         "final_url": "https://ece.illinois.edu/about/directory/faculty/shanbhag",
+         "capture_url": null,
+         "fetched_at": "2026-11-24T08:18:29+00:00",
+         "status": 200,
+         "sha256": "fa4d2cef12c7cab926edd75446b5f406e1167c699ea5574add22bf95fe976bf0",
+         "content_type": "text/html",
+         "error": null,
+         "copied_from": null
+        },
+        "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/fa4d2cef12c7cab926edd75446b5f406e1167c699ea5574add22bf95fe976bf0.original",
+        "sha256": "fa4d2cef12c7cab926edd75446b5f406e1167c699ea5574add22bf95fe976bf0",
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/fa4d2cef12c7cab926edd75446b5f406e1167c699ea5574add22bf95fe976bf0.txt",
+        "title": "Naresh R Shanbhag | Electrical & Computer Engineering | Illinois",
+        "headings": [
+         "Building Hours",
+         "About",
+         "Ready to apply? Your path to ECE at Illinois begins here.",
+         "Admissions",
+         "Ready to apply? Your path to ECE at Illinois begins here.",
+         "Academics",
+         "Explore our core visionary research areas conducted by world-renowned faculty.",
+         "Research",
+         "News",
+         "Learn how our students and faculty can be a powerful asset to your organization.",
+         "Corporate",
+         "Alumni",
+         "Contact Us",
+         "Giving",
+         "Inclusion",
+         "Naresh R Shanbhag",
+         "Administrative Titles",
+         "For More Information",
+         "Education",
+         "Teaching Statement",
+         "Research Statement",
+         "Undergraduate Research Opportunities",
+         "Research Interests",
+         "Research Areas",
+         "Research Topics"
+        ],
+        "actual_view": {
+         "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/fa4d2cef12c7cab926edd75446b5f406e1167c699ea5574add22bf95fe976bf0.txt",
+         "sha256": "38541d4d8764ba7ef6919917e3d1f5d813af7e27abdef713503eea878a60fa2c",
+         "format": "html_or_text",
+         "method": "decoded original HTML/text view; source bytes preserved"
+        }
+       }
+      ],
+      "quote": null,
+      "literal_owned_href": "http://shanbhag.ece.illinois.edu"
+     },
+     {
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252.original",
+      "sha256": "4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252",
+      "observations": [
+       {
+        "database": "/n/fs/resemble/homogenizing-science/schools/uiuc/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "metadata": {
+         "id": 1716,
+         "url": "http://shanbhag.ece.illinois.edu",
+         "final_url": "http://shanbhag.ece.illinois.edu/",
+         "capture_url": null,
+         "fetched_at": "2026-11-24T08:18:35+00:00",
+         "status": 200,
+         "sha256": "4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252",
+         "content_type": "text/html",
+         "error": null,
+         "copied_from": null
+        },
+        "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252.original",
+        "sha256": "4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252",
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252.txt",
+        "title": "Naresh R. Shanbhag",
+        "headings": [
+         "Naresh R. Shanbhag",
+         "Awards and Honors",
+         "Research Interests",
+         "Teaching Interests",
+         "Professional Activities",
+         "Contact",
+         "Administrative Assistant"
+        ],
+        "actual_view": {
+         "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/4ce7a516e8c93e9245d516b17118aa6b256959f56f27f79b3844f1a84c139252.txt",
+         "sha256": "0a8dbfcfeefb5bb8adaf970eccf75d6b12bbb748d4fa32d62f420c5fca570b18",
+         "format": "html_or_text",
+         "method": "decoded original HTML/text view; source bytes preserved"
+        }
+       }
+      ],
+      "quote": null,
+      "literal_owned_href": null
+     },
+     {
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/uiuc-v3/uiuc/originals/26dc2b07321275de547f93214caa1ab980bfb3c29ce32478fa8333424fa08a87.original",
+      "sha256": "26dc2b07321275de547f93214caa1ab980bfb3c29ce32478fa8333424fa08a87",
+      "observations": [
+       {
+        "id": 1851,
+        "url": "http://shanbhag.ece.illinois.edu/students.html",
+        "final_url": "http://shanbhag.ece.illinois.edu/students.html",
+        "capture_url": null,
+        "status": 200,
+        "http_status": 200,
+        "sha256": "26dc2b07321275de547f93214caa1ab980bfb3c29ce32478fa8333424fa08a87",
+        "content_type": "text/html",
+        "error": null,
+        "cached": false,
+        "retry_after": null,
+        "fetched_at": "2026-12-16T09:32:10+00:00",
+        "copied_from": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/uiuc-v3/network-school-data/uiuc/raw/labpage-audit-captures.sqlite"
+       }
+      ],
+      "quote": "Naresh R. Shanbhag",
+      "literal_owned_href": null
+     }
+    ]
+   }
   },
   {
    "pi": "Navaratnam Sri Namachchivaya",
@@ -56573,7 +56995,7 @@
    "pi": "Joohyung Kim",
    "status": "found",
    "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Official KIMLAB pointer, captured Kinetic Intelligent Machine LAB root, and literal Members page name Joohyung Kim as Director at Illinois ECE. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported.",
    "audited_at": "2026-11-24T07:48:12+00:00",
    "checks": [
     {
@@ -56652,6 +57074,22 @@
      "url": "https://ece.illinois.edu/news/joohyung-kim-pushing-frontiers-robotics",
      "at": "2026-11-24T07:48:12+00:00",
      "result": "site_proven_by_school_profile_link"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://publish.illinois.edu/kimlab2020/",
+     "on": "https://ece.illinois.edu/about/directory/faculty/joohyung",
+     "at": "2026-11-24T07:48:09+00:00",
+     "result": "listed",
+     "anchor": "KIMLAB (Kinetic Intelligent Machine LAB)"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://publish.illinois.edu/kimlab2020/",
+     "at": "2026-11-24T07:48:10+00:00",
+     "result": "ok",
+     "sha256": "7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300",
+     "final_url": "https://publish.illinois.edu/kimlab2020/"
     }
    ],
    "places_checked": [
@@ -56662,38 +57100,231 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-24T07:48:12+00:00",
+   "checked_at": "2026-12-16T09:33:25.362357+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "https://ece.illinois.edu/news/joohyung-kim-pushing-frontiers-robotics",
+   "url": "https://publish.illinois.edu/kimlab2020/",
    "kind": "lab_site",
-   "people_page": "https://ece.illinois.edu/news/joohyung-kim-pushing-frontiers-robotics",
-   "alumni_page": null,
-   "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://ece.illinois.edu/about/directory/faculty/joohyung",
-   "sha256": "45b6208808bcb2cb4e335b67b36fe91128032638b184196b526d0e1d6f6d290d",
-   "evidence": {
-    "url": "https://ece.illinois.edu/news/joohyung-kim-pushing-frontiers-robotics",
-    "sha256": "45b6208808bcb2cb4e335b67b36fe91128032638b184196b526d0e1d6f6d290d",
-    "quote": "Joohyung Kim's group pushing the frontiers of robotic hardware | Electri"
-   },
+   "sha256": "7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "school_profile_link",
-     "url": "https://ece.illinois.edu/news/joohyung-kim-pushing-frontiers-robotics",
+     "url": "https://publish.illinois.edu/kimlab2020/",
      "at": "2026-11-24T07:48:09+00:00",
      "result": "listed",
-     "anchor": "Joohyung Kim's group pushing the frontiers of robotic hardware",
+     "anchor": "KIMLAB (Kinetic Intelligent Machine LAB)",
      "on": "https://ece.illinois.edu/about/directory/faculty/joohyung"
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
+   "upstream_audit_reason": "Historical audit metadata belongs to prior_website_selection; the newly selected owned website and roster sections are not certified as student/paper audits.",
    "verified": true,
-   "verification_quote": "joohyung kim s group pushing the frontiers of robotic hardware electrical computer engine"
+   "verification_quote": "KIMLAB – Kinetic Intelligent Machine LAB",
+   "prior_website_selection": {
+    "url": "https://ece.illinois.edu/news/joohyung-kim-pushing-frontiers-robotics",
+    "sha256": "45b6208808bcb2cb4e335b67b36fe91128032638b184196b526d0e1d6f6d290d",
+    "kind": "lab_site",
+    "status": "found",
+    "reason_code": "lab_site",
+    "reason": "Captured lab/group website.",
+    "audited_at": "2026-11-24T07:48:12+00:00",
+    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+    "students_page_status": "pending_review",
+    "papers_page_status": "pending_review",
+    "people_page": "https://ece.illinois.edu/news/joohyung-kim-pushing-frontiers-robotics",
+    "alumni_page": null,
+    "pubs_page": null,
+    "evidence": {
+     "url": "https://ece.illinois.edu/news/joohyung-kim-pushing-frontiers-robotics",
+     "sha256": "45b6208808bcb2cb4e335b67b36fe91128032638b184196b526d0e1d6f6d290d",
+     "quote": "Joohyung Kim's group pushing the frontiers of robotic hardware | Electri"
+    },
+    "found_via": "school_profile_link",
+    "official_link_evidence": [
+     {
+      "source": "school_profile_link",
+      "url": "https://ece.illinois.edu/news/joohyung-kim-pushing-frontiers-robotics",
+      "at": "2026-11-24T07:48:09+00:00",
+      "result": "listed",
+      "anchor": "Joohyung Kim's group pushing the frontiers of robotic hardware",
+      "on": "https://ece.illinois.edu/about/directory/faculty/joohyung"
+     }
+    ]
+   },
+   "upstream_audit_scope": "Historical audit metadata belongs to prior_website_selection; newly selected source sections remain unaudited.",
+   "verified_by": "hand_review",
+   "verification_reason": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Official KIMLAB pointer, captured Kinetic Intelligent Machine LAB root, and literal Members page name Joohyung Kim as Director at Illinois ECE. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported.",
+   "evidence": {
+    "url": "https://publish.illinois.edu/kimlab2020/",
+    "sha256": "7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300",
+    "quote": "KIMLAB – Kinetic Intelligent Machine LAB"
+   },
+   "people_page": "https://publish.illinois.edu/kimlab2020/kimlab-members/",
+   "alumni_page": null,
+   "pubs_page": null,
+   "source_capture_observation": {
+    "id": 1538,
+    "url": "https://publish.illinois.edu/kimlab2020/",
+    "final_url": "https://publish.illinois.edu/kimlab2020/",
+    "capture_url": null,
+    "fetched_at": "2026-11-24T07:48:10+00:00",
+    "status": 200,
+    "sha256": "7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300",
+    "content_type": "text/html; charset=UTF-8",
+    "error": null,
+    "copied_from": null
+   },
+   "reviewed_kind": {
+    "sha256": "7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300",
+    "reviewer": "codex-stage2-resume-20261215",
+    "reviewed_on": "2026-12-16",
+    "note": "group heading: Kinetic Intelligent Machine LAB; lists members: True",
+    "qualification": "Native nonpersonal owned root with physically read own Members/People source; no individual membership adoption.",
+    "owned_members_source": {
+     "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/uiuc-v3/uiuc/originals/ee2c59a7605e5065231eb4861493d28f52ca6a52ec7bbd3cb8db07a8a434c873.original",
+     "sha256": "ee2c59a7605e5065231eb4861493d28f52ca6a52ec7bbd3cb8db07a8a434c873"
+    },
+    "owned_members_url": "https://publish.illinois.edu/kimlab2020/kimlab-members/",
+    "owned_members_sha256": "ee2c59a7605e5065231eb4861493d28f52ca6a52ec7bbd3cb8db07a8a434c873"
+   },
+   "retained_review": {
+    "reviewer": "codex-stage2-resume-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Official KIMLAB pointer, captured Kinetic Intelligent Machine LAB root, and literal Members page name Joohyung Kim as Director at Illinois ECE. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported."
+   },
+   "stage3_source_review": {
+    "reviewed_by": "codex-stage2-resume-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Replace selected university news article with the exact owned website literally linked by the named official faculty profile. Official KIMLAB pointer, captured Kinetic Intelligent Machine LAB root, and literal Members page name Joohyung Kim as Director at Illinois ECE. The old dated article remains historical auxiliary context in prior_website_selection; its lab_site classification was rejected. New selected source and roster establish website ownership and kind only. Students and papers remain pending_review; no scientific people, membership, appointment, school or date records are imported.",
+    "sources": [
+     {
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/a7c24acc68334709d85b8a616435509e08fe198981f151856b8642491a3c3b4a.original",
+      "sha256": "a7c24acc68334709d85b8a616435509e08fe198981f151856b8642491a3c3b4a",
+      "observations": [
+       {
+        "database": "/n/fs/resemble/homogenizing-science/schools/uiuc/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "metadata": {
+         "id": 1537,
+         "url": "https://ece.illinois.edu/about/directory/faculty/joohyung",
+         "final_url": "https://ece.illinois.edu/about/directory/faculty/joohyung",
+         "capture_url": null,
+         "fetched_at": "2026-11-24T07:48:09+00:00",
+         "status": 200,
+         "sha256": "a7c24acc68334709d85b8a616435509e08fe198981f151856b8642491a3c3b4a",
+         "content_type": "text/html",
+         "error": null,
+         "copied_from": null
+        },
+        "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/a7c24acc68334709d85b8a616435509e08fe198981f151856b8642491a3c3b4a.original",
+        "sha256": "a7c24acc68334709d85b8a616435509e08fe198981f151856b8642491a3c3b4a",
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/a7c24acc68334709d85b8a616435509e08fe198981f151856b8642491a3c3b4a.txt",
+        "title": "Joohyung Kim | Electrical & Computer Engineering | Illinois",
+        "headings": [
+         "Building Hours",
+         "About",
+         "Ready to apply? Your path to ECE at Illinois begins here.",
+         "Admissions",
+         "Ready to apply? Your path to ECE at Illinois begins here.",
+         "Academics",
+         "Explore our core visionary research areas conducted by world-renowned faculty.",
+         "Research",
+         "News",
+         "Learn how our students and faculty can be a powerful asset to your organization.",
+         "Corporate",
+         "Alumni",
+         "Contact Us",
+         "Giving",
+         "Inclusion",
+         "Joohyung Kim",
+         "For More Information",
+         "Education",
+         "Academic Positions",
+         "Other Professional Employment",
+         "Research Interests",
+         "Articles in Conference Proceedings",
+         "Professional Societies",
+         "Recent Courses Taught",
+         "Related News"
+        ],
+        "actual_view": {
+         "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/a7c24acc68334709d85b8a616435509e08fe198981f151856b8642491a3c3b4a.txt",
+         "sha256": "3cc394b8003cda1c62450ac20b8aae2caeb3e86e91cf3a3e4d0812e8b1374a8c",
+         "format": "html_or_text",
+         "method": "decoded original HTML/text view; source bytes preserved"
+        }
+       }
+      ],
+      "quote": null,
+      "literal_owned_href": "https://publish.illinois.edu/kimlab2020/"
+     },
+     {
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300.original",
+      "sha256": "7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300",
+      "observations": [
+       {
+        "database": "/n/fs/resemble/homogenizing-science/schools/uiuc/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "metadata": {
+         "id": 1538,
+         "url": "https://publish.illinois.edu/kimlab2020/",
+         "final_url": "https://publish.illinois.edu/kimlab2020/",
+         "capture_url": null,
+         "fetched_at": "2026-11-24T07:48:10+00:00",
+         "status": 200,
+         "sha256": "7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300",
+         "content_type": "text/html; charset=UTF-8",
+         "error": null,
+         "copied_from": null
+        },
+        "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/originals/7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300.original",
+        "sha256": "7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300",
+        "text_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300.txt",
+        "title": "KIMLAB – Kinetic Intelligent Machine LAB",
+        "headings": [
+         "KIMLAB",
+         "Home",
+         "KIMLAB"
+        ],
+        "actual_view": {
+         "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/uiuc/actual-source-views-v2/7de6faa3cbed7f140277be4f74d02a536bab78de8beca9cecb6547d0a38f1300.txt",
+         "sha256": "2f84430c959dbe90acc47ac1e0c5c3ef088248db33f763cc5fdf2fe4772e2eb8",
+         "format": "html_or_text",
+         "method": "decoded original HTML/text view; source bytes preserved"
+        }
+       }
+      ],
+      "quote": null,
+      "literal_owned_href": null
+     },
+     {
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/uiuc-v3/uiuc/originals/ee2c59a7605e5065231eb4861493d28f52ca6a52ec7bbd3cb8db07a8a434c873.original",
+      "sha256": "ee2c59a7605e5065231eb4861493d28f52ca6a52ec7bbd3cb8db07a8a434c873",
+      "observations": [
+       {
+        "id": 1849,
+        "url": "https://publish.illinois.edu/kimlab2020/kimlab-members/",
+        "final_url": "https://publish.illinois.edu/kimlab2020/kimlab-members/",
+        "capture_url": null,
+        "status": 200,
+        "http_status": 200,
+        "sha256": "ee2c59a7605e5065231eb4861493d28f52ca6a52ec7bbd3cb8db07a8a434c873",
+        "content_type": "text/html; charset=UTF-8",
+        "error": null,
+        "cached": false,
+        "retry_after": null,
+        "fetched_at": "2026-12-16T09:27:15+00:00",
+        "copied_from": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/root-author/uiuc-v3/network-school-data/uiuc/raw/labpage-audit-captures.sqlite"
+       }
+      ],
+      "quote": "Director Joohyung Kim, PhD",
+      "literal_owned_href": null
+     }
+    ]
+   }
   },
   {
    "pi": "Subhonmesh Bose",
