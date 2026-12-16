@@ -69,6 +69,9 @@ def main():
         ('Norah E. Dunbar', 'https://ap.ucsb.edu/news.and.announcements/newsletters/2014.fall.pdf'),
         ('James B. Rawlings', 'https://chemengr.ucsb.edu/news/80?page=10'),
         ('James B. Rawlings', 'https://chemengr.ucsb.edu/people/faculty/james-b-rawlings'),
+        ('James B. Rawlings', 'https://chemengr.ucsb.edu/people/james-b-rawlings'),
+        ('James B. Rawlings', 'https://chemengr.ucsb.edu/news/jim-rawlings-joins-ucsb-chemical-engineering-fall-2018'),
+        ('Bassam Bamieh', 'https://ewh.ieee.org/r7/montreal/cis/mtlcismeetmini.html'),
     ]:
         targets.setdefault(url, set()).add(name)
     result = []
