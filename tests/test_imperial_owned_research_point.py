@@ -103,3 +103,12 @@ def test_personal_award_date_cannot_be_borrowed_from_another_award(monkeypatch):
     monkeypatch.setattr(A, 'original', lambda *args: html.encode())
     with pytest.raises(SystemExit):
         A.validate('imperial', I.entry(I.FUNDING), None)
+
+
+def test_inline_source_links_retain_punctuation_at_boundaries(case):
+    fmt, pages = case
+    if fmt == I.GROUP:
+        pages['html'] = pages['html'].replace('Data Science Institute (DSI)', '<a>Data Science Institute (DSI)</a>').replace('Data Observatory', '<a>Data Observatory</a>')
+    else:
+        pages['html'] = pages['html'].replace('Royal Society Career Development Fellowship,', '<a>Royal Society Career Development Fellowship</a>,').replace('£707,552', '<strong>£707,552</strong>')
+    assert A.validate('imperial', I.entry(fmt), None) == I.entry(fmt)[I.PROOF]

@@ -99,7 +99,7 @@ def validate(key, observation, connection, proof):
         header = flat(one(document, '#profile h2[itemprop="name"]').get_text(' ', strip=True))
         role = flat(one(document, '#profile h3[itemprop="jobTitle"]').get_text(' ', strip=True))
         about = one(document, '#about')
-        paragraphs = [flat(n.get_text(' ', strip=True)) for n in about.find_all('p')]
+        paragraphs = [flat(n.get_text()) for n in about.find_all('p')]
         if (header != case['name'] or role != case['role']
                 or not any(p.startswith(case['quote']) for p in paragraphs)):
             fail('same named academic profile must explicitly lead its Imperial research group')
@@ -110,9 +110,9 @@ def validate(key, observation, connection, proof):
         name = flat(heading.get_text(' ', strip=True))
         hero = flat(one(document, '.hero-role').get_text(' ', strip=True))
         body = one(document, '.clearfix')
-        paragraphs = [flat(n.get_text(' ', strip=True)) for n in body.find_all('p')]
+        paragraphs = [flat(n.get_text()) for n in body.find_all('p')]
         awards = [(flat(tr.find('th').get_text(' ', strip=True)),
-                   flat(tr.find('td').get_text(' ', strip=True)))
+                   flat(tr.find('td').get_text()))
                   for tr in body.select('.news tr') if tr.find('th') and tr.find('td')]
         if (name != case['name'] or 'Imperial College London' not in hero
                 or 'Royal Society Career Development Fellow' not in hero
