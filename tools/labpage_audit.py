@@ -1018,7 +1018,9 @@ def configure_labpage_challenges(lpcap):
     import school_web as SW
     if not hasattr(lpcap, '_atlas_legacy_challenges'):
         lpcap._atlas_legacy_challenges = (lpcap.CHALLENGE_RX, lpcap.challenge_host)
+        lpcap._atlas_legacy_challenge_insert = lpcap._insert
     legacy, original_host = lpcap._atlas_legacy_challenges
+    original_insert = lpcap._atlas_legacy_challenge_insert
     contextual = SW.labpage_challenge_pattern(legacy)
     lpcap.CHALLENGE_RX = contextual
 
@@ -1028,6 +1030,19 @@ def configure_labpage_challenges(lpcap):
         return original_host(host, final_url, status, body)
 
     lpcap.challenge_host = challenge_host
+
+    def insert(con, url, final_url, capture_url, status, body, content_type, error, *args, **kwargs):
+        # Only HTTP 200 is eligible for the resource-script correction. Preserve
+        # the legacy non-200 stop even though the contextual regex no longer
+        # matches that resource. The toolkit handles 429 before its challenge
+        # branch; keep that response and its existing cooldown unchanged.
+        view = (body or b'')[:200000]
+        if status not in (200, 429) and legacy.search(view) and not contextual.search(view):
+            error = error or 'bot-challenge'
+            lpcap._challenged.add(original_host(lpcap.host_of(url), capture_url or final_url or url, status, body))
+        return original_insert(con, url, final_url, capture_url, status, body, content_type, error, *args, **kwargs)
+
+    lpcap._insert = insert
 
 
 class Kit:

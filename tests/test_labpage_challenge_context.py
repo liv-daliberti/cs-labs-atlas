@@ -3,6 +3,7 @@ import importlib.util
 import sqlite3
 import zlib
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -82,3 +83,37 @@ def test_existing_memory_and_archive_stops_are_preserved():
     playback = 'https://web.archive.org/web/20260101000000id_/https://example.org/pi'
     assert module.challenge_host('web.archive.org', playback, 200, SHELL) == 'example.org'
     assert module.challenge_host('web.archive.org', playback, 429, PROFILE) == 'web.archive.org'
+
+
+@pytest.mark.parametrize('status,blocked,error', [
+    (200, False, None),
+    (403, True, 'bot-challenge'),
+    (404, True, 'bot-challenge'),
+    (503, True, 'bot-challenge'),
+    (429, False, 'HTTP 429 retry-after=None'),
+])
+def test_new_response_preserves_non200_stops_and_actual_status(tmp_path, monkeypatch, status, blocked, error):
+    module = load()
+    db = tmp_path / 'captures.sqlite'
+    monkeypatch.setitem(module.DBS, 'x', str(db))
+    monkeypatch.setattr(module, 'write_db', lambda school: str(db))
+    monkeypatch.setattr(module, '_wait', lambda host: None)
+    monkeypatch.setattr(module, 'robots_allowed', lambda url, school: True)
+    monkeypatch.setattr(module, '_sess', SimpleNamespace(get=lambda *a, **k: SimpleNamespace(
+        status_code=status, content=PROFILE, url='https://example.org/pi',
+        headers={'content-type': 'text/html'})))
+    L.configure_labpage_challenges(module)
+    L.configure_labpage_challenges(module)
+    response = module.fetch('x', 'https://example.org/pi')
+    assert response['status'] == status
+    assert response['content'] == PROFILE
+    assert module._challenged_recently('x', 'example.org') is blocked
+    # The refusal remains a refusal in the saved source and in a fresh stop
+    # scan, with its original bytes. No error row is converted to HTTP 200.
+    module._challenged.clear()
+    assert module._challenged_recently('x', 'example.org') is blocked
+    with sqlite3.connect(db) as check:
+        saved_status, saved_error, saved_body = check.execute('select status,error,content from captures').fetchone()
+    assert saved_status == status
+    assert saved_error == error
+    assert zlib.decompress(saved_body) == PROFILE
