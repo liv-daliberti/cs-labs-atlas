@@ -1,0 +1,45 @@
+{
+  "school": "hkust",
+  "prepared_at": "2026-12-16T08:09:43.545502+00:00",
+  "expected_reviewed_after_landing": {
+    "lab-websites.json": "2a1274afb8950855418704c7ed7600c171f3f0a71ca4fc3486ef3ecd70b86804",
+    "person-website-review.json": "35074a65c771425dd9cdd8828e9f9d28b16532ec5b38c51313d61b843b34e992",
+    "audit-websites.json": "4e712fbdf9760d4510fcde2cc8302ca69b358f77263228e4e52bee1be8762082"
+  },
+  "scientific_preimages": {
+    "pis.json": {
+      "path": "/n/fs/resemble/homogenizing-science/schools/hkust/derived/pis.json",
+      "sha256": "80356ec46030a40366513a588216b97bdb79da44f736aa5722cf37114e7f27e5"
+    },
+    "census-faculty.json": {
+      "path": "/n/fs/resemble/homogenizing-science/schools/hkust/derived/census-faculty.json",
+      "sha256": "2ba7d9d739dc97889fe9da2535547fd7e80619e3d68715dc8ff790399961f509"
+    },
+    "home-departments-school.json": {
+      "path": "/n/fs/resemble/homogenizing-science/schools/hkust/derived/home-departments.json",
+      "sha256": "a97d0e0f74137ddf9b7ec4273c492db53dc04be71bbee21299cbe9b908f0ba61"
+    },
+    "audit-homes.json": {
+      "path": "/n/fs/resemble/homogenizing-science/code/hierarchy/hkust/reviewed/audit-homes.json",
+      "sha256": "15c9c826902c1bbbdf2efe7c2fcf3e63c65984aef40d31ab098be1094754a6d5"
+    },
+    "students.json": {
+      "path": "/n/fs/resemble/homogenizing-science/schools/hkust/derived/students.json",
+      "sha256": "6ac104bd487338ffbf483ce0d34b40a5609dcf4ee3c2bd733cb4dbe745b5343f"
+    },
+    "lab_papers.jsonl.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/schools/hkust/derived/lab_papers.jsonl.gz",
+      "sha256": "5a93d5ba31f0db838f63b851e2457ae5e64afbac8a6891487ff130f63bc8e31e"
+    },
+    "student_papers.jsonl.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/schools/hkust/derived/student_papers.jsonl.gz",
+      "sha256": "65d2c11770a71e9ac23a6e78b8e94e810bdb191af8b9135cca3766435533850c"
+    }
+  },
+  "canonical_cache_preimage_sha256": "c61af882dd6e86231b11208ef9c895b703edeb2505c8717356901ad58dae9b8b",
+  "private_cache_sha256": "7381530a6fa8ba12796ead3c0f785b9c4d9a143ccc1486d0310c51c6848d8390",
+  "old_capture_rows_preserved": 816,
+  "append_only_actual_source_rows": 128,
+  "scientific_changes": false,
+  "scope": "Land source/audit separately, then append128 actual frozen capture rows under exact preimages. All PI/census/home/student/paper objects remain byte-identical; no timestamp edits."
+}
