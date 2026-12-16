@@ -1,0 +1,96 @@
+[
+  {
+    "order": 6,
+    "name": "Arash Adel",
+    "semantic_selection_changes": {
+      "reason_code": {
+        "before": "profile_only_no_homepage",
+        "after": "host_access_blocked"
+      },
+      "reason": {
+        "before": "The department profile (https://soa.princeton.edu/content/arash-adel, read 2026-11-07) and the department listing link no personal or lab website for this PI; the site a search found is kept in website_note and is not reached from any official page.",
+        "after": "The actual retained official School of Architecture profile captured 2024-12-19 names Arash Adel Assistant Professor of Architecture, Associated Faculty in Computer Science, and founder/director of ADR Laboratory. Its two literal ADR Laboratory links target https://adeldesignresearch.org/. This corrects the old assertion that the official profile links no own lab. The old target response is not readable lab content. The 2026-12-16 strict native live-only attempt at that exact known target stopped with robots-unknown; no readable target original or selected website SHA was obtained. Record that bounded access outcome, retain the known official lab link and source-time appointments, and make no global website/archive absence or employment-interval inference."
+      }
+    }
+  },
+  {
+    "order": 8,
+    "name": "Bartolomeo Stellato",
+    "semantic_selection_changes": {
+      "kind": {
+        "before": "pi_homepage",
+        "after": "lab_site"
+      },
+      "reason_code": {
+        "before": "pi_homepage_only_no_lab_site",
+        "after": "lab_site"
+      },
+      "reason": {
+        "before": "Captured PI homepage used as the lab-page fallback.",
+        "after": "Captured lab/group website. The exact personally read unchanged original is headed Research Group, names Bartolomeo Stellato, and lists his own Princeton postdoc, graduate and undergraduate group members. Apply the existing own-group-heading/member site-kind rule as lab_site, preserving every selected URL/SHA, ownership field and section/scientific datum."
+      }
+    }
+  },
+  {
+    "order": 23,
+    "name": "Jason Petta",
+    "semantic_selection_changes": {
+      "reason_code": {
+        "before": "profile_only_no_homepage",
+        "after": "host_access_blocked"
+      },
+      "reason": {
+        "before": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ee.princeton.edu/people/faculty: ok_wayback; school_profile http://www.ee.princeton.edu/content/jason-petta: ok_wayback; school_profile_link http://ee.princeton.edu/news/planned-website-outage-aug-27: listed; candidate_site http://ee.princeton.edu/news/planned-website-outage-aug-27: does_not_name_pi_kept_strong_source.",
+        "after": "The actual retained official faculty listing captured 2019-08-25 names Jason Petta Professor of Physics and literally links /content/jason-petta, resolving on its actual former www.ee.princeton.edu base to http://www.ee.princeton.edu/content/jason-petta. The previously cited 2019 profile original f10f894405ea3f7c88427610374e8a4306d63c11afa33cf4766a69c982a79f16 could not be recovered offline and was not read in this successor review; its prior profile-only inference is superseded. The 2026-12-16 strict native live-only attempt at the exact listing-linked profile was held by the existing HTTP403 host refusal with previous-host-refusal-no-retry; no new request or readable profile was obtained. This is a bounded access outcome, without a profile-only, homepage-absence, global archive-absence, or departure claim."
+      }
+    }
+  },
+  {
+    "order": 30,
+    "name": "Miklos Racz",
+    "semantic_selection_changes": {
+      "url": {
+        "before": null,
+        "after": "http://mracz.princeton.edu/"
+      },
+      "sha256": {
+        "before": null,
+        "after": "3f344b3a5f5157a159c6e24d77d103bcce9405d88df3bc00b14781028e757c9a"
+      },
+      "kind": {
+        "before": null,
+        "after": "lab_site"
+      },
+      "coverage": {
+        "before": "reason",
+        "after": "website"
+      },
+      "reason_code": {
+        "before": "profile_only_no_homepage",
+        "after": "lab_site"
+      },
+      "reason": {
+        "before": "The department listing (https://orfe.princeton.edu/people/faculty/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
+        "after": "Captured lab/group website. The personally read retained own Princeton research website captured 2022-09-30 explicitly identifies Miklos Z. Racz as Assistant Professor in ORFE and Associated Faculty in CSML at Princeton University, and names the PhD and senior-thesis students he currently advises at that source point. The unchanged native Miklos Racz key already binds this exact known candidate. A dedicated school research host with actual own advisees qualifies as lab_site under the existing rule. The current ORFE listing absence and separately retained Northwestern source remain distinct dated observations, not reasons to discard this actual historical Princeton website or infer an employment end. No identity merge or student/paper admission."
+      }
+    }
+  },
+  {
+    "order": 31,
+    "name": "Minjie Chen",
+    "semantic_selection_changes": {
+      "kind": {
+        "before": "lab_site",
+        "after": "pi_homepage"
+      },
+      "reason_code": {
+        "before": "lab_site",
+        "after": "pi_homepage_only_no_lab_site"
+      },
+      "reason": {
+        "before": "Captured lab/group website.",
+        "after": "Captured PI homepage used as the lab-page fallback. Correct the complete four-row Princeton literal personal-path kind class. Preserve the actual own group/research facts, all URL/SHA and ownership evidence, and all section/scientific data; classify this ~user source as pi_homepage under the existing personal-path precedence rule."
+      }
+    }
+  }
+]
