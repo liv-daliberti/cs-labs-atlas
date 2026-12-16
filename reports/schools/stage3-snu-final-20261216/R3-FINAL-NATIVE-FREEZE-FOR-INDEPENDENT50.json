@@ -1,0 +1,85 @@
+{
+  "status": "FROZEN_R3_NATIVE_SNU_READY_FOR_DISTINCT_DEFAULT50_REVIEW",
+  "at": "2026-12-16T09:35:40.897743+00:00",
+  "actual_native_operator": "codex-stage3-remainder-20261215",
+  "source_workers": [
+    "codex-snu-stage3-source-author-1216",
+    "codex-snu-kind-source-author-1216"
+  ],
+  "source_author_commit": "a6fa34e530eac17e9ed3fc0ae81328ca02134766",
+  "native_job": 32955162,
+  "code_commit": "0da37b4b1d1c20e48ce03940f0e7af032f1101a4",
+  "native_register_sha256": "97f7f3b82109fa89788e8e45ffe7dc897f4d7f981de70f474a212998bcda8551",
+  "person_review_sha256": "4b377e50c45b07648be5d2cd9649d8faca4d79cc4988847381e7715d0a2aacc3",
+  "private_cache_sha256": "1b18478a403f9892e6454082ebdfa2548eee48032a5412299bac772c8707f5f6",
+  "private_capture_rows": 1655,
+  "all255_operative_rows_conserved": true,
+  "advisory_top_level_native_normalization": {
+    "source_author_repair_history": {
+      "authored": [
+        {
+          "author": "codex-snu-kind-source-author-1216",
+          "at": "2026-12-16T09:25:52.462226+00:00",
+          "baseline": "788ee4089/native815136d4727718cae017ca21919a9a8d26903d62984bc3218673ca90c812191a",
+          "scope": "Whole 43 selected PI-kind source facts reviewed; six actual own-advising/member counterproofs corrected under existing policy, with 16 personal-path cases preserved and all remaining source core unchanged. No independent final audit claim.",
+          "source_rows_corrected": 6,
+          "no_source_choice_or_capture_change": true
+        }
+      ],
+      "native": null
+    }
+  },
+  "protected_private_files": {
+    "pis.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/derived/pis.json",
+      "sha256": "e65e3460836cc94faa6b84a535c6cdcc7179443f278ea0ef258a3ed20a0f4927",
+      "mtime_ns": 1796836000005983000
+    },
+    "census-faculty.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/derived/census-faculty.json",
+      "sha256": "952301d0e5158abd613e0dd029494ec6d6f54420e086bf8c0d9ec3bf8a19262a",
+      "mtime_ns": 1796831840276792000
+    },
+    "home-departments-school.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/derived/home-departments.json",
+      "sha256": "6f2ef2f5568e06afd5eb7ceb6a7f4131ef04dac6be8b034269815e54e8fae16c",
+      "mtime_ns": 1796831841466418000
+    },
+    "audit-homes.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/reviewed/audit-homes.json",
+      "sha256": "a02afa2febad7221126141c6285e94a94cc253bfc66ae496d16d34cce74652fc",
+      "mtime_ns": 1796828574990344000
+    },
+    "audit-websites.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/reviewed/audit-websites.json",
+      "sha256": "cb08cdb2d7c1d181d5743d036b37dfe64019d0675ab1441171d73b919307998c",
+      "mtime_ns": 1797412833026000000
+    },
+    "students.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/derived/students.json",
+      "sha256": "0f149afedb56ebef406dc8dffde3616be5ecde738135aca8d21dd242cf75d896",
+      "mtime_ns": 1796836000014768000
+    },
+    "lab_papers.jsonl.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/derived/lab_papers.jsonl.gz",
+      "sha256": "0650a1454ce6806d23e296ba5e7f6a25b87fbfde5c70213fd4b9da64c984c9d5",
+      "mtime_ns": 1796836000228095000
+    },
+    "student_papers.jsonl.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/derived/student_papers.jsonl.gz",
+      "sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+      "mtime_ns": 1796836000251008000
+    }
+  },
+  "bound_receipts": {
+    "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-r3-native/NATIVE-R3-DURABILITY-RECEIPT.json": "5426492d5dca30c9a6c192d1625e47f5aca7d0e51af82aed1a2d5516a38b3ae1",
+    "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-r3-native/ROOT-FINAL-SOURCE-INTEGRITY-PREFLIGHT-R3.json": "d97a469fff71cbcd3f3281860fa405f0ff49521eb46d51de55684ab8a6f71b1e",
+    "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-r3-native/ROOT-SOURCE-ACTIVATION-APPROVAL.json": "fa66437cb0581e1175f461d1268617b72af3952a1d878ef349ce5af1da1057ee"
+  },
+  "failed_audit_sha256": "cb08cdb2d7c1d181d5743d036b37dfe64019d0675ab1441171d73b919307998c",
+  "failed_audit_archive": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-source-afterobjects-independent/FAILED-NATIVE50-BEFORE-WHOLE43-REWORK.json",
+  "failed_round_pass": 48,
+  "failed_round_fail": 2,
+  "final_new_drawn": false,
+  "canonical_writes": false
+}
