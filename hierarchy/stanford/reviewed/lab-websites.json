@@ -39774,8 +39774,8 @@
   {
    "pi": "Mark Zhandry",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured own academic research-group source with the PI’s explicitly labelled advising roster; current and former roles remain qualified and imply no new student/paper admissions.",
    "audited_at": "2026-10-31T11:16:22+00:00",
    "checks": [
     {
@@ -39909,7 +39909,7 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "url": "https://mzhandry.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -39936,7 +39936,71 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "mark zhandry mark zhandry publications talks teaching musings personal i am an associ"
+   "verification_quote": "mark zhandry mark zhandry publications talks teaching musings personal i am an associ",
+   "reviewed_kind": {
+    "sha256": "b724435c16e445979e6c4ab3cb097921357388b1cfa55222a2da48df2329112d",
+    "reviewer": "codex-stanford-stage3-source-20261216",
+    "reviewed_on": "2026-12-16",
+    "note": "group heading: ; lists members: True",
+    "lists_members": true,
+    "qualification": "Own Advising (*current) roster supports kind only. Preserve asterisks/current and former advisee distinctions, separate NTT internships, and all protected scientific inputs."
+   },
+   "retained_review": {
+    "reviewer": "codex-stanford-stage3-source-20261216",
+    "reviewed_on": "2026-12-16",
+    "url": "https://mzhandry.github.io/",
+    "sha256": "b724435c16e445979e6c4ab3cb097921357388b1cfa55222a2da48df2329112d",
+    "why": "Correct the one genuine kind failure in the completed independent original50: this nonpersonal GitHub root carries the PI’s own Advising (*current) roster under his own Stanford faculty heading, including PhD Itay Shalit* and Matthew Ding* and separately qualified former advisees. Current native member-list rule therefore requires lab_site. Keep current/former, internship-from-NTT and academic role qualifiers; infer no exclusive leadership, appointment interval, or new scientific student/paper admission."
+   },
+   "stage3_sampled_kind_repair": {
+    "reviewer": "codex-stanford-stage3-source-20261216",
+    "reviewed_on": "2026-12-16",
+    "reason": "Correct the one genuine kind failure in the completed independent original50: this nonpersonal GitHub root carries the PI’s own Advising (*current) roster under his own Stanford faculty heading, including PhD Itay Shalit* and Matthew Ding* and separately qualified former advisees. Current native member-list rule therefore requires lab_site. Keep current/former, internship-from-NTT and academic role qualifiers; infer no exclusive leadership, appointment interval, or new scientific student/paper admission.",
+    "sources": [
+     {
+      "url": "https://mzhandry.github.io/",
+      "sha256": "b724435c16e445979e6c4ab3cb097921357388b1cfa55222a2da48df2329112d",
+      "quote": "I am an Associate Professor of Computer Science at Stanford University.",
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/stanford/originals/b724435c16e445979e6c4ab3cb097921357388b1cfa55222a2da48df2329112d.original",
+      "observation": {
+       "id": 1606,
+       "url": "https://mzhandry.github.io/",
+       "final_url": "https://mzhandry.github.io/",
+       "capture_url": null,
+       "fetched_at": "2026-10-31T11:15:55+00:00",
+       "status": 200,
+       "sha256": "b724435c16e445979e6c4ab3cb097921357388b1cfa55222a2da48df2329112d",
+       "content_type": "text/html; charset=utf-8",
+       "error": null,
+       "copied_from": null
+      }
+     },
+     {
+      "url": "https://mzhandry.github.io/",
+      "sha256": "b724435c16e445979e6c4ab3cb097921357388b1cfa55222a2da48df2329112d",
+      "quote": "Advising (*current) Postdoc Justin Holmgren → Scientist at NTT Research Luowen Qian → Asst Prof at Northeastern Mark Bun → Asst Prof at Boston University Omri Shmueli → Asst Prof at Weizmann PhD Itay Shalit * Matthew Ding * Barak Nehoran → Postdoc at Columbia Benjamin Kuykendall → Hudson River Trading Fermi Ma → Postdoc at UC Berkeley → Asst Prof at NYU Jiaxin Guan → Faculty Fellow at NYU → Cryptographer at Zellic Qipeng Liu → Postdoc at UC Berkeley → Asst Prof at UCSD Masters Bhaskar Roberts → PhD at UC Berkeley James Bartusek → PhD at UC Berkeley → Asst Prof at Columbia University Intern (from time at NTT Research) Damiano Abram Eli Goldin George Lu Jiahui Liu John Bostanci Justin Raizes Luowen Qian ",
+      "original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/three-author/stanford/originals/b724435c16e445979e6c4ab3cb097921357388b1cfa55222a2da48df2329112d.original",
+      "observation": {
+       "id": 1606,
+       "url": "https://mzhandry.github.io/",
+       "final_url": "https://mzhandry.github.io/",
+       "capture_url": null,
+       "fetched_at": "2026-10-31T11:15:55+00:00",
+       "status": 200,
+       "sha256": "b724435c16e445979e6c4ab3cb097921357388b1cfa55222a2da48df2329112d",
+       "content_type": "text/html; charset=utf-8",
+       "error": null,
+       "copied_from": null
+      }
+     }
+    ],
+    "initial_failed_audit": {
+     "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/stanford-independent/INITIAL-SIGNED-NATIVE-ACTUAL50-49PASS-1FAIL.json",
+     "sha256": "5cd5017ce293339155b75d54453f3fd0c1f0d00c7e3f17b37c5789aa25aa7391"
+    },
+    "original_seed": "97b92615960e",
+    "original_sample_hash": "945f6653dfeb6b39"
+   }
   },
   {
    "pi": "Judith Fan",
