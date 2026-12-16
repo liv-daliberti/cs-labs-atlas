@@ -1,0 +1,11 @@
+# TUM Stage 3 final independent review — 2026-12-16
+
+The complete168-PI source class has156 verified websites and12 bounded reasons. The native website build completed normally on code316dc3390 and preserved every selected URL, source hash and kind. Source-specific retained review preserves personal-page purpose, historical or guest roles and exact ownership bridges. Native verification quotes/timestamps, retention flags and the cached-discovery status flag are the only post-author register differences.
+
+Independent reviewer codex-stage3-remainder-20261215 read all50 subjects of the native default50 website sample written by source worker codex-tum-stage3-author-20261215. The sample passed50/50, zero failures; seed cohort-stage3-tum-websites-20261205-r2, sample hash0f1c4be499824e3d. The review reloaded selected raw bytes and independently checked composite official ownership evidence, typed rendered DOM, literal linked CV documents and bounded negative outcomes. Archived and current sources retain their own dates and role bounds.
+
+The original home audit remains unchanged:177 home rows,172 accepted, original default50 sample; a distinct reviewer re-read all50 sample contexts and hash-verified28 source references. No home redraw or signature replacement was made. Census,168 PI objects, home departments, students and both paper packages are byte-identical to canonical inputs. The private native Stage0–3 gates each pass with zero open findings.
+
+This commit lands reviewed sources and the independent website audit. Canonical activation follows the exact-preimage promotion plan:892 original cache rows remain unchanged,187 original native source/cache-view rows are appended, and the byte-identical actual native PI build file supplies its real build metadata. No scientific admissions, identity aliases, ranks, appointment intervals or student/paper decisions change. A new all105 inventory and Stage3-only table update follow successful activation.
+
+The original website audit is archived alongside the replacement. Separate author/home-reviewer scratch receipts are linked and SHA-bound in receipt-index.json, with reviewer-owned source preflight and sample receipts retained here. No fetch-policy bypass or publication is performed.
