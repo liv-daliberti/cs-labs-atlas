@@ -502,6 +502,9 @@ def validate(key, entry, connection):
     from imperial_clinical_programme_point import FORMAT as IMPERIAL_PROGRAMME, validate as imperial_programme
     if isinstance(proof, dict) and proof.get('format') == IMPERIAL_PROGRAMME:
         return imperial_programme(key, entry, connection, proof)
+    from imperial_causal_programme_point import FORMAT as IMPERIAL_CAUSAL, validate as imperial_causal
+    if isinstance(proof, dict) and proof.get('format') == IMPERIAL_CAUSAL:
+        return imperial_causal(key, entry, connection, proof)
     from cuhksz_joint_lab_point import FORMAT as CUHKSZ_JOINT_LAB, validate as cuhksz_joint_lab
     if isinstance(proof, dict) and proof.get('format') == CUHKSZ_JOINT_LAB:
         return cuhksz_joint_lab(key, entry, connection, proof)
