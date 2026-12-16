@@ -2105,9 +2105,9 @@
   },
   {
    "pi": "Huamin QU 屈華民",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured own lab/group website. group heading: Group Members; lists members: True",
    "audited_at": "2026-11-10T07:15:00+00:00",
    "checks": [
     {
@@ -2165,6 +2165,18 @@
      "result": "listed",
      "anchor": "Personal Webpage",
      "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/huamin"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.huamin.org/index.htm",
+     "at": "2026-12-16T02:51:04+00:00",
+     "sha256": "e03375e4abf05bf9eaa922db8e1e9ddfef461994c783c410c923abc4050db92f",
+     "name_quote": "Huamin Qu",
+     "tie_quote": "Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. group heading: Group Members; lists members: True Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "places_checked": [
@@ -2175,16 +2187,13 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-11-25T07:04:31+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://cse.hkust.edu.hk/~huamin/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
+   "url": "http://www.huamin.org/index.htm",
+   "kind": "lab_site",
+   "found_via": "reviewed_official_source_chain",
    "listed_on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/huamin",
-   "sha256": "f511d256ee7a293c04b0659d7885c0a9811e53402974e0efd4621852b26a5b9c",
+   "sha256": "e03375e4abf05bf9eaa922db8e1e9ddfef461994c783c410c923abc4050db92f",
    "evidence": {
     "url": "https://cse.hkust.edu.hk/~huamin/",
     "captured_url": "https://cse.hkust.edu.hk/~huamin/",
@@ -2194,19 +2203,40 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://cse.hkust.edu.hk/~huamin/",
-     "at": "2026-11-25T07:04:31+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/huamin"
+     "source": "web_search_reviewed",
+     "url": "http://www.huamin.org/index.htm",
+     "at": "2026-12-16T02:51:04+00:00",
+     "sha256": "e03375e4abf05bf9eaa922db8e1e9ddfef461994c783c410c923abc4050db92f",
+     "name_quote": "Huamin Qu",
+     "tie_quote": "Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. group heading: Group Members; lists members: True Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "source_selection_history": [
+    {
+     "url": "https://cse.hkust.edu.hk/~huamin/",
+     "sha256": "f511d256ee7a293c04b0659d7885c0a9811e53402974e0efd4621852b26a5b9c",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "status": "none_found",
+     "found_via": "school_profile_link",
+     "students_page_status": "no_people_section",
+     "papers_page_status": "no_pubs_page",
+     "people_page": null,
+     "alumni_page": null,
+     "pubs_page": null
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_quote": "Huamin Qu",
+   "verification_reason": "Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. group heading: Group Members; lists members: True Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
   },
   {
    "pi": "Long QUAN 權龍",
@@ -2450,9 +2480,9 @@
   },
   {
    "pi": "Chi-Keung TANG 鄧智強",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason": "Captured PI homepage. Own biographical homepage under a personal ~cktang path; preserve personal-path precedence.",
    "audited_at": "2026-11-10T07:15:41+00:00",
    "checks": [
     {
@@ -2510,6 +2540,18 @@
      "result": "listed",
      "anchor": "Personal Webpage",
      "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/cktang"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cse.hkust.edu.hk/~cktang/bio.html",
+     "at": "2026-12-16T02:51:06+00:00",
+     "sha256": "d128c28c4bb85e83df11facb9d3af85c8d26df8c9169f7212b6e4d71544ed360",
+     "name_quote": "Chi Keung Tang",
+     "tie_quote": "The Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. Own biographical homepage under a personal ~cktang path; preserve personal-path precedence. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "places_checked": [
@@ -2521,16 +2563,13 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-11-25T07:04:40+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://cse.hkust.edu.hk/~cktang/",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
+   "url": "https://cse.hkust.edu.hk/~cktang/bio.html",
    "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "reviewed_official_source_chain",
    "listed_on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/cktang",
-   "sha256": "3595d5e0faaa4416fbda0fe9de2e91e5207cb29abadad8d3433701087793332f",
+   "sha256": "d128c28c4bb85e83df11facb9d3af85c8d26df8c9169f7212b6e4d71544ed360",
    "evidence": {
     "url": "https://cse.hkust.edu.hk/~cktang/",
     "captured_url": "https://cse.hkust.edu.hk/~cktang/",
@@ -2540,19 +2579,40 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://cse.hkust.edu.hk/~cktang/",
-     "at": "2026-11-25T07:04:40+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/cktang"
+     "source": "web_search_reviewed",
+     "url": "https://cse.hkust.edu.hk/~cktang/bio.html",
+     "at": "2026-12-16T02:51:06+00:00",
+     "sha256": "d128c28c4bb85e83df11facb9d3af85c8d26df8c9169f7212b6e4d71544ed360",
+     "name_quote": "Chi Keung Tang",
+     "tie_quote": "The Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. Own biographical homepage under a personal ~cktang path; preserve personal-path precedence. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "source_selection_history": [
+    {
+     "url": "https://cse.hkust.edu.hk/~cktang/",
+     "sha256": "3595d5e0faaa4416fbda0fe9de2e91e5207cb29abadad8d3433701087793332f",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "status": "none_found",
+     "found_via": "school_profile_link",
+     "students_page_status": "no_people_section",
+     "papers_page_status": "no_pubs_page",
+     "people_page": null,
+     "alumni_page": null,
+     "pubs_page": null
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_quote": "Chi Keung Tang",
+   "verification_reason": "Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. Own biographical homepage under a personal ~cktang path; preserve personal-path precedence. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
   },
   {
    "pi": "Dekai WU",
@@ -2690,9 +2750,9 @@
   },
   {
    "pi": "Dit-Yan YEUNG 楊瓞仁",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured own lab/group website. lists members: True; literal linked Students page names current postgraduate students.",
    "audited_at": "2026-11-25T06:04:19+00:00",
    "checks": [
     {
@@ -2756,6 +2816,18 @@
      "result": "listed",
      "anchor": "Personal Webpage",
      "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/dyyeung"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/dyyeung",
+     "at": "2026-12-16T03:00:04+00:00",
+     "sha256": "113d6993d05f521371e6c71898e482b73836921e2b32ebbed10657d01fd4eadf",
+     "name_quote": "Dit-Yan Yeung",
+     "tie_quote": "Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; literal linked Students page names current postgraduate students. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "places_checked": [
@@ -2767,16 +2839,13 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-11-25T07:04:46+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "url": "https://cse.hkust.edu.hk/faculty/dyyeung/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
+   "url": "https://sites.google.com/view/dyyeung",
+   "kind": "lab_site",
+   "found_via": "reviewed_official_source_chain",
    "listed_on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/dyyeung",
-   "sha256": "d57cadb2e9519e66b6e48d61df1424ad58532577ec493c32d7d2d3c618403c80",
+   "sha256": "113d6993d05f521371e6c71898e482b73836921e2b32ebbed10657d01fd4eadf",
    "evidence": {
     "url": "https://cse.hkust.edu.hk/faculty/dyyeung/",
     "captured_url": "http://www.cse.ust.hk/~dyyeung/",
@@ -2786,19 +2855,41 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://cse.hkust.edu.hk/faculty/dyyeung/",
-     "at": "2026-11-25T07:04:46+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/dyyeung"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/dyyeung",
+     "at": "2026-12-16T03:00:04+00:00",
+     "sha256": "113d6993d05f521371e6c71898e482b73836921e2b32ebbed10657d01fd4eadf",
+     "name_quote": "Dit-Yan Yeung",
+     "tie_quote": "Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; literal linked Students page names current postgraduate students. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "source_selection_history": [
+    {
+     "url": "https://cse.hkust.edu.hk/faculty/dyyeung/",
+     "sha256": "d57cadb2e9519e66b6e48d61df1424ad58532577ec493c32d7d2d3c618403c80",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "status": "none_found",
+     "found_via": "school_profile_link",
+     "students_page_status": "pending_review",
+     "papers_page_status": "pending_review",
+     "people_page": null,
+     "alumni_page": null,
+     "pubs_page": null
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_quote": "Dit-Yan Yeung",
+   "verification_reason": "Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; literal linked Students page names current postgraduate students. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission.",
+   "people_page": "https://sites.google.com/view/dyyeung/students"
   },
   {
    "pi": "Nevin Lianwen ZHANG 張連文",
@@ -6580,9 +6671,9 @@
   },
   {
    "pi": "Dan XU 徐旦",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured own lab/group website. lists members: True; own People page identifies Prof. Dr. Dan Xu as Director & PI and lists the own team.",
    "audited_at": "2026-11-10T07:16:01+00:00",
    "checks": [
     {
@@ -6686,6 +6777,18 @@
      "result": "listed",
      "anchor": "Personal Webpage",
      "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/danxu"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.danxurgb.net/",
+     "at": "2026-11-10T06:38:07+00:00",
+     "sha256": "8a156cf9adf4567739f6735da14f8a3df9923c11031430e21a24f2b4efd81f5a",
+     "name_quote": "Dan Xu",
+     "tie_quote": "Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; own People page identifies Prof. Dr. Dan Xu as Director & PI and lists the own team. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "places_checked": [
@@ -6700,16 +6803,13 @@
     "wayback_pending:wayback_deferred"
    ],
    "checked_at": "2026-11-25T07:06:38+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://cse.hkust.edu.hk/~danxu/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
+   "url": "https://www.danxurgb.net/",
+   "kind": "lab_site",
+   "found_via": "reviewed_official_source_chain",
    "listed_on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/danxu",
-   "sha256": "da9eb23cdbc613fd34ee09bbcb5937827950b751445857c949489159357e7647",
+   "sha256": "8a156cf9adf4567739f6735da14f8a3df9923c11031430e21a24f2b4efd81f5a",
    "evidence": {
     "url": "https://cse.hkust.edu.hk/~danxu/",
     "captured_url": "https://cse.hkust.edu.hk/~danxu/",
@@ -6719,19 +6819,41 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://cse.hkust.edu.hk/~danxu/",
-     "at": "2026-11-25T07:06:38+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/danxu"
+     "source": "web_search_reviewed",
+     "url": "https://www.danxurgb.net/",
+     "at": "2026-11-10T06:38:07+00:00",
+     "sha256": "8a156cf9adf4567739f6735da14f8a3df9923c11031430e21a24f2b4efd81f5a",
+     "name_quote": "Dan Xu",
+     "tie_quote": "Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; own People page identifies Prof. Dr. Dan Xu as Director & PI and lists the own team. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "source_selection_history": [
+    {
+     "url": "https://cse.hkust.edu.hk/~danxu/",
+     "sha256": "da9eb23cdbc613fd34ee09bbcb5937827950b751445857c949489159357e7647",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "status": "none_found",
+     "found_via": "school_profile_link",
+     "students_page_status": "no_people_section",
+     "papers_page_status": "no_pubs_page",
+     "people_page": null,
+     "alumni_page": null,
+     "pubs_page": null
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_quote": "Dan Xu",
+   "verification_reason": "Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; own People page identifies Prof. Dr. Dan Xu as Director & PI and lists the own team. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission.",
+   "people_page": "https://www.danxurgb.net/people.html"
   },
   {
    "pi": "Xiaofang ZHOU 周曉方",
@@ -7911,9 +8033,9 @@
   },
   {
    "pi": "Long CHEN 陳隆",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured own lab/group website. lists members: True; own group People page names Long Chen as Principle Investigator (literal source spelling), actual students and LONG Group @ HKUST.",
    "audited_at": "2026-11-10T07:16:07+00:00",
    "checks": [
     {
@@ -8014,6 +8136,18 @@
      "result": "listed",
      "anchor": "Personal Webpage",
      "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/longchen"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://long-group.cse.ust.hk/people.html",
+     "at": "2026-12-16T03:08:16+00:00",
+     "sha256": "989dda858a57766f796a48b31a6a709f14402e82c2dbe0c1d1da2915df87da59",
+     "name_quote": "Long Chen",
+     "tie_quote": "HKUST",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; own group People page names Long Chen as Principle Investigator (literal source spelling), actual students and LONG Group @ HKUST. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "places_checked": [
@@ -8031,13 +8165,13 @@
     "wayback_pending:wayback_deferred"
    ],
    "checked_at": "2026-11-25T07:07:14+00:00",
-   "students_page_status": "audited",
-   "papers_page_status": "audited",
-   "url": "https://cse.hkust.edu.hk/~longchen/",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
+   "url": "https://long-group.cse.ust.hk/people.html",
+   "kind": "lab_site",
+   "found_via": "reviewed_official_source_chain",
    "listed_on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/longchen",
-   "sha256": "ec37f75269cf729cfe192b53545192c8e3a7a5088848348603e1cc5bf922debf",
+   "sha256": "989dda858a57766f796a48b31a6a709f14402e82c2dbe0c1d1da2915df87da59",
    "evidence": {
     "url": "https://cse.hkust.edu.hk/~longchen/",
     "captured_url": "https://cse.hkust.edu.hk/~longchen/",
@@ -8047,25 +8181,44 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://cse.hkust.edu.hk/~longchen/",
-     "at": "2026-11-25T07:07:14+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/longchen"
+     "source": "web_search_reviewed",
+     "url": "https://long-group.cse.ust.hk/people.html",
+     "at": "2026-12-16T03:08:16+00:00",
+     "sha256": "989dda858a57766f796a48b31a6a709f14402e82c2dbe0c1d1da2915df87da59",
+     "name_quote": "Long Chen",
+     "tie_quote": "HKUST",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; own group People page names Long Chen as Principle Investigator (literal source spelling), actual students and LONG Group @ HKUST. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "source_selection_history": [
+    {
+     "url": "https://cse.hkust.edu.hk/~longchen/",
+     "sha256": "ec37f75269cf729cfe192b53545192c8e3a7a5088848348603e1cc5bf922debf",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "status": "none_found",
+     "found_via": "school_profile_link",
+     "students_page_status": "audited",
+     "papers_page_status": "audited"
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_quote": "Long Chen",
+   "verification_reason": "Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; own group People page names Long Chen as Principle Investigator (literal source spelling), actual students and LONG Group @ HKUST. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission.",
+   "people_page": "https://long-group.cse.ust.hk/people.html"
   },
   {
    "pi": "Junxian HE 何俊賢",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured own lab/group website. lists members: True; exact linked Group page contains own PhD/MPhil students and alumni.",
    "audited_at": "2026-11-10T07:16:10+00:00",
    "checks": [
     {
@@ -8143,6 +8296,18 @@
      "result": "listed",
      "anchor": "Personal Webpage",
      "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/junxianh"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jxhe.github.io/",
+     "at": "2026-11-07T20:32:08",
+     "sha256": "201d34f444b901acc359dfae5ae610e45410c851b587e25da5d9584540edcd70",
+     "name_quote": "Junxian He",
+     "tie_quote": "The Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; exact linked Group page contains own PhD/MPhil students and alumni. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "places_checked": [
@@ -8157,13 +8322,13 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-11-25T07:07:17+00:00",
-   "students_page_status": "audited",
-   "papers_page_status": "audited",
-   "url": "https://cse.hkust.edu.hk/~junxianh/",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
+   "url": "https://jxhe.github.io/",
+   "kind": "lab_site",
+   "found_via": "reviewed_official_source_chain",
    "listed_on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/junxianh",
-   "sha256": "da357b63b8c580a300cd7d326fb47282c71a5aa2c7acc663c5f13d7e572dbc4b",
+   "sha256": "201d34f444b901acc359dfae5ae610e45410c851b587e25da5d9584540edcd70",
    "evidence": {
     "url": "https://cse.hkust.edu.hk/~junxianh/",
     "captured_url": "https://cse.hkust.edu.hk/~junxianh/",
@@ -8173,19 +8338,38 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://cse.hkust.edu.hk/~junxianh/",
-     "at": "2026-11-25T07:07:17+00:00",
-     "result": "listed",
-     "anchor": "Personal Webpage",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/junxianh"
+     "source": "web_search_reviewed",
+     "url": "https://jxhe.github.io/",
+     "at": "2026-11-07T20:32:08",
+     "sha256": "201d34f444b901acc359dfae5ae610e45410c851b587e25da5d9584540edcd70",
+     "name_quote": "Junxian He",
+     "tie_quote": "The Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; exact linked Group page contains own PhD/MPhil students and alumni. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "source_selection_history": [
+    {
+     "url": "https://cse.hkust.edu.hk/~junxianh/",
+     "sha256": "da357b63b8c580a300cd7d326fb47282c71a5aa2c7acc663c5f13d7e572dbc4b",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "status": "none_found",
+     "found_via": "school_profile_link",
+     "students_page_status": "audited",
+     "papers_page_status": "audited"
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_quote": "Junxian He",
+   "verification_reason": "Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; exact linked Group page contains own PhD/MPhil students and alumni. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission.",
+   "people_page": "https://jxhe.github.io/group/"
   },
   {
    "pi": "Dongdong SHE 佘東冬",
@@ -9629,9 +9813,9 @@
   },
   {
    "pi": "Can Yang",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured own lab/group website. lists members: True; source names the BDBI lab director and its literal Lab members page lists current students.",
    "audited_at": "2026-11-10T14:00:46+00:00",
    "checks": [
     {
@@ -9745,6 +9929,18 @@
      "result": "listed",
      "anchor": "Home Page",
      "on": "https://www.math.hkust.edu.hk/people/faculty/profile/macyang"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/eeyangc/",
+     "at": "2026-12-16T02:51:08+00:00",
+     "sha256": "34d6e7f25738f4751f10526bdcbf525d622f22ef0a3a1907f2fffe67ed5b1808",
+     "name_quote": "Can Yang",
+     "tie_quote": "The Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; source names the BDBI lab director and its literal Lab members page lists current students. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "places_checked": [
@@ -9758,16 +9954,13 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-11-25T07:07:59+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://www.math.hkust.edu.hk/~macyang",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
+   "url": "https://sites.google.com/site/eeyangc/",
+   "kind": "lab_site",
+   "found_via": "reviewed_official_source_chain",
    "listed_on": "https://www.math.hkust.edu.hk/people/faculty/profile/macyang",
-   "sha256": "e9c1d5efcd0f34c7abf0b4a7a070aa4de451aad9562619065568c1149175ce94",
+   "sha256": "34d6e7f25738f4751f10526bdcbf525d622f22ef0a3a1907f2fffe67ed5b1808",
    "evidence": {
     "url": "https://www.math.hkust.edu.hk/~macyang",
     "captured_url": "https://www.math.hkust.edu.hk/~macyang",
@@ -9777,19 +9970,41 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.math.hkust.edu.hk/~macyang",
-     "at": "2026-11-25T07:07:59+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://www.math.hkust.edu.hk/people/faculty/profile/macyang"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/eeyangc/",
+     "at": "2026-12-16T02:51:08+00:00",
+     "sha256": "34d6e7f25738f4751f10526bdcbf525d622f22ef0a3a1907f2fffe67ed5b1808",
+     "name_quote": "Can Yang",
+     "tie_quote": "The Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; source names the BDBI lab director and its literal Lab members page lists current students. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "source_selection_history": [
+    {
+     "url": "https://www.math.hkust.edu.hk/~macyang",
+     "sha256": "e9c1d5efcd0f34c7abf0b4a7a070aa4de451aad9562619065568c1149175ce94",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "status": "none_found",
+     "found_via": "school_profile_link",
+     "students_page_status": "no_people_section",
+     "papers_page_status": "no_pubs_page",
+     "people_page": null,
+     "alumni_page": null,
+     "pubs_page": null
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_quote": "Can Yang",
+   "verification_reason": "Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. lists members: True; source names the BDBI lab director and its literal Lab members page lists current students. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission.",
+   "people_page": "https://sites.google.com/site/eeyangc/member"
   },
   {
    "pi": "Fumin Zhang",
@@ -12513,9 +12728,9 @@
   },
   {
    "pi": "Yuan Yao",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured own lab/group website. group heading: Yuan YAO's Lab. The footer says Last update in September 2009; preserve it as source provenance, never a new appointment date.",
    "audited_at": "2026-11-10T14:01:11+00:00",
    "checks": [
     {
@@ -12612,6 +12827,18 @@
      "result": "listed",
      "anchor": "Home Page",
      "on": "https://www.math.hkust.edu.hk/people/faculty/profile/yuany"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://yao-lab.github.io/",
+     "at": "2026-11-10T14:01:11+00:00",
+     "sha256": "fffca290a96eb1c63eb122e02c04632cd895bf22be5489a5ccae26edbfdec481",
+     "name_quote": "Yuan YAO",
+     "tie_quote": "Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. group heading: Yuan YAO's Lab. The footer says Last update in September 2009; preserve it as source provenance, never a new appointment date. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "places_checked": [
@@ -12625,16 +12852,13 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-11-25T07:08:55+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://www.math.hkust.edu.hk/~yuany",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
+   "url": "http://yao-lab.github.io/",
+   "kind": "lab_site",
+   "found_via": "reviewed_official_source_chain",
    "listed_on": "https://www.math.hkust.edu.hk/people/faculty/profile/yuany",
-   "sha256": "91e1c04e6e4c4b57427634d61b53b3b40514998faac77ba82fb45f112df4f1c7",
+   "sha256": "fffca290a96eb1c63eb122e02c04632cd895bf22be5489a5ccae26edbfdec481",
    "evidence": {
     "url": "https://www.math.hkust.edu.hk/~yuany",
     "captured_url": "https://www.math.hkust.edu.hk/~yuany",
@@ -12644,19 +12868,40 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.math.hkust.edu.hk/~yuany",
-     "at": "2026-11-25T07:08:55+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://www.math.hkust.edu.hk/people/faculty/profile/yuany"
+     "source": "web_search_reviewed",
+     "url": "http://yao-lab.github.io/",
+     "at": "2026-11-10T14:01:11+00:00",
+     "sha256": "fffca290a96eb1c63eb122e02c04632cd895bf22be5489a5ccae26edbfdec481",
+     "name_quote": "Yuan YAO",
+     "tie_quote": "Hong Kong University of Science and Technology",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. group heading: Yuan YAO's Lab. The footer says Last update in September 2009; preserve it as source provenance, never a new appointment date. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "source_selection_history": [
+    {
+     "url": "https://www.math.hkust.edu.hk/~yuany",
+     "sha256": "91e1c04e6e4c4b57427634d61b53b3b40514998faac77ba82fb45f112df4f1c7",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "status": "none_found",
+     "found_via": "school_profile_link",
+     "students_page_status": "no_people_section",
+     "papers_page_status": "no_pubs_page",
+     "people_page": null,
+     "alumni_page": null,
+     "pubs_page": null
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_quote": "Yuan YAO",
+   "verification_reason": "Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. group heading: Yuan YAO's Lab. The footer says Last update in September 2009; preserve it as source provenance, never a new appointment date. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
   },
   {
    "pi": "Fugee Tsung",
@@ -13409,9 +13654,9 @@
   },
   {
    "pi": "Jiheng Zhang",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured own lab/group website. group heading: EPI-One; lists members: True; root names the director and its actual own team. Literal current IEDA profile Homepage link supplies the official source tie.",
    "audited_at": "2026-11-10T14:01:15+00:00",
    "checks": [
     {
@@ -13488,6 +13733,18 @@
      "result": "listed",
      "anchor": "Home Page",
      "on": "https://www.math.hkust.edu.hk/people/faculty/profile/jiheng"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://epi-one.github.io/",
+     "at": "2026-12-16T03:08:27+00:00",
+     "sha256": "09b9426d85f0c03df62b21910e760b649eb64926d844e84b28fa6910a969c324",
+     "name_quote": "Jiheng Zhang",
+     "tie_quote": "HKUST",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. group heading: EPI-One; lists members: True; root names the director and its actual own team. Literal current IEDA profile Homepage link supplies the official source tie. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
    "places_checked": [
@@ -13499,16 +13756,16 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-11-25T07:09:02+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
+   "students_page_status": "pending_source_review",
+   "papers_page_status": "pending_source_review",
    "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "url": "https://www.math.hkust.edu.hk/~jiheng",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "url": "https://epi-one.github.io/",
+   "kind": "lab_site",
+   "found_via": "reviewed_official_source_chain",
    "listed_on": "https://www.math.hkust.edu.hk/people/faculty/profile/jiheng",
-   "sha256": "aaf59baf9085f22dde512367ed8ab8b72c4352643c49b88210cc1ec61b84f699",
+   "sha256": "09b9426d85f0c03df62b21910e760b649eb64926d844e84b28fa6910a969c324",
    "evidence": {
     "url": "https://www.math.hkust.edu.hk/~jiheng",
     "captured_url": "https://www.math.hkust.edu.hk/~jiheng",
@@ -13518,17 +13775,36 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.math.hkust.edu.hk/~jiheng",
-     "at": "2026-11-25T07:09:02+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://www.math.hkust.edu.hk/people/faculty/profile/jiheng"
+     "source": "web_search_reviewed",
+     "url": "https://epi-one.github.io/",
+     "at": "2026-12-16T03:08:27+00:00",
+     "sha256": "09b9426d85f0c03df62b21910e760b649eb64926d844e84b28fa6910a969c324",
+     "name_quote": "Jiheng Zhang",
+     "tie_quote": "HKUST",
+     "reviewer": "codex-stage3-remainder-20261215",
+     "reviewed_on": "2026-12-15",
+     "result": "primary_page_names_pi_and_hkust",
+     "note": "Source was found through literal owned profile/stub/member links, not an asserted new search. Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. group heading: EPI-One; lists members: True; root names the director and its actual own team. Literal current IEDA profile Homepage link supplies the official source tie. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission."
     }
    ],
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "source_selection_history": [
+    {
+     "url": "https://www.math.hkust.edu.hk/~jiheng",
+     "sha256": "aaf59baf9085f22dde512367ed8ab8b72c4352643c49b88210cc1ec61b84f699",
+     "kind": "pi_homepage",
+     "reason_code": "pi_homepage_only_no_lab_site",
+     "reason": "Captured PI homepage used as the lab-page fallback.",
+     "status": "none_found",
+     "found_via": "school_profile_link",
+     "students_page_status": "pending_review",
+     "papers_page_status": "pending_review"
+    }
+   ],
+   "verified_by": "hand_review",
+   "verification_quote": "Jiheng Zhang",
+   "verification_reason": "Read exact original bytes at a literal destination reached from the stored official profile or its own redirect/linked page. group heading: EPI-One; lists members: True; root names the director and its actual own team. Literal current IEDA profile Homepage link supplies the official source tie. Website ownership and source purpose only; no new census, rank, period, identity, student or paper admission.",
+   "people_page": "https://epi-one.github.io/"
   },
   {
    "pi": "Yi-Kuen Lee",
@@ -15844,8 +16120,10 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Read the exact UTF-16 original at the department-profile-linked personal URL. Its title is CV - Ajay Joneja; the page names Ajay Joneja and the Department of Industrial Engineering & Decision Analytics at The Hong Kong University of Science and Technology. This is his own HTML homepage/CV, not an institutional profile card. Preserve its exact original transport hash, dated checks and literal homepage URL; no faculty, period, student or paper admissions are changed.",
+   "verification_quote": "CV - Ajay Joneja"
   },
   {
    "pi": "Wei You",

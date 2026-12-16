@@ -1,0 +1,104 @@
+{
+  "status": "INDEPENDENT_PRELIMINARY_REWORK_REQUIRED_NOT_A_SIGNED_50_ROW_AUDIT",
+  "reviewer": "codex-stage3-remainder-20261215",
+  "worker": "claude-s3-1212",
+  "seed": "38e5e9b67a76",
+  "sample_hash": "ae9d87a95856abd2",
+  "original_audit_sha256": "f6c366e05869f03ac91d83353590f6cce42a6e0758c2865bf7410fb87e775a88",
+  "original_register_sha256": "c325f2c44666ff8518e39753809b7e6eab4bf63f6817e793766d4159d8ee4b26",
+  "source_findings": [
+    {
+      "sample_index": 11,
+      "name": "卢志武",
+      "url": "https://gsai.ruc.edu.cn/luzhiwu",
+      "sha256": "be4680eaccaddee14247620eb98d2c9ea8d7ff72151946cfdd26a729e2be8330",
+      "issue": "shared_faculty_template_misclassified_as_lab",
+      "observed": "The exact source is the shared GSAI 教师系统 faculty template, with biography, appointments, research and student requirements; it has no own laboratory heading or actual own-member roster. A dedicated-host heuristic incorrectly treats gsai.ruc.edu.cn as a separate lab carrier because the charter records ai.ruc.edu.cn as the department host. Personal-homepage links must be preserved and read separately.",
+      "expected": "Source-grounded personal faculty-space classification, or follow the literal actual homepage/group link after its own source review. Do not assert all these profiles are independent labs."
+    },
+    {
+      "sample_index": 24,
+      "name": "文继荣",
+      "url": "https://gsai.ruc.edu.cn/jrwen",
+      "sha256": "3e6c63dc1f9babf1fbf70849dd32eab086ff02c819302e26fbc3dc1551a8f1ff",
+      "issue": "shared_faculty_template_misclassified_as_lab",
+      "observed": "The exact source is the shared GSAI 教师系统 faculty template, with biography, appointments, research and student requirements; it has no own laboratory heading or actual own-member roster. A dedicated-host heuristic incorrectly treats gsai.ruc.edu.cn as a separate lab carrier because the charter records ai.ruc.edu.cn as the department host. Personal-homepage links must be preserved and read separately.",
+      "expected": "Source-grounded personal faculty-space classification, or follow the literal actual homepage/group link after its own source review. Do not assert all these profiles are independent labs."
+    },
+    {
+      "sample_index": 30,
+      "name": "林衍凯",
+      "url": "https://gsai.ruc.edu.cn/yankailin",
+      "sha256": "1edfd46f3df58b1a60b6eeec0efa56369ff1555ef8740d361cd0252c94b68b2c",
+      "issue": "shared_faculty_template_misclassified_as_lab",
+      "observed": "The exact source is the shared GSAI 教师系统 faculty template, with biography, appointments, research and student requirements; it has no own laboratory heading or actual own-member roster. A dedicated-host heuristic incorrectly treats gsai.ruc.edu.cn as a separate lab carrier because the charter records ai.ruc.edu.cn as the department host. Personal-homepage links must be preserved and read separately.",
+      "expected": "Source-grounded personal faculty-space classification, or follow the literal actual homepage/group link after its own source review. Do not assert all these profiles are independent labs."
+    },
+    {
+      "sample_index": 38,
+      "name": "祁琦",
+      "url": "https://gsai.ruc.edu.cn/qiqi",
+      "sha256": "8469cfe3fa5a4fdda098a605a057be73260b079f798c55d1a43bedf023cb2bfd",
+      "issue": "shared_faculty_template_misclassified_as_lab",
+      "observed": "The exact source is the shared GSAI 教师系统 faculty template, with biography, appointments, research and student requirements; it has no own laboratory heading or actual own-member roster. A dedicated-host heuristic incorrectly treats gsai.ruc.edu.cn as a separate lab carrier because the charter records ai.ruc.edu.cn as the department host. Personal-homepage links must be preserved and read separately.",
+      "expected": "Source-grounded personal faculty-space classification, or follow the literal actual homepage/group link after its own source review. Do not assert all these profiles are independent labs."
+    },
+    {
+      "sample_index": 39,
+      "name": "胡迪",
+      "url": "https://gsai.ruc.edu.cn/dtao",
+      "sha256": "555b4e96c3931df0f9de6cc375f62b98a0ff6722d2f9c6b62ec14cdc29c9eca5",
+      "issue": "shared_faculty_template_misclassified_as_lab",
+      "observed": "The exact source is the shared GSAI 教师系统 faculty template, with biography, appointments, research and student requirements; it has no own laboratory heading or actual own-member roster. A dedicated-host heuristic incorrectly treats gsai.ruc.edu.cn as a separate lab carrier because the charter records ai.ruc.edu.cn as the department host. Personal-homepage links must be preserved and read separately.",
+      "expected": "Source-grounded personal faculty-space classification, or follow the literal actual homepage/group link after its own source review. Do not assert all these profiles are independent labs."
+    },
+    {
+      "sample_index": 41,
+      "name": "苏冰",
+      "url": "https://gsai.ruc.edu.cn/bingsu",
+      "sha256": "3f361259f4d04037cfb152f4b8d2257cc84a941d0b134eb7d7497557fe6c92b6",
+      "issue": "shared_faculty_template_misclassified_as_lab",
+      "observed": "The exact source is the shared GSAI 教师系统 faculty template, with biography, appointments, research and student requirements; it has no own laboratory heading or actual own-member roster. A dedicated-host heuristic incorrectly treats gsai.ruc.edu.cn as a separate lab carrier because the charter records ai.ruc.edu.cn as the department host. Personal-homepage links must be preserved and read separately.",
+      "expected": "Source-grounded personal faculty-space classification, or follow the literal actual homepage/group link after its own source review. Do not assert all these profiles are independent labs."
+    },
+    {
+      "sample_index": 44,
+      "name": "许洪腾",
+      "url": "https://gsai.ruc.edu.cn/hongtengxu",
+      "sha256": "771c750f6e63b6f82456f741711b013a9094b697d7a7de8515e4c1f8edd47dbc",
+      "issue": "shared_faculty_template_misclassified_as_lab",
+      "observed": "The exact source is the shared GSAI 教师系统 faculty template, with biography, appointments, research and student requirements; it has no own laboratory heading or actual own-member roster. A dedicated-host heuristic incorrectly treats gsai.ruc.edu.cn as a separate lab carrier because the charter records ai.ruc.edu.cn as the department host. Personal-homepage links must be preserved and read separately.",
+      "expected": "Source-grounded personal faculty-space classification, or follow the literal actual homepage/group link after its own source review. Do not assert all these profiles are independent labs."
+    },
+    {
+      "sample_index": 49,
+      "name": "高欣",
+      "url": "https://gsai.ruc.edu.cn/gaoxin",
+      "sha256": "42b312685f80e2a9e5ce422e40d08e6f16cc3c731bb0a6b9ea8871184959f5af",
+      "issue": "shared_faculty_template_misclassified_as_lab",
+      "observed": "The exact source is the shared GSAI 教师系统 faculty template, with biography, appointments, research and student requirements; it has no own laboratory heading or actual own-member roster. A dedicated-host heuristic incorrectly treats gsai.ruc.edu.cn as a separate lab carrier because the charter records ai.ruc.edu.cn as the department host. Personal-homepage links must be preserved and read separately.",
+      "expected": "Source-grounded personal faculty-space classification, or follow the literal actual homepage/group link after its own source review. Do not assert all these profiles are independent labs."
+    },
+    {
+      "sample_index": 31,
+      "name": "梁彬",
+      "url": "https://rucsesec.github.io/",
+      "sha256": "35c2de81f0654ad10905b9106f2932d0b73834953f6e8c69e31e7d28bcc70107",
+      "issue": "actual_group_heading_and_members_misclassified_as_personal_homepage",
+      "observed": "中国人民大学信息学院 智能软件安全研究团队; 成员; 梁彬 教授 团队负责人; 黄建军 副教授; 游伟 副教授.",
+      "expected": "lab_site: the selected root explicitly names its own research group and actual members; no personal URL path takes precedence."
+    }
+  ],
+  "counterproof_candidate": {
+    "sample_index": 3,
+    "name": "Yang Li",
+    "selected_reason": "no_web_presence_found",
+    "candidate_url": "https://www.rucliyang.cn/home",
+    "official_source_sha256": "a3e1ae739472be3e4abb1462e2b5ef404ed80c3e0512da304a05fefb8843a689",
+    "state": "primary-original-fetch-pending; do not count as a confirmed failure yet"
+  },
+  "no_native_audit_signed": true,
+  "canonical_source_decisions_unchanged": true,
+  "source_population_unchanged": true,
+  "limits": "The nine source-kind findings already exceed the native two-failure limit. Author must repair the complete affected faculty-carrier and own-group classes before a coherent new audit. Other sampled absence searches and unsupported archive labels remain unapproved."
+}
