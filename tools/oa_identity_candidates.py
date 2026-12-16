@@ -124,6 +124,30 @@ def updated_review(doc, key, proposed):
     return doc
 
 
+def search_targets(key, names):
+    """Search gate-admitted people using reviewed names; retain census decision keys."""
+    import census_overrides as CO
+    import stage_gate as SG
+
+    overrides = CO.section(key)
+    out = []
+    for row in SG.pis_of(key):
+        forms = [row['name'], *(row.get('aliases') or [])]
+        if not set(forms).intersection(names):
+            continue
+        original = [name for name in forms
+                    if (overrides.get(name) or {}).get('display_name') == row['name']
+                    and name != row['name']]
+        if len(set(original)) > 1:
+            raise ValueError('Ambiguous original census key for ' + row['name'])
+        target = dict(row, name=original[0] if original else row['name'])
+        aliases = forms + [alias for name in forms
+                           for alias in (overrides.get(name) or {}).get('aliases') or []]
+        target['aliases'] = list(dict.fromkeys(alias for alias in aliases if alias != target['name']))
+        out.append(target)
+    return sorted(out, key=lambda row: row['name'])
+
+
 def main(key, write=False, holds=False):
     stats = json.load(gzip.open(P.data('oa-author-stats.json.gz', key), 'rt'))['authors']
     import stage_gate as SG
@@ -131,11 +155,8 @@ def main(key, write=False, holds=False):
     if holds:   # PIs a hand review recorded no_identity / no_papers: look again
         import census_overrides as CO
         open_names |= {n for n, o in CO.section(key).items() if o.get('no_identity') or o.get('no_papers')}
-    cen = {x['name']: x for x in json.loads(P.data('census-faculty.json', key).read_text())['faculty']}
-    add = {x['name']: x for x in json.loads(P.data('census-additions.json', key).read_text())} if P.data('census-additions.json', key).exists() else {}
-    pis = [cen.get(n) or add.get(n) for n in sorted(open_names)]
+    pis = search_targets(key, open_names)
     idc = (S.get(key).get('identity') or {})
-    pis = [x for x in pis if x]
     auto, amb, un = propose(pis, stats, name_only=idc.get('name_only', 'bind'))
     rest = [x for x in pis if x['name'] not in auto]   # second pass: authors below MIN_WORKS with an ORCID, full name matching
     if rest:

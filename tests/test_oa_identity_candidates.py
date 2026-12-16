@@ -52,3 +52,40 @@ def test_written_identity_review_keeps_school_and_manual_decisions():
     assert schema_check.validate(doc, shape) == []
     with pytest.raises(ValueError, match='school does not match'):
         C.updated_review(doc, 'other', {})
+
+
+def test_reviewed_display_name_and_alias_can_find_a_paper_without_changing_decision_key(monkeypatch):
+    import census_overrides
+    import stage_gate
+
+    monkeypatch.setattr(stage_gate, 'pis_of', lambda key: [
+        dict(name='Kerem Çamsarı', aliases=['Kerem Çamasarı'], years_listed=[2026]),
+        dict(name='Other Professor', aliases=[], years_listed=[2026]),
+    ])
+    monkeypatch.setattr(census_overrides, 'section', lambda key: {
+        'Kerem Çamasarı': dict(display_name='Kerem Çamsarı', aliases=['Kerem Camsari']),
+    })
+    targets = C.search_targets('school', {'Kerem Çamsarı', 'Unresolved Name'})
+    auto, ambiguous, unmatched = C.propose(targets, {
+        'A1': A({'Kerem Camsari': 10}, years=(2026, 2026)),
+        'A2': A({'Other Professor': 10}, years=(2026, 2026)),
+    })
+    assert set(auto) == {'Kerem Çamasarı'}
+    assert auto['Kerem Çamasarı']['openalex'] == ['A1']
+    assert not ambiguous and not unmatched
+
+
+def test_merged_professor_is_searched_once_with_both_source_spellings(monkeypatch):
+    import census_overrides
+    import stage_gate
+
+    monkeypatch.setattr(stage_gate, 'pis_of', lambda key: [
+        dict(name='Haewon Jeong', aliases=['Haewen Jeong'], years_listed=[2023]),
+    ])
+    monkeypatch.setattr(census_overrides, 'section', lambda key: {})
+    targets = C.search_targets('school', {'Haewen Jeong', 'Haewon Jeong'})
+    auto, ambiguous, unmatched = C.propose(targets, {
+        'A1': A({'Haewon Jeong': 10}, years=(2023, 2023)),
+    })
+    assert len(targets) == 1 and set(auto) == {'Haewon Jeong'}
+    assert not ambiguous and not unmatched
