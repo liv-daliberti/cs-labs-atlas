@@ -16,8 +16,8 @@
   "SME"
  ],
  "counts": {
-  "excluded_unresolved": 658,
-  "accepted": 191,
+  "excluded_unresolved": 660,
+  "accepted": 190,
   "census_alias": 93
  },
  "decisions": [
@@ -4987,8 +4987,8 @@
    "name": "Chen Jiang",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "accepted",
-   "reason": "faculty (MATH listing, professor rank) with 9 DBLP records 2016-2026 naming the school",
+   "decision": "excluded_unresolved",
+   "reason": "The selected DBLP16/4520-4 actual original names a Fudan Chip/Nano and semiconductor-company actor. Its literal own ORCID0000-0002-6474-8400 has an explicit2023 Fudan start but actual null rank/department and no biography or website; no admissible faculty rank is supplied. The separately headed MATH 江辰 algebraic-geometer profile is a distinct source context and supplies neither rank/window nor computing proof for this Nano facet. Earlier pooled same-name OA diagnostics are unadopted; no noncomputing or faculty-absence verdict is made.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/16/4520-4"
@@ -5006,151 +5006,10 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Fudan University, Frontier Institute of Chip and System, Nano Institute, Shanghai, China"
      }
-    ],
-    "openalex_share": {
-     "result": "not_computing",
-     "ids": [
-      "https://openalex.org/A5021873644",
-      "https://openalex.org/A5137657401"
-     ],
-     "school_works": 105,
-     "dblp_indexed": 0,
-     "share": 0.0,
-     "thresholds": {
-      "dblp_indexed": 5,
-      "share": 0.2,
-      "min_works_for_negative": 8
-     },
-     "namesake_orcids": false,
-     "excluded": [
-      {
-       "author": "https://openalex.org/A5113503825",
-       "why": "works end 2022, before the first listing (2026)",
-       "n": 27,
-       "raw": [
-        "Chen Jiang"
-       ]
-      },
-      {
-       "author": "https://openalex.org/A5065199727",
-       "why": "namesake: ORCID 0000-0003-0562-6240, not the busiest ORCID 0000-0001-5223-2725",
-       "n": 33
-      },
-      {
-       "author": "https://openalex.org/A5076687651",
-       "why": "namesake: ORCID 0000-0002-6474-8400, not the busiest ORCID 0000-0001-5223-2725",
-       "n": 6
-      },
-      {
-       "author": "https://openalex.org/A5101923697",
-       "why": "namesake: ORCID 0000-0002-8225-9811, not the busiest ORCID 0000-0001-5223-2725",
-       "n": 13
-      },
-      {
-       "author": "https://openalex.org/A5101923698",
-       "why": "namesake: ORCID 0000-0003-1276-035X, not the busiest ORCID 0000-0001-5223-2725",
-       "n": 14
-      }
-     ],
-     "authors": [
-      {
-       "author": "https://openalex.org/A5021873644",
-       "basis": "full name: Chen Jiang",
-       "works": 101,
-       "dblp_indexed": 0,
-       "years": [
-        2016,
-        2026
-       ],
-       "names": [
-        "Chen Jiang"
-       ],
-       "orcids": [
-        "0000-0001-5223-2725"
-       ],
-       "venues": [
-        "Advanced Science",
-        "Biomaterials",
-        "Advanced Materials"
-       ],
-       "dblp_examples": [],
-       "other_examples": [
-        {
-         "oa": "https://openalex.org/W2345407662",
-         "year": 2016,
-         "title": "Photo and redox-responsive vesicles assembled from Bola-type superamphiphiles",
-         "venue": "RSC Advances"
-        },
-        {
-         "oa": "https://openalex.org/W2400599632",
-         "year": 2016,
-         "title": "Drug Delivery Strategies Based on Nanotechnology for Cancer Immunotherapy",
-         "venue": "Current Organic Chemistry"
-        }
-       ]
-      },
-      {
-       "author": "https://openalex.org/A5137657401",
-       "basis": "full name: Chen Jiang",
-       "works": 4,
-       "dblp_indexed": 0,
-       "years": [
-        2026,
-        2026
-       ],
-       "names": [
-        "Chen Jiang"
-       ],
-       "orcids": [],
-       "venues": [
-        "Optical Fiber Communication Conference",
-        "Digest of papers - IEEE Radio Frequency Integrated Circuits Symposium",
-        "Science China Information Sciences"
-       ],
-       "dblp_examples": [],
-       "other_examples": [
-        {
-         "oa": "https://openalex.org/W7163153057",
-         "year": 2026,
-         "title": "Demonstration of 104-GBaud/λ Digital Subcarrier Multiplexing 317-GHz THz Signal Wireless Delivery Based on Photonics-aided Technologies",
-         "venue": "Optical Fiber Communication Conference"
-        },
-        {
-         "oa": "https://openalex.org/W7168414414",
-         "year": 2026,
-         "title": "A 240 Gb/s 0.51 pJ/b D-Band Direct-Conversion Receiver with Injection-Locking Based Quadrature Correction in 28 nm CMOS",
-         "venue": "Digest of papers - IEEE Radio Frequency Integrated Circuits Symposium"
-        }
-       ]
-      }
-     ],
-     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
-    },
-    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
+    ]
    },
-   "faculty_evidence": [
-    {
-     "unit": "MATH",
-     "url": "https://math.fudan.edu.cn/a1/50/c30607a500048/page.htm",
-     "sha256": "cce4dd1436d6dfed257062b6331c37f874b73621ad0097ab772063e050bf4fa0",
-     "observed": "20261211",
-     "quote": "江辰（双聘） 英文名：Jiang, Chen",
-     "ladder": true,
-     "hand": true
-    },
-    {
-     "unit": "MATH",
-     "url": "https://math.fudan.edu.cn/a1/50/c30607a500048/page.htm",
-     "sha256": "cce4dd1436d6dfed257062b6331c37f874b73621ad0097ab772063e050bf4fa0",
-     "observed": "20261211",
-     "quote": "职称：长聘教授（博士生导师）",
-     "ladder": true,
-     "hand": true
-    }
-   ],
-   "years_listed": [
-    2026
-   ],
+   "faculty_evidence": [],
+   "years_listed": [],
    "units_searched": [
     "ISTBI",
     "SDS",
@@ -5174,7 +5033,56 @@
     "matched_by": [
      "affiliation_note"
     ]
-   }
+   },
+   "reason_code": "identity_collision",
+   "sources_tried": [
+    {
+     "url": "https://math.fudan.edu.cn/a1/50/c30607a500048/page.htm",
+     "sha256": "cce4dd1436d6dfed257062b6331c37f874b73621ad0097ab772063e050bf4fa0",
+     "observed": "2026-12-11T17:25:12",
+     "kind": "actual_math_profile"
+    },
+    {
+     "url": "https://chenjiangfudan.github.io/home/index.html",
+     "sha256": "e495ee4fa81ab72f9dca656acbc801c93f1d7cab7ac1cec141bcfc3b426e01b7",
+     "observed": "2026-12-15T18:43:06",
+     "kind": "actual_math_owned_home"
+    },
+    {
+     "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/fudan-inherited145-local-facts-32943366/INHERITED79-EXACT-SELECTED-WWW-XML-ORIGINALS-NO-DECISIONS.json.gz",
+     "sha256": "56735bdcbc1b9dae9f0c3ed79f384380823101947a4d0225b037cdf7dd0055b2",
+     "pointer": "/actual_WWW_originals/74",
+     "original_xml_sha256": "7b53da615b2f7cb0b282efc08ea8c1b920c69db43487381321a0b4027efa3712",
+     "kind": "exact_selected_Nano_WWW"
+    },
+    {
+     "url": "https://orcid.org/0000-0002-6474-8400/public-record.json",
+     "sha256": "ce6f703ef09d5b86d1608f1416d0cd647ed59b19469d2ba34bdfe5b40304086a",
+     "observed": "2026-12-15T18:43:03",
+     "kind": "selected_Nano_own_PUBLIC"
+    },
+    {
+     "url": "https://orcid.org/0000-0002-6474-8400/affiliationGroups.json",
+     "sha256": "7c6cbf5f366fe7b8cd85fb8f5cc61eee98bec8ab400ba41f7562e7977031d242",
+     "observed": "2026-12-15T18:42:59",
+     "kind": "selected_Nano_own_EMP"
+    }
+   ],
+   "source_correspondence_review": {
+    "kind": "Math_rank_proof_cannot_lend_to_selected_Nano_source_facet",
+    "original_own_rank": null,
+    "original_own_department": null,
+    "start_components": {
+     "year": "2023",
+     "month": "08",
+     "day": "23"
+    },
+    "blank_end_is_not_current": true,
+    "unadopted_original_name_pool_retained_in_private_exact_beforeimage": true,
+    "no_global_identity_binding": true
+   },
+   "reviewed_by": "codex-stage23-all-20261215",
+   "reviewed_on": "2026-12-15"
   },
   {
    "name": "Chen Lin",
@@ -8897,7 +8805,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "excluded_unresolved",
-   "reason": "Source-specific whole-class rework for https://dblp.org/pid/254/0830-2: faculty_role_window: actually retained named accounts/pages do not yet establish a source-bound computing faculty role in2016–2026; student/postdoc/foreign/current industry contexts are not all-window nonfaculty proof; source_access_or_ownership: preserve each failed/held/unreadable/not-contacted endpoint; no retry, alternate-origin inference or access-failure-as-absence. This is an unresolved exclusion, never a proven faculty/computing absence.",
+   "reason": "Actual current2026 named recmind and Microsoft profiles explicitly place Dongsheng Li as an adjunct professor in Fudan School of Computer Science and describe machine-learning/recommender/AI methods. That qualified Fudan role is positive. The named Shanghai AI/ML Group leadership is Microsoft-hosted; no same-point Fudan academic research/advising responsibility is demonstrated. Retained blank-role/blank-date selfEMP does not negate these positives. Hold only the qualified same-Fudan responsibility dimension; no ordinary-rank, industry-as-faculty-absence or namespace inference.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/254/0830-2"
@@ -8941,7 +8849,7 @@
     ]
    },
    "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
+   "reason_code": "research_responsibility_unresolved",
    "sources_tried": [
     "http://recmind.cn/",
     "https://openreview.net/profile?id=~Dongsheng_Li2",
@@ -9045,15 +8953,31 @@
     ],
     "literal_endpoint_indications_not_automatic_rolepoints": [],
     "unresolved_dimensions": [
-     "faculty_role_window: actually retained named accounts/pages do not yet establish a source-bound computing faculty role in2016–2026; student/postdoc/foreign/current industry contexts are not all-window nonfaculty proof",
-     "source_access_or_ownership: preserve each failed/held/unreadable/not-contacted endpoint; no retry, alternate-origin inference or access-failure-as-absence"
+     "same_point_Fudan_research_responsibility: actual current adjunct role/computing positive, Microsoft group leadership does not prove Fudan responsibility"
     ],
     "full_original_fact_packet": {
      "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/FULL703-ACTUAL-SOURCE-FACTS-PRIVATE-NO-DECISIONS.json.gz",
      "sha256": "d0a2c5849506d1ef0c4e953a16394608d15eaa1e55afc348e984a79c00a4b095",
      "pointer": "/candidates/62"
     },
-    "no_global_identity_home_interval_science_adoption": true
+    "no_global_identity_home_interval_science_adoption": true,
+    "retained_independently_reopened_positive_role_contexts": [
+     {
+      "url": "http://recmind.cn/",
+      "sha256": "18b402c03446c5f68d9d1a8bcddf92db42c16cca92169a7e9d1a666d95c7acb1",
+      "observed": "2026-12-15T16:56:06",
+      "role_literal": "adjunct professor",
+      "school_literal": "School of Computer Science, Fudan University",
+      "responsibility_scope": "MSRA Shanghai AI/ML Group is Microsoft-hosted"
+     },
+     {
+      "url": "https://www.microsoft.com/en-us/research/people/dongsli/",
+      "sha256": "0f9a219649d1ff148c334d6841882b6074fcad05f3cb9e490a5683cf308b08bc",
+      "observed": "2026-12-15T17:00:12",
+      "role_literal": "adjunct professor",
+      "school_literal": "School of Computer Science, Fudan University"
+     }
+    ]
    }
   },
   {
@@ -15305,7 +15229,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "accepted",
-   "reason": "faculty (ISTBI listing, professor rank) with 32 DBLP records 2016-2026 naming the school",
+   "reason": "Current ISTBI research role and doctoral advising, center direction; separate Zhongshan双聘教授 retained without ordinary ISTBI upgrade. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/01/6368-16"
@@ -15453,17 +15377,34 @@
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
     },
-    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)",
+    "qualified_source_role_repair": {
+     "role": "研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://istbi.fudan.edu.cn/info/1774/4626.htm",
+      "sha256": "baddbd9966e83379f55dd1eac200f3487ffef9c403c9a7a42fad7888904960bf",
+      "quote": "王鹤，研究员、博导。",
+      "observed": "2026-12-15T18:30:41"
+     },
+     "literal_original_title": "王鹤(研究员)",
+     "no_new_identity_or_science_adoption": true
+    }
    },
    "faculty_evidence": [
     {
+     "name": "He Wang",
      "unit": "ISTBI",
-     "url": "https://istbi.fudan.edu.cn/ry/gdkyry_aszmpysx_/3.htm",
-     "sha256": "ffe055831d44ac7c9d282673b2f79e22b9c96996dcc1530b0782058c8d71dccb",
-     "observed": "20261211",
-     "quote": "王鹤(研究员)",
-     "ladder": true,
-     "hand": true
+     "role": "研究员",
+     "quote": "王鹤，研究员、博导。",
+     "url": "https://istbi.fudan.edu.cn/info/1774/4626.htm",
+     "sha256": "baddbd9966e83379f55dd1eac200f3487ffef9c403c9a7a42fad7888904960bf",
+     "observed": "2026-12-15T18:30:41",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -20628,7 +20569,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "accepted",
-   "reason": "faculty (ISTBI listing, professor rank) with 29 DBLP records 2016-2026 naming the school",
+   "reason": "Current named research role and doctoral advising; explicit own AI/complex-network/digital-twin brain methods. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/84/6889-12"
@@ -20802,17 +20743,34 @@
       }
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "qualified_source_role_repair": {
+     "role": "研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://istbi.fudan.edu.cn/info/1774/4603.htm",
+      "sha256": "62b803965de2a0fbe5673d15055e9a4bdd1b8e5f9cfc27a5088554a887735cba",
+      "quote": "张捷，复旦大学类脑智能科学与技术研究院研究员、博士生导师",
+      "observed": "2026-12-15T18:30:45"
+     },
+     "literal_original_title": "张捷(研究员)",
+     "no_new_identity_or_science_adoption": true
     }
    },
    "faculty_evidence": [
     {
+     "name": "Jie Zhang",
      "unit": "ISTBI",
-     "url": "https://istbi.fudan.edu.cn/ry/gdkyry_aszmpysx_/3.htm",
-     "sha256": "ffe055831d44ac7c9d282673b2f79e22b9c96996dcc1530b0782058c8d71dccb",
-     "observed": "20261211",
-     "quote": "张捷(研究员)",
-     "ladder": true,
-     "hand": true
+     "role": "研究员",
+     "quote": "张捷，复旦大学类脑智能科学与技术研究院研究员、博士生导师",
+     "url": "https://istbi.fudan.edu.cn/info/1774/4603.htm",
+     "sha256": "62b803965de2a0fbe5673d15055e9a4bdd1b8e5f9cfc27a5088554a887735cba",
+     "observed": "2026-12-15T18:30:45",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -27860,7 +27818,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "excluded_unresolved",
-   "reason": "Source-specific whole-class rework for https://dblp.org/pid/86/5344-2: faculty_source_admissibility: positive role/date/source context retained; named correspondence, role qualification, academic responsibility, boundary or computing-method dimension remains source-specific unresolved; identity_correspondence: literal source routes/full names retained; incomplete/different names or scalar route alone not adopted as provider-wide or historical person identity. This is an unresolved exclusion, never a proven faculty/computing absence.",
+   "reason": "Exact selected PID86/5344-2 literally owns ORCID0000-0002-8549-7428. The named self PUBLIC/EMP 郑磊 source explicitly states ordinary Professor at Fudan University/Public Administration START2019-07, with the blank day/end components retained. This bounded local correspondence is valid without inventing an English self-source name or global identity. The independently read exact16 author records concern digital-government/social-media governance, open-data policy/evaluation, introductions and research agendas; no repeated computing-method/system artifact is demonstrated. Hold the computing-method dimension under R-HIER-05, retaining the ordinary role positive and all method indications; no faculty absence conclusion.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/86/5344-2"
@@ -27900,7 +27858,7 @@
     ]
    },
    "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
+   "reason_code": "computing_scope_unresolved",
    "sources_tried": [
     "https://orcid.org/0000-0002-8549-7428/affiliationGroups.json",
     "https://orcid.org/0000-0002-8549-7428/public-record.json",
@@ -27962,7 +27920,14 @@
      }
     ],
     "retained_actual_self_PUBLIC_Fudan_biographies": [],
-    "source_local_named_correspondences_only": [],
+    "source_local_named_correspondences_only": [
+     {
+      "OID_candidate_local_route": "0000-0002-8549-7428",
+      "actual_name": "郑磊",
+      "exact_selected_PID": "https://dblp.org/pid/86/5344-2",
+      "scope": "Bounded literal own-account local correspondence; no global namespace/history assertion"
+     }
+    ],
     "literal_endpoint_indications_not_automatic_rolepoints": [
      {
       "role_literal": "Professor",
@@ -27977,15 +27942,32 @@
      }
     ],
     "unresolved_dimensions": [
-     "faculty_source_admissibility: positive role/date/source context retained; named correspondence, role qualification, academic responsibility, boundary or computing-method dimension remains source-specific unresolved",
-     "identity_correspondence: literal source routes/full names retained; incomplete/different names or scalar route alone not adopted as provider-wide or historical person identity"
+     "computing_scope: actual digital-government/policy/catalogue body does not yet establish computing methods or computing-system objects across own work"
     ],
     "full_original_fact_packet": {
      "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/FULL703-ACTUAL-SOURCE-FACTS-PRIVATE-NO-DECISIONS.json.gz",
      "sha256": "d0a2c5849506d1ef0c4e953a16394608d15eaa1e55afc348e984a79c00a4b095",
      "pointer": "/candidates/205"
     },
-    "no_global_identity_home_interval_science_adoption": true
+    "no_global_identity_home_interval_science_adoption": true,
+    "retained_independently_reopened_positive_role_contexts": [
+     {
+      "url": "https://orcid.org/0000-0002-8549-7428/affiliationGroups.json",
+      "sha256": "fe1d3377b59ce4a11ed99f97b00ae170ee6abdc725aabb6947b9185a1f9433dc",
+      "role_literal": "Professor",
+      "source_name_literal": "郑磊",
+      "school_literal": "Fudan University",
+      "department_literal": "Public Administration",
+      "date_field": "startDate",
+      "literal_components": {
+       "year": "2019",
+       "month": "07",
+       "day": ""
+      },
+      "role_point": "2019-07",
+      "local_correspondence": "exact selected WWW-to-own-ORCID only; no global namespace or interval"
+     }
+    ]
    }
   },
   {
@@ -35308,7 +35290,7 @@
      "affiliation_note"
     ]
    },
-   "reason": "ExactselectedPID52/323-1→ownnamedPUBLIC literalhomepage and actualprimary currentProfessorFudan header, explicitCScontext and NLP/informationretrieval/agent-trainingframework research. Since2009datesfaculty-affiliation context, not Professorstart. OtherQiZhangsourcefacets remain separate; no globalbibliography merge. This exact local source facet alone is resolved; rival/unlinked source facets stay separate.",
+   "reason": "ExactselectedPID52/323-1→ownnamedPUBLIC literalhomepage and actualprimary currentProfessorFudan header, explicitCScontext and NLP/informationretrieval/agent-trainingframework research. Since2009datesfaculty-affiliation context, not Professorstart. OtherQiZhangsourcefacets remain separate; no globalbibliography merge. Independent original author-only replay counts 489 actual author records; the native catalogue count 491 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved. This exact local source facet alone is resolved; rival/unlinked source facets stay separate.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/52/323-1"
@@ -35317,7 +35299,7 @@
     "local_facet_coverage_provenance_only": true,
     "computing_measurement": {
      "kind": "source_author_reviewed_actual_owned_computing_object_or_method_and_local_proxy",
-     "author_scope_decision": "ExactselectedPID52/323-1→ownnamedPUBLIC literalhomepage and actualprimary currentProfessorFudan header, explicitCScontext and NLP/informationretrieval/agent-trainingframework research. Since2009datesfaculty-affiliation context, not Professorstart. OtherQiZhangsourcefacets remain separate; no globalbibliography merge.",
+     "author_scope_decision": "ExactselectedPID52/323-1→ownnamedPUBLIC literalhomepage and actualprimary currentProfessorFudan header, explicitCScontext and NLP/informationretrieval/agent-trainingframework research. Since2009datesfaculty-affiliation context, not Professorstart. OtherQiZhangsourcefacets remain separate; no globalbibliography merge. Independent original author-only replay counts 489 actual author records; the native catalogue count 491 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved.",
      "sourcefacts": {
       "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/owned-phase5-disjoint/COMPLETE-OWNED-PROFILE-ORIGINAL-FACTS-NO-DECISIONS.json.gz",
       "sha256": "9f69023f476cf039ea7771273fd95d0eebe1d20cb4dd73f17073de9a802498f1",
@@ -38832,7 +38814,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "accepted",
-   "reason": "faculty (IICS listing, professor rank) with 7 DBLP records 2016-2026 naming the school",
+   "reason": "Current2026 qualified role and explicit own doctoral recruitment;2023.11 research-role start and2020page header do not date advising. Own stochastic/control algorithm research retained. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/06/3625-4"
@@ -38928,17 +38910,34 @@
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
     },
-    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)",
+    "qualified_source_role_repair": {
+     "role": "青年研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://iics.fudan.edu.cn/af/83/c33358a634755/page.htm",
+      "sha256": "d35ede1b920e8198498ab89eabfb8305e652bcc1b432eeeb0036b1812955dcb2",
+      "quote": "现招收博士研究生，研究方向包括随机动力系统、随机控制及复杂系统动力学等。",
+      "observed": "2026-12-11T17:22:41"
+     },
+     "literal_original_title": "周士杰 青年研究员",
+     "no_new_identity_or_science_adoption": true
+    }
    },
    "faculty_evidence": [
     {
+     "name": "Shijie Zhou",
      "unit": "IICS",
+     "role": "青年研究员",
+     "quote": "周士杰，复旦大学青年研究员。",
      "url": "https://iics.fudan.edu.cn/af/83/c33358a634755/page.htm",
      "sha256": "d35ede1b920e8198498ab89eabfb8305e652bcc1b432eeeb0036b1812955dcb2",
-     "observed": "20261211",
-     "quote": "周士杰 青年研究员",
-     "ladder": true,
-     "hand": true
+     "observed": "2026-12-11T17:22:41",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -40169,7 +40168,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "census_alias",
-   "reason": "Own namedPUBLIC current YoungPrincipalInvestigator(AssociateProfessor) atFudan, ordinary associate-professor title literal. OwnEMP PrincipalInvestigator2021-03-01 remains separate context, not ordinary-rank start loan. ExactselectedDBLPoriginals repeatedly develop MRIsegmentation, generative models, calibration, representation and image-retrieval methods. Foreignhonorary/postdoc roles distinct; sourceunit unmapped. This exact local source facet alone is resolved; rival/unlinked source facets stay separate.",
+   "reason": "Own namedPUBLIC current YoungPrincipalInvestigator(AssociateProfessor) atFudan, ordinary associate-professor title literal. OwnEMP PrincipalInvestigator2021-03-01 remains separate context, not ordinary-rank start loan. ExactselectedDBLPoriginals repeatedly develop MRIsegmentation, generative models, calibration, representation and image-retrieval methods. Foreignhonorary/postdoc roles distinct; sourceunit unmapped. Independent original author-only replay counts 95 actual author records; the native catalogue count 96 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved. This exact local source facet alone is resolved; rival/unlinked source facets stay separate.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/63/1591-11"
@@ -40178,7 +40177,7 @@
     "local_facet_coverage_provenance_only": true,
     "computing_measurement": {
      "kind": "source_author_reviewed_actual_owned_computing_object_or_method_and_local_proxy",
-     "author_scope_decision": "Own namedPUBLIC current YoungPrincipalInvestigator(AssociateProfessor) atFudan, ordinary associate-professor title literal. OwnEMP PrincipalInvestigator2021-03-01 remains separate context, not ordinary-rank start loan. ExactselectedDBLPoriginals repeatedly develop MRIsegmentation, generative models, calibration, representation and image-retrieval methods. Foreignhonorary/postdoc roles distinct; sourceunit unmapped.",
+     "author_scope_decision": "Own namedPUBLIC current YoungPrincipalInvestigator(AssociateProfessor) atFudan, ordinary associate-professor title literal. OwnEMP PrincipalInvestigator2021-03-01 remains separate context, not ordinary-rank start loan. ExactselectedDBLPoriginals repeatedly develop MRIsegmentation, generative models, calibration, representation and image-retrieval methods. Foreignhonorary/postdoc roles distinct; sourceunit unmapped. Independent original author-only replay counts 95 actual author records; the native catalogue count 96 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved.",
      "sourcefacts": {
       "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/FULL703-ACTUAL-SOURCE-FACTS-PRIVATE-NO-DECISIONS.json.gz",
       "sha256": "d0a2c5849506d1ef0c4e953a16394608d15eaa1e55afc348e984a79c00a4b095",
@@ -42917,7 +42916,7 @@
      "url_domain"
     ]
    },
-   "reason": "Source-specific whole-class rework for https://dblp.org/pid/c/WeiChen15: faculty_role_window: actually retained named accounts/pages do not yet establish a source-bound computing faculty role in2016–2026; student/postdoc/foreign/current industry contexts are not all-window nonfaculty proof; source_access_or_ownership: preserve each failed/held/unreadable/not-contacted endpoint; no retry, alternate-origin inference or access-failure-as-absence. This is an unresolved exclusion, never a proven faculty/computing absence.",
+   "reason": "The retained official named Wei CHEN(陈炜) current2026 profile explicitly prints 教授, 博士生导师 and 信息科学与工程学院. Preserve this positive ordinary role/advising context without assigning it to this selected PID or the rival181/2832-88 by name. The actual page is editorial/academic-activities context; a selected-facet identity bridge and computing-method body remain unresolved. The internal English page is an HTTP200 not-published/nonexistent message, not English professor proof. No faculty-absence or source-body/department-only computing inference.",
    "cs_basis": {},
    "faculty_evidence": [],
    "years_listed": [],
@@ -42928,7 +42927,7 @@
     "SME"
    ],
    "converted_from": "pending_identity_collision",
-   "reason_code": "no_source_covers_window",
+   "reason_code": "source_identity_and_computing_unresolved",
    "sources_tried": [
     "http://homepage.fudan.edu.cn/wchen/",
     "https://orcid.org/0000-0003-3720-718X/affiliationGroups.json",
@@ -42990,15 +42989,27 @@
     ],
     "literal_endpoint_indications_not_automatic_rolepoints": [],
     "unresolved_dimensions": [
-     "faculty_role_window: actually retained named accounts/pages do not yet establish a source-bound computing faculty role in2016–2026; student/postdoc/foreign/current industry contexts are not all-window nonfaculty proof",
-     "source_access_or_ownership: preserve each failed/held/unreadable/not-contacted endpoint; no retry, alternate-origin inference or access-failure-as-absence"
+     "selected_facet_correspondence: official named ordinary-role context remains positively unbound to selected PID",
+     "computing_scope: editorial-only official page does not establish own computing methods"
     ],
     "full_original_fact_packet": {
      "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/FULL703-ACTUAL-SOURCE-FACTS-PRIVATE-NO-DECISIONS.json.gz",
      "sha256": "d0a2c5849506d1ef0c4e953a16394608d15eaa1e55afc348e984a79c00a4b095",
      "pointer": "/candidates/313"
     },
-    "no_global_identity_home_interval_science_adoption": true
+    "no_global_identity_home_interval_science_adoption": true,
+    "retained_independently_reopened_positive_role_contexts": [
+     {
+      "url": "https://faculty.fudan.edu.cn/WeiCHEN(chenwei)/zh_CN/zdylm/653111/list/index.htm",
+      "sha256": "330c20f1c0b12815596a19cd864c7c81607615f38de236ecbca89ec50f72169e",
+      "observed": "2026-12-11T17:43:11",
+      "source_name_literal": "Wei CHEN(陈炜)",
+      "role_literal": "教授",
+      "advising_literal": "博士生导师",
+      "department_literal": "信息科学与工程学院",
+      "selected_facet_binding": "UNRESOLVED; not attributed to rival PID"
+     }
+    ]
    }
   },
   {
@@ -43103,7 +43114,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "accepted",
-   "reason": "faculty (ISTBI listing, professor rank) with 9 DBLP records 2016-2026 naming the school",
+   "reason": "Current qualified ISTBI role and doctoral advising; own biomedical-data statistical/AI methods, separately named Huashan双聘教授 not ordinary ISTBI upgrade. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/89/2506-11"
@@ -43252,17 +43263,34 @@
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
     },
-    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)",
+    "qualified_source_role_repair": {
+     "role": "研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://istbi.fudan.edu.cn/info/1774/4610.htm",
+      "sha256": "ad27b46c4d3b0ed9d71f8272718a82fb36db2daedb10258914f3671c56c6f738",
+      "quote": "程炜，博士，研究员，博士生导师",
+      "observed": "2026-12-15T18:30:49"
+     },
+     "literal_original_title": "程炜(研究员)",
+     "no_new_identity_or_science_adoption": true
+    }
    },
    "faculty_evidence": [
     {
+     "name": "Wei Cheng",
      "unit": "ISTBI",
-     "url": "https://istbi.fudan.edu.cn/ry/gdkyry_aszmpysx_/3.htm",
-     "sha256": "ffe055831d44ac7c9d282673b2f79e22b9c96996dcc1530b0782058c8d71dccb",
-     "observed": "20261211",
-     "quote": "程炜(研究员)",
-     "ladder": true,
-     "hand": true
+     "role": "研究员",
+     "quote": "程炜，博士，研究员，博士生导师",
+     "url": "https://istbi.fudan.edu.cn/info/1774/4610.htm",
+     "sha256": "ad27b46c4d3b0ed9d71f8272718a82fb36db2daedb10258914f3671c56c6f738",
+     "observed": "2026-12-15T18:30:49",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -61334,7 +61362,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "census_alias",
-   "reason": "ExactselectedWWW owns bothcurrentprimarypages: literal pre-tenuredProfessorFudan onGoogleSite and ProfessorSII/aswellFudanTrustworthyEmbodiedAI oncurrenttaominer page. Preserve bothsources/qualifiers and unmapped current institutecontext, no historical institute claim. Actual NLP/knowledgeengineering/LLM evaluation/reasoning methods and namedbenchmarks prove computing methods; no foreignrankloan. This exact local source facet alone is resolved; rival/unlinked source facets stay separate.",
+   "reason": "ExactselectedWWW owns bothcurrentprimarypages: literal pre-tenuredProfessorFudan onGoogleSite and ProfessorSII/aswellFudanTrustworthyEmbodiedAI oncurrenttaominer page. Preserve bothsources/qualifiers and unmapped current institutecontext, no historical institute claim. Actual NLP/knowledgeengineering/LLM evaluation/reasoning methods and namedbenchmarks prove computing methods; no foreignrankloan. Independent original author-only replay counts 222 actual author records; the native catalogue count 223 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved. This exact local source facet alone is resolved; rival/unlinked source facets stay separate.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/20/8038-2"
@@ -61343,7 +61371,7 @@
     "local_facet_coverage_provenance_only": true,
     "computing_measurement": {
      "kind": "source_author_reviewed_actual_owned_computing_object_or_method_and_local_proxy",
-     "author_scope_decision": "ExactselectedWWW owns bothcurrentprimarypages: literal pre-tenuredProfessorFudan onGoogleSite and ProfessorSII/aswellFudanTrustworthyEmbodiedAI oncurrenttaominer page. Preserve bothsources/qualifiers and unmapped current institutecontext, no historical institute claim. Actual NLP/knowledgeengineering/LLM evaluation/reasoning methods and namedbenchmarks prove computing methods; no foreignrankloan.",
+     "author_scope_decision": "ExactselectedWWW owns bothcurrentprimarypages: literal pre-tenuredProfessorFudan onGoogleSite and ProfessorSII/aswellFudanTrustworthyEmbodiedAI oncurrenttaominer page. Preserve bothsources/qualifiers and unmapped current institutecontext, no historical institute claim. Actual NLP/knowledgeengineering/LLM evaluation/reasoning methods and namedbenchmarks prove computing methods; no foreignrankloan. Independent original author-only replay counts 222 actual author records; the native catalogue count 223 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved.",
      "sourcefacts": {
       "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/MAIN-PRIMARY-JUN-YUAN-YANG-YIXIN-NATIVE-ROLEPOINT-FACT-PROTOTYPES-UNADMITTED-V2.json.gz",
       "sha256": "c6877ea86243310183ecae06cda0da2c600af74369a5e27298c2cbb033f39b47"
@@ -62236,7 +62264,7 @@
      "affiliation_note"
     ]
    },
-   "reason": "Own named selfEMP AssociateProfessor START2025-05-01, literal IntelligentRobotics/AdvancedManufacturing unmapped. Exactselected7windowrecords satisfy native DBLP minimum and include actual MobileNetV3/dynamic-time-regulation edge-computing load-monitoring method alongside motor engineering. Computing-method indication retained narrowly; no claim all motor studies are algorithm research or sourceinstitution alone settles scope. This exact local source facet alone is resolved; rival/unlinked source facets stay separate.",
+   "reason": "Own named selfEMP AssociateProfessor START2025-05-01 at Fudan, literal IntelligentRobotics/AdvancedManufacturing department unmapped. Exact selected publication author YuWang0284 carries ownORCID0000-0003-2762-2988. Actual April22,2025 arXiv abs and fullPDF name YuWang with FudanSIST/corresponding-author context and explicitly develop an edgeNILM/DTW time-frequency framework, MobileNetV3 comparison and MCU memory/runtime optimization. The paper is separate computing-method evidence, not a faculty backdate, role-unit/home transfer, novelty/sole-authorship or all-motor-work claim. Native7record and strictOA4/24 proxies alone do not settle this; actual primary method body supports the bounded selected facet. This exact local source facet alone is resolved; rival/unlinked source facets stay separate.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/02/5889-284"
@@ -62245,7 +62273,7 @@
     "local_facet_coverage_provenance_only": true,
     "computing_measurement": {
      "kind": "source_author_reviewed_actual_owned_computing_object_or_method_and_local_proxy",
-     "author_scope_decision": "Own named selfEMP AssociateProfessor START2025-05-01, literal IntelligentRobotics/AdvancedManufacturing unmapped. Exactselected7windowrecords satisfy native DBLP minimum and include actual MobileNetV3/dynamic-time-regulation edge-computing load-monitoring method alongside motor engineering. Computing-method indication retained narrowly; no claim all motor studies are algorithm research or sourceinstitution alone settles scope.",
+     "author_scope_decision": "Own named selfEMP AssociateProfessor START2025-05-01 at Fudan, literal IntelligentRobotics/AdvancedManufacturing department unmapped. Exact selected publication author YuWang0284 carries ownORCID0000-0003-2762-2988. Actual April22,2025 arXiv abs and fullPDF name YuWang with FudanSIST/corresponding-author context and explicitly develop an edgeNILM/DTW time-frequency framework, MobileNetV3 comparison and MCU memory/runtime optimization. The paper is separate computing-method evidence, not a faculty backdate, role-unit/home transfer, novelty/sole-authorship or all-motor-work claim. Native7record and strictOA4/24 proxies alone do not settle this; actual primary method body supports the bounded selected facet.",
      "sourcefacts": {
       "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/point-fact-packets/20261215T220256Z/ALL-PROFESSOR-SOURCE-POINT-FACTS-UNADMITTED.json.gz",
       "sha256": "a268e550e55552e0fef7d571c6800a51b9e58bf39460cd87a7ef6cd2873555a5",
@@ -67707,7 +67735,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "accepted",
-   "reason": "faculty (CS listing, professor rank) with 26 DBLP records 2016-2026 naming the school",
+   "reason": "Same source preserves Chinese副教授/职称副教授 and EnglishPre-tenureAssociateProfessor(青年副研究员); conservative research rank with explicit current博士生导师, system-security/privacy methods. No erasure of either literal role. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/34/6503-1"
@@ -67797,26 +67825,34 @@
       }
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "qualified_source_role_repair": {
+     "role": "Pre-tenure Associate Professor (青年副研究员)",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://faculty.fudan.edu.cn/zhouzhe/zh_CN/index.htm",
+      "sha256": "35033dd593b8d9f99e336d332d6690728faa5daed0386ec63ae06478a2ad1867",
+      "quote": "周喆 副教授 博士生导师",
+      "observed": "2026-12-11T17:26:33"
+     },
+     "literal_original_title": "ZHOU Zhe is now a Pre-tenure Associate Professor (青年副研究员) at the School of Computer Science, Fudan University.",
+     "no_new_identity_or_science_adoption": true
     }
    },
    "faculty_evidence": [
     {
+     "name": "Zhe Zhou",
      "unit": "CS",
-     "url": "https://faculty.fudan.edu.cn/zhouzhe/zh_CN/index.htm",
-     "sha256": "35033dd593b8d9f99e336d332d6690728faa5daed0386ec63ae06478a2ad1867",
-     "observed": "20261211",
-     "quote": "周喆 副教授 博士生导师",
-     "ladder": true,
-     "hand": true
-    },
-    {
-     "unit": "CS",
-     "url": "https://faculty.fudan.edu.cn/zhouzhe/zh_CN/index.htm",
-     "sha256": "35033dd593b8d9f99e336d332d6690728faa5daed0386ec63ae06478a2ad1867",
-     "observed": "20261211",
+     "role": "Pre-tenure Associate Professor (青年副研究员)",
      "quote": "ZHOU Zhe is now a Pre-tenure Associate Professor (青年副研究员) at the School of Computer Science, Fudan University.",
-     "ladder": true,
-     "hand": true
+     "url": "https://faculty.fudan.edu.cn/zhouzhe/zh_CN/index.htm",
+     "sha256": "35033dd593b8d9f99e336d332d6690728faa5daed0386ec63ae06478a2ad1867",
+     "observed": "2026-12-11T17:26:33",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -73981,7 +74017,7 @@
    ],
    "source": "openalex_rule",
    "decision": "accepted",
-   "reason": "faculty (ISTBI listing, professor rank); computing-share test passes: 88 of 128 school works DBLP-indexed (share 0.69; 1 OpenAlex author ids)",
+   "reason": "Current qualified ISTBI research role and doctoral advising, explicit own machine learning/computer vision/image-reconstruction methods. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
@@ -74056,17 +74092,34 @@
       }
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "qualified_source_role_repair": {
+     "role": "研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://istbi.fudan.edu.cn/info/1774/4617.htm",
+      "sha256": "20cba414edff6dc2e6ba57232406f47b38f6c4a9eeb270385e0602f85041a7f6",
+      "quote": "单洪明，研究员，博士生导师",
+      "observed": "2026-12-15T18:30:53"
+     },
+     "literal_original_title": "单洪明（研究员）",
+     "no_new_identity_or_science_adoption": true
     }
    },
    "faculty_evidence": [
     {
+     "name": "Hongming Shan",
      "unit": "ISTBI",
-     "url": "https://istbi.fudan.edu.cn/ry/gdkyry_aszmpysx_/3.htm",
-     "sha256": "ffe055831d44ac7c9d282673b2f79e22b9c96996dcc1530b0782058c8d71dccb",
-     "observed": "20261211",
-     "quote": "单洪明（研究员）",
-     "ladder": true,
-     "hand": true
+     "role": "研究员",
+     "quote": "单洪明，研究员，博士生导师",
+     "url": "https://istbi.fudan.edu.cn/info/1774/4617.htm",
+     "sha256": "20cba414edff6dc2e6ba57232406f47b38f6c4a9eeb270385e0602f85041a7f6",
+     "observed": "2026-12-15T18:30:53",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -79309,7 +79362,7 @@
    "aliases": [],
    "source": "openalex_rule",
    "decision": "accepted",
-   "reason": "faculty (IICS listing, professor rank); computing-share test passes: 36 of 45 school works DBLP-indexed (share 0.80; 1 OpenAlex author ids)",
+   "reason": "Exact current academic masters-adviser role, research rank; no PhD/namedstudent/group assertion, no2022advising start or2021page-date loan. Own deep-learning malicious-account methods. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
@@ -79382,17 +79435,47 @@
       }
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "qualified_source_role_repair": {
+     "role": "青年副研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_research_theses",
+     "responsibility_source": {
+      "url": "https://iics.fudan.edu.cn/e9/c1/c33358a453057/page.htm",
+      "sha256": "16aa9b7b54152c4cafbf7fb350a8a2c45e871d2cdd9fbd19fb0ffb377b4d86ce",
+      "quote": "宫庆媛 青年副研究员 硕士生导师",
+      "observed": "2026-12-11T17:21:20"
+     },
+     "literal_original_title": "宫庆媛 青年副研究员 硕士生导师",
+     "no_new_identity_or_science_adoption": true
     }
    },
    "faculty_evidence": [
     {
+     "name": "Qingyuan Gong",
      "unit": "IICS",
+     "role": "青年副研究员",
+     "quote": "宫庆媛 青年副研究员 硕士生导师",
      "url": "https://iics.fudan.edu.cn/e9/c1/c33358a453057/page.htm",
      "sha256": "16aa9b7b54152c4cafbf7fb350a8a2c45e871d2cdd9fbd19fb0ffb377b4d86ce",
-     "observed": "20261211",
-     "quote": "宫庆媛 青年副研究员 硕士生导师",
-     "ladder": true,
-     "hand": true
+     "observed": "2026-12-11T17:21:20",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "academic_research_responsibility": {
+      "format": "fudan_official_named_masters_adviser_current_point_v1",
+      "source_name": "宫庆媛 (Gong, Qingyuan)",
+      "qualified_role": "青年副研究员",
+      "advising_role": "硕士生导师",
+      "unit_name": "智能复杂体系基础理论与关键技术实验室",
+      "point": {
+       "date": "2026",
+       "date_quote": null,
+       "precision": "year",
+       "kind": "observed_current_role"
+      },
+      "research_role_start_context": "2022年起在复旦大学智能复杂体系基础理论与关键技术实验室担任青年副研究员。"
+     }
     }
    ],
    "years_listed": [
@@ -81632,7 +81715,7 @@
    ],
    "source": "openalex_rule",
    "decision": "accepted",
-   "reason": "faculty (SDS listing, professor rank); computing-share test passes: 30 of 40 school works DBLP-indexed (share 0.75; 1 OpenAlex author ids)",
+   "reason": "Literal SDS青年研究员 and owned EnglishTenure-trackProfessor both retained, conservative research rank. Current named PhD-adviser/team recruitment, explicit deep-network efficiency/federated-learning methods. No2016template date/sole-team ownership loan. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
@@ -81706,17 +81789,34 @@
       }
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "qualified_source_role_repair": {
+     "role": "青年研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://weizhonz.github.io/",
+      "sha256": "e9cffc9a4ab580218c0f9a846f0cca0f604534ee90ed1b70eda7c2558f578589",
+      "quote": "Tenure-track Professor, Ph.D. Advisor",
+      "observed": "2026-12-15T18:31:00"
+     },
+     "literal_original_title": "张卫忠 青年研究员",
+     "no_new_identity_or_science_adoption": true
     }
    },
    "faculty_evidence": [
     {
+     "name": "Weizhong Zhang",
      "unit": "SDS",
+     "role": "青年研究员",
+     "quote": "张卫忠 青年研究员",
      "url": "https://sds.fudan.edu.cn/17428/list.htm",
      "sha256": "8056f28cbe4fc7f6b9a74c7456ea40e00daf68078a87fdb7d0585646f827ad95",
-     "observed": "20261211",
-     "quote": "张卫忠 青年研究员",
-     "ladder": true,
-     "hand": true
+     "observed": "2026-12-11T11:57:01",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -82892,7 +82992,7 @@
    ],
    "source": "openalex_rule",
    "decision": "accepted",
-   "reason": "faculty (SME listing, professor rank); computing-share test passes: 27 of 44 school works DBLP-indexed (share 0.61; 2 OpenAlex author ids)",
+   "reason": "Current qualified research role and own doctoral recruitment/advising; EDA algorithms/system artifacts,2024research-role start and2023honor separate, no ordinary-rank upgrade. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
@@ -82997,17 +83097,34 @@
       }
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "qualified_source_role_repair": {
+     "role": "青年研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://sme.fudan.edu.cn/9e/df/c31134a696031/page.htm",
+      "sha256": "c5728c83cc58e17971b9c1e117851e58fd313ec501bcdfb186cf0da628f08a63",
+      "quote": "朱可人 青年研究员 硕士生导师 博士生导师",
+      "observed": "2026-12-11T16:26:44"
+     },
+     "literal_original_title": "副高级 朱可人 青年研究员 硕士生导师 博士生导师",
+     "no_new_identity_or_science_adoption": true
     }
    },
    "faculty_evidence": [
     {
+     "name": "Keren Zhu",
      "unit": "SME",
+     "role": "青年研究员",
+     "quote": "朱可人 青年研究员 硕士生导师 博士生导师",
      "url": "https://sme.fudan.edu.cn/9e/df/c31134a696031/page.htm",
      "sha256": "c5728c83cc58e17971b9c1e117851e58fd313ec501bcdfb186cf0da628f08a63",
-     "observed": "20261211",
-     "quote": "副高级 朱可人 青年研究员 硕士生导师 博士生导师",
-     "ladder": true,
-     "hand": true
+     "observed": "2026-12-11T16:26:44",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -95691,7 +95808,7 @@
    "aliases": [],
    "source": "openalex_rule",
    "decision": "accepted",
-   "reason": "faculty (ISTBI listing, professor rank); computing-share test passes: 14 of 21 school works DBLP-indexed (share 0.67; 2 OpenAlex author ids)",
+   "reason": "Current named qualified research role and doctoral supervision/recruitment; explicit deep-learning medical-image processing and registration optimization.2021arrival separate, no advising interval. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
@@ -95815,17 +95932,34 @@
       }
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "qualified_source_role_repair": {
+     "role": "青年研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://istbi.fudan.edu.cn/info/1774/4616.htm",
+      "sha256": "da1968889255b56a2ad98a77d53a5b28146745be4e06235cdc4d8b1355fe701b",
+      "quote": "博士生导师，青年研究员。",
+      "observed": "2026-12-15T18:30:57"
+     },
+     "literal_original_title": "乔豫川（青年研究员）",
+     "no_new_identity_or_science_adoption": true
     }
    },
    "faculty_evidence": [
     {
+     "name": "Yuchuan Qiao",
      "unit": "ISTBI",
-     "url": "https://istbi.fudan.edu.cn/ry/gdkyry_aszmpysx_/2.htm",
-     "sha256": "04bafc2161de97dddabd77f13461b4fe4467bd3636b184b00eed5107a2333b81",
-     "observed": "20261211",
-     "quote": "乔豫川（青年研究员）",
-     "ladder": true,
-     "hand": true
+     "role": "青年研究员",
+     "quote": "博士生导师，青年研究员。",
+     "url": "https://istbi.fudan.edu.cn/info/1774/4616.htm",
+     "sha256": "da1968889255b56a2ad98a77d53a5b28146745be4e06235cdc4d8b1355fe701b",
+     "observed": "2026-12-15T18:30:57",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -98833,7 +98967,7 @@
    ],
    "source": "openalex_rule",
    "decision": "accepted",
-   "reason": "faculty (IICS listing, professor rank); computing-share test passes: 9 of 25 school works DBLP-indexed (share 0.36; 2 OpenAlex author ids)",
+   "reason": "Current qualified IICS role and explicit PhD advising/recruitment, own deep-learning/NLP/computational-biology model methods.2022research start and2021page header do not backdate advising. Qualified PI only through the exact current academic-advising responsibility; no ordinary-rank upgrade.",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
@@ -98947,17 +99081,34 @@
       }
      ],
      "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "qualified_source_role_repair": {
+     "role": "青年研究员",
+     "appointment_rank": "research",
+     "PI_kind": "advises_phd",
+     "responsibility_source": {
+      "url": "https://iics.fudan.edu.cn/c1/48/c33358a442696/page.htm",
+      "sha256": "44b61492cd3b1e907b718df8045cc763d9aad44dcf4b0d634a1da740bc575734",
+      "quote": "孙思琦 青年研究员 博士生导师",
+      "observed": "2026-12-11T17:21:59"
+     },
+     "literal_original_title": "孙思琦 青年研究员 博士生导师",
+     "no_new_identity_or_science_adoption": true
     }
    },
    "faculty_evidence": [
     {
+     "name": "Siqi Sun",
      "unit": "IICS",
+     "role": "青年研究员",
+     "quote": "孙思琦 青年研究员 博士生导师",
      "url": "https://iics.fudan.edu.cn/c1/48/c33358a442696/page.htm",
      "sha256": "44b61492cd3b1e907b718df8045cc763d9aad44dcf4b0d634a1da740bc575734",
-     "observed": "20261211",
-     "quote": "孙思琦 青年研究员 博士生导师",
-     "ladder": true,
-     "hand": true
+     "observed": "2026-12-11T17:21:59",
+     "ladder": false,
+     "appointment_rank": "research",
+     "source_role_observation_point": "2026",
+     "reviewed_by": "codex-other-independent-20261215"
     }
    ],
    "years_listed": [
@@ -101780,7 +101931,7 @@
     "source_kind": "source_only_named_person_role_point"
    },
    "decision": "accepted",
-   "reason": "Own named selfEMP AssociateProfessor START2025-05-01, literal IntelligentRobotics/AdvancedManufacturing unmapped. Exactselected7windowrecords satisfy native DBLP minimum and include actual MobileNetV3/dynamic-time-regulation edge-computing load-monitoring method alongside motor engineering. Computing-method indication retained narrowly; no claim all motor studies are algorithm research or sourceinstitution alone settles scope. Source-only context; no papers/students/globalidentity/home/calendar admission.",
+   "reason": "Own named selfEMP AssociateProfessor START2025-05-01 at Fudan, literal IntelligentRobotics/AdvancedManufacturing department unmapped. Exact selected publication author YuWang0284 carries ownORCID0000-0003-2762-2988. Actual April22,2025 arXiv abs and fullPDF name YuWang with FudanSIST/corresponding-author context and explicitly develop an edgeNILM/DTW time-frequency framework, MobileNetV3 comparison and MCU memory/runtime optimization. The paper is separate computing-method evidence, not a faculty backdate, role-unit/home transfer, novelty/sole-authorship or all-motor-work claim. Native7record and strictOA4/24 proxies alone do not settle this; actual primary method body supports the bounded selected facet. Source-only context; no papers/students/globalidentity/home/calendar admission.",
    "faculty_evidence": [
     {
      "name": "Yu Wang",
@@ -101824,7 +101975,7 @@
     "physical_source_only": true,
     "computing_measurement": {
      "kind": "source_author_reviewed_actual_owned_computing_object_or_method_and_local_proxy",
-     "author_scope_decision": "Own named selfEMP AssociateProfessor START2025-05-01, literal IntelligentRobotics/AdvancedManufacturing unmapped. Exactselected7windowrecords satisfy native DBLP minimum and include actual MobileNetV3/dynamic-time-regulation edge-computing load-monitoring method alongside motor engineering. Computing-method indication retained narrowly; no claim all motor studies are algorithm research or sourceinstitution alone settles scope.",
+     "author_scope_decision": "Own named selfEMP AssociateProfessor START2025-05-01 at Fudan, literal IntelligentRobotics/AdvancedManufacturing department unmapped. Exact selected publication author YuWang0284 carries ownORCID0000-0003-2762-2988. Actual April22,2025 arXiv abs and fullPDF name YuWang with FudanSIST/corresponding-author context and explicitly develop an edgeNILM/DTW time-frequency framework, MobileNetV3 comparison and MCU memory/runtime optimization. The paper is separate computing-method evidence, not a faculty backdate, role-unit/home transfer, novelty/sole-authorship or all-motor-work claim. Native7record and strictOA4/24 proxies alone do not settle this; actual primary method body supports the bounded selected facet.",
      "sourcefacts": {
       "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/point-fact-packets/20261215T220256Z/ALL-PROFESSOR-SOURCE-POINT-FACTS-UNADMITTED.json.gz",
       "sha256": "a268e550e55552e0fef7d571c6800a51b9e58bf39460cd87a7ef6cd2873555a5",
@@ -102236,7 +102387,7 @@
     "source_kind": "source_only_named_person_role_point"
    },
    "decision": "accepted",
-   "reason": "Own namedPUBLIC current YoungPrincipalInvestigator(AssociateProfessor) atFudan, ordinary associate-professor title literal. OwnEMP PrincipalInvestigator2021-03-01 remains separate context, not ordinary-rank start loan. ExactselectedDBLPoriginals repeatedly develop MRIsegmentation, generative models, calibration, representation and image-retrieval methods. Foreignhonorary/postdoc roles distinct; sourceunit unmapped. Source-only context; no papers/students/globalidentity/home/calendar admission.",
+   "reason": "Own namedPUBLIC current YoungPrincipalInvestigator(AssociateProfessor) atFudan, ordinary associate-professor title literal. OwnEMP PrincipalInvestigator2021-03-01 remains separate context, not ordinary-rank start loan. ExactselectedDBLPoriginals repeatedly develop MRIsegmentation, generative models, calibration, representation and image-retrieval methods. Foreignhonorary/postdoc roles distinct; sourceunit unmapped. Independent original author-only replay counts 95 actual author records; the native catalogue count 96 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved. Source-only context; no papers/students/globalidentity/home/calendar admission.",
    "faculty_evidence": [
     {
      "name": "Shuo Wang",
@@ -102263,7 +102414,7 @@
     "physical_source_only": true,
     "computing_measurement": {
      "kind": "source_author_reviewed_actual_owned_computing_object_or_method_and_local_proxy",
-     "author_scope_decision": "Own namedPUBLIC current YoungPrincipalInvestigator(AssociateProfessor) atFudan, ordinary associate-professor title literal. OwnEMP PrincipalInvestigator2021-03-01 remains separate context, not ordinary-rank start loan. ExactselectedDBLPoriginals repeatedly develop MRIsegmentation, generative models, calibration, representation and image-retrieval methods. Foreignhonorary/postdoc roles distinct; sourceunit unmapped.",
+     "author_scope_decision": "Own namedPUBLIC current YoungPrincipalInvestigator(AssociateProfessor) atFudan, ordinary associate-professor title literal. OwnEMP PrincipalInvestigator2021-03-01 remains separate context, not ordinary-rank start loan. ExactselectedDBLPoriginals repeatedly develop MRIsegmentation, generative models, calibration, representation and image-retrieval methods. Foreignhonorary/postdoc roles distinct; sourceunit unmapped. Independent original author-only replay counts 95 actual author records; the native catalogue count 96 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved.",
      "sourcefacts": {
       "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/FULL703-ACTUAL-SOURCE-FACTS-PRIVATE-NO-DECISIONS.json.gz",
       "sha256": "d0a2c5849506d1ef0c4e953a16394608d15eaa1e55afc348e984a79c00a4b095",
@@ -102730,7 +102881,7 @@
     "source_kind": "source_only_named_person_role_point"
    },
    "decision": "accepted",
-   "reason": "ExactselectedWWW owns bothcurrentprimarypages: literal pre-tenuredProfessorFudan onGoogleSite and ProfessorSII/aswellFudanTrustworthyEmbodiedAI oncurrenttaominer page. Preserve bothsources/qualifiers and unmapped current institutecontext, no historical institute claim. Actual NLP/knowledgeengineering/LLM evaluation/reasoning methods and namedbenchmarks prove computing methods; no foreignrankloan. Source-only context; no papers/students/globalidentity/home/calendar admission.",
+   "reason": "ExactselectedWWW owns bothcurrentprimarypages: literal pre-tenuredProfessorFudan onGoogleSite and ProfessorSII/aswellFudanTrustworthyEmbodiedAI oncurrenttaominer page. Preserve bothsources/qualifiers and unmapped current institutecontext, no historical institute claim. Actual NLP/knowledgeengineering/LLM evaluation/reasoning methods and namedbenchmarks prove computing methods; no foreignrankloan. Independent original author-only replay counts 222 actual author records; the native catalogue count 223 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved. Source-only context; no papers/students/globalidentity/home/calendar admission.",
    "faculty_evidence": [
     {
      "name": "Yixin Cao",
@@ -102768,7 +102919,7 @@
     "physical_source_only": true,
     "computing_measurement": {
      "kind": "source_author_reviewed_actual_owned_computing_object_or_method_and_local_proxy",
-     "author_scope_decision": "ExactselectedWWW owns bothcurrentprimarypages: literal pre-tenuredProfessorFudan onGoogleSite and ProfessorSII/aswellFudanTrustworthyEmbodiedAI oncurrenttaominer page. Preserve bothsources/qualifiers and unmapped current institutecontext, no historical institute claim. Actual NLP/knowledgeengineering/LLM evaluation/reasoning methods and namedbenchmarks prove computing methods; no foreignrankloan.",
+     "author_scope_decision": "ExactselectedWWW owns bothcurrentprimarypages: literal pre-tenuredProfessorFudan onGoogleSite and ProfessorSII/aswellFudanTrustworthyEmbodiedAI oncurrenttaominer page. Preserve bothsources/qualifiers and unmapped current institutecontext, no historical institute claim. Actual NLP/knowledgeengineering/LLM evaluation/reasoning methods and namedbenchmarks prove computing methods; no foreignrankloan. Independent original author-only replay counts 222 actual author records; the native catalogue count 223 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved.",
      "sourcefacts": {
       "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/MAIN-PRIMARY-JUN-YUAN-YANG-YIXIN-NATIVE-ROLEPOINT-FACT-PROTOTYPES-UNADMITTED-V2.json.gz",
       "sha256": "c6877ea86243310183ecae06cda0da2c600af74369a5e27298c2cbb033f39b47"
@@ -102802,7 +102953,7 @@
     "source_kind": "source_only_named_person_role_point"
    },
    "decision": "accepted",
-   "reason": "ExactselectedPID52/323-1→ownnamedPUBLIC literalhomepage and actualprimary currentProfessorFudan header, explicitCScontext and NLP/informationretrieval/agent-trainingframework research. Since2009datesfaculty-affiliation context, not Professorstart. OtherQiZhangsourcefacets remain separate; no globalbibliography merge. Source-only context; no papers/students/globalidentity/home/calendar admission.",
+   "reason": "ExactselectedPID52/323-1→ownnamedPUBLIC literalhomepage and actualprimary currentProfessorFudan header, explicitCScontext and NLP/informationretrieval/agent-trainingframework research. Since2009datesfaculty-affiliation context, not Professorstart. OtherQiZhangsourcefacets remain separate; no globalbibliography merge. Independent original author-only replay counts 489 actual author records; the native catalogue count 491 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved. Source-only context; no papers/students/globalidentity/home/calendar admission.",
    "faculty_evidence": [
     {
      "name": "Qi Zhang",
@@ -102828,7 +102979,7 @@
     "physical_source_only": true,
     "computing_measurement": {
      "kind": "source_author_reviewed_actual_owned_computing_object_or_method_and_local_proxy",
-     "author_scope_decision": "ExactselectedPID52/323-1→ownnamedPUBLIC literalhomepage and actualprimary currentProfessorFudan header, explicitCScontext and NLP/informationretrieval/agent-trainingframework research. Since2009datesfaculty-affiliation context, not Professorstart. OtherQiZhangsourcefacets remain separate; no globalbibliography merge.",
+     "author_scope_decision": "ExactselectedPID52/323-1→ownnamedPUBLIC literalhomepage and actualprimary currentProfessorFudan header, explicitCScontext and NLP/informationretrieval/agent-trainingframework research. Since2009datesfaculty-affiliation context, not Professorstart. OtherQiZhangsourcefacets remain separate; no globalbibliography merge. Independent original author-only replay counts 489 actual author records; the native catalogue count 491 also includes editor credits. Both remain above5; native source metadata and scientific counts are preserved.",
      "sourcefacts": {
       "path": "/n/fs/resemble/homogenizing-science/scratch/stage23-all-20261215/other-independent/full703-primary/owned-phase5-disjoint/COMPLETE-OWNED-PROFILE-ORIGINAL-FACTS-NO-DECISIONS.json.gz",
       "sha256": "9f69023f476cf039ea7771273fd95d0eebe1d20cb4dd73f17073de9a802498f1",
@@ -103026,6 +103177,73 @@
     "source_window_unresolved": true,
     "legacy_physical_context_unchanged": true
    }
+  },
+  {
+   "name": "Chen Jiang",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "source_id": "source-record:0d2d8bb1b6168d07be48e76d430fb20cef51f2937dbe61443d78d815a86721e3",
+   "source_record": {
+    "name": "Chen Jiang",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "MATH",
+    "source_url": "https://math.fudan.edu.cn/a1/50/c30607a500048/page.htm",
+    "source_sha256": "cce4dd1436d6dfed257062b6331c37f874b73621ad0097ab772063e050bf4fa0",
+    "source_kind": "actual_named_math_faculty_with_unresolved_computing_scope",
+    "collection_person_id": "fudan_fac_chen-jiang"
+   },
+   "decision": "excluded_unresolved",
+   "reason_code": "computing_scope_unresolved",
+   "reason": "Actual individually named MATH professor 江辰/Jiang,Chen retains the ordinary long-term Professor/doctoral-adviser source and genuine2026 faculty observation. His literal owned home describes algebraic and birational geometry; no actual source here proves computing as object or method. The selected Nano PID and earlier name-pooled OpenAlex entities cannot supply that missing scope. This is an unresolved computing source facet, not a claim that the professor does no computing research, not a denial of ordinary rank or a scientific removal.",
+   "faculty_evidence": [
+    {
+     "unit": "MATH",
+     "url": "https://math.fudan.edu.cn/a1/50/c30607a500048/page.htm",
+     "sha256": "cce4dd1436d6dfed257062b6331c37f874b73621ad0097ab772063e050bf4fa0",
+     "observed": "20261211",
+     "quote": "江辰（双聘） 英文名：Jiang, Chen",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "MATH",
+     "url": "https://math.fudan.edu.cn/a1/50/c30607a500048/page.htm",
+     "sha256": "cce4dd1436d6dfed257062b6331c37f874b73621ad0097ab772063e050bf4fa0",
+     "observed": "20261211",
+     "quote": "职称：长聘教授（博士生导师）",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "MATH"
+   ],
+   "sources_tried": [
+    {
+     "url": "https://math.fudan.edu.cn/a1/50/c30607a500048/page.htm",
+     "sha256": "cce4dd1436d6dfed257062b6331c37f874b73621ad0097ab772063e050bf4fa0",
+     "observed": "2026-12-11T17:25:12",
+     "kind": "actual_named_math_faculty_profile"
+    },
+    {
+     "url": "https://chenjiangfudan.github.io/home/index.html",
+     "sha256": "e495ee4fa81ab72f9dca656acbc801c93f1d7cab7ac1cec141bcfc3b426e01b7",
+     "observed": "2026-12-15T18:43:06",
+     "kind": "literal_profile_link_to_own_math_home"
+    }
+   ],
+   "cs_basis": {
+    "dblp": [],
+    "orcid": [],
+    "openalex": [],
+    "physical_source_context_only": true
+   },
+   "reviewed_by": "codex-stage23-all-20261215",
+   "reviewed_on": "2026-12-15"
   }
  ],
  "source_class_author": "codex-other-independent-20261215",
