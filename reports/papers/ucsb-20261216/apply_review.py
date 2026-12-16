@@ -15,6 +15,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 import atlas_paths as P
+from pihier.periods import _override_period_id
 
 
 def main():
@@ -156,6 +157,9 @@ def main():
     review = dict(school='ucsb', decisions=decisions,
                   held={'Murphy Niu': murphy['why_mixed_openalex'],
                         'Teofilo F. Gonzalez': 'Single-work proposal awaits independent own-record corroboration.'})
+    for name, entry in sec.items():
+        for appointment in entry.get('periods') or []:
+            appointment.setdefault('id', _override_period_id(name, appointment))
     P.data_w('openalex-identity-review.json', 'ucsb').write_text(json.dumps(review, ensure_ascii=False, indent=1) + '\n')
     sec_path.write_text(json.dumps(sec, ensure_ascii=False, indent=1) + '\n')
     print(json.dumps(dict(reviewed_openalex_people=len(decisions), explicit_periods=6,

@@ -11,6 +11,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 import atlas_paths as P
+from pihier.periods import _override_period_id
 
 
 def main():
@@ -102,6 +103,9 @@ def main():
     gonzalez['why_mixed_openalex'] = 'The provider labels the authorship Teofilo F. Gonzalez but assigns an ORCID whose own public record names Tomas Francisco Acuña Gonzalez. Do not inherit that ORCID or bind the global cluster. Books and editorial roles still need their ordinary work-level and genre checks.'
     gonzalez['identity_evidence'] = [mismatch]
     review['held']['Teofilo F. Gonzalez'] = gonzalez['why_mixed_openalex']
+    for name, entry in sec.items():
+        for appointment in entry.get('periods') or []:
+            appointment.setdefault('id', _override_period_id(name, appointment))
     for name, value in [('census-overrides-school.json', sec), ('openalex-identity-review.json', review)]:
         if '--stage-only' in sys.argv:
             target = P.data(name, 'ucsb', root=Path.cwd(), layout='split')
