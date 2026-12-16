@@ -1,0 +1,807 @@
+{
+  "reviewer": "codex-stage3-remainder-20261215",
+  "source_worker": "codex-tum-stage3-author-20261215",
+  "seed": "cohort-stage3-tum-websites-20261205-r2",
+  "sample_hash": "0f1c4be499824e3d",
+  "read_at": "2026-12-16T06:52:52.150407+00:00",
+  "reviewed": [
+    {
+      "name": "Alexander Pretschner",
+      "verdict": "pass",
+      "evidence": "https://www22.in.tum.de/pretschner/; rawSHA256 173783d86dafe9a7083a858a38edf7782c8b4bb055d7d6698ea7493d64bea9e4; actualfetched_at 2026-12-04T22:05:44+00:00; Actual redirected SSE chair homepage names Prof. Dr. Alexander Pretschner in its TUM chair footer and describes its own software-engineering research; other named professors remain visible, no sole-owner claim.",
+      "source_binding": {
+        "url": "https://www22.in.tum.de/pretschner/",
+        "final_url": "https://www.cs.cit.tum.de/sse/startseite/",
+        "capture_url": null,
+        "fetched_at": "2026-12-04T22:05:44+00:00",
+        "status": 200,
+        "sha256": "173783d86dafe9a7083a858a38edf7782c8b4bb055d7d6698ea7493d64bea9e4"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Alfons Kemper",
+      "verdict": "pass",
+      "evidence": "https://db.in.tum.de/~kemper/index.shtml?lang=de; rawSHA256 504adb28e5922db5e8259d9dd38607c80ce76b3bd4c82398e73939a3d86162f0; actualfetched_at 2026-12-06T12:41:51; Actual personal tilde page contains Prof. Alfons Kemper, TUM address, own research/publications/CV. Preserve October2025emeritus and March2027future honorary-chair wording; personal-path purpose remains PIhomepage.",
+      "source_binding": {
+        "url": "https://db.in.tum.de/~kemper/index.shtml?lang=de",
+        "final_url": "https://db.in.tum.de/~kemper/index.shtml?lang=de",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:41:51",
+        "status": 200,
+        "sha256": "504adb28e5922db5e8259d9dd38607c80ce76b3bd4c82398e73939a3d86162f0"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Andreas Herkersdorf",
+      "verdict": "pass",
+      "evidence": "https://www.ce.cit.tum.de/en/lis/home/; rawSHA256 ce7932474729d724f80040e90deee139ee67fddd131dc4984c9a5cd77276ba8e; actualfetched_at 2026-12-06T12:06:32; Actual Integrated Systems chair page names Andreas Herkersdorf in management, signs his own welcome and gives his TUM chair contact; dedicated lab/chair homepage.",
+      "source_binding": {
+        "url": "https://www.ce.cit.tum.de/en/lis/home/",
+        "final_url": "https://www.ce.cit.tum.de/en/lis/home/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:06:32",
+        "status": 200,
+        "sha256": "ce7932474729d724f80040e90deee139ee67fddd131dc4984c9a5cd77276ba8e"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Arndt Bode",
+      "verdict": "pass",
+      "evidence": "https://www.in.tum.de/caps/mitarbeiter/bode/; rawSHA256 b16505e485f2823b1d7e34dcaed6a68e77e45419d3945993bfa879a9a712a966; actualfetched_at 2026-12-06T12:42:10; Actual2022 archived named-person page has Bode own CV/awards/publication links. Shared ProfSchulz chair chrome is not Bode own group; pi_homepage is correct.",
+      "source_binding": {
+        "url": "https://www.in.tum.de/caps/mitarbeiter/bode/",
+        "final_url": "https://web.archive.org/web/20220124070029id_/https://www.in.tum.de/caps/mitarbeiter/bode/",
+        "capture_url": "https://web.archive.org/web/20220124070029id_/https://www.in.tum.de/caps/mitarbeiter/bode/",
+        "fetched_at": "2026-12-06T12:42:10",
+        "status": 200,
+        "sha256": "b16505e485f2823b1d7e34dcaed6a68e77e45419d3945993bfa879a9a712a966"
+      },
+      "fixed": false
+    },
+    {
+      "name": "August-Wilhelm Scheer",
+      "verdict": "pass",
+      "evidence": "https://www.august-wilhelm-scheer.com/vita; rawSHA256 7ee63b86e3117b786e2bba96f791a0f34df4dc498472a44225fc6c9087531732; actualfetched_at 2026-12-06T13:49:47; Actual named own vita recounts academic/business career and literal2011TUM honorary-professorship distinction. Own substantive biography, not an institutional staff card; no ordinary/currentTUMlab role inferred.",
+      "source_binding": {
+        "url": "https://www.august-wilhelm-scheer.com/vita",
+        "final_url": "https://www.august-wilhelm-scheer.com/vita",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T13:49:47",
+        "status": 200,
+        "sha256": "7ee63b86e3117b786e2bba96f791a0f34df4dc498472a44225fc6c9087531732"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Barbara Wohlmuth",
+      "verdict": "pass",
+      "evidence": "http://www-m2.ma.tum.de/bin/view/Allgemeines/; rawSHA256 0c23213c5b565dd3b0fe644e25f538ee77f6f5b3f38d763ecb678b7b663ff554; actualfetched_at 2026-12-06T14:53:13; Actual2022 archived Numerical Mathematics M2 chair root names BarbaraWohlmuth alongside Callies/Ullmann and TUM. Shared named chair website is genuine, no exclusive or current2026roster assertion.",
+      "source_binding": {
+        "url": "http://www-m2.ma.tum.de/bin/view/Allgemeines/",
+        "final_url": "https://web.archive.org/web/20221202223344id_/http://www-m2.ma.tum.de/bin/view/Allgemeines/",
+        "capture_url": "https://web.archive.org/web/20221202223344id_/http://www-m2.ma.tum.de/bin/view/Allgemeines/",
+        "fetched_at": "2026-12-06T14:53:13",
+        "status": 200,
+        "sha256": "0c23213c5b565dd3b0fe644e25f538ee77f6f5b3f38d763ecb678b7b663ff554"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Berthold Bäuml",
+      "verdict": "pass",
+      "evidence": "https://aidx-lab.org/; rawSHA256 3776e1a0a0d9a7fe6917fe39c5ed5bbad47caa8bcacb5dcb45fc2e48512716d4; actualfetched_at 2026-12-06T12:26:26; Actual AIDX lab explicitly states jointTUM/DLR lab and names ProfBertholdBäuml; lab_site with joint-institution scope retained.",
+      "source_binding": {
+        "url": "https://aidx-lab.org/",
+        "final_url": "https://aidx-lab.org/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:26:26",
+        "status": 200,
+        "sha256": "3776e1a0a0d9a7fe6917fe39c5ed5bbad47caa8bcacb5dcb45fc2e48512716d4"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Chunyang Chen",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/seai/homepage/; rawSHA256 e7f1fb75aed0475e00cd83d5767168dcfe0e4cd8ed1b95b9d4ffd707392bd1dc; actualfetched_at 2026-12-06T12:06:45; Actual SEAI chair homepage names ChunyangChen in own team and ProfDrChen leadership, own SE/AI research and TUM header; lab_site supported.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/seai/homepage/",
+        "final_url": "https://www.cs.cit.tum.de/seai/homepage/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:06:45",
+        "status": 200,
+        "sha256": "e7f1fb75aed0475e00cd83d5767168dcfe0e4cd8ed1b95b9d4ffd707392bd1dc"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Claudia Eckert",
+      "verdict": "pass",
+      "evidence": "https://www.sec.in.tum.de/i20/; rawSHA256 7f05c7c9383aa2e405555a3dc92a60d0c1b1ea52efc4861fb4cc1c31b9b9349d; actualfetched_at 2026-12-16T05:41:54+00:00; Actual 2025-12-13 archived IT Security chair body explicitly names Eckert head; preserve historical source and later Boenisch succession.",
+      "source_binding": {
+        "url": "https://www.sec.in.tum.de/i20/",
+        "final_url": "https://web.archive.org/web/20251213032435id_/https://www.sec.in.tum.de/i20/",
+        "capture_url": "https://web.archive.org/web/20251213032435id_/https://www.sec.in.tum.de/i20/",
+        "fetched_at": "2026-12-16T05:41:54+00:00",
+        "status": 200,
+        "sha256": "7f05c7c9383aa2e405555a3dc92a60d0c1b1ea52efc4861fb4cc1c31b9b9349d"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Daniel Rückert",
+      "verdict": "pass",
+      "evidence": "https://aim-lab.io/; rawSHA256 f7a384d4f962ed8c0e900eb03392bf45bb545427e16f8650ad6e760e77b6ad5e; actualfetched_at 2026-12-06T12:04:08; AIM own lab body names Daniel Rückert Chair, TUM research and team. Dedicated lab purpose.",
+      "source_binding": {
+        "url": "https://aim-lab.io/",
+        "final_url": "https://aim-lab.io/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:04:08",
+        "status": 200,
+        "sha256": "f7a384d4f962ed8c0e900eb03392bf45bb545427e16f8650ad6e760e77b6ad5e"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Darius Burschka",
+      "verdict": "pass",
+      "evidence": "https://mvp.in.tum.de/group/group.html; rawSHA256 1483d3d52c744dc690d666a9cd4cb6f8c4e6260e7d7e9326ff69f3e5f2c20f0f; actualfetched_at 2026-12-04T18:45:37; Actual raw shell title identifies MVP group, not PI text. Independently reloaded official TUM chair roster81426f1a... naming Machine Vision and Perception (Prof. Darius Burschka) with literal mvp.in.tum.de root, and own official profile58cc133c... with literal ce.cit.tum.de/mvp. Separately hash-verified typed rendered DOM8604b3e9... explicitly names Darius Burschka under Professors and separates PhD students/alumni. DOM is supplemental, not raw HTTP. Composite ownership and group purpose supported.",
+      "source_binding": [
+        {
+          "url": "https://mvp.in.tum.de/group/group.html",
+          "final_url": "https://mvp.in.tum.de/group/group.html",
+          "capture_url": null,
+          "fetched_at": "2026-12-04T18:45:37",
+          "status": 200,
+          "sha256": "1483d3d52c744dc690d666a9cd4cb6f8c4e6260e7d7e9326ff69f3e5f2c20f0f"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Elisabeth Ullmann",
+      "verdict": "pass",
+      "evidence": "https://www.math.cit.tum.de/math/forschung/gruppen/scientific-computing-uncertainty-quantification/; rawSHA256 f028b1201234047f2624e653500959dd98de982e72414c4525d22c7b4aa94e50; actualfetched_at 2026-12-06T12:06:54; Own SCUQ group content says group of Prof. Ullmann, own research and People link; dedicated group rather than department chrome.",
+      "source_binding": {
+        "url": "https://www.math.cit.tum.de/math/forschung/gruppen/scientific-computing-uncertainty-quantification/",
+        "final_url": "https://www.math.cit.tum.de/math/forschung/gruppen/scientific-computing-uncertainty-quantification/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:06:54",
+        "status": 200,
+        "sha256": "f028b1201234047f2624e653500959dd98de982e72414c4525d22c7b4aa94e50"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Felix Brandt",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/en/dss/home/; rawSHA256 a554cd4f25b456e7f681f0cbf9e588e90e9a4229bbbeaa1a2775f4f79a16278c; actualfetched_at 2026-12-06T12:07:05; DSS own unit lists Brandt alongside head Bichler and Etesami, own research and members. Shared group, no exclusive leadership implied.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/en/dss/home/",
+        "final_url": "https://www.cs.cit.tum.de/en/dss/home/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:07:05",
+        "status": 200,
+        "sha256": "a554cd4f25b456e7f681f0cbf9e588e90e9a4229bbbeaa1a2775f4f79a16278c"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Felix Dietrich",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/en/scml/people/; rawSHA256 d28996165da14c7cbc011ce950558edb8068d5f83bf3b6967a17a4c62c01d499; actualfetched_at 2026-12-06T12:04:28; Physics-enhanced ML group labels Felix Dietrich Group leader and separates current, external and alumni members. Lab purpose with qualifiers preserved.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/en/scml/people/",
+        "final_url": "https://www.cs.cit.tum.de/en/scml/people/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:04:28",
+        "status": 200,
+        "sha256": "d28996165da14c7cbc011ce950558edb8068d5f83bf3b6967a17a4c62c01d499"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Felix Krahmer",
+      "verdict": "pass",
+      "evidence": "https://www-m15.ma.tum.de/Allgemeines/FelixKrahmer; rawSHA256 f783396cbb703c8a756a168f63c9fc5e4f9a7f8be1cedeb1eca002a909a449be; actualfetched_at 2026-12-06T13:12:02; Actual 2023 archived named Felix Krahmer leaf has own position, CV/publications and thesis topics; personal-page purpose despite research-group recruitment.",
+      "source_binding": {
+        "url": "https://www-m15.ma.tum.de/Allgemeines/FelixKrahmer",
+        "final_url": "https://web.archive.org/web/20230128103002id_/https://www-m15.ma.tum.de/Allgemeines/FelixKrahmer",
+        "capture_url": "https://web.archive.org/web/20230128103002id_/https://www-m15.ma.tum.de/Allgemeines/FelixKrahmer",
+        "fetched_at": "2026-12-06T13:12:02",
+        "status": 200,
+        "sha256": "f783396cbb703c8a756a168f63c9fc5e4f9a7f8be1cedeb1eca002a909a449be"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Franz Kreupl",
+      "verdict": "pass",
+      "evidence": "https://www.ee.cit.tum.de/hes/people/cv-of-prof-dr-franz-kreupl/; rawSHA256 1d136b5fd2909f7647a142b0d99105e090e894325c43ce5087737ec3d453e30c; actualfetched_at 2026-12-06T14:49:09; Named CV leaf gives Franz Kreupl own substantive career/research and TUM role; shared chair navigation does not make selected leaf a group page.",
+      "source_binding": {
+        "url": "https://www.ee.cit.tum.de/hes/people/cv-of-prof-dr-franz-kreupl/",
+        "final_url": "https://www.ee.cit.tum.de/hes/people/cv-of-prof-dr-franz-kreupl/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T14:49:09",
+        "status": 200,
+        "sha256": "1d136b5fd2909f7647a142b0d99105e090e894325c43ce5087737ec3d453e30c"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Gerhard Kramer",
+      "verdict": "pass",
+      "evidence": "https://www.ce.cit.tum.de/lnt/startseite/; rawSHA256 3ab7343c0a330678bd77af719dc263f05d98f7e0fe28aa424877854d9ee1dbc0; actualfetched_at 2026-12-06T14:50:42; LNT own body explicitly describes Gerhard Kramers Gruppe and names Hanik/Wachter-Zeh alongside him; shared named research unit, no sole ownership.",
+      "source_binding": {
+        "url": "https://www.ce.cit.tum.de/lnt/startseite/",
+        "final_url": "https://www.ce.cit.tum.de/lnt/startseite/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T14:50:42",
+        "status": 200,
+        "sha256": "3ab7343c0a330678bd77af719dc263f05d98f7e0fe28aa424877854d9ee1dbc0"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Gregor Kemper",
+      "verdict": "pass",
+      "evidence": "https://www.math.cit.tum.de/en/algebra/home/; rawSHA256 51c413e8891334797285d5ccee26453a3822f274b79321bdb1dc16a29ea87094; actualfetched_at 2026-12-06T12:04:43; Algebra group body lists Gregor Kemper as Algorithmische Algebra professor among other named professors; own shared research-group source.",
+      "source_binding": {
+        "url": "https://www.math.cit.tum.de/en/algebra/home/",
+        "final_url": "https://www.math.cit.tum.de/en/algebra/home/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:04:43",
+        "status": 200,
+        "sha256": "51c413e8891334797285d5ccee26453a3822f274b79321bdb1dc16a29ea87094"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Gudrun Johanna Klinker",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/far/startseite/; rawSHA256 f3304e5840c1efd58e9aa8ceaca18a254c17354acdc77314db3b2373cef16030; actualfetched_at 2026-12-06T12:31:10; FAR own research group content explicitly Prof Gudrun Klinker, own AR research/projects and member link; lab purpose.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/far/startseite/",
+        "final_url": "https://www.cs.cit.tum.de/far/startseite/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:31:10",
+        "status": 200,
+        "sha256": "f3304e5840c1efd58e9aa8ceaca18a254c17354acdc77314db3b2373cef16030"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Hans-Arno Jacobsen",
+      "verdict": "pass",
+      "evidence": "http://www.i13.in.tum.de/index.php?id=17; rawSHA256 3ccf229d83934d491f6cd15a60247bd8ed25febbb233bcc465c81e6f1b40d92b; actualfetched_at 2026-12-06T12:44:41; Actual 2019 named Hans-Arno Jacobsen leaf contains own research bio and TUM role; personal page under shared chair chrome.",
+      "source_binding": {
+        "url": "http://www.i13.in.tum.de/index.php?id=17",
+        "final_url": "https://web.archive.org/web/20191212141121id_/http://www.i13.in.tum.de/index.php?id=17",
+        "capture_url": "https://web.archive.org/web/20191212141121id_/http://www.i13.in.tum.de/index.php?id=17",
+        "fetched_at": "2026-12-06T12:44:41",
+        "status": 200,
+        "sha256": "3ccf229d83934d491f6cd15a60247bd8ed25febbb233bcc465c81e6f1b40d92b"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Helmut Seidl",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/pl/startseite/; rawSHA256 5bed39f88d3697ca8d225dc08dd4c5dc7da078146cfded286d996d33bdfb37f8; actualfetched_at 2026-12-06T12:07:38; PL own chair body lists Helmut Seidl with own staff/research and signed chair footer. Dedicated lab/chair root.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/pl/startseite/",
+        "final_url": "https://www.cs.cit.tum.de/pl/startseite/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:07:38",
+        "status": 200,
+        "sha256": "5bed39f88d3697ca8d225dc08dd4c5dc7da078146cfded286d996d33bdfb37f8"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Holger Boche",
+      "verdict": "pass",
+      "evidence": "https://www.ce.cit.tum.de/lti/startseite/; rawSHA256 35e467c506a5930115edc3c907bb17922574f4bdba238ba0bd13069bc6fb4d6a; actualfetched_at 2026-12-06T12:04:51; LTI own chair body and footer name Holger Boche, separate guest professors/current members/alumni. Lab purpose.",
+      "source_binding": {
+        "url": "https://www.ce.cit.tum.de/lti/startseite/",
+        "final_url": "https://www.ce.cit.tum.de/lti/startseite/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:04:51",
+        "status": 200,
+        "sha256": "35e467c506a5930115edc3c907bb17922574f4bdba238ba0bd13069bc6fb4d6a"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Jan Křetínský",
+      "verdict": "pass",
+      "evidence": "https://www7.in.tum.de/~kretinsk/; rawSHA256 6096f34b1d3ca6cf0dd990ff0ead2a78e48e5f0dc4507a3bd7b7146c9af8a757; actualfetched_at 2026-12-06T12:52:44; Actual 2026 archived own tilde homepage names Jan Kretinsky; explicitly current Masaryk full professor and also TUM affiliated professor, with own research. Preserve both roles.",
+      "source_binding": {
+        "url": "https://www7.in.tum.de/~kretinsk/",
+        "final_url": "https://web.archive.org/web/20260207214732id_/https://www7.in.tum.de/~kretinsk/",
+        "capture_url": "https://web.archive.org/web/20260207214732id_/https://www7.in.tum.de/~kretinsk/",
+        "fetched_at": "2026-12-06T12:52:44",
+        "status": 200,
+        "sha256": "6096f34b1d3ca6cf0dd990ff0ead2a78e48e5f0dc4507a3bd7b7146c9af8a757"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Jens Großklags",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/en/ct/home/; rawSHA256 ed41dbf328b89b67c95139ddc46815971832b5e7501830809125eccac5024661; actualfetched_at 2026-12-06T12:07:56; Cyber Trust own chair body explicitly led by Jens Grossklags, with own research and members. Lab purpose.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/en/ct/home/",
+        "final_url": "https://www.cs.cit.tum.de/en/ct/home/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:07:56",
+        "status": 200,
+        "sha256": "ed41dbf328b89b67c95139ddc46815971832b5e7501830809125eccac5024661"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Johanna Pirker",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/en/ndx/home/; rawSHA256 91fbbc1a812cb821ee42b93244c0e7bd69a53156427741c76bb30db215650754; actualfetched_at 2026-12-06T12:05:00; NDX own chair page names Johanna Pirker in chair footer and team context, own VR/AR/gaming research; guests remain separate.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/en/ndx/home/",
+        "final_url": "https://www.cs.cit.tum.de/en/ndx/home/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:05:00",
+        "status": 200,
+        "sha256": "91fbbc1a812cb821ee42b93244c0e7bd69a53156427741c76bb30db215650754"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Josef Weidendorfer",
+      "verdict": "pass",
+      "evidence": "http://www.lrr.in.tum.de/en/~weidendo/; rawSHA256 1259d02e5f0b2c79f0a52aed72adf600a2dde8f0d77e4234b9465b67c4c289f7; actualfetched_at 2026-12-06T12:54:02; Actual 2018 own tilde page names Josef Weidendorfer, substantive CV and research; explicitly LRZ senior HPC scientist and TUM private lecturer. Personal-page purpose and both roles preserved.",
+      "source_binding": {
+        "url": "http://www.lrr.in.tum.de/en/~weidendo/",
+        "final_url": "https://web.archive.org/web/20180529163626id_/http://www.lrr.in.tum.de/en/~weidendo/",
+        "capture_url": "https://web.archive.org/web/20180529163626id_/http://www.lrr.in.tum.de/en/~weidendo/",
+        "fetched_at": "2026-12-06T12:54:02",
+        "status": 200,
+        "sha256": "1259d02e5f0b2c79f0a52aed72adf600a2dde8f0d77e4234b9465b67c4c289f7"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Jürgen Richter-Gebert",
+      "verdict": "pass",
+      "evidence": "https://www.math.cit.tum.de/math/forschung/gruppen/geometrie-und-topologie/geometrie-und-visualisierung/; rawSHA256 8dcf383862902961502432d411b85557f185acaf5d7f4b013619a37281d6bef7; actualfetched_at 2026-12-06T12:05:09; Geometry and Visualization own group content lists Jurgen Richter-Gebert and Gerd Fischer as professors, separates scientific staff and former members. Shared group purpose.",
+      "source_binding": {
+        "url": "https://www.math.cit.tum.de/math/forschung/gruppen/geometrie-und-topologie/geometrie-und-visualisierung/",
+        "final_url": "https://www.math.cit.tum.de/math/forschung/gruppen/geometrie-und-topologie/geometrie-und-visualisierung/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:05:09",
+        "status": 200,
+        "sha256": "8dcf383862902961502432d411b85557f185acaf5d7f4b013619a37281d6bef7"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Majid Khadiv",
+      "verdict": "pass",
+      "evidence": "https://www.ce.cit.tum.de/en/aipd/home/; rawSHA256 38855b063c88add4b5325b9c6fde879671a08cf6f2f81d69a26713af09b3ab92; actualfetched_at 2026-12-06T12:08:19; ATARI/AIPD own lab root names Majid Khadiv in footer and member list, own robotics research and publication/member links.",
+      "source_binding": {
+        "url": "https://www.ce.cit.tum.de/en/aipd/home/",
+        "final_url": "https://www.ce.cit.tum.de/en/aipd/home/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:08:19",
+        "status": 200,
+        "sha256": "38855b063c88add4b5325b9c6fde879671a08cf6f2f81d69a26713af09b3ab92"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Markus Götz",
+      "verdict": "pass",
+      "evidence": "https://www.professoren.tum.de/goetz-markus rawSHA256 3501aa43018ac8f3db8bd9912dccef30c2c05b6687397f108b119c045661eafa fetched_at 2026-12-04T19:05:39; https://www.scc.kit.edu/personen/11452.php rawSHA256 6cb515f7f83bf9864ba1701bd2d19e5389c41d2ce589c7ee1a62d3525f12dc57 fetched_at 2026-12-06T13:35:25; https://markus-goetz.github.io/files/cv.pdf rawSHA256 e358f1012b98b0c5b271acd1553d80f520d482de043d54cce6c676da992ecbe5 fetched_at 2026-12-16T05:49:43+00:00; Read actual TUM professor card3501aa43... with literal CV PDF link and KIT staff source6cb515f7... . Independently reloaded/hash-verified literal CV e358f101...: own Markus Gotz, KIT/Helmholtz work and supervision, all72HTTP annotations publications/projects/code, no own-homepage URI. PDF is a document, not eligible website. Bounded recorded sources establish no eligible own TUM site; no guessed GitHub host or global absence inference.",
+      "source_binding": [
+        {
+          "url": "https://www.professoren.tum.de/goetz-markus",
+          "sha256": "3501aa43018ac8f3db8bd9912dccef30c2c05b6687397f108b119c045661eafa",
+          "quote": "sowie ab 09/2026",
+          "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+          "source_table": "live",
+          "fetched_at": "2026-12-04T19:05:39",
+          "source_status": 200,
+          "capture_url": null
+        },
+        {
+          "url": "https://www.scc.kit.edu/personen/11452.php",
+          "sha256": "6cb515f7f83bf9864ba1701bd2d19e5389c41d2ce589c7ee1a62d3525f12dc57",
+          "quote": "Dr. Markus Götz Gruppenleiter Helmholtz AI Consultants Energy",
+          "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+          "source_table": "live",
+          "fetched_at": "2026-12-06T13:35:25",
+          "source_status": 200,
+          "capture_url": null
+        },
+        {
+          "url": "https://markus-goetz.github.io/files/cv.pdf",
+          "sha256": "e358f1012b98b0c5b271acd1553d80f520d482de043d54cce6c676da992ecbe5",
+          "quote": "Dr. Markus Götz",
+          "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+          "source_table": "captures",
+          "fetched_at": "2026-12-16T05:49:43+00:00",
+          "source_status": 200,
+          "capture_url": null
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Michael Bader",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/sccs/personen/univ-prof-dr-michael-bader/; rawSHA256 3fe7eadc73897ef480999c9815f8676be88533f04e589a44c8aaa6897365d6f9; actualfetched_at 2026-12-06T12:05:39; Named Michael Bader leaf gives own extended research/projects/publications/TUM role. Personal-page purpose despite shared SCCS navigation.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/sccs/personen/univ-prof-dr-michael-bader/",
+        "final_url": "https://www.cs.cit.tum.de/sccs/personen/univ-prof-dr-michael-bader/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:05:39",
+        "status": 200,
+        "sha256": "3fe7eadc73897ef480999c9815f8676be88533f04e589a44c8aaa6897365d6f9"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Michael Luttenberger",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/cs/forschung/professuren/hnea/; rawSHA256 4d539d6cf7b50aa2469e263991056496d40c610f9e9d4dbc424c4da26d22f8a5; actualfetched_at 2026-12-06T13:11:17; Actual 2024 Efficient Algorithms professorship root explicitly headed on interim basis by Michael Luttenberger at TUM Heilbronn; preserve interim/historical qualification, lab purpose.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/cs/forschung/professuren/hnea/",
+        "final_url": "https://web.archive.org/web/20240314112351id_/https://www.cs.cit.tum.de/cs/forschung/professuren/hnea/",
+        "capture_url": "https://web.archive.org/web/20240314112351id_/https://www.cs.cit.tum.de/cs/forschung/professuren/hnea/",
+        "fetched_at": "2026-12-06T13:11:17",
+        "status": 200,
+        "sha256": "4d539d6cf7b50aa2469e263991056496d40c610f9e9d4dbc424c4da26d22f8a5"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Nassir Navab",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/camp/start/; rawSHA256 9515cc65a173376a2fc1bc40bb11580d87173659868d6e2bf491fc101a40e23b; actualfetched_at 2026-12-06T12:08:41; CAMP own chair body explicitly names Nassir Navab Director, own research/labs/members; dedicated group source.",
+      "source_binding": {
+        "url": "https://www.cs.cit.tum.de/camp/start/",
+        "final_url": "https://www.cs.cit.tum.de/camp/start/",
+        "capture_url": null,
+        "fetched_at": "2026-12-06T12:08:41",
+        "status": 200,
+        "sha256": "9515cc65a173376a2fc1bc40bb11580d87173659868d6e2bf491fc101a40e23b"
+      },
+      "fixed": false
+    },
+    {
+      "name": "Niki Kilbertus",
+      "verdict": "pass",
+      "evidence": "https://sites.google.com/view/nikikilbertus; rawSHA256 9d16305cad927ea44f0ef4058ef654699283b428bf48f1f2429e4a192aeb6428; actualfetched_at 2026-12-06T14:48:55; Actual named Niki Kilbertus Google Sites root explicitly TUM professor and Helmholtz AI group leader, own research and Group members section. Genuine own group/member website, preserving both institutions and member qualifiers.",
+      "source_binding": [
+        {
+          "url": "https://sites.google.com/view/nikikilbertus",
+          "final_url": "https://sites.google.com/view/nikikilbertus",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T14:48:55",
+          "status": 200,
+          "sha256": "9d16305cad927ea44f0ef4058ef654699283b428bf48f1f2429e4a192aeb6428"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "P. van der Smagt",
+      "verdict": "pass",
+      "evidence": "http://www6.in.tum.de/Main/Smagt rawSHA256 568712d6578257c62683ba1d2e7bee6bce666405b1db84f7e0ee876f80a91ccc fetched_at 2026-12-06T12:56:52; https://web.archive.org/web/20231210043115id_/http://www.brml.de/ rawSHA256 8a43c37620bd8037982daa71b403f5c335855877c78a7d85df072efefde37455 fetched_at 2026-12-06T15:33:21; https://argmax.org/ rawSHA256 0f454a6d776954bcf713689b44e2009c4df6bc1bb20b0e51dcdf3dbe0c1e1e9d fetched_at 2026-12-16T04:29:19+00:00; Read actual2017TUM Smagt contact card with literal BRML homepage, actual2023BRML domain-sale page and actual2026argmax root named Patrick van der Smagt - Publications. The latter is only publication list, with no own homepage/group content or navigation; bounded no eligible site observation, no universal archive absence.",
+      "source_binding": [
+        {
+          "url": "http://www6.in.tum.de/Main/Smagt",
+          "sha256": "568712d6578257c62683ba1d2e7bee6bce666405b1db84f7e0ee876f80a91ccc",
+          "quote": "Homepage http://www.brml.de/people/smagt/",
+          "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+          "source_table": "captures",
+          "fetched_at": "2026-12-06T12:56:52",
+          "source_status": 200,
+          "capture_url": "https://web.archive.org/web/20170819114528id_/http://www6.in.tum.de/Main/Smagt"
+        },
+        {
+          "url": "https://web.archive.org/web/20231210043115id_/http://www.brml.de/",
+          "sha256": "8a43c37620bd8037982daa71b403f5c335855877c78a7d85df072efefde37455",
+          "quote": "The domain name brml.de is for sale!",
+          "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+          "source_table": "captures",
+          "fetched_at": "2026-12-06T15:33:21",
+          "source_status": 200,
+          "capture_url": "https://web.archive.org/web/20231210043115id_/http://www.brml.de/"
+        },
+        {
+          "url": "https://argmax.org/",
+          "sha256": "0f454a6d776954bcf713689b44e2009c4df6bc1bb20b0e51dcdf3dbe0c1e1e9d",
+          "quote": "Patrick van der Smagt - Publications",
+          "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+          "source_table": "captures",
+          "fetched_at": "2026-12-16T04:29:19+00:00",
+          "source_status": 200,
+          "capture_url": null
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Reinhard Heckel",
+      "verdict": "pass",
+      "evidence": "https://www.ce.cit.tum.de/mli/home/; rawSHA256 c15fe57aa391145a6ecbce460c1e16aef0a9774ffae3ff7b71e0e6cd812d9896; actualfetched_at 2026-12-06T12:05:54; Actual MLI own root explicitly names Reinhard Heckel in own chair footer, describes our group research and links actual People; lab purpose supported.",
+      "source_binding": [
+        {
+          "url": "https://www.ce.cit.tum.de/mli/home/",
+          "final_url": "https://www.ce.cit.tum.de/mli/home/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T12:05:54",
+          "status": 200,
+          "sha256": "c15fe57aa391145a6ecbce460c1e16aef0a9774ffae3ff7b71e0e6cd812d9896"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Rolf Witzmann",
+      "verdict": "pass",
+      "evidence": "https://www.professoren.tum.de/witzmann-rolf rawSHA256 80b72178e4781012d1b8605a81301158246de915c45dd266e6fd41b0561d8f04 fetched_at 2026-12-03T18:15:56; https://www.epe.ed.tum.de/hsa/personen/mitarbeiter/witzmann/ rawSHA256 69b512a731259903e42ef4a1dac701c87a6e03ac8861905fbf86bfaebf8a6994 fetched_at 2026-12-16T05:48:21+00:00; Read actual official Witzmann professor card80b72178... explicitly retired since01.10.2023 and literal CV/publications named-person leaf. Independently loaded exact leaf69b512a7..., actualHTTP404 on2026-12-16, body404-notfound-hsa; bounded no accessible eligible own homepage, no global archive or appointment inference.",
+      "source_binding": [
+        {
+          "url": "https://www.professoren.tum.de/witzmann-rolf",
+          "sha256": "80b72178e4781012d1b8605a81301158246de915c45dd266e6fd41b0561d8f04",
+          "quote": "Professor im Ruhestand seit 01.10.2023",
+          "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
+          "source_table": "live",
+          "fetched_at": "2026-12-03T18:15:56",
+          "source_status": 200,
+          "capture_url": null
+        },
+        {
+          "url": "https://www.epe.ed.tum.de/hsa/personen/mitarbeiter/witzmann/",
+          "sha256": "69b512a731259903e42ef4a1dac701c87a6e03ac8861905fbf86bfaebf8a6994",
+          "quote": "404-notfound-hsa",
+          "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+          "source_table": "captures",
+          "fetched_at": "2026-12-16T05:48:21+00:00",
+          "source_status": 404,
+          "capture_url": null
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Sami Haddadin",
+      "verdict": "pass",
+      "evidence": "https://www.mirmi.tum.de/rsi/home/; rawSHA256 2fc0e5c5b994112a5d1649820a727e4d869d616c45275fcff01b1495360f34e3; actualfetched_at 2026-12-06T12:49:23; Actual2022archived RSI own chair root explicitly names Sami Haddadin in chair footer, Executive Director context, own robotics research/team. Historical group source, no current2026role inferred.",
+      "source_binding": [
+        {
+          "url": "https://www.mirmi.tum.de/rsi/home/",
+          "final_url": "https://web.archive.org/web/20221130163755id_/https://www.mirmi.tum.de/rsi/home/",
+          "capture_url": "https://web.archive.org/web/20221130163755id_/https://www.mirmi.tum.de/rsi/home/",
+          "fetched_at": "2026-12-06T12:49:23",
+          "status": 200,
+          "sha256": "2fc0e5c5b994112a5d1649820a727e4d869d616c45275fcff01b1495360f34e3"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Sebastian Werner",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/ise/startseite/; rawSHA256 0b3873d29e9eebab6d2bbdcb237bf187deaa3af5a867b6ff0d310f7160531260; actualfetched_at 2026-12-06T12:08:52; ISE own professorship root describes own information systems research and names Sebastian Werner in chair footer. Dedicated lab purpose, not a thin personal contact card.",
+      "source_binding": [
+        {
+          "url": "https://www.cs.cit.tum.de/ise/startseite/",
+          "final_url": "https://www.cs.cit.tum.de/ise/startseite/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T12:08:52",
+          "status": 200,
+          "sha256": "0b3873d29e9eebab6d2bbdcb237bf187deaa3af5a867b6ff0d310f7160531260"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Seyed Jalal Etesami",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/en/dss/members/prof-jalal-etesami/; rawSHA256 6056003f7615d59f81657b1864a00aa51a9938358d1b524b4d6436998f4ba48e; actualfetched_at 2026-12-06T12:30:20; Actual named Etesami member leaf has Short Bio, own publications/teaching and explicit assistant professor at TUM. Individual page purpose despite DSS chair chrome and other professors in navigation.",
+      "source_binding": [
+        {
+          "url": "https://www.cs.cit.tum.de/en/dss/members/prof-jalal-etesami/",
+          "final_url": "https://www.cs.cit.tum.de/en/dss/members/prof-jalal-etesami/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T12:30:20",
+          "status": 200,
+          "sha256": "6056003f7615d59f81657b1864a00aa51a9938358d1b524b4d6436998f4ba48e"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Slobodan Ilic",
+      "verdict": "pass",
+      "evidence": "http://campar.in.tum.de/Main/SlobodanIlic; rawSHA256 b0973ec98b9c7f86572ac553b093937c6e9608773abfd6dd511ed8731cbe3517; actualfetched_at 2026-12-06T13:05:16; Actual2025archived Slobodan Ilic named leaf contains own resume/research/team/publications; explicit Siemens Senior Key Expert and CAMP Guest Researcher, deprecated-page banner retained. Personal leaf despite group/team content; no current ordinary TUM faculty or lab ownership inferred.",
+      "source_binding": [
+        {
+          "url": "http://campar.in.tum.de/Main/SlobodanIlic",
+          "final_url": "https://web.archive.org/web/20250425161934id_/http://campar.in.tum.de/Main/SlobodanIlic",
+          "capture_url": "https://web.archive.org/web/20250425161934id_/http://campar.in.tum.de/Main/SlobodanIlic",
+          "fetched_at": "2026-12-06T13:05:16",
+          "status": 200,
+          "sha256": "b0973ec98b9c7f86572ac553b093937c6e9608773abfd6dd511ed8731cbe3517"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Stefan Leutenegger",
+      "verdict": "pass",
+      "evidence": "https://srl.cit.tum.de/; rawSHA256 3bc0c94c6b3a171878b97c830a697f12f3ece3700204f99b2e50bde12b86f8ce; actualfetched_at 2026-12-06T13:05:23; Smart Robotics Lab own root names Stefan Leutenegger in own Members, own robotics research areas and TUM heading. Genuine group website, no student admission from navigation.",
+      "source_binding": [
+        {
+          "url": "https://srl.cit.tum.de/",
+          "final_url": "https://srl.cit.tum.de/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T13:05:23",
+          "status": 200,
+          "sha256": "3bc0c94c6b3a171878b97c830a697f12f3ece3700204f99b2e50bde12b86f8ce"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Stefan Wagner",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/se/home/; rawSHA256 bea65afac467ef45acbd0e55f7539d0ca3427865a80c2392d4e25718f39645e8; actualfetched_at 2026-12-06T12:06:07; SE own chair root explicitly Welcome to the Chair of Software Engineering of Prof. Stefan Wagner and TUM Campus Heilbronn, own research and People. Dedicated own chair, campus scope preserved.",
+      "source_binding": [
+        {
+          "url": "https://www.cs.cit.tum.de/se/home/",
+          "final_url": "https://www.cs.cit.tum.de/se/home/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T12:06:07",
+          "status": 200,
+          "sha256": "bea65afac467ef45acbd0e55f7539d0ca3427865a80c2392d4e25718f39645e8"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Stefanie Rinderle-Ma",
+      "verdict": "pass",
+      "evidence": "https://www.cs.cit.tum.de/bpm/staff/rinderle-ma/; rawSHA256 0fc36e8c02bad2df025fb1af9d26f0edf852a9cd715f864af42c0ed38a557b60; actualfetched_at 2026-12-06T14:48:48; Named Stefanie Rinderle-Ma staff leaf contains own substantive Research profile and TUM full-professor statement; Krcmar/Wittges shared-chair navigation is not her own group. Individual page purpose correct.",
+      "source_binding": [
+        {
+          "url": "https://www.cs.cit.tum.de/bpm/staff/rinderle-ma/",
+          "final_url": "https://www.cs.cit.tum.de/bpm/staff/rinderle-ma/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T14:48:48",
+          "status": 200,
+          "sha256": "0fc36e8c02bad2df025fb1af9d26f0edf852a9cd715f864af42c0ed38a557b60"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Stephan Günther",
+      "verdict": "pass",
+      "evidence": "https://www.ce.cit.tum.de/hndss/homepage/; rawSHA256 14472f94ab2d900d6dda7bf31193e526da1f602817b3b69b889724dcfaec0995; actualfetched_at 2026-12-06T12:06:15; Distributed Systems and Security own chair root describes own research and names Stephan Gunther in dedicated footer with TUM. Lab purpose supported.",
+      "source_binding": [
+        {
+          "url": "https://www.ce.cit.tum.de/hndss/homepage/",
+          "final_url": "https://www.ce.cit.tum.de/hndss/homepage/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T12:06:15",
+          "status": 200,
+          "sha256": "14472f94ab2d900d6dda7bf31193e526da1f602817b3b69b889724dcfaec0995"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Stephan Jonas",
+      "verdict": "pass",
+      "evidence": "http://health.in.tum.de/; rawSHA256 8609f3c3de6086127bdfe7ffe01f9232d7f1aac1ffc1977c46dab5bcc8fe4163; actualfetched_at 2026-12-06T13:06:42; Actual2025archived Digital Health Group root describes our own research and explicitly Prof Dr Stephan Jonas in Professorship for Digital Health footer. Dated own group source.",
+      "source_binding": [
+        {
+          "url": "http://health.in.tum.de/",
+          "final_url": "https://web.archive.org/web/20250222130914id_/http://health.in.tum.de/",
+          "capture_url": "https://web.archive.org/web/20250222130914id_/http://health.in.tum.de/",
+          "fetched_at": "2026-12-06T13:06:42",
+          "status": 200,
+          "sha256": "8609f3c3de6086127bdfe7ffe01f9232d7f1aac1ffc1977c46dab5bcc8fe4163"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Thomas Neumann",
+      "verdict": "pass",
+      "evidence": "https://db.in.tum.de/~neumann/; rawSHA256 cbcbcf27ff62140ea22ac14154199545363b07f95cd679c65392adc4dfef8bb6; actualfetched_at 2026-12-06T12:06:24; Actual Thomas Neumann own tilde page names him, TUM chair I25, individual research areas and selected publications. Personal path purpose takes precedence over shared chair branding.",
+      "source_binding": [
+        {
+          "url": "https://db.in.tum.de/~neumann/",
+          "final_url": "https://db.in.tum.de/~neumann/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T12:06:24",
+          "status": 200,
+          "sha256": "cbcbcf27ff62140ea22ac14154199545363b07f95cd679c65392adc4dfef8bb6"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Tim Nikolai Hoffmann",
+      "verdict": "pass",
+      "evidence": "https://www.math.cit.tum.de/en/math/research/groups/geometry-and-topology/discrete-differential-geometry/; rawSHA256 1ded8f62e849bebd98a3fe878e71ec18b73406f8a79f8398379bf94f814364d4; actualfetched_at 2026-12-06T12:09:05; Actual Discrete Differential Geometry own group body names Tim Hoffmann under Professors, separates scientific staff/PhD/TopMath and former members. Lab purpose supported, qualifiers retained.",
+      "source_binding": [
+        {
+          "url": "https://www.math.cit.tum.de/en/math/research/groups/geometry-and-topology/discrete-differential-geometry/",
+          "final_url": "https://www.math.cit.tum.de/en/math/research/groups/geometry-and-topology/discrete-differential-geometry/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T12:09:05",
+          "status": 200,
+          "sha256": "1ded8f62e849bebd98a3fe878e71ec18b73406f8a79f8398379bf94f814364d4"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Ulf Schlichtmann",
+      "verdict": "pass",
+      "evidence": "https://www.ce.cit.tum.de/en/eda/home/; rawSHA256 30025c588ac45f9b6ba731df0b25be1ff6bc218bf8b1514a7ce1a679bd334301; actualfetched_at 2026-12-06T12:06:26; EDA own chair root describes own chip-design research, links Persons and explicitly Ulf Schlichtmann in own chair footer. Dedicated group purpose.",
+      "source_binding": [
+        {
+          "url": "https://www.ce.cit.tum.de/en/eda/home/",
+          "final_url": "https://www.ce.cit.tum.de/en/eda/home/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T12:06:26",
+          "status": 200,
+          "sha256": "30025c588ac45f9b6ba731df0b25be1ff6bc218bf8b1514a7ce1a679bd334301"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Wolfgang Polifke",
+      "verdict": "pass",
+      "evidence": "https://www.epc.ed.tum.de/tfd/startseite/; rawSHA256 9b65e2b86e5bc52016e261e7e1e1576e98a1664e7ce2143549d4c1642c2f13b8; actualfetched_at 2026-12-06T12:30:52; Thermofluiddynamik own professorship root explicitly names Wolfgang Polifke, own research/current team and former-member links. Dedicated group purpose.",
+      "source_binding": [
+        {
+          "url": "https://www.epc.ed.tum.de/tfd/startseite/",
+          "final_url": "https://www.epc.ed.tum.de/tfd/startseite/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T12:30:52",
+          "status": 200,
+          "sha256": "9b65e2b86e5bc52016e261e7e1e1576e98a1664e7ce2143549d4c1642c2f13b8"
+        }
+      ],
+      "fixed": false
+    },
+    {
+      "name": "Wolfgang Utschick",
+      "verdict": "pass",
+      "evidence": "https://www.ce.cit.tum.de/msv/home/; rawSHA256 1ef0370ed0186fd47184757f2ed076064789cf76a1702de344db8fcb1a0f52b0; actualfetched_at 2026-12-06T14:51:00; MSV own chair root describes own methods/research and explicitly Wolfgang Utschick in own chair contact/footer. Dedicated group source with current TUM context.",
+      "source_binding": [
+        {
+          "url": "https://www.ce.cit.tum.de/msv/home/",
+          "final_url": "https://www.ce.cit.tum.de/msv/home/",
+          "capture_url": null,
+          "fetched_at": "2026-12-06T14:51:00",
+          "status": 200,
+          "sha256": "1ef0370ed0186fd47184757f2ed076064789cf76a1702de344db8fcb1a0f52b0"
+        }
+      ],
+      "fixed": false
+    }
+  ],
+  "remaining": 0,
+  "native_verdicts_recorded": true
+}

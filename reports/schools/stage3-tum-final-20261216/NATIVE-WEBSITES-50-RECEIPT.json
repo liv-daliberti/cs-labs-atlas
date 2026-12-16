@@ -1,0 +1,146 @@
+{
+  "school": "tum",
+  "reviewer": "codex-stage3-remainder-20261215",
+  "source_worker": "codex-tum-stage3-author-20261215",
+  "reviewed_at": "2026-12-16T06:53:23.929076+00:00",
+  "seed": "cohort-stage3-tum-websites-20261205-r2",
+  "sample_hash": "0f1c4be499824e3d",
+  "population": 168,
+  "sample": 50,
+  "failed": 0,
+  "native_findings": [],
+  "native_counts": {
+    "audit_websites_rows": 168,
+    "audit_websites_sample": 50,
+    "audit_websites_failed": 0,
+    "audit_websites_seed": "cohort-stage3-tum-websites-20261205-r2"
+  },
+  "audit_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-native-20261216/school-data/tum/reviewed/audit-websites.json",
+  "audit_sha256": "4d901030a663c65a7dcfc10b8a9c9659daacae895b4869a470c22d0315cb9bb4",
+  "source_science_hashes_conserved": {
+    "pis.json": "4f09331dde1df1c42c420ce50761b8b084d2bf6007a05443859099369f99d464",
+    "census-faculty.json": "e5939035765515339e04a3845e408111e9f083f7b2a86080551605de24c493f8",
+    "home-departments-school.json": "4c24e949f14c16967a63b0dcd7dfa30a4e3b25f4fbf5b53864735b7b1a157037",
+    "students.json": "71d4c8799a1e80ffb07d43d894dc0b43b81fb4de1ee0589aada6c52eeed5a0f0",
+    "lab_papers.jsonl.gz": "c43709c12dc6dea83ce5c3ed673bc9dcf2fed165c39497b5f9898d589af41eaa",
+    "student_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+    "audit-homes.json": "1c5eecd0d3eb4d13434b3ee5f0a26af25559855b20109a5850d228386bbc7c70",
+    "lab-websites.json": "987b1e10c9e3e14b058ce601113cc64fdd333bf1e0f92c54f0c8ae652223134b",
+    "person-website-review.json": "0804d3027c1b9b2b3a505dfb0ef919540fc58224dccfa421858096c7a8d4e9a9",
+    "labpage-audit-captures.sqlite": "661328b20abe25f71cdfc185b1d9506a10355abb215974c16409d43b4dd1a69d"
+  },
+  "personal_reads_sha256": "8c4d2ebdf036d950d3301b27e4a04b9ebb64867841f2031478dd1ced3f8c929a",
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 19,
+      "snapshot_works": 274620
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 4,
+      "reviewed_gap_years": 20,
+      "roster_coverage": {
+        "INF": {
+          "partial_or_uncovered": [
+            "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+          ],
+          "has_roster_source": true
+        },
+        "ECE": {
+          "partial_or_uncovered": [
+            "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+          ],
+          "has_roster_source": true
+        },
+        "MATH": {
+          "partial_or_uncovered": [
+            "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+            "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+          ],
+          "has_roster_source": true
+        },
+        "CIT": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 13,
+      "roster_years_partial": 0,
+      "unit_founding_years": {
+        "CIT": 2022
+      },
+      "pre_founding_years_not_applicable": [
+        "CIT 2016",
+        "CIT 2017",
+        "CIT 2018",
+        "CIT 2019",
+        "CIT 2020",
+        "CIT 2021"
+      ]
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 817,
+      "faculty_not_computing": 47,
+      "accepted": 64,
+      "too_few_school_works": 23,
+      "excluded_unresolved": 683,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 675,
+        "identity_collision": 8
+      },
+      "audit_sample": 50,
+      "audit_failed": 0,
+      "audit_seed": "whole-source-class-20261204-r3",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    "3": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 168,
+      "homes": 172,
+      "audit_homes_rows": 172,
+      "audit_homes_sample": 50,
+      "audit_homes_failed": 0,
+      "audit_homes_seed": "cohort-stage3-tum-homes-20261205-r5",
+      "audit_websites_rows": 168,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 0,
+      "audit_websites_seed": "cohort-stage3-tum-websites-20261205-r2"
+    }
+  }
+}
