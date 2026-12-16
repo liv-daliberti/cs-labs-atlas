@@ -19,6 +19,12 @@ export TMPDIR="$ucsb_tmp/job-${SLURM_JOB_ID:?}"
 mkdir -p "$TMPDIR"
 export SQLITE_TMPDIR="$TMPDIR"
 run() { "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/$@"; }
+"$CS_ATLAS_PY" - <<'PY'
+import os, shutil
+import atlas_paths as P
+source = P.data('post-snapshot-works.json', 'ucsb', root=os.environ['CS_ATLAS_SNAPSHOT'], layout='split')
+shutil.copy2(source, P.data_w('post-snapshot-works.json', 'ucsb'))
+PY
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/ucsb-20261216/followup_review.py"
 run census_build.py ucsb
 run pi_hierarchy.py ucsb --force
