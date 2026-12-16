@@ -421,14 +421,49 @@
   },
   "刘光华": {
    "openalex": [
-    "https://openalex.org/A5100741063"
+    "https://openalex.org/A5100741063",
+    "https://openalex.org/A5123891657"
    ],
    "aliases": [
     "Guanghua Liu"
    ],
    "basis": "pinyin_unique_openalex",
    "confidence": "medium",
-   "why": "owner D-0010 + Q-0354 (2026-11-18): unique pinyin full-name match of Guanghua Liu to the census person, OpenAlex author id with 68 school works, 85% DBLP-indexed; medium confidence, identity audit"
+   "why": "2026-12-16: owner-approved unique full-pinyin/HUST computing-author binding ties 刘光华 to A5100741063 (D-0011). The retained same-named PUBLIC faculty source owns scalar ORCID0000-0003-0460-4453; retained same-name HUST authorships bind the Guanghua Liu source facet to that ORCID and A5100741063/A5123891657. Both native facets resolve DBLP69/7813; its exact TVT2026 authorship explicitly prints Guanghua Liu with that ORCID. These are the same person under the existing identity criteria. Merge only these two facets, preserving both collection CIDs and original dated role facts. Gaoyang Liu and Jianguo Liu remain separate. No appointment interval, current status or home inferred. Independent identity audit remains open.",
+   "source_supported_native_merge": {
+    "canonical": "刘光华",
+    "aliases": [
+     "Guanghua Liu"
+    ],
+    "person_ids": [
+     "hust_fac_name-657de486feafb8bfb67bb717",
+     "hust_source_role_e9205f2425199592d1"
+    ],
+    "reviewed_by": "codex-hust-papers-20261216",
+    "reviewed_on": "2026-12-16",
+    "why": "2026-12-16: owner-approved unique full-pinyin/HUST computing-author binding ties 刘光华 to A5100741063 (D-0011). The retained same-named PUBLIC faculty source owns scalar ORCID0000-0003-0460-4453; retained same-name HUST authorships bind the Guanghua Liu source facet to that ORCID and A5100741063/A5123891657. Both native facets resolve DBLP69/7813; its exact TVT2026 authorship explicitly prints Guanghua Liu with that ORCID. These are the same person under the existing identity criteria. Merge only these two facets, preserving both collection CIDs and original dated role facts. Gaoyang Liu and Jianguo Liu remain separate. No appointment interval, current status or home inferred. Independent identity audit remains open.",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0460-4453/affiliationGroups.json",
+      "sha256": "9ed877831f994be2e9275df471370a746e687c660917962688a1d1edf41133d5",
+      "quote": "Associate Professor",
+      "kind": "same_source_owned_public_orcid_role_point",
+      "source_orcid": "0000-0003-0460-4453",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation"
+     },
+     {
+      "url": "https://dblp.org/rec/journals/tvt/XuLLYBJ26",
+      "sha256": "4d3df3c2410cff25db265d1b7b59b91da1cc1659194756a91f28c4f209a699fa",
+      "quote": "[\"Guanghua Liu\", \"0000-0003-0460-4453\"]",
+      "kind": "retained_decoded_dblp_dump_authorship",
+      "retained_path": "/n/fs/resemble/homogenizing-science/scratch/hust-papers-20261216/overlay/school-data/hust/raw/dblp-dump-persons-school.json.gz",
+      "record_key": "journals/tvt/XuLLYBJ26",
+      "doi": "10.1109/tvt.2026.3658138",
+      "source_orcid": "0000-0003-0460-4453",
+      "note": "Hash is of the retained compressed school dump, not an HTTP response; quote is literal in its decompressed JSON. The exact named authorship carries the scalar ORCID of the retained faculty source."
+     }
+    ]
+   }
   },
   "胡胜山": {
    "openalex": [
