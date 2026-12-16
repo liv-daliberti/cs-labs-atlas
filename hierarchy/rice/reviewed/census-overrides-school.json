@@ -993,5 +993,49 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/rice/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Christopher Tunnell": {
+  "openalex": [
+   "https://openalex.org/A5084610784"
+  ],
+  "why_openalex": "Reviewed the retained single Rice-affiliated profile dominated by C. Tunnell: it also contains repeated Christopher Tunnell full-name bylines, a literal full-name Rice affiliation during an observed faculty year, and constant ORCID0000-0001-8158-7795 across the saved observations. The source roster independently names Christopher Tunnell, Physics and Astronomy. This manual identity review addresses the initial-heavy top-name hold; it changes no automatic matching rule. One concatenated Charles Dyall, Christopher Tunnell raw byline remains a metadata anomaly subject to normal per-work name checks. No appointment span or home inferred; ordinary paper/window/school/genre/edition gates and independent identity audit remain in force.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4416440419",
+    "sha256": "1d54a64d2925492f7a583008b709a0fd401fbd7886d2997fe856a0abe6a76013",
+    "quote": "Christopher Tunnell | William Marsh Rice University",
+    "observed": "2026-05-02",
+    "source": "Retained Rice sweep: literal full name and Rice affiliation in an observed faculty year.",
+    "source_orcid": "0000-0001-8158-7795"
+   }
+  ]
+ },
+ "Vicente Ordóñez-Román": {
+  "openalex": [
+   "https://openalex.org/A5027328044"
+  ],
+  "why_openalex": "Exact already-bound DBLP74/7584 lists both Vicente Ordonez and Vicente Ordóñez Román; its literal ORCID0009-0006-0279-5275 matches the retained full-name Rice authorship profile. Add only that literal published alias, preserving the institutional canonical name. No appointment span or home inferred; ordinary paper/window/school/genre/edition gates and independent identity audit remain in force.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7125921921",
+    "sha256": "ae1bf63238536352641a87e2ea41bfe9f375f0cf74c99c773062ade41eb2c86f",
+    "quote": "Vicente Ordonez | Rice University, Houston, USA",
+    "observed": "2026-01-28",
+    "source": "Retained Rice sweep: literal full name and Rice affiliation in an observed faculty year.",
+    "source_orcid": "0009-0006-0279-5275"
+   }
+  ],
+  "aliases": [
+   "Vicente Ordonez"
+  ],
+  "why_aliases": "Exact already-bound DBLP74/7584 lists both Vicente Ordonez and Vicente Ordóñez Román; its literal ORCID0009-0006-0279-5275 matches the retained full-name Rice authorship profile. Add only that literal published alias, preserving the institutional canonical name. No appointment span or home inferred; ordinary paper/window/school/genre/edition gates and independent identity audit remain in force.",
+  "aliases_evidence": [
+   {
+    "url": "https://dblp.org/pid/74/7584",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "b1d3484db099e86d3d99dcda71b5d38777404c0a4d2552e5c8053f1fbaba0314",
+    "quote": "Vicente Ordonez"
+   }
+  ]
  }
 }

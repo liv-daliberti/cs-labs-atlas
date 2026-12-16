@@ -364,6 +364,163 @@
    ],
    "auto": true,
    "why": "LOW-VOLUME PASS (1-2 school works): unique name match under family name and first given name among the school's OpenAlex authors: 2 school works 2018-2018, raw names ['Keith Cooper'], ORCID ['0000-0003-4288-4847'], venues ['Lecture notes in computer science', 'Proceedings of the ACM on Programming Languages']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)"
+  },
+  "Christopher Tunnell": {
+   "openalex": [
+    "https://openalex.org/A5084610784"
+   ],
+   "aliases": [],
+   "basis": "retained_full_name_school_authorship_review",
+   "confidence": "medium",
+   "why": "Reviewed the retained single Rice-affiliated profile dominated by C. Tunnell: it also contains repeated Christopher Tunnell full-name bylines, a literal full-name Rice affiliation during an observed faculty year, and constant ORCID0000-0001-8158-7795 across the saved observations. The source roster independently names Christopher Tunnell, Physics and Astronomy. This manual identity review addresses the initial-heavy top-name hold; it changes no automatic matching rule. One concatenated Charles Dyall, Christopher Tunnell raw byline remains a metadata anomaly subject to normal per-work name checks. No appointment span or home inferred; ordinary paper/window/school/genre/edition gates and independent identity audit remain in force.",
+   "identity_evidence": {
+    "retained_full_name_school_authorship": {
+     "url": "https://api.openalex.org/works/W4416440419",
+     "sha256": "1d54a64d2925492f7a583008b709a0fd401fbd7886d2997fe856a0abe6a76013",
+     "quote": "Christopher Tunnell | William Marsh Rice University",
+     "observed": "2026-05-02",
+     "source": "Retained Rice sweep: literal full name and Rice affiliation in an observed faculty year.",
+     "source_orcid": "0000-0001-8158-7795",
+     "exact_authorship": {
+      "author": {
+       "display_name": "Christopher D. Tunnell",
+       "id": "https://openalex.org/A5084610784",
+       "orcid": "https://orcid.org/0000-0001-8158-7795",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8158-7795"
+       ]
+      },
+      "author_position": "last",
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Rice University",
+        "id": "https://openalex.org/I74775410",
+        "lineage": [
+         "https://openalex.org/I74775410"
+        ],
+        "ror": "https://ror.org/008zs3103",
+        "type": "education"
+       }
+      ],
+      "raw_affiliation_strings": [
+       "William Marsh Rice University"
+      ],
+      "raw_author_name": "Christopher Tunnell",
+      "is_corresponding": true
+     }
+    },
+    "faculty_basis": {
+     "kind": "ladder_faculty",
+     "url": "https://web.archive.org/web/20190303233341id_/https://www.cs.rice.edu/faculty",
+     "sha256": "f1b36128da6c5bc4630756381005434cee424e3e20068bed622247fe7c5f526a",
+     "quote": "Christopher Tunnell, Assistant Professor of Physics and Astronomy and of Computer Science",
+     "observed": "20190303233341",
+     "role": "Assistant Professor of Physics and Astronomy and of Computer Science"
+    },
+    "raw_name_observations": {
+     "C. D. Tunnell": 7,
+     "C. D. Tunnell": 12,
+     "C. Tunnell": 38,
+     "Christopher Tunnell": 12,
+     "Christopher D. Tunnell": 6,
+     "Tunnell, C. D.": 10,
+     "Tunnell, C.": 7,
+     "Tunnell, Christopher D.": 3,
+     "C D Tunnell": 3,
+     "Tunnell, Christopher": 18,
+     "C.D. Tunnell": 3,
+     "C Tunnell": 1,
+     "Charles Dyall, Christopher Tunnell": 1,
+     "Tunnell C. D.": 1,
+     "Tunnell, C.D.": 2
+    },
+    "all_observed_orcids": [
+     "0000-0001-8158-7795"
+    ],
+    "observation_count": 124,
+    "count_scope": "Stored Rice-affiliated record observations including non-paper records; not a count of admitted or distinct peer-reviewed papers."
+   },
+   "reviewed_by": "codex-hust-papers-20261216",
+   "reviewed_on": "2026-12-16"
+  },
+  "Vicente Ordóñez-Román": {
+   "openalex": [
+    "https://openalex.org/A5027328044"
+   ],
+   "aliases": [
+    "Vicente Ordonez"
+   ],
+   "basis": "owned_identifier_and_literal_name",
+   "confidence": "high",
+   "why": "Exact already-bound DBLP74/7584 lists both Vicente Ordonez and Vicente Ordóñez Román; its literal ORCID0009-0006-0279-5275 matches the retained full-name Rice authorship profile. Add only that literal published alias, preserving the institutional canonical name. No appointment span or home inferred; ordinary paper/window/school/genre/edition gates and independent identity audit remain in force.",
+   "identity_evidence": {
+    "retained_full_name_school_authorship": {
+     "url": "https://api.openalex.org/works/W7125921921",
+     "sha256": "ae1bf63238536352641a87e2ea41bfe9f375f0cf74c99c773062ade41eb2c86f",
+     "quote": "Vicente Ordonez | Rice University, Houston, USA",
+     "observed": "2026-01-28",
+     "source": "Retained Rice sweep: literal full name and Rice affiliation in an observed faculty year.",
+     "source_orcid": "0009-0006-0279-5275",
+     "exact_authorship": {
+      "author": {
+       "display_name": "Vicente Ordóñez",
+       "id": "https://openalex.org/A5027328044",
+       "orcid": "https://orcid.org/0009-0006-0279-5275",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-0279-5275"
+       ]
+      },
+      "author_position": "last",
+      "institutions": [
+       {
+        "country_code": "US",
+        "display_name": "Rice University",
+        "id": "https://openalex.org/I74775410",
+        "lineage": [
+         "https://openalex.org/I74775410"
+        ],
+        "ror": "https://ror.org/008zs3103",
+        "type": "education"
+       }
+      ],
+      "raw_affiliation_strings": [
+       "Rice University, Houston, USA"
+      ],
+      "raw_author_name": "Vicente Ordonez",
+      "is_corresponding": true
+     }
+    },
+    "faculty_basis": {
+     "kind": "ladder_faculty",
+     "url": "https://web.archive.org/web/20211214092042id_/https://profiles.rice.edu/jsonapi/node/profile?fields%5Bnode-%C3%A2%E2%82%AC%E2%80%9Dprofile%5D=title%2Cfield_email%2Cfield_first_name%2Cfield_last_name%2Cfield_phone%2Cfield_title%2Cfield_summary%2Cpath%2Cfield_image%2Cfield_tags&include=field_image%2Cfield_tags&fields%5Bfile--file%5D=uri&fields%5Btaxonomy_term--people%5D=name&sort=field_last_name&filter%5Bgrp1%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag1%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag1%5D%5Bcondition%5D%5Bvalue%5D=Faculty&filter%5Btag1%5D%5Bcondition%5D%5BmemberOf%5D=grp1&filter%5Bgrp2%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag2%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag2%5D%5Bcondition%5D%5Bvalue%5D=Computer+Science&filter%5Btag2%5D%5Bcondition%5D%5BmemberOf%5D=grp2",
+     "sha256": "15444271fd92fd0a4c2f6b28e84930c9a36d5dab5cd9ecefb468726d14808c90",
+     "quote": "Vicente Ordóñez-Román Associate Professor of Computer Science",
+     "observed": "20211214092042",
+     "role": "Associate Professor of Computer Science"
+    },
+    "raw_name_observations": {
+     "Vicente Ordonez": 21,
+     "Ordonez, Vicente": 12
+    },
+    "all_observed_orcids": [
+     "0009-0006-0279-5275"
+    ],
+    "observation_count": 33,
+    "count_scope": "Stored Rice-affiliated record observations including non-paper records; not a count of admitted or distinct peer-reviewed papers.",
+    "owned_dblp_evidence": {
+     "url": "https://dblp.org/pid/74/7584",
+     "dump": "dblp-2026-09-01.xml.gz",
+     "sha256": "b1d3484db099e86d3d99dcda71b5d38777404c0a4d2552e5c8053f1fbaba0314",
+     "quote": "Vicente Ordonez"
+    },
+    "owned_dblp_names": [
+     "Vicente Ordonez",
+     "Vicente Ordóñez Román"
+    ]
+   },
+   "reviewed_by": "codex-hust-papers-20261216",
+   "reviewed_on": "2026-12-16"
   }
  }
 }
