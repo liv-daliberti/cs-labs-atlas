@@ -1,5 +1,6 @@
 """Capture identity research sources; this script admits no people or papers."""
 import gzip
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -8,6 +9,7 @@ from urllib.parse import urlsplit
 import atlas_paths as P
 import school_web
 import school_config
+from dblp_dump_persons import records
 
 
 def main():
@@ -40,6 +42,9 @@ def main():
         ('Qian Yu', 'https://orcid.org/0000-0002-2034-5941/public-record.json'),
         ('Bassam Bamieh', 'https://sites.engineering.ucsb.edu/~bamieh/publications/pubs/bampagdah02tac.pdf'),
         ('Enoch Yeung', 'https://bioengineering.ucsb.edu/events/all/2020/characterizing-emergent-behavior-synthetic-biological-circuits-using-data-driven'),
+        ('Michael Ludkovski', 'https://ludkovski.pstat.ucsb.edu/sites/default/files/2026-08/Ludkovski-longCV-Nov2025.pdf'),
+        ('Qian Yu', 'https://www.ece.ucsb.edu/news/newsletters'),
+        ('Yon Visell', 'http://www.re-touch-lab.com/publications'),
     ]:
         targets.setdefault(url, set()).add(name)
     result = []
@@ -52,6 +57,20 @@ def main():
         print(json.dumps(row, ensure_ascii=False), flush=True)
     path = Path(os.environ['UCSB_RUN_DIR']) / 'identity-source-captures.json'
     path.write_text(json.dumps(result, ensure_ascii=False, indent=1) + '\n')
+    wanted = {'62/1637-3', '16/3790-1', '43/4261', 'c/FTChong'}
+    originals = {}
+    for kind, key, body in records():
+        if kind == 'www' and key.startswith('homepages/') and key.split('/', 1)[1] in wanted:
+            pid = key.split('/', 1)[1]
+            originals[pid] = dict(url='https://dblp.org/pid/' + pid,
+                                  sha256=hashlib.sha256(body.encode()).hexdigest(),
+                                  xml=body, dump=P.DBLP_DUMP_FILE)
+            if len(originals) == len(wanted):
+                break
+    if set(originals) != wanted:
+        raise RuntimeError('Missing original DBLP identity records')
+    (Path(os.environ['UCSB_RUN_DIR']) / 'original-dblp-identities.json').write_text(
+        json.dumps(originals, ensure_ascii=False, indent=1) + '\n')
 
 
 if __name__ == '__main__':
