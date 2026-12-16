@@ -19,6 +19,7 @@ stubs that point here. Part A is the v4 process as it now exists; Part B is the 
 4. **Decisions live in the evidence store** (`docs/EVIDENCE-STORE.md`, `docs/REVIEWS.md`): a decision is recorded with its source, and a rerun never asks twice.
 5. **One correctness rule everywhere a gate needs a human read:** exclude with a reason, then a seeded 50-row independent audit by a reviewer who is not the worker
    (`tools/stage_audit.py`, `atlas stage-audit draw | review-page | record`; classes `excluded`, `homes`, `websites`, `identity`, `students`). The same template serves stages 2, 3, 5 and 6; stage 9 keeps its own accuracy sample.
+   A source-pinned qualified clinical research-programme direction can establish one current responsibility point (`imperial_clinical_programme_point.py`); retain Clinical Reader rank and distinguish academic programme direction from hospital service, labs, students and employment intervals.
 6. **Release stays owner-reserved but is PER PI** (D-0001, 2026-11-17, replaces the school-wide gate): publish the done PIs, hold the open ones; gate 10 needs >= 1 included PI and passing accuracy on that subset; a released school keeps its status (see Stage 10, per-PI release).
 
 ### A.2 Tracks
