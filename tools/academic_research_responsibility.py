@@ -508,6 +508,9 @@ def validate(key, entry, connection):
     from ucsb_research_directorship_point import FORMAT as UCSB_DIRECTOR, validate as ucsb_director
     if isinstance(proof, dict) and proof.get('format') == UCSB_DIRECTOR:
         return ucsb_director(key, entry, connection, proof)
+    from duke_gcb_director_end_point import FORMAT as DUKE_GCB_END, validate as duke_gcb_end
+    if isinstance(proof, dict) and proof.get('format') == DUKE_GCB_END:
+        return duke_gcb_end(key, entry, connection, proof)
     if isinstance(proof, dict) and proof.get('format') == FUNDING:
         return personal_funding_host(key, entry, connection, proof)
     if isinstance(proof, dict) and proof.get('format') == HTML_FUNDING:
