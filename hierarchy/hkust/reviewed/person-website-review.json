@@ -86,48 +86,6 @@
    }
   },
   {
-   "person": "Lionel M. NI",
-   "role": "pi",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
-   "reviewer": "claude-hkust-gates-1124",
-   "reviewed_on": "2026-11-25",
-   "reason": "His official CSE profile (live 2026-11-25 and Wayback 20211023004537) shows a Personal Webpage label with no address ('Links: Faculty Profile Google Scholar Email Personal Webpage Research Area' / 'Email Office Room 6336 Personal Webpage Research Area'); the live page names 'Primary Appointment: Data Science and Analytics' and links only the HKUST(GZ) profile site.",
-   "sources": [
-    {
-     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
-     "sha256": "730d3bf85b8338b6f5c345a532832a574d355b788cd76829d2ccd87711165610",
-     "quote": "Links: Faculty Profile Google Scholar Email Personal Webpage Research Area",
-     "observed": "2026-11-25"
-    },
-    {
-     "url": "https://web.archive.org/web/20211023004537id_/https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
-     "sha256": "3569bd12aecce10d03b52bd0ef0d3d1cbf15826989f4a8a26f3a195490431091",
-     "quote": "Email Office Room 6336 Personal Webpage Research Area",
-     "observed": "2021-10-23"
-    }
-   ]
-  },
-  {
-   "person": "Tao WANG",
-   "role": "pi",
-   "decision": "absence",
-   "reason_code": "site_at_other_institution",
-   "url": "https://www.cs.sfu.ca/~taowang/",
-   "reviewer": "claude-hkust-gates-1124",
-   "reviewed_on": "2026-11-25",
-   "reason": "His official CSE profile (profile/taow) answers a server error live and the Wayback availability API (2026-11-24) holds no capture, so no profile-linked HKUST site is provable. The homepage DBLP lists is his later SFU page, which states 'I received my BSc from HKUST in 2010' and 'taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years'.",
-   "sources": [
-    {
-     "url": "https://www.cs.sfu.ca/~taowang/",
-     "sha256": "384b91ec8e082a8c5d8505634c0a41886b873de43e68d402779ea3e33c7e47f0",
-     "quote": "taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years",
-     "observed": "2026-11-24"
-    }
-   ]
-  },
-  {
    "person": "Qifeng CHEN 陳启峰",
    "role": "pi",
    "url": "https://cse.hkust.edu.hk/~cqf/",
@@ -271,40 +229,6 @@
     "prior_kind": "pi_homepage",
     "status": "pending_independent_whole_class_review"
    }
-  },
-  {
-   "person": "Sirui Han",
-   "role": "pi",
-   "decision": "absence",
-   "reason_code": "site_dead_no_wayback",
-   "url": "https://siruihan.com/",
-   "reviewer": "claude-hkust-gates-1124",
-   "reviewed_on": "2026-11-25",
-   "reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/sirui-han/) links https://siruihan.com/ as his Personal web address, but the host does not resolve on 2026-11-25 (curl: Could not resolve host) and the Wayback availability API holds no snapshot of siruihan.com.",
-   "sources": [
-    {
-     "url": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
-     "quote": "Personal web address https://siruihan.com/",
-     "observed": "2026-11-25"
-    }
-   ]
-  },
-  {
-   "person": "Kar Yan Tam",
-   "role": "pi",
-   "decision": "absence",
-   "reason_code": "host_access_blocked",
-   "url": "http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
-   "reviewer": "claude-hkust-gates-1124",
-   "reviewed_on": "2026-11-25",
-   "reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/kar-yan-tam/) gives as his 'Personal web address' http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam, his ISOM directory entry, a unit page. The robots.txt of isom.hkust.edu.hk cannot be read (TLS certificate verification failed, checked 2026-11-25), which is no usable permission, so the entry was not fetched and no personal homepage is proven.",
-   "sources": [
-    {
-     "url": "https://researchportal.hkust.edu.hk/en/persons/kar-yan-tam/",
-     "quote": "Personal web address http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
-     "observed": "2026-11-25"
-    }
-   ]
   },
   {
    "person": "Ajay Joneja",
@@ -5739,6 +5663,457 @@
     "review_note": "Exact selected URL/original-hash binding remains unresolved; actual retained alternative and source-purpose review are required. This is a source hold, not a website-absence finding."
    },
    "source_scope": "Bounded actual observations only, never a global or historical website/archival absence assertion."
+  },
+  {
+   "person": "Lionel M. NI",
+   "role": "pi",
+   "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason_type": "access_blocked",
+   "reason": "The actual retained joint-faculty listing names Lionel M. NI and literally links his official CSE profile. The profile was not freshly requested because the existing shared no-retry CSE policy follows the separately captured Sunghun HTTP403. This is a bounded source-access constraint, not a Ni HTTP response, a read of his profile, or proof that it has no homepage. Earlier unbound profile/archive content claims remain history.",
+   "reviewer": "codex-stage3-remainder-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-16T02:58:33+00:00",
+   "sources": [
+    {
+     "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+     "final_url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T20:09:08+00:00",
+     "status": 200,
+     "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 768,
+     "purpose": "Actual named joint-faculty listing and literal profile pointer",
+     "quote": "Lionel M. NI 倪明選 Chair Professor Primary Appointment: DSA"
+    },
+    {
+     "url": "https://cse.hkust.edu.hk/~hunkim/",
+     "final_url": "https://cse.hkust.edu.hk/~hunkim/",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T02:58:33+00:00",
+     "status": 403,
+     "sha256": "22f0a1c519eebdab2699b5a5e95ece1b760cab5ad58b3c17e4f78e47016113d8",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 846,
+     "purpose": "Actual separate Sunghun HTTP403 supporting shared no-CSE-retry policy; NOT a response to Ni profile",
+     "quote": "403 Forbidden"
+    }
+   ],
+   "source_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "source_decision_prior": [
+    {
+     "person": "Lionel M. NI",
+     "role": "pi",
+     "decision": "absence",
+     "reason_code": "profile_only_no_homepage",
+     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+     "reviewer": "claude-hkust-gates-1124",
+     "reviewed_on": "2026-11-25",
+     "reason": "His official CSE profile (live 2026-11-25 and Wayback 20211023004537) shows a Personal Webpage label with no address ('Links: Faculty Profile Google Scholar Email Personal Webpage Research Area' / 'Email Office Room 6336 Personal Webpage Research Area'); the live page names 'Primary Appointment: Data Science and Analytics' and links only the HKUST(GZ) profile site.",
+     "sources": [
+      {
+       "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+       "sha256": "730d3bf85b8338b6f5c345a532832a574d355b788cd76829d2ccd87711165610",
+       "quote": "Links: Faculty Profile Google Scholar Email Personal Webpage Research Area",
+       "observed": "2026-11-25"
+      },
+      {
+       "url": "https://web.archive.org/web/20211023004537id_/https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+       "sha256": "3569bd12aecce10d03b52bd0ef0d3d1cbf15826989f4a8a26f3a195490431091",
+       "quote": "Email Office Room 6336 Personal Webpage Research Area",
+       "observed": "2021-10-23"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "person": "Tao WANG",
+   "role": "pi",
+   "url": "https://www.cs.sfu.ca/~taowang/",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason_type": "access_blocked",
+   "reason": "The previously registered SFU candidate https://www.cs.sfu.ca/~taowang/ is unverified provenance: its old quoted original was not recovered. The actual native robots.txt request returned HTTP403. A separately recorded native archive-enabled call also returned robots-disallowed and supplied no page. No target response, ownership, current institution, prior HKUST role or archive absence is inferred from these source-access observations.",
+   "reviewer": "codex-stage3-remainder-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-16T05:50:03+00:00",
+   "sources": [
+    {
+     "url": "https://www.cs.sfu.ca/robots.txt",
+     "final_url": "https://www.cs.sfu.ca/robots.txt",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:50:03+00:00",
+     "status": 403,
+     "sha256": "1eee3c6ad09abbff45ec8766a3c9f68f15bdbcd0483c01ce8a9ddc531cdbf192",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 928,
+     "purpose": "Actual robots HTTP403, not an AI-named Disallow or target-page response"
+    }
+   ],
+   "source_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "source_decision_prior": [
+    {
+     "person": "Tao WANG",
+     "role": "pi",
+     "decision": "absence",
+     "reason_code": "site_at_other_institution",
+     "url": "https://www.cs.sfu.ca/~taowang/",
+     "reviewer": "claude-hkust-gates-1124",
+     "reviewed_on": "2026-11-25",
+     "reason": "His official CSE profile (profile/taow) answers a server error live and the Wayback availability API (2026-11-24) holds no capture, so no profile-linked HKUST site is provable. The homepage DBLP lists is his later SFU page, which states 'I received my BSc from HKUST in 2010' and 'taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years'.",
+     "sources": [
+      {
+       "url": "https://www.cs.sfu.ca/~taowang/",
+       "sha256": "384b91ec8e082a8c5d8505634c0a41886b873de43e68d402779ea3e33c7e47f0",
+       "quote": "taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years",
+       "observed": "2026-11-24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "person": "Sirui Han",
+   "role": "pi",
+   "url": "https://siruihan.com/",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason_type": "access_blocked",
+   "reason": "The actual EMIA faculty source names Sirui Han and links an institutional faculty profile. The previously registered siruihan.com candidate has a real retained permission request dated2026-11-29T11:34:30 that failed DNS resolution. No target HTTP page, recovered official personal-link edge, Nov25 response, dead-site conclusion or no-Wayback assertion is claimed.",
+   "reviewer": "codex-stage3-remainder-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-11-29T11:34:30",
+   "sources": [
+    {
+     "url": "https://emia.hkust.edu.hk/people",
+     "final_url": "https://emia.hkust.edu.hk/people",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T12:22:27+00:00",
+     "status": 200,
+     "sha256": "f0a678a512ae94f44bdf9b320212af472bffc9f84aff606f15cc51ee36642cb4",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 350,
+     "purpose": "Actual EMIA faculty source",
+     "quote": "Sirui HAN Sirui HAN 韓斯睿 韓斯睿 Assistant Professor"
+    }
+   ],
+   "source_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "source_decision_prior": [
+    {
+     "person": "Sirui Han",
+     "role": "pi",
+     "decision": "absence",
+     "reason_code": "site_dead_no_wayback",
+     "url": "https://siruihan.com/",
+     "reviewer": "claude-hkust-gates-1124",
+     "reviewed_on": "2026-11-25",
+     "reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/sirui-han/) links https://siruihan.com/ as his Personal web address, but the host does not resolve on 2026-11-25 (curl: Could not resolve host) and the Wayback availability API holds no snapshot of siruihan.com.",
+     "sources": [
+      {
+       "url": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
+       "quote": "Personal web address https://siruihan.com/",
+       "observed": "2026-11-25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "person": "Kar Yan Tam",
+   "role": "pi",
+   "url": "http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason_type": "search_no_eligible_site",
+   "reason": "The literal ISOM directory target was actually read through the charter-approved archive route: the original HTTP profile is captured2026-06-09T18:04:35 and fetched2026-12-16T05:58:09+00:00. It is an institutional directory profile with qualifications, experience and selected publications; no own homepage link appears in that source. The separate live research-portal source returned an actual403 challenge. This bounded source-purpose/access record does not claim no historic or global own website or archive exhaustion.",
+   "reviewer": "codex-stage3-remainder-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-16T05:58:09+00:00",
+   "sources": [
+    {
+     "url": "http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+     "final_url": "https://web.archive.org/web/20260609180435id_/http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+     "capture_url": "https://web.archive.org/web/20260609180435id_/http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+     "fetched_at": "2026-12-16T05:58:09+00:00",
+     "status": 200,
+     "sha256": "65737871d9b76885b7a868e48797360eddf203470bf4bea13b50680f0a800c2b",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 939,
+     "purpose": "Actual June2026 institutional ISOM faculty-directory profile read through allowed native archive route",
+     "quote": "Kar Yan TAM"
+    },
+    {
+     "url": "https://researchportal.hkust.edu.hk/en/persons/kar-yan-tam/",
+     "final_url": "https://researchportal.hkust.edu.hk/en/persons/kar-yan-tam/",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:50:05+00:00",
+     "status": 403,
+     "sha256": "e269f051c6d6c0e2c273e4f7d26f8c484bbf3adf455f482b1aef1b92deb0c72d",
+     "error": "bot-challenge",
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 930,
+     "purpose": "Actual separate live portal403 challenge, not readable profile content",
+     "quote": "Just a moment..."
+    }
+   ],
+   "source_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "source_decision_prior": [
+    {
+     "person": "Kar Yan Tam",
+     "role": "pi",
+     "decision": "absence",
+     "reason_code": "host_access_blocked",
+     "url": "http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+     "reviewer": "claude-hkust-gates-1124",
+     "reviewed_on": "2026-11-25",
+     "reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/kar-yan-tam/) gives as his 'Personal web address' http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam, his ISOM directory entry, a unit page. The robots.txt of isom.hkust.edu.hk cannot be read (TLS certificate verification failed, checked 2026-11-25), which is no usable permission, so the entry was not fetched and no personal homepage is proven.",
+     "sources": [
+      {
+       "url": "https://researchportal.hkust.edu.hk/en/persons/kar-yan-tam/",
+       "quote": "Personal web address http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+       "observed": "2026-11-25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "person": "Kam Tim Woo",
+   "role": "pi",
+   "url": "https://ece.hkust.edu.hk/eetim",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason_type": "search_no_eligible_site",
+   "reason": "The actual retained ECE profile captured2026-11-10T01:10:47 names Kam Tim Woo and his original education/lecturer role context. It is the unit profile and has no Personal Homepage/own-site link in the inspected body. The former research-portal edge and Nov25 permission claim are not backed by recovered originals, so the earlier linked-not-fetched state is superseded. This is a bounded profile-only observation, not universal website absence or an academic-rank change.",
+   "reviewer": "codex-stage3-remainder-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-11-10T01:10:47",
+   "sources": [
+    {
+     "url": "https://ece.hkust.edu.hk/eetim",
+     "final_url": null,
+     "capture_url": null,
+     "fetched_at": "2026-11-10T01:10:47",
+     "status": 200,
+     "sha256": "bbe8e805978a44583c2c6af5a2af56de0e5e1fcbe6beb5d83f6043f9d0253029",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 941,
+     "purpose": "Actual named ECE institutional profile; rank words preserved without faculty admission",
+     "quote": "Kam Tim WOO"
+    }
+   ],
+   "source_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "source_decision_prior": []
+  },
+  {
+   "person": "Tristan Braud",
+   "role": "pi",
+   "url": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason_type": "search_no_eligible_site",
+   "reason": "The actual SENG faculty card names Tristan Camille Braud; its Personal Web link points to the same institutional card, and its literal FullProfile target is held by the native permission guard. The older actual research-portal profile and two activity credits provide no literal separately owned lab/homepage URL. No eligible own page is established by these bounded checked sources; no global absence, current XRIM ownership or archive exhaustion is inferred.",
+   "reviewer": "codex-stage3-remainder-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-16T05:50:18+00:00",
+   "sources": [
+    {
+     "url": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+     "final_url": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:50:18+00:00",
+     "status": 200,
+     "sha256": "842e36760aee2ac6ee798f189a21027669aa66a3e405558c5ac5ba9997bb82c6",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 935,
+     "purpose": "Actual SENG unit profile whose PersonalWeb link points to itself",
+     "quote": "Tristan Camille BRAUD"
+    },
+    {
+     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt",
+     "final_url": "https://researchportal.hkust.edu.hk/en/persons/tristan-camille-braud/",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T20:11:14+00:00",
+     "status": 200,
+     "sha256": "95ed71dad74976c7191358174685146278c1753963f6290cfde2c6b6139616ae",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 785,
+     "purpose": "Actual older institutional profile and School roles",
+     "quote": "Tristan Camille BRAUD"
+    },
+    {
+     "url": "https://facultyprofiles.hkust.edu.hk/robots.txt",
+     "final_url": "https://researchportal.hkust.edu.hk/",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T06:34:55+00:00",
+     "status": 200,
+     "sha256": "6bd21940d2e22eb007241035000930cb0037115a34831f3b0461453b0f326810",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 60,
+     "purpose": "Actual permission source for institutional FullProfile target; no target response claimed"
+    }
+   ],
+   "source_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "source_decision_prior": []
+  },
+  {
+   "person": "Yuan Xie",
+   "role": "pi",
+   "url": "https://ece.hkust.edu.hk/yuanxie",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason_type": "search_no_eligible_site",
+   "reason": "The actual HTTP301 is accompanied by a retained native Location-journal record to the HTTPS ECE source. That separately fetched200 source names Yuan Xie and is an institutional unit profile with research areas and a short biography; it has no Personal Homepage link in the read body. The CSE profile was not retried under the existing shared policy, and its old no-link content claim is superseded. These are bounded source-purpose observations, not historic/global website absence or a new appointment claim.",
+   "reviewer": "codex-stage3-remainder-20261215",
+   "reviewed_on": "2026-12-16",
+   "at": "2026-12-16T05:57:06+00:00",
+   "sources": [
+    {
+     "url": "https://ece.hkust.edu.hk/yuanxie",
+     "final_url": "https://ece.hkust.edu.hk/yuanxie",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:57:06+00:00",
+     "status": 200,
+     "sha256": "94a23b03361459859fff6e4301a149d44950a7784a564e7873154ffe5208a4cb",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 936,
+     "purpose": "Actual HTTPS ECE institutional profile fetched after separately logged301Location",
+     "quote": "Yuan XIE"
+    },
+    {
+     "url": "http://ece.hkust.edu.hk/yuanxie",
+     "final_url": "http://ece.hkust.edu.hk/yuanxie",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:50:15+00:00",
+     "status": 301,
+     "sha256": "502083c916ae481cdd413b8d93315300653df5fb3dcc5770c01991de19977eae",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 933,
+     "purpose": "Actual body-only HTTP301; Location comes from exact native transport journal, not body inference"
+    }
+   ],
+   "source_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "source_decision_prior": []
+  }
+ ],
+ "superseded_source_reviews": [
+  {
+   "person": "Lionel M. NI",
+   "scope": "Prior unsupported operative outcome superseded by exact current source decision; complete original row retained.",
+   "prior": {
+    "person": "Lionel M. NI",
+    "role": "pi",
+    "decision": "absence",
+    "reason_code": "profile_only_no_homepage",
+    "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+    "reviewer": "claude-hkust-gates-1124",
+    "reviewed_on": "2026-11-25",
+    "reason": "His official CSE profile (live 2026-11-25 and Wayback 20211023004537) shows a Personal Webpage label with no address ('Links: Faculty Profile Google Scholar Email Personal Webpage Research Area' / 'Email Office Room 6336 Personal Webpage Research Area'); the live page names 'Primary Appointment: Data Science and Analytics' and links only the HKUST(GZ) profile site.",
+    "sources": [
+     {
+      "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+      "sha256": "730d3bf85b8338b6f5c345a532832a574d355b788cd76829d2ccd87711165610",
+      "quote": "Links: Faculty Profile Google Scholar Email Personal Webpage Research Area",
+      "observed": "2026-11-25"
+     },
+     {
+      "url": "https://web.archive.org/web/20211023004537id_/https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+      "sha256": "3569bd12aecce10d03b52bd0ef0d3d1cbf15826989f4a8a26f3a195490431091",
+      "quote": "Email Office Room 6336 Personal Webpage Research Area",
+      "observed": "2021-10-23"
+     }
+    ]
+   }
+  },
+  {
+   "person": "Tao WANG",
+   "scope": "Prior unsupported operative outcome superseded by exact current source decision; complete original row retained.",
+   "prior": {
+    "person": "Tao WANG",
+    "role": "pi",
+    "decision": "absence",
+    "reason_code": "site_at_other_institution",
+    "url": "https://www.cs.sfu.ca/~taowang/",
+    "reviewer": "claude-hkust-gates-1124",
+    "reviewed_on": "2026-11-25",
+    "reason": "His official CSE profile (profile/taow) answers a server error live and the Wayback availability API (2026-11-24) holds no capture, so no profile-linked HKUST site is provable. The homepage DBLP lists is his later SFU page, which states 'I received my BSc from HKUST in 2010' and 'taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years'.",
+    "sources": [
+     {
+      "url": "https://www.cs.sfu.ca/~taowang/",
+      "sha256": "384b91ec8e082a8c5d8505634c0a41886b873de43e68d402779ea3e33c7e47f0",
+      "quote": "taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years",
+      "observed": "2026-11-24"
+     }
+    ]
+   }
+  },
+  {
+   "person": "Sirui Han",
+   "scope": "Prior unsupported operative outcome superseded by exact current source decision; complete original row retained.",
+   "prior": {
+    "person": "Sirui Han",
+    "role": "pi",
+    "decision": "absence",
+    "reason_code": "site_dead_no_wayback",
+    "url": "https://siruihan.com/",
+    "reviewer": "claude-hkust-gates-1124",
+    "reviewed_on": "2026-11-25",
+    "reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/sirui-han/) links https://siruihan.com/ as his Personal web address, but the host does not resolve on 2026-11-25 (curl: Could not resolve host) and the Wayback availability API holds no snapshot of siruihan.com.",
+    "sources": [
+     {
+      "url": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
+      "quote": "Personal web address https://siruihan.com/",
+      "observed": "2026-11-25"
+     }
+    ]
+   }
+  },
+  {
+   "person": "Kar Yan Tam",
+   "scope": "Prior unsupported operative outcome superseded by exact current source decision; complete original row retained.",
+   "prior": {
+    "person": "Kar Yan Tam",
+    "role": "pi",
+    "decision": "absence",
+    "reason_code": "host_access_blocked",
+    "url": "http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+    "reviewer": "claude-hkust-gates-1124",
+    "reviewed_on": "2026-11-25",
+    "reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/kar-yan-tam/) gives as his 'Personal web address' http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam, his ISOM directory entry, a unit page. The robots.txt of isom.hkust.edu.hk cannot be read (TLS certificate verification failed, checked 2026-11-25), which is no usable permission, so the entry was not fetched and no personal homepage is proven.",
+    "sources": [
+     {
+      "url": "https://researchportal.hkust.edu.hk/en/persons/kar-yan-tam/",
+      "quote": "Personal web address http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+      "observed": "2026-11-25"
+     }
+    ]
+   }
   }
  ]
 }

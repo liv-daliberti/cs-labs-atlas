@@ -1,0 +1,2185 @@
+{
+  "status": "AUTHOR_SOURCE_METADATA_RECONCILIATION_PENDING_SEPARATE_REVIEW",
+  "class_checked": "all nonwebsite rows in137register",
+  "cases": [
+    {
+      "pi": "Howard C. Luong",
+      "coverage": "linked_not_fetched",
+      "removed_current_fields": {
+        "alumni_page": "https://eceaa.hkust.edu.hk/"
+      },
+      "afterobject": {
+        "pi": "Howard C. Luong",
+        "status": "linked_not_fetched",
+        "reason_code": "official_link_not_fetched_robots",
+        "reason": "Actual named official profile https://ece.hkust.edu.hk/eeluong (captured 2026-11-10T12:22:35+00:00, SHA256 5ea83a4ded279a049e664fe19ce2916df3a2598125f9323237a3fe08edaf39e3) literally links https://eeluong.home.ece.ust.hk as Personal Homepage. The explicitly named permission request https://eeluong.home.ece.ust.hk/robots.txt at 2026-12-16T05:23:10+00:00 failed TLS certificate verification. No target content was fetched; no website or archive absence is asserted.",
+        "audited_at": "2026-11-25T07:34:33+00:00",
+        "checks": [
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eeluong",
+            "at": "2026-11-10T12:22:35+00:00",
+            "sha256": "5ea83a4ded279a049e664fe19ce2916df3a2598125f9323237a3fe08edaf39e3",
+            "result": "ok"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eeluong.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eeluong",
+            "at": "2026-11-10T12:22:35+00:00",
+            "source_sha256": "5ea83a4ded279a049e664fe19ce2916df3a2598125f9323237a3fe08edaf39e3",
+            "result": "listed",
+            "anchor": "Personal Homepage"
+          },
+          {
+            "source": "robots_permission",
+            "url": "https://eeluong.home.ece.ust.hk/robots.txt",
+            "at": "2026-12-16T05:23:10+00:00",
+            "result": "tls_verification_failed_no_target_fetch",
+            "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeluong.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))"
+          }
+        ],
+        "places_checked": [
+          "robots_permission:tls_verification_failed_no_target_fetch",
+          "school_profile:ok",
+          "school_profile_link:listed"
+        ],
+        "checked_at": "2026-12-16T05:23:10+00:00",
+        "students_page_status": "pending_access_review",
+        "papers_page_status": "pending_access_review",
+        "url": "https://eeluong.home.ece.ust.hk",
+        "people_page": null,
+        "pubs_page": null,
+        "found_via": "school_profile_link",
+        "listed_on": "https://ece.hkust.edu.hk/eeluong",
+        "official_link_status": "recorded",
+        "official_link_evidence": [
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eeluong",
+            "at": "2026-11-10T12:22:35+00:00",
+            "sha256": "5ea83a4ded279a049e664fe19ce2916df3a2598125f9323237a3fe08edaf39e3",
+            "result": "ok"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eeluong.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eeluong",
+            "at": "2026-11-10T12:22:35+00:00",
+            "source_sha256": "5ea83a4ded279a049e664fe19ce2916df3a2598125f9323237a3fe08edaf39e3",
+            "result": "listed",
+            "anchor": "Personal Homepage"
+          }
+        ],
+        "coverage": "linked_not_fetched",
+        "kind": "pi_homepage",
+        "robots": {
+          "host": "eeluong.home.ece.ust.hk",
+          "robots_url": "https://eeluong.home.ece.ust.hk/robots.txt",
+          "checked_at": "2026-12-16T05:23:10+00:00",
+          "status": null,
+          "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeluong.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+          "sha256": null,
+          "allowed": false,
+          "verdict": "no_usable_permission",
+          "agent": null,
+          "rule": "no usable robots.txt (SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeluong.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\")))"
+        },
+        "evidence_gaps": [],
+        "source_outcome_history": [
+          {
+            "scope": "Complete prior unsupported metadata preserved; superseded by actual source observations below.",
+            "prior": {
+              "pi": "Howard C. Luong",
+              "status": "none_found",
+              "reason_code": "official_link_not_fetched_robots",
+              "reason": "linked by the official profile https://ece.hkust.edu.hk/eeluong; not fetched: robots.txt of eeluong.home.ece.ust.hk gives no usable permission (no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)), checked 2026-11-25",
+              "audited_at": "2026-11-25T07:34:33+00:00",
+              "checks": [
+                {
+                  "source": "lab_websites_register",
+                  "url": "https://ece.hkust.edu.hk/eeluong",
+                  "at": "2026-11-25T07:34:23+00:00",
+                  "result": "registered"
+                },
+                {
+                  "source": "department_listing",
+                  "url": "https://ece.hkust.edu.hk/eeluong",
+                  "at": "2026-11-25T07:34:23+00:00",
+                  "result": "ok",
+                  "sha256": "5ea83a4ded279a049e664fe19ce2916df3a2598125f9323237a3fe08edaf39e3"
+                },
+                {
+                  "source": "dblp_person_url",
+                  "url": "https://dblp.org/pid/160/5076",
+                  "at": "2026-11-25T07:34:24+00:00",
+                  "result": "listed",
+                  "urls": [
+                    "http://repository.ust.hk/ir/AuthorProfile/luong-howard-c",
+                    "http://www.ee.ust.hk/~eeluong"
+                  ]
+                },
+                {
+                  "source": "openalex_author",
+                  "url": null,
+                  "at": "2026-11-25T07:34:24+00:00",
+                  "result": "no_homepage_field_in_schema"
+                },
+                {
+                  "source": "earlier_homepage_find",
+                  "url": "https://eeluong.home.ece.ust.hk",
+                  "at": "2026-11-25T07:34:24+00:00",
+                  "result": "listed"
+                },
+                {
+                  "source": "earlier_homepage_find",
+                  "url": "https://ece.hkust.edu.hk/eeluong",
+                  "at": "2026-11-25T07:34:24+00:00",
+                  "result": "listed"
+                },
+                {
+                  "source": "pi_evidence_url",
+                  "url": "https://ece.hkust.edu.hk/eeluong",
+                  "at": "2026-11-25T07:34:24+00:00",
+                  "result": "listed"
+                },
+                {
+                  "source": "candidate_site",
+                  "url": "https://ece.hkust.edu.hk/eeluong",
+                  "at": "2026-11-25T07:34:24+00:00",
+                  "result": "ok",
+                  "via": "earlier_homepage_find",
+                  "sha256": "5ea83a4ded279a049e664fe19ce2916df3a2598125f9323237a3fe08edaf39e3"
+                },
+                {
+                  "source": "later_sources_skipped",
+                  "url": "https://ece.hkust.edu.hk/eeluong",
+                  "at": "2026-11-25T07:34:24+00:00",
+                  "result": "site_proven_by_earlier_homepage_find",
+                  "skipped": [
+                    "dblp_person_url",
+                    "orcid_researcher_url",
+                    "school_profile_link"
+                  ]
+                },
+                {
+                  "source": "alumni_link",
+                  "url": "https://eceaa.hkust.edu.hk/",
+                  "at": "2026-11-25T07:34:25+00:00",
+                  "result": "ok_wayback",
+                  "on": "https://ece.hkust.edu.hk/eeluong",
+                  "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+                  "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+                },
+                {
+                  "source": "alumni_subpages",
+                  "url": "https://eceaa.hkust.edu.hk/",
+                  "at": "2026-11-25T07:34:33+00:00",
+                  "result": "2 of 2 alumni sub-pages fetched"
+                },
+                {
+                  "source": "department_listing_link",
+                  "url": "https://ece.hkust.edu.hk/eeluong",
+                  "on": "https://ece.hkust.edu.hk/people_list",
+                  "result": "listed",
+                  "at": "2026-11-25T07:34:33+00:00",
+                  "anchor": "listing JSON row path alias /eeluong",
+                  "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+                },
+                {
+                  "source": "school_profile",
+                  "url": "https://ece.hkust.edu.hk/eeluong",
+                  "at": "2026-11-25T13:44:33+00:00",
+                  "result": "ok",
+                  "sha256": "5ea6baa1f4a0114913dbe9ff0dd05d7c33192726f0e2d061719528d3cfa08f4d"
+                },
+                {
+                  "source": "school_profile_link",
+                  "url": "https://eeluong.home.ece.ust.hk",
+                  "at": "2026-11-25T13:44:33+00:00",
+                  "result": "listed",
+                  "anchor": "Personal Homepage",
+                  "on": "https://ece.hkust.edu.hk/eeluong"
+                }
+              ],
+              "places_checked": [
+                "alumni_link:ok_wayback",
+                "alumni_subpages:2 of 2 alumni sub-pages fetched",
+                "candidate_site:ok",
+                "dblp_person_url:listed",
+                "department_listing:ok",
+                "department_listing_link:listed",
+                "earlier_homepage_find:listed",
+                "lab_websites_register:registered",
+                "later_sources_skipped:site_proven_by_earlier_homepage_find",
+                "pi_evidence_url:listed",
+                "school_profile:ok",
+                "school_profile_link:listed"
+              ],
+              "checked_at": "2026-11-25T13:44:33+00:00",
+              "students_page_status": "pending_review",
+              "papers_page_status": "pending_review",
+              "url": "https://eeluong.home.ece.ust.hk",
+              "people_page": null,
+              "alumni_page": "https://eceaa.hkust.edu.hk/",
+              "pubs_page": null,
+              "found_via": "school_profile_link",
+              "listed_on": "https://ece.hkust.edu.hk/eeluong",
+              "official_link_status": "recorded",
+              "official_link_evidence": [
+                {
+                  "source": "school_profile_link",
+                  "url": "https://eeluong.home.ece.ust.hk",
+                  "at": "2026-11-25T13:44:33+00:00",
+                  "result": "listed",
+                  "anchor": "Personal Homepage",
+                  "on": "https://ece.hkust.edu.hk/eeluong"
+                }
+              ],
+              "coverage": "linked_not_fetched",
+              "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+              "kind": "pi_homepage",
+              "robots": {
+                "host": "eeluong.home.ece.ust.hk",
+                "robots_url": "https://eeluong.home.ece.ust.hk/robots.txt",
+                "checked_at": "2026-11-25T13:44:34+00:00",
+                "status": null,
+                "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+                "sha256": null,
+                "allowed": false,
+                "verdict": "no_usable_permission",
+                "agent": null,
+                "rule": "no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)"
+              },
+              "evidence_gaps": [],
+              "review_note": "Retained original permission receipt for this claimed robots outcome has not been recovered; access evidence remains pending independent source review."
+            }
+          }
+        ],
+        "reason_scope": "Exact dated profile-link and permission observations; different real source dates preserved. No appointment, student, paper or historical absence conclusion.",
+        "audited_at_scope": "Historical upstream discovery timestamp only; not this source repair or a current independent audit.",
+        "retained_review": {
+          "reviewer": "codex-stage3-remainder-20261215",
+          "reviewed_on": "2026-12-16",
+          "why": "Exact official literal link and real permission-error receipt retained. Separate independent review still required."
+        },
+        "source_purpose_history": [
+          {
+            "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+            "fields": {
+              "alumni_page": "https://eceaa.hkust.edu.hk/"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "pi": "Ross Murch",
+      "coverage": "linked_not_fetched",
+      "removed_current_fields": {
+        "alumni_page": "https://eceaa.hkust.edu.hk/"
+      },
+      "afterobject": {
+        "pi": "Ross Murch",
+        "status": "linked_not_fetched",
+        "reason_code": "official_link_not_fetched_robots",
+        "reason": "Exact retained official profile https://ece.hkust.edu.hk/eermurch (2026-11-13T12:53:17, SHA256 30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82) literally links https://eermurch.home.ece.ust.hk. Retained permission check at 2026-11-13T12:54:38 failed TLS certificate verification. No target content was fetched on that permission observation; no claim of website absence, no archive absence or current permission outcome.",
+        "audited_at": "2026-11-25T07:35:09+00:00",
+        "checks": [
+          {
+            "source": "lab_websites_register",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "registered"
+          },
+          {
+            "source": "department_listing",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "ok",
+            "sha256": "30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82"
+          },
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/m/RossDMurch",
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "listed",
+            "urls": [
+              "http://www.ee.ust.hk/%7Eeermurch/",
+              "http://repository.ust.hk/ir/AuthorProfile/murch-ross-d",
+              "https://www.researcherid.com/rid/G-4485-2016"
+            ]
+          },
+          {
+            "source": "openalex_author",
+            "url": null,
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "no_homepage_field_in_schema"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://eermurch.home.ece.ust.hk",
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "pi_evidence_url",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "pi_evidence_url",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "ok",
+            "via": "earlier_homepage_find",
+            "sha256": "30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82"
+          },
+          {
+            "source": "later_sources_skipped",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-25T07:34:57+00:00",
+            "result": "site_proven_by_earlier_homepage_find",
+            "skipped": [
+              "dblp_person_url",
+              "orcid_researcher_url",
+              "school_profile_link"
+            ]
+          },
+          {
+            "source": "alumni_link",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:35:00+00:00",
+            "result": "ok_wayback",
+            "on": "https://ece.hkust.edu.hk/eermurch",
+            "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+            "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+          },
+          {
+            "source": "alumni_subpages",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "2 of 2 alumni sub-pages fetched"
+          },
+          {
+            "source": "department_listing_link",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "on": "https://ece.hkust.edu.hk/people_list",
+            "result": "listed",
+            "at": "2026-11-25T07:35:09+00:00",
+            "anchor": "listing JSON row path alias /eermurch",
+            "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+          },
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-13T12:53:17",
+            "sha256": "30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eermurch.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-13T12:53:17",
+            "result": "listed",
+            "anchor": "Personal Homepage",
+            "source_sha256": "30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82"
+          }
+        ],
+        "places_checked": [
+          "alumni_link:ok_wayback",
+          "alumni_subpages:2 of 2 alumni sub-pages fetched",
+          "candidate_site:ok",
+          "dblp_person_url:listed",
+          "department_listing:ok",
+          "department_listing_link:listed",
+          "earlier_homepage_find:listed",
+          "lab_websites_register:registered",
+          "later_sources_skipped:site_proven_by_earlier_homepage_find",
+          "pi_evidence_url:listed",
+          "school_profile:ok",
+          "school_profile_link:listed"
+        ],
+        "checked_at": "2026-11-13T12:54:38",
+        "students_page_status": "pending_access_review",
+        "papers_page_status": "pending_access_review",
+        "url": "https://eermurch.home.ece.ust.hk",
+        "people_page": null,
+        "pubs_page": null,
+        "found_via": "school_profile_link",
+        "listed_on": "https://ece.hkust.edu.hk/eermurch",
+        "official_link_status": "recorded",
+        "official_link_evidence": [
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-13T12:53:17",
+            "sha256": "30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eermurch.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eermurch",
+            "at": "2026-11-13T12:53:17",
+            "result": "listed",
+            "anchor": "Personal Homepage",
+            "source_sha256": "30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82"
+          }
+        ],
+        "coverage": "linked_not_fetched",
+        "kind": "pi_homepage",
+        "robots": {
+          "host": "eermurch.home.ece.ust.hk",
+          "robots_url": "https://eermurch.home.ece.ust.hk/robots.txt",
+          "checked_at": "2026-11-13T12:54:38",
+          "status": -1,
+          "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eermurch.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+          "sha256": null,
+          "allowed": false,
+          "verdict": "no_usable_permission",
+          "agent": null,
+          "rule": "no usable robots.txt (SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eermurch.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\")))"
+        },
+        "evidence_gaps": [],
+        "source_access_history": [
+          {
+            "checked_at": "2026-11-25T13:44:36+00:00",
+            "reason": "linked by the official profile https://ece.hkust.edu.hk/eermurch; not fetched: robots.txt of eermurch.home.ece.ust.hk gives no usable permission (no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)), checked 2026-11-25",
+            "status": "none_found",
+            "listed_on": "https://ece.hkust.edu.hk/eermurch",
+            "official_link_status": "recorded",
+            "official_link_evidence": [
+              {
+                "source": "school_profile_link",
+                "url": "https://eermurch.home.ece.ust.hk",
+                "at": "2026-11-25T13:44:36+00:00",
+                "result": "listed",
+                "anchor": "Personal Homepage",
+                "on": "https://ece.hkust.edu.hk/eermurch"
+              }
+            ],
+            "checks": [
+              {
+                "source": "lab_websites_register",
+                "url": "https://ece.hkust.edu.hk/eermurch",
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "registered"
+              },
+              {
+                "source": "department_listing",
+                "url": "https://ece.hkust.edu.hk/eermurch",
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "ok",
+                "sha256": "30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82"
+              },
+              {
+                "source": "dblp_person_url",
+                "url": "https://dblp.org/pid/m/RossDMurch",
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "listed",
+                "urls": [
+                  "http://www.ee.ust.hk/%7Eeermurch/",
+                  "http://repository.ust.hk/ir/AuthorProfile/murch-ross-d",
+                  "https://www.researcherid.com/rid/G-4485-2016"
+                ]
+              },
+              {
+                "source": "openalex_author",
+                "url": null,
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "no_homepage_field_in_schema"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://eermurch.home.ece.ust.hk",
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://ece.hkust.edu.hk/eermurch",
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "pi_evidence_url",
+                "url": "https://ece.hkust.edu.hk/eermurch",
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "pi_evidence_url",
+                "url": "https://ece.hkust.edu.hk/eermurch",
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "candidate_site",
+                "url": "https://ece.hkust.edu.hk/eermurch",
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "ok",
+                "via": "earlier_homepage_find",
+                "sha256": "30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82"
+              },
+              {
+                "source": "later_sources_skipped",
+                "url": "https://ece.hkust.edu.hk/eermurch",
+                "at": "2026-11-25T07:34:57+00:00",
+                "result": "site_proven_by_earlier_homepage_find",
+                "skipped": [
+                  "dblp_person_url",
+                  "orcid_researcher_url",
+                  "school_profile_link"
+                ]
+              },
+              {
+                "source": "alumni_link",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:35:00+00:00",
+                "result": "ok_wayback",
+                "on": "https://ece.hkust.edu.hk/eermurch",
+                "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+                "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+              },
+              {
+                "source": "alumni_subpages",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "2 of 2 alumni sub-pages fetched"
+              },
+              {
+                "source": "department_listing_link",
+                "url": "https://ece.hkust.edu.hk/eermurch",
+                "on": "https://ece.hkust.edu.hk/people_list",
+                "result": "listed",
+                "at": "2026-11-25T07:35:09+00:00",
+                "anchor": "listing JSON row path alias /eermurch",
+                "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+              },
+              {
+                "source": "school_profile",
+                "url": "https://ece.hkust.edu.hk/eermurch",
+                "at": "2026-11-25T13:44:36+00:00",
+                "result": "ok",
+                "sha256": "1a3b3faeb89efb05c494a69290619e5514d6d05c3ba2208e222be60a57656472"
+              },
+              {
+                "source": "school_profile_link",
+                "url": "https://eermurch.home.ece.ust.hk",
+                "at": "2026-11-25T13:44:36+00:00",
+                "result": "listed",
+                "anchor": "Personal Homepage",
+                "on": "https://ece.hkust.edu.hk/eermurch"
+              }
+            ],
+            "robots": {
+              "host": "eermurch.home.ece.ust.hk",
+              "robots_url": "https://eermurch.home.ece.ust.hk/robots.txt",
+              "checked_at": "2026-11-25T13:44:37+00:00",
+              "status": null,
+              "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+              "sha256": null,
+              "allowed": false,
+              "verdict": "no_usable_permission",
+              "agent": null,
+              "rule": "no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)"
+            },
+            "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers"
+          }
+        ],
+        "reason_scope": "Source-bound historical link and permission observations only. Keep their different real dates and timestamp precision; not current access or employment evidence.",
+        "source_access_review": {
+          "worker": "codex-stage3-remainder-20261215",
+          "reviewed_on": "2026-12-16",
+          "source_profile": {
+            "url": "https://ece.hkust.edu.hk/eermurch",
+            "fetched_at": "2026-11-13T12:53:17",
+            "sha256": "30a6549fe4f5565455e05b0f83bd586a1ab06fbf52960e0a41765e74b01bee82"
+          },
+          "literal_href": "https://eermurch.home.ece.ust.hk",
+          "permission_receipt": {
+            "source_store": "/n/fs/resemble/homogenizing-science/schools/hkust/work/student-recall-captures.sqlite",
+            "source_table": "robots",
+            "host": "eermurch.home.ece.ust.hk",
+            "url": "https://eermurch.home.ece.ust.hk/robots.txt",
+            "fetched_at": "2026-11-13T12:54:38",
+            "status": -1,
+            "body_or_error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eermurch.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+            "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
+          },
+          "status": "pending_independent_afterobject_review"
+        },
+        "source_purpose_history": [
+          {
+            "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+            "fields": {
+              "alumni_page": "https://eceaa.hkust.edu.hk/"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "pi": "Shenghui Song",
+      "coverage": "linked_not_fetched",
+      "removed_current_fields": {
+        "alumni_page": "https://eceaa.hkust.edu.hk/"
+      },
+      "afterobject": {
+        "pi": "Shenghui Song",
+        "status": "linked_not_fetched",
+        "reason_code": "official_link_not_fetched_robots",
+        "reason": "Exact retained official profile https://ece.hkust.edu.hk/eeshsong (2026-11-11T22:37:44, SHA256 53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f) literally links https://eeshsong.home.ece.ust.hk. Retained permission check at 2026-11-11T22:37:56 failed TLS certificate verification. No target content was fetched on that permission observation; no claim of website absence, no archive absence or current permission outcome.",
+        "audited_at": "2026-11-25T07:35:21+00:00",
+        "checks": [
+          {
+            "source": "lab_websites_register",
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "registered"
+          },
+          {
+            "source": "department_listing",
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "ok",
+            "sha256": "53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f"
+          },
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/22/2796",
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "listed",
+            "urls": [
+              "http://www.ece.ust.hk/ece.php/profile/facultydetail/eeshsong",
+              "http://www.ee.ust.hk/~eeshsong/",
+              "http://repository.ust.hk/ir/AuthorProfile/song-shenghui"
+            ]
+          },
+          {
+            "source": "openalex_author",
+            "url": null,
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "no_homepage_field_in_schema"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://eeshsong.home.ece.ust.hk",
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "pi_evidence_url",
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "ok",
+            "via": "earlier_homepage_find",
+            "sha256": "53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f"
+          },
+          {
+            "source": "later_sources_skipped",
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-25T07:35:09+00:00",
+            "result": "site_proven_by_earlier_homepage_find",
+            "skipped": [
+              "dblp_person_url",
+              "orcid_researcher_url",
+              "school_profile_link"
+            ]
+          },
+          {
+            "source": "alumni_link",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:35:12+00:00",
+            "result": "ok_wayback",
+            "on": "https://ece.hkust.edu.hk/eeshsong",
+            "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+            "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+          },
+          {
+            "source": "alumni_subpages",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "2 of 2 alumni sub-pages fetched"
+          },
+          {
+            "source": "department_listing_link",
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "on": "https://ece.hkust.edu.hk/people_list",
+            "result": "listed",
+            "at": "2026-11-25T07:35:21+00:00",
+            "anchor": "listing JSON row path alias /eeshsong",
+            "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+          },
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-11T22:37:44",
+            "sha256": "53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eeshsong.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-11T22:37:44",
+            "result": "listed",
+            "anchor": "Personal Home Page",
+            "source_sha256": "53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f"
+          }
+        ],
+        "places_checked": [
+          "alumni_link:ok_wayback",
+          "alumni_subpages:2 of 2 alumni sub-pages fetched",
+          "candidate_site:ok",
+          "dblp_person_url:listed",
+          "department_listing:ok",
+          "department_listing_link:listed",
+          "earlier_homepage_find:listed",
+          "lab_websites_register:registered",
+          "later_sources_skipped:site_proven_by_earlier_homepage_find",
+          "pi_evidence_url:listed",
+          "school_profile:ok",
+          "school_profile_link:listed"
+        ],
+        "checked_at": "2026-11-11T22:37:56",
+        "students_page_status": "pending_access_review",
+        "papers_page_status": "pending_access_review",
+        "url": "https://eeshsong.home.ece.ust.hk",
+        "people_page": null,
+        "pubs_page": null,
+        "found_via": "school_profile_link",
+        "listed_on": "https://ece.hkust.edu.hk/eeshsong",
+        "official_link_status": "recorded",
+        "official_link_evidence": [
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-11T22:37:44",
+            "sha256": "53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eeshsong.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eeshsong",
+            "at": "2026-11-11T22:37:44",
+            "result": "listed",
+            "anchor": "Personal Home Page",
+            "source_sha256": "53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f"
+          }
+        ],
+        "coverage": "linked_not_fetched",
+        "kind": "pi_homepage",
+        "robots": {
+          "host": "eeshsong.home.ece.ust.hk",
+          "robots_url": "https://eeshsong.home.ece.ust.hk/robots.txt",
+          "checked_at": "2026-11-11T22:37:56",
+          "status": -1,
+          "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeshsong.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+          "sha256": null,
+          "allowed": false,
+          "verdict": "no_usable_permission",
+          "agent": null,
+          "rule": "no usable robots.txt (SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeshsong.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\")))"
+        },
+        "evidence_gaps": [],
+        "source_access_history": [
+          {
+            "checked_at": "2026-11-25T13:44:39+00:00",
+            "reason": "linked by the official profile https://ece.hkust.edu.hk/eeshsong; not fetched: robots.txt of eeshsong.home.ece.ust.hk gives no usable permission (no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)), checked 2026-11-25",
+            "status": "none_found",
+            "listed_on": "https://ece.hkust.edu.hk/eeshsong",
+            "official_link_status": "recorded",
+            "official_link_evidence": [
+              {
+                "source": "school_profile_link",
+                "url": "https://eeshsong.home.ece.ust.hk",
+                "at": "2026-11-25T13:44:39+00:00",
+                "result": "listed",
+                "anchor": "Personal Home Page",
+                "on": "https://ece.hkust.edu.hk/eeshsong"
+              }
+            ],
+            "checks": [
+              {
+                "source": "lab_websites_register",
+                "url": "https://ece.hkust.edu.hk/eeshsong",
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "registered"
+              },
+              {
+                "source": "department_listing",
+                "url": "https://ece.hkust.edu.hk/eeshsong",
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "ok",
+                "sha256": "53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f"
+              },
+              {
+                "source": "dblp_person_url",
+                "url": "https://dblp.org/pid/22/2796",
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "listed",
+                "urls": [
+                  "http://www.ece.ust.hk/ece.php/profile/facultydetail/eeshsong",
+                  "http://www.ee.ust.hk/~eeshsong/",
+                  "http://repository.ust.hk/ir/AuthorProfile/song-shenghui"
+                ]
+              },
+              {
+                "source": "openalex_author",
+                "url": null,
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "no_homepage_field_in_schema"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://eeshsong.home.ece.ust.hk",
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://ece.hkust.edu.hk/eeshsong",
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "pi_evidence_url",
+                "url": "https://ece.hkust.edu.hk/eeshsong",
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "candidate_site",
+                "url": "https://ece.hkust.edu.hk/eeshsong",
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "ok",
+                "via": "earlier_homepage_find",
+                "sha256": "53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f"
+              },
+              {
+                "source": "later_sources_skipped",
+                "url": "https://ece.hkust.edu.hk/eeshsong",
+                "at": "2026-11-25T07:35:09+00:00",
+                "result": "site_proven_by_earlier_homepage_find",
+                "skipped": [
+                  "dblp_person_url",
+                  "orcid_researcher_url",
+                  "school_profile_link"
+                ]
+              },
+              {
+                "source": "alumni_link",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:35:12+00:00",
+                "result": "ok_wayback",
+                "on": "https://ece.hkust.edu.hk/eeshsong",
+                "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+                "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+              },
+              {
+                "source": "alumni_subpages",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "2 of 2 alumni sub-pages fetched"
+              },
+              {
+                "source": "department_listing_link",
+                "url": "https://ece.hkust.edu.hk/eeshsong",
+                "on": "https://ece.hkust.edu.hk/people_list",
+                "result": "listed",
+                "at": "2026-11-25T07:35:21+00:00",
+                "anchor": "listing JSON row path alias /eeshsong",
+                "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+              },
+              {
+                "source": "school_profile",
+                "url": "https://ece.hkust.edu.hk/eeshsong",
+                "at": "2026-11-25T13:44:39+00:00",
+                "result": "ok",
+                "sha256": "93ca7d630cc9634fc058af4b205c624c5b93eb474b74d069459d0123a0f153ee"
+              },
+              {
+                "source": "school_profile_link",
+                "url": "https://eeshsong.home.ece.ust.hk",
+                "at": "2026-11-25T13:44:39+00:00",
+                "result": "listed",
+                "anchor": "Personal Home Page",
+                "on": "https://ece.hkust.edu.hk/eeshsong"
+              }
+            ],
+            "robots": {
+              "host": "eeshsong.home.ece.ust.hk",
+              "robots_url": "https://eeshsong.home.ece.ust.hk/robots.txt",
+              "checked_at": "2026-11-25T13:44:40+00:00",
+              "status": null,
+              "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+              "sha256": null,
+              "allowed": false,
+              "verdict": "no_usable_permission",
+              "agent": null,
+              "rule": "no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)"
+            },
+            "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers"
+          }
+        ],
+        "reason_scope": "Source-bound historical link and permission observations only. Keep their different real dates and timestamp precision; not current access or employment evidence.",
+        "source_access_review": {
+          "worker": "codex-stage3-remainder-20261215",
+          "reviewed_on": "2026-12-16",
+          "source_profile": {
+            "url": "https://ece.hkust.edu.hk/eeshsong",
+            "fetched_at": "2026-11-11T22:37:44",
+            "sha256": "53d804ef866a11e8f33ae13b9cb119689f5fb91b993cd506e129cf30d5c5e17f"
+          },
+          "literal_href": "https://eeshsong.home.ece.ust.hk",
+          "permission_receipt": {
+            "source_store": "/n/fs/resemble/homogenizing-science/schools/hkust/work/student-recall-captures.sqlite",
+            "source_table": "robots",
+            "host": "eeshsong.home.ece.ust.hk",
+            "url": "https://eeshsong.home.ece.ust.hk/robots.txt",
+            "fetched_at": "2026-11-11T22:37:56",
+            "status": -1,
+            "body_or_error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeshsong.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+            "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
+          },
+          "status": "pending_independent_afterobject_review"
+        },
+        "source_purpose_history": [
+          {
+            "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+            "fields": {
+              "alumni_page": "https://eceaa.hkust.edu.hk/"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "pi": "Vincent K. N. Lau",
+      "coverage": "linked_not_fetched",
+      "removed_current_fields": {
+        "alumni_page": "https://eceaa.hkust.edu.hk/"
+      },
+      "afterobject": {
+        "pi": "Vincent K. N. Lau",
+        "status": "linked_not_fetched",
+        "reason_code": "official_link_not_fetched_robots",
+        "reason": "Exact retained official profile https://ece.hkust.edu.hk/eeknlau (2026-11-10T12:23:05+00:00, SHA256 965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856) literally links https://eeknlau.home.ece.ust.hk. Retained permission check at 2026-11-14T14:17:38 failed TLS certificate verification. No target content was fetched on that permission observation; no claim of website absence, no archive absence or current permission outcome.",
+        "audited_at": "2026-11-25T07:35:33+00:00",
+        "checks": [
+          {
+            "source": "lab_websites_register",
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "registered"
+          },
+          {
+            "source": "department_listing",
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "ok",
+            "sha256": "965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856"
+          },
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/68/4401",
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "listed",
+            "urls": [
+              "http://www.ee.ust.hk/~eeknlau/HKUST-Office-HomePage/HKUST_Home.html"
+            ]
+          },
+          {
+            "source": "openalex_author",
+            "url": null,
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "no_homepage_field_in_schema"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://eeknlau.home.ece.ust.hk",
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "pi_evidence_url",
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "ok",
+            "via": "earlier_homepage_find",
+            "sha256": "965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856"
+          },
+          {
+            "source": "later_sources_skipped",
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-25T07:35:21+00:00",
+            "result": "site_proven_by_earlier_homepage_find",
+            "skipped": [
+              "dblp_person_url",
+              "orcid_researcher_url",
+              "school_profile_link"
+            ]
+          },
+          {
+            "source": "alumni_link",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:35:24+00:00",
+            "result": "ok_wayback",
+            "on": "https://ece.hkust.edu.hk/eeknlau",
+            "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+            "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+          },
+          {
+            "source": "alumni_subpages",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "2 of 2 alumni sub-pages fetched"
+          },
+          {
+            "source": "department_listing_link",
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "on": "https://ece.hkust.edu.hk/people_list",
+            "result": "listed",
+            "at": "2026-11-25T07:35:33+00:00",
+            "anchor": "listing JSON row path alias /eeknlau",
+            "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+          },
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-10T12:23:05+00:00",
+            "sha256": "965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eeknlau.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-10T12:23:05+00:00",
+            "result": "listed",
+            "anchor": "Personal Homepage",
+            "source_sha256": "965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856"
+          }
+        ],
+        "places_checked": [
+          "alumni_link:ok_wayback",
+          "alumni_subpages:2 of 2 alumni sub-pages fetched",
+          "candidate_site:ok",
+          "dblp_person_url:listed",
+          "department_listing:ok",
+          "department_listing_link:listed",
+          "earlier_homepage_find:listed",
+          "lab_websites_register:registered",
+          "later_sources_skipped:site_proven_by_earlier_homepage_find",
+          "pi_evidence_url:listed",
+          "school_profile:ok",
+          "school_profile_link:listed"
+        ],
+        "checked_at": "2026-11-14T14:17:38",
+        "students_page_status": "pending_access_review",
+        "papers_page_status": "pending_access_review",
+        "url": "https://eeknlau.home.ece.ust.hk",
+        "people_page": null,
+        "pubs_page": null,
+        "found_via": "school_profile_link",
+        "listed_on": "https://ece.hkust.edu.hk/eeknlau",
+        "official_link_status": "recorded",
+        "official_link_evidence": [
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-10T12:23:05+00:00",
+            "sha256": "965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eeknlau.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eeknlau",
+            "at": "2026-11-10T12:23:05+00:00",
+            "result": "listed",
+            "anchor": "Personal Homepage",
+            "source_sha256": "965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856"
+          }
+        ],
+        "coverage": "linked_not_fetched",
+        "kind": "pi_homepage",
+        "robots": {
+          "host": "eeknlau.home.ece.ust.hk",
+          "robots_url": "https://eeknlau.home.ece.ust.hk/robots.txt",
+          "checked_at": "2026-11-14T14:17:38",
+          "status": -1,
+          "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeknlau.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+          "sha256": null,
+          "allowed": false,
+          "verdict": "no_usable_permission",
+          "agent": null,
+          "rule": "no usable robots.txt (SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeknlau.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\")))"
+        },
+        "evidence_gaps": [],
+        "source_access_history": [
+          {
+            "checked_at": "2026-11-25T13:44:42+00:00",
+            "reason": "linked by the official profile https://ece.hkust.edu.hk/eeknlau; not fetched: robots.txt of eeknlau.home.ece.ust.hk gives no usable permission (no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)), checked 2026-11-25",
+            "status": "none_found",
+            "listed_on": "https://ece.hkust.edu.hk/eeknlau",
+            "official_link_status": "recorded",
+            "official_link_evidence": [
+              {
+                "source": "school_profile_link",
+                "url": "https://eeknlau.home.ece.ust.hk",
+                "at": "2026-11-25T13:44:42+00:00",
+                "result": "listed",
+                "anchor": "Personal Homepage",
+                "on": "https://ece.hkust.edu.hk/eeknlau"
+              }
+            ],
+            "checks": [
+              {
+                "source": "lab_websites_register",
+                "url": "https://ece.hkust.edu.hk/eeknlau",
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "registered"
+              },
+              {
+                "source": "department_listing",
+                "url": "https://ece.hkust.edu.hk/eeknlau",
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "ok",
+                "sha256": "965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856"
+              },
+              {
+                "source": "dblp_person_url",
+                "url": "https://dblp.org/pid/68/4401",
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "listed",
+                "urls": [
+                  "http://www.ee.ust.hk/~eeknlau/HKUST-Office-HomePage/HKUST_Home.html"
+                ]
+              },
+              {
+                "source": "openalex_author",
+                "url": null,
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "no_homepage_field_in_schema"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://eeknlau.home.ece.ust.hk",
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://ece.hkust.edu.hk/eeknlau",
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "pi_evidence_url",
+                "url": "https://ece.hkust.edu.hk/eeknlau",
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "candidate_site",
+                "url": "https://ece.hkust.edu.hk/eeknlau",
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "ok",
+                "via": "earlier_homepage_find",
+                "sha256": "965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856"
+              },
+              {
+                "source": "later_sources_skipped",
+                "url": "https://ece.hkust.edu.hk/eeknlau",
+                "at": "2026-11-25T07:35:21+00:00",
+                "result": "site_proven_by_earlier_homepage_find",
+                "skipped": [
+                  "dblp_person_url",
+                  "orcid_researcher_url",
+                  "school_profile_link"
+                ]
+              },
+              {
+                "source": "alumni_link",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:35:24+00:00",
+                "result": "ok_wayback",
+                "on": "https://ece.hkust.edu.hk/eeknlau",
+                "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+                "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+              },
+              {
+                "source": "alumni_subpages",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "2 of 2 alumni sub-pages fetched"
+              },
+              {
+                "source": "department_listing_link",
+                "url": "https://ece.hkust.edu.hk/eeknlau",
+                "on": "https://ece.hkust.edu.hk/people_list",
+                "result": "listed",
+                "at": "2026-11-25T07:35:33+00:00",
+                "anchor": "listing JSON row path alias /eeknlau",
+                "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+              },
+              {
+                "source": "school_profile",
+                "url": "https://ece.hkust.edu.hk/eeknlau",
+                "at": "2026-11-25T13:44:42+00:00",
+                "result": "ok",
+                "sha256": "4e4dd934fc8c159f5d487fb70b9df398c7d0e45e364f56f0795277785ddac497"
+              },
+              {
+                "source": "school_profile_link",
+                "url": "https://eeknlau.home.ece.ust.hk",
+                "at": "2026-11-25T13:44:42+00:00",
+                "result": "listed",
+                "anchor": "Personal Homepage",
+                "on": "https://ece.hkust.edu.hk/eeknlau"
+              }
+            ],
+            "robots": {
+              "host": "eeknlau.home.ece.ust.hk",
+              "robots_url": "https://eeknlau.home.ece.ust.hk/robots.txt",
+              "checked_at": "2026-11-25T13:44:42+00:00",
+              "status": null,
+              "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+              "sha256": null,
+              "allowed": false,
+              "verdict": "no_usable_permission",
+              "agent": null,
+              "rule": "no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)"
+            },
+            "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers"
+          }
+        ],
+        "reason_scope": "Source-bound historical link and permission observations only. Keep their different real dates and timestamp precision; not current access or employment evidence.",
+        "source_access_review": {
+          "worker": "codex-stage3-remainder-20261215",
+          "reviewed_on": "2026-12-16",
+          "source_profile": {
+            "url": "https://ece.hkust.edu.hk/eeknlau",
+            "fetched_at": "2026-11-10T12:23:05+00:00",
+            "sha256": "965087203eab970d3de8392b3f9f8a235de6bc8d5e8e33276b4f868d34c2f856"
+          },
+          "literal_href": "https://eeknlau.home.ece.ust.hk",
+          "permission_receipt": {
+            "source_store": "/n/fs/resemble/homogenizing-science/schools/hkust/work/student-recall-captures.sqlite",
+            "source_table": "robots",
+            "host": "eeknlau.home.ece.ust.hk",
+            "url": "https://eeknlau.home.ece.ust.hk/robots.txt",
+            "fetched_at": "2026-11-14T14:17:38",
+            "status": -1,
+            "body_or_error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeknlau.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+            "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
+          },
+          "status": "pending_independent_afterobject_review"
+        },
+        "source_purpose_history": [
+          {
+            "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+            "fields": {
+              "alumni_page": "https://eceaa.hkust.edu.hk/"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "pi": "Wai Ho Mow",
+      "coverage": "linked_not_fetched",
+      "removed_current_fields": {
+        "alumni_page": "https://eceaa.hkust.edu.hk/"
+      },
+      "afterobject": {
+        "pi": "Wai Ho Mow",
+        "status": "linked_not_fetched",
+        "reason_code": "official_link_not_fetched_robots",
+        "reason": "Exact retained official profile https://ece.hkust.edu.hk/eewhmow (2026-11-11T22:37:47, SHA256 a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f) literally links https://eewhmow.home.ece.ust.hk. Retained permission check at 2026-11-13T12:55:23 failed TLS certificate verification. No target content was fetched on that permission observation; no claim of website absence, no archive absence or current permission outcome.",
+        "audited_at": "2026-11-25T07:35:45+00:00",
+        "checks": [
+          {
+            "source": "lab_websites_register",
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "registered"
+          },
+          {
+            "source": "department_listing",
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "ok",
+            "sha256": "a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f"
+          },
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/81/4404",
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "no_homepage_url"
+          },
+          {
+            "source": "openalex_author",
+            "url": null,
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "no_homepage_field_in_schema"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://eewhmow.home.ece.ust.hk",
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "pi_evidence_url",
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "ok",
+            "via": "earlier_homepage_find",
+            "sha256": "a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f"
+          },
+          {
+            "source": "later_sources_skipped",
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-25T07:35:33+00:00",
+            "result": "site_proven_by_earlier_homepage_find",
+            "skipped": [
+              "orcid_researcher_url",
+              "school_profile_link"
+            ]
+          },
+          {
+            "source": "alumni_link",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:35:36+00:00",
+            "result": "ok_wayback",
+            "on": "https://ece.hkust.edu.hk/eewhmow",
+            "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+            "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+          },
+          {
+            "source": "alumni_subpages",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:35:45+00:00",
+            "result": "2 of 2 alumni sub-pages fetched"
+          },
+          {
+            "source": "department_listing_link",
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "on": "https://ece.hkust.edu.hk/people_list",
+            "result": "listed",
+            "at": "2026-11-25T07:35:45+00:00",
+            "anchor": "listing JSON row path alias /eewhmow",
+            "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+          },
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-11T22:37:47",
+            "sha256": "a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eewhmow.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-11T22:37:47",
+            "result": "listed",
+            "anchor": "https://eewhmow.home.ece.ust.hk",
+            "source_sha256": "a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f"
+          }
+        ],
+        "places_checked": [
+          "alumni_link:ok_wayback",
+          "alumni_subpages:2 of 2 alumni sub-pages fetched",
+          "candidate_site:ok",
+          "dblp_person_url:no_homepage_url",
+          "department_listing:ok",
+          "department_listing_link:listed",
+          "earlier_homepage_find:listed",
+          "lab_websites_register:registered",
+          "later_sources_skipped:site_proven_by_earlier_homepage_find",
+          "pi_evidence_url:listed",
+          "school_profile:ok_wayback",
+          "school_profile_link:listed"
+        ],
+        "checked_at": "2026-11-13T12:55:23",
+        "students_page_status": "pending_access_review",
+        "papers_page_status": "pending_access_review",
+        "url": "https://eewhmow.home.ece.ust.hk",
+        "people_page": null,
+        "pubs_page": null,
+        "found_via": "school_profile_link",
+        "listed_on": "https://ece.hkust.edu.hk/eewhmow",
+        "official_link_status": "recorded",
+        "official_link_evidence": [
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-11T22:37:47",
+            "sha256": "a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eewhmow.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eewhmow",
+            "at": "2026-11-11T22:37:47",
+            "result": "listed",
+            "anchor": "https://eewhmow.home.ece.ust.hk",
+            "source_sha256": "a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f"
+          }
+        ],
+        "coverage": "linked_not_fetched",
+        "kind": "pi_homepage",
+        "robots": {
+          "host": "eewhmow.home.ece.ust.hk",
+          "robots_url": "https://eewhmow.home.ece.ust.hk/robots.txt",
+          "checked_at": "2026-11-13T12:55:23",
+          "status": -1,
+          "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eewhmow.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+          "sha256": null,
+          "allowed": false,
+          "verdict": "no_usable_permission",
+          "agent": null,
+          "rule": "no usable robots.txt (SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eewhmow.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\")))"
+        },
+        "evidence_gaps": [],
+        "source_access_history": [
+          {
+            "checked_at": "2026-11-25T13:45:03+00:00",
+            "reason": "linked by the official profile https://ece.hkust.edu.hk/eewhmow; not fetched: robots.txt of eewhmow.home.ece.ust.hk gives no usable permission (no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)), checked 2026-11-25",
+            "status": "none_found",
+            "listed_on": "https://ece.hkust.edu.hk/eewhmow",
+            "official_link_status": "recorded",
+            "official_link_evidence": [
+              {
+                "source": "school_profile_link",
+                "url": "https://eewhmow.home.ece.ust.hk",
+                "at": "2026-11-25T13:45:03+00:00",
+                "result": "listed",
+                "anchor": "Personal Home Page",
+                "on": "https://ece.hkust.edu.hk/eewhmow"
+              }
+            ],
+            "checks": [
+              {
+                "source": "lab_websites_register",
+                "url": "https://ece.hkust.edu.hk/eewhmow",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "registered"
+              },
+              {
+                "source": "department_listing",
+                "url": "https://ece.hkust.edu.hk/eewhmow",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "ok",
+                "sha256": "a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f"
+              },
+              {
+                "source": "school_profile_link",
+                "url": "https://pathadvisor.ust.hk/search/nearest/lift/from/2451",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "listed",
+                "anchor": "https://pathadvisor.ust.hk/search/nearest/lift/from/2451",
+                "on": "https://ece.hkust.edu.hk/eewhmow"
+              },
+              {
+                "source": "dblp_person_url",
+                "url": "https://dblp.org/pid/81/4404",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "no_homepage_url"
+              },
+              {
+                "source": "openalex_author",
+                "url": null,
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "no_homepage_field_in_schema"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://eewhmow.home.ece.ust.hk",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://ece.hkust.edu.hk/eewhmow",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "pi_evidence_url",
+                "url": "https://ece.hkust.edu.hk/eewhmow",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "candidate_site",
+                "url": "https://ece.hkust.edu.hk/eewhmow",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "ok",
+                "via": "earlier_homepage_find",
+                "sha256": "a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f"
+              },
+              {
+                "source": "later_sources_skipped",
+                "url": "https://ece.hkust.edu.hk/eewhmow",
+                "at": "2026-11-25T07:35:33+00:00",
+                "result": "site_proven_by_earlier_homepage_find",
+                "skipped": [
+                  "orcid_researcher_url",
+                  "school_profile_link"
+                ]
+              },
+              {
+                "source": "alumni_link",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:35:36+00:00",
+                "result": "ok_wayback",
+                "on": "https://ece.hkust.edu.hk/eewhmow",
+                "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+                "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+              },
+              {
+                "source": "alumni_subpages",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:35:45+00:00",
+                "result": "2 of 2 alumni sub-pages fetched"
+              },
+              {
+                "source": "department_listing_link",
+                "url": "https://ece.hkust.edu.hk/eewhmow",
+                "on": "https://ece.hkust.edu.hk/people_list",
+                "result": "listed",
+                "at": "2026-11-25T07:35:45+00:00",
+                "anchor": "listing JSON row path alias /eewhmow",
+                "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+              },
+              {
+                "source": "school_profile",
+                "url": "https://ece.hkust.edu.hk/eewhmow",
+                "at": "2026-11-25T13:45:03+00:00",
+                "result": "ok_wayback",
+                "sha256": "32c613f4e454de9524e704636fb9d75c4038a487d5f8e324cb330ac938d6f616",
+                "capture_url": "https://web.archive.org/web/20240423192124id_/https://ece.hkust.edu.hk/eewhmow"
+              },
+              {
+                "source": "school_profile_link",
+                "url": "https://eewhmow.home.ece.ust.hk",
+                "at": "2026-11-25T13:45:03+00:00",
+                "result": "listed",
+                "anchor": "Personal Home Page",
+                "on": "https://ece.hkust.edu.hk/eewhmow"
+              }
+            ],
+            "robots": {
+              "host": "eewhmow.home.ece.ust.hk",
+              "robots_url": "https://eewhmow.home.ece.ust.hk/robots.txt",
+              "checked_at": "2026-11-25T13:45:04+00:00",
+              "status": null,
+              "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+              "sha256": null,
+              "allowed": false,
+              "verdict": "no_usable_permission",
+              "agent": null,
+              "rule": "no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)"
+            },
+            "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers"
+          }
+        ],
+        "reason_scope": "Source-bound historical link and permission observations only. Keep their different real dates and timestamp precision; not current access or employment evidence.",
+        "source_access_review": {
+          "worker": "codex-stage3-remainder-20261215",
+          "reviewed_on": "2026-12-16",
+          "source_profile": {
+            "url": "https://ece.hkust.edu.hk/eewhmow",
+            "fetched_at": "2026-11-11T22:37:47",
+            "sha256": "a54fc5cfb98bfe6276d04b760add5fc9a5cf021adb37688666efed0fdec0d14f"
+          },
+          "literal_href": "https://eewhmow.home.ece.ust.hk",
+          "permission_receipt": {
+            "source_store": "/n/fs/resemble/homogenizing-science/schools/hkust/work/student-recall-captures.sqlite",
+            "source_table": "robots",
+            "host": "eewhmow.home.ece.ust.hk",
+            "url": "https://eewhmow.home.ece.ust.hk/robots.txt",
+            "fetched_at": "2026-11-13T12:55:23",
+            "status": -1,
+            "body_or_error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eewhmow.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+            "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
+          },
+          "status": "pending_independent_afterobject_review"
+        },
+        "source_purpose_history": [
+          {
+            "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+            "fields": {
+              "alumni_page": "https://eceaa.hkust.edu.hk/"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "pi": "Jie Yuan",
+      "coverage": "linked_not_fetched",
+      "removed_current_fields": {
+        "alumni_page": "https://eceaa.hkust.edu.hk/"
+      },
+      "afterobject": {
+        "pi": "Jie Yuan",
+        "status": "linked_not_fetched",
+        "reason_code": "official_link_not_fetched_robots",
+        "reason": "Exact retained official profile https://ece.hkust.edu.hk/eeyuan (2026-11-10T12:24:11+00:00, SHA256 35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c) literally links https://eeyuan.home.ece.ust.hk. Retained permission check at 2026-11-14T13:20:22 failed TLS certificate verification. No target content was fetched on that permission observation; no claim of website absence, no archive absence or current permission outcome.",
+        "audited_at": "2026-11-25T07:39:51+00:00",
+        "checks": [
+          {
+            "source": "lab_websites_register",
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-25T07:39:41+00:00",
+            "result": "registered"
+          },
+          {
+            "source": "department_listing",
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-25T07:39:41+00:00",
+            "result": "ok",
+            "sha256": "35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c"
+          },
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/40/11342",
+            "at": "2026-11-25T07:39:41+00:00",
+            "result": "no_homepage_url"
+          },
+          {
+            "source": "orcid_researcher_urls",
+            "url": null,
+            "at": "2026-11-25T07:39:41+00:00",
+            "result": "no_orcid"
+          },
+          {
+            "source": "openalex_author",
+            "url": "https://openalex.org/A5101779861",
+            "at": "2026-11-25T07:39:41+00:00",
+            "result": "no_homepage_field_in_schema"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://eeyuan.home.ece.ust.hk",
+            "at": "2026-11-25T07:39:41+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-25T07:39:41+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "pi_evidence_url",
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-25T07:39:41+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-25T07:39:42+00:00",
+            "result": "ok",
+            "via": "earlier_homepage_find",
+            "sha256": "35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c"
+          },
+          {
+            "source": "later_sources_skipped",
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-25T07:39:42+00:00",
+            "result": "site_proven_by_earlier_homepage_find",
+            "skipped": [
+              "school_profile_link"
+            ]
+          },
+          {
+            "source": "alumni_link",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:39:43+00:00",
+            "result": "ok_wayback",
+            "on": "https://ece.hkust.edu.hk/eeyuan",
+            "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+            "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+          },
+          {
+            "source": "alumni_subpages",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T07:39:51+00:00",
+            "result": "2 of 2 alumni sub-pages fetched"
+          },
+          {
+            "source": "department_listing_link",
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "on": "https://ece.hkust.edu.hk/people_list",
+            "result": "listed",
+            "at": "2026-11-25T07:39:51+00:00",
+            "anchor": "listing JSON row path alias /eeyuan",
+            "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+          },
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-10T12:24:11+00:00",
+            "sha256": "35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eeyuan.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-10T12:24:11+00:00",
+            "result": "listed",
+            "anchor": "Personal Homepage",
+            "source_sha256": "35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c"
+          }
+        ],
+        "places_checked": [
+          "alumni_link:ok_wayback",
+          "alumni_subpages:2 of 2 alumni sub-pages fetched",
+          "candidate_site:ok",
+          "dblp_person_url:no_homepage_url",
+          "department_listing:ok",
+          "department_listing_link:listed",
+          "earlier_homepage_find:listed",
+          "lab_websites_register:registered",
+          "later_sources_skipped:site_proven_by_earlier_homepage_find",
+          "openalex_author:no_homepage_field_in_schema",
+          "pi_evidence_url:listed",
+          "school_profile:ok",
+          "school_profile_link:listed"
+        ],
+        "checked_at": "2026-11-14T13:20:22",
+        "students_page_status": "pending_access_review",
+        "papers_page_status": "pending_access_review",
+        "url": "https://eeyuan.home.ece.ust.hk",
+        "people_page": null,
+        "pubs_page": null,
+        "found_via": "school_profile_link",
+        "listed_on": "https://ece.hkust.edu.hk/eeyuan",
+        "official_link_status": "recorded",
+        "official_link_evidence": [
+          {
+            "source": "school_profile",
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-10T12:24:11+00:00",
+            "sha256": "35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c",
+            "result": "ok",
+            "source_binding": "retained_exact_original"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://eeyuan.home.ece.ust.hk",
+            "on": "https://ece.hkust.edu.hk/eeyuan",
+            "at": "2026-11-10T12:24:11+00:00",
+            "result": "listed",
+            "anchor": "Personal Homepage",
+            "source_sha256": "35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c"
+          }
+        ],
+        "coverage": "linked_not_fetched",
+        "kind": "pi_homepage",
+        "robots": {
+          "host": "eeyuan.home.ece.ust.hk",
+          "robots_url": "https://eeyuan.home.ece.ust.hk/robots.txt",
+          "checked_at": "2026-11-14T13:20:22",
+          "status": -1,
+          "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeyuan.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+          "sha256": null,
+          "allowed": false,
+          "verdict": "no_usable_permission",
+          "agent": null,
+          "rule": "no usable robots.txt (SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeyuan.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\")))"
+        },
+        "evidence_gaps": [],
+        "source_access_history": [
+          {
+            "checked_at": "2026-11-25T13:45:08+00:00",
+            "reason": "linked by the official profile https://ece.hkust.edu.hk/eeyuan; not fetched: robots.txt of eeyuan.home.ece.ust.hk gives no usable permission (no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)), checked 2026-11-25",
+            "status": "none_found",
+            "listed_on": "https://ece.hkust.edu.hk/eeyuan",
+            "official_link_status": "recorded",
+            "official_link_evidence": [
+              {
+                "source": "school_profile_link",
+                "url": "https://eeyuan.home.ece.ust.hk",
+                "at": "2026-11-25T13:45:08+00:00",
+                "result": "listed",
+                "anchor": "Personal Homepage",
+                "on": "https://ece.hkust.edu.hk/eeyuan"
+              }
+            ],
+            "checks": [
+              {
+                "source": "lab_websites_register",
+                "url": "https://ece.hkust.edu.hk/eeyuan",
+                "at": "2026-11-25T07:39:41+00:00",
+                "result": "registered"
+              },
+              {
+                "source": "department_listing",
+                "url": "https://ece.hkust.edu.hk/eeyuan",
+                "at": "2026-11-25T07:39:41+00:00",
+                "result": "ok",
+                "sha256": "35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c"
+              },
+              {
+                "source": "dblp_person_url",
+                "url": "https://dblp.org/pid/40/11342",
+                "at": "2026-11-25T07:39:41+00:00",
+                "result": "no_homepage_url"
+              },
+              {
+                "source": "orcid_researcher_urls",
+                "url": null,
+                "at": "2026-11-25T07:39:41+00:00",
+                "result": "no_orcid"
+              },
+              {
+                "source": "openalex_author",
+                "url": "https://openalex.org/A5101779861",
+                "at": "2026-11-25T07:39:41+00:00",
+                "result": "no_homepage_field_in_schema"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://eeyuan.home.ece.ust.hk",
+                "at": "2026-11-25T07:39:41+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "earlier_homepage_find",
+                "url": "https://ece.hkust.edu.hk/eeyuan",
+                "at": "2026-11-25T07:39:41+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "pi_evidence_url",
+                "url": "https://ece.hkust.edu.hk/eeyuan",
+                "at": "2026-11-25T07:39:41+00:00",
+                "result": "listed"
+              },
+              {
+                "source": "candidate_site",
+                "url": "https://ece.hkust.edu.hk/eeyuan",
+                "at": "2026-11-25T07:39:42+00:00",
+                "result": "ok",
+                "via": "earlier_homepage_find",
+                "sha256": "35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c"
+              },
+              {
+                "source": "later_sources_skipped",
+                "url": "https://ece.hkust.edu.hk/eeyuan",
+                "at": "2026-11-25T07:39:42+00:00",
+                "result": "site_proven_by_earlier_homepage_find",
+                "skipped": [
+                  "school_profile_link"
+                ]
+              },
+              {
+                "source": "alumni_link",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:39:43+00:00",
+                "result": "ok_wayback",
+                "on": "https://ece.hkust.edu.hk/eeyuan",
+                "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+                "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+              },
+              {
+                "source": "alumni_subpages",
+                "url": "https://eceaa.hkust.edu.hk/",
+                "at": "2026-11-25T07:39:51+00:00",
+                "result": "2 of 2 alumni sub-pages fetched"
+              },
+              {
+                "source": "department_listing_link",
+                "url": "https://ece.hkust.edu.hk/eeyuan",
+                "on": "https://ece.hkust.edu.hk/people_list",
+                "result": "listed",
+                "at": "2026-11-25T07:39:51+00:00",
+                "anchor": "listing JSON row path alias /eeyuan",
+                "source_sha256": "23d651a549294ad46b39c66a523c57f8b2c3067bfd9e07dbf1a9729773215ced"
+              },
+              {
+                "source": "school_profile",
+                "url": "https://ece.hkust.edu.hk/eeyuan",
+                "at": "2026-11-25T13:45:08+00:00",
+                "result": "ok",
+                "sha256": "032a62b4737510fe27a77f38a7dbc18ae8486596a97b37cb377d184b4194ae6d"
+              },
+              {
+                "source": "school_profile_link",
+                "url": "https://eeyuan.home.ece.ust.hk",
+                "at": "2026-11-25T13:45:08+00:00",
+                "result": "listed",
+                "anchor": "Personal Homepage",
+                "on": "https://ece.hkust.edu.hk/eeyuan"
+              }
+            ],
+            "robots": {
+              "host": "eeyuan.home.ece.ust.hk",
+              "robots_url": "https://eeyuan.home.ece.ust.hk/robots.txt",
+              "checked_at": "2026-11-25T13:45:08+00:00",
+              "status": null,
+              "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+              "sha256": null,
+              "allowed": false,
+              "verdict": "no_usable_permission",
+              "agent": null,
+              "rule": "no usable robots.txt (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)"
+            },
+            "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers"
+          }
+        ],
+        "reason_scope": "Source-bound historical link and permission observations only. Keep their different real dates and timestamp precision; not current access or employment evidence.",
+        "source_access_review": {
+          "worker": "codex-stage3-remainder-20261215",
+          "reviewed_on": "2026-12-16",
+          "source_profile": {
+            "url": "https://ece.hkust.edu.hk/eeyuan",
+            "fetched_at": "2026-11-10T12:24:11+00:00",
+            "sha256": "35f0eb3e9a5496250641e4929b2c9d3fb70f1dc15ffd5ecbfb17723141f99e2c"
+          },
+          "literal_href": "https://eeyuan.home.ece.ust.hk",
+          "permission_receipt": {
+            "source_store": "/n/fs/resemble/homogenizing-science/schools/hkust/work/student-recall-captures.sqlite",
+            "source_table": "robots",
+            "host": "eeyuan.home.ece.ust.hk",
+            "url": "https://eeyuan.home.ece.ust.hk/robots.txt",
+            "fetched_at": "2026-11-14T13:20:22",
+            "status": -1,
+            "body_or_error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='eeyuan.home.ece.ust.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))",
+            "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
+          },
+          "status": "pending_independent_afterobject_review"
+        },
+        "source_purpose_history": [
+          {
+            "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+            "fields": {
+              "alumni_page": "https://eceaa.hkust.edu.hk/"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "pi": "Yuan Xie",
+      "coverage": "reason",
+      "removed_current_fields": {
+        "alumni_page": "https://eceaa.hkust.edu.hk/"
+      },
+      "afterobject": {
+        "pi": "Yuan Xie",
+        "status": "none_found",
+        "reason_code": "profile_only_no_homepage",
+        "reason": "the official profile https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie (read 2026-11-25, sha256 517049241a0e) links no homepage: the profile page carries no Personal Webpage / Homepage link",
+        "audited_at": "2026-11-25T06:07:54+00:00",
+        "checks": [
+          {
+            "source": "department_listing",
+            "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+            "at": "2026-11-25T06:06:26+00:00",
+            "result": "ok",
+            "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "http://ece.hkust.edu.hk/yuanxie",
+            "at": "2026-11-25T06:06:26+00:00",
+            "result": "listed",
+            "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "http://ece.hkust.edu.hk/yuanxie",
+            "at": "2026-11-25T06:06:26+00:00",
+            "result": "listed",
+            "anchor": "http://ece.hkust.edu.hk/yuanxie",
+            "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie"
+          },
+          {
+            "source": "school_profile_link",
+            "url": "https://hkust.edu.hk",
+            "at": "2026-11-25T06:06:26+00:00",
+            "result": "listed",
+            "anchor": "HKUST official website Link opens in a new tab",
+            "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie"
+          },
+          {
+            "source": "school_profile",
+            "url": "javascript:msend('yuanxie','ust.hk')",
+            "at": "2026-11-25T06:07:28+00:00",
+            "result": "robots_unknown"
+          },
+          {
+            "source": "dblp_person_url",
+            "url": "https://dblp.org/pid/x/YuanXie",
+            "at": "2026-11-25T06:07:28+00:00",
+            "result": "person_not_in_dump_extract"
+          },
+          {
+            "source": "openalex_author",
+            "url": null,
+            "at": "2026-11-25T06:07:28+00:00",
+            "result": "no_homepage_field_in_schema"
+          },
+          {
+            "source": "earlier_homepage_find",
+            "url": "http://ece.hkust.edu.hk/yuanxie",
+            "at": "2026-11-25T06:07:28+00:00",
+            "result": "listed"
+          },
+          {
+            "source": "candidate_site",
+            "url": "http://ece.hkust.edu.hk/yuanxie",
+            "at": "2026-11-25T06:07:28+00:00",
+            "result": "ok",
+            "via": "school_profile_link",
+            "sha256": "89fa311688a8f1a366b8a03bc2e4e79c1867d6a2d14074eb2df553a5d965d796",
+            "final_url": "https://ece.hkust.edu.hk/yuanxie"
+          },
+          {
+            "source": "candidate_site",
+            "url": "https://hkust.edu.hk",
+            "at": "2026-11-25T06:07:28+00:00",
+            "result": "does_not_name_pi_kept_strong_source",
+            "via": "school_profile_link",
+            "sha256": "242fc67a0fb6e11d24a5d59960792f84342cae571157d9bf038e8f7e449c5678",
+            "final_url": "https://hkust.edu.hk/"
+          },
+          {
+            "source": "orcid_researcher_urls",
+            "url": "https://orcid.org/0000-0003-2093-1788/person.json",
+            "at": "2026-11-25T06:07:28+00:00",
+            "result": "no_urls",
+            "sha256": "f2775151fa577de4c6778e6c298beef3b64f451776ce641b0a47748a64f0f362"
+          },
+          {
+            "source": "alumni_link",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T06:07:29+00:00",
+            "result": "ok_wayback",
+            "on": "http://ece.hkust.edu.hk/yuanxie",
+            "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+            "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+          },
+          {
+            "source": "alumni_subpages",
+            "url": "https://eceaa.hkust.edu.hk/",
+            "at": "2026-11-25T06:07:54+00:00",
+            "result": "2 of 2 alumni sub-pages fetched"
+          },
+          {
+            "source": "school_profile",
+            "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie",
+            "at": "2026-11-25T07:29:16+00:00",
+            "result": "ok",
+            "sha256": "517049241a0e29842813c21ffb63a3945ac7ab1ce803a47f23719002ec570931"
+          }
+        ],
+        "places_checked": [
+          "alumni_link:ok_wayback",
+          "alumni_subpages:2 of 2 alumni sub-pages fetched",
+          "candidate_site:does_not_name_pi_kept_strong_source",
+          "candidate_site:ok",
+          "dblp_person_url:person_not_in_dump_extract",
+          "department_listing:ok",
+          "earlier_homepage_find:listed",
+          "orcid_researcher_urls:no_urls",
+          "school_profile:ok",
+          "school_profile:robots_unknown",
+          "school_profile_link:listed"
+        ],
+        "checked_at": "2026-11-25T06:07:54+00:00",
+        "students_page_status": "pending_review",
+        "papers_page_status": "pending_review",
+        "people_page": null,
+        "pubs_page": null,
+        "coverage": "reason",
+        "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+        "reason_type": "search_no_eligible_site",
+        "rejected_url": "http://ece.hkust.edu.hk/yuanxie",
+        "source_purpose_history": [
+          {
+            "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+            "fields": {
+              "alumni_page": "https://eceaa.hkust.edu.hk/"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "source_dates_hashes_and_source_choices_unchanged": true,
+  "canonical_writes": false
+}

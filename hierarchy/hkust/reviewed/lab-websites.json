@@ -6074,77 +6074,172 @@
   {
    "pi": "Lionel M. NI",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-hkust-gates-1124, 2026-11-25): His official CSE profile (live 2026-11-25 and Wayback 20211023004537) shows a Personal Webpage label with no address ('Links: Faculty Profile Google Scholar Email Personal Webpage Research Area' / 'Email Office Room 6336 Personal Webpage Research Area'); the live page names 'Primary Appointment: Data Science and Analytics' and links only the HKUST(GZ) profile site.",
+   "reason_code": "host_access_blocked",
+   "reason": "The actual retained joint-faculty listing names Lionel M. NI and literally links his official CSE profile. The profile was not freshly requested because the existing shared no-retry CSE policy follows the separately captured Sunghun HTTP403. This is a bounded source-access constraint, not a Ni HTTP response, a read of his profile, or proof that it has no homepage. Earlier unbound profile/archive content claims remain history.",
    "audited_at": "2026-11-25T06:05:24+00:00",
    "checks": [
     {
-     "source": "department_listing",
      "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
-     "at": "2026-11-25T06:05:23+00:00",
-     "result": "ok",
-     "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987"
+     "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987",
+     "quote": "Lionel M. NI 倪明選 Chair Professor Primary Appointment: DSA",
+     "source": "reviewed_source",
+     "at": "2026-11-10T20:09:08+00:00",
+     "result": "named_listing_read"
     },
     {
-     "source": "department_listing",
-     "url": "https://www.cse.ust.hk/admin/people/faculty/",
-     "at": "2026-11-25T06:05:24+00:00",
-     "result": "ok",
-     "sha256": "9540c99bdd0439c4c11d2ab77e9732c2fe0b78d2a23e7e2855a25c85dbfa8ae6"
+     "url": "https://cse.hkust.edu.hk/~hunkim/",
+     "sha256": "22f0a1c519eebdab2699b5a5e95ece1b760cab5ad58b3c17e4f78e47016113d8",
+     "quote": "403 Forbidden",
+     "source": "reviewed_source",
+     "at": "2026-12-16T02:58:33+00:00",
+     "result": "separate_actual_host_refusal"
     },
     {
-     "source": "school_profile",
+     "source": "official_profile_policy_hold",
      "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
-     "at": "2026-11-25T06:05:24+00:00",
-     "result": "ok",
-     "sha256": "730d3bf85b8338b6f5c345a532832a574d355b788cd76829d2ccd87711165610"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/n/LionelMNi",
-     "at": "2026-11-25T06:05:24+00:00",
-     "result": "person_not_in_dump_extract"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-25T06:05:24+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": "https://openalex.org/A5021357065",
-     "at": "2026-11-25T06:05:24+00:00",
-     "result": "no_homepage_field_in_schema"
+     "at": "2026-12-16T02:58:33+00:00",
+     "result": "not_requested_shared_no_retry_policy",
+     "on": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+     "source_sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987",
+     "actual_refusal_url": "https://cse.hkust.edu.hk/~hunkim/"
     }
    ],
    "places_checked": [
-    "dblp_person_url:person_not_in_dump_extract",
-    "department_listing:ok",
-    "school_profile:ok"
+    "official_profile_policy_hold:not_requested_shared_no_retry_policy",
+    "reviewed_source:named_listing_read",
+    "reviewed_source:separate_actual_host_refusal"
    ],
-   "checked_at": "2026-11-25T06:05:24+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
+   "checked_at": "2026-12-16T02:58:33+00:00",
+   "students_page_status": "no_eligible_lab_page_established",
+   "papers_page_status": "no_eligible_lab_page_established",
    "coverage": "reason",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "His official CSE profile (live 2026-11-25 and Wayback 20211023004537) shows a Personal Webpage label with no address ('Links: Faculty Profile Google Scholar Email Personal Webpage Research Area' / 'Email Office Room 6336 Personal Webpage Research Area'); the live page names 'Primary Appointment: Data Science and Analytics' and links only the HKUST(GZ) profile site.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
    "review_sources": [
     {
-     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
-     "sha256": "730d3bf85b8338b6f5c345a532832a574d355b788cd76829d2ccd87711165610",
-     "quote": "Links: Faculty Profile Google Scholar Email Personal Webpage Research Area",
-     "observed": "2026-11-25"
+     "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+     "final_url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T20:09:08+00:00",
+     "status": 200,
+     "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 768,
+     "purpose": "Actual named joint-faculty listing and literal profile pointer",
+     "quote": "Lionel M. NI 倪明選 Chair Professor Primary Appointment: DSA"
     },
     {
-     "url": "https://web.archive.org/web/20211023004537id_/https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
-     "sha256": "3569bd12aecce10d03b52bd0ef0d3d1cbf15826989f4a8a26f3a195490431091",
-     "quote": "Email Office Room 6336 Personal Webpage Research Area",
-     "observed": "2021-10-23"
+     "url": "https://cse.hkust.edu.hk/~hunkim/",
+     "final_url": "https://cse.hkust.edu.hk/~hunkim/",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T02:58:33+00:00",
+     "status": 403,
+     "sha256": "22f0a1c519eebdab2699b5a5e95ece1b760cab5ad58b3c17e4f78e47016113d8",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 846,
+     "purpose": "Actual separate Sunghun HTTP403 supporting shared no-CSE-retry policy; NOT a response to Ni profile",
+     "quote": "403 Forbidden"
     }
-   ]
+   ],
+   "source_outcome_history": [
+    {
+     "scope": "Complete earlier unsupported claims retained as historical provenance, superseded by exact bounded source observations.",
+     "prior": {
+      "pi": "Lionel M. NI",
+      "status": "none_found",
+      "reason_code": "profile_only_no_homepage",
+      "reason": "reviewed (claude-hkust-gates-1124, 2026-11-25): His official CSE profile (live 2026-11-25 and Wayback 20211023004537) shows a Personal Webpage label with no address ('Links: Faculty Profile Google Scholar Email Personal Webpage Research Area' / 'Email Office Room 6336 Personal Webpage Research Area'); the live page names 'Primary Appointment: Data Science and Analytics' and links only the HKUST(GZ) profile site.",
+      "audited_at": "2026-11-25T06:05:24+00:00",
+      "checks": [
+       {
+        "source": "department_listing",
+        "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+        "at": "2026-11-25T06:05:23+00:00",
+        "result": "ok",
+        "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987"
+       },
+       {
+        "source": "department_listing",
+        "url": "https://www.cse.ust.hk/admin/people/faculty/",
+        "at": "2026-11-25T06:05:24+00:00",
+        "result": "ok",
+        "sha256": "9540c99bdd0439c4c11d2ab77e9732c2fe0b78d2a23e7e2855a25c85dbfa8ae6"
+       },
+       {
+        "source": "school_profile",
+        "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+        "at": "2026-11-25T06:05:24+00:00",
+        "result": "ok",
+        "sha256": "730d3bf85b8338b6f5c345a532832a574d355b788cd76829d2ccd87711165610"
+       },
+       {
+        "source": "dblp_person_url",
+        "url": "https://dblp.org/pid/n/LionelMNi",
+        "at": "2026-11-25T06:05:24+00:00",
+        "result": "person_not_in_dump_extract"
+       },
+       {
+        "source": "orcid_researcher_urls",
+        "url": null,
+        "at": "2026-11-25T06:05:24+00:00",
+        "result": "no_orcid"
+       },
+       {
+        "source": "openalex_author",
+        "url": "https://openalex.org/A5021357065",
+        "at": "2026-11-25T06:05:24+00:00",
+        "result": "no_homepage_field_in_schema"
+       }
+      ],
+      "places_checked": [
+       "dblp_person_url:person_not_in_dump_extract",
+       "department_listing:ok",
+       "school_profile:ok"
+      ],
+      "checked_at": "2026-11-25T06:05:24+00:00",
+      "students_page_status": "pending_review",
+      "papers_page_status": "pending_review",
+      "coverage": "reason",
+      "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+      "reason_type": "search_no_eligible_site",
+      "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+      "rejected_reason": "His official CSE profile (live 2026-11-25 and Wayback 20211023004537) shows a Personal Webpage label with no address ('Links: Faculty Profile Google Scholar Email Personal Webpage Research Area' / 'Email Office Room 6336 Personal Webpage Research Area'); the live page names 'Primary Appointment: Data Science and Analytics' and links only the HKUST(GZ) profile site.",
+      "review_sources": [
+       {
+        "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+        "sha256": "730d3bf85b8338b6f5c345a532832a574d355b788cd76829d2ccd87711165610",
+        "quote": "Links: Faculty Profile Google Scholar Email Personal Webpage Research Area",
+        "observed": "2026-11-25"
+       },
+       {
+        "url": "https://web.archive.org/web/20211023004537id_/https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+        "sha256": "3569bd12aecce10d03b52bd0ef0d3d1cbf15826989f4a8a26f3a195490431091",
+        "quote": "Email Office Room 6336 Personal Webpage Research Area",
+        "observed": "2021-10-23"
+       }
+      ]
+     }
+    }
+   ],
+   "evidence": {
+    "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+    "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987",
+    "fetched_at": "2026-11-10T20:09:08+00:00",
+    "capture_url": null,
+    "quote": "Lionel M. NI 倪明選 Chair Professor Primary Appointment: DSA",
+    "source_role": "bounded_reason_source_not_selected_homepage"
+   },
+   "access_candidate_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/ni",
+   "audited_at_scope": "Historical upstream discovery timestamp only; not the current source repair or independent sample.",
+   "retained_review": {
+    "reviewer": "codex-stage3-remainder-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Current exact bounded source decision retained for separate whole-class independent review; not an independent audit or a proof of global absence."
+   }
   },
   {
    "pi": "Kwang-Ting Tim CHENG",
@@ -6407,55 +6502,124 @@
   {
    "pi": "Tao WANG",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-hkust-gates-1124, 2026-11-25): His official CSE profile (profile/taow) answers a server error live and the Wayback availability API (2026-11-24) holds no capture, so no profile-linked HKUST site is provable. The homepage DBLP lists is his later SFU page, which states 'I received my BSc from HKUST in 2010' and 'taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years'.",
+   "reason_code": "host_access_blocked",
+   "reason": "The previously registered SFU candidate https://www.cs.sfu.ca/~taowang/ is unverified provenance: its old quoted original was not recovered. The actual native robots.txt request returned HTTP403. A separately recorded native archive-enabled call also returned robots-disallowed and supplied no page. No target response, ownership, current institution, prior HKUST role or archive absence is inferred from these source-access observations.",
    "audited_at": "2026-11-25T06:05:24+00:00",
    "checks": [
     {
-     "source": "department_listing",
-     "url": "https://www.cse.ust.hk/admin/people/faculty/",
-     "at": "2026-11-25T06:05:24+00:00",
-     "result": "ok",
-     "sha256": "9540c99bdd0439c4c11d2ab77e9732c2fe0b78d2a23e7e2855a25c85dbfa8ae6"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-11-25T06:05:24+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-25T06:05:24+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": "https://openalex.org/A5100453448",
-     "at": "2026-11-25T06:05:24+00:00",
-     "result": "no_homepage_field_in_schema"
+     "url": "https://www.cs.sfu.ca/robots.txt",
+     "sha256": "1eee3c6ad09abbff45ec8766a3c9f68f15bdbcd0483c01ce8a9ddc531cdbf192",
+     "source": "reviewed_source",
+     "at": "2026-12-16T05:50:03+00:00",
+     "result": "actual_permission_http403"
     }
    ],
    "places_checked": [
-    "department_listing:ok"
+    "reviewed_source:actual_permission_http403"
    ],
-   "checked_at": "2026-11-25T06:05:24+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
+   "checked_at": "2026-12-16T05:50:03+00:00",
+   "students_page_status": "no_eligible_lab_page_established",
+   "papers_page_status": "no_eligible_lab_page_established",
    "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "His official CSE profile (profile/taow) answers a server error live and the Wayback availability API (2026-11-24) holds no capture, so no profile-linked HKUST site is provable. The homepage DBLP lists is his later SFU page, which states 'I received my BSc from HKUST in 2010' and 'taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years'.",
+   "reason_type": "access_blocked",
+   "reason_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
    "review_sources": [
     {
-     "url": "https://www.cs.sfu.ca/~taowang/",
-     "sha256": "384b91ec8e082a8c5d8505634c0a41886b873de43e68d402779ea3e33c7e47f0",
-     "quote": "taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years",
-     "observed": "2026-11-24"
+     "url": "https://www.cs.sfu.ca/robots.txt",
+     "final_url": "https://www.cs.sfu.ca/robots.txt",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:50:03+00:00",
+     "status": 403,
+     "sha256": "1eee3c6ad09abbff45ec8766a3c9f68f15bdbcd0483c01ce8a9ddc531cdbf192",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 928,
+     "purpose": "Actual robots HTTP403, not an AI-named Disallow or target-page response"
     }
-   ]
+   ],
+   "source_outcome_history": [
+    {
+     "scope": "Complete earlier unsupported claims retained as historical provenance, superseded by exact bounded source observations.",
+     "prior": {
+      "pi": "Tao WANG",
+      "status": "none_found",
+      "reason_code": "site_at_other_institution",
+      "reason": "reviewed (claude-hkust-gates-1124, 2026-11-25): His official CSE profile (profile/taow) answers a server error live and the Wayback availability API (2026-11-24) holds no capture, so no profile-linked HKUST site is provable. The homepage DBLP lists is his later SFU page, which states 'I received my BSc from HKUST in 2010' and 'taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years'.",
+      "audited_at": "2026-11-25T06:05:24+00:00",
+      "checks": [
+       {
+        "source": "department_listing",
+        "url": "https://www.cse.ust.hk/admin/people/faculty/",
+        "at": "2026-11-25T06:05:24+00:00",
+        "result": "ok",
+        "sha256": "9540c99bdd0439c4c11d2ab77e9732c2fe0b78d2a23e7e2855a25c85dbfa8ae6"
+       },
+       {
+        "source": "dblp_person_url",
+        "url": null,
+        "at": "2026-11-25T06:05:24+00:00",
+        "result": "no_dblp_person"
+       },
+       {
+        "source": "orcid_researcher_urls",
+        "url": null,
+        "at": "2026-11-25T06:05:24+00:00",
+        "result": "no_orcid"
+       },
+       {
+        "source": "openalex_author",
+        "url": "https://openalex.org/A5100453448",
+        "at": "2026-11-25T06:05:24+00:00",
+        "result": "no_homepage_field_in_schema"
+       }
+      ],
+      "places_checked": [
+       "department_listing:ok"
+      ],
+      "checked_at": "2026-11-25T06:05:24+00:00",
+      "students_page_status": "pending_review",
+      "papers_page_status": "pending_review",
+      "coverage": "reason",
+      "upstream_audit_reason": "no homepage or lab site at any source checked",
+      "reason_type": "other_institution",
+      "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+      "rejected_reason": "His official CSE profile (profile/taow) answers a server error live and the Wayback availability API (2026-11-24) holds no capture, so no profile-linked HKUST site is provable. The homepage DBLP lists is his later SFU page, which states 'I received my BSc from HKUST in 2010' and 'taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years'.",
+      "review_sources": [
+       {
+        "url": "https://www.cs.sfu.ca/~taowang/",
+        "sha256": "384b91ec8e082a8c5d8505634c0a41886b873de43e68d402779ea3e33c7e47f0",
+        "quote": "taught a Principles of Cybersecurity undergraduate-level course at HKUST for several years",
+        "observed": "2026-11-24"
+       }
+      ]
+     }
+    }
+   ],
+   "access_candidate_url": "https://www.cs.sfu.ca/~taowang/",
+   "candidate_scope": "Prior registry candidate only; not a recovered official href or positive ownership proof.",
+   "archive_enabled_native_attempt": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/tao-archive-result.json",
+    "sha256": "073fe17404a1c37ec8df5756cd414c0fd8da56df4c9b2e10cea299533f04fd56",
+    "result": {
+     "url": "https://www.cs.sfu.ca/~taowang/",
+     "final_url": null,
+     "capture_url": null,
+     "fetched_at": null,
+     "status": null,
+     "sha256": null,
+     "error": "robots-disallowed",
+     "content_type": null,
+     "result": "robots_disallowed",
+     "source_scope": "Native archive route after actual robots403, not an AI-named Disallow; no live host retry or reset. No absence or ownership decision yet."
+    }
+   },
+   "audited_at_scope": "Historical upstream discovery timestamp only; not the current source repair or independent sample.",
+   "retained_review": {
+    "reviewer": "codex-stage3-remainder-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Current exact bounded source decision retained for separate whole-class independent review; not an independent audit or a proof of global absence."
+   }
   },
   {
    "pi": "Ming LIU",
@@ -7191,201 +7355,316 @@
   },
   {
    "pi": "Sai-Kit YEUNG",
-   "status": "none_found",
+   "status": "linked_not_fetched",
    "reason_code": "official_link_not_fetched_robots",
-   "reason": "linked by the official profile https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit; not fetched: robots.txt of www.saikit.org refuses it (Disallow: /, group ClaudeBot), checked 2026-11-25",
+   "reason": "The actual retained profile requested at https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit and redirected to https://researchportal.hkust.edu.hk/en/persons/sai-kit-yeung/ at 2026-11-10T20:09:12+00:00 literally links http://www.saikit.org. Its actual robots.txt capture at 2026-11-10T20:09:13+00:00 explicitly names ClaudeBot with Disallow: /. No target or archive content is fetched or claimed. Earlier Nov25 capture-date/absence wording is historical only.",
    "audited_at": "2026-11-25T07:34:21+00:00",
    "checks": [
     {
-     "source": "department_listing",
-     "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
-     "at": "2026-11-25T07:31:28+00:00",
-     "result": "ok",
-     "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987"
-    },
-    {
-     "source": "department_listing",
-     "url": "https://www.cse.ust.hk/admin/people/faculty/",
-     "at": "2026-11-25T07:31:28+00:00",
-     "result": "ok",
-     "sha256": "9540c99bdd0439c4c11d2ab77e9732c2fe0b78d2a23e7e2855a25c85dbfa8ae6"
+     "source": "school_profile",
+     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit",
+     "final_url": "https://researchportal.hkust.edu.hk/en/persons/sai-kit-yeung/",
+     "at": "2026-11-10T20:09:12+00:00",
+     "sha256": "b96eb609dfe6064ea59fe74a16436ac2b4240c73eea663bbbdeaee5baba7240f",
+     "result": "ok"
     },
     {
      "source": "school_profile_link",
-     "url": "https://hkust.edu.hk",
-     "at": "2026-11-25T07:31:28+00:00",
-     "result": "listed",
-     "anchor": "HKUST official website Link opens in a new tab",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/144/7479",
-     "at": "2026-11-25T07:31:28+00:00",
-     "result": "listed",
-     "urls": [
-      "http://isd.ust.hk/~saikit/",
-      "http://faculty.sutd.edu.sg/~saikit"
-     ]
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-25T07:31:28+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "earlier_homepage_find",
      "url": "http://www.saikit.org",
-     "at": "2026-11-25T07:31:28+00:00",
+     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit",
+     "at": "2026-11-10T20:09:12+00:00",
+     "source_sha256": "b96eb609dfe6064ea59fe74a16436ac2b4240c73eea663bbbdeaee5baba7240f",
      "result": "listed"
     },
     {
-     "source": "candidate_site",
-     "url": "http://isd.ust.hk/~saikit/",
-     "at": "2026-11-25T07:31:33+00:00",
-     "result": "http_404",
-     "via": "dblp_person_url",
-     "sha256": "ab73210d3d358cc29b59580666bbc5b13e9f48931c2ca220c7345acf0e6336d2",
-     "final_url": "https://isd.hkust.edu.hk/~saikit/"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://faculty.sutd.edu.sg/~saikit",
-     "at": "2026-11-25T07:33:17+00:00",
-     "result": "robots_unknown",
-     "via": "dblp_person_url"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://www.saikit.org",
-     "at": "2026-11-25T07:33:17+00:00",
-     "result": "robots_disallowed",
-     "via": "school_profile_link"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://hkust.edu.hk",
-     "at": "2026-11-25T07:33:17+00:00",
-     "result": "does_not_name_pi_kept_strong_source",
-     "via": "school_profile_link",
-     "sha256": "242fc67a0fb6e11d24a5d59960792f84342cae571157d9bf038e8f7e449c5678",
-     "final_url": "https://hkust.edu.hk/"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0001-7974-0607/person.json",
-     "at": "2026-11-25T07:33:18+00:00",
-     "result": "listed",
-     "sha256": "aab76d0e8c2abc95ceeed6562be3a88a095c3b170a19b32bafc1232c3f6de537",
-     "urls": [
-      "https://isd.ust.hk/~saikit",
-      "https://orcid.org/0000-0001-7974-0607"
-     ]
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://isd.ust.hk/~saikit",
-     "at": "2026-11-25T07:34:20+00:00",
-     "result": "robots_unknown",
-     "via": "orcid_researcher_url"
-    },
-    {
-     "source": "people_link",
-     "url": "https://hkust.edu.hk/students",
-     "at": "2026-11-25T07:34:20+00:00",
-     "result": "ok",
-     "on": "https://hkust.edu.hk",
-     "sha256": "2430aa218ba7aea130900579c2247fb4f90394b73a128d81e2cbd242781c441b"
-    },
-    {
-     "source": "alumni_link",
-     "url": "https://hkust.edu.hk/alumni",
-     "at": "2026-11-25T07:34:20+00:00",
-     "result": "ok",
-     "on": "https://hkust.edu.hk",
-     "sha256": "33534f85a40fe18782bdb264481833b2edc72c08ff635a043e19781153e4b94a"
-    },
-    {
-     "source": "pubs_link",
-     "url": "https://hkust.edu.hk/multimedia/publication",
-     "at": "2026-11-25T07:34:21+00:00",
-     "result": "ok",
-     "on": "https://hkust.edu.hk",
-     "sha256": "04fa6d7484c6ca0e168300026fd5cfa415ccacab30d6f4539a67da81cbf42ec9"
-    },
-    {
-     "source": "alumni_subpages",
-     "url": "https://hkust.edu.hk/alumni",
-     "at": "2026-11-25T07:34:21+00:00",
-     "result": "5 of 5 alumni sub-pages fetched"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit",
-     "at": "2026-11-25T13:44:32+00:00",
-     "result": "ok",
-     "sha256": "adc1b597f9f6945a3579d2112e8915582d9094d3e4060ef0545e4019d452fc42"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www.saikit.org",
-     "at": "2026-11-25T13:44:32+00:00",
-     "result": "listed",
-     "anchor": "Personal web address",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit"
+     "url": "http://www.saikit.org/robots.txt",
+     "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+     "source": "reviewed_source",
+     "at": "2026-11-10T20:09:13+00:00",
+     "result": "explicit_ai_disallow"
     }
    ],
    "places_checked": [
-    "alumni_link:ok",
-    "alumni_subpages:5 of 5 alumni sub-pages fetched",
-    "candidate_site:does_not_name_pi_kept_strong_source",
-    "candidate_site:http_404",
-    "candidate_site:robots_disallowed",
-    "candidate_site:robots_unknown",
-    "dblp_person_url:listed",
-    "department_listing:ok",
-    "earlier_homepage_find:listed",
-    "orcid_researcher_urls:listed",
-    "people_link:ok",
-    "pubs_link:ok",
+    "reviewed_source:explicit_ai_disallow",
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-25T13:44:32+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
+   "checked_at": "2026-11-10T20:09:13+00:00",
+   "students_page_status": "pending_access_review",
+   "papers_page_status": "pending_access_review",
    "coverage": "linked_not_fetched",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_scope": "Recorded search outcome; not proof no website exists.",
+   "reason_scope": "Exact dated official link and AI-agent refusal only, not a target ownership/content read or absence claim.",
+   "source_outcome_history": [
+    {
+     "scope": "Complete earlier unsupported claims retained as historical provenance, superseded by exact bounded source observations.",
+     "prior": {
+      "pi": "Sai-Kit YEUNG",
+      "status": "none_found",
+      "reason_code": "official_link_not_fetched_robots",
+      "reason": "linked by the official profile https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit; not fetched: robots.txt of www.saikit.org refuses it (Disallow: /, group ClaudeBot), checked 2026-11-25",
+      "audited_at": "2026-11-25T07:34:21+00:00",
+      "checks": [
+       {
+        "source": "department_listing",
+        "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+        "at": "2026-11-25T07:31:28+00:00",
+        "result": "ok",
+        "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987"
+       },
+       {
+        "source": "department_listing",
+        "url": "https://www.cse.ust.hk/admin/people/faculty/",
+        "at": "2026-11-25T07:31:28+00:00",
+        "result": "ok",
+        "sha256": "9540c99bdd0439c4c11d2ab77e9732c2fe0b78d2a23e7e2855a25c85dbfa8ae6"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "https://hkust.edu.hk",
+        "at": "2026-11-25T07:31:28+00:00",
+        "result": "listed",
+        "anchor": "HKUST official website Link opens in a new tab",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit"
+       },
+       {
+        "source": "dblp_person_url",
+        "url": "https://dblp.org/pid/144/7479",
+        "at": "2026-11-25T07:31:28+00:00",
+        "result": "listed",
+        "urls": [
+         "http://isd.ust.hk/~saikit/",
+         "http://faculty.sutd.edu.sg/~saikit"
+        ]
+       },
+       {
+        "source": "openalex_author",
+        "url": null,
+        "at": "2026-11-25T07:31:28+00:00",
+        "result": "no_homepage_field_in_schema"
+       },
+       {
+        "source": "earlier_homepage_find",
+        "url": "http://www.saikit.org",
+        "at": "2026-11-25T07:31:28+00:00",
+        "result": "listed"
+       },
+       {
+        "source": "candidate_site",
+        "url": "http://isd.ust.hk/~saikit/",
+        "at": "2026-11-25T07:31:33+00:00",
+        "result": "http_404",
+        "via": "dblp_person_url",
+        "sha256": "ab73210d3d358cc29b59580666bbc5b13e9f48931c2ca220c7345acf0e6336d2",
+        "final_url": "https://isd.hkust.edu.hk/~saikit/"
+       },
+       {
+        "source": "candidate_site",
+        "url": "http://faculty.sutd.edu.sg/~saikit",
+        "at": "2026-11-25T07:33:17+00:00",
+        "result": "robots_unknown",
+        "via": "dblp_person_url"
+       },
+       {
+        "source": "candidate_site",
+        "url": "http://www.saikit.org",
+        "at": "2026-11-25T07:33:17+00:00",
+        "result": "robots_disallowed",
+        "via": "school_profile_link"
+       },
+       {
+        "source": "candidate_site",
+        "url": "https://hkust.edu.hk",
+        "at": "2026-11-25T07:33:17+00:00",
+        "result": "does_not_name_pi_kept_strong_source",
+        "via": "school_profile_link",
+        "sha256": "242fc67a0fb6e11d24a5d59960792f84342cae571157d9bf038e8f7e449c5678",
+        "final_url": "https://hkust.edu.hk/"
+       },
+       {
+        "source": "orcid_researcher_urls",
+        "url": "https://orcid.org/0000-0001-7974-0607/person.json",
+        "at": "2026-11-25T07:33:18+00:00",
+        "result": "listed",
+        "sha256": "aab76d0e8c2abc95ceeed6562be3a88a095c3b170a19b32bafc1232c3f6de537",
+        "urls": [
+         "https://isd.ust.hk/~saikit",
+         "https://orcid.org/0000-0001-7974-0607"
+        ]
+       },
+       {
+        "source": "candidate_site",
+        "url": "https://isd.ust.hk/~saikit",
+        "at": "2026-11-25T07:34:20+00:00",
+        "result": "robots_unknown",
+        "via": "orcid_researcher_url"
+       },
+       {
+        "source": "people_link",
+        "url": "https://hkust.edu.hk/students",
+        "at": "2026-11-25T07:34:20+00:00",
+        "result": "ok",
+        "on": "https://hkust.edu.hk",
+        "sha256": "2430aa218ba7aea130900579c2247fb4f90394b73a128d81e2cbd242781c441b"
+       },
+       {
+        "source": "alumni_link",
+        "url": "https://hkust.edu.hk/alumni",
+        "at": "2026-11-25T07:34:20+00:00",
+        "result": "ok",
+        "on": "https://hkust.edu.hk",
+        "sha256": "33534f85a40fe18782bdb264481833b2edc72c08ff635a043e19781153e4b94a"
+       },
+       {
+        "source": "pubs_link",
+        "url": "https://hkust.edu.hk/multimedia/publication",
+        "at": "2026-11-25T07:34:21+00:00",
+        "result": "ok",
+        "on": "https://hkust.edu.hk",
+        "sha256": "04fa6d7484c6ca0e168300026fd5cfa415ccacab30d6f4539a67da81cbf42ec9"
+       },
+       {
+        "source": "alumni_subpages",
+        "url": "https://hkust.edu.hk/alumni",
+        "at": "2026-11-25T07:34:21+00:00",
+        "result": "5 of 5 alumni sub-pages fetched"
+       },
+       {
+        "source": "school_profile",
+        "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit",
+        "at": "2026-11-25T13:44:32+00:00",
+        "result": "ok",
+        "sha256": "adc1b597f9f6945a3579d2112e8915582d9094d3e4060ef0545e4019d452fc42"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "http://www.saikit.org",
+        "at": "2026-11-25T13:44:32+00:00",
+        "result": "listed",
+        "anchor": "Personal web address",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit"
+       }
+      ],
+      "places_checked": [
+       "alumni_link:ok",
+       "alumni_subpages:5 of 5 alumni sub-pages fetched",
+       "candidate_site:does_not_name_pi_kept_strong_source",
+       "candidate_site:http_404",
+       "candidate_site:robots_disallowed",
+       "candidate_site:robots_unknown",
+       "dblp_person_url:listed",
+       "department_listing:ok",
+       "earlier_homepage_find:listed",
+       "orcid_researcher_urls:listed",
+       "people_link:ok",
+       "pubs_link:ok",
+       "school_profile:ok",
+       "school_profile_link:listed"
+      ],
+      "checked_at": "2026-11-25T13:44:32+00:00",
+      "students_page_status": "pending_review",
+      "papers_page_status": "pending_review",
+      "coverage": "linked_not_fetched",
+      "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+      "reason_scope": "Recorded search outcome; not proof no website exists.",
+      "url": "http://www.saikit.org",
+      "kind": "pi_homepage",
+      "found_via": "school_profile_link",
+      "listed_on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit",
+      "official_link_status": "recorded",
+      "official_link_evidence": [
+       {
+        "source": "school_profile_link",
+        "url": "http://www.saikit.org",
+        "at": "2026-11-25T13:44:32+00:00",
+        "result": "listed",
+        "anchor": "Personal web address",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit"
+       }
+      ],
+      "robots": {
+       "host": "www.saikit.org",
+       "robots_url": "http://www.saikit.org/robots.txt",
+       "checked_at": "2026-11-25T13:44:32+00:00",
+       "status": 200,
+       "error": null,
+       "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+       "allowed": false,
+       "verdict": "refused",
+       "agent": "ClaudeBot",
+       "rule": "Disallow: /"
+      },
+      "evidence_gaps": []
+     }
+    }
+   ],
    "url": "http://www.saikit.org",
    "kind": "pi_homepage",
-   "found_via": "school_profile_link",
    "listed_on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
+     "source": "school_profile",
+     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit",
+     "final_url": "https://researchportal.hkust.edu.hk/en/persons/sai-kit-yeung/",
+     "at": "2026-11-10T20:09:12+00:00",
+     "sha256": "b96eb609dfe6064ea59fe74a16436ac2b4240c73eea663bbbdeaee5baba7240f",
+     "result": "ok"
+    },
+    {
      "source": "school_profile_link",
      "url": "http://www.saikit.org",
-     "at": "2026-11-25T13:44:32+00:00",
-     "result": "listed",
-     "anchor": "Personal web address",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit"
+     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit",
+     "at": "2026-11-10T20:09:12+00:00",
+     "source_sha256": "b96eb609dfe6064ea59fe74a16436ac2b4240c73eea663bbbdeaee5baba7240f",
+     "result": "listed"
     }
    ],
    "robots": {
     "host": "www.saikit.org",
     "robots_url": "http://www.saikit.org/robots.txt",
-    "checked_at": "2026-11-25T13:44:32+00:00",
+    "checked_at": "2026-11-10T20:09:13+00:00",
     "status": 200,
-    "error": null,
     "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
     "allowed": false,
     "verdict": "refused",
     "agent": "ClaudeBot",
     "rule": "Disallow: /"
    },
-   "evidence_gaps": []
+   "review_sources": [
+    {
+     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/saikit",
+     "final_url": "https://researchportal.hkust.edu.hk/en/persons/sai-kit-yeung/",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T20:09:12+00:00",
+     "status": 200,
+     "sha256": "b96eb609dfe6064ea59fe74a16436ac2b4240c73eea663bbbdeaee5baba7240f",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 769,
+     "purpose": "Actual official profile and literal personal link",
+     "quote": "Sai Kit YEUNG"
+    },
+    {
+     "url": "http://www.saikit.org/robots.txt",
+     "final_url": "http://www.saikit.org/robots.txt",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T20:09:13+00:00",
+     "status": 200,
+     "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 770,
+     "purpose": "Actual AI-named refusal"
+    }
+   ],
+   "audited_at_scope": "Historical upstream discovery timestamp only; not the current source repair or independent sample.",
+   "retained_review": {
+    "reviewer": "codex-stage3-remainder-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Current exact bounded source decision retained for separate whole-class independent review; not an independent audit or a proof of global absence."
+   }
   },
   {
    "pi": "Qifeng CHEN 陳启峰",
@@ -12413,7 +12692,6 @@
    "papers_page_status": "pending_access_review",
    "url": "https://eeluong.home.ece.ust.hk",
    "people_page": null,
-   "alumni_page": "https://eceaa.hkust.edu.hk/",
    "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://ece.hkust.edu.hk/eeluong",
@@ -12627,7 +12905,15 @@
     "reviewer": "codex-stage3-remainder-20261215",
     "reviewed_on": "2026-12-16",
     "why": "Exact official literal link and real permission-error receipt retained. Separate independent review still required."
-   }
+   },
+   "source_purpose_history": [
+    {
+     "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+     "fields": {
+      "alumni_page": "https://eceaa.hkust.edu.hk/"
+     }
+    }
+   ]
   },
   {
    "pi": "Jun Zhang",
@@ -13558,7 +13844,6 @@
    "papers_page_status": "pending_access_review",
    "url": "https://eermurch.home.ece.ust.hk",
    "people_page": null,
-   "alumni_page": "https://eceaa.hkust.edu.hk/",
    "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://ece.hkust.edu.hk/eermurch",
@@ -13764,7 +14049,15 @@
      "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
     },
     "status": "pending_independent_afterobject_review"
-   }
+   },
+   "source_purpose_history": [
+    {
+     "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+     "fields": {
+      "alumni_page": "https://eceaa.hkust.edu.hk/"
+     }
+    }
+   ]
   },
   {
    "pi": "Shaojie Shen",
@@ -14089,7 +14382,6 @@
    "papers_page_status": "pending_access_review",
    "url": "https://eeshsong.home.ece.ust.hk",
    "people_page": null,
-   "alumni_page": "https://eceaa.hkust.edu.hk/",
    "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://ece.hkust.edu.hk/eeshsong",
@@ -14289,7 +14581,15 @@
      "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
     },
     "status": "pending_independent_afterobject_review"
-   }
+   },
+   "source_purpose_history": [
+    {
+     "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+     "fields": {
+      "alumni_page": "https://eceaa.hkust.edu.hk/"
+     }
+    }
+   ]
   },
   {
    "pi": "Vincent K. N. Lau",
@@ -14424,7 +14724,6 @@
    "papers_page_status": "pending_access_review",
    "url": "https://eeknlau.home.ece.ust.hk",
    "people_page": null,
-   "alumni_page": "https://eceaa.hkust.edu.hk/",
    "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://ece.hkust.edu.hk/eeknlau",
@@ -14622,7 +14921,15 @@
      "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
     },
     "status": "pending_independent_afterobject_review"
-   }
+   },
+   "source_purpose_history": [
+    {
+     "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+     "fields": {
+      "alumni_page": "https://eceaa.hkust.edu.hk/"
+     }
+    }
+   ]
   },
   {
    "pi": "Wai Ho Mow",
@@ -14753,7 +15060,6 @@
    "papers_page_status": "pending_access_review",
    "url": "https://eewhmow.home.ece.ust.hk",
    "people_page": null,
-   "alumni_page": "https://eceaa.hkust.edu.hk/",
    "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://ece.hkust.edu.hk/eewhmow",
@@ -14956,7 +15262,15 @@
      "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
     },
     "status": "pending_independent_afterobject_review"
-   }
+   },
+   "source_purpose_history": [
+    {
+     "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+     "fields": {
+      "alumni_page": "https://eceaa.hkust.edu.hk/"
+     }
+    }
+   ]
   },
   {
    "pi": "Wei Zhang",
@@ -16552,104 +16866,185 @@
   {
    "pi": "Sirui Han",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "reviewed (claude-hkust-gates-1124, 2026-11-25): The HKUST research portal (researchportal.hkust.edu.hk/en/persons/sirui-han/) links https://siruihan.com/ as his Personal web address, but the host does not resolve on 2026-11-25 (curl: Could not resolve host) and the Wayback availability API holds no snapshot of siruihan.com.",
+   "reason_code": "host_access_blocked",
+   "reason": "The actual EMIA faculty source names Sirui Han and links an institutional faculty profile. The previously registered siruihan.com candidate has a real retained permission request dated2026-11-29T11:34:30 that failed DNS resolution. No target HTTP page, recovered official personal-link edge, Nov25 response, dead-site conclusion or no-Wayback assertion is claimed.",
    "audited_at": "2026-11-25T07:39:19+00:00",
    "checks": [
     {
-     "source": "department_listing",
      "url": "https://emia.hkust.edu.hk/people",
-     "at": "2026-11-25T07:36:59+00:00",
-     "result": "ok",
-     "sha256": "f0a678a512ae94f44bdf9b320212af472bffc9f84aff606f15cc51ee36642cb4"
+     "sha256": "f0a678a512ae94f44bdf9b320212af472bffc9f84aff606f15cc51ee36642cb4",
+     "quote": "Sirui HAN Sirui HAN 韓斯睿 韓斯睿 Assistant Professor",
+     "source": "reviewed_source",
+     "at": "2026-11-10T12:22:27+00:00",
+     "result": "named_faculty_source_read"
     },
     {
-     "source": "school_profile",
-     "url": "https://facultyprofiles.hkust.edu.hk/profiles.php?profile=sirui-han-siruihan",
-     "at": "2026-11-25T07:37:15+00:00",
-     "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20260618020533id_/https://facultyprofiles.hkust.edu.hk/profiles.php?profile=sirui-han-siruihan",
-     "sha256": "c85e1a00d107b12ff32d55dc7b64b5bc2f7c4a11d09110b97a458bb9f796be27"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/373/4263",
-     "at": "2026-11-25T07:37:15+00:00",
-     "result": "no_homepage_url"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-25T07:37:15+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": "https://openalex.org/A5021255269",
-     "at": "2026-11-25T07:37:15+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "earlier_homepage_find",
-     "url": "https://siruihan.com/",
-     "at": "2026-11-25T07:37:15+00:00",
-     "result": "listed"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://siruihan.com/",
-     "at": "2026-11-25T07:38:16+00:00",
-     "result": "robots_unknown",
-     "via": "earlier_homepage_find"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://siruihan.com/",
-     "at": "2026-11-25T07:39:19+00:00",
-     "result": "robots_unknown",
-     "via": "school_profile_link"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
-     "at": "2026-11-25T07:24:07+00:00",
-     "result": "ok",
-     "sha256": "e25565ca98bf5f8366caec7ce515ab0106d93972fe4e659eeacb7f2fad78206b"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://siruihan.com/",
-     "at": "2026-11-25T07:24:07+00:00",
-     "result": "listed",
-     "anchor": "Personal web address",
-     "on": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/"
+     "source": "retained_permission_error",
+     "url": "https://siruihan.com/robots.txt",
+     "at": "2026-11-29T11:34:30",
+     "result": "dns_resolution_failed",
+     "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'siruihan.com\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'siruihan.com\\', port=443): Failed to resolve \\'siruihan.com\\' ([Errno -5] No address associated with hostname)\"))'))"
     }
    ],
    "places_checked": [
-    "candidate_site:robots_unknown",
-    "dblp_person_url:no_homepage_url",
-    "department_listing:ok",
-    "earlier_homepage_find:listed",
-    "openalex_author:no_homepage_field_in_schema",
-    "school_profile:ok",
-    "school_profile:ok_wayback",
-    "school_profile_link:listed"
+    "retained_permission_error:dns_resolution_failed",
+    "reviewed_source:named_faculty_source_read"
    ],
-   "checked_at": "2026-11-25T07:39:19+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
+   "checked_at": "2026-11-29T11:34:30",
+   "students_page_status": "no_eligible_lab_page_established",
+   "papers_page_status": "no_eligible_lab_page_established",
    "coverage": "reason",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/sirui-han/) links https://siruihan.com/ as his Personal web address, but the host does not resolve on 2026-11-25 (curl: Could not resolve host) and the Wayback availability API holds no snapshot of siruihan.com.",
-   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "reason_type": "access_blocked",
    "review_sources": [
     {
-     "url": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
-     "quote": "Personal web address https://siruihan.com/",
-     "observed": "2026-11-25"
+     "url": "https://emia.hkust.edu.hk/people",
+     "final_url": "https://emia.hkust.edu.hk/people",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T12:22:27+00:00",
+     "status": 200,
+     "sha256": "f0a678a512ae94f44bdf9b320212af472bffc9f84aff606f15cc51ee36642cb4",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 350,
+     "purpose": "Actual EMIA faculty source",
+     "quote": "Sirui HAN Sirui HAN 韓斯睿 韓斯睿 Assistant Professor"
     }
-   ]
+   ],
+   "source_outcome_history": [
+    {
+     "scope": "Complete earlier unsupported claims retained as historical provenance, superseded by exact bounded source observations.",
+     "prior": {
+      "pi": "Sirui Han",
+      "status": "none_found",
+      "reason_code": "site_dead_no_wayback",
+      "reason": "reviewed (claude-hkust-gates-1124, 2026-11-25): The HKUST research portal (researchportal.hkust.edu.hk/en/persons/sirui-han/) links https://siruihan.com/ as his Personal web address, but the host does not resolve on 2026-11-25 (curl: Could not resolve host) and the Wayback availability API holds no snapshot of siruihan.com.",
+      "audited_at": "2026-11-25T07:39:19+00:00",
+      "checks": [
+       {
+        "source": "department_listing",
+        "url": "https://emia.hkust.edu.hk/people",
+        "at": "2026-11-25T07:36:59+00:00",
+        "result": "ok",
+        "sha256": "f0a678a512ae94f44bdf9b320212af472bffc9f84aff606f15cc51ee36642cb4"
+       },
+       {
+        "source": "school_profile",
+        "url": "https://facultyprofiles.hkust.edu.hk/profiles.php?profile=sirui-han-siruihan",
+        "at": "2026-11-25T07:37:15+00:00",
+        "result": "ok_wayback",
+        "capture_url": "https://web.archive.org/web/20260618020533id_/https://facultyprofiles.hkust.edu.hk/profiles.php?profile=sirui-han-siruihan",
+        "sha256": "c85e1a00d107b12ff32d55dc7b64b5bc2f7c4a11d09110b97a458bb9f796be27"
+       },
+       {
+        "source": "dblp_person_url",
+        "url": "https://dblp.org/pid/373/4263",
+        "at": "2026-11-25T07:37:15+00:00",
+        "result": "no_homepage_url"
+       },
+       {
+        "source": "orcid_researcher_urls",
+        "url": null,
+        "at": "2026-11-25T07:37:15+00:00",
+        "result": "no_orcid"
+       },
+       {
+        "source": "openalex_author",
+        "url": "https://openalex.org/A5021255269",
+        "at": "2026-11-25T07:37:15+00:00",
+        "result": "no_homepage_field_in_schema"
+       },
+       {
+        "source": "earlier_homepage_find",
+        "url": "https://siruihan.com/",
+        "at": "2026-11-25T07:37:15+00:00",
+        "result": "listed"
+       },
+       {
+        "source": "candidate_site",
+        "url": "https://siruihan.com/",
+        "at": "2026-11-25T07:38:16+00:00",
+        "result": "robots_unknown",
+        "via": "earlier_homepage_find"
+       },
+       {
+        "source": "candidate_site",
+        "url": "http://siruihan.com/",
+        "at": "2026-11-25T07:39:19+00:00",
+        "result": "robots_unknown",
+        "via": "school_profile_link"
+       },
+       {
+        "source": "school_profile",
+        "url": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
+        "at": "2026-11-25T07:24:07+00:00",
+        "result": "ok",
+        "sha256": "e25565ca98bf5f8366caec7ce515ab0106d93972fe4e659eeacb7f2fad78206b"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "https://siruihan.com/",
+        "at": "2026-11-25T07:24:07+00:00",
+        "result": "listed",
+        "anchor": "Personal web address",
+        "on": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/"
+       }
+      ],
+      "places_checked": [
+       "candidate_site:robots_unknown",
+       "dblp_person_url:no_homepage_url",
+       "department_listing:ok",
+       "earlier_homepage_find:listed",
+       "openalex_author:no_homepage_field_in_schema",
+       "school_profile:ok",
+       "school_profile:ok_wayback",
+       "school_profile_link:listed"
+      ],
+      "checked_at": "2026-11-25T07:39:19+00:00",
+      "students_page_status": "no_lab_page",
+      "papers_page_status": "no_lab_page",
+      "coverage": "reason",
+      "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+      "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+      "rejected_reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/sirui-han/) links https://siruihan.com/ as his Personal web address, but the host does not resolve on 2026-11-25 (curl: Could not resolve host) and the Wayback availability API holds no snapshot of siruihan.com.",
+      "reason_type": "search_no_eligible_site",
+      "review_sources": [
+       {
+        "url": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
+        "quote": "Personal web address https://siruihan.com/",
+        "observed": "2026-11-25"
+       }
+      ]
+     }
+    }
+   ],
+   "evidence": {
+    "url": "https://emia.hkust.edu.hk/people",
+    "sha256": "f0a678a512ae94f44bdf9b320212af472bffc9f84aff606f15cc51ee36642cb4",
+    "fetched_at": "2026-11-10T12:22:27+00:00",
+    "capture_url": null,
+    "quote": "Sirui HAN Sirui HAN 韓斯睿 韓斯睿 Assistant Professor",
+    "source_role": "bounded_reason_source_not_selected_homepage"
+   },
+   "access_candidate_url": "https://siruihan.com/",
+   "candidate_scope": "Prior registered candidate only; no recovered official personal-link proof.",
+   "access_error_source": {
+    "host": "siruihan.com",
+    "fetched_at": "2026-11-29T11:34:30",
+    "status": -1,
+    "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'siruihan.com\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'siruihan.com\\', port=443): Failed to resolve \\'siruihan.com\\' ([Errno -5] No address associated with hostname)\"))'))",
+    "database": "/n/fs/resemble/homogenizing-science/schools/hkust/work/student-recall-captures.sqlite",
+    "table": "robots",
+    "stored_text_sha256": "631b96e85756a301ae13ae4175d977be48e1aa9ea4090c1b5b686020e461b165",
+    "sha_scope": "Digest of retained stored robots text/error, not asserted HTTP raw bytes unless another capture proves it"
+   },
+   "audited_at_scope": "Historical upstream discovery timestamp only; not the current source repair or independent sample.",
+   "retained_review": {
+    "reviewer": "codex-stage3-remainder-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Current exact bounded source decision retained for separate whole-class independent review; not an independent audit or a proof of global absence."
+   }
   },
   {
    "pi": "Wei Xue",
@@ -17526,7 +17921,6 @@
    "papers_page_status": "pending_access_review",
    "url": "https://eeyuan.home.ece.ust.hk",
    "people_page": null,
-   "alumni_page": "https://eceaa.hkust.edu.hk/",
    "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://ece.hkust.edu.hk/eeyuan",
@@ -17725,7 +18119,15 @@
      "note": "Exact stored school_web record; original timestamp retained with its saved timezone precision, no synthetic transport hash."
     },
     "status": "pending_independent_afterobject_review"
-   }
+   },
+   "source_purpose_history": [
+    {
+     "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+     "fields": {
+      "alumni_page": "https://eceaa.hkust.edu.hk/"
+     }
+    }
+   ]
   },
   {
    "pi": "Zili Meng",
@@ -18370,55 +18772,140 @@
   {
    "pi": "Kar Yan Tam",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-hkust-gates-1124, 2026-11-25): The HKUST research portal (researchportal.hkust.edu.hk/en/persons/kar-yan-tam/) gives as his 'Personal web address' http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam, his ISOM directory entry, a unit page. The robots.txt of isom.hkust.edu.hk cannot be read (TLS certificate verification failed, checked 2026-11-25), which is no usable permission, so the entry was not fetched and no personal homepage is proven.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The literal ISOM directory target was actually read through the charter-approved archive route: the original HTTP profile is captured2026-06-09T18:04:35 and fetched2026-12-16T05:58:09+00:00. It is an institutional directory profile with qualifications, experience and selected publications; no own homepage link appears in that source. The separate live research-portal source returned an actual403 challenge. This bounded source-purpose/access record does not claim no historic or global own website or archive exhaustion.",
    "audited_at": "2026-11-10T19:55:18+00:00",
    "checks": [
     {
-     "source": "department_listing",
-     "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory",
-     "at": "2026-11-10T19:55:18+00:00",
-     "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20260710011952id_/https://isom.hkust.edu.hk/faculty-and-staff/directory",
-     "sha256": "1115fa8f4d8640e98b5d58ceae8acce68124c150c006d5b0da1fe0a755e004f7"
+     "url": "http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+     "sha256": "65737871d9b76885b7a868e48797360eddf203470bf4bea13b50680f0a800c2b",
+     "quote": "Kar Yan TAM",
+     "source": "reviewed_source",
+     "at": "2026-12-16T05:58:09+00:00",
+     "result": "actual_archived_institutional_profile_read"
     },
     {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-11-10T19:55:18+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-10T19:55:18+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-10T19:55:18+00:00",
-     "result": "no_homepage_field_in_schema"
+     "url": "https://researchportal.hkust.edu.hk/en/persons/kar-yan-tam/",
+     "sha256": "e269f051c6d6c0e2c273e4f7d26f8c484bbf3adf455f482b1aef1b92deb0c72d",
+     "quote": "Just a moment...",
+     "source": "reviewed_source",
+     "at": "2026-12-16T05:50:05+00:00",
+     "result": "separate_actual_portal_challenge"
     }
    ],
    "places_checked": [
-    "department_listing:ok_wayback"
+    "reviewed_source:actual_archived_institutional_profile_read",
+    "reviewed_source:separate_actual_portal_challenge"
    ],
-   "checked_at": "2026-11-10T19:55:18+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
+   "checked_at": "2026-12-16T05:58:09+00:00",
+   "students_page_status": "no_eligible_lab_page_established",
+   "papers_page_status": "no_eligible_lab_page_established",
    "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/kar-yan-tam/) gives as his 'Personal web address' http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam, his ISOM directory entry, a unit page. The robots.txt of isom.hkust.edu.hk cannot be read (TLS certificate verification failed, checked 2026-11-25), which is no usable permission, so the entry was not fetched and no personal homepage is proven.",
+   "reason_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
    "review_sources": [
     {
+     "url": "http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+     "final_url": "https://web.archive.org/web/20260609180435id_/http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+     "capture_url": "https://web.archive.org/web/20260609180435id_/http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+     "fetched_at": "2026-12-16T05:58:09+00:00",
+     "status": 200,
+     "sha256": "65737871d9b76885b7a868e48797360eddf203470bf4bea13b50680f0a800c2b",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 939,
+     "purpose": "Actual June2026 institutional ISOM faculty-directory profile read through allowed native archive route",
+     "quote": "Kar Yan TAM"
+    },
+    {
      "url": "https://researchportal.hkust.edu.hk/en/persons/kar-yan-tam/",
-     "quote": "Personal web address http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
-     "observed": "2026-11-25"
+     "final_url": "https://researchportal.hkust.edu.hk/en/persons/kar-yan-tam/",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:50:05+00:00",
+     "status": 403,
+     "sha256": "e269f051c6d6c0e2c273e4f7d26f8c484bbf3adf455f482b1aef1b92deb0c72d",
+     "error": "bot-challenge",
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 930,
+     "purpose": "Actual separate live portal403 challenge, not readable profile content",
+     "quote": "Just a moment..."
     }
-   ]
+   ],
+   "source_outcome_history": [
+    {
+     "scope": "Complete earlier unsupported claims retained as historical provenance, superseded by exact bounded source observations.",
+     "prior": {
+      "pi": "Kar Yan Tam",
+      "status": "none_found",
+      "reason_code": "host_access_blocked",
+      "reason": "reviewed (claude-hkust-gates-1124, 2026-11-25): The HKUST research portal (researchportal.hkust.edu.hk/en/persons/kar-yan-tam/) gives as his 'Personal web address' http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam, his ISOM directory entry, a unit page. The robots.txt of isom.hkust.edu.hk cannot be read (TLS certificate verification failed, checked 2026-11-25), which is no usable permission, so the entry was not fetched and no personal homepage is proven.",
+      "audited_at": "2026-11-10T19:55:18+00:00",
+      "checks": [
+       {
+        "source": "department_listing",
+        "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory",
+        "at": "2026-11-10T19:55:18+00:00",
+        "result": "ok_wayback",
+        "capture_url": "https://web.archive.org/web/20260710011952id_/https://isom.hkust.edu.hk/faculty-and-staff/directory",
+        "sha256": "1115fa8f4d8640e98b5d58ceae8acce68124c150c006d5b0da1fe0a755e004f7"
+       },
+       {
+        "source": "dblp_person_url",
+        "url": null,
+        "at": "2026-11-10T19:55:18+00:00",
+        "result": "no_dblp_person"
+       },
+       {
+        "source": "orcid_researcher_urls",
+        "url": null,
+        "at": "2026-11-10T19:55:18+00:00",
+        "result": "no_orcid"
+       },
+       {
+        "source": "openalex_author",
+        "url": null,
+        "at": "2026-11-10T19:55:18+00:00",
+        "result": "no_homepage_field_in_schema"
+       }
+      ],
+      "places_checked": [
+       "department_listing:ok_wayback"
+      ],
+      "checked_at": "2026-11-10T19:55:18+00:00",
+      "students_page_status": "no_lab_page",
+      "papers_page_status": "no_lab_page",
+      "coverage": "reason",
+      "upstream_audit_reason": "no homepage or lab site at any source checked",
+      "reason_type": "search_no_eligible_site",
+      "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+      "rejected_reason": "The HKUST research portal (researchportal.hkust.edu.hk/en/persons/kar-yan-tam/) gives as his 'Personal web address' http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam, his ISOM directory entry, a unit page. The robots.txt of isom.hkust.edu.hk cannot be read (TLS certificate verification failed, checked 2026-11-25), which is no usable permission, so the entry was not fetched and no personal homepage is proven.",
+      "review_sources": [
+       {
+        "url": "https://researchportal.hkust.edu.hk/en/persons/kar-yan-tam/",
+        "quote": "Personal web address http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+        "observed": "2026-11-25"
+       }
+      ]
+     }
+    }
+   ],
+   "evidence": {
+    "url": "http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+    "sha256": "65737871d9b76885b7a868e48797360eddf203470bf4bea13b50680f0a800c2b",
+    "fetched_at": "2026-12-16T05:58:09+00:00",
+    "capture_url": "https://web.archive.org/web/20260609180435id_/http://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+    "quote": "Kar Yan TAM",
+    "source_role": "bounded_reason_source_not_selected_homepage"
+   },
+   "source_capture_point": "2026-06-09T18:04:35",
+   "audited_at_scope": "Historical upstream discovery timestamp only; not the current source repair or independent sample.",
+   "retained_review": {
+    "reviewer": "codex-stage3-remainder-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Current exact bounded source decision retained for separate whole-class independent review; not an independent audit or a proof of global absence."
+   }
   },
   {
    "pi": "Kani Chen",
@@ -19549,113 +20036,174 @@
   {
    "pi": "Kam Tim Woo",
    "status": "none_found",
-   "reason_code": "official_link_not_fetched_robots",
-   "reason": "linked by the official profile https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/; not fetched: robots.txt of www.ece.ust.hk gives no usable permission (no usable robots.txt (301)), checked 2026-11-25",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The actual retained ECE profile captured2026-11-10T01:10:47 names Kam Tim Woo and his original education/lecturer role context. It is the unit profile and has no Personal Homepage/own-site link in the inspected body. The former research-portal edge and Nov25 permission claim are not backed by recovered originals, so the earlier linked-not-fetched state is superseded. This is a bounded profile-only observation, not universal website absence or an academic-rank change.",
    "audited_at": "2026-11-25T07:40:49+00:00",
    "checks": [
     {
-     "source": "department_listing",
-     "url": "https://emia.hkust.edu.hk/people",
-     "at": "2026-11-25T07:40:48+00:00",
-     "result": "ok",
-     "sha256": "f0a678a512ae94f44bdf9b320212af472bffc9f84aff606f15cc51ee36642cb4"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://facultyprofiles.ust.hk/profiles.php?profile=kam-tim-woo-eetim",
-     "at": "2026-11-25T07:40:49+00:00",
-     "result": "robots_disallowed"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-11-25T07:40:49+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-25T07:40:49+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": "https://openalex.org/A5055809969",
-     "at": "2026-11-25T07:40:49+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "earlier_homepage_find",
-     "url": "http://www.ece.ust.hk/eetim",
-     "at": "2026-11-25T07:40:49+00:00",
-     "result": "listed"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://www.ece.ust.hk/eetim",
-     "at": "2026-11-25T07:40:49+00:00",
-     "result": "robots_disallowed",
-     "via": "earlier_homepage_find"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/",
-     "at": "2026-11-25T13:45:24+00:00",
-     "result": "ok",
-     "sha256": "1dbffccde4c606a6c573501bb671cea05040ade41560d1f5062dd1d0e90f3ccb"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www.ece.ust.hk/eetim",
-     "at": "2026-11-25T13:45:24+00:00",
-     "result": "listed",
-     "anchor": "Personal web address",
-     "on": "https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/"
+     "url": "https://ece.hkust.edu.hk/eetim",
+     "sha256": "bbe8e805978a44583c2c6af5a2af56de0e5e1fcbe6beb5d83f6043f9d0253029",
+     "quote": "Kam Tim WOO",
+     "source": "reviewed_source",
+     "at": "2026-11-10T01:10:47",
+     "result": "actual_named_unit_profile_read"
     }
    ],
    "places_checked": [
-    "candidate_site:robots_disallowed",
-    "department_listing:ok",
-    "earlier_homepage_find:listed",
-    "openalex_author:no_homepage_field_in_schema",
-    "school_profile:ok",
-    "school_profile:robots_disallowed",
-    "school_profile_link:listed"
+    "reviewed_source:actual_named_unit_profile_read"
    ],
-   "checked_at": "2026-11-25T13:45:24+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "linked_not_fetched",
-   "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "http://www.ece.ust.hk/eetim",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
-   "listed_on": "https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "checked_at": "2026-11-10T01:10:47",
+   "students_page_status": "no_eligible_lab_page_established",
+   "papers_page_status": "no_eligible_lab_page_established",
+   "coverage": "reason",
+   "reason_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "source_outcome_history": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.ece.ust.hk/eetim",
-     "at": "2026-11-25T13:45:24+00:00",
-     "result": "listed",
-     "anchor": "Personal web address",
-     "on": "https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/"
+     "scope": "Complete earlier unsupported claims retained as historical provenance, superseded by exact bounded source observations.",
+     "prior": {
+      "pi": "Kam Tim Woo",
+      "status": "none_found",
+      "reason_code": "official_link_not_fetched_robots",
+      "reason": "linked by the official profile https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/; not fetched: robots.txt of www.ece.ust.hk gives no usable permission (no usable robots.txt (301)), checked 2026-11-25",
+      "audited_at": "2026-11-25T07:40:49+00:00",
+      "checks": [
+       {
+        "source": "department_listing",
+        "url": "https://emia.hkust.edu.hk/people",
+        "at": "2026-11-25T07:40:48+00:00",
+        "result": "ok",
+        "sha256": "f0a678a512ae94f44bdf9b320212af472bffc9f84aff606f15cc51ee36642cb4"
+       },
+       {
+        "source": "school_profile",
+        "url": "https://facultyprofiles.ust.hk/profiles.php?profile=kam-tim-woo-eetim",
+        "at": "2026-11-25T07:40:49+00:00",
+        "result": "robots_disallowed"
+       },
+       {
+        "source": "dblp_person_url",
+        "url": null,
+        "at": "2026-11-25T07:40:49+00:00",
+        "result": "no_dblp_person"
+       },
+       {
+        "source": "orcid_researcher_urls",
+        "url": null,
+        "at": "2026-11-25T07:40:49+00:00",
+        "result": "no_orcid"
+       },
+       {
+        "source": "openalex_author",
+        "url": "https://openalex.org/A5055809969",
+        "at": "2026-11-25T07:40:49+00:00",
+        "result": "no_homepage_field_in_schema"
+       },
+       {
+        "source": "earlier_homepage_find",
+        "url": "http://www.ece.ust.hk/eetim",
+        "at": "2026-11-25T07:40:49+00:00",
+        "result": "listed"
+       },
+       {
+        "source": "candidate_site",
+        "url": "http://www.ece.ust.hk/eetim",
+        "at": "2026-11-25T07:40:49+00:00",
+        "result": "robots_disallowed",
+        "via": "earlier_homepage_find"
+       },
+       {
+        "source": "school_profile",
+        "url": "https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/",
+        "at": "2026-11-25T13:45:24+00:00",
+        "result": "ok",
+        "sha256": "1dbffccde4c606a6c573501bb671cea05040ade41560d1f5062dd1d0e90f3ccb"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "http://www.ece.ust.hk/eetim",
+        "at": "2026-11-25T13:45:24+00:00",
+        "result": "listed",
+        "anchor": "Personal web address",
+        "on": "https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/"
+       }
+      ],
+      "places_checked": [
+       "candidate_site:robots_disallowed",
+       "department_listing:ok",
+       "earlier_homepage_find:listed",
+       "openalex_author:no_homepage_field_in_schema",
+       "school_profile:ok",
+       "school_profile:robots_disallowed",
+       "school_profile_link:listed"
+      ],
+      "checked_at": "2026-11-25T13:45:24+00:00",
+      "students_page_status": "no_lab_page",
+      "papers_page_status": "no_lab_page",
+      "coverage": "linked_not_fetched",
+      "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
+      "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+      "url": "http://www.ece.ust.hk/eetim",
+      "kind": "pi_homepage",
+      "found_via": "school_profile_link",
+      "listed_on": "https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/",
+      "official_link_status": "recorded",
+      "official_link_evidence": [
+       {
+        "source": "school_profile_link",
+        "url": "http://www.ece.ust.hk/eetim",
+        "at": "2026-11-25T13:45:24+00:00",
+        "result": "listed",
+        "anchor": "Personal web address",
+        "on": "https://researchportal.hkust.edu.hk/en/persons/kam-tim-woo/"
+       }
+      ],
+      "robots": {
+       "host": "www.ece.ust.hk",
+       "robots_url": "http://www.ece.ust.hk/robots.txt",
+       "checked_at": "2026-11-25T13:45:25+00:00",
+       "status": 301,
+       "error": null,
+       "sha256": null,
+       "allowed": false,
+       "verdict": "no_usable_permission",
+       "agent": null,
+       "rule": "no usable robots.txt (301)"
+      },
+      "evidence_gaps": []
+     }
     }
    ],
-   "robots": {
-    "host": "www.ece.ust.hk",
-    "robots_url": "http://www.ece.ust.hk/robots.txt",
-    "checked_at": "2026-11-25T13:45:25+00:00",
-    "status": 301,
-    "error": null,
-    "sha256": null,
-    "allowed": false,
-    "verdict": "no_usable_permission",
-    "agent": null,
-    "rule": "no usable robots.txt (301)"
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://ece.hkust.edu.hk/eetim",
+     "final_url": null,
+     "capture_url": null,
+     "fetched_at": "2026-11-10T01:10:47",
+     "status": 200,
+     "sha256": "bbe8e805978a44583c2c6af5a2af56de0e5e1fcbe6beb5d83f6043f9d0253029",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 941,
+     "purpose": "Actual named ECE institutional profile; rank words preserved without faculty admission",
+     "quote": "Kam Tim WOO"
+    }
+   ],
+   "evidence": {
+    "url": "https://ece.hkust.edu.hk/eetim",
+    "sha256": "bbe8e805978a44583c2c6af5a2af56de0e5e1fcbe6beb5d83f6043f9d0253029",
+    "fetched_at": "2026-11-10T01:10:47",
+    "capture_url": null,
+    "quote": "Kam Tim WOO",
+    "source_role": "bounded_reason_source_not_selected_homepage"
    },
-   "evidence_gaps": []
+   "audited_at_scope": "Historical upstream discovery timestamp only; not the current source repair or independent sample.",
+   "retained_review": {
+    "reviewer": "codex-stage3-remainder-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Current exact bounded source decision retained for separate whole-class independent review; not an independent audit or a proof of global absence."
+   }
   },
   {
    "pi": "Anyi Rao",
@@ -23233,115 +23781,227 @@
    "pi": "Tristan Braud",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason": "The actual SENG faculty card names Tristan Camille Braud; its Personal Web link points to the same institutional card, and its literal FullProfile target is held by the native permission guard. The older actual research-portal profile and two activity credits provide no literal separately owned lab/homepage URL. No eligible own page is established by these bounded checked sources; no global absence, current XRIM ownership or archive exhaustion is inferred.",
    "audited_at": "2026-11-10T20:11:21+00:00",
    "checks": [
     {
-     "source": "department_listing",
-     "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
-     "at": "2026-11-10T20:11:12+00:00",
-     "result": "ok",
-     "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt",
-     "at": "2026-11-10T20:11:14+00:00",
-     "result": "ok",
-     "sha256": "95ed71dad74976c7191358174685146278c1753963f6290cfde2c6b6139616ae"
-    },
-    {
-     "source": "school_profile_link",
      "url": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+     "sha256": "842e36760aee2ac6ee798f189a21027669aa66a3e405558c5ac5ba9997bb82c6",
+     "quote": "Tristan Camille BRAUD",
+     "source": "reviewed_source",
+     "at": "2026-12-16T05:50:18+00:00",
+     "result": "institutional_personal_web_self_link"
+    },
+    {
+     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt",
+     "sha256": "95ed71dad74976c7191358174685146278c1753963f6290cfde2c6b6139616ae",
+     "quote": "Tristan Camille BRAUD",
+     "source": "reviewed_source",
      "at": "2026-11-10T20:11:14+00:00",
-     "result": "listed",
-     "anchor": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt"
+     "result": "older_institutional_profile_read"
     },
     {
-     "source": "school_profile_link",
-     "url": "https://researchportal.hkust.edu.hk/en/activities/collaborative-work-with-artist-calligrapher-master-henry-ho-deplo/",
-     "at": "2026-11-10T20:11:14+00:00",
-     "result": "listed",
-     "anchor": "Collaborative work with artist, calligrapher Master Henry Ho, deploying art tech",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://researchportal.hkust.edu.hk/en/activities/performance-deploying-art-tech-developed-at-xrim-lab-isd-hkust/",
-     "at": "2026-11-10T20:11:14+00:00",
-     "result": "listed",
-     "anchor": "Performance deploying art-tech developed at XRIM lab, ISD, HKUST",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://hkust.edu.hk",
-     "at": "2026-11-10T20:11:14+00:00",
-     "result": "listed",
-     "anchor": "HKUST official website Link opens in a new tab",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/156/6568",
-     "at": "2026-11-10T20:11:14+00:00",
-     "result": "person_not_in_dump_extract"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-10T20:11:14+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-10T20:11:14+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://researchportal.hkust.edu.hk/en/activities/collaborative-work-with-artist-calligrapher-master-henry-ho-deplo/",
-     "at": "2026-11-10T20:11:18+00:00",
-     "result": "ok",
-     "via": "school_profile_link",
-     "sha256": "95835e20762a726cc94eb6c059c77fee88862235da4048b6fa8d83c1521a5e18"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://researchportal.hkust.edu.hk/en/activities/performance-deploying-art-tech-developed-at-xrim-lab-isd-hkust/",
-     "at": "2026-11-10T20:11:21+00:00",
-     "result": "ok",
-     "via": "school_profile_link",
-     "sha256": "4757299e948bf85fc72edb00a513caade61a1a9f7b9ee220c5980ffbabc090b6"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://hkust.edu.hk",
-     "at": "2026-11-10T20:11:21+00:00",
-     "result": "does_not_name_pi_kept_strong_source",
-     "via": "school_profile_link",
-     "sha256": "242fc67a0fb6e11d24a5d59960792f84342cae571157d9bf038e8f7e449c5678",
-     "final_url": "https://hkust.edu.hk/"
+     "url": "https://facultyprofiles.hkust.edu.hk/robots.txt",
+     "sha256": "6bd21940d2e22eb007241035000930cb0037115a34831f3b0461453b0f326810",
+     "source": "reviewed_source",
+     "at": "2026-11-10T06:34:55+00:00",
+     "result": "full_profile_permission_outcome"
     }
    ],
    "places_checked": [
-    "candidate_site:does_not_name_pi_kept_strong_source",
-    "candidate_site:ok",
-    "dblp_person_url:person_not_in_dump_extract",
-    "department_listing:ok",
-    "school_profile:ok",
-    "school_profile_link:listed"
+    "reviewed_source:full_profile_permission_outcome",
+    "reviewed_source:institutional_personal_web_self_link",
+    "reviewed_source:older_institutional_profile_read"
    ],
-   "checked_at": "2026-11-10T20:11:21+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
+   "checked_at": "2026-12-16T05:50:18+00:00",
+   "students_page_status": "no_eligible_lab_page_established",
+   "papers_page_status": "no_eligible_lab_page_established",
    "coverage": "reason",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
-   "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "reason_type": "search_no_eligible_site",
+   "reason_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "source_outcome_history": [
+    {
+     "scope": "Complete earlier unsupported claims retained as historical provenance, superseded by exact bounded source observations.",
+     "prior": {
+      "pi": "Tristan Braud",
+      "status": "none_found",
+      "reason_code": "profile_only_no_homepage",
+      "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+      "audited_at": "2026-11-10T20:11:21+00:00",
+      "checks": [
+       {
+        "source": "department_listing",
+        "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+        "at": "2026-11-10T20:11:12+00:00",
+        "result": "ok",
+        "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987"
+       },
+       {
+        "source": "school_profile",
+        "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt",
+        "at": "2026-11-10T20:11:14+00:00",
+        "result": "ok",
+        "sha256": "95ed71dad74976c7191358174685146278c1753963f6290cfde2c6b6139616ae"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+        "at": "2026-11-10T20:11:14+00:00",
+        "result": "listed",
+        "anchor": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "https://researchportal.hkust.edu.hk/en/activities/collaborative-work-with-artist-calligrapher-master-henry-ho-deplo/",
+        "at": "2026-11-10T20:11:14+00:00",
+        "result": "listed",
+        "anchor": "Collaborative work with artist, calligrapher Master Henry Ho, deploying art tech",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "https://researchportal.hkust.edu.hk/en/activities/performance-deploying-art-tech-developed-at-xrim-lab-isd-hkust/",
+        "at": "2026-11-10T20:11:14+00:00",
+        "result": "listed",
+        "anchor": "Performance deploying art-tech developed at XRIM lab, ISD, HKUST",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "https://hkust.edu.hk",
+        "at": "2026-11-10T20:11:14+00:00",
+        "result": "listed",
+        "anchor": "HKUST official website Link opens in a new tab",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt"
+       },
+       {
+        "source": "dblp_person_url",
+        "url": "https://dblp.org/pid/156/6568",
+        "at": "2026-11-10T20:11:14+00:00",
+        "result": "person_not_in_dump_extract"
+       },
+       {
+        "source": "orcid_researcher_urls",
+        "url": null,
+        "at": "2026-11-10T20:11:14+00:00",
+        "result": "no_orcid"
+       },
+       {
+        "source": "openalex_author",
+        "url": null,
+        "at": "2026-11-10T20:11:14+00:00",
+        "result": "no_homepage_field_in_schema"
+       },
+       {
+        "source": "candidate_site",
+        "url": "https://researchportal.hkust.edu.hk/en/activities/collaborative-work-with-artist-calligrapher-master-henry-ho-deplo/",
+        "at": "2026-11-10T20:11:18+00:00",
+        "result": "ok",
+        "via": "school_profile_link",
+        "sha256": "95835e20762a726cc94eb6c059c77fee88862235da4048b6fa8d83c1521a5e18"
+       },
+       {
+        "source": "candidate_site",
+        "url": "https://researchportal.hkust.edu.hk/en/activities/performance-deploying-art-tech-developed-at-xrim-lab-isd-hkust/",
+        "at": "2026-11-10T20:11:21+00:00",
+        "result": "ok",
+        "via": "school_profile_link",
+        "sha256": "4757299e948bf85fc72edb00a513caade61a1a9f7b9ee220c5980ffbabc090b6"
+       },
+       {
+        "source": "candidate_site",
+        "url": "https://hkust.edu.hk",
+        "at": "2026-11-10T20:11:21+00:00",
+        "result": "does_not_name_pi_kept_strong_source",
+        "via": "school_profile_link",
+        "sha256": "242fc67a0fb6e11d24a5d59960792f84342cae571157d9bf038e8f7e449c5678",
+        "final_url": "https://hkust.edu.hk/"
+       }
+      ],
+      "places_checked": [
+       "candidate_site:does_not_name_pi_kept_strong_source",
+       "candidate_site:ok",
+       "dblp_person_url:person_not_in_dump_extract",
+       "department_listing:ok",
+       "school_profile:ok",
+       "school_profile_link:listed"
+      ],
+      "checked_at": "2026-11-10T20:11:21+00:00",
+      "students_page_status": "pending_review",
+      "papers_page_status": "pending_review",
+      "coverage": "reason",
+      "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+      "reason_type": "no_eligible_website",
+      "reason_scope": "Recorded search outcome; not proof no website exists.",
+      "evidence_gaps": []
+     }
+    }
+   ],
+   "review_sources": [
+    {
+     "url": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+     "final_url": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:50:18+00:00",
+     "status": 200,
+     "sha256": "842e36760aee2ac6ee798f189a21027669aa66a3e405558c5ac5ba9997bb82c6",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 935,
+     "purpose": "Actual SENG unit profile whose PersonalWeb link points to itself",
+     "quote": "Tristan Camille BRAUD"
+    },
+    {
+     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/braudt",
+     "final_url": "https://researchportal.hkust.edu.hk/en/persons/tristan-camille-braud/",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T20:11:14+00:00",
+     "status": 200,
+     "sha256": "95ed71dad74976c7191358174685146278c1753963f6290cfde2c6b6139616ae",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 785,
+     "purpose": "Actual older institutional profile and School roles",
+     "quote": "Tristan Camille BRAUD"
+    },
+    {
+     "url": "https://facultyprofiles.hkust.edu.hk/robots.txt",
+     "final_url": "https://researchportal.hkust.edu.hk/",
+     "capture_url": null,
+     "fetched_at": "2026-11-10T06:34:55+00:00",
+     "status": 200,
+     "sha256": "6bd21940d2e22eb007241035000930cb0037115a34831f3b0461453b0f326810",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 60,
+     "purpose": "Actual permission source for institutional FullProfile target; no target response claimed"
+    }
+   ],
+   "evidence": {
+    "url": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+    "sha256": "842e36760aee2ac6ee798f189a21027669aa66a3e405558c5ac5ba9997bb82c6",
+    "fetched_at": "2026-12-16T05:50:18+00:00",
+    "capture_url": null,
+    "quote": "Tristan Camille BRAUD",
+    "source_role": "bounded_reason_source_not_selected_homepage"
+   },
+   "literal_full_profile_pointer": {
+    "url": "https://facultyprofiles.hkust.edu.hk/profiles.php?profile=tristan-camille-braud-braudt",
+    "on": "https://seng.hkust.edu.hk/about/people/faculty/tristan-camille-braud",
+    "source_sha256": "842e36760aee2ac6ee798f189a21027669aa66a3e405558c5ac5ba9997bb82c6",
+    "source_fetched_at": "2026-12-16T05:50:18+00:00",
+    "result": "native_guard_robots_disallowed_no_target_response"
+   },
+   "audited_at_scope": "Historical upstream discovery timestamp only; not the current source repair or independent sample.",
+   "retained_review": {
+    "reviewer": "codex-stage3-remainder-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Current exact bounded source decision retained for separate whole-class independent review; not an independent audit or a proof of global absence."
+   }
   },
   {
    "pi": "Yi Yang",
@@ -24997,134 +25657,243 @@
    "pi": "Yuan Xie",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "the official profile https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie (read 2026-11-25, sha256 517049241a0e) links no homepage: the profile page carries no Personal Webpage / Homepage link",
+   "reason": "The actual HTTP301 is accompanied by a retained native Location-journal record to the HTTPS ECE source. That separately fetched200 source names Yuan Xie and is an institutional unit profile with research areas and a short biography; it has no Personal Homepage link in the read body. The CSE profile was not retried under the existing shared policy, and its old no-link content claim is superseded. These are bounded source-purpose observations, not historic/global website absence or a new appointment claim.",
    "audited_at": "2026-11-25T06:07:54+00:00",
    "checks": [
     {
-     "source": "department_listing",
-     "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
-     "at": "2026-11-25T06:06:26+00:00",
-     "result": "ok",
-     "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987"
-    },
-    {
-     "source": "school_profile_link",
      "url": "http://ece.hkust.edu.hk/yuanxie",
-     "at": "2026-11-25T06:06:26+00:00",
-     "result": "listed",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie"
+     "sha256": "502083c916ae481cdd413b8d93315300653df5fb3dcc5770c01991de19977eae",
+     "source": "reviewed_source",
+     "at": "2026-12-16T05:50:15+00:00",
+     "result": "actual_http301_transport"
     },
     {
-     "source": "school_profile_link",
-     "url": "http://ece.hkust.edu.hk/yuanxie",
-     "at": "2026-11-25T06:06:26+00:00",
-     "result": "listed",
-     "anchor": "http://ece.hkust.edu.hk/yuanxie",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://hkust.edu.hk",
-     "at": "2026-11-25T06:06:26+00:00",
-     "result": "listed",
-     "anchor": "HKUST official website Link opens in a new tab",
-     "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie"
-    },
-    {
-     "source": "school_profile",
-     "url": "javascript:msend('yuanxie','ust.hk')",
-     "at": "2026-11-25T06:07:28+00:00",
-     "result": "robots_unknown"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/x/YuanXie",
-     "at": "2026-11-25T06:07:28+00:00",
-     "result": "person_not_in_dump_extract"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-25T06:07:28+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "earlier_homepage_find",
-     "url": "http://ece.hkust.edu.hk/yuanxie",
-     "at": "2026-11-25T06:07:28+00:00",
-     "result": "listed"
-    },
-    {
-     "source": "candidate_site",
-     "url": "http://ece.hkust.edu.hk/yuanxie",
-     "at": "2026-11-25T06:07:28+00:00",
-     "result": "ok",
-     "via": "school_profile_link",
-     "sha256": "89fa311688a8f1a366b8a03bc2e4e79c1867d6a2d14074eb2df553a5d965d796",
-     "final_url": "https://ece.hkust.edu.hk/yuanxie"
-    },
-    {
-     "source": "candidate_site",
-     "url": "https://hkust.edu.hk",
-     "at": "2026-11-25T06:07:28+00:00",
-     "result": "does_not_name_pi_kept_strong_source",
-     "via": "school_profile_link",
-     "sha256": "242fc67a0fb6e11d24a5d59960792f84342cae571157d9bf038e8f7e449c5678",
-     "final_url": "https://hkust.edu.hk/"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": "https://orcid.org/0000-0003-2093-1788/person.json",
-     "at": "2026-11-25T06:07:28+00:00",
-     "result": "no_urls",
-     "sha256": "f2775151fa577de4c6778e6c298beef3b64f451776ce641b0a47748a64f0f362"
-    },
-    {
-     "source": "alumni_link",
-     "url": "https://eceaa.hkust.edu.hk/",
-     "at": "2026-11-25T06:07:29+00:00",
-     "result": "ok_wayback",
-     "on": "http://ece.hkust.edu.hk/yuanxie",
-     "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
-     "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
-    },
-    {
-     "source": "alumni_subpages",
-     "url": "https://eceaa.hkust.edu.hk/",
-     "at": "2026-11-25T06:07:54+00:00",
-     "result": "2 of 2 alumni sub-pages fetched"
-    },
-    {
-     "source": "school_profile",
-     "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie",
-     "at": "2026-11-25T07:29:16+00:00",
-     "result": "ok",
-     "sha256": "517049241a0e29842813c21ffb63a3945ac7ab1ce803a47f23719002ec570931"
+     "url": "https://ece.hkust.edu.hk/yuanxie",
+     "sha256": "94a23b03361459859fff6e4301a149d44950a7784a564e7873154ffe5208a4cb",
+     "quote": "Yuan XIE",
+     "source": "reviewed_source",
+     "at": "2026-12-16T05:57:06+00:00",
+     "result": "actual_https_unit_profile_read"
     }
    ],
    "places_checked": [
-    "alumni_link:ok_wayback",
-    "alumni_subpages:2 of 2 alumni sub-pages fetched",
-    "candidate_site:does_not_name_pi_kept_strong_source",
-    "candidate_site:ok",
-    "dblp_person_url:person_not_in_dump_extract",
-    "department_listing:ok",
-    "earlier_homepage_find:listed",
-    "orcid_researcher_urls:no_urls",
-    "school_profile:ok",
-    "school_profile:robots_unknown",
-    "school_profile_link:listed"
+    "reviewed_source:actual_http301_transport",
+    "reviewed_source:actual_https_unit_profile_read"
    ],
-   "checked_at": "2026-11-25T06:07:54+00:00",
-   "students_page_status": "pending_review",
-   "papers_page_status": "pending_review",
-   "people_page": null,
-   "alumni_page": "https://eceaa.hkust.edu.hk/",
-   "pubs_page": null,
+   "checked_at": "2026-12-16T05:57:06+00:00",
+   "students_page_status": "no_eligible_lab_page_established",
+   "papers_page_status": "no_eligible_lab_page_established",
    "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "reason_type": "search_no_eligible_site",
-   "rejected_url": "http://ece.hkust.edu.hk/yuanxie"
+   "source_purpose_history": [
+    {
+     "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+     "fields": {
+      "alumni_page": "https://eceaa.hkust.edu.hk/"
+     }
+    }
+   ],
+   "source_outcome_history": [
+    {
+     "scope": "Complete earlier unsupported claims retained as historical provenance, superseded by exact bounded source observations.",
+     "prior": {
+      "pi": "Yuan Xie",
+      "status": "none_found",
+      "reason_code": "profile_only_no_homepage",
+      "reason": "the official profile https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie (read 2026-11-25, sha256 517049241a0e) links no homepage: the profile page carries no Personal Webpage / Homepage link",
+      "audited_at": "2026-11-25T06:07:54+00:00",
+      "checks": [
+       {
+        "source": "department_listing",
+        "url": "https://cse.hkust.edu.hk/admin/people/faculty/?d=textview&c=joint_appointments",
+        "at": "2026-11-25T06:06:26+00:00",
+        "result": "ok",
+        "sha256": "85d36d4f6f5bf50e1facac396398c23595185da38df93decc5238ef1f441a987"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "http://ece.hkust.edu.hk/yuanxie",
+        "at": "2026-11-25T06:06:26+00:00",
+        "result": "listed",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "http://ece.hkust.edu.hk/yuanxie",
+        "at": "2026-11-25T06:06:26+00:00",
+        "result": "listed",
+        "anchor": "http://ece.hkust.edu.hk/yuanxie",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie"
+       },
+       {
+        "source": "school_profile_link",
+        "url": "https://hkust.edu.hk",
+        "at": "2026-11-25T06:06:26+00:00",
+        "result": "listed",
+        "anchor": "HKUST official website Link opens in a new tab",
+        "on": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie"
+       },
+       {
+        "source": "school_profile",
+        "url": "javascript:msend('yuanxie','ust.hk')",
+        "at": "2026-11-25T06:07:28+00:00",
+        "result": "robots_unknown"
+       },
+       {
+        "source": "dblp_person_url",
+        "url": "https://dblp.org/pid/x/YuanXie",
+        "at": "2026-11-25T06:07:28+00:00",
+        "result": "person_not_in_dump_extract"
+       },
+       {
+        "source": "openalex_author",
+        "url": null,
+        "at": "2026-11-25T06:07:28+00:00",
+        "result": "no_homepage_field_in_schema"
+       },
+       {
+        "source": "earlier_homepage_find",
+        "url": "http://ece.hkust.edu.hk/yuanxie",
+        "at": "2026-11-25T06:07:28+00:00",
+        "result": "listed"
+       },
+       {
+        "source": "candidate_site",
+        "url": "http://ece.hkust.edu.hk/yuanxie",
+        "at": "2026-11-25T06:07:28+00:00",
+        "result": "ok",
+        "via": "school_profile_link",
+        "sha256": "89fa311688a8f1a366b8a03bc2e4e79c1867d6a2d14074eb2df553a5d965d796",
+        "final_url": "https://ece.hkust.edu.hk/yuanxie"
+       },
+       {
+        "source": "candidate_site",
+        "url": "https://hkust.edu.hk",
+        "at": "2026-11-25T06:07:28+00:00",
+        "result": "does_not_name_pi_kept_strong_source",
+        "via": "school_profile_link",
+        "sha256": "242fc67a0fb6e11d24a5d59960792f84342cae571157d9bf038e8f7e449c5678",
+        "final_url": "https://hkust.edu.hk/"
+       },
+       {
+        "source": "orcid_researcher_urls",
+        "url": "https://orcid.org/0000-0003-2093-1788/person.json",
+        "at": "2026-11-25T06:07:28+00:00",
+        "result": "no_urls",
+        "sha256": "f2775151fa577de4c6778e6c298beef3b64f451776ce641b0a47748a64f0f362"
+       },
+       {
+        "source": "alumni_link",
+        "url": "https://eceaa.hkust.edu.hk/",
+        "at": "2026-11-25T06:07:29+00:00",
+        "result": "ok_wayback",
+        "on": "http://ece.hkust.edu.hk/yuanxie",
+        "capture_url": "https://web.archive.org/web/20260813033020id_/https://eceaa.hkust.edu.hk/",
+        "sha256": "e5c4c6aea740f35c9899ae78bf4f391f5ca800111855b7cc915cd96babd532e0"
+       },
+       {
+        "source": "alumni_subpages",
+        "url": "https://eceaa.hkust.edu.hk/",
+        "at": "2026-11-25T06:07:54+00:00",
+        "result": "2 of 2 alumni sub-pages fetched"
+       },
+       {
+        "source": "school_profile",
+        "url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yuanxie",
+        "at": "2026-11-25T07:29:16+00:00",
+        "result": "ok",
+        "sha256": "517049241a0e29842813c21ffb63a3945ac7ab1ce803a47f23719002ec570931"
+       }
+      ],
+      "places_checked": [
+       "alumni_link:ok_wayback",
+       "alumni_subpages:2 of 2 alumni sub-pages fetched",
+       "candidate_site:does_not_name_pi_kept_strong_source",
+       "candidate_site:ok",
+       "dblp_person_url:person_not_in_dump_extract",
+       "department_listing:ok",
+       "earlier_homepage_find:listed",
+       "orcid_researcher_urls:no_urls",
+       "school_profile:ok",
+       "school_profile:robots_unknown",
+       "school_profile_link:listed"
+      ],
+      "checked_at": "2026-11-25T06:07:54+00:00",
+      "students_page_status": "pending_review",
+      "papers_page_status": "pending_review",
+      "people_page": null,
+      "pubs_page": null,
+      "coverage": "reason",
+      "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+      "reason_type": "search_no_eligible_site",
+      "rejected_url": "http://ece.hkust.edu.hk/yuanxie",
+      "source_purpose_history": [
+       {
+        "scope": "Prior generic ECE alumni destination; not a read PI-owned alumni section of the unread linked homepage.",
+        "fields": {
+         "alumni_page": "https://eceaa.hkust.edu.hk/"
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "review_sources": [
+    {
+     "url": "https://ece.hkust.edu.hk/yuanxie",
+     "final_url": "https://ece.hkust.edu.hk/yuanxie",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:57:06+00:00",
+     "status": 200,
+     "sha256": "94a23b03361459859fff6e4301a149d44950a7784a564e7873154ffe5208a4cb",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 936,
+     "purpose": "Actual HTTPS ECE institutional profile fetched after separately logged301Location",
+     "quote": "Yuan XIE"
+    },
+    {
+     "url": "http://ece.hkust.edu.hk/yuanxie",
+     "final_url": "http://ece.hkust.edu.hk/yuanxie",
+     "capture_url": null,
+     "fetched_at": "2026-12-16T05:50:15+00:00",
+     "status": 301,
+     "sha256": "502083c916ae481cdd413b8d93315300653df5fb3dcc5770c01991de19977eae",
+     "error": null,
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/hkust-fetch/captures.sqlite",
+     "source_table": "captures",
+     "source_id": 933,
+     "purpose": "Actual body-only HTTP301; Location comes from exact native transport journal, not body inference"
+    }
+   ],
+   "reason_scope": "Actual named source, permission or source-purpose observations only. No global/historical website absence, archive exhaustion, or new appointment/student/paper/identity/rank conclusion.",
+   "evidence": {
+    "url": "https://ece.hkust.edu.hk/yuanxie",
+    "sha256": "94a23b03361459859fff6e4301a149d44950a7784a564e7873154ffe5208a4cb",
+    "fetched_at": "2026-12-16T05:57:06+00:00",
+    "capture_url": null,
+    "quote": "Yuan XIE",
+    "source_role": "bounded_reason_source_not_selected_homepage"
+   },
+   "actual_redirect_transport_receipt": {
+    "source_journal": "/n/fs/resemble/homogenizing-science/cache/rate-stamps/labpage-held-redirects.jsonl",
+    "exact_record": {
+     "school": "hkust",
+     "url": "http://ece.hkust.edu.hk/yuanxie",
+     "status": 301,
+     "location": "https://ece.hkust.edu.hk/yuanxie",
+     "checked_at": "2026-12-16T05:50:15+00:00",
+     "result": "redirect_held_unchecked_destination"
+    },
+    "record_line_sha256": "1933ebab44cb0a06d694e6a3b10720652703b2efa91c9867e7a8099dbd954150"
+   },
+   "audited_at_scope": "Historical upstream discovery timestamp only; not the current source repair or independent sample.",
+   "retained_review": {
+    "reviewer": "codex-stage3-remainder-20261215",
+    "reviewed_on": "2026-12-16",
+    "why": "Current exact bounded source decision retained for separate whole-class independent review; not an independent audit or a proof of global absence."
+   }
   }
  ]
 }
