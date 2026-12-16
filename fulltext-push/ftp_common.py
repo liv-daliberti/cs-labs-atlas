@@ -142,9 +142,13 @@ def snapshot_bodies(ids):
 def oa_bodies(school, ids):
     """{OpenAlex id URL: work record} from the school's oa_store (zlib JSON), plus our own cache."""
     want = set(ids)
+    if not want:
+        return {}
     out = {}
     out.update(snapshot_bodies(want))  # the OpenAlex bulk snapshot first (ROADMAP #24): complete `locations`, no API credits
     want = want - set(out)
+    if not want:
+        return out
     store = oa_store(school)
     if store.exists():
         db = sqlite3.connect(f"file:{store}?mode=ro", uri=True, timeout=60)
@@ -155,6 +159,9 @@ def oa_bodies(school, ids):
                 except Exception:
                     pass
         db.close()
+    want.difference_update(out)
+    if not want:
+        return out
     cache = P.FT_RAW / 'openalex_works.jsonl'
     if cache.exists():
         for line in cache.open():
@@ -164,6 +171,9 @@ def oa_bodies(school, ids):
                 continue
             if r.get('id') in want and r.get('body') and r['id'] not in out:
                 out[r['id']] = r['body']
+                want.remove(r['id'])
+                if not want:
+                    break
     return out
 
 
