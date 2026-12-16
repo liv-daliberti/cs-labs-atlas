@@ -1,6 +1,6 @@
-**Result:** Stage 2 passed for all 105 schools. Five further Stage 3 website registers have final independent source approval; canonical completion and full validation are bound by the receipts below.
+**Result:** Historical source handoff: Stage 2 passed for all 105 schools, and these five Stage 3 website registers received independent source approval. UMass already belongs to the canonical 40-school baseline; the subsequent five-school closeout uses SNU alongside Berkeley, Stanford, CMU and UIUC.
 
-**Landed:** UMass `c5aa6c13e`; Berkeley, Stanford, CMU and UIUC from `agent/stage2-resume-1215`. The final canonical receipt identifies the tested main commit. No push.
+**Landed:** UMass `c5aa6c13e`. The other four approved source views were prepared on `agent/stage2-resume-1215` and integrated on `agent/stage3-five-closeout-1216`. Canonical completion is established only by the subsequent closeout receipts. No push.
 
 **Numbers:**
 
@@ -23,7 +23,7 @@ Source authors and independent reviewers used separate clones. Initial failures,
 - Stanford retains all 241 scientific PI objects and 245 register rows; its existing native census metadata correctly binds 236 keys. CMU retains 470 scientific PIs and 477 register rows. Newly selected student/paper sections remain pending review.
 
 **Files:**
-- [All-five canonical completion and validation receipts](/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/final-canonical-closeout/ALL-FIVE-CANONICAL-STAGE3-COMPLETE.json)
+- [Subsequent five-school closeout](../stage3-five-closeout-20261216/README.md)
 - [Integrated ten-view exact-source and strict-scan receipt](/n/fs/resemble/homogenizing-science/scratch/stage3-followon-after-stage2-20261215/integration/INTEGRATED-ALL5-SOURCE2-EXACT-AND-STRICT-32955258.json)
 - [Durable task checkpoint and final all-105 Stage 2 recount references](/n/fs/resemble/homogenizing-science/scratch/stage2-resume-20261215/WORK-STATE.json)
 - Durable evidence archives: `/n/fs/resemble/homogenizing-science/archive/stage3-{umass,berkeley,stanford,cmu,uiuc}-20261216/`.
