@@ -2,7 +2,7 @@ Texas A&M full-roster publication collection, 2016–2026.
 
 The private overlay freezes the current 300-record roster while TAMU-S2-1210 reviews the live census. College Station scope applies; the charter excludes Galveston, Qatar and other System universities. No canonical TAMU data has been promoted.
 
-Initial collection job 32965675 completed. Follow-up job 32966158 retrieves every anchored author profile and continues bibliography-gap recovery. Its source is pinned to e011990bd. The latest completed native build has 298 grouped PIs, 179 with papers and 5,628 PI–paper links. All 366 current anchored/reviewed profiles were queried; 466 post-cutoff source observations remain held separately. These figures are provisional and do not certify complete publication coverage or formal gates.
+Initial collection job 32965675 completed. Follow-up job 32966158 retrieves every anchored author profile and continues bibliography-gap recovery. Its source is pinned to e011990bd. The first API-enriched native build had 298 grouped PIs, 179 with papers and 5,628 PI–paper links. All 366 current anchored/reviewed profiles were queried; 466 post-cutoff source observations remain held separately. These figures are provisional and do not certify complete publication coverage or formal gates.
 
 Reconcile the two name groupings (Xia Hu / Xia Ben Hu; Joseph Rojas / J. Maurice Rojas) and the six explicit Galveston source references with the active census review before promotion or publication. Ambiguous identity proposals require source review. Preserve every original roster observation.
 

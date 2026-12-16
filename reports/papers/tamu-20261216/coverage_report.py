@@ -13,7 +13,7 @@ import stage_gate
 
 
 def main():
-    out = Path(os.environ['Texas A&M_RUN_DIR'])
+    out = Path(os.environ['TAMU_RUN_DIR'])
     pis = json.loads(P.data('pis.json', 'tamu').read_text())
     report = json.loads(P.data('report.json', 'tamu').read_text())
     persons = json.loads(gzip.decompress(P.data('dblp-dump-persons-school.json.gz', 'tamu').read_bytes()))['persons']
