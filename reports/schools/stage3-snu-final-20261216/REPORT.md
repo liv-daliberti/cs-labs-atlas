@@ -1,6 +1,6 @@
 # SNU Stage 3 — validation in progress
 
-The corrected source class is independently approved and native durability/raw-binding preflight have passed. The final default50 website review is pending. No canonical completion is claimed.
+The corrected source class is independently approved and native durability/raw-binding preflight have passed. The default50 review found a further source-kind counterproof and is held for complete43-row personal-kind class rework. No canonical completion is claimed.
 
 The255PI source class has213websites and42bounded reasons. Existing policy yields170lab and43PI-homepage kinds; four net group classifications and one Cho literalHome root replacement are retained. All42negative rows and212other selectedURL/SHA pairs remain unchanged. Actual primaryoriginals, nine typedDOM/rawHTTP transports, Cho’s named-card/root bridge and SNUBI’s archivedframe/later livepublicmenu/member chain were independently source-read. No rank, identity, appointment, student, paper or home admissions.
 
