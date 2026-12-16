@@ -3,6 +3,7 @@ import gzip
 import hashlib
 import json
 import os
+import sqlite3
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -13,6 +14,15 @@ from dblp_dump_persons import records
 
 
 def main():
+    # Further research can run beside a frozen build without changing its inputs.
+    research_db = os.environ.get('UCSB_SOURCE_DB')
+    if research_db:
+        target = Path(research_db)
+        if not target.exists():
+            with sqlite3.connect(f"file:{P.data('school-captures.sqlite', 'ucsb')}?mode=ro", uri=True) as original:
+                with sqlite3.connect(target) as private:
+                    original.backup(private)
+        school_web.db_path = lambda key: target
     connection = school_web.con('ucsb')
     proposals = json.loads(P.data('openalex-identity-proposals.json', 'ucsb').read_text())
     stats = json.loads(gzip.decompress(P.data('oa-author-stats.json.gz', 'ucsb').read_bytes()))['authors']
@@ -45,6 +55,14 @@ def main():
         ('Michael Ludkovski', 'https://ludkovski.pstat.ucsb.edu/sites/default/files/2026-08/Ludkovski-longCV-Nov2025.pdf'),
         ('Qian Yu', 'https://www.ece.ucsb.edu/news/newsletters'),
         ('Yon Visell', 'http://www.re-touch-lab.com/publications'),
+        ('Forrest Brewer', 'https://iee.ucsb.edu/people/faculty/forrest-brewer'),
+        ('Igor Mezic', 'https://iee.ucsb.edu/people/faculty/igor-mezic'),
+        ('Xu Yang', 'https://ml.ucsb.edu/index.php/people/faculty/xu-yang'),
+        ('Alan Murray', 'https://msi.ucsb.edu/news/distinguished-efforts-advance-science'),
+        ('Norah E. Dunbar', 'https://www.comm.ucsb.edu/people/norah-dunbar'),
+        ('Bassam Bamieh', 'https://escholarship.org/content/qt5sb85255/qt5sb85255.pdf'),
+        ('Behrooz Parhami', 'https://web.ece.ucsb.edu/~parhami/cv.htm'),
+        ('Teofilo F. Gonzalez', 'https://orcid.org/0009-0009-8211-4135/public-record.json'),
     ]:
         targets.setdefault(url, set()).add(name)
     result = []
@@ -57,6 +75,8 @@ def main():
         print(json.dumps(row, ensure_ascii=False), flush=True)
     path = Path(os.environ['UCSB_RUN_DIR']) / 'identity-source-captures.json'
     path.write_text(json.dumps(result, ensure_ascii=False, indent=1) + '\n')
+    if research_db:
+        return
     wanted = {'62/1637-3', '16/3790-1', '43/4261', 'c/FTChong'}
     originals = {}
     for kind, key, body in records():
