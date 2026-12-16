@@ -499,6 +499,9 @@ def validate(key, entry, connection):
     from fudan_named_masters_adviser_point import FORMAT as FUDAN_MASTERS, validate as fudan_masters
     if isinstance(proof, dict) and proof.get('format') == FUDAN_MASTERS:
         return fudan_masters(key, entry, connection, proof)
+    from imperial_owned_research_point import CASES as IMPERIAL_OWNED, validate as imperial_owned
+    if isinstance(proof, dict) and proof.get('format') in IMPERIAL_OWNED:
+        return imperial_owned(key, entry, connection, proof)
     from imperial_clinical_programme_point import FORMAT as IMPERIAL_PROGRAMME, validate as imperial_programme
     if isinstance(proof, dict) and proof.get('format') == IMPERIAL_PROGRAMME:
         return imperial_programme(key, entry, connection, proof)

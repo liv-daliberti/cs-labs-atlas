@@ -1690,13 +1690,14 @@ def reviewed_pi_basis(key):
         from duke_named_grant_pi_point import FORMAT as DUKE_GRANT
         from ucsb_research_directorship_point import FORMAT as UCSB_DIRECTOR
         from duke_gcb_director_end_point import FORMAT as DUKE_GCB_END
+        from imperial_owned_research_point import GROUP as IMPERIAL_GROUP, FUNDING as IMPERIAL_FUNDING
         from imperial_clinical_programme_point import FORMAT as IMPERIAL_PROGRAMME
         from imperial_causal_programme_point import FORMAT as IMPERIAL_CAUSAL
         from imperial_doctoral_comentorship_point import FORMAT as IMPERIAL_MENTOR
         if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership', 'personal_research_funding_responsibility'):
             from academic_research_responsibility import THESIS, GROUP, FUNDING, HTML_FUNDING, NAMED_GROUP_HEADER
-            expected_formats = {'advises_research_theses': {THESIS, FUDAN_MASTERS, IMPERIAL_MENTOR}, 'academic_research_group_leadership': {GROUP, NAMED_GROUP_HEADER, CUHKSZ_JOINT_LAB, UCSB_DIRECTOR, DUKE_GCB_END, IMPERIAL_PROGRAMME, IMPERIAL_CAUSAL},
-                                'personal_research_funding_responsibility': {FUNDING, HTML_FUNDING, DUKE_GRANT}}[e['kind']]
+            expected_formats = {'advises_research_theses': {THESIS, FUDAN_MASTERS, IMPERIAL_MENTOR}, 'academic_research_group_leadership': {GROUP, NAMED_GROUP_HEADER, CUHKSZ_JOINT_LAB, UCSB_DIRECTOR, DUKE_GCB_END, IMPERIAL_PROGRAMME, IMPERIAL_CAUSAL, IMPERIAL_GROUP},
+                                'personal_research_funding_responsibility': {FUNDING, HTML_FUNDING, DUKE_GRANT, IMPERIAL_FUNDING}}[e['kind']]
             if (e.get('academic_research_responsibility') or {}).get('format') not in expected_formats:
                 raise SystemExit('qualified academic research responsibility needs its exact distinct source proof')
         if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or not (e.get('appointment_rank') in NONLADDER_PI_RANKS
