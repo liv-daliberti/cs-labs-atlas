@@ -3,9 +3,11 @@ import gzip
 import json
 import os
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import atlas_paths as P
 import school_web
+import school_config
 
 
 def main():
@@ -29,11 +31,21 @@ def main():
         ('George Legrady', 'https://www.mat.ucsb.edu/legrady/'),
         ('Nina Miolane', 'https://www.ninamiolane.com/'),
         ('Kerem Çamasarı', 'https://opus.ece.ucsb.edu/people/kerem-camsari'),
+        ('Nina Miolane', 'https://www.ninamiolane.com/pagecv'),
+        ('Michael Ludkovski', 'https://ludkovski.pstat.ucsb.edu/media/file/cv2026'),
+        ('George Legrady', 'https://www.mat.ucsb.edu/legrady/glWeb/vitae.html'),
+        ('Yon Visell', 'http://www.re-touch-lab.com/visell'),
+        ('Yu-Xiang Wang', 'https://cseweb.ucsd.edu/~yuxiangw/'),
+        ('Qian Yu', 'https://www.ece.ucsb.edu/sites/default/files/2024-01/ece-newsletter-2023-24.pdf'),
+        ('Qian Yu', 'https://orcid.org/0000-0002-2034-5941/public-record.json'),
+        ('Bassam Bamieh', 'https://sites.engineering.ucsb.edu/~bamieh/publications/pubs/bampagdah02tac.pdf'),
+        ('Enoch Yeung', 'https://bioengineering.ucsb.edu/events/all/2020/characterizing-emergent-behavior-synthetic-biological-circuits-using-data-driven'),
     ]:
         targets.setdefault(url, set()).add(name)
     result = []
     for url, names in targets.items():
-        captured = school_web.live(connection, url)
+        captured = (school_web.live(connection, url)
+                    if school_config.host_use('ucsb', urlsplit(url).netloc) == 'live' else None)
         row = dict(names=sorted(names), url=url, status=captured[0] if captured else 'policy_or_host_unavailable',
                    sha256=captured[1] if captured else None)
         result.append(row)
