@@ -63,6 +63,12 @@ def main():
         ('Bassam Bamieh', 'https://escholarship.org/content/qt5sb85255/qt5sb85255.pdf'),
         ('Behrooz Parhami', 'https://web.ece.ucsb.edu/~parhami/cv.htm'),
         ('Teofilo F. Gonzalez', 'https://orcid.org/0009-0009-8211-4135/public-record.json'),
+        ('Xu Yang', 'https://sites.google.com/site/xuyangmath/'),
+        ('Alan Murray', 'https://news.ucsb.edu/print/pdf/node/19717'),
+        ('Alan Murray', 'https://www.geog.ucsb.edu/people/faculty/alan-murray'),
+        ('Norah E. Dunbar', 'https://ap.ucsb.edu/news.and.announcements/newsletters/2014.fall.pdf'),
+        ('James B. Rawlings', 'https://chemengr.ucsb.edu/news/80?page=10'),
+        ('James B. Rawlings', 'https://chemengr.ucsb.edu/people/faculty/james-b-rawlings'),
     ]:
         targets.setdefault(url, set()).add(name)
     result = []
@@ -76,6 +82,19 @@ def main():
     path = Path(os.environ['UCSB_RUN_DIR']) / 'identity-source-captures.json'
     path.write_text(json.dumps(result, ensure_ascii=False, indent=1) + '\n')
     if research_db:
+        archived = []
+        for name, url in [
+            ('Qian Yu', 'https://www.ece.ucsb.edu/sites/default/files/2024-01/ece-newsletter-2023-24.pdf'),
+            ('Qian Yu', 'https://engineering.ucsb.edu/sites/default/files/Meet_Our_New_Faculty.pdf'),
+        ]:
+            rows = school_web.cdx_rows(connection, url, frm='2023', to='2026')
+            for row in rows[-1:]:
+                cap, status, sha, _blocks = school_web.capture(
+                    connection, row['timestamp'], row['original'], url, 'ECE')
+                archived.append(dict(name=name, url=url, capture=cap, status=status, sha256=sha))
+                print(json.dumps(archived[-1]), flush=True)
+        (Path(os.environ['UCSB_RUN_DIR']) / 'followup-archive-sources.json').write_text(
+            json.dumps(archived, indent=1) + '\n')
         return
     wanted = {'62/1637-3', '16/3790-1', '43/4261', 'c/FTChong'}
     originals = {}
