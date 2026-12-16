@@ -13042,11 +13042,11 @@
    "person": "Min-hwan Oh",
    "url": "https://minoh.io",
    "decision": "verified",
-   "reviewer": "codex-snu-stage3-source-author-1216",
+   "reviewer": "codex-snu-kind-source-author-1216",
    "reviewed_on": "2026-12-16",
-   "at": "2026-12-16T07:25:32.991127+00:00",
+   "at": "2026-12-16T09:25:52.462226+00:00",
    "sha256": "c79447a4aceae2ffc666c366b4d58181a5eefcc3fdb75694415dc81df5b23796",
-   "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://minoh.io; named official literal source https://gsds.snu.ac.kr/people/faculty/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+   "reason": "The selected own academic page literally links /group/; the separately retained exact own Group Members document lists postdocs, degree students, interns and alumni, establishing lab_site under the existing separate-own-members criterion. The child is a separately dated capture, not text attributed to the primary SHA. Explicit co-advising with Seunggeun Lee, postdoc/intern/alumni roles and later placements remain distinct; no source date establishes continuous or current membership.",
    "sources": [
     {
      "url": "https://minoh.io",
@@ -13059,9 +13059,198 @@
      "sha256": "6340935bfd939ed1b0572e6c7e1d1aefac48e618e493e156b008f52f1993d9a3",
      "at": "2026-12-04T17:14:43+00:00",
      "quote": "오민환 Min-hwan Oh"
+    },
+    {
+     "url": "https://minoh.io/group/",
+     "sha256": "6662bef59b4c8c4343340823b5e7f36983257c94b9e0433876a49c2eaf3ebc04",
+     "at": "2026-12-04T17:50:03+00:00",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Group Members. Postdocs Taehyun Hwang Donghyun Lee",
+      "Hohyun Kim (Co-advised with Seunggeun Lee)"
+     ],
+     "scope": "Separately dated literal own-member source; not primary body or scientific admission."
     }
    ],
-   "review_scope": "Source author ownership/purpose decision; not independent native audit."
+   "review_scope": "Source-author exact-source kind correction under existing policy; not independent native audit or new student/paper/period admission.",
+   "kind": "lab_site",
+   "classification_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_literal_owned_member_document",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://minoh.io",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page literally links /group/; the separately retained exact own Group Members document lists postdocs, degree students, interns and alumni, establishing lab_site under the existing separate-own-members criterion.",
+    "qualification": "The child is a separately dated capture, not text attributed to the primary SHA. Explicit co-advising with Seunggeun Lee, postdoc/intern/alumni roles and later placements remain distinct; no source date establishes continuous or current membership.",
+    "selected_source": {
+     "url": "https://minoh.io",
+     "sha256": "c79447a4aceae2ffc666c366b4d58181a5eefcc3fdb75694415dc81df5b23796",
+     "at": "2026-12-09T01:22:25",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Group"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://minoh.io/group/",
+     "sha256": "6662bef59b4c8c4343340823b5e7f36983257c94b9e0433876a49c2eaf3ebc04",
+     "at": "2026-12-04T17:50:03+00:00",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Group Members. Postdocs Taehyun Hwang Donghyun Lee",
+      "Hohyun Kim (Co-advised with Seunggeun Lee)"
+     ]
+    },
+    "supplemental_purpose_sources": [
+     {
+      "url": "https://minoh.io/group/",
+      "sha256": "6662bef59b4c8c4343340823b5e7f36983257c94b9e0433876a49c2eaf3ebc04",
+      "at": "2026-12-04T17:50:03+00:00",
+      "source_type": "original_http_body",
+      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures",
+      "native_metadata": {
+       "id": 633,
+       "url": "https://minoh.io/group/",
+       "final_url": "https://minoh.io/group/",
+       "capture_url": null,
+       "fetched_at": "2026-12-04T17:50:03+00:00",
+       "status": 200,
+       "sha256": "6662bef59b4c8c4343340823b5e7f36983257c94b9e0433876a49c2eaf3ebc04",
+       "content_type": "text/html; charset=UTF-8",
+       "error": null,
+       "copied_from": null
+      },
+      "literal_link": {
+       "literal_href": "/group/",
+       "literal_label": "Group",
+       "resolved_literal_target": "https://minoh.io/group/"
+      },
+      "actual_original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-pi43-source-author/originals/6662bef59b4c8c4343340823b5e7f36983257c94b9e0433876a49c2eaf3ebc04",
+      "scope": "Actual separately retained literal own-member source, read-only native database lookup; no capture import/write or network request.",
+      "quotes": [
+       "Group Members. Postdocs Taehyun Hwang Donghyun Lee",
+       "Hohyun Kim (Co-advised with Seunggeun Lee)"
+      ],
+      "qualification": "The child is a separately dated capture, not text attributed to the primary SHA. Explicit co-advising with Seunggeun Lee, postdoc/intern/alumni roles and later placements remain distinct; no source date establishes continuous or current membership."
+     }
+    ]
+   },
+   "source_kind_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_literal_owned_member_document",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://minoh.io",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page literally links /group/; the separately retained exact own Group Members document lists postdocs, degree students, interns and alumni, establishing lab_site under the existing separate-own-members criterion.",
+    "qualification": "The child is a separately dated capture, not text attributed to the primary SHA. Explicit co-advising with Seunggeun Lee, postdoc/intern/alumni roles and later placements remain distinct; no source date establishes continuous or current membership.",
+    "selected_source": {
+     "url": "https://minoh.io",
+     "sha256": "c79447a4aceae2ffc666c366b4d58181a5eefcc3fdb75694415dc81df5b23796",
+     "at": "2026-12-09T01:22:25",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Group"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://minoh.io/group/",
+     "sha256": "6662bef59b4c8c4343340823b5e7f36983257c94b9e0433876a49c2eaf3ebc04",
+     "at": "2026-12-04T17:50:03+00:00",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Group Members. Postdocs Taehyun Hwang Donghyun Lee",
+      "Hohyun Kim (Co-advised with Seunggeun Lee)"
+     ]
+    },
+    "supplemental_purpose_sources": [
+     {
+      "url": "https://minoh.io/group/",
+      "sha256": "6662bef59b4c8c4343340823b5e7f36983257c94b9e0433876a49c2eaf3ebc04",
+      "at": "2026-12-04T17:50:03+00:00",
+      "source_type": "original_http_body",
+      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures",
+      "native_metadata": {
+       "id": 633,
+       "url": "https://minoh.io/group/",
+       "final_url": "https://minoh.io/group/",
+       "capture_url": null,
+       "fetched_at": "2026-12-04T17:50:03+00:00",
+       "status": 200,
+       "sha256": "6662bef59b4c8c4343340823b5e7f36983257c94b9e0433876a49c2eaf3ebc04",
+       "content_type": "text/html; charset=UTF-8",
+       "error": null,
+       "copied_from": null
+      },
+      "literal_link": {
+       "literal_href": "/group/",
+       "literal_label": "Group",
+       "resolved_literal_target": "https://minoh.io/group/"
+      },
+      "actual_original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-pi43-source-author/originals/6662bef59b4c8c4343340823b5e7f36983257c94b9e0433876a49c2eaf3ebc04",
+      "scope": "Actual separately retained literal own-member source, read-only native database lookup; no capture import/write or network request.",
+      "quotes": [
+       "Group Members. Postdocs Taehyun Hwang Donghyun Lee",
+       "Hohyun Kim (Co-advised with Seunggeun Lee)"
+      ],
+      "qualification": "The child is a separately dated capture, not text attributed to the primary SHA. Explicit co-advising with Seunggeun Lee, postdoc/intern/alumni roles and later placements remain distinct; no source date establishes continuous or current membership."
+     }
+    ]
+   },
+   "source_history": [
+    {
+     "author": "codex-snu-kind-source-author-1216",
+     "recorded_at": "2026-12-16T09:25:52.462226+00:00",
+     "baseline_source_commit": "788ee4089",
+     "baseline_native_register_sha256": "815136d4727718cae017ca21919a9a8d26903d62984bc3218673ca90c812191a",
+     "scope": "Complete prior native815 source object preserved verbatim as historical provenance; superseded kind/fallback assertions are not the operative decision.",
+     "sha256": "1782315fbaa340e0557be74c64c827f8a0a1ed3acd0f87e166c97c2ecb1f30cd",
+     "prior_record": {
+      "person": "Min-hwan Oh",
+      "url": "https://minoh.io",
+      "decision": "verified",
+      "reviewer": "codex-snu-stage3-source-author-1216",
+      "reviewed_on": "2026-12-16",
+      "at": "2026-12-16T07:25:32.991127+00:00",
+      "sha256": "c79447a4aceae2ffc666c366b4d58181a5eefcc3fdb75694415dc81df5b23796",
+      "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://minoh.io; named official literal source https://gsds.snu.ac.kr/people/faculty/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+      "sources": [
+       {
+        "url": "https://minoh.io",
+        "sha256": "c79447a4aceae2ffc666c366b4d58181a5eefcc3fdb75694415dc81df5b23796",
+        "at": "2026-12-09T01:22:25",
+        "source_type": "original_http_body"
+       },
+       {
+        "url": "https://gsds.snu.ac.kr/people/faculty/",
+        "sha256": "6340935bfd939ed1b0572e6c7e1d1aefac48e618e493e156b008f52f1993d9a3",
+        "at": "2026-12-04T17:14:43+00:00",
+        "quote": "오민환 Min-hwan Oh"
+       }
+      ],
+      "review_scope": "Source author ownership/purpose decision; not independent native audit."
+     }
+    }
+   ]
   },
   {
    "person": "고길곤",
@@ -15460,11 +15649,11 @@
    "person": "Seung-won Hwang",
    "url": "https://seungwonh.github.io",
    "decision": "verified",
-   "reviewer": "codex-snu-stage3-source-author-1216",
+   "reviewer": "codex-snu-kind-source-author-1216",
    "reviewed_on": "2026-12-16",
-   "at": "2026-12-16T07:25:32.991127+00:00",
+   "at": "2026-12-16T09:25:52.462226+00:00",
    "sha256": "d75bb1f730685122916c7443ed64db59e260b7e0b186f9abeb29ac79474741df",
-   "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://seungwonh.github.io; named official literal source https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+   "reason": "The selected own academic page explicitly lists named PhD and MS alumni under Advising/Advisees; actual own advising relationships establish lab_site under the existing non-personal-path members criterion. The source says 19 PhD alumni and 26 MS alumni, with two proceeding to PhD with the subject. These are historical own advising observations across the stated SNU/Yonsei/POSTECH context, not a claim all are current SNU students or a new membership admission.",
    "sources": [
     {
      "url": "https://seungwonh.github.io",
@@ -15479,7 +15668,125 @@
      "quote": "황승원 사이트로 이동"
     }
    ],
-   "review_scope": "Source author ownership/purpose decision; not independent native audit."
+   "review_scope": "Source-author exact-source kind correction under existing policy; not independent native audit or new student/paper/period admission.",
+   "kind": "lab_site",
+   "classification_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_inline_owned_advising_alumni",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://seungwonh.github.io",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page explicitly lists named PhD and MS alumni under Advising/Advisees; actual own advising relationships establish lab_site under the existing non-personal-path members criterion.",
+    "qualification": "The source says 19 PhD alumni and 26 MS alumni, with two proceeding to PhD with the subject. These are historical own advising observations across the stated SNU/Yonsei/POSTECH context, not a claim all are current SNU students or a new membership admission.",
+    "selected_source": {
+     "url": "https://seungwonh.github.io",
+     "sha256": "d75bb1f730685122916c7443ed64db59e260b7e0b186f9abeb29ac79474741df",
+     "at": "2026-12-09T00:59:33",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Advising Advisees 19 PhD alum: Dohyeon Lee, Minsoo Kim",
+      "26 MS alum: Jaejin Kim, Soona Hong",
+      "(+2 proceeds to PhD w/ me)"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://seungwonh.github.io",
+     "sha256": "d75bb1f730685122916c7443ed64db59e260b7e0b186f9abeb29ac79474741df",
+     "at": "2026-12-09T00:59:33",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Advising Advisees 19 PhD alum: Dohyeon Lee, Minsoo Kim",
+      "26 MS alum: Jaejin Kim, Soona Hong",
+      "(+2 proceeds to PhD w/ me)"
+     ]
+    },
+    "supplemental_purpose_sources": []
+   },
+   "source_kind_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_inline_owned_advising_alumni",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://seungwonh.github.io",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page explicitly lists named PhD and MS alumni under Advising/Advisees; actual own advising relationships establish lab_site under the existing non-personal-path members criterion.",
+    "qualification": "The source says 19 PhD alumni and 26 MS alumni, with two proceeding to PhD with the subject. These are historical own advising observations across the stated SNU/Yonsei/POSTECH context, not a claim all are current SNU students or a new membership admission.",
+    "selected_source": {
+     "url": "https://seungwonh.github.io",
+     "sha256": "d75bb1f730685122916c7443ed64db59e260b7e0b186f9abeb29ac79474741df",
+     "at": "2026-12-09T00:59:33",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Advising Advisees 19 PhD alum: Dohyeon Lee, Minsoo Kim",
+      "26 MS alum: Jaejin Kim, Soona Hong",
+      "(+2 proceeds to PhD w/ me)"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://seungwonh.github.io",
+     "sha256": "d75bb1f730685122916c7443ed64db59e260b7e0b186f9abeb29ac79474741df",
+     "at": "2026-12-09T00:59:33",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Advising Advisees 19 PhD alum: Dohyeon Lee, Minsoo Kim",
+      "26 MS alum: Jaejin Kim, Soona Hong",
+      "(+2 proceeds to PhD w/ me)"
+     ]
+    },
+    "supplemental_purpose_sources": []
+   },
+   "source_history": [
+    {
+     "author": "codex-snu-kind-source-author-1216",
+     "recorded_at": "2026-12-16T09:25:52.462226+00:00",
+     "baseline_source_commit": "788ee4089",
+     "baseline_native_register_sha256": "815136d4727718cae017ca21919a9a8d26903d62984bc3218673ca90c812191a",
+     "scope": "Complete prior native815 source object preserved verbatim as historical provenance; superseded kind/fallback assertions are not the operative decision.",
+     "sha256": "2ff0bf6c4b0666ed9571d3894e87b94b9b6133c457e32255f4f18d30ae8512a6",
+     "prior_record": {
+      "person": "Seung-won Hwang",
+      "url": "https://seungwonh.github.io",
+      "decision": "verified",
+      "reviewer": "codex-snu-stage3-source-author-1216",
+      "reviewed_on": "2026-12-16",
+      "at": "2026-12-16T07:25:32.991127+00:00",
+      "sha256": "d75bb1f730685122916c7443ed64db59e260b7e0b186f9abeb29ac79474741df",
+      "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://seungwonh.github.io; named official literal source https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+      "sources": [
+       {
+        "url": "https://seungwonh.github.io",
+        "sha256": "d75bb1f730685122916c7443ed64db59e260b7e0b186f9abeb29ac79474741df",
+        "at": "2026-12-09T00:59:33",
+        "source_type": "original_http_body"
+       },
+       {
+        "url": "https://web.archive.org/web/20260416081459id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+        "sha256": "781d7845a7195676c9da6865317a3e2c56e7b6565b26ecb79b79357e8b83359e",
+        "at": "2026-12-02T22:18:29",
+        "quote": "황승원 사이트로 이동"
+       }
+      ],
+      "review_scope": "Source author ownership/purpose decision; not independent native audit."
+     }
+    }
+   ]
   },
   {
    "person": "Yongsoo Song",
@@ -15510,11 +15817,11 @@
    "person": "Sanghack Lee",
    "url": "https://www.sanghacklee.me",
    "decision": "verified",
-   "reviewer": "codex-snu-stage3-source-author-1216",
+   "reviewer": "codex-snu-kind-source-author-1216",
    "reviewed_on": "2026-12-16",
-   "at": "2026-12-16T07:25:32.991127+00:00",
+   "at": "2026-12-16T09:25:52.462226+00:00",
    "sha256": "bd64fcd2e4b60654f3f0e1c966e55bbed67cceab078cfdb59e1116cedb490cbc",
-   "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://www.sanghacklee.me; named official literal source https://gsds.snu.ac.kr/people/faculty/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+   "reason": "The selected own academic page literally links /members/ as Lab; the separately retained exact Causality Lab document lists named own degree students, undergraduate researchers and alumni, establishing lab_site under the existing separate-own-members criterion. The child retains its actual capture point independently of primary text. Spring 2027~ entries are future-dated source statements; leave/internship, undergraduate, foreign-university and alumni labels are preserved. None is newly admitted as a current SNU student or backdated to the primary capture.",
    "sources": [
     {
      "url": "https://www.sanghacklee.me",
@@ -15527,9 +15834,203 @@
      "sha256": "6340935bfd939ed1b0572e6c7e1d1aefac48e618e493e156b008f52f1993d9a3",
      "at": "2026-12-04T17:14:43+00:00",
      "quote": "이상학 Sanghack Lee"
+    },
+    {
+     "url": "https://www.sanghacklee.me/members/",
+     "sha256": "4bc41b7d481f1b887be96064c81cefffe22f9e4b0b25b8bb958f3f17c59be450",
+     "at": "2026-12-04T17:15:04+00:00",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Causality Lab",
+      "Ph.D. students Yesong Choe",
+      "DoEun Kim (Spring 2027~)"
+     ],
+     "scope": "Separately dated literal own-member source; not primary body or scientific admission."
     }
    ],
-   "review_scope": "Source author ownership/purpose decision; not independent native audit."
+   "review_scope": "Source-author exact-source kind correction under existing policy; not independent native audit or new student/paper/period admission.",
+   "kind": "lab_site",
+   "classification_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_literal_owned_member_document",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://www.sanghacklee.me",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page literally links /members/ as Lab; the separately retained exact Causality Lab document lists named own degree students, undergraduate researchers and alumni, establishing lab_site under the existing separate-own-members criterion.",
+    "qualification": "The child retains its actual capture point independently of primary text. Spring 2027~ entries are future-dated source statements; leave/internship, undergraduate, foreign-university and alumni labels are preserved. None is newly admitted as a current SNU student or backdated to the primary capture.",
+    "selected_source": {
+     "url": "https://www.sanghacklee.me",
+     "sha256": "bd64fcd2e4b60654f3f0e1c966e55bbed67cceab078cfdb59e1116cedb490cbc",
+     "at": "2026-12-09T02:10:30",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Lab"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://www.sanghacklee.me/members/",
+     "sha256": "4bc41b7d481f1b887be96064c81cefffe22f9e4b0b25b8bb958f3f17c59be450",
+     "at": "2026-12-04T17:15:04+00:00",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Causality Lab",
+      "Ph.D. students Yesong Choe",
+      "DoEun Kim (Spring 2027~)"
+     ]
+    },
+    "supplemental_purpose_sources": [
+     {
+      "url": "https://www.sanghacklee.me/members/",
+      "sha256": "4bc41b7d481f1b887be96064c81cefffe22f9e4b0b25b8bb958f3f17c59be450",
+      "at": "2026-12-04T17:15:04+00:00",
+      "source_type": "original_http_body",
+      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures",
+      "native_metadata": {
+       "id": 112,
+       "url": "https://www.sanghacklee.me/members/",
+       "final_url": "https://www.sanghacklee.me/members/",
+       "capture_url": null,
+       "fetched_at": "2026-12-04T17:15:04+00:00",
+       "status": 200,
+       "sha256": "4bc41b7d481f1b887be96064c81cefffe22f9e4b0b25b8bb958f3f17c59be450",
+       "content_type": "text/html; charset=utf-8",
+       "error": null,
+       "copied_from": null
+      },
+      "literal_link": {
+       "literal_href": "/members/",
+       "literal_label": "Lab",
+       "resolved_literal_target": "https://www.sanghacklee.me/members/"
+      },
+      "actual_original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-pi43-source-author/originals/4bc41b7d481f1b887be96064c81cefffe22f9e4b0b25b8bb958f3f17c59be450",
+      "scope": "Actual separately retained literal own-member source, read-only native database lookup; no capture import/write or network request.",
+      "quotes": [
+       "Causality Lab",
+       "Ph.D. students Yesong Choe",
+       "DoEun Kim (Spring 2027~)"
+      ],
+      "qualification": "The child retains its actual capture point independently of primary text. Spring 2027~ entries are future-dated source statements; leave/internship, undergraduate, foreign-university and alumni labels are preserved. None is newly admitted as a current SNU student or backdated to the primary capture."
+     }
+    ]
+   },
+   "source_kind_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_literal_owned_member_document",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://www.sanghacklee.me",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page literally links /members/ as Lab; the separately retained exact Causality Lab document lists named own degree students, undergraduate researchers and alumni, establishing lab_site under the existing separate-own-members criterion.",
+    "qualification": "The child retains its actual capture point independently of primary text. Spring 2027~ entries are future-dated source statements; leave/internship, undergraduate, foreign-university and alumni labels are preserved. None is newly admitted as a current SNU student or backdated to the primary capture.",
+    "selected_source": {
+     "url": "https://www.sanghacklee.me",
+     "sha256": "bd64fcd2e4b60654f3f0e1c966e55bbed67cceab078cfdb59e1116cedb490cbc",
+     "at": "2026-12-09T02:10:30",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Lab"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://www.sanghacklee.me/members/",
+     "sha256": "4bc41b7d481f1b887be96064c81cefffe22f9e4b0b25b8bb958f3f17c59be450",
+     "at": "2026-12-04T17:15:04+00:00",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Causality Lab",
+      "Ph.D. students Yesong Choe",
+      "DoEun Kim (Spring 2027~)"
+     ]
+    },
+    "supplemental_purpose_sources": [
+     {
+      "url": "https://www.sanghacklee.me/members/",
+      "sha256": "4bc41b7d481f1b887be96064c81cefffe22f9e4b0b25b8bb958f3f17c59be450",
+      "at": "2026-12-04T17:15:04+00:00",
+      "source_type": "original_http_body",
+      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures",
+      "native_metadata": {
+       "id": 112,
+       "url": "https://www.sanghacklee.me/members/",
+       "final_url": "https://www.sanghacklee.me/members/",
+       "capture_url": null,
+       "fetched_at": "2026-12-04T17:15:04+00:00",
+       "status": 200,
+       "sha256": "4bc41b7d481f1b887be96064c81cefffe22f9e4b0b25b8bb958f3f17c59be450",
+       "content_type": "text/html; charset=utf-8",
+       "error": null,
+       "copied_from": null
+      },
+      "literal_link": {
+       "literal_href": "/members/",
+       "literal_label": "Lab",
+       "resolved_literal_target": "https://www.sanghacklee.me/members/"
+      },
+      "actual_original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-pi43-source-author/originals/4bc41b7d481f1b887be96064c81cefffe22f9e4b0b25b8bb958f3f17c59be450",
+      "scope": "Actual separately retained literal own-member source, read-only native database lookup; no capture import/write or network request.",
+      "quotes": [
+       "Causality Lab",
+       "Ph.D. students Yesong Choe",
+       "DoEun Kim (Spring 2027~)"
+      ],
+      "qualification": "The child retains its actual capture point independently of primary text. Spring 2027~ entries are future-dated source statements; leave/internship, undergraduate, foreign-university and alumni labels are preserved. None is newly admitted as a current SNU student or backdated to the primary capture."
+     }
+    ]
+   },
+   "source_history": [
+    {
+     "author": "codex-snu-kind-source-author-1216",
+     "recorded_at": "2026-12-16T09:25:52.462226+00:00",
+     "baseline_source_commit": "788ee4089",
+     "baseline_native_register_sha256": "815136d4727718cae017ca21919a9a8d26903d62984bc3218673ca90c812191a",
+     "scope": "Complete prior native815 source object preserved verbatim as historical provenance; superseded kind/fallback assertions are not the operative decision.",
+     "sha256": "b74a92de7110f98040fe65223eaff36159eae2060fc034689295c969b620d292",
+     "prior_record": {
+      "person": "Sanghack Lee",
+      "url": "https://www.sanghacklee.me",
+      "decision": "verified",
+      "reviewer": "codex-snu-stage3-source-author-1216",
+      "reviewed_on": "2026-12-16",
+      "at": "2026-12-16T07:25:32.991127+00:00",
+      "sha256": "bd64fcd2e4b60654f3f0e1c966e55bbed67cceab078cfdb59e1116cedb490cbc",
+      "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://www.sanghacklee.me; named official literal source https://gsds.snu.ac.kr/people/faculty/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+      "sources": [
+       {
+        "url": "https://www.sanghacklee.me",
+        "sha256": "bd64fcd2e4b60654f3f0e1c966e55bbed67cceab078cfdb59e1116cedb490cbc",
+        "at": "2026-12-09T02:10:30",
+        "source_type": "original_http_body"
+       },
+       {
+        "url": "https://gsds.snu.ac.kr/people/faculty/",
+        "sha256": "6340935bfd939ed1b0572e6c7e1d1aefac48e618e493e156b008f52f1993d9a3",
+        "at": "2026-12-04T17:14:43+00:00",
+        "quote": "이상학 Sanghack Lee"
+       }
+      ],
+      "review_scope": "Source author ownership/purpose decision; not independent native audit."
+     }
+    }
+   ]
   },
   {
    "person": "Joonseok Lee",
@@ -16794,11 +17295,11 @@
    "person": "원중호",
    "url": "https://won-j.github.io",
    "decision": "verified",
-   "reviewer": "codex-snu-stage3-source-author-1216",
+   "reviewer": "codex-snu-kind-source-author-1216",
    "reviewed_on": "2026-12-16",
-   "at": "2026-12-16T07:25:32.991127+00:00",
+   "at": "2026-12-16T09:25:52.462226+00:00",
    "sha256": "98aa4cb986b169889ffadbb8bd8ecc3124603b8d3c8486aed70503446cf43200",
-   "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://won-j.github.io; named official literal source https://web.archive.org/web/20220816162232id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+   "reason": "The selected own academic page explicitly identifies named own PhD students and a group alum/former PhD student in dated news; these literal relationship statements establish lab_site under the existing non-personal-path own-members criterion. The evidence is dated relationship news, not an exhaustive current roster or an inference from paper coauthors. Former/alumni distinctions, September 2024 sabbatical notice and stated UCLA visit remain source observations; no appointment interval or student admission is added.",
    "sources": [
     {
      "url": "https://won-j.github.io",
@@ -16813,7 +17314,125 @@
      "quote": "원중호 사이트로 이동"
     }
    ],
-   "review_scope": "Source author ownership/purpose decision; not independent native audit."
+   "review_scope": "Source-author exact-source kind correction under existing policy; not independent native audit or new student/paper/period admission.",
+   "kind": "lab_site",
+   "classification_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_inline_owned_PhD_and_group_alumni_news",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://won-j.github.io",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page explicitly identifies named own PhD students and a group alum/former PhD student in dated news; these literal relationship statements establish lab_site under the existing non-personal-path own-members criterion.",
+    "qualification": "The evidence is dated relationship news, not an exhaustive current roster or an inference from paper coauthors. Former/alumni distinctions, September 2024 sabbatical notice and stated UCLA visit remain source observations; no appointment interval or student admission is added.",
+    "selected_source": {
+     "url": "https://won-j.github.io",
+     "sha256": "98aa4cb986b169889ffadbb8bd8ecc3124603b8d3c8486aed70503446cf43200",
+     "at": "2026-12-09T00:54:26",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Paper with Ph.D. students Mincheol Cho and Yedarm Seong",
+      "Paper with Ph.D. student Dongwon Kim and group alum Sungdong Lee",
+      "Paper with former Ph.D. student Sungdong Lee"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://won-j.github.io",
+     "sha256": "98aa4cb986b169889ffadbb8bd8ecc3124603b8d3c8486aed70503446cf43200",
+     "at": "2026-12-09T00:54:26",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Paper with Ph.D. students Mincheol Cho and Yedarm Seong",
+      "Paper with Ph.D. student Dongwon Kim and group alum Sungdong Lee",
+      "Paper with former Ph.D. student Sungdong Lee"
+     ]
+    },
+    "supplemental_purpose_sources": []
+   },
+   "source_kind_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_inline_owned_PhD_and_group_alumni_news",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://won-j.github.io",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page explicitly identifies named own PhD students and a group alum/former PhD student in dated news; these literal relationship statements establish lab_site under the existing non-personal-path own-members criterion.",
+    "qualification": "The evidence is dated relationship news, not an exhaustive current roster or an inference from paper coauthors. Former/alumni distinctions, September 2024 sabbatical notice and stated UCLA visit remain source observations; no appointment interval or student admission is added.",
+    "selected_source": {
+     "url": "https://won-j.github.io",
+     "sha256": "98aa4cb986b169889ffadbb8bd8ecc3124603b8d3c8486aed70503446cf43200",
+     "at": "2026-12-09T00:54:26",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Paper with Ph.D. students Mincheol Cho and Yedarm Seong",
+      "Paper with Ph.D. student Dongwon Kim and group alum Sungdong Lee",
+      "Paper with former Ph.D. student Sungdong Lee"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://won-j.github.io",
+     "sha256": "98aa4cb986b169889ffadbb8bd8ecc3124603b8d3c8486aed70503446cf43200",
+     "at": "2026-12-09T00:54:26",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Paper with Ph.D. students Mincheol Cho and Yedarm Seong",
+      "Paper with Ph.D. student Dongwon Kim and group alum Sungdong Lee",
+      "Paper with former Ph.D. student Sungdong Lee"
+     ]
+    },
+    "supplemental_purpose_sources": []
+   },
+   "source_history": [
+    {
+     "author": "codex-snu-kind-source-author-1216",
+     "recorded_at": "2026-12-16T09:25:52.462226+00:00",
+     "baseline_source_commit": "788ee4089",
+     "baseline_native_register_sha256": "815136d4727718cae017ca21919a9a8d26903d62984bc3218673ca90c812191a",
+     "scope": "Complete prior native815 source object preserved verbatim as historical provenance; superseded kind/fallback assertions are not the operative decision.",
+     "sha256": "bada30d7ffd967baafe8e7afabfb4c9d18f80dc39fb99373e4798ad0a7575c4d",
+     "prior_record": {
+      "person": "원중호",
+      "url": "https://won-j.github.io",
+      "decision": "verified",
+      "reviewer": "codex-snu-stage3-source-author-1216",
+      "reviewed_on": "2026-12-16",
+      "at": "2026-12-16T07:25:32.991127+00:00",
+      "sha256": "98aa4cb986b169889ffadbb8bd8ecc3124603b8d3c8486aed70503446cf43200",
+      "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://won-j.github.io; named official literal source https://web.archive.org/web/20220816162232id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+      "sources": [
+       {
+        "url": "https://won-j.github.io",
+        "sha256": "98aa4cb986b169889ffadbb8bd8ecc3124603b8d3c8486aed70503446cf43200",
+        "at": "2026-12-09T00:54:26",
+        "source_type": "original_http_body"
+       },
+       {
+        "url": "https://web.archive.org/web/20220816162232id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+        "sha256": "1000a3c44dc6cb5ad9a46f951298945bc84b4a75273cac571b4aa59ef1d9ce49",
+        "at": "2026-12-02T22:05:15",
+        "quote": "원중호 사이트로 이동"
+       }
+      ],
+      "review_scope": "Source author ownership/purpose decision; not independent native audit."
+     }
+    }
+   ]
   },
   {
    "person": "이경수",
@@ -17877,11 +18496,11 @@
    "person": "Jaesik Park",
    "url": "https://jaesik.info",
    "decision": "verified",
-   "reviewer": "codex-snu-stage3-source-author-1216",
+   "reviewer": "codex-snu-kind-source-author-1216",
    "reviewed_on": "2026-12-16",
-   "at": "2026-12-16T07:25:32.991127+00:00",
+   "at": "2026-12-16T09:25:52.462226+00:00",
    "sha256": "1eab6da0752d1bcda52ebeaacf15c9e00908ce35e26e1cc47026af5eea5649a0",
-   "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://jaesik.info; named official literal source https://web.archive.org/web/20230924040449id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+   "reason": "The selected own academic page literally links /lab as its Visual & Geometric Intelligence Lab; the separately retained exact Lab document lists named own members and past members, establishing lab_site under the existing separate-own-members criterion. The child is separately dated. Visiting PhD, Samsung-dispatched student, postdoc, administrative officer, POSTECH past-degree and later placement labels remain literal and separate. No current SNU membership, uninterrupted interval or student/paper admission is inferred.",
    "sources": [
     {
      "url": "https://jaesik.info",
@@ -17894,9 +18513,203 @@
      "sha256": "832af0d55d963be61fe4617ebc2f3ded335c6b846e2be98c1c9d9b04c156bbdc",
      "at": "2026-12-11T20:11:22",
      "quote": "박재식 사이트로 이동"
+    },
+    {
+     "url": "https://jaesik.info/lab",
+     "sha256": "804dad56fdd48fbb20a10ac9db02bdfcf728561d562278ab38d61a09c519ecdf",
+     "at": "2026-12-04T17:22:51+00:00",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Members Bohwa Jeon",
+      "Brent Zoomers 2026 Fall - 2027 Spring Visiting Ph.D. student",
+      "Past members"
+     ],
+     "scope": "Separately dated literal own-member source; not primary body or scientific admission."
     }
    ],
-   "review_scope": "Source author ownership/purpose decision; not independent native audit."
+   "review_scope": "Source-author exact-source kind correction under existing policy; not independent native audit or new student/paper/period admission.",
+   "kind": "lab_site",
+   "classification_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_literal_owned_member_document",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://jaesik.info",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page literally links /lab as its Visual & Geometric Intelligence Lab; the separately retained exact Lab document lists named own members and past members, establishing lab_site under the existing separate-own-members criterion.",
+    "qualification": "The child is separately dated. Visiting PhD, Samsung-dispatched student, postdoc, administrative officer, POSTECH past-degree and later placement labels remain literal and separate. No current SNU membership, uninterrupted interval or student/paper admission is inferred.",
+    "selected_source": {
+     "url": "https://jaesik.info",
+     "sha256": "1eab6da0752d1bcda52ebeaacf15c9e00908ce35e26e1cc47026af5eea5649a0",
+     "at": "2026-12-09T00:08:37",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Our research group, Visual & Geometric Intelligence Lab."
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://jaesik.info/lab",
+     "sha256": "804dad56fdd48fbb20a10ac9db02bdfcf728561d562278ab38d61a09c519ecdf",
+     "at": "2026-12-04T17:22:51+00:00",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Members Bohwa Jeon",
+      "Brent Zoomers 2026 Fall - 2027 Spring Visiting Ph.D. student",
+      "Past members"
+     ]
+    },
+    "supplemental_purpose_sources": [
+     {
+      "url": "https://jaesik.info/lab",
+      "sha256": "804dad56fdd48fbb20a10ac9db02bdfcf728561d562278ab38d61a09c519ecdf",
+      "at": "2026-12-04T17:22:51+00:00",
+      "source_type": "original_http_body",
+      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures",
+      "native_metadata": {
+       "id": 183,
+       "url": "https://jaesik.info/lab",
+       "final_url": "https://jaesik.info/lab",
+       "capture_url": null,
+       "fetched_at": "2026-12-04T17:22:51+00:00",
+       "status": 200,
+       "sha256": "804dad56fdd48fbb20a10ac9db02bdfcf728561d562278ab38d61a09c519ecdf",
+       "content_type": "text/html; charset=utf-8",
+       "error": null,
+       "copied_from": null
+      },
+      "literal_link": {
+       "literal_href": "https://jaesik.info/lab",
+       "literal_label": "Lab",
+       "resolved_literal_target": "https://jaesik.info/lab"
+      },
+      "actual_original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-pi43-source-author/originals/804dad56fdd48fbb20a10ac9db02bdfcf728561d562278ab38d61a09c519ecdf",
+      "scope": "Actual separately retained literal own-member source, read-only native database lookup; no capture import/write or network request.",
+      "quotes": [
+       "Members Bohwa Jeon",
+       "Brent Zoomers 2026 Fall - 2027 Spring Visiting Ph.D. student",
+       "Past members"
+      ],
+      "qualification": "The child is separately dated. Visiting PhD, Samsung-dispatched student, postdoc, administrative officer, POSTECH past-degree and later placement labels remain literal and separate. No current SNU membership, uninterrupted interval or student/paper admission is inferred."
+     }
+    ]
+   },
+   "source_kind_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_literal_owned_member_document",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://jaesik.info",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page literally links /lab as its Visual & Geometric Intelligence Lab; the separately retained exact Lab document lists named own members and past members, establishing lab_site under the existing separate-own-members criterion.",
+    "qualification": "The child is separately dated. Visiting PhD, Samsung-dispatched student, postdoc, administrative officer, POSTECH past-degree and later placement labels remain literal and separate. No current SNU membership, uninterrupted interval or student/paper admission is inferred.",
+    "selected_source": {
+     "url": "https://jaesik.info",
+     "sha256": "1eab6da0752d1bcda52ebeaacf15c9e00908ce35e26e1cc47026af5eea5649a0",
+     "at": "2026-12-09T00:08:37",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Our research group, Visual & Geometric Intelligence Lab."
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://jaesik.info/lab",
+     "sha256": "804dad56fdd48fbb20a10ac9db02bdfcf728561d562278ab38d61a09c519ecdf",
+     "at": "2026-12-04T17:22:51+00:00",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Members Bohwa Jeon",
+      "Brent Zoomers 2026 Fall - 2027 Spring Visiting Ph.D. student",
+      "Past members"
+     ]
+    },
+    "supplemental_purpose_sources": [
+     {
+      "url": "https://jaesik.info/lab",
+      "sha256": "804dad56fdd48fbb20a10ac9db02bdfcf728561d562278ab38d61a09c519ecdf",
+      "at": "2026-12-04T17:22:51+00:00",
+      "source_type": "original_http_body",
+      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage3-snu-native-20261216/school-data/snu/raw/labpage-audit-captures.sqlite",
+      "source_table": "captures",
+      "native_metadata": {
+       "id": 183,
+       "url": "https://jaesik.info/lab",
+       "final_url": "https://jaesik.info/lab",
+       "capture_url": null,
+       "fetched_at": "2026-12-04T17:22:51+00:00",
+       "status": 200,
+       "sha256": "804dad56fdd48fbb20a10ac9db02bdfcf728561d562278ab38d61a09c519ecdf",
+       "content_type": "text/html; charset=utf-8",
+       "error": null,
+       "copied_from": null
+      },
+      "literal_link": {
+       "literal_href": "https://jaesik.info/lab",
+       "literal_label": "Lab",
+       "resolved_literal_target": "https://jaesik.info/lab"
+      },
+      "actual_original_path": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/snu-pi43-source-author/originals/804dad56fdd48fbb20a10ac9db02bdfcf728561d562278ab38d61a09c519ecdf",
+      "scope": "Actual separately retained literal own-member source, read-only native database lookup; no capture import/write or network request.",
+      "quotes": [
+       "Members Bohwa Jeon",
+       "Brent Zoomers 2026 Fall - 2027 Spring Visiting Ph.D. student",
+       "Past members"
+      ],
+      "qualification": "The child is separately dated. Visiting PhD, Samsung-dispatched student, postdoc, administrative officer, POSTECH past-degree and later placement labels remain literal and separate. No current SNU membership, uninterrupted interval or student/paper admission is inferred."
+     }
+    ]
+   },
+   "source_history": [
+    {
+     "author": "codex-snu-kind-source-author-1216",
+     "recorded_at": "2026-12-16T09:25:52.462226+00:00",
+     "baseline_source_commit": "788ee4089",
+     "baseline_native_register_sha256": "815136d4727718cae017ca21919a9a8d26903d62984bc3218673ca90c812191a",
+     "scope": "Complete prior native815 source object preserved verbatim as historical provenance; superseded kind/fallback assertions are not the operative decision.",
+     "sha256": "9046fc58ca18065de3c303c4b8ab0d023f7b2849f124c4637bed8c45589a0dbc",
+     "prior_record": {
+      "person": "Jaesik Park",
+      "url": "https://jaesik.info",
+      "decision": "verified",
+      "reviewer": "codex-snu-stage3-source-author-1216",
+      "reviewed_on": "2026-12-16",
+      "at": "2026-12-16T07:25:32.991127+00:00",
+      "sha256": "1eab6da0752d1bcda52ebeaacf15c9e00908ce35e26e1cc47026af5eea5649a0",
+      "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://jaesik.info; named official literal source https://web.archive.org/web/20230924040449id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+      "sources": [
+       {
+        "url": "https://jaesik.info",
+        "sha256": "1eab6da0752d1bcda52ebeaacf15c9e00908ce35e26e1cc47026af5eea5649a0",
+        "at": "2026-12-09T00:08:37",
+        "source_type": "original_http_body"
+       },
+       {
+        "url": "https://web.archive.org/web/20230924040449id_/https://gsai.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/",
+        "sha256": "832af0d55d963be61fe4617ebc2f3ded335c6b846e2be98c1c9d9b04c156bbdc",
+        "at": "2026-12-11T20:11:22",
+        "quote": "박재식 사이트로 이동"
+       }
+      ],
+      "review_scope": "Source author ownership/purpose decision; not independent native audit."
+     }
+    }
+   ]
   },
   {
    "person": "이은주",
@@ -18535,11 +19348,11 @@
    "person": "Jaeyoung Do",
    "url": "https://sites.google.com/view/jydo/home",
    "decision": "verified",
-   "reviewer": "codex-snu-stage3-source-author-1216",
+   "reviewer": "codex-snu-kind-source-author-1216",
    "reviewed_on": "2026-12-16",
-   "at": "2026-12-16T07:25:32.991127+00:00",
+   "at": "2026-12-16T09:25:52.462226+00:00",
    "sha256": "3291a8121d5b006e9faf618a18eee6bd74c0c4e4dff73a66195cbeb56d36527b",
-   "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://sites.google.com/view/jydo/home; named official literal source https://gsai.snu.ac.kr/%ea%b5%90%ec%88%98%ec%a7%84-%eb%aa%a9%eb%a1%9d/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+   "reason": "The selected own academic page explicitly names 12 historical corporate intern/research-assistant mentees under Student Advising (Pre 2024); actual own advising relationships establish lab_site under the existing non-personal-path members criterion. All 12 listed relationships are explicitly pre-2024 corporate mentoring, dated 2015–2023 at Amazon/Microsoft, with separate home universities and intern/research-assistant roles. They are not asserted to be current SNU graduate advisees, lab members or institutional supervision intervals.",
    "sources": [
     {
      "url": "https://sites.google.com/view/jydo/home",
@@ -18554,7 +19367,125 @@
      "quote": "도재영 사이트로 이동"
     }
    ],
-   "review_scope": "Source author ownership/purpose decision; not independent native audit."
+   "review_scope": "Source-author exact-source kind correction under existing policy; not independent native audit or new student/paper/period admission.",
+   "kind": "lab_site",
+   "classification_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_inline_historical_corporate_advising",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://sites.google.com/view/jydo/home",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page explicitly names 12 historical corporate intern/research-assistant mentees under Student Advising (Pre 2024); actual own advising relationships establish lab_site under the existing non-personal-path members criterion.",
+    "qualification": "All 12 listed relationships are explicitly pre-2024 corporate mentoring, dated 2015–2023 at Amazon/Microsoft, with separate home universities and intern/research-assistant roles. They are not asserted to be current SNU graduate advisees, lab members or institutional supervision intervals.",
+    "selected_source": {
+     "url": "https://sites.google.com/view/jydo/home",
+     "sha256": "3291a8121d5b006e9faf618a18eee6bd74c0c4e4dff73a66195cbeb56d36527b",
+     "at": "2026-12-08T23:54:43",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Student Advising (Pre 2024)",
+      "Yooju Shin (Ph.D. Student, KAIST) - Intern at Amazon Alexa AI",
+      "Kwanghyun Park (Ph.D. Student, UW-Madison) - Research Assistant at Microsoft GSL, 2015"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://sites.google.com/view/jydo/home",
+     "sha256": "3291a8121d5b006e9faf618a18eee6bd74c0c4e4dff73a66195cbeb56d36527b",
+     "at": "2026-12-08T23:54:43",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Student Advising (Pre 2024)",
+      "Yooju Shin (Ph.D. Student, KAIST) - Intern at Amazon Alexa AI",
+      "Kwanghyun Park (Ph.D. Student, UW-Madison) - Research Assistant at Microsoft GSL, 2015"
+     ]
+    },
+    "supplemental_purpose_sources": []
+   },
+   "source_kind_review": {
+    "reviewer": "codex-snu-kind-source-author-1216",
+    "reviewed_on": "2026-12-16",
+    "review_scope": "Source-author kind correction under existing policy; not independent approval, final audit or scientific admission.",
+    "kind": "lab_site",
+    "policy_route": "actual_inline_historical_corporate_advising",
+    "policy_authority": {
+     "document": "docs/LAB-PAGES.md:112-118",
+     "document_sha256": "1766608e15a189294a57f2c30397e2b308c906e8f69fdd4e4781c5a2073bdc5b",
+     "implementation": "tools/lab_websites.py:991-1016",
+     "implementation_sha256": "87f9a1d6acf2fabeb31a0dac27d72dee845476a2123b7243cfaa72517d9daf1a",
+     "rule": "URL-decoded underlying PERSONAL_PATH/space-root precedence; otherwise actual own members, separately bound literal own-member page, own lab/group title/heading, or dedicated school-host criteria. No new policy or eligibility/ownership route."
+    },
+    "underlying_url_decoded_for_classification": "https://sites.google.com/view/jydo/home",
+    "literal_personal_path_precedence_matches": false,
+    "reason": "The selected own academic page explicitly names 12 historical corporate intern/research-assistant mentees under Student Advising (Pre 2024); actual own advising relationships establish lab_site under the existing non-personal-path members criterion.",
+    "qualification": "All 12 listed relationships are explicitly pre-2024 corporate mentoring, dated 2015–2023 at Amazon/Microsoft, with separate home universities and intern/research-assistant roles. They are not asserted to be current SNU graduate advisees, lab members or institutional supervision intervals.",
+    "selected_source": {
+     "url": "https://sites.google.com/view/jydo/home",
+     "sha256": "3291a8121d5b006e9faf618a18eee6bd74c0c4e4dff73a66195cbeb56d36527b",
+     "at": "2026-12-08T23:54:43",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Student Advising (Pre 2024)",
+      "Yooju Shin (Ph.D. Student, KAIST) - Intern at Amazon Alexa AI",
+      "Kwanghyun Park (Ph.D. Student, UW-Madison) - Research Assistant at Microsoft GSL, 2015"
+     ]
+    },
+    "literal_policy_context_source": {
+     "url": "https://sites.google.com/view/jydo/home",
+     "sha256": "3291a8121d5b006e9faf618a18eee6bd74c0c4e4dff73a66195cbeb56d36527b",
+     "at": "2026-12-08T23:54:43",
+     "source_type": "original_http_body",
+     "quotes": [
+      "Student Advising (Pre 2024)",
+      "Yooju Shin (Ph.D. Student, KAIST) - Intern at Amazon Alexa AI",
+      "Kwanghyun Park (Ph.D. Student, UW-Madison) - Research Assistant at Microsoft GSL, 2015"
+     ]
+    },
+    "supplemental_purpose_sources": []
+   },
+   "source_history": [
+    {
+     "author": "codex-snu-kind-source-author-1216",
+     "recorded_at": "2026-12-16T09:25:52.462226+00:00",
+     "baseline_source_commit": "788ee4089",
+     "baseline_native_register_sha256": "815136d4727718cae017ca21919a9a8d26903d62984bc3218673ca90c812191a",
+     "scope": "Complete prior native815 source object preserved verbatim as historical provenance; superseded kind/fallback assertions are not the operative decision.",
+     "sha256": "35a62cf1878ffdf394db75fc65a55ea3ddc08f18fcb31ea55f1a2f473f75d889",
+     "prior_record": {
+      "person": "Jaeyoung Do",
+      "url": "https://sites.google.com/view/jydo/home",
+      "decision": "verified",
+      "reviewer": "codex-snu-stage3-source-author-1216",
+      "reviewed_on": "2026-12-16",
+      "at": "2026-12-16T07:25:32.991127+00:00",
+      "sha256": "3291a8121d5b006e9faf618a18eee6bd74c0c4e4dff73a66195cbeb56d36527b",
+      "reason": "Captured PI homepage used as the lab-page fallback. Actual source: https://sites.google.com/view/jydo/home; named official literal source https://gsai.snu.ac.kr/%ea%b5%90%ec%88%98%ec%a7%84-%eb%aa%a9%eb%a1%9d/. Source-bound website purpose; actual historical/source role qualifiers retained. Independent final website audit pending.",
+      "sources": [
+       {
+        "url": "https://sites.google.com/view/jydo/home",
+        "sha256": "3291a8121d5b006e9faf618a18eee6bd74c0c4e4dff73a66195cbeb56d36527b",
+        "at": "2026-12-08T23:54:43",
+        "source_type": "original_http_body"
+       },
+       {
+        "url": "https://gsai.snu.ac.kr/%ea%b5%90%ec%88%98%ec%a7%84-%eb%aa%a9%eb%a1%9d/",
+        "sha256": "1efab0715e82b205158e5170f1b4c68e6c5726b4ea9799a8d8219b14cae63122",
+        "at": "2026-12-04T17:05:22+00:00",
+        "quote": "도재영 사이트로 이동"
+       }
+      ],
+      "review_scope": "Source author ownership/purpose decision; not independent native audit."
+     }
+    }
+   ]
   },
   {
    "person": "Jae-Hyeung Park",
@@ -23410,6 +24341,14 @@
    "kind_changes_vs_original_baseline": 4,
    "source_rows_reconciled": 45,
    "code_or_docs_changed": false
+  },
+  {
+   "author": "codex-snu-kind-source-author-1216",
+   "at": "2026-12-16T09:25:52.462226+00:00",
+   "baseline": "788ee4089/native815136d4727718cae017ca21919a9a8d26903d62984bc3218673ca90c812191a",
+   "scope": "Whole 43 selected PI-kind source facts reviewed; six actual own-advising/member counterproofs corrected under existing policy, with 16 personal-path cases preserved and all remaining source core unchanged. No independent final audit claim.",
+   "source_rows_corrected": 6,
+   "no_source_choice_or_capture_change": true
   }
  ],
  "source_history": [
