@@ -1541,7 +1541,7 @@
    "url": "https://www.professoren.tum.de/goetz-markus",
    "decision": "absence",
    "reason_code": "new_arrival_no_site_yet",
-   "reason": "The retained official TUM professor card names Markus Götz but links no own group homepage. The retained KIT source is an external staff/research profile. These dated sources establish no eligible own TUM lab site; no new-arrival interval, historical absence or external membership is inferred.",
+   "reason": "The actual TUM professor card names Markus Götz and literally links Curriculum Vitae to the captured PDF. That PDF was read including all72literal HTTP link annotations: it describes KIT/Helmholtz roles and supervision, has no TUM/Munich role statement and no literal own-homepage URI. Its other links are publications, projects and code. The PDF is a document, not an eligible website; no host root was guessed. Together with the retained KIT staff source these observations establish no own TUM lab homepage, without any global absence or appointment inference.",
    "sources": [
     {
      "url": "https://www.professoren.tum.de/goetz-markus",
@@ -1560,6 +1560,16 @@
      "source_store": "/n/fs/resemble/homogenizing-science/schools/tum/raw/school-captures.sqlite",
      "source_table": "live",
      "fetched_at": "2026-12-06T13:35:25",
+     "source_status": 200,
+     "capture_url": null
+    },
+    {
+     "url": "https://markus-goetz.github.io/files/cv.pdf",
+     "sha256": "e358f1012b98b0c5b271acd1553d80f520d482de043d54cce6c676da992ecbe5",
+     "quote": "Dr. Markus Götz",
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-16T05:49:43+00:00",
      "source_status": 200,
      "capture_url": null
     }
@@ -3961,7 +3971,7 @@
    "person": "Rolf Witzmann",
    "url": "https://www.professoren.tum.de/witzmann-rolf",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The actual official TUM professor profile states retirement since 01.10.2023 and is an institutional profile carrier, not an own lab or extended personal research homepage. No eligible own site is established by the retained checked sources. Retirement supplies no inference about historical membership, paper eligibility or absence of a former lab.",
+   "reason": "The actual official TUM professor profile states retirement since01.10.2023 and literally links Curriculum Vitae and alle Publikationen to the same named-person research leaf. The native guarded request to that exact leaf on2026-12-16 returned HTTP404. No eligible accessible own homepage is established by these dated observations; no global archive absence, historical membership, paper or appointment inference is made.",
    "sources": [
     {
      "url": "https://www.professoren.tum.de/witzmann-rolf",
@@ -3971,6 +3981,16 @@
      "source_table": "live",
      "fetched_at": "2026-12-03T18:15:56",
      "source_status": 200,
+     "capture_url": null
+    },
+    {
+     "url": "https://www.epe.ed.tum.de/hsa/personen/mitarbeiter/witzmann/",
+     "sha256": "69b512a731259903e42ef4a1dac701c87a6e03ac8861905fbf86bfaebf8a6994",
+     "quote": "404-notfound-hsa",
+     "source_store": "/n/fs/resemble/homogenizing-science/scratch/stage3-tum-author-20261215/captures.sqlite",
+     "source_table": "captures",
+     "fetched_at": "2026-12-16T05:48:21+00:00",
+     "source_status": 404,
      "capture_url": null
     }
    ],
