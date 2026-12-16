@@ -1,0 +1,1 @@
+Texas A&M full-roster publication collection, 2016–2026. Private overlay only while TAMU-S2-1210 reviews the live roster. College Station scope; no system-wide expansion. Identity proposals require review, and unresolved people remain explicit. Collection does not certify complete publication coverage or formal gates.
