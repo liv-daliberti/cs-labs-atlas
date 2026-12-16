@@ -33,7 +33,7 @@ def _transient(a):
 
 def requeue_transient(school, work_ids, older_than_hours=OLDER_HOURS, max_retries=MAX_RETRIES, dry=False, now=None, store=None):
     """-> number of attempt rows removed (or, dry, that would be)."""
-    out = Path(store) if store else F.FT / school
+    out = Path(store) if store else F.P.store(school)
     ids = list(dict.fromkeys(work_ids))
     if not ids:
         return 0

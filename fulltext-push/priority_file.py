@@ -79,7 +79,7 @@ def untried_entries(school, store=None):
     a later search (the 12-09 rerun: DSpace REST, S2/arXiv bulk, PubMed) at the far end of a large school's list waited for days.
     Only the order changes: the collector's robots, pacing, paused hosts and identity checks are unchanged."""
     import sqlite3
-    db_path = Path(store or F.FT / school) / 'catalog.sqlite'
+    db_path = Path(store or F.P.store(school)) / 'catalog.sqlite'
     if not db_path.exists():
         return []
     local = tuple(F.LOCAL)

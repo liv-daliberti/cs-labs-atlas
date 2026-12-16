@@ -75,7 +75,7 @@ def plan_for(school):
     for r, w in miss:
         known[w] |= cs['urls'].get(w, set())
     if school == 'princeton':  # candidates waiting in discovery packages count as known
-        for f in (F.FT / 'princeton' / 'discovery').glob('claude-*/*candidates.jsonl'):
+        for f in (F.P.store('princeton') / 'discovery').glob('claude-*/*candidates.jsonl'):
             ws = {w for _, w in miss}
             for line in f.open():
                 c = json.loads(line)
@@ -382,7 +382,7 @@ def step_wayback_acm(school, miss, known, n):
             targets.append((w, [f'dl.acm.org/doi/pdf/{d}', f'dl.acm.org/doi/pdf/{d}?download=true']))
     print(json.dumps(dict(wayback_acm_works=len(targets))), flush=True)
     rows, last = [], 0.0
-    ev = F.FT / school / 'discovery' / f'claude-{school}-labpapers' / 'evidence'
+    ev = F.P.store(school) / 'discovery' / f'claude-{school}-labpapers' / 'evidence'
     with log_f.open('a') as f:
         for k, (w, urls) in enumerate(targets):
             for url in urls:
@@ -762,7 +762,7 @@ def write(school, rows, step, ev_dir=None, dry=False):
         return 0
     stamp = datetime.now(timezone.utc).strftime('%Y%m%d%H%M%S')
     if school == 'princeton':
-        pkg = F.FT / 'princeton' / 'discovery' / f'claude-labpapers-{step}-{stamp}'
+        pkg = F.P.store('princeton') / 'discovery' / f'claude-labpapers-{step}-{stamp}'
         (pkg / 'evidence').mkdir(parents=True, exist_ok=True)
         ev = pkg / 'evidence' / f'{step}.json'
         ev.write_text(json.dumps(dict(rule=__doc__, created_at=F.now(), rows=rows)))
@@ -774,7 +774,7 @@ def write(school, rows, step, ev_dir=None, dry=False):
         (pkg / 'summary.json').write_text(json.dumps(dict(created_at=F.now(), counts=dict(Counter(r['source'] for r in rows)),
                                                           works_gaining_candidate=len({r['work_id'] for r in rows}), requires_packages=[], rules=__doc__), indent=1))
         return len(rows)
-    ev_dir = ev_dir or F.FT / school / 'discovery' / f'claude-{school}-labpapers' / 'evidence'
+    ev_dir = ev_dir or F.P.store(school) / 'discovery' / f'claude-{school}-labpapers' / 'evidence'
     return F.write_candidates(school, rows, ev_dir / f'{step}-{stamp}.json', __doc__)
 
 

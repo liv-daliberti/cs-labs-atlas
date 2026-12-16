@@ -49,7 +49,7 @@ def lab_work_ids(school, recent_first=None, priority=None):
     cs = F.catalog_state(school, with_urls=False)
     ids = []
     import sqlite3
-    db = sqlite3.connect(f'file:{F.FT / school / "catalog.sqlite"}?mode=ro', uri=True, timeout=120)
+    db = sqlite3.connect(f'file:{F.P.store(school) / "catalog.sqlite"}?mode=ro', uri=True, timeout=120)
     doi_ids, title_ids = {}, {}
     al = cs.get('alias') or {}   # ROADMAP #28: work ids are canonical, never an alias
     for i, d, t in F.works_rows(db, 'id, doi, title'):  # the works_slim covering index when present (2026-10-29)
@@ -173,7 +173,7 @@ def main():
     hours = float(sys.argv[sys.argv.index('--full-hours') + 1]) if '--full-hours' in sys.argv else 2.0
     recent = int(sys.argv[sys.argv.index('--recent-first') + 1]) if '--recent-first' in sys.argv else None
     pri_path = sys.argv[sys.argv.index('--priority-file') + 1] if '--priority-file' in sys.argv else None
-    out = F.FT / school
+    out = F.P.store(school)
     import store_layout  # the store's directories first: a collector without sources/ fails every attempt (2026-10-31)
     made = store_layout.ensure(out)
     if made:

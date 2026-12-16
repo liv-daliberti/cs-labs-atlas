@@ -106,7 +106,7 @@ def main(schools, early=False):
             return 0
         live = live_jobs()
         for s in todo:
-            why = ready(s, F.FT / s, live, F.P.FT_RAW, early=early)
+            why = ready(s, F.P.store(s), live, F.P.FT_RAW, early=early)
             if why:
                 continue
             job = submit(s, channels)

@@ -211,7 +211,7 @@ def discover(school, papers, ctx):
     if new and not ctx.dry:
         import ftp_common as F
         import catalog_lock
-        catalog_lock.backup_catalog(F.FT / school, 'oai_repo')
+        catalog_lock.backup_catalog(F.P.store(school), 'oai_repo')
         ctx.n['candidates_added'] += ctx.write(new, NAME)
         for r in new:
             ctx.known[r['work_id']].add(r['url'])

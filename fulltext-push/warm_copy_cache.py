@@ -23,7 +23,7 @@ LOCAL_STATUS = ('downloaded', 'fulltext_xml')
 
 
 def warm(school, threads=4, store=None, log=print):
-    store = Path(store) if store else F.FT / school
+    store = Path(store) if store else F.P.store(school)
     path = store / 'catalog.sqlite'
     t0 = time.time()
     db = sqlite3.connect(f'file:{path}?mode=ro', uri=True, timeout=120)

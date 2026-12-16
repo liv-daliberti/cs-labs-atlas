@@ -44,3 +44,15 @@ def test_runs_as_a_script_under_python_dash_I():
     script = Path(W.__file__)
     r = subprocess.run([sys.executable, '-I', str(script)], capture_output=True, text=True, cwd=script.parent)
     assert r.returncode == 0, r.stderr
+
+
+def test_default_store_uses_school_path_router(tmp_path, monkeypatch):
+    """A moved school's real catalog is not under the legacy stores root."""
+    monkeypatch.delenv('COPY_QUALITY_CACHE_DIR', raising=False)
+    actual = make_store(tmp_path)
+    monkeypatch.setattr(W.F, 'FT', tmp_path / 'legacy-stores')
+    monkeypatch.setattr(W.F.P, 'store', lambda school: actual)
+    rec = W.warm('imperial', 1, log=lambda *args, **kwargs: None)
+    assert rec['works'] == 1
+    assert (actual / '.copy-quality-warm.json').is_file()
+    assert not (tmp_path / 'legacy-stores').exists()
