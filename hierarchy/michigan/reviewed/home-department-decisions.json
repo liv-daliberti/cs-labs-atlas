@@ -1304,11 +1304,21 @@
     "sha256": "eee14453d98cc0fa96acdb15e505b7f5c05b9ef56ff2c2d80ff2ee4f9dfa4220",
     "quote": "Card, Dallas Assistant Professor, School of Information Affiliate Faculty, Computer Science and Engineering",
     "observed": "2024-10-02",
-    "kind": "academic_home_appointment"
+    "kind": "academic_home_appointment",
+    "secondary_affiliation_roles": [
+     {
+      "unit": "Computer Science and Engineering",
+      "role": "Affiliate Faculty",
+      "unit_type": "academic department"
+     }
+    ]
    }
   ],
-  "why_home_department": "2026-12-02 homes class rework (claude-s3-michigan-1201): Assistant Professor in School of Information; CSE is affiliate only.",
-  "primary_stated": true
+  "why_home_department": "The 2024-10-02 official CSE directory names the professorship in School of Information and separately Affiliate Faculty in Computer Science and Engineering. Keep Information as the reporting home from the professor title, retain CSE as a qualified affiliate secondary, and do not describe this as an explicit primary statement or a second professorship.",
+  "primary_stated": false,
+  "also_home_departments": [
+   "Computer Science and Engineering"
+  ]
  },
  "Majdi Radaideh": {
   "home_department": "Nuclear Engineering and Radiological Sciences",
@@ -1528,13 +1538,26 @@
    {
     "url": "https://web.archive.org/web/20260129025423id_/https://www.si.umich.edu/people/directory/faculty",
     "sha256": "317d2f54d04f792ed98c927df5ae7dc2d7e49bbe989d30853687d90d7428188a",
-    "quote": "Sabina Tomkins Assistant Professor of Information, School of Information and Faculty Associate, Center for Political Studies",
+    "quote": "Sabina Tomkins Assistant Professor of Information, School of Information and Faculty Associate, Center for Political Studies, Institute for Social Research",
     "observed": "2026-01-29",
-    "kind": "academic_home_appointment"
+    "kind": "academic_home_appointment",
+    "secondary_affiliation_roles": [
+     {
+      "unit": "Center for Political Studies",
+      "role": "Faculty Associate",
+      "unit_type": "research center",
+      "parent_unit": "Institute for Social Research",
+      "parent_unit_type": "research institute"
+     }
+    ]
    }
   ],
-  "why_home_department": "2026-12-02 homes class rework (claude-s3-michigan-1201): Assistant Professor in School of Information; the other role is a center faculty associate.",
-  "primary_stated": true
+  "why_home_department": "The 2026-01-29 Information directory names one academic professorship in School of Information. Keep that reporting home from the title without claiming an explicit primary statement. Preserve Faculty Associate in the Center for Political Studies, Institute for Social Research as a qualified research-center affiliation in the secondary list and full evidence; neither center nor institute becomes an academic department, second professorship, PI basis, or home.",
+  "primary_stated": false,
+  "also_home_departments": [
+   "Center for Political Studies",
+   "Institute for Social Research"
+  ]
  },
  "Andreas Blass": {
   "home_department": "Mathematics",
@@ -3780,11 +3803,33 @@
     "sha256": "0de4b73c87b651af762365554095c9ce0dbbd59b424c99b122009da96bd8aff0",
     "quote": "Hero, Alfred O. John H. Holland Distinguished University Professor of EECS R. Jamison and Betty Williams Professor of Engineering Professor, EECS – Electrical and Computer Engineering Professor (courtesy), Biomedical Engineering; EECS – Computer Science and Engineering; Statistics",
     "observed": "2026-04-02",
-    "kind": "academic_home_appointment"
+    "kind": "academic_home_appointment",
+    "secondary_affiliation_roles": [
+     {
+      "unit": "Computer Science and Engineering",
+      "role": "Professor (courtesy)",
+      "unit_type": "academic department"
+     },
+     {
+      "unit": "Biomedical Engineering",
+      "role": "Professor (courtesy)",
+      "unit_type": "academic department"
+     },
+     {
+      "unit": "Statistics",
+      "role": "Professor (courtesy)",
+      "unit_type": "academic department"
+     }
+    ]
    }
   ],
-  "why_home_department": "2026-12-02 homes class rework (claude-s3-michigan-1201): listing title line 'Hero, Alfred O. John H. Holland Distinguished University Professor of EECS R. Jamison and Betty Williams Professor of Engineering Professor, EECS – Electrical and Computer Engineering Professor (courtesy), Biomedical Engineering; EECS – Computer Science and Engineering; Statistics' names Electrical and Computer Engineering as the non-courtesy appointment (quote re-spaced so it is findable in the capture text).",
-  "primary_stated": true
+  "why_home_department": "The 2026-04-02 ECE directory names Electrical and Computer Engineering as the non-courtesy professorship. Retain it as the reporting home from this single non-courtesy title, without claiming a literal primary statement. The same full title explicitly retains courtesy appointments in Biomedical Engineering, Computer Science and Engineering, and Statistics. No appointment interval is inferred.",
+  "primary_stated": false,
+  "also_home_departments": [
+   "Computer Science and Engineering",
+   "Biomedical Engineering",
+   "Statistics"
+  ]
  },
  "Heath Hofmann": {
   "home_department": "Electrical and Computer Engineering",
@@ -4018,11 +4063,53 @@
     "sha256": "135b345be20625f8a8cf357c5860cbd398a75c4abd40c930755b306976207498",
     "quote": "Wakefield, Gregory H. Associate Professor, Electrical Engineering and Computer Science Associate Professor, Performing Arts Technology; Otolaryngology Faculty Director of Arts Engine, College of Engineering",
     "observed": "2022-03-26",
-    "kind": "academic_home_appointment"
+    "kind": "academic_home_appointment",
+    "secondary_affiliation_roles": [
+     {
+      "unit": "Performing Arts Technology",
+      "role": "Associate Professor",
+      "unit_type": "academic unit"
+     },
+     {
+      "unit": "Otolaryngology",
+      "role": "Associate Professor",
+      "unit_type": "academic unit"
+     },
+     {
+      "unit": "Arts Engine, College of Engineering",
+      "role": "Faculty Director",
+      "unit_type": "cross-disciplinary initiative; not an academic department"
+     }
+    ]
    }
   ],
-  "why_home_department": "2026-12-02 homes class rework (claude-s3-michigan-1201): listing title line 'Wakefield, Gregory H. Associate Professor, Electrical Engineering and Computer Science Associate Professor, Performing Arts Technology; Otolaryngology Faculty Director of Arts Engine, College of Engineering' names Electrical and Computer Engineering as the non-courtesy appointment (quote re-spaced so it is findable in the capture text).",
-  "primary_stated": true
+  "why_home_department": "The 2022-03-26 ECE directory lists Associate Professor of Electrical Engineering and Computer Science and Associate Professor of Performing Arts Technology; Otolaryngology, without courtesy or primary qualifiers. Electrical and Computer Engineering remains only the existing reporting home, with primary unresolved across the named academic appointments. Preserve prior CSE secondary, split the semicolon-joined source label into Performing Arts Technology and Otolaryngology, and retain the Arts Engine faculty-director role as a qualified nondepartment role in this source evidence; no academic home is inferred from that directorship.",
+  "primary_stated": false,
+  "primary_unresolved": [
+   "Electrical and Computer Engineering",
+   "Performing Arts Technology",
+   "Otolaryngology"
+  ],
+  "also_home_departments": [
+   "Computer Science and Engineering",
+   "Performing Arts Technology",
+   "Otolaryngology"
+  ],
+  "superseded_also_home_departments": [
+   {
+    "home_department": "Performing Arts Technology; Otolaryngology",
+    "why": "This is the source punctuation joining two named academic units, not one department. Both appointments are retained separately; no employment or affiliation is removed.",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220326091943id_/https://ece.engin.umich.edu/people/directory/faculty/",
+      "sha256": "135b345be20625f8a8cf357c5860cbd398a75c4abd40c930755b306976207498",
+      "quote": "Wakefield, Gregory H. Associate Professor, Electrical Engineering and Computer Science Associate Professor, Performing Arts Technology; Otolaryngology Faculty Director of Arts Engine, College of Engineering",
+      "observed": "2022-03-26",
+      "kind": "academic_home_appointment"
+     }
+    ]
+   }
+  ]
  },
  "David D. Wentzloff": {
   "home_department": "Electrical and Computer Engineering",
