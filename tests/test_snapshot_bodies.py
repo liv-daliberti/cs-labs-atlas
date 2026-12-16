@@ -47,6 +47,7 @@ def test_no_snapshot_means_the_old_path(monkeypatch):
 
 
 def test_oa_bodies_merges_snapshot_over_the_stores(monkeypatch, tmp_path):
+    monkeypatch.setattr(F.P, 'FT_RAW', tmp_path)
     monkeypatch.setattr(F, 'snapshot_bodies', lambda ids: {i: {'id': i, 'src': 'snapshot'} for i in ids if i.endswith('W1')})
     monkeypatch.setattr(F, 'oa_store', lambda school: tmp_path / 'absent.sqlite')
     got = F.oa_bodies('epfl', ['https://openalex.org/W1', 'https://openalex.org/W2'])
