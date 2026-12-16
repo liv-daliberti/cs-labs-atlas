@@ -35,6 +35,12 @@ ABSENCE_REASONS = {
     'site_at_other_institution', 'new_arrival_no_site_yet', 'emeritus_or_admin_no_lab',
     'site_retired_archive_redirect',   # 2026-11-15 (EPFL): the profile links a host whose robots.txt answers 302 to the school's own archive host; the host is retired, nothing is read from the archive
 }
+REVIEWED_ABSENCE_TYPES = {
+    **dict.fromkeys(('profile_only_no_homepage', 'no_web_presence_found', 'new_arrival_no_site_yet', 'emeritus_or_admin_no_lab'), 'search_no_eligible_site'),
+    **dict.fromkeys(('host_blocked_by_robots', 'host_access_blocked', 'host_challenge_no_wayback'), 'access_blocked'),
+    **dict.fromkeys(('pi_left_school_site_moved', 'site_at_other_institution'), 'other_institution'),
+    **dict.fromkeys(('site_dead_no_wayback', 'site_retired_archive_redirect'), 'site_unavailable'),
+}
 
 
 
@@ -365,7 +371,13 @@ def counts(doc):
 
 def retained_review(row):
     r = row.get('retained_review')
-    return isinstance(r, dict) and bool(r.get('reviewer')) and bool(r.get('reviewed_on')) and bool(str(r.get('why') or '').strip())
+    if not (isinstance(r, dict) and r.get('reviewer') and r.get('reviewed_on') and str(r.get('why') or '').strip()):
+        return False
+    # Legacy retained decisions are unbound. An explicitly bound decision only
+    # retains its complete, identical source; changed bytes or URLs need review.
+    if 'url' in r or 'sha256' in r:
+        return bool(r.get('url') and r.get('sha256') and r['url'] == row.get('url') and r['sha256'] == row.get('sha256'))
+    return True
 
 
 def preserve_reviewed_entries(previous, current, aliases=None):
@@ -1088,7 +1100,7 @@ def verify_websites(school, doc, near=None):
     wbcaps = wayback_captures(school)
     for rv in found:   # a reviewed site discovery missed (a profile naming it as text, a unit profile discovery never read): owner ruling 2026-11-11
         for r in doc['labs']:
-            if r['pi'] == rv['person']:
+            if r['pi'] == rv['person'] and not retained_review(r):
                 chk = dict(source='web_search_reviewed', url=rv['url'], at=rv.get('at'), sha256=rv['sha256'], name_quote=rv['name_quote'], tie_quote=rv['tie_quote'],
                            reviewer=rv['reviewer'], result='primary_page_names_pi_and_uw', reviewed_on=rv.get('reviewed_on'), note=rv.get('reason'))
                 prior = {k: r.get(k) for k in ('coverage', 'reason_code', 'url', 'rejected_url')}
@@ -1101,17 +1113,17 @@ def verify_websites(school, doc, near=None):
                 for k in ('reason_type', 'rejected_url', 'rejected_reason', 'evidence_gaps', 'review_note', 'linked_site'):
                     r.pop(k, None)
     for rv in review.values():   # a reviewed absence (any row of the person, website or reason): the code must be a supported absence reason
-        if rv.get('decision') != 'absence' or rv.get('reason_code') not in ABSENCE_REASONS or not (rv.get('reason') and rv.get('reviewer')):
+        if rv.get('decision') != 'absence' or rv.get('reason_code') not in REVIEWED_ABSENCE_TYPES or not (rv.get('reason') and rv.get('reviewer')):
             continue
         for r in doc['labs']:
-            if r['pi'] == rv['person']:
+            if r['pi'] == rv['person'] and not retained_review(r):
                 if r.get('url'):
                     r['rejected_url'] = r.pop('url')
                 for k in ('sha256', 'evidence', 'people_page', 'alumni_page', 'pubs_page', 'found_via', 'listed_on', 'official_link_status',
                           'official_link_evidence', 'verified', 'kind', 'evidence_gaps', 'review_note', 'linked_site'):
                     r.pop(k, None)
                 r.update(coverage='reason', reason_code=rv['reason_code'], rejected_reason=rv['reason'],
-                         reason_type='other_institution' if rv['reason_code'] in ('pi_left_school_site_moved', 'site_at_other_institution') else 'search_no_eligible_site',
+                         reason_type=REVIEWED_ABSENCE_TYPES[rv['reason_code']],
                          reason=f"reviewed ({rv['reviewer']}, {rv.get('reviewed_on')}): {rv['reason']}", review_sources=rv.get('sources') or [])
                 # the reviewer's own dated look at each source it cites is a dated source check: a PI the discovery never found an official profile
                 # for (an accepted addition) would otherwise carry only undated or url-less checks and fail the gate (PKU 2026-11-25)
@@ -1123,7 +1135,7 @@ def verify_websites(school, doc, near=None):
         if rv.get('decision') != 'pending' or not (rv.get('reason') and rv.get('reviewer')):
             continue
         for r in doc['labs']:
-            if r['pi'] != rv['person']:
+            if r['pi'] != rv['person'] or retained_review(r):
                 continue
             prior = {k: r.get(k) for k in ('coverage', 'url', 'sha256', 'reason_code', 'reason', 'status')}
             for k in ('url', 'sha256', 'reason_code', 'kind', 'verified', 'official_link_status', 'official_link_evidence', 'people_page', 'alumni_page', 'pubs_page'):
@@ -1164,7 +1176,7 @@ def verify_websites(school, doc, near=None):
     reviewed_pis = {rv['person'] for rv in found}
     doms, dhosts = school_domains(school), dept_hosts(school)
     for r in doc['labs']:   # discovery-coded rows follow the same rule as hand-reviewed ones
-        if r.get('coverage') == 'website' and r.get('url') and r['pi'] not in reviewed_pis and r.get('kind') == 'pi_homepage' \
+        if not retained_review(r) and r.get('coverage') == 'website' and r.get('url') and r['pi'] not in reviewed_pis and r.get('kind') == 'pi_homepage' \
                 and site_kind(r['url'], '', doms, dhosts) == 'lab_site':
             r.update(kind='lab_site', reason_code='lab_site', reason='Captured lab/group website.')
     rows = [r for r in rows if r.get('coverage') == 'website' and r.get('url')]
