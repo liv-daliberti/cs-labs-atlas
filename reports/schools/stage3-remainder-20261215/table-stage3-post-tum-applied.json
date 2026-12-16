@@ -1,0 +1,50 @@
+{
+  "status": "APPLIED_STAGE3_ONLY_ALL105_TABLE_UPDATE",
+  "applied_at": "2026-12-16T07:17:50.039942+00:00",
+  "observation": {
+    "at_utc": "2026-12-16T07:14:41.436062+00:00",
+    "scope": "All105 canonical native Stage3 states and current PI process inventory refreshed; only Stage3 fields/derived score/rank updated.",
+    "stage3_pass": 39,
+    "remaining": 66,
+    "job": "32951660",
+    "code_commit": "627fcd427209efdbe70b2dc0f9e1f7e5adf7a02a",
+    "inventory_sha256": "f14babf9efed18a6a995866e8825c1ba2d2ca97681820b75dc0282c31752e70a",
+    "new_completions": [
+      "tum"
+    ],
+    "additional_parallel_completion": [
+      "umass"
+    ],
+    "current_batch_remaining": [
+      "hkust",
+      "cas",
+      "renmin"
+    ]
+  },
+  "proposal_receipt_sha256": "f2a53bf8bc4f6deb085eaf3264ac50ed4ab11ce10b38140b310e27ca449fdb0b",
+  "before_sha256": {
+    "snapshot.json": "00b7e958bc7f48c5fc524fa25cf0922746706478b60d1d98fe06587ddc8c4ab4",
+    "snapshot-ranked.json": "5bbd3bb0b99a2955433785f867d14701eeaca68d41df4a177bf80a1047169d6a",
+    "onboarding-snapshot.json": "207156bc4078bee59d6e502c8c944f8d8f03a5e0ce9d428bd12bc37259fcb390",
+    "table.md": "7cc82b1fc72d8b0a60186d9f36c12de13b41a3dc7b0af90e1459bd6ebd672f5c",
+    "table.csv": "01b557d310bc4e5ff0741317e4544d924bfdc962de8ddd269cc70debbf994291",
+    "table.txt": "16114155cb7b77aea3581396f36a7f29d6900f519eda4e95ffbef49b92206558",
+    "README.md": "65cb8617e2018e033b5ceef32dfc8234542ad086a2fbca71a53184bc03d48acb",
+    "validation.json": "02737d35c9613ded7f228afa9b1e254982cb4a045cfd716962dcfb43d7e2aed2"
+  },
+  "after_sha256": {
+    "snapshot.json": "4bae8f38bb7dd2f5177b478f1677479fc7d18991b82cdbbf2b3a3d590a61ac8c",
+    "snapshot-ranked.json": "f6a0b0c826d82e28aff85c713d0ade1f0cee82b19fec6de904b43cda0e6aecba",
+    "onboarding-snapshot.json": "23ce6626dea9ca374378dc19c3b7a16dde4ea442d1df5d09a32e3509a52a4378",
+    "validation.json": "8cdd90aa081e8333e2f5244ed7da7bea2febe8481b587938164cb3faaac0dd52",
+    "table.md": "7bc5ff6ec7d05e38f2ac809fb17eb58b042cdd3783787e0341e1ce861c0c6761",
+    "README.md": "37d9e5d20d5097f43350962b2686425e098648c057a8ab20b4434fe2f304f62e",
+    "table.csv": "bce89471ec28f3fe2765a47f34a77315563748d9e0aaf2a1e108b196b14481a8",
+    "table.txt": "008e2d12772d587d5245d7394d7049667ea5bb7b5e0d09966d2733d48cbb3515"
+  },
+  "backups": "/n/fs/resemble/homogenizing-science/scratch/stage3-remainder-20261215/post-tum-20261216/table-preimages",
+  "other105scientific_fields_and_gates_preserved": true,
+  "stage11_and_stage12_preserved": true,
+  "other_agents_uncommitted_table_work_preserved": true,
+  "shared_table_committed": false
+}
