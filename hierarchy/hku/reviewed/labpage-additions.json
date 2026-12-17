@@ -1,0 +1,4540 @@
+{
+ "school": "hku",
+ "generated_at": "2026-12-17T05:48:23+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "HAN Zhenhua",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://i.cs.hku.hk/~fcmlau/students.html",
+   "sha256": "35644f1b8e2db4af18202f59eeed1417c131b995051a8ce04207d2d12e7af25e",
+   "quote": "HAN Zhenhua (2020) [Researcher, Microsoft Research Asia]",
+   "note": "lab-page audit 2026-12-17; section: Graduated: > PhD:",
+   "pi": "Francis C.M. Lau",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "ZOU Yifei",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://i.cs.hku.hk/~fcmlau/students.html",
+   "sha256": "35644f1b8e2db4af18202f59eeed1417c131b995051a8ce04207d2d12e7af25e",
+   "quote": "ZOU Yifei (2020) [Assistant Professor, Shandong U.]",
+   "note": "lab-page audit 2026-12-17; section: Graduated: > PhD:",
+   "pi": "Francis C.M. Lau",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xianrun Chen",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Xianrun Chen (PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Xinyue Hu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Xinyue Hu (PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Qian Liu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Qian Liu (PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Shinuo Ma",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Shinuo Ma (PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Zhichao Zhao",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Zhichao Zhao (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shaofeng Jiang",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Shaofeng Jiang (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chenzi Zhang",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Chenzi Zhang (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhihao Tang",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Zhihao Tang (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ning Kang",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Ning Kang (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuguang Hu",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Shuguang Hu (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Bintao Sun",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Bintao Sun (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhibin Liang",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Zhibin Liang (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ting Wen",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Ting Wen (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Bo Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Bo Wang (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hao Xie",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Hao Xie (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yajing Zhi",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Yajing Zhi (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Quan Xue",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Quan Xue (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mengshi Zhao",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Mengshi Zhao (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qipeng Kuang",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://www.cs.hku.hk/~hubert",
+   "sha256": "09b894fa5375917f1a38564413f3bb6d6f18ea53a6b9596cde0bc01ad6cfe72a",
+   "quote": "Qipeng Kuang (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Hubert T.H. 陳子康 Chan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaolin Han",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Xiaolin Han (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chenhao Ma",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Chenhao Ma (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Caihua Shan",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Caihua Shan (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Siqiang Luo",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Siqiang Luo (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nathan Yan",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Nathan Yan (MPhil, graduated in 2019, now PhD student in Cornell University)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zichen Zhu",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Zichen Zhu (MPhil, graduated in 2019, now PhD student in Boston University)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiafeng Hu",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Jiafeng Hu (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haiqi Sun",
+   "role": "masters",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Haiqi Sun (MPhil, graduated in 2018)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yixiang Fang",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Yixiang Fang (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yudian Zheng",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://reynold.hku.hk/team",
+   "sha256": "c78071cc97f6af4ff74d54859e5e70483d781c919b6c58399c88e0f3528c0a71",
+   "quote": "Yudian Zheng (PhD",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Reynold C.K. 鄭振剛 Cheng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhao Shihao",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "2023 - Present cszy98 [at] gmail.com Generative Model Zhao Shihao",
+   "note": "lab-page audit 2026-12-17; section: Research Students > 2023 - Present",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Chen Jiaqi",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "2022 - Present shzhao [at] cs.hku.hk Explainable AI Chen Jiaqi",
+   "note": "lab-page audit 2026-12-17; section: Research Students > 2022 - Present",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Xie Chaohao",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "2022 - Present jqchen [at] cs.hku.hk Multi-modal Learning Xie Chaohao",
+   "note": "lab-page audit 2026-12-17; section: Research Students > 2022 - Present",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Hao Shaozhe",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "2021 - Present ccxie [at] cs.hku.hk Low-level Vision Hao Shaozhe",
+   "note": "lab-page audit 2026-12-17; section: Research Students > 2021 - Present",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Chan Wing Hei",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "2021 - Present szhao [at] cs.hku.hk Generative Model Chan Wing Hei",
+   "note": "lab-page audit 2026-12-17; section: Research Students > 2021 - Present",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Cao Yukang",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "2021 - Present whchan [at] cs.hku.hk 3D Vision Cao Yukang",
+   "note": "lab-page audit 2026-12-17; section: Research Students > 2021 - Present",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yang Wenqi",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "2020 - Present ykcao [at] cs.hku.hk 3D Vision Yang Wenqi",
+   "note": "lab-page audit 2026-12-17; section: Research Students > 2020 - Present",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Chen Zhenfang",
+   "role": "phd",
+   "years": [
+    2016,
+    2021
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "Chen Zhenfang PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chen Guanying",
+   "role": "phd",
+   "years": [
+    2016,
+    2021
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "Chen Guanying PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chen Chaofeng",
+   "role": "phd",
+   "years": [
+    2015,
+    2021
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "Chen Chaofeng PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liu Wei",
+   "role": "phd",
+   "years": [
+    2014,
+    2019
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "Liu Wei PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhou Huiquan",
+   "role": "phd",
+   "years": [
+    2017,
+    2020
+   ],
+   "url": "https://visionlab.cs.hku.hk/people.html",
+   "sha256": "9a3de8ca09ec3815c1452b72f9000fe53c4cd8d883d5ac52a09ba1bc1cab27df",
+   "quote": "Zhou Huiquan PhD, 2017 - 2020 Transfer",
+   "note": "lab-page audit 2026-12-17; section: Dr. Yuk Shun Cho Jacky PhD, part-time, 2008-2013",
+   "pi": "Kenneth K.Y. 黃君義 Wong",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiayi Lin",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://i.cs.hku.hk/~cqian/index.html#team",
+   "sha256": "d986f1a075e5271870d7fc90393fe82ddaeaee1f010f0f8d8cda678562519611",
+   "quote": "Jiayi Lin (2022) — Security & AI4Sec",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Chenxiong 錢晨雄 Qian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liangcai Su",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://i.cs.hku.hk/~cqian/index.html#team",
+   "sha256": "d986f1a075e5271870d7fc90393fe82ddaeaee1f010f0f8d8cda678562519611",
+   "quote": "Liangcai Su (2024) — AI4Sec",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Chenxiong 錢晨雄 Qian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiayi Zhang",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://i.cs.hku.hk/~cqian/index.html#team",
+   "sha256": "d986f1a075e5271870d7fc90393fe82ddaeaee1f010f0f8d8cda678562519611",
+   "quote": "Jiayi Zhang (2024) — Security",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Chenxiong 錢晨雄 Qian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junzhe Li",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://i.cs.hku.hk/~cqian/index.html#team",
+   "sha256": "d986f1a075e5271870d7fc90393fe82ddaeaee1f010f0f8d8cda678562519611",
+   "quote": "Junzhe Li (2023) — Security & System",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Chenxiong 錢晨雄 Qian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yingying Liu",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://i.cs.hku.hk/~cqian/index.html#team",
+   "sha256": "d986f1a075e5271870d7fc90393fe82ddaeaee1f010f0f8d8cda678562519611",
+   "quote": "Yingying Liu (2023) — System",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Chenxiong 錢晨雄 Qian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qingyu Zhang",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://i.cs.hku.hk/~cqian/index.html#team",
+   "sha256": "d986f1a075e5271870d7fc90393fe82ddaeaee1f010f0f8d8cda678562519611",
+   "quote": "Qingyu Zhang (2022) — Security & AI4Sec",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Chenxiong 錢晨雄 Qian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiaxi Liang",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://i.cs.hku.hk/~cqian/index.html#team",
+   "sha256": "d986f1a075e5271870d7fc90393fe82ddaeaee1f010f0f8d8cda678562519611",
+   "quote": "Jiaxi Liang (2025) — AI & Program Analysis",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Chenxiong 錢晨雄 Qian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Manwen Liao",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://yangyx09.github.io/#students",
+   "sha256": "27b773087202df5a817262b97cf6d402e8d8befc9bdcf8a13f954eed79442380",
+   "quote": "Manwen Liao PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Members:",
+   "pi": "Yuxiang 楊宇翔 Yang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zishen Li",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://yangyx09.github.io/#students",
+   "sha256": "27b773087202df5a817262b97cf6d402e8d8befc9bdcf8a13f954eed79442380",
+   "quote": "Zishen Li PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Members:",
+   "pi": "Yuxiang 楊宇翔 Yang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Longyun Chen",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://yangyx09.github.io/#students",
+   "sha256": "27b773087202df5a817262b97cf6d402e8d8befc9bdcf8a13f954eed79442380",
+   "quote": "Longyun Chen PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Members:",
+   "pi": "Yuxiang 楊宇翔 Yang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qiushi Liu",
+   "role": "phd",
+   "years": [
+    2021,
+    2025
+   ],
+   "url": "https://yangyx09.github.io/#students",
+   "sha256": "27b773087202df5a817262b97cf6d402e8d8befc9bdcf8a13f954eed79442380",
+   "quote": "Qiushi Liu PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni:",
+   "pi": "Yuxiang 楊宇翔 Yang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zehan Wang",
+   "role": "visiting",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Zehan Wang Visiting PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuai Tan",
+   "role": "visiting",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Shuai Tan Visiting PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xi Chen",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Xi Chen PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhangyang Qi",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Zhangyang Qi PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yixing Lao",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Yixing Lao PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaoyang Wu",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Xiaoyang Wu PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rongkun Zheng",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Rongkun Zheng PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lihe Yang",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Lihe Yang PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Runhui Huang",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Runhui Huang PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sihui Ji",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Sihui Ji PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yiyang Wang",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Yiyang Wang PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rui Yang",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Rui Yang PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhenya Yang",
+   "role": "other",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Zhenya Yang Research Assistant",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kaixin Ding",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Kaixin Ding PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xianzhe Fan",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Xianzhe Fan PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junyi Li",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Junyi Li PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuxiang Lu",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Yuxiang Lu PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiachen Qian",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Jiachen Qian PhD",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhenyu Wang",
+   "role": "visiting",
+   "years": [
+    2022,
+    2025
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Zhenyu Wang THU Visiting PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhihao Yuan",
+   "role": "visiting",
+   "years": [
+    2023,
+    2024
+   ],
+   "url": "https://sail.ai.hku.hk/lab.html",
+   "sha256": "d89af9dbf2615f84c51b3177d6cea869dd4ebb7a56b0d86081e1a297e0280a43",
+   "quote": "Zhihao Yuan CUHKSZ Visiting PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Hengshuang 趙恒爽 Zhao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2021,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenjun Yu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://qizhao-quantum.github.io/team",
+   "sha256": "4021d929472765115f85be043a74e28482651d15d7113a9cd2bb89ee82bbdbb7",
+   "quote": "Students Wenjun Yu Ph.D. Student",
+   "note": "lab-page audit 2026-12-17; section: Current Members",
+   "pi": "Qi 趙琦 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jue Xu",
+   "role": "phd",
+   "years": null,
+   "url": "https://qizhao-quantum.github.io/team",
+   "sha256": "4021d929472765115f85be043a74e28482651d15d7113a9cd2bb89ee82bbdbb7",
+   "quote": "Jue Xu Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Graduate Students",
+   "pi": "Qi 趙琦 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yue Wang",
+   "role": "phd",
+   "years": null,
+   "url": "https://qizhao-quantum.github.io/team",
+   "sha256": "4021d929472765115f85be043a74e28482651d15d7113a9cd2bb89ee82bbdbb7",
+   "quote": "Yue Wang Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Graduate Students",
+   "pi": "Qi 趙琦 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jiayi Wu",
+   "role": "phd",
+   "years": null,
+   "url": "https://qizhao-quantum.github.io/team",
+   "sha256": "4021d929472765115f85be043a74e28482651d15d7113a9cd2bb89ee82bbdbb7",
+   "quote": "Jiayi Wu Ph.D. Student Email: jiayi_wu_99 [at] connect [dot] hku [dot] hk MSc",
+   "note": "lab-page audit 2026-12-17; section: Graduate Students",
+   "pi": "Qi 趙琦 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yue Cao",
+   "role": "phd",
+   "years": null,
+   "url": "https://qizhao-quantum.github.io/team",
+   "sha256": "4021d929472765115f85be043a74e28482651d15d7113a9cd2bb89ee82bbdbb7",
+   "quote": "Yue Cao PhD Student Email: Y.Cao_HKU [at] connect [dot] hku [dot] hk B.S",
+   "note": "lab-page audit 2026-12-17; section: Graduate Students",
+   "pi": "Qi 趙琦 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Kaiyi Guo",
+   "role": "phd",
+   "years": null,
+   "url": "https://qizhao-quantum.github.io/team",
+   "sha256": "4021d929472765115f85be043a74e28482651d15d7113a9cd2bb89ee82bbdbb7",
+   "quote": "Kaiyi Guo PhD Student Email: kaiyi.guo [at] connect [dot] hku [dot] hk B.S",
+   "note": "lab-page audit 2026-12-17; section: Graduate Students",
+   "pi": "Qi 趙琦 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Xiangran Zhang",
+   "role": "phd",
+   "years": null,
+   "url": "https://qizhao-quantum.github.io/team",
+   "sha256": "4021d929472765115f85be043a74e28482651d15d7113a9cd2bb89ee82bbdbb7",
+   "quote": "Xiangran Zhang PhD Student Email: zhangxiangran [at] connect [dot] hku [dot] hk B.S",
+   "note": "lab-page audit 2026-12-17; section: Graduate Students",
+   "pi": "Qi 趙琦 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Shen Cao",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://qizhao-quantum.github.io/team",
+   "sha256": "4021d929472765115f85be043a74e28482651d15d7113a9cd2bb89ee82bbdbb7",
+   "quote": "University Shen Cao PhD Student",
+   "note": "lab-page audit 2026-12-17; section: Current Members",
+   "pi": "Qi 趙琦 Zhao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jialin Lu",
+   "role": "phd",
+   "years": null,
+   "url": "https://khchow.com",
+   "sha256": "c1c81f2e17a5d8985c0d2dbd96c44369a7be509e1b6f3330e99c1d78a91a3d67",
+   "quote": "Jialin Lu , Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Lab Members",
+   "pi": "Ka Ho 周嘉豪 Chow",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Junyuan Zhang",
+   "role": "phd",
+   "years": null,
+   "url": "https://khchow.com",
+   "sha256": "c1c81f2e17a5d8985c0d2dbd96c44369a7be509e1b6f3330e99c1d78a91a3d67",
+   "quote": "Junyuan Zhang, Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Lab Members",
+   "pi": "Ka Ho 周嘉豪 Chow",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Haoyang Hu",
+   "role": "phd",
+   "years": null,
+   "url": "https://khchow.com",
+   "sha256": "c1c81f2e17a5d8985c0d2dbd96c44369a7be509e1b6f3330e99c1d78a91a3d67",
+   "quote": "Haoyang Hu , Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Lab Members",
+   "pi": "Ka Ho 周嘉豪 Chow",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Shuya Yang",
+   "role": "masters",
+   "years": null,
+   "url": "https://khchow.com",
+   "sha256": "c1c81f2e17a5d8985c0d2dbd96c44369a7be509e1b6f3330e99c1d78a91a3d67",
+   "quote": "Shuya Yang, M.Phil. Student",
+   "note": "lab-page audit 2026-12-17; section: Lab Members",
+   "pi": "Ka Ho 周嘉豪 Chow",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Haiying Li",
+   "role": "phd",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "PhD students Li, Haiying",
+   "note": "lab-page audit 2026-12-17; section: PhD students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yinuo Liu",
+   "role": "phd",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "PhD students Li, Haiying Li, Shensi Liu, Yinuo",
+   "note": "lab-page audit 2026-12-17; section: PhD students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Mingyu Luo",
+   "role": "phd",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "PhD students Li, Haiying Li, Shensi Liu, Yinuo Luo, Mingyu",
+   "note": "lab-page audit 2026-12-17; section: PhD students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yunlong Lyu",
+   "role": "phd",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "PhD students Li, Haiying Li, Shensi Liu, Yinuo Luo, Mingyu Lyu, Yunlong",
+   "note": "lab-page audit 2026-12-17; section: PhD students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Erjia Xiao",
+   "role": "phd",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "PhD students Li, Haiying Li, Shensi Liu, Yinuo Luo, Mingyu Lyu, Yunlong Xiao, Erjia",
+   "note": "lab-page audit 2026-12-17; section: PhD students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhuhanling Xiao",
+   "role": "phd",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "PhD students Li, Haiying Li, Shensi Liu, Yinuo Luo, Mingyu Lyu, Yunlong Xiao, Erjia Xiao, Zhuhanling",
+   "note": "lab-page audit 2026-12-17; section: PhD students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Luning Yang",
+   "role": "phd",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "PhD students Li, Haiying Li, Shensi Liu, Yinuo Luo, Mingyu Lyu, Yunlong Xiao, Erjia Xiao, Zhuhanling Yang, Luning",
+   "note": "lab-page audit 2026-12-17; section: PhD students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Junzhe Yu",
+   "role": "phd",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "PhD students Li, Haiying Li, Shensi Liu, Yinuo Luo, Mingyu Lyu, Yunlong Xiao, Erjia Xiao, Zhuhanling Yang, Luning Yu, Junzhe",
+   "note": "lab-page audit 2026-12-17; section: PhD students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zhenghao Zhang",
+   "role": "phd",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "PhD students Li, Haiying Li, Shensi Liu, Yinuo Luo, Mingyu Lyu, Yunlong Xiao, Erjia Xiao, Zhuhanling Yang, Luning Yu, Junzhe Zhang, Zhenghao",
+   "note": "lab-page audit 2026-12-17; section: PhD students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zian Luo",
+   "role": "visiting",
+   "years": null,
+   "url": "https://sec.hku.hk/people",
+   "sha256": "6afce26d35ec3dd0c94662aaff52e7ac9058eebc78d306bf50cb07f7d0a6696b",
+   "quote": "Visiting students Luo, Zian",
+   "note": "lab-page audit 2026-12-17; section: Visiting students",
+   "pi": "Ho Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2024,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ziqian Liu",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://yimingqiu.me/",
+   "sha256": "b47be8966b11ca63dfce0998df801e23f4c102656660e258049fb7a6c44b8078",
+   "quote": "Ziqian Liu (2026-)",
+   "note": "lab-page audit 2026-12-17; section: Current PhD students:",
+   "pi": "Yiming Qiu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiangrui Yang",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://yimingqiu.me/",
+   "sha256": "b47be8966b11ca63dfce0998df801e23f4c102656660e258049fb7a6c44b8078",
+   "quote": "Xiangrui Yang (2026-)",
+   "note": "lab-page audit 2026-12-17; section: Current PhD students:",
+   "pi": "Yiming Qiu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Daqian Ding",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://yimingqiu.me/",
+   "sha256": "b47be8966b11ca63dfce0998df801e23f4c102656660e258049fb7a6c44b8078",
+   "quote": "Daqian Ding (2026-)",
+   "note": "lab-page audit 2026-12-17; section: Current PhD students:",
+   "pi": "Yiming Qiu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Pengxin Guo",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Pengxin Guo (PhD",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Weiying Zheng",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Weiying Zheng (PhD",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yinong Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Yinong Wang (PhD",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuyuan Chen",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Yuyuan Chen (PhD",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yanzhao Shi",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Yanzhao Shi (PhD",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zonggen Li",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Zonggen Li (PhD",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhiqi Yu",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Zhiqi Yu (PhD",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jianchen Zhang",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Jianchen Zhang (PhD",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junfu Tan",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Junfu Tan (PhD",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lanrui Tang",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Lanrui Tang (MPhil student, 2026 Fall), BSc at HKU, Research Interests: AI for Healthcare and Generative AI",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chuxuan Zhang",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Chuxuan Zhang (MPhil student, 2026 Fall), BSc at NKU, Research Interests: AI for Healthcare",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jinrun Cao",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Jinrun Cao (MPhil student, 2026 Fall), BSc at HKU, Research Interests: AI for Healthcare",
+   "note": "lab-page audit 2026-12-17; section: PhD and MPhil Students",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Miao Zhang",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Miao Zhang (MSc",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Justin Wang",
+   "role": "masters",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Justin Wang (MSc",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuling Yang",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Yuling Yang (MSc",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junyuan Zhang",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Junyuan Zhang (Undergrad",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuang Zeng",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Shuang Zeng (MSc",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nan Zhang",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Nan Zhang (Undergrad",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenhao Chen",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Wenhao Chen (Undergrad",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiangcheng Zhan",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Xiangcheng Zhan (MSc",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ruitong Sun",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Ruitong Sun (Undergrad",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yujian Yuan",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Yujian Yuan (MSc",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jianwen Chen",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Jianwen Chen (Undergrad",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haoning Jiang",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://liangqiong.github.io/students/",
+   "sha256": "27988429edec7bbaa504e646da088b17b559840f7c4853d7f498d46a98766c76",
+   "quote": "Haoning Jiang (Undergrad",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Liangqiong 屈靚瓊 Qu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhenchao Jin",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Zhenchao Jin (MPhil at USTC)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Zhuo Liang",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Zhuo Liang (BSc at HKU)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yihang Chen",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Yihang Chen (BSc at RUC)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yanyan Huang",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Yanyan Huang (MPhil at ZJU)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Feng Wu",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Feng Wu (MPhil at ZJU)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jiacheng Xu",
+   "role": null,
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Jiacheng Xu (BSc at HKU)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liting Yu",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Liting Yu (BSc at XJTU)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yushi Feng",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Yushi Feng (BSc at HKU)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Peixiang Huang",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Peixiang Huang (MPhil at PKU)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Ziyan Xiao",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Ziyan Xiao (BASc at HKU)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ruiyang Zhang",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Ruiyang Zhang (MSc at NUS)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Ziyi He",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Ziyi He (BSc at HKU)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Wenting Zhang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Wenting Zhang (BA at Cambridge)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yinghao Zhu",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Yinghao Zhu (MPhil at Beihang)(PhD",
+   "note": "lab-page audit 2026-12-17; section: Current Students:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Howard Tsai Hor Chan",
+   "role": null,
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Howard Tsai Hor Chan (2025 PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Fuying Wang",
+   "role": null,
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Fuying Wang (2025 PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Weiqin Zhao",
+   "role": null,
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Weiqin Zhao (2025 PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lingting Zhu",
+   "role": null,
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Lingting Zhu (2025 PhD",
+   "note": "lab-page audit 2026-12-17; section: Alumni:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Joris Mentink",
+   "role": "visiting",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Joris Mentink (2025 visit",
+   "note": "lab-page audit 2026-12-17; section: Alumni:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiayi Xin",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://yulequan.github.io/#students",
+   "sha256": "4feb046e42bc565d68dda5afa8256321b72026d050d667eaad24bd18e58e0463",
+   "quote": "Jiayi Xin (2024 Undergrad",
+   "note": "lab-page audit 2026-12-17; section: Alumni:",
+   "pi": "Lequan 于樂全 Yu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mingyan Gao",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://jzuming.github.io/lab.html",
+   "sha256": "a53327ffc9434e81df8623ef728aef0e28cfd6ebe6c1de5fb9b9028114d637c4",
+   "quote": "Mingyan Gao (Fall 2026, HKUPS recipient)",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Zuming Jiang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Miao Yu",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://jzuming.github.io/lab.html",
+   "sha256": "a53327ffc9434e81df8623ef728aef0e28cfd6ebe6c1de5fb9b9028114d637c4",
+   "quote": "Miao Yu (Fall 2026)",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Zuming Jiang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Cen Zhang",
+   "role": "visiting",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://jzuming.github.io/lab.html",
+   "sha256": "a53327ffc9434e81df8623ef728aef0e28cfd6ebe6c1de5fb9b9028114d637c4",
+   "quote": "Cen Zhang (Sep 2026 - )",
+   "note": "lab-page audit 2026-12-17; section: Research Assistants / Visiting Students",
+   "pi": "Zuming Jiang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zi-Xuan Fu",
+   "role": "visiting",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://jzuming.github.io/lab.html",
+   "sha256": "a53327ffc9434e81df8623ef728aef0e28cfd6ebe6c1de5fb9b9028114d637c4",
+   "quote": "Zi-Xuan Fu (Sep 2026 - )",
+   "note": "lab-page audit 2026-12-17; section: Research Assistants / Visiting Students",
+   "pi": "Zuming Jiang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuelin Wang",
+   "role": "visiting",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://jzuming.github.io/lab.html",
+   "sha256": "a53327ffc9434e81df8623ef728aef0e28cfd6ebe6c1de5fb9b9028114d637c4",
+   "quote": "Yuelin Wang (Oct 2026 - )",
+   "note": "lab-page audit 2026-12-17; section: Research Assistants / Visiting Students",
+   "pi": "Zuming Jiang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ethan Lam",
+   "role": null,
+   "years": null,
+   "url": "https://aleckirkley.netlify.app/group",
+   "sha256": "2d3e750b1e74fbeeae590868b3a1f7bc6d845a823fffb345a8165a07165ad364",
+   "quote": "Members Ethan Lam",
+   "note": "lab-page audit 2026-12-17; section: Members",
+   "pi": "Alec William Kirkley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ziqian Wei",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://aleckirkley.netlify.app/group",
+   "sha256": "2d3e750b1e74fbeeae590868b3a1f7bc6d845a823fffb345a8165a07165ad364",
+   "quote": "Ziqian Wei 2026– · PhD",
+   "note": "lab-page audit 2026-12-17; section: 2026– · PhD Student (Hong Kong PhD Fellowship)",
+   "pi": "Alec William Kirkley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiayu Weng",
+   "role": "phd",
+   "years": null,
+   "url": "https://aleckirkley.netlify.app/group",
+   "sha256": "2d3e750b1e74fbeeae590868b3a1f7bc6d845a823fffb345a8165a07165ad364",
+   "quote": "2026– · PhD Student (Hong Kong PhD Fellowship) Ziqian Wei 2026– · PhD Student Ya Wen 2025– · PhD Student Yingbang Zang 2025– · PhD Student Baiyue He 2024– · PhD Student Jiayu Weng",
+   "note": "lab-page audit 2026-12-17; section: 2026– · PhD Student (Hong Kong PhD Fellowship)",
+   "pi": "Alec William Kirkley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Sebastian Morel-Balbi",
+   "role": "phd",
+   "years": null,
+   "url": "https://aleckirkley.netlify.app/group",
+   "sha256": "2d3e750b1e74fbeeae590868b3a1f7bc6d845a823fffb345a8165a07165ad364",
+   "quote": "2024– · PhD Student (Hong Kong PhD Fellowship) Jianrui Wu 2024– · PhD Student Yanting Zhang 2024– · PhD Student Helcio Felippe 2023–2026 · PhD Student (CEU Vienna, with Federico Battiston) Seongmin Kim 2024–2026 · Postdoctoral Fellow Sebastian Morel-Balbi",
+   "note": "lab-page audit 2026-12-17; section: 2024– · PhD Student (Hong Kong PhD Fellowship)",
+   "pi": "Alec William Kirkley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zewen Wu",
+   "role": "masters",
+   "years": null,
+   "url": "https://yanchaoyang.github.io",
+   "sha256": "253394cc1cdf83ab4b40ae4c7d7afc9eecbc6af583d853eaf2d5c97a45e8455a",
+   "quote": "Zewen Wu (M.S. B.S.",
+   "note": "lab-page audit 2026-12-17; section: Students:",
+   "pi": "Yanchao Yang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2026,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Liyu Cao",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://yandorazhang.github.io/people/",
+   "sha256": "afeb92ecf5f970c64159d3fec334964a4dc6bcaa759c9c37a646966e480f9920",
+   "quote": "Liyu Cao (2025-present)",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Dora Y. Zhang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yu Yun",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://yandorazhang.github.io/people/",
+   "sha256": "afeb92ecf5f970c64159d3fec334964a4dc6bcaa759c9c37a646966e480f9920",
+   "quote": "Yu Yun (2023-present)",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Dora Y. Zhang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zewei Xiong",
+   "role": "phd",
+   "years": [
+    2020,
+    2025
+   ],
+   "url": "https://yandorazhang.github.io/people/",
+   "sha256": "afeb92ecf5f970c64159d3fec334964a4dc6bcaa759c9c37a646966e480f9920",
+   "quote": "Zewei Xiong (2020-2025, co-supervised with Dr. Pak Sham), Lecturer at Department of Mathematics, Hong Kong",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Dora Y. Zhang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Peixin Tian",
+   "role": "phd",
+   "years": [
+    2020,
+    2024
+   ],
+   "url": "https://yandorazhang.github.io/people/",
+   "sha256": "afeb92ecf5f970c64159d3fec334964a4dc6bcaa759c9c37a646966e480f9920",
+   "quote": "Peixin Tian (2020-2024), Data Scientist at AIVI\\(^*\\)",
+   "note": "lab-page audit 2026-12-17; section: PhD Students",
+   "pi": "Dora Y. Zhang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenlong Wu",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2025
+   ],
+   "url": "https://airlab.hku.hk/team/",
+   "sha256": "3b0d5bc14b16ee40b84ffa2f1a148d4e61300e84adc8c611ce243d4821792d66",
+   "quote": "Wenlong Wu, Joint-Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Jun Liu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wei Dai",
+   "role": "phd",
+   "years": [
+    2021,
+    2025
+   ],
+   "url": "https://airlab.hku.hk/team/",
+   "sha256": "3b0d5bc14b16ee40b84ffa2f1a148d4e61300e84adc8c611ce243d4821792d66",
+   "quote": "Wei Dai, Ph.D. Student (2021–2025) — Postdoctoral",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Jun Liu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tianyi Wu",
+   "role": "phd",
+   "years": [
+    2021,
+    2025
+   ],
+   "url": "https://airlab.hku.hk/team/",
+   "sha256": "3b0d5bc14b16ee40b84ffa2f1a148d4e61300e84adc8c611ce243d4821792d66",
+   "quote": "Tianyi Wu, Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Jun Liu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Meilu Zhu",
+   "role": "phd",
+   "years": [
+    2021,
+    2025
+   ],
+   "url": "https://airlab.hku.hk/team/",
+   "sha256": "3b0d5bc14b16ee40b84ffa2f1a148d4e61300e84adc8c611ce243d4821792d66",
+   "quote": "Meilu Zhu, Ph.D. Student (2021–2025) — Postdoctoral",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Jun Liu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rui Liu",
+   "role": "phd",
+   "years": [
+    2020,
+    2024
+   ],
+   "url": "https://airlab.hku.hk/team/",
+   "sha256": "3b0d5bc14b16ee40b84ffa2f1a148d4e61300e84adc8c611ce243d4821792d66",
+   "quote": "Rui Liu, Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Jun Liu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jingchuan Chen",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Jingchuan Chen (2025, Assistant Professor, Business School, Central University of Finance and Economics)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > The University of Hong Kong",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aoran Cheng",
+   "role": null,
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Aoran Cheng (2026)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > The University of Hong Kong",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuo Sun",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Shuo Sun (2026, to join the ISE department at UW Madison as an Assistant Professor)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Amy Guo",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Amy Guo (2025, Amazon)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mo Liu",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Mo Liu (2024, Assistant Professor, Department of Statistics and Operations Research, UNC Chapel Hill)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ilgin Dogan",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Ilgin Dogan (2024, Assistant Professor, INSEAD Business School)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mengxin Wang",
+   "role": null,
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Mengxin Wang (2023, Assistant Professor, Naveen Jindal School of Management, UT Dallas)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hansheng Jiang",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Hansheng Jiang (2023, Assistant Professor, Rotman School of Management, University of Toronto) Meng",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Cristobal Pais",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Cristobal Pais (2021, Microsoft)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junyu Cao",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Junyu Cao (2020, Assistant Professor, UT Austin)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Titouan Jehl",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Titouan Jehl (2020, Lyft) Chao Mao (2019, Facebook)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ying Cao",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Ying Cao (2019, Amazon)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sheng Liu",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Sheng Liu (2019, Assistant Professor, Rotman School of Management, University of Toronto)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yanqiao Wang",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Yanqiao Wang (2018, Lyft)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Min Zhao",
+   "role": null,
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Min Zhao (2017, Lyft)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qiaochu He",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Qiaochu He (2016, Assistant Professor, University of North Carolina, Charlotte) Amber Richter (2016, Google)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wei Qi",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Wei Qi (2016, Assistant Professor, the Desautels Faculty of Management, McGill University)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > University of California, Berkeley",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chuanju Liu",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Chuanju Liu (2023, Tsinghua University)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hao Shen",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Hao Shen (2019, Lecturer, Business School, Renmin University of China)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiayi Yu",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Jiayi Yu (2018, Assistant Professor, School of Management, Fudan University)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liwen Cui",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Liwen Cui (2018, Pony.ai)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wancheng Feng",
+   "role": null,
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Wancheng Feng (2017)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaotong Liu",
+   "role": null,
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Xiaotong Liu (2024)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > Tsinghua-UC Berkeley Shenzhen Institute",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenxiu Zhang",
+   "role": null,
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://zj-maxshen.github.io/",
+   "sha256": "f4e12a050ea5056068b5e8d2e11d4c25cdef4833642fab87881f1362e39b730e",
+   "quote": "Wenxiu Zhang (2023, Siemens)",
+   "note": "lab-page audit 2026-12-17; section: Graduated Students > Tsinghua-UC Berkeley Shenzhen Institute",
+   "pi": "Max Z.J. Shen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenbo Yuan",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://ati.hku.hk/people/",
+   "sha256": "f40bc1eb1cbb18a750fa1b592217853cadd1ee33b5e3ee0320b1aada330e36ec",
+   "quote": "Wenbo Yuan PhD Student ywb2022@connect.hku.hk",
+   "note": "lab-page audit 2026-12-17; section: Graduate Students",
+   "pi": "Ning Xi",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xue Lei",
+   "role": "phd",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://yangxu.hku.hk/team/",
+   "sha256": "0efa0dc0ec1983115dabe3cd17968a520eee086bad9ae4bbf667663862638943",
+   "quote": "Xue Lei (from Sichuan University, 2024~)",
+   "note": "lab-page audit 2026-12-17; section: Ongoing Students at HKU > Ph.D. Students:",
+   "pi": "Yang Xu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chengkun Zhang",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://yangxu.hku.hk/team/",
+   "sha256": "0efa0dc0ec1983115dabe3cd17968a520eee086bad9ae4bbf667663862638943",
+   "quote": "Chengkun Zhang (from Zhejiang University, HKPFS/HKUPS recipient, 2025~)",
+   "note": "lab-page audit 2026-12-17; section: Ongoing Students at HKU > Ph.D. Students:",
+   "pi": "Yang Xu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Likun Ye",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://yangxu.hku.hk/team/",
+   "sha256": "0efa0dc0ec1983115dabe3cd17968a520eee086bad9ae4bbf667663862638943",
+   "quote": "Likun Ye (from the University of Hong Kong, 2025~)",
+   "note": "lab-page audit 2026-12-17; section: Ongoing Students at HKU > Ph.D. Students:",
+   "pi": "Yang Xu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jialiang Kang",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://yangxu.hku.hk/team/",
+   "sha256": "0efa0dc0ec1983115dabe3cd17968a520eee086bad9ae4bbf667663862638943",
+   "quote": "Jialiang Kang (from Xi’an Jiaotong University, 2025~)",
+   "note": "lab-page audit 2026-12-17; section: Ongoing Students at HKU > M.S. Students:",
+   "pi": "Yang Xu",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kaming Leung",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yangxu.hku.hk/team/",
+   "sha256": "0efa0dc0ec1983115dabe3cd17968a520eee086bad9ae4bbf667663862638943",
+   "quote": "Kaming Leung (HKU, 2026~)",
+   "note": "lab-page audit 2026-12-17; section: Ongoing Students at HKU > Undergraduate Research Assistants:",
+   "pi": "Yang Xu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zijie Tang",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://yangxu.hku.hk/team/",
+   "sha256": "0efa0dc0ec1983115dabe3cd17968a520eee086bad9ae4bbf667663862638943",
+   "quote": "Zijie Tang (HKU, 2026~)",
+   "note": "lab-page audit 2026-12-17; section: Ongoing Students at HKU > Undergraduate Research Assistants:",
+   "pi": "Yang Xu",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuang Jin",
+   "role": "undergraduate",
+   "years": [
+    2015,
+    2019
+   ],
+   "url": "https://fangnizhang.github.io/team/",
+   "sha256": "383ffdb74302f2fd9649d8e6397d34fae8a580625366271c5bfedc85afd2c699",
+   "quote": "Shuang Jin B.S.",
+   "note": "lab-page audit 2026-12-17; section: Postdoctoral Scholars",
+   "pi": "Fangni Zhang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qingyang Li",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://fangnizhang.github.io/team/",
+   "sha256": "383ffdb74302f2fd9649d8e6397d34fae8a580625366271c5bfedc85afd2c699",
+   "quote": "Qingyang Li B.S.",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. (HKU, 2022-current).",
+   "pi": "Fangni Zhang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yizhi Zhen",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://fangnizhang.github.io/team/",
+   "sha256": "383ffdb74302f2fd9649d8e6397d34fae8a580625366271c5bfedc85afd2c699",
+   "quote": "Yizhi Zhen B.S.",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. (HKU, 2023-current).",
+   "pi": "Fangni Zhang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Zhiyang Chen",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://fangnizhang.github.io/team/",
+   "sha256": "383ffdb74302f2fd9649d8e6397d34fae8a580625366271c5bfedc85afd2c699",
+   "quote": "Zhiyang Chen B.S.",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. (HKU, 2024-current).",
+   "pi": "Fangni Zhang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Siyu Shao",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://fangnizhang.github.io/team/",
+   "sha256": "383ffdb74302f2fd9649d8e6397d34fae8a580625366271c5bfedc85afd2c699",
+   "quote": "Siyu Shao B.S.",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. (HKU, 2024-current).",
+   "pi": "Fangni Zhang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Ximeng Liang",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://fangnizhang.github.io/team/",
+   "sha256": "383ffdb74302f2fd9649d8e6397d34fae8a580625366271c5bfedc85afd2c699",
+   "quote": "Ximeng Liang B.S.",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. (HKU, 2025-current).",
+   "pi": "Fangni Zhang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yue Cao",
+   "role": "visiting",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://fangnizhang.github.io/team/",
+   "sha256": "383ffdb74302f2fd9649d8e6397d34fae8a580625366271c5bfedc85afd2c699",
+   "quote": "Yue Cao Visiting PhD",
+   "note": "lab-page audit 2026-12-17; section: Visiting Students",
+   "pi": "Fangni Zhang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenqi Ge",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://agentic-intelligence-lab.org/team/",
+   "sha256": "3299ef0f0ae4900f399ce78c5dd2736a8c66d445b0dd65f5979ce979077a39b2",
+   "quote": "Wenqi Ge (2025.10 – present, homepage ) - Master (South University of Science and Technology)",
+   "note": "lab-page audit 2026-12-17; section: Ph.D.",
+   "pi": "Jiayu Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhen Yang",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://agentic-intelligence-lab.org/team/",
+   "sha256": "3299ef0f0ae4900f399ce78c5dd2736a8c66d445b0dd65f5979ce979077a39b2",
+   "quote": "Zhen Yang (2025.10 – present, homepage ) - Master (Beihang University)",
+   "note": "lab-page audit 2026-12-17; section: Ph.D.",
+   "pi": "Jiayu Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xudong Wu",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://agentic-intelligence-lab.org/team/",
+   "sha256": "3299ef0f0ae4900f399ce78c5dd2736a8c66d445b0dd65f5979ce979077a39b2",
+   "quote": "Xudong Wu (2025.10 – present, homepage ) - Bachelor",
+   "note": "lab-page audit 2026-12-17; section: Ph.D.",
+   "pi": "Jiayu Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qijun He",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://agentic-intelligence-lab.org/team/",
+   "sha256": "3299ef0f0ae4900f399ce78c5dd2736a8c66d445b0dd65f5979ce979077a39b2",
+   "quote": "Qijun He (2026.09 – present) - Bachelor",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. > MPhil",
+   "pi": "Jiayu Chen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jingchuan Chen",
+   "role": null,
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Jingchuan Chen ( graduated, 2021 PhD",
+   "note": "lab-page audit 2026-12-17; section: Research members > Research members",
+   "pi": "Shaochong Lin",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lingfei Zhong",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Lingfei Zhong ( 2022 PhD",
+   "note": "lab-page audit 2026-12-17; section: Research members > Research members",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aoran Cheng",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Aoran Cheng (graduate d, 2022 PhD",
+   "note": "lab-page audit 2026-12-17; section: Research members",
+   "pi": "Shaochong Lin",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiayi Zeng",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Jiayi Zeng (2023 PhD",
+   "note": "lab-page audit 2026-12-17; section: Research members > Research members",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lingyun Zhang",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Lingyun Zhang (2023 PhD",
+   "note": "lab-page audit 2026-12-17; section: Research members > Research members",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Meiqi Tu",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Meiqi Tu (2024 PhD",
+   "note": "lab-page audit 2026-12-17; section: Research members > Research members",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dinghan Liu",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Dinghan Liu (2024 PhD",
+   "note": "lab-page audit 2026-12-17; section: Research members > Research members",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xianqi Cao",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Xianqi Cao ( 2025 PhD",
+   "note": "lab-page audit 2026-12-17; section: Research members > Research members",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Taipeng Shang",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Taipeng Shang (2026 PhD",
+   "note": "lab-page audit 2026-12-17; section: Cheng Gu ( 2025 PhD student, from Wuhan Uni.)",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junqi Shao",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Junqi Shao (2026 PhD",
+   "note": "lab-page audit 2026-12-17; section: Cheng Gu ( 2025 PhD student, from Wuhan Uni.)",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yunhao Liang",
+   "role": null,
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Yunhao Liang (2026 PhD",
+   "note": "lab-page audit 2026-12-17; section: Cheng Gu ( 2025 PhD student, from Wuhan Uni.)",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Michael Tong",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Michael Tong (2026 PhD",
+   "note": "lab-page audit 2026-12-17; section: Cheng Gu ( 2025 PhD student, from Wuhan Uni.)",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Huangyi Zheng",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Huangyi Zheng (2026 PhD",
+   "note": "lab-page audit 2026-12-17; section: Cheng Gu ( 2025 PhD student, from Wuhan Uni.)",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yiping Zeng",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://sites.google.com/view/shaochong/members",
+   "sha256": "7dbd23be8b2f1498d0088242bd0d5d78cabdd3f0ff9ac49e3012958573fcb57d",
+   "quote": "Yiping Zeng (2026 SRP student, from UCLA)",
+   "note": "lab-page audit 2026-12-17; section: Research members > Supervised students under the",
+   "pi": "Shaochong Lin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qian Lin",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://kalunor.dase.hku.hk/people",
+   "sha256": "69d1715fcfaad0df96838594c4b8ae1cb041a09728d3730cd66cecfa33ace5e5",
+   "quote": "Qian Lin Education Background PhD in Data and System Engineer",
+   "note": "lab-page audit 2026-12-17; section: PhD",
+   "pi": "Calvin K. L. Or",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yingyi Li",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://kalunor.dase.hku.hk/people",
+   "sha256": "69d1715fcfaad0df96838594c4b8ae1cb041a09728d3730cd66cecfa33ace5e5",
+   "quote": "Yingyi Li Education Background PhD in Data and Systems Engineer",
+   "note": "lab-page audit 2026-12-17; section: PhD",
+   "pi": "Calvin K. L. Or",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaoyi Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://kalunor.dase.hku.hk/people",
+   "sha256": "69d1715fcfaad0df96838594c4b8ae1cb041a09728d3730cd66cecfa33ace5e5",
+   "quote": "Xiaoyi Wang Education Background PhD in Data and Systems Engineer",
+   "note": "lab-page audit 2026-12-17; section: PhD",
+   "pi": "Calvin K. L. Or",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junyu Zhao",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://kalunor.dase.hku.hk/people",
+   "sha256": "69d1715fcfaad0df96838594c4b8ae1cb041a09728d3730cd66cecfa33ace5e5",
+   "quote": "Junyu Zhao Education Background PhD in Data and Systems Engineer",
+   "note": "lab-page audit 2026-12-17; section: PhD",
+   "pi": "Calvin K. L. Or",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hao Liu",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://kalunor.dase.hku.hk/people",
+   "sha256": "69d1715fcfaad0df96838594c4b8ae1cb041a09728d3730cd66cecfa33ace5e5",
+   "quote": "Hao Liu Education Background PhD in Data and Systems Engineer",
+   "note": "lab-page audit 2026-12-17; section: PhD",
+   "pi": "Calvin K. L. Or",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiayin Chen",
+   "role": "phd",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://kalunor.dase.hku.hk/people",
+   "sha256": "69d1715fcfaad0df96838594c4b8ae1cb041a09728d3730cd66cecfa33ace5e5",
+   "quote": "Jiayin Chen Graduation 2023",
+   "note": "lab-page audit 2026-12-17; section: PhD and Mphil Graduates",
+   "pi": "Calvin K. L. Or",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kaifeng Liu",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://kalunor.dase.hku.hk/people",
+   "sha256": "69d1715fcfaad0df96838594c4b8ae1cb041a09728d3730cd66cecfa33ace5e5",
+   "quote": "Kaifeng Liu Graduation 2019",
+   "note": "lab-page audit 2026-12-17; section: PhD and Mphil Graduates > Tianjin University Associate Professor",
+   "pi": "Calvin K. L. Or",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhenzhen Xie",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://kalunor.dase.hku.hk/people",
+   "sha256": "69d1715fcfaad0df96838594c4b8ae1cb041a09728d3730cd66cecfa33ace5e5",
+   "quote": "Zhenzhen Xie Graduation 2021 The Hong Kong Polytechnic University Assistant Professor",
+   "note": "lab-page audit 2026-12-17; section: PhD and Mphil Graduates > Jinan University ​Vice Dean & Associate Professor",
+   "pi": "Calvin K. L. Or",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hailiang Wang",
+   "role": null,
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://kalunor.dase.hku.hk/people",
+   "sha256": "69d1715fcfaad0df96838594c4b8ae1cb041a09728d3730cd66cecfa33ace5e5",
+   "quote": "Hailiang Wang Graduation 2017",
+   "note": "lab-page audit 2026-12-17; section: PhD and Mphil Graduates > Jinan University ​Vice Dean & Associate Professor",
+   "pi": "Calvin K. L. Or",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junjie Lei",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://wenjiehuangwayne.github.io/group.html",
+   "sha256": "16b743f7e59fa5ac191857f141c01354056fc2e13e53ca4f2ceb1337ffc26801",
+   "quote": "Junjie Lei (Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Research Postgraduate Students",
+   "pi": "Wenjie Huang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xinye Qu",
+   "role": "phd",
+   "years": [
+    2022,
+    2026
+   ],
+   "url": "https://wenjiehuangwayne.github.io/group.html",
+   "sha256": "16b743f7e59fa5ac191857f141c01354056fc2e13e53ca4f2ceb1337ffc26801",
+   "quote": "Xinye Qu (Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Research Postgraduate Students",
+   "pi": "Wenjie Huang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Leon Zehao Jiang",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://wenjiehuangwayne.github.io/group.html",
+   "sha256": "16b743f7e59fa5ac191857f141c01354056fc2e13e53ca4f2ceb1337ffc26801",
+   "quote": "Leon Zehao Jiang (Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Research Postgraduate Students",
+   "pi": "Wenjie Huang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Longxiao Liu",
+   "role": "masters",
+   "years": [
+    2023,
+    2024
+   ],
+   "url": "https://wenjiehuangwayne.github.io/group.html",
+   "sha256": "16b743f7e59fa5ac191857f141c01354056fc2e13e53ca4f2ceb1337ffc26801",
+   "quote": "Longxiao Liu (MSc at HKU DASE, 2023–2024) MSc",
+   "note": "lab-page audit 2026-12-17; section: Research Assistants / Research MSc and UG Students",
+   "pi": "Wenjie Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zongyou Xu",
+   "role": "masters",
+   "years": [
+    2024,
+    2025
+   ],
+   "url": "https://wenjiehuangwayne.github.io/group.html",
+   "sha256": "16b743f7e59fa5ac191857f141c01354056fc2e13e53ca4f2ceb1337ffc26801",
+   "quote": "Zongyou Xu (MSc at HKU DASE, 2024–2025) MSc",
+   "note": "lab-page audit 2026-12-17; section: Research Assistants / Research MSc and UG Students",
+   "pi": "Wenjie Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenyun Li",
+   "role": "masters",
+   "years": [
+    2024,
+    2026
+   ],
+   "url": "https://wenjiehuangwayne.github.io/group.html",
+   "sha256": "16b743f7e59fa5ac191857f141c01354056fc2e13e53ca4f2ceb1337ffc26801",
+   "quote": "Wenyun Li (MSc at HKU Math, Research Assistant at HKU DASE, 2024–2026) Co-supervised with Chen Sun. First",
+   "note": "lab-page audit 2026-12-17; section: Research Assistants / Research MSc and UG Students",
+   "pi": "Wenjie Huang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yanyu Lu",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://wenjiehuangwayne.github.io/group.html",
+   "sha256": "16b743f7e59fa5ac191857f141c01354056fc2e13e53ca4f2ceb1337ffc26801",
+   "quote": "Yanyu Lu (Undergrad",
+   "note": "lab-page audit 2026-12-17; section: Research Assistants / Research MSc and UG Students",
+   "pi": "Wenjie Huang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yifan Wu",
+   "role": "masters",
+   "years": [
+    2025,
+    2026
+   ],
+   "url": "https://wenjiehuangwayne.github.io/group.html",
+   "sha256": "16b743f7e59fa5ac191857f141c01354056fc2e13e53ca4f2ceb1337ffc26801",
+   "quote": "Yifan Wu (MSc at HKU DASE, 2025–2026) MSc",
+   "note": "lab-page audit 2026-12-17; section: Research Assistants / Research MSc and UG Students",
+   "pi": "Wenjie Huang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jianming Lyu",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://wenjiehuangwayne.github.io/group.html",
+   "sha256": "16b743f7e59fa5ac191857f141c01354056fc2e13e53ca4f2ceb1337ffc26801",
+   "quote": "Jianming Lyu (MSc at HKU Math, 2026–)",
+   "note": "lab-page audit 2026-12-17; section: Research Assistants / Research MSc and UG Students",
+   "pi": "Wenjie Huang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dickson K.W. Chiu",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://www.fe.hku.hk/mwanghku/",
+   "sha256": "c65f8ff315d695f356d8b0567add5a4c3eb88b5a25c6544ab24aea17c584d460",
+   "quote": "2018 ) . E-Learning in the Workplace: A Performance-Oriented Approach Beyond Technology . Switzerland: Springer (ISBN 978-3-319-64530-8) o Dickson K.W. Chiu, Minhong Wang , Elvira Popescu, Qing Li, Rynson Lau, Timothy K. Shih, Chu-Sing Yang, Demetrios G. Sampson (Eds.) (2015). Advances in web-based learning . Lecture Notes in Computer Science, Volume 8390 . Berlin Heidelberg: Springer. o Dickson K. W. Chiu",
+   "note": "lab-page audit 2026-12-17; section: Intelligent Assessment and Intervention of K-12 Students > 2018",
+   "pi": "Minhong Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Xun Ge",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "http://www.fe.hku.hk/mwanghku/",
+   "sha256": "c65f8ff315d695f356d8b0567add5a4c3eb88b5a25c6544ab24aea17c584d460",
+   "quote": "Xun Ge (Guest Eds.) (2018). Special Issue on Computer-Based Learning Environments for Deeper Learning in",
+   "note": "lab-page audit 2026-12-17; section: Intelligent Assessment and Intervention of K-12 Students > 2018",
+   "pi": "Minhong Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Chris Dede",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "http://www.fe.hku.hk/mwanghku/",
+   "sha256": "c65f8ff315d695f356d8b0567add5a4c3eb88b5a25c6544ab24aea17c584d460",
+   "quote": "Chris Dede, Tina Grotzer, and Juanjuan Chen (2025). Understanding and managing the complexities in situated le",
+   "note": "lab-page audit 2026-12-17; section: Intelligent Assessment and Intervention of K-12 Students > and",
+   "pi": "Minhong Wang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Juanjuan Chen",
+   "role": null,
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "http://www.fe.hku.hk/mwanghku/",
+   "sha256": "c65f8ff315d695f356d8b0567add5a4c3eb88b5a25c6544ab24aea17c584d460",
+   "quote": "Juanjuan Chen, Neil Mercer, and Paul A. Kirschner (2017). The use of web-based collaborative concept mapping to s",
+   "note": "lab-page audit 2026-12-17; section: Intelligent Assessment and Intervention of K-12 Students > and",
+   "pi": "Minhong Wang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Murad Ali",
+   "role": null,
+   "years": [
+    2025,
+    null
+   ],
+   "url": "http://www.fe.hku.hk/mwanghku/",
+   "sha256": "c65f8ff315d695f356d8b0567add5a4c3eb88b5a25c6544ab24aea17c584d460",
+   "quote": "Murad Ali, Qinghua Zhu, Miha Skerlavaj (2025). The dual effects of job design for knowledge hiding: Expanding",
+   "note": "lab-page audit 2026-12-17; section: Intelligent Assessment and Intervention of K-12 Students > and",
+   "pi": "Minhong Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shahid Razzaq",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "http://www.fe.hku.hk/mwanghku/",
+   "sha256": "c65f8ff315d695f356d8b0567add5a4c3eb88b5a25c6544ab24aea17c584d460",
+   "quote": "Shahid Razzaq, and Susanne Durst (2021). Idiosyncratic job-design practices for cultivating personal knowledge ma",
+   "note": "lab-page audit 2026-12-17; section: Intelligent Assessment and Intervention of K-12 Students > and",
+   "pi": "Minhong Wang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": []
+}
