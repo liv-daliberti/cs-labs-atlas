@@ -694,6 +694,9 @@ def _delft_parse_name(line):
     s = re.sub(r'^(?:prof|dr|ir|ing|msc)\.\s*', '', s, flags=re.I).strip()
     if not s or len(s.split()) > 7:
         return None
+    m = re.fullmatch(r"((?:[A-Z][A-Za-z]?\.)+)\s+([A-Za-z][^()]*?)\s*\(([A-Z][\w'’. -]*?)\)", s)   # 'B. De Schutter (Bart)': initials, family, the name as used in brackets (DCSC 2016 list)
+    if m and _delft_family_ok(m.group(2).strip()):
+        return 'full', f'{m.group(3).strip()} {m.group(2).strip()}', re.sub(r'[^A-Za-z]', '', m.group(1)).lower(), m.group(2).strip()
     m = re.fullmatch(r"((?:[A-Z][A-Za-z]?\.?)+)\s*\(([A-Z][\w'’. -]*?)\)\s+(\S.*)", s)   # 'J. (Jens) Kober', 'T.J. (Timo) Heimovaara', 'H.S. (Harjot Singh) Saluja'
     if m and re.search(r'[A-Z]\.|^[A-Z]{1,6}$', m.group(1)):
         given, fam = m.group(2).strip(), m.group(3).strip()
@@ -735,7 +738,7 @@ class DelftRows(str):
 
 def delft_rows_text(text):
     """The page's own people rows (see the block comment above), or None when no ranked person is read. `text` is the stored capture text."""
-    lines = [' '.join(x.split()) for x in (text or '').split('\n')]
+    lines = [re.sub(r'(?<=\S)\s*Open or Close$', '', ' '.join(x.split())) for x in (text or '').split('\n')]   # the DCSC 2016 site prints '<name>Open or Close' (a folding list entry)
     lines = [x for x in lines if x]
     state, head, rows, seen, used = 'none', None, [], set(), set()   # state: 'rank' (a rank heading), 'lecturer', 'none', 'nonfac'; used: lines read as a person's printed rank
     for i, ln in enumerate(lines):
@@ -792,6 +795,20 @@ def delft_rows_text(text):
             if DELFT_PRINTED_NONFAC.match(nxt):
                 rank = ''
                 break
+        if rank is None:   # the DCSC 2016 personal card / people list: '<name> ... Category: <rank plural>' within the next lines (a card with only a title prefix has no Category rank and is no evidence)
+            for j in range(i + 1, min(i + 9, len(lines))):
+                if _delft_parse_name(lines[j]) and not DELFT_PRINTED_RANK.match(lines[j]):
+                    break
+                if lines[j].lower() == 'category:' and j + 1 < len(lines):
+                    cat = lines[j + 1].strip()
+                    if DELFT_RANK_HEAD.fullmatch(cat.lower()):
+                        rank = ('Professor Emeritus' if re.search(r'emerit', cat, re.I) else re.sub(r'professors$', 'Professor', cat, flags=re.I)).replace('Professors', 'Professor')
+                        parts = [ln, 'Category:', cat]
+                    elif cat.lower() == 'department head' and re.match(r'prof\b', ln, re.I):
+                        rank, parts = 'Professor', [ln, 'Category:', cat]
+                    elif DELFT_NONFAC_HEAD.fullmatch(cat.lower()):
+                        rank = ''
+                    break
         if rank is None:
             if state in ('rank', 'lecturer') and head and not (kind == 'plain' and i + 1 < len(lines) and len(lines[i + 1].split()) <= 6 and DELFT_ROLE_LINE.search(lines[i + 1])
                                                               and not DELFT_PRINTED_RANK.match(lines[i + 1]) and not _delft_parse_name(lines[i + 1])):
