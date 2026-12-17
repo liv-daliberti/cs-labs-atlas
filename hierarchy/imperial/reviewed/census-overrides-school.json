@@ -12,6 +12,26 @@
     "observed": "2026-07-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_adam_spiers",
+    "start": "2020",
+    "end": null,
+    "asof": "2020-12-05",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20201205191340id_/http://www.imperial.ac.uk/people/a.spiers",
+      "sha256": "627906dd07c27685377c23373aec607094e45ce190696bb204ca72cf68f7c0ec",
+      "quote": "Dr Ad Spiers\nFaculty of Engineering, Department of Electrical and Electronic Engineering\nLecturer in Robotics and Machine Learning",
+      "observed": "2020-12-05",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2020-12-05) naming the PI with a faculty-rank title (Lecturer) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
+   }
   ]
  },
  "Alessandro astolfi": {
@@ -57,6 +77,26 @@
     "observed": "2026-04-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_andrew_mcpherson",
+    "start": "2023",
+    "end": null,
+    "asof": "2023-11-06",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20231106205200id_/https://www.imperial.ac.uk/people/andrew.mcpherson",
+      "sha256": "e3f865d03e68f870590826917f42178a543a7c6a2aea456c2c436678dfef2d5b",
+      "quote": "ProfessorAndrewMcPherson\nFaculty of Engineering, Dyson School of Design Engineering\nChair in Design Engineering and Music",
+      "observed": "2023-11-06",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2023-11-06) naming the PI with a faculty-rank title (Professor, Chair) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
+   }
   ]
  },
  "Anthea Monod": {
@@ -71,6 +111,33 @@
     "quote": "Anthea Monod | Department of Mathematics, Imperial College London, London, UK",
     "observed": "2026-07-14",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_anthea_monod",
+    "start": "2020",
+    "end": null,
+    "asof": "2020-08-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200803145204id_/https://www.imperial.ac.uk/people/a.monod",
+      "sha256": "ce19165c5758aea26e8fc345c4945fb72ee0a42844363cd28123c0e5211983a7",
+      "quote": "DrAntheaMonod\nFaculty of Natural Sciences, Department of Mathematics\nLecturer in Biomathematics",
+      "observed": "2020-08-03",
+      "kind": "earliest_dated_official_profile"
+     },
+     {
+      "url": "https://web.archive.org/web/20200803145204id_/https://www.imperial.ac.uk/people/a.monod",
+      "sha256": "ce19165c5758aea26e8fc345c4945fb72ee0a42844363cd28123c0e5211983a7",
+      "quote": "I am a Lecturer (Assistant Professor with tenure) in Biomathematics at the Department of Mathematics at Imperial College London.",
+      "observed": "2020-08-03",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2020-08-03) naming the PI with a faculty-rank title (Lecturer, Assistant Professor with tenure) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
    }
   ]
  },
@@ -147,7 +214,8 @@
     "observed": "2026-02-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "why_no_period": "2026-12-17 (D-0189 add-periods): profile colin.bicknell (capture 2016-03-23) shows Clinical Senior Lecturer and Hon Consultant Vascular Surgeon, Imperial College London, Jan 2009-present (a dated NHS-linked clinical academic grade; the census classifies the rank as 'other'). Not written as a period: owner to rule whether Clinical Senior Lecturer / Clinical Reader count as faculty ranks."
  },
  "Cosmin Badea": {
   "openalex": [
@@ -162,7 +230,8 @@
     "observed": "2024-07-31",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "why_no_period": "2026-12-17 (D-0189 add-periods): profile cosmin.badea10 read at four captures (2021-09 Casual student demonstrator; 2022-05 Casual visiting lecturer; 2023-01 and 2024-04 Part Time Lecturer in Philosophy in the Centre for Languages, Culture and Communication): part-time / casual teaching titles, not a faculty rank. A Lecturer in AI and Ethics appointment appears only in the ORCID row (not usable)."
  },
  "Céline Mougenot": {
   "openalex": [
@@ -176,6 +245,33 @@
     "quote": "Céline Mougenot | Dyson School of Design Engineering, Imperial College London, London, United Kingdom",
     "observed": "2026-04-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_c_line_mougenot",
+    "start": "2019",
+    "end": null,
+    "asof": "2019-09-22",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190922123613id_/https://www.imperial.ac.uk/people/c.mougenot",
+      "sha256": "3ba8a5e5f3c810c92881aab2e90d2df33573fea7066e4fd44e03349685d2ca5e",
+      "quote": "DrCelineMougenot\nFaculty of Engineering, Dyson School of Design Engineering\nSenior Lecturer",
+      "observed": "2019-09-22",
+      "kind": "earliest_dated_official_profile"
+     },
+     {
+      "url": "https://web.archive.org/web/20190922123613id_/https://www.imperial.ac.uk/people/c.mougenot",
+      "sha256": "3ba8a5e5f3c810c92881aab2e90d2df33573fea7066e4fd44e03349685d2ca5e",
+      "quote": "Céline Mougenot is a Senior Lecturer (Associate Professor) in Design Engineering at the Dyson School of Design Engineering.",
+      "observed": "2019-09-22",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2019-09-22) naming the PI with a faculty-rank title (Senior Lecturer (Associate Professor)) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
    }
   ]
  },
@@ -192,7 +288,8 @@
     "observed": "2026-08-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived www.imperial.ac.uk/people profile found in the Wayback CDX prefix index for slugs d.zhang or dandan.zhang (2016-2026); the only census source is a self-entered ORCID row, which is not an appointment statement."
  },
  "Daniel S. Elson": {
   "openalex": [
@@ -222,7 +319,8 @@
     "observed": "2026-01-19",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "why_no_period": "2026-12-17 (D-0189 add-periods): profile e.kanjo has a single Wayback 200 capture (2024-09-12) but the kit's stored capture came back without a body; no readable dated capture; only census source is an ORCID row (not usable)."
  },
  "Eleonora Giunchiglia": {
   "openalex": [
@@ -237,7 +335,8 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived www.imperial.ac.uk/people profile found in the Wayback CDX prefix index (e.* slugs, 2016-2026); only census source is an ORCID row (not usable)."
  },
  "Eric E. Keaveny": {
   "openalex": [
@@ -297,7 +396,8 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived imperial.ac.uk/people profile under a g.li or geoffrey.li slug in the Wayback CDX prefix index (2016-2026); only census source is an ORCID row (not usable)."
  },
  "Giordano Scarciotti": {
   "openalex": [
@@ -420,6 +520,26 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_johannes_muhle_karbe",
+    "start": "2019",
+    "end": null,
+    "asof": "2019-02-24",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190224052824id_/http://www.imperial.ac.uk:80/people/j.muhle-karbe",
+      "sha256": "cd46e80b96eff648e13fb610bf23c26717c094a0437f8e05a5afd28f3ee13b37",
+      "quote": "Johannes Muhle-Karbe joined the Department of Mathematics at Imperial College London in January 2019 as Chair in Mathematical Finance and Director of the CFM-Imperial Institute of Quantitative Finance.",
+      "observed": "2019-02-24",
+      "kind": "explicit_appointment_statement"
+     }
+    ],
+    "note": "Explicit appointment statement on the staff profile (memento 2019-02-24): joined Imperial Mathematics in January 2019 as Chair in Mathematical Finance.",
+    "reviewed": "s4_addperiods_20261217"
+   }
   ]
  },
  "Jonathan Passerat-Palmbach": {
@@ -435,7 +555,8 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (research fellow at Imperial and City); not a faculty rank, so no period is written."
  },
  "José A. Carrillo": {
   "openalex": [
@@ -464,6 +585,33 @@
     "quote": "Leonid Chindelevitch | MRC Centre for Global Infectious Disease Analysis, School of Public Health, Imperial College London , London, W12 0BZ ,",
     "observed": "2026-07-27",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_leonid_chindelevitch",
+    "start": "2020",
+    "end": null,
+    "asof": "2020-11-29",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20201129191635id_/https://www.imperial.ac.uk/people/l.chindelevitch",
+      "sha256": "b8dc31337b364d5b8ed87a31991def47b147e19e08f418229f6530fe7fd83d97",
+      "quote": "He joined the Department of Infectious Disease at Imperial College in 2020.",
+      "observed": "2020-11-29",
+      "kind": "explicit_appointment_statement"
+     },
+     {
+      "url": "https://web.archive.org/web/20201129191635id_/https://www.imperial.ac.uk/people/l.chindelevitch",
+      "sha256": "b8dc31337b364d5b8ed87a31991def47b147e19e08f418229f6530fe7fd83d97",
+      "quote": "DrLeonidChindelevitch\nFaculty of Medicine, School of Public Health\nLecturer in Infectious Disease Epidemiology",
+      "observed": "2020-11-29",
+      "kind": "explicit_appointment_statement"
+     }
+    ],
+    "note": "Explicit appointment statement on the staff profile (memento 2020-11-29): joined Imperial in 2020; same page header gives the Lecturer title (UK Lecturer treated as a D-0005-equivalent faculty rank). The joined-sentence itself names no rank.",
+    "reviewed": "s4_addperiods_20261217"
    }
   ]
  },
@@ -600,6 +748,33 @@
     "observed": "2026-01-06",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_panagiotis_angeloudis",
+    "start": "2016",
+    "end": null,
+    "asof": "2016-02-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160209075528id_/http://www.imperial.ac.uk:80/people/p.angeloudis",
+      "sha256": "9e774d6608ffc0ca2f7084b19a69bdf5f7029807e6375e7e168d7e65867d6f91",
+      "quote": "Panagiotis Angeloudis\nFaculty of Engineering, Department of Civil and Environmental Engineering\nLecturer in Urban Engineering",
+      "observed": "2016-02-09",
+      "kind": "earliest_dated_official_profile"
+     },
+     {
+      "url": "https://web.archive.org/web/20160209075528id_/http://www.imperial.ac.uk:80/people/p.angeloudis",
+      "sha256": "9e774d6608ffc0ca2f7084b19a69bdf5f7029807e6375e7e168d7e65867d6f91",
+      "quote": "Dr Panagiotis Angeloudis is Lecturer in Urban Engineering Systems at the Dept. of Civil & Environmental Engineering at Imperial College London and Director of the Port Operations Research and Technology Centre (PORTeC) within the Centre for Transport Studies.",
+      "observed": "2016-02-09",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found that shows a faculty-rank title (Wayback memento 2016-02-09; Lecturer; the earlier a.angeloudis06 profile is a different person (Athanasios) and is not used); earlier years not proven. UK Lecturer treated as a D-0005-equivalent faculty rank.",
+    "reviewed": "s4_addperiods_20261217"
+   }
   ]
  },
  "Pantelis J Beaghton": {
@@ -630,6 +805,26 @@
     "observed": "2026-07-21",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_payam_barnaghi",
+    "start": "2021",
+    "end": null,
+    "asof": "2021-01-19",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20210119030612id_/http://www.imperial.ac.uk/people/p.barnaghi",
+      "sha256": "8f6d1d4ad3b8556bf53e1ace6221b1e812ba0ebd942239badea5407a4ce8708a",
+      "quote": "ProfessorPayamBarnaghi\nFaculty of Medicine, Department of Brain Sciences\nChair in Machine Intelligence Applied to Medicine",
+      "observed": "2021-01-19",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2021-01-19) naming the PI with a faculty-rank title (Professor, Chair) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
+   }
   ]
  },
  "Petar Kormushev": {
@@ -644,6 +839,26 @@
     "quote": "Petar Kormushev | Imperial College London",
     "observed": "2026-06-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_petar_kormushev",
+    "start": "2016",
+    "end": null,
+    "asof": "2016-02-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160210210426id_/http://www.imperial.ac.uk/people/p.kormushev",
+      "sha256": "984049fe41d8c07e652aedbc38c01d8448a5f434a8ba70753b79f3800f684c86",
+      "quote": "Dr Petar Kormushev is a Lecturer (equiv. to: Assistant Professor) in Robotics and Computing at the Dyson School of Design Engineering. He holds a PhD in Computational Intelligence from Tokyo Institute of Technology, a MSc degree in Artificial Intelligence, a MSc degree in Bio- and Medical Informatics, and a BSc degree in Computer Science from Sofia University.",
+      "observed": "2016-02-10",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2016-02-10) naming the PI with a faculty-rank title (Lecturer, equiv. Assistant Professor) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
    }
   ]
  },
@@ -660,6 +875,26 @@
     "observed": "2026-01-28",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_pierre_pinson",
+    "start": "2022",
+    "end": null,
+    "asof": "2022-12-08",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20221208231650id_/https://www.imperial.ac.uk/people/p.pinson",
+      "sha256": "f638ae87e625ce5e3c87bc662a1d6867584eed87202ebeeeb5022d6d12537b1f",
+      "quote": "ProfessorPierrePinson\nFaculty of Engineering, Dyson School of Design Engineering\nChair in Data-centric Design Engineering",
+      "observed": "2022-12-08",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2022-12-08) naming the PI with a faculty-rank title (Professor, Chair) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
+   }
   ]
  },
  "Rafael A. Calvo": {
@@ -674,6 +909,33 @@
     "quote": "Rafael A. Calvo | Dyson School of Design Engineering, Imperial College London, London, United Kingdom",
     "observed": "2026-04-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_rafael_a_calvo",
+    "start": "2019",
+    "end": null,
+    "asof": "2019-10-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191018220240id_/https://www.imperial.ac.uk/people/r.calvo",
+      "sha256": "625c49be3c35787697ef42cfe80ab288452a6a083e732f3bf22c05a9b6d9ba8e",
+      "quote": "Professor Rafael A. Calvo\nFaculty of Engineering, Dyson School of Design Engineering\nChair in Engineering Design",
+      "observed": "2019-10-18",
+      "kind": "earliest_dated_official_profile"
+     },
+     {
+      "url": "https://web.archive.org/web/20191018220240id_/https://www.imperial.ac.uk/people/r.calvo",
+      "sha256": "625c49be3c35787697ef42cfe80ab288452a6a083e732f3bf22c05a9b6d9ba8e",
+      "quote": "Rafael A. Calvo, PhD (2000) is Professor at Imperial College London focusing on the design of systems that support wellbeing in areas of mental health, medicine and education, and the ethical challenges raised by new technologies.",
+      "observed": "2019-10-18",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2019-10-18) naming the PI with a faculty-rank title (Professor, Chair) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
    }
   ]
  },
@@ -690,6 +952,26 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_rebecca_stewart",
+    "start": "2019",
+    "end": null,
+    "asof": "2019-09-22",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190922120852id_/https://www.imperial.ac.uk/people/r.stewart",
+      "sha256": "eb7821266393cd9267a38a73db8a9da537978273c2642c4aeab271da0e0d0842",
+      "quote": "Dr Rebecca Stewart is a Lecturer in the Dyson School of Design Engineering at Imperial College London and was previously a Lecturer with the Centre for Digital Music and Centre for Intelligent Sensing in the School of Electronic Engineering and Computer Science at Queen Mary University of London.",
+      "observed": "2019-09-22",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2019-09-22) naming the PI with a faculty-rank title (Lecturer) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
+   }
   ]
  },
  "Richard Vinter": {
@@ -704,6 +986,26 @@
     "quote": "Richard B. Vinter | Department of Electrical and Electronic Engineering, Imperial College London, Exhibition Road, London, SW7 2BT, UK",
     "observed": "2025-07-18",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_richard_vinter",
+    "start": "2016",
+    "end": null,
+    "asof": "2016-01-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160131043304id_/http://www.imperial.ac.uk:80/people/r.vinter",
+      "sha256": "bf26ed76e738028f515f3c7bfbf0800ef8b5c06dbccefd8f0e377c9bfb1ac066",
+      "quote": "ProfessorRichardVinter\nFaculty of Engineering, Department of Electrical and Electronic Engineering\nProfessor",
+      "observed": "2016-01-31",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2016-01-31) naming the PI with a faculty-rank title (Professor) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
    }
   ]
  },
@@ -720,7 +1022,8 @@
     "observed": "2026-06-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived imperial.ac.uk/people profile (r.potamias, rolandos.potamias) in the Wayback CDX prefix index; only census source is an ORCID row (not usable)."
  },
  "Seth Flaxman": {
   "openalex": [
@@ -749,6 +1052,26 @@
     "quote": "S. Y. Ron Hui | Department of Electrical Engineering, City University of Hong Kong, Hong Kong, China",
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_shu_yuen_ron_hui",
+    "start": "2016",
+    "end": null,
+    "asof": "2016-02-02",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160202054536id_/http://www.imperial.ac.uk:80/people/r.hui",
+      "sha256": "8f1060a4fc33ccd29b95f9725b7d1e785bd8d4dbbca17b56b0c2261f379d09e7",
+      "quote": "ProfessorShuHui\nFaculty of Engineering, Department of Electrical and Electronic Engineering\nChair in Power Electronics",
+      "observed": "2016-02-02",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2016-02-02) naming the PI with a faculty-rank title (Professor, Chair) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
    }
   ]
  },
@@ -779,6 +1102,26 @@
     "quote": "Stamatia Giannarou | Hamlyn Centre for Robotic Surgery, Department of Surgery and Cancer, Imperial College London, London, United Kingdom",
     "observed": "2026-03-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_stamatia_giannarou",
+    "start": "2019",
+    "end": null,
+    "asof": "2019-04-20",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190420194817id_/http://www.imperial.ac.uk:80/people/stamatia.giannarou",
+      "sha256": "62c49c8898560fa18104d41448ba59deb9d9d908449e1d18be1d204b8e574312",
+      "quote": "DrStamatiaGiannarou\nFaculty of Medicine, Department of Surgery & Cancer\nLecturer in Surgical Cancer Technology and Imaging",
+      "observed": "2019-04-20",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found that shows a faculty-rank title (Wayback memento 2019-04-20; Lecturer; the 2016 capture shows Royal Society University Research Fellow, so it proves no faculty year); earlier years not proven. UK Lecturer treated as a D-0005-equivalent faculty rank.",
+    "reviewed": "s4_addperiods_20261217"
    }
   ]
  },
@@ -825,6 +1168,33 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_stepan_lucyszyn",
+    "start": "2016",
+    "end": null,
+    "asof": "2016-05-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160515132620id_/http://www.imperial.ac.uk/people/s.lucyszyn",
+      "sha256": "54d1752b58308626115743e962b8a67594152e140a3814bc20f66dce72c2b0fe",
+      "quote": "Professor Stepan Lucyszyn\nFaculty of Engineering, Department of Electrical and Electronic Engineering\nReader in Millimetre-wave Electronics",
+      "observed": "2016-05-15",
+      "kind": "earliest_dated_official_profile"
+     },
+     {
+      "url": "https://web.archive.org/web/20160515132620id_/http://www.imperial.ac.uk/people/s.lucyszyn",
+      "sha256": "54d1752b58308626115743e962b8a67594152e140a3814bc20f66dce72c2b0fe",
+      "quote": "Stepan Lucyszyn PhD, DSc, FIEEE, is Professor of Millimetre-wave Systems and Director of the Centre for Terahertz Science and Engineering, at Imperial College London.",
+      "observed": "2016-05-15",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2016-05-15) naming the PI with a faculty-rank title (Professor, Reader) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
+   }
   ]
  },
  "Su-lin Lee": {
@@ -870,6 +1240,26 @@
     "observed": "2026-01-19",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_thrishantha_nanayakkara",
+    "start": "2017",
+    "end": null,
+    "asof": "2017-05-04",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170504113247id_/http://www.imperial.ac.uk:80/people/t.nanayakkara",
+      "sha256": "261d97bb9aa0804e6e4afbd7914c58dbe9ce72847c02ebe49d334dada40291b4",
+      "quote": "Dr Thrishantha Nanayakkara\nFaculty of Engineering, Dyson School of Design Engineering\nReader in Design Engineering and Robotics",
+      "observed": "2017-05-04",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2017-05-04) naming the PI with a faculty-rank title (Reader) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
+   }
   ]
  },
  "Thulasi Mylvaganam": {
@@ -885,7 +1275,8 @@
     "observed": "2026-03-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "why_no_period": "2026-12-17 (D-0189 add-periods): profile thulasi.mylvaganam06 captured 2016-08 and 2017-04 only, both Research Fellow (not a faculty rank); no later capture under that slug and no t.mylvaganam or thulasi.mylvaganam capture in the CDX index."
  },
  "Yulong Gao": {
   "openalex": [
@@ -899,6 +1290,33 @@
     "quote": "Yulong Gao | Department of Electrical and Electronic Engineering, Imperial College London, London, UK",
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_yulong_gao",
+    "start": "2024",
+    "end": null,
+    "asof": "2024-04-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20240414093245id_/https://www.imperial.ac.uk/people/yulong.gao",
+      "sha256": "87c8e7eb81932575e719469c6c8669d11fc388fa9bdd9ac741b2d4efdc41c63e",
+      "quote": "DrYulongGao\nFaculty of Engineering, Department of Electrical and Electronic Engineering\nLecturer in Control",
+      "observed": "2024-04-14",
+      "kind": "earliest_dated_official_profile"
+     },
+     {
+      "url": "https://web.archive.org/web/20240414093245id_/https://www.imperial.ac.uk/people/yulong.gao",
+      "sha256": "87c8e7eb81932575e719469c6c8669d11fc388fa9bdd9ac741b2d4efdc41c63e",
+      "quote": "Dr. Yulong Gao is a Lecturer in the Department of Electrical and Electronic Engineering at Imperial College London.",
+      "observed": "2024-04-14",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2024-04-14) naming the PI with a faculty-rank title (Lecturer) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
    }
   ]
  },
@@ -1325,5 +1743,158 @@
    }
   ],
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Ali K. Yetisen": {
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_ali_k_yetisen",
+    "start": "2018",
+    "end": null,
+    "asof": "2019-03-20",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190320010843id_/http://www.imperial.ac.uk:80/people/a.yetisen",
+      "sha256": "1129d66ab5b681adb8f763d980d023abc9568cecf8ed4f224da246fba8364374",
+      "quote": "2018-\nSenior Lecturer (Associate Professor), Imperial College London",
+      "observed": "2019-03-20",
+      "kind": "profile_career_span"
+     },
+     {
+      "url": "https://web.archive.org/web/20190320010843id_/http://www.imperial.ac.uk:80/people/a.yetisen",
+      "sha256": "1129d66ab5b681adb8f763d980d023abc9568cecf8ed4f224da246fba8364374",
+      "quote": "Dr. Ali K. Yetisen is a Senior Lecturer (Associate Professor) in the Department of Chemical Engineering at Imperial College London.",
+      "observed": "2019-03-20",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "D-0151 career span with rank on the PI's own staff profile (captured 2019-03-20): '2018- Senior Lecturer (Associate Professor), Imperial College London'; start 2018, open-ended. UK Senior Lecturer (Associate Professor) treated as a faculty rank.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Zhe Liu": {
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_zhe_liu",
+    "start": "2019",
+    "end": null,
+    "asof": "2021-04-22",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20210422150929id_/https://www.imperial.ac.uk/people/zhe.liu",
+      "sha256": "86a2dab9d478ebd34768dc9e518ce6355c5db007528fcc24c84d0f8a594d5a33",
+      "quote": "Zhe Liu joined Imperial College Business School as an Assistant Professor in 2019.",
+      "observed": "2021-04-22",
+      "kind": "explicit_appointment_statement"
+     },
+     {
+      "url": "https://web.archive.org/web/20210422150929id_/https://www.imperial.ac.uk/people/zhe.liu",
+      "sha256": "86a2dab9d478ebd34768dc9e518ce6355c5db007528fcc24c84d0f8a594d5a33",
+      "quote": "DrZheLiu\nBusiness School\nAssistant Professor of Operations Management",
+      "observed": "2021-04-22",
+      "kind": "explicit_appointment_statement"
+     }
+    ],
+    "note": "Explicit appointment statement on the staff profile (memento 2021-04-22): joined Imperial College Business School as an Assistant Professor in 2019.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Bruno Clerckx": {
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_bruno_clerckx",
+    "start": "2016",
+    "end": null,
+    "asof": "2016-10-07",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20161007071811id_/http://www.imperial.ac.uk:80/people/b.clerckx",
+      "sha256": "70b92f377968299ecb4d422b3237b7b75f1fe3283f39f901479721d1b3b5fc55",
+      "quote": "DrBrunoClerckx\nFaculty of Engineering, Department of Electrical and Electronic Engineering\nSenior Lecturer",
+      "observed": "2016-10-07",
+      "kind": "earliest_dated_official_profile"
+     },
+     {
+      "url": "https://web.archive.org/web/20161007071811id_/http://www.imperial.ac.uk:80/people/b.clerckx",
+      "sha256": "70b92f377968299ecb4d422b3237b7b75f1fe3283f39f901479721d1b3b5fc55",
+      "quote": "Dr. Bruno Clerckx is a Lecturer in the Electrical and Electronic Engineering Department at Imperial College London (London, United Kingdom).",
+      "observed": "2016-10-07",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2016-10-07) naming the PI with a faculty-rank title (Lecturer/Senior Lecturer) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Wei Dai": {
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_wei_dai",
+    "start": "2016",
+    "end": null,
+    "asof": "2016-01-26",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160126002122id_/http://www.imperial.ac.uk:80/people/wei.dai1",
+      "sha256": "f79369030adb19b160ecf5161883d361e401f14ece643c25007760005c3fb610",
+      "quote": "DrWeiDai\nFaculty of Engineering, Department of Electrical and Electronic Engineering\nLecturer",
+      "observed": "2016-01-26",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found (Wayback memento 2016-01-26) naming the PI with a faculty-rank title (Lecturer) at Imperial; earlier years not proven. UK Lecturer/Senior Lecturer/Reader treated as D-0005-equivalent faculty ranks.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jesus Rodriguez-Manzano": {
+  "periods": [
+   {
+    "id": "override_period_s4add_imperial_jesus_rodriguez_manzano",
+    "start": "2020",
+    "end": null,
+    "asof": "2020-01-05",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200105115008id_/http://www.imperial.ac.uk:80/people/j.rodriguez-manzano",
+      "sha256": "79aaafe50ad2b109b45bf9aecaa092f31b6e1942cb02c9c74acf9ba7703f153e",
+      "quote": "DrJesusRodriguez Manzano\nFaculty of Medicine, Department of Infectious Disease\nNon-Clinical Lecturer in Antimicrobial Resistance and Infect",
+      "observed": "2020-01-05",
+      "kind": "earliest_dated_official_profile"
+     },
+     {
+      "url": "https://web.archive.org/web/20200105115008id_/http://www.imperial.ac.uk:80/people/j.rodriguez-manzano",
+      "sha256": "79aaafe50ad2b109b45bf9aecaa092f31b6e1942cb02c9c74acf9ba7703f153e",
+      "quote": "Jesus Rodriguez Manzano is a Lecturer in Antimicrobial Resistance and Infectious Diseases in the Faculty of Medicine.",
+      "observed": "2020-01-05",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "Lower bound (D-0189 rule 2): earliest dated official Imperial staff profile capture found that shows a faculty-rank title (Wayback memento 2020-01-05; Lecturer; the 2017 and 2019 captures show Research Fellow, so they prove no faculty year); earlier years not proven. UK Lecturer treated as a D-0005-equivalent faculty rank.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Guang Yang": {
+  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived imperial.ac.uk/people profile under g.yang or guang.yang in the Wayback CDX prefix index (2016-2026); only census source is an ORCID row (not usable). Name hits in the stored Computing listings were not confirmed as this person."
+ },
+ "Jose Escribano Macias": {
+  "why_no_period": "2026-12-17 (D-0189 add-periods): only archived profile is jose.escribano-macias11 (earliest 2017-08, a doctoral-student era slug) and j.escribano; the 2017 capture was not read to completion and no readable capture shows a faculty rank; only census source is an ORCID row (not usable)."
+ },
+ "Fabrizio Russo": {
+  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (Research Fellow); not a faculty rank, so no period is written (owner rule needed if research fellows are to count)."
+ },
+ "Ovidiu Șerban": {
+  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (Research Fellow, Data Science Institute); not a faculty rank, so no period is written."
+ },
+ "Shamsuddeen Hassan Muhammad": {
+  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (fellowship titles only); not a faculty rank, so no period is written."
  }
 }
