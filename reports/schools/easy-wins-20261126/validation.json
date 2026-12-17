@@ -155,27 +155,6 @@
         "census_review"
       ]
     },
-    "hust": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
-    "imperial": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
-    "rice": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
     "sfu": {
       "score": 4.0,
       "maximum": 84.0,
@@ -204,13 +183,6 @@
         "census_review"
       ]
     },
-    "sydney": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
     "buffalo": {
       "score": 4.0,
       "maximum": 84.0,
@@ -224,58 +196,31 @@
       "unknown": [
         "census_review"
       ]
-    },
-    "uic": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
     }
   },
   "gate_errors": {},
   "live_native_freshness_scope": [
-    "cas",
-    "harvard",
-    "mbzuai",
-    "rutgers",
-    "usc"
+    "hust",
+    "imperial",
+    "rice",
+    "sydney",
+    "ucf",
+    "uic"
   ],
   "newly_measured_schools": [
-    "cas",
-    "harvard",
-    "mbzuai",
-    "rutgers",
-    "usc"
+    "imperial",
+    "ucf",
+    "uic",
+    "hust",
+    "rice",
+    "sydney"
   ],
   "other_school_measurements_retained": true,
-  "copy_recounted_schools": [
-    "cas",
-    "harvard",
-    "mbzuai",
-    "rutgers",
-    "usc"
-  ],
-  "stage11_observations_retained": true,
-  "stage01_checkpoint_retained": null,
-  "measurement_note": "CAS and Rutgers now pass independently audited Stage 3. Changed source inputs were reconciled; other observations retain their individual evidence and measurement times. The earlier full 105-school recount remains the baseline. Only source-changed schools were remeasured after the two Stage 3 repairs; all 105 native source inventories were hash-checked again.",
+  "measurement_note": "Stable-read flags refer to each row's own recorded measurement. Only the named schools were recounted in this partial update.",
   "tracked_rows": 105,
   "measured_rows": 105,
   "onboarding_rows": 65,
   "onboarding_measured_rows": 65,
   "onboarding_unknown_denominators": [],
-  "all_tracked_schools_have_native_packages": true,
-  "stage11_recounted_schools": [
-    "cas",
-    "harvard",
-    "mbzuai",
-    "rutgers",
-    "usc"
-  ],
-  "native_source_files_hash_checked": 735,
-  "prior_full_refresh": {
-    "started_at_utc": "2026-12-13T15:08:17.019073+00:00",
-    "generated_at_utc": "2026-12-13T15:19:36.156374+00:00",
-    "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
-  }
+  "all_tracked_schools_have_native_packages": true
 }

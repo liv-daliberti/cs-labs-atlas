@@ -79506,13 +79506,6 @@
     "verification": "Existing public Site identity and exact restored deployed asset manifest checked on December 1, 2026. This is the comparison baseline, not a claim that the new deployment has completed."
   },
   "refresh_scope": {
-    "remeasured_schools": [
-      "cas",
-      "harvard",
-      "mbzuai",
-      "rutgers",
-      "usc"
-    ],
     "all_configured_schools": [
       "asu",
       "beihang",
@@ -79619,9 +79612,18 @@
       "whu",
       "yale",
       "zju"
-    ]
+    ],
+    "remeasured_schools": [
+      "imperial",
+      "ucf",
+      "uic",
+      "hust",
+      "rice",
+      "sydney"
+    ],
+    "note": "Publish six previously validated collection observations; the other 99 retain their committed observations and times."
   },
-  "generated_at_utc": "2026-12-13T16:13:12.985930+00:00",
+  "generated_at_utc": "2026-12-17T02:16:01.497680+00:00",
   "stage01_summary": {
     "first100": {
       "schools": 100,
@@ -79666,18 +79668,36 @@
     "generated_at_utc": "2026-12-13T15:19:36.156374+00:00",
     "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
   },
-  "partial_native_refresh": {
-    "schools": [
-      "cas",
-      "harvard",
-      "mbzuai",
-      "rutgers",
-      "usc"
-    ],
-    "at_utc": "2026-12-13T16:13:12.985930+00:00",
-    "code_commit": "5ade90acdac55168a81559188766f5b1b9414092",
-    "retain_stage11_observations": true,
-    "note": "CAS and Rutgers now pass independently audited Stage 3. Changed source inputs were reconciled; other observations retain their individual evidence and measurement times.",
-    "downstream_note": "The earlier full 105-school recount remains the baseline. Only source-changed schools were remeasured after the two Stage 3 repairs; all 105 native source inventories were hash-checked again."
+  "paper_collection_refresh": {
+    "imperial": {
+      "unique_papers": 7933,
+      "professors": 175,
+      "with_papers": 144
+    },
+    "ucf": {
+      "unique_papers": 4233,
+      "professors": 212,
+      "with_papers": 163
+    },
+    "uic": {
+      "unique_papers": 3167,
+      "professors": 150,
+      "with_papers": 120
+    },
+    "hust": {
+      "unique_papers": 5121,
+      "professors": 248,
+      "with_papers": 95
+    },
+    "rice": {
+      "unique_papers": 2992,
+      "professors": 103,
+      "with_papers": 72
+    },
+    "sydney": {
+      "unique_papers": 4381,
+      "professors": 218,
+      "with_papers": 186
+    }
   }
 }

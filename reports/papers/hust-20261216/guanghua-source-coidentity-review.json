@@ -1,0 +1,114 @@
+{
+  "merge": {
+    "canonical": "刘光华",
+    "aliases": [
+      "Guanghua Liu"
+    ],
+    "person_ids": [
+      "hust_fac_name-657de486feafb8bfb67bb717",
+      "hust_source_role_e9205f2425199592d1"
+    ],
+    "reviewed_by": "codex-hust-papers-20261216",
+    "reviewed_on": "2026-12-16",
+    "why": "2026-12-16: owner-approved unique full-pinyin/HUST computing-author binding ties 刘光华 to A5100741063 (D-0011). The retained same-named PUBLIC faculty source owns scalar ORCID0000-0003-0460-4453; retained same-name HUST authorships bind the Guanghua Liu source facet to that ORCID and A5100741063/A5123891657. Both native facets resolve DBLP69/7813; its exact TVT2026 authorship explicitly prints Guanghua Liu with that ORCID. These are the same person under the existing identity criteria. Merge only these two facets, preserving both collection CIDs and original dated role facts. Gaoyang Liu and Jianguo Liu remain separate. No appointment interval, current status or home inferred. Independent identity audit remains open.",
+    "evidence": [
+      {
+        "url": "https://orcid.org/0000-0003-0460-4453/affiliationGroups.json",
+        "sha256": "9ed877831f994be2e9275df471370a746e687c660917962688a1d1edf41133d5",
+        "quote": "Associate Professor",
+        "kind": "same_source_owned_public_orcid_role_point",
+        "source_orcid": "0000-0003-0460-4453",
+        "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation"
+      },
+      {
+        "url": "https://dblp.org/rec/journals/tvt/XuLLYBJ26",
+        "sha256": "4d3df3c2410cff25db265d1b7b59b91da1cc1659194756a91f28c4f209a699fa",
+        "quote": "[\"Guanghua Liu\", \"0000-0003-0460-4453\"]",
+        "kind": "retained_decoded_dblp_dump_authorship",
+        "retained_path": "/n/fs/resemble/homogenizing-science/scratch/hust-papers-20261216/overlay/school-data/hust/raw/dblp-dump-persons-school.json.gz",
+        "record_key": "journals/tvt/XuLLYBJ26",
+        "doi": "10.1109/tvt.2026.3658138",
+        "source_orcid": "0000-0003-0460-4453",
+        "note": "Hash is of the retained compressed school dump, not an HTTP response; quote is literal in its decompressed JSON. The exact named authorship carries the scalar ORCID of the retained faculty source."
+      }
+    ]
+  },
+  "correct_dblp_pid": "https://dblp.org/pid/69/7813",
+  "exact_dblp_authorship": {
+    "key": "journals/tvt/XuLLYBJ26",
+    "type": "article",
+    "title": "Spatial-Temporal Transformer for FDD Downlink Channel Prediction in High-Mobility Scenarios.",
+    "year": 2026,
+    "dois": [
+      "10.1109/tvt.2026.3658138"
+    ],
+    "authors": [
+      [
+        "Chao Xu",
+        "0009-0000-5847-7758"
+      ],
+      [
+        "Shuo Li",
+        null
+      ],
+      [
+        "Guanghua Liu",
+        "0000-0003-0460-4453"
+      ],
+      [
+        "Liuchang Yang",
+        "0009-0009-2273-3751"
+      ],
+      [
+        "Ting Bi",
+        "0000-0001-6196-5613"
+      ],
+      [
+        "Tao Jiang 0002",
+        "0000-0002-8482-1046"
+      ]
+    ]
+  },
+  "source_role": {
+    "url": "https://orcid.org/0000-0003-0460-4453/affiliationGroups.json",
+    "sha256": "9ed877831f994be2e9275df471370a746e687c660917962688a1d1edf41133d5",
+    "observed": "2026-12-15T02:51:43",
+    "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+    "source_orcid": "0000-0003-0460-4453",
+    "source_role_observation": {
+      "name": "Guanghua Liu",
+      "unit": "CYBER",
+      "url": "https://orcid.org/0000-0003-0460-4453/affiliationGroups.json",
+      "sha256": "9ed877831f994be2e9275df471370a746e687c660917962688a1d1edf41133d5",
+      "observed": "2026-12-15T02:51:43",
+      "quote": "Associate Professor",
+      "role": "Associate Professor",
+      "ladder": true,
+      "appointment_rank": "ladder",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "structured_role_observation": {
+        "format": "orcid_self_entered_employment_start",
+        "record_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+        "source_orcid": "0000-0003-0460-4453",
+        "source_name": "Guanghua Liu",
+        "school_name_quote": "Huazhong University of Science and Technology",
+        "department_name_quote": "School of Cyber Science and Engineering",
+        "date_field": "startDate",
+        "date": "2022-03",
+        "precision": "month",
+        "date_components": {
+          "year": "2022",
+          "month": "03",
+          "day": ""
+        }
+      },
+      "source_role_observation_point": "2022-03",
+      "unit_scope": "Exact literal source department only, not assigned home",
+      "reviewed_by": "codex-cas-hust-author-20261215",
+      "reviewed_on": "2026-12-15",
+      "interpretation_limit": "Only the same-record explicit ordinary role date point. No blank-end current status, interval, listing year, home, provider namespace or bibliography inferred.",
+      "kind": "self_entered_PUBLIC_employment_point:CYBER"
+    },
+    "scope": "Exact retained same-named source-owned PUBLIC ORCID; the prior faculty role point is unchanged. No dates, home department, cross-script alias or DBLP namespace inferred."
+  }
+}
