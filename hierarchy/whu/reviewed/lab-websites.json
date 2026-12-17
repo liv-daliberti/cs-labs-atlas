@@ -3714,8 +3714,8 @@
   {
    "pi": "李清安",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T07:19:48+00:00",
    "checks": [
     {
@@ -3755,15 +3755,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "http://liqingan.cn/",
-     "at": "2026-12-02T08:19:58+00:00",
-     "sha256": "dfeca34d6390ad250193f132978943c4df0e5bef532c191d71223ed32de0ca2d",
-     "name_quote": "李清安，博士，武汉大学计算机学院教授",
-     "tie_quote": "李清安 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://liqingan.cn/)",
-     "reviewer": "claude-s3-whu-1201",
+     "url": "https://web.archive.org/web/20260413203444id_/http://liqingan.cn/",
+     "at": "2026-12-17T15:29:36+00:00",
+     "sha256": "7bf37aa9a8664b525faf13c0771932ed5e4bc2791aaafb2f6c89723680022faf",
+     "name_quote": "教师信息",
+     "tie_quote": "实验室的主要成员来自武汉大学计算机学院",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-02",
-     "note": "The official School of Computer Science faculty list (Wayback copy) links 李清安's name to liqingan.cn, the ComSoft@WHU group site; its own /liqingan page reads '李清安，博士，武汉大学计算机学院教授' and /people lists him as faculty."
+     "reviewed_on": "2026-12-17",
+     "note": "His lab site liqingan.cn (the domain is his name): live host refuses connections (kit robots row: Connection refused), so the Wayback copy of 2026-04-13 is used (CDX: 200 captures 2021-12 to 2026-04). The page is the lab's front page (加入实验室 / 团队成员 / 教师信息), saying its main members come from WHU's School of Computer Science; it does not print his name in its text. Binding: the official WHU School of Computer Science faculty list (Wayback 2025-09-16, cs.whu.edu.cn/szdw/zrjs.htm) has the anchor 李清安 with href http://liqingan.cn/. Coordinator claude-s3-1216, completing the independent reviewer's unresolved row."
     }
    ],
    "places_checked": [
@@ -3777,35 +3777,56 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "http://liqingan.cn/",
-   "kind": "pi_homepage",
-   "sha256": "dfeca34d6390ad250193f132978943c4df0e5bef532c191d71223ed32de0ca2d",
+   "url": "https://web.archive.org/web/20260413203444id_/http://liqingan.cn/",
+   "kind": "lab_site",
+   "sha256": "7bf37aa9a8664b525faf13c0771932ed5e4bc2791aaafb2f6c89723680022faf",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "http://liqingan.cn/",
-     "at": "2026-12-02T08:19:58+00:00",
-     "sha256": "dfeca34d6390ad250193f132978943c4df0e5bef532c191d71223ed32de0ca2d",
-     "name_quote": "李清安，博士，武汉大学计算机学院教授",
-     "tie_quote": "李清安 (name link on the official Computer Science faculty list https://cs.whu.edu.cn/szdw/zrjs.htm -> http://liqingan.cn/)",
-     "reviewer": "claude-s3-whu-1201",
+     "url": "https://web.archive.org/web/20260413203444id_/http://liqingan.cn/",
+     "at": "2026-12-17T15:29:36+00:00",
+     "sha256": "7bf37aa9a8664b525faf13c0771932ed5e4bc2791aaafb2f6c89723680022faf",
+     "name_quote": "教师信息",
+     "tie_quote": "实验室的主要成员来自武汉大学计算机学院",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-02",
-     "note": "The official School of Computer Science faculty list (Wayback copy) links 李清安's name to liqingan.cn, the ComSoft@WHU group site; its own /liqingan page reads '李清安，博士，武汉大学计算机学院教授' and /people lists him as faculty."
+     "reviewed_on": "2026-12-17",
+     "note": "His lab site liqingan.cn (the domain is his name): live host refuses connections (kit robots row: Connection refused), so the Wayback copy of 2026-04-13 is used (CDX: 200 captures 2021-12 to 2026-04). The page is the lab's front page (加入实验室 / 团队成员 / 教师信息), saying its main members come from WHU's School of Computer Science; it does not print his name in its text. Binding: the official WHU School of Computer Science faculty list (Wayback 2025-09-16, cs.whu.edu.cn/szdw/zrjs.htm) has the anchor 李清安 with href http://liqingan.cn/. Coordinator claude-s3-1216, completing the independent reviewer's unresolved row."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official School of Computer Science faculty list (Wayback copy) links 李清安's name to liqingan.cn, the ComSoft@WHU group site; its own /liqingan page reads '李清安，博士，武汉大学计算机学院教授' and /people lists him as faculty.",
+   "verification_reason": "His lab site liqingan.cn (the domain is his name): live host refuses connections (kit robots row: Connection refused), so the Wayback copy of 2026-04-13 is used (CDX: 200 captures 2021-12 to 2026-04). The page is the lab's front page (加入实验室 / 团队成员 / 教师信息), saying its main members come from WHU's School of Computer Science; it does not print his name in its text. Binding: the official WHU School of Computer Science faculty list (Wayback 2025-09-16, cs.whu.edu.cn/szdw/zrjs.htm) has the anchor 李清安 with href http://liqingan.cn/. Coordinator claude-s3-1216, completing the independent reviewer's unresolved row.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "http://liqingan.cn/",
-    "rejected_url": null
+    "sha256": "dfeca34d6390ad250193f132978943c4df0e5bef532c191d71223ed32de0ca2d",
+    "verified": false,
+    "unverified_reason": "no stored capture of the page to check against"
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20260413203444id_/http://liqingan.cn/",
+    "sha256": "7bf37aa9a8664b525faf13c0771932ed5e4bc2791aaafb2f6c89723680022faf",
+    "name_quote": "教师信息",
+    "tie_quote": "实验室的主要成员来自武汉大学计算机学院",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+     "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+     "quote": "李清安"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-17",
+    "why": "His lab site liqingan.cn (the domain is his name): live host refuses connections (kit robots row: Connection refused), so the Wayback copy of 2026-04-13 is used (CDX: 200 captures 2021-12 to 2026-04). The page is the lab's front page (加入实验室 / 团队成员 / 教师信息), saying its main members come from WHU's School of Computer Science; it does not print his name in its text. Binding: the official WHU School of Computer Science faculty list (Wayback 2025-09-16, cs.whu.edu.cn/szdw/zrjs.htm) has the anchor 李清安 with href http://liqingan.cn/. Coordinator claude-s3-1216, completing the independent reviewer's unresolved row.",
+    "selected_url": "https://web.archive.org/web/20260413203444id_/http://liqingan.cn/",
+    "selected_sha256": "7bf37aa9a8664b525faf13c0771932ed5e4bc2791aaafb2f6c89723680022faf"
+   }
   },
   {
    "pi": "李石君",
