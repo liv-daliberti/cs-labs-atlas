@@ -2206,8 +2206,8 @@
   {
    "pi": "Yang Li",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Re-check 2026-12-17: his own site liyangblade.github.io (read live) now presents him as Associate Professor at Great Bay University (since 2025) and mentions CUHK-Shenzhen only as a past adjunct assistant professorship (2020-2025, SSE). Wayback CDX 2016-2026 with a prefix query on liyangblade.github.io found no capture at all, so no copy from his CUHK-Shenzhen years exists. second web search (name + CUHK-Shenzhen / Chinese University of Hong Kong, Shenzhen + lab / group / homepage, github.io / Google Sites, Chinese name) returned only this site, Scholar and the CUHK-SZ pages of other people named Yang Li (myweb.cuhk.edu.cn/yangli5 belongs to the SME/SAI Yang Li, not to him). Per the coordinator ruling a current site at another institution does not count for this school.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:33:11+00:00",
    "checks": [
     {
@@ -2229,29 +2229,53 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://liyangblade.github.io/",
-     "at": "2026-12-17T11:09:25+00:00",
-     "result": "reviewed_site_at_other_institution",
-     "sha256": "8d1f69477f1e2edc7f6c2ad5a9655d7f7e48056bc385e6b98c48e8acdaa6b4ab",
-     "quote": "Since 2025, he has been an Associate Professor with the School of Computing and Information Technology, Great Bay University (GBU), Dongguan, China."
+     "source": "web_search_reviewed",
+     "url": "https://yangli-feasibility.com/home/",
+     "at": "2026-12-17T12:45:00+00:00",
+     "sha256": "aa4117676c709b3f0c27e2044f4e265b4f66721998c3b3bc6dd790539d4bf7d8",
+     "name_quote": "Yang Li's Homepage",
+     "tie_quote": "I'm an associate professor at the School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Replaces the earlier wrong-person row (liyangblade.github.io belongs to a different Yang Li, now at Great Bay University; and myweb.cuhk.edu.cn/yangli5 is the marketing Li YANG of the School of Management and Economics, 'Ph.D. in Marketing, Rice University'). This Yang Li (ORCID 0000-0002-2053-6393: Tsinghua-Berkeley Shenzhen Institute, then School of AI CUHK-Shenzhen 2026) is shown by her official SAI profile https://sai.cuhk.edu.cn/en/teacher/234 (Wayback 2026-04-07, sha 150eb7aa76e9c1a79c3138ae9b6d66f2b76e32e1f0793af1b581ca0550be035d), which lists 'Personal Website https://yangli-feasibility.com/' and states 'Prior to joining CUHK-Shenzhen, she served as faculty at Tsinghua-Berkeley Shenzhen Institute'. The site (live read 2026-12-17) names the School of AI post and the TBSI past."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Re-check 2026-12-17: his own site liyangblade.github.io (read live) now presents him as Associate Professor at Great Bay University (since 2025) and mentions CUHK-Shenzhen only as a past adjunct assistant professorship (2020-2025, SSE). Wayback CDX 2016-2026 with a prefix query on liyangblade.github.io found no capture at all, so no copy from his CUHK-Shenzhen years exists. second web search (name + CUHK-Shenzhen / Chinese University of Hong Kong, Shenzhen + lab / group / homepage, github.io / Google Sites, Chinese name) returned only this site, Scholar and the CUHK-SZ pages of other people named Yang Li (myweb.cuhk.edu.cn/yangli5 belongs to the SME/SAI Yang Li, not to him). Per the coordinator ruling a current site at another institution does not count for this school.",
-   "reason_type": "other_institution",
-   "review_sources": [
+   "url": "https://yangli-feasibility.com/home/",
+   "kind": "pi_homepage",
+   "sha256": "aa4117676c709b3f0c27e2044f4e265b4f66721998c3b3bc6dd790539d4bf7d8",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://liyangblade.github.io/",
-     "sha256": "8d1f69477f1e2edc7f6c2ad5a9655d7f7e48056bc385e6b98c48e8acdaa6b4ab",
-     "quote": "Since 2025, he has been an Associate Professor with the School of Computing and Information Technology, Great Bay University (GBU), Dongguan, China."
+     "source": "web_search_reviewed",
+     "url": "https://yangli-feasibility.com/home/",
+     "at": "2026-12-17T12:45:00+00:00",
+     "sha256": "aa4117676c709b3f0c27e2044f4e265b4f66721998c3b3bc6dd790539d4bf7d8",
+     "name_quote": "Yang Li's Homepage",
+     "tie_quote": "I'm an associate professor at the School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Replaces the earlier wrong-person row (liyangblade.github.io belongs to a different Yang Li, now at Great Bay University; and myweb.cuhk.edu.cn/yangli5 is the marketing Li YANG of the School of Management and Economics, 'Ph.D. in Marketing, Rice University'). This Yang Li (ORCID 0000-0002-2053-6393: Tsinghua-Berkeley Shenzhen Institute, then School of AI CUHK-Shenzhen 2026) is shown by her official SAI profile https://sai.cuhk.edu.cn/en/teacher/234 (Wayback 2026-04-07, sha 150eb7aa76e9c1a79c3138ae9b6d66f2b76e32e1f0793af1b581ca0550be035d), which lists 'Personal Website https://yangli-feasibility.com/' and states 'Prior to joining CUHK-Shenzhen, she served as faculty at Tsinghua-Berkeley Shenzhen Institute'. The site (live read 2026-12-17) names the School of AI post and the TBSI past."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Replaces the earlier wrong-person row (liyangblade.github.io belongs to a different Yang Li, now at Great Bay University; and myweb.cuhk.edu.cn/yangli5 is the marketing Li YANG of the School of Management and Economics, 'Ph.D. in Marketing, Rice University'). This Yang Li (ORCID 0000-0002-2053-6393: Tsinghua-Berkeley Shenzhen Institute, then School of AI CUHK-Shenzhen 2026) is shown by her official SAI profile https://sai.cuhk.edu.cn/en/teacher/234 (Wayback 2026-04-07, sha 150eb7aa76e9c1a79c3138ae9b6d66f2b76e32e1f0793af1b581ca0550be035d), which lists 'Personal Website https://yangli-feasibility.com/' and states 'Prior to joining CUHK-Shenzhen, she served as faculty at Tsinghua-Berkeley Shenzhen Institute'. The site (live read 2026-12-17) names the School of AI post and the TBSI past.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "yang li yang li homepage home research research group teaching miscellaneous yang li we"
   },
   {
    "pi": "Yuhua Jin",
