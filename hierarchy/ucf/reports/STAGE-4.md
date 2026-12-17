@@ -17,3 +17,7 @@ Task UCF-S4ADD-1217, branch agent/ucf-s4add (built from main c169e83b9). UCF has
 
 The catalog's parenthetical dates (e.g. 1/2/2013) are first University employment, not a rank start (stage-3 record), and are not used as period starts.
 Duplicate PI noticed, not fixed: Luigi E. Perotti and Luigi Perotti appear as two PIs.
+
+Gap PIs in the same task:
+- Ben D. Sawyer (gap 2019-2023): closed by a period 2018- from his own CV (updated 12/11/2018, on the UCF IEMS site): 'Assistant Professor ... University of Central Florida (8/2018present)'. The IEMS faculty page capture of 2022-08-14 (fetched through the kit this round) names him Assistant Professor and agrees.
+- Gavriel Salvendy (gap 2022): one ladder round, not closed. Wayback CDX for the page in both URL eras shows captures to 2021-10-05 and from 2023-01-27, none in 2022, and the iems.ucf.edu/faculty/ prefix has no 2022 capture of his page. Logged in `gap_ladder`; not marked searched_no_source because only one ladder round exists in this report (D-0191 needs two). Next try: UCF news and the college directory (cecs.ucf.edu) for 2022.
