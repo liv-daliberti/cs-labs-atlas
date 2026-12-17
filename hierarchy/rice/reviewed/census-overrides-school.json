@@ -459,7 +459,11 @@
     "observed": "2026-02-16",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/rice/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Matthew Knepley": {
   "openalex": [
@@ -489,7 +493,11 @@
     "observed": "2026-02-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/rice/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Moshe Y. Vardi": {
   "openalex": [
@@ -534,7 +542,42 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/rice/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_rice_patricia_delucia",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-08-24",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200812183636id_/https://www.cs.rice.edu/faculty",
+      "sha256": "f5d1bf2e8d776d8a88a8b2d832ec250ea89b9cc6035419fdf17816297bda0260",
+      "quote": "Pat DeLucia, Professor of Psychological Sciences (effective January 1, 2020)",
+      "observed": "2020-08-12",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20230331185454id_/https://profiles.rice.edu/faculty/patricia-delucia",
+      "sha256": "3b77228931ee6f48ebe02133669bcfb737963a484acb3fda22e2d1750836d830",
+      "quote": "Patricia DeLucia Associate Dean for Research, School of Social Sciences Professor of Psychological Sciences Psychological Sciences CONTACT Sewall Hall 492A ",
+      "observed": "2023-03-31",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260824213656id_/https://ga.rice.edu/programs-study/departments-programs/engineering/computer-science/",
+      "sha256": "5084fbb0bc93d9907cdc38864bb955b08e4d0fef5715e10dafb8ca324b40a301",
+      "quote": "Patricia DeLucia [...] Professors, Joint Appointments",
+      "observed": "2026-08-24",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2020-2026: listings, and for the gap years [2023] dated Wayback captures naming the PI with a professor title (hierarchy/rice/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Peter J. Varman": {
   "openalex": [
@@ -609,7 +652,42 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/rice/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_rice_santiago_segarra",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-08-24",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200812183636id_/https://www.cs.rice.edu/faculty",
+      "sha256": "f5d1bf2e8d776d8a88a8b2d832ec250ea89b9cc6035419fdf17816297bda0260",
+      "quote": "Santiago Segarra, Assistant Professor of Electrical and Computer Engineering (effective January 1, 2020)",
+      "observed": "2020-08-12",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20230207180702id_/https://profiles.rice.edu/faculty/santiago-segarra",
+      "sha256": "8480f247ebd7353bda960132dbd9c3d24a2588286dee3274f3bc50368fb476e6",
+      "quote": "Santiago Segarra W. M. Rice Trustee Assistant Professor",
+      "observed": "2023-02-07",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260824213656id_/https://ga.rice.edu/programs-study/departments-programs/engineering/computer-science/",
+      "sha256": "5084fbb0bc93d9907cdc38864bb955b08e4d0fef5715e10dafb8ca324b40a301",
+      "quote": "Santiago Segarra [...] Assistant Professors, Joint Appointments",
+      "observed": "2026-08-24",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2020-2026: listings, and for the gap years [2023] dated Wayback captures naming the PI with a professor title (hierarchy/rice/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Scott Rixner": {
   "openalex": [
