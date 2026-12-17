@@ -324,12 +324,37 @@ def profile_chrome(disc):
     return {u for u, k in n.items() if k >= CHROME_MIN_PIS and k >= 0.5 * max([per_host[h] for h in hosts[u]] or [0])}
 
 
+def website_pi_rows(school):
+    """Use the accepted Stage-3 cohort without rebuilding scientific packages.
+
+    Keep existing package spellings and order when they are census aliases. The
+    gate's native grouping, display names and reviewed exclusions decide who is
+    eligible; a newly accepted person needs a pending website row even when the
+    scientific package has not yet been rebuilt.
+    """
+    with open(P.data('pis.json', school)) as f:
+        previous = json.load(f)
+    if not any(P.data(n, school).exists() for n in ('census-faculty.json', 'census-additions.json')):
+        return previous  # package-only legacy inputs and fixtures
+    from stage_gate import pis_of
+    indexed = {p['pi']: p for p in previous}
+    accepted = {}
+    for person in pis_of(school):
+        names = [person['name'], *(person.get('aliases') or [])]
+        key = next((n for n in names if n in indexed), person['name'])
+        row = dict(indexed.get(key) or {}, pi=key)
+        row['names'] = list(dict.fromkeys([*(row.get('names') or []), *names]))
+        accepted[key] = row
+    order = [p['pi'] for p in previous if p['pi'] in accepted]
+    order.extend(n for n in accepted if n not in indexed)
+    return [accepted[n] for n in dict.fromkeys(order)]
+
+
 def build(school, refresh=False):
     set_tie_policy(school)
     import labpage_audit as _LA
     _LA.set_profile_pages(school)
-    with open(P.data('pis.json', school)) as f:
-        pi_rows = json.load(f)
+    pi_rows = website_pi_rows(school)
     pis = list(dict.fromkeys(p['pi'] for p in pi_rows))
     recs = {}
     audit = P.data('labpage-audit.jsonl.gz', school)
@@ -1351,7 +1376,7 @@ def main():
             previous_path = Path(a.out) if a.out else P.data('lab-websites.json', s)
             if previous_path.exists():
                 previous = json.loads(previous_path.read_text())
-                pis = json.loads(P.data('pis.json', s).read_text())
+                pis = website_pi_rows(s)
                 doc = preserve_reviewed_entries(previous, doc, aliases={p['pi']: p.get('names', []) for p in pis})
         if a.cmd == 'build':
             doc = unit_listing_alias_links(s, doc)

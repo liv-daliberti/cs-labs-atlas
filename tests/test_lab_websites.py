@@ -120,6 +120,71 @@ def test_gate_rejects_an_explicitly_unverified_selected_website():
     assert any('ownership is unverified' in b for b in W.gate({'labs': [row]}, ['Ada Example']))
 
 
+def website_cohort_fixture(tmp_path, monkeypatch, package, census, additions=(), overrides=None):
+    import stage_gate as G
+    files = {'pis.json': package, 'census-faculty.json': {'faculty': census},
+             'census-additions.json': list(additions)}
+    for name, value in files.items():
+        (tmp_path / name).write_text(json.dumps(value))
+    monkeypatch.setattr(W.P, 'data', lambda name, school=None, **kw: tmp_path / name)
+    monkeypatch.setattr(G.CO, 'section', lambda *a, **kw: overrides or {})
+
+
+def test_newly_accepted_pi_is_pending_without_rebuilding_science(tmp_path, monkeypatch):
+    package = [{'pi': 'Ada Example'}]
+    website_cohort_fixture(tmp_path, monkeypatch, package, [{'name': 'Ada Example', 'is_pi': True}],
+                           additions=[{'name': 'New PI', 'is_pi': True}])
+    before = (tmp_path / 'pis.json').read_bytes()
+    doc = W.build('cohort-fixture')
+    assert doc['pi_keys'] == ['Ada Example', 'New PI']
+    assert all(r['coverage'] == 'pending' and r['evidence_gaps'] == ['audit_record_missing'] for r in doc['labs'])
+    assert (tmp_path / 'pis.json').read_bytes() == before
+
+
+def test_website_cohort_uses_native_groups_and_keeps_package_alias(tmp_path, monkeypatch):
+    pid = ['https://dblp.org/pid/c/LeizhenCai']
+    census = [{'name': 'CAI Leizhen', 'is_pi': True, 'dblp': pid},
+              {'name': 'Leizhen Cai', 'is_pi': True, 'dblp': pid}]
+    website_cohort_fixture(tmp_path, monkeypatch, [{'pi': 'Leizhen Cai'}], census)
+    with gzip.open(tmp_path / 'labpage-audit.jsonl.gz', 'wt') as f:
+        rec = record()
+        rec['pi'] = 'CAI Leizhen'
+        f.write(json.dumps(rec) + '\n')
+    doc = W.build('cohort-fixture')
+    assert doc['pi_keys'] == ['Leizhen Cai']
+    assert doc['labs'][0] == W.entry(dict(record(), pi='Leizhen Cai'))
+
+
+def test_website_cohort_respects_display_names_and_reviewed_exclusions(tmp_path, monkeypatch):
+    census = [{'name': 'Original Name', 'is_pi': True}, {'name': 'Excluded PI', 'is_pi': True}]
+    website_cohort_fixture(tmp_path, monkeypatch, [{'pi': 'Shown Name'}, {'pi': 'Excluded PI'}], census,
+                           overrides={'Original Name': {'display_name': 'Shown Name'},
+                                      'Excluded PI': {'exclude': True}})
+    with gzip.open(tmp_path / 'labpage-audit.jsonl.gz', 'wt') as f:
+        rec = record()
+        rec['pi'] = 'Original Name'
+        f.write(json.dumps(rec) + '\n')
+    doc = W.build('cohort-fixture')
+    assert doc['pi_keys'] == ['Shown Name']
+    assert doc['labs'][0] == W.entry(dict(record(), pi='Shown Name'))
+
+
+def test_unchanged_website_cohort_preserves_package_order_and_old_outcomes(tmp_path, monkeypatch):
+    package = [{'pi': 'Second PI'}, {'pi': 'Ada Example'}]
+    census = [{'name': 'Ada Example', 'is_pi': True}, {'name': 'Second PI', 'is_pi': True}]
+    website_cohort_fixture(tmp_path, monkeypatch, package, census)
+    with gzip.open(tmp_path / 'labpage-audit.jsonl.gz', 'wt') as f:
+        f.write(json.dumps(record()) + '\n')
+    doc = W.build('cohort-fixture')
+    assert [r['pi'] for r in doc['labs']] == ['Second PI', 'Ada Example']
+    assert doc['labs'][1] == W.entry(record())
+
+
+def test_empty_accepted_cohort_does_not_restore_old_package_pis(tmp_path, monkeypatch):
+    website_cohort_fixture(tmp_path, monkeypatch, [{'pi': 'Old PI'}], [])
+    assert W.build('cohort-fixture')['labs'] == []
+
+
 def test_research_group_detail_is_a_lab_site_but_group_index_is_not():
     assert W.site_kind('https://institute.example/en/research/groups/ada') == 'lab_site'
     assert W.site_kind('https://institute.example/en/research/groups/') == 'pi_homepage'
