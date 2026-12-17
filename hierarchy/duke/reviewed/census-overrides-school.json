@@ -5986,6 +5986,31 @@
   ]
  },
  "Hilmar Lapp": {
-  "why_no_period": "s4add 2026-12-17: the census admitted him on a non-faculty post ('Director of Informatics', Center for Genomic and Computational Biology; rank 'other'). His own stored ORCID employment row (row 3) names that Duke post 2014-2025 and no professor-grade rank at Duke; D-0196 excludes research/staff posts and D-0198 covers only census rank research or teaching. No dated faculty-rank source exists, so no period is written; owner question whether D-0198 should extend to rank 'other' admitted posts (recommended: yes, period 2014-2025 from the ORCID row)."
+  "periods": [
+   {
+    "id": "override_period_s4_duke_hilmar_lapp",
+    "start": "2014",
+    "end": "2025",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-9107-0714/affiliationGroups.json",
+      "sha256": "07d3d0f8770ee8b8b3a99c837af5e7c7cfa63b5e69571fc0d3b5f87688c19458",
+      "quote": "Director of Informatics",
+      "quotes": [
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Director of Informatics\"",
+       "\"startDate\":{\"errors\":[],\"month\":\"06\",\"day\":\"01\",\"year\":\"2014\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"30\",\"year\":\"2025\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "observed": "2026-12-15T18:14:02",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/3/defaultAffiliation"
+     }
+    ],
+    "note": "D-0198/D-0200(1): period over the post stage 3 admitted (Director of Informatics, Duke Center for Genomic and Computational Biology), from the PI's own ORCID employment row read from the stored copy (D-0195; orcid.org not contacted): start 2014-06, end 2025-09 (dated end on the same record, D-0148).",
+    "reviewed": "s4_coordinator_20261217"
+   }
+  ]
  }
 }
