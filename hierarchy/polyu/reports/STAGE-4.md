@@ -24,3 +24,7 @@ No end: no retirement or departure statement was found (D-0148).
 - No rung-1 (explicit appointment statement) source was used: PolyU Scholars Hub (research.polyu.edu.hk) answers robots with 403 and is not read.
 - Not searched: Wayback lists before 2022 for ABCT, LSGI (earliest captures 2022-01), SFT (2022-08), HTI, AP, RS and the other
   departments; earlier PAIR annual reports are not archived (CDX shows only the 2023 and 2024 reports and the 2021/22 cover).
+
+## Searched-no-source sweep (claude-polyu-sns-1217, 2026-12-17, D-0191)
+
+RAYNAL Michel 2020: no earlier ladder round existed, so it is not markable. One round done: the four stored 2020 COMP staff lists omit him (he is listed 2017-2019 and from 2021), and the profile and index CDX have no 2020 copy. Left open with its log; a second round (annual report, news) would allow marking.
