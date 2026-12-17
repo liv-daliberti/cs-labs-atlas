@@ -220,7 +220,7 @@
    "pi": "Göran Andersson",
    "status": "found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-s3-1216-ownership-ethz, 2026-12-17): Emeritus; the Power Systems Laboratory he formerly headed is now led by Gabriela Hug and its pages list him only as 'Prof. em.'; the only pages found are shared institute/lab pages, not his own site.",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Emeritus; the Power Systems Laboratory he formerly headed (psl.ee.ethz.ch, eeh.ee.ethz.ch) is led by Gabriela Hug and lists him as 'Prof. em.'; shared lab site, not his own. No personal site found.",
    "audited_at": "2026-11-25T03:05:05+00:00",
    "checks": [
     {
@@ -288,16 +288,8 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://eeh.ee.ethz.ch/the-institute.html",
-     "at": "2026-12-17T15:51:12+00:00",
-     "result": "reviewed_emeritus_or_admin_no_lab",
-     "sha256": "979fc871bb863f16e5e5e6d47db0cd07b911c98f576485e98308b8c8b35e73f8",
-     "quote": "Prof. em. Dr. Göran Andersson"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20170118130140id_/http://www.eeh.ee.ethz.ch:80/en/power/power-systems-laboratory.html",
-     "at": "2026-12-17T15:51:12+00:00",
+     "url": "https://web.archive.org/web/20170118130140id_/http://www.eeh.ee.ethz.ch/en/power/power-systems-laboratory.html",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "229a050833ed5ddd16d863ef7d3f41d314eee11d878e995f7e0b65fd03a792bb",
      "quote": "Prof. em. Dr. Göran Andersson"
@@ -317,20 +309,23 @@
    "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "rejected_url": "http://www.eeh.ee.ethz.ch/en/power/power-systems-laboratory.html",
-   "rejected_reason": "Emeritus; the Power Systems Laboratory he formerly headed is now led by Gabriela Hug and its pages list him only as 'Prof. em.'; the only pages found are shared institute/lab pages, not his own site.",
+   "rejected_reason": "Emeritus; the Power Systems Laboratory he formerly headed (psl.ee.ethz.ch, eeh.ee.ethz.ch) is led by Gabriela Hug and lists him as 'Prof. em.'; shared lab site, not his own. No personal site found.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
-     "url": "https://eeh.ee.ethz.ch/the-institute.html",
-     "sha256": "979fc871bb863f16e5e5e6d47db0cd07b911c98f576485e98308b8c8b35e73f8",
-     "quote": "Prof. em. Dr. Göran Andersson"
-    },
-    {
-     "url": "https://web.archive.org/web/20170118130140id_/http://www.eeh.ee.ethz.ch:80/en/power/power-systems-laboratory.html",
+     "url": "https://web.archive.org/web/20170118130140id_/http://www.eeh.ee.ethz.ch/en/power/power-systems-laboratory.html",
      "sha256": "229a050833ed5ddd16d863ef7d3f41d314eee11d878e995f7e0b65fd03a792bb",
      "quote": "Prof. em. Dr. Göran Andersson"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "emeritus_or_admin_no_lab",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Luca Benini",
@@ -5483,7 +5478,7 @@
    "pi": "Thomas Holenstein",
    "status": "none_found",
    "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-ethz-1124 (worker hand record; subject to the independent website audit), 2026-11-25): ETH professor roughly 2010-2016 then Google; no ETH-era group or personal site is captured. CDX: www.inf.ethz.ch/personal/thomahol/ has only 3 captures, all 2004 (his PhD-student years, before the professorship, so not accepted); people.inf.ethz.ch/thomahol/ 0; crypto.ethz.ch/people/holenstein 0; inf.ethz.ch/people/person-detail.thomas-holenstein.html 0 and person-detail.holenstein.html only a 2026 capture (post-ETH); www.inf.ethz.ch/personal/thomas.holenstein/ 0; ti.inf.ethz.ch and crypto.ethz.ch roots exist but are other groups' sites (Widmayer/Maurer) and were not examined as his. WebSearch found no homepage. (all checks via Wayback CDX/fetch 2026-11-25)",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): ETH professor c.2010-2016, then Google. The D-INFK faculty list of 2014 names him but gives only a 'More details' card; no own or group site is linked. Earlier CDX look-ups (2025-11-25): www.inf.ethz.ch/personal/thomahol/ only 2004 captures (pre-professorship), people.inf.ethz.ch/thomahol/ none; the current ETH card shows 'Person not found'. Web search found no homepage. Not re-checked by me beyond the 2014 list and the stored card.",
    "audited_at": "2026-11-25T03:59:49+00:00",
    "checks": [
     {
@@ -5559,19 +5554,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/cdx/search/cdx?url=www.inf.ethz.ch/personal/thomahol/",
-     "at": "2026-11-25T00:00:00+00:00",
+     "url": "https://web.archive.org/web/20141123223543id_/https://www.inf.ethz.ch/people/faculty.html",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_pi_left_school_site_moved",
-     "sha256": null,
-     "quote": null
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://www.inf.ethz.ch/people/person-detail.holenstein.html",
-     "at": "2026-11-25T00:00:00+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": null,
-     "quote": null
+     "sha256": "87f4ff808a207cfd955374794495035cb818c25a87a0b500b5905b8748da85b1",
+     "quote": "Holenstein, Thomas , Prof. Dr. CAB G 32.1"
     }
    ],
    "places_checked": [
@@ -5591,11 +5578,22 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "other_institution",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "ETH professor roughly 2010-2016 then Google; no ETH-era group or personal site is captured. CDX: www.inf.ethz.ch/personal/thomahol/ has only 3 captures, all 2004 (his PhD-student years, before the professorship, so not accepted); people.inf.ethz.ch/thomahol/ 0; crypto.ethz.ch/people/holenstein 0; inf.ethz.ch/people/person-detail.thomas-holenstein.html 0 and person-detail.holenstein.html only a 2026 capture (post-ETH); www.inf.ethz.ch/personal/thomas.holenstein/ 0; ti.inf.ethz.ch and crypto.ethz.ch roots exist but are other groups' sites (Widmayer/Maurer) and were not examined as his. WebSearch found no homepage. (all checks via Wayback CDX/fetch 2026-11-25)",
+   "rejected_reason": "ETH professor c.2010-2016, then Google. The D-INFK faculty list of 2014 names him but gives only a 'More details' card; no own or group site is linked. Earlier CDX look-ups (2025-11-25): www.inf.ethz.ch/personal/thomahol/ only 2004 captures (pre-professorship), people.inf.ethz.ch/thomahol/ none; the current ETH card shows 'Person not found'. Web search found no homepage. Not re-checked by me beyond the 2014 list and the stored card.",
    "review_sources": [
-    "https://web.archive.org/cdx/search/cdx?url=www.inf.ethz.ch/personal/thomahol/",
-    "https://www.inf.ethz.ch/people/person-detail.holenstein.html"
-   ]
+    {
+     "url": "https://web.archive.org/web/20141123223543id_/https://www.inf.ethz.ch/people/faculty.html",
+     "sha256": "87f4ff808a207cfd955374794495035cb818c25a87a0b500b5905b8748da85b1",
+     "quote": "Holenstein, Thomas , Prof. Dr. CAB G 32.1"
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Juraj Hromkovic",
@@ -5771,7 +5769,7 @@
    "pi": "Donald Kossmann",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1216-ownership-ethz, 2026-12-17): Only an archived ETH Systems Group people entry found; he is now at Microsoft Research.",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Only an archived D-INFK Systems Group people card (2013) names him; systems.ethz.ch is the shared Systems Group site (several professors), not his own; he left for Microsoft Research. Live systems.ethz.ch today shows only group news. No own site found.",
    "audited_at": "2026-11-25T02:56:16+00:00",
    "checks": [
     {
@@ -5859,7 +5857,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20130116171919id_/http://www.systems.ethz.ch:80/people/donald-kossmann",
-     "at": "2026-12-17T15:51:12+00:00",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "377f7f62e2ab1293c457c2b004c6887bb37186c5c347903b48f1b172e4da135a",
      "quote": "Prof. Dr. Donald Kossmann"
@@ -5881,14 +5879,22 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Only an archived ETH Systems Group people entry found; he is now at Microsoft Research.",
+   "rejected_reason": "Only an archived D-INFK Systems Group people card (2013) names him; systems.ethz.ch is the shared Systems Group site (several professors), not his own; he left for Microsoft Research. Live systems.ethz.ch today shows only group news. No own site found.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20130116171919id_/http://www.systems.ethz.ch:80/people/donald-kossmann",
      "sha256": "377f7f62e2ab1293c457c2b004c6887bb37186c5c347903b48f1b172e4da135a",
      "quote": "Prof. Dr. Donald Kossmann"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Andreas Krause",
@@ -6369,8 +6375,8 @@
   {
    "pi": "Peter Müller",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://inf.ethz.ch/people/faculty/faculty.html: ok; department_listing https://inf.ethz.ch/people/faculty.html: ok; school_profile https://inf.ethz.ch/people/person-detail.mueller.html: ok; dblp_person_url https://dblp.org/pid/m/PMuller1: listed; 3 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T02:52:18+00:00",
    "checks": [
     {
@@ -6437,6 +6443,18 @@
      "via": "orcid_researcher_url",
      "sha256": "c27f145adfb370edc0f54ceb97a1503da4f21d868ae5cd4d66d491750f193af8",
      "final_url": "https://www.pm.inf.ethz.ch/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.pm.inf.ethz.ch/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "033699e5d8280c4ef256c224e89a3dd6c61a12bb0a822039d293f5fac1246272",
+     "name_quote": "Programming Methodology Group : Overview and News",
+     "tie_quote": "ETH Zurich D-INFK",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Group home https://www.pm.inf.ethz.ch/ (pm.inf.ethz.ch without www is refused by the kit; www answers). Home text names only the group; the group's own About page (sha in binding_source) says it is led by Prof. Peter Müller. Not an ETH profile card; it is the group's own page, so binding_source here is the group's page, not a school directory."
     }
    ],
    "places_checked": [
@@ -6449,11 +6467,59 @@
    "checked_at": "2026-11-25T02:52:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.pm.inf.ethz.ch/",
+   "sha256": "033699e5d8280c4ef256c224e89a3dd6c61a12bb0a822039d293f5fac1246272",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.pm.inf.ethz.ch/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "033699e5d8280c4ef256c224e89a3dd6c61a12bb0a822039d293f5fac1246272",
+     "name_quote": "Programming Methodology Group : Overview and News",
+     "tie_quote": "ETH Zurich D-INFK",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Group home https://www.pm.inf.ethz.ch/ (pm.inf.ethz.ch without www is refused by the kit; www answers). Home text names only the group; the group's own About page (sha in binding_source) says it is led by Prof. Peter Müller. Not an ETH profile card; it is the group's own page, so binding_source here is the group's page, not a school directory."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Group home https://www.pm.inf.ethz.ch/ (pm.inf.ethz.ch without www is refused by the kit; www answers). Home text names only the group; the group's own About page (sha in binding_source) says it is led by Prof. Peter Müller. Not an ETH profile card; it is the group's own page, so binding_source here is the group's page, not a school directory.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.pm.inf.ethz.ch/",
+    "sha256": "033699e5d8280c4ef256c224e89a3dd6c61a12bb0a822039d293f5fac1246272",
+    "name_quote": "Programming Methodology Group : Overview and News",
+    "tie_quote": "ETH Zurich D-INFK",
+    "binding_source": {
+     "url": "https://www.pm.inf.ethz.ch/about-us.html",
+     "sha256": "69a0e56f1136862eedb5f859c9a44ca158baf54e06ca1965d8ca05acf867a68a",
+     "quote": "The Programming Methodology group is led by Prof. Peter Müller"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "Group home https://www.pm.inf.ethz.ch/ (pm.inf.ethz.ch without www is refused by the kit; www answers). Home text names only the group; the group's own About page (sha in binding_source) says it is led by Prof. Peter Müller. Not an ETH profile card; it is the group's own page, so binding_source here is the group's page, not a school directory.",
+    "selected_url": "https://www.pm.inf.ethz.ch/",
+    "selected_sha256": "033699e5d8280c4ef256c224e89a3dd6c61a12bb0a822039d293f5fac1246272"
+   }
   },
   {
    "pi": "Moira Norrie",
@@ -7341,7 +7407,7 @@
    "pi": "Angelika Steger",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-ethz-unresolved, 2026-12-17): Her group site as.inf.ethz.ch (Combinatorial Structures and Algorithms) exists and is linked from the official D-INFK Theory & Algorithms research page, but the kit refuses the host: live fetch of https://as.inf.ethz.ch/people/index.html and of /robots.txt both answer \"not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked\", and the Wayback step answers \"the site bars us in its robots.txt, so archived copies are not used either\". No stored copy of the recorded sha 4a6f6d77... is readable as a page naming her. The older address www.ti.inf.ethz.ch/as/people/steger/ (Wayback 2025-06-09) is a \"page does not exist\" shell.",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Her group site as.inf.ethz.ch (Combinatorial Structures and Algorithms) is the known candidate; live fetch of https://as.inf.ethz.ch/ 2026-12-17 -> The kit refuses the host now (live fetch answers 'not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'); not worked around. No stored readable page of it. Official D-INFK Theory & Algorithms research page (Wayback 2021-10-19) lists her with a Website column but the link target is not readable here.",
    "audited_at": "2026-11-25T02:33:16+00:00",
    "checks": [
     {
@@ -7389,7 +7455,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20211019012926id_/https://inf.ethz.ch/research/theory-algorithms.html",
-     "at": "2026-12-17T17:49:43+00:00",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_host_access_blocked",
      "sha256": "e0896344abe252ae99c931afec8f523e990f20575d278a5b7aa86c49193158d6",
      "quote": "Angelika Steger Professor Website algorithms, combinatorics"
@@ -7405,16 +7471,24 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Her group site as.inf.ethz.ch (Combinatorial Structures and Algorithms) exists and is linked from the official D-INFK Theory & Algorithms research page, but the kit refuses the host: live fetch of https://as.inf.ethz.ch/people/index.html and of /robots.txt both answer \"not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked\", and the Wayback step answers \"the site bars us in its robots.txt, so archived copies are not used either\". No stored copy of the recorded sha 4a6f6d77... is readable as a page naming her. The older address www.ti.inf.ethz.ch/as/people/steger/ (Wayback 2025-06-09) is a \"page does not exist\" shell.",
+   "rejected_reason": "Her group site as.inf.ethz.ch (Combinatorial Structures and Algorithms) is the known candidate; live fetch of https://as.inf.ethz.ch/ 2026-12-17 -> The kit refuses the host now (live fetch answers 'not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'); not worked around. No stored readable page of it. Official D-INFK Theory & Algorithms research page (Wayback 2021-10-19) lists her with a Website column but the link target is not readable here.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20211019012926id_/https://inf.ethz.ch/research/theory-algorithms.html",
      "sha256": "e0896344abe252ae99c931afec8f523e990f20575d278a5b7aa86c49193158d6",
      "quote": "Angelika Steger Professor Website algorithms, combinatorics"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Martin Vechev",
@@ -7963,8 +8037,8 @@
   {
    "pi": "Maryam Kamgarpour",
    "status": "found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-ethz-1124 (worker hand record; subject to the independent website audit), 2026-11-25): Checked CDX/availability via web.archive.org (1 req/3 s): control.ee.ethz.ch/~mkamgar* (prefix) no captures; control.ee.ethz.ch/people/kamgarpour* none; ethz.ch domain-wide CDX filtered on 'Kamgarpour' empty. Only ETH-era trace is the institute profile control.ee.ethz.ch/people/profile.maryam-kamgarpour.html (capture 20200813003939, 'Alumni (since 2017)', address only, no group/research/members text), which is not a lab or personal site.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T02:56:00+00:00",
    "checks": [
     {
@@ -8034,6 +8108,18 @@
      "result": "reviewed_site_at_other_institution",
      "sha256": null,
      "quote": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.epfl.ch/labs/sycamore/professor-maryam-kamgarpour/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "909f651082bf70373fb7173218e95ee6975c424d98de0edbd855a79dc5659d95",
+     "name_quote": "Maryam Kamgarpour is an associate professor in the School of Engineering",
+     "tie_quote": "she served as a faculty at the University of British Columbia and at ETH Zürich",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Page of her own SYCAMORE lab site at EPFL (lab home https://www.epfl.ch/labs/sycamore/, which names her only in the staff list). The ETH tie sits on this biography page; owner may prefer the lab home as the stored url. ETH-era sites: control.ee.ethz.ch is Lygeros's Automatic Control Lab, not hers."
     }
    ],
    "places_checked": [
@@ -8045,14 +8131,56 @@
    "checked_at": "2026-11-25T02:56:00+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "rejected_url": "http://control.ee.ethz.ch/",
-   "rejected_reason": "Checked CDX/availability via web.archive.org (1 req/3 s): control.ee.ethz.ch/~mkamgar* (prefix) no captures; control.ee.ethz.ch/people/kamgarpour* none; ethz.ch domain-wide CDX filtered on 'Kamgarpour' empty. Only ETH-era trace is the institute profile control.ee.ethz.ch/people/profile.maryam-kamgarpour.html (capture 20200813003939, 'Alumni (since 2017)', address only, no group/research/members text), which is not a lab or personal site.",
-   "reason_type": "other_institution",
    "review_sources": [
     "https://web.archive.org/web/20200813003939id_/https://control.ee.ethz.ch/people/profile.maryam-kamgarpour.html"
-   ]
+   ],
+   "url": "https://www.epfl.ch/labs/sycamore/professor-maryam-kamgarpour/",
+   "sha256": "909f651082bf70373fb7173218e95ee6975c424d98de0edbd855a79dc5659d95",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.epfl.ch/labs/sycamore/professor-maryam-kamgarpour/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "909f651082bf70373fb7173218e95ee6975c424d98de0edbd855a79dc5659d95",
+     "name_quote": "Maryam Kamgarpour is an associate professor in the School of Engineering",
+     "tie_quote": "she served as a faculty at the University of British Columbia and at ETH Zürich",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Page of her own SYCAMORE lab site at EPFL (lab home https://www.epfl.ch/labs/sycamore/, which names her only in the staff list). The ETH tie sits on this biography page; owner may prefer the lab home as the stored url. ETH-era sites: control.ee.ethz.ch is Lygeros's Automatic Control Lab, not hers."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_at_other_institution",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Page of her own SYCAMORE lab site at EPFL (lab home https://www.epfl.ch/labs/sycamore/, which names her only in the staff list). The ETH tie sits on this biography page; owner may prefer the lab home as the stored url. ETH-era sites: control.ee.ethz.ch is Lygeros's Automatic Control Lab, not hers.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.epfl.ch/labs/sycamore/professor-maryam-kamgarpour/",
+    "sha256": "909f651082bf70373fb7173218e95ee6975c424d98de0edbd855a79dc5659d95",
+    "name_quote": "Maryam Kamgarpour is an associate professor in the School of Engineering",
+    "tie_quote": "she served as a faculty at the University of British Columbia and at ETH Zürich"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "Page of her own SYCAMORE lab site at EPFL (lab home https://www.epfl.ch/labs/sycamore/, which names her only in the staff list). The ETH tie sits on this biography page; owner may prefer the lab home as the stored url. ETH-era sites: control.ee.ethz.ch is Lygeros's Automatic Control Lab, not hers.",
+    "selected_url": "https://www.epfl.ch/labs/sycamore/professor-maryam-kamgarpour/",
+    "selected_sha256": "909f651082bf70373fb7173218e95ee6975c424d98de0edbd855a79dc5659d95"
+   }
   },
   {
    "pi": "Ender Konukoglu",
@@ -8841,8 +8969,8 @@
   {
    "pi": "Mohsen Ghaffari",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-ethz-1124 (worker hand record; subject to the independent website audit), 2026-11-25): On ETH CS faculty 2016-2022; no ETH-era site captured. CDX 0 captures for people.inf.ethz.ch/ghaffarm/, /ghaffari/, /ghaffari/index.html, prefix people.inf.ethz.ch/ghaff*, www.inf.ethz.ch/personal/ghaff*, www.inf.ethz.ch/personal/ghaffarm/, disco.ethz.ch/members/mohsen (with/without www, trailing slash), www.ghaffari.inf.ethz.ch. inf.ethz.ch/people/person-detail.ghaffari.html has one capture (2024-05-10), after his departure, whose fetched body does not name him. Only site is people.csail.mit.edu/ghaffari/ (MIT). (all checks via Wayback CDX/fetch 2026-11-25)",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T02:56:33+00:00",
    "checks": [
     {
@@ -8950,6 +9078,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": null,
      "quote": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.csail.mit.edu/ghaffari/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "42ca99b705e4fc9b15f32a9a2450c4470d269c9508ec825afd13fae86a977bd3",
+     "name_quote": "Mohsen Ghaffari I am an Associate Professor",
+     "tie_quote": "on the CS faculty of ETH Zurich 2016–2022",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own MIT site; names ETH Zurich faculty 2016-2022 and his ETH students/teaching. Prior 'no site' reason was wrong."
     }
    ],
    "places_checked": [
@@ -8966,15 +9106,57 @@
    "checked_at": "2026-11-25T02:56:33+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_url": "https://www.eecs.mit.edu/people/mohsen-ghaffari/",
-   "rejected_reason": "On ETH CS faculty 2016-2022; no ETH-era site captured. CDX 0 captures for people.inf.ethz.ch/ghaffarm/, /ghaffari/, /ghaffari/index.html, prefix people.inf.ethz.ch/ghaff*, www.inf.ethz.ch/personal/ghaff*, www.inf.ethz.ch/personal/ghaffarm/, disco.ethz.ch/members/mohsen (with/without www, trailing slash), www.ghaffari.inf.ethz.ch. inf.ethz.ch/people/person-detail.ghaffari.html has one capture (2024-05-10), after his departure, whose fetched body does not name him. Only site is people.csail.mit.edu/ghaffari/ (MIT). (all checks via Wayback CDX/fetch 2026-11-25)",
    "review_sources": [
     "https://people.csail.mit.edu/ghaffari/"
-   ]
+   ],
+   "url": "https://people.csail.mit.edu/ghaffari/",
+   "sha256": "42ca99b705e4fc9b15f32a9a2450c4470d269c9508ec825afd13fae86a977bd3",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.csail.mit.edu/ghaffari/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "42ca99b705e4fc9b15f32a9a2450c4470d269c9508ec825afd13fae86a977bd3",
+     "name_quote": "Mohsen Ghaffari I am an Associate Professor",
+     "tie_quote": "on the CS faculty of ETH Zurich 2016–2022",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own MIT site; names ETH Zurich faculty 2016-2022 and his ETH students/teaching. Prior 'no site' reason was wrong."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own MIT site; names ETH Zurich faculty 2016-2022 and his ETH students/teaching. Prior 'no site' reason was wrong.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://people.csail.mit.edu/ghaffari/",
+    "sha256": "42ca99b705e4fc9b15f32a9a2450c4470d269c9508ec825afd13fae86a977bd3",
+    "name_quote": "Mohsen Ghaffari I am an Associate Professor",
+    "tie_quote": "on the CS faculty of ETH Zurich 2016–2022"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "His own MIT site; names ETH Zurich faculty 2016-2022 and his ETH students/teaching. Prior 'no site' reason was wrong.",
+    "selected_url": "https://people.csail.mit.edu/ghaffari/",
+    "selected_sha256": "42ca99b705e4fc9b15f32a9a2450c4470d269c9508ec825afd13fae86a977bd3"
+   }
   },
   {
    "pi": "Christian Holz",
@@ -9848,8 +10030,8 @@
   {
    "pi": "Jürg Leuthold",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ee.ethz.ch/de/departement/professoren.html: ok_wayback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T18:13:34+00:00",
    "checks": [
     {
@@ -9879,6 +10061,18 @@
      "url": null,
      "at": "2026-12-17T18:13:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ief.ee.ethz.ch/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "3f98678b1de6dca28522cd6d4ff42784f9e129dc7f9826163db3e3ba34b6a664",
+     "name_quote": "Prof. Dr. Juerg Leuthold Institute Chair",
+     "tie_quote": "ETH Zurich Gloriastrasse 35",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Institute of Electromagnetic Fields site; page spells him 'Juerg'. The D-ITET professors list (2021 capture) pairs him with 'Institut für elektromagnetische Felder', anchor text of the link to http://www.ief.ee.ethz.ch/ (now ief.ee.ethz.ch)."
     }
    ],
    "places_checked": [
@@ -9887,11 +10081,59 @@
    "checked_at": "2026-12-17T18:13:31+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ief.ee.ethz.ch/",
+   "sha256": "3f98678b1de6dca28522cd6d4ff42784f9e129dc7f9826163db3e3ba34b6a664",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ief.ee.ethz.ch/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "3f98678b1de6dca28522cd6d4ff42784f9e129dc7f9826163db3e3ba34b6a664",
+     "name_quote": "Prof. Dr. Juerg Leuthold Institute Chair",
+     "tie_quote": "ETH Zurich Gloriastrasse 35",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Institute of Electromagnetic Fields site; page spells him 'Juerg'. The D-ITET professors list (2021 capture) pairs him with 'Institut für elektromagnetische Felder', anchor text of the link to http://www.ief.ee.ethz.ch/ (now ief.ee.ethz.ch)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Institute of Electromagnetic Fields site; page spells him 'Juerg'. The D-ITET professors list (2021 capture) pairs him with 'Institut für elektromagnetische Felder', anchor text of the link to http://www.ief.ee.ethz.ch/ (now ief.ee.ethz.ch).",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://ief.ee.ethz.ch/",
+    "sha256": "3f98678b1de6dca28522cd6d4ff42784f9e129dc7f9826163db3e3ba34b6a664",
+    "name_quote": "Prof. Dr. Juerg Leuthold Institute Chair",
+    "tie_quote": "ETH Zurich Gloriastrasse 35",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20210516173856id_/https://ee.ethz.ch/de/departement/professoren.html",
+     "sha256": "d803afbf1db5c70a9aeb38a38fc26ff066ec1ad214f4ea7a2d8c18eb4779a13b",
+     "quote": "Prof. Jürg Leuthold Optische-, THz- und Milimeterwellenkommunikation"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "Institute of Electromagnetic Fields site; page spells him 'Juerg'. The D-ITET professors list (2021 capture) pairs him with 'Institut für elektromagnetische Felder', anchor text of the link to http://www.ief.ee.ethz.ch/ (now ief.ee.ethz.ch).",
+    "selected_url": "https://ief.ee.ethz.ch/",
+    "selected_sha256": "3f98678b1de6dca28522cd6d4ff42784f9e129dc7f9826163db3e3ba34b6a664"
+   }
   },
   {
    "pi": "Kaveh Razavi",
@@ -10288,8 +10530,8 @@
   {
    "pi": "Fisher Yu",
    "status": "found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-ethz-1124 (worker hand record; subject to the independent website audit), 2026-11-25): His group site (Visual Intelligence and Systems; vis.ee.ethz.ch, yf.io) could not be fetched: connection timeout on port 443 from both the login node and a Slurm compute node (2026-11-25), so no group page could be read or quoted. vision.ee.ethz.ch (CVL) lists only Ender Konukoglu as professor in its rendered People page, not Fisher Yu; trace.ethz.ch is the unrelated AVI group (Sakaridis). The only readable ETH page naming him is the 2020 D-ITET news item (CVL affiliation), which is not a group page. Retry vis.ee.ethz.ch from another network or keep the news-page row.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Group site (Visual Intelligence and Systems) and personal site are the candidates; live fetch 2026-12-17 of https://vis.ee.ethz.ch/, https://www.vis.ee.ethz.ch/, https://vis.xyz/ and https://www.yf.io/ -> The kit refuses the host now (live fetch answers 'not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'); not worked around. The ETH CVL card vision.ee.ethz.ch/people-details.fisher-yu.html has no group link; vision.ee.ethz.ch is the shared CVL site. Web search found the profile card and yf.io link only.",
    "audited_at": "2026-11-25T02:52:23+00:00",
    "checks": [
     {
@@ -10358,35 +10600,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://vis.ee.ethz.ch/",
-     "at": "2026-11-25T00:00:00+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": null,
-     "quote": null
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://yf.io/",
-     "at": "2026-11-25T00:00:00+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": null,
-     "quote": null
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://vision.ee.ethz.ch/people.html",
-     "at": "2026-11-25T00:00:00+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": null,
-     "quote": null
-    },
-    {
-     "source": "reviewed_absence_source",
      "url": "https://ee.ethz.ch/news-and-events/d-itet-news-channel/2020/12/welcome-to-d-itet-prof-fisher-yu.html",
-     "at": "2026-11-25T00:00:00+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": null,
-     "quote": null
+     "at": "2026-12-17T19:23:17+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "ff861c50e25d47660856386a0518e8501fd618a2a6129dbf17fbc40c4eaece4e",
+     "quote": "has joined our Department as of December 2020 as Tenure Track Assistant"
     }
    ],
    "places_checked": [
@@ -10402,14 +10620,23 @@
    "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "rejected_url": "https://vision.ee.ethz.ch/",
-   "rejected_reason": "His group site (Visual Intelligence and Systems; vis.ee.ethz.ch, yf.io) could not be fetched: connection timeout on port 443 from both the login node and a Slurm compute node (2026-11-25), so no group page could be read or quoted. vision.ee.ethz.ch (CVL) lists only Ender Konukoglu as professor in its rendered People page, not Fisher Yu; trace.ethz.ch is the unrelated AVI group (Sakaridis). The only readable ETH page naming him is the 2020 D-ITET news item (CVL affiliation), which is not a group page. Retry vis.ee.ethz.ch from another network or keep the news-page row.",
+   "rejected_reason": "Group site (Visual Intelligence and Systems) and personal site are the candidates; live fetch 2026-12-17 of https://vis.ee.ethz.ch/, https://www.vis.ee.ethz.ch/, https://vis.xyz/ and https://www.yf.io/ -> The kit refuses the host now (live fetch answers 'not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'); not worked around. The ETH CVL card vision.ee.ethz.ch/people-details.fisher-yu.html has no group link; vision.ee.ethz.ch is the shared CVL site. Web search found the profile card and yf.io link only.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
-    "https://vis.ee.ethz.ch/",
-    "https://yf.io/",
-    "https://vision.ee.ethz.ch/people.html",
-    "https://ee.ethz.ch/news-and-events/d-itet-news-channel/2020/12/welcome-to-d-itet-prof-fisher-yu.html"
-   ]
+    {
+     "url": "https://ee.ethz.ch/news-and-events/d-itet-news-channel/2020/12/welcome-to-d-itet-prof-fisher-yu.html",
+     "sha256": "ff861c50e25d47660856386a0518e8501fd618a2a6129dbf17fbc40c4eaece4e",
+     "quote": "has joined our Department as of December 2020 as Tenure Track Assistant"
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Valentina Boeva",
@@ -11358,7 +11585,7 @@
    "pi": "Ankit Singla",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-ethz-unresolved, 2026-12-17): Network Design lab site nd.ethz.ch exists (earlier hand record read it: \"The Network Design lab, led by Ankit Singla\") but the kit refuses it: live fetch gives \"not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked\", and Wayback answers \"the site bars us in its robots.txt, so archived copies are not used either\". The stored robots.txt for nd.ethz.ch reads only \"User-agent: * Disallow: /\" (generic, naming no crawler of ours), so under D-0141 it should not bind, yet the kit still refuses. No official page that links nd.ethz.ch could be read: the D-INFK faculty listing shows only \"More details\", the D-INFK Computer Systems research page has no 2018-2021 capture, and the current ETH Systems Group pages no longer list him.",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Network Design lab site nd.ethz.ch is the known candidate; live fetch of https://nd.ethz.ch/ 2026-12-17 -> The kit refuses the host now (live fetch answers 'not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'); not worked around.",
    "audited_at": "2026-11-25T02:33:23+00:00",
    "checks": [
     {
@@ -11396,7 +11623,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20211019011355id_/https://inf.ethz.ch/people/faculty/faculty.html",
-     "at": "2026-12-17T17:49:43+00:00",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_host_access_blocked",
      "sha256": "ea88841547eae46026531e74f506cfe3a7bc365db01411dfdc65b13acd7666ec",
      "quote": "Ankit Singla Assistant Professor"
@@ -11412,16 +11639,24 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Network Design lab site nd.ethz.ch exists (earlier hand record read it: \"The Network Design lab, led by Ankit Singla\") but the kit refuses it: live fetch gives \"not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked\", and Wayback answers \"the site bars us in its robots.txt, so archived copies are not used either\". The stored robots.txt for nd.ethz.ch reads only \"User-agent: * Disallow: /\" (generic, naming no crawler of ours), so under D-0141 it should not bind, yet the kit still refuses. No official page that links nd.ethz.ch could be read: the D-INFK faculty listing shows only \"More details\", the D-INFK Computer Systems research page has no 2018-2021 capture, and the current ETH Systems Group pages no longer list him.",
+   "rejected_reason": "Network Design lab site nd.ethz.ch is the known candidate; live fetch of https://nd.ethz.ch/ 2026-12-17 -> The kit refuses the host now (live fetch answers 'not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'); not worked around.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20211019011355id_/https://inf.ethz.ch/people/faculty/faculty.html",
      "sha256": "ea88841547eae46026531e74f506cfe3a7bc365db01411dfdc65b13acd7666ec",
      "quote": "Ankit Singla Assistant Professor"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "David Steurer",
@@ -11882,8 +12117,8 @@
   {
    "pi": "Theodoros Rekatsinas",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-ethz-1124 (worker hand record; subject to the independent website audit), 2026-11-25): Checked CDX/availability via web.archive.org (1 req/3 s): thodrek.github.io captures 2021-08, 2022-02, 2023-01, 2024-04, 2025-09; the 2024/2025 captures read 'I am a researcher at Apple ... I was also a Professor of Computer Science at ETH Zuerich and the University of Wisconsin-Madison' (post-ETH retrospective, not an ETH-era lab site); ethz.ch domain CDX filtered on 'Rekatsinas' empty; no ETH group host found.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T02:33:35+00:00",
    "checks": [
     {
@@ -11983,6 +12218,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": null,
      "quote": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://thodrek.github.io/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "a9b44e57602a6b1513c189da72f94259b50a7d9de0baf4e230d08c443678b8ef",
+     "name_quote": "Theodoros (Theo) Rekatsinas",
+     "tie_quote": "I was also a Professor of Computer Science at ETH Zürich",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site (also in the register checks and linked 'More details' from the D-INFK faculty list); names ETH professorship."
     }
    ],
    "places_checked": [
@@ -11997,15 +12244,57 @@
    "checked_at": "2026-11-25T02:33:35+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://thodrek.github.io/",
-   "rejected_reason": "Checked CDX/availability via web.archive.org (1 req/3 s): thodrek.github.io captures 2021-08, 2022-02, 2023-01, 2024-04, 2025-09; the 2024/2025 captures read 'I am a researcher at Apple ... I was also a Professor of Computer Science at ETH Zuerich and the University of Wisconsin-Madison' (post-ETH retrospective, not an ETH-era lab site); ethz.ch domain CDX filtered on 'Rekatsinas' empty; no ETH group host found.",
-   "reason_type": "other_institution",
    "review_sources": [
     "https://web.archive.org/web/20250902013640id_/https://thodrek.github.io/",
     "https://web.archive.org/web/20240414000416id_/https://thodrek.github.io/"
-   ]
+   ],
+   "url": "https://thodrek.github.io/",
+   "sha256": "a9b44e57602a6b1513c189da72f94259b50a7d9de0baf4e230d08c443678b8ef",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://thodrek.github.io/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "a9b44e57602a6b1513c189da72f94259b50a7d9de0baf4e230d08c443678b8ef",
+     "name_quote": "Theodoros (Theo) Rekatsinas",
+     "tie_quote": "I was also a Professor of Computer Science at ETH Zürich",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site (also in the register checks and linked 'More details' from the D-INFK faculty list); names ETH professorship."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site (also in the register checks and linked 'More details' from the D-INFK faculty list); names ETH professorship.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://thodrek.github.io/",
+    "sha256": "a9b44e57602a6b1513c189da72f94259b50a7d9de0baf4e230d08c443678b8ef",
+    "name_quote": "Theodoros (Theo) Rekatsinas",
+    "tie_quote": "I was also a Professor of Computer Science at ETH Zürich"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "His own site (also in the register checks and linked 'More details' from the D-INFK faculty list); names ETH professorship.",
+    "selected_url": "https://thodrek.github.io/",
+    "selected_sha256": "a9b44e57602a6b1513c189da72f94259b50a7d9de0baf4e230d08c443678b8ef"
+   }
   },
   {
    "pi": "Lana Josipović",
@@ -13901,8 +14190,8 @@
   {
    "pi": "Bernhard Schölkopf",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://inf.ethz.ch/people/faculty/faculty.html: ok; dblp_person_url https://dblp.org/pid/97/119: listed; candidate_site https://www.is.mpg.de/~bs: robots_disallowed; orcid_researcher_urls https://orcid.org/0000-0002-8177-0925/person.json: no_urls.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Current ETH D-INFK full professor; his own page https://www.is.mpg.de/~bs (Max Planck Institute for Intelligent Systems) is refused by the kit now: The kit refuses the host now (live fetch answers 'not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'); not worked around. Whether that page names ETH could not be read. Web ETH profile card has no static text.",
    "audited_at": "2026-11-25T02:52:29+00:00",
    "checks": [
     {
@@ -13940,6 +14229,14 @@
      "at": "2026-11-25T02:52:29+00:00",
      "result": "no_urls",
      "sha256": "07c10e0bed000ea57d17cafbcde175b2675ed9ad55d15c6f23e4bedf4be2fcbe"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://inf.ethz.ch/people/faculty/faculty.html",
+     "at": "2026-12-17T19:23:17+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "88af0b09e18eb37701e6546a79ba14db41cd0f3572dbcc1de3acde01e0ea2bb6",
+     "quote": "Bernhard Schölkopf Full Professor"
     }
    ],
    "places_checked": [
@@ -13953,9 +14250,24 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Current ETH D-INFK full professor; his own page https://www.is.mpg.de/~bs (Max Planck Institute for Intelligent Systems) is refused by the kit now: The kit refuses the host now (live fetch answers 'not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'); not worked around. Whether that page names ETH could not be read. Web ETH profile card has no static text.",
+   "review_sources": [
+    {
+     "url": "https://inf.ethz.ch/people/faculty/faculty.html",
+     "sha256": "88af0b09e18eb37701e6546a79ba14db41cd0f3572dbcc1de3acde01e0ea2bb6",
+     "quote": "Bernhard Schölkopf Full Professor"
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Vera Traub",
@@ -14329,8 +14641,8 @@
   {
    "pi": "Melika Payvand",
    "status": "found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-ethz-1124 (worker hand record; subject to the independent website audit), 2026-11-25): Group page ini.uzh.ch/en/research/groups/EIS.html is a UZH Institute of Neuroinformatics page; CDX has 13 captures 2023-2026 only. Fetched capture 20230818120742 names Payvand but contains no ETH Zurich mention, so no ETH-era site with an ETH tie; no ETH-hosted group host found (ncs.ethz.ch is Indiveri's NCS group, not hers). (all checks via Wayback CDX/fetch 2026-11-25)",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T02:53:11+00:00",
    "checks": [
     {
@@ -14407,6 +14719,18 @@
      "result": "reviewed_site_at_other_institution",
      "sha256": null,
      "quote": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://eis-hub.github.io/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "374522a2e7a9f8a229cfcce90daebca50bfdc8ecc26701a8efb7877522e35ce2",
+     "name_quote": "Melika Payvand’s inaugural lecture",
+     "tie_quote": "Emerging Intelligent Substrates · INI · UZH / ETH Zurich",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "EIS lab's own site, linked from her INI group page (ini.uzh.ch .../groups/EIS.html says 'visit our webpage: https://eis-hub.github.io'); header says INI · UZH / ETH Zurich."
     }
    ],
    "places_checked": [
@@ -14422,14 +14746,56 @@
    "checked_at": "2026-11-25T02:53:11+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "rejected_url": "https://www.ini.uzh.ch/en/research/groups/EIS.html",
-   "rejected_reason": "Group page ini.uzh.ch/en/research/groups/EIS.html is a UZH Institute of Neuroinformatics page; CDX has 13 captures 2023-2026 only. Fetched capture 20230818120742 names Payvand but contains no ETH Zurich mention, so no ETH-era site with an ETH tie; no ETH-hosted group host found (ncs.ethz.ch is Indiveri's NCS group, not hers). (all checks via Wayback CDX/fetch 2026-11-25)",
-   "reason_type": "other_institution",
    "review_sources": [
     "https://www.ini.uzh.ch/en/research/groups/EIS.html"
-   ]
+   ],
+   "url": "https://eis-hub.github.io/",
+   "sha256": "374522a2e7a9f8a229cfcce90daebca50bfdc8ecc26701a8efb7877522e35ce2",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://eis-hub.github.io/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "374522a2e7a9f8a229cfcce90daebca50bfdc8ecc26701a8efb7877522e35ce2",
+     "name_quote": "Melika Payvand’s inaugural lecture",
+     "tie_quote": "Emerging Intelligent Substrates · INI · UZH / ETH Zurich",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "EIS lab's own site, linked from her INI group page (ini.uzh.ch .../groups/EIS.html says 'visit our webpage: https://eis-hub.github.io'); header says INI · UZH / ETH Zurich."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_at_other_institution",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "EIS lab's own site, linked from her INI group page (ini.uzh.ch .../groups/EIS.html says 'visit our webpage: https://eis-hub.github.io'); header says INI · UZH / ETH Zurich.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://eis-hub.github.io/",
+    "sha256": "374522a2e7a9f8a229cfcce90daebca50bfdc8ecc26701a8efb7877522e35ce2",
+    "name_quote": "Melika Payvand’s inaugural lecture",
+    "tie_quote": "Emerging Intelligent Substrates · INI · UZH / ETH Zurich"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "EIS lab's own site, linked from her INI group page (ini.uzh.ch .../groups/EIS.html says 'visit our webpage: https://eis-hub.github.io'); header says INI · UZH / ETH Zurich.",
+    "selected_url": "https://eis-hub.github.io/",
+    "selected_sha256": "374522a2e7a9f8a229cfcce90daebca50bfdc8ecc26701a8efb7877522e35ce2"
+   }
   },
   {
    "pi": "Jules Jacobs",
@@ -15164,7 +15530,7 @@
    "pi": "Christoph Schwab",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1216-ethz-unresolved, 2026-12-17): Read: SAM institute people list and his SAM profile card (name, phone, office only), the ETH D-MATH who-is-who listing (name, email, office, details link) and the web. None links a personal or group site; he is not head of SAM. people.math.ethz.ch/~schwab and www.sam.math.ethz.ch/~schwab are refused/redirected for the kit and Wayback holds no 200 capture of people.math.ethz.ch/~schwab/ (http and https, 2016-2026 windows), so a personal page cannot be shown to exist or be read.",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): SAM institute people list and the D-MATH who-is-who list name him with office/e-mail only; neither links a personal or group site; he is not head of SAM. people.math.ethz.ch/~schwab and www.sam.math.ethz.ch/~schwab refused/redirected for the kit earlier; https://sam.math.ethz.ch/ not fetched today. Web search 'Christoph Schwab ETH Zurich SAM homepage' found no own site.",
    "audited_at": "2026-11-25T03:36:55+00:00",
    "checks": [
     {
@@ -15198,7 +15564,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://math.ethz.ch/sam/the-institute/people.html",
-     "at": "2026-12-17T17:49:43+00:00",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "ae7a6c68753699533e66d272a7aece59a3528ba204cdc71eee1eeb36b635261f",
      "quote": "Schwab, Christoph HG G 57.1"
@@ -15206,7 +15572,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://ethz.ch/en/the-eth-zurich/organisation/who-is-who/math.html",
-     "at": "2026-12-17T17:49:43+00:00",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "18bab8a1c82891d688c3eec1431f523385337b64e140181d2f70c60ebeeb7f16",
      "quote": "Schwab, Christoph, Prof. Dr."
@@ -15223,7 +15589,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read: SAM institute people list and his SAM profile card (name, phone, office only), the ETH D-MATH who-is-who listing (name, email, office, details link) and the web. None links a personal or group site; he is not head of SAM. people.math.ethz.ch/~schwab and www.sam.math.ethz.ch/~schwab are refused/redirected for the kit and Wayback holds no 200 capture of people.math.ethz.ch/~schwab/ (http and https, 2016-2026 windows), so a personal page cannot be shown to exist or be read.",
+   "rejected_reason": "SAM institute people list and the D-MATH who-is-who list name him with office/e-mail only; neither links a personal or group site; he is not head of SAM. people.math.ethz.ch/~schwab and www.sam.math.ethz.ch/~schwab refused/redirected for the kit earlier; https://sam.math.ethz.ch/ not fetched today. Web search 'Christoph Schwab ETH Zurich SAM homepage' found no own site.",
    "review_sources": [
     {
      "url": "https://math.ethz.ch/sam/the-institute/people.html",
@@ -15235,7 +15601,15 @@
      "sha256": "18bab8a1c82891d688c3eec1431f523385337b64e140181d2f70c60ebeeb7f16",
      "quote": "Schwab, Christoph, Prof. Dr."
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Emilio Frazzoli",
@@ -17874,8 +18248,8 @@
   {
    "pi": "Sara A. van de Geer",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-s3-1216-ownership-ethz, 2026-12-17): Listed under Retired faculty on the Seminar for Statistics people page; the selected page is the institute-wide people list, not her site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T03:14:09+00:00",
    "checks": [
     {
@@ -17939,6 +18313,18 @@
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "6b1c05c198ef22e7ecaeb358b13f4f10a1a42321c7fc275c5d7a5b9f594ff30c",
      "quote": "Retired faculty"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.math.ethz.ch/~geer/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "45412745758de0ff36fc5ffe39e609967bab7d3754dc2c7e9de39c2b87851031",
+     "name_quote": "Sara van de Geer Contact Research Publications Teaching Curriculum",
+     "tie_quote": "Prof. em. Dr. Sara van de Geer",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own homepage on ETH math personal host; the official SfS card (ETH Zurich, D-MATH, Seminar for Statistics) shows the link 'people.math.ethz.ch/~vsara', which redirects to /~geer/. Page text has no ETH word; tie_quote is from the SfS card (sha in binding_source). Subpages (Personal.htm, Curriculum.htm) refused by the kit."
     }
    ],
    "places_checked": [
@@ -17952,24 +18338,71 @@
    "checked_at": "2026-11-25T03:14:09+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "page_unparseable",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "http://stat.ethz.ch/~vsara/",
-   "rejected_reason": "Listed under Retired faculty on the Seminar for Statistics people page; the selected page is the institute-wide people list, not her site.",
-   "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://math.ethz.ch/sfs/people.html",
      "sha256": "6b1c05c198ef22e7ecaeb358b13f4f10a1a42321c7fc275c5d7a5b9f594ff30c",
      "quote": "Retired faculty"
     }
-   ]
+   ],
+   "url": "https://people.math.ethz.ch/~geer/",
+   "sha256": "45412745758de0ff36fc5ffe39e609967bab7d3754dc2c7e9de39c2b87851031",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.math.ethz.ch/~geer/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "45412745758de0ff36fc5ffe39e609967bab7d3754dc2c7e9de39c2b87851031",
+     "name_quote": "Sara van de Geer Contact Research Publications Teaching Curriculum",
+     "tie_quote": "Prof. em. Dr. Sara van de Geer",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own homepage on ETH math personal host; the official SfS card (ETH Zurich, D-MATH, Seminar for Statistics) shows the link 'people.math.ethz.ch/~vsara', which redirects to /~geer/. Page text has no ETH word; tie_quote is from the SfS card (sha in binding_source). Subpages (Personal.htm, Curriculum.htm) refused by the kit."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "emeritus_or_admin_no_lab",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own homepage on ETH math personal host; the official SfS card (ETH Zurich, D-MATH, Seminar for Statistics) shows the link 'people.math.ethz.ch/~vsara', which redirects to /~geer/. Page text has no ETH word; tie_quote is from the SfS card (sha in binding_source). Subpages (Personal.htm, Curriculum.htm) refused by the kit.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://people.math.ethz.ch/~geer/",
+    "sha256": "45412745758de0ff36fc5ffe39e609967bab7d3754dc2c7e9de39c2b87851031",
+    "name_quote": "Sara van de Geer Contact Research Publications Teaching Curriculum",
+    "tie_quote": "Prof. em. Dr. Sara van de Geer",
+    "binding_source": {
+     "url": "https://math.ethz.ch/sfs/people.html?u=vsara",
+     "sha256": "696194ff9c45f2e408e268e723e36d37d3fa6acd4f57db0eb5395cf237e76190",
+     "quote": "Prof. em. Dr. Sara van de Geer"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "Own homepage on ETH math personal host; the official SfS card (ETH Zurich, D-MATH, Seminar for Statistics) shows the link 'people.math.ethz.ch/~vsara', which redirects to /~geer/. Page text has no ETH word; tie_quote is from the SfS card (sha in binding_source). Subpages (Personal.htm, Curriculum.htm) refused by the kit.",
+    "selected_url": "https://people.math.ethz.ch/~geer/",
+    "selected_sha256": "45412745758de0ff36fc5ffe39e609967bab7d3754dc2c7e9de39c2b87851031"
+   }
   },
   {
    "pi": "Stefan Feuerriegel",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-ethz-1124 (worker hand record; subject to the independent website audit), 2026-11-25): At ETH (D-MTEC, Chair of Management Information Systems, Fleisch) as senior researcher/postdoc, not head of a lab; no PI-headed ETH-era site. CDX: mis.ethz.ch / www.mis.ethz.ch root 20 captures 2009-2023 (chair site, headed by another professor); mis.ethz.ch/people* prefix 56 captures, none for Feuerriegel; people/feuerriegel, people/sfeuerriegel 0; mtec.ethz.ch person-detail.stefan-feuerriegel.html 0; stefanfeuerriegel.com 0; feuerriegel.com unrelated (2004-2025 captures of another site). (all checks via Wayback CDX/fetch 2026-11-25)",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T03:08:35+00:00",
    "checks": [
     {
@@ -18034,6 +18467,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": null,
      "quote": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231010054858id_/https://mis.ethz.ch/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "16bed1ca88c7a57f45a36d279588425e2c0ed063d60fba6bb6c8699d078d6e88",
+     "name_quote": "Prof. Dr. Stefan Feuerriegel has left ETH Zurich and now heads the Institute of AI in Management LMU Munich",
+     "tie_quote": "Prof. Stefan Feuerriegel has left ETH Zurich and joins LMU Munich as a full professor",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "mis.ethz.ch (D-MTEC Chair of Management Information Systems; the page speaks as 'our group' about Prof. Feuerriegel's work). Capture 2023-10-10 carries the 2021-08 departure news naming him. Live mis.ethz.ch is refused by the kit, so Wayback only. A capture from 2018-2021 naming him as head was not found (2020-12-03 capture d8225d25... lists him only as paper author). Canonical url https://mis.ethz.ch/."
     }
    ],
    "places_checked": [
@@ -18047,14 +18492,56 @@
    "checked_at": "2026-11-25T03:08:35+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://www.som.lmu.de/ai/en/institute/contact-page/feuerriegel.html",
-   "rejected_reason": "At ETH (D-MTEC, Chair of Management Information Systems, Fleisch) as senior researcher/postdoc, not head of a lab; no PI-headed ETH-era site. CDX: mis.ethz.ch / www.mis.ethz.ch root 20 captures 2009-2023 (chair site, headed by another professor); mis.ethz.ch/people* prefix 56 captures, none for Feuerriegel; people/feuerriegel, people/sfeuerriegel 0; mtec.ethz.ch person-detail.stefan-feuerriegel.html 0; stefanfeuerriegel.com 0; feuerriegel.com unrelated (2004-2025 captures of another site). (all checks via Wayback CDX/fetch 2026-11-25)",
-   "reason_type": "other_institution",
    "review_sources": [
     "https://www.mis.ethz.ch/"
-   ]
+   ],
+   "url": "https://web.archive.org/web/20231010054858id_/https://mis.ethz.ch/",
+   "sha256": "16bed1ca88c7a57f45a36d279588425e2c0ed063d60fba6bb6c8699d078d6e88",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231010054858id_/https://mis.ethz.ch/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "16bed1ca88c7a57f45a36d279588425e2c0ed063d60fba6bb6c8699d078d6e88",
+     "name_quote": "Prof. Dr. Stefan Feuerriegel has left ETH Zurich and now heads the Institute of AI in Management LMU Munich",
+     "tie_quote": "Prof. Stefan Feuerriegel has left ETH Zurich and joins LMU Munich as a full professor",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "mis.ethz.ch (D-MTEC Chair of Management Information Systems; the page speaks as 'our group' about Prof. Feuerriegel's work). Capture 2023-10-10 carries the 2021-08 departure news naming him. Live mis.ethz.ch is refused by the kit, so Wayback only. A capture from 2018-2021 naming him as head was not found (2020-12-03 capture d8225d25... lists him only as paper author). Canonical url https://mis.ethz.ch/."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "mis.ethz.ch (D-MTEC Chair of Management Information Systems; the page speaks as 'our group' about Prof. Feuerriegel's work). Capture 2023-10-10 carries the 2021-08 departure news naming him. Live mis.ethz.ch is refused by the kit, so Wayback only. A capture from 2018-2021 naming him as head was not found (2020-12-03 capture d8225d25... lists him only as paper author). Canonical url https://mis.ethz.ch/.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20231010054858id_/https://mis.ethz.ch/",
+    "sha256": "16bed1ca88c7a57f45a36d279588425e2c0ed063d60fba6bb6c8699d078d6e88",
+    "name_quote": "Prof. Dr. Stefan Feuerriegel has left ETH Zurich and now heads the Institute of AI in Management LMU Munich",
+    "tie_quote": "Prof. Stefan Feuerriegel has left ETH Zurich and joins LMU Munich as a full professor"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "mis.ethz.ch (D-MTEC Chair of Management Information Systems; the page speaks as 'our group' about Prof. Feuerriegel's work). Capture 2023-10-10 carries the 2021-08 departure news naming him. Live mis.ethz.ch is refused by the kit, so Wayback only. A capture from 2018-2021 naming him as head was not found (2020-12-03 capture d8225d25... lists him only as paper author). Canonical url https://mis.ethz.ch/.",
+    "selected_url": "https://web.archive.org/web/20231010054858id_/https://mis.ethz.ch/",
+    "selected_sha256": "16bed1ca88c7a57f45a36d279588425e2c0ed063d60fba6bb6c8699d078d6e88"
+   }
   },
   {
    "pi": "Yuansi Chen",
@@ -19893,7 +20380,7 @@
    "pi": "Patrick Jenny",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1216-ownership-ethz, 2026-12-17): Only the shared Institute of Fluid Dynamics people page (three professors) and the ETH person-detail profile card were found; no group site of his own.",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Institute of Fluid Dynamics (ifd.ethz.ch) is shared by three professorships (Coletti, Jenny, Supponen); no group site of his own found at ifd.ethz.ch/people.html, his ETH card, or by web search 'Patrick Jenny ETH Zurich Institute of Fluid Dynamics Computational Fluid Dynamics group website'.",
    "audited_at": "2026-11-25T04:17:08+00:00",
    "checks": [
     {
@@ -19924,7 +20411,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://ifd.ethz.ch/people.html",
-     "at": "2026-12-17T15:51:12+00:00",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
      "quote": "IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen"
@@ -19940,14 +20427,22 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Only the shared Institute of Fluid Dynamics people page (three professors) and the ETH person-detail profile card were found; no group site of his own.",
+   "rejected_reason": "Institute of Fluid Dynamics (ifd.ethz.ch) is shared by three professorships (Coletti, Jenny, Supponen); no group site of his own found at ifd.ethz.ch/people.html, his ETH card, or by web search 'Patrick Jenny ETH Zurich Institute of Fluid Dynamics Computational Fluid Dynamics group website'.",
    "review_sources": [
     {
      "url": "https://ifd.ethz.ch/people.html",
      "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
      "quote": "IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Quentin Boehler",
@@ -21686,8 +22181,8 @@
   {
    "pi": "Jörg Stelling",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ethz.ch/en/the-eth-zurich/organisation/who-is-who/bsse.html: ok; department_listing https://inf.ethz.ch/people/faculty/affiliated-faculty.html: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T02:58:41+00:00",
    "checks": [
     {
@@ -21721,6 +22216,18 @@
      "url": null,
      "at": "2026-11-25T02:58:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210507083322id_/http://www.csb.ethz.ch/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "7f69a9c7676d377cc6beadca5c371eaee6f9a8ad0359a2b266aef8efe93d7c05",
+     "name_quote": "Prof. Jörg Stelling",
+     "tie_quote": "Contact us ETH Zurich D-BSSE Computational Systems Biology Prof. Jörg Stelling",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Computational Systems Biology (CSB) group site of ETH D-BSSE, canonical https://csb.ethz.ch/ (live text no longer prints the contact block; the 2021-05-07 capture does). ETH D-INFK affiliated-faculty page links his 'Website' to a csb.ethz.ch address. Capture url given because its bytes carry the name."
     }
    ],
    "places_checked": [
@@ -21729,11 +22236,54 @@
    "checked_at": "2026-11-25T02:58:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20210507083322id_/http://www.csb.ethz.ch/",
+   "sha256": "7f69a9c7676d377cc6beadca5c371eaee6f9a8ad0359a2b266aef8efe93d7c05",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210507083322id_/http://www.csb.ethz.ch/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "7f69a9c7676d377cc6beadca5c371eaee6f9a8ad0359a2b266aef8efe93d7c05",
+     "name_quote": "Prof. Jörg Stelling",
+     "tie_quote": "Contact us ETH Zurich D-BSSE Computational Systems Biology Prof. Jörg Stelling",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Computational Systems Biology (CSB) group site of ETH D-BSSE, canonical https://csb.ethz.ch/ (live text no longer prints the contact block; the 2021-05-07 capture does). ETH D-INFK affiliated-faculty page links his 'Website' to a csb.ethz.ch address. Capture url given because its bytes carry the name."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Computational Systems Biology (CSB) group site of ETH D-BSSE, canonical https://csb.ethz.ch/ (live text no longer prints the contact block; the 2021-05-07 capture does). ETH D-INFK affiliated-faculty page links his 'Website' to a csb.ethz.ch address. Capture url given because its bytes carry the name.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20210507083322id_/http://www.csb.ethz.ch/",
+    "sha256": "7f69a9c7676d377cc6beadca5c371eaee6f9a8ad0359a2b266aef8efe93d7c05",
+    "name_quote": "Prof. Jörg Stelling",
+    "tie_quote": "Contact us ETH Zurich D-BSSE Computational Systems Biology Prof. Jörg Stelling"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "Computational Systems Biology (CSB) group site of ETH D-BSSE, canonical https://csb.ethz.ch/ (live text no longer prints the contact block; the 2021-05-07 capture does). ETH D-INFK affiliated-faculty page links his 'Website' to a csb.ethz.ch address. Capture url given because its bytes carry the name.",
+    "selected_url": "https://web.archive.org/web/20210507083322id_/http://www.csb.ethz.ch/",
+    "selected_sha256": "7f69a9c7676d377cc6beadca5c371eaee6f9a8ad0359a2b266aef8efe93d7c05"
+   }
   },
   {
    "pi": "Ulrik Brandes",
@@ -22063,7 +22613,7 @@
    "pi": "Thomas C. Schulthess",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1216-ownership-ethz, 2026-12-17): Selected page is a Computational Material Science member list on the ITP site, not his own site; no own site found.",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): ITP pages: his card /people/professors/schulthess.html is empty static text; Computational Material Science page lists him as one member; Computational Physics page lists the group 'High Performance Computational Physics Lab Prof. Schulthess'; no personal or own lab site. Web search 'Thomas Schulthess ETH Zurich CSCS professor personal homepage computational physics' found only profiles. CSCS site is the centre he directs, not his lab site.",
    "audited_at": "2026-11-25T03:08:52+00:00",
    "checks": [
     {
@@ -22095,7 +22645,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://itp.phys.ethz.ch/research/comp/computation.html",
-     "at": "2026-12-17T15:51:12+00:00",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "5ce4aa5cf22c7deb77db16f3854fa9f4dd544b1f623858f6a5507fe4d35d4be3",
      "quote": "Schulthess, Thomas C., Prof. Dr."
@@ -22113,14 +22663,22 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Selected page is a Computational Material Science member list on the ITP site, not his own site; no own site found.",
+   "rejected_reason": "ITP pages: his card /people/professors/schulthess.html is empty static text; Computational Material Science page lists him as one member; Computational Physics page lists the group 'High Performance Computational Physics Lab Prof. Schulthess'; no personal or own lab site. Web search 'Thomas Schulthess ETH Zurich CSCS professor personal homepage computational physics' found only profiles. CSCS site is the centre he directs, not his lab site.",
    "review_sources": [
     {
      "url": "https://itp.phys.ethz.ch/research/comp/computation.html",
      "sha256": "5ce4aa5cf22c7deb77db16f3854fa9f4dd544b1f623858f6a5507fe4d35d4be3",
      "quote": "Schulthess, Thomas C., Prof. Dr."
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Tanja Stadler",
@@ -23783,7 +24341,7 @@
    "pi": "Kevin Schawinski",
    "status": "none_found",
    "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-ethz-1124 (worker hand record; subject to the independent website audit), 2026-11-25): ETH professor of astrophysics from 2012; no ETH-era group/home site capture found. CDX 0 captures for www.astro.ethz.ch/people/schawinski, astro.ethz.ch/research/Groups/schawinski.html, www.astro.phys.ethz.ch/schawinski, /people/schawinski, /people/kevin_schawinski, www.astro.ethz.ch/research/Groups/schawinski, www.itp.phys.ethz.ch/people/schawinski; www.astro.phys.ethz.ch root (1998-2011) predates his appointment; www.astro.ethz.ch root (2009-2017) not found to name him in the sampled lookups; WebSearch gave no group-page URL. itp.phys.ethz.ch/people.html does not list him. Current site is modulos.ai (company). (all checks via Wayback CDX/fetch 2026-11-25)",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): ETH professor of astrophysics from 2012, left; current site is his company (modulos.ai). No ETH-era group or personal site found: kit live fetches of itp.phys.ethz.ch / astro.ethz.ch showed no page naming him; earlier CDX lookups (2025-11) found no captures of www.astro.ethz.ch/people/schawinski or research/Groups/schawinski; web search 'Kevin Schawinski ETH Zurich astrophysics group homepage' gave no group URL.",
    "audited_at": "2026-11-25T03:37:14+00:00",
    "checks": [
     {
@@ -23813,11 +24371,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://www.modulos.ai/company/",
-     "at": "2026-11-25T00:00:00+00:00",
+     "url": "https://ethz.ch/en/the-eth-zurich/portrait/aktuelle-ehrungen-und-preise/2017/04/merac-prize-schawinski.html",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_pi_left_school_site_moved",
-     "sha256": null,
-     "quote": null
+     "sha256": "252d0201bbcd748c3e531a093f45457809bcc385c1e4543d9534071db4b26473",
+     "quote": "2017 MERAC Prize to Kevin Schawinski"
     }
    ],
    "places_checked": [
@@ -23831,10 +24389,22 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "ETH professor of astrophysics from 2012; no ETH-era group/home site capture found. CDX 0 captures for www.astro.ethz.ch/people/schawinski, astro.ethz.ch/research/Groups/schawinski.html, www.astro.phys.ethz.ch/schawinski, /people/schawinski, /people/kevin_schawinski, www.astro.ethz.ch/research/Groups/schawinski, www.itp.phys.ethz.ch/people/schawinski; www.astro.phys.ethz.ch root (1998-2011) predates his appointment; www.astro.ethz.ch root (2009-2017) not found to name him in the sampled lookups; WebSearch gave no group-page URL. itp.phys.ethz.ch/people.html does not list him. Current site is modulos.ai (company). (all checks via Wayback CDX/fetch 2026-11-25)",
+   "rejected_reason": "ETH professor of astrophysics from 2012, left; current site is his company (modulos.ai). No ETH-era group or personal site found: kit live fetches of itp.phys.ethz.ch / astro.ethz.ch showed no page naming him; earlier CDX lookups (2025-11) found no captures of www.astro.ethz.ch/people/schawinski or research/Groups/schawinski; web search 'Kevin Schawinski ETH Zurich astrophysics group homepage' gave no group URL.",
    "review_sources": [
-    "https://www.modulos.ai/company/"
-   ]
+    {
+     "url": "https://ethz.ch/en/the-eth-zurich/portrait/aktuelle-ehrungen-und-preise/2017/04/merac-prize-schawinski.html",
+     "sha256": "252d0201bbcd748c3e531a093f45457809bcc385c1e4543d9534071db4b26473",
+     "quote": "2017 MERAC Prize to Kevin Schawinski"
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Markus Reiher",
@@ -24434,7 +25004,7 @@
    "pi": "Aude Gehrmann-De Ridder",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1216-ownership-ethz, 2026-12-17): Only a group-leaders list (three professors) and the ETH profile were found; no own group or personal site.",
+   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Read https://itp.phys.ethz.ch/people/professors.html (card list), her ITP card /people/professors/gehrmannderidder.html (empty static text) and the group page https://itp.phys.ethz.ch/research/particle.html: the Particle Physics Group is shared by three group leaders (Anastasiou, Gehrmann-De Ridder, Kunszt), so it is not her own site. Web search 'Aude Gehrmann-De Ridder ETH Zurich institute for theoretical physics group' found only a UZH page. No own or lab site found.",
    "audited_at": "2026-11-25T04:42:57+00:00",
    "checks": [
     {
@@ -24465,7 +25035,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://itp.phys.ethz.ch/research/particle.html",
-     "at": "2026-12-17T15:51:12+00:00",
+     "at": "2026-12-17T19:23:17+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
      "quote": "Group leaders Particle Physics Group Prof. Charalampos Anastasiou Prof. Aude Gehrmann-De Ridder"
@@ -24481,14 +25051,22 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Only a group-leaders list (three professors) and the ETH profile were found; no own group or personal site.",
+   "rejected_reason": "Read https://itp.phys.ethz.ch/people/professors.html (card list), her ITP card /people/professors/gehrmannderidder.html (empty static text) and the group page https://itp.phys.ethz.ch/research/particle.html: the Particle Physics Group is shared by three group leaders (Anastasiou, Gehrmann-De Ridder, Kunszt), so it is not her own site. Web search 'Aude Gehrmann-De Ridder ETH Zurich institute for theoretical physics group' found only a UZH page. No own or lab site found.",
    "review_sources": [
     {
      "url": "https://itp.phys.ethz.ch/research/particle.html",
      "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
      "quote": "Group leaders Particle Physics Group Prof. Charalampos Anastasiou Prof. Aude Gehrmann-De Ridder"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Marina Krstic Marinkovic",
@@ -25292,8 +25870,8 @@
   {
    "pi": "Caroline Uhler",
    "status": "found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-ethz-1124 (worker hand record; subject to the independent website audit), 2026-11-25): ETH only as a postdoc (not a PI at ETH); carolineuhler.com is an MIT-era site (capture 20211204231358 titled 'Home | MIT | Caroline Uhler', mentions ETH Zurich only as past postdoc and a summer-school co-organization). CDX for carolineuhler.com has 80 captures 2008-2021; no ETH-headed lab site exists. (all checks via Wayback CDX/fetch 2026-11-25)",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T04:43:24+00:00",
    "checks": [
     {
@@ -25372,6 +25950,18 @@
      "result": "reviewed_site_at_other_institution",
      "sha256": null,
      "quote": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20200930153915id_/https://carolineuhler.com/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "29ac1e0062a8ae6ac7ee41c779b816974f98b6d0b2b520af222521e219cd9f26",
+     "name_quote": "Caroline Uhler HENRY L. AND GRACE DOHERTY ASSOCIATE PROFESSOR",
+     "tie_quote": "postdoctoral positions at the IMA and at ETH Zurich",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own lab site (canonical https://carolineuhler.com/, 301s to www; capture 2020-09-30). The census has her as ETH full professor until end Sept 2020 (ETH Rat page 2bed4da8..., 'will leave ETH Zurich at the end of September 2020'), but this site names ETH only as a past postdoc; per the rule 'own site at another institution that names this school' it qualifies, owner may prefer to hold it."
     }
    ],
    "places_checked": [
@@ -25387,14 +25977,56 @@
    "checked_at": "2026-11-25T04:43:24+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "rejected_url": "http://www.carolineuhler.com",
-   "rejected_reason": "ETH only as a postdoc (not a PI at ETH); carolineuhler.com is an MIT-era site (capture 20211204231358 titled 'Home | MIT | Caroline Uhler', mentions ETH Zurich only as past postdoc and a summer-school co-organization). CDX for carolineuhler.com has 80 captures 2008-2021; no ETH-headed lab site exists. (all checks via Wayback CDX/fetch 2026-11-25)",
-   "reason_type": "other_institution",
    "review_sources": [
     "http://www.carolineuhler.com"
-   ]
+   ],
+   "url": "https://web.archive.org/web/20200930153915id_/https://carolineuhler.com/",
+   "sha256": "29ac1e0062a8ae6ac7ee41c779b816974f98b6d0b2b520af222521e219cd9f26",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20200930153915id_/https://carolineuhler.com/",
+     "at": "2026-12-17T19:23:17+00:00",
+     "sha256": "29ac1e0062a8ae6ac7ee41c779b816974f98b6d0b2b520af222521e219cd9f26",
+     "name_quote": "Caroline Uhler HENRY L. AND GRACE DOHERTY ASSOCIATE PROFESSOR",
+     "tie_quote": "postdoctoral positions at the IMA and at ETH Zurich",
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own lab site (canonical https://carolineuhler.com/, 301s to www; capture 2020-09-30). The census has her as ETH full professor until end Sept 2020 (ETH Rat page 2bed4da8..., 'will leave ETH Zurich at the end of September 2020'), but this site names ETH only as a past postdoc; per the rule 'own site at another institution that names this school' it qualifies, owner may prefer to hold it."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_at_other_institution",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own lab site (canonical https://carolineuhler.com/, 301s to www; capture 2020-09-30). The census has her as ETH full professor until end Sept 2020 (ETH Rat page 2bed4da8..., 'will leave ETH Zurich at the end of September 2020'), but this site names ETH only as a past postdoc; per the rule 'own site at another institution that names this school' it qualifies, owner may prefer to hold it.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20200930153915id_/https://carolineuhler.com/",
+    "sha256": "29ac1e0062a8ae6ac7ee41c779b816974f98b6d0b2b520af222521e219cd9f26",
+    "name_quote": "Caroline Uhler HENRY L. AND GRACE DOHERTY ASSOCIATE PROFESSOR",
+    "tie_quote": "postdoctoral positions at the IMA and at ETH Zurich"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-reasons",
+    "reviewed_on": "2026-12-17",
+    "why": "Her own lab site (canonical https://carolineuhler.com/, 301s to www; capture 2020-09-30). The census has her as ETH full professor until end Sept 2020 (ETH Rat page 2bed4da8..., 'will leave ETH Zurich at the end of September 2020'), but this site names ETH only as a past postdoc; per the rule 'own site at another institution that names this school' it qualifies, owner may prefer to hold it.",
+    "selected_url": "https://web.archive.org/web/20200930153915id_/https://carolineuhler.com/",
+    "selected_sha256": "29ac1e0062a8ae6ac7ee41c779b816974f98b6d0b2b520af222521e219cd9f26"
+   }
   },
   {
    "pi": "Marloes H. Maathuis",
