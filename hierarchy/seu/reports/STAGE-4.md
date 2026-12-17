@@ -55,3 +55,9 @@ Gate 4 before: 7 open (round 3 cherry-picked from agent/seu-s4l3, which was not 
 - 张柏礼 2020 (rounds 3): rounds 1-3 searched 2020 (department CDX and stored captures, own profiles, 2020 news items and the 2020-12-11 tutor-selection notice); no source names him.
 
 **Left open (owner decision):** 沈典, 王万元, 杨淳沨 2020. The dated 2020-12-11 notice lists them as 讲师 (lecturer), a named 计软智 teacher but not a professor title. Marking them SNS would say no source exists, which is untrue; the owner should rule whether a named lecturer counts.
+
+## Rulings D-0195/D-0196 applied (2026-12-17)
+
+Gate 4 before: 3 open. After: 0 open (pass).
+
+D-0196 makes 讲师 a faculty rank. The dated 2020-12-11 notice already cited above (https://cs.seu.edu.cn/2020/1211/c22646a356012/page.htm, sha256 720b75ef...) lists 沈典, 王万元 and 杨淳沨 as "讲师 计软智". Closed 2020 for all three as `gap_year_evidence` (kind news_item, same shape as the other SEU closures); their `unproven_years` and `why_unproven` are removed.
