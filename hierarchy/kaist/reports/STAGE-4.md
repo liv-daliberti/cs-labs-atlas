@@ -42,3 +42,15 @@ Found: the EE site gave each professor an own page `ee.kaist.ac.kr/professor/<id
 - Hyun Myung, Jaekyun Moon, Seong-Ook Park, Rhee, 2020-2021: stored professor_s2 pages of 2020-2021 are pages 1-4 and 9; pages 5-8 (where they sat in 2019) have no archived 200 capture (CDX exact queries for 2020 and 2021 are empty); the `professor?page=` lists of 2021 are pages 1-4 and 15; the per-person page URL era (`/professor/<id>/`) starts in 2022 (CDX for the Moon page id 12180 in 2020-2021 is empty). EE news in the host CDX list holds no 2020-2021 item naming them.
 - BioEng group for 2021 (Chul Kim, Kwang-Hyun Cho, Dongsup Kim, Doheon Lee, 이상완): no archived 2021 capture of the BioEng faculty lists (round 1 CDX); not retried.
 - Kyung Ryul Park 2025: no STP faculty capture in 2025 (host CDX of stp.kaist.ac.kr lists FacultyFull_time_Professor only on 2024-07-15, and /view/id/11 has no 2025-2026 capture). His lab homepage `di-lab.kaist.ac.kr` was captured on 2025-07-03 but names no rank for him (only a "Professor" contact label), so it proves nothing.
+
+## Searched-no-source sweep (D-0191, 2026-12-17)
+
+Gate 4 before: 10 open PIs. After (this branch): 0 open; 8 PIs carry `searched_no_source`, 2 closed with a source.
+
+Closed in an extra round (BioEng 2021, one round had searched it before). The stored 2021 captures of the BioEng homepage carry dated news items: Kwang-Hyun Cho 2021 (capture 2021-03-08, item dated 2021-01-13 "조광현 교수 연구팀 ...", D-0151) and Chul Kim 2021 (capture 2021-04-17, item dated 2021-03-09 naming 지도교수 김철; the title is the Korean word for advising professor, owner may want to confirm it counts).
+
+Marked searched-no-source (2 rounds each, source kinds logged in `gap_ladder`):
+- Hyun Myung, Jaekyun Moon, Seong-Ook Park, June-Koo Kevin Rhee, 2020 and 2021: EE list pages 5-8 are not archived in 2020-2021; per-person page era starts 2022; no EE news item (rounds 1 and 2).
+- Dongsup Kim, Doheon Lee, 이상완, 2021: no archived BioEng faculty list in 2021 (CDX empty; prefix CDX for `index.php?mid=bio_03` 2020-2022 lists only bio_03_02 and bio_03_03); homepage captures of 2021 name none of them (round 1 and this round).
+- Kyung Ryul Park, 2025: no archived STP faculty page in 2025 (rounds 1 and 2).
+Papers of these PI-years are not admitted (D-0191).
