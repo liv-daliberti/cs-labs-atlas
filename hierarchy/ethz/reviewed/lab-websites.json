@@ -20403,8 +20403,8 @@
   {
    "pi": "Patrick Jenny",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Institute of Fluid Dynamics (ifd.ethz.ch) is shared by three professorships (Coletti, Jenny, Supponen); no group site of his own found at ifd.ethz.ch/people.html, his ETH card, or by web search 'Patrick Jenny ETH Zurich Institute of Fluid Dynamics Computational Fluid Dynamics group website'.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T04:17:08+00:00",
    "checks": [
     {
@@ -20439,6 +20439,18 @@
      "result": "reviewed_no_web_presence_found",
      "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
      "quote": "IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ifd.ethz.ch/people.html",
+     "at": "2026-12-17T22:25:37+00:00",
+     "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
+     "name_quote": "IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen.",
+     "tie_quote": "ETH Zurich D-MAVT IFD",
+     "reviewer": "claude-s3-1216-ethz-r3fix",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Audit ethz websites r3 fail: the Institute of Fluid Dynamics is formed by three professorships including his and shares their personnel; its site is a unit he co-leads. Its people page names him; the IFD home names no professors."
     }
    ],
    "places_checked": [
@@ -20447,18 +20459,62 @@
    "checked_at": "2026-11-25T04:17:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Institute of Fluid Dynamics (ifd.ethz.ch) is shared by three professorships (Coletti, Jenny, Supponen); no group site of his own found at ifd.ethz.ch/people.html, his ETH card, or by web search 'Patrick Jenny ETH Zurich Institute of Fluid Dynamics Computational Fluid Dynamics group website'.",
    "review_sources": [
     {
      "url": "https://ifd.ethz.ch/people.html",
      "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
      "quote": "IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen"
     }
-   ]
+   ],
+   "url": "https://ifd.ethz.ch/people.html",
+   "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ifd.ethz.ch/people.html",
+     "at": "2026-12-17T22:25:37+00:00",
+     "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
+     "name_quote": "IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen.",
+     "tie_quote": "ETH Zurich D-MAVT IFD",
+     "reviewer": "claude-s3-1216-ethz-r3fix",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Audit ethz websites r3 fail: the Institute of Fluid Dynamics is formed by three professorships including his and shares their personnel; its site is a unit he co-leads. Its people page names him; the IFD home names no professors."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Audit ethz websites r3 fail: the Institute of Fluid Dynamics is formed by three professorships including his and shares their personnel; its site is a unit he co-leads. Its people page names him; the IFD home names no professors.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-r3fix",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://ifd.ethz.ch/people.html",
+    "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
+    "name_quote": "IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen.",
+    "tie_quote": "ETH Zurich D-MAVT IFD"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-r3fix",
+    "reviewed_on": "2026-12-17",
+    "why": "Audit ethz websites r3 fail: the Institute of Fluid Dynamics is formed by three professorships including his and shares their personnel; its site is a unit he co-leads. Its people page names him; the IFD home names no professors.",
+    "selected_url": "https://ifd.ethz.ch/people.html",
+    "selected_sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Quentin Boehler",
@@ -25118,8 +25174,8 @@
   {
    "pi": "Aude Gehrmann-De Ridder",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1216-ethz-reasons, 2026-12-17): Read https://itp.phys.ethz.ch/people/professors.html (card list), her ITP card /people/professors/gehrmannderidder.html (empty static text) and the group page https://itp.phys.ethz.ch/research/particle.html: the Particle Physics Group is shared by three group leaders (Anastasiou, Gehrmann-De Ridder, Kunszt), so it is not her own site. Web search 'Aude Gehrmann-De Ridder ETH Zurich institute for theoretical physics group' found only a UZH page. No own or lab site found.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T04:42:57+00:00",
    "checks": [
     {
@@ -25154,6 +25210,18 @@
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
      "quote": "Group leaders Particle Physics Group Prof. Charalampos Anastasiou Prof. Aude Gehrmann-De Ridder"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://itp.phys.ethz.ch/research/particle.html",
+     "at": "2026-12-17T22:25:37+00:00",
+     "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
+     "name_quote": "Prof. Aude Gehrmann-De Ridder",
+     "tie_quote": "ETH Zurich D-PHYS ITP",
+     "reviewer": "claude-s3-1216-ethz-r3fix",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Audit ethz websites r3 fail: the ITP Theoretical Particle Physics group page lists her among the group leaders (with Anastasiou and Kunszt); a group she co-leads counts."
     }
    ],
    "places_checked": [
@@ -25162,18 +25230,67 @@
    "checked_at": "2026-11-25T04:42:57+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read https://itp.phys.ethz.ch/people/professors.html (card list), her ITP card /people/professors/gehrmannderidder.html (empty static text) and the group page https://itp.phys.ethz.ch/research/particle.html: the Particle Physics Group is shared by three group leaders (Anastasiou, Gehrmann-De Ridder, Kunszt), so it is not her own site. Web search 'Aude Gehrmann-De Ridder ETH Zurich institute for theoretical physics group' found only a UZH page. No own or lab site found.",
    "review_sources": [
     {
      "url": "https://itp.phys.ethz.ch/research/particle.html",
      "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
      "quote": "Group leaders Particle Physics Group Prof. Charalampos Anastasiou Prof. Aude Gehrmann-De Ridder"
     }
-   ]
+   ],
+   "url": "https://itp.phys.ethz.ch/research/particle.html",
+   "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://itp.phys.ethz.ch/research/particle.html",
+     "at": "2026-12-17T22:25:37+00:00",
+     "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
+     "name_quote": "Prof. Aude Gehrmann-De Ridder",
+     "tie_quote": "ETH Zurich D-PHYS ITP",
+     "reviewer": "claude-s3-1216-ethz-r3fix",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Audit ethz websites r3 fail: the ITP Theoretical Particle Physics group page lists her among the group leaders (with Anastasiou and Kunszt); a group she co-leads counts."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Audit ethz websites r3 fail: the ITP Theoretical Particle Physics group page lists her among the group leaders (with Anastasiou and Kunszt); a group she co-leads counts.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-r3fix",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://itp.phys.ethz.ch/research/particle.html",
+    "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
+    "name_quote": "Prof. Aude Gehrmann-De Ridder",
+    "tie_quote": "ETH Zurich D-PHYS ITP",
+    "binding_source": {
+     "url": "https://itp.phys.ethz.ch/research/particle.html",
+     "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
+     "quote": "Group leaders Particle Physics Group"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-r3fix",
+    "reviewed_on": "2026-12-17",
+    "why": "Audit ethz websites r3 fail: the ITP Theoretical Particle Physics group page lists her among the group leaders (with Anastasiou and Kunszt); a group she co-leads counts.",
+    "selected_url": "https://itp.phys.ethz.ch/research/particle.html",
+    "selected_sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Marina Krstic Marinkovic",

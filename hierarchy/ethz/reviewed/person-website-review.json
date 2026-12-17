@@ -3563,34 +3563,6 @@
    ]
   },
   {
-   "person": "Aude Gehrmann-De Ridder",
-   "role": "pi",
-   "reviewer": "claude-s3-1216-ethz-reasons",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T19:23:17+00:00",
-   "decision": "absence",
-   "url": "https://itp.phys.ethz.ch/research/particle.html",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read https://itp.phys.ethz.ch/people/professors.html (card list), her ITP card /people/professors/gehrmannderidder.html (empty static text) and the group page https://itp.phys.ethz.ch/research/particle.html: the Particle Physics Group is shared by three group leaders (Anastasiou, Gehrmann-De Ridder, Kunszt), so it is not her own site. Web search 'Aude Gehrmann-De Ridder ETH Zurich institute for theoretical physics group' found only a UZH page. No own or lab site found.",
-   "sources": [
-    {
-     "url": "https://itp.phys.ethz.ch/research/particle.html",
-     "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
-     "quote": "Group leaders Particle Physics Group Prof. Charalampos Anastasiou Prof. Aude Gehrmann-De Ridder"
-    }
-   ],
-   "superseded_rows": [
-    {
-     "decision": "absence",
-     "url": "https://itp.phys.ethz.ch/research/particle.html",
-     "sha256": null,
-     "reviewer": "claude-s3-1216-ownership-ethz",
-     "reviewed_on": "2026-12-17",
-     "reason": "Only a group-leaders list (three professors) and the ETH profile were found; no own group or personal site."
-    }
-   ]
-  },
-  {
    "person": "Bernhard Schölkopf",
    "role": "pi",
    "reviewer": "claude-s3-1216-ethz-reasons",
@@ -3873,34 +3845,6 @@
      "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
      "reviewed_on": "2026-11-25",
      "reason": "On ETH CS faculty 2016-2022; no ETH-era site captured. CDX 0 captures for people.inf.ethz.ch/ghaffarm/, /ghaffari/, /ghaffari/index.html, prefix people.inf.ethz.ch/ghaff*, www.inf.ethz.ch/personal/ghaff*, www.inf.ethz.ch/personal/ghaffarm/, disco.ethz.ch/members/mohsen (with/without www, trailing slash), www.ghaffari.inf.ethz.ch. inf.ethz.ch/people/person-detail.ghaffari.html has one capture (2024-05-10), after his departure, whose fetched body does not name him. Only site is people.csail.mit.edu/ghaffari/ (MIT). (all checks via Wayback CDX/fetch 2026-11-25)"
-    }
-   ]
-  },
-  {
-   "person": "Patrick Jenny",
-   "role": "pi",
-   "reviewer": "claude-s3-1216-ethz-reasons",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T19:23:17+00:00",
-   "decision": "absence",
-   "url": "https://ifd.ethz.ch/people.html",
-   "reason_code": "no_web_presence_found",
-   "reason": "Institute of Fluid Dynamics (ifd.ethz.ch) is shared by three professorships (Coletti, Jenny, Supponen); no group site of his own found at ifd.ethz.ch/people.html, his ETH card, or by web search 'Patrick Jenny ETH Zurich Institute of Fluid Dynamics Computational Fluid Dynamics group website'.",
-   "sources": [
-    {
-     "url": "https://ifd.ethz.ch/people.html",
-     "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
-     "quote": "IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen"
-    }
-   ],
-   "superseded_rows": [
-    {
-     "decision": "absence",
-     "url": "https://ifd.ethz.ch/people.html",
-     "sha256": null,
-     "reviewer": "claude-s3-1216-ownership-ethz",
-     "reviewed_on": "2026-12-17",
-     "reason": "Only the shared Institute of Fluid Dynamics people page (three professors) and the ETH person-detail profile card were found; no group site of his own."
     }
    ]
   },
@@ -4246,6 +4190,57 @@
      "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
      "reviewed_on": "2026-11-25",
      "reason": "Checked CDX/availability via web.archive.org (1 req/3 s): sitti.ethz.ch, pi.mavt.ethz.ch, physical-intelligence.ethz.ch, www.sitti.info have no captures; pi.ethz.ch has one 2018 capture that is the unrelated 'Preclinical Imaging' (IBT) site; pi.is.mpg.de (Max Planck Institute for Intelligent Systems) is another institution, not an ETH-era site."
+    }
+   ]
+  },
+  {
+   "person": "Aude Gehrmann-De Ridder",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-r3fix",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T22:25:37+00:00",
+   "decision": "website_found",
+   "url": "https://itp.phys.ethz.ch/research/particle.html",
+   "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
+   "name_quote": "Prof. Aude Gehrmann-De Ridder",
+   "tie_quote": "ETH Zurich D-PHYS ITP",
+   "reason": "Audit ethz websites r3 fail: the ITP Theoretical Particle Physics group page lists her among the group leaders (with Anastasiou and Kunszt); a group she co-leads counts.",
+   "binding_source": {
+    "url": "https://itp.phys.ethz.ch/research/particle.html",
+    "sha256": "2f4ac25170ca62b97ea53ac4d8c42abd00f770ceea6e64d610133b7e13470bf7",
+    "quote": "Group leaders Particle Physics Group"
+   },
+   "superseded_rows": [
+    {
+     "decision": "absence",
+     "url": "https://itp.phys.ethz.ch/research/particle.html",
+     "sha256": null,
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "reviewed_on": "2026-12-17",
+     "reason": "Read https://itp.phys.ethz.ch/people/professors.html (card list), her ITP card /people/professors/gehrmannderidder.html (empty static text) and the group page https://itp.phys.ethz.ch/research/particle.html: the Particle Physics Group is shared by three group leaders (Anastasiou, Gehrmann-De Ridder, Kunszt), so it is not her own site. Web search 'Aude Gehrmann-De Ridder ETH Zurich institute for theoretical physics group' found only a UZH page. No own or lab site found."
+    }
+   ]
+  },
+  {
+   "person": "Patrick Jenny",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-r3fix",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T22:25:37+00:00",
+   "decision": "website_found",
+   "url": "https://ifd.ethz.ch/people.html",
+   "sha256": "dfacb24e706bffd6c4506e07b8b1143156c3b00ff38523c93696ba9e53441481",
+   "name_quote": "IFD comprises the professorships held by Filippo Coletti, Patrick Jenny and Outi Supponen.",
+   "tie_quote": "ETH Zurich D-MAVT IFD",
+   "reason": "Audit ethz websites r3 fail: the Institute of Fluid Dynamics is formed by three professorships including his and shares their personnel; its site is a unit he co-leads. Its people page names him; the IFD home names no professors.",
+   "superseded_rows": [
+    {
+     "decision": "absence",
+     "url": "https://ifd.ethz.ch/people.html",
+     "sha256": null,
+     "reviewer": "claude-s3-1216-ethz-reasons",
+     "reviewed_on": "2026-12-17",
+     "reason": "Institute of Fluid Dynamics (ifd.ethz.ch) is shared by three professorships (Coletti, Jenny, Supponen); no group site of his own found at ifd.ethz.ch/people.html, his ETH card, or by web search 'Patrick Jenny ETH Zurich Institute of Fluid Dynamics Computational Fluid Dynamics group website'."
     }
    ]
   }
