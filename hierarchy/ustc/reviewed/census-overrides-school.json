@@ -585,9 +585,13 @@
      {
       "url": "https://auto.ustc.edu.cn/2021/0510/c25976a484874/page.htm",
       "sha256": "ae910f597df973d6ec3d6792a299b49d6c0f3921a8a7649fd4ba04e7efd5ab62",
-      "quote": "自动化系 发布时间：2021-05-10 点击：39773 赵峰 教授、博士生导师 类脑智能技术及应用国家工程实验室 办公室地址：中科大西区电二楼421 电子邮箱：fzhao956@ustc.edu.cn； 团队主页：https://bivlab123.gith",
+      "quote": "自动化系 发布时间：2021-05-10 点击：39773 赵峰 教授、博士生导师 类脑智能技术及应用国家工程实验室 办公室地址：中科大西区电二楼421 电子邮箱：",
       "observed": "2026-11-17",
-      "kind": "dept_listing"
+      "kind": "dept_listing",
+      "quotes": [
+       "自动化系 发布时间：2021-05-10 点击：39773 赵峰 教授、博士生导师 类脑智能技术及应用国家工程实验室 办公室地址：中科大西区电二楼421 电子邮箱：",
+       "； 团队主页：https://bivlab123.gith"
+      ]
      }
     ],
     "note": "Bridged from dated evidence for every year 2021-2026: listings, and for the gap years [2023, 2024, 2025] dated Wayback captures naming the PI with a professor title (hierarchy/ustc/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
@@ -1679,6 +1683,14 @@
     "step 3: no dated catalogue or supervisor list stored",
     "step 4: no archived JSON found"
    ]
+  },
+  "searched_no_source": {
+   "years": [
+    2022
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "Only an external-supervisor heading names him in 2022 (not a professor title); two ladder rounds (2026-12-11) found no other 2022 source."
   }
  },
  "Hancheng Lu": {
@@ -2671,6 +2683,16 @@
     "step 3: no dated catalogue or supervisor list stored",
     "step 4: no archived JSON found"
    ]
+  },
+  "searched_no_source": {
+   "years": [
+    2021,
+    2022,
+    2023
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "CS list headings 2021-2023 are 特任副研究员 (research track) and his own page gives no dated span; two ladder rounds (2026-12-11) found no professor-title source."
   }
  },
  "Kaiping Xue": {
@@ -2795,7 +2817,6 @@
  },
  "Xun Chen": {
   "unproven_years": [
-   2021,
    2025
   ],
   "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 陈勋; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2021, 2025]. These years remain unproven, not proven absent. Round 2: 陈勋 absent from the EEIS 教授名单 captures of 2021-10-24 and 2025-04-18; his channel pages (2648 list2-4) for 2021 and 2025 were not fetched.",
@@ -2821,23 +2842,47 @@
      2024
     ],
     "section": "正高"
+   },
+   {
+    "url": "https://web.archive.org/web/20210508171904id_/http://eeis.ustc.edu.cn/2648/list.htm",
+    "sha256": "768c5a688bd7aef73674441b8fa2f920f5d7672c6b1d7ea9096d86a065a0af98",
+    "quote": "师资队伍 教授 教授 当前位置：首页 师资队伍 教授 陈长汶 陈勋 陈卫东",
+    "observed": "2021-05-08",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2021
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20211024040022id_/http://eeis.ustc.edu.cn/2648/list.htm",
+    "sha256": "f0fb19c99a6cdd2b5ed4f77d79405c6b91331985a562ec9a44203c62d654f724",
+    "quote": "师资队伍 教授 教授 当前位置：首页 师资队伍 教授 陈长汶 陈勋 陈卫东",
+    "observed": "2021-10-24",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2021
+    ]
    }
   ],
   "gap_ladder": {
    "2023": "closed by https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
    "2024": "closed by https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-   "2021": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
+   "2021": "CLOSED SNS round 2026-12-17: EEIS 教授 channel list (eeis.ustc.edu.cn/2648/list.htm) captured 2021-05-08 and 2021-10-24 names 陈勋 under 教授.",
    "2025": [
     "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
     "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
     "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
+    "step 4: no archived JSON found",
+    "SNS round 2026-12-17: EEIS 教授 list captured 2025-06-15 (2648/list.htm) and 2025-03-26 (list2) do not name him, nor does the EEIS 教授名单 2025-04-18; the Cyber School list has no 2025 capture naming him (last 2024-08-08)."
    ]
+  },
+  "searched_no_source": {
+   "years": [
+    2025
+   ],
+   "rounds": 3,
+   "decision": "D-0191",
+   "note": "Named in EEIS and Cyber School lists through 2024; none of the 2025 EEIS lists read (2025-03-26, 2025-04-18, 2025-06-15) names him; no other 2025 source exists."
   }
  },
  "Xuchu Dai": {
@@ -2941,14 +2986,25 @@
     "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
     "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
     "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
+    "step 4: no archived JSON found",
+    "SNS round 2026-12-17: Automation rank sidebars captured 2024-06-06 (25976 and 25970) and 2025-04-23 (25970) list every professor and do not name 李智军."
    ],
    "2025": [
     "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
     "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
     "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
+    "step 4: no archived JSON found",
+    "SNS round 2026-12-17: Automation rank sidebars captured 2024-06-06 (25976 and 25970) and 2025-04-23 (25970) list every professor and do not name 李智军."
    ]
+  },
+  "searched_no_source": {
+   "years": [
+    2024,
+    2025
+   ],
+   "rounds": 3,
+   "decision": "D-0191",
+   "note": "Named on the Automation rank lists in 2022-2023; the Automation rank sidebars captured 2024-06-06 and 2025-04-23 (all ranks, 25970 channel) no longer name him; no other source exists."
   }
  },
  "Qingchen Liu": {
@@ -3170,21 +3226,34 @@
     "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
     "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
     "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
+    "step 4: no archived JSON found",
+    "SNS round 2026-12-17: EEIS 教授 channel list captured 2021-05-08 and 2021-10-24 does not name him; the 2020 EEIS channel lists (2584, 2593, 2648) were already stored and do not either."
    ],
    "2020": [
     "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
     "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
     "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
+    "step 4: no archived JSON found",
+    "SNS round 2026-12-17: EEIS 教授 channel list captured 2021-05-08 and 2021-10-24 does not name him; the 2020 EEIS channel lists (2584, 2593, 2648) were already stored and do not either."
    ],
    "2021": [
     "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
     "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
     "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
+    "step 4: no archived JSON found",
+    "SNS round 2026-12-17: EEIS 教授 channel list captured 2021-05-08 and 2021-10-24 does not name him; the 2020 EEIS channel lists (2584, 2593, 2648) were already stored and do not either."
    ],
    "2025": "closed by https://web.archive.org/web/20250903114436id_/https://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm"
+  },
+  "searched_no_source": {
+   "years": [
+    2019,
+    2020,
+    2021
+   ],
+   "rounds": 3,
+   "decision": "D-0191",
+   "note": "Listed on EEIS channel lists 2017-2018 and 2022 and the Cyber School list from 2023; absent from the EEIS lists of 2019-2021 read in two rounds plus the 2021 EEIS 教授 lists fetched 2026-12-17; no other source exists."
   }
  },
  "Yongkun Li": {
@@ -3676,9 +3745,13 @@
      {
       "url": "https://cybersec.ustc.edu.cn/2021/0610/c25039a512385/page.htm",
       "sha256": "aa37db31a71c017b1a53e99169743a4dad50910fdd243b7c359173c215bef96d",
-      "quote": "支部风采 “培根”行动 资料下载 学工在线 班团活动 就业信息 微笑在线 规章制度 资料下载 加入我们 人才引进 程绍银 发表时间：2023-02-13 作者： 浏览： 4028 姓名：程绍银 职称：副教授 学院：网络空间安全学院 邮箱：sycheng@ustc.edu.cn 研究方向：软件与系统安全 个人主页： http://staff.ustc.edu.cn/~sycheng/ 版权所有：Copyright © 2010-2020 中国科学技术大学网络空间安全学院",
+      "quote": "研究方向：软件与系统安全 个人主页： http://staff.ustc.edu.cn/~sycheng/ 版权所有：Copyright © 2010-2020 中国科学技术大学网络空间安全学院",
       "observed": "2026-11-17",
-      "kind": "dated_official_faculty_profile"
+      "kind": "dated_official_faculty_profile",
+      "quotes": [
+       "支部风采 “培根”行动 资料下载 学工在线 班团活动 就业信息 微笑在线 规章制度 资料下载 加入我们 人才引进 程绍银 发表时间：2023-02-13 作者： 浏览： 4028 姓名：程绍银 职称：副教授 学院：网络空间安全学院 邮箱：",
+       "研究方向：软件与系统安全 个人主页： http://staff.ustc.edu.cn/~sycheng/ 版权所有：Copyright © 2010-2020 中国科学技术大学网络空间安全学院"
+      ]
      }
     ],
     "reviewed": "codex-all40-stage4-1203",
@@ -3775,9 +3848,13 @@
      {
       "url": "https://cybersec.ustc.edu.cn/2021/0312/c25039a476255/page.htm",
       "sha256": "7f24bbcfb27495f3341f2dfdc27085bcd9f1f6807213f4fc23f713a88f734ca7",
-      "quote": "支部风采 “培根”行动 资料下载 学工在线 班团活动 就业信息 微笑在线 规章制度 资料下载 加入我们 人才引进 庄连生 发表时间：2021-06-10 作者： 浏览： 4773 姓名：庄连生 职称：副教授 学院：网络空间安全学院 邮箱：lszhuang@ustc.edu.cn 电话： 研究方向：计算机视觉，知识图谱，机器博弈 个人主页： http://staff.ustc.edu.cn/~lszhuang 版权所有：Copyright © 2010-2020 中国科学技术大学网络空间安全学院",
+      "quote": "电话： 研究方向：计算机视觉，知识图谱，机器博弈 个人主页： http://staff.ustc.edu.cn/~lszhuang 版权所有：Copyright © 2010-2020 中国科学技术大学网络空间安全学院",
       "observed": "2026-11-17",
-      "kind": "dated_official_faculty_profile"
+      "kind": "dated_official_faculty_profile",
+      "quotes": [
+       "支部风采 “培根”行动 资料下载 学工在线 班团活动 就业信息 微笑在线 规章制度 资料下载 加入我们 人才引进 庄连生 发表时间：2021-06-10 作者： 浏览： 4773 姓名：庄连生 职称：副教授 学院：网络空间安全学院 邮箱：",
+       "电话： 研究方向：计算机视觉，知识图谱，机器博弈 个人主页： http://staff.ustc.edu.cn/~lszhuang 版权所有：Copyright © 2010-2020 中国科学技术大学网络空间安全学院"
+      ]
      }
     ],
     "reviewed": "codex-all40-stage4-1203",
@@ -3798,9 +3875,13 @@
      {
       "url": "https://faculty.ustc.edu.cn/liandefu/zh_CN/index.htm",
       "sha256": "0d04b7f8b805ce51c955516ce9e6aaa4ddb1746ec4cd731c54f1e78de32743e5",
-      "quote": ".9 - 2009.6 中国科学技术大学 计算机科学与技术 学士学位 本科 工作经历 【查看更多】 2025.1 - 至今 中国科学技术大学 计算机科学与技术学院 教授 副院长 2018.10 - 2025.1 中国科学技术大学 计算机学院 特任研究员、特任教授 2014.7 - 2018.10 电子科技大学 讲师、副教授 基本信息 研究方向 社会兼职 【查看更多】 职务：计算机科学与技术学院副院长 联系方式：liandefu@ustc.edu.cn 职称：教授 【查看更多】 可信人工智能 高维向量检索 推荐系统 机器学",
+      "quote": ".9 - 2009.6 中国科学技术大学 计算机科学与技术 学士学位 本科 工作经历 【查看更多】 2025.1 - 至今 中国科学技术大学 计算机科学与技术学院 教授 副院长 2018.10 - 2025.1 中国科学技术大学 计算机学院 特任研究员、特任教授 2014.7 - 2018.10 电子科技大学 讲师、副教授 基本信息 研究方向 社会兼职 【查看更多】 职务：计算机科学与技术学院副院长 联系方式：",
       "observed": "2026-11-17",
-      "kind": "official_appointment_history"
+      "kind": "official_appointment_history",
+      "quotes": [
+       ".9 - 2009.6 中国科学技术大学 计算机科学与技术 学士学位 本科 工作经历 【查看更多】 2025.1 - 至今 中国科学技术大学 计算机科学与技术学院 教授 副院长 2018.10 - 2025.1 中国科学技术大学 计算机学院 特任研究员、特任教授 2014.7 - 2018.10 电子科技大学 讲师、副教授 基本信息 研究方向 社会兼职 【查看更多】 职务：计算机科学与技术学院副院长 联系方式：",
+       "职称：教授 【查看更多】 可信人工智能 高维向量检索 推荐系统 机器学"
+      ]
      }
     ],
     "reviewed": "codex-all40-stage4-1203",
@@ -4115,9 +4196,13 @@
      {
       "url": "http://sme.ustc.edu.cn/2022/0601/c31000a556961/page.htm",
       "sha256": "53ab418a3c2565ea18940641d7c9c2318e3bab053a61876bb07addaf49a8122d",
-      "quote": "引进 校友事务 文档下载 学院概况 院士 教授/研究员 副教授/副研究员 讲师 特任副研究员 博士后 位置栏目 您现在的位置： 首页 师资队伍 副教授/副研究员 指导教师（校内） 陈香 副教授 主要研究方向：生物医学信号检测与处理、智能交互、神经康复工程、移动健康 电话： 63601175 邮箱： xch@ustc.edu.cn 办公室： 西区电三楼814室 个人简介 IEEE会员，中国生物医学工程学会测量分会、康复工程分会常务理事，IEEE TBME、IEEE THCI、JNE, JNRE等国内外重要杂志审稿人。 研究方向包括生物医学信号检测与处理、智能交互、神经康复工程、移动健康。 先后承担国家自然科学基金面上青",
+      "quote": "引进 校友事务 文档下载 学院概况 院士 教授/研究员 副教授/副研究员 讲师 特任副研究员 博士后 位置栏目 您现在的位置： 首页 师资队伍 副教授/副研究员 指导教师（校内） 陈香 副教授 主要研究方向：生物医学信号检测与处理、智能交互、神经康复工程、移动健康 电话： 63601175 邮箱：",
       "observed": "2026-11-17",
-      "kind": "dated_official_faculty_profile"
+      "kind": "dated_official_faculty_profile",
+      "quotes": [
+       "引进 校友事务 文档下载 学院概况 院士 教授/研究员 副教授/副研究员 讲师 特任副研究员 博士后 位置栏目 您现在的位置： 首页 师资队伍 副教授/副研究员 指导教师（校内） 陈香 副教授 主要研究方向：生物医学信号检测与处理、智能交互、神经康复工程、移动健康 电话： 63601175 邮箱：",
+       "办公室： 西区电三楼814室 个人简介 IEEE会员，中国生物医学工程学会测量分会、康复工程分会常务理事，IEEE TBME、IEEE THCI、JNE, JNRE等国内外重要杂志审稿人。 研究方向包括生物医学信号检测与处理、智能交互、神经康复工程、移动健康。 先后承担国家自然科学基金面上青"
+      ]
      }
     ],
     "reviewed": "codex-all40-stage4-1203",
