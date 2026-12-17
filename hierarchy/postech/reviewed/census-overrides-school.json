@@ -124,5 +124,52 @@
     "note": "Literal closed former POSTECH appointment; capture year is not a current appointment."
    }
   ]
+ },
+ "Won Ki Hong": {
+  "periods": [
+   {
+    "id": "override_period_gaps_postech_won_ki_hong",
+    "start": "2022",
+    "end": null,
+    "asof": "2024",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "http://dpnm.postech.ac.kr/~jwkhong/",
+      "sha256": "2c6ad16965b808a6c97a5e2d85323cbbfb6e4567e73d417f7146238edbfaf6ec",
+      "quote": "Professor, Dept. of Computer Science and Engineering, POSTECH",
+      "observed": "2022-10-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20231204125624id_/http://dpnm.postech.ac.kr/~jwkhong/",
+      "sha256": "ab1f1592c4234c3603351fd6b99425f2a085985fd88c3506ce4271497ddbbfc1",
+      "quote": "James Won-Ki Hong Professor",
+      "observed": "2023-12-04",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://www.postech.ac.kr/_res/postech/eng/etc/2024%20Faculty%20Directory%20and%20Research%20Profiles.pdf",
+      "sha256": "e133f90702402742febb3030c64800a2827af2f967aec9f117fcacba09ec8879",
+      "quote": "홍원기 Hong, Won Ki",
+      "observed": "2024",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2022-2024: listings, and for the gap years [2023] dated Wayback captures naming the PI with a professor title (hierarchy/postech/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Jong Kim": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  }
 }
