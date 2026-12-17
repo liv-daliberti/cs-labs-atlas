@@ -1,0 +1,911 @@
+{
+  "status": "READONLY_NEXT_BATCH_NINE_TRIAGE_PROPOSED_FIVE_NOT_APPROVED_OR_PASSED",
+  "at_utc": "2026-12-17T02:28:26.257850+00:00",
+  "reviewer": "codex-stage3-nextfivec-independent-20261216",
+  "job": 32968478,
+  "job_state": "COMPLETED",
+  "exit_code": "0:0",
+  "snapshot_commit": "58e72a774b9026f28880336b4c59be79a7ee463f",
+  "full_inventory": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/READONLY-NINE-SCHOOL-NEXT-BATCH-TRIAGE.json",
+    "sha256": "5db7afdfcaafd6704df0f0ce87aa8f608ec7e79b9ee81f0624e30aad9dd05222"
+  },
+  "proposed_next_five_in_order": [
+    "whu",
+    "edinburgh",
+    "columbia",
+    "ustc",
+    "ethz"
+  ],
+  "rationale": "All five have operative full website registers and mechanically current retained homes50/websites50; exact current native G3 items are ONLY selected ownership unverified. Thus no current G3 census/science/home blocker is exposed. Remaining four need missing registers, homes or census freshness. This does not establish actual source correctness, audit acceptability after repairs, or other gates.",
+  "schools": [
+    {
+      "school": "unc",
+      "native_PI_count": 114,
+      "home_audit_population": 104,
+      "website_rows": 0,
+      "website_coverage_counts": {},
+      "actual_native_G3_open": 135,
+      "exact_open_class_counts": {
+        "no accepted home department": 10,
+        "home department 'Joint Department of Biomedical Engineering (explicit UNC professor appointment)' is not a charter department, affiliated unit or [census].home_units name (title text? fix home_units or hold)": 1,
+        "home department 'Mathematics (GRAD)' is not a charter department, affiliated unit or [census].home_units name (title text? fix home_units or hold)": 2,
+        "home department 'Biology (GRAD)' is not a charter department, affiliated unit or [census].home_units name (title text? fix home_units or hold)": 1,
+        "home department 'Radiology' is not a charter department, affiliated unit or [census].home_units name (title text? fix home_units or hold)": 1,
+        "home department 'Radiation Oncology' is not a charter department, affiliated unit or [census].home_units name (title text? fix home_units or hold)": 1,
+        "pis.json is older than reviewed/cs-related-review.json (run census-refresh, homes and build again with --force)": 1,
+        "pis.json is older than reviewed/census-additions.json (run census-refresh, homes and build again with --force)": 1,
+        "pis.json is older than reviewed/cs-related-hand.json (run census-refresh, homes and build again with --force)": 1,
+        "register/audit missing (tools/lab_websites.py build unc; docs/LAB-PAGES.md)": 1,
+        "website audit record missing": 114,
+        "19 rows added/changed and 5 removed since the draw (Anita Crescenzi...); redraw and re-review": 1
+      },
+      "selected_source_hash_metadata_hits": 0,
+      "selected_source_hash_count": 0,
+      "missing_hashes_require_recovery_not_fake_FAILs": [],
+      "old_native_audits": {
+        "homes": {
+          "actual_worker": "codex-eighth-five-measured-20261212",
+          "actual_reviewer": "codex-g3-home-v2-independent-1213",
+          "actual_seed": "4d109e95c539",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": [
+            "homes audit stale: 19 rows added/changed and 5 removed since the draw (Anita Crescenzi...); redraw and re-review"
+          ]
+        },
+        "websites": {
+          "actual_worker": null,
+          "actual_reviewer": null,
+          "actual_seed": null,
+          "old_sample_size": null,
+          "old_verdict_counts": null,
+          "old_failed_full_verdicts": null,
+          "current_native_freshness_findings": []
+        }
+      },
+      "selected_for_next_five_source_author_triage": false,
+      "exact_inventory": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/unc/READONLY-NATIVE-STAGE3-BASELINE.json",
+        "sha256": "d1577d33a60fe254bc5e90ad69a66c2f927ee733571dc8c103a81049b19d6f3a"
+      }
+    },
+    {
+      "school": "postech",
+      "native_PI_count": 94,
+      "home_audit_population": 91,
+      "website_rows": 0,
+      "website_coverage_counts": {},
+      "actual_native_G3_open": 99,
+      "exact_open_class_counts": {
+        "no accepted home department": 3,
+        "register/audit missing (tools/lab_websites.py build postech; docs/LAB-PAGES.md)": 1,
+        "website audit record missing": 94,
+        "2 rows added/changed and 3 removed since the draw (Hanjun Kim [POSTECH primary ec240f31d45a]...); redraw and re-review": 1
+      },
+      "selected_source_hash_metadata_hits": 0,
+      "selected_source_hash_count": 0,
+      "missing_hashes_require_recovery_not_fake_FAILs": [],
+      "old_native_audits": {
+        "homes": {
+          "actual_worker": "codex-eighth-five-measured-20261212",
+          "actual_reviewer": "codex-g3-postech-independent-1213",
+          "actual_seed": "5c697cc308b4",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": [
+            "homes audit stale: 2 rows added/changed and 3 removed since the draw (Hanjun Kim [POSTECH primary ec240f31d45a]...); redraw and re-review"
+          ]
+        },
+        "websites": {
+          "actual_worker": null,
+          "actual_reviewer": null,
+          "actual_seed": null,
+          "old_sample_size": null,
+          "old_verdict_counts": null,
+          "old_failed_full_verdicts": null,
+          "current_native_freshness_findings": []
+        }
+      },
+      "selected_for_next_five_source_author_triage": false,
+      "exact_inventory": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/postech/READONLY-NATIVE-STAGE3-BASELINE.json",
+        "sha256": "399fc92499464296daa0c4bc1619dba166f4055d80ec9d300e11ed0eb178f759"
+      }
+    },
+    {
+      "school": "ucsc",
+      "native_PI_count": 124,
+      "home_audit_population": 125,
+      "website_rows": 0,
+      "website_coverage_counts": {},
+      "actual_native_G3_open": 126,
+      "exact_open_class_counts": {
+        "pis.json is older than reviewed/census-additions.json (run census-refresh, homes and build again with --force)": 1,
+        "register/audit missing (tools/lab_websites.py build ucsc; docs/LAB-PAGES.md)": 1,
+        "website audit record missing": 124
+      },
+      "selected_source_hash_metadata_hits": 0,
+      "selected_source_hash_count": 0,
+      "missing_hashes_require_recovery_not_fake_FAILs": [],
+      "old_native_audits": {
+        "homes": {
+          "actual_worker": "codex-eighth-five-measured-20261212",
+          "actual_reviewer": "codex-g3-ucsc-home-v2-independent-1213",
+          "actual_seed": "8cdddb657e7e",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        },
+        "websites": {
+          "actual_worker": null,
+          "actual_reviewer": null,
+          "actual_seed": null,
+          "old_sample_size": null,
+          "old_verdict_counts": null,
+          "old_failed_full_verdicts": null,
+          "current_native_freshness_findings": []
+        }
+      },
+      "selected_for_next_five_source_author_triage": false,
+      "exact_inventory": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/ucsc/READONLY-NATIVE-STAGE3-BASELINE.json",
+        "sha256": "59a5f2fe7519cdbaf5abd142f913c69cff41d0020776f79fc6313727f5e584b2"
+      }
+    },
+    {
+      "school": "ucf",
+      "native_PI_count": 212,
+      "home_audit_population": 219,
+      "website_rows": 0,
+      "website_coverage_counts": {},
+      "actual_native_G3_open": 213,
+      "exact_open_class_counts": {
+        "register/audit missing (tools/lab_websites.py build ucf; docs/LAB-PAGES.md)": 1,
+        "website audit record missing": 212
+      },
+      "selected_source_hash_metadata_hits": 0,
+      "selected_source_hash_count": 0,
+      "missing_hashes_require_recovery_not_fake_FAILs": [],
+      "old_native_audits": {
+        "homes": {
+          "actual_worker": "codex-eighth-five-measured-20261212",
+          "actual_reviewer": "codex-g3-smu-independent-1213",
+          "actual_seed": "bd9aae226bca",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        },
+        "websites": {
+          "actual_worker": null,
+          "actual_reviewer": null,
+          "actual_seed": null,
+          "old_sample_size": null,
+          "old_verdict_counts": null,
+          "old_failed_full_verdicts": null,
+          "current_native_freshness_findings": []
+        }
+      },
+      "selected_for_next_five_source_author_triage": false,
+      "exact_inventory": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/ucf/READONLY-NATIVE-STAGE3-BASELINE.json",
+        "sha256": "eadfab94be3d8f1c34c53d2763775302ac84f820fa77b9a82b46a6d315fe7e40"
+      }
+    },
+    {
+      "school": "whu",
+      "native_PI_count": 233,
+      "home_audit_population": 233,
+      "website_rows": 233,
+      "website_coverage_counts": {
+        "reason": 151,
+        "website": 82
+      },
+      "actual_native_G3_open": 38,
+      "exact_open_class_counts": {
+        "selected website ownership is unverified": 38
+      },
+      "selected_source_hash_metadata_hits": 68,
+      "selected_source_hash_count": 82,
+      "missing_hashes_require_recovery_not_fake_FAILs": [
+        {
+          "person": "关焕梅",
+          "sha256": "6c0e80aac1a01cf0d985d44fccc2f8e5d17688500be2fe4e3576c47e76f870d6",
+          "url": "http://jszy.whu.edu.cn/guanhuanmei/zh_CN/index.htm"
+        },
+        {
+          "person": "李清安",
+          "sha256": "dfeca34d6390ad250193f132978943c4df0e5bef532c191d71223ed32de0ca2d",
+          "url": "http://liqingan.cn/"
+        },
+        {
+          "person": "涂卫平",
+          "sha256": "7c13909bef24741224a5da13665878faeb100e28474ef0e7902c9d1e52f32366",
+          "url": "http://jszy.whu.edu.cn/tuweiping/zh_CN/index.htm"
+        },
+        {
+          "person": "文卫东",
+          "sha256": "fb644cd9eceb85c490aa4a67514dccdfd0bd761bad3820581f3bbe938a2214d9",
+          "url": "http://jszy.whu.edu.cn/wenweidong/zh_CN/index.htm"
+        },
+        {
+          "person": "应时",
+          "sha256": "94afffb8018514fd3eb17cb6a9d108ecd02771de52e1b03bbcdd6585ad76e340",
+          "url": "http://jszy.whu.edu.cn/yingshi/zh_CN/more/157357/jsjjgd/index.htm"
+        },
+        {
+          "person": "张乐飞",
+          "sha256": "93dacf96bba6cd5d30398a8ac9cc3e19ea77120f53542cc0eaaf53ee7de4d486",
+          "url": "https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm"
+        },
+        {
+          "person": "邹勤",
+          "sha256": "8e11f0f2e881a9a32d791243342fb04d6fbcc7c470523579d1df2583b95ffe57",
+          "url": "http://jszy.whu.edu.cn/zouqin/zh_CN/more/419895/jsjjgd/index.htm"
+        },
+        {
+          "person": "刘峰",
+          "sha256": "3ebc06ff9be5f8815eb61bf24367f490235c34b7a19ed307c39e18352673bed3",
+          "url": "http://jszy.whu.edu.cn/liufeng/zh_CN/index/247083/list/index.htm"
+        },
+        {
+          "person": "余伟",
+          "sha256": "f6a40f02562aef469288e96abbb9098ab3ab9bc03836303783456bbf1c0ed27e",
+          "url": "http://jszy.whu.edu.cn/ai"
+        },
+        {
+          "person": "王胜",
+          "sha256": "d7a2862289d602736f6f5226cedc99d938d38b67139e3bc5bae0f43ad687c435",
+          "url": "http://jszy.whu.edu.cn/swang/zh_CN/index.htm"
+        },
+        {
+          "person": "罗勇",
+          "sha256": "af138615330afa431d00b672b1138c6d9b31ab4140c9b05f965d5e3ddf4f9862",
+          "url": "http://jszy.whu.edu.cn/luoyong6/zh_CN/index.htm"
+        },
+        {
+          "person": "刘菊华",
+          "sha256": "af7a36a9a2c5d325515b187fea6196f9504129f40a5af09e31d824a14a2458db",
+          "url": "http://jszy.whu.edu.cn/liujuhua1/zh_CN/index/435297/list/index.htm"
+        },
+        {
+          "person": "魏子恒",
+          "sha256": "d7cfe3e1e4699b357c0028e47ab23f0d575851df8d0645be7182f14775faa5c5",
+          "url": "http://jszy.whu.edu.cn/weiziheng/zh_CN/index.htm"
+        },
+        {
+          "person": "赵煌旋",
+          "sha256": "a559521cc7502e22761292b27a69f7b2629d2c0a1f42ad2924506769ac8aa637",
+          "url": "http://jszy.whu.edu.cn/zhaohuangxuan/zh_CN/index.htm"
+        }
+      ],
+      "old_native_audits": {
+        "homes": {
+          "actual_worker": "codex-stage5-20261208",
+          "actual_reviewer": "codex-whu-homes-review-1208",
+          "actual_seed": "6689b1d3e041",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        },
+        "websites": {
+          "actual_worker": "claude-s3-whu-1201",
+          "actual_reviewer": "whu-websites-reviewer-s3r3-1202",
+          "actual_seed": "whu-websites-s3-r3-20261202",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        }
+      },
+      "selected_for_next_five_source_author_triage": true,
+      "exact_inventory": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/whu/READONLY-NATIVE-STAGE3-BASELINE.json",
+        "sha256": "0ea6f4c4374538c343efff586f2056d33d115378358c2f3058494edd509d0853"
+      }
+    },
+    {
+      "school": "columbia",
+      "native_PI_count": 153,
+      "home_audit_population": 157,
+      "website_rows": 153,
+      "website_coverage_counts": {
+        "website": 147,
+        "reason": 6
+      },
+      "actual_native_G3_open": 76,
+      "exact_open_class_counts": {
+        "selected website ownership is unverified": 76
+      },
+      "selected_source_hash_metadata_hits": 146,
+      "selected_source_hash_count": 147,
+      "missing_hashes_require_recovery_not_fake_FAILs": [
+        {
+          "person": "Zhuo Zhang",
+          "sha256": "451576a360a57c0c48c63eb8c026ed60813731fcc4ec7a0f2f661fdb30687853",
+          "url": "https://zzhang.xyz/"
+        }
+      ],
+      "old_native_audits": {
+        "homes": {
+          "actual_worker": "claude-cohort-stage3-1204",
+          "actual_reviewer": "claude-reviewer-columbia-homes-r1-1208",
+          "actual_seed": "cohort-stage3-columbia-homes-20261205-r1",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        },
+        "websites": {
+          "actual_worker": "claude-cohort-stage3-1204",
+          "actual_reviewer": "claude-reviewer-columbia-websites-r1-1208",
+          "actual_seed": "cohort-stage3-columbia-websites-20261205-r1",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        }
+      },
+      "selected_for_next_five_source_author_triage": true,
+      "exact_inventory": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/columbia/READONLY-NATIVE-STAGE3-BASELINE.json",
+        "sha256": "d2d12480653782aa7af165768219cc82968fbb193bda660f090ee1254533fc06"
+      }
+    },
+    {
+      "school": "edinburgh",
+      "native_PI_count": 190,
+      "home_audit_population": 194,
+      "website_rows": 190,
+      "website_coverage_counts": {
+        "website": 162,
+        "reason": 28
+      },
+      "actual_native_G3_open": 65,
+      "exact_open_class_counts": {
+        "selected website ownership is unverified": 65
+      },
+      "selected_source_hash_metadata_hits": 161,
+      "selected_source_hash_count": 162,
+      "missing_hashes_require_recovery_not_fake_FAILs": [
+        {
+          "person": "Jingjie Li",
+          "sha256": "bd785c0fb9fe24a20802c3d44d44ecec9150d56bc5afffcc4a9afcaacdff6077",
+          "url": "https://www.jingjieli.me/"
+        }
+      ],
+      "old_native_audits": {
+        "homes": {
+          "actual_worker": "claude-cohort-stage3-1204",
+          "actual_reviewer": "claude-reviewer-edinburgh-homes-1206",
+          "actual_seed": "cohort-stage3-edinburgh-homes-20261205-r1",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        },
+        "websites": {
+          "actual_worker": "claude-cohort-stage3-1204",
+          "actual_reviewer": "claude-reviewer-edinburgh-websites-r2-1206",
+          "actual_seed": "cohort-stage3-edinburgh-websites-20261205-r2",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        }
+      },
+      "selected_for_next_five_source_author_triage": true,
+      "exact_inventory": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/edinburgh/READONLY-NATIVE-STAGE3-BASELINE.json",
+        "sha256": "1d36736ecf9459614be34fb3a519cb6ab47d1c1851d61f2bc4888935c51d4954"
+      }
+    },
+    {
+      "school": "ustc",
+      "native_PI_count": 198,
+      "home_audit_population": 198,
+      "website_rows": 198,
+      "website_coverage_counts": {
+        "website": 149,
+        "reason": 49
+      },
+      "actual_native_G3_open": 118,
+      "exact_open_class_counts": {
+        "selected website ownership is unverified": 118
+      },
+      "selected_source_hash_metadata_hits": 113,
+      "selected_source_hash_count": 152,
+      "missing_hashes_require_recovery_not_fake_FAILs": [
+        {
+          "person": "张骏雪",
+          "sha256": "b8f9fa1ac9edaa5fb8e69dd481a36d41c953e99443313f020bb23e9e5dcdd39a",
+          "url": "https://snowzjx.me/"
+        },
+        {
+          "person": "Feng Zhao",
+          "sha256": "0f057e1116018e0ed91bbbe9f38411d1f07f2423c5708eeacc2dee1ad0cedb3c",
+          "url": "https://faculty.ustc.edu.cn/zhaofeng1"
+        },
+        {
+          "person": "Ao Li",
+          "sha256": "0531f0f2b868f3077309a29865282e0c89e5c8c55b280468b81dea509a5d7ecc",
+          "url": "https://faculty.ustc.edu.cn/liao"
+        },
+        {
+          "person": "Huaping Chen",
+          "sha256": "8b29bcc7892924549c5546ba4e062dea1c7493de6fbb6abaa6e161ea338933d9",
+          "url": "https://faculty.ustc.edu.cn/chenhuaping"
+        },
+        {
+          "person": "Qichao Ma",
+          "sha256": "ddb80574939f9dfe123745c080922cbe2d970c611291624dc3f670d223ab4220",
+          "url": "https://faculty.ustc.edu.cn/maqichao"
+        },
+        {
+          "person": "Song Chen",
+          "sha256": "4178768790cb383dfc02fb858a41ec2b06f99cbdc3b21d693211280067276d71",
+          "url": "https://faculty.ustc.edu.cn/chensong"
+        },
+        {
+          "person": "Xinming Zhang",
+          "sha256": "df34557db900c7b28f8d0ff6a83b8a5be475fe6f1ce705576dc407cc4e69eaac",
+          "url": "https://faculty.ustc.edu.cn/zhangxinming"
+        },
+        {
+          "person": "Yongdong Zhang",
+          "sha256": "3d0e96ef851dae669213c884e12e0533ac5fd11865f607f53714c898e684419d",
+          "url": "https://faculty.ustc.edu.cn/zhangyongdong"
+        },
+        {
+          "person": "Zhibo Chen",
+          "sha256": "6d0b1a6105c4c186bb01057860a6d99f03de891a277ecabdef1a8da4fe70b011",
+          "url": "http://staff.ustc.edu.cn/~chenzhibo"
+        },
+        {
+          "person": "Wei Yang",
+          "sha256": "164d7a6e4af85244bbc7a20c831f888434025fea478391b6cb2571070ba95bd7",
+          "url": "http://staff.ustc.edu.cn/~qubit/"
+        },
+        {
+          "person": "Aiping Liu",
+          "sha256": "849f786a0cace91a9fe867478fafe57dcd50ff0bc878aa88b106f12dc4f6a193",
+          "url": "https://faculty.ustc.edu.cn/aipingliu/zh_CN/index.htm"
+        },
+        {
+          "person": "Yang Hu",
+          "sha256": "4b2701d4f46406013c9541dfba62c706f9d77b4a75ad0ff4c3f45cd4b9cc7833",
+          "url": "https://faculty.ustc.edu.cn/yanghu"
+        },
+        {
+          "person": "Jianmin Ji",
+          "sha256": "eb5623f7b5d23ede75b6ab6d0f6d0c4b89777d2507e97f53440430b8c5aca30d",
+          "url": "http://staff.ustc.edu.cn/~jianmin/"
+        },
+        {
+          "person": "Haibo Ji",
+          "sha256": "b5d041936c45161df4c9ef2fd92a51350fa92997f68b2e263ee2ad19d2d77015",
+          "url": "https://faculty.ustc.edu.cn/jihaibo"
+        },
+        {
+          "person": "Yunbo Zhao",
+          "sha256": "fadcf4bab0b9df4b7269f6360ca6e233af46ff2ea7abd427da8af390643e5e1a",
+          "url": "http://staff.ustc.edu.cn/~ybzhao1/"
+        },
+        {
+          "person": "Mingjun Xiao",
+          "sha256": "5c65cb6c1e13e748d282e75ac739e123e7828efe5f785d8fd3774121aa926906",
+          "url": "https://faculty.ustc.edu.cn/xiaomingjun"
+        },
+        {
+          "person": "Honggang Hu",
+          "sha256": "53711c058cffa30a3d1978fee948031108f62aac23dfb9a6f2b9472b98b05e54",
+          "url": "https://faculty.ustc.edu.cn/huhonggang"
+        },
+        {
+          "person": "Nuo Huang",
+          "sha256": "48cd24f80209c8b3db1cccd634763bdebe88b90d07732d695c3500105c4dd2c6",
+          "url": "https://faculty.ustc.edu.cn/huangnuo"
+        },
+        {
+          "person": "Bei Hua",
+          "sha256": "8e52c71fd06f4211929b7a963cf0e65d00961411c88a27f0d4ec4ff47c6defd0",
+          "url": "https://faculty.ustc.edu.cn/bhua"
+        },
+        {
+          "person": "Jin Zhu",
+          "sha256": "c09f52ec4146b7348786e4ad0455787f62bbad0422b9188b6e2a5c29c5a8239b",
+          "url": "https://faculty.ustc.edu.cn/zhujin"
+        },
+        {
+          "person": "Mengxiao Zhu",
+          "sha256": "4dd4d30d61cd8c001996de9bb1556e2c9db4d28b1b17e800b824d202c27378f1",
+          "url": "http://staff.ustc.edu.cn/~mxzhu/"
+        },
+        {
+          "person": "Junlin Xiong",
+          "sha256": "c6f7e097b7a56111375f69ebb538e832c388f3d1836ccadb639e3ae87d5387f7",
+          "url": "https://faculty.ustc.edu.cn/xiongjunlin"
+        },
+        {
+          "person": "Huasen He",
+          "sha256": "5187bd8de1ceb82a1c8c763d4760366f47d10ff4b59c80f715bf58679c69f157",
+          "url": "https://faculty.ustc.edu.cn/hehuasen"
+        },
+        {
+          "person": "Xinghu Wang",
+          "sha256": "b01b27be3c54d68b3d032ce87bdb48272c5631b10e75ef6a53c72bc4c87cbc39",
+          "url": "https://faculty.ustc.edu.cn/wangxinghu"
+        },
+        {
+          "person": "Jiawei Liu",
+          "sha256": "c9975d421930f8b9f758fb52b7e82100195343bcf817744174a8d2ebbb1bfde6",
+          "url": "https://faculty.ustc.edu.cn/liujiawei"
+        },
+        {
+          "person": "Minghui Wang",
+          "sha256": "a2184a3c4d9303ff75fefb9bf821fa74e72b40f446c95c1acef6dc4a4d8ea2e8",
+          "url": "https://faculty.ustc.edu.cn/wangminghui"
+        },
+        {
+          "person": "Liansheng Zhuang",
+          "sha256": "d6781b8d4fd08fab85162a8cf1bc9a5df186d6f1ff6b3c359ffa3517ac318c22",
+          "url": "http://staff.ustc.edu.cn/~lszhuang"
+        },
+        {
+          "person": "Sen Kuang",
+          "sha256": "53baabc1e7cdc65ba0dff161d8176bd3d057f4cd4cdbffd6e8e4e158f9053c86",
+          "url": "https://faculty.ustc.edu.cn/kuangsen"
+        },
+        {
+          "person": "Hongli Xu",
+          "sha256": "af0d2eb835b3fa2737c0cec8030969242eb8adea152a64bcb377703bd93fbb14",
+          "url": "https://faculty.ustc.edu.cn/xuhongli1"
+        },
+        {
+          "person": "Huanhuan Chen",
+          "sha256": "44b2c974eb3b4c36a8ad52ef61fe5f704b40070b38f1fbab69ff0a587ecd4cc4",
+          "url": "http://staff.ustc.edu.cn/~hchen/"
+        },
+        {
+          "person": "Shuangwu Chen",
+          "sha256": "22bb83320d8a1dfbd2dfc27e4d0e5716a0b986b8f03fc365e6ffc643defdd143",
+          "url": "http://faculty.ustc.edu.cn/ChenShuangWu/en/index.htm"
+        },
+        {
+          "person": "Yinhua Xia",
+          "sha256": "5fd6e39492677b3b709a25b1bdfe704431f2858e88ecd30d18ea3eaa8d5eb740",
+          "url": "https://faculty.ustc.edu.cn/yhxia/zh_CN/index.htm"
+        },
+        {
+          "person": "Zhengyuan Xu",
+          "sha256": "d90c2463caf3971f6521368b495dcedd04601072a0844c4f4f01b45d41224215",
+          "url": "https://faculty.ustc.edu.cn/xuzhengyuan"
+        },
+        {
+          "person": "Xike Xie",
+          "sha256": "e899f15122046088cac7da59423401375cfacd97814a163d01b09976c591ccea",
+          "url": "http://staff.ustc.edu.cn/~xkxie/"
+        },
+        {
+          "person": "瞿昆",
+          "sha256": "75a5f30d922654ade63e5a12b7c7bb6602389bd767423c66ed4342d7c96bd3a4",
+          "url": "https://qulab.ustc.edu.cn/team/index.html"
+        },
+        {
+          "person": "Zhihui Li",
+          "sha256": "62548805cdfd5d91a63166b7daa710e68f3a8a7aec7bb7cb9b3b60f0125bf115",
+          "url": "http://faculty.ustc.edu.cn/11041/zh_CN/index.htm"
+        },
+        {
+          "person": "Xun Yang",
+          "sha256": "33d4d7b6b3324e19803a6db21192579f4f544c01867336bae6bdc87f7177a9e6",
+          "url": "https://faculty.ustc.edu.cn/yangxun"
+        },
+        {
+          "person": "An Zhang",
+          "sha256": "60ba682cd3ba64849eca5491c40d5f23d67f4d8193771bc5b2062a6d33491712",
+          "url": "https://anzhang314.github.io/"
+        },
+        {
+          "person": "Wuyang Zhang",
+          "sha256": "278a5c1966473c15def41f16bab6fd15f59ef3b79c62b8497d4f86d14049ee9d",
+          "url": "https://wuyangz-ustc.github.io/"
+        }
+      ],
+      "old_native_audits": {
+        "homes": {
+          "actual_worker": "claude-s3-ustc-1201",
+          "actual_reviewer": "ustc-homes-reviewer-s3-1201",
+          "actual_seed": "ustc-homes-s3-20261201",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        },
+        "websites": {
+          "actual_worker": "claude-s3-ustc-1201",
+          "actual_reviewer": "ustc-websites-reviewer-s3r4-1201",
+          "actual_seed": "ustc-websites-s3-r4-20261202",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 49,
+            "fail": 1
+          },
+          "old_failed_full_verdicts": [
+            {
+              "name": "Xiangnan He",
+              "verdict": "fail",
+              "evidence": "Recorded site http://www.comp.nus.edu.sg/~xiangnan/ reads 'Moved to new homepage at the University of Science and Technology of China (USTC): http://staff.ustc.edu.cn/~hexn'; fetched http://staff.ustc.edu.cn/~hexn (200) = \"Xiangnan He's Homepage News 3 Dec 2025 ...\". PI has an own USTC homepage, so site_at_other_institution is false.",
+              "fixed": true,
+              "reviewed_by": "ustc-websites-reviewer-s3r4-1201",
+              "seed": "ustc-websites-s3-r4-20261202",
+              "sample_hash": "61a8041f2bd864d6"
+            }
+          ],
+          "current_native_freshness_findings": []
+        }
+      },
+      "selected_for_next_five_source_author_triage": true,
+      "exact_inventory": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/ustc/READONLY-NATIVE-STAGE3-BASELINE.json",
+        "sha256": "6390e36c32f27e908178f8731f56fb217c728734bdf49d638baee469e04b97bd"
+      }
+    },
+    {
+      "school": "ethz",
+      "native_PI_count": 210,
+      "home_audit_population": 227,
+      "website_rows": 211,
+      "website_coverage_counts": {
+        "website": 195,
+        "reason": 16
+      },
+      "actual_native_G3_open": 134,
+      "exact_open_class_counts": {
+        "selected website ownership is unverified": 134
+      },
+      "selected_source_hash_metadata_hits": 167,
+      "selected_source_hash_count": 194,
+      "missing_hashes_require_recovery_not_fake_FAILs": [
+        {
+          "person": "Richard Hahnloser",
+          "sha256": "b6f0f9549ad7be84bfe3f64687365f75bd4d40fa819f03cf667bd4711504d158",
+          "url": "https://www.ini.uzh.ch/en/research/groups/zfinch.html"
+        },
+        {
+          "person": "Qiuting Huang",
+          "sha256": "4c1f531b6743c2b28fb13d36332347fe91884002f9e84573131bd16c16414935",
+          "url": "https://web.archive.org/web/20150310155429id_/http://www.iis.ee.ethz.ch:80/research/analog.en.html"
+        },
+        {
+          "person": "Juerg Leuthold",
+          "sha256": "33954ad648180dd3061fcb0a294dfd60c9787643904a0856ee211fcc9e822e0b",
+          "url": "https://ief.ee.ethz.ch/"
+        },
+        {
+          "person": "Gábor Székely",
+          "sha256": "71706834ae0b2787c5a8fb1ae949a7b8ef94932d962341bcdae4654d0c3f1171",
+          "url": "https://web.archive.org/web/20130405133548id_/http://www.vision.ee.ethz.ch/~szekely/"
+        },
+        {
+          "person": "Gerhard Tröster",
+          "sha256": "5507c1cc46e6f538cbc599253c07f42d5f1fdcae205ca0818702de35fb424db1",
+          "url": "https://web.archive.org/web/20140621131814id_/http://www.wearable.ethz.ch/"
+        },
+        {
+          "person": "Armin Wittneben",
+          "sha256": "8db0e10eb0984f79fc5344840a95a1ad9f86a5d5388dc488e0773f39ad5048e6",
+          "url": "https://web.archive.org/web/20151024055947id_/http://www.nari.ee.ethz.ch/wireless/people/"
+        },
+        {
+          "person": "Thomas Hofmann",
+          "sha256": "58c5cf7838390480a70bc92396837771216ec66bc803f884690385f9f1e83ea9",
+          "url": "https://da.inf.ethz.ch/"
+        },
+        {
+          "person": "Markus Püschel",
+          "sha256": "a16b57a774c42522f7988285fa415d5f4effbdaa6f81c935457826a6cfa0c67e",
+          "url": "https://web.archive.org/web/20261006082321id_/https://acl.inf.ethz.ch/"
+        },
+        {
+          "person": "Angelika Steger",
+          "sha256": "4a6f6d77d695b7845032b0ebe638c12f6fbe305226365607d01b10fb0a0c1329",
+          "url": "https://as.inf.ethz.ch/people/index.html"
+        },
+        {
+          "person": "Martin Vechev",
+          "sha256": "b2e64ef238ae349859e22025835913e1e771f1c6179dbf2f846c2eaf1a0a5836",
+          "url": "https://www.sri.inf.ethz.ch/"
+        },
+        {
+          "person": "Peter Widmayer",
+          "sha256": "e6b5119e8de9f1ed920684cc067f1e4d372a905e36b449e7e5050b59dd6a98a0",
+          "url": "https://web.archive.org/web/20060628220121id_/http://www.inf.ethz.ch:80/personal/widmayer/"
+        },
+        {
+          "person": "Benjamin Grewe",
+          "sha256": "2845507259d5a93a67a82b655dae16790255a5fb527519989551fe95ca569d47",
+          "url": "https://grewelab.org/"
+        },
+        {
+          "person": "Ce Zhang",
+          "sha256": "dd1f0bdad12a8e425ca6a9b4bf60f85d9d2831331a087c4ad737bc1887f7b62a",
+          "url": "https://web.archive.org/web/20211105060636id_/https://ds3lab.inf.ethz.ch/"
+        },
+        {
+          "person": "Shweta Shinde",
+          "sha256": "5bc6a8082e1aceb5ca49b9ef27a72650657aa0627690249387002d66116c0579",
+          "url": "https://www.shwetashinde.org/"
+        },
+        {
+          "person": "Ankit Singla",
+          "sha256": "e631c39772ea0fa680d0be97ff7e308ad093bd93850c6e1ccfe201e9a2cfab1c",
+          "url": "https://nd.ethz.ch/"
+        },
+        {
+          "person": "Giacomo Indiveri",
+          "sha256": "f21504c23d4b36bb2f85a214be23f13ee5083c4cb175f5b2aa81e75c626049bd",
+          "url": "https://web.archive.org/web/20150316201316id_/http://ncs.ethz.ch/"
+        },
+        {
+          "person": "Valerio Mante",
+          "sha256": "0cb8496db1f87a24cbfb7ed2ca2928299df25155d88e3cbde4572c969eb80fe5",
+          "url": "https://www.ini.uzh.ch/en/research/groups/mante.html"
+        },
+        {
+          "person": "Timothée Proix",
+          "sha256": "c79a6bcdeb5ab4742d2e95744f218b1a7a756502dedb3aa2fe7b47d99afd3994",
+          "url": "https://ndlab.ch/people/"
+        },
+        {
+          "person": "Karsten M. Borgwardt",
+          "sha256": "0df569c25a154efb6f227352ca84ba8e034f47e73c44b5209b10ff54a6962506",
+          "url": "https://web.archive.org/web/20220120103109id_/https://www.bsse.ethz.ch/mlcb"
+        },
+        {
+          "person": "Raphael Steiner",
+          "sha256": "08c16353d1f8cc1ce40214efbfa626eb67beb5c42223446d2d61c43864fd26f6",
+          "url": "https://sites.google.com/view/raphael-mario-steiner"
+        },
+        {
+          "person": "Elliott Ash",
+          "sha256": "c4d2ee63fc79168af0effc9d9aede31ec8c151c0831ff6a3986a92f364508185",
+          "url": "https://elliottash.com/"
+        },
+        {
+          "person": "Habib Ammari",
+          "sha256": "75f65fc1e1001429bd4f9100204204a49e73399d9d3ec292cc7069b684e77274",
+          "url": "https://people.math.ethz.ch/~hammari/"
+        },
+        {
+          "person": "Stefano Mintchev",
+          "sha256": "d35034db0261c2157da062bb7763be9f1398d0d5b4565f300d6fd1ec1a2f2678",
+          "url": "https://www.wsl.ch/en/projects/cyber-canopy-exploration-robots/"
+        },
+        {
+          "person": "Patrick Cheridito",
+          "sha256": "2215d7a08c42a88230c9fc61d3d4125afeadc3b90258b13000e1283e1b308ee4",
+          "url": "https://people.math.ethz.ch/~patrickc/"
+        },
+        {
+          "person": "Andreas Wallraff",
+          "sha256": "0f292d288325d3f2473fed7c3f307f211ff19deaf7850716bd42d3e29e893dfb",
+          "url": "https://qudev.phys.ethz.ch/team"
+        },
+        {
+          "person": "Gerhard Schmitt",
+          "sha256": "f8d1185bc2fb6f8c4a102b9380a5d1354c20969625fc38f214f1e498812a7761",
+          "url": "https://web.archive.org/web/20130603022904id_/http://www.ia.arch.ethz.ch/team/"
+        },
+        {
+          "person": "Marloes H. Maathuis",
+          "sha256": "6e75c3968b8b672e3520ed4a98312fb37be3729c7b885a8bae604c89c564a19d",
+          "url": "https://web.archive.org/web/20220120131540id_/https://stat.ethz.ch/~maathuis/"
+        }
+      ],
+      "old_native_audits": {
+        "homes": {
+          "actual_worker": "claude-ethz-1124",
+          "actual_reviewer": "claude-ethz-auditor-s3c-1125",
+          "actual_seed": "9fbb3614e851",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 50
+          },
+          "old_failed_full_verdicts": [],
+          "current_native_freshness_findings": []
+        },
+        "websites": {
+          "actual_worker": "claude-ethz-1124",
+          "actual_reviewer": "claude-ethz-auditor-s3c-1125",
+          "actual_seed": "6ab50290b58a",
+          "old_sample_size": 50,
+          "old_verdict_counts": {
+            "pass": 48,
+            "fail": 2
+          },
+          "old_failed_full_verdicts": [
+            {
+              "name": "Juan Carrasquilla Alvarez",
+              "verdict": "fail",
+              "evidence": {
+                "url": "https://carrasqu.github.io/",
+                "sha256": "0db941cf74e15ce0dbac72a2f608e3497bfed23fb88e23cb9accd61af5947a04",
+                "quote": "I am a physicist broadly interested in the ideas at the intersection between condensed matter theory, quantum computing, and machine learning.",
+                "local": "pages/carrasqu-home.html",
+                "notes": "Own personal homepage exists live (fetched 2026-11-25; github.io has no robots rules). The recorded reason profile_only_no_homepage (\"nothing links a homepage\") is false as a statement that no homepage exists; the page does not mention ETH (stale), so the fix may be to keep it as pi_homepage_only_no_lab_site or record it as an unlinked stale personal page. Borderline: judged on the rule \"a site exists\"."
+              },
+              "fixed": true,
+              "reviewed_by": "claude-ethz-auditor-s3c-1125",
+              "seed": "6ab50290b58a",
+              "sample_hash": "3fef92e96ba11afa"
+            },
+            {
+              "name": "Kaveh Razavi",
+              "verdict": "fail",
+              "evidence": {
+                "url": "https://tik.ethz.ch/",
+                "sha256": "cc0894832b09ce3c644bb7ebe7cdedd02d600b09ae6811dd8d5827a79acf03ea",
+                "quote": "The Computer Security Group (COMSEC) <br>\\r\\nis led by Prof. Kaveh Razavi",
+                "local": "pages/web-8ede7c5641ad9ededea7a88aefe34a5d.html",
+                "notes": "tik.ethz.ch is the TIK institute (Computer Engineering and Networks Laboratory) front page. His group has its own site https://comsec.ethz.ch/ (stored pages/chk-comsec.ethz.ch_, sha256 77062cb0494d9d58793da856558c0d635c066ea668e6be8e746852da13ce2b2c): \"COMSEC is led by Prof. Kaveh Razavi\". Row URL should be comsec.ethz.ch."
+              },
+              "fixed": true,
+              "reviewed_by": "claude-ethz-auditor-s3c-1125",
+              "seed": "6ab50290b58a",
+              "sample_hash": "3fef92e96ba11afa"
+            }
+          ],
+          "current_native_freshness_findings": []
+        }
+      },
+      "selected_for_next_five_source_author_triage": true,
+      "exact_inventory": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/next-batch-nine-readonly-r1/ethz/READONLY-NATIVE-STAGE3-BASELINE.json",
+        "sha256": "570f5e70eff25f956a42d87a92aa8d40f7fece8985223c6df503afd169fcc5ce"
+      }
+    }
+  ],
+  "limits": [
+    "No actual source-purpose/role/time/kind/ownership review for these nine in this triage; SHA metadata presence is not recovered/readable/owned original proof.",
+    "Missing SHA search covered ordinary sha256 columns in registered banks; rendered DOM uses distinct schema and separate typed recovery may close some gaps. No source FAIL inferred.",
+    "USTC old Xiangnan He FAIL and ETHZ Juan Carrasquilla Alvarez/Kaveh Razavi FAILs remain exact and fixed=true; all history/signatures/sample seeds preserved.",
+    "Native source/population inventories are canonical snapshots only; stored extra home/register rows require conservation and expected-cohort mapping, not deletions by count alone.",
+    "Full gates0-2 not rerun here; no authorization to alter papers/students/periods/identities or infer new scientific freshness.",
+    "Current live-queue check found no same-school source/SCI claim among these nine. Unrelated live paper-code/report work may touch separate stores/reports and must remain isolated.",
+    "No author source repairs, SCI/canonical writes, native draws/signatures, or network requests."
+  ],
+  "canonical_writes": 0,
+  "source_writes": 0,
+  "SCI_writes": 0,
+  "audit_draws": 0,
+  "audit_signatures": 0,
+  "network_requests": 0
+}
