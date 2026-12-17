@@ -2017,7 +2017,12 @@
    "home_institution": "The Chinese University of Hong Kong",
    "HKU_appointment_remains_qualified": true,
    "does_not_establish_ordinary_HKU_appointment_or_current2026_role": true
-  }
+  },
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "honorary_not_appointed",
+  "why": "Only HKU role is an Honorary Professor listing; stage 2 admitted him on his CUHK Information Engineering faculty page. Employed by CUHK, not HKU. Not a PI. Reversible.",
+  "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI; same shape as PSU Don Welch (D-0159) and TU Darmstadt (D-0183). Reversible if a source shows a ladder appointment or an own group at this school."
  },
  "Paul Cheung": {
   "source_role_corrections": {
@@ -2385,7 +2390,12 @@
    "eligibility_only": true,
    "HKU_appointment_remains_qualified": true,
    "does_not_establish_ordinary_HKU_appointment_or_current2026_role": true
-  }
+  },
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "visiting_not_appointed",
+  "why": "Only HKU role is a Visiting Professor listing; stage 2 admitted him on his Carnegie Mellon (Institute for Software Research) faculty page. Employed by CMU, not HKU. Not a PI. Reversible.",
+  "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI; same shape as PSU Don Welch (D-0159) and TU Darmstadt (D-0183). Reversible if a source shows a ladder appointment or an own group at this school."
  },
  "Mayank Goel": {
   "pi_basis": {
@@ -2400,7 +2410,12 @@
    "eligibility_only": true,
    "HKU_appointment_remains_qualified": true,
    "does_not_establish_ordinary_HKU_appointment_or_continuous_HKU_employment": true
-  }
+  },
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "visiting_not_appointed",
+  "why": "Only HKU role is a Visiting Associate Professor listing; stage 2 admitted him on his Carnegie Mellon (ISR/HCII) faculty page. Employed by CMU, not HKU. Not a PI. Reversible.",
+  "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI; same shape as PSU Don Welch (D-0159) and TU Darmstadt (D-0183). Reversible if a source shows a ladder appointment or an own group at this school."
  },
  "Alan Montgomery": {
   "pi_basis": {
@@ -2415,7 +2430,12 @@
    "eligibility_only": true,
    "HKU_appointment_remains_qualified": true,
    "does_not_establish_ordinary_HKU_appointment_or_continuous_HKU_employment": true
-  }
+  },
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "visiting_not_appointed",
+  "why": "Only HKU role is a Visiting Professor listing; stage 2 admitted him on his Carnegie Mellon (Tepper School) faculty page. Employed by CMU, not HKU. Not a PI. Reversible.",
+  "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI; same shape as PSU Don Welch (D-0159) and TU Darmstadt (D-0183). Reversible if a source shows a ladder appointment or an own group at this school."
  },
  "Wenping Wang": {
   "home_department": "Computer Science",
@@ -2600,5 +2620,12 @@
    }
   ],
   "why_home_department": "Charter fix + class screen: the row rested on a stored ORCID public record. The HKU Master of Transport Policy and Planning programme page (matpp.hku.hk, live 2026-12-16) names Professor Weifeng Li, Associate Professor, Department of Urban Planning and Design, HKU, as full-time HKU teaching staff; the department staff page on arch.hku.hk is barred to us by robots, so this official page carries both person and unit. Home_units key \"Urban Planning and Design\" added."
+ },
+ "E. Bagan": {
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "visiting_not_appointed",
+  "why": "Only HKU role is the listing 'Bagan, E. Visting Professor'; census classed it ladder because of the misspelt title. A visiting title is not a ladder appointment and no HKU group is shown. Not a PI. Reversible.",
+  "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI; same shape as PSU Don Welch (D-0159) and TU Darmstadt (D-0183). Reversible if a source shows a ladder appointment or an own group at this school."
  }
 }
