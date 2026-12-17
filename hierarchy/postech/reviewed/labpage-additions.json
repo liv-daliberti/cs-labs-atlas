@@ -1,0 +1,671 @@
+{
+ "school": "postech",
+ "generated_at": "2026-12-17T21:59:28+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Jiwoong Shin",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Jiwoong Shin (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Seung-taek Woo",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Seung-taek Woo (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Changhun Lee",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Changhun Lee ( Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chiwoong Lee",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Chiwoong Lee ( M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Byeori Kim",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Byeori Kim (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Minsang Seok",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Minsang Seok (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jun-gyu Jin",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Jun-gyu Jin (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Younghyun Cho",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Younghyun Cho (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jungwon Lee",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Jungwon Lee (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yugyoung Yun",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Yugyoung Yun (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yeongsang Jang",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Yeongsang Jang (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sein Park",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Sein Park (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hyungcheol Geum",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://sites.google.com/view/eh-p/members",
+   "sha256": "9464523096df867f02619cd42c7dc51aa7b8ab2a7a7a7a0c1cb209a432201454",
+   "quote": "Hyungcheol Geum (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Eunhyeok Park",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Geunyeol Yu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://forever.postech.ac.kr/members",
+   "sha256": "8f3721609611bdc23a0d7710274269869110b1e2c95f950284b0fef8d18161e2",
+   "quote": "Students Geunyeol Yu Ph.D. Student",
+   "note": "lab-page audit 2026-12-17; section: Current Members",
+   "pi": "Kyungmin Bae",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jia Lee",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://forever.postech.ac.kr/members",
+   "sha256": "8f3721609611bdc23a0d7710274269869110b1e2c95f950284b0fef8d18161e2",
+   "quote": "Jia Lee Ph.D",
+   "note": "lab-page audit 2026-12-17; section: Graduates",
+   "pi": "Kyungmin Bae",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sharon Kim",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://forever.postech.ac.kr/members",
+   "sha256": "8f3721609611bdc23a0d7710274269869110b1e2c95f950284b0fef8d18161e2",
+   "quote": "Sharon Kim M.S.",
+   "note": "lab-page audit 2026-12-17; section: Graduates",
+   "pi": "Kyungmin Bae",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jungeun Lee",
+   "role": null,
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://forever.postech.ac.kr/members",
+   "sha256": "8f3721609611bdc23a0d7710274269869110b1e2c95f950284b0fef8d18161e2",
+   "quote": "Jungeun Lee Fall 2020",
+   "note": "lab-page audit 2026-12-17; section: Undergraduate Interns > 2022",
+   "pi": "Kyungmin Bae",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Woochang Jeong",
+   "role": null,
+   "years": [
+    2018,
+    null
+   ],
+   "url": "https://forever.postech.ac.kr/members",
+   "sha256": "8f3721609611bdc23a0d7710274269869110b1e2c95f950284b0fef8d18161e2",
+   "quote": "Woochang Jeong Spring 2018 FOREVER",
+   "note": "lab-page audit 2026-12-17; section: Undergraduate Interns > 2018",
+   "pi": "Kyungmin Bae",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jinhoon Bae",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://www.psal.postech.ac.kr/member",
+   "sha256": "708b6244c2080975ad01b1fc640b5a7676bd079e2d7f54af7a5de5188fdc485f",
+   "quote": "Jinhoon Bae (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Gwangsun Kim",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Geonwoo Park",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://www.psal.postech.ac.kr/member",
+   "sha256": "708b6244c2080975ad01b1fc640b5a7676bd079e2d7f54af7a5de5188fdc485f",
+   "quote": "Geonwoo Park (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Gwangsun Kim",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junho Lee",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://www.psal.postech.ac.kr/member",
+   "sha256": "708b6244c2080975ad01b1fc640b5a7676bd079e2d7f54af7a5de5188fdc485f",
+   "quote": "Junho Lee (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Gwangsun Kim",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junkyeong Choi",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://www.psal.postech.ac.kr/member",
+   "sha256": "708b6244c2080975ad01b1fc640b5a7676bd079e2d7f54af7a5de5188fdc485f",
+   "quote": "Junkyeong Choi (M.S.",
+   "note": "lab-page audit 2026-12-17; section: Alumni",
+   "pi": "Gwangsun Kim",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jihyoung Jang",
+   "role": "phd",
+   "years": null,
+   "url": "https://nlp.postech.ac.kr/people/current-members",
+   "sha256": "ba16410d505fc434e918d0eec9625f7bfb1544176dcd12545c7be9fee707b285",
+   "quote": "Jihyoung Jang ( 장 지 형 ) Topic: Conversation, Memory Email: jihyoung @postech.ac.kr",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. Students",
+   "pi": "Gary Geunbae Lee",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Minseong Boo",
+   "role": "masters",
+   "years": null,
+   "url": "https://nlp.postech.ac.kr/people/current-members",
+   "sha256": "ba16410d505fc434e918d0eec9625f7bfb1544176dcd12545c7be9fee707b285",
+   "quote": "Minseong Boo ( 부 민 성 ) Topic: Reasoning, Efficiency Email: boominseong @postech.ac.kr",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. Students > (Ph.D./M.S. Candidate, 2023-02 ~ )",
+   "pi": "Gary Geunbae Lee",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Daehyun Kim",
+   "role": "masters",
+   "years": null,
+   "url": "https://nlp.postech.ac.kr/people/current-members",
+   "sha256": "ba16410d505fc434e918d0eec9625f7bfb1544176dcd12545c7be9fee707b285",
+   "quote": "Daehyun Kim ( 김 대 현 ) [랩장@김형훈] Topic:",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. Students > (Ph.D./M.S. Candidate, 2023-08 ~ )",
+   "pi": "Gary Geunbae Lee",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yumin Seol",
+   "role": "masters",
+   "years": null,
+   "url": "https://nlp.postech.ac.kr/people/current-members",
+   "sha256": "ba16410d505fc434e918d0eec9625f7bfb1544176dcd12545c7be9fee707b285",
+   "quote": "Yumin Seol ( 설 유 민 ) Topic: Multimodal Learning Email: seolym@postech.ac.kr",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. Students > (Ph.D./M.S. Student , 202 6 -02 ~ )",
+   "pi": "Gary Geunbae Lee",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Gunyoung Kwak",
+   "role": "masters",
+   "years": null,
+   "url": "https://nlp.postech.ac.kr/people/current-members",
+   "sha256": "ba16410d505fc434e918d0eec9625f7bfb1544176dcd12545c7be9fee707b285",
+   "quote": "Gunyoung Kwak ( 곽 건 영 ) Topic: Machine Translation Email: gykwak@postech.ac.kr (M.S.",
+   "note": "lab-page audit 2026-12-17; section: M.S. Students",
+   "pi": "Gary Geunbae Lee",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jun Seo",
+   "role": "masters",
+   "years": null,
+   "url": "https://nlp.postech.ac.kr/people/current-members",
+   "sha256": "ba16410d505fc434e918d0eec9625f7bfb1544176dcd12545c7be9fee707b285",
+   "quote": "Jun Seo ( 서 준 ) Topic: Knowledge Tracing Email: sjin4861@postech.ac.kr (M.S.",
+   "note": "lab-page audit 2026-12-17; section: M.S. Students",
+   "pi": "Gary Geunbae Lee",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jongyeop Hyun",
+   "role": "masters",
+   "years": null,
+   "url": "https://nlp.postech.ac.kr/people/current-members",
+   "sha256": "ba16410d505fc434e918d0eec9625f7bfb1544176dcd12545c7be9fee707b285",
+   "quote": "Jongyeop Hyun ( 현 종 엽 ) Topic: Multimodal Learning Email: mldljyh@postech.ac.kr (M.S.",
+   "note": "lab-page audit 2026-12-17; section: M.S. Students",
+   "pi": "Gary Geunbae Lee",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Dohyun Kim",
+   "role": "masters",
+   "years": null,
+   "url": "https://nlp.postech.ac.kr/people/current-members",
+   "sha256": "ba16410d505fc434e918d0eec9625f7bfb1544176dcd12545c7be9fee707b285",
+   "quote": "Dohyun Kim ( 김 도 현 ) Topic: Test Time Learning Email: roseehgus@postech.ac.kr (M.S.",
+   "note": "lab-page audit 2026-12-17; section: M.S. Students",
+   "pi": "Gary Geunbae Lee",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yunjae Yu",
+   "role": "masters",
+   "years": null,
+   "url": "https://nlp.postech.ac.kr/people/current-members",
+   "sha256": "ba16410d505fc434e918d0eec9625f7bfb1544176dcd12545c7be9fee707b285",
+   "quote": "Yunjae Yu ( 유 윤 재 ) Topic: TBD Email: TBD (M.S.",
+   "note": "lab-page audit 2026-12-17; section: M.S. Students",
+   "pi": "Gary Geunbae Lee",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Yingying Zeng",
+   "role": "masters",
+   "years": [
+    2016,
+    null
+   ],
+   "url": "https://nlp.postech.ac.kr/people/alumni-jong-hyeok-lee",
+   "sha256": "4fcfa60cff7c89660f46b99a189335d6ae656ca943fa1c95dcdd3ba7219b3833",
+   "quote": "Yingying Zeng ( 증 영 영 ) 201 6",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. Graduates > M.S.",
+   "pi": "Gary Geunbae Lee",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Minji Kim",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://nlp.postech.ac.kr/people/alumni-hyounghun-kim",
+   "sha256": "a34df28f4c8f1120f26d8782fca7be38836d75bac8f4fb051e730ecddda60bca",
+   "quote": "Minji Kim ( 김 민 지 ) 202 6",
+   "note": "lab-page audit 2026-12-17; section: Ph.D. Graduates",
+   "pi": "Gary Geunbae Lee",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alexander Meyer",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://ctrl.postech.ac.kr/members/alumni",
+   "sha256": "d2cf0132df59fa42dc342531d7559fb6b4c5f844dc1a9ca34d1cc3f584bca648",
+   "quote": "2024 POSTECH 우수성과 경진대회 - 우수논문도전상 2024 POSTECH - EE 우수 연구성과 경진대회 - 장려상 2023 POSTECH - EE 우수 연구성과 경진대회 - 장려상 Alexander Meyer",
+   "note": "lab-page audit 2026-12-17; section: Current Position: > 2024",
+   "pi": "Junghoon Kim",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Min-Sik Kim",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sites.google.com/view/pictuslab/people/alumni",
+   "sha256": "2686d60f4ae89878c668c3320102e948d63a3ecc9ba45b29153cb22b1fe62d10",
+   "quote": "Min-Sik Kim (김민식) M.S . in 02/2026 Research area : Analog",
+   "note": "lab-page audit 2026-12-17; section: M. S. Alumni",
+   "pi": "Sewoon Shin",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hwa-Su Kim",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sites.google.com/view/pictuslab/people/alumni",
+   "sha256": "2686d60f4ae89878c668c3320102e948d63a3ecc9ba45b29153cb22b1fe62d10",
+   "quote": "Hwa-Su Kim (김화수) M.S. in 08/2024 Research area :",
+   "note": "lab-page audit 2026-12-17; section: Current Affiliation : SK hynix (SK 하이닉스)",
+   "pi": "Sewoon Shin",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": []
+}
