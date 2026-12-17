@@ -875,6 +875,12 @@ purpose = "TU Delft central host: actual HTTP403 access refusal on2026-12-13 at 
 probe = "https://www.tudelft.nl/en/2020/lr/aiman-lab-human-ai-teams/"
 
 [[hosts]]
+host = "www.dcsc.tudelft.nl"
+use = "wayback-only"
+purpose = "Delft Center for Systems and Control, pre-2019 department site (people list and personal cards, 2016 captures); Wayback only, no live requests. robots.txt (archived 2016-03-07, host dcsc.tudelft.nl): User-agent * Allow /, Disallow only /t3lib/ /typo3/ /typo3_src/ /typo3conf/ /typo3temp/; Baiduspider and Yandex groups only; no group names ClaudeBot or anthropic-ai. Owner approval 2026-12-17."
+probe = "http://www.dcsc.tudelft.nl/people.html"
+
+[[hosts]]
 host = "microelectronics.tudelft.nl"
 use = "wayback-only"
 purpose = "Microelectronics department (affiliated electrical engineering); the https server accepted no connection from the project host on the 2026-12-09 probes (30 s and 60 s timeouts; http only answers a 301 to https), so Wayback only"
@@ -996,6 +1002,31 @@ listings = [
   "https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control/people/scientific-staff/phd-students/",
   "https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control/people/scientific-staff/visiting-scientists/",
   "https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control/people/support/",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=A.%2520Jamshidnejad",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=A.%2520Mesbah",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=A.J.%2520den%2520Dekker",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=B.%2520De%2520Schutter",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=C.W.%2520Scherer",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=J.%2520Alonso%2520Mora",
+  "http://www.dcsc.tudelft.nl/cgi-bin-1/personalcard.pl?familyname=J.%2520Hellendoorn",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=J.%2520Kober",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=J.W.%2520van%2520Wingerden",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=L.%2520Ferranti",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=M.%2520Mazo%2520Jr.",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=M.%2520Verhaegen",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=N.%2520van%2520de%2520Wouw",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=R.%2520Ferrari",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=S.%2520Baldi",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=S.%2520Boersma",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=S.%2520Wahls",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=S.%2520Yuan",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=S.P.%2520Mulders",
+  "http://www.dcsc.tudelft.nl/cgi-bin-1/personalcard.pl?familyname=T.%2520Keviczky",
+  "http://www.dcsc.tudelft.nl:80/cgi-bin-1/personalcard.pl?familyname=T.J.J.%2520van%2520den%2520Boom",
+  "http://www.dcsc.tudelft.nl:80/people.html",
+  "http://www.dcsc.tudelft.nl/people/faces.html",
+  "http://www.dcsc.tudelft.nl:80/People/index.html",
+  "http://www.dcsc.tudelft.nl:80/people/staff.html",
 ]
 
 [[affiliated_units]]
