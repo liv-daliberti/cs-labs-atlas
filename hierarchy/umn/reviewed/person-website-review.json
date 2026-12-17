@@ -337,6 +337,118 @@
    "reason": "His own site benjaafar.com in his Minnesota years (Wayback copy of 2022-10-01; the live site now shows his University of Michigan post, which does not count). Found through a web search; the official ISyE card https://cse.umn.edu/isye/saif-benjaafar carries no personal link."
   },
   {
+   "person": "Zizhuo Wang",
+   "url": "https://cse.umn.edu/isye/zizhuo-wang",
+   "decision": "absence",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "His former ISyE profile page now answers \"Page not found\" (stored capture). His CUHK-Shenzhen faculty page (Wayback copy 2026-03-12; the live host cannot be read by the kit) says he is Professor and Associate Dean there and that \"prior to joining CUHK-Shenzhen\" he was an Associate Professor at the University of Minnesota ISyE. A web search found no own site of his from his Minnesota years; his current pages are at the other institution.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T09:54:24+00:00",
+   "sources": [
+    {
+     "url": "https://cse.umn.edu/isye/zizhuo-wang",
+     "sha256": "37e87104ffbd3a1cb5afcc341bd5e450d93d735bf3a9bf2d2359731b835b0cdc",
+     "quote": "Page not found"
+    },
+    {
+     "url": "https://web.archive.org/web/20260312202814id_/https://sds.cuhk.edu.cn/en/teacher/59",
+     "sha256": "8004ef907c8b29cc867b7c29fbebd49dfee6ea460727f01d35575f840bd49d14",
+     "quote": "Prior to joining CUHK-Shenzhen, he was an Associate Professor (with tenure) in the Department of Industrial and Systems Engineering at the University of Minnesota"
+    }
+   ]
+  },
+  {
+   "person": "Nikolaos Papanikolopoulos",
+   "url": "https://cse.umn.edu/cs/nikolaos-papanikolopoulos",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Official CS&E profile read: it lists his lab \"Artificial Intelligence, Robotics, and Vision Lab\" (www.cs.umn.edu/research/airvl/, not readable by the kit; the live airvl.cs.umn.edu host is refused too). The archived AIRVL People page (Wayback 2025-05-26) links his own homepage http://www.cs.umn.edu/~npapas/ and the Center for Distributed Robotics page (Wayback 2025-04-28) links http://www-users.cs.umn.edu/~npapas/. That host (www-users.cs.umn.edu) has a robots.txt that names ClaudeBot and anthropic-ai with Disallow, so his own homepage is not read; no own site on an allowed host was found by web search.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T10:07:10+00:00",
+   "sources": [
+    {
+     "url": "https://cse.umn.edu/cs/nikolaos-papanikolopoulos",
+     "sha256": "4ff8bbacba8ad2fc29fe0eeddea013ec22700270ee9e6225bacd3797d3c58940",
+     "quote": "Artificial Intelligence, Robotics, and Vision Lab"
+    },
+    {
+     "url": "https://web.archive.org/web/20250526023001id_/http://airvl.cs.umn.edu/people.html",
+     "sha256": "2059eb91d80bd757e62ba05a1388094bf28ca37342dd156af74acb932f2acc94",
+     "quote": "Nikolaos Papanikolopoulos web page"
+    },
+    {
+     "url": "https://www-users.cs.umn.edu/robots.txt",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
+    }
+   ]
+  },
+  {
+   "person": "Murti V. Salapaka",
+   "url": "https://web.archive.org/web/20191226050040id_/http://nanodynamics.ece.umn.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T10:12:08+00:00",
+   "sha256": "5cdbd28a91e90d444b4b7865d5df84f87ae0b723265020e0d98d3a31df9ad060",
+   "name_quote": "Salapaka Lab",
+   "tie_quote": "Salapaka Research Group Site",
+   "tie_source": {
+    "url": "https://cse.umn.edu/ece/murti-salapaka",
+    "sha256": "314ea4400e8956a22324d3729c6171e49bf987818e5447ff5f15ddadb864388d",
+    "links_to": "http://nanodynamics.ece.umn.edu/"
+   },
+   "reason": "His lab site nanodynamics.ece.umn.edu, linked as \"Salapaka Research Group Site\" from his official ECE profile https://cse.umn.edu/ece/murti-salapaka. The live host cannot be read (TLS failure) and the newest archive copies are an empty JavaScript shell; the Wayback copy of 2019-12-26 prints \"Salapaka Lab\" (his surname only, not the full registered name): ownership review needed, no alias added."
+  },
+  {
+   "person": "Demoz Gebre-Egziabher",
+   "url": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Official AEM profile read: its only lab link (\"Research Lab\") goes to the UAV Lab site www.uav.aem.umn.edu, read in Wayback copies (2025-03 to 2025-08: home, research, acknowledgements, 2023 workshop): it names \"Director Chris Regan\" and lists \"Participating Faculty D. Gebre-Egziabher\", so he does not lead it and it does not print his full name. A web search (\"Demoz Gebre-Egziabher University of Minnesota personal homepage navigation lab\") found only official profiles and the co-directed Guidance and Navigation Aerosystems Lab page on the department site (a profile-type page), no own site.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T10:20:38+00:00",
+   "sources": [
+    {
+     "url": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
+     "sha256": "a27f60b071ab3d31d757214930f7597039f64016d855718ee2ea9531115bb429",
+     "quote": "Research Lab | Research | UMN Experts Page"
+    },
+    {
+     "url": "https://web.archive.org/web/20250430063244id_/http://www.uav.aem.umn.edu/home",
+     "sha256": "6b8649c7254e31704563bfe9dfbca6a372e6007f33aef798875908eee5a34a43",
+     "quote": "Director Chris Regan Participating Faculty D. Gebre-Egziabher"
+    }
+   ]
+  },
+  {
+   "person": "R. Dennis Cook",
+   "url": "https://web.archive.org/web/20260520155235id_/http://users.stat.umn.edu/~rdcook/",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T10:25:04+00:00",
+   "sha256": "02e7aa5c51c8a5c81cb4e34b12c5e36a1d20bcbb5f75cf0374bc4fb8eacdd47b",
+   "name_quote": "Dennis Cook Professor Emertius",
+   "tie_quote": "School of Statistics, University of Minnesota",
+   "reason": "His own page users.stat.umn.edu/~rdcook/ (Wayback copy of 2026-05-20; the live host is refused by the kit). His official School of Statistics profile https://cla.umn.edu/about/directory/profile/rdcook links \"Personal website\" http://www.stat.umn.edu/~dennis, which has no archive capture; this is the same person's page on the same department host. The page prints \"Dennis Cook\", not the registered \"R. Dennis Cook\": ownership review needed, no alias added."
+  },
+  {
+   "person": "Chad L. Myers",
+   "url": "https://web.archive.org/web/20260310085203id_/http://csbio.cs.umn.edu/people.html",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T10:34:39+00:00",
+   "sha256": "3bedf6925d2f79c2aec2acd29b9593063255b1bec4cbe1e6dab92c914f21da7d",
+   "name_quote": "Lab Members Chad Myers Principal Investigator",
+   "tie_quote": "About the CSBIO Lab",
+   "reason": "His lab site csbio.cs.umn.edu (Myers lab, he is listed Principal Investigator on its People page). The UMN BioTechnology Institute directory page https://bti.umn.edu/directory/chad-myers links it as \"Lab Website\" http://csbio.cs.umn.edu/ (stored 2026-12-17); the page text itself names no university, its link targets are on cs.umn.edu and umn.edu mail addresses (raw HTML only), and it prints \"Chad Myers\", not \"Chad L. Myers\". The live host fails TLS so the Wayback copy of 2026-03-10 is used. Ownership/tie review needed."
+  },
+  {
    "person": "Abhishek Chandra",
    "decision": "absence",
    "reason_code": "host_blocked_by_robots",
