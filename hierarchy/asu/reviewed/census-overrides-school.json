@@ -54,7 +54,56 @@
     "observed": "2025-06-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_feng_wang",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2023-03/2017-2018_faculty_list_final.pdf",
+      "sha256": "afe8809c7e7b0d016d0195300933cf2d16c8d48445a62f39cb43a269ae816c96",
+      "quote": "Wang, Feng Associate Professor Math & Natural Sciences Div",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20200223044516id_/http://www.public.asu.edu:80/~fwang25/",
+      "sha256": "a3a69bff01b274f9fcfbc360908c78ef16655bd04237f401d918614f5cfd1f52",
+      "quote": "Feng Wang Feng Wang is a professor of Applied Computing Program in the School of Mathematical and Natural Sciences at N",
+      "observed": "2020-02-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210920164105id_/http://www.public.asu.edu/~fwang25/",
+      "sha256": "5023828bfcf33b4b653d3d029c146ef8ad1450065a1f00cd1652d9a158fe0d38",
+      "quote": "Feng Wang Feng Wang is a professor of Applied Computing Program in the School of Mathematical and Natural Sciences at N",
+      "observed": "2021-09-20",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220303021146id_/https://www.public.asu.edu/~fwang25/",
+      "sha256": "5023828bfcf33b4b653d3d029c146ef8ad1450065a1f00cd1652d9a158fe0d38",
+      "quote": "Feng Wang Feng Wang is a professor of Applied Computing Program in the School of Mathematical and Natural Sciences at N",
+      "observed": "2022-03-03",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2026-05/2025-26_Instructional%20faculty%20list.pdf",
+      "sha256": "fe517dd8d1b15d479d4b15550ea3025f937fceda17563576eeed541106443a6c",
+      "quote": "Wang, Feng Professor Sch of Mathematical & Natural Sciences",
+      "observed": "2025",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2017-2025: listings, and for the gap years [2020, 2021, 2022] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Anne Gelb": {
   "periods": [
@@ -144,6 +193,18 @@
     "quote": "Adolfo R. Escobedo | School of Computing and Augmented Intelligence, Arizona State University, P.O. Box 878809, Tempe, AZ 85287-8809, United States",
     "observed": "2023-02-02",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/174/7083"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 174/7083 (Adolfo R. Escobedo) lists 13 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1145/3199571 'Solution of Dense Linear Systems via Roundoff-Error-Free Factorization Algorithms' and 10.1016/j.ejor.2020.02.027. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/174/7083",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/toms/EscobedoML18\", \"title\": \"Solution of Dense Linear Systems via Roundoff-Error-Free Factorization Algorithms: Theoretical Connections and Computational Comparisons.\", \"year\": 2018, \"dois\": [\"10.1145/3199571\"]}"
    }
   ]
  },
@@ -415,6 +476,18 @@
     "observed": "2020-09-04",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/84/2727"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 84/2727 (Ashraf Gaffar) lists 11 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.4018/ijmdem.2016100103 'Discovering News Frames' and 10.1109/icsc.2017.50. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/84/2727",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/ijmdem/CheeksSWG16\", \"title\": \"Discovering News Frames: An Approach for Exploring Text, Content, and Concepts in Online News Sources.\", \"year\": 2016, \"dois\": [\"10.4018/ijmdem.2016100103\"]}"
+   }
   ]
  },
  "Asif Salekin": {
@@ -429,6 +502,18 @@
     "quote": "Asif Salekin | Arizona State University, Tempe, Arizona, USA",
     "observed": "2026-03-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/131/0606"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 131/0606 (Asif Salekin) lists 7 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.48550/arxiv.2404.19725 'CurvFed: Curvature-Aligned Federated Learning for Fairness without Demographics' and 10.1109/acii63134.2024.00032. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/131/0606",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/corr/abs-2404-19725\", \"title\": \"Fairness Without Demographics in Human-Centered Federated Learning.\", \"year\": 2024, \"dois\": [\"10.48550/arxiv.2404.19725\"]}"
    }
   ]
  },
@@ -525,6 +610,18 @@
     "observed": "2025-01-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/271/0604"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 271/0604 (Baoyu Zhou) lists 4 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1287/ijoo.2022.0008 'A Stochastic Inexact Sequential Quadratic Optimization Algorithm for Nonlinear Equality-Co' and 10.1137/23m1556149. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/271/0604",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/informsjop/CurtisRZ24\", \"title\": \"A Stochastic Inexact Sequential Quadratic Optimization Algorithm for Nonlinear Equality-Constrained Optimization.\", \"year\": 2024, \"dois\": [\"10.1287/ijoo.2022.0008\"]}"
+   }
   ]
  },
  "Ben Zhou": {
@@ -585,6 +682,18 @@
     "observed": "2026-02-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/234/7876"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 234/7876 (Bhavik N. Patel) lists 3 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1007/s10278-022-00712-w 'Natural Language Processing Model for Identifying Critical Findings—A Multi-Institutional ' and 10.3390/jimaging9020050. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/234/7876",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/jdi/BanerjeeDVMKZGGP23\", \"title\": \"Natural Language Processing Model for Identifying Critical Findings - A Multi-Institutional Study.\", \"year\": 2023, \"dois\": [\"10.1007/s10278-022-00712-w\"]}"
+   }
   ]
  },
  "Bin Gu": {
@@ -614,6 +723,18 @@
     "quote": "Bing Si | School of Computing and Augmented Intelligence, Arizona State University",
     "observed": "2026-05-31",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/123/3803"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 123/3803 (Bing Si) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/tase.2026.3660098 'Federated Function-on-function Regression With an Efficient Gradient Boosting Algorithm fo'. The DBLP profile also pools another person's records; owner 2026-12-17: the right person binds, and the builder admits only works whose authorship names ASU. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 fail, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/123/3803",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/tase/DingCS26\", \"title\": \"Federated Function-on-function Regression With an Efficient Gradient Boosting Algorithm for Privacy-Preserving Telemedicine.\", \"year\": 2026, \"dois\": [\"10.1109/tase.2026.3660098\"]}"
    }
   ]
  },
@@ -645,6 +766,18 @@
     "observed": "2025-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/59/7834"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 59/7834 (Brian C. Nelson) lists 2 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1007/s10758-016-9281-0 'Visual Signaling in a High-Search Virtual World-based Assessment: A SAVE Science Design St' and 10.1007/s10758-017-9313-4. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/59/7834",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"journals/tkl/NelsonKS16\", \"title\": \"Visual Signaling in a High-Search Virtual World-based Assessment: A SAVE Science Design Study.\", \"year\": 2016, \"dois\": [\"10.1007/s10758-016-9281-0\"]}"
+   }
   ]
  },
  "Brian Skromme": {
@@ -659,6 +792,18 @@
     "quote": "Brian Skromme | Arizona State University",
     "observed": "2024-02-06",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/325/7011"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 325/7011 (Brian J. Skromme) lists 5 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/fie.2016.7757638 'Impact of step-based tutoring on student learning in linear circuit courses' and 10.1109/fie43999.2019.9028520. Hand checks (scratch/asu-papers-1216/dblp-bind): r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/325/7011",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"conf/fie/SkrommeSGKMHR16\", \"title\": \"Impact of step-based tutoring on student learning in linear circuit courses.\", \"year\": 2016, \"dois\": [\"10.1109/FIE.2016.7757638\"]}"
    }
   ]
  },
@@ -765,6 +910,18 @@
     "observed": "2026-04-09",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/251/1580"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 251/1580 (Chenkai Weng) lists 6 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1007/s00145-024-09531-4 'An Efficient ZK Compiler from SIMD Circuits to General Circuits' and 10.1145/3658644.3670357. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/251/1580",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/joc/BuiCCWWYY25\", \"title\": \"An Efficient ZK Compiler from SIMD Circuits to General Circuits.\", \"year\": 2025, \"dois\": [\"10.1007/s00145-024-09531-4\"]}"
+   }
   ]
  },
  "Chitta Baral": {
@@ -794,6 +951,25 @@
     "quote": "Christ D. Richmond | Signals, Information, Inference, and Learning Group, School of Electrical, Computer, and Energy Engineering, Arizona State University, Tempe",
     "observed": "2021-05-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/01/8761",
+   "https://dblp.org/pid/281/7426"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 01/8761 (Christ D. Richmond) lists 10 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/msp.2017.2738017 'Performance Bounds for Parameter Estimation under Misspecified Models: Fundamental Finding' and 10.23919/icif.2018.8455295. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r2 pass. | 2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 281/7426 (Christ Richmond) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/ieeeconf51394.2020.9443335 'METRIC-Bayes: Measurements Estimation for Tracking in High Clutter using Bayesian Nonparam'. A second DBLP profile of the same PI (split record). Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/01/8761",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/spm/FortunatiGGR17\", \"title\": \"Performance Bounds for Parameter Estimation under Misspecified Models: Fundamental Findings and Applications.\", \"year\": 2017, \"dois\": [\"10.1109/msp.2017.2738017\"]}"
+   },
+   {
+    "url": "https://dblp.org/pid/281/7426",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/acssc/MoraffahRMP20\", \"title\": \"METRIC-Bayes: Measurements Estimation for Tracking in High Clutter using Bayesian Nonparametrics.\", \"year\": 2020, \"dois\": [\"10.1109/ieeeconf51394.2020.9443335\"]}"
    }
   ]
  },
@@ -854,6 +1030,18 @@
     "quote": "Claire Lauer | Technical Communication, Arizona State University, Mesa, Arizona, USA",
     "observed": "2026-04-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/155/8977"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 155/8977 (Claire Lauer) lists 10 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1145/3121113.3121206 'Content development as multimodal editing in the web 2.0 workplace' and 10.1145/3233756.3233961. Hand checks (scratch/asu-papers-1216/dblp-bind): r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/155/8977",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/sigdoc/LauerB17\", \"title\": \"Content development as multimodal editing in the web 2.0 workplace.\", \"year\": 2017, \"dois\": [\"10.1145/3121113.3121206\"]}"
    }
   ]
  },
@@ -930,6 +1118,18 @@
     "observed": "2026-08-22",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/79/1768"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 79/1768 (Daoqin Tong) lists 6 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1111/tgis.12322 'A spatial‐knowledge‐enhanced heuristic for solving the p‐median problem' and 10.1111/tgis.12524. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/79/1768",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/tgis/MuT18\", \"title\": \"A spatial-knowledge-enhanced heuristic for solving the p-median problem.\", \"year\": 2018, \"dois\": [\"10.1111/tgis.12322\"]}"
+   }
   ]
  },
  "Daricia Wilkinson": {
@@ -945,6 +1145,18 @@
     "observed": "2026-06-19",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/185/2957"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 185/2957 (Daricia Wilkinson) lists 7 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1145/3686948 'Safer Algorithmically-Mediated Offline Introductions: Harms and Protective Behaviors' and 10.1145/3686901. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/185/2957",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/pacmhci/RiveraWALRS24\", \"title\": \"Safer Algorithmically-Mediated Offline Introductions: Harms and Protective Behaviors.\", \"year\": 2024, \"dois\": [\"10.1145/3686948\"]}"
+   }
   ]
  },
  "David R. Kaufman": {
@@ -959,6 +1171,18 @@
     "quote": "David R. Kaufman | Author Affiliations: Biomedical Informatics, Arizona State University, Scottsdale (Ms Zheng, Mr Duncan, and Drs Kaufman, Furniss, Grando, and Doebbeling)",
     "observed": "2020-01-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/85/1198"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 85/1198 (David R. Kaufman) lists 2 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.jbi.2017.01.015 'Driven to distraction: The nature and apparent purpose of interruptions in critical care a' and 10.1016/j.jbi.2017.03.004. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/85/1198",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/jbi/MamykinaCSHTK17\", \"title\": \"Driven to distraction: The nature and apparent purpose of interruptions in critical care and implications for HIT.\", \"year\": 2017, \"dois\": [\"10.1016/j.jbi.2017.01.015\"]}"
    }
   ]
  },
@@ -1004,6 +1228,18 @@
     "quote": "Deniz Berfin Karakoc | School of Computing and Augmented Intelligence, Arizona State University",
     "observed": "2026-01-16",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/242/2841"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 242/2841 (Deniz Berfin Karakoc) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1007/978-3-032-03542-4_18 'Modeling and Comparison of U.S. and Japanese Lettuce Supply Chain System Architecture'. Hand checks (scratch/asu-papers-1216/dblp-bind): r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/242/2841",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"conf/ifip5-7/GonzalezGKMSSZ25\", \"title\": \"Modeling and Comparison of U.S. and Japanese Lettuce Supply Chain System Architecture.\", \"year\": 2025, \"dois\": [\"10.1007/978-3-032-03542-4_18\"]}"
    }
   ]
  },
@@ -1065,6 +1301,18 @@
     "observed": "2026-05-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/75/4742"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 75/4742 (Douglas Cochran) lists 16 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/ssp.2016.7551793 'Detection in multiple channels having unequal noise power' and 10.1109/itw.2016.7606852. Hand checks (scratch/asu-papers-1216/dblp-bind): r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/75/4742",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/ssp/SirianunpiboonH16\", \"title\": \"Detection in multiple channels having unequal noise power.\", \"year\": 2016, \"dois\": [\"10.1109/ssp.2016.7551793\"]}"
+   }
   ]
  },
  "Douglas Montgomery": {
@@ -1079,6 +1327,18 @@
     "quote": "Douglas C. Montgomery | School of Computing and Augmented Intelligence, Ira A. Fulton Schools of Engineering Arizona State University, Tempe, AZ, 85281, USA",
     "observed": "2026-01-02",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/87/7817"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 87/7817 (Douglas Montgomery) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1145/3469968.3469975 'Univariate Distribution Differences and Conditional Variables in Multivariate Data Associa'. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 unsure, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/87/7817",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/icbdc/YeFM21\", \"title\": \"Univariate Distribution Differences and Conditional Variables in Multivariate Data Associations as Network Flow Measures to Detect Network Attacks.\", \"year\": 2021, \"dois\": [\"10.1145/3469968.3469975\"]}"
    }
   ]
  },
@@ -1125,6 +1385,18 @@
     "observed": "2026-01-05",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/42/64"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 42/64 (Eirini-Eleni Tsiropoulou, Eirini Eleni Tsiropoulou) lists 44 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/ojcoms.2024.3521293 'PANTHER: A Power-Optimized and Accurate Positioning, Navigation, and Timing With High Effi' and 10.1109/tgcn.2025.3526999. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/42/64",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/ojcs/SirajAT25\", \"title\": \"PANTHER: A Power-Optimized and Accurate Positioning, Navigation, and Timing With High Efficiency and Reliability.\", \"year\": 2025, \"dois\": [\"10.1109/ojcoms.2024.3521293\"]}"
+   }
   ]
  },
  "Elliot Rabinovich": {
@@ -1139,6 +1411,18 @@
     "quote": "Elliot Rabinovich | Arizona State University - W.P. Carey School of Business",
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/130/8061"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 130/8061 (Elliot Rabinovich) lists 5 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.ejor.2017.01.029 'Inventory disclosure in online retailing' and 10.1111/deci.12356. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/130/8061",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/eor/AydinliyimPR17\", \"title\": \"Inventory disclosure in online retailing.\", \"year\": 2017, \"dois\": [\"10.1016/j.ejor.2017.01.029\"]}"
    }
   ]
  },
@@ -1170,6 +1454,18 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/152/1819"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 152/1819 (Erin K. Chiou) lists 7 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.chb.2018.08.012 'Negotiated and reciprocal exchange structures in human-agent cooperation' and 10.1016/j.compedu.2019.103756. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/152/1819",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/chb/ChiouLS19\", \"title\": \"Negotiated and reciprocal exchange structures in human-agent cooperation.\", \"year\": 2019, \"dois\": [\"10.1016/j.chb.2018.08.012\"]}"
+   }
   ]
  },
  "Erin Walker": {
@@ -1184,6 +1480,18 @@
     "quote": "Erin Walker | Arizona State University**",
     "observed": "2019-06-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/24/2194"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 24/2194 (Erin Walker) lists 11 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1007/s40593-016-0100-5 'We’re in this Together: Intentional Design of Social Relationships with AIED Systems' and 10.1007/s40593-016-0102-3. The DBLP profile also pools another person's records; owner 2026-12-17: the right person binds, and the builder admits only works whose authorship names ASU. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r2 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/24/2194",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/aiedu/WalkerO16\", \"title\": \"We're in this Together: Intentional Design of Social Relationships with AIED Systems.\", \"year\": 2016, \"dois\": [\"10.1007/s40593-016-0100-5\"]}"
    }
   ]
  },
@@ -1244,6 +1552,18 @@
     "quote": "Farhad Ameri | School of Manufacturing Systems and Networks, Arizona State University, Mesa, AZ, 85212, USA",
     "observed": "2026-03-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/68/7353"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 68/7353 (Farhad Ameri) lists 4 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1007/978-3-031-71637-9_21 'Open Manufacturing Capability Network Supported by Formal Ontologies' and 10.1115/1.4067389. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/68/7353",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/ifip5-7/AmeriSHK24\", \"title\": \"Open Manufacturing Capability Network Supported by Formal Ontologies.\", \"year\": 2024, \"dois\": [\"10.1007/978-3-031-71637-9_21\"]}"
    }
   ]
  },
@@ -1379,6 +1699,18 @@
     "quote": "Geunyeong Byeon | School of Computing and Augmented Intelligence, Arizona State University, 699 S Mill Ave, Tempe, AZ, 85281, USA",
     "observed": "2026-03-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/279/3541"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 279/3541 (Geunyeong Byeon) lists 6 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1287/ijoc.2021.1128 'Benders Subproblem Decomposition for Bilevel Problems with Convex Follower' and 10.1109/tsg.2024.3377910. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r2 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/279/3541",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/informs/ByeonH22\", \"title\": \"Benders Subproblem Decomposition for Bilevel Problems with Convex Follower.\", \"year\": 2022, \"dois\": [\"10.1287/ijoc.2021.1128\"]}"
    }
   ]
  },
@@ -1545,6 +1877,18 @@
     "observed": "2026-04-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/37/10667"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 37/10667 (Hasti Seifi) lists 36 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.ijhcs.2024.103244 'Augmenting the feel of real objects: An analysis of haptic augmented reality' and 10.1145/3659058. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r2 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/37/10667",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/ijmms/BhatiaHS24\", \"title\": \"Augmenting the feel of real objects: An analysis of haptic augmented reality.\", \"year\": 2024, \"dois\": [\"10.1016/j.ijhcs.2024.103244\"]}"
+   }
   ]
  },
  "Heejin Jeong": {
@@ -1559,6 +1903,18 @@
     "quote": "Heejin Jeong | The Polytechnic School, Ira A. Fulton Schools of Engineering, Arizona State University, Mesa, AZ 85212, USA",
     "observed": "2026-08-14",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/153/7651"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 153/7651 (Heejin Jeong) lists 19 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/tlt.2023.3260760 'XR Vest: A Novel System for Demonstration-Based Learning of Safety Skills' and 10.3389/frobt.2023.1166248. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/153/7651",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/tlt/BayroHJ24\", \"title\": \"XR Vest: A Novel System for Demonstration-Based Learning of Safety Skills.\", \"year\": 2024, \"dois\": [\"10.1109/tlt.2023.3260760\"]}"
    }
   ]
  },
@@ -1639,6 +1995,18 @@
     "quote": "Sarjoughian, Hessam S. | Arizona State University , Tempe , Arizona , USA",
     "observed": "2026-08-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/08/5556"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 08/5556 (Hessam S. Sarjoughian) lists 52 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/wsc.2016.7822201 'Multi-resolution co-design modeling: A Network-on-Chip model' and 10.1145/3064911.3064924. Hand checks (scratch/asu-papers-1216/dblp-bind): r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/08/5556",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"conf/wsc/GholamiS16\", \"title\": \"Multi-resolution co-design modeling: A Network-on-Chip model.\", \"year\": 2016, \"dois\": [\"10.1109/WSC.2016.7822201\"]}"
    }
   ]
  },
@@ -1765,7 +2133,19 @@
     "reviewed": "periods_school_gaps_20261030"
    }
   ],
-  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "dblp": [
+   "https://dblp.org/pid/71/11302"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 71/11302 (Ivan Sanchez Esqueda) lists 2 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1088/2634-4386/ac0242 'The viability of analog-based accelerators for neuromorphic computing: a survey' and 10.1109/tcsi.2022.3144240. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/71/11302",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/neuromorphic/Musisi-NkambweA21\", \"title\": \"The viability of analog-based accelerators for neuromorphic computing: a survey.\", \"year\": 2021, \"dois\": [\"10.1088/2634-4386/ac0242\"]}"
+   }
+  ]
  },
  "Jae-sun Seo": {
   "openalex": [
@@ -1794,6 +2174,18 @@
     "quote": "James T. Aberle | Arizona State University",
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/20/1396"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 20/1396 (James T. Aberle) lists 2 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/tgrs.2017.2663381 'Measuring Water Vapor and Ash in Volcanic Eruptions With a Millimeter-Wave Radar/Imager' and 10.1109/isqed51717.2021.9424359. Hand checks (scratch/asu-papers-1216/dblp-bind): r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/20/1396",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"journals/tgrs/BryanCVGPBAM17\", \"title\": \"Measuring Water Vapor and Ash in Volcanic Eruptions With a Millimeter-Wave Radar/Imager.\", \"year\": 2017, \"dois\": [\"10.1109/TGRS.2017.2663381\"]}"
    }
   ]
  },
@@ -2025,6 +2417,18 @@
     "observed": "2024-04-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/134/4065"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 134/4065 (Joel Nishimura) lists 4 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.cnsns.2019.01.006 'Modeling social and lunar coordination in the spawning behavior of Fundulus heteroclitus' and 10.1093/comnet/cnz047. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/134/4065",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/cnsns/GoodloeN19\", \"title\": \"Modeling social and lunar coordination in the spawning behavior of Fundulus heteroclitus.\", \"year\": 2019, \"dois\": [\"10.1016/j.cnsns.2019.01.006\"]}"
+   }
   ]
  },
  "John Brunhaver": {
@@ -2084,6 +2488,18 @@
     "quote": "Jorge A. Sefair | School of Computing and Augmented Intelligence, Arizona State University, Tempe, AZ 85281, United States",
     "observed": "2022-03-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/189/6232"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 189/6232 (Jorge A. Sefair) lists 12 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1002/net.21712 'Dynamic shortest‐path interdiction' and 10.1016/j.compenvurbsys.2019.101385. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/189/6232",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"journals/networks/SefairS16\", \"title\": \"Dynamic shortest-path interdiction.\", \"year\": 2016, \"dois\": [\"10.1002/net.21712\"]}"
    }
   ]
  },
@@ -2277,6 +2693,18 @@
     "observed": "2026-01-05",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/78/6234"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 78/6234 (Kevin Gary) lists 7 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1007/978-3-319-61388-8_6 'C-PLAD-SM: Extending Component Requirements with Use Cases and State Machines' and 10.1109/cseet.2017.35. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/78/6234",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/sera/GaryB17\", \"title\": \"C-PLAD-SM: Extending Component Requirements with Use Cases and State Machines.\", \"year\": 2017, \"dois\": [\"10.1007/978-3-319-61388-8_6\"]}"
+   }
   ]
  },
  "Kirk Jalbert": {
@@ -2336,6 +2764,18 @@
     "quote": "Kory W. Hedman | Arizona State University,School of Electrical, Computer and Energy Engineering (ECEE),Tempe,AZ",
     "observed": "2024-07-21",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/196/2263"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 196/2263 (Kory Hedman) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/smartgridcomm.2018.8587601 'AVAIL: Assured Volt-Ampère Information Ledger'. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/196/2263",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/smartgridcomm/TesfayJSKHB18\", \"title\": \"AVAIL: Assured Volt-Ampère Information Ledger.\", \"year\": 2018, \"dois\": [\"10.1109/smartgridcomm.2018.8587601\"]}"
    }
   ]
  },
@@ -2397,6 +2837,18 @@
     "observed": "2026-02-16",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/438/8793"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 438/8793 (Lacy M. Greening) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.ejor.2026.02.014 'Strengthening dual bounds for multicommodity capacitated network design with unsplittable '. Hand checks (scratch/asu-papers-1216/dblp-bind): r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/438/8793",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"journals/eor/GreeningDE26\", \"title\": \"Strengthening dual bounds for multicommodity capacitated network design with unsplittable flow constraints.\", \"year\": 2026, \"dois\": [\"10.1016/j.ejor.2026.02.014\"]}"
+   }
   ]
  },
  "Lalitha Sankar": {
@@ -2427,6 +2879,18 @@
     "observed": "2023-02-10",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/00/6368"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 00/6368 (Lawrence T. Clark) lists 11 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.mejo.2016.04.006 'ASAP7: A 7-nm finFET predictive process design kit' and 10.1109/isqed.2017.7918308. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/00/6368",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"journals/mj/ClarkVSGSCRY16\", \"title\": \"ASAP7: A 7-nm finFET predictive process design kit.\", \"year\": 2016, \"dois\": [\"10.1016/j.mejo.2016.04.006\"]}"
+   }
   ]
  },
  "Lei Ying": {
@@ -2456,6 +2920,18 @@
     "quote": "Leslie K. Hwang | School of Electrical, Computer and Energy Engineering, Arizona State University, Tempe, AZ, USA",
     "observed": "2026-04-14",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/89/11242"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 89/11242 (Leslie Hwang, Leslie K. Hwang) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1145/3676536.3697139 'Package Modeling and Analysis for Heterogeneous Integration'. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/89/11242",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/iccad/BaileyHP24\", \"title\": \"Package Modeling and Analysis for Heterogeneous Integration.\", \"year\": 2024, \"dois\": [\"10.1145/3676536.3697139\"]}"
    }
   ]
  },
@@ -2516,6 +2992,18 @@
     "quote": "Marcus Herrmann | School for Engineering of Matter, Transport and Energy, Arizona State University, Tempe, 85281, AZ, USA",
     "observed": "2025-01-20",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/60/7277"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 60/7277 (Marcus Herrmann) lists 5 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.jcp.2017.08.035 'An arbitrary-order Runge–Kutta discontinuous Galerkin approach to reinitialization for ban' and 10.1016/j.jcp.2018.07.006. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/60/7277",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/jcphy/JibbenH17\", \"title\": \"An arbitrary-order Runge-Kutta discontinuous Galerkin approach to reinitialization for banded conservative level sets.\", \"year\": 2017, \"dois\": [\"10.1016/j.jcp.2017.08.035\"]}"
    }
   ]
  },
@@ -2692,6 +3180,18 @@
     "observed": "2026-04-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/73/7116"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 73/7116 (Michel A. Kinsy) lists 21 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/iccd56317.2022.00088 'NeuroFabric: Hardware and ML Model Co-Design for A Priori Sparse Neural Network Training' and 10.1109/seed55351.2022.00022. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/73/7116",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/iccd/IsakovK22\", \"title\": \"NeuroFabric: Hardware and ML Model Co-Design for A Priori Sparse Neural Network Training.\", \"year\": 2022, \"dois\": [\"10.1109/iccd56317.2022.00088\"]}"
+   }
   ]
  },
  "Michelle V. Mancenido": {
@@ -2752,6 +3252,18 @@
     "observed": "2026-03-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/181/0908"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 181/0908 (Minseok Ryu) lists 7 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/tps-isa62245.2024.00039 'Advances in Privacy Preserving Federated Learning to Realize a Truly Learning Healthcare S' and 10.1109/bigdata62323.2024.10825853. The DBLP profile also pools another person's records; owner 2026-12-17: the right person binds, and the builder admits only works whose authorship names ASU. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r2 fail, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/181/0908",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/tpsisa/MadduriLNKRR24\", \"title\": \"Advances in Privacy Preserving Federated Learning to Realize a Truly Learning Healthcare System.\", \"year\": 2024, \"dois\": [\"10.1109/tps-isa62245.2024.00039\"]}"
+   }
   ]
  },
  "Mohamed Sarwat": {
@@ -2796,6 +3308,25 @@
     "quote": "Nancy Cooke | Arizona State University, Mesa, AZ, USA",
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/55/2488",
+   "https://dblp.org/pid/86/14"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 55/2488 (Nancy J. Cooke) lists 20 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1089/big.2016.0044 'The Role of Teamwork in the Analysis of Big Data: A Study of Visual Analytics and Box Offi' and 10.1007/978-3-319-61152-5_8. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass. | 2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 86/14 (Nancy Cooke) lists 2 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.cogsys.2025.101347 'Navigating the Complex Dynamics of Human-Automation Driving: A Guide to the Use of the Dyn' and 10.1007/s10489-024-06052-2. A second DBLP profile of the same PI (split record). Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/55/2488",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/bigdata/BuchananLMSMC17\", \"title\": \"The Role of Teamwork in the Analysis of Big Data: A Study of Visual Analytics and Box Office Prediction.\", \"year\": 2017, \"dois\": [\"10.1089/big.2016.0044\"]}"
+   },
+   {
+    "url": "https://dblp.org/pid/86/14",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/cogsr/NguyenMLADHC25\", \"title\": \"Navigating the complex dynamics of human-automation driving: A guide to the use of the dynamical systems analysis (DSA) toolbox.\", \"year\": 2025, \"dois\": [\"10.1016/j.cogsys.2025.101347\"]}"
    }
   ]
  },
@@ -2877,6 +3408,18 @@
     "observed": "2025-02-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/74/7564"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 74/7564 (Nicholas D. Duran) lists 8 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/fg.2018.00037 'Generative Multimodal Models of Nonverbal Synchrony in Close Relationships' and 10.1109/gem.2018.8516438. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r2 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/74/7564",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/fgr/GrafsgaardDRTD18\", \"title\": \"Generative Multimodal Models of Nonverbal Synchrony in Close Relationships.\", \"year\": 2018, \"dois\": [\"10.1109/fg.2018.00037\"]}"
+   }
   ]
  },
  "Nicholas Rolston": {
@@ -2907,6 +3450,18 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/45/11437"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 45/11437 (Nicolò Michelusi) lists 35 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/tac.2020.3030871 'Finite Rate Distributed Weight-Balancing and Average Consensus Over Digraphs' and 10.1109/tccn.2023.3248859. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/45/11437",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/tac/LeeMS21\", \"title\": \"Finite Rate Distributed Weight-Balancing and Average Consensus Over Digraphs.\", \"year\": 2021, \"dois\": [\"10.1109/tac.2020.3030871\"]}"
+   }
   ]
  },
  "Nong Ye": {
@@ -2921,6 +3476,18 @@
     "quote": "Nong Ye | Arizona State University",
     "observed": "2021-08-20",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/35/6757"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 35/6757 (Nong Ye) lists 4 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/tsmc.2016.2585656 'The Partial-Value Association Discovery Algorithm to Learn Multilayer Structural System Mo' and 10.1080/00207543.2016.1213913. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/35/6757",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/tsmc/Ye17\", \"title\": \"The Partial-Value Association Discovery Algorithm to Learn Multilayer Structural System Models From System Data.\", \"year\": 2017, \"dois\": [\"10.1109/tsmc.2016.2585656\"]}"
    }
   ]
  },
@@ -2951,6 +3518,18 @@
     "quote": "Panagiotis Artemiadis | School for Engineering of Matter, Transport and Energy, Arizona State University, Tempe, Arizona, United States of America",
     "observed": "2019-03-06",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/20/5287"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 20/5287 (Panagiotis K. Artemiadis, Panagiotis Artemiadis 0001) lists 4 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.3389/fnbot.2017.00021 'Communication and Inference of Intended Movement Direction during Human–Human Physical Int' and 10.1109/access.2017.2708658. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/20/5287",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/finr/MojtahediWAS17\", \"title\": \"Communication and Inference of Intended Movement Direction during Human-Human Physical Interaction.\", \"year\": 2017, \"dois\": [\"10.3389/fnbot.2017.00021\"]}"
    }
   ]
  },
@@ -3042,6 +3621,18 @@
     "observed": "2023-08-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/98/5522"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 98/5522 (Peter Wonka) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1145/2897824.2925935 'Computational network design from functional specifications'. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/98/5522",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/tog/YangYWM16\", \"title\": \"Computational network design from functional specifications.\", \"year\": 2016, \"dois\": [\"10.1145/2897824.2925935\"]}"
+   }
   ]
  },
  "Pitu Mirchandani": {
@@ -3057,6 +3648,18 @@
     "observed": "2024-03-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/65/1577"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 65/1577 (Pitu B. Mirchandani, Pitu Mirchandani) lists 5 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1287/trsc.2015.0615 'The Vehicle Scheduling Problem for Fleets with Alternative-Fuel Vehicles' and 10.1109/tits.2016.2523443. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/65/1577",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/transci/AdlerM17\", \"title\": \"The Vehicle Scheduling Problem for Fleets with Alternative-Fuel Vehicles.\", \"year\": 2017, \"dois\": [\"10.1287/trsc.2015.0615\"]}"
+   }
   ]
  },
  "Pooyan Fazli": {
@@ -3071,6 +3674,18 @@
     "quote": "Fazli, Pooyan | Arizona State University ,",
     "observed": "2026-01-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/35/3763"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 35/3763 (Pooyan Fazli) lists 14 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1145/3580592 'First-Hand Impressions: Charting and Predicting User Impressions of Robot Hands' and 10.1145/3568294.3580099. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/35/3763",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/thri/SeifiV0F23\", \"title\": \"First-Hand Impressions: Charting and Predicting User Impressions of Robot Hands.\", \"year\": 2023, \"dois\": [\"10.1145/3580592\"]}"
    }
   ]
  },
@@ -3177,6 +3792,18 @@
     "observed": "2026-01-07",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/119/6703"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 119/6703 (Robert S. Gutzwiller) lists 4 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/cic48465.2019.00048 'The World (of CTF) is Not Enough Data: Lessons Learned from a Cyber Deception Experiment' and 10.1016/j.cose.2023.103268. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/119/6703",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/coinco/Ferguson-Walter19\", \"title\": \"The World (of CTF) is Not Enough Data: Lessons Learned from a Cyber Deception Experiment.\", \"year\": 2019, \"dois\": [\"10.1109/cic48465.2019.00048\"]}"
+   }
   ]
  },
  "Rod D. Roscoe": {
@@ -3191,6 +3818,18 @@
     "quote": "Roscoe, Rod D. | Arizona State University",
     "observed": "2026-02-20",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/31/10847"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 31/10847 (Rod D. Roscoe) lists 12 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.chb.2016.12.076 'Presentation, expectations, and experience: Sources of student perceptions of automated wr' and 10.1109/uic-atc.2017.8397594. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/31/10847",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/chb/RoscoeWJM17\", \"title\": \"Presentation, expectations, and experience: Sources of student perceptions of automated writing evaluation.\", \"year\": 2017, \"dois\": [\"10.1016/j.chb.2016.12.076\"]}"
    }
   ]
  },
@@ -3221,6 +3860,18 @@
     "quote": "Ronald G. Askin | School of Computing and Augmented Intelligence, Arizona State University",
     "observed": "2026-10-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/71/3309"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 71/3309 (Ronald G. Askin) lists 8 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1080/00207543.2017.1398432 'Queueing network models for analysis of nonstationary manufacturing systems' and 10.1109/coase.2017.8256232. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/71/3309",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"journals/ijpr/AskinH18\", \"title\": \"Queueing network models for analysis of nonstationary manufacturing systems.\", \"year\": 2018, \"dois\": [\"10.1080/00207543.2017.1398432\"]}"
    }
   ]
  },
@@ -3407,6 +4058,18 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/95/1950"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 95/1950 (Scotty D. Craig) lists 14 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.compedu.2017.02.015 'Measuring pedagogical agent persona and the influence of agent persona on learning' and 10.1145/3029798.3038297. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/95/1950",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/ce/SchroederRC17\", \"title\": \"Measuring pedagogical agent persona and the influence of agent persona on learning.\", \"year\": 2017, \"dois\": [\"10.1016/j.compedu.2017.02.015\"]}"
+   }
   ]
  },
  "Seth D. Thorn": {
@@ -3512,6 +4175,18 @@
     "observed": "2023-01-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/34/1798"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 34/1798 (Soe Win Myint, Soe W. Myint) lists 6 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/j.jag.2017.01.009 'Time series evaluation of landscape dynamics using annual Landsat imagery and spatial stat' and 10.3390/rs9070672. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/34/1798",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/aeog/FanMRL17\", \"title\": \"Time series evaluation of landscape dynamics using annual Landsat imagery and spatial statistical modeling: Evidence from the Phoenix metropolitan region.\", \"year\": 2017, \"dois\": [\"10.1016/j.jag.2017.01.009\"]}"
+   }
   ]
  },
  "Sohum Sohoni": {
@@ -3526,6 +4201,18 @@
     "quote": "Sohum Sohoni | Arizona State University, Polytechnic campus",
     "observed": "2020-09-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/25/1985"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 25/1985 (Sohum Sohoni) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1145/2839509.2844627 'Differences in the Learning Principles Dominating Student-Student vs. Student-Instructor I'. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/25/1985",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/sigcse/GasparTHSA16\", \"title\": \"Differences in the Learning Principles Dominating Student-Student vs. Student-Instructor Interactions while Working on Programming Tasks.\", \"year\": 2016, \"dois\": [\"10.1145/2839509.2844627\"]}"
    }
   ]
  },
@@ -3651,6 +4338,18 @@
     "quote": "Stephen Carradini | School of Applied Professional Studies, Arizona State University, Tempe, Arizona, USA",
     "observed": "2026-03-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/190/6840"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 190/6840 (Stephen Carradini) lists 7 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1145/3121113.3121224 'Working outside' and 10.1177/1461444819889957. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/190/6840",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/sigdoc/Carradini17\", \"title\": \"Working outside: a problems-based approach for studying musicians and other extra-institutional individuals.\", \"year\": 2017, \"dois\": [\"10.1145/3121113.3121224\"]}"
    }
   ]
  },
@@ -3917,6 +4616,18 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/96/4755"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 96/4755 (Thomas D. Parsons) lists 4 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1007/s10055-022-00744-1 'Machine learning classification analysis for an adaptive virtual reality Stroop task' and 10.1007/s10055-023-00927-4. The DBLP profile also pools another person's records; owner 2026-12-17: the right person binds, and the builder admits only works whose authorship names ASU. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 fail.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/96/4755",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/vr/AsbeeKMP23\", \"title\": \"Machine learning classification analysis for an adaptive virtual reality Stroop task.\", \"year\": 2023, \"dois\": [\"10.1007/s10055-022-00744-1\"]}"
+   }
   ]
  },
  "Thomas Sugar": {
@@ -3946,6 +4657,18 @@
     "quote": "Thurmon E. Lockhart | School of Biological and Health Systems Engineering, Arizona State University, Tempe, AZ 85281, USA",
     "observed": "2026-06-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/99/4066"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 99/4066 (Thurmon E. Lockhart) lists 5 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.3390/s18041102 'Motor Subtypes of Parkinson’s Disease Can Be Identified by Frequency Component of Postural' and 10.3390/s18061692. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/99/4066",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/sensors/RezvanianLFSL18\", \"title\": \"Motor Subtypes of Parkinson's Disease Can Be Identified by Frequency Component of Postural Stability.\", \"year\": 2018, \"dois\": [\"10.3390/s18041102\"]}"
    }
   ]
  },
@@ -3991,6 +4714,18 @@
     "quote": "Umberto Celano | Computer and Energy Engineering, Arizona State University, Tempe, USA",
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/176/8473"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 176/8473 (Umberto Celano) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/mc.2023.3312767 'How Lithography and Metrology Are Enabling Yield in the Next Generation of Semiconductor P'. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/176/8473",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/computer/NeisserOLCMMWL24\", \"title\": \"How Lithography and Metrology Are Enabling Yield in the Next Generation of Semiconductor Patterning.\", \"year\": 2024, \"dois\": [\"10.1109/mc.2023.3312767\"]}"
    }
   ]
  },
@@ -4612,6 +5347,18 @@
     "observed": "2025-11-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/164/8529"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 164/8529 (Lindsay Sanneman, Lindsay M. Sanneman) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1609/aaaiss.v7i1.36878 'LLMs Need to Go Beyond Computational Confidence Metrics to Establish Trust'. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass, r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/164/8529",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/aaaifs/MurthyS25\", \"title\": \"LLMs Need to Go Beyond Computational Confidence Metrics to Establish Trust.\", \"year\": 2025, \"dois\": [\"10.1609/aaaiss.v7i1.36878\"]}"
+   }
   ]
  },
  "Meng Wu": {
@@ -4672,6 +5419,18 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/135/4981"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 135/4981 (Shaofeng Zou) lists 10 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.48550/arxiv.2404.01436 'Convergence Guarantees for RMSProp and Adam in Generalized-smooth Non-convex Optimization ' and 10.1109/tsp.2024.3504335. The DBLP profile also pools another person's records; owner 2026-12-17: the right person binds, and the builder admits only works whose authorship names ASU. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 fail.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/135/4981",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/corr/abs-2404-01436\", \"title\": \"Convergence Guarantees for RMSProp and Adam in Generalized-smooth Non-convex Optimization with Affine Noise Variance.\", \"year\": 2024, \"dois\": [\"10.48550/arxiv.2404.01436\"]}"
+   }
   ]
  },
  "Matthew M. Peet": {
@@ -4709,6 +5468,18 @@
     "quote": "Jianming Liang | Biomedical Informatics and Data Science, Arizona State University, Phoenix, AZ, 85054, United States. Electronic address: jianming.liang@asu.edu",
     "observed": "2026-05-05",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/22/5131"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 22/5131 (Jianming Liang) lists 24 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1016/b978-0-12-810408-8.00007-9 'Automatic Interpretation of Carotid Intima–Media Thickness Videos Using Convolutional Neur' and 10.1109/tmi.2017.2664042. The DBLP profile also pools another person's records; owner 2026-12-17: the right person binds, and the builder admits only works whose authorship names ASU. Hand checks (scratch/asu-papers-1216/dblp-bind): r2 fail.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/22/5131",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"books/el/17/TajbakhshSHKL17\", \"title\": \"Automatic Interpretation of Carotid Intima-Media Thickness Videos Using Convolutional Neural Networks.\", \"year\": 2017, \"dois\": [\"10.1016/b978-0-12-810408-8.00007-9\"]}"
    }
   ]
  },
@@ -4805,7 +5576,19 @@
     ]
    }
   ],
-  "why_periods": "claude-asu-papers-1216 2026-12-17: the PI's own CV on his ASU Search profile (the census-additions source, same sha256) dates the research-rank PI appointment 'Associate Research Professor, School of Earth and Space Exploration July 2018 — current' and his DREAMS Laboratory directorship. Start 2018-07, no end claimed (current at the 2026-12-13 capture). He had no department-listing years, so all 19 identity-tied ASU works were outside the appointment."
+  "why_periods": "claude-asu-papers-1216 2026-12-17: the PI's own CV on his ASU Search profile (the census-additions source, same sha256) dates the research-rank PI appointment 'Associate Research Professor, School of Earth and Space Exploration July 2018 — current' and his DREAMS Laboratory directorship. Start 2018-07, no end claimed (current at the 2026-12-13 capture). He had no department-listing years, so all 19 identity-tied ASU works were outside the appointment.",
+  "dblp": [
+   "https://dblp.org/pid/64/2863"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 64/2863 (Jnaneshwar Das) lists 9 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1109/icra.2019.8794056 'ModQuad-Vi: A Vision-Based Self-Assembling Modular Quadrotor' and 10.1126/scirobotics.abf1499. Hand checks (scratch/asu-papers-1216/dblp-bind): covered by the passing round-3 sample rule (0/20 wrong).",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/64/2863",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"conf/icra/LiGSD0Y19\", \"title\": \"ModQuad-Vi: A Vision-Based Self-Assembling Modular Quadrotor.\", \"year\": 2019, \"dois\": [\"10.1109/icra.2019.8794056\"]}"
+   }
+  ]
  },
  "Ying-Chen (Daphne) Chen": {
   "openalex": [
@@ -5269,6 +6052,18 @@
     "observed": "2026-07-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/53/2290"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 53/2290 (Bruno Sinopoli) lists 1 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.48550/arxiv.2607.22409 'Conformal Constraint Tightening for Chance-Constrained Motion Planning with Unknown Dynami'. Hand checks (scratch/asu-papers-1216/dblp-bind): r1 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/53/2290",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0a9cafcebea2e89681fb742f57a33a83f8e9c27280dda766ab4bc71d6651160e",
+    "quote": "{\"key\": \"journals/corr/abs-2607-22409\", \"title\": \"Conformal Constraint Tightening for Chance-Constrained Motion Planning with Unknown Dynamics.\", \"year\": 2026, \"dois\": [\"10.48550/arxiv.2607.22409\"]}"
+   }
   ]
  },
  "Anshuman Razdan": {
@@ -5313,6 +6108,18 @@
     "quote": "Dan L. Shunk | School of Computing, Informatics, and Decision Systems Engineering, Arizona State University, Tempe, AZ 85287-5906, USA",
     "observed": "2019-06-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/25/6129"
+  ],
+  "why_dblp": "2026-12-17 (stage 5, identifier-matched, owner-approved DBLP binding pass): DBLP person 25/6129 (Dan L. Shunk) lists 2 DOI(s) that are also OpenAlex-verified ASU works of this PI, e.g. 10.1080/00207543.2017.1369599 'Systematic continuous improvement model for variation management of key characteristics ru' and 10.1016/j.dss.2019.113071. Hand checks (scratch/asu-papers-1216/dblp-bind): r3 pass.",
+  "dblp_evidence": [
+   {
+    "url": "https://dblp.org/pid/25/6129",
+    "source": "DBLP dump dblp-2026-09-01.xml.gz, extract schools/asu/raw/identity-sources/dblp-extra-persons-1217.json.gz",
+    "sha256": "8d244772914e0354fa8f0ff607da1f85de66747b7dcce3af775eef700e7b0a22",
+    "quote": "{\"key\": \"journals/ijpr/EstradaSJ18\", \"title\": \"Systematic continuous improvement model for variation management of key characteristics running with low capability.\", \"year\": 2018, \"dois\": [\"10.1080/00207543.2017.1369599\"]}"
    }
   ]
  },
