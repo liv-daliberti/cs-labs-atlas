@@ -62,3 +62,13 @@ Worker claude-utaustin-s4l2-1211, task UTAUSTIN-S4L2-1211, built on round 1 (age
 - Tamir: "From January 2020 to August 2026, I was an assistant professor" sits on wncg.org and users.ece.utexas.edu, both blocked hosts in this store (challenge / 403), never worked around.
 - Reddi: his Harvard CV prints "2018/– Adjunct Associate Professor, The University of Texas at Austin" with no end year (D-0146: not a span) and an adjunct title; 2019-2020 stay open.
 - Chiou, Huang, Baldick, Zheng Wang, Bo Zhao, Atlas Wang (2025), Jingyi Chen, Xue-Xin Wei: no dated source found beyond round 1; the ECE and AE profile pages are undated.
+
+## Searched-no-source sweep (D-0191, 2026-12-17)
+
+Gate 4 before: 13 open PIs. After (this branch): 0 open; 1 closed with a source, 12 marked `searched_no_source` (2 rounds each; per-year logs in `gap_ladder`).
+
+Closed in the extra round: Min Liu 2017, 2019, 2021, 2023, 2025. Her own CV on `apps.jsg.utexas.edu` (the host's generic robots rule does not bar single-page evidence, D-0106; the live URLs now redirect to the host root) is archived: the capture of 2023-08-03 (CV dated Jan. 2023) and of 2025-12-05 (CV dated Sept. 1, 2025) both print "Full Professor Sept. 1, 2006 - present" at UT Austin (kind `profile_career_span`, D-0151). Both PDFs were fetched through the kit and are in `school-captures.sqlite`.
+
+Marked: Alex Q. Huang 2019-2020; Bo Zhao 2023; Reddi 2019-2020; Zhangyang Wang 2025; Zheng Wang 2017; Baldick 2020; Chiou 2019-2020; Tamir 2021, 2023, 2025; Jingyi Chen 2019, 2021, 2023, 2025; Xue-Xin Wei 2021, 2023; Tompaidis and Watkins 2017, 2019, 2021, 2023, 2025. Tompaidis: all archived copies of his CV (2016-2025) have the September 2014 digest.
+
+Owner decision recorded here: the earlier rounds counted a catalog edition 2018-19 as 2018 only. The edition is in force through August 2019, so counting both calendar years would close the odd years of Chen, Wei, Tamir, Tompaidis, Watkins and Zhangyang Wang (2025) that the 2018-19, 2020-21, 2022-23 and 2024-25 editions print. Not applied here; the marks stand under the current rule.
