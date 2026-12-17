@@ -2028,16 +2028,30 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://www.mpi-inf.mpg.de/departments (stored capture sha256 001107703450955e07fef81e82885936a05856abfb943f8ba5baf1c396c76c9f) links this page for the person by name; the page is the person's own homepage on/for the institute.",
+   "verification_reason": "His own ~hpseidel personal page on the MPII people server (bio, CV, awards); stored capture exists (the \"no capture\" note was stale).",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "http://www.mpi-inf.mpg.de/",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://people.mpi-inf.mpg.de/~hpseidel/",
+    "sha256": "00599f1975dee28c397adc027ae8ea8b800f660eab5ecd31712fb9411a2a8c0c",
+    "name_quote": "Head of the Computer Graphics Department Prof. Dr. Hans-Peter Seidel",
+    "tie_quote": "1999 - Director, Max-Planck-Institute for Computer Science, Saarbrücken"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "His own ~hpseidel personal page on the MPII people server (bio, CV, awards); stored capture exists (the \"no capture\" note was stale).",
+    "selected_url": "https://people.mpi-inf.mpg.de/~hpseidel/",
+    "selected_sha256": "00599f1975dee28c397adc027ae8ea8b800f660eab5ecd31712fb9411a2a8c0c"
+   }
   },
   {
    "pi": "Renjie Chen",
@@ -2310,16 +2324,30 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://www.mpi-inf.mpg.de/departments (stored capture sha256 001107703450955e07fef81e82885936a05856abfb943f8ba5baf1c396c76c9f) links this page for the person by name; the page is the person's own homepage on/for the institute.",
+   "verification_reason": "Personal ~karol page titled Homepage on the MPII people server.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "http://www.mpi-sb.mpg.de/resources/atrium",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://people.mpi-inf.mpg.de/~karol/",
+    "sha256": "98d4c8890fead02408b3851691dc551ab1542a75c6e55069471cc27bf963733b",
+    "name_quote": "Homepage Karol Myszkowski Max-Planck-Institut für Informatik Department 4: Computer Graphics",
+    "tie_quote": "Max-Planck-Institut für Informatik Department 4: Computer Graphics Campus E1 4, Room 229"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Personal ~karol page titled Homepage on the MPII people server.",
+    "selected_url": "https://people.mpi-inf.mpg.de/~karol/",
+    "selected_sha256": "98d4c8890fead02408b3851691dc551ab1542a75c6e55069471cc27bf963733b"
+   }
   },
   {
    "pi": "Jürgen Steimle",
@@ -2785,16 +2813,30 @@
     "alumni_page": "https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/people/alumni-and-former-members/anna-rohrbach/",
     "pubs_page": "https://www.mpi-inf.mpg.de/publications"
    },
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://www.mpi-inf.mpg.de/departments (stored capture sha256 001107703450955e07fef81e82885936a05856abfb943f8ba5baf1c396c76c9f) links this page for the person by name; the page is the person's own homepage on/for the institute.",
+   "verification_reason": "His ~weikum personal homepage. (Candidate ELLIS/neuroexplicit pages are institutional, not used.)",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://www.ellis-unit-sam.de/",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://people.mpi-inf.mpg.de/~weikum/",
+    "sha256": "568f241d98525615e0907257a2ff0d2b7460bc83b04d7adee76f061f7369f1c6",
+    "name_quote": "Homepage: Gerhard Weikum Home People Personal Homepage",
+    "tie_quote": "Gerhard Weikum is a Scientific Director at the Max Planck Institute for Informatics"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "His ~weikum personal homepage. (Candidate ELLIS/neuroexplicit pages are institutional, not used.)",
+    "selected_url": "https://people.mpi-inf.mpg.de/~weikum/",
+    "selected_sha256": "568f241d98525615e0907257a2ff0d2b7460bc83b04d7adee76f061f7369f1c6"
+   }
   },
   {
    "pi": "Rainer Gemulla",
@@ -4486,6 +4528,18 @@
      "capture_url": "https://web.archive.org/web/20190921171733id_/https://people.mpi-sws.org/~zufferey/",
      "sha256": "b5369821cac969912db33641a9181d4788ff2e86f3cfb5be694231abcf9e77a3",
      "final_url": "https://web.archive.org/web/20190921171733id_/https://people.mpi-sws.org/~zufferey/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dzufferey.github.io/",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "d84d393df211587f4652179a45890c9ebab4c5361d8f5c78ef37db2d40f042d4",
+     "name_quote": "Damien Zufferey Publications Research Professional Activities Misc.",
+     "tie_quote": "Between 2016 and 2021, I was a research group leader at MPI-SWS",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from people.mpi-sws.org/~zufferey (stored page is only a redirect stub). The MPI-SWS profile links it (anchor https://people.mpi-sws.org/~zufferey) and the archived copy redirects to dzufferey.github.io, which names Damien Zufferey in full (so this could also be a fix); he has left MPI-SWS but the page ties him to it. Fetched live this session."
     }
    ],
    "places_checked": [
@@ -4497,36 +4551,61 @@
    "checked_at": "2026-12-04T16:57:14+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://people.mpi-sws.org/~zufferey",
+   "url": "https://dzufferey.github.io/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.mpi-sws.org/people/zufferey/",
-   "sha256": "b5369821cac969912db33641a9181d4788ff2e86f3cfb5be694231abcf9e77a3",
-   "evidence": {
-    "url": "https://people.mpi-sws.org/~zufferey/",
-    "sha256": "b5369821cac969912db33641a9181d4788ff2e86f3cfb5be694231abcf9e77a3",
-    "quote": "f you are not redirected automatically, follow the link to dzufferey.github.io . Imprint / Data Protection",
-    "capture_url": "https://web.archive.org/web/20190921171733id_/https://people.mpi-sws.org/~zufferey/"
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "d84d393df211587f4652179a45890c9ebab4c5361d8f5c78ef37db2d40f042d4",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://people.mpi-sws.org/~zufferey",
-     "at": "2026-12-04T16:56:17+00:00",
-     "result": "listed",
-     "anchor": "https://people.mpi-sws.org/~zufferey",
-     "on": "https://www.mpi-sws.org/people/zufferey/"
+     "source": "web_search_reviewed",
+     "url": "https://dzufferey.github.io/",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "d84d393df211587f4652179a45890c9ebab4c5361d8f5c78ef37db2d40f042d4",
+     "name_quote": "Damien Zufferey Publications Research Professional Activities Misc.",
+     "tie_quote": "Between 2016 and 2021, I was a research group leader at MPI-SWS",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from people.mpi-sws.org/~zufferey (stored page is only a redirect stub). The MPI-SWS profile links it (anchor https://people.mpi-sws.org/~zufferey) and the archived copy redirects to dzufferey.github.io, which names Damien Zufferey in full (so this could also be a fix); he has left MPI-SWS but the page ties him to it. Fetched live this session."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.mpi-sws.org/~zufferey",
+    "sha256": "b5369821cac969912db33641a9181d4788ff2e86f3cfb5be694231abcf9e77a3",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED from people.mpi-sws.org/~zufferey (stored page is only a redirect stub). The MPI-SWS profile links it (anchor https://people.mpi-sws.org/~zufferey) and the archived copy redirects to dzufferey.github.io, which names Damien Zufferey in full (so this could also be a fix); he has left MPI-SWS but the page ties him to it. Fetched live this session.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://dzufferey.github.io/",
+    "sha256": "d84d393df211587f4652179a45890c9ebab4c5361d8f5c78ef37db2d40f042d4",
+    "name_quote": "Damien Zufferey Publications Research Professional Activities Misc.",
+    "tie_quote": "Between 2016 and 2021, I was a research group leader at MPI-SWS",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20190921171733id_/https://people.mpi-sws.org/~zufferey/",
+     "sha256": "b5369821cac969912db33641a9181d4788ff2e86f3cfb5be694231abcf9e77a3",
+     "quote": "If you are not redirected automatically, follow the link to dzufferey.github.io"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from people.mpi-sws.org/~zufferey (stored page is only a redirect stub). The MPI-SWS profile links it (anchor https://people.mpi-sws.org/~zufferey) and the archived copy redirects to dzufferey.github.io, which names Damien Zufferey in full (so this could also be a fix); he has left MPI-SWS but the page ties him to it. Fetched live this session.",
+    "selected_url": "https://dzufferey.github.io/",
+    "selected_sha256": "d84d393df211587f4652179a45890c9ebab4c5361d8f5c78ef37db2d40f042d4"
+   }
   },
   {
    "pi": "Katherine J. Kuchenbecker",
@@ -4788,16 +4867,30 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://www.mpi-inf.mpg.de/departments (stored capture sha256 001107703450955e07fef81e82885936a05856abfb943f8ba5baf1c396c76c9f) links this page for the person by name; the page is the person's own homepage on/for the institute.",
+   "verification_reason": "Personal ~kbringma homepage on the MPII server. Candidate reading-group pages are not his homepage.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "http://www.mpi-inf.mpg.de/departments/algorithms-complexity/teaching/summer20/reading-group/",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://people.mpi-inf.mpg.de/~kbringma/",
+    "sha256": "4dd420eca3048de4f4f0bcd83c374000adb32bb558b5a07eefd829b38928d81d",
+    "name_quote": "Homepage Karl Bringmann Max-Planck-Institut für Informatik Department 1: Algorithms and Complexity",
+    "tie_quote": "Until end of 2025, I am a professor at Saarland University and affiliated to Max Planck Institute for Informatics"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Personal ~kbringma homepage on the MPII server. Candidate reading-group pages are not his homepage.",
+    "selected_url": "https://people.mpi-inf.mpg.de/~kbringma/",
+    "selected_sha256": "4dd420eca3048de4f4f0bcd83c374000adb32bb558b5a07eefd829b38928d81d"
+   }
   },
   {
    "pi": "Christian Ikenmeyer",
@@ -7580,8 +7673,8 @@
   {
    "pi": "Zeynep Akata",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T17:21:40+00:00",
    "checks": [
     {
@@ -7651,15 +7744,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://www.eml-munich.de/people/zeynep-akata",
-     "at": "2026-12-07T22:20:36+00:00",
-     "sha256": "c1fe6e76c96538ea3b5bfe0d45fda209050c9b84819a900bc91307e8ed27c326",
-     "name_quote": "Zeynep Akata",
-     "tie_quote": "post-doctoral researcher at the Max Planck Institute for Informatics with Prof Bernt Schiele (2014-17)",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://www.eml-munich.de/",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "cb7c34d7955b6d49c9c70629ab05e7dce1b5510bd71b56f23be94a56bd1e32fe",
+     "name_quote": "Team Zeynep Akata Professor",
+     "tie_quote": "Team Zeynep Akata Professor",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-07",
-     "note": "The person's page on the site of the Explainable Machine Learning group they lead in Munich. It is the site of the person's later or parallel post and names the Max Planck post."
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the eml-munich.de person card (a team directory entry) to the group home page of her Explainable ML lab at TUM/Helmholtz Munich. School tie: the archived 2023 MPI-INF profile (sha 30e1b90f6b56e26444f3bca98190c35e5aced8287a5d5c7fb7512acfbf8dd771, quote \"Zeynep Akata (Senior Researcher) Prof. Dr. Zeynep Akata Address Max-Planck-Institut für Informatik\") shows she was at MPI-INF; she since moved (site at another institution). The group page does not itself link the MPI profile, and its tie to MPG is by that earlier appointment only. Owner may prefer reason site_at_other_institution."
     }
    ],
    "places_checked": [
@@ -7673,46 +7766,54 @@
    "checked_at": "2026-12-04T17:21:40+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://www.eml-munich.de/people/zeynep-akata",
-   "kind": "pi_homepage",
-   "people_page": "https://ivi.fnwi.uva.nl/uvaboschdeltalab/people.html",
+   "url": "https://www.eml-munich.de/",
+   "kind": "lab_site",
    "alumni_page": null,
-   "pubs_page": "https://ivi.fnwi.uva.nl/uvaboschdeltalab/publications.html",
    "found_via": "web_search_reviewed",
-   "listed_on": "https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/people/zeynep-akata",
-   "sha256": "c1fe6e76c96538ea3b5bfe0d45fda209050c9b84819a900bc91307e8ed27c326",
-   "evidence": {
-    "url": "https://ivi.fnwi.uva.nl/uvaboschdeltalab/",
-    "sha256": "c86545d6cd0fe273f67581adcca70281b8fc0fc949a884e05161cde3a77c27d9",
-    "quote": null
-   },
+   "sha256": "cb7c34d7955b6d49c9c70629ab05e7dce1b5510bd71b56f23be94a56bd1e32fe",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://www.eml-munich.de/people/zeynep-akata",
-     "at": "2026-12-07T22:20:36+00:00",
-     "sha256": "c1fe6e76c96538ea3b5bfe0d45fda209050c9b84819a900bc91307e8ed27c326",
-     "name_quote": "Zeynep Akata",
-     "tie_quote": "post-doctoral researcher at the Max Planck Institute for Informatics with Prof Bernt Schiele (2014-17)",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://www.eml-munich.de/",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "cb7c34d7955b6d49c9c70629ab05e7dce1b5510bd71b56f23be94a56bd1e32fe",
+     "name_quote": "Team Zeynep Akata Professor",
+     "tie_quote": "Team Zeynep Akata Professor",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-07",
-     "note": "The person's page on the site of the Explainable Machine Learning group they lead in Munich. It is the site of the person's later or parallel post and names the Max Planck post."
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the eml-munich.de person card (a team directory entry) to the group home page of her Explainable ML lab at TUM/Helmholtz Munich. School tie: the archived 2023 MPI-INF profile (sha 30e1b90f6b56e26444f3bca98190c35e5aced8287a5d5c7fb7512acfbf8dd771, quote \"Zeynep Akata (Senior Researcher) Prof. Dr. Zeynep Akata Address Max-Planck-Institut für Informatik\") shows she was at MPI-INF; she since moved (site at another institution). The group page does not itself link the MPI profile, and its tie to MPG is by that earlier appointment only. Owner may prefer reason site_at_other_institution."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The person's page on the site of the Explainable Machine Learning group they lead in Munich. It is the site of the person's later or parallel post and names the Max Planck post.",
+   "verification_reason": "CHANGED from the eml-munich.de person card (a team directory entry) to the group home page of her Explainable ML lab at TUM/Helmholtz Munich. School tie: the archived 2023 MPI-INF profile (sha 30e1b90f6b56e26444f3bca98190c35e5aced8287a5d5c7fb7512acfbf8dd771, quote \"Zeynep Akata (Senior Researcher) Prof. Dr. Zeynep Akata Address Max-Planck-Institut für Informatik\") shows she was at MPI-INF; she since moved (site at another institution). The group page does not itself link the MPI profile, and its tie to MPG is by that earlier appointment only. Owner may prefer reason site_at_other_institution.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "https://ivi.fnwi.uva.nl/uvaboschdeltalab/",
-    "rejected_url": null
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.eml-munich.de/people/zeynep-akata",
+    "sha256": "c1fe6e76c96538ea3b5bfe0d45fda209050c9b84819a900bc91307e8ed27c326",
+    "verified": false,
+    "unverified_reason": "no stored capture of the page to check against"
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.eml-munich.de/",
+    "sha256": "cb7c34d7955b6d49c9c70629ab05e7dce1b5510bd71b56f23be94a56bd1e32fe",
+    "name_quote": "Team Zeynep Akata Professor",
+    "tie_quote": "Team Zeynep Akata Professor"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from the eml-munich.de person card (a team directory entry) to the group home page of her Explainable ML lab at TUM/Helmholtz Munich. School tie: the archived 2023 MPI-INF profile (sha 30e1b90f6b56e26444f3bca98190c35e5aced8287a5d5c7fb7512acfbf8dd771, quote \"Zeynep Akata (Senior Researcher) Prof. Dr. Zeynep Akata Address Max-Planck-Institut für Informatik\") shows she was at MPI-INF; she since moved (site at another institution). The group page does not itself link the MPI profile, and its tie to MPG is by that earlier appointment only. Owner may prefer reason site_at_other_institution.",
+    "selected_url": "https://www.eml-munich.de/",
+    "selected_sha256": "cb7c34d7955b6d49c9c70629ab05e7dce1b5510bd71b56f23be94a56bd1e32fe"
+   }
   },
   {
    "pi": "Dengxin Dai",
@@ -10760,9 +10861,29 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Page names Thomas Sturm (registered string carries the titles Doz. Dr.). The official MPII profile gives \"External Webpage science.thomas-sturm.de\" as its link to the site.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "http://science.thomas-sturm.de",
+    "sha256": "921504468269a054d7d15a164f155e54092156cc09ba6e7ad37ec65b0114e5e1",
+    "name_quote": "Thomas Sturm Science Thomas Sturm is CNRS Research Director at LORIA, Nancy",
+    "tie_quote": "Associate Senior Researcher at the Max Planck Institute for Informatics in Saarbrücken",
+    "binding_source": {
+     "url": "https://www.mpi-inf.mpg.de/departments/automation-of-logic/people/thomas-sturm",
+     "sha256": "25cae0cba23a068476db280bb574178b942cd9f7646129dbedd977f5ee5c4908",
+     "quote": "External Webpage science.thomas-sturm.de"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Page names Thomas Sturm (registered string carries the titles Doz. Dr.). The official MPII profile gives \"External Webpage science.thomas-sturm.de\" as its link to the site.",
+    "selected_url": "http://science.thomas-sturm.de",
+    "selected_sha256": "921504468269a054d7d15a164f155e54092156cc09ba6e7ad37ec65b0114e5e1"
+   }
   },
   {
    "pi": "Sophie Tourret",
@@ -10979,8 +11100,8 @@
   {
    "pi": "Vera Demberg",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T17:48:00+00:00",
    "checks": [
     {
@@ -11063,15 +11184,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://www.mpi-inf.mpg.de/departments/mlp",
-     "at": "2026-12-07T22:20:36+00:00",
-     "sha256": "c9e7a61507f77c5d17a0b6c9d81d7c3bb8ec2a5d5b6c2cb40be996d263d01349",
-     "name_quote": "Headed by Prof. Dr. Vera Demberg",
-     "tie_quote": "Research Group 3: Multimodal Language Processing",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://www.uni-saarland.de/lehrstuhl/demberg.html",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "17863f843b7b1ca6601250120cf15b8d58e06bfb0570c4f0d837a4008505e8d6",
+     "name_quote": "The group of Prof. Dr. Vera Demberg is affiliated with the Department of Computer Science",
+     "tie_quote": "The group of Prof. Dr. Vera Demberg is affiliated with the Department of Computer Science",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-07",
-     "note": "The site of the person's research group at the institute; it names the person as its head. The earlier row gave the person's chair at Saarland University, whose page does not mention the institute."
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the MPII department page (generic RG3 page). The official MPII profile (sha aa967a74d673ffb1045394bd8217f2e067d06e2b85a39421a4b53089adc0b583, quote \"see https://www.uni-saarland.de/lehrstuhl/demberg.html\") links her Saarland University chair site; she is an MPI Fellow since 2024 per that profile. Fetched live this session."
     }
    ],
    "places_checked": [
@@ -11087,46 +11208,56 @@
    "checked_at": "2026-12-04T17:48:00+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://www.mpi-inf.mpg.de/departments/mlp",
-   "kind": "pi_homepage",
+   "url": "https://www.uni-saarland.de/lehrstuhl/demberg.html",
+   "kind": "lab_site",
    "people_page": "https://www.uni-saarland.de/lehrstuhl/demberg/members.html",
    "alumni_page": "https://www.uni-saarland.de/lehrstuhl/demberg/members/alumni.html",
    "pubs_page": "https://www.uni-saarland.de/lehrstuhl/demberg/publications.html",
    "found_via": "web_search_reviewed",
-   "listed_on": "https://www.mpi-inf.mpg.de/departments/mlp/vera-demberg",
-   "sha256": "c9e7a61507f77c5d17a0b6c9d81d7c3bb8ec2a5d5b6c2cb40be996d263d01349",
-   "evidence": {
-    "url": "https://www.uni-saarland.de/lehrstuhl/demberg.html",
-    "sha256": "021f3a293bd18ee448814d4e08e040b8dc5e292d7ed0644a16f04963044a9afe",
-    "quote": "Lehrstuhl Demberg | Universität des Saarlandes Zum Inhalt springen Zur Suche"
-   },
+   "sha256": "17863f843b7b1ca6601250120cf15b8d58e06bfb0570c4f0d837a4008505e8d6",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://www.mpi-inf.mpg.de/departments/mlp",
-     "at": "2026-12-07T22:20:36+00:00",
-     "sha256": "c9e7a61507f77c5d17a0b6c9d81d7c3bb8ec2a5d5b6c2cb40be996d263d01349",
-     "name_quote": "Headed by Prof. Dr. Vera Demberg",
-     "tie_quote": "Research Group 3: Multimodal Language Processing",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://www.uni-saarland.de/lehrstuhl/demberg.html",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "17863f843b7b1ca6601250120cf15b8d58e06bfb0570c4f0d837a4008505e8d6",
+     "name_quote": "The group of Prof. Dr. Vera Demberg is affiliated with the Department of Computer Science",
+     "tie_quote": "The group of Prof. Dr. Vera Demberg is affiliated with the Department of Computer Science",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-07",
-     "note": "The site of the person's research group at the institute; it names the person as its head. The earlier row gave the person's chair at Saarland University, whose page does not mention the institute."
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the MPII department page (generic RG3 page). The official MPII profile (sha aa967a74d673ffb1045394bd8217f2e067d06e2b85a39421a4b53089adc0b583, quote \"see https://www.uni-saarland.de/lehrstuhl/demberg.html\") links her Saarland University chair site; she is an MPI Fellow since 2024 per that profile. Fetched live this session."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The site of the person's research group at the institute; it names the person as its head. The earlier row gave the person's chair at Saarland University, whose page does not mention the institute.",
+   "verification_reason": "CHANGED from the MPII department page (generic RG3 page). The official MPII profile (sha aa967a74d673ffb1045394bd8217f2e067d06e2b85a39421a4b53089adc0b583, quote \"see https://www.uni-saarland.de/lehrstuhl/demberg.html\") links her Saarland University chair site; she is an MPI Fellow since 2024 per that profile. Fetched live this session.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "https://www.uni-saarland.de/lehrstuhl/demberg.html",
-    "rejected_url": null
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.mpi-inf.mpg.de/departments/mlp",
+    "sha256": "c9e7a61507f77c5d17a0b6c9d81d7c3bb8ec2a5d5b6c2cb40be996d263d01349",
+    "verified": false,
+    "unverified_reason": "no stored capture of the page to check against"
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.uni-saarland.de/lehrstuhl/demberg.html",
+    "sha256": "17863f843b7b1ca6601250120cf15b8d58e06bfb0570c4f0d837a4008505e8d6",
+    "name_quote": "The group of Prof. Dr. Vera Demberg is affiliated with the Department of Computer Science",
+    "tie_quote": "The group of Prof. Dr. Vera Demberg is affiliated with the Department of Computer Science"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from the MPII department page (generic RG3 page). The official MPII profile (sha aa967a74d673ffb1045394bd8217f2e067d06e2b85a39421a4b53089adc0b583, quote \"see https://www.uni-saarland.de/lehrstuhl/demberg.html\") links her Saarland University chair site; she is an MPI Fellow since 2024 per that profile. Fetched live this session.",
+    "selected_url": "https://www.uni-saarland.de/lehrstuhl/demberg.html",
+    "selected_sha256": "17863f843b7b1ca6601250120cf15b8d58e06bfb0570c4f0d837a4008505e8d6"
+   }
   },
   {
    "pi": "Karol Wegrzycki",
@@ -13740,16 +13871,30 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "No official page on file links this site; its address https://aamirahmad.de/ was found by web search, in an earlier record or tried directly, and the page itself names the person and the Max Planck institute.",
+   "verification_reason": "His own homepage / Flight Robotics and Perception Group. Tie to MPG is only the \"Guest Scientist, MPI for Intelligent Systems\" line; he is now primarily at Stuttgart (no MPG official page checked). Owner may judge this weak.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://www.uni-stuttgart.de/en/press/experts/Prof.-Dr.-Aamir-Ahmad/",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.aamirahmad.de/",
+    "sha256": "d97b061932b71dac6c3d7c12bf528119c74df7fc247ebf8d26bcb373182025af",
+    "name_quote": "Prof. Dr. Aamir Ahmad Full Professor (W3) of Aerial Robotics, University of Stuttgart",
+    "tie_quote": "Guest Scientist, Max Planck Institute for Intelligent Systems"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "His own homepage / Flight Robotics and Perception Group. Tie to MPG is only the \"Guest Scientist, MPI for Intelligent Systems\" line; he is now primarily at Stuttgart (no MPG official page checked). Owner may judge this weak.",
+    "selected_url": "https://www.aamirahmad.de/",
+    "selected_sha256": "d97b061932b71dac6c3d7c12bf528119c74df7fc247ebf8d26bcb373182025af"
+   }
   },
   {
    "pi": "Falk Lieder",

@@ -1,0 +1,237 @@
+"""Exact Columbia native replay: independently approved audits and root-tested landing required.
+This program never draws/reviews an audit, fetches a page, projects PI science, or authors source decisions.
+"""
+import argparse,collections,datetime,hashlib,importlib.util,json,os,pickle,shutil,socket,sqlite3,subprocess,sys,traceback,zlib
+from pathlib import Path
+S='columbia';MAIN=Path('/n/fs/resemble/homogenizing-science/code');BASE=MAIN.parent/'scratch/stage3-next-fivec-20261216/author-columbia/source-author-a/guarded-activation-v1'
+def h(p):
+ d=hashlib.sha256()
+ with Path(p).open('rb')as f:
+  for b in iter(lambda:f.read(4*1024*1024),b''):d.update(b)
+ return d.hexdigest()
+def load(p):return json.loads(Path(p).read_text())
+def pin(r):p=Path(r['path']);assert h(p)==r['sha256'],p;return p
+def state(p):
+ p=Path(p);return None if not p.exists()else dict(sha256=h(p),mtime_ns=p.stat().st_mtime_ns,nbytes=p.stat().st_size)
+def dump(p,x):assert not p.exists(),p;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+def trees(root):return{str(p):state(p)for p in Path(root).rglob('*')if p.is_file()}
+def dbstate(p):
+ with sqlite3.connect(Path(p).resolve().as_uri()+'?mode=ro',uri=True)as d:
+  d.row_factory=sqlite3.Row;schema=[tuple(r)for r in d.execute('select type,name,tbl_name,sql from sqlite_master order by name')];tables={}
+  for t, in d.execute("select name from sqlite_master where type='table'"):
+   assert t.replace('_','').isalnum();rows=[tuple(r)for r in d.execute('select *from "'+t+'"')]
+   tables[t]=dict(columns=[r[1]for r in d.execute('pragma table_info("'+t+'")')],rows=collections.Counter(pickle.dumps(r,protocol=4)for r in rows))
+  return dict(schema=schema,tables=tables)
+def prefix(before,after,added):
+ assert before['schema']==after['schema']and set(before['tables'])==set(after['tables'])
+ for t,b in before['tables'].items():
+  a=after['tables'][t];assert a['columns']==b['columns']
+  if t=='captures':assert not(b['rows']-a['rows'])and sum(a['rows'].values())==sum(b['rows'].values())+added
+  elif t=='sqlite_sequence':
+   old=[pickle.loads(k)for k in b['rows']];new=[pickle.loads(k)for k in a['rows']];assert [r for r in old if r[0]!='captures']==[r for r in new if r[0]!='captures'];assert next(r[1]for r in new if r[0]=='captures')==next(r[1]for r in old if r[0]=='captures')+added
+  else:assert a==b,('Unrelated native table/policy changed',t)
+ap=argparse.ArgumentParser();ap.add_argument('--mode',choices=['rehearsal','canonical'],required=True);ap.add_argument('--plan',type=Path,required=True);ap.add_argument('--plan-sha256',required=True);ap.add_argument('--authorization',type=Path,required=True);ap.add_argument('--authorization-sha256',required=True);ap.add_argument('--private-root',type=Path);ap.add_argument('--out',type=Path,required=True);a=ap.parse_args()
+assert h(a.plan)==a.plan_sha256 and h(a.authorization)==a.authorization_sha256;plan=load(a.plan);auth=load(a.authorization);script=h(__file__)
+assert plan['status']=='FINAL_COLUMBIA_BOTH_INDEPENDENT50_INPUTS_READY_FOR_SCRIPT_PLAN_REVIEW', 'No replay while a real independent audit is pending'
+assert plan['school']==S and auth['script_sha256']==script and auth['plan_sha256']==a.plan_sha256 and auth['allowed_mode']==a.mode
+assert os.environ['CS_ATLAS_SNAPSHOT_COMMIT']==auth['snapshot_commit'];snapshot=Path(os.environ['CS_ATLAS_SNAPSHOT'])
+for rel,sha in plan['runtime_modules'].items():assert h(snapshot/rel)==sha,('Unreviewed runtime module',rel)
+freeze=load(pin(plan['coherent_freeze']));assert freeze['status']=='COHERENT_COLUMBIA_SOURCE153_HOME36_NATIVE158_FROZEN_PENDING_FRESH_INDEPENDENT_AUDITS'
+assert freeze['source_counts']['labs']==153 and freeze['source_counts']['website']==143 and freeze['source_counts']['reason']==10
+for alias,r in plan['source3'].items():
+ pin(r['approved']);assert r['approved']['sha256']==(freeze['home_source']if alias=='home-department-decisions-school.json'else freeze['source2'][alias])['sha256']
+pin(plan['approved_charter']);assert plan['approved_charter']['sha256']==freeze['charter']['sha256']
+before_home=load(pin(plan['immutable_home199_before']));after_home=load(pin(plan['approved_home158']));assert len(before_home)==199 and len(after_home)==158 and plan['approved_home158']['sha256']==freeze['compiled_home']['sha256']
+bm={r['name']:r for r in before_home};am={r['name']:r for r in after_home};assert set(bm)==set(am)and len(bm)==158
+duplicates={n:[r for r in before_home if r['name']==n]for n in bm if sum(r['name']==n for r in before_home)>1};assert len(duplicates)==41 and all(len(v)==2 for v in duplicates.values());assert {n for n,v in duplicates.items()if v[0]!=v[1]}=={'Xun Yu Zhou'}
+assert sum(bm[n]!=am[n]for n in bm)==36 and sum(bm[n]==am[n]for n in bm)==122
+reporting=[n for n in bm if bm[n]['home_department']!=am[n]['home_department']];assert set(reporting)=={'Andrew Blumberg','Clifford Stein','David Blei','Paulo Blikstein'}
+signed={};approvals={}
+for cls,count in [('homes',158),('websites',153)]:
+ item=plan['audits'][cls];approval=load(pin(item['approval']));doc=load(pin(item['signed']));approvals[cls]=approval;signed[cls]=doc
+ assert approval['status']==item['expected_approval_status']and approval['school']==S and approval['reviewer']==plan['independent_reviewer']and approval['reviewer']not in plan['source_authors']and approval['native_findings']==[]and approval['pass_count']==approval['reviewed50']==50 and approval['fail_count']==0
+ if 'verdict_counts'in approval:assert approval['verdict_counts']==dict(pass_count=50,fail_count=0,unjudged=0)
+ assert doc['school']==S and doc['cls']==cls and doc['n']==len(doc['sample'])==len(doc['verdicts'])==50 and len(doc['population'])==count
+ assert doc['reviewer']==approval['reviewer']and doc['worker']==approval['worker']and doc['reviewer']!=doc['worker']and doc['sample']==approval.get('exact_sample',approval.get('exact_native_sample'))and doc['population']==approval.get('exact_population',approval.get('exact_native_population'))and doc['seed']==approval.get('seed',approval.get('exact_native_seed'))and doc['sample_hash']==approval.get('sample_hash',approval.get('exact_native_sample_hash'))
+ assert {v['name']for v in doc['verdicts']}==set(doc['sample'])and all(v['verdict']=='pass'and v['reviewed_by']==doc['reviewer']and v['seed']==doc['seed']and v['sample_hash']==doc['sample_hash']for v in doc['verdicts'])
+ assert approval['operative_native_audit']['sha256']==item['signed']['sha256']
+ assert approval['source_author_freeze']['sha256']==(plan['home_freeze']['sha256']if cls=='homes'else plan['coherent_freeze']['sha256'])
+inventory=load(pin(plan['all_active_authorities']));assert inventory['freeze']['sha256']==plan['coherent_freeze']['sha256']and not inventory['unrecovered_hashes']and inventory['all_current_selected_primary_sha_recovered']
+material=load(pin(plan['finite_positive_transport_material']));assert material['status']=='EXACT_FIVE_POSITIVE_COLUMBIA_TRANSPORTS_FOR_INDEPENDENT_REPLAY_REVIEW'and len(material['items'])==5
+assert material['private_only_redirect_or_guard_outcomes_not_promoted']is True
+assert a.out.resolve().is_relative_to(BASE)and not a.out.exists()
+if a.mode=='canonical':
+ assert auth['status']=='ROOT_REVIEWED_COLUMBIA_EXACT_SCRIPT_PLAN_AND_INDEPENDENT_REHEARSAL'and auth['root_reviewed']is True
+ receipt=load(pin(auth['tested_landing_receipt']));expected=auth['expected_main'];assert receipt['status']=='NORMAL_TESTED_LANDING_PASS'and receipt['main_after']==expected and auth['snapshot_commit']==expected
+ assert receipt['full_standard_land_command']is True and receipt['tests_not_skipped']is True
+ assert subprocess.check_output(['git','-C',str(MAIN),'rev-parse','HEAD'],text=True).strip()==expected
+ rehearsal=load(pin(auth['independent_private_rehearsal']));review=load(pin(auth['independent_script_plan_and_rehearsal_approval']))
+ assert rehearsal['status']=='COLUMBIA_PRIVATE_REHEARSAL_PASS'and rehearsal['script_sha256']==script and rehearsal['plan_sha256']==a.plan_sha256
+ assert review['status']=='INDEPENDENT_COLUMBIA_EXACT_PLAN_SCRIPT_AND_REHEARSAL_APPROVED'and review['reviewer']==plan['independent_reviewer']and review['script_sha256']==script and review['plan_sha256']==a.plan_sha256
+ assert not a.private_root;root=MAIN
+else:
+ assert auth['status']=='INDEPENDENT_COLUMBIA_EXACT_SCRIPT_PLAN_STATIC_APPROVAL_PRIVATE_ONLY'and auth['reviewer']==plan['independent_reviewer']
+ assert a.private_root and a.private_root.resolve().is_relative_to(BASE/'rehearsals')and not a.private_root.exists();root=a.private_root
+# Read-only canonical preflight precedes cloning or any native write. Only exact tested Git transitions are allowed.
+def tested_git_transition(p,transition):
+ receipt=load(pin(auth['tested_landing_receipt']));expected=auth['expected_main']
+ assert receipt['status']=='NORMAL_TESTED_LANDING_PASS'and receipt['main_after']==expected and receipt['full_standard_land_command']is True and receipt['tests_not_skipped']is True
+ assert os.environ['CS_ATLAS_SNAPSHOT_COMMIT']==expected and subprocess.check_output(['git','-C',str(MAIN),'rev-parse','HEAD'],text=True).strip()==expected
+ assert h(p)==transition['sha256'];blob=subprocess.check_output(['git','-C',str(MAIN),'show',expected+':'+transition['git_relative_path']]);assert hashlib.sha256(blob).hexdigest()==transition['sha256']
+for p,r in plan['canonical_before'].items():
+ if a.mode=='canonical'and p in plan['legitimate_tested_git_transitions']:
+  tested_git_transition(p,plan['legitimate_tested_git_transitions'][p])
+ elif state(p)!=(None if r is None else{k:r[k]for k in['sha256','mtime_ns','nbytes']}):
+  assert a.mode=='rehearsal'and p in plan['legitimate_tested_git_transitions'],'Unreviewed canonical transition: '+p
+  tested_git_transition(p,plan['legitimate_tested_git_transitions'][p])
+a.out.mkdir(parents=True);canonical={p:state(p)for p in plan['canonical_before']};frozen={str(pin(r)):state(r['path'])for r in plan['immutable_authorities']};original_connect=sqlite3.connect;failure=None;result=None;science={};raw_before={};raw_after={};raw_file_before={}
+canonical_report_before=trees(plan['canonical_report_root']);canonical_checks_before=trees(plan['canonical_checks_root'])
+allowed_report_paths={str(Path(p).resolve())for p in plan['canonical_native_report_outputs']}
+mutable_canonical={str(Path(p).resolve())for p in plan['canonical_native_mutable_outputs']}
+try:
+ if a.mode=='rehearsal':
+  source=Path(freeze['private_root']);shutil.copytree(source,root,symlinks=True,copy_function=shutil.copy2)
+  for p in root.rglob('*'):
+   if p.is_symlink():
+    target=p.readlink()
+    if target.is_absolute()and target.is_relative_to(source):p.unlink();p.symlink_to(root/target.relative_to(source))
+ env=dict(CS_ATLAS_CODE=str(root),CS_ATLAS_SCHOOL_CONFIGS=str(root/'schools'),CS_ATLAS_SCHOOLS_TREE=str(root/'school-data')if a.mode=='rehearsal'else plan['canonical_schools_tree'],CS_ATLAS_HIERARCHY=str(root/'hierarchy'),CS_ATLAS_CACHE=str(a.out/'private-runtime-cache'),CS_ATLAS_RATE_STAMPS=str(a.out/'private-runtime-cache/rate-stamps'))
+ if a.mode=='rehearsal':env.update(CS_ATLAS_STORES=str(root/'private-stores'),CS_ATLAS_FT_CHECKS=str(root/'private-ft-checks'))
+ os.environ.update(env);os.environ.pop('CS_ATLAS_EVIDENCE_DIR',None)
+ import atlas_paths as P,home_departments_school as H,lab_websites as L,stage_audit as SA,stage_gate as G,pi_states as PS,school_config as SC
+ assert P.CODE.resolve()==root.resolve()and P.CACHE.resolve().is_relative_to(a.out);assert not SA._store_sourced(S)
+ assert h(SC._path(S))==plan['approved_charter']['sha256'];native_store=P.store;shared_path=native_store('_shared');shared_before=state(shared_path)
+ def store(key):
+  p=native_store(key)
+  if key=='_shared':assert p.exists(),'Never create a shared store'
+  return p
+ P.store=store
+ def private(p):assert Path(p).resolve().is_relative_to(root),('Private route escaped',p)
+ def copy(p,src):
+  private(p.parent)
+  if p.is_symlink():p.unlink()
+  private(p);shutil.copy2(src,p)
+ if a.mode=='rehearsal':
+  for p in[P.school_part(S,'reports'),P.checks_db(S).parent]:
+   private(p.parent)
+   if p.is_symlink():p.unlink()
+   elif p.exists():shutil.rmtree(p)
+   p.mkdir(parents=True);private(p)
+  for alias,r in plan['canonical_raw_banks'].items():copy(P.data(alias,S),pin(r['consistent_backup']))
+  copy(P.data('home-departments-school.json',S),pin(plan['immutable_home199_before']))
+  for cls,r in plan['old_audits'].items():copy(SA.json_path(S,cls),pin(r))
+ for alias,r in plan['source3'].items():assert h(P.data(alias,S))==r['approved']['sha256']
+ if a.mode=='canonical':
+  assert str(P.school_dir(S).resolve())==plan['canonical_school_dir']
+  for alias,r in plan['source3'].items():assert str(P.data(alias,S).resolve())==r['canonical_path']
+  for alias,r in plan['canonical_raw_banks'].items():assert str(P.data(alias,S).resolve())==r['canonical_path']
+ assert load(P.data('home-departments-school.json',S))==before_home
+ for cls,r in plan['old_audits'].items():assert h(SA.json_path(S,cls))==r['sha256']
+ if a.mode=='rehearsal':private(P.checks_db(S));private(PS.path(S));private(P.school_part(S,'reports'))
+ else:assert str(P.checks_db(S).resolve())==plan['canonical_checks_db']and str(PS.path(S).resolve())==plan['canonical_pi_states_report']
+ for alias,r in plan['protected_science'].items():
+  p=P.school_part(S,r['route']['part'])/r['route']['name']if'route'in r else P.data(alias,S)
+  assert state(p)=={k:r[k]for k in['sha256','mtime_ns','nbytes']};science[str(p)]=state(p)
+ assert len(load(P.data('pis.json',S)))==153
+ shared_ledger=P.data('home-departments.json');shared_ledger_before=state(shared_ledger);source_home=P.data('home-department-decisions-school.json',S);source_home_before=state(source_home)
+ recovery=a.out/'BEFORE-FIRST-NATIVE-MUTATION';recovery.mkdir()
+ for alias,r in plan['canonical_raw_banks'].items():
+  bank=P.data(alias,S);assert h(bank)==(r['consistent_backup']['sha256']if a.mode=='rehearsal'else r['canonical_sha256']);raw_before[str(bank)]=dbstate(bank);raw_file_before[str(bank)]=state(bank)
+  assert raw_before[str(bank)]==dbstate(pin(r['consistent_backup']))
+  with original_connect(bank.resolve().as_uri()+'?mode=ro',uri=True)as src,original_connect(recovery/alias)as dst:src.backup(dst)
+  assert dbstate(recovery/alias)==raw_before[str(bank)]
+ for cls in['homes','websites']:shutil.copy2(SA.json_path(S,cls),recovery/('EXACT-OLD-'+cls+'.json'))
+ shutil.copy2(P.data('home-departments-school.json',S),recovery/'EXACT-OLD-COMPLETE-HOMES199.json')
+ for i,r in enumerate(plan['preserved_history_documents']):shutil.copy2(pin(r),recovery/(str(i)+'-'+Path(r['path']).name))
+ socket.socket.connect=lambda *x,**kw:(_ for _ in ()).throw(AssertionError('Network forbidden during native replay'))
+ bank=P.data('labpage-audit-captures.sqlite',S);checks=P.checks_db(S)
+ def connect(database,*x,**kw):
+  if isinstance(database,(str,Path))and str(database)!=':memory:':
+   text=str(database);ro=text.startswith('file:')and('mode=ro'in text or'immutable=1'in text);p=Path(text[5:].split('?',1)[0]if text.startswith('file:')else text).resolve()
+   if not ro:
+    allowed=p.is_relative_to(a.out.resolve())or(p.is_relative_to(root.resolve())if a.mode=='rehearsal'else p in{bank.resolve(),checks.resolve()})
+    assert allowed,('Unexpected SQLite writer',p)
+   elif not p.exists():raise AssertionError(('Missing read-only authority',p))
+  return original_connect(database,*x,**kw)
+ sqlite3.connect=connect
+ spec=importlib.util.spec_from_file_location('columbia_native_capture_writer',snapshot/'hierarchy/labpage-tools-princeton-mit/lpcap.py');cap=importlib.util.module_from_spec(spec);spec.loader.exec_module(cap);added=[]
+ with cap.connect(S,path=str(bank))as dst:
+  dst.row_factory=sqlite3.Row
+  for item in material['items']:
+   source=pin(item['source_bank']);raw=pin(item['original_bytes']).read_bytes();md=item['source_metadata'];assert md['status']==200 and md['error']is None and hashlib.sha256(raw).hexdigest()==md['sha256']
+   with sqlite3.connect(source.resolve().as_uri()+'?mode=ro',uri=True)as src:
+    src.row_factory=sqlite3.Row;row=src.execute('select *from captures where id=?',(md['id'],)).fetchone();assert row is not None and {k:row[k]for k in row.keys()if not isinstance(row[k],bytes)}==md and zlib.decompress(row['content'])==raw
+   copied=str(source)+'#captures:'+str(md['id']);ident,sha=cap._insert(dst,md['url'],md['final_url'],md['capture_url'],md['status'],raw,md['content_type'],md['error'],fetched_at=md['fetched_at'],copied_from=copied,sha=md['sha256']);got=dst.execute('select *from captures where id=?',(ident,)).fetchone()
+   assert all(got[k]==row[k]for k in row.keys()if k not in['id','copied_from'])and got['copied_from']==copied;added.append(dict(source_id=md['id'],target_id=ident,sha256=sha,source_bank=str(source),all_other_fulltuple_columns_exact=True))
+ for path,b in raw_before.items():
+  raw_after[path]=dbstate(path)
+  if Path(path)==bank:prefix(b,raw_after[path],5)
+  else:assert raw_after[path]==b
+ # Verify original body bytes for every current citation; a stored hash string alone is insufficient.
+ required=set(inventory['active_reference_field_paths']);seen=set()
+ for path in raw_before:
+  with sqlite3.connect(Path(path).resolve().as_uri()+'?mode=ro',uri=True)as db:
+   db.row_factory=sqlite3.Row
+   for table, in db.execute("select name from sqlite_master where type='table'and name not like'sqlite_%'"):
+    assert table.replace('_','').isalnum();cols={r[1]for r in db.execute('pragma table_info("'+table+'")')};shas=[k for k in ['sha256','raw_sha256','dom_sha256','raw_http_sha256']if k in cols]
+    if not shas:continue
+    for row in db.execute('select *from "'+table+'"'):
+     for col in shas:
+      sha=row[col]
+      if sha not in required:continue
+      for bodycol in(['dom_zlib']if col=='dom_sha256'else['raw_zlib','content','body_zlib','html_zlib']):
+       if bodycol not in row.keys()or not isinstance(row[bodycol],bytes):continue
+       blob=row[bodycol]
+       try:raw=zlib.decompress(blob)
+       except zlib.error:raw=blob
+       if hashlib.sha256(raw).hexdigest()==sha:seen.add(sha);break
+ assert required<=seen,('Missing actual current original authorities',sorted(required-seen))
+ for item in plan['existing_typed_policy_records']:
+  assert item['typed_class']=='NATIVE_POLICY_TEXT_NOT_ORIGINAL_HTTP_RESPONSE'
+  with sqlite3.connect(P.data(item['bank_alias'],S).resolve().as_uri()+'?mode=ro',uri=True)as db:
+   db.row_factory=sqlite3.Row;r=dict(db.execute('select *from robots where host=?',(item['complete_policy_record']['host'],)).fetchone());assert r==item['complete_policy_record']and hashlib.sha256(r['body'].encode()).hexdigest()==item['body_text_sha256']
+ for _ in[1,2]:H.main(S,write_shared=False);assert h(P.data('home-departments-school.json',S))==plan['approved_home158']['sha256']and load(P.data('home-departments-school.json',S))==after_home
+ assert state(source_home)==source_home_before
+ for cls,doc in signed.items():SA.save(S,cls,doc);assert h(SA.json_path(S,cls))==plan['audits'][cls]['signed']['sha256']and SA.load(S,cls)==doc
+ for _ in[1,2]:
+  sys.argv=['lab_websites.py','build',S,'--require-complete','--require-official-provenance'];assert L.main()==0
+  for alias,r in plan['source3'].items():assert h(P.data(alias,S))==r['approved']['sha256']
+ findings={c:SA.findings(S,c)for c in['homes','websites']};assert all(not f[0]for f in findings.values()),findings
+ gates={str(i):G.evaluate(S,str(i))for i in range(4)};assert all(g['gate']=='pass'and g['open']==0 for g in gates.values()),gates
+ if a.mode=='rehearsal':private(P.checks_db(S));private(PS.path(S));private(P.school_part(S,'reports'))
+ else:assert str(P.checks_db(S).resolve())==plan['canonical_checks_db']and str(PS.path(S).resolve())==plan['canonical_pi_states_report']
+ assert G.main([S,'3','--record'])==0;states=PS.recorded(S);assert len(states['pis'])==153 and states['counts']['3']['open']==0 and states['school_items']['3']==[]and all(v['3']['state']!='open'for v in states['pis'].values())
+ dump(a.out/'FULL-NATIVE-PI-STATES153.json',states)
+ result=dict(status='COLUMBIA_PRIVATE_REHEARSAL_PASS'if a.mode=='rehearsal'else'COLUMBIA_CANONICAL_STAGE3_ACTIVATION_PASS',script_sha256=script,plan_sha256=a.plan_sha256,snapshot_commit=auth['snapshot_commit'],gates=gates,audit_findings=findings,native_counts=states['counts']['3'],source3_exact=True,compiled158_exact=True,old199_complete_objects_and41duplicate_pairs_preserved=True,home36_changed122_other_fullobjects_exact=True,finite_five_positive_capture_fulltuples=added,all_current_cited_original_bodies_hash_verified_present=len(seen),existing_typed_policy_text_not_misreported_as_original_HTTP=True,source_author_audit_draw_or_signature=False,network_requests=0,canonical_writes=a.mode=='canonical')
+except BaseException:failure=traceback.format_exc()
+finally:
+ sqlite3.connect=original_connect;violations=[]
+ for p,r in frozen.items():
+  if state(p)!=r:violations.append('frozen authority:'+p)
+ for p,r in science.items():
+  if state(p)!=r:violations.append('science:'+p)
+ for p,r in canonical.items():
+  if a.mode=='rehearsal'or str(Path(p).resolve())not in mutable_canonical:
+   if state(p)!=r:violations.append('canonical preserved input:'+p)
+ now_reports=trees(plan['canonical_report_root']);now_checks=trees(plan['canonical_checks_root'])
+ if now_checks!=canonical_checks_before:violations.append('canonical checks directory')
+ if a.mode=='rehearsal':
+  if now_reports!=canonical_report_before:violations.append('canonical reports during rehearsal')
+ else:
+  strip=lambda d:{p:r for p,r in d.items()if str(Path(p).resolve())not in allowed_report_paths}
+  if strip(now_reports)!=strip(canonical_report_before):violations.append('unrelated canonical report')
+ if 'shared_ledger_before'in locals()and state(shared_ledger)!=shared_ledger_before:violations.append('entire shared home ledger')
+ if 'shared_before'in locals()and state(shared_path)!=shared_before:violations.append('shared store')
+ if 'source_home_before'in locals()and state(source_home)!=source_home_before:violations.append('approved home source')
+ for p,b in raw_before.items():
+  try:
+   now=dbstate(p)
+   if Path(p).name!='labpage-audit-captures.sqlite':assert state(p)==raw_file_before[p]
+   if p in raw_after:assert now==raw_after[p]
+   elif Path(p).name=='labpage-audit-captures.sqlite':prefix(b,now,0 if'added'not in locals()else len(added))
+   else:assert now==b
+  except BaseException:violations.append('native raw prefix/policy:'+p)
+ dump(a.out/'ALWAYS-FINAL-PRESERVATION-GUARD.json',dict(status='PASS'if not violations else'FAIL',violations=violations,original_exception=failure))
+ if violations:raise AssertionError(violations)
+ if failure:raise RuntimeError(failure)
+if result:dump(a.out/('PRIVATE-REHEARSAL-PASS.json'if a.mode=='rehearsal'else'CANONICAL-STAGE3-ACTIVATION-PASS.json'),result)
