@@ -1,0 +1,51 @@
+{
+  "status": "V6_FAILED_PRIVATE_REHEARSAL_PRESERVED_NO_NATIVE_MUTATION_OR_CANONICAL_APPROVAL",
+  "actual_job": "32972434",
+  "canonical_preservation": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/author-pku-activation/guarded-activation-v6/independent-rehearsal-v6/ALWAYS-FINAL-CANONICAL-PRESERVATION-CHECK.json",
+    "sha256": "cd4799b46994e891bfdbd61efdb68bf93b6a17914b6a8b9261a9200c72a6e733"
+  },
+  "guard_status": "PASS",
+  "violations": [],
+  "actual_log": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/author-pku-activation/guarded-activation-v6/rehearsal-32972434.log",
+    "sha256": "24695659eb6f1be598ee11e78715f29c02c37dd0fba19382b41fe406106c093b"
+  },
+  "failed_script": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/author-pku-activation/activate_pku_guarded_v6.py",
+    "sha256": "5a74d5f1611b37c564e3a9c9d3d1e36f5c060c44a813f85f0285a8a3b7350e45"
+  },
+  "failed_plan": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/author-pku-activation/guarded-activation-v6/FINAL-EXACT-ACTIVATION-PLAN.json",
+    "sha256": "ac0198551f287cc6c9e98b69dfdfb37db25f03f17cfee5422dc334ab05c834a7"
+  },
+  "failure": "Unregistered listings part in protected path metadata; failure before native capture/home/register/audit operations.",
+  "recovery_backup_or_native_mutation_phase_not_started": true,
+  "versioned_route_changes": [
+    [
+      {
+        "scope": "school",
+        "part": "listings",
+        "name": "derived/rows.json"
+      },
+      {
+        "scope": "school",
+        "part": "listings-derived",
+        "name": "rows.json"
+      }
+    ],
+    [
+      {
+        "scope": "school",
+        "part": "listings",
+        "name": "raw/captures.sqlite"
+      },
+      {
+        "scope": "school",
+        "part": "listings-raw",
+        "name": "captures.sqlite"
+      }
+    ]
+  ],
+  "canonical_writes": 0
+}
