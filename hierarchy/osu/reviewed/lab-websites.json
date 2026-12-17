@@ -663,7 +663,7 @@
    "pi": "Golrokh Mirzaei",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Listed in the Board of Trustees promotion resolution (CSE, Marion campus); no official profile with a website link found and no personal site turned up. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Golrokh Mirzaei\" Ohio State homepage; \"Golrokh Mirzaei\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. Only source is the Board of Trustees promotion list; her TDAI profile (tdai.osu.edu/people/mirzaei.4) prints no site link. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Listed in the Board of Trustees promotion resolution (CSE, Marion campus); no official profile with a website link found and no personal site turned up. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "audited_at": "2026-12-13T13:01:04+00:00",
    "checks": [
     {
@@ -708,11 +708,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20230629204844id_/https://trustees.osu.edu/sites/default/files/documents/2023/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202023.pdf",
-     "at": "2026-12-17T16:56:24+00:00",
+     "url": "https://trustees.osu.edu/sites/default/files/documents/2023/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202023.pdf",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "714e7808f00dd8113d3514d5e798c7133947652268a9bae95b1b42463a4ea075",
-     "quote": "Mirzaei, Golrokh, Computer Science and Engineering, Marion, May 17, 2023 Motoyama, Yasuyuki, Knowlton School o"
+     "quote": "Mirzaei, Golrokh, Computer Science and Engineering, Marion, May 17, 2023"
     }
    ],
    "places_checked": [
@@ -726,14 +726,22 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Listed in the Board of Trustees promotion resolution (CSE, Marion campus); no official profile with a website link found and no personal site turned up. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Golrokh Mirzaei\" Ohio State homepage; \"Golrokh Mirzaei\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. Only source is the Board of Trustees promotion list; her TDAI profile (tdai.osu.edu/people/mirzaei.4) prints no site link. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Listed in the Board of Trustees promotion resolution (CSE, Marion campus); no official profile with a website link found and no personal site turned up. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20230629204844id_/https://trustees.osu.edu/sites/default/files/documents/2023/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202023.pdf",
+     "url": "https://trustees.osu.edu/sites/default/files/documents/2023/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202023.pdf",
      "sha256": "714e7808f00dd8113d3514d5e798c7133947652268a9bae95b1b42463a4ea075",
-     "quote": "Mirzaei, Golrokh, Computer Science and Engineering, Marion, May 17, 2023 Motoyama, Yasuyuki, Knowlton School o"
+     "quote": "Mirzaei, Golrokh, Computer Science and Engineering, Marion, May 17, 2023"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "ROGER CRAWFIS",
@@ -1220,7 +1228,7 @@
    "pi": "Christopher Stewart",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): His ReROUT lab pages are at web.cse.ohio-state.edu/~stewart.962/ (found by web search), which forward to cse.osu.edu; that host's robots.txt names ClaudeBot with Disallow: / so they were refused and no archived copy is used (the archived copies read earlier lacked the full name). Not read.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Christopher Stewart\" Ohio State homepage; \"Christopher Stewart\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. His ReROUT lab pages (web.cse.ohio-state.edu/~stewart.962/, cse.osu.edu/people/stewart.962) sit on hosts whose robots.txt bars our crawler by name; not fetched, live or archived, per the osu host rule. Searches only returned those hosts, caps/tdai profiles and conference profiles. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): His ReROUT lab pages are at web.cse.ohio-state.edu/~stewart.962/ (found by web search), which forward to cse.osu.edu; that host's robots.txt names ClaudeBot with Disallow: / so they were refused and no archived copy is used (the archived copies read earlier lacked the full name). Not read.",
    "audited_at": "2026-12-13T13:01:57+00:00",
    "checks": [
     {
@@ -1265,19 +1273,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://cse.osu.edu/robots.txt",
-     "at": "2026-12-17T16:56:24+00:00",
-     "result": "reviewed_host_blocked_by_robots",
-     "sha256": null,
-     "quote": "User-agent: ClaudeBot Disallow: /"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20240630063312id_/https://trustees.osu.edu/sites/default/files/documents/2024/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202024_0.pdf",
-     "at": "2026-12-17T16:56:24+00:00",
+     "url": "https://trustees.osu.edu/sites/default/files/documents/2024/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202024_0.pdf",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_host_blocked_by_robots",
      "sha256": "365a4724e8c56b91436248c34bca9a6b96ed3e9fe9da281012322b46208ead9b",
-     "quote": "Stewart, Christopher, Computer Science and Engineering, May 15, 2024 The Ohio State University Board of Truste"
+     "quote": "Stewart, Christopher, Computer Science and Engineering, May 15, 2024"
     }
    ],
    "places_checked": [
@@ -1289,20 +1289,24 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "His ReROUT lab pages are at web.cse.ohio-state.edu/~stewart.962/ (found by web search), which forward to cse.osu.edu; that host's robots.txt names ClaudeBot with Disallow: / so they were refused and no archived copy is used (the archived copies read earlier lacked the full name). Not read.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Christopher Stewart\" Ohio State homepage; \"Christopher Stewart\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. His ReROUT lab pages (web.cse.ohio-state.edu/~stewart.962/, cse.osu.edu/people/stewart.962) sit on hosts whose robots.txt bars our crawler by name; not fetched, live or archived, per the osu host rule. Searches only returned those hosts, caps/tdai profiles and conference profiles. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): His ReROUT lab pages are at web.cse.ohio-state.edu/~stewart.962/ (found by web search), which forward to cse.osu.edu; that host's robots.txt names ClaudeBot with Disallow: / so they were refused and no archived copy is used (the archived copies read earlier lacked the full name). Not read.",
    "review_sources": [
     {
-     "url": "https://cse.osu.edu/robots.txt",
-     "quote": "User-agent: ClaudeBot Disallow: /"
-    },
-    {
-     "url": "https://web.archive.org/web/20240630063312id_/https://trustees.osu.edu/sites/default/files/documents/2024/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202024_0.pdf",
+     "url": "https://trustees.osu.edu/sites/default/files/documents/2024/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202024_0.pdf",
      "sha256": "365a4724e8c56b91436248c34bca9a6b96ed3e9fe9da281012322b46208ead9b",
-     "quote": "Stewart, Christopher, Computer Science and Engineering, May 15, 2024 The Ohio State University Board of Truste"
+     "quote": "Stewart, Christopher, Computer Science and Engineering, May 15, 2024"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "JIAN CHEN",
@@ -2740,8 +2744,8 @@
   {
    "pi": "Matthew T. Pratola",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1216-osu-reasons, 2026-12-17): Re-checked 2026-12-17: Wayback (2012-2025) for www.stat.osu.edu/~mpratola and www.asc.ohio-state.edu/pratola.1/ found no 200 capture; u.osu.edu/pratola.1 not found; English web search returned no site of his (only unrelated results); the 2021 Statistics listing gives no site link.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:01:07+00:00",
    "checks": [
     {
@@ -2810,6 +2814,18 @@
      "result": "reviewed_no_web_presence_found",
      "sha256": "8a35e718620a1842f72f9c7551389e5da39e7377adc5c61b8b98487c5d5a54d5",
      "quote": "Matthew Pratola Associate Professor of Statistics mpratola@stat.osu.edu (614) 292-7663 Deborah Rumsey Associat"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231209050511id_/https://www.matthewpratola.com/",
+     "at": "2026-12-17T19:07:52+00:00",
+     "sha256": "5c066277e400794e4e3d1e31364d39c0b61759157effcc0ff0da35021b699d33",
+     "name_quote": "Matthew T. Pratola",
+     "tie_quote": "Associate Professor, Dept. Of Statistics, The Ohio State University",
+     "reviewer": "claude-s3-1216-osu-reasons2",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own domain https://www.matthewpratola.com/ (root). The live site now reads Indiana University, so the stored page is the 2023-12-09 Wayback capture of the root, which prints the OSU post and his name (both quotes verified). Intended register url is https://www.matthewpratola.com/ with this capture as evidence."
     }
    ],
    "places_checked": [
@@ -2820,11 +2836,9 @@
    "checked_at": "2026-12-13T13:01:07+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Re-checked 2026-12-17: Wayback (2012-2025) for www.stat.osu.edu/~mpratola and www.asc.ohio-state.edu/pratola.1/ found no 200 capture; u.osu.edu/pratola.1 not found; English web search returned no site of his (only unrelated results); the 2021 Statistics listing gives no site link.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20210104225552id_/https://stat.osu.edu/people",
@@ -2839,13 +2853,50 @@
     "sha256": null,
     "verified": null,
     "unverified_reason": null
+   },
+   "url": "https://web.archive.org/web/20231209050511id_/https://www.matthewpratola.com/",
+   "sha256": "5c066277e400794e4e3d1e31364d39c0b61759157effcc0ff0da35021b699d33",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231209050511id_/https://www.matthewpratola.com/",
+     "at": "2026-12-17T19:07:52+00:00",
+     "sha256": "5c066277e400794e4e3d1e31364d39c0b61759157effcc0ff0da35021b699d33",
+     "name_quote": "Matthew T. Pratola",
+     "tie_quote": "Associate Professor, Dept. Of Statistics, The Ohio State University",
+     "reviewer": "claude-s3-1216-osu-reasons2",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own domain https://www.matthewpratola.com/ (root). The live site now reads Indiana University, so the stored page is the 2023-12-09 Wayback capture of the root, which prints the OSU post and his name (both quotes verified). Intended register url is https://www.matthewpratola.com/ with this capture as evidence."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own domain https://www.matthewpratola.com/ (root). The live site now reads Indiana University, so the stored page is the 2023-12-09 Wayback capture of the root, which prints the OSU post and his name (both quotes verified). Intended register url is https://www.matthewpratola.com/ with this capture as evidence.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-osu-reasons2",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20231209050511id_/https://www.matthewpratola.com/",
+    "sha256": "5c066277e400794e4e3d1e31364d39c0b61759157effcc0ff0da35021b699d33",
+    "name_quote": "Matthew T. Pratola",
+    "tie_quote": "Associate Professor, Dept. Of Statistics, The Ohio State University"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-osu-reasons2",
+    "reviewed_on": "2026-12-17",
+    "why": "Own domain https://www.matthewpratola.com/ (root). The live site now reads Indiana University, so the stored page is the 2023-12-09 Wayback capture of the root, which prints the OSU post and his name (both quotes verified). Intended register url is https://www.matthewpratola.com/ with this capture as evidence.",
+    "selected_url": "https://web.archive.org/web/20231209050511id_/https://www.matthewpratola.com/",
+    "selected_sha256": "5c066277e400794e4e3d1e31364d39c0b61759157effcc0ff0da35021b699d33"
    }
   },
   {
    "pi": "Xinmiao Zhang",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; her VLSI System Architecture Lab https://vlsiarc.engineering.osu.edu answers robots.txt with a 301 that needs policy review (the kit refused it), and the sibling engineering.osu.edu/ece.osu.edu hosts name ClaudeBot Disallow: /; the lab site was therefore not read.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Xinmiao Zhang\" Ohio State homepage; \"Xinmiao Zhang\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. Her VLSI lab site vlsiarc.engineering.osu.edu and people.engineering.osu.edu are on barred engineering hosts; not fetched. Searches show no personal domain. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; her VLSI System Architecture Lab https://vlsiarc.engineering.osu.edu answers robots.txt with a 301 that needs policy review (the kit refused it), and the sibling engineering.osu.edu/ece.osu.edu hosts name ClaudeBot Disallow: /; the lab site was therefore not read.",
    "audited_at": "2026-12-13T13:01:09+00:00",
    "checks": [
     {
@@ -2901,10 +2952,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/zhang.8952",
-     "at": "2026-12-17T15:39:25+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_host_access_blocked",
      "sha256": "bf899577f377a3539c9080bff3c3776643ba9aaa4b7e8c7ddff1597afecccb1a",
-     "quote": "Associate Professor, Electrical and Computer Engineering, and Computer Science and Enginee"
+     "quote": "Xinmiao Zhang Contact Information Job Title Professor, Electrical & Computer Engineering"
     }
    ],
    "places_checked": [
@@ -2918,16 +2969,24 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; her VLSI System Architecture Lab https://vlsiarc.engineering.osu.edu answers robots.txt with a 301 that needs policy review (the kit refused it), and the sibling engineering.osu.edu/ece.osu.edu hosts name ClaudeBot Disallow: /; the lab site was therefore not read.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Xinmiao Zhang\" Ohio State homepage; \"Xinmiao Zhang\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. Her VLSI lab site vlsiarc.engineering.osu.edu and people.engineering.osu.edu are on barred engineering hosts; not fetched. Searches show no personal domain. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; her VLSI System Architecture Lab https://vlsiarc.engineering.osu.edu answers robots.txt with a 301 that needs policy review (the kit refused it), and the sibling engineering.osu.edu/ece.osu.edu hosts name ClaudeBot Disallow: /; the lab site was therefore not read.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/zhang.8952",
      "sha256": "bf899577f377a3539c9080bff3c3776643ba9aaa4b7e8c7ddff1597afecccb1a",
-     "quote": "Associate Professor, Electrical and Computer Engineering, and Computer Science and Enginee"
+     "quote": "Xinmiao Zhang Contact Information Job Title Professor, Electrical & Computer Engineering"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Chen Chen",
@@ -5315,37 +5374,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "host_blocked_by_robots",
-   "rejected_reason": "Re-checked 2026-12-17: she leads the Imageomics Institute (imageomics.osu.edu bars ClaudeBot, not read); u.osu.edu/berger-wolf.1/ answers 410 and has no Wayback 200 capture (2012-2025); searches in English found only OSU profiles (tdai, cse, eeob, steamfactory) and no personal domain.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Tanya Berger-Wolf\" Ohio State homepage; \"Tanya Berger-Wolf\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. Imageomics (imageomics.osu.edu) is a barred host; u.osu.edu/berger-wolf.1 gives 410 with no Wayback copy. Searches returned only OSU profiles (eeob, steamfactory). Earlier rows: reviewed (claude-s3-1216-osu-reasons, 2026-12-17): Re-checked 2026-12-17: she leads the Imageomics Institute (imageomics.osu.edu bars ClaudeBot, not read); u.osu.edu/berger-wolf.1/ answers 410 and has no Wayback 200 capture (2012-2025); searches in English found only OSU profiles (tdai, cse, eeob, steamfactory) and no personal domain.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-osu-reasons, 2026-12-17): Re-checked 2026-12-17: she leads the Imageomics Institute (imageomics.osu.edu bars ClaudeBot, not read); u.osu.edu/berger-wolf.1/ answers 410 and has no Wayback 200 capture (2012-2025); searches in English found only OSU profiles (tdai, cse, eeob, steamfactory) and no personal domain.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Tanya Berger-Wolf\" Ohio State homepage; \"Tanya Berger-Wolf\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. Imageomics (imageomics.osu.edu) is a barred host; u.osu.edu/berger-wolf.1 gives 410 with no Wayback copy. Searches returned only OSU profiles (eeob, steamfactory). Earlier rows: reviewed (claude-s3-1216-osu-reasons, 2026-12-17): Re-checked 2026-12-17: she leads the Imageomics Institute (imageomics.osu.edu bars ClaudeBot, not read); u.osu.edu/berger-wolf.1/ answers 410 and has no Wayback 200 capture (2012-2025); searches in English found only OSU profiles (tdai, cse, eeob, steamfactory) and no personal domain.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/berger-wolf.1",
      "sha256": "be346bf897335c556be6a4e7b7bc087a3c3abcc3afb909dd7ec32d4a3da337b9",
-     "quote": "Tanya Berger-Wolf Contact Information Job Title TDAI Director; Professor, Computer Science"
-    },
-    {
-     "url": "https://imageomics.osu.edu/robots.txt",
-     "sha256": "04b318a68cc51858e51eaafd9e14af6743b0b0268678540d7a7082b2d7b69381",
-     "quote": "User-agent: ClaudeBot Disallow: /"
+     "quote": "Tanya Berger-Wolf Contact Information Job Title TDAI Director; Professor, Computer Science and Engineering; Evolution, Ecology, and Organismal Biology; and Electrical and Computer Engineering"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/berger-wolf.1",
-     "at": "2026-12-17T18:42:55+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_host_blocked_by_robots",
      "sha256": "be346bf897335c556be6a4e7b7bc087a3c3abcc3afb909dd7ec32d4a3da337b9",
-     "quote": "Tanya Berger-Wolf Contact Information Job Title TDAI Director; Professor, Computer Science"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://imageomics.osu.edu/robots.txt",
-     "at": "2026-12-17T18:42:55+00:00",
-     "result": "reviewed_host_blocked_by_robots",
-     "sha256": "04b318a68cc51858e51eaafd9e14af6743b0b0268678540d7a7082b2d7b69381",
-     "quote": "User-agent: ClaudeBot Disallow: /"
+     "quote": "Tanya Berger-Wolf Contact Information Job Title TDAI Director; Professor, Computer Science and Engineering; Evolution, Ecology, and Organismal Biology; and Electrical and Computer Engineering"
     }
    ],
    "review_prior": {
@@ -6343,26 +6389,34 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "The official Geography profile has no website link (read with links). Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Alvaro Montenegro\" Ohio State homepage; \"Alvaro Montenegro\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): The official Geography profile has no website link (read with links). Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): The official Geography profile has no website link (read with links). Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Alvaro Montenegro\" Ohio State homepage; \"Alvaro Montenegro\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): The official Geography profile has no website link (read with links). Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://geography.osu.edu/people/montenegro.8",
      "sha256": "a31df49a71c927602c13226667a9a8212ae85b3d09d8556f666ac825a426b345",
-     "quote": "Alvaro Montenegro Alvaro Montenegro Alvaro Montenegro Contact Information Job Title Associate Professor Email"
+     "quote": "Alvaro Montenegro Contact Information Job Title Associate Professor"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://geography.osu.edu/people/montenegro.8",
-     "at": "2026-12-17T16:56:24+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "a31df49a71c927602c13226667a9a8212ae85b3d09d8556f666ac825a426b345",
-     "quote": "Alvaro Montenegro Alvaro Montenegro Alvaro Montenegro Contact Information Job Title Associate Professor Email"
+     "quote": "Alvaro Montenegro Contact Information Job Title Associate Professor"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Andre Carrel",
@@ -6519,26 +6573,34 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Official profile has no website; the only lab site found (u.osu.edu/bmbl, Bioinformatics and Mathematical Biosciences Lab) is led by Qin Ma, where he is a co-mentor, not a leader. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Anjun Ma\" Ohio State homepage; \"Anjun Ma\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. u.osu.edu/bmbl is Qin Ma's lab, where he is a member. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Official profile has no website; the only lab site found (u.osu.edu/bmbl, Bioinformatics and Mathematical Biosciences Lab) is led by Qin Ma, where he is a co-mentor, not a leader. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official profile has no website; the only lab site found (u.osu.edu/bmbl, Bioinformatics and Mathematical Biosciences Lab) is led by Qin Ma, where he is a co-mentor, not a leader. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Anjun Ma\" Ohio State homepage; \"Anjun Ma\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. u.osu.edu/bmbl is Qin Ma's lab, where he is a member. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Official profile has no website; the only lab site found (u.osu.edu/bmbl, Bioinformatics and Mathematical Biosciences Lab) is led by Qin Ma, where he is a co-mentor, not a leader. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/ma.1899",
      "sha256": "6239ed4df23f6b54fbd75726d4743cf885a7d83b50146dc1851ad4a09a0794fd",
-     "quote": "Anjun Ma Anjun Ma Anjun Ma Contact Information Job Title Assistant Professor, Biomedical Informatics Email anj"
+     "quote": "Anjun Ma Contact Information Job Title Assistant Professor, Biomedical Informatics"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/ma.1899",
-     "at": "2026-12-17T16:56:24+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "6239ed4df23f6b54fbd75726d4743cf885a7d83b50146dc1851ad4a09a0794fd",
-     "quote": "Anjun Ma Anjun Ma Anjun Ma Contact Information Job Title Assistant Professor, Biomedical Informatics Email anj"
+     "quote": "Anjun Ma Contact Information Job Title Assistant Professor, Biomedical Informatics"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Anna Yesypenko",
@@ -6745,63 +6807,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "no_web_presence_found",
-   "rejected_reason": "The only lab page found is the Bartlett Lab at Nationwide Children's Hospital (archived copy read), which names him Principal Investigator but nowhere names Ohio State or his post here, so it does not meet the tie rule. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Christopher Bartlett\" Ohio State homepage; \"Christopher Bartlett\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. The Bartlett Lab at Nationwide Children's (nationwidechildrens.org/bartlett-lab) redirects live (302, no text) and its archived copy never names Ohio State, so the tie rule is not met; an old mathmed.org group link redirects (301) and was not followed. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): The only lab page found is the Bartlett Lab at Nationwide Children's Hospital (archived copy read), which names him Principal Investigator but nowhere names Ohio State or his post here, so it does not meet the tie rule. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): The only lab page found is the Bartlett Lab at Nationwide Children's Hospital (archived copy read), which names him Principal Investigator but nowhere names Ohio State or his post here, so it does not meet the tie rule. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Christopher Bartlett\" Ohio State homepage; \"Christopher Bartlett\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. The Bartlett Lab at Nationwide Children's (nationwidechildrens.org/bartlett-lab) redirects live (302, no text) and its archived copy never names Ohio State, so the tie rule is not met; an old mathmed.org group link redirects (301) and was not followed. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): The only lab page found is the Bartlett Lab at Nationwide Children's Hospital (archived copy read), which names him Principal Investigator but nowhere names Ohio State or his post here, so it does not meet the tie rule. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/bartlett.91",
      "sha256": "064345fc5ee5b1bd4ad6d8b6863e057ce264b2b5a129b37d7cb923b4e19411d6",
-     "quote": "Christopher Bartlett Christopher Bartlett Christopher Bartlett Contact Information Job Title Associate Profess"
-    },
-    {
-     "url": "https://web.archive.org/web/20170913181036id_/https://www.nationwidechildrens.org/bartlett-lab",
-     "sha256": "18faa0dad3152c4a9624bb7b635b53c6be14d7b4439a18cd10d356a97c482986",
-     "quote": "Christopher Bartlett, PhD Chris is a PhD and Principal Investigator for the Center and his lab seeks to identi"
+     "quote": "Christopher Bartlett Contact Information Job Title Associate Professor, Pediatrics"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/bartlett.91",
-     "at": "2026-12-17T16:56:24+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "064345fc5ee5b1bd4ad6d8b6863e057ce264b2b5a129b37d7cb923b4e19411d6",
-     "quote": "Christopher Bartlett Christopher Bartlett Christopher Bartlett Contact Information Job Title Associate Profess"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20170913181036id_/https://www.nationwidechildrens.org/bartlett-lab",
-     "at": "2026-12-17T16:56:24+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "18faa0dad3152c4a9624bb7b635b53c6be14d7b4439a18cd10d356a97c482986",
-     "quote": "Christopher Bartlett, PhD Chris is a PhD and Principal Investigator for the Center and his lab seeks to identi"
-    }
-   ]
-  },
-  {
-   "pi": "Claire Han",
-   "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI and College of Nursing profiles (nursing.osu.edu/faculty-and-staff/claire-han) carry no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI and College of Nursing profiles (nursing.osu.edu/faculty-and-staff/claire-han) carry no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
-   "review_sources": [
-    {
-     "url": "https://tdai.osu.edu/people/han.1985",
-     "sha256": "82c0d8886b04657d306b75336401dad0f7055d5cad946aa54b7a10aa807f0765",
-     "quote": "Claire Han Claire Han Claire Han Contact Information Job Title Assistant Professor Email han.1985@osu.edu Rese"
-    }
-   ],
-   "checks": [
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://tdai.osu.edu/people/han.1985",
-     "at": "2026-12-17T17:15:39+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "82c0d8886b04657d306b75336401dad0f7055d5cad946aa54b7a10aa807f0765",
-     "quote": "Claire Han Claire Han Claire Han Contact Information Job Title Assistant Professor Email han.1985@osu.edu Rese"
+     "quote": "Christopher Bartlett Contact Information Job Title Associate Professor, Pediatrics"
     }
    ],
    "review_prior": {
@@ -6814,30 +6837,72 @@
    }
   },
   {
+   "pi": "Claire Han",
+   "status": "unaudited",
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Claire Han\" Ohio State homepage; \"Claire Han\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI and College of Nursing profiles (nursing.osu.edu/faculty-and-staff/claire-han) carry no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Claire Han\" Ohio State homepage; \"Claire Han\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI and College of Nursing profiles (nursing.osu.edu/faculty-and-staff/claire-han) carry no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/han.1985",
+     "sha256": "82c0d8886b04657d306b75336401dad0f7055d5cad946aa54b7a10aa807f0765",
+     "quote": "Claire Han Contact Information Job Title Assistant Professor"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/han.1985",
+     "at": "2026-12-17T19:07:52+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "82c0d8886b04657d306b75336401dad0f7055d5cad946aa54b7a10aa807f0765",
+     "quote": "Claire Han Contact Information Job Title Assistant Professor"
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
+  },
+  {
    "pi": "Courtney Hebert",
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "The College of Public Health profile (read with links) links only the Medicine biomedical-informatics bio page, no personal or lab site. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Courtney Hebert\" Ohio State homepage; \"Courtney Hebert\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): The College of Public Health profile (read with links) links only the Medicine biomedical-informatics bio page, no personal or lab site. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): The College of Public Health profile (read with links) links only the Medicine biomedical-informatics bio page, no personal or lab site. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Courtney Hebert\" Ohio State homepage; \"Courtney Hebert\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): The College of Public Health profile (read with links) links only the Medicine biomedical-informatics bio page, no personal or lab site. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://cph.osu.edu/people/chebert",
      "sha256": "4d18c85b15bb81fa7658c4f8999f97c3a2fb9073ff92fa139bf1f4e1407b8be4",
-     "quote": "Hebert, MD Courtney L. Hebert, MD Associate Professor, Joint Faculty Epidemiology Email hebert.25@osu.edu Phon"
+     "quote": "Courtney L. Hebert, MD Associate Professor, Joint Faculty Epidemiology"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://cph.osu.edu/people/chebert",
-     "at": "2026-12-17T16:56:24+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "4d18c85b15bb81fa7658c4f8999f97c3a2fb9073ff92fa139bf1f4e1407b8be4",
-     "quote": "Hebert, MD Courtney L. Hebert, MD Associate Professor, Joint Faculty Epidemiology Email hebert.25@osu.edu Phon"
+     "quote": "Courtney L. Hebert, MD Associate Professor, Joint Faculty Epidemiology"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Dan Parker",
@@ -6944,29 +7009,29 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; clinical listings only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"David Liebner\" Ohio State homepage; \"David Liebner\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; clinical listings only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; clinical listings only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"David Liebner\" Ohio State homepage; \"David Liebner\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; clinical listings only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/liebner.2",
      "sha256": "e36dc8234c69170f5c1c00f57352ceb7907a033f4c72c5daabcf519779518b76",
-     "quote": "David Liebner David Liebner David Liebner Contact Information Job Title Associate Professor, Medical Oncology"
+     "quote": "David Liebner Contact Information Job Title Associate Professor, Medical Oncology and Biomedical Informatics"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/liebner.2",
-     "at": "2026-12-17T17:15:39+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "e36dc8234c69170f5c1c00f57352ceb7907a033f4c72c5daabcf519779518b76",
-     "quote": "David Liebner David Liebner David Liebner Contact Information Job Title Associate Professor, Medical Oncology"
+     "quote": "David Liebner Contact Information Job Title Associate Professor, Medical Oncology and Biomedical Informatics"
     }
    ],
    "review_prior": {
     "coverage": "reason",
-    "reason_code": "no_web_presence_found",
+    "reason_code": "profile_only_no_homepage",
     "url": null,
     "sha256": null,
     "verified": null,
@@ -7511,26 +7576,34 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "The College of Public Health profile links only a GitHub profile (github.com/kelliejarcher), Google Scholar, PubMed and ORCID: profiles, not a website. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Kellie Archer\" Ohio State homepage; \"Kellie Archer\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): The College of Public Health profile links only a GitHub profile (github.com/kelliejarcher), Google Scholar, PubMed and ORCID: profiles, not a website. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): The College of Public Health profile links only a GitHub profile (github.com/kelliejarcher), Google Scholar, PubMed and ORCID: profiles, not a website. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Kellie Archer\" Ohio State homepage; \"Kellie Archer\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): The College of Public Health profile links only a GitHub profile (github.com/kelliejarcher), Google Scholar, PubMed and ORCID: profiles, not a website. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://cph.osu.edu/people/karcher",
      "sha256": "5932dcbb8d6d3a02c8dccf01e5e1bccb2b5214776824523a6cedc5d85d40a55d",
-     "quote": "Archer, PhD Kellie J. Archer, PhD Professor Biostatistics Email archer.43@osu.edu Phone 614-247-6167 Office 24"
+     "quote": "Kellie J. Archer, PhD Kellie J. Archer, PhD Professor Biostatistics"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://cph.osu.edu/people/karcher",
-     "at": "2026-12-17T16:56:24+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "5932dcbb8d6d3a02c8dccf01e5e1bccb2b5214776824523a6cedc5d85d40a55d",
-     "quote": "Archer, PhD Kellie J. Archer, PhD Professor Biostatistics Email archer.43@osu.edu Phone 614-247-6167 Office 24"
+     "quote": "Kellie J. Archer, PhD Kellie J. Archer, PhD Professor Biostatistics"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "King-Yeung (Adrian) Lam",
@@ -7737,24 +7810,24 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Re-checked 2026-12-17 (claude-s3-1216-osu-reasons): official TDAI profile prints no website link; u.osu.edu/cole.674/ answers 410 (gone) and the Wayback check of that address (2012-2025) found no 200 capture; web search for the name and OSU found no site of hers.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Mary Beth Cole\" Ohio State homepage; \"Mary Beth Cole\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. u.osu.edu/cole.674 answers 410; the hrs.osu.edu faculty directory page is a profile card, not a site. Earlier rows: reviewed (claude-s3-1216-osu-reasons, 2026-12-17): Re-checked 2026-12-17 (claude-s3-1216-osu-reasons): official TDAI profile prints no website link; u.osu.edu/cole.674/ answers 410 (gone) and the Wayback check of that address (2012-2025) found no 200 capture; web search for the name and OSU found no site of hers.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-osu-reasons, 2026-12-17): Re-checked 2026-12-17 (claude-s3-1216-osu-reasons): official TDAI profile prints no website link; u.osu.edu/cole.674/ answers 410 (gone) and the Wayback check of that address (2012-2025) found no 200 capture; web search for the name and OSU found no site of hers.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Mary Beth Cole\" Ohio State homepage; \"Mary Beth Cole\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. u.osu.edu/cole.674 answers 410; the hrs.osu.edu faculty directory page is a profile card, not a site. Earlier rows: reviewed (claude-s3-1216-osu-reasons, 2026-12-17): Re-checked 2026-12-17 (claude-s3-1216-osu-reasons): official TDAI profile prints no website link; u.osu.edu/cole.674/ answers 410 (gone) and the Wayback check of that address (2012-2025) found no 200 capture; web search for the name and OSU found no site of hers.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/cole.674",
      "sha256": "b3a006476a3126511f82f14a465bfe5a098b61806db1fa514f46963d51c6f421",
-     "quote": "Mary Beth Cole Mary Beth Cole Mary Beth Cole Contact Information Job Title Assistant Professor, Division of Ra"
+     "quote": "Mary Beth Cole Contact Information Job Title Assistant Professor, Division of Radiologic Sciences and Therapy"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/cole.674",
-     "at": "2026-12-17T18:42:55+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "b3a006476a3126511f82f14a465bfe5a098b61806db1fa514f46963d51c6f421",
-     "quote": "Mary Beth Cole Mary Beth Cole Mary Beth Cole Contact Information Job Title Assistant Professor, Division of Ra"
+     "quote": "Mary Beth Cole Contact Information Job Title Assistant Professor, Division of Radiologic Sciences and Therapy"
     }
    ],
    "review_prior": {
@@ -7840,29 +7913,29 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; Glenn College news only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Megan LePere-Schloop\" Ohio State homepage; \"Megan LePere-Schloop\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; Glenn College news only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; Glenn College news only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Megan LePere-Schloop\" Ohio State homepage; \"Megan LePere-Schloop\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; Glenn College news only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/lepere-schloop.1",
      "sha256": "e3d69eb6cd26755461f0deee277cdbf0d1a90d719ba08620274a8c43037c4bbf",
-     "quote": "Megan LePere-Schloop Megan LePere-Schloop Megan LePere-Schloop Contact Information Job Title Assistant Profess"
+     "quote": "Megan LePere-Schloop Contact Information Job Title Assistant Professor, John Glenn College of Public Affairs she/her/hers"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/lepere-schloop.1",
-     "at": "2026-12-17T17:15:39+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "e3d69eb6cd26755461f0deee277cdbf0d1a90d719ba08620274a8c43037c4bbf",
-     "quote": "Megan LePere-Schloop Megan LePere-Schloop Megan LePere-Schloop Contact Information Job Title Assistant Profess"
+     "quote": "Megan LePere-Schloop Contact Information Job Title Assistant Professor, John Glenn College of Public Affairs she/her/hers"
     }
    ],
    "review_prior": {
     "coverage": "reason",
-    "reason_code": "no_web_presence_found",
+    "reason_code": "profile_only_no_homepage",
     "url": null,
     "sha256": null,
     "verified": null,
@@ -7874,26 +7947,34 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile links only to the department profile; the ISE site (ise.osu.edu) bars our crawler by name so its pages could not be read.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Michael Groeber\" Ohio State homepage; \"Michael Groeber\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. ISE hosts are barred and not fetched; searches found no page naming him. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile links only to the department profile; the ISE site (ise.osu.edu) bars our crawler by name so its pages could not be read.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile links only to the department profile; the ISE site (ise.osu.edu) bars our crawler by name so its pages could not be read.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Michael Groeber\" Ohio State homepage; \"Michael Groeber\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. ISE hosts are barred and not fetched; searches found no page naming him. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile links only to the department profile; the ISE site (ise.osu.edu) bars our crawler by name so its pages could not be read.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/groeber.9",
      "sha256": "ace8fceb5685b0803bc7a9532cf0294c8d3e5be7fffb312af3dfaf16a997a685",
-     "quote": "Michael Groeber Contact Information Job Title Associate Professor, Integrated Systems Engi"
+     "quote": "Michael Groeber Contact Information Job Title Associate Professor, Integrated Systems Engineering"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/groeber.9",
-     "at": "2026-12-17T15:39:25+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "ace8fceb5685b0803bc7a9532cf0294c8d3e5be7fffb312af3dfaf16a997a685",
-     "quote": "Michael Groeber Contact Information Job Title Associate Professor, Integrated Systems Engi"
+     "quote": "Michael Groeber Contact Information Job Title Associate Professor, Integrated Systems Engineering"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Michael Rayo",
@@ -7984,11 +8065,9 @@
   {
    "pi": "Naleef Fareed",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only the College of Medicine faculty profile page; the CATALYST center site is a center he does not lead.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only the College of Medicine faculty profile page; the CATALYST center site is a center he does not lead.",
+   "coverage": "website",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/fareed.5",
@@ -8004,25 +8083,72 @@
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "58cb8c8a161f36c19962b2dd9f7fe09cbf727e5a5ac0e1f4c03d37f794e83e81",
      "quote": "Naleef Fareed Contact Information Job Title Assistant Professor, Biomedical Informatics"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/achieve/study-team/",
+     "at": "2026-12-17T19:07:52+00:00",
+     "sha256": "d11fb019027bd9dc0498a955d04d007c4c227911df8b91285edc31a7b1d5f6a2",
+     "name_quote": "Naleef Fareed, PhD, MBA, Principal Investigator",
+     "tie_quote": "Naleef Fareed is Associate Professor at The Ohio State University Department of Biomedical Informatics",
+     "reviewer": "claude-s3-1216-osu-reasons2",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "ACHIEVE study site at u.osu.edu/achieve/. Its home page (sha e9f34786...) does not name him, so the Study Team page is selected; it names him first Principal Investigator and administrative and informatics lead. Verified quotes. He shares PI with Kartik Venkatesh."
     }
    ],
    "review_prior": {
     "coverage": "reason",
-    "reason_code": "no_web_presence_found",
+    "reason_code": "profile_only_no_homepage",
     "url": null,
     "sha256": null,
     "verified": null,
     "unverified_reason": null
+   },
+   "url": "https://u.osu.edu/achieve/study-team/",
+   "sha256": "d11fb019027bd9dc0498a955d04d007c4c227911df8b91285edc31a7b1d5f6a2",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/achieve/study-team/",
+     "at": "2026-12-17T19:07:52+00:00",
+     "sha256": "d11fb019027bd9dc0498a955d04d007c4c227911df8b91285edc31a7b1d5f6a2",
+     "name_quote": "Naleef Fareed, PhD, MBA, Principal Investigator",
+     "tie_quote": "Naleef Fareed is Associate Professor at The Ohio State University Department of Biomedical Informatics",
+     "reviewer": "claude-s3-1216-osu-reasons2",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "ACHIEVE study site at u.osu.edu/achieve/. Its home page (sha e9f34786...) does not name him, so the Study Team page is selected; it names him first Principal Investigator and administrative and informatics lead. Verified quotes. He shares PI with Kartik Venkatesh."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "ACHIEVE study site at u.osu.edu/achieve/. Its home page (sha e9f34786...) does not name him, so the Study Team page is selected; it names him first Principal Investigator and administrative and informatics lead. Verified quotes. He shares PI with Kartik Venkatesh.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-osu-reasons2",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://u.osu.edu/achieve/study-team/",
+    "sha256": "d11fb019027bd9dc0498a955d04d007c4c227911df8b91285edc31a7b1d5f6a2",
+    "name_quote": "Naleef Fareed, PhD, MBA, Principal Investigator",
+    "tie_quote": "Naleef Fareed is Associate Professor at The Ohio State University Department of Biomedical Informatics"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-osu-reasons2",
+    "reviewed_on": "2026-12-17",
+    "why": "ACHIEVE study site at u.osu.edu/achieve/. Its home page (sha e9f34786...) does not name him, so the Study Team page is selected; it names him first Principal Investigator and administrative and informatics lead. Verified quotes. He shares PI with Kartik Venkatesh.",
+    "selected_url": "https://u.osu.edu/achieve/study-team/",
+    "selected_sha256": "d11fb019027bd9dc0498a955d04d007c4c227911df8b91285edc31a7b1d5f6a2"
    }
   },
   {
    "pi": "Nathan Craig",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only a Twitter account; the Fisher profile is a university profile card.",
-   "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only a Twitter account; the Fisher profile is a university profile card.",
+   "coverage": "website",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/craig.186",
@@ -8038,15 +8164,64 @@
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "59dbfe20451ae0f1b54621ec537f63b22fc534a883166f23b61a0a37397aac92",
      "quote": "Nathan Craig Nathan Craig Contact Information Job Title Associate Professor, Operations an"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.craigintel.com/",
+     "at": "2026-12-17T19:07:52+00:00",
+     "sha256": "0e2f64946f5754c8d31f7d768d67a1d34ea2572d4546f85805eeed5698a66dfc",
+     "name_quote": "Nate Craig",
+     "tie_quote": "Nate Craig is a professor at The Ohio State University’s Fisher College of Business",
+     "reviewer": "claude-s3-1216-osu-reasons2",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own consulting/research domain (live 200); the page uses the short name Nate and ties it to his Ohio State Fisher post (both quotes verified). Name variant Nate/Nathan; official OSU profile craig.186 is Operations and Business Analytics at Fisher."
     }
    ],
    "review_prior": {
     "coverage": "reason",
-    "reason_code": "no_web_presence_found",
+    "reason_code": "profile_only_no_homepage",
     "url": null,
     "sha256": null,
     "verified": null,
     "unverified_reason": null
+   },
+   "url": "https://www.craigintel.com/",
+   "sha256": "0e2f64946f5754c8d31f7d768d67a1d34ea2572d4546f85805eeed5698a66dfc",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.craigintel.com/",
+     "at": "2026-12-17T19:07:52+00:00",
+     "sha256": "0e2f64946f5754c8d31f7d768d67a1d34ea2572d4546f85805eeed5698a66dfc",
+     "name_quote": "Nate Craig",
+     "tie_quote": "Nate Craig is a professor at The Ohio State University’s Fisher College of Business",
+     "reviewer": "claude-s3-1216-osu-reasons2",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own consulting/research domain (live 200); the page uses the short name Nate and ties it to his Ohio State Fisher post (both quotes verified). Name variant Nate/Nathan; official OSU profile craig.186 is Operations and Business Analytics at Fisher."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own consulting/research domain (live 200); the page uses the short name Nate and ties it to his Ohio State Fisher post (both quotes verified). Name variant Nate/Nathan; official OSU profile craig.186 is Operations and Business Analytics at Fisher.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-osu-reasons2",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.craigintel.com/",
+    "sha256": "0e2f64946f5754c8d31f7d768d67a1d34ea2572d4546f85805eeed5698a66dfc",
+    "name_quote": "Nate Craig",
+    "tie_quote": "Nate Craig is a professor at The Ohio State University’s Fisher College of Business"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-osu-reasons2",
+    "reviewed_on": "2026-12-17",
+    "why": "His own consulting/research domain (live 200); the page uses the short name Nate and ties it to his Ohio State Fisher post (both quotes verified). Name variant Nate/Nathan; official OSU profile craig.186 is Operations and Business Analytics at Fisher.",
+    "selected_url": "https://www.craigintel.com/",
+    "selected_sha256": "0e2f64946f5754c8d31f7d768d67a1d34ea2572d4546f85805eeed5698a66dfc"
    }
   },
   {
@@ -8104,26 +8279,34 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the MAE site (mae.osu.edu) bars our crawler by name; the web search returned only university profiles and a CV.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Qadeer Ahmed\" Ohio State homepage; \"Qadeer Ahmed\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. MAE hosts are barred and not fetched; searches found only OSU profiles, CAR news and scholar aggregators. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the MAE site (mae.osu.edu) bars our crawler by name; the web search returned only university profiles and a CV.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the MAE site (mae.osu.edu) bars our crawler by name; the web search returned only university profiles and a CV.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Qadeer Ahmed\" Ohio State homepage; \"Qadeer Ahmed\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. MAE hosts are barred and not fetched; searches found only OSU profiles, CAR news and scholar aggregators. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the MAE site (mae.osu.edu) bars our crawler by name; the web search returned only university profiles and a CV.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/ahmed.358",
      "sha256": "406511b8ce7a26d110d1843e7cdf178a6c34e67a479b6efa94f617a6fa91d752",
-     "quote": "Qadeer Ahmed Contact Information Job Title Assistant Professor, Mechanical and Aerospace E"
+     "quote": "Qadeer Ahmed Contact Information Job Title Assistant Professor, Mechanical and Aerospace Engineering"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/ahmed.358",
-     "at": "2026-12-17T15:39:25+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "406511b8ce7a26d110d1843e7cdf178a6c34e67a479b6efa94f617a6fa91d752",
-     "quote": "Qadeer Ahmed Contact Information Job Title Assistant Professor, Mechanical and Aerospace E"
+     "quote": "Qadeer Ahmed Contact Information Job Title Assistant Professor, Mechanical and Aerospace Engineering"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Ranthony Clark",
@@ -8461,29 +8644,29 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: the official TDAI profile exists and was read; it lists her as Assistant Professor, Cognitive Systems Engineering Lab (CSEL), links no personal or lab site. CSEL (https://u.osu.edu/csel/member-directory/, read with its home and About pages) lists her among five faculty and never names her as its director or lead, so it is a department lab she belongs to, not one she leads. No other site found.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Samantha Krening\" Ohio State homepage; \"Samantha Krening\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. CSEL (u.osu.edu/csel) lists her as a member among five faculty, not as its lead; search snippet says her group works in partnership with CSEL but no site of her own was found. Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: the official TDAI profile exists and was read; it lists her as Assistant Professor, Cognitive Systems Engineering Lab (CSEL), links no personal or lab site. CSEL (https://u.osu.edu/csel/member-directory/, read with its home and About pages) lists her among five faculty and never names her as its director or lead, so it is a department lab she belongs to, not one she leads. No other site found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: the official TDAI profile exists and was read; it lists her as Assistant Professor, Cognitive Systems Engineering Lab (CSEL), links no personal or lab site. CSEL (https://u.osu.edu/csel/member-directory/, read with its home and About pages) lists her among five faculty and never names her as its director or lead, so it is a department lab she belongs to, not one she leads. No other site found.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Samantha Krening\" Ohio State homepage; \"Samantha Krening\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. CSEL (u.osu.edu/csel) lists her as a member among five faculty, not as its lead; search snippet says her group works in partnership with CSEL but no site of her own was found. Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: the official TDAI profile exists and was read; it lists her as Assistant Professor, Cognitive Systems Engineering Lab (CSEL), links no personal or lab site. CSEL (https://u.osu.edu/csel/member-directory/, read with its home and About pages) lists her among five faculty and never names her as its director or lead, so it is a department lab she belongs to, not one she leads. No other site found.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/krening.2",
      "sha256": "c09c252a3e20ee1c369c6284972dd9ebe83ce380cb9f94758615e858bb0d626f",
-     "quote": "Samantha Krening Contact Information Job Title Assistant Professor, Cognitive Systems Engi"
+     "quote": "Samantha Krening Contact Information Job Title Assistant Professor, Cognitive Systems Engineering Lab (CSEL)"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/krening.2",
-     "at": "2026-12-17T17:15:39+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "c09c252a3e20ee1c369c6284972dd9ebe83ce380cb9f94758615e858bb0d626f",
-     "quote": "Samantha Krening Contact Information Job Title Assistant Professor, Cognitive Systems Engi"
+     "quote": "Samantha Krening Contact Information Job Title Assistant Professor, Cognitive Systems Engineering Lab (CSEL)"
     }
    ],
    "review_prior": {
     "coverage": "reason",
-    "reason_code": "no_web_presence_found",
+    "reason_code": "profile_only_no_homepage",
     "url": null,
     "sha256": null,
     "verified": null,
@@ -8595,29 +8778,29 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "profile_only_no_homepage",
-   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Saurabh Rahurkar\" Ohio State homepage; \"Saurabh Rahurkar\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Saurabh Rahurkar\" Ohio State homepage; \"Saurabh Rahurkar\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up.  Earlier rows: reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/rahurkar.1",
      "sha256": "df59b2ccf8526e2e16249b1bd7eaa6ac332c3d168b8a7f698f5c76c8ac4a774e",
-     "quote": "Saurabh Rahurkar Contact Information Job Title Assistant Professor, Biomedical Informatics"
+     "quote": "Saurabh Rahurkar Contact Information Job Title Assistant Professor, Biomedical Informatics, Center for the Advancement of Team Science, Analytics, and Systems Thinking in Health Services and Implementation Science Research (CATALYST)"
     }
    ],
    "checks": [
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/rahurkar.1",
-     "at": "2026-12-17T17:15:39+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "df59b2ccf8526e2e16249b1bd7eaa6ac332c3d168b8a7f698f5c76c8ac4a774e",
-     "quote": "Saurabh Rahurkar Contact Information Job Title Assistant Professor, Biomedical Informatics"
+     "quote": "Saurabh Rahurkar Contact Information Job Title Assistant Professor, Biomedical Informatics, Center for the Advancement of Team Science, Analytics, and Systems Thinking in Health Services and Implementation Science Research (CATALYST)"
     }
    ],
    "review_prior": {
     "coverage": "reason",
-    "reason_code": "no_web_presence_found",
+    "reason_code": "profile_only_no_homepage",
     "url": null,
     "sha256": null,
     "verified": null,
@@ -8829,9 +9012,9 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile \"Professional Website\" link http://www.blying.com/id1.html answers 404 and does not name the person; no other site found.",
+   "rejected_reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Theodore Allen\" Ohio State homepage; \"Theodore Allen\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. The http://www.blying.com page from his profile is 404; searches found only OSU profiles (tdai, engineering) and an unrelated Heather Allen group at research.cbc.osu.edu. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile \"Professional Website\" link http://www.blying.com/id1.html answers 404 and does not name the person; no other site found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile \"Professional Website\" link http://www.blying.com/id1.html answers 404 and does not name the person; no other site found.",
+   "reason": "reviewed (claude-s3-1216-osu-reasons2, 2026-12-17): Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Theodore Allen\" Ohio State homepage; \"Theodore Allen\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. The http://www.blying.com page from his profile is 404; searches found only OSU profiles (tdai, engineering) and an unrelated Heather Allen group at research.cbc.osu.edu. Earlier rows: reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile \"Professional Website\" link http://www.blying.com/id1.html answers 404 and does not name the person; no other site found.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/allen.515",
@@ -8843,12 +9026,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/allen.515",
-     "at": "2026-12-17T15:39:25+00:00",
+     "at": "2026-12-17T19:07:52+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "2755cad46a02c9313870443dd9f6f3bec095cf12d31f41e07c79b9e585a2f2f8",
      "quote": "Theodore Allen Contact Information Job Title Professor, Integrated Systems Engineering"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Thomas O'Leary-Roseberry",
