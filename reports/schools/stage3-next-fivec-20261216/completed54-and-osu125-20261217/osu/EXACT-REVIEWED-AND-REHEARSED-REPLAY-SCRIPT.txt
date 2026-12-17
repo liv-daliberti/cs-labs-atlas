@@ -1,0 +1,704 @@
+"""OSU exact approved Stage2 source expansion; default is read-only plan assembly.
+
+Activation requires independent same-script rehearsal approval plus root-issued
+normal-tested-landing authorization. Never a Stage3 or university completeness
+claim. Every scientific output is produced by two actual native builds.
+"""
+import argparse
+import copy
+import gzip
+import hashlib
+import json
+import os
+import shutil
+import socket
+import sqlite3
+import subprocess
+import sys
+from pathlib import Path
+
+SCHOOL = 'osu'
+MAIN = Path('/n/fs/resemble/homogenizing-science/code')
+HERE = Path(__file__).resolve().parent
+MATERIAL = HERE / 'IMMUTABLE-EXACT-OSU125-REPLAY-MATERIALS-AND-FULLTUPLE-APPEND-PLAN-V3.json'
+MATERIAL_SHA = '88f0582dd983159e4a8627aa419516b1d96e4b2d974f476e683b3537dca48abf'
+SCIENCE_APPROVAL = '33a62ce9755946e407a13b4fea2531c8aa6a0d77a35c1ed31c37ba8bbdcca193'
+SCIENCE_FILES = ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz')
+
+
+def digest(p):
+    d = hashlib.sha256()
+    with Path(p).open('rb') as f:
+        for b in iter(lambda: f.read(1024 * 1024), b''):
+            d.update(b)
+    return d.hexdigest()
+
+
+def ref(p):
+    return dict(path=str(Path(p).resolve()), sha256=digest(p))
+
+
+def checked(r):
+    p = Path(r['path'])
+    assert digest(p) == r['sha256'], str(p)
+    return p
+
+
+def load(p):
+    p = Path(p)
+    b = p.read_bytes()
+    return json.loads(gzip.decompress(b) if p.name.endswith('.gz') else b)
+
+
+def put(p, value):
+    p = Path(p)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with p.open('x') as f:
+        f.write(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+
+
+def metadata(p):
+    p = Path(p)
+    r = dict(path=str(p), exists=p.exists())
+    if p.exists():
+        r.update(sha256=digest(p), mtime_ns=p.stat().st_mtime_ns)
+    return r
+
+
+def unchanged(r):
+    p = Path(r['path'])
+    assert p.exists() == r['exists'], str(p)
+    if p.exists():
+        assert digest(p) == r['sha256'], str(p)
+        assert p.stat().st_mtime_ns == r['mtime_ns'], str(p)
+
+
+def git(*args):
+    return subprocess.check_output(['git', '-C', str(MAIN), *args])
+
+
+def code_surface(commit):
+    names = git('ls-tree', '-r', '--name-only', commit).decode().splitlines()
+    names = [n for n in names if n.startswith(('tools/', 'atlas_cli/', 'vendor/', 'schemas/'))
+             or n in ('paths.sh', 'docs/RULES.md', 'docs/LAB-PAGES.md', 'schools/osu.toml')]
+    return {n: hashlib.sha256(git('show', commit + ':' + n)).hexdigest() for n in names}
+
+
+def authorities():
+    assert digest(MATERIAL) == MATERIAL_SHA
+    m = load(MATERIAL)
+    assert m['whole_science_independent_approval']['sha256'] == SCIENCE_APPROVAL
+    for k in ('predecessor_plan', 'canonical_baseline', 'whole_science_independent_approval',
+              'whole_science_review_packet', 'final_native_successor_receipt', 'source_method_plan',
+              'finite15_CSE_registration_authority', 'full_separate_witness_bank'):
+        checked(m[k])
+    for r in m['native_inputs'].values():
+        for k in ('immutable_before', 'approved_after'):
+            if k in r:
+                checked(r[k])
+    for r in m['source_git'].values():
+        checked(r)
+    for r in m['raw_banks'].values():
+        checked(r['immutable_before'])
+        checked(r['immutable_descendant_after'])
+    return m
+
+
+def source_git_guard(m, commit):
+    assert len(commit) == 40 and git('rev-parse', commit).decode().strip() == commit
+    for rel, r in m['source_git'].items():
+        assert hashlib.sha256(git('show', commit + ':' + rel)).hexdigest() == r['sha256'], rel
+
+
+POSTLAND_COMMIT = '607c1cf8316c11a35c902f6f511c298e1f74447c'
+POSTLAND_RECEIPT = dict(path='/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/root/tested-land-osu125-v3/job-32972376/NORMAL-TESTED-LANDING-PASS.json', sha256='f0b5a110fe9ce8e4dd8a610a4d5b514a663d4b52df75d5242695f399d00c728a')
+ORIGINAL_CANONICAL_ROUTE_GUARD = dict(path=str(HERE / 'independent-private-rehearsal-v3/ACTUAL-CANONICAL-BEFORE-FULL-BYTE-MTIME-GUARD.json'), sha256='52f63ec1ea0bcfc38cfd6cf5c363cca08e4d46ed2ad16896ca73f291f806ce54')
+PREDECESSOR_PLAN = dict(path=str(HERE / 'EXACT-OSU125-STAGE2-REPLAY-RUNTIME-PLAN-49e707-V3.json'), sha256='296e9529d8ea4a5e2bf0fb23853fadd1648e8b233720225bfa0b4d76c7a32ec6')
+
+
+def installed_source_transition_guard(m, plan=None):
+    """Authorize only the exact six normal-tested source installs; preserve every other beforeimage."""
+    prior = load(checked(PREDECESSOR_PLAN))
+    land = load(checked(POSTLAND_RECEIPT))
+    assert land['status'] == 'NORMAL_TESTED_LANDING_PASS'
+    assert land['main_after'] == land['land_commit'] == POSTLAND_COMMIT
+    assert land['full_standard_land_command'] is True and land['tests_not_skipped'] is True
+    assert land['test_summary'] and land['logs']
+    def logs(value):
+        if isinstance(value, dict):
+            if 'path' in value and 'sha256' in value:
+                checked(value)
+            for item in value.values():
+                logs(item)
+        elif isinstance(value, list):
+            for item in value:
+                logs(item)
+    logs(land['logs'])
+    assert git('rev-parse', 'HEAD').decode().strip() == POSTLAND_COMMIT == os.environ['CS_ATLAS_SNAPSHOT_COMMIT']
+    source_git_guard(m, POSTLAND_COMMIT)
+    assert code_surface(POSTLAND_COMMIT) == prior['native_code_surface']
+    if plan is not None:
+        assert plan['candidate_commit'] == POSTLAND_COMMIT
+        assert plan['postland_source_transition'] == POSTLAND_RECEIPT
+        assert plan['reviewed_predecessor_plan'] == PREDECESSOR_PLAN
+        assert plan['native_code_surface'] == prior['native_code_surface']
+    return dict(landing=POSTLAND_RECEIPT, reviewed_predecessor_plan=PREDECESSOR_PLAN,
+                exact_six_source_transition_only=True, unchanged_native_runtime_surface=True)
+
+
+def baseline_guard(m, installed=False):
+    """Original immutable baseline, with only six normal-landed sources excepted."""
+    if installed:
+        installed_source_transition_guard(m)
+        import pi_states as PS
+        route_before = load(checked(ORIGINAL_CANONICAL_ROUTE_GUARD))
+        pi_path = PS.path(SCHOOL).resolve()
+        matches = [r for r in route_before if Path(r['path']).resolve() == pi_path]
+        assert len(matches) == 1
+        unchanged(matches[0])
+    b = load(checked(m['canonical_baseline']))
+    replace = {Path(r['path']).name: r for n, r in m['source_git'].items() if n.endswith('.json')}
+    for group in ('science', 'reviewed', 'raw_banks', 'shared_reviewed', 'recorded_outputs'):
+        for name, r in b[group].items():
+            if installed and group in ('science', 'reviewed') and name in replace:
+                assert digest(r['path']) == replace[name]['sha256'], name
+            else:
+                unchanged(r)
+    if installed:
+        assert digest(b['charter']['path']) == m['source_git']['schools/osu.toml']['sha256']
+    else:
+        unchanged(b['charter'])
+    for r in m['native_inputs'].values():
+        old = r['canonical_before']
+        if not installed or Path(old['path']).name not in replace:
+            unchanged(old)
+
+
+def all_canonical_guard():
+    """Checks/report files included, not merely science; snapshot real current metadata."""
+    import atlas_paths as P
+    paths = set()
+    for part in ('derived', 'raw', 'reviewed', 'reports', 'listings-raw', 'listings-derived'):
+        d = P.school_part(SCHOOL, part)
+        if d.is_dir():
+            paths.update(p for p in d.rglob('*') if p.is_file())
+    for name in ('census-overrides.json', 'home-departments.json', 'identity-bindings.json'):
+        try:
+            paths.add(P.data(name))
+        except (KeyError, ValueError):
+            pass
+    checkdir = P.checks_db(SCHOOL).parent
+    if checkdir.is_dir():
+        paths.update(p for p in checkdir.rglob('*') if p.is_file())
+    paths.add(P.checks_db(SCHOOL))
+    import pi_states as PS
+    paths.add(PS.path(SCHOOL))
+    return [metadata(p) for p in sorted(paths)]
+
+
+def check_full_guard(rows):
+    for r in rows:
+        unchanged(r)
+
+
+def atom(v):
+    return dict(blob_sha256=hashlib.sha256(v).hexdigest(), nbytes=len(v)) if isinstance(v, bytes) else v
+
+
+def row_digest(row):
+    return hashlib.sha256(json.dumps([atom(v) for v in row], ensure_ascii=False,
+                                    separators=(',', ':'), sort_keys=True).encode()).hexdigest()
+
+
+def bank_rows(path):
+    out = {}
+    with sqlite3.connect(Path(path).resolve().as_uri() + '?mode=ro', uri=True) as db:
+        for table, schema in db.execute("select name,sql from sqlite_master where type='table' order by name"):
+            if table == 'sqlite_sequence':
+                continue
+            assert table.replace('_', '').isalnum()
+            out[table] = dict(schema=schema,
+                              columns=[r[1] for r in db.execute('pragma table_info("' + table + '")')],
+                              rows=db.execute('select rowid,* from "' + table + '" order by rowid').fetchall())
+    return out
+
+
+def append_raw(m, out):
+    import atlas_paths as P
+    receipts = {}
+    for name, bank in m['raw_banks'].items():
+        dst = P.data_w(name, SCHOOL)
+        src = bank_rows(checked(bank['immutable_descendant_after']))
+        before = bank_rows(dst)
+        assert src.keys() == before.keys() == bank['tables'].keys()
+        with sqlite3.connect(dst) as db:
+            db.execute('BEGIN IMMEDIATE')
+            for table, expected in bank['tables'].items():
+                current = before[table]
+                assert current['schema'] == expected['schema'] and current['columns'] == expected['columns']
+                assert [row_digest(r) for r in current['rows']] == expected['old_fulltuple_digests']
+                assert [row_digest(r) for r in src[table]['rows']] == expected['exact_after_fulltuple_digests']
+                tail = src[table]['rows'][expected['old_count']:]
+                cols = ['rowid'] + current['columns']
+                sql = 'insert into "' + table + '" (' + ','.join('"' + c + '"' for c in cols) + ') values (' + ','.join('?' for _ in cols) + ')'
+                db.executemany(sql, tail)
+        after = bank_rows(dst)
+        for table, expected in bank['tables'].items():
+            assert [row_digest(r) for r in after[table]['rows']] == expected['exact_after_fulltuple_digests']
+        receipts[name] = dict(before={t: len(v['rows']) for t, v in before.items()},
+                              after={t: len(v['rows']) for t, v in after.items()}, old_complete_fulltuple_prefix_exact=True)
+    # Preserve original witness fulltuple IDs privately; map ONLY the surrogate ID.
+    witness = bank_rows(checked(m['full_separate_witness_bank']))['captures']
+    columns = ['rowid'] + witness['columns']
+    idcol = columns.index('id')
+    mapping = m['witness_ID_mapping']
+    source = {r[idcol]: r for r in witness['rows']}
+    dst = P.data_w('labpage-audit-captures.sqlite', SCHOOL)
+    appended = []
+    with sqlite3.connect(dst) as db:
+        db.execute('BEGIN IMMEDIATE')
+        for item in mapping:
+            row = source[item['original_native_id']]
+            assert row_digest(row) == item['source_fulltuple_digest']
+            new = list(row)
+            new[0] = new[idcol] = item['assigned_canonical_id']
+            assert row_digest(new) == item['assigned_fulltuple_digest']
+            db.execute('insert into captures (' + ','.join('"' + c + '"' for c in columns) + ') values (' + ','.join('?' for _ in columns) + ')', new)
+            appended.append(row_digest(new))
+        assert db.execute("select seq from sqlite_sequence where name='captures'").fetchone()[0] == 472
+    final = bank_rows(dst)['captures']['rows']
+    expected = m['raw_banks']['labpage-audit-captures.sqlite']['tables']['captures']['exact_after_fulltuple_digests'] + appended
+    assert [row_digest(r) for r in final] == expected and len(final) == 472
+    put(out / 'EXACT-RAW-FULLTUPLE-APPEND-RECEIPT.json', dict(banks=receipts, witness_mapping=mapping,
+        full_original_witness_bank=m['full_separate_witness_bank'], actual_final472_fulltuple_digests=expected,
+        policy_observations_preserved=True, sqlite_sequence_is_derived_allocator_not_old_immutable_evidence=True))
+
+
+def detach(directory, root):
+    directory = Path(directory)
+    assert directory.is_relative_to(root)
+    temp = directory.with_name(directory.name + '.detached')
+    assert not temp.exists()
+    if directory.exists():
+        shutil.copytree(directory.resolve(), temp, symlinks=False, copy_function=shutil.copy2)
+    else:
+        temp.mkdir(parents=True)
+    if directory.is_symlink():
+        directory.unlink()
+    elif directory.exists():
+        assert directory.resolve().is_relative_to(root)
+        shutil.rmtree(directory)
+    temp.rename(directory)
+    assert directory.resolve().is_relative_to(root)
+
+
+def bootstrap_private(m, plan, out):
+    import atlas_paths as P
+    import overlay_root as O
+    root = out / 'private'
+    worktree = Path(os.environ['CS_ATLAS_SNAPSHOT'])
+    assert worktree.resolve() != MAIN.resolve()
+    assert git('rev-parse', plan['candidate_commit']).decode().strip() == os.environ['CS_ATLAS_SNAPSHOT_COMMIT']
+    O.build(SCHOOL, root, worktree=worktree, main=MAIN, private=True)
+    assert not O.verify(root, SCHOOL)
+    # Materialize all operative reviewed inputs, including untracked source layers.
+    destination = P.reviewed_path('identity-bindings-school.json', SCHOOL, code=root).parent
+    assert destination.resolve().is_relative_to(root.resolve())
+    if destination.is_symlink():
+        destination.unlink()
+    elif destination.exists():
+        shutil.rmtree(destination)
+    shutil.copytree(P.school_part(SCHOOL, 'reviewed'), destination, symlinks=False, copy_function=shutil.copy2)
+    configs = out / 'private-approved-charters'
+    shutil.copytree(worktree / 'schools', configs, symlinks=False, copy_function=shutil.copy2)
+    for rel, r in m['source_git'].items():
+        target = configs / 'osu.toml' if rel == 'schools/osu.toml' else destination / Path(rel).name
+        shutil.copy2(checked(r), target)
+    # Overlay shared source snapshots must never leave a mutable MAIN alias.
+    shared = root / 'hierarchy/reviewed'
+    for p in list(shared.rglob('*')):
+        if p.is_file() and p.is_symlink():
+            source = p.resolve()
+            p.unlink()
+            shutil.copy2(source, p)
+    env = dict(os.environ, CS_ATLAS_CODE=str(root), CS_ATLAS_HIERARCHY=str(root / 'hierarchy'),
+               CS_ATLAS_SCHOOLS_TREE=str(root / 'school-data'), CS_ATLAS_SCHOOL_CONFIGS=str(configs),
+               CS_ATLAS_CENSUS=str(root / 'census'), CS_ATLAS_LISTINGS=str(root / 'listings'),
+               CS_ATLAS_PERIODS=str(root / 'periods'))
+    env.pop('CS_ATLAS_EVIDENCE_DIR', None)
+    return root, env
+
+
+def activation_authority(args, plan):
+    assert args.root_authorization and args.independent_approval
+    authorization = load(args.root_authorization)
+    approval = load(args.independent_approval)
+    assert authorization['status'] == 'ROOT_AUTHORIZED_EXACT_OSU_STAGE2_REPLAY'
+    assert approval['status'] == 'INDEPENDENT_SAME_CODE_PRIVATE_REHEARSAL_APPROVED'
+    assert authorization['independent_rehearsal_approval'] == ref(args.independent_approval)
+    assert authorization['plan'] == approval['plan'] == ref(args.plan)
+    assert authorization['script_sha256'] == approval['script_sha256'] == digest(__file__)
+    rehearsal = load(checked(approval['private_rehearsal_receipt']))
+    assert rehearsal['status'] == 'PRIVATE_REHEARSAL_PASS'
+    assert rehearsal['plan'] == ref(args.plan) and rehearsal['script_sha256'] == digest(__file__)
+    commit = authorization['expected_main_commit']
+    assert git('rev-parse', 'HEAD').decode().strip() == commit == os.environ['CS_ATLAS_SNAPSHOT_COMMIT']
+    assert code_surface(commit) == plan['native_code_surface']
+    source_git_guard(load(MATERIAL), commit)
+    if commit != plan['candidate_commit']:
+        assert authorization['reviewed_rebase_from'] == plan['candidate_commit']
+    land = load(checked(authorization['normal_tested_landing_receipt']))
+    assert land['status'] == 'NORMAL_TESTED_LANDING_PASS'
+    assert land['main_after'] == land['land_commit'] == commit
+    assert land['full_standard_land_command'] is True and land['tests_not_skipped'] is True
+    assert land['test_summary'] and land['logs']
+    def verify_log_refs(value):
+        if isinstance(value, dict):
+            if 'path' in value and 'sha256' in value:
+                checked(value)
+            for entry in value.values():
+                verify_log_refs(entry)
+        elif isinstance(value, list):
+            for entry in value:
+                verify_log_refs(entry)
+    verify_log_refs(land['logs'])
+    return dict(root_authorization=ref(args.root_authorization), independent_approval=ref(args.independent_approval),
+                landing=authorization['normal_tested_landing_receipt'], commit=commit)
+
+
+def canonical_native_routes(m):
+    """Native aliases bind to immutable actual before-path metadata, never baseline dictionary keys."""
+    baseline = load(checked(m['canonical_baseline']))
+    routes = {n: Path(r['canonical_before']['path']).resolve() for n, r in m['native_inputs'].items()}
+    for n, r in m['raw_banks'].items():
+        path = Path(r['canonical_before']['path']).resolve()
+        if n in routes:
+            assert routes[n] == path, n
+        routes[n] = path
+    for relative in m['source_git']:
+        if not relative.endswith('.json'):
+            continue
+        name = Path(relative).name
+        matches = {Path(r['path']).resolve() for group in ('science', 'reviewed')
+                   for r in baseline[group].values() if Path(r['path']).name == name}
+        assert len(matches) == 1, (name, sorted(str(p) for p in matches))
+        path = matches.pop()
+        if name in routes:
+            assert routes[name] == path, name
+        routes[name] = path
+    return routes
+
+
+def canonical_record_routes(m):
+    import atlas_paths as P
+    import pi_states as PS
+    baseline = load(checked(m['canonical_baseline']))
+    out = {}
+    actual_before = load(checked(ORIGINAL_CANONICAL_ROUTE_GUARD))
+    for alias, actual in [('checks_db', P.checks_db(SCHOOL)), ('pi_states', PS.path(SCHOOL))]:
+        matches = {Path(r['path']).resolve() for r in actual_before
+                   if Path(r['path']).name == actual.name}
+        assert len(matches) == 1, (alias, matches)
+        out[alias] = matches.pop()
+    out['reports_directory'] = out['pi_states'].parent
+    out['school_charter'] = Path(baseline['charter']['path']).resolve()
+    return out
+
+
+def source_and_route_guard(m, private, root):
+    import atlas_paths as P
+    import pi_states as PS
+    import school_config as S
+    aliases = tuple(dict.fromkeys(tuple(m['native_inputs']) + tuple(m['raw_banks'])
+                                 + tuple(Path(r).name for r in m['source_git'] if r.endswith('.json'))))
+    routes = canonical_native_routes(m) if not private else None
+    if private:
+        for d in (P.checks_db(SCHOOL).parent, P.school_part(SCHOOL, 'reports')):
+            detach(d, root)
+    for n in aliases:
+        q = P.data(n, SCHOOL)
+        if private:
+            assert q.resolve().is_relative_to(root.resolve()), (n, q)
+        else:
+            assert n in routes and q.resolve() == routes[n], (n, q, routes.get(n))
+    if private:
+        for q in (P.checks_db(SCHOOL), PS.path(SCHOOL), P.school_part(SCHOOL, 'reports')):
+            assert q.resolve().is_relative_to(root.resolve()), ('private-record-route', q)
+    else:
+        records = canonical_record_routes(m)
+        assert P.checks_db(SCHOOL).resolve() == records['checks_db']
+        assert PS.path(SCHOOL).resolve() == records['pi_states']
+        assert P.school_part(SCHOOL, 'reports').resolve() == records['reports_directory']
+        assert S._path(SCHOOL).resolve() == records['school_charter']
+    for rel, r in m['source_git'].items():
+        p = S._path(SCHOOL) if rel == 'schools/osu.toml' else P.data(Path(rel).name, SCHOOL)
+        assert digest(p) == r['sha256'], rel
+    assert S.field(S.get(SCHOOL), 'evidence.source', 'json') == 'json'
+    assert os.environ.get('CS_ATLAS_EVIDENCE_DIR') is None
+    assert P.CODE.resolve() == root.resolve()
+
+
+def replay_child(args, m, plan):
+    import atlas_paths as P
+    import census_build as CB
+    import cs_related_school as C
+    import excluded_audit as EA
+    import incremental_build as INC
+    import pi_hierarchy as H
+    import school_config as S
+    import stage_gate as G
+    root = Path(os.environ['CS_ATLAS_CODE']).resolve()
+    out = Path(args.result_dir).resolve()
+    private = args.mode == 'rehearse'
+    source_and_route_guard(m, private, root)
+    def deny(*unused, **kwargs):
+        raise AssertionError('OSU replay is strictly cache-only; network forbidden')
+    socket.create_connection = deny
+    socket.socket.connect = deny
+    immutable_sources = {n: metadata(P.data(n, SCHOOL)) for n in ('home-departments-school.json', 'home-department-decisions-school.json',
+                         'audit-homes.json', 'faculty-periods.json', 'census-overrides-school.json')}
+    # Keep every non-allowlisted reviewed object and its original copy2 metadata.
+    allowed = {Path(n).name for n in m['source_git'] if n.endswith('.json')}
+    immutable_sources.update({str(p): metadata(p) for p in P.school_part(SCHOOL, 'reviewed').glob('*.json') if p.name not in allowed})
+    raw_before = {n: bank_rows(P.data(n, SCHOOL)) for n in m['raw_banks']}
+    put(out / 'EXACT-NATIVE-BEFORE-ROUTES.json', dict(code=str(P.CODE), source_reviewed=str(P.school_part(SCHOOL, 'reviewed').resolve()),
+        checks=str(P.checks_db(SCHOOL).resolve()), reports=str(P.school_part(SCHOOL, 'reports').resolve()),
+        actual_root=str(root), mode=args.mode, old_full_SCI= {n: ref(P.data(n, SCHOOL)) for n in SCIENCE_FILES}))
+    append_raw(m, out)
+    done = load(checked(m['native_inputs']['units-done.json']['immutable_before']))
+    cfg = S.get(SCHOOL)
+    missing = [u for u in cfg.get('affiliated_units', []) if u['code'] not in done['units']]
+    assert {u['code'] for u in missing} == {'MATH', 'LING', 'GEOG', 'OSU'} and all(not u.get('listings') for u in missing)
+    try:
+        S._cache[SCHOOL] = dict(cfg, affiliated_units=missing)
+        C.units(SCHOOL)
+        four = load(P.data('units-done.json', SCHOOL))
+    finally:
+        S._cache[SCHOOL] = cfg
+    assert four['units'] == m['units_replay']['expected_native_four_unit_objects']
+    put(out / 'ACTUAL-NATIVE-FOUR-EMPTY-LISTING-RECORDER.json', four)
+    old_done = copy.deepcopy(done)
+    done['units'].update(four['units'])
+    done['cache_only_empty_listing_source_annotation'] = dict(
+        method='Actual C.units recorder scoped to four already-chartered empty listing arrays; all prior unit fullobjects and original global built_at retained.',
+        actual_scoped_recording_at=four['built_at'], no_new_roster_fetch=True, no_new_unit_era_coverage=True,
+        explicit_limit='No retrospective roster coverage or school completeness claim.')
+    P.data_w('units-done.json', SCHOOL).write_text(json.dumps(done, indent=1, ensure_ascii=False))
+    assert all(done['units'][k] == v for k, v in old_done['units'].items()) and C.units_current(SCHOOL)
+    C.hand_evidence(SCHOOL)
+    before_candidates = load(checked(m['native_inputs']['cs-related-candidates.json']['immutable_before']))
+    C.candidates(SCHOOL)
+    generated = load(P.data('cs-related-candidates.json', SCHOOL))
+    put(out / 'ACTUAL-NATIVE-UNRECONCILED-CANDIDATES.json', generated)
+    expected63 = m['finite_source_candidate_replay']['ordinary_native_hand_candidates63']
+    methods = {r['name']: r['hand'] for r in load(checked(m['source_method_plan']))['source_method_inputs']}
+    actual63 = [r for r in generated if r not in before_candidates and r.get('source') == 'official_profile_ladder' and r['name'] in methods]
+    assert actual63 == expected63
+    for r in actual63:
+        assert (r['source_url'], r['source_sha256']) == (methods[r['name']]['url'], methods[r['name']]['sha256'])
+    candidates = before_candidates + actual63 + m['finite_source_candidate_replay']['finite_CSE_records15']
+    assert candidates == load(checked(m['finite_source_candidate_replay']['expected485_after'])) and len(candidates) == 485
+    P.data_w('cs-related-candidates.json', SCHOOL).write_text(json.dumps(candidates, indent=1, ensure_ascii=False))
+    assert digest(P.data('cs-related-candidates.json', SCHOOL)) == m['finite_source_candidate_replay']['expected485_after']['sha256']
+    put(out / 'CANDIDATE-REPLAY-EXACT-FINITE-ADOPTION.json', dict(old407_fullobjects_exact=True, native63=actual63,
+        source_CSE15=m['finite_source_candidate_replay']['finite_CSE_records15'], all_other_discoveries_not_adopted=[r for r in generated if r not in before_candidates and r not in actual63],
+        approved490_review_and99_additions_preserved_verbatim=True, no_name_only_global_selector_resolution=True))
+    # Before ordinary CB.main the raw census still has the exact old17 flags.
+    # The nine independently approved STAT source-method outcomes materialize
+    # only through that native recorder, not through a hand-written PI package.
+    old_cf = load(checked(m['native_inputs']['census-faculty.json']['immutable_before']))
+    new_cf = load(checked(m['native_inputs']['census-faculty.json']['approved_after']))
+    old_rows = {r['name']: r for r in old_cf['faculty']}
+    new_rows = {r['name']: r for r in new_cf['faculty']}
+    approved_scope_flips = {n for n in old_rows if not old_rows[n].get('is_pi') and new_rows[n].get('is_pi')}
+    assert len(approved_scope_flips) == 9
+    approved_names = {r['pi'] for r in load(checked(m['native_inputs']['pis.json']['approved_after']))}
+    actual_before = {r['name'] for r in G.pis_of(SCHOOL)}
+    assert actual_before == approved_names - approved_scope_flips and len(actual_before) == 116
+    put(out / 'EXACT-PRE-CENSUS116-AND-APPROVED-NATIVE-NINE-SCOPE-TRANSITION.json', dict(
+        before_source_keys=sorted(actual_before), approved_native_scope_flip_names=sorted(approved_scope_flips),
+        expected_after_source_keys=sorted(approved_names), native_CB_main_required_before125_guard=True))
+    audit = load(P.data('excluded-unresolved-audit.json', SCHOOL))
+    excluded = EA.excluded_rows(load(P.data('cs-related-review.json', SCHOOL))['decisions'])
+    assert audit['population'] == {k: EA.fingerprint(v) for k, v in excluded.items()}
+    print('ORDINARY_NATIVE_CENSUS_BEGIN', flush=True)
+    CB.main(SCHOOL)
+    assert {r['name'] for r in G.pis_of(SCHOOL)} == approved_names and len(G.pis_of(SCHOOL)) == 125
+    actual_cf = load(P.data('census-faculty.json', SCHOOL))
+    approved_cf = load(checked(m['native_inputs']['census-faculty.json']['approved_after']))
+    assert {k:v for k,v in actual_cf.items() if k != 'built_at'} == {k:v for k,v in approved_cf.items() if k != 'built_at'}
+    assert load(P.data('collection.json.gz', SCHOOL)) == load(checked(m['native_inputs']['collection.json.gz']['approved_after']))
+    assert digest(P.data('listings.json', SCHOOL)) == m['native_inputs']['listings.json']['approved_after']['sha256']
+    runs = []
+    for i in (1, 2):
+        nativeout = out / ('ordinary-native-pass' + str(i))
+        os.environ['PI_HIERARCHY_OUT'] = str(nativeout)
+        print('ORDINARY_NATIVE_HIERARCHY_BEGIN', i, flush=True)
+        result = INC.run_school(SCHOOL, H.build, force=True, directory=nativeout / SCHOOL)
+        for n in SCIENCE_FILES:
+            assert digest(nativeout / SCHOOL / n) == m['native_inputs'][n]['approved_after']['sha256'], (i, n)
+        report = load(nativeout / SCHOOL / 'report.json')
+        assert report['counts']['pis'] == 125 and report['counts']['students'] == 0
+        assert set(report['pisWithoutStudents']) == {r['pi'] for r in load(nativeout / SCHOOL / 'pis.json')}
+        runs.append(dict(iteration=i, result=result, exact_outputs={n: ref(nativeout / SCHOOL / n) for n in SCIENCE_FILES},
+                         actual_native125_report=ref(nativeout / SCHOOL / 'report.json')))
+        # Native report is installed with native125, not the stale copied report12.
+        for n in SCIENCE_FILES + ('report.json',):
+            shutil.copy2(nativeout / SCHOOL / n, P.data_w(n, SCHOOL))
+    assert runs[0]['exact_outputs']['pis.json']['sha256'] == runs[1]['exact_outputs']['pis.json']['sha256']
+    expected125 = load(checked(m['native_inputs']['pis.json']['approved_after']))
+    assert load(P.data('pis.json', SCHOOL)) == expected125 and len(expected125) == 125
+    for r in immutable_sources.values():
+        unchanged(r)
+    # After native operations, source blobs remain exact; no author audit action.
+    source_and_route_guard_no_detach(m, root, private)
+    gates = {str(i): G.evaluate(SCHOOL, str(i)) for i in range(3)}
+    assert all(r['gate'] == 'pass' for r in gates.values()), gates
+    assert G.main([SCHOOL, '0', '1', '2', '--record']) == 0
+    for r in immutable_sources.values():
+        unchanged(r)
+    for name, before in raw_before.items():
+        after = bank_rows(P.data(name, SCHOOL))
+        for t, rows in before.items():
+            assert after[t]['rows'][:len(rows['rows'])] == rows['rows']
+            expected_rows = m['raw_banks'][name]['tables'][t]['exact_after_fulltuple_digests'][:]
+            if name == 'labpage-audit-captures.sqlite' and t == 'captures':
+                expected_rows += [r['assigned_fulltuple_digest'] for r in m['witness_ID_mapping']]
+            assert [row_digest(r) for r in after[t]['rows']] == expected_rows, (name, t)
+
+    receipt = dict(status='PRIVATE_REHEARSAL_PASS' if private else 'CANONICAL_OSU_STAGE2_NATIVE_REPLAY_PASS',
+        plan=ref(args.plan), script_sha256=digest(__file__), materials=ref(MATERIAL), native_code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
+        whole_science_independent_approval=m['whole_science_independent_approval'], two_actual_native_builds=runs,
+        canonical12_to125_science_pin_exact=True, original37_fullobjects_exact_by_approved_whole125_equality=True,
+        original12_eleven_fullobjects_exact_and_only_Pratola_local_person_key_reconnection_by_approved_whole125_equality=True,
+        raw82_exact_approved_nine_scope_boolean_flips=True, protected_homes_decisions_and_other_reviewed_fullobjects_and_mtimes_exact=True,
+        gates0_to2=gates, scientific_outputs={n: ref(P.data(n, SCHOOL)) for n in SCIENCE_FILES},
+        actual_native125_report=ref(P.data('report.json', SCHOOL)), raw_append_receipt=ref(out / 'EXACT-RAW-FULLTUPLE-APPEND-RECEIPT.json'),
+        no_new_audit_draw_or_signature=True, no_unreviewed_provider_identity_or_period=True,
+        minimum_source_backed_PIs=125, whole_university_historical_coverage_complete=False, stage3_pass_claim=False,
+        remaining_coverage='CSE/ECE full departmental rosters barred; TDAI roster is exhaustive only for its247 currentmembers; Math/Ling current-source facts do not establish whole historical coverage.',
+        job=os.environ.get('SLURM_JOB_ID'))
+    put(out / 'CHILD-NATIVE-REPLAY-PASS.json', receipt)
+
+
+def source_and_route_guard_no_detach(m, root, private):
+    # Avoid a second detach after recording; assert actual route and six hashes again.
+    import atlas_paths as P
+    import pi_states as PS
+    import school_config as S
+    expected = root if private else Path(m['native_inputs']['pis.json']['canonical_before']['path']).parents[1]
+    for p in (P.checks_db(SCHOOL), PS.path(SCHOOL), P.school_part(SCHOOL, 'reports')):
+        assert p.resolve().is_relative_to(expected.resolve())
+    for rel, r in m['source_git'].items():
+        p = S._path(SCHOOL) if rel == 'schools/osu.toml' else P.data(Path(rel).name, SCHOOL)
+        assert digest(p) == r['sha256']
+
+
+
+def child_entry(args, m, plan):
+    import atlas_paths as P
+    out = Path(args.result_dir).resolve()
+    assert out.is_relative_to(HERE.resolve())
+    control = load(out / 'PARENT-CHILD-CONTROL.json')
+    assert control['parent_pid'] == os.getppid()
+    assert control['nonce'] == os.environ.pop('OSU_REPLAY_PARENT_NONCE')
+    assert control['mode'] == args.mode and control['script_sha256'] == digest(__file__) and control['plan'] == ref(args.plan)
+    root = Path(os.environ['CS_ATLAS_CODE']).resolve()
+    if args.mode == 'rehearse':
+        assert root == (out / 'private').resolve() and root.is_relative_to(out)
+    else:
+        assert root == MAIN.resolve()
+        activation_authority(args, plan)
+    # Finally guards apply even to failed native attempts. Mutable allowlisted
+    # derived state may be partial, but all old evidence and unrelated sources survive.
+    allowed = {Path(n).name for n in m['source_git'] if n.endswith('.json')}
+    protected = [metadata(p) for p in P.school_part(SCHOOL, 'reviewed').glob('*.json') if p.name not in allowed]
+    protected += [metadata(P.data('home-departments-school.json', SCHOOL))]
+    baseline = load(checked(m['canonical_baseline']))
+    protected += [metadata(r['path']) for r in baseline['shared_reviewed'].values()]
+    before = {n: bank_rows(P.data(n, SCHOOL)) for n in m['raw_banks']}
+    try:
+        replay_child(args, m, plan)
+    finally:
+        check_full_guard(protected)
+        for name, tables in before.items():
+            actual = bank_rows(P.data(name, SCHOOL))
+            assert actual.keys() == tables.keys()
+            for table, data in tables.items():
+                assert actual[table]['schema'] == data['schema'] and actual[table]['columns'] == data['columns']
+                assert actual[table]['rows'][:len(data['rows'])] == data['rows']
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--make-plan', action='store_true')
+    ap.add_argument('--expected-commit')
+    ap.add_argument('--plan', required=True)
+    ap.add_argument('--mode', choices=('rehearse', 'activate'))
+    ap.add_argument('--result-dir')
+    ap.add_argument('--child', action='store_true')
+    ap.add_argument('--root-authorization')
+    ap.add_argument('--independent-approval')
+    args = ap.parse_args()
+    m = authorities()
+    if args.make_plan:
+        assert args.expected_commit and not args.mode and not args.child
+        source_git_guard(m, args.expected_commit)
+        assert args.expected_commit == POSTLAND_COMMIT
+        installed_source_transition_guard(m)
+        baseline_guard(m, installed=True)
+        put(args.plan, dict(status='EXACT_OSU_STAGE2_REPLAY_PLAN_PENDING_INDEPENDENT_CODE_AND_PRIVATE_REHEARSAL_APPROVAL',
+            materials=ref(MATERIAL), script=ref(__file__), wrapper=ref(HERE / 'osu_stage2_replay_v4.slurm'), candidate_commit=args.expected_commit,
+            postland_source_transition=POSTLAND_RECEIPT, reviewed_predecessor_plan=PREDECESSOR_PLAN,
+            source_git=m['source_git'], native_code_surface=code_surface(args.expected_commit),
+            canonical_stage2_writes_authorized=False, university_coverage_complete=False, stage3_pass_claim=False))
+        print('READONLY_PLAN_ASSEMBLED', ref(args.plan), flush=True)
+        return
+    assert args.mode and args.result_dir
+    plan = load(args.plan)
+    assert plan['script'] == ref(__file__) and plan['materials'] == ref(MATERIAL)
+    source_git_guard(m, plan['candidate_commit'])
+    assert code_surface(os.environ['CS_ATLAS_SNAPSHOT_COMMIT']) == plan['native_code_surface']
+    installed_source_transition_guard(m, plan)
+    if args.child:
+        child_entry(args, m, plan)
+        return
+    import atlas_paths as P
+    assert P.CODE.resolve() == MAIN.resolve()
+    out = Path(args.result_dir).resolve()
+    assert out.is_relative_to(HERE.resolve()) and not out.exists()
+    baseline_guard(m, installed=True)
+    authorization = activation_authority(args, plan) if args.mode == 'activate' else None
+    guard = all_canonical_guard()
+    out.mkdir()
+    put(out / 'ACTUAL-CANONICAL-BEFORE-FULL-BYTE-MTIME-GUARD.json', guard)
+    command = [sys.executable, str(Path(__file__).resolve()), '--mode', args.mode, '--plan', str(Path(args.plan).resolve()),
+               '--result-dir', str(out), '--child']
+    control = dict(parent_pid=os.getpid(), mode=args.mode, script_sha256=digest(__file__), plan=ref(args.plan), nonce=os.urandom(32).hex())
+    put(out / 'PARENT-CHILD-CONTROL.json', control)
+    if args.mode == 'rehearse':
+        try:
+            _root, env = bootstrap_private(m, plan, out)
+            env['OSU_REPLAY_PARENT_NONCE'] = control['nonce']
+            subprocess.run(command, env=env, check=True)
+        finally:
+            check_full_guard(guard)
+            baseline_guard(m, installed=True)
+    else:
+        # Approval checked in parent immediately before child; snapshot and root
+        # receipt pins are checked above. The child is never a public entry point.
+        env = dict(os.environ)
+        env.pop('CS_ATLAS_EVIDENCE_DIR', None)
+        env['OSU_REPLAY_PARENT_NONCE'] = control['nonce']
+        if args.root_authorization:
+            command += ['--root-authorization', str(Path(args.root_authorization).resolve()), '--independent-approval', str(Path(args.independent_approval).resolve())]
+        subprocess.run(command, env=env, check=True)
+    receipt = load(out / 'CHILD-NATIVE-REPLAY-PASS.json')
+    receipt['outer_private_canonical_full_byte_and_mtime_guard_pass'] = args.mode == 'rehearse'
+    receipt['activation_authority'] = authorization
+    put(out / ('PRIVATE-REHEARSAL-PASS.json' if args.mode == 'rehearse' else 'CANONICAL-STAGE2-REPLAY-PASS.json'), receipt)
+    print(receipt['status'], flush=True)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,1818 @@
+{
+  "status": "USTC_CANONICAL_STAGE3_ACTIVATION_PASS",
+  "script_sha256": "edf19af4346dc26fe6c920333378083def8bea8f5fbc8b6547ab3f49b84a08d4",
+  "plan_sha256": "50f9d0032beaa2b90341c531832d50a664cb437e46a8c568fc2d6a262292237b",
+  "root": "/n/fs/resemble/homogenizing-science/code",
+  "at_utc": "2026-12-17T09:25:10.004326+00:00",
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 9,
+      "snapshot_works": 228965
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 1225,
+      "excluded_unresolved": 954,
+      "accepted": 198,
+      "research_or_other_rank": 66,
+      "faculty_not_computing": 21,
+      "faculty_no_pi_evidence": 14,
+      "not_faculty_listed": 46,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 861,
+        "identity_collision": 89,
+        "no_source_binds_identity": 4
+      },
+      "audit_sample": 50,
+      "audit_failed": 1,
+      "audit_seed": "s2recall-ustc-20261125",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    "3": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 198,
+      "homes": 198,
+      "audit_homes_rows": 198,
+      "audit_homes_sample": 50,
+      "audit_homes_failed": 0,
+      "audit_homes_seed": "ustc-homes-s3-20261201",
+      "audit_websites_rows": 198,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 0,
+      "audit_websites_seed": "ustc-websites-s3-r4-20261202"
+    }
+  },
+  "native_audit_findings": {
+    "homes": [
+      [],
+      {
+        "audit_homes_rows": 198,
+        "audit_homes_sample": 50,
+        "audit_homes_failed": 0,
+        "audit_homes_seed": "ustc-homes-s3-20261201"
+      }
+    ],
+    "websites": [
+      [],
+      {
+        "audit_websites_rows": 198,
+        "audit_websites_sample": 50,
+        "audit_websites_failed": 0,
+        "audit_websites_seed": "ustc-websites-s3-r4-20261202"
+      }
+    ]
+  },
+  "native_stage3_counts": {
+    "done": 198,
+    "excluded_with_reason": 0,
+    "open": 0,
+    "open_ratchet_only": 0
+  },
+  "native_stage3_school_items": [],
+  "required_positive_originals_appended": [
+    {
+      "pi": "Current source/home/member authority",
+      "id": 852,
+      "sha256": "0005473a2504e525cbaf089460daa9ae4bdddcb5cf14eb65d888f3472517157b",
+      "source_tuple": {
+        "id": 901,
+        "url": "http://staff.ustc.edu.cn/~xuechen1989/",
+        "final_url": "http://staff.ustc.edu.cn/~xuechen1989/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:48:31+00:00",
+        "status": 200,
+        "sha256": "0005473a2504e525cbaf089460daa9ae4bdddcb5cf14eb65d888f3472517157b",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 853,
+      "sha256": "00f8c942cd7227d275620705e9f6a07ced4b846da384f6c99f7656c0ff16707d",
+      "source_tuple": {
+        "id": 909,
+        "url": "https://faculty.ustc.edu.cn/donglanfang",
+        "final_url": "https://faculty.ustc.edu.cn/donglanfang",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:12+00:00",
+        "status": 200,
+        "sha256": "00f8c942cd7227d275620705e9f6a07ced4b846da384f6c99f7656c0ff16707d",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 854,
+      "sha256": "04d90f781197ebae50f043e6702ca283ce4655f7d75754acefefd22db88337e9",
+      "source_tuple": {
+        "id": 947,
+        "url": "http://ada.ustc.edu.cn/yjry/list.htm",
+        "final_url": "http://ada.ustc.edu.cn/yjry/list.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:39:07+00:00",
+        "status": 200,
+        "sha256": "04d90f781197ebae50f043e6702ca283ce4655f7d75754acefefd22db88337e9",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 855,
+      "sha256": "0531f0f2b868f3077309a29865282e0c89e5c8c55b280468b81dea509a5d7ecc",
+      "source_tuple": {
+        "id": 853,
+        "url": "https://faculty.ustc.edu.cn/liao",
+        "final_url": "https://faculty.ustc.edu.cn/liao",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:36+00:00",
+        "status": 200,
+        "sha256": "0531f0f2b868f3077309a29865282e0c89e5c8c55b280468b81dea509a5d7ecc",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 856,
+      "sha256": "060df629407e64962b394449d75c28a3967908953da58e431864dfde5e76fac7",
+      "source_tuple": {
+        "id": 920,
+        "url": "http://ai.ustc.edu.cn/36413/list.htm",
+        "final_url": "http://ai.ustc.edu.cn/36413/list.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T05:27:29+00:00",
+        "status": 200,
+        "sha256": "060df629407e64962b394449d75c28a3967908953da58e431864dfde5e76fac7",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 857,
+      "sha256": "0c15c28e70e5cd07355af9615d8456265f9c1fdbbfb8ec33342502ad9050e1a5",
+      "source_tuple": {
+        "id": 924,
+        "url": "http://imcc.ustc.edu.cn/main.htm",
+        "final_url": "http://imcc.ustc.edu.cn/main.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:02+00:00",
+        "status": 200,
+        "sha256": "0c15c28e70e5cd07355af9615d8456265f9c1fdbbfb8ec33342502ad9050e1a5",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 858,
+      "sha256": "0f057e1116018e0ed91bbbe9f38411d1f07f2423c5708eeacc2dee1ad0cedb3c",
+      "source_tuple": {
+        "id": 852,
+        "url": "https://faculty.ustc.edu.cn/zhaofeng1",
+        "final_url": "https://faculty.ustc.edu.cn/zhaofeng1",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:34+00:00",
+        "status": 200,
+        "sha256": "0f057e1116018e0ed91bbbe9f38411d1f07f2423c5708eeacc2dee1ad0cedb3c",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 859,
+      "sha256": "1436ce54e8a3da55f1e502ef9a7a4e70eafc014903d9f20c6174de1ca9adb6e8",
+      "source_tuple": {
+        "id": 895,
+        "url": "http://faculty.ustc.edu.cn/xiongtao/en/zdylm/938103/list/index.htm",
+        "final_url": "http://faculty.ustc.edu.cn/xiongtao/en/zdylm/938103/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:20:39+00:00",
+        "status": 200,
+        "sha256": "1436ce54e8a3da55f1e502ef9a7a4e70eafc014903d9f20c6174de1ca9adb6e8",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 860,
+      "sha256": "14fd7b19382223ee1b16396f1c4de0b7dd4e077e23e8075be17f6f250c659234",
+      "source_tuple": {
+        "id": 894,
+        "url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/zdylm/276381/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/zdylm/276381/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:20:35+00:00",
+        "status": 200,
+        "sha256": "14fd7b19382223ee1b16396f1c4de0b7dd4e077e23e8075be17f6f250c659234",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 861,
+      "sha256": "1547fb223389d554a01b498643587cdd66ec2db587d2865812a944b29a03997c",
+      "source_tuple": {
+        "id": 893,
+        "url": "https://faculty.ustc.edu.cn/huangwenchao/zh_CN/zhym/13512/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/huangwenchao/zh_CN/zhym/13512/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:20:32+00:00",
+        "status": 200,
+        "sha256": "1547fb223389d554a01b498643587cdd66ec2db587d2865812a944b29a03997c",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 862,
+      "sha256": "164d7a6e4af85244bbc7a20c831f888434025fea478391b6cb2571070ba95bd7",
+      "source_tuple": {
+        "id": 859,
+        "url": "http://staff.ustc.edu.cn/~qubit/",
+        "final_url": "http://staff.ustc.edu.cn/~qubit/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:54+00:00",
+        "status": 200,
+        "sha256": "164d7a6e4af85244bbc7a20c831f888434025fea478391b6cb2571070ba95bd7",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 863,
+      "sha256": "1d6b95ef712d6d6cc051edb7f0ca34ae6415d329b86ada2e1ce7b6eb5bfd7ff9",
+      "source_tuple": {
+        "id": 948,
+        "url": "http://staff.ustc.edu.cn/~xiong77/teaching/or.html",
+        "final_url": "http://staff.ustc.edu.cn/~xiong77/teaching/or.html",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:39:09+00:00",
+        "status": 200,
+        "sha256": "1d6b95ef712d6d6cc051edb7f0ca34ae6415d329b86ada2e1ce7b6eb5bfd7ff9",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 864,
+      "sha256": "1e429998e3e2779ae449ac008f2bc01587d5fd999bdf60996946f9d740ec2a38",
+      "source_tuple": {
+        "id": 951,
+        "url": "https://faculty.ustc.edu.cn/zhangjie1/en/xsxx/999292/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/zhangjie1/en/xsxx/999292/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T07:26:20+00:00",
+        "status": 200,
+        "sha256": "1e429998e3e2779ae449ac008f2bc01587d5fd999bdf60996946f9d740ec2a38",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 865,
+      "sha256": "278a5c1966473c15def41f16bab6fd15f59ef3b79c62b8497d4f86d14049ee9d",
+      "source_tuple": {
+        "id": 888,
+        "url": "https://wuyangz-ustc.github.io/",
+        "final_url": "https://wuyangz-ustc.github.io/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:14:00+00:00",
+        "status": 200,
+        "sha256": "278a5c1966473c15def41f16bab6fd15f59ef3b79c62b8497d4f86d14049ee9d",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 866,
+      "sha256": "29d45db394d702013a12e89020c217c06df9d5cd52ce8ac4f1e378476c936d3d",
+      "source_tuple": {
+        "id": 908,
+        "url": "https://faculty.ustc.edu.cn/duhongwei",
+        "final_url": "https://faculty.ustc.edu.cn/duhongwei",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:09+00:00",
+        "status": 200,
+        "sha256": "29d45db394d702013a12e89020c217c06df9d5cd52ce8ac4f1e378476c936d3d",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 867,
+      "sha256": "33d4d7b6b3324e19803a6db21192579f4f544c01867336bae6bdc87f7177a9e6",
+      "source_tuple": {
+        "id": 913,
+        "url": "http://faculty.ustc.edu.cn/yangxun/",
+        "final_url": "http://faculty.ustc.edu.cn/yangxun/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:26+00:00",
+        "status": 200,
+        "sha256": "33d4d7b6b3324e19803a6db21192579f4f544c01867336bae6bdc87f7177a9e6",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 868,
+      "sha256": "3cd10f343c7327fbed4a5ae51228b63ec5369619e7f7b856970fc42e9621d98f",
+      "source_tuple": {
+        "id": 891,
+        "url": "https://faculty.ustc.edu.cn/yinhuarui/zh_CN/zdylm/997174/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/yinhuarui/zh_CN/zdylm/997174/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:20:26+00:00",
+        "status": 200,
+        "sha256": "3cd10f343c7327fbed4a5ae51228b63ec5369619e7f7b856970fc42e9621d98f",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 869,
+      "sha256": "3d0e96ef851dae669213c884e12e0533ac5fd11865f607f53714c898e684419d",
+      "source_tuple": {
+        "id": 858,
+        "url": "https://faculty.ustc.edu.cn/zhangyongdong",
+        "final_url": "https://faculty.ustc.edu.cn/zhangyongdong",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:51+00:00",
+        "status": 200,
+        "sha256": "3d0e96ef851dae669213c884e12e0533ac5fd11865f607f53714c898e684419d",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 870,
+      "sha256": "3d1870845d5efb8f00e7d5a64a13c1bafc27e392335f1ea1adfe035446eafa94",
+      "source_tuple": {
+        "id": 919,
+        "url": "http://ai.ustc.edu.cn/main.htm",
+        "final_url": "http://ai.ustc.edu.cn/main.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T05:25:23+00:00",
+        "status": 200,
+        "sha256": "3d1870845d5efb8f00e7d5a64a13c1bafc27e392335f1ea1adfe035446eafa94",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 871,
+      "sha256": "405733c448599d9d5074d8bc4921a4f93450ea6bfd5c8fb177d25c4ef905bd70",
+      "source_tuple": {
+        "id": 929,
+        "url": "https://faculty.ustc.edu.cn/yinbaoqun/zh_CN/zdylm/276249/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/yinbaoqun/zh_CN/zdylm/276249/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:13+00:00",
+        "status": 200,
+        "sha256": "405733c448599d9d5074d8bc4921a4f93450ea6bfd5c8fb177d25c4ef905bd70",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 872,
+      "sha256": "4178768790cb383dfc02fb858a41ec2b06f99cbdc3b21d693211280067276d71",
+      "source_tuple": {
+        "id": 856,
+        "url": "https://faculty.ustc.edu.cn/chensong",
+        "final_url": "https://faculty.ustc.edu.cn/chensong",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:45+00:00",
+        "status": 200,
+        "sha256": "4178768790cb383dfc02fb858a41ec2b06f99cbdc3b21d693211280067276d71",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 873,
+      "sha256": "44b2c974eb3b4c36a8ad52ef61fe5f704b40070b38f1fbab69ff0a587ecd4cc4",
+      "source_tuple": {
+        "id": 878,
+        "url": "http://staff.ustc.edu.cn/~hchen/",
+        "final_url": "http://staff.ustc.edu.cn/~hchen/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:40+00:00",
+        "status": 200,
+        "sha256": "44b2c974eb3b4c36a8ad52ef61fe5f704b40070b38f1fbab69ff0a587ecd4cc4",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 874,
+      "sha256": "44ed45d7525d5a06916fcb77785d14ceaea5cfa93e7605769af07cca72963378",
+      "source_tuple": {
+        "id": 902,
+        "url": "http://staff.ustc.edu.cn/~wwwucuc/",
+        "final_url": "http://staff.ustc.edu.cn/~wwwucuc/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:48:55+00:00",
+        "status": 200,
+        "sha256": "44ed45d7525d5a06916fcb77785d14ceaea5cfa93e7605769af07cca72963378",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 875,
+      "sha256": "46936c1f7f7e85551186e97d03e5f5227d01ebb0cd5e1e3c1337a3827babddbe",
+      "source_tuple": {
+        "id": 912,
+        "url": "https://faculty.ustc.edu.cn/zhangxu1",
+        "final_url": "https://faculty.ustc.edu.cn/zhangxu1",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:21+00:00",
+        "status": 200,
+        "sha256": "46936c1f7f7e85551186e97d03e5f5227d01ebb0cd5e1e3c1337a3827babddbe",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 876,
+      "sha256": "48cd24f80209c8b3db1cccd634763bdebe88b90d07732d695c3500105c4dd2c6",
+      "source_tuple": {
+        "id": 867,
+        "url": "https://faculty.ustc.edu.cn/huangnuo",
+        "final_url": "https://faculty.ustc.edu.cn/huangnuo",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:11+00:00",
+        "status": 200,
+        "sha256": "48cd24f80209c8b3db1cccd634763bdebe88b90d07732d695c3500105c4dd2c6",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 877,
+      "sha256": "4b2701d4f46406013c9541dfba62c706f9d77b4a75ad0ff4c3f45cd4b9cc7833",
+      "source_tuple": {
+        "id": 861,
+        "url": "https://faculty.ustc.edu.cn/yanghu",
+        "final_url": "https://faculty.ustc.edu.cn/yanghu",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:59+00:00",
+        "status": 200,
+        "sha256": "4b2701d4f46406013c9541dfba62c706f9d77b4a75ad0ff4c3f45cd4b9cc7833",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 878,
+      "sha256": "4dd4d30d61cd8c001996de9bb1556e2c9db4d28b1b17e800b824d202c27378f1",
+      "source_tuple": {
+        "id": 870,
+        "url": "http://staff.ustc.edu.cn/~mxzhu/",
+        "final_url": "http://staff.ustc.edu.cn/~mxzhu/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:19+00:00",
+        "status": 200,
+        "sha256": "4dd4d30d61cd8c001996de9bb1556e2c9db4d28b1b17e800b824d202c27378f1",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 879,
+      "sha256": "536f63b7eb8ffcba9c391bcc09c95e81a004301e5dc6fe4c696b0d28175bdf7d",
+      "source_tuple": {
+        "id": 927,
+        "url": "https://faculty.ustc.edu.cn/zhangwenyi/zh_CN/zdylm/276188/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/zhangwenyi/zh_CN/zdylm/276188/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:07+00:00",
+        "status": 200,
+        "sha256": "536f63b7eb8ffcba9c391bcc09c95e81a004301e5dc6fe4c696b0d28175bdf7d",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 880,
+      "sha256": "53711c058cffa30a3d1978fee948031108f62aac23dfb9a6f2b9472b98b05e54",
+      "source_tuple": {
+        "id": 866,
+        "url": "https://faculty.ustc.edu.cn/huhonggang",
+        "final_url": "https://faculty.ustc.edu.cn/huhonggang",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:09+00:00",
+        "status": 200,
+        "sha256": "53711c058cffa30a3d1978fee948031108f62aac23dfb9a6f2b9472b98b05e54",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 881,
+      "sha256": "53baabc1e7cdc65ba0dff161d8176bd3d057f4cd4cdbffd6e8e4e158f9053c86",
+      "source_tuple": {
+        "id": 876,
+        "url": "https://faculty.ustc.edu.cn/kuangsen",
+        "final_url": "https://faculty.ustc.edu.cn/kuangsen",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:36+00:00",
+        "status": 200,
+        "sha256": "53baabc1e7cdc65ba0dff161d8176bd3d057f4cd4cdbffd6e8e4e158f9053c86",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 882,
+      "sha256": "55510e4f880075f4ecc54d95cf756d0239d6f177507155709a20535c9e4b4659",
+      "source_tuple": {
+        "id": 946,
+        "url": "http://institution.ustc.edu.cn/IPlab/zh_CN/zdylm/655344/list/index.htm",
+        "final_url": "http://institution.ustc.edu.cn/IPlab/zh_CN/zdylm/655344/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:39:06+00:00",
+        "status": 200,
+        "sha256": "55510e4f880075f4ecc54d95cf756d0239d6f177507155709a20535c9e4b4659",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 883,
+      "sha256": "57f29f7a2c9ecf4d92459ab3699be1a53dd88be4211c3b89bf9840ddd099b5c6",
+      "source_tuple": {
+        "id": 906,
+        "url": "https://faculty.ustc.edu.cn/tanhaisheng",
+        "final_url": "https://faculty.ustc.edu.cn/tanhaisheng",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:04+00:00",
+        "status": 200,
+        "sha256": "57f29f7a2c9ecf4d92459ab3699be1a53dd88be4211c3b89bf9840ddd099b5c6",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 884,
+      "sha256": "5c65cb6c1e13e748d282e75ac739e123e7828efe5f785d8fd3774121aa926906",
+      "source_tuple": {
+        "id": 865,
+        "url": "https://faculty.ustc.edu.cn/xiaomingjun",
+        "final_url": "https://faculty.ustc.edu.cn/xiaomingjun",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:05+00:00",
+        "status": 200,
+        "sha256": "5c65cb6c1e13e748d282e75ac739e123e7828efe5f785d8fd3774121aa926906",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 885,
+      "sha256": "5ed00e711705eec9c6829b4455706270958025f75e59e25c5585ef3a6e6182ba",
+      "source_tuple": {
+        "id": 933,
+        "url": "https://faculty.ustc.edu.cn/kuangsen/zh_CN/zdylm/276280/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/kuangsen/zh_CN/zdylm/276280/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:25+00:00",
+        "status": 200,
+        "sha256": "5ed00e711705eec9c6829b4455706270958025f75e59e25c5585ef3a6e6182ba",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 886,
+      "sha256": "60ba682cd3ba64849eca5491c40d5f23d67f4d8193771bc5b2062a6d33491712",
+      "source_tuple": {
+        "id": 886,
+        "url": "https://anzhang314.github.io/",
+        "final_url": "https://anzhang314.github.io/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:56+00:00",
+        "status": 200,
+        "sha256": "60ba682cd3ba64849eca5491c40d5f23d67f4d8193771bc5b2062a6d33491712",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 887,
+      "sha256": "62548805cdfd5d91a63166b7daa710e68f3a8a7aec7bb7cb9b3b60f0125bf115",
+      "source_tuple": {
+        "id": 883,
+        "url": "http://faculty.ustc.edu.cn/11041/zh_CN/index.htm",
+        "final_url": "http://faculty.ustc.edu.cn/11041/zh_CN/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:50+00:00",
+        "status": 200,
+        "sha256": "62548805cdfd5d91a63166b7daa710e68f3a8a7aec7bb7cb9b3b60f0125bf115",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 888,
+      "sha256": "62dd291bfee84588430b51ca4bfe567c5d3cac4aec47845d7c0f46996daff81a",
+      "source_tuple": {
+        "id": 897,
+        "url": "http://institution.ustc.edu.cn/ESTI/zh_CN/index.htm",
+        "final_url": "http://institution.ustc.edu.cn/ESTI/zh_CN/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:20:42+00:00",
+        "status": 200,
+        "sha256": "62dd291bfee84588430b51ca4bfe567c5d3cac4aec47845d7c0f46996daff81a",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 889,
+      "sha256": "644b051678ead14eceeb46ed5322b186ade9e59c2375cd4dc747b2f4c1e423b9",
+      "source_tuple": {
+        "id": 898,
+        "url": "http://staff.ustc.edu.cn/~yuzhang/main.html",
+        "final_url": "http://staff.ustc.edu.cn/~yuzhang/main.html",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:20:44+00:00",
+        "status": 200,
+        "sha256": "644b051678ead14eceeb46ed5322b186ade9e59c2375cd4dc747b2f4c1e423b9",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 890,
+      "sha256": "684d2b88a4b6bfa6e8bcd07193b72d0192d4193687d03868d9fdaf1a431e54d3",
+      "source_tuple": {
+        "id": 882,
+        "url": "https://qulab.ustc.edu.cn/team/index.html",
+        "final_url": "https://qulab.ustc.edu.cn/team/index.html",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:48+00:00",
+        "status": 200,
+        "sha256": "684d2b88a4b6bfa6e8bcd07193b72d0192d4193687d03868d9fdaf1a431e54d3",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 891,
+      "sha256": "6ee4516d212bbd0b844ef13616a7f7aa5d59dd3151f2ecce5aa6959fdfccbc04",
+      "source_tuple": {
+        "id": 954,
+        "url": "http://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/zdylm/950184/list/index.htm",
+        "final_url": "http://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/zdylm/950184/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T07:26:29+00:00",
+        "status": 200,
+        "sha256": "6ee4516d212bbd0b844ef13616a7f7aa5d59dd3151f2ecce5aa6959fdfccbc04",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 892,
+      "sha256": "7c2469a38e24a4842a660316034ca51510fd18cf7781cfea26563d438f4fd18f",
+      "source_tuple": {
+        "id": 953,
+        "url": "http://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/zdylm/950183/list/index.htm",
+        "final_url": "http://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/zdylm/950183/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T07:26:27+00:00",
+        "status": 200,
+        "sha256": "7c2469a38e24a4842a660316034ca51510fd18cf7781cfea26563d438f4fd18f",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 893,
+      "sha256": "849f786a0cace91a9fe867478fafe57dcd50ff0bc878aa88b106f12dc4f6a193",
+      "source_tuple": {
+        "id": 860,
+        "url": "https://faculty.ustc.edu.cn/aipingliu/zh_CN/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/aipingliu/zh_CN/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:57+00:00",
+        "status": 200,
+        "sha256": "849f786a0cace91a9fe867478fafe57dcd50ff0bc878aa88b106f12dc4f6a193",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 894,
+      "sha256": "8b29bcc7892924549c5546ba4e062dea1c7493de6fbb6abaa6e161ea338933d9",
+      "source_tuple": {
+        "id": 854,
+        "url": "https://faculty.ustc.edu.cn/chenhuaping",
+        "final_url": "https://faculty.ustc.edu.cn/chenhuaping",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:39+00:00",
+        "status": 200,
+        "sha256": "8b29bcc7892924549c5546ba4e062dea1c7493de6fbb6abaa6e161ea338933d9",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 895,
+      "sha256": "8e52c71fd06f4211929b7a963cf0e65d00961411c88a27f0d4ec4ff47c6defd0",
+      "source_tuple": {
+        "id": 868,
+        "url": "https://faculty.ustc.edu.cn/bhua",
+        "final_url": "https://faculty.ustc.edu.cn/bhua",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:14+00:00",
+        "status": 200,
+        "sha256": "8e52c71fd06f4211929b7a963cf0e65d00961411c88a27f0d4ec4ff47c6defd0",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 896,
+      "sha256": "90b542f3cd5f936846c373d5371fe5ed751be23d122804228a7444b4e286bb28",
+      "source_tuple": {
+        "id": 960,
+        "url": "http://staff.ustc.edu.cn/~cswang/index_files/bio.html",
+        "final_url": "http://staff.ustc.edu.cn/~cswang/index_files/bio.html",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T07:27:35+00:00",
+        "status": 200,
+        "sha256": "90b542f3cd5f936846c373d5371fe5ed751be23d122804228a7444b4e286bb28",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 897,
+      "sha256": "93cf9f2293fee3f068c3d1947a82bb2238bbaf840b731a12e449c675f4c5359a",
+      "source_tuple": {
+        "id": 922,
+        "url": "http://institution.ustc.edu.cn/IPlab/",
+        "final_url": "http://institution.ustc.edu.cn/IPlab/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:29:57+00:00",
+        "status": 200,
+        "sha256": "93cf9f2293fee3f068c3d1947a82bb2238bbaf840b731a12e449c675f4c5359a",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 898,
+      "sha256": "944c31f18239dae7e8ce2e07d6e3743eeca2e33e8b341b9f3b8568198050b891",
+      "source_tuple": {
+        "id": 952,
+        "url": "https://faculty.ustc.edu.cn/zhangjie1/en/zdylm/999276/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/zhangjie1/en/zdylm/999276/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T07:26:23+00:00",
+        "status": 200,
+        "sha256": "944c31f18239dae7e8ce2e07d6e3743eeca2e33e8b341b9f3b8568198050b891",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 899,
+      "sha256": "96fe0cd1a2dd8fa34d68ffed83ed97c5719f388f0f29a825605324398c915339",
+      "source_tuple": {
+        "id": 941,
+        "url": "http://staff.ustc.edu.cn/~skuang/",
+        "final_url": "http://staff.ustc.edu.cn/~skuang/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:35:11+00:00",
+        "status": 200,
+        "sha256": "96fe0cd1a2dd8fa34d68ffed83ed97c5719f388f0f29a825605324398c915339",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 900,
+      "sha256": "97077e1a9b29ccecd08f378b795ea9d00abee1ed95b7ddd9f68992e4e1deb3b3",
+      "source_tuple": {
+        "id": 943,
+        "url": "https://bivlab123.github.io/team/",
+        "final_url": "https://bivlab123.github.io/team/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:35:14+00:00",
+        "status": 200,
+        "sha256": "97077e1a9b29ccecd08f378b795ea9d00abee1ed95b7ddd9f68992e4e1deb3b3",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 901,
+      "sha256": "9b6475a09c8fbfee3fc8d9fd8278b0c4ed64a9ee7eb5169f0b1a403d8fdde682",
+      "source_tuple": {
+        "id": 934,
+        "url": "https://faculty.ustc.edu.cn/huangwenchao/zh_CN/zdylm/995897/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/huangwenchao/zh_CN/zdylm/995897/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:28+00:00",
+        "status": 200,
+        "sha256": "9b6475a09c8fbfee3fc8d9fd8278b0c4ed64a9ee7eb5169f0b1a403d8fdde682",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 902,
+      "sha256": "9ee71010283454dd22f444f1bcdcced3c0b825406a63b2250d4e652533f897dc",
+      "source_tuple": {
+        "id": 944,
+        "url": "http://ada.ustc.edu.cn/main.htm",
+        "final_url": "http://ada.ustc.edu.cn/main.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:35:15+00:00",
+        "status": 200,
+        "sha256": "9ee71010283454dd22f444f1bcdcced3c0b825406a63b2250d4e652533f897dc",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 903,
+      "sha256": "a028c9fb676f28aa3020efa72eb0180a9fe851f42d21d5306ebeddb314fa3c08",
+      "source_tuple": {
+        "id": 940,
+        "url": "http://staff.ustc.edu.cn/~xiong77/",
+        "final_url": "http://staff.ustc.edu.cn/~xiong77/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:35:07+00:00",
+        "status": 200,
+        "sha256": "a028c9fb676f28aa3020efa72eb0180a9fe851f42d21d5306ebeddb314fa3c08",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 904,
+      "sha256": "a2184a3c4d9303ff75fefb9bf821fa74e72b40f446c95c1acef6dc4a4d8ea2e8",
+      "source_tuple": {
+        "id": 875,
+        "url": "https://faculty.ustc.edu.cn/wangminghui",
+        "final_url": "https://faculty.ustc.edu.cn/wangminghui",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:33+00:00",
+        "status": 200,
+        "sha256": "a2184a3c4d9303ff75fefb9bf821fa74e72b40f446c95c1acef6dc4a4d8ea2e8",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 905,
+      "sha256": "a95400e134c458543262f0bb597bfa4b93eff3bc795e08fa66ed26bb3ccf3611",
+      "source_tuple": {
+        "id": 936,
+        "url": "https://faculty.ustc.edu.cn/huangwenchao/zh_CN/zdylm/995901/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/huangwenchao/zh_CN/zdylm/995901/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:35+00:00",
+        "status": 200,
+        "sha256": "a95400e134c458543262f0bb597bfa4b93eff3bc795e08fa66ed26bb3ccf3611",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 906,
+      "sha256": "af0d2eb835b3fa2737c0cec8030969242eb8adea152a64bcb377703bd93fbb14",
+      "source_tuple": {
+        "id": 877,
+        "url": "https://faculty.ustc.edu.cn/xuhongli1",
+        "final_url": "https://faculty.ustc.edu.cn/xuhongli1",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:38+00:00",
+        "status": 200,
+        "sha256": "af0d2eb835b3fa2737c0cec8030969242eb8adea152a64bcb377703bd93fbb14",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 907,
+      "sha256": "b01b27be3c54d68b3d032ce87bdb48272c5631b10e75ef6a53c72bc4c87cbc39",
+      "source_tuple": {
+        "id": 873,
+        "url": "https://faculty.ustc.edu.cn/wangxinghu",
+        "final_url": "https://faculty.ustc.edu.cn/wangxinghu",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:26+00:00",
+        "status": 200,
+        "sha256": "b01b27be3c54d68b3d032ce87bdb48272c5631b10e75ef6a53c72bc4c87cbc39",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 908,
+      "sha256": "b51a9d208cc0fe17055265e408d873724a65bae91fa66bffd87216482ad62eb5",
+      "source_tuple": {
+        "id": 950,
+        "url": "https://faculty.ustc.edu.cn/zhangjie1/en/zdylm/999296/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/zhangjie1/en/zdylm/999296/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T07:26:19+00:00",
+        "status": 200,
+        "sha256": "b51a9d208cc0fe17055265e408d873724a65bae91fa66bffd87216482ad62eb5",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 909,
+      "sha256": "b5d041936c45161df4c9ef2fd92a51350fa92997f68b2e263ee2ad19d2d77015",
+      "source_tuple": {
+        "id": 863,
+        "url": "https://faculty.ustc.edu.cn/jihaibo",
+        "final_url": "https://faculty.ustc.edu.cn/jihaibo",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:02+00:00",
+        "status": 200,
+        "sha256": "b5d041936c45161df4c9ef2fd92a51350fa92997f68b2e263ee2ad19d2d77015",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 910,
+      "sha256": "b7de93be1de4f1fdd6d1893a4e6b955b2e8e841a06915530381cb68b8304a821",
+      "source_tuple": {
+        "id": 930,
+        "url": "https://faculty.ustc.edu.cn/wangyong/zh_CN/zdylm/276242/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/wangyong/zh_CN/zdylm/276242/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:16+00:00",
+        "status": 200,
+        "sha256": "b7de93be1de4f1fdd6d1893a4e6b955b2e8e841a06915530381cb68b8304a821",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 911,
+      "sha256": "bbd1239734766e81f064ba523433967c88de709547c7e05d8e16e23bc9a99670",
+      "source_tuple": {
+        "id": 911,
+        "url": "https://faculty.ustc.edu.cn/zhengqilong",
+        "final_url": "https://faculty.ustc.edu.cn/zhengqilong",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:18+00:00",
+        "status": 200,
+        "sha256": "bbd1239734766e81f064ba523433967c88de709547c7e05d8e16e23bc9a99670",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 912,
+      "sha256": "c09f52ec4146b7348786e4ad0455787f62bbad0422b9188b6e2a5c29c5a8239b",
+      "source_tuple": {
+        "id": 869,
+        "url": "https://faculty.ustc.edu.cn/zhujin",
+        "final_url": "https://faculty.ustc.edu.cn/zhujin",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:17+00:00",
+        "status": 200,
+        "sha256": "c09f52ec4146b7348786e4ad0455787f62bbad0422b9188b6e2a5c29c5a8239b",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 913,
+      "sha256": "c6f7e097b7a56111375f69ebb538e832c388f3d1836ccadb639e3ae87d5387f7",
+      "source_tuple": {
+        "id": 871,
+        "url": "https://faculty.ustc.edu.cn/xiongjunlin",
+        "final_url": "https://faculty.ustc.edu.cn/xiongjunlin",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:21+00:00",
+        "status": 200,
+        "sha256": "c6f7e097b7a56111375f69ebb538e832c388f3d1836ccadb639e3ae87d5387f7",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 914,
+      "sha256": "c9975d421930f8b9f758fb52b7e82100195343bcf817744174a8d2ebbb1bfde6",
+      "source_tuple": {
+        "id": 874,
+        "url": "https://faculty.ustc.edu.cn/liujiawei",
+        "final_url": "https://faculty.ustc.edu.cn/liujiawei",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:29+00:00",
+        "status": 200,
+        "sha256": "c9975d421930f8b9f758fb52b7e82100195343bcf817744174a8d2ebbb1bfde6",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 915,
+      "sha256": "ca4758d1b0b5bcda6757538a972a6451d716f3bce9a475b7c7cc8ebaa5a1e6f3",
+      "source_tuple": {
+        "id": 855,
+        "url": "https://faculty.ustc.edu.cn/maqichao",
+        "final_url": "https://faculty.ustc.edu.cn/maqichao",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:41+00:00",
+        "status": 200,
+        "sha256": "ca4758d1b0b5bcda6757538a972a6451d716f3bce9a475b7c7cc8ebaa5a1e6f3",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 916,
+      "sha256": "d36af47b08fff300f64095b30d5f89d23582380571f95fc43513c1bcc7c7ef26",
+      "source_tuple": {
+        "id": 938,
+        "url": "http://institution.ustc.edu.cn/IPlab/zh_CN/more/655343/tdgd/index.htm",
+        "final_url": "http://institution.ustc.edu.cn/IPlab/zh_CN/more/655343/tdgd/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:35:04+00:00",
+        "status": 200,
+        "sha256": "d36af47b08fff300f64095b30d5f89d23582380571f95fc43513c1bcc7c7ef26",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 917,
+      "sha256": "d462afd050acc49350d47695e8257a494a8351d5758a339df2a7ef27f3a40b47",
+      "source_tuple": {
+        "id": 935,
+        "url": "https://faculty.ustc.edu.cn/huangwenchao/zh_CN/zdylm/995900/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/huangwenchao/zh_CN/zdylm/995900/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:31+00:00",
+        "status": 200,
+        "sha256": "d462afd050acc49350d47695e8257a494a8351d5758a339df2a7ef27f3a40b47",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 918,
+      "sha256": "d63023381d280e4c49dec7ebe2f10b2aed51a9555004cabd085f2a9536a29724",
+      "source_tuple": {
+        "id": 928,
+        "url": "https://faculty.ustc.edu.cn/qinjiahu/zh_CN/zdylm/276302/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/qinjiahu/zh_CN/zdylm/276302/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:10+00:00",
+        "status": 200,
+        "sha256": "d63023381d280e4c49dec7ebe2f10b2aed51a9555004cabd085f2a9536a29724",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 919,
+      "sha256": "d6387d6cfdfe9d69a668ed7a72b9c80ee0502a1aaa8eceeeadeb0377eaadc7eb",
+      "source_tuple": {
+        "id": 916,
+        "url": "https://ustc-ivclab.github.io/tag/faculty/",
+        "final_url": "https://ustc-ivclab.github.io/tag/faculty/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T05:09:14+00:00",
+        "status": 200,
+        "sha256": "d6387d6cfdfe9d69a668ed7a72b9c80ee0502a1aaa8eceeeadeb0377eaadc7eb",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 920,
+      "sha256": "d6c4f22f67bb6c460125f448a432e3ba498dbeab00bfdd1c05a261b67686d125",
+      "source_tuple": {
+        "id": 890,
+        "url": "https://bivlab123.github.io/",
+        "final_url": "https://bivlab123.github.io/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:14:04+00:00",
+        "status": 200,
+        "sha256": "d6c4f22f67bb6c460125f448a432e3ba498dbeab00bfdd1c05a261b67686d125",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 921,
+      "sha256": "d90c2463caf3971f6521368b495dcedd04601072a0844c4f4f01b45d41224215",
+      "source_tuple": {
+        "id": 879,
+        "url": "https://faculty.ustc.edu.cn/xuzhengyuan",
+        "final_url": "https://faculty.ustc.edu.cn/xuzhengyuan",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:41+00:00",
+        "status": 200,
+        "sha256": "d90c2463caf3971f6521368b495dcedd04601072a0844c4f4f01b45d41224215",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 922,
+      "sha256": "da4c94ba68c52fbfc54d36f49813650f38b324199507e3c13e0526cbc5e1ab0f",
+      "source_tuple": {
+        "id": 939,
+        "url": "http://imcc.ustc.edu.cn/_upload/tpl/0d/13/3347/template3347/members.htm",
+        "final_url": "http://imcc.ustc.edu.cn/_upload/tpl/0d/13/3347/template3347/members.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:35:05+00:00",
+        "status": 200,
+        "sha256": "da4c94ba68c52fbfc54d36f49813650f38b324199507e3c13e0526cbc5e1ab0f",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 923,
+      "sha256": "df34557db900c7b28f8d0ff6a83b8a5be475fe6f1ce705576dc407cc4e69eaac",
+      "source_tuple": {
+        "id": 857,
+        "url": "https://faculty.ustc.edu.cn/zhangxinming",
+        "final_url": "https://faculty.ustc.edu.cn/zhangxinming",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:12:48+00:00",
+        "status": 200,
+        "sha256": "df34557db900c7b28f8d0ff6a83b8a5be475fe6f1ce705576dc407cc4e69eaac",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 924,
+      "sha256": "e899f15122046088cac7da59423401375cfacd97814a163d01b09976c591ccea",
+      "source_tuple": {
+        "id": 880,
+        "url": "http://staff.ustc.edu.cn/~xkxie/",
+        "final_url": "http://staff.ustc.edu.cn/~xkxie/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:43+00:00",
+        "status": 200,
+        "sha256": "e899f15122046088cac7da59423401375cfacd97814a163d01b09976c591ccea",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 925,
+      "sha256": "e8d74f61376508d2e227bc4328625c748ff2820d286ee4a30611b70110ceea56",
+      "source_tuple": {
+        "id": 900,
+        "url": "http://staff.ustc.edu.cn/~jianmin/research.html",
+        "final_url": "http://staff.ustc.edu.cn/~jianmin/research.html",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:20:49+00:00",
+        "status": 200,
+        "sha256": "e8d74f61376508d2e227bc4328625c748ff2820d286ee4a30611b70110ceea56",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 926,
+      "sha256": "e9c3145166d288fd764727a9e5f1017b7f1312854253641084483589f0dd1962",
+      "source_tuple": {
+        "id": 931,
+        "url": "https://faculty.ustc.edu.cn/xiongjunlin/zh_CN/zdylm/276303/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/xiongjunlin/zh_CN/zdylm/276303/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:19+00:00",
+        "status": 200,
+        "sha256": "e9c3145166d288fd764727a9e5f1017b7f1312854253641084483589f0dd1962",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 927,
+      "sha256": "eb5623f7b5d23ede75b6ab6d0f6d0c4b89777d2507e97f53440430b8c5aca30d",
+      "source_tuple": {
+        "id": 862,
+        "url": "http://staff.ustc.edu.cn/~jianmin/",
+        "final_url": "http://staff.ustc.edu.cn/~jianmin/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:01+00:00",
+        "status": 200,
+        "sha256": "eb5623f7b5d23ede75b6ab6d0f6d0c4b89777d2507e97f53440430b8c5aca30d",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 928,
+      "sha256": "ef24ae8156a68ba4133662b567a03d000ce9522adeebdaf5ece73147d14d7f64",
+      "source_tuple": {
+        "id": 932,
+        "url": "https://faculty.ustc.edu.cn/kuangsen/zh_CN/zdylm/276281/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/kuangsen/zh_CN/zdylm/276281/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T06:30:22+00:00",
+        "status": 200,
+        "sha256": "ef24ae8156a68ba4133662b567a03d000ce9522adeebdaf5ece73147d14d7f64",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 929,
+      "sha256": "f3ece5904d5d430565e983e2aa3c7f93885ddf76fb3ea98fc7eabc0a6916d330",
+      "source_tuple": {
+        "id": 907,
+        "url": "https://faculty.ustc.edu.cn/zhangrong",
+        "final_url": "https://faculty.ustc.edu.cn/zhangrong",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:06+00:00",
+        "status": 200,
+        "sha256": "f3ece5904d5d430565e983e2aa3c7f93885ddf76fb3ea98fc7eabc0a6916d330",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 930,
+      "sha256": "fa52964b63ca147acfc5769fb346143cd61df4ff280e5f33832c0e67386f6347",
+      "source_tuple": {
+        "id": 910,
+        "url": "https://faculty.ustc.edu.cn/lihui1",
+        "final_url": "https://faculty.ustc.edu.cn/lihui1",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:15+00:00",
+        "status": 200,
+        "sha256": "fa52964b63ca147acfc5769fb346143cd61df4ff280e5f33832c0e67386f6347",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 931,
+      "sha256": "fadcf4bab0b9df4b7269f6360ca6e233af46ff2ea7abd427da8af390643e5e1a",
+      "source_tuple": {
+        "id": 864,
+        "url": "http://staff.ustc.edu.cn/~ybzhao1/",
+        "final_url": "http://staff.ustc.edu.cn/~ybzhao1/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:04+00:00",
+        "status": 200,
+        "sha256": "fadcf4bab0b9df4b7269f6360ca6e233af46ff2ea7abd427da8af390643e5e1a",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 932,
+      "sha256": "fecbade6bfe37fe02665d46ce43e2d1a6e96db0f5751676e60bde5e52626e5b7",
+      "source_tuple": {
+        "id": 872,
+        "url": "https://faculty.ustc.edu.cn/hehuasen",
+        "final_url": "https://faculty.ustc.edu.cn/hehuasen",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:13:23+00:00",
+        "status": 200,
+        "sha256": "fecbade6bfe37fe02665d46ce43e2d1a6e96db0f5751676e60bde5e52626e5b7",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "Current source/home/member authority",
+      "id": 933,
+      "sha256": "ff057bce58895c7976efab1154029b539f116fd56d2e4c53f08a0e4218b6f59b",
+      "source_tuple": {
+        "id": 892,
+        "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/yjgk/238955/list/index.htm",
+        "final_url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/yjgk/238955/list/index.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:20:31+00:00",
+        "status": 200,
+        "sha256": "ff057bce58895c7976efab1154029b539f116fd56d2e4c53f08a0e4218b6f59b",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    }
+  ],
+  "required_negative_originals_appended": [
+    {
+      "pi": "Kai Han",
+      "id": 934,
+      "sha256": "91b3a54c8d9d21ee2eb92cc79b0158e099ee03446561119fbe36711066b48bbf",
+      "source_tuple": {
+        "id": 905,
+        "url": "http://cs.ustc.edu.cn/2020/0828/c23235a463202/page.psp",
+        "final_url": "http://cs.ustc.edu.cn/2020/0828/c23235a463202/page.psp",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:02+00:00",
+        "status": 410,
+        "sha256": "91b3a54c8d9d21ee2eb92cc79b0158e099ee03446561119fbe36711066b48bbf",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      },
+      "classification": "faithful_current_negative_HTTP410_original_not_positive"
+    }
+  ],
+  "required_positive_typed_originals_appended": [
+    {
+      "pi": "Current source/home/member authority",
+      "source_tuple": {
+        "url": "http://staff.ustc.edu.cn/~renjiec/",
+        "fetched_at": "2026-12-17T00:05:58",
+        "status": "not_settled",
+        "raw_http": 200,
+        "raw_sha256": "c0cbf47884848716d6627530623817518d1dfec90be3da00b7ccc0305218c222",
+        "dom_sha256": "474cb481fec12c9451f17a0a7fb1665f80297ad4e9cb5189f79c16b7fe3992d5",
+        "resources": "[\"http://staff.ustc.edu.cn/~renjiec/assets/app-MGbhubIs.css\", \"http://staff.ustc.edu.cn/~renjiec/assets/app-CXOOnMWU.js\", \"https://www.clarity.ms/tag/t0yf3lqa49\", \"http://staff.ustc.edu.cn/~renjiec/vite.svg\", \"https://scripts.clarity.ms/0.8.82-beta/clarity.js\", \"https://n.clarity.ms/collect\", \"http://staff.ustc.edu.cn/~renjiec/assets/renjie.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/toro.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/agc.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/dvgc.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/liftso3field.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/pqfreehd.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/mgopt.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/g3r.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/localdewall.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/unitex.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/semhybridrecon.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/g2lmcSpline.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/gpuDelaunay3D.jpg\", \"http://staff.ustc.edu.cn/~renjiec/papers/bezierGreenCoord3D.jpg\", \"https://n.clarity.ms/collect\", \"https://n.clarity.ms/collect\"]",
+        "tool": "js_render_capture/1",
+        "browser": "firefox 153.8.0",
+        "driver": "geckodriver 0.37.1",
+        "wait_css": null,
+        "note": null
+      },
+      "sha256": "474cb481fec12c9451f17a0a7fb1665f80297ad4e9cb5189f79c16b7fe3992d5"
+    }
+  ],
+  "typed_DOM_scope_limitations": {
+    "actual_native_status": "not_settled",
+    "raw_HTTP_status": 200,
+    "raw_retained_not_refetched": true,
+    "DOM_render_time_distinct_from_retained_raw_observation": true,
+    "naive_native_fetched_at": "2026-12-17T00:05:58",
+    "all_original_metadata_resources_browser_driver_blobs_preserved": true,
+    "raw_and_DOM_asset_versions_differ": true,
+    "same_fetch_or_deterministic_replay_claim": false,
+    "all_resources_settled_claim": false,
+    "DOM_described_as_HTTP_original": false,
+    "GCL_association_not_sole_PI_or_roster": true
+  },
+  "current_canonical_original_authorities_hash_verified_count": 418,
+  "current_negative_HTTP410_authority_faithfully_appended": [
+    {
+      "pi": "Kai Han",
+      "id": 934,
+      "sha256": "91b3a54c8d9d21ee2eb92cc79b0158e099ee03446561119fbe36711066b48bbf",
+      "source_tuple": {
+        "id": 905,
+        "url": "http://cs.ustc.edu.cn/2020/0828/c23235a463202/page.psp",
+        "final_url": "http://cs.ustc.edu.cn/2020/0828/c23235a463202/page.psp",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T04:49:02+00:00",
+        "status": 410,
+        "sha256": "91b3a54c8d9d21ee2eb92cc79b0158e099ee03446561119fbe36711066b48bbf",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      },
+      "classification": "faithful_current_negative_HTTP410_original_not_positive"
+    }
+  ],
+  "current_selected_and_latest_reviewed_authorities_covered": true,
+  "preserved_unrecovered_historical_checks_count": 5,
+  "historical_bytes_or_old_dates_certified": false,
+  "historical_checks_relied_on_for_current_ownership": false,
+  "protected_science_home_bytes_mtimes_exact": true,
+  "protected_input_count": 291,
+  "entire_shared_home_ledger_bytes_mtime_exact": true,
+  "all_old_raw_fulltuples_policy_tables_exact": true,
+  "old_audit_history_verbatim_archived": true,
+  "exact_reviewed_home_source_sha256": "6b80f3d367bb6294d3e095e94b760e38bece262e350ac388f2da135d2350c3fa",
+  "exact_reviewed_home198_sha256": "fa177b81a6ae82e8eabf4794108b93a0e2790112c4e4f823705f9cde4657eea0",
+  "exact_reviewed_home198_to198_object_conservation": {
+    "before_count": 198,
+    "after_count": 198,
+    "changed_existing": [
+      "Huaping Chen",
+      "Xiangnan He",
+      "Xinming Zhang",
+      "Yunbo Zhao",
+      "Xiaowei Qin",
+      "Dong Liu",
+      "Zhen-Hua Ling",
+      "Nuo Huang",
+      "Xiaofeng Jiang",
+      "Zhouwang Yang",
+      "Chao Wang"
+    ],
+    "unchanged_existing": [
+      "徐小华",
+      "陈 雪",
+      "彭 攀",
+      "宋 骐",
+      "侯嘉慧",
+      "邵 帅",
+      "廖倩芳",
+      "张骏雪",
+      "余卓隆",
+      "Feng Zhao",
+      "Jingqiang Lin",
+      "Jun Liu",
+      "Tianzhu Zhang",
+      "Wenyi Zhang",
+      "Xiang Wang",
+      "Yan Chen",
+      "Ao Li",
+      "Fuyou Miao",
+      "Hao Zhou",
+      "Hongtao Xie",
+      "Jian Yang",
+      "Qichao Ma",
+      "Tong Xu",
+      "Weiming Zhang",
+      "Wu Liu",
+      "Xiang-Yang Li",
+      "Xiaodong Xu",
+      "Yan Song",
+      "Yong Liao",
+      "Zhiwei Xiong",
+      "Jiahu Qin",
+      "Hancheng Lu",
+      "Wuyang Zhou",
+      "Sihai Zhang",
+      "Baoqun Yin",
+      "Huarui Yin",
+      "Jiancan Wu",
+      "Guiquan Liu",
+      "Junmin Wu",
+      "Kai Xing",
+      "Jianhui Ma",
+      "Jie Wang",
+      "Jinlong Li",
+      "Lei Gong",
+      "Li-Rong Dai",
+      "Xi Jin",
+      "Xinmei Tian",
+      "Xuejin Chen",
+      "Yan Xiong",
+      "Ye Tian",
+      "Yong Wang",
+      "Zhendong Mao",
+      "Bin Li",
+      "Enhong Chen",
+      "Houqiang Li",
+      "Jun Du",
+      "Jun Yu",
+      "Ligang Liu",
+      "Renjie Chen",
+      "Song Chen",
+      "Xiaoyan Sun",
+      "Xueyang Fu",
+      "Yongdong Zhang",
+      "Zhibo Chen",
+      "Hu Ding",
+      "Hui Zhang",
+      "Wei Yang",
+      "Yu Zhang",
+      "Xinyu Feng",
+      "Panlong Yang",
+      "Haisheng Tan",
+      "Guangzhong Sun",
+      "Yubo Yan",
+      "Hengchang Liu",
+      "Wenchao Huang",
+      "Kaiping Xue",
+      "Li Chen",
+      "Jie Zhang",
+      "Rong Zhang",
+      "Xun Chen",
+      "Aiping Liu",
+      "Peilin Hong",
+      "Xuchu Dai",
+      "Yi Zhou",
+      "Weihai Li",
+      "Qiang Ling",
+      "Zhijun Li",
+      "Qingchen Liu",
+      "Ming Zhu",
+      "Jiansong Deng",
+      "Cheng Li",
+      "Nenghai Yu",
+      "Qi Liu",
+      "Wei Gong",
+      "Wengang Zhou",
+      "Yang Hu",
+      "Yu Kang",
+      "Fuli Feng",
+      "Jianmin Ji",
+      "Yanyong Zhang",
+      "Xiaojun Chang",
+      "Haibo Ji",
+      "Hongwei Du",
+      "Jing Li",
+      "Yongkun Li",
+      "Peiquan Jin",
+      "Mingjun Xiao",
+      "Gongming Zhao",
+      "Honggang Hu",
+      "Bei Hua",
+      "Lanfang Dong",
+      "Jin Zhu",
+      "Mengxiao Zhu",
+      "Bin Liu",
+      "Linli Xu",
+      "Xiao-Ming Fu",
+      "Xiaoping Chen",
+      "Falai Chen",
+      "Xuehai Zhou",
+      "Junlin Xiong",
+      "Huasen He",
+      "Xinghu Wang",
+      "Shaoyin Cheng",
+      "Chi Zhang",
+      "Hui Li",
+      "Jiawei Liu",
+      "Zilei Wang",
+      "Zonghai Chen",
+      "Minghui Wang",
+      "Liansheng Zhuang",
+      "Sen Kuang",
+      "Jingrun Chen",
+      "Tianye Niu",
+      "Qilong Zheng",
+      "Quan Zheng",
+      "Defu Lian",
+      "Hongli Xu",
+      "Lan Zhang",
+      "Nikolaos M. Freris",
+      "Yinlong Xu",
+      "Xin Li",
+      "Feng Wu",
+      "Huanhuan Chen",
+      "Liusheng Huang",
+      "Shangfei Wang",
+      "Zheng-Jun Zha",
+      "Hong An",
+      "Naijie Gu",
+      "Jinjin Zheng",
+      "Cong Shen",
+      "Yanxiang Zhang",
+      "Kejiang Chen",
+      "Kai Han",
+      "Xin Yao",
+      "Jian Li",
+      "Qi Chu",
+      "Shuangwu Chen",
+      "Xiaobin Tan",
+      "Dong Yin",
+      "Xi Li",
+      "Qing Ling",
+      "Xiang Chen",
+      "Xu Zhang",
+      "Yi Ouyang",
+      "Yinhua Xia",
+      "Mengping Zhang",
+      "Chen Gong",
+      "Weidong Chen",
+      "Yan Xu",
+      "Zhengyuan Xu",
+      "Xiaohui Chen",
+      "Xiande Zhang",
+      "Tao Xiong",
+      "Wenjun Lv",
+      "Xike Xie",
+      "Yinxing Xue",
+      "曾晋哲",
+      "瞿昆",
+      "夏彦",
+      "Hantao Yao",
+      "Zhihui Li",
+      "Li Li",
+      "Xun Yang",
+      "Junbin Xiao",
+      "An Zhang",
+      "Wuyang Zhang",
+      "Wenbo Zhou"
+    ],
+    "added": [],
+    "removed": [],
+    "all_reporting_also_basis_and_status_exact": true
+  },
+  "retained_scientific198_unchanged": true,
+  "both_independent_native_audit_documents_exact": true,
+  "reviewed_runtime_module_sha256": {
+    "tools/atlas_paths.py": "fcb9973ed5b8a9a91f46a28e9bcc0ff50b97f48de0be8cfca5f1232cbafc4dd6",
+    "tools/lab_websites.py": "e4df8adb5dc515caa46f63248c72bba24f9b911bf2fdd60848af192caec5c961",
+    "tools/home_departments_school.py": "44c5759d1c5d99a4bb4faeecb0ba4d1b501a2f79b0b466a548d73d060cb60838",
+    "tools/census_overrides.py": "06c2e24d6bb2426693034bbcd8579a278fbf911f12ca392473724c5589f16ea7",
+    "tools/stage_audit.py": "6d5f4f1774b53d5d6bb9b7d0669f0cf8eb3c4c043c80c981cc330c0941558598",
+    "tools/stage_gate.py": "39f8095f270212cab7df677e797d518f6e8c5e22762619037afb5c5be23c66f1",
+    "tools/pi_states.py": "5724459ec881b1345fe8d8e55b4c74069379a8e451ea45824238fa04c7585719",
+    "tools/school_config.py": "d64957da077db9e2c2a35c58e09302d03483ee0b563123cc9440b0284bdc5f3f",
+    "tools/js_render_capture.py": "b15b77b992439bb3cdac60198507b51b7f8ab2c527c9395b08c8ac8210918d27",
+    "hierarchy/labpage-tools-princeton-mit/lpcap.py": "c7b3dfc0a3199e831c64d6d3e2feacb8495175cf7dba7a86b02c5caac1aca965"
+  },
+  "network_requests": 0,
+  "audit_draw_or_signature": false,
+  "canonical_writes": true
+}

@@ -1,0 +1,241 @@
+"""Exact approved EDINBURGH JSON activation; independent rehearsal then root tested-land authorization.
+No source-JSON writer, scientific projection, network, audit draw, or reviewer signing. Exact approved local home194 only.
+"""
+import argparse,datetime,hashlib,importlib.util,json,os,shutil,socket,sqlite3,subprocess,sys,traceback,zlib
+from pathlib import Path
+MAIN=Path('/n/fs/resemble/homogenizing-science/code');BASE=MAIN.parent/'scratch/stage3-next-fivec-20261216/author-edinburgh-activation/guarded-activation-v3';S='edinburgh'
+def h(p):
+ d=hashlib.sha256()
+ with Path(p).open('rb')as f:
+  for b in iter(lambda:f.read(4*1024*1024),b''):d.update(b)
+ return d.hexdigest()
+def load(p):return json.loads(Path(p).read_text())
+def dump(p,v):assert not p.exists(),p;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(v,indent=2,ensure_ascii=False)+'\n')
+def pin(r):p=Path(r['path']);assert h(p)==r['sha256'],p;return p
+def state(p):
+ p=Path(p);return None if not p.exists()else dict(sha256=h(p),nbytes=p.stat().st_size,mtime_ns=p.stat().st_mtime_ns)
+def directory(p,exceptions=()):
+ p=Path(p);excluded={str(Path(q).resolve())for q in exceptions};return None if not p.exists()else{str(q):state(q)for q in p.rglob('*')if q.is_file()and str(q.resolve())not in excluded}
+def shallow(p):
+ p=Path(p);return None if not p.exists()else{q.name:dict(is_dir=q.is_dir(),size=q.stat().st_size,mtime_ns=q.stat().st_mtime_ns)for q in p.iterdir()}
+def enc(v):return dict(blob_sha256=hashlib.sha256(v).hexdigest(),nbytes=len(v))if isinstance(v,bytes)else v
+def dbstate(p):
+ with sqlite3.connect(Path(p).resolve().as_uri()+'?mode=ro',uri=True)as c:
+  c.row_factory=sqlite3.Row;schema={r['name']:dict(r)for r in c.execute('select type,name,tbl_name,sql from sqlite_master order by name')};tables={}
+  for name, in c.execute("select name from sqlite_master where type='table'"):
+   assert name.replace('_','').isalnum();rows=[{k:enc(r[k])for k in r.keys()}for r in c.execute('select * from '+name)]
+   if name=='captures'and all('id'in r for r in rows):tables[name]={str(r['id']):r for r in rows}
+   else:
+    if name=='sqlite_sequence':rows=[r for r in rows if r.get('name')!='captures']
+    tables[name]=sorted(rows,key=lambda r:json.dumps(r,sort_keys=True))
+ return dict(schema=schema,tables=tables)
+def prefix_exact(before,after):
+ new_tables=set(after['tables'])-set(before['tables']);assert new_tables<= {'js_render'} and set(before['tables'])<=set(after['tables']),'Unexpected native table addition/removal'
+ if new_tables:
+  allowed=load(pin(plan['exact_new_native_typed_schema']));assert {k:v for k,v in after['schema'].items()if k not in before['schema']}==allowed,'Only exact existing native typed schema may be established'
+ else:assert before['schema']==after['schema'],'Native schema changed'
+ assert set(before['schema'])<=set(after['schema'])
+ for n,r in before['schema'].items():assert after['schema'].get(n)==r,('old schema',n)
+ for n,rows in before['tables'].items():
+  if n=='captures'and isinstance(rows,dict):assert all(after['tables'][n].get(k)==r for k,r in rows.items()),'Old full capture tuple changed'
+  elif n=='js_render':
+   old={json.dumps(r,sort_keys=True)for r in rows};new={json.dumps(r,sort_keys=True)for r in after['tables'][n]};assert old<=new,'Old typed render fulltuple changed'
+  else:assert after['tables'][n]==rows,('Policy/unrelated table changed',n)
+a=argparse.ArgumentParser();a.add_argument('--mode',choices=['rehearsal','canonical'],required=True);a.add_argument('--plan',type=Path,required=True);a.add_argument('--authorization',type=Path,required=True);a.add_argument('--authorization-sha256',required=True);a.add_argument('--private-root',type=Path);a.add_argument('--output',type=Path,required=True);args=a.parse_args()
+assert args.output.resolve().is_relative_to(BASE)and not args.output.exists();args.output.mkdir(parents=True)
+assert h(args.authorization)==args.authorization_sha256;auth=load(args.authorization);plan=load(args.plan);script_sha=h(__file__);plan_sha=h(args.plan)
+assert plan['status']=='FINAL_INDEPENDENT_EDINBURGH_SOURCE3_CHARTER_AND_NATIVE100_APPROVED_PLAN_PENDING_CODE_REVIEW'
+assert auth['script_sha256']==script_sha and auth['plan_sha256']==plan_sha and auth['allowed_mode']==args.mode
+assert os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT')==auth['snapshot_commit']
+for rel,sha in plan['reviewed_runtime_module_sha256'].items():assert h(Path(os.environ['CS_ATLAS_SNAPSHOT'])/rel)==sha,('Unreviewed runtime module',rel)
+assert plan['independent_approval']==plan['independent_web_approval']
+freeze=load(pin(plan['source_freeze']));approval=load(pin(plan['independent_web_approval']));home_approval=load(pin(plan['independent_home_approval']));assert freeze['private_root']==plan['private_source_overlay'] and plan['school']==S
+assert approval['status']=='INDEPENDENT_EDINBURGH_WEBSITES50_ACTUAL_SOURCE_PASS'and approval['school']==S and approval['reviewer']==plan['activation_reviewer']and approval['worker']==plan['source_worker']and approval['source_author_freeze']['sha256']==plan['source_freeze']['sha256']and approval['native_findings']==[]and approval['verdict_counts']==dict(pass_count=50,fail_count=0,unjudged=0)
+assert plan['independent_home_approval']['sha256']=='e5246cd7b6ca7a90aab22ab79d8a0e9295f61b62708938182f2348ae77fa689c'and home_approval['status']=='INDEPENDENT_EDINBURGH_HOMES50_ACTUAL_SOURCE_PASS'and home_approval['reviewed50']==50 and home_approval['source_author_freeze']['sha256']==plan['home_authority_successor']['sha256']=='f04cfbfb08268723e9c08ad29e0c357b1a8fc29d0e67d733817beea3f7423bcc'
+home_proof=load(pin(plan['home_authority_successor']));assert home_approval['exact_home_source']['sha256']==plan['approved_home_source']['sha256']==freeze['frozen_inputs']['home-department-decisions-school.json']['frozen']['sha256']and home_approval['exact_complete_home194']['sha256']==plan['approved_full_home194']['sha256']==freeze['frozen_inputs']['home-departments-school.json']['frozen']['sha256']and home_approval['exact_private_charter']['sha256']==plan['approved_charter']['sha256']
+signed=load(pin(plan['signed_native_audit']));home_signed=load(pin(plan['signed_native_homes_audit']));assert signed==load(pin(plan['signed_export']))and home_signed==load(pin(plan['signed_homes_export']));pin(plan['unchanged_homes_audit'])
+for cls,doc,ap,count in [('homes',home_signed,home_approval,194),('websites',signed,approval,190)]:
+ assert ap['school']==S and ap['reviewer']==plan['activation_reviewer']and ap['worker']==plan['source_worker']and ap['verdict_counts']==dict(pass_count=50,fail_count=0,unjudged=0)and ap['native_findings']==[]
+ assert doc['school']==S and doc['cls']==cls and doc['n']==len(doc['sample'])==50 and len(doc['population'])==count and doc['population']==ap['exact_population']and doc['sample']==ap['exact_sample']and doc['seed']==ap['seed']and doc['sample_hash']==ap['sample_hash']and doc['reviewer']==plan['activation_reviewer']and doc['reviewer']!=plan['source_worker']and doc['reviewer']!=doc['worker']
+ assert len(doc['verdicts'])==50 and {r['name']for r in doc['verdicts']}==set(doc['sample'])and all(r['verdict']=='pass'and r['reviewed_by']==doc['reviewer']and r['seed']==doc['seed']and r['sample_hash']==doc['sample_hash']for r in doc['verdicts'])
+ assert ap['operative_native_audit']['sha256']==plan['signed_native_homes_audit'if cls=='homes'else'signed_native_audit']['sha256']
+home_before_objects=load(pin(plan['authoritative_home_before']));home_after_objects=load(pin(plan['approved_full_home194']));assert len(home_before_objects)==208 and len(home_after_objects)==194
+bm={};dups=[]
+for r in home_before_objects:
+ if r['name']in bm:assert r==bm[r['name']];dups.append(r['name'])
+ else:bm[r['name']]=r
+am={r['name']:r for r in home_after_objects};delta=load(pin(plan['exact_home_object_conservation']));assert len(bm)==len(am)==194 and len(dups)==14 and list(bm)==list(am)and delta['exact_duplicate_old_rows_removed']==dups and delta['changed_existing']==[n for n in bm if bm[n]!=am[n]]and len(delta['changed_existing'])==147 and delta['unchanged_existing']==[n for n in bm if bm[n]==am[n]]and delta['added_names']==delta['removed_names']==[]
+reporting=[dict(name=n,before=bm[n]['home_department'],after=am[n]['home_department'])for n in bm if bm[n]['home_department']!=am[n]['home_department']];assert reporting==delta['reporting_home_changes']and {r['name']for r in reporting}=={'Simon King','Catherine Lai','Andrea Weisse'}
+pin(plan['approved_home_source']);pin(plan['approved_charter']);active_inventory=load(pin(plan['all_active_material_inventory']));active_transport=load(pin(plan['all_active_transport_authorities']));active_policy=load(pin(plan['existing_canonical_typed_policy_text']));assert active_inventory['source_freeze']['sha256']==plan['source_freeze']['sha256']and len(active_transport)==374 and set(active_transport)|{x['body_text_sha256']for x in active_policy}==set(active_inventory['active_reference_field_paths'])
+for x in plan['preserved_history_documents']:assert load(pin(x['original']))==load(pin(x['immutable_copy']))
+for name,r in plan['source2'].items():assert r['approved']['sha256']==freeze['frozen_inputs'][name]['frozen']['sha256'];pin(r['approved'])
+if args.mode=='canonical':
+ assert auth['status']=='ROOT_REVIEWED_EDINBURGH_EXACT_PLAN_SCRIPT_AND_INDEPENDENT_REHEARSAL'and auth['root_reviewed']is True and auth['normal_full_standard_tested_landing']is True
+ landed=load(pin(auth['tested_landing_receipt']));expected=auth['expected_main'];assert landed['status']=='NORMAL_TESTED_LANDING_PASS'and landed['main_after']==expected and auth['snapshot_commit']==expected
+ assert subprocess.check_output(['git','-C',str(MAIN),'rev-parse','HEAD'],text=True).strip()==expected
+ rehearsed=load(pin(auth['passing_independent_private_rehearsal']));assert rehearsed['status']=='EDINBURGH_PRIVATE_REHEARSAL_PASS'and rehearsed['script_sha256']==script_sha and rehearsed['plan_sha256']==plan_sha
+ review=load(pin(auth['independent_plan_script_and_rehearsal_approval']));assert review['status']=='INDEPENDENT_EDINBURGH_PLAN_SCRIPT_AND_REHEARSAL_APPROVED'and review['script_sha256']==script_sha and review['plan_sha256']==plan_sha and review['reviewer']==plan['activation_reviewer']
+ assert not args.private_root;root=MAIN
+else:
+ assert auth['status']=='INDEPENDENTLY_REVIEWED_EDINBURGH_PLAN_AND_SCRIPT_FOR_PRIVATE_REHEARSAL'and auth['reviewer']==plan['activation_reviewer']and auth['reviewer']!=plan['source_worker']
+ assert args.private_root and args.private_root.resolve().is_relative_to(BASE/'rehearsals')and not args.private_root.exists();root=args.private_root
+exceptions=plan['canonical_stage3_report_paths']if args.mode=='canonical'else[]
+canon_reports={p:directory(p,exceptions)for p in [plan['canonical_report_root'],plan['canonical_legacy_report_root']]};canon_checks=directory(plan['canonical_checks_root']);legacy_checks={str(Path(plan['canonical_legacy_checks_db']+s)):state(plan['canonical_legacy_checks_db']+s)for s in ['', '-wal','-shm']};shared_before=state(plan['canonical_shared_home_ledger']['path']);shared_store=Path(plan['canonical_shared_store_path']);shared_store_before=shallow(shared_store)
+frozen_guards={str(pin(r)):state(r['path'])for r in freeze['raw_banks_exact']+[v['frozen']for v in freeze['frozen_inputs'].values()]};frozen_guards.update({str(pin(r['immutable_copy'])):state(r['immutable_copy']['path'])for r in plan['preserved_history_documents']});frozen_guards.update({str(pin(r)):state(r['path'])for r in [plan['independent_approval'],plan['independent_home_approval'],plan['independent_web_approval'],plan['signed_native_homes_audit'],plan['signed_homes_export'],plan['approved_home_source'],plan['approved_full_home194'],plan['authoritative_home_before'],plan['approved_charter'],plan['exact_home_object_conservation'],plan['all_active_material_inventory'],plan['all_active_transport_authorities'],plan['existing_canonical_typed_policy_text']]})
+canon_all_before={p:state(p)for p in plan['canonical_input_preimages']}if args.mode=='rehearsal'else{};native_science={};rawbefore=None;bank=None;school_rawbefore=None;school_bank=None;failure=None;result=None;original_connect=sqlite3.connect
+try:
+ if args.mode=='rehearsal':
+  src=Path(plan['private_source_overlay']);shutil.copytree(src,root,symlinks=True)
+  for q in root.rglob('*'):
+   if q.is_symlink()and q.resolve().is_relative_to(src):target=root/q.resolve().relative_to(src);q.unlink();q.symlink_to(target)
+ os.environ.update(CS_ATLAS_SCHOOL_CONFIGS=str(root/'schools'),CS_ATLAS_CODE=str(root),CS_ATLAS_SCHOOLS_TREE=str(root/'school-data')if args.mode=='rehearsal'else str(MAIN.parent/'schools'),CS_ATLAS_HIERARCHY=str(root/'hierarchy'),CS_ATLAS_CENSUS=str(root/'census'),CS_ATLAS_PERIODS=str(root/'periods'),CS_ATLAS_LISTINGS=str(root/'listings'))
+ if args.mode=='rehearsal':
+  for name in ['FT_DATA','FT_RAW','FT_CHECKS','FT_LOGS','FT_LOCAL_REUSE','STORES']:os.environ['CS_ATLAS_'+name]=str(root/('private-'+name.lower()))
+ import atlas_paths as P,lab_websites as L,stage_audit as SA,stage_gate as G,pi_states as PS,home_departments_school as H,school_config as SC,js_render_capture as J
+ assert h(SC._path(S))==plan['approved_charter']['sha256'];assert not SA._store_sourced(S),'Native JSON audit route required'
+ native_store=P.store;private_shared_store=native_store('_shared');private_shared_before=shallow(private_shared_store)
+ def store(s):
+  p=native_store(s)
+  if s=='_shared':assert p.exists(),'No _shared store creation'
+  return p
+ P.store=store
+ def private(q):assert Path(q).resolve().is_relative_to(root),(q,'Escaping rehearsal')
+ def copy(q,source):
+  private(q.parent)
+  if q.is_symlink():q.unlink()
+  private(q);shutil.copy2(source,q)
+ def route(r):return P.school_part(S,r['part'])/r['name']if r['scope']=='school'else P.data(r['name'])
+ if args.mode=='rehearsal':
+  for dest,source in [(P.school_part(S,'reports'),Path(plan['canonical_report_root'])),(P.school_dir(S,'checks'),Path(plan['canonical_checks_root']))]:
+   private(dest.parent)
+   if dest.is_symlink():dest.unlink()
+   elif dest.exists():shutil.rmtree(dest)
+   if source.exists():shutil.copytree(source,dest,symlinks=False)
+   else:dest.mkdir(parents=True)
+   private(dest)
+  for spec in plan['protected_science_home_inputs']:copy(route(spec['route']),pin(spec['canonical']))
+  copy(SA.json_path(S,'websites'),pin(plan['audit_before']));copy(P.data('labpage-audit-captures.sqlite',S),pin(plan['canonical_raw_target']));copy(P.data('school-captures.sqlite',S),pin(plan['canonical_school_raw_target']));copy(P.data('home-departments-school.json',S),pin(plan['authoritative_home_before']));copy(P.data('home-department-decisions-school.json',S),pin(plan['approved_home_source']));copy(SA.json_path(S,'homes'),pin(plan['unchanged_homes_audit']))
+  private(P.checks_db(S));private(PS.path(S));private(P.FT_CHECKS);private(P.STORES)
+ assert h(P.data('pis.json',S))==plan['scientific190_package_sha256']and len(load(P.data('pis.json',S)))==190,'No scientific package projection or PI stitching allowed'
+ for spec in plan['protected_science_home_inputs']:
+  q=route(spec['route']);r=spec['canonical'];assert state(q)=={k:r[k]for k in ['sha256','nbytes','mtime_ns']},q;native_science[str(q)]=state(q)
+ for name,spec in plan['source2'].items():assert h(P.data(name,S))==spec['approved']['sha256']
+ home_target=P.data('home-departments-school.json',S);home_source_target=P.data('home-department-decisions-school.json',S);assert h(home_target)==plan['authoritative_home_before']['sha256']and load(home_target)==home_before_objects;assert h(home_source_target)==plan['approved_home_source']['sha256'];home_source_native_before=state(home_source_target)
+ bank=P.data('labpage-audit-captures.sqlite',S);assert h(bank)==plan['canonical_raw_target']['sha256'];assert h(SA.json_path(S,'websites'))==plan['audit_before']['sha256'];assert h(SA.json_path(S,'homes'))==plan['unchanged_homes_audit']['sha256']
+ rawbefore=dbstate(bank);assert dbstate(pin(plan['canonical_raw_consistent_backup']))==rawbefore;dump(args.output/'FULL-NATIVE-RAW-BEFORE.json',rawbefore)
+ school_bank=P.data('school-captures.sqlite',S);assert h(school_bank)==plan['canonical_school_raw_target']['sha256'];school_raw_before_state=state(school_bank);school_rawbefore=dbstate(school_bank);assert dbstate(pin(plan['canonical_school_raw_consistent_backup']))==school_rawbefore;dump(args.output/'FULL-NATIVE-SCHOOL-RAW-BEFORE.json',school_rawbefore)
+ recovery=args.output/'BEFORE-FIRST-NATIVE-MUTATION';recovery.mkdir();backup=recovery/'ORIGINAL-COMPLETE-CAPTURE-DATABASE.sqlite'
+ with original_connect(bank.resolve().as_uri()+'?mode=ro',uri=True)as source:
+  with original_connect(backup)as dest:source.backup(dest)
+ assert dbstate(backup)==rawbefore
+ school_backup=recovery/'ORIGINAL-COMPLETE-SCHOOL-CAPTURE-DATABASE.sqlite'
+ with original_connect(school_bank.resolve().as_uri()+'?mode=ro',uri=True)as source:
+  with original_connect(school_backup)as dest:source.backup(dest)
+ assert dbstate(school_backup)==school_rawbefore;recovery_files=[]
+ for q in [SA.json_path(S,'websites'),SA.json_path(S,'homes'),home_target,home_source_target]+[P.school_part(S,'reports')/n for n in ['stage-3-gate.json','pi-states.json']]:
+  if q.exists():target=recovery/q.name;shutil.copy2(q,target);recovery_files.append(dict(original=str(q),archived=str(target),sha256=h(target),original_mtime_ns=q.stat().st_mtime_ns))
+ for i,x in enumerate(plan['preserved_history_documents']):shutil.copy2(pin(x['immutable_copy']),recovery/(f'EXACT-PRIOR-{i:02d}-'+Path(x['immutable_copy']['path']).name))
+ dump(recovery/'RECOVERY-MANIFEST.json',dict(complete_SQLite_backup=str(backup),sha256=h(backup),complete_school_SQLite_backup=str(school_backup),school_sha256=h(school_backup),full_tables_equal_to_preimage=True,all_old_audit_documents_verbatim=recovery_files,restore_requires_root_review=True))
+ socket.socket.connect=lambda *a,**k:(_ for _ in ()).throw(AssertionError('Network forbidden during activation'))
+ def connect(database,*a,**kw):
+  if isinstance(database,(str,Path))and str(database)!=':memory:':
+   text=str(database);ro=text.startswith('file:')and('mode=ro'in text or'immutable=1'in text);target=Path(text[5:].split('?',1)[0]if text.startswith('file:')else text).resolve()
+   if any(target.is_relative_to(p.resolve())for p in [shared_store,private_shared_store]):assert ro and target.exists(),'No _shared store writes/creation'
+   if args.mode=='rehearsal'and not target.is_relative_to(root.resolve()):assert ro and target.exists(),('External SQLite writer',target)
+   if args.mode=='canonical'and target not in ({bank.resolve(),school_bank.resolve()}if plan['required_typed_render_fulltuple_count']else{bank.resolve()}):assert ro and target.exists(),('Unexpected canonical SQLite writer',target)
+  return original_connect(database,*a,**kw)
+ sqlite3.connect=connect
+ module=Path(os.environ['CS_ATLAS_SNAPSHOT'])/'hierarchy/labpage-tools-princeton-mit/lpcap.py';spec=importlib.util.spec_from_file_location('edinburgh_native_capture_writer',module);cap=importlib.util.module_from_spec(spec);spec.loader.exec_module(cap);con=cap.connect(S,path=str(bank));added=[]
+ for item in load(pin(plan['positive_originals'])):
+  pin(item['source_bank_pin']);raw=pin(item['original_bytes']).read_bytes();md=item['complete_source_native_metadata'];assert md['status']==200 and not md['error'];assert hashlib.sha256(raw).hexdigest()==item['sha256']
+  with sqlite3.connect(Path(item['source_bank']).resolve().as_uri()+'?mode=ro',uri=True)as source:
+   source.row_factory=sqlite3.Row;rows=source.execute('select * from captures where id=?',(md['id'],)).fetchall();assert len(rows)==1;row=rows[0];assert {k:row[k]for k in row.keys()if not isinstance(row[k],bytes)}==md;assert zlib.decompress(row['content'])==raw
+  ident,got=cap._insert(con,md['url'],md['final_url'],md['capture_url'],md['status'],raw,md['content_type'],md['error'],fetched_at=md['fetched_at'],copied_from=item['source_bank']+'#captures:'+str(md['id']),sha=item['sha256']);assert got==item['sha256'];added.append(dict(pi=item['pi'],id=ident,sha256=got,source_tuple=md))
+ con.close();rawafter=dbstate(bank);prefix_exact(rawbefore,rawafter);assert len(rawafter['tables']['captures'])==len(rawbefore['tables']['captures'])+plan['required_positive_original_count'];dump(args.output/'FULL-NATIVE-RAW-AFTER.json',rawafter)
+ # Faithful finite adoption of one already approved positive typed original; no renderer/network/policy import.
+ rendered=[]
+ if plan['required_typed_render_fulltuple_count']:
+  with sqlite3.connect(school_bank)as target:J.ensure(target)
+ for item in load(pin(plan['typed_render_positive_originals'])):
+  pin(item['source_bank_pin']);md=item['complete_source_native_metadata'];assert md['status']=='ok'and md['raw_http']==200
+  raw=pin(item['raw_http_original']).read_bytes();dom=pin(item['rendered_DOM_original']).read_bytes();assert hashlib.sha256(raw).hexdigest()==md['raw_sha256']and hashlib.sha256(dom).hexdigest()==md['dom_sha256']==item['sha256']
+  with sqlite3.connect(Path(item['source_bank']).resolve().as_uri()+'?mode=ro',uri=True)as source:
+   source.row_factory=sqlite3.Row;rows=source.execute('select * from js_render where url=? and fetched_at=?',(md['url'],md['fetched_at'])).fetchall();assert len(rows)==1;row=rows[0];assert {k:row[k]for k in row.keys()if not isinstance(row[k],bytes)}==md
+   for key,expected in item['full_tuple_blobs'].items():assert hashlib.sha256(row[key]).hexdigest()==expected['sha256']and len(row[key])==expected['nbytes']
+   assert zlib.decompress(row['raw_zlib'])==raw and zlib.decompress(row['dom_zlib'])==dom
+   cols=list(row.keys());assert all(k.replace('_','').isalnum()for k in cols)
+   with sqlite3.connect(school_bank)as target:
+    assert not target.execute('select 1 from js_render where url=? and fetched_at=?',(md['url'],md['fetched_at'])).fetchall(),'Existing typed row cannot be overwritten'
+    target.execute('insert into js_render ('+','.join(cols)+') values ('+','.join('?'for _ in cols)+')',[row[k]for k in cols])
+  rendered.append(dict(pi=item['pi'],source_tuple=md,sha256=item['sha256']))
+ school_rawafter=dbstate(school_bank);
+ if not plan['required_typed_render_fulltuple_count']:assert state(school_bank)==school_raw_before_state,'School raw must remain entirely unchanged'
+ prefix_exact(school_rawbefore,school_rawafter);assert len(school_rawafter['tables'].get('js_render',[]))==len(school_rawbefore['tables'].get('js_render',[]))+plan['required_typed_render_fulltuple_count'];dump(args.output/'FULL-NATIVE-SCHOOL-RAW-AFTER.json',school_rawafter)
+
+ # All current original body authorities are required, not merely selected website primaries.
+ def transport_hashes(paths):
+  out=set()
+  for path in paths:
+   with sqlite3.connect(Path(path).resolve().as_uri()+'?mode=ro',uri=True)as db:
+    db.row_factory=sqlite3.Row
+    for table, in db.execute("select name from sqlite_master where type='table'and name not like 'sqlite_%'"):
+     assert table.replace('_','').isalnum();cols={r[1]for r in db.execute('pragma table_info("'+table+'")')};sha_cols=[c for c in ['sha256','raw_sha256','dom_sha256','raw_http_sha256']if c in cols]
+     if not sha_cols:continue
+     for row in db.execute('select * from "'+table+'"'):
+      for col in sha_cols:
+       sha=row[col]
+       if not sha:continue
+       bodycols=['dom_zlib']if col=='dom_sha256'else['raw_zlib','content','body_zlib','html_zlib']
+       for name in bodycols:
+        if name not in row.keys()or not isinstance(row[name],bytes):continue
+        try:raw=zlib.decompress(row[name])
+        except zlib.error:raw=row[name]
+        if hashlib.sha256(raw).hexdigest()==sha:out.add(sha);break
+  return out
+ actual_bodies=transport_hashes([bank,school_bank,P.data('listings-captures.sqlite',S)]);required_bodies=set(load(pin(plan['all_active_transport_authorities'])));assert required_bodies<=actual_bodies,('Missing active source/home/member original authorities',sorted(required_bodies-actual_bodies))
+ for item in load(pin(plan['existing_canonical_typed_policy_text'])):
+  assert item['table']=='robots'and item['typed_class']=='EXISTING_CANONICAL_POLICY_TEXT_NOT_ORIGINAL_HTTP_RESPONSE'and item['original_old_HTTP_SHA_unrecovered_and_not_certified']is True and item['canonical_policy_import_or_mutation']is False
+  with sqlite3.connect(school_bank.resolve().as_uri()+'?mode=ro',uri=True)as db:
+   db.row_factory=sqlite3.Row;row=dict(db.execute('select * from robots where host=?',(item['key']['host'],)).fetchone());assert row==item['complete_native_row']and hashlib.sha256(row['body'].encode()).hexdigest()==item['body_text_sha256']
+ dump(args.output/'ALL-ACTIVE-ORIGINAL-AND-TYPED-POLICY-AUTHORITY-COVERAGE.json',dict(active_transport_authorities=len(required_bodies),missing=[],existing_policy_fullrow_text_exact=True,old_original_HTTP_policy_SHA_not_reconstructed_or_certified=True))
+
+ # Exact native home projection from Git-installed approved source; no shared projection.
+ for iteration in [1,2]:
+  if args.mode=='rehearsal':private(home_target);private(home_source_target)
+  H.main(S,write_shared=False);assert h(home_target)==plan['approved_full_home194']['sha256']and load(home_target)==home_after_objects,('Unexpected native home afterobjects',iteration)
+  assert state(home_source_target)==home_source_native_before,'Home source mutated by native replay'
+ SA.save(S,'homes',home_signed);assert h(SA.json_path(S,'homes'))==plan['signed_native_homes_audit']['sha256']and SA.load(S,'homes')==home_signed
+ SA.save(S,'websites',signed);assert h(SA.json_path(S,'websites'))==plan['signed_native_audit']['sha256']and SA.load(S,'websites')==signed
+ for _ in range(2):
+  sys.argv=['lab_websites.py','build',S,'--require-complete','--require-official-provenance'];assert L.main()==0
+  for name,spec in plan['source2'].items():assert h(P.data(name,S))==spec['approved']['sha256'],('Source drift',name)
+ findings={cls:SA.findings(S,cls)for cls in ['homes','websites']};assert all(not v[0]for v in findings.values()),findings
+ gates={str(i):G.evaluate(S,str(i))for i in range(4)};assert all(v['gate']=='pass'and v['open']==0 for v in gates.values()),gates
+ if args.mode=='rehearsal':private(P.checks_db(S));private(P.school_part(S,'reports'));private(PS.path(S));private(P.FT_CHECKS)
+ assert G.main([S,'3','--record'])==0;states=PS.recorded(S);assert len(states['pis'])==190 and states['counts']['3']['open']==0 and states['school_items']['3']==[]and all(v['3']['state']!='open'for v in states['pis'].values());dump(args.output/'FULL-NATIVE-PI-STATES.json',states)
+ assert dbstate(bank)==rawafter and dbstate(school_bank)==school_rawafter
+ for q,r in native_science.items():assert state(q)==r,q
+ result=dict(status='EDINBURGH_PRIVATE_REHEARSAL_PASS'if args.mode=='rehearsal'else'EDINBURGH_CANONICAL_STAGE3_ACTIVATION_PASS',script_sha256=script_sha,plan_sha256=plan_sha,root=str(root),at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),gates=gates,native_audit_findings=findings,native_stage3_counts=states['counts']['3'],native_stage3_school_items=states['school_items']['3'],required_positive_originals_appended=added,required_positive_typed_originals_appended=rendered,protected_science_home_bytes_mtimes_exact=True,protected_input_count=len(native_science),entire_shared_home_ledger_bytes_mtime_exact=True,all_old_raw_fulltuples_policy_tables_exact=True,old_audit_history_verbatim_archived=True,exact_reviewed_home_source_sha256=h(home_source_target),exact_reviewed_home194_sha256=h(home_target),exact_reviewed_home208_to194_object_conservation=delta,retained_scientific190_unchanged=True,all_active_transport_body_authorities_present=True,existing_typed_policy_text_and_unrecovered_old_HTTP_distinction_preserved=True,both_independent_native_audit_documents_exact=True,reviewed_runtime_module_sha256=plan['reviewed_runtime_module_sha256'],network_requests=0,audit_draw_or_signature=False,canonical_writes=args.mode=='canonical')
+except BaseException:failure=traceback.format_exc()
+finally:
+ sqlite3.connect=original_connect;violations=[]
+ def check(label,ok):
+  if not ok:violations.append(label)
+ for p,r in canon_reports.items():check('canonical reports '+p,directory(p,exceptions)==r)
+ check('canonical checks',directory(plan['canonical_checks_root'])==canon_checks);check('legacy canonical checks',{p:state(p)for p in legacy_checks}==legacy_checks);check('entire shared home ledger',state(plan['canonical_shared_home_ledger']['path'])==shared_before);check('canonical _shared store',shallow(shared_store)==shared_store_before)
+ if 'private_shared_store'in locals():check('private _shared store',shallow(private_shared_store)==private_shared_before)
+ for p,r in canon_all_before.items():check('canonical input '+p,state(p)==r)
+ for p,r in frozen_guards.items():check('frozen authority '+p,state(p)==r)
+ for p,r in native_science.items():check('native science '+p,state(p)==r)
+ if 'home_source_native_before'in locals():check('approved home source',state(home_source_target)==home_source_native_before)
+ if school_rawbefore is not None and school_bank is not None:
+  if not plan['required_typed_render_fulltuple_count']:check('Entire school raw bytes/mtime',state(school_bank)==school_raw_before_state)
+  try:prefix_exact(school_rawbefore,dbstate(school_bank))
+  except BaseException:violations.append('old school raw prefix/policy '+traceback.format_exc())
+ if rawbefore is not None and bank is not None:
+  try:prefix_exact(rawbefore,dbstate(bank))
+  except BaseException:violations.append('old raw prefix/policy '+traceback.format_exc())
+ dump(args.output/'ALWAYS-FINAL-CANONICAL-PRESERVATION-CHECK.json',dict(status='PASS'if not violations else'FAIL',violations=violations,original_exception=failure))
+ if violations:raise AssertionError(violations)
+ if failure:raise RuntimeError(failure)
+assert result is not None;dump(args.output/'RECEIPT.json',result);print(result['status'],h(args.output/'RECEIPT.json'),flush=True)

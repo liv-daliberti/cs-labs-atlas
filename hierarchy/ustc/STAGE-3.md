@@ -2,7 +2,7 @@
 
 Actual guarded canonical job 32973187 passes native gates 0–3 with no open Stage 3 items: 198 source-cohort people, 198 accepted homes and 198 completed PI states. Independent native default home50 and website50 audits both pass 50/50. Their reviewer did not author the repairs. The scientific package of 198 PIs and all 291 protected native routes remain unchanged.
 
-The exact V3 script and plan were independently reviewed and rehearsed before the source was installed by the normal full test landing at 3dbcfbb174e4665cab51ec9486f934bfd0a6ea99 (10,072 passed, 25 skipped). The actual earlier dev54 verification is archived. Current signed USTC audits and this completion report require their own following dev publication; canonical completion does not by itself certify that later publication.
+The exact V3 script and plan were independently reviewed and rehearsed before the source was installed by the normal full test landing at 3dbcfbb174e4665cab51ec9486f934bfd0a6ea99 (10,072 passed, 25 skipped). The actual earlier dev54 verification is archived.
 
 The native source register reproduces 103 websites and 95 bounded documented outcomes in two strict builds. Two normal home builds reproduce the exact independently approved 198 full home objects, with eleven source-qualified role/date repairs and 187 other objects unchanged. Reporting units and scientific identities, periods, papers and student records are unchanged.
 
