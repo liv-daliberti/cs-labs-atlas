@@ -1,0 +1,64 @@
+{
+ "school": "asu",
+ "rows": [
+  {
+   "name_a": "Hani Ben Amor",
+   "name_b": "Heni Ben Amor",
+   "evidence": {
+    "url": "https://search.asu.edu/profile/2736878",
+    "raw_path": "schools/asu/raw/alias-sources/benamor-profile.html",
+    "sha256": "bb42c69c625b6bc0aa2951b93e7e5f7f096c7d89a0a74a73dd0f98c62e4e3817",
+    "quote": "Heni Ben Amor, an assistant professor, was previously a research scientist at Georgia Tech",
+    "additional_quote": "Hani Ben Amor Associate Professor",
+    "fetched_at": "2026-12-16",
+    "note": "ASU Search profile 2736878 is headed 'Hani Ben Amor, Associate Professor, SCAI' and its biography begins 'Heni Ben Amor, an assistant professor'. Same profile, one person. The 2018-2019 and 2024-2025 directory rows spell him Hani; the 2016-2019 faculty rows and DBLP pid/18/3990 (OpenAlex A5024068845) spell him Heni. Reviewed by claude-asu-papers-1216 2026-12-16."
+   }
+  },
+  {
+   "name_a": "'YZ' Yezhou Yang",
+   "name_b": "Yezhou Yang",
+   "evidence": {
+    "url": "https://search.asu.edu/profile/3020558",
+    "raw_path": "schools/asu/raw/alias-sources/yang-profile.html",
+    "sha256": "2fc7e9ea53fad3cf75b670c8dd5c0d50f6d25a028f72bf1afb85a0f90358ffb6",
+    "quote": "Dr. 'YZ' Yezhou Yang, is a tenured Associate professor in computer science and engineering in the School of Computing and Augmented Intelligence",
+    "additional_quote": "'YZ' Yezhou Yang Associate Professor",
+    "fetched_at": "2026-12-16",
+    "note": "ASU Search profile 3020558 (headed 'YZ' Yezhou Yang) is the profile both census rows resolve to: the 2017-2024 'Yang, Yezhou' Assistant Professor rows (CIDSE/SCAI, DBLP pid/78/7455) and the 2024-2026 \"Yang, 'YZ' Yezhou\" Associate Professor rows in the same school. PhD 2016 (UMD) fits an assistant professor from 2017. Reviewed by claude-asu-papers-1216 2026-12-16."
+   }
+  }
+ ],
+ "native_pi_merges": [
+  {
+   "canonical": "Duong Nguyen",
+   "aliases": [
+    "Duong Tung Nguyen"
+   ],
+   "person_ids": [
+    "asu_fac_duong-nguyen",
+    "asu_fac_duong-tung-nguyen"
+   ],
+   "reviewed_by": "claude-asu-papers-1216",
+   "reviewed_on": "2026-12-17",
+   "gate_counts_once": true,
+   "why": "One ASU ECEE assistant professor. The census faculty row 'Duong Nguyen' (ECEE directory 2023-2026) and the census addition 'Duong Tung Nguyen' (catalog unit lists 2023-2025) both rest on the same 2025-26 catalog line 'Nguyen, Duong Assistant Professor Sch of Elect, Computer & Energy Engr' (same document, sha256 fe517dd8...). His ASU Search profile 3714024 names him Duong Nguyen and links duongtungnguyen.github.io; both rows resolve to OpenAlex A5037078336 (raw names 'Duong Tung Nguyen', 'Duong Nguyen', ORCID 0000-0002-6072-0558). Found by the stage-5 identity review; moved from a name alias (census_build aliases faculty rows only) to a native PI merge.",
+   "evidence": [
+    {
+     "url": "https://search.asu.edu/profile/3714024",
+     "sha256": "1106aaab8ff4a50b84c99f81801892e6f43e6dd75ee02c736a38b1cb63d9a298",
+     "quote": "Duong Nguyen is an Assistant Professor in the School of Electrical, Computer, and Energy Engineering at Arizona State University"
+    },
+    {
+     "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2026-05/2025-26_Instructional%20faculty%20list.pdf",
+     "sha256": "fe517dd8d1b15d479d4b15550ea3025f937fceda17563576eeed541106443a6c",
+     "quote": "Nguyen, Duong Assistant Professor Sch of Elect, Computer & Energy Engr"
+    },
+    {
+     "url": "https://web.archive.org/web/20240417210025id_/https://ecee.engineering.asu.edu/directory/",
+     "sha256": "006e1914c6819087b7f6c49e64dc987950e006a1e54fc6efd5a87e636cddc336",
+     "quote": "Duong Nguyen [...] Assistant Professor"
+    }
+   ]
+  }
+ ]
+}

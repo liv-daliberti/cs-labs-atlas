@@ -2,20 +2,28 @@
  "school": "asu",
  "decisions": {
   "Ying-Chen (Daphne) Chen": {
-   "openalex": [],
-   "why": "2026-12-16 hold (claude-asu-papers-1216): auto proposal A-id's raw names are 'Ying-Chih Chen' with science-education venues (J. Research in Science Teaching, Science & Education); not the ECEE PI. Hand review pending."
+   "openalex": [
+    "https://openalex.org/A5004987247"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5004987247: 8 school works 2023-2026, raw names 'Ying-Chen Chen', 'Daphne Chen', 'Ying-Chen Daphne Chen' (nickname form of the listing 'Ying-Chen (Daphne) Chen'), ORCID 0000-0002-9313-968X, venues ECS J. Solid State Sci. & Technol., Advanced Electronic Materials, IEEE Trans. Electron Devices (memristor/memory, fits ECEE; listing year 2026). The held auto id was Ying-Chih Chen (science education, 52 works, ASEE/J. Research in Science Teaching): a different person, rejected. A5128519254 ('Daphne Chen', 3 works 2026, RRAM/inkjet venues) fits the field but carries no first name or ORCID tie, left out."
   },
   "John Femiani": {
-   "openalex": [],
-   "why": "2026-12-16 hold (claude-asu-papers-1216): auto proposal has 2 works (Higher Education Research & Development; Embry-Riddle Scholarly Commons), venues do not fit a computer-vision PI. Hand review pending."
+   "openalex": [
+    "https://openalex.org/A5111835825"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5111835825: 2 school works in 2017 (Higher Education Research & Development; Embry-Riddle Scholarly Commons), raw name 'John Femiani', ORCID 0000-0002-0924-6686. The same ORCID is on John Femiani's DBLP person record pid/79/2994 (record 'MatCLIP', conf/siggraph/Birsak00W25: ['John Femiani 0001', '0000-0002-0924-6686']), the computer-vision/graphics researcher listed by SCAI in 2016. The ORCID ties the id to him although the two works are education-side; the id is kept for the ORCID, not the venues."
   },
   "Yixuan He": {
-   "openalex": [],
-   "why": "2026-12-16 hold (claude-asu-papers-1216): auto proposal has 3 works (SC, Science) that do not fit a graph-ML PI. Hand review pending."
+   "openalex": [
+    "https://openalex.org/A5050759191"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5050759191: 3 school works 2025-2026, raw names 'Yixuan He' / 'He, Yixuan', ORCID 0000-0002-5990-0658 which is the ORCID the DBLP record pid/226/6494-1 carries for this PI in pis.json. Works: 'PGT-I: Scaling Spatiotemporal GNNs with Memory-Efficient Distributed Training' (SC 2025, venue label mangled to '2012 International Conference for High Performance Computing...'), and two chimpanzee network-analysis works (Science 2026; dataset 'Learned Network Analysis'), a graph-learning application. Fits a graph-ML PI listed 2026."
   },
   "Hyunglae Lee": {
-   "openalex": [],
-   "why": "2026-12-16 hold (claude-asu-papers-1216): auto proposal's raw names include 'Kevin Abishek' (merged OpenAlex cluster). Hand review pending."
+   "openalex": [
+    "https://openalex.org/A5049280323"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5049280323: 86 school works 2016-2026, raw names 'Hyunglae Lee' x84, 'H. Lee' x1, 'Kevin Abishek' x1, ORCID 0000-0003-3853-510X, venues IEEE ICRA, RA-L, IEEE Trans. Neural Systems & Rehab., Human Movement Science, IEEE TBME (rehabilitation robotics, the PI's field; listed 2017-). The stray is one work whose author string was misparsed ('Kevin Abishek'); the id is 98% him, kept. DBLP pid/77/5974 is already his anchor."
   },
   "A. Stewart Fotheringham": {
    "openalex": [
@@ -1941,6 +1949,229 @@
    ],
    "auto": true,
    "why": "LOW-VOLUME PASS (1-2 school works): unique name match under family name and first given name among the school's OpenAlex authors: 2 school works 2026-2026, raw names ['Robert Atkinson'], ORCID ['0009-0004-9304-9387'], venues ['Elsevier eBooks', 'AI & Society']; 0 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)"
+  },
+  "Angelia Nedich": {
+   "openalex": [
+    "https://openalex.org/A5110629459"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5110629459: 113 school works 2016-2026, raw names 'Angelia Nedic', 'Angelia Nedić', 'Nedić, Angelia', ORCID 0000-0001-9365-6321 = the ORCID already on the PI (pis.json), venues IEEE Trans. Automatic Control, CDC, ACC (optimization/control)."
+  },
+  "Cihan Tepedelenlioglu": {
+   "openalex": [
+    "https://openalex.org/A5080800965",
+    "https://openalex.org/A5048742361"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5080800965: 84 works 2016-2026, ORCID 0000-0002-9180-1158 = the PI's ORCID, raw names 'Cihan Tepedelenlioglu'/'Cihan Tepedelenlioğlu'; A5048742361: 21 works 2017-2026, same unique full name, no ORCID, same venues (Synthesis lectures on communications / signal processing, Asilomar, IEEE ICASSP-class); an OpenAlex split of one person (the surname is unique)."
+  },
+  "Dimitri Bertsekas": {
+   "openalex": [
+    "https://openalex.org/A5039911471"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5039911471: 27 school works 2020-2026, raw names 'Dimitri P. Bertsekas', 'Bertsekas, Dimitri', ORCID 0000-0001-6909-7208 = the PI's ORCID; venues control/optimization/RL (Results in Control and Optimization, IEEE/CAA J. Automatica Sinica). Listed at ASU from 2019."
+  },
+  "Hal A. Kierstead": {
+   "openalex": [
+    "https://openalex.org/A5111882184"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5111882184: 24 school works 2016-2026, raw names 'H.A. Kierstead', ORCID 0000-0002-3685-3262 = the PI's ORCID; Discrete Mathematics, J. Graph Theory, JCTB, European J. Combinatorics."
+  },
+  "Mojdeh Khorsand": {
+   "openalex": [
+    "https://openalex.org/A5058186759",
+    "https://openalex.org/A5113482610"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5113482610: 40 works 2018-2026 ('Mojdeh Khorsand'); A5058186759: 9 works 2016-2026 ('Mojdeh Abdi-Khorsand', earlier name form). Both carry ORCID 0000-0002-4631-7148 and the same power-systems venues (IEEE Trans. Power Systems, NAPS). One person split in two."
+  },
+  "Ransalu Senanayake": {
+   "openalex": [
+    "https://openalex.org/A5043482412"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5043482412: 18 school works 2024-2026, raw names 'Ransalu Senanayake'/'Senanayake, Ransalu' (unique full name), venues AAAI, IROS, ICRA, AAAI Symposium Series (robot learning/ML; matches DBLP pid/131/7006 field); listed 2024-2026. No ORCID on the id."
+  },
+  "Sharon Hsiao": {
+   "openalex": [
+    "https://openalex.org/A5057147679"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5057147679: 47 school works 2016-2021, raw names 'I-Han Hsiao', 'Sharon Hsiao' (the PI is listed as both Sharon and Ihan Hsiao), ORCID 0000-0002-1888-3951 = the PI's ORCID; educational data mining / FIE / LNCS venues."
+  },
+  "Yingzhen Yang": {
+   "openalex": [
+    "https://openalex.org/A5013579313",
+    "https://openalex.org/A5121814140"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5013579313: 7 works 2021-2025, raw 'Yingzhen Yang'/'Yang, Yingzhen', ORCID 0000-0003-0502-6122, venues IEEE ISIT, Int. J. Computer Vision, WACV; A5121814140: 4 works 2025-2026, same exact name, LNCS (no ORCID), OpenAlex split. Rejected A5010072063 (Yue Yang, physics/heat transfer) and A5101589944 (Yu Yang, polymers/environment): namesakes by 'Y. Yang'."
+  },
+  "Yezhou Yang": {
+   "openalex": [
+    "https://openalex.org/A5002278578",
+    "https://openalex.org/A5102031937",
+    "https://openalex.org/A5129640030"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5002278578: 116 works 2016-2026, raw 'Yezhou Yang', ORCID 0000-0003-0126-8976, venues LNCS, ICRA, CVPR, ECCV-class vision/robotics; A5102031937: 34 works 2021-2026 and A5129640030: 4 works 2025-2026, same unique raw name, CVPR/WACV/Synthesis lectures on computer vision and an IEEE intelligent-robots venue (OpenAlex splits). Rejected A5010072063 (Yue Yang) and A5101589944 (Yu Yang): 'Y. Yang' namesakes in other fields. The census holds him again as 'YZ' Yezhou Yang (same ASU profile 3020558; see census-name-aliases.json)."
+  },
+  "'YZ' Yezhou Yang": {
+   "openalex": [
+    "https://openalex.org/A5002278578",
+    "https://openalex.org/A5102031937",
+    "https://openalex.org/A5129640030"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: Same person as 'Yezhou Yang' (ASU profile https://search.asu.edu/profile/3020558 headed \"'YZ' Yezhou Yang\", both census rows point at it; alias row written). The ids are the ones reviewed under Yezhou Yang: A5002278578 (116 works, ORCID 0000-0003-0126-8976), A5102031937, A5129640030. The proposed candidates for this row (Yue Yang A5010072063, Yu Yang A5101589944) are namesakes in physics/polymers and rejected."
+  },
+  "Yu Zhang": {
+   "openalex": [
+    "https://openalex.org/A5100433372",
+    "https://openalex.org/A5100433666",
+    "https://openalex.org/A5100619178",
+    "https://openalex.org/A5025170717",
+    "https://openalex.org/A5100433703",
+    "https://openalex.org/A5102822458",
+    "https://openalex.org/A5038349704",
+    "https://openalex.org/A5100433723"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: Yu (Tony) Zhang, SCAI (ASU profile 2206334: distributed robot systems, human-robot interaction, multi-agent/automated planning; UT Knoxville PhD; ASU postdoc then faculty). 496 DBLP candidates and no ORCID/homepage tie, so each id was accepted on affiliation + title only: all 'Yu Zhang' single/low-volume ids whose school works carry an ASU CIDSE/SCAI/CSE affiliation string and a robot planning / HRI title: A5100433372 (DisCoF cooperative pathfinding, ICRA 2017 apprenticeship learning, 2016-17), A5100433666 (ICRA 2017 body-part learning), A5100619178 (ICRA 2018 inverse semantics), A5025170717 (RO-MAN 2018 explicability; IROS 2025 ACoL, ASU SCAI), A5100433703 (AAAI 2016 human-robot societies; multitasking robots 2020), A5102822458 (RA-L 2021 domain concretization), A5038349704 (IROS 2021 explicable plans), A5100433723 (ICRA 2026 multitasking robots). Rejected: A5100433656, A5100433450, A5100433628 (SPAWC/Asilomar mmWave beamforming: the ECEE Yu Zhang in Alkhateeb's group), A5100410618 (Physica E 2DEG physics, SCAI string but off-field), A5100613817, A5100433630 (Chongqing radiology), A5100433400 (ASU College of Health Solutions, dementia). Some ASU robot-planning works by other 'Yu Zhang' ids may still be missing."
+  },
+  "Hao Yan": {
+   "openalex": [
+    "https://openalex.org/A5101498131",
+    "https://openalex.org/A5102205252",
+    "https://openalex.org/A5121012361"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: Hao Yan, SCAI associate professor (ASU profile 3151121 and hyan46.github.io: PhD Georgia Tech ISE 2017; ML for engineered systems, anomaly detection, reinforcement learning, energy). Accepted single-work ids with an ASU CIDSE/SCAI affiliation string and ISE-ML titles: A5101498131 (Power generation forecasting ... Dynamic Bayesian networks, Renewable & Sustainable Energy Reviews 2024, 'School of Computing, Informatics, and Decision Systems Engineering'), A5102205252 (Bayesian Entropy Neural Networks for physics-aware prediction, Reliability Eng. & System Safety 2025, 'School for Computing and AU'), A5121012361 (POMDP for operating condition optimization, J. Quality Technology 2025). Rejected A5102006326 (Acta Cryst. A 2017) and A5100720007 (Cancer Research 2026, siRNA nanostructures): those are the ASU Biodesign DNA-nanotechnology Hao Yan. No ORCID tie, so the three are affiliation + topic matches."
+  },
+  "Shan Lin": {
+   "openalex": [
+    "https://openalex.org/A5021275799",
+    "https://openalex.org/A5017265376",
+    "https://openalex.org/A5101725654"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: Shan Lin, ECEE assistant professor, surgical robotics (ASU profile 5211818, marginlab.github.io). A5021275799: npj Robotics 2024 'cable-driven surgical robots' (ASU Tempe); A5017265376: ICRA 2025 CtRNet-X camera-to-robot pose (ASU ECEE string); A5101725654: WACV 2026 SurgXBench (ASU). Rejected A5021443603 (Applied Physics Letters 2022, namesake). Single-work ids, accepted on affiliation + topic; no ORCID tie."
+  },
+  "Vivek Gupta": {
+   "openalex": [
+    "https://openalex.org/A5076826113"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5076826113: 3 school works 2025 under 'Vivek Gupta' with ASU affiliation: AAAI 2025 'Advancements in AI for Reasoning with Complex Data', NAACL 2025 multilingual tables (NLP, the PI's field; listed 2024-2026; DBLP pid/71/5332-1 is his). ORCID 0000-0003-4404-3187. Rejected A5030309063: a mixed cluster (autophagy guidelines, Deakin cataract meta-analysis; its one ASU NAACL 2025 'TransientTables' work is his but the id is mostly other Vivek Guptas)."
+  },
+  "Ozgur Ozmen": {
+   "openalex": [
+    "https://openalex.org/A5006395041"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5006395041: 11 school works 2024-2026, raw names 'Muslum Ozgur Ozmen', ORCID 0000-0002-5696-8964; his homepage (ozgurozmen.github.io) is headed 'Muslum Ozgur Ozmen, Assistant Professor @ ASU', Purdue PhD (IoT security); venues PETS, ACM SIGPLAN/SIGBED, AAAI, IEEE Access. The DBLP record pid/119/5731 ('Özgür Özmen', no affiliation) is a held name-only candidate."
+  },
+  "Seyedmohammadreza Faghih Imani": {
+   "openalex": [
+    "https://openalex.org/A5058567223"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5058567223: 56 works, raw names 'Mohammadreza F. Imani'/'Imani, Mohammadreza F.', affiliations Duke (postdoc/research scientist 2014-2020) then ASU (Optica 2020 'ASU - Arizona State University [Tempe]'), metamaterial/antenna venues (IEEE Trans. Antennas & Propagation, Optica). Matches his ASU profile 3702804: joined ASU 2020, Michigan PhD 2013, Duke Center for Metamaterials postdoc, applied electromagnetics. Listed 2023-2026 (the id's ASU works from 2020 outside the listing years are filtered by the builder)."
+  },
+  "Bruno Sinopoli": {
+   "openalex": [
+    "https://openalex.org/A5006051783"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5006051783: raw names 'Bruno Sinopoli'/'Sinopoli, Bruno', 2 school works: 2026 'Conformal Constraint Tightening for Chance-Constrained ...' (School of Electrical, Computer and Energy Engineering, Arizona State University) and 2023 'Control for Societal-scale Challenges: Road Map 2030' (Washington University in St. Louis, his 2019-2025 post). ASU profile 5662483: director of ECEE from 2026, previously CMU and WashU. Unique full name; control-systems field. DBLP pid/53/2290 is name-only held (241 pubs) and should be accepted by the coordinator on this profile."
+  },
+  "Anshuman Razdan": {
+   "openalex": [
+    "https://openalex.org/A5103484094"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5103484094: raw name 'Anshuman Razdan', 3 school works 2018-2020: 'Geometric Modeling' (Encyclopedia of Archaeological Sciences), 'ATIC: A Program To Energize University Industry Collaboration' (ASEE 2020, Arizona State University). Unique full name; geometric modeling / PRISM lab is his field; listed 2016-2023 (emeritus). Rejected A5011472994 ('A. Razdan', lead-acid and Li-ion battery tests, a different Razdan)."
+  },
+  "Arbi Ghazarian": {
+   "openalex": [
+    "https://openalex.org/A5077442132"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5077442132: raw names 'Arbi Ghazarian'/'Ghazarian, Arbi', 2 school works in 2016 ('A Conceptual Requirements Model for the Domain of Electronic Health Records', Ira A. Fulton Schools of Engineering, School of Computing); listed 2016 only (Assistant Professor, CIDSE). Unique full name. Rejected A5056975315 (Taleen Der-Ghazarian, neuroscience)."
+  },
+  "Dan Shunk": {
+   "openalex": [
+    "https://openalex.org/A5111581955"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5111581955: raw name 'Dan L. Shunk', 2 school works 2017 and 2019 (Int. J. Production Research systematic continuous improvement; Decision Support Systems), affiliation School of Computing, Informatics, and Decision Systems Engineering; unique surname, industrial engineering. Listed 2016-2023 (Professor Emeritus from 2023)."
+  },
+  "Gerald Farin": {
+   "openalex": [
+    "https://openalex.org/A5030194777"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5030194777: raw name 'Gerald Farin', 2 school works: 2016 'Curvature combs and curvature plots' (Computer-Aided Design; Computer Science, Arizona State University) and the 2021 book 'Practical Linear Algebra'. Unique full name (CAGD pioneer); listed 2016-2018. DBLP pid/14/2709 is already on the PI."
+  },
+  "Partha Dasgupta": {
+   "openalex": [
+    "https://openalex.org/A5103464541"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5103464541: raw name 'Partha Dasgupta', 1 school work, Communications of the ACM 2017 'Ask not what your postdoc can do for you ...' (Arizona State University), the CS professor's viewpoint column; DBLP pid/d/ParthaDasgupta is already on the PI. Rejected A5056511273 (2016 temperature-control and IMECE predictive-algorithm works from ASU Tempe: mechanical/thermal, not his field) and A5109204185 (Cambridge economist Partha Dasgupta)."
+  },
+  "Anne Gelb": {
+   "openalex": [
+    "https://openalex.org/A5052474931"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5052474931: raw names 'Anne Gelb'/'Gelb, Anne', 9 school works 2016-, SIAM J. Numerical Analysis (ASU School of Mathematical and Statistical Sciences string) and Dartmouth works (J. Computational Physics, J. Scientific Computing). DBLP pid/g/AnneGelb lists Dartmouth and ASU affiliations and ORCID 0000-0002-9219-4572. Unique full name; she has no listing years in pis.json, so the builder's window decides what counts."
+  },
+  "Duong Nguyen": {
+   "openalex": [
+    "https://openalex.org/A5037078336"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5037078336: 31 works 2021-2026, raw names 'Duong Tung Nguyen' x24, 'Nguyen, Duong Tung', 'Duong Nguyen', ORCID 0000-0002-6072-0558, venues IEEE Control Systems Letters, IoT Journal, TCNS, CDC. His ASU profile 3714024 (UBC PhD 2020, operations research / cloud-edge / smart grids) links duongtungnguyen.github.io. Rejected A5031674002 ('Duong Thuy Anh Nguyen', a different given name) and A5056877366 (chemistry namesake 'Duong T. Nguyen'). Same person as 'Duong Tung Nguyen' (alias row)."
+  },
+  "Duong Tung Nguyen": {
+   "openalex": [
+    "https://openalex.org/A5037078336"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: Same id as 'Duong Nguyen' (A5037078336, raw name 'Duong Tung Nguyen' x24, ORCID 0000-0002-6072-0558); DBLP pid/139/4376. Rejected A5031674002 and A5056877366 as above."
+  },
+  "Jesus Villalobos": {
+   "openalex": [
+    "https://openalex.org/A5033726419",
+    "https://openalex.org/A5100857358"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5033726419: 31 school works 2016-2026, raw names include 'Jesus Villalobos', 'Jesus Rene Villalobos', 'Villalobos, jesus rene', 'J. Rene Villalobos', 'Rene Villalobos', ORCID 0000-0003-2530-9760 (also on DBLP pid/61/2805 'Jesus René Villalobos'); industrial engineering (Journal of Cleaner Production, Computers & Industrial Engineering, EJOR). The 2018-2019 listing 'Villalobos, Jesus Associate Professor' (CIDSE) is the same person as 'Rene Villalobos' (J. Rene Villalobos), who already holds this id. A5100857358: 1 work 2026 under 'Rene Villalobos', School of Computing and Augmented Intelligence, ASU (additive-manufacturing equivalency, same field)."
+  },
+  "Jnaneshwar Das": {
+   "openalex": [
+    "https://openalex.org/A5102922754",
+    "https://openalex.org/A5132577875"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5102922754: 13 works 2019-2026, raw 'Jnaneshwar Das', ORCID 0000-0002-6844-421X, venues IEEE ICRA/IROS, Plant Disease, BAMS (field robotics); A5132577875: 3 works 2026, 'Das, Jnaneshwar' (same exact name; no venue). These ids were already in the build without an entry here; restated."
+  },
+  "Jianming Liang": {
+   "openalex": [
+    "https://openalex.org/A5040454904"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5040454904: 59 works 2016-2026, raw 'Jianming Liang', ORCID 0000-0001-5486-1613, venues LNCS, Medical Image Analysis, IEEE TMI, CVPR (medical imaging). Rejected A5011531734 (16 works: ISPRS Int. J. Geo-Information, Remote Sensing, Atmosphere: a geoscience Jianming Liang, ORCID 0000-0002-4043-6816)."
+  },
+  "Matthew M. Peet": {
+   "openalex": [
+    "https://openalex.org/A5077552862",
+    "https://openalex.org/A5130129176"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5077552862: 82 works 2016-2026, ORCID 0000-0001-9360-6738 = the PI's ORCID; A5130129176: 23 works 2018-2026, raw 'Peet, Matthew M.' (same venues, IEEE TAC and CDC; OpenAlex split without ORCID). Already in the build without an entry here; restated."
+  },
+  "Pei-Yu Chen": {
+   "openalex": [
+    "https://openalex.org/A5100748537",
+    "https://openalex.org/A5128664118",
+    "https://openalex.org/A5134674537",
+    "https://openalex.org/A5136017295"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5100748537: 11 works 2017-2025 (Information Systems Research, Academy of Management), ORCID 0000-0002-1937-9159; A5136017295: 1 work 2026 with the same ORCID (added); A5128664118 and A5134674537: 3 works each, 2026, 'Pei-Yu Chen' (already in the build). Left out A5044180321 (2 works 2017-2020: Management Science fits but the second work is J. Vacuum Science & Technology A, so the id mixes two people)."
+  },
+  "Shaofeng Zou": {
+   "openalex": [
+    "https://openalex.org/A5012545205"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5012545205: 16 works 2024-2026, raw 'Shaofeng Zou'/'Zou, Shaofeng', ORCID 0000-0002-2821-6941; IEEE Trans. Information Theory, Signal Processing, Sequential Analysis. Already in the build without an entry here; restated."
+  },
+  "Jia Zou": {
+   "openalex": [
+    "https://openalex.org/A5013735333",
+    "https://openalex.org/A5121824791"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: A5013735333: 21 school works, raw 'Jia Zou'/'Zou, Jia', ORCID 0000-0001-9849-0711 (one of the two ORCIDs on the PI; DBLP pid/08/4537), venues PVLDB, SSDBM, SIGMOD Record, VLDB Journal; A5121824791: 9 works (all 2026), same ORCID, LNCS, SIGCSE, IEEE TKDE, PACMMOD (OpenAlex split). The proposal's only candidate A5100310048 (1 work 2023, IEEE Big Data, other ORCID 0000-0001-5617-7161) is a namesake and rejected."
+  },
+  "Hani Ben Amor": {
+   "openalex": [
+    "https://openalex.org/A5024068845"
+   ],
+   "why": "claude-asu-papers-1216 2026-12-16 hand review: same person as 'Heni Ben Amor' (ASU profile 2736878 headed 'Hani Ben Amor' with a biography starting 'Heni Ben Amor'; alias row written). A5024068845: 70 school works 2016-2026, raw names 'Heni Ben Amor', ORCID 0000-0002-9896-8217, venues IROS, ICRA, Autonomous Robots, HRI; DBLP pid/18/3990 is on the Heni row."
   }
  }
 }
