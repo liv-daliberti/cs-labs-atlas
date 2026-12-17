@@ -14,6 +14,28 @@ import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
 
 
+def searched_no_source_years(o):
+    """D-0191 (owner 2026-12-17): the gap years of one PI's override entry closed as SEARCHED_NO_SOURCE: the source ladder ran at least
+    twice (`searched_no_source.rounds` >= 2) and `gap_ladder` logs the searches of that year. Gate 4 counts them as closed; the build
+    never bridges a paper into them (R-PAP-28/37 skip them: fail closed per PI-year). A year without a ladder log does not count."""
+    s = (o or {}).get('searched_no_source')
+    if not isinstance(s, dict):
+        return set()
+    try:
+        if int(s.get('rounds') or 0) < 2:
+            return set()
+    except (TypeError, ValueError):
+        return set()
+    lad = (o or {}).get('gap_ladder') or {}
+    if isinstance(lad, list):   # [{year, ...}] logs
+        logged = {str(e.get('year')) for e in lad if isinstance(e, dict)}
+    elif isinstance(lad, dict):
+        logged = {str(k) for k, v in lad.items() if v}
+    else:
+        logged = set()
+    return {int(y) for y in s.get('years') or [] if str(y).isdigit() and str(y) in logged}
+
+
 def onboarding(key):
     try:
         return S.get(key).get('status') == 'onboarding'

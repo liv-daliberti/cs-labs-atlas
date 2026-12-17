@@ -528,6 +528,10 @@ atlas stage-gate <key> [n ...]                 # only the gates (0-10), from the
 - **Gate:** every PI has a period, or a listing for each year that has papers. Before stage 7 there are no papers yet,
   so check that every year of the PI's professor-rank span (first to last ladder or courtesy year) has a listing of
   any rank (`stage_gate.span_gaps`).
+- **Searched, no source (D-0191, owner 2026-12-17).** A gap year that at least 2 source-ladder rounds could not prove, with every
+  source kind tried logged in the PI's census-overrides `gap_ladder`, is recorded in `searched_no_source` (`years`, `rounds`,
+  `decision`). Gate 4 counts it closed (`stage_gate.period_basis` -> 'searched_no_source'); the PI's papers of that year are not
+  admitted (R-PAP-28/37 never bridge into it). A year searched only once stays UNRESOLVED.
 - **Learned from Michigan (2026-10-30):**
   - **Gap years.** `tools/periods_school.py gaps <key>` reads, for each year missing from the span, dated Wayback
     captures of that year: the PI's homepage, the unit listing that lists them, and the unit's per-person profile

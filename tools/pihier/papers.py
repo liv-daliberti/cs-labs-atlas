@@ -1876,13 +1876,19 @@ def continuity_bridges(ctx):
                 years[pi][int(y)] += 1
         elif a.get('institutions') and w.get('publication_year'):
             other[pi][int(w['publication_year'])] += 1  # R-PAP-29 guard: the PI's works of that year credited elsewhere
+    import census_overrides as CO
+    ov = CO.section(ctx.school, lambda nm, s=None: P.data(nm, s, root=ctx.here))
     for p in pis:
         moved = bool(p.get('listingsAfterMove')) or any(departure_period(q) for q in p['periods'])
-        new = bridge_periods(p['periods'], years[p['pi']], moved)
+        sns = CO.searched_no_source_years(ov.get(p['pi']) or {})   # D-0191: never bridge a paper into a SEARCHED_NO_SOURCE year
+        if sns:
+            n['searched_no_source_years'] += len(sns)
+        py = collections.Counter({y: c for y, c in years[p['pi']].items() if y not in sns})
+        new = bridge_periods(p['periods'], py, moved)
         if new:
             p['periods'] = p['periods'] + new
             n['continuity_bridge_periods'] += len(new)
-        lb = listing_bridge_periods(p, years[p['pi']], other[p['pi']], getattr(ctx, 'listing_covered', {}), moved) if listing_continuity_on(ctx.school) else []  # R-PAP-37
+        lb = listing_bridge_periods(p, py, other[p['pi']], getattr(ctx, 'listing_covered', {}), moved) if listing_continuity_on(ctx.school) else []  # R-PAP-37
         if lb:
             p['periods'] = p['periods'] + lb
             n['listing_bridge_periods'] += len(lb)
