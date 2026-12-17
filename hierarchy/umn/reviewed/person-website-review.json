@@ -449,6 +449,62 @@
    "reason": "His lab site csbio.cs.umn.edu (Myers lab, he is listed Principal Investigator on its People page). The UMN BioTechnology Institute directory page https://bti.umn.edu/directory/chad-myers links it as \"Lab Website\" http://csbio.cs.umn.edu/ (stored 2026-12-17); the page text itself names no university, its link targets are on cs.umn.edu and umn.edu mail addresses (raw HTML only), and it prints \"Chad Myers\", not \"Chad L. Myers\". The live host fails TLS so the Wayback copy of 2026-03-10 is used. Ownership/tie review needed."
   },
   {
+   "person": "Bernardo Cockburn",
+   "url": "https://cse.umn.edu/math/faculty",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Official math faculty directory read: it lists Bernardo Cockburn and links his homepage http://www.math.umn.edu/~bcockbur (www.math.umn.edu forwards to the math user-home host www-users.math.umn.edu). That host's robots.txt names ClaudeBot with Disallow, so the site is not read; no other own site on an allowed host was found.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T10:36:13+00:00",
+   "sources": [
+    {
+     "url": "https://cse.umn.edu/math/faculty",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Bernardo Cockburn"
+    },
+    {
+     "url": "https://www-users.math.umn.edu/robots.txt",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
+    }
+   ]
+  },
+  {
+   "person": "Gilad Lerman",
+   "url": "https://cse.umn.edu/math/faculty",
+   "decision": "absence",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Official math faculty directory read: it lists Gilad Lerman and links his homepage http://www.math.umn.edu/~lerman (www.math.umn.edu forwards to the math user-home host www-users.math.umn.edu). That host's robots.txt names ClaudeBot with Disallow, so the site is not read; no other own site on an allowed host was found.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T10:36:13+00:00",
+   "sources": [
+    {
+     "url": "https://cse.umn.edu/math/faculty",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Gilad Lerman"
+    },
+    {
+     "url": "https://www-users.math.umn.edu/robots.txt",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
+    }
+   ]
+  },
+  {
+   "person": "Jaideep Srivastava",
+   "url": "https://web.archive.org/web/20150908203730id_/http://sobaco.umn.edu/jsrivastava.html",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T10:36:13+00:00",
+   "sha256": "d8c3fe366253c096c8a81ec9e731d681a8a6baf337930cade80605f5a07809dd",
+   "name_quote": "Jaideep Srivastava Professor, Computer Science and Engineering",
+   "tie_quote": "COLLEGE OF SCIENCE AND ENGINEERING",
+   "reason": "His page on the SOBACO lab site (sobaco.umn.edu, a University of Minnesota lab he directs: \"Jaideep Srivastava directs a laboratory focusing on research in web mining...\"), linked from the official CS&E faculty listing https://www.cs.umn.edu/people/faculty; the live host forwards elsewhere, so the stored Wayback copy of 2015-09-08 is used."
+  },
+  {
    "person": "Abhishek Chandra",
    "decision": "absence",
    "reason_code": "host_blocked_by_robots",
