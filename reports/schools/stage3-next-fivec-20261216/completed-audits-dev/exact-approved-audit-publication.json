@@ -1,0 +1,75 @@
+{
+  "status": "EXACT_PREVIOUSLY_APPROVED_AND_CANONICALLY_PROMOTED_AUDITS_PREPARED_FOR_TESTED_GIT_LANDING",
+  "reason": "Read-only current50/dev inventory found exactly these three canonical audit documents had not yet been committed to dev. Copy immutable previously approved documents, not unrelated shared-checkout edits.",
+  "native_stage3_and_dev_inventory": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/root/stage3-dev-to60/CURRENT-STAGE3-AND-DEV-INVENTORY-32968502.json",
+    "sha256": "99fcafb366d69b38d169a747883a492353abc672280a3a908e7ec277499ca440"
+  },
+  "prior_tested_canonical_promotions": {
+    "harvard": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-harvard-uva-author2-20261216/harvard-v7-activation-framework/canonical-final-two-d21b62c6bb15/RECEIPT.json",
+      "sha256": "c5896be7b7511d4c0d394fdca31af588aa5bfb61f2aecff11589c0326b140e8b"
+    },
+    "uva": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-harvard-uva-author2-20261216/uva-canonical-promotion-approved-three-11de16d758f6/RECEIPT.json",
+      "sha256": "0d489818f41759f64328e197bb2ca4a8001de94a705a8a19ef7df9334061cd1d"
+    }
+  },
+  "exact_adopted_documents": [
+    {
+      "school": "harvard",
+      "name": "audit-homes.json",
+      "approved_immutable_native_source": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-harvard-uva-author2-20261216/harvard-promotion-preparation/VERBATIM-INDEPENDENT-NATIVE-SIGNED-HOMES50.json",
+        "sha256": "62efc92ea3184f600cfd7ecce581e1dc7bbfbedbbec8945d9d0886b60680a516",
+        "nbytes": 74945
+      },
+      "canonical_exact_same_bytes": {
+        "path": "/n/fs/resemble/homogenizing-science/code/hierarchy/harvard/reviewed/audit-homes.json",
+        "sha256": "62efc92ea3184f600cfd7ecce581e1dc7bbfbedbbec8945d9d0886b60680a516"
+      },
+      "branch_destination": "/n/fs/resemble/homogenizing-science/worktrees/stage3-next-fivec-1216/hierarchy/harvard/reviewed/audit-homes.json",
+      "branch_before_sha256": "30eb1a1340dbc93d1c61d1ebddba25df61c0f1b3851375e580c240c7452b155d",
+      "branch_after_sha256": "62efc92ea3184f600cfd7ecce581e1dc7bbfbedbbec8945d9d0886b60680a516",
+      "signature_verdict_population_worker_reviewer_seed_and_history_changed": false
+    },
+    {
+      "school": "harvard",
+      "name": "audit-websites.json",
+      "approved_immutable_native_source": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-harvard-v7-fresh-review-20261216/harvard-websites50/FINAL-NATIVE-SIGNED-WEBSITES50-EXACT-OPERATIVE-BYTES.json",
+        "sha256": "8689a3252abaf63a5de976f02367271c31e2b19c8e9cd1f9da13165da5c24c61",
+        "nbytes": 109470
+      },
+      "canonical_exact_same_bytes": {
+        "path": "/n/fs/resemble/homogenizing-science/code/hierarchy/harvard/reviewed/audit-websites.json",
+        "sha256": "8689a3252abaf63a5de976f02367271c31e2b19c8e9cd1f9da13165da5c24c61"
+      },
+      "branch_destination": "/n/fs/resemble/homogenizing-science/worktrees/stage3-next-fivec-1216/hierarchy/harvard/reviewed/audit-websites.json",
+      "branch_before_sha256": "d4121030005530af369bf0345fa3a2ff49f952a41202c5103610046fce99b933",
+      "branch_after_sha256": "8689a3252abaf63a5de976f02367271c31e2b19c8e9cd1f9da13165da5c24c61",
+      "signature_verdict_population_worker_reviewer_seed_and_history_changed": false
+    },
+    {
+      "school": "uva",
+      "name": "audit-websites.json",
+      "approved_immutable_native_source": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-nextfive-independent-20261216/uva-websites50-kind-v2/private/school-data/uva/reviewed/audit-websites.json",
+        "sha256": "5e9f61f6ae5d5f234be59891aef621d1f53fdce85e810d7b8ac429e5b9001b75",
+        "nbytes": 91007
+      },
+      "canonical_exact_same_bytes": {
+        "path": "/n/fs/resemble/homogenizing-science/code/hierarchy/uva/reviewed/audit-websites.json",
+        "sha256": "5e9f61f6ae5d5f234be59891aef621d1f53fdce85e810d7b8ac429e5b9001b75"
+      },
+      "branch_destination": "/n/fs/resemble/homogenizing-science/worktrees/stage3-next-fivec-1216/hierarchy/uva/reviewed/audit-websites.json",
+      "branch_before_sha256": "e89a49192c11e9f99508554ead3dd4be73b9990ef4bcb6598218137b396746f0",
+      "branch_after_sha256": "5e9f61f6ae5d5f234be59891aef621d1f53fdce85e810d7b8ac429e5b9001b75",
+      "signature_verdict_population_worker_reviewer_seed_and_history_changed": false
+    }
+  ],
+  "canonical_writes": 0,
+  "new_audit_draw_or_signature": 0,
+  "science_or_gate_changes": false,
+  "validation": "Current read-only all105 inventory:105 Stage2pass,50 Stage3pass. Full normal tested landing and post-push remote-byte verification still required."
+}
