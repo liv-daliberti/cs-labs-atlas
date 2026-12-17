@@ -1568,7 +1568,24 @@
    2023,
    2024
   ],
-  "why_unproven": "Second look 2026-11-04: 1 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder worked once (SNS round 1, 2026-12-17; no earlier ladder round): CSE adjunct/affiliated/emeriti/main lists of 2022-2024 read, profile and Philosophy CDX empty. Still open: catalogs and annual reports not yet read. R-PAP-01: these years prove nothing.",
+  "gap_ladder": {
+   "2022": [
+    "step 1 (SNS round, 2026-12-17): stored CSE adjunct-list captures read for the year, none names the PI (adjunct list 2022-05-20, 2022-10-02, 2023-02-03, 2023-12-10, 2024-04-17, 2024-09-19); also affiliated, emeriti and main faculty-directory captures of 2022-2024 in the capture stores: no mention",
+    "step 4: CDX for the PI's adjunct profile URL, 2022, 2023 and 2024 separately and 2022-2024 together: no 200 capture",
+    "step 2: CDX prefix for the Philosophy home unit's people pages (philosophy.buffalo.edu/people/), 2022-2024: no 200 capture; guessed faculty-list URLs on philosophy.buffalo.edu and artsci.buffalo.edu/philosophy: none"
+   ],
+   "2023": [
+    "step 1 (SNS round, 2026-12-17): stored CSE adjunct-list captures read for the year, none names the PI (adjunct list 2022-05-20, 2022-10-02, 2023-02-03, 2023-12-10, 2024-04-17, 2024-09-19); also affiliated, emeriti and main faculty-directory captures of 2022-2024 in the capture stores: no mention",
+    "step 4: CDX for the PI's adjunct profile URL, 2022, 2023 and 2024 separately and 2022-2024 together: no 200 capture",
+    "step 2: CDX prefix for the Philosophy home unit's people pages (philosophy.buffalo.edu/people/), 2022-2024: no 200 capture; guessed faculty-list URLs on philosophy.buffalo.edu and artsci.buffalo.edu/philosophy: none"
+   ],
+   "2024": [
+    "step 1 (SNS round, 2026-12-17): stored CSE adjunct-list captures read for the year, none names the PI (adjunct list 2022-05-20, 2022-10-02, 2023-02-03, 2023-12-10, 2024-04-17, 2024-09-19); also affiliated, emeriti and main faculty-directory captures of 2022-2024 in the capture stores: no mention",
+    "step 4: CDX for the PI's adjunct profile URL, 2022, 2023 and 2024 separately and 2022-2024 together: no 200 capture",
+    "step 2: CDX prefix for the Philosophy home unit's people pages (philosophy.buffalo.edu/people/), 2022-2024: no 200 capture; guessed faculty-list URLs on philosophy.buffalo.edu and artsci.buffalo.edu/philosophy: none"
+   ]
+  }
  },
  "Mike Buckley": {
   "is_pi": true,
@@ -1622,9 +1639,31 @@
   "not_pi_reason": null
  },
  "Bakr Albahri": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2025": "department_roster_other_copy: CSE faculty-directory capture 2025-02-13 (name spelled 'Bakr Albahri, PhD', 'Associate Professor of Teaching, Department of Computer Science and Engineering'); the earlier gap tool matched no listing because it searched the other spelling. Later 2025 copies (03-15, 04-08, 05-15) say the same."
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_buffalo_bakr_albahri",
+    "start": "2024",
+    "end": null,
+    "asof": "2025-02-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20250213183817id_/https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.html",
+      "sha256": "d5cb0b4d7f88e2ab082306d58270d2f61ea38dec610f5f0ba47fbe4a5dc07165",
+      "quote": "Bakr Albahri, PhD PhD, University of Illinois at Chicago Associate Professor of Teaching Department of Computer Science and Engineering School of Engineering and Applied Sciences",
+      "observed": "2025-02-13",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged by the stage-4 source ladder (D-0143): listed 2024 and 2026; 2025 is closed by a dated CSE faculty-directory capture naming the PI with a professor-of-teaching title. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  }
 }
