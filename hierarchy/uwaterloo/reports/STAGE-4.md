@@ -68,3 +68,9 @@ Gate 4 on this worktree: 30 open after round 2, 13 after round 3 (period 121 -> 
   Burns and Fieguth 2023 (only administrative titles in the disclosure; no own page dated 2023), Scott 2017/18/2023, Ponnambalam 2017, Coleman 2022-23, Day, Gorbunov 2018 (no row),
   Dan Brown and Charles Clarke 2018 (ambiguous), Shalev Ben-David 2018 (the row is Shai).
 - The SYDE `contacts/` CDX queries (Burns, Tripp, McPhee, Cao, Clausi) found no 2022-2023 captures. Daily Bulletin items were not searched.
+
+## Searched-no-source sweep (claude-uwaterloo-sns-1217, 2026-12-17, D-0191)
+
+Three ladder rounds (1-3 above) searched every open year; each PI's `gap_ladder` logs rosters (CDX exact and prefix), calendars, JSON feeds, own pages, the Ontario salary files of 2017-2020 (D-0188/D-0190) and the Waterloo salary disclosures of 2021-2023.
+Marked searched_no_source (rounds 3), 13 PIs / 21 PI-years: Fieguth 2023; Ben-David 2018; Scott 2017, 2018, 2023; Burns 2023; Day 2018; El-Saadany 2018-2022; Golab 2018; Ponnambalam 2017; Tizhoosh 2017, 2018, 2022; Brown 2018; Clarke 2018; Coleman 2022, 2023; Gorbunov 2018. Their papers of those years are not admitted.
+Not run: dated Daily Bulletin / news items (D-0151) were not searched in any round; they are the one untried kind for the 2022-2023 years (Burns, Fieguth, Scott, Coleman, Tizhoosh). Ambiguous salary-file name matches (Brown, Clarke, Ben-David "Shai") are an owner ruling candidate.
