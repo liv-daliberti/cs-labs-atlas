@@ -2003,8 +2003,8 @@
   {
    "pi": "Chad L. Myers",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:29:58+00:00",
    "checks": [
     {
@@ -2087,6 +2087,18 @@
      "at": "2026-12-17T03:29:58+00:00",
      "result": "off_limits",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260310085203id_/http://csbio.cs.umn.edu/people.html",
+     "at": "2026-12-17T10:34:39+00:00",
+     "sha256": "3bedf6925d2f79c2aec2acd29b9593063255b1bec4cbe1e6dab92c914f21da7d",
+     "name_quote": "Lab Members Chad Myers Principal Investigator",
+     "tie_quote": "About the CSBIO Lab",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His lab site csbio.cs.umn.edu (Myers lab, he is listed Principal Investigator on its People page). The UMN BioTechnology Institute directory page https://bti.umn.edu/directory/chad-myers links it as \"Lab Website\" http://csbio.cs.umn.edu/ (stored 2026-12-17); the page text itself names no university, its link targets are on cs.umn.edu and umn.edu mail addresses (raw HTML only), and it prints \"Chad Myers\", not \"Chad L. Myers\". The live host fails TLS so the Wayback copy of 2026-03-10 is used. Ownership/tie review needed."
     }
    ],
    "places_checked": [
@@ -2098,14 +2110,14 @@
    "checked_at": "2026-12-17T03:29:58+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/cs/chad-myers",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260310085203id_/http://csbio.cs.umn.edu/people.html",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/cs/chad-myers",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-   "sha256": "4abdca936c719a483c68c3ccc4bbf6661456e3c9b1eed8ac01a2aad8015b590e",
+   "sha256": "3bedf6925d2f79c2aec2acd29b9593063255b1bec4cbe1e6dab92c914f21da7d",
    "evidence": {
     "url": "https://cse.umn.edu/cs/chad-myers",
     "sha256": "4abdca936c719a483c68c3ccc4bbf6661456e3c9b1eed8ac01a2aad8015b590e",
@@ -2114,31 +2126,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/chad-myers",
-     "at": "2026-12-17T03:29:43+00:00",
-     "result": "listed",
-     "anchor": "Chad L. Myers",
-     "on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-     "sha256": "937f29800f3f299f9812ea7049ba2ebb4ca16ce8cde5ff602a6c19f0e63a8d09",
-     "capture_url": "https://web.archive.org/web/20260302063543id_/https://cse.umn.edu/cs/faculty-instructor-directory"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/chad-myers",
-     "at": "2026-12-17T03:29:44+00:00",
-     "result": "listed",
-     "anchor": "Chad L. Myers",
-     "on": "https://cse.umn.edu/cs/faculty",
-     "sha256": "8a35d11d2612b8eaa26f17b8e49dd41712400a8bdc29ad3f1245b82972939b90",
-     "capture_url": "https://web.archive.org/web/20230322140444id_/https://cse.umn.edu/cs/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260310085203id_/http://csbio.cs.umn.edu/people.html",
+     "at": "2026-12-17T10:34:39+00:00",
+     "sha256": "3bedf6925d2f79c2aec2acd29b9593063255b1bec4cbe1e6dab92c914f21da7d",
+     "name_quote": "Lab Members Chad Myers Principal Investigator",
+     "tie_quote": "About the CSBIO Lab",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His lab site csbio.cs.umn.edu (Myers lab, he is listed Principal Investigator on its People page). The UMN BioTechnology Institute directory page https://bti.umn.edu/directory/chad-myers links it as \"Lab Website\" http://csbio.cs.umn.edu/ (stored 2026-12-17); the page text itself names no university, its link targets are on cs.umn.edu and umn.edu mail addresses (raw HTML only), and it prints \"Chad Myers\", not \"Chad L. Myers\". The live host fails TLS so the Wayback copy of 2026-03-10 is used. Ownership/tie review needed."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "chad myers skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "His lab site csbio.cs.umn.edu (Myers lab, he is listed Principal Investigator on its People page). The UMN BioTechnology Institute directory page https://bti.umn.edu/directory/chad-myers links it as \"Lab Website\" http://csbio.cs.umn.edu/ (stored 2026-12-17); the page text itself names no university, its link targets are on cs.umn.edu and umn.edu mail addresses (raw HTML only), and it prints \"Chad Myers\", not \"Chad L. Myers\". The live host fails TLS so the Wayback copy of 2026-03-10 is used. Ownership/tie review needed.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/cs/chad-myers",
+    "rejected_url": null
+   },
+   "verification_quote": "oteins interact to carry out cellular processes lab members chad myers principal investigator wen wang researcher timothy kunau ph graduate mehrad haj"
   },
   {
    "pi": "Gopalan Nadathur",
@@ -2275,8 +2286,8 @@
   {
    "pi": "Nikolaos Papanikolopoulos",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official CS&E profile read: it lists his lab \"Artificial Intelligence, Robotics, and Vision Lab\" (www.cs.umn.edu/research/airvl/, not readable by the kit; the live airvl.cs.umn.edu host is refused too). The archived AIRVL People page (Wayback 2025-05-26) links his own homepage http://www.cs.umn.edu/~npapas/ and the Center for Distributed Robotics page (Wayback 2025-04-28) links http://www-users.cs.umn.edu/~npapas/. That host (www-users.cs.umn.edu) has a robots.txt that names ClaudeBot and anthropic-ai with Disallow, so his own homepage is not read; no own site on an allowed host was found by web search.",
    "audited_at": "2026-12-17T03:30:07+00:00",
    "checks": [
     {
@@ -2359,6 +2370,30 @@
      "at": "2026-12-17T03:30:07+00:00",
      "result": "off_limits",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cse.umn.edu/cs/nikolaos-papanikolopoulos",
+     "at": "2026-12-17T10:07:10+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "4ff8bbacba8ad2fc29fe0eeddea013ec22700270ee9e6225bacd3797d3c58940",
+     "quote": "Artificial Intelligence, Robotics, and Vision Lab"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250526023001id_/http://airvl.cs.umn.edu/people.html",
+     "at": "2026-12-17T10:07:10+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "2059eb91d80bd757e62ba05a1388094bf28ca37342dd156af74acb932f2acc94",
+     "quote": "Nikolaos Papanikolopoulos web page"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www-users.cs.umn.edu/robots.txt",
+     "at": "2026-12-17T10:07:10+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
     }
    ],
    "places_checked": [
@@ -2370,47 +2405,28 @@
    "checked_at": "2026-12-17T03:30:07+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/cs/nikolaos-papanikolopoulos",
-   "kind": "lab_site",
-   "people_page": "https://cse.umn.edu/cs/nikolaos-papanikolopoulos",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-   "sha256": "4ff8bbacba8ad2fc29fe0eeddea013ec22700270ee9e6225bacd3797d3c58940",
-   "evidence": {
-    "url": "https://cse.umn.edu/cs/nikolaos-papanikolopoulos",
-    "sha256": "4ff8bbacba8ad2fc29fe0eeddea013ec22700270ee9e6225bacd3797d3c58940",
-    "quote": "Nikolaos Papanikolopoulos Skip to main content Go to the University of Minnesota Twin"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://cse.umn.edu/cs/nikolaos-papanikolopoulos",
+   "rejected_reason": "Official CS&E profile read: it lists his lab \"Artificial Intelligence, Robotics, and Vision Lab\" (www.cs.umn.edu/research/airvl/, not readable by the kit; the live airvl.cs.umn.edu host is refused too). The archived AIRVL People page (Wayback 2025-05-26) links his own homepage http://www.cs.umn.edu/~npapas/ and the Center for Distributed Robotics page (Wayback 2025-04-28) links http://www-users.cs.umn.edu/~npapas/. That host (www-users.cs.umn.edu) has a robots.txt that names ClaudeBot and anthropic-ai with Disallow, so his own homepage is not read; no own site on an allowed host was found by web search.",
+   "reason_type": "access_blocked",
+   "review_sources": [
     {
-     "source": "department_listing_link",
      "url": "https://cse.umn.edu/cs/nikolaos-papanikolopoulos",
-     "at": "2026-12-17T03:29:58+00:00",
-     "result": "listed",
-     "anchor": "Nikolaos Papanikolopoulos",
-     "on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-     "sha256": "937f29800f3f299f9812ea7049ba2ebb4ca16ce8cde5ff602a6c19f0e63a8d09",
-     "capture_url": "https://web.archive.org/web/20260302063543id_/https://cse.umn.edu/cs/faculty-instructor-directory"
+     "sha256": "4ff8bbacba8ad2fc29fe0eeddea013ec22700270ee9e6225bacd3797d3c58940",
+     "quote": "Artificial Intelligence, Robotics, and Vision Lab"
     },
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/nikolaos-papanikolopoulos",
-     "at": "2026-12-17T03:29:59+00:00",
-     "result": "listed",
-     "anchor": "Nikolaos Papanikolopoulos",
-     "on": "https://cse.umn.edu/cs/faculty",
-     "sha256": "8a35d11d2612b8eaa26f17b8e49dd41712400a8bdc29ad3f1245b82972939b90",
-     "capture_url": "https://web.archive.org/web/20230322140444id_/https://cse.umn.edu/cs/faculty"
+     "url": "https://web.archive.org/web/20250526023001id_/http://airvl.cs.umn.edu/people.html",
+     "sha256": "2059eb91d80bd757e62ba05a1388094bf28ca37342dd156af74acb932f2acc94",
+     "quote": "Nikolaos Papanikolopoulos web page"
+    },
+    {
+     "url": "https://www-users.cs.umn.edu/robots.txt",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
     }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "nikolaos papanikolopoulos skip to main content go to the university of minnesota twin cities home page on"
+   ]
   },
   {
    "pi": "Yousef Saad",
@@ -2830,8 +2846,8 @@
   {
    "pi": "Jaideep Srivastava",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T04:03:12+00:00",
    "checks": [
     {
@@ -2917,6 +2933,18 @@
      "capture_url": "https://web.archive.org/web/20150908203730id_/http://sobaco.umn.edu/jsrivastava.html",
      "sha256": "d8c3fe366253c096c8a81ec9e731d681a8a6baf337930cade80605f5a07809dd",
      "final_url": "https://web.archive.org/web/20151208002444id_/http://www.sobaco.umn.edu/jsrivastava.html"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20150908203730id_/http://sobaco.umn.edu/jsrivastava.html",
+     "at": "2026-12-17T10:36:13+00:00",
+     "sha256": "d8c3fe366253c096c8a81ec9e731d681a8a6baf337930cade80605f5a07809dd",
+     "name_quote": "Jaideep Srivastava Professor, Computer Science and Engineering",
+     "tie_quote": "COLLEGE OF SCIENCE AND ENGINEERING",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His page on the SOBACO lab site (sobaco.umn.edu, a University of Minnesota lab he directs: \"Jaideep Srivastava directs a laboratory focusing on research in web mining...\"), linked from the official CS&E faculty listing https://www.cs.umn.edu/people/faculty; the live host forwards elsewhere, so the stored Wayback copy of 2015-09-08 is used."
     }
    ],
    "places_checked": [
@@ -2928,30 +2956,41 @@
    "checked_at": "2026-12-17T04:03:12+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://sobaco.umn.edu/jsrivastava.html#.WBJdro54y5Q",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20150908203730id_/http://sobaco.umn.edu/jsrivastava.html",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.cs.umn.edu/people/faculty",
    "sha256": "d8c3fe366253c096c8a81ec9e731d681a8a6baf337930cade80605f5a07809dd",
    "evidence": {},
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://sobaco.umn.edu/jsrivastava.html#.WBJdro54y5Q",
-     "at": "2026-12-17T03:30:11+00:00",
-     "result": "listed",
-     "anchor": "Homepage",
-     "on": "https://www.cs.umn.edu/people/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20150908203730id_/http://sobaco.umn.edu/jsrivastava.html",
+     "at": "2026-12-17T10:36:13+00:00",
+     "sha256": "d8c3fe366253c096c8a81ec9e731d681a8a6baf337930cade80605f5a07809dd",
+     "name_quote": "Jaideep Srivastava Professor, Computer Science and Engineering",
+     "tie_quote": "COLLEGE OF SCIENCE AND ENGINEERING",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His page on the SOBACO lab site (sobaco.umn.edu, a University of Minnesota lab he directs: \"Jaideep Srivastava directs a laboratory focusing on research in web mining...\"), linked from the official CS&E faculty listing https://www.cs.umn.edu/people/faculty; the live host forwards elsewhere, so the stored Wayback copy of 2015-09-08 is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His page on the SOBACO lab site (sobaco.umn.edu, a University of Minnesota lab he directs: \"Jaideep Srivastava directs a laboratory focusing on research in web mining...\"), linked from the official CS&E faculty listing https://www.cs.umn.edu/people/faculty; the live host forwards elsewhere, so the stored Wayback copy of 2015-09-08 is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sobaco.umn.edu/jsrivastava.html#.WBJdro54y5Q",
+    "rejected_url": null
+   },
    "verification_quote": "jaideep srivastava sobaco faculty experts at university of minnesota main navigation main content "
   },
   {
@@ -4036,6 +4075,18 @@
      "capture_url": "https://web.archive.org/web/20201217045417id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-james-allert",
      "sha256": "65906075bc2747df54e919e36c5d3ee98fbbfbf8dc8854535ec67b677f086cf8",
      "final_url": "https://web.archive.org/web/20201217045417id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-james-allert"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220808074305id_/http://www.d.umn.edu/~jallert/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "2443b1ef548a90f3f6d1d06a2286d2c20eda0c4cf90e42f494d82ee442a88d36",
+     "name_quote": "Dr. James Allert",
+     "tie_quote": "University of Minnesota Duluth",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/james-allert); the live page no longer exists (404), so the Wayback copy of 2022-08-08 is used; it says he retired in May 2022."
     }
    ],
    "places_checked": [
@@ -4047,14 +4098,14 @@
    "checked_at": "2026-12-17T04:02:13+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://scse.d.umn.edu/faculty-staff/james-allert",
+   "url": "https://web.archive.org/web/20220808074305id_/http://www.d.umn.edu/~jallert/",
    "kind": "pi_homepage",
    "people_page": "https://scse.d.umn.edu/faculty-staff/james-allert",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-   "sha256": "d47210b61b25f902bfc3f50ad2a9326f2d853674c58821c7f225eece57ecb674",
+   "sha256": "2443b1ef548a90f3f6d1d06a2286d2c20eda0c4cf90e42f494d82ee442a88d36",
    "evidence": {
     "url": "https://scse.d.umn.edu/faculty-staff/james-allert",
     "sha256": "d47210b61b25f902bfc3f50ad2a9326f2d853674c58821c7f225eece57ecb674",
@@ -4063,21 +4114,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://scse.d.umn.edu/faculty-staff/james-allert",
-     "at": "2026-12-17T03:29:55+00:00",
-     "result": "listed",
-     "anchor": "James Allert",
-     "on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-     "sha256": "908a94b9e1e1fbc47c50562d3752c0d51b1b96b3c5c2ce6443e4d9db27cf1764",
-     "capture_url": "https://web.archive.org/web/20260401085528id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220808074305id_/http://www.d.umn.edu/~jallert/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "2443b1ef548a90f3f6d1d06a2286d2c20eda0c4cf90e42f494d82ee442a88d36",
+     "name_quote": "Dr. James Allert",
+     "tie_quote": "University of Minnesota Duluth",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/james-allert); the live page no longer exists (404), so the Wayback copy of 2022-08-08 is used; it says he retired in May 2022."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "james allert university of minnesota duluth skip to main content go to the university of min"
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage (linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/james-allert); the live page no longer exists (404), so the Wayback copy of 2022-08-08 is used; it says he retired in May 2022.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://scse.d.umn.edu/faculty-staff/james-allert",
+    "rejected_url": null
+   },
+   "verification_quote": " admissions academics campus life athletics arts culture dr james allert as of may 2022 have retired please contact the cs department for any questions "
   },
   {
    "pi": "Tim Colburn",
@@ -4161,6 +4221,18 @@
      "capture_url": "https://web.archive.org/web/20201217045607id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-tim-colburn",
      "sha256": "1183c10d10eff40f5c3a64049f972956dd0cb0d86c4f60f3515316e629d2b361",
      "final_url": "https://web.archive.org/web/20201217045607id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-tim-colburn"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.d.umn.edu/~tcolburn/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "86f35cb514c747d9e7421f650bac8882331006dfab17b62729eefe682fadc352",
+     "name_quote": "Associate Professor Emeritus Department of Computer Science",
+     "tie_quote": "University of Minnesota-Duluth",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own homepage www.d.umn.edu/~tcolburn/ (the card https://scse.d.umn.edu/faculty-staff/tim-colburn links d.umn.edu/~tcolburn as \"Personal Website\"); home page does not print his name in words (only his rank and department; sub-page hours.html reads \"Tim Colburn's Spring 2020 Schedule\"): ownership review needed."
     }
    ],
    "places_checked": [
@@ -4172,14 +4244,14 @@
    "checked_at": "2026-12-17T04:33:43+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://scse.d.umn.edu/faculty-staff/tim-colburn",
+   "url": "https://www.d.umn.edu/~tcolburn/",
    "kind": "pi_homepage",
    "people_page": "https://scse.d.umn.edu/faculty-staff/tim-colburn",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-   "sha256": "b812f2eea0f4054e215f05acde745e9d13edd415150f7d8fee8a53e3846f1759",
+   "sha256": "86f35cb514c747d9e7421f650bac8882331006dfab17b62729eefe682fadc352",
    "evidence": {
     "url": "https://scse.d.umn.edu/faculty-staff/tim-colburn",
     "sha256": "b812f2eea0f4054e215f05acde745e9d13edd415150f7d8fee8a53e3846f1759",
@@ -4188,27 +4260,36 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://scse.d.umn.edu/faculty-staff/tim-colburn",
-     "at": "2026-12-17T04:02:13+00:00",
-     "result": "listed",
-     "anchor": "Tim Colburn",
-     "on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-     "sha256": "908a94b9e1e1fbc47c50562d3752c0d51b1b96b3c5c2ce6443e4d9db27cf1764",
-     "capture_url": "https://web.archive.org/web/20260401085528id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://www.d.umn.edu/~tcolburn/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "86f35cb514c747d9e7421f650bac8882331006dfab17b62729eefe682fadc352",
+     "name_quote": "Associate Professor Emeritus Department of Computer Science",
+     "tie_quote": "University of Minnesota-Duluth",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own homepage www.d.umn.edu/~tcolburn/ (the card https://scse.d.umn.edu/faculty-staff/tim-colburn links d.umn.edu/~tcolburn as \"Personal Website\"); home page does not print his name in words (only his rank and department; sub-page hours.html reads \"Tim Colburn's Spring 2020 Schedule\"): ownership review needed."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "tim colburn university of minnesota duluth skip to main content go to the university of min"
+   "verified_by": "hand_review",
+   "verification_reason": "Own homepage www.d.umn.edu/~tcolburn/ (the card https://scse.d.umn.edu/faculty-staff/tim-colburn links d.umn.edu/~tcolburn as \"Personal Website\"); home page does not print his name in words (only his rank and department; sub-page hours.html reads \"Tim Colburn's Spring 2020 Schedule\"): ownership review needed.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://scse.d.umn.edu/faculty-staff/tim-colburn",
+    "rejected_url": null
+   },
+   "verification_quote": "tim colburn associate professor emeritus department of computer science university of minne"
   },
   {
    "pi": "Douglas Dunham",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official SCSE directory card read: \"Professor Emeritus Retired\", no personal-site link on it, no lab or group led. A retired emeritus, not a lab leader.",
    "audited_at": "2026-12-17T04:55:14+00:00",
    "checks": [
     {
@@ -4286,6 +4367,14 @@
      "capture_url": "https://web.archive.org/web/20201217050736id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-douglas-dunham",
      "sha256": "ff6e587382b0c47d4c95c46ea346e4439079ca6d7d33be05768d0de3edc4183e",
      "final_url": "https://web.archive.org/web/20201217050736id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-douglas-dunham"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
+     "at": "2026-12-17T09:23:45+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "e74f31752c507de4e4d9207b82604f41c3ac08386bd848cc4c3bd3cdcd9f66aa",
+     "quote": "Professional Title Professor Emeritus Retired"
     }
    ],
    "places_checked": [
@@ -4297,37 +4386,18 @@
    "checked_at": "2026-12-17T04:55:13+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
-   "kind": "pi_homepage",
-   "people_page": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-   "sha256": "e74f31752c507de4e4d9207b82604f41c3ac08386bd848cc4c3bd3cdcd9f66aa",
-   "evidence": {
-    "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
-    "sha256": "e74f31752c507de4e4d9207b82604f41c3ac08386bd848cc4c3bd3cdcd9f66aa",
-    "quote": "Douglas Dunham | University of Minnesota Duluth Skip to main content Go to"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
-     "at": "2026-12-17T04:33:44+00:00",
-     "result": "listed",
-     "anchor": "Douglas Dunham",
-     "on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-     "sha256": "908a94b9e1e1fbc47c50562d3752c0d51b1b96b3c5c2ce6443e4d9db27cf1764",
-     "capture_url": "https://web.archive.org/web/20260401085528id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "douglas dunham university of minnesota duluth skip to main content go to the university of min"
+   "rejected_url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
+   "rejected_reason": "Official SCSE directory card read: \"Professor Emeritus Retired\", no personal-site link on it, no lab or group led. A retired emeritus, not a lab leader.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
+     "sha256": "e74f31752c507de4e4d9207b82604f41c3ac08386bd848cc4c3bd3cdcd9f66aa",
+     "quote": "Professional Title Professor Emeritus Retired"
+    }
+   ]
   },
   {
    "pi": "Arshia Khan",
@@ -4557,6 +4627,18 @@
      "capture_url": "https://web.archive.org/web/20210518231654id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-richard-maclin",
      "sha256": "7c8e5e53ecaaddc88abb44b833b025c5a348b50c5720a6169ea33f6942054f3d",
      "final_url": "https://web.archive.org/web/20210518231654id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-richard-maclin"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.d.umn.edu/~rmaclin/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "667ee58d547e3067848d82c635496797b49d25ded202bf9026653085e924b7f3",
+     "name_quote": "Rich Maclin",
+     "tie_quote": "Professor Department of Computer Science 320 Heller Hall University of Minnesota-Duluth",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own homepage linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/richard-maclin. The page prints \"Rich Maclin\", not the registered \"Richard Maclin\": ownership review needed, no alias added."
     }
    ],
    "places_checked": [
@@ -4568,14 +4650,14 @@
    "checked_at": "2026-12-17T05:16:43+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://scse.d.umn.edu/faculty-staff/richard-maclin",
+   "url": "https://www.d.umn.edu/~rmaclin/",
    "kind": "pi_homepage",
    "people_page": "https://scse.d.umn.edu/faculty-staff/richard-maclin",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-   "sha256": "b71a9ccba87141bb6034bc703690574ed38bd0268ce0e2642d71f002c2eb7e05",
+   "sha256": "667ee58d547e3067848d82c635496797b49d25ded202bf9026653085e924b7f3",
    "evidence": {
     "url": "https://scse.d.umn.edu/faculty-staff/richard-maclin",
     "sha256": "b71a9ccba87141bb6034bc703690574ed38bd0268ce0e2642d71f002c2eb7e05",
@@ -4584,21 +4666,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://scse.d.umn.edu/faculty-staff/richard-maclin",
-     "at": "2026-12-17T04:55:14+00:00",
-     "result": "listed",
-     "anchor": "Richard Maclin",
-     "on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-     "sha256": "908a94b9e1e1fbc47c50562d3752c0d51b1b96b3c5c2ce6443e4d9db27cf1764",
-     "capture_url": "https://web.archive.org/web/20260401085528id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://www.d.umn.edu/~rmaclin/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "667ee58d547e3067848d82c635496797b49d25ded202bf9026653085e924b7f3",
+     "name_quote": "Rich Maclin",
+     "tie_quote": "Professor Department of Computer Science 320 Heller Hall University of Minnesota-Duluth",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own homepage linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/richard-maclin. The page prints \"Rich Maclin\", not the registered \"Richard Maclin\": ownership review needed, no alias added."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "richard maclin university of minnesota duluth skip to main content go to the university of min"
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own homepage linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/richard-maclin. The page prints \"Rich Maclin\", not the registered \"Richard Maclin\": ownership review needed, no alias added.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://scse.d.umn.edu/faculty-staff/richard-maclin",
+    "rejected_url": null
+   },
+   "unverified_reason": "stored page does not carry the PI full name (surname present)"
   },
   {
    "pi": "Ted Pedersen",
@@ -5178,6 +5269,18 @@
      "capture_url": "https://web.archive.org/web/20201217051039id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-hudson-turner",
      "sha256": "895ba47488db72deca242813c11268024873dbd0cbe5c4db024132fd271b31d0",
      "final_url": "https://web.archive.org/web/20201217051039id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-hudson-turner"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191215212442id_/http://www.d.umn.edu/~hudson/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "620d0ae221410a58ecdc3e030c939930072494fee0f1db67831894996376146d",
+     "name_quote": "Hudson Turner's Home Page",
+     "tie_quote": "University of Minnesota, Duluth",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/hudson-turner); the live page is gone (404), so the Wayback copy of 2019-12-15 is used."
     }
    ],
    "places_checked": [
@@ -5189,14 +5292,14 @@
    "checked_at": "2026-12-17T04:34:12+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://scse.d.umn.edu/faculty-staff/hudson-turner",
+   "url": "https://web.archive.org/web/20191215212442id_/http://www.d.umn.edu/~hudson/",
    "kind": "pi_homepage",
    "people_page": "https://scse.d.umn.edu/faculty-staff/hudson-turner",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-   "sha256": "5ae0bb921f3ba070b5d70f7f40a6ca47c8e9afe50d42f10f08d0b380d75b08fe",
+   "sha256": "620d0ae221410a58ecdc3e030c939930072494fee0f1db67831894996376146d",
    "evidence": {
     "url": "https://scse.d.umn.edu/faculty-staff/hudson-turner",
     "sha256": "5ae0bb921f3ba070b5d70f7f40a6ca47c8e9afe50d42f10f08d0b380d75b08fe",
@@ -5205,21 +5308,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://scse.d.umn.edu/faculty-staff/hudson-turner",
-     "at": "2026-12-17T04:03:13+00:00",
-     "result": "listed",
-     "anchor": "Hudson Turner",
-     "on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-     "sha256": "908a94b9e1e1fbc47c50562d3752c0d51b1b96b3c5c2ce6443e4d9db27cf1764",
-     "capture_url": "https://web.archive.org/web/20260401085528id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191215212442id_/http://www.d.umn.edu/~hudson/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "620d0ae221410a58ecdc3e030c939930072494fee0f1db67831894996376146d",
+     "name_quote": "Hudson Turner's Home Page",
+     "tie_quote": "University of Minnesota, Duluth",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/hudson-turner); the live page is gone (404), so the Wayback copy of 2019-12-15 is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "hudson turner university of minnesota duluth skip to main content go to the university of min"
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage (linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/hudson-turner); the live page is gone (404), so the Wayback copy of 2019-12-15 is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://scse.d.umn.edu/faculty-staff/hudson-turner",
+    "rejected_url": null
+   },
+   "verification_quote": "hudson turner home page hudson turner home page associate professor and department head in th"
   },
   {
    "pi": "Haiyang Wang",
@@ -5516,8 +5628,8 @@
   {
    "pi": "Hyun Soo Park",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~hspark/. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read; a web search found no other own site of his on an allowed host.",
    "audited_at": "2026-12-17T04:01:45+00:00",
    "checks": [
     {
@@ -5600,6 +5712,22 @@
      "at": "2026-12-17T04:01:45+00:00",
      "result": "off_limits",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cse.umn.edu/cs/hyun-soo-park",
+     "at": "2026-12-17T09:23:45+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "f596d879abb637bfd70d05bdb26e439870ac77c4c0ec30f6de31fa952797816e",
+     "quote": "Personal website"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www-users.cse.umn.edu/robots.txt",
+     "at": "2026-12-17T09:23:45+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
     }
    ],
    "places_checked": [
@@ -5611,47 +5739,23 @@
    "checked_at": "2026-12-17T04:01:45+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/cs/hyun-soo-park",
-   "kind": "lab_site",
-   "people_page": "https://cse.umn.edu/cs/hyun-soo-park",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-   "sha256": "f596d879abb637bfd70d05bdb26e439870ac77c4c0ec30f6de31fa952797816e",
-   "evidence": {
-    "url": "https://cse.umn.edu/cs/hyun-soo-park",
-    "sha256": "f596d879abb637bfd70d05bdb26e439870ac77c4c0ec30f6de31fa952797816e",
-    "quote": "Hyun Soo Park Skip to main content Go to the University of Minnesota Twin"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://cse.umn.edu/cs/hyun-soo-park",
+   "rejected_reason": "Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~hspark/. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read; a web search found no other own site of his on an allowed host.",
+   "reason_type": "access_blocked",
+   "review_sources": [
     {
-     "source": "department_listing_link",
      "url": "https://cse.umn.edu/cs/hyun-soo-park",
-     "at": "2026-12-17T04:01:44+00:00",
-     "result": "listed",
-     "anchor": "Hyun Soo Park",
-     "on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-     "sha256": "e9d107c198a9e43b00d25f5dd61313660fd55355e94465ed0cc39fbc5c53a863",
-     "capture_url": "https://web.archive.org/web/20250331225412id_/https://cse.umn.edu/cs/faculty-instructor-directory"
+     "sha256": "f596d879abb637bfd70d05bdb26e439870ac77c4c0ec30f6de31fa952797816e",
+     "quote": "Personal website"
     },
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/hyun-soo-park",
-     "at": "2026-12-17T04:01:44+00:00",
-     "result": "listed",
-     "anchor": "Hyun Soo Park",
-     "on": "https://cse.umn.edu/cs/faculty",
-     "sha256": "8a35d11d2612b8eaa26f17b8e49dd41712400a8bdc29ad3f1245b82972939b90",
-     "capture_url": "https://web.archive.org/web/20230322140444id_/https://cse.umn.edu/cs/faculty"
+     "url": "https://www-users.cse.umn.edu/robots.txt",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
     }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "hyun soo park skip to main content go to the university of minnesota twin cities home page on"
+   ]
   },
   {
    "pi": "Catherine Qi Zhao",
@@ -6326,8 +6430,8 @@
   {
    "pi": "Kuen-Bang Hou Favonia",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T05:29:09+00:00",
    "checks": [
     {
@@ -6411,6 +6515,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "1c94d1827d7f67bee1bd9a65d192a0103adc016dc5ce68675463f5baf2daa925"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://favonia.org/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "1c94d1827d7f67bee1bd9a65d192a0103adc016dc5ce68675463f5baf2daa925",
+     "name_quote": "Favonia",
+     "tie_quote": "I was formerly an assistant professor at the University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site favonia.org (formerly linked from his CS&E profile https://cse.umn.edu/cs/favonia). The site prints only the single name \"Favonia\", not the registered full name: ownership review needed, no alias added."
     }
    ],
    "places_checked": [
@@ -6421,14 +6537,14 @@
    "checked_at": "2026-12-17T05:29:09+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/cs/favonia",
-   "kind": "lab_site",
+   "url": "https://favonia.org/",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/cs/favonia",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-   "sha256": "167dd2cece9641a7cb3ffe171c761663ab37e1eccee9d0663468aaedce6d131f",
+   "sha256": "1c94d1827d7f67bee1bd9a65d192a0103adc016dc5ce68675463f5baf2daa925",
    "evidence": {
     "url": "https://cse.umn.edu/cs/favonia",
     "sha256": "167dd2cece9641a7cb3ffe171c761663ab37e1eccee9d0663468aaedce6d131f",
@@ -6437,37 +6553,36 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/favonia",
-     "at": "2026-12-17T05:29:02+00:00",
-     "result": "listed",
-     "anchor": "Kuen-Bang Hou Favonia",
-     "on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-     "sha256": "937f29800f3f299f9812ea7049ba2ebb4ca16ce8cde5ff602a6c19f0e63a8d09",
-     "capture_url": "https://web.archive.org/web/20260302063543id_/https://cse.umn.edu/cs/faculty-instructor-directory"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/favonia",
-     "at": "2026-12-17T05:29:02+00:00",
-     "result": "listed",
-     "anchor": "Kuen-Bang Hou Favonia",
-     "on": "https://cse.umn.edu/cs/faculty",
-     "sha256": "8a35d11d2612b8eaa26f17b8e49dd41712400a8bdc29ad3f1245b82972939b90",
-     "capture_url": "https://web.archive.org/web/20230322140444id_/https://cse.umn.edu/cs/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://favonia.org/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "1c94d1827d7f67bee1bd9a65d192a0103adc016dc5ce68675463f5baf2daa925",
+     "name_quote": "Favonia",
+     "tie_quote": "I was formerly an assistant professor at the University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site favonia.org (formerly linked from his CS&E profile https://cse.umn.edu/cs/favonia). The site prints only the single name \"Favonia\", not the registered full name: ownership review needed, no alias added."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "kuen bang hou favonia skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "Own site favonia.org (formerly linked from his CS&E profile https://cse.umn.edu/cs/favonia). The site prints only the single name \"Favonia\", not the registered full name: ownership review needed, no alias added.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/cs/favonia",
+    "rejected_url": null
+   },
+   "verification_quote": "re it sorry about that how to cite your name in latex found kuen bang hou favonia works best in latex bibtex and biber what is your pronoun any pronoun works for"
   },
   {
    "pi": "Feng Qian",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~fengqian/. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read; no other own site on an allowed host was found.",
    "audited_at": "2026-12-17T04:34:00+00:00",
    "checks": [
     {
@@ -6550,6 +6665,22 @@
      "at": "2026-12-17T04:34:00+00:00",
      "result": "off_limits",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cse.umn.edu/cs/feng-qian",
+     "at": "2026-12-17T09:23:45+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "c24f0bd7f3c2f9509d93ed4e3a1a482becc210775c06fd88bdf411121772951f",
+     "quote": "Personal website"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www-users.cse.umn.edu/robots.txt",
+     "at": "2026-12-17T09:23:45+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
     }
    ],
    "places_checked": [
@@ -6561,53 +6692,29 @@
    "checked_at": "2026-12-17T04:34:00+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/cs/feng-qian",
-   "kind": "lab_site",
-   "people_page": "https://cse.umn.edu/cs/feng-qian",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.umn.edu/cs/faculty",
-   "sha256": "c24f0bd7f3c2f9509d93ed4e3a1a482becc210775c06fd88bdf411121772951f",
-   "evidence": {
-    "url": "https://cse.umn.edu/cs/feng-qian",
-    "sha256": "c24f0bd7f3c2f9509d93ed4e3a1a482becc210775c06fd88bdf411121772951f",
-    "quote": "Feng Qian Skip to main content Go to the University of Minnesota Twin"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://cse.umn.edu/cs/feng-qian",
+   "rejected_reason": "Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~fengqian/. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read; no other own site on an allowed host was found.",
+   "reason_type": "access_blocked",
+   "review_sources": [
     {
-     "source": "department_listing_link",
      "url": "https://cse.umn.edu/cs/feng-qian",
-     "at": "2026-12-17T04:33:58+00:00",
-     "result": "listed",
-     "anchor": "Feng Qian",
-     "on": "https://cse.umn.edu/cs/faculty",
-     "sha256": "8a35d11d2612b8eaa26f17b8e49dd41712400a8bdc29ad3f1245b82972939b90",
-     "capture_url": "https://web.archive.org/web/20230322140444id_/https://cse.umn.edu/cs/faculty"
+     "sha256": "c24f0bd7f3c2f9509d93ed4e3a1a482becc210775c06fd88bdf411121772951f",
+     "quote": "Personal website"
     },
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/feng-qian",
-     "at": "2026-12-17T04:33:58+00:00",
-     "result": "listed",
-     "anchor": "Feng Qian",
-     "on": "https://cse.umn.edu/cs/faculty-directory",
-     "sha256": "406121a4cf257e753167c86390dc0f6db4fdd1538fb49e47d518f39f3e5bba8a",
-     "capture_url": "https://web.archive.org/web/20210421213322id_/https://cse.umn.edu/cs/faculty-directory"
+     "url": "https://www-users.cse.umn.edu/robots.txt",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
     }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "feng qian skip to main content go to the university of minnesota twin cities home page on"
+   ]
   },
   {
    "pi": "Evan Suma Rosenberg",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T04:01:46+00:00",
    "checks": [
     {
@@ -6690,6 +6797,18 @@
      "at": "2026-12-17T04:01:46+00:00",
      "result": "robots_unknown",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261109051819id_/http://illusioneering.cs.umn.edu/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "8439a5c8a6d1c830e6c50ed303fc384668f6b7ad2b42a1f28227950c8b0ef243",
+     "name_quote": "Evan Suma Rosenberg, Ph.D. Associate Professor",
+     "tie_quote": "Dept. of Computer Science & Engineering University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Illusioneering Lab site illusioneering.cs.umn.edu, the lab he leads (linked as \"Illusioneering Lab\" from his official CS&E profile https://cse.umn.edu/cs/evan-suma-rosenberg). The live host answers 403 to the kit (recorded), so the Wayback copy of 2026-11-09 is used."
     }
    ],
    "places_checked": [
@@ -6701,14 +6820,14 @@
    "checked_at": "2026-12-17T04:01:46+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/cs/evan-suma-rosenberg",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20261109051819id_/http://illusioneering.cs.umn.edu/",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/cs/evan-suma-rosenberg",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-   "sha256": "c270859819a4e777ec7a999633a25d049465943f97253c8d9b5074bcaff8d5d7",
+   "sha256": "8439a5c8a6d1c830e6c50ed303fc384668f6b7ad2b42a1f28227950c8b0ef243",
    "evidence": {
     "url": "https://cse.umn.edu/cs/evan-suma-rosenberg",
     "sha256": "c270859819a4e777ec7a999633a25d049465943f97253c8d9b5074bcaff8d5d7",
@@ -6717,31 +6836,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/evan-suma-rosenberg",
-     "at": "2026-12-17T04:00:43+00:00",
-     "result": "listed",
-     "anchor": "Evan Suma Rosenberg",
-     "on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-     "sha256": "937f29800f3f299f9812ea7049ba2ebb4ca16ce8cde5ff602a6c19f0e63a8d09",
-     "capture_url": "https://web.archive.org/web/20260302063543id_/https://cse.umn.edu/cs/faculty-instructor-directory"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/evan-suma-rosenberg",
-     "at": "2026-12-17T04:00:44+00:00",
-     "result": "listed",
-     "anchor": "Evan Suma Rosenberg",
-     "on": "https://cse.umn.edu/cs/faculty",
-     "sha256": "8a35d11d2612b8eaa26f17b8e49dd41712400a8bdc29ad3f1245b82972939b90",
-     "capture_url": "https://web.archive.org/web/20230322140444id_/https://cse.umn.edu/cs/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261109051819id_/http://illusioneering.cs.umn.edu/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "8439a5c8a6d1c830e6c50ed303fc384668f6b7ad2b42a1f28227950c8b0ef243",
+     "name_quote": "Evan Suma Rosenberg, Ph.D. Associate Professor",
+     "tie_quote": "Dept. of Computer Science & Engineering University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Illusioneering Lab site illusioneering.cs.umn.edu, the lab he leads (linked as \"Illusioneering Lab\" from his official CS&E profile https://cse.umn.edu/cs/evan-suma-rosenberg). The live host answers 403 to the kit (recorded), so the Wayback copy of 2026-11-09 is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "evan suma rosenberg skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "Illusioneering Lab site illusioneering.cs.umn.edu, the lab he leads (linked as \"Illusioneering Lab\" from his official CS&E profile https://cse.umn.edu/cs/evan-suma-rosenberg). The live host answers 403 to the kit (recorded), so the Wayback copy of 2026-11-09 is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/cs/evan-suma-rosenberg",
+    "rejected_url": null
+   },
+   "verification_quote": "g lab illusioneering lab toggle navigation home news people evan suma rosenberg students alumni research projects publications software studies teaching csci 5"
   },
   {
    "pi": "Mattia Fazzini",
@@ -7175,8 +7293,8 @@
   {
    "pi": "Stevie Chancellor",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T05:29:14+00:00",
    "checks": [
     {
@@ -7244,6 +7362,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "b9c876297459d5d0ffcd426946a43d0df8fae61f47d5ca51a83de2ac0a2ea810"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://steviechancellor.com/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "9e72cac14f02b36274b030a246c1a871eda13dc386b158798110a54ae537c977",
+     "name_quote": "Stevie Chancellor",
+     "tie_quote": "Computer Science & Engineering, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site steviechancellor.com, linked as \"Personal website\" from her official CS&E profile https://cse.umn.edu/cs/stevie-chancellor; read live 2026-12-17; it names her group."
     }
    ],
    "places_checked": [
@@ -7254,14 +7384,14 @@
    "checked_at": "2026-12-17T05:29:14+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/cs/stevie-chancellor",
-   "kind": "lab_site",
+   "url": "https://steviechancellor.com/",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/cs/stevie-chancellor",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-   "sha256": "b9c876297459d5d0ffcd426946a43d0df8fae61f47d5ca51a83de2ac0a2ea810",
+   "sha256": "9e72cac14f02b36274b030a246c1a871eda13dc386b158798110a54ae537c977",
    "evidence": {
     "url": "https://cse.umn.edu/cs/stevie-chancellor",
     "sha256": "b9c876297459d5d0ffcd426946a43d0df8fae61f47d5ca51a83de2ac0a2ea810",
@@ -7270,31 +7400,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/stevie-chancellor",
-     "at": "2026-12-17T05:29:11+00:00",
-     "result": "listed",
-     "anchor": "Stevie Chancellor",
-     "on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-     "sha256": "937f29800f3f299f9812ea7049ba2ebb4ca16ce8cde5ff602a6c19f0e63a8d09",
-     "capture_url": "https://web.archive.org/web/20260302063543id_/https://cse.umn.edu/cs/faculty-instructor-directory"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/stevie-chancellor",
-     "at": "2026-12-17T05:29:11+00:00",
-     "result": "listed",
-     "anchor": "Stevie Chancellor",
-     "on": "https://cse.umn.edu/cs/faculty",
-     "sha256": "8a35d11d2612b8eaa26f17b8e49dd41712400a8bdc29ad3f1245b82972939b90",
-     "capture_url": "https://web.archive.org/web/20230322140444id_/https://cse.umn.edu/cs/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://steviechancellor.com/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "9e72cac14f02b36274b030a246c1a871eda13dc386b158798110a54ae537c977",
+     "name_quote": "Stevie Chancellor",
+     "tie_quote": "Computer Science & Engineering, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site steviechancellor.com, linked as \"Personal website\" from her official CS&E profile https://cse.umn.edu/cs/stevie-chancellor; read live 2026-12-17; it names her group."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "stevie chancellor skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "Own site steviechancellor.com, linked as \"Personal website\" from her official CS&E profile https://cse.umn.edu/cs/stevie-chancellor; read live 2026-12-17; it names her group.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/cs/stevie-chancellor",
+    "rejected_url": null
+   },
+   "verification_quote": "stevie chancellor stevie chancellor about research group advising join teaching press speaking mi"
   },
   {
    "pi": "Yao-Yi Chiang",
@@ -7955,8 +8084,8 @@
   {
    "pi": "Thomas Buck",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official SCSE card read: it carries no personal-site link. Web searches (\"Thomas Buck University of Minnesota Duluth computer science\") returned no own site of his.",
    "audited_at": "2026-12-17T04:31:29+00:00",
    "checks": [
     {
@@ -8004,6 +8133,14 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "34a006c672ce482d7519e97d53de819bfd12d6ff7a428040619168f28508d6ad"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://scse.d.umn.edu/faculty-staff/thomas-buck",
+     "at": "2026-12-17T09:23:45+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f094cdb8af8c9b8651fcde4319ee7d96c2e64d46542059fdaa196fb0a383286e",
+     "quote": "Thomas Buck 324A Heller Hall"
     }
    ],
    "places_checked": [
@@ -8014,43 +8151,24 @@
    "checked_at": "2026-12-17T04:31:29+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://scse.d.umn.edu/faculty-staff/thomas-buck",
-   "kind": "pi_homepage",
-   "people_page": "https://scse.d.umn.edu/faculty-staff/thomas-buck",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-   "sha256": "f094cdb8af8c9b8651fcde4319ee7d96c2e64d46542059fdaa196fb0a383286e",
-   "evidence": {
-    "url": "https://scse.d.umn.edu/faculty-staff/thomas-buck",
-    "sha256": "f094cdb8af8c9b8651fcde4319ee7d96c2e64d46542059fdaa196fb0a383286e",
-    "quote": "Thomas Buck | University of Minnesota Duluth Skip to main content Go to"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://scse.d.umn.edu/faculty-staff/thomas-buck",
-     "at": "2026-12-17T04:31:27+00:00",
-     "result": "listed",
-     "anchor": "Thomas Buck",
-     "on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
-     "sha256": "908a94b9e1e1fbc47c50562d3752c0d51b1b96b3c5c2ce6443e4d9db27cf1764",
-     "capture_url": "https://web.archive.org/web/20260401085528id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "thomas buck university of minnesota duluth skip to main content go to the university of min"
+   "rejected_url": "https://scse.d.umn.edu/faculty-staff/thomas-buck",
+   "rejected_reason": "Official SCSE card read: it carries no personal-site link. Web searches (\"Thomas Buck University of Minnesota Duluth computer science\") returned no own site of his.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://scse.d.umn.edu/faculty-staff/thomas-buck",
+     "sha256": "f094cdb8af8c9b8651fcde4319ee7d96c2e64d46542059fdaa196fb0a383286e",
+     "quote": "Thomas Buck 324A Heller Hall"
+    }
+   ]
   },
   {
    "pi": "Zhu-Tian Chen",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T05:29:17+00:00",
    "checks": [
     {
@@ -8098,6 +8216,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "08b9f27d4b2c7929dcb97253f75862cbb9087a1576db21186530a9b6b881f1e2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chenzhutian.org",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "dfaba6fc18f2c62381146ef4914d0910e5559068d955ea5e26bca74a54897d38",
+     "name_quote": "Zhu-Tian Chen",
+     "tie_quote": "Assistant Professor in the CSE department at the University of Minnesota, Twin Cities",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own personal site chenzhutian.org, linked as \"Personal website\" from his official CS&E profile https://cse.umn.edu/cs/zhu-tian-chen; read live 2026-12-17."
     }
    ],
    "places_checked": [
@@ -8108,14 +8238,14 @@
    "checked_at": "2026-12-17T05:29:17+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/cs/zhu-tian-chen",
-   "kind": "lab_site",
+   "url": "https://chenzhutian.org",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/cs/zhu-tian-chen",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-   "sha256": "08b9f27d4b2c7929dcb97253f75862cbb9087a1576db21186530a9b6b881f1e2",
+   "sha256": "dfaba6fc18f2c62381146ef4914d0910e5559068d955ea5e26bca74a54897d38",
    "evidence": {
     "url": "https://cse.umn.edu/cs/zhu-tian-chen",
     "sha256": "08b9f27d4b2c7929dcb97253f75862cbb9087a1576db21186530a9b6b881f1e2",
@@ -8124,21 +8254,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/cs/zhu-tian-chen",
-     "at": "2026-12-17T05:29:14+00:00",
-     "result": "listed",
-     "anchor": "Zhu-Tian Chen",
-     "on": "https://cse.umn.edu/cs/faculty-instructor-directory",
-     "sha256": "937f29800f3f299f9812ea7049ba2ebb4ca16ce8cde5ff602a6c19f0e63a8d09",
-     "capture_url": "https://web.archive.org/web/20260302063543id_/https://cse.umn.edu/cs/faculty-instructor-directory"
+     "source": "web_search_reviewed",
+     "url": "https://chenzhutian.org",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "dfaba6fc18f2c62381146ef4914d0910e5559068d955ea5e26bca74a54897d38",
+     "name_quote": "Zhu-Tian Chen",
+     "tie_quote": "Assistant Professor in the CSE department at the University of Minnesota, Twin Cities",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own personal site chenzhutian.org, linked as \"Personal website\" from his official CS&E profile https://cse.umn.edu/cs/zhu-tian-chen; read live 2026-12-17."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "zhu tian chen skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "Own personal site chenzhutian.org, linked as \"Personal website\" from his official CS&E profile https://cse.umn.edu/cs/zhu-tian-chen; read live 2026-12-17.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/cs/zhu-tian-chen",
+    "rejected_url": null
+   },
+   "verification_quote": "zhu tian chen zhu tian chen home publications work with me cv am zhu tian chen an assistant p"
   },
   {
    "pi": "Harmanpreet Kaur",
@@ -9736,8 +9875,8 @@
   {
    "pi": "Zizhuo Wang",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): His former ISyE profile page now answers \"Page not found\" (stored capture). His CUHK-Shenzhen faculty page (Wayback copy 2026-03-12; the live host cannot be read by the kit) says he is Professor and Associate Dean there and that \"prior to joining CUHK-Shenzhen\" he was an Associate Professor at the University of Minnesota ISyE. A web search found no own site of his from his Minnesota years; his current pages are at the other institution.",
    "audited_at": "2026-12-17T05:41:14+00:00",
    "checks": [
     {
@@ -9787,6 +9926,22 @@
      "capture_url": "https://web.archive.org/web/20230607025037id_/https://cse.umn.edu/isye/zizhuo-wang",
      "sha256": "51c27a907a7b6f7cf0303678115c48ae67513b5ee78636cc371a52380d691ac3",
      "final_url": "https://web.archive.org/web/20230607025037id_/https://cse.umn.edu/isye/zizhuo-wang"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cse.umn.edu/isye/zizhuo-wang",
+     "at": "2026-12-17T09:54:24+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "37e87104ffbd3a1cb5afcc341bd5e450d93d735bf3a9bf2d2359731b835b0cdc",
+     "quote": "Page not found"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260312202814id_/https://sds.cuhk.edu.cn/en/teacher/59",
+     "at": "2026-12-17T09:54:24+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "8004ef907c8b29cc867b7c29fbebd49dfee6ea460727f01d35575f840bd49d14",
+     "quote": "Prior to joining CUHK-Shenzhen, he was an Associate Professor (with tenure) in the Department of Industrial and Systems Engineering at the University of Minnesota"
     }
    ],
    "places_checked": [
@@ -9798,38 +9953,23 @@
    "checked_at": "2026-12-17T05:41:14+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/isye/zizhuo-wang",
-   "kind": "lab_site",
-   "people_page": "https://cse.umn.edu/isye/zizhuo-wang",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.umn.edu/isye/faculty",
-   "sha256": "51c27a907a7b6f7cf0303678115c48ae67513b5ee78636cc371a52380d691ac3",
-   "evidence": {
-    "url": "https://cse.umn.edu/isye/zizhuo-wang",
-    "sha256": "51c27a907a7b6f7cf0303678115c48ae67513b5ee78636cc371a52380d691ac3",
-    "quote": "Zizhuo Wang | Industrial and Systems Engineering | College of Science a",
-    "capture_url": "https://web.archive.org/web/20230607025037id_/https://cse.umn.edu/isye/zizhuo-wang"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/isye/zizhuo-wang",
-     "at": "2026-12-17T05:29:23+00:00",
-     "result": "listed",
-     "anchor": "Zizhuo Wang",
-     "on": "https://cse.umn.edu/isye/faculty",
-     "sha256": "14eb395a6498c6f003298ab3dea182fd0744eda8b564d734e663a4506b021b5a",
-     "capture_url": "https://web.archive.org/web/20200226232112id_/https://cse.umn.edu/isye/faculty"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "zizhuo wang industrial and systems engineering college of science and engineering skip to m"
+   "rejected_url": "https://cse.umn.edu/isye/zizhuo-wang",
+   "rejected_reason": "His former ISyE profile page now answers \"Page not found\" (stored capture). His CUHK-Shenzhen faculty page (Wayback copy 2026-03-12; the live host cannot be read by the kit) says he is Professor and Associate Dean there and that \"prior to joining CUHK-Shenzhen\" he was an Associate Professor at the University of Minnesota ISyE. A web search found no own site of his from his Minnesota years; his current pages are at the other institution.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://cse.umn.edu/isye/zizhuo-wang",
+     "sha256": "37e87104ffbd3a1cb5afcc341bd5e450d93d735bf3a9bf2d2359731b835b0cdc",
+     "quote": "Page not found"
+    },
+    {
+     "url": "https://web.archive.org/web/20260312202814id_/https://sds.cuhk.edu.cn/en/teacher/59",
+     "sha256": "8004ef907c8b29cc867b7c29fbebd49dfee6ea460727f01d35575f840bd49d14",
+     "quote": "Prior to joining CUHK-Shenzhen, he was an Associate Professor (with tenure) in the Department of Industrial and Systems Engineering at the University of Minnesota"
+    }
+   ]
   },
   {
    "pi": "Shuzhong Zhang",
@@ -10064,8 +10204,8 @@
   {
    "pi": "Saif Benjaafar",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T05:41:20+00:00",
    "checks": [
     {
@@ -10122,6 +10262,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "24b04092d569029bcf61a9a926ea018768ecb4135298ac30ed68420ab96b1f96"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20221001045826id_/http://benjaafar.com/",
+     "at": "2026-12-17T09:45:24+00:00",
+     "sha256": "7c0e574b40c7716e1f335d6d42330b7ad9bf0dad25ddf775b28b20e48c1cac19",
+     "name_quote": "Saif Benjaafar McKnight Presidential Endowed Professor",
+     "tie_quote": "Distinguished McKnight University Professor, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site benjaafar.com in his Minnesota years (Wayback copy of 2022-10-01; the live site now shows his University of Michigan post, which does not count). Found through a web search; the official ISyE card https://cse.umn.edu/isye/saif-benjaafar carries no personal link."
     }
    ],
    "places_checked": [
@@ -10133,14 +10285,14 @@
    "checked_at": "2026-12-17T05:41:20+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/isye/saif-benjaafar",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20221001045826id_/http://benjaafar.com/",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/isye/saif-benjaafar",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/isye/faculty",
-   "sha256": "24b04092d569029bcf61a9a926ea018768ecb4135298ac30ed68420ab96b1f96",
+   "sha256": "7c0e574b40c7716e1f335d6d42330b7ad9bf0dad25ddf775b28b20e48c1cac19",
    "evidence": {
     "url": "https://cse.umn.edu/isye/saif-benjaafar",
     "sha256": "24b04092d569029bcf61a9a926ea018768ecb4135298ac30ed68420ab96b1f96",
@@ -10149,21 +10301,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/isye/saif-benjaafar",
-     "at": "2026-12-17T05:41:17+00:00",
-     "result": "listed",
-     "anchor": "Saif Benjaafar",
-     "on": "https://cse.umn.edu/isye/faculty",
-     "sha256": "789919c379f6bbd00bd8f36a8b34785932c0780e15abfeb33f1755ccd0af2ade",
-     "capture_url": "https://web.archive.org/web/20230131072949id_/https://cse.umn.edu/isye/faculty"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20221001045826id_/http://benjaafar.com/",
+     "at": "2026-12-17T09:45:24+00:00",
+     "sha256": "7c0e574b40c7716e1f335d6d42330b7ad9bf0dad25ddf775b28b20e48c1cac19",
+     "name_quote": "Saif Benjaafar McKnight Presidential Endowed Professor",
+     "tie_quote": "Distinguished McKnight University Professor, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site benjaafar.com in his Minnesota years (Wayback copy of 2022-10-01; the live site now shows his University of Michigan post, which does not count). Found through a web search; the official ISyE card https://cse.umn.edu/isye/saif-benjaafar carries no personal link."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "saif benjaafar skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "His own site benjaafar.com in his Minnesota years (Wayback copy of 2022-10-01; the live site now shows his University of Michigan post, which does not count). Found through a web search; the official ISyE card https://cse.umn.edu/isye/saif-benjaafar carries no personal link.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/isye/saif-benjaafar",
+    "rejected_url": null
+   },
+   "verification_quote": "saif benjaafar mcknight presidential endowed professor distinguished mcknight university profe"
   },
   {
    "pi": "Hui Zou",
@@ -10242,6 +10403,18 @@
      "on": "http://users.stat.umn.edu/~zouxx019/",
      "capture_url": "https://web.archive.org/web/20240421130301id_/http://users.stat.umn.edu/~zouxx019/publications.html",
      "sha256": "40a4a7cdd2ef4875c4359e01ef77a0f6110f1d8a4b5594967aaad9912d1bba9a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250405215406id_/http://users.stat.umn.edu/~zouxx019/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "b44873fb6f9412f2666607eaf073ed05a4c699d47b012a571edd7b27ddcb1ed6",
+     "name_quote": "Hui Zou Dr. Lynn Y.S. Lin Professor",
+     "tie_quote": "School of Statistics, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site users.stat.umn.edu/~zouxx019/ (\"Personal website\" on his official profile https://cla.umn.edu/about/directory/profile/zouxx019). The live host is blocked in the kit, so the Wayback copy of 2025-04-05 is used."
     }
    ],
    "places_checked": [
@@ -10255,12 +10428,12 @@
    "checked_at": "2026-12-17T06:12:14+00:00",
    "students_page_status": "page_not_captured",
    "papers_page_status": "audited",
-   "url": "http://users.stat.umn.edu/~zouxx019/",
+   "url": "https://web.archive.org/web/20250405215406id_/http://users.stat.umn.edu/~zouxx019/",
    "kind": "pi_homepage",
    "people_page": "http://users.stat.umn.edu/~zouxx019/students.html",
    "alumni_page": null,
    "pubs_page": "http://users.stat.umn.edu/~zouxx019/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cla.umn.edu/about/directory/profile/zouxx019",
    "sha256": "b44873fb6f9412f2666607eaf073ed05a4c699d47b012a571edd7b27ddcb1ed6",
    "evidence": {
@@ -10272,25 +10445,36 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://users.stat.umn.edu/~zouxx019/",
-     "at": "2026-12-17T05:41:22+00:00",
-     "result": "listed",
-     "anchor": "homepage",
-     "on": "https://cla.umn.edu/about/directory/profile/zouxx019"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250405215406id_/http://users.stat.umn.edu/~zouxx019/",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "b44873fb6f9412f2666607eaf073ed05a4c699d47b012a571edd7b27ddcb1ed6",
+     "name_quote": "Hui Zou Dr. Lynn Y.S. Lin Professor",
+     "tie_quote": "School of Statistics, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site users.stat.umn.edu/~zouxx019/ (\"Personal website\" on his official profile https://cla.umn.edu/about/directory/profile/zouxx019). The live host is blocked in the kit, so the Wayback copy of 2025-04-05 is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site users.stat.umn.edu/~zouxx019/ (\"Personal website\" on his official profile https://cla.umn.edu/about/directory/profile/zouxx019). The live host is blocked in the kit, so the Wayback copy of 2025-04-05 is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://users.stat.umn.edu/~zouxx019/",
+    "rejected_url": null
+   },
    "verification_quote": "hui zou home page hui zou dr lynn lin professor school of statistics university of minn"
   },
   {
    "pi": "Andrew G. Lamperski",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T04:34:19+00:00",
    "checks": [
     {
@@ -10336,6 +10520,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "0a6bc68d05a8c097f6451e7774512f1941fc2dcfb806af0ea6ae352f48334379"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251116004852id_/http://people.ece.umn.edu/~alampers/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "fbf30f1017ff3b655344ee4c02b2ccc4439c76ce5224141eb9c81fcc73eb68ef",
+     "name_quote": "Andrew Lamperski Assistant Professor",
+     "tie_quote": "Electrical and Computer Engineering University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own research-group site people.ece.umn.edu/~alampers/, linked as \"Lamperski Research Group\" from his official ECE profile https://cse.umn.edu/ece/andrew-lamperski. The live host cannot be read (TLS failure on robots.txt, recorded in the school capture store), so the Wayback copy of 2025-11-16 is used; it prints his name and the University of Minnesota post."
     }
    ],
    "places_checked": [
@@ -10346,14 +10542,14 @@
    "checked_at": "2026-12-17T04:34:19+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/ece/andrew-lamperski",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20251116004852id_/http://people.ece.umn.edu/~alampers/",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/ece/andrew-lamperski",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/ece/ece-faculty",
-   "sha256": "3d760c5851b072d178b756dee24c8f8ffea0bb4a6cf0d023d90bedc43c654818",
+   "sha256": "fbf30f1017ff3b655344ee4c02b2ccc4439c76ce5224141eb9c81fcc73eb68ef",
    "evidence": {
     "url": "https://cse.umn.edu/ece/andrew-lamperski",
     "sha256": "3d760c5851b072d178b756dee24c8f8ffea0bb4a6cf0d023d90bedc43c654818",
@@ -10362,26 +10558,36 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/ece/andrew-lamperski",
-     "at": "2026-12-17T04:34:17+00:00",
-     "result": "listed",
-     "anchor": "Andrew Lamperski",
-     "on": "https://cse.umn.edu/ece/ece-faculty",
-     "sha256": "5f80107dd4d3a324dd72e1adc3e289b1b0f1a3e75b75de8fa7334c38bf94fa91"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20251116004852id_/http://people.ece.umn.edu/~alampers/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "fbf30f1017ff3b655344ee4c02b2ccc4439c76ce5224141eb9c81fcc73eb68ef",
+     "name_quote": "Andrew Lamperski Assistant Professor",
+     "tie_quote": "Electrical and Computer Engineering University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own research-group site people.ece.umn.edu/~alampers/, linked as \"Lamperski Research Group\" from his official ECE profile https://cse.umn.edu/ece/andrew-lamperski. The live host cannot be read (TLS failure on robots.txt, recorded in the school capture store), so the Wayback copy of 2025-11-16 is used; it prints his name and the University of Minnesota post."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "andrew lamperski skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "His own research-group site people.ece.umn.edu/~alampers/, linked as \"Lamperski Research Group\" from his official ECE profile https://cse.umn.edu/ece/andrew-lamperski. The live host cannot be read (TLS failure on robots.txt, recorded in the school capture store), so the Wayback copy of 2025-11-16 is used; it prints his name and the University of Minnesota post.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/ece/andrew-lamperski",
+    "rejected_url": null
+   },
+   "verification_quote": "ota home publications group calendar photo by rica enriquez andrew lamperski assistant professor electrical and computer engineering university of minnesota"
   },
   {
    "pi": "Bernardo Cockburn",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official math faculty directory read: it lists Bernardo Cockburn and links his homepage http://www.math.umn.edu/~bcockbur (www.math.umn.edu forwards to the math user-home host www-users.math.umn.edu). That host's robots.txt names ClaudeBot with Disallow, so the site is not read; no other own site on an allowed host was found.",
    "audited_at": "2026-12-17T06:19:59+00:00",
    "checks": [
     {
@@ -10445,6 +10651,22 @@
      "capture_url": "https://web.archive.org/web/20141015160205id_/http://www.math.umn.edu:80/~bcockbur/",
      "sha256": "221e3fe751dc39f11fcd2f3376682ab40cb752f890726f5ad0d8ffb81aba2a8c",
      "final_url": "https://web.archive.org/web/20141015160205id_/http://www.math.umn.edu:80/~bcockbur/"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cse.umn.edu/math/faculty",
+     "at": "2026-12-17T10:36:13+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Bernardo Cockburn"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www-users.math.umn.edu/robots.txt",
+     "at": "2026-12-17T10:36:13+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
     }
    ],
    "places_checked": [
@@ -10456,31 +10678,23 @@
    "checked_at": "2026-12-17T06:19:59+00:00",
    "students_page_status": "page_not_captured",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.math.umn.edu/~bcockbur",
-   "kind": "pi_homepage",
-   "people_page": "http://www.math.umn.edu/~bcockbur",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.umn.edu/math/faculty",
-   "sha256": "221e3fe751dc39f11fcd2f3376682ab40cb752f890726f5ad0d8ffb81aba2a8c",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://www.math.umn.edu/~bcockbur",
-     "at": "2026-12-17T06:12:15+00:00",
-     "result": "listed",
-     "anchor": "Research Website",
-     "on": "https://cse.umn.edu/math/faculty"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": " math umn edu school of mathematics university of minnesota bernardo cockburn welcome to my homepage am the one on the left 612 625 2587 office 612 626 2017 "
+   "rejected_url": "http://www.math.umn.edu/~bcockbur",
+   "rejected_reason": "Official math faculty directory read: it lists Bernardo Cockburn and links his homepage http://www.math.umn.edu/~bcockbur (www.math.umn.edu forwards to the math user-home host www-users.math.umn.edu). That host's robots.txt names ClaudeBot with Disallow, so the site is not read; no other own site on an allowed host was found.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://cse.umn.edu/math/faculty",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Bernardo Cockburn"
+    },
+    {
+     "url": "https://www-users.math.umn.edu/robots.txt",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
+    }
+   ]
   },
   {
    "pi": "Bojan B. Guzina",
@@ -10807,8 +11021,8 @@
   {
    "pi": "Gilad Lerman",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official math faculty directory read: it lists Gilad Lerman and links his homepage http://www.math.umn.edu/~lerman (www.math.umn.edu forwards to the math user-home host www-users.math.umn.edu). That host's robots.txt names ClaudeBot with Disallow, so the site is not read; no other own site on an allowed host was found.",
    "audited_at": "2026-12-17T05:42:43+00:00",
    "checks": [
     {
@@ -10890,6 +11104,22 @@
      "on": "http://www.math.umn.edu/~lerman",
      "capture_url": "https://web.archive.org/web/20150123210307id_/http://www.math.umn.edu/~lerman/Publications/",
      "sha256": "a6f3ece553dba95c0295abf69d2c1c0ba80a9aa887c69a164ecc018e19384a91"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cse.umn.edu/math/faculty",
+     "at": "2026-12-17T10:36:13+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Gilad Lerman"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www-users.math.umn.edu/robots.txt",
+     "at": "2026-12-17T10:36:13+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
     }
    ],
    "places_checked": [
@@ -10903,42 +11133,29 @@
    "checked_at": "2026-12-17T05:42:43+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://www.math.umn.edu/~lerman",
-   "kind": "pi_homepage",
-   "people_page": "http://www.math.umn.edu/~lerman/students",
-   "alumni_page": null,
-   "pubs_page": "http://www.math.umn.edu/~lerman/Publications/",
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.umn.edu/math/faculty",
-   "sha256": "7290e666439bb07685ea575a679e2e19d61057be1cf56a47a6eda1e4381fd8c9",
-   "evidence": {
-    "url": "http://www.math.umn.edu/~lerman/",
-    "sha256": "7290e666439bb07685ea575a679e2e19d61057be1cf56a47a6eda1e4381fd8c9",
-    "quote": "Gilad Lerman's Home Page Gilad Lerman's Home Page Contact Info Gilad Ler",
-    "capture_url": "https://web.archive.org/web/20150123203803id_/http://www.math.umn.edu/~lerman/"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "http://www.math.umn.edu/~lerman",
-     "at": "2026-12-17T04:56:08+00:00",
-     "result": "listed",
-     "anchor": "Research Website",
-     "on": "https://cse.umn.edu/math/faculty"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "gilad lerman home page gilad lerman home page contact info gilad lerman 127 vincent hall 206"
+   "rejected_url": "http://www.math.umn.edu/~lerman",
+   "rejected_reason": "Official math faculty directory read: it lists Gilad Lerman and links his homepage http://www.math.umn.edu/~lerman (www.math.umn.edu forwards to the math user-home host www-users.math.umn.edu). That host's robots.txt names ClaudeBot with Disallow, so the site is not read; no other own site on an allowed host was found.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://cse.umn.edu/math/faculty",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Gilad Lerman"
+    },
+    {
+     "url": "https://www-users.math.umn.edu/robots.txt",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
+    }
+   ]
   },
   {
    "pi": "Jarvis D. Haupt",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T04:03:57+00:00",
    "checks": [
     {
@@ -10984,6 +11201,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "a9279411d0638961c24d9b7a9cd635eebeab55054013abab2377f2f1938b33f7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240517163002id_/http://people.ece.umn.edu/~jdhaupt/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "dc88e92dd1bdbff13d8def08ce778aeb42f305f1768e61fbd29234759837a2b7",
+     "name_quote": "Jarvis Haupt Associate Professor",
+     "tie_quote": "Dept. of Electrical and Computer Engineering University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site people.ece.umn.edu/~jdhaupt/, linked as \"Haupt Research Group\" from his official ECE profile https://cse.umn.edu/ece/jarvis-haupt. Live host unreadable (TLS failure), so the Wayback copy of 2024-05-17 is used."
     }
    ],
    "places_checked": [
@@ -10994,14 +11223,14 @@
    "checked_at": "2026-12-17T04:03:57+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/ece/jarvis-haupt",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20240517163002id_/http://people.ece.umn.edu/~jdhaupt/",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/ece/jarvis-haupt",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/ece/ece-faculty",
-   "sha256": "f250e09fffd3653bdce024bf16100921bc36431b412f6a42de24efeed925c83b",
+   "sha256": "dc88e92dd1bdbff13d8def08ce778aeb42f305f1768e61fbd29234759837a2b7",
    "evidence": {
     "url": "https://cse.umn.edu/ece/jarvis-haupt",
     "sha256": "f250e09fffd3653bdce024bf16100921bc36431b412f6a42de24efeed925c83b",
@@ -11010,20 +11239,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/ece/jarvis-haupt",
-     "at": "2026-12-17T04:03:55+00:00",
-     "result": "listed",
-     "anchor": "Jarvis Haupt",
-     "on": "https://cse.umn.edu/ece/ece-faculty",
-     "sha256": "5f80107dd4d3a324dd72e1adc3e289b1b0f1a3e75b75de8fa7334c38bf94fa91"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240517163002id_/http://people.ece.umn.edu/~jdhaupt/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "dc88e92dd1bdbff13d8def08ce778aeb42f305f1768e61fbd29234759837a2b7",
+     "name_quote": "Jarvis Haupt Associate Professor",
+     "tie_quote": "Dept. of Electrical and Computer Engineering University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site people.ece.umn.edu/~jdhaupt/, linked as \"Haupt Research Group\" from his official ECE profile https://cse.umn.edu/ece/jarvis-haupt. Live host unreadable (TLS failure), so the Wayback copy of 2024-05-17 is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jarvis haupt skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "His own site people.ece.umn.edu/~jdhaupt/, linked as \"Haupt Research Group\" from his official ECE profile https://cse.umn.edu/ece/jarvis-haupt. Live host unreadable (TLS failure), so the Wayback copy of 2024-05-17 is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/ece/jarvis-haupt",
+    "rejected_url": null
+   },
+   "verification_quote": "jarvis haupt navigation home about publications downloads jarvis haupt associate professor d"
   },
   {
    "pi": "Jean-Philippe P. Richard",
@@ -11254,8 +11493,8 @@
   {
    "pi": "Keshab K. Parhi",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T04:34:38+00:00",
    "checks": [
     {
@@ -11301,6 +11540,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "d3819ec40c8d5d5bd165cb78cc764a09f1e9719954fa2952fb121773d31af5ea"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260413130219id_/http://people.ece.umn.edu/~parhi/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "74d8126d4ffd665b6a987c19b9c1b99c84a6e05cdf180d2324a79169452c8188",
+     "name_quote": "Prof. Keshab K. Parhi",
+     "tie_quote": "Department of Electrical and Computer Engineering University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site people.ece.umn.edu/~parhi/ (\"Parhi Research Group Site\" on his official ECE profile https://cse.umn.edu/ece/keshab-parhi). Live host unreadable (TLS failure), so the Wayback copy of 2026-04-13 is used."
     }
    ],
    "places_checked": [
@@ -11311,14 +11562,14 @@
    "checked_at": "2026-12-17T04:34:38+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/ece/keshab-parhi",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260413130219id_/http://people.ece.umn.edu/~parhi/",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/ece/keshab-parhi",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/ece/ece-faculty",
-   "sha256": "7bd07b1b065d0d51f2b78711d2824cc2532cb33593d8de71dcf79ea657f13a93",
+   "sha256": "74d8126d4ffd665b6a987c19b9c1b99c84a6e05cdf180d2324a79169452c8188",
    "evidence": {
     "url": "https://cse.umn.edu/ece/keshab-parhi",
     "sha256": "7bd07b1b065d0d51f2b78711d2824cc2532cb33593d8de71dcf79ea657f13a93",
@@ -11327,20 +11578,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/ece/keshab-parhi",
-     "at": "2026-12-17T04:34:35+00:00",
-     "result": "listed",
-     "anchor": "Keshab Parhi",
-     "on": "https://cse.umn.edu/ece/ece-faculty",
-     "sha256": "5f80107dd4d3a324dd72e1adc3e289b1b0f1a3e75b75de8fa7334c38bf94fa91"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260413130219id_/http://people.ece.umn.edu/~parhi/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "74d8126d4ffd665b6a987c19b9c1b99c84a6e05cdf180d2324a79169452c8188",
+     "name_quote": "Prof. Keshab K. Parhi",
+     "tie_quote": "Department of Electrical and Computer Engineering University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site people.ece.umn.edu/~parhi/ (\"Parhi Research Group Site\" on his official ECE profile https://cse.umn.edu/ece/keshab-parhi). Live host unreadable (TLS failure), so the Wayback copy of 2026-04-13 is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "keshab parhi skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "His own site people.ece.umn.edu/~parhi/ (\"Parhi Research Group Site\" on his official ECE profile https://cse.umn.edu/ece/keshab-parhi). Live host unreadable (TLS failure), so the Wayback copy of 2026-04-13 is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/ece/keshab-parhi",
+    "rejected_url": null
+   },
+   "verification_quote": "keshab parhi toggle navigation keshab parhi research current research interests past researc"
   },
   {
    "pi": "Kia Bazargan",
@@ -12749,6 +13010,18 @@
      "result": "ok",
      "on": "https://ruizhang.umn.edu",
      "sha256": "49aebcef569d139adba673948039216dd4117586e48acaa798411a078c2e5d35"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ruizhang.umn.edu/people",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "fa40c94bfa068d545dabad20579e50dcb10c4326604f4fbe8ed00661f56c7ed9",
+     "name_quote": "Principal Investigator Rui Zhang, PhD",
+     "tie_quote": "Go to the University of Minnesota Twin Cities home page",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Zhang Research Group site ruizhang.umn.edu (a umn.edu lab site he leads, linked from https://med.umn.edu/bio/rui-zhang); its People page names him Principal Investigator."
     }
    ],
    "places_checked": [
@@ -12764,57 +13037,44 @@
    "checked_at": "2026-12-17T04:04:21+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://ruizhang.umn.edu",
+   "url": "https://ruizhang.umn.edu/people",
    "kind": "lab_site",
    "people_page": "https://ruizhang.umn.edu/people",
    "alumni_page": null,
    "pubs_page": "https://ruizhang.umn.edu/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://med.umn.edu/bio/rui-zhang",
-   "sha256": "0510ed4bca47250a8bb07e939a20dfddafba5c2f6a023d8ea16b5313ead61cb3",
+   "sha256": "fa40c94bfa068d545dabad20579e50dcb10c4326604f4fbe8ed00661f56c7ed9",
    "evidence": {
     "url": "https://ruizhang.umn.edu",
-    "sha256": "0510ed4bca47250a8bb07e939a20dfddafba5c2f6a023d8ea16b5313ead61cb3",
+    "sha256": "6538b02ac4ff47218d037a421a91e17401cfb0092ce69f77de28d7af3b62c2b1",
     "quote": "Lab | Zhang Research Group Skip to main content Go to the University of"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://ruizhang.umn.edu",
-     "at": "2026-12-17T04:04:02+00:00",
-     "result": "listed",
-     "anchor": "Lab Webpage",
-     "on": "https://med.umn.edu/bio/rui-zhang",
-     "field": true
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://ruizhang.umn.edu",
-     "at": "2026-12-17T04:04:06+00:00",
-     "result": "listed",
-     "anchor": "Lab Webpage",
-     "on": "https://med.umn.edu/bio/rui-zhang#content",
-     "field": true
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://ruizhang.umn.edu",
-     "at": "2026-12-17T04:04:09+00:00",
-     "result": "listed",
-     "anchor": "Lab Webpage",
-     "on": "https://med.umn.edu/bio/rui-zhang#off-canvas",
-     "field": true
+     "source": "web_search_reviewed",
+     "url": "https://ruizhang.umn.edu/people",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "fa40c94bfa068d545dabad20579e50dcb10c4326604f4fbe8ed00661f56c7ed9",
+     "name_quote": "Principal Investigator Rui Zhang, PhD",
+     "tie_quote": "Go to the University of Minnesota Twin Cities home page",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Zhang Research Group site ruizhang.umn.edu (a umn.edu lab site he leads, linked from https://med.umn.edu/bio/rui-zhang); its People page names him Principal Investigator."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verified_via": {
-    "source": "people_link",
-    "url": "https://ruizhang.umn.edu/people",
-    "sha256": "8bbc8414a3d621cc4d68daf9df3267577bf3f5e3880742461beefe84dcc52efe"
+   "verified_by": "hand_review",
+   "verification_reason": "Zhang Research Group site ruizhang.umn.edu (a umn.edu lab site he leads, linked from https://med.umn.edu/bio/rui-zhang); its People page names him Principal Investigator.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://ruizhang.umn.edu",
+    "rejected_url": null
    },
    "verification_quote": "send your cv top publications if any and cover letter to dr rui zhang for considerations prospective phd applications can apply directly through heal"
   },
@@ -13450,8 +13710,8 @@
   {
    "pi": "Murti V. Salapaka",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T04:04:26+00:00",
    "checks": [
     {
@@ -13497,6 +13757,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "6dac758250242dc5b9f27da24032508f10875dbda1d881134bd5d7e56008c700"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191226050040id_/http://nanodynamics.ece.umn.edu/",
+     "at": "2026-12-17T10:12:08+00:00",
+     "sha256": "5cdbd28a91e90d444b4b7865d5df84f87ae0b723265020e0d98d3a31df9ad060",
+     "name_quote": "Salapaka Lab",
+     "tie_quote": "Salapaka Research Group Site",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His lab site nanodynamics.ece.umn.edu, linked as \"Salapaka Research Group Site\" from his official ECE profile https://cse.umn.edu/ece/murti-salapaka. The live host cannot be read (TLS failure) and the newest archive copies are an empty JavaScript shell; the Wayback copy of 2019-12-26 prints \"Salapaka Lab\" (his surname only, not the full registered name): ownership review needed, no alias added."
     }
    ],
    "places_checked": [
@@ -13507,14 +13779,14 @@
    "checked_at": "2026-12-17T04:04:26+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/ece/murti-salapaka",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20191226050040id_/http://nanodynamics.ece.umn.edu/",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/ece/murti-salapaka",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/ece/ece-faculty",
-   "sha256": "314ea4400e8956a22324d3729c6171e49bf987818e5447ff5f15ddadb864388d",
+   "sha256": "5cdbd28a91e90d444b4b7865d5df84f87ae0b723265020e0d98d3a31df9ad060",
    "evidence": {
     "url": "https://cse.umn.edu/ece/murti-salapaka",
     "sha256": "314ea4400e8956a22324d3729c6171e49bf987818e5447ff5f15ddadb864388d",
@@ -13523,20 +13795,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/ece/murti-salapaka",
-     "at": "2026-12-17T04:04:23+00:00",
-     "result": "listed",
-     "anchor": "Murti Salapaka",
-     "on": "https://cse.umn.edu/ece/ece-faculty",
-     "sha256": "5f80107dd4d3a324dd72e1adc3e289b1b0f1a3e75b75de8fa7334c38bf94fa91"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191226050040id_/http://nanodynamics.ece.umn.edu/",
+     "at": "2026-12-17T10:12:08+00:00",
+     "sha256": "5cdbd28a91e90d444b4b7865d5df84f87ae0b723265020e0d98d3a31df9ad060",
+     "name_quote": "Salapaka Lab",
+     "tie_quote": "Salapaka Research Group Site",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His lab site nanodynamics.ece.umn.edu, linked as \"Salapaka Research Group Site\" from his official ECE profile https://cse.umn.edu/ece/murti-salapaka. The live host cannot be read (TLS failure) and the newest archive copies are an empty JavaScript shell; the Wayback copy of 2019-12-26 prints \"Salapaka Lab\" (his surname only, not the full registered name): ownership review needed, no alias added."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "murti salapaka skip to main content go to the university of minnesota twin cities home page on"
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "His lab site nanodynamics.ece.umn.edu, linked as \"Salapaka Research Group Site\" from his official ECE profile https://cse.umn.edu/ece/murti-salapaka. The live host cannot be read (TLS failure) and the newest archive copies are an empty JavaScript shell; the Wayback copy of 2019-12-26 prints \"Salapaka Lab\" (his surname only, not the full registered name): ownership review needed, no alias added.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/ece/murti-salapaka",
+    "rejected_url": null
+   },
+   "unverified_reason": "stored page does not carry the PI full name (surname present)"
   },
   {
    "pi": "Mehmet Akçakaya",
@@ -14342,8 +14624,8 @@
   {
    "pi": "John Sartori",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T04:02:11+00:00",
    "checks": [
     {
@@ -14389,6 +14671,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "ba4be11be77e820211f230da01468dae6f3194e0010a1bf806af26954cc661d9"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260611135821id_/http://people.ece.umn.edu/users/jsartori/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "88795236a883a8d7768480490a82a8f23f3d242c63d0ada3a72c9ef2e9dd1ab2",
+     "name_quote": "John Sartori Associate Professor",
+     "tie_quote": "John Sartori Associate Professor University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site people.ece.umn.edu/users/jsartori/ (\"Sartori Research Group Site\" on his official ECE profile https://cse.umn.edu/ece/john-sartori). Live host unreadable (TLS failure), so the Wayback copy of 2026-06-11 is used."
     }
    ],
    "places_checked": [
@@ -14399,14 +14693,14 @@
    "checked_at": "2026-12-17T04:02:11+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/ece/john-sartori",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260611135821id_/http://people.ece.umn.edu/users/jsartori/",
+   "kind": "pi_homepage",
    "people_page": "https://cse.umn.edu/ece/john-sartori",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cse.umn.edu/ece/ece-faculty",
-   "sha256": "e75223778b9249589c84a3a1c9ba660869d1e7ef1c4dd9e8f5cb6520aed0a397",
+   "sha256": "88795236a883a8d7768480490a82a8f23f3d242c63d0ada3a72c9ef2e9dd1ab2",
    "evidence": {
     "url": "https://cse.umn.edu/ece/john-sartori",
     "sha256": "e75223778b9249589c84a3a1c9ba660869d1e7ef1c4dd9e8f5cb6520aed0a397",
@@ -14415,20 +14709,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/ece/john-sartori",
-     "at": "2026-12-17T04:02:09+00:00",
-     "result": "listed",
-     "anchor": "John Sartori",
-     "on": "https://cse.umn.edu/ece/ece-faculty",
-     "sha256": "5f80107dd4d3a324dd72e1adc3e289b1b0f1a3e75b75de8fa7334c38bf94fa91"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260611135821id_/http://people.ece.umn.edu/users/jsartori/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "88795236a883a8d7768480490a82a8f23f3d242c63d0ada3a72c9ef2e9dd1ab2",
+     "name_quote": "John Sartori Associate Professor",
+     "tie_quote": "John Sartori Associate Professor University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site people.ece.umn.edu/users/jsartori/ (\"Sartori Research Group Site\" on his official ECE profile https://cse.umn.edu/ece/john-sartori). Live host unreadable (TLS failure), so the Wayback copy of 2026-06-11 is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "john sartori skip to main content go to the university of minnesota twin cities home page on"
+   "verified_by": "hand_review",
+   "verification_reason": "His own site people.ece.umn.edu/users/jsartori/ (\"Sartori Research Group Site\" on his official ECE profile https://cse.umn.edu/ece/john-sartori). Live host unreadable (TLS failure), so the Wayback copy of 2026-06-11 is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cse.umn.edu/ece/john-sartori",
+    "rejected_url": null
+   },
+   "verification_quote": "john sartori home publications research tools contact people john sartori associate professo"
   },
   {
    "pi": "Changhyun Choi",
@@ -15396,8 +15700,8 @@
   {
    "pi": "Demoz Gebre-Egziabher",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official AEM profile read: its only lab link (\"Research Lab\") goes to the UAV Lab site www.uav.aem.umn.edu, read in Wayback copies (2025-03 to 2025-08: home, research, acknowledgements, 2023 workshop): it names \"Director Chris Regan\" and lists \"Participating Faculty D. Gebre-Egziabher\", so he does not lead it and it does not print his full name. A web search (\"Demoz Gebre-Egziabher University of Minnesota personal homepage navigation lab\") found only official profiles and the co-directed Guidance and Navigation Aerosystems Lab page on the department site (a profile-type page), no own site.",
    "audited_at": "2026-12-17T04:02:20+00:00",
    "checks": [
     {
@@ -15443,6 +15747,22 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "2f6e6dee1c943d1ccff53a92dc7dc9c578ccb59da641de82d88412cb7c90d552"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
+     "at": "2026-12-17T10:20:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "a27f60b071ab3d31d757214930f7597039f64016d855718ee2ea9531115bb429",
+     "quote": "Research Lab | Research | UMN Experts Page"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250430063244id_/http://www.uav.aem.umn.edu/home",
+     "at": "2026-12-17T10:20:38+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6b8649c7254e31704563bfe9dfbca6a372e6007f33aef798875908eee5a34a43",
+     "quote": "Director Chris Regan Participating Faculty D. Gebre-Egziabher"
     }
    ],
    "places_checked": [
@@ -15453,36 +15773,23 @@
    "checked_at": "2026-12-17T04:02:20+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
-   "kind": "lab_site",
-   "people_page": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cse.umn.edu/aem/aem-faculty",
-   "sha256": "a27f60b071ab3d31d757214930f7597039f64016d855718ee2ea9531115bb429",
-   "evidence": {
-    "url": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
-    "sha256": "a27f60b071ab3d31d757214930f7597039f64016d855718ee2ea9531115bb429",
-    "quote": "Demoz Gebre-Egziabher Skip to main content Go to the University of Minnesota Twin"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
-     "at": "2026-12-17T04:02:18+00:00",
-     "result": "listed",
-     "anchor": "Demoz Gebre-Egziabher",
-     "on": "https://cse.umn.edu/aem/aem-faculty",
-     "sha256": "0ab76ea551e4190de880a89340209a76b4fbff2eac4696462d32a2ddfc36684d"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "demoz gebre egziabher skip to main content go to the university of minnesota twin cities home page on"
+   "rejected_url": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
+   "rejected_reason": "Official AEM profile read: its only lab link (\"Research Lab\") goes to the UAV Lab site www.uav.aem.umn.edu, read in Wayback copies (2025-03 to 2025-08: home, research, acknowledgements, 2023 workshop): it names \"Director Chris Regan\" and lists \"Participating Faculty D. Gebre-Egziabher\", so he does not lead it and it does not print his full name. A web search (\"Demoz Gebre-Egziabher University of Minnesota personal homepage navigation lab\") found only official profiles and the co-directed Guidance and Navigation Aerosystems Lab page on the department site (a profile-type page), no own site.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
+     "sha256": "a27f60b071ab3d31d757214930f7597039f64016d855718ee2ea9531115bb429",
+     "quote": "Research Lab | Research | UMN Experts Page"
+    },
+    {
+     "url": "https://web.archive.org/web/20250430063244id_/http://www.uav.aem.umn.edu/home",
+     "sha256": "6b8649c7254e31704563bfe9dfbca6a372e6007f33aef798875908eee5a34a43",
+     "quote": "Director Chris Regan Participating Faculty D. Gebre-Egziabher"
+    }
+   ]
   },
   {
    "pi": "Xuan Bi",
@@ -16135,6 +16442,18 @@
      "via": "school_profile_link",
      "sha256": "7a7ca1583fa7ed493ec0878e5db23e70a9ec1550f6c841f28639fa2cfb7ce5c3",
      "final_url": "https://jding.org/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jding.org/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "7a7ca1583fa7ed493ec0878e5db23e70a9ec1550f6c841f28639fa2cfb7ce5c3",
+     "name_quote": "Personal website of Jie Ding",
+     "tie_quote": "Statistics Links Personal website",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site jding.org, linked as \"Personal website\" from his official School of Statistics profile. The page is a JavaScript shell (empty body); only its title and meta description are in the stored bytes. The tie is the official UMN profile that links it."
     }
    ],
    "places_checked": [
@@ -16146,12 +16465,12 @@
    "checked_at": "2026-12-17T05:43:10+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://jding.org",
+   "url": "https://jding.org/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cla.umn.edu/about/directory/profile/dingj",
    "sha256": "7a7ca1583fa7ed493ec0878e5db23e70a9ec1550f6c841f28639fa2cfb7ce5c3",
    "evidence": {
@@ -16162,18 +16481,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://jding.org",
-     "at": "2026-12-17T05:43:07+00:00",
-     "result": "listed",
-     "anchor": "Personal website",
-     "on": "https://cla.umn.edu/about/directory/profile/dingj"
+     "source": "web_search_reviewed",
+     "url": "https://jding.org/",
+     "at": "2026-12-17T08:49:11+00:00",
+     "sha256": "7a7ca1583fa7ed493ec0878e5db23e70a9ec1550f6c841f28639fa2cfb7ce5c3",
+     "name_quote": "Personal website of Jie Ding",
+     "tie_quote": "Statistics Links Personal website",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site jding.org, linked as \"Personal website\" from his official School of Statistics profile. The page is a JavaScript shell (empty body); only its title and meta description are in the stored bytes. The tie is the official UMN profile that links it."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site jding.org, linked as \"Personal website\" from his official School of Statistics profile. The page is a JavaScript shell (empty body); only its title and meta description are in the stored bytes. The tie is the official UMN profile that links it.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://jding.org",
+    "rejected_url": null
+   },
    "verification_quote": "prof jie ding"
   },
   {
@@ -16235,6 +16565,18 @@
      "capture_url": "https://web.archive.org/web/20230923115627id_/http://users.stat.umn.edu/~lixx1766/",
      "sha256": "1c11a2c4572ef070231313e4e18b86842dc8165918c65917b55af64b7847618e",
      "final_url": "https://web.archive.org/web/20230923115627id_/http://users.stat.umn.edu/~lixx1766/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/umn.edu/xiaoouli",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "6279814c614c5e4bf7a0c04bb45321eb8ba58a335b7b82f523d930b9ba8465b7",
+     "name_quote": "Xiaoou Li Associate Professor",
+     "tie_quote": "School of Statistics University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own site: the official profile link users.stat.umn.edu/~lixx1766 (live host blocked in the kit) redirects (meta refresh, Wayback copy 2025-04-02) to https://sites.google.com/umn.edu/xiaoouli, which is read live."
     }
    ],
    "places_checked": [
@@ -16246,14 +16588,14 @@
    "checked_at": "2026-12-17T04:36:57+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://users.stat.umn.edu/~lixx1766",
+   "url": "https://sites.google.com/umn.edu/xiaoouli",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cla.umn.edu/about/directory/profile/lixx1766",
-   "sha256": "1c11a2c4572ef070231313e4e18b86842dc8165918c65917b55af64b7847618e",
+   "sha256": "6279814c614c5e4bf7a0c04bb45321eb8ba58a335b7b82f523d930b9ba8465b7",
    "evidence": {
     "url": "http://users.stat.umn.edu/~lixx1766/",
     "sha256": "1c11a2c4572ef070231313e4e18b86842dc8165918c65917b55af64b7847618e",
@@ -16263,19 +16605,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://users.stat.umn.edu/~lixx1766",
-     "at": "2026-12-17T04:06:36+00:00",
-     "result": "listed",
-     "anchor": "website",
-     "on": "https://cla.umn.edu/about/directory/profile/lixx1766"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/umn.edu/xiaoouli",
+     "at": "2026-12-17T09:23:45+00:00",
+     "sha256": "6279814c614c5e4bf7a0c04bb45321eb8ba58a335b7b82f523d930b9ba8465b7",
+     "name_quote": "Xiaoou Li Associate Professor",
+     "tie_quote": "School of Statistics University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own site: the official profile link users.stat.umn.edu/~lixx1766 (live host blocked in the kit) redirects (meta refresh, Wayback copy 2025-04-02) to https://sites.google.com/umn.edu/xiaoouli, which is read live."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "html meta tag redirecting to xiaoou li personal webpage"
+   "verified_by": "hand_review",
+   "verification_reason": "Her own site: the official profile link users.stat.umn.edu/~lixx1766 (live host blocked in the kit) redirects (meta refresh, Wayback copy 2025-04-02) to https://sites.google.com/umn.edu/xiaoouli, which is read live.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://users.stat.umn.edu/~lixx1766",
+    "rejected_url": null
+   },
+   "verification_quote": "xiaoou li personal webpage search this site embedded files skip to main content skip to n"
   },
   {
    "pi": "R. Dennis Cook",
@@ -16336,6 +16689,18 @@
      "capture_url": "https://web.archive.org/web/20100619103155id_/http://www.stat.umn.edu/~dennis/",
      "sha256": "ae884530f0bb0b23d39ff62b4fb2dd1dbc70fc743ee38f2fac7b303046540fe4",
      "final_url": "https://web.archive.org/web/20100619103155id_/http://www.stat.umn.edu/~dennis/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260520155235id_/http://users.stat.umn.edu/~rdcook/",
+     "at": "2026-12-17T10:25:04+00:00",
+     "sha256": "02e7aa5c51c8a5c81cb4e34b12c5e36a1d20bcbb5f75cf0374bc4fb8eacdd47b",
+     "name_quote": "Dennis Cook Professor Emertius",
+     "tie_quote": "School of Statistics, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own page users.stat.umn.edu/~rdcook/ (Wayback copy of 2026-05-20; the live host is refused by the kit). His official School of Statistics profile https://cla.umn.edu/about/directory/profile/rdcook links \"Personal website\" http://www.stat.umn.edu/~dennis, which has no archive capture; this is the same person's page on the same department host. The page prints \"Dennis Cook\", not the registered \"R. Dennis Cook\": ownership review needed, no alias added."
     }
    ],
    "places_checked": [
@@ -16347,14 +16712,14 @@
    "checked_at": "2026-12-17T04:58:57+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.stat.umn.edu/~dennis",
+   "url": "https://web.archive.org/web/20260520155235id_/http://users.stat.umn.edu/~rdcook/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cla.umn.edu/about/directory/profile/rdcook",
-   "sha256": "ae884530f0bb0b23d39ff62b4fb2dd1dbc70fc743ee38f2fac7b303046540fe4",
+   "sha256": "02e7aa5c51c8a5c81cb4e34b12c5e36a1d20bcbb5f75cf0374bc4fb8eacdd47b",
    "evidence": {
     "url": "http://www.stat.umn.edu/~dennis/",
     "sha256": "ae884530f0bb0b23d39ff62b4fb2dd1dbc70fc743ee38f2fac7b303046540fe4",
@@ -16364,19 +16729,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.stat.umn.edu/~dennis",
-     "at": "2026-12-17T04:37:01+00:00",
-     "result": "listed",
-     "anchor": "Personal website",
-     "on": "https://cla.umn.edu/about/directory/profile/rdcook"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260520155235id_/http://users.stat.umn.edu/~rdcook/",
+     "at": "2026-12-17T10:25:04+00:00",
+     "sha256": "02e7aa5c51c8a5c81cb4e34b12c5e36a1d20bcbb5f75cf0374bc4fb8eacdd47b",
+     "name_quote": "Dennis Cook Professor Emertius",
+     "tie_quote": "School of Statistics, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own page users.stat.umn.edu/~rdcook/ (Wayback copy of 2026-05-20; the live host is refused by the kit). His official School of Statistics profile https://cla.umn.edu/about/directory/profile/rdcook links \"Personal website\" http://www.stat.umn.edu/~dennis, which has no archive capture; this is the same person's page on the same department host. The page prints \"Dennis Cook\", not the registered \"R. Dennis Cook\": ownership review needed, no alias added."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "dennis cook dennis cook school of statistics university of minnesota 366 ford hall 224 chur"
+   "verified_by": "hand_review",
+   "verification_reason": "His own page users.stat.umn.edu/~rdcook/ (Wayback copy of 2026-05-20; the live host is refused by the kit). His official School of Statistics profile https://cla.umn.edu/about/directory/profile/rdcook links \"Personal website\" http://www.stat.umn.edu/~dennis, which has no archive capture; this is the same person's page on the same department host. The page prints \"Dennis Cook\", not the registered \"R. Dennis Cook\": ownership review needed, no alias added.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.stat.umn.edu/~dennis",
+    "rejected_url": null
+   },
+   "verification_quote": "dennis cook dennis cook professor emertius school of statistics university of minnesota 313"
   },
   {
    "pi": "Yuhong Yang",
@@ -16517,6 +16893,18 @@
      "on": "http://users.stat.umn.edu/~xshen/",
      "capture_url": "https://web.archive.org/web/20260718090555id_/http://users.stat.umn.edu/~xshen/",
      "sha256": "7b46b48522c22f3c1159399daac2fe1a557c5d156414f05555b5bdd59066d23e"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260718090555id_/http://users.stat.umn.edu/~xshen/",
+     "at": "2026-12-17T09:45:24+00:00",
+     "sha256": "7b46b48522c22f3c1159399daac2fe1a557c5d156414f05555b5bdd59066d23e",
+     "name_quote": "Xiaotong T. Shen John Black Johnston Distinguished Professor",
+     "tie_quote": "School of Statistics | University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site users.stat.umn.edu/~xshen/ (\"Personal website\" on his official profile https://cla.umn.edu/about/directory/profile/xshen). The live host is blocked in the kit, so the Wayback copy of 2026-07-18 is used."
     }
    ],
    "places_checked": [
@@ -16529,12 +16917,12 @@
    "checked_at": "2026-12-17T04:48:26+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "page_not_captured",
-   "url": "http://users.stat.umn.edu/~xshen/",
+   "url": "https://web.archive.org/web/20260718090555id_/http://users.stat.umn.edu/~xshen/",
    "kind": "pi_homepage",
    "people_page": "http://users.stat.umn.edu/~xshen/",
    "alumni_page": null,
    "pubs_page": "http://users.stat.umn.edu/~xshen/#publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cla.umn.edu/about/directory/profile/xshen",
    "sha256": "7b46b48522c22f3c1159399daac2fe1a557c5d156414f05555b5bdd59066d23e",
    "evidence": {
@@ -16546,18 +16934,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://users.stat.umn.edu/~xshen/",
-     "at": "2026-12-17T04:04:53+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://cla.umn.edu/about/directory/profile/xshen"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260718090555id_/http://users.stat.umn.edu/~xshen/",
+     "at": "2026-12-17T09:45:24+00:00",
+     "sha256": "7b46b48522c22f3c1159399daac2fe1a557c5d156414f05555b5bdd59066d23e",
+     "name_quote": "Xiaotong T. Shen John Black Johnston Distinguished Professor",
+     "tie_quote": "School of Statistics | University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site users.stat.umn.edu/~xshen/ (\"Personal website\" on his official profile https://cla.umn.edu/about/directory/profile/xshen). The live host is blocked in the kit, so the Wayback copy of 2026-07-18 is used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site users.stat.umn.edu/~xshen/ (\"Personal website\" on his official profile https://cla.umn.edu/about/directory/profile/xshen). The live host is blocked in the kit, so the Wayback copy of 2026-07-18 is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://users.stat.umn.edu/~xshen/",
+    "rejected_url": null
+   },
    "verification_quote": "xiaotong shen university of minnesota university of minnesota http www umn edu school of stat"
   },
   {
