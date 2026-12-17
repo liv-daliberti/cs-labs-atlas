@@ -1862,7 +1862,11 @@
     "observed": "2026-03-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Hasti Seifi": {
   "openalex": [
@@ -2531,7 +2535,25 @@
     "observed": "2026-01-22",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_cv_asu_joshua_garland",
+    "start": "2022-02",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "month",
+    "evidence": [
+     {
+      "url": "https://search.asu.edu/profile/3066286/cv",
+      "sha256": "d52ed45a03be462b1f5dd4d7b89ac19e54e1fd9ea83a15930d256459114ee45f",
+      "quote": "Associate Research Professor Feb 2022–Present",
+      "observed": "2026-12-13T10:14:52"
+     }
+    ]
+   }
+  ],
+  "why_periods": "claude-asu-papers-1216 2026-12-17: his own CV on his ASU Search profile (the census-additions source) lists under 'Academic Appointments', Advanced Capabilities for National Security Institute (formerly Global Security Initiative), Tempe: 'Associate Research Professor Feb 2022-Present' (Center Director, Center on Information & Narrative Complexity, July 2025-Present). Start 2022-02, no end claimed."
  },
  "Julie M. Liss": {
   "openalex": [
@@ -3222,7 +3244,31 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_cv_asu_mina_c_johnson_glenberg",
+    "start": "2009",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://search.asu.edu/profile/1154172/cv",
+      "sha256": "f086e61768b4f6480027e126ce8428cff6c441f87656fd867a181856a3bd27a0",
+      "quote": "2016- Research Professor at Arizona State University, USA",
+      "observed": "2026-12-13T10:16:04"
+     },
+     {
+      "url": "https://search.asu.edu/profile/1154172/cv",
+      "sha256": "f086e61768b4f6480027e126ce8428cff6c441f87656fd867a181856a3bd27a0",
+      "quote": "2009- 2015 Associate Research Professor at Arizona State University, USA",
+      "observed": "2026-12-13T10:16:04"
+     }
+    ]
+   }
+  ],
+  "why_periods": "claude-asu-papers-1216 2026-12-17: her own CV on her ASU Search profile (the census-additions source) dates 'Associate Research Professor at Arizona State University' 2009-2015 and 'Research Professor at Arizona State University' 2016-; her profile biography says she 'moved to Arizona State University in 2009 as both an entrepreneur and a Research Professor'. Start 2009, no end claimed."
  },
  "Ming Zhao": {
   "openalex": [
@@ -3561,7 +3607,11 @@
     "observed": "2017-05-09",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Paul Grogan": {
   "openalex": [
@@ -4029,7 +4079,31 @@
     "observed": "2026-05-28",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_cv_asu_ruth_wylie",
+    "start": "2014-07",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "month",
+    "evidence": [
+     {
+      "url": "https://search.asu.edu/profile/1864819/cv",
+      "sha256": "1c12d791ddf830a1b163ea19e63b9e78121044d560cd1e015d7dc0f33ca10b12",
+      "quote": "ASSOCIATE RESEARCH PROFESSOR, MARY LOU FULTON TEACHERS COLLEGE Arizona State University August 2020 – Present",
+      "observed": "2026-12-13T10:15:52"
+     },
+     {
+      "url": "https://search.asu.edu/profile/1864819/cv",
+      "sha256": "1c12d791ddf830a1b163ea19e63b9e78121044d560cd1e015d7dc0f33ca10b12",
+      "quote": "ASSISTANT RESEARCH PROFESSOR, MARY LOU FULTON TEACHERS COLLEGE Arizona State University July 2014 – August 2020",
+      "observed": "2026-12-13T10:15:52"
+     }
+    ]
+   }
+  ],
+  "why_periods": "claude-asu-papers-1216 2026-12-17: her own CV on her ASU Search profile (the census-additions source) dates her research-rank appointments at the Mary Lou Fulton Teachers College: Assistant Research Professor July 2014 - August 2020, then Associate Research Professor August 2020 - Present. Start 2014-07, no end claimed (current at the capture). The catalog lists only instructional faculty, so her research-rank years had no listing."
  },
  "Sandeep Gupta": {
   "openalex": [
@@ -5879,6 +5953,68 @@
     "observed": "2026-01-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2023-03/2018-19_faculty_archive_list.pdf",
+    "sha256": "86191a7c4b5cd15c87708a4656065e28a7e1d17fce842d95a2c971f8ba1bb477",
+    "quote": "Hedman, Mojdeh Assistant Professor Sch of Elect, Comptr & Energy Engr",
+    "observed": "2018",
+    "proves_years": [
+     2018
+    ],
+    "kind": "catalog_faculty_list",
+    "rank": "Assistant Professor",
+    "department_as_listed": "Sch of Elect, Comptr & Energy Engr",
+    "reviewed_by": "claude-asu-papers-1216",
+    "reviewed_on": "2026-12-17",
+    "qualification": "The ASU Academic Catalog 'Instructional Faculty List' edition 2018-2019 prints this row. The catalog lists her under her full surname Hedman (Mojdeh Khorsand Hedman): every edition 2017-18 to 2025-26 prints 'Hedman, Mojdeh' in ECEE with an Arizona State University PhD of 2017, Assistant Professor to 2023-24 and Associate Professor from 2024-25, matching the ECEE roster rows 'Mojdeh Khorsand ... Assistant Professor' (2017-2022) and the 2026 live 'Associate Professor' row; she is the only Mojdeh in any edition's ECEE list. Recorded for the edition's first calendar year."
+   },
+   {
+    "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2024-05/2023-24_Faculty%20Archive.pdf",
+    "sha256": "4a22d76dfb7fd60fbf041e65d2048af256a01feb544c2e4b67f88fbe7f20dc4d",
+    "quote": "Hedman, Mojdeh Assistant Professor Sch of Elect, Computer & Energy Engr",
+    "observed": "2023",
+    "proves_years": [
+     2023
+    ],
+    "kind": "catalog_faculty_list",
+    "rank": "Assistant Professor",
+    "department_as_listed": "Sch of Elect, Computer & Energy Engr",
+    "reviewed_by": "claude-asu-papers-1216",
+    "reviewed_on": "2026-12-17",
+    "qualification": "The ASU Academic Catalog 'Instructional Faculty List' edition 2023-2024 prints this row. The catalog lists her under her full surname Hedman (Mojdeh Khorsand Hedman): every edition 2017-18 to 2025-26 prints 'Hedman, Mojdeh' in ECEE with an Arizona State University PhD of 2017, Assistant Professor to 2023-24 and Associate Professor from 2024-25, matching the ECEE roster rows 'Mojdeh Khorsand ... Assistant Professor' (2017-2022) and the 2026 live 'Associate Professor' row; she is the only Mojdeh in any edition's ECEE list. Recorded for the edition's first calendar year."
+   },
+   {
+    "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2025-08/2024-25_Instructional%20Faculty%20List.pdf",
+    "sha256": "6ad52a3f0afbd60037f0b03debfbd121f2ca0f3bef600536a727b3769beaa186",
+    "quote": "Hedman, Mojdeh Associate Professor Sch of Elect, Computer & Energy Engr",
+    "observed": "2024",
+    "proves_years": [
+     2024
+    ],
+    "kind": "catalog_faculty_list",
+    "rank": "Associate Professor",
+    "department_as_listed": "Sch of Elect, Computer & Energy Engr",
+    "reviewed_by": "claude-asu-papers-1216",
+    "reviewed_on": "2026-12-17",
+    "qualification": "The ASU Academic Catalog 'Instructional Faculty List' edition 2024-2025 prints this row. The catalog lists her under her full surname Hedman (Mojdeh Khorsand Hedman): every edition 2017-18 to 2025-26 prints 'Hedman, Mojdeh' in ECEE with an Arizona State University PhD of 2017, Assistant Professor to 2023-24 and Associate Professor from 2024-25, matching the ECEE roster rows 'Mojdeh Khorsand ... Assistant Professor' (2017-2022) and the 2026 live 'Associate Professor' row; she is the only Mojdeh in any edition's ECEE list. Recorded for the edition's first calendar year."
+   },
+   {
+    "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2026-05/2025-26_Instructional%20faculty%20list.pdf",
+    "sha256": "fe517dd8d1b15d479d4b15550ea3025f937fceda17563576eeed541106443a6c",
+    "quote": "Hedman, Mojdeh Associate Professor Sch of Elect, Computer & Energy Engr",
+    "observed": "2025",
+    "proves_years": [
+     2025
+    ],
+    "kind": "catalog_faculty_list",
+    "rank": "Associate Professor",
+    "department_as_listed": "Sch of Elect, Computer & Energy Engr",
+    "reviewed_by": "claude-asu-papers-1216",
+    "reviewed_on": "2026-12-17",
+    "qualification": "The ASU Academic Catalog 'Instructional Faculty List' edition 2025-2026 prints this row. The catalog lists her under her full surname Hedman (Mojdeh Khorsand Hedman): every edition 2017-18 to 2025-26 prints 'Hedman, Mojdeh' in ECEE with an Arizona State University PhD of 2017, Assistant Professor to 2023-24 and Associate Professor from 2024-25, matching the ECEE roster rows 'Mojdeh Khorsand ... Assistant Professor' (2017-2022) and the 2026 live 'Associate Professor' row; she is the only Mojdeh in any edition's ECEE list. Recorded for the edition's first calendar year."
+   }
   ]
  },
  "Ransalu Senanayake": {
@@ -6444,5 +6580,18 @@
   "why_no_identity": "claude-asu-papers-1216 2026-12-17: one 2023 catalog line 'Zhang, Jun' (ECEE Assistant Professor) is the only source; 'Jun Zhang' is too common to bind by name (220 DBLP candidates), the one affiliation-bound DBLP person is a Wuhan/Denver researcher (see why_dblp_drop), and no OpenAlex author under the name carries an ASU ECEE affiliation tied to a 2023 appointment. Searched DBLP dump, OpenAlex school sweep and the worker review (scratch/asu-papers-1216/logs/identity-asu.md). Name 'Jun Jason Zhang' came from that DBLP binding, not from an ASU source.",
   "no_papers": true,
   "why_no_papers": "claude-asu-papers-1216 2026-12-17: no identifier can be sourced for the 2023-only listing 'Zhang, Jun' (see why_no_identity); no papers are attributed."
+ },
+ "Mojdeh Hedman": {
+  "is_pi": true,
+  "pi_basis": {
+   "kind": "ladder_faculty",
+   "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2026-05/2025-26_Instructional%20faculty%20list.pdf",
+   "sha256": "fe517dd8d1b15d479d4b15550ea3025f937fceda17563576eeed541106443a6c",
+   "observed": "20250701",
+   "quote": "Hedman, Mojdeh Associate Professor Sch of Elect, Computer & Energy Engr",
+   "role": "Associate Professor"
+  },
+  "not_pi_reason": null,
+  "why_is_pi": "claude-asu-papers-1216 2026-12-17: this row is Mojdeh Khorsand Hedman, the census PI 'Mojdeh Khorsand' (native_pi_merges in census-name-aliases.json). It was not a PI only because the CS-related review counted the works under the name 'Hedman'; it is admitted so that the merge joins her listing years (2017-2026, ECEE directory and ASU catalog) under the one PI."
  }
 }
