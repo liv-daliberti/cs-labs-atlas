@@ -1,0 +1,3 @@
+Yale full-roster publication collection, 2016–2026. Private overlay only while YALE-S3-1214 reviews homes and websites. Institutional scope follows schools/yale.toml; related hospitals require the ordinary raw university-affiliation evidence. Every tracked PI remains accounted for, with unresolved cases explicit. Capture does not grant a new author identity or certify complete coverage.
+
+Submit with CS_ATLAS_CODE set to the canonical code root, SNAPSHOT_REPO set to this worktree, CS_ATLAS_SNAPSHOT_COMMIT set to the committed source, and YALE_RUN_DIR / YALE_PRIVATE_ROOT set to the isolated run. Shared transport/quota slots stay canonical; only school data switches to the private overlay.
