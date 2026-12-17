@@ -6642,10 +6642,9 @@
  "郑鹏": {
   "unproven_years": [
    2019,
-   2020,
    2021
   ],
-  "why_unproven": "R-PAP-01 (owner 2026-11-18, VT/Purdue practice): listed in [2016, 2017, 2018, 2022, 2023, 2024, 2025] on a faculty roster whose archived captures do not cover the years between; no dated source names this person for [2019, 2020, 2021], so those years prove nothing and no paper of those years is admitted.",
+  "why_unproven": "R-PAP-01 (owner 2026-11-18, VT/Purdue practice): listed in [2016, 2017, 2018, 2022, 2023, 2024, 2025] on a faculty roster whose archived captures do not cover the years between; no dated source names this person for [2019, 2021], so those years prove nothing and no paper of those years is admitted.",
   "source_owned_publication_review": {
    "decision": "owned_per_work_only",
    "reviewed_by": "codex-stage5-20261208",
@@ -6668,7 +6667,7 @@
     "round 2 (claude-whu-s4l-1217 2026-12-17): step 1 Wayback CDX prefix cs.whu.edu.cn/ 2019 (369 URLs): teacherinfo.aspx has 4 captures in 2019 (ids 194, 206, 226, 303), none for this person; no other roster page; step 2 jiaoshi_list 57 is the adjunct-professor list; step 3 no 2019 catalog or annual report listed in the CDX; step 4 none; own pages: no stored page carries a span covering 2019; enumerated but not read: 116 cs.whu.edu.cn news_show.aspx captures of 2019."
    ],
    "2020": [
-    "year 2020: listed-year gap, round 1 only (Codex phase lists); not searched in round 2"
+    "round 1 (Codex phase lists): listed-year gap; round 2 (claude-whu-zp-1217 2026-12-17): step 1 Wayback CDX prefix cs.whu.edu.cn/ 2020 (9,303 URLs, cached): 2020-06-09 教授/副教授/讲师/助教 and 计算机科学系 teacher.aspx tables read, none names him (the tables are not a full roster: he is absent from the 2022-03 副教授 table too); the zh teacherinfo ids captured in 2020 (ids 194-450) all mapped to names from stored tables except 5; the 5 unmapped (307, 320, 379, 380, 387) fetched: id 307 is this person (2020-06-09), 副教授; CLOSED by dated own-page capture."
    ],
    "2021": [
     "round 1 (Codex 2026-12-11; hierarchy/whu/reports/STAGE-4.md and reports/schools/whu-s4l-resume-20261211/source-attempts.md): step 1 teacher.aspx prefix CDX for 2021 (job 32838207) returned only the Jan/Apr/Sep 2021 professor-category copies, no 副教授 or all-rank 2021 copy (jobtitle 副教授 CDX 2018-2022 holds only the 2022-03-08 copy); step 2 2021 college directory discovery (jssy.jsp 教师索引 = AJAX template, zero rows; ID 2076 is the 医学职业技术学院 list, no CS rows), exact 2021 database-course team and official CS news pointer queries zero hits; step 3 all 145 retained target-year PDFs hash-checked and read, no dated 2021 faculty list naming this person; step 4 jssy.jsp archived JSON/AJAX holds no records; per-person: deep step plus retained biography pages carry no career span covering 2021; Common Crawl not requested (halted marker).",
@@ -6683,7 +6682,20 @@
    "rounds": 2,
    "decision": "D-0191",
    "note": "Two ladder rounds (Codex 2026-12-11; claude-whu-s4l-1217 2026-12-17) found no dated source naming this person with a professor rank for these years; each round's steps are in gap_ladder. Papers of these years are not admitted. Enumerated-but-unread kinds (2019/2021 cs.whu.edu.cn news_show captures, gs.whu.edu.cn attachments) are listed in gap_ladder: owner may reverse."
-  }
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200609004931id_/http://cs.whu.edu.cn/teacherinfo.aspx?id=307",
+    "sha256": "631f831222e4ecfadc7a65450853667f82cf3254d9ee87f1ccede6210789e300",
+    "quote": "郑鹏，男，1965年5月出生，博士，副教授。",
+    "observed": "20200609004931",
+    "kind": "profile_capture",
+    "proves_years": [
+     2020
+    ],
+    "note": "Own faculty page on the school host (teacherinfo.aspx?id=307, header 郑鹏 (武汉大学计算机学院)), archived 2020-06-09 00:49:31 GMT (memento-datetime in the stored capture note), states 副教授; found by round-2 ladder step 1 (cs.whu.edu.cn 2020 CDX: teacherinfo ids captured in 2020 that no stored roster table named; id 307 was one of five). The 2020 professor/副教授/department tables omit him, so absence there proved nothing (D-0151)."
+   }
+  ]
  },
  "钟鸣": {
   "unproven_years": [

@@ -141,3 +141,12 @@ cs.whu.edu.cn live robots answers 403, so no live fetch.
 round; every step logged in each PI's `gap_ladder`). 郑鹏's 2020 gap is not covered (one round). Gate support is pending on main.
 
 Gate 4 on this branch: 49 -> 48 open (all 48 carry `searched_no_source`, which the gate will count once D-0191 support lands).
+
+## 2026-12-17 郑鹏 2020 ladder round 2 (WHU-ZP2020-1217, D-0187)
+
+Round 2 for 郑鹏's last open gap year 2020, from the cached 2020 CDX prefix answer (9,303 cs.whu.edu.cn URLs). The stored 2020-06-09
+teacher.aspx tables (教授, 副教授, 讲师, 助教, 计算机科学系) do not name him, but they are not a full roster (he is also absent from the
+2022-03 副教授 table). The zh teacherinfo ids captured in 2020 all map to names from stored tables except five (307, 320, 379, 380,
+387); fetching them through the kit showed id 307 is 郑鹏, archived 2020-06-09 00:49:31 GMT, stating 副教授. Closed: 2020 now carries
+`gap_year_evidence` (profile_capture, sha256 in schools/whu/raw/school-captures.sqlite), dropped from `unproven_years`.
+Ids 320, 379, 380, 387 were not read (not needed). Not read: 2020 news_show captures (about 2,400 incl. enmain) and 151 upload attachments.
