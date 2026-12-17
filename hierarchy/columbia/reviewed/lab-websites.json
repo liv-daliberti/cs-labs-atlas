@@ -15108,8 +15108,8 @@
   {
    "pi": "Toniann Pitassi",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Both retained root observations are framesets with tblconts.html and toni.html. Actual captured toni.html is career biography. No tblconts actual body recovered in enumerated closed banks. Bounded unverified-functional-content outcome, keep actual owned frame leads; no claim no academic website exists. Only actual retained source-point roles and observed URI/body bindings are certified. Existing identity, census eligibility, periods, homes, student and paper objects are unchanged. This is a bounded outcome for the actual inspected source or access observations, not a claim no owned website exists elsewhere or that all historical copies were searched.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-05T01:57:14+00:00",
    "checks": [
     {
@@ -15145,18 +15145,6 @@
      "url": null,
      "at": "2026-12-05T01:57:14+00:00",
      "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "web_search_reviewed",
-     "url": "http://www.cs.columbia.edu/~toni/",
-     "at": "2026-12-08T06:18:41+00:00",
-     "sha256": "bfc868921546d07c6837afbcc0a32a1719b205decef7c22e06aa99cce737ecdd",
-     "name_quote": "Toniann Pitassi",
-     "tie_quote": "2021 I joined the Department of Computer Science at Columbia University. The above picture was taken in London",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "The person's site read in round 2 links or frames http://www.cs.columbia.edu/~toni/toni.html; the row rests on what the read page itself prints. The live address was not read (the helper does not allow it); read from the archived copy https://web.archive.org/web/20260519210940id_/http://www.cs.columbia.edu/~toni/toni.html. The address given is the site's start page; the quotes are from http://www.cs.columbia.edu/~toni/toni.html."
     },
     {
      "source": "source_author_whole_functional_purpose_class_review",
@@ -15237,6 +15225,18 @@
        ]
       }
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260519210940id_/https://www.cs.columbia.edu/~toni/toni.html",
+     "at": "2026-12-17T15:23:35+00:00",
+     "sha256": "bfc868921546d07c6837afbcc0a32a1719b205decef7c22e06aa99cce737ecdd",
+     "name_quote": "Toniann Pitassi's Webpage",
+     "tie_quote": "In 2021 I joined the Department of Computer Science at Columbia University",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Fix for websites audit r2 fail: her own Columbia CS homepage (www.cs.columbia.edu/~toni/, a frameset; content page toni.html read from the Wayback capture of 2026-05-19) names her and her Columbia CS post. Replaces profile_only_no_homepage. Coordinator claude-s3-1216."
     }
    ],
    "places_checked": [
@@ -15246,28 +15246,30 @@
    "checked_at": "2026-12-05T01:57:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "reason_scope": "Only these hash-bound retained originals and exact native access observations.",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "http://www.cs.columbia.edu/~toni/",
-     "at": "2026-12-08T06:18:41+00:00",
+     "url": "https://web.archive.org/web/20260519210940id_/https://www.cs.columbia.edu/~toni/toni.html",
+     "at": "2026-12-17T15:23:35+00:00",
      "sha256": "bfc868921546d07c6837afbcc0a32a1719b205decef7c22e06aa99cce737ecdd",
-     "name_quote": "Toniann Pitassi",
-     "tie_quote": "2021 I joined the Department of Computer Science at Columbia University. The above picture was taken in London",
-     "reviewer": "claude-cohort-stage3-1204",
+     "name_quote": "Toniann Pitassi's Webpage",
+     "tie_quote": "In 2021 I joined the Department of Computer Science at Columbia University",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "The person's site read in round 2 links or frames http://www.cs.columbia.edu/~toni/toni.html; the row rests on what the read page itself prints. The live address was not read (the helper does not allow it); read from the archived copy https://web.archive.org/web/20260519210940id_/http://www.cs.columbia.edu/~toni/toni.html. The address given is the site's start page; the quotes are from http://www.cs.columbia.edu/~toni/toni.html."
+     "reviewed_on": "2026-12-17",
+     "note": "Fix for websites audit r2 fail: her own Columbia CS homepage (www.cs.columbia.edu/~toni/, a frameset; content page toni.html read from the Wayback capture of 2026-05-19) names her and her Columbia CS post. Replaces profile_only_no_homepage. Coordinator claude-s3-1216."
     }
    ],
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "http://www.cs.columbia.edu/~toni/",
-    "rejected_url": null
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
    },
    "source_author_previous_outcome_history": [
     {
@@ -15289,15 +15291,13 @@
      }
     }
    ],
-   "reason_type": "search_no_eligible_site",
-   "rejected_url": "http://www.cs.columbia.edu/~toni/",
    "rejected_source_sha256": "bfc868921546d07c6837afbcc0a32a1719b205decef7c22e06aa99cce737ecdd",
-   "rejected_reason": "Both retained root observations are framesets with tblconts.html and toni.html. Actual captured toni.html is career biography. No tblconts actual body recovered in enumerated closed banks. Bounded unverified-functional-content outcome, keep actual owned frame leads; no claim no academic website exists. Only actual retained source-point roles and observed URI/body bindings are certified. Existing identity, census eligibility, periods, homes, student and paper objects are unchanged. This is a bounded outcome for the actual inspected source or access observations, not a claim no owned website exists elsewhere or that all historical copies were searched.",
-   "evidence_gaps": [],
    "retained_review": {
-    "reviewer": "codex-michigan-princeton-stage3-author-20261216",
+    "reviewer": "claude-s3-1216",
     "reviewed_on": "2026-12-17",
-    "why": "Both retained root observations are framesets with tblconts.html and toni.html. Actual captured toni.html is career biography. No tblconts actual body recovered in enumerated closed banks. Bounded unverified-functional-content outcome, keep actual owned frame leads; no claim no academic website exists. Only actual retained source-point roles and observed URI/body bindings are certified. Existing identity, census eligibility, periods, homes, student and paper objects are unchanged. This is a bounded outcome for the actual inspected source or access observations, not a claim no owned website exists elsewhere or that all historical copies were searched."
+    "why": "Fix for websites audit r2 fail: her own Columbia CS homepage (www.cs.columbia.edu/~toni/, a frameset; content page toni.html read from the Wayback capture of 2026-05-19) names her and her Columbia CS post. Replaces profile_only_no_homepage. Coordinator claude-s3-1216.",
+    "selected_url": "https://web.archive.org/web/20260519210940id_/https://www.cs.columbia.edu/~toni/toni.html",
+    "selected_sha256": "bfc868921546d07c6837afbcc0a32a1719b205decef7c22e06aa99cce737ecdd"
    },
    "preserved_review_on_refresh": true,
    "source_author_review": {
@@ -15378,6 +15378,21 @@
      }
     ],
     "source_author_not_independent_audit": true
+   },
+   "url": "https://web.archive.org/web/20260519210940id_/https://www.cs.columbia.edu/~toni/toni.html",
+   "sha256": "bfc868921546d07c6837afbcc0a32a1719b205decef7c22e06aa99cce737ecdd",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Fix for websites audit r2 fail: her own Columbia CS homepage (www.cs.columbia.edu/~toni/, a frameset; content page toni.html read from the Wayback capture of 2026-05-19) names her and her Columbia CS post. Replaces profile_only_no_homepage. Coordinator claude-s3-1216.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20260519210940id_/https://www.cs.columbia.edu/~toni/toni.html",
+    "sha256": "bfc868921546d07c6837afbcc0a32a1719b205decef7c22e06aa99cce737ecdd",
+    "name_quote": "Toniann Pitassi's Webpage",
+    "tie_quote": "In 2021 I joined the Department of Computer Science at Columbia University"
    }
   },
   {
