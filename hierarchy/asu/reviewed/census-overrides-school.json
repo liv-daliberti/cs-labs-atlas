@@ -1863,10 +1863,58 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2023
+  "gap_year_evidence": [
+   {
+    "url": "https://news.asu.edu/20230926-college-health-solutions-hosts-first-ever-virtual-health-technology-and-equity-summit",
+    "sha256": "84e87d15abcb64ae038927336f1eb22a9b30c9d8e183d5e91c922a93cee7a4fd",
+    "quote": "presented by Hassan Ghasemzadeh , College of Health Solutions associate professor and director of the Embedded Machine Intelligence Lab",
+    "observed": "2023-09-27",
+    "fetched_at": "2026-12-17T16:44:20",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_official_news",
+    "rank": "associate professor",
+    "reviewed_by": "claude-asu-papers-1216",
+    "reviewed_on": "2026-12-17",
+    "qualification": "ASU News (news.asu.edu, the university's own news site), article dated 2023-09-27 (datetime 2023-09-27T17:00:00-07:00) on the College of Health Solutions' Health, Technology and Equity virtual summit, names him 'College of Health Solutions associate professor and director of the Embedded Machine Intelligence Lab'. It proves calendar 2023 only. Fetched live 2026-12-17 (school_web.live, robots honoured)."
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "periods": [
+   {
+    "id": "override_period_asu_hassan_ghasemzadeh_2021",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://news.asu.edu/20210929-asu-college-health-solutions-announces-significant-investment-research-and-teaching-20",
+      "sha256": "2f634201009a94c12e4ef5ee4321a9bc344e3517f1ebd2be785c8263c0991f3d",
+      "quote": "Hassan Ghasemzadeh is an associate professor of biomedical informatics whose research interests include mobile health, machine learning, behavioral health and algorithm design. Prior to joining ASU, he was an associate professor in the School of Electrical Engineering and Computer Science at Washington State University",
+      "observed": "2021-09-29",
+      "kind": "faculty_start"
+     },
+     {
+      "url": "https://news.asu.edu/20230926-college-health-solutions-hosts-first-ever-virtual-health-technology-and-equity-summit",
+      "sha256": "84e87d15abcb64ae038927336f1eb22a9b30c9d8e183d5e91c922a93cee7a4fd",
+      "quote": "presented by Hassan Ghasemzadeh , College of Health Solutions associate professor and director of the Embedded Machine Intelligence Lab",
+      "observed": "2023-09-27",
+      "kind": "dated_official_news"
+     },
+     {
+      "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2026-05/2025-26_Instructional%20faculty%20list.pdf",
+      "sha256": "fe517dd8d1b15d479d4b15550ea3025f937fceda17563576eeed541106443a6c",
+      "quote": "Ghasemzadeh, Hassan Associate Professor College of Health Solutions",
+      "observed": "2025",
+      "kind": "dept_listing"
+     }
+    ],
+    "reviewed": "claude-asu-papers-1216 2026-12-17",
+    "note": "ASU News of 2021-09-29 announces him among the College of Health Solutions' new faculty (associate professor of biomedical informatics, 'Prior to joining ASU' at Washington State University); ASU News of 2023-09-27 names him a College of Health Solutions associate professor; the catalog lists him in 2021-22 and 2024-25 to 2025-26. Start 2021 (year of the announcement), no end claimed. His absence from the 2022-23 and 2023-24 instructional lists is not a departure: the 2023 news item places him at ASU."
+   }
+  ],
+  "why_periods": "claude-asu-papers-1216 2026-12-17: reviewed period from the 2021 ASU News hiring announcement, continuous through the 2023 ASU News item and the 2024-26 catalog rows."
  },
  "Hasti Seifi": {
   "openalex": [
@@ -3608,10 +3656,41 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_asu_paolo_papotti_2015_2017_move",
+    "start": "2015",
+    "end": "2017",
+    "datePrecision": "year",
+    "asof": "2026-12-17",
+    "evidence": [
+     {
+      "url": "https://www.eurecom.fr/en/people/papotti-paolo/biography",
+      "sha256": "01645ff467ca17d42f832082140d8385347f222c151bd7a7e73164351d767ed1",
+      "quote": "2015-2017 - Assistant Professor, Arizona State University (ASU), USA",
+      "observed": "2026-12-17T16:44:02",
+      "kind": "faculty_start"
+     },
+     {
+      "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2023-03/faculty_list_2016-2017_final.pdf",
+      "sha256": "93510d0597e401f49b48304b1a38a93cadfcb88cd0266732b607f837897bb7cf",
+      "quote": "Papotti,Paolo Assistant Professor Sch Compt Infor & Dec Sys Engr",
+      "observed": "2016",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://www.eurecom.fr/en/people/papotti-paolo/biography",
+      "sha256": "01645ff467ca17d42f832082140d8385347f222c151bd7a7e73164351d767ed1",
+      "quote": "2015-2017 - Assistant Professor, Arizona State University (ASU), USA",
+      "observed": "2026-12-17T16:44:02",
+      "kind": "faculty_end_moved"
+     }
+    ],
+    "reviewed": "claude-asu-papers-1216 2026-12-17",
+    "note": "His EURECOM biography (his current institution) dates the ASU appointment '2015-2017 - Assistant Professor, Arizona State University (ASU), USA'. The ASU catalog's instructional faculty list prints him in edition 2016-2017 and in no later edition (2017-18 on: the listing drop). The 2019-10 CIDSE /faculty/ capture still naming him is a stale listing after an evidenced move (2026-10-29 rule; kept as listingsAfterMove)."
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_periods": "claude-asu-papers-1216 2026-12-17: reviewed 2015-2017 period ending in a sourced move (EURECOM biography); see the period note."
  },
  "Paul Grogan": {
   "openalex": [
