@@ -17,3 +17,7 @@ Starting point: gate 4 = 9 UNRESOLVED PIs, 63 PI-years (all nine PIs: 2019-2025;
   Per-PI `gap_ladder` holds the log.
 
 Gate 4 after: 3 open PIs, 9 PI-years (before: 9, 63).
+
+## Searched-no-source sweep (claude-hit-sns-1217, 2026-12-17, D-0191)
+
+Round 1 is the ladder section above. Round 2 (this sweep) read the remaining department list pages (11450 in 2019 and 2020, 11446 in 2023): stored without names. 李杰, 刘鹏, 董剑 2019, 2020, 2023 marked searched_no_source (rounds 2); their papers of those years are not admitted.
