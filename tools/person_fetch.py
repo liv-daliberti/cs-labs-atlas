@@ -65,7 +65,10 @@ def names_person(body, person, names=None):
             if N.page_names_pi(t, person, names):
                 i = min((t.find(f) for f, _ in N.readings(person, names) if f in t), default=0)
                 return True, t[max(0, i - 60):i + 80]
-        return False, None
+        # A Hangul-keyed person (POSTECH 옥정슬, 2026-12-17) has no Latin tokens and no Han: try the registered Latin names below, under
+        # the same full-name rule as everyone else; with none registered there is nothing to match.
+        if not any(len([w for w in text_of(str(n).encode()).split() if len(w) > 1]) >= 2 for n in names or []):
+            return False, None
     # A surname in the heading and a given name in an unrelated publication
     # are not one person's name (Jong-Hyeok Lee on WonKee Lee's website).
     # Ignore single-letter middle initials, but require a complete reviewed
@@ -76,6 +79,10 @@ def names_person(body, person, names=None):
     pages = [page]
     if isinstance(body, (bytes, bytearray)) and b'(' in body:
         pages.append(' '.join(w for w in text_of(re.sub(rb'\(\s*[A-Za-z][A-Za-z.\'-]{0,15}\s*\)', b' ', bytes(body))).split() if len(w) > 1))
+    # A hyphenated given name is the same spelling as the joined one: 'Kyung-Tae Kim' on the page is registered 'Kyungtae Kim' (POSTECH
+    # 2026-12-17). Only the hyphen between two letters is dropped; the full name must still be contiguous in that view.
+    if isinstance(body, (bytes, bytearray)) and b'-' in body:
+        pages.append(' '.join(w for w in text_of(re.sub(rb'(?<=[A-Za-z])-(?=[A-Za-z])', b'', bytes(body))).split() if len(w) > 1))
     # A registered name with a parenthesised short form ('Thrasyvoulos (Thrasos) Pappas', Northwestern 2026-12-13) is two complete
     # spellings, never the three words together: try it without the parentheses and with the short form as the given name.
     spellings = []
@@ -84,6 +91,9 @@ def names_person(body, person, names=None):
         m = re.fullmatch(r'\s*(.*?)\s*\(([^()]+)\)\s*(.*?)\s*', str(name))
         if m and m[1] and m[3]:
             spellings += [f'{m[1]} {m[3]}', f'{m[2]} {m[3]}']
+        joined = re.sub(r'(?<=[A-Za-z])-(?=[A-Za-z])', '', str(name))
+        if joined != str(name):   # the hyphen rule above, from the registered side ('Kyung-Tae Kim' registered, 'Kyungtae Kim' printed)
+            spellings.append(joined)
     for name in spellings:
         words = [w for w in text_of(str(name).encode()).split() if len(w) > 1]
         if len(words) < 2:

@@ -59,6 +59,21 @@ def test_name_parts_in_different_people_do_not_prove_website_ownership():
     assert not F.names_person(b'<h1>Notada Exampleton</h1>', 'Ada Example')[0]
 
 
+
+def test_hangul_keyed_person_matches_registered_latin_names():
+    import person_fetch as F
+    names = ['옥정슬', 'Jungseul Ok', 'Ok, Jungseul']
+    assert F.names_person('<p>Prof. Jungseul Ok</p>'.encode(), '옥정슬', names)[0]
+    assert not F.names_person('<p>Prof. Jungseul Park and Minsu Ok</p>'.encode(), '옥정슬', names)[0]
+    assert not F.names_person('<p>Prof. Jungseul Ok</p>'.encode(), '김광인', ['김광인'])[0]
+
+
+def test_hyphenated_given_name_matches_joined_registered_name():
+    import person_fetch as F
+    assert F.names_person(b'<h2>Kyung-Tae Kim, Ph.D.</h2>', 'Kyungtae Kim')[0]
+    assert F.names_person(b'<h2>Kyungtae Kim</h2>', 'Kyung-Tae Kim')[0]
+    assert not F.names_person(b'<h2>Kyung-Tae Park</h2>', 'Kyungtae Kim')[0]
+
 def test_redirects_stay_on_the_registrable_domain_and_are_bounded():
     import person_fetch as F
 
