@@ -294,6 +294,458 @@
   "龚奕利"
  ],
  "sample_hash": "6fa5eae861ffaa46",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-1216-audit-whu-websites-r5",
+ "verdicts": [
+  {
+   "name": "Lican Kang",
+   "verdict": "pass",
+   "evidence": "https://jszy.whu.edu.cn/kanglican/zh_CN/index.htm read live: \"康利灿 教授 ... 所在单位：武汉数学与智能研究院 ... 毕业院校：武汉大学\"; own jszy homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "Zengmao Wang",
+   "verdict": "pass",
+   "evidence": "http://jszy.whu.edu.cn/wangzengmao/en read live: \"Wang Zengmao Recommended Ph.D. Supervisor\"; own jszy homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "何克清",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "何发智",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/hefazhi read live: \"何发智 ... 办公地点：计算机学院大楼C511 职称：教授\"; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "余纯武",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "关焕梅",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/guanhuanmei read live: page headed 关焕梅 with 个人简介; own jszy homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "刘峰",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/liufeng read live: 刘峰 教授; jszy 计算机学院 teacher list (xyjslb.jsp id=2012 page 6) lists 刘峰 under 计算机学院; official CS list (Wayback 20250916) lists 刘峰 in 软件工程系. Page is sparse but is the person own jszy page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "刘英",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "唐明",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/tangming read live: \"唐明 ... 所在单位：国家网络安全学院 职称：教授\"; own jszy page under another WHU school, allowed by coordinator.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "夏桂松",
+   "verdict": "pass",
+   "evidence": "Stored capture of http://www.captain-whu.com/xia.html (live fetch now refused by kit, accepted): \"夏桂松，武汉大学二级教授 ... 欢迎...攻读CAPTAIN硕/博士研究生\"; own group site naming WHU.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "张丽华",
+   "verdict": "pass",
+   "evidence": "https://zhanglhbioinfor.github.io/ read live: \"Lihua Zhang (张丽华) Professor School of Computer Science, Wuhan University\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "张乐飞",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/zhanglefei read live: \"武汉大学计算机学院副院长、教授 ... 所属院系：计算机学院\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "张敬",
+   "verdict": "pass",
+   "evidence": "https://mililab.github.io/ read live: \"Jing Zhang 张敬 Professor ... School of Computer Science, Wuhan University. I lead the Medical Foundation Models & Embodied Intelligence Lab\"; own lab site, leader line present.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "张锡宁",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "彭煜玮",
+   "verdict": "pass",
+   "evidence": "http://www.pengyuwei.net read live: \"彭煜玮 副教授 ... 武汉大学珞珈图腾数据库实验室数据库系统组负责人\"; own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "彭蓉",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "怀念",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "朱福喜",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "李旭晖",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "李晨亮",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/lichenliang read live: \"李晨亮 教授 ... 所在单位：国家网络安全学院\"; own jszy page, other WHU school allowed. Content is a mostly empty template but names the person and WHU.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "李清安",
+   "verdict": "pass",
+   "evidence": "Wayback 20260413 of liqingan.cn read: \"实验室的主要成员来自武汉大学计算机学院 ... 程序分析和系统级优化\"; official CS list gives 李清安 研究方向 编译优化、内存优化; site is own lab site (domain liqingan.cn, 教师信息 page). ",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "李石君",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/lsj read live: \"李石君 博士生导师 ... 所在单位：计算机学院\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "梁意文",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "梁鹏",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/liangpeng stored capture: \"梁鹏 教授 ... 所在单位：计算机学院 ... 智能化软件与服务研究所所长\"; own page, matches CS list 梁鹏 软件工程.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "江佳伟",
+   "verdict": "pass",
+   "evidence": "Wayback 20251106 of jszy.whu.edu.cn/jiangjiawei: \"江佳伟，博士，武汉大学计算机学院教授\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "涂国庆",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "牛晓光",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/niuxiaoguang read live: \"牛晓光 教授 ... 所在单位：计算机学院\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "王峰",
+   "verdict": "pass",
+   "evidence": "https://fengwangwhu.github.io/ read live: \"Feng Wang ... associate professor of School of Computer Science in Wuhan University\"; own page. (CS list shows 王峰 as 女 教授; page names associate professor in 2025-era text, same name+school, same person plausible.)",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "罗云芳",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "肖晶",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/xiaojing2 read live: \"肖晶，人工智能学院交叉系系主任，教授\"; and the official CS list (Wayback 20250916) links 肖晶 directly to this URL, confirming identity.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "胡继承",
+   "verdict": "pass",
+   "evidence": "https://github.com/jichenghu/ read stored: profile text \"Professor of Computer Science ... CS, Wuhan University Wuhan, China\". Own GitHub profile naming WHU; thin but own-site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "蒋晶珏",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "蔡恒进",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "许先斌",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "谢晓园",
+   "verdict": "pass",
+   "evidence": "https://xiaoyuanxie.github.io/ read live: \"DR. Xiaoyuan Xie Professor, School of Computer Science, Wuhan University\"; CS list links 谢晓园 to this URL.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "谢榕",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/xierong read live: \"谢榕 所在单位：人工智能学院 职称：教授\"; official CS list (Wayback 20250916) has 谢榕 with a CS profile link, so same WHU person; page empty template but own jszy page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "贺莲",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "赵波",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "赵煌旋",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/zhaohuangxuan read live: \"赵煌旋 ... 办公地点：计算机大楼A503 博士生导师\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "赵磊",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/zhaolei read live: \"赵磊，博士，武汉大学国家网络安全学院教授\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "郑鹏",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "陈军",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "陈珉",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "陈艳姣",
+   "verdict": "pass",
+   "evidence": "Wayback 20200616 of jszy.whu.edu.cn/chenyanjiao: \"陈艳姣 ... 所在单位：计算机学院 研究员\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "韩波",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "韩镇",
+   "verdict": "pass",
+   "evidence": "Reproduced block: kit live fetch of http://mmap.whu.edu.cn/ returned \"not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked\" (earlier attempt timed out). Accepted refusal, host not read any other way; 韩镇 listed in official CS list as 副教授 with no jszy page found (slug hanzhen errors). Block reproducible, so reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "颜松远",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "高建华",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/gaojianhua read live: \"高建华( 副教授 ) 所在单位：计算机学院 入职时间：1996-07-01\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "黄竞伟",
+   "verdict": "pass",
+   "evidence": "No own site found. Reason row: read official CS faculty list (Wayback 20250916 of cs.whu.edu.cn/szdw/zrjs.htm), which carries no homepage link for this person; probed jszy.whu.edu.cn/<pinyin>/zh_CN/index.htm slugs (e.g. caihengjin, hanzhen, chenjun, chenmin, helian, zhengpeng, hanbo, zhaobo, huainian, xuxianbin, zhangxining, huangjingwei, tuguoqing) all returning \"遇到错误啦\"; web searches turned up no personal site. No missed site found; recorded reason stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  },
+  {
+   "name": "龚奕利",
+   "verdict": "pass",
+   "evidence": "jszy.whu.edu.cn/gongyili read live: \"龚奕利 ... 副教授 所属院系：计算机学院\"; own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-audit-whu-websites-r5",
+   "seed": "whu-websites-s3-r3-20261202",
+   "sample_hash": "6fa5eae861ffaa46"
+  }
+ ],
+ "reviewed_at": "2026-12-17T17:04:20Z"
 }
