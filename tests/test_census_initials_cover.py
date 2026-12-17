@@ -15,6 +15,12 @@ def test_baptismal_initials_cover_the_name_in_use():
     assert cover('J. van den Berg', 'Jan van den Berg')
 
 
+def test_last_initial_t_is_an_initial_not_a_particle():
+    assert cover('M.J.T. Reinders', 'Marcel Reinders')
+    assert cover('G. t Hooft', 'Gerard t Hooft')                      # the particle reading still joins
+    assert not cover('M.J.T. Reinders', 'Thomas Reinders')
+
+
 def test_other_initials_particles_or_spellings_do_not_join():
     assert not cover('J. Smith', 'Mary Smith')
     assert not cover('M.M. de Weerdt', 'Mathijs van Weerdt')          # particles differ

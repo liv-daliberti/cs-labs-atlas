@@ -155,7 +155,8 @@ def reviewed_name_aliases(key):
                 assert ' '.join(e['quote'].split()) in ' '.join(' '.join(BeautifulSoup(raw.read_bytes(), 'html.parser').stripped_strings).split()), f'alias evidence quote: {e["url"]}'
             continue
         assert a != b and (''.join(toks(a)[1:]) == ''.join(toks(b)[1:]) or toks(a)[-1] == toks(b)[-1])   # one family name; 'De Choudhury' / 'DeChoudhury' differ only by a space
-        path = (P.ROOT / ev['raw_path']).resolve()
+        m = re.fullmatch(r'schools/([^/]+)/raw/([^/]+)', ev['raw_path'])   # a school's raw file follows the data placement (an overlay's school-data/)
+        path = (P.data(m.group(2), m.group(1)) if m else P.ROOT / ev['raw_path']).resolve()
         assert path.is_relative_to(P.ROOT.resolve())
         if ev.get('kind') == 'shared_dblp_pid':   # both spellings are one DBLP person: the pinned dump record carries the ORCID and the school affiliation
             import gzip
@@ -396,19 +397,21 @@ def initials_cover_given(a, b):
     """Opt-in [census].initials_cover_given (TU Delft 2026-12-16): Dutch rosters print every baptismal initial ('M.M. de Weerdt', 'G.J.P.M. Houben',
     'P.A.N. Bosman') while section pages print the name in use ('Mathijs', 'Geert-Jan', 'Peter'). One side all single-letter initials, the other's
     spelled given names each starting with the initial in the same position (the name in use leads the initials). One school's listings only."""
-    def split(g):   # 'm m de' -> (['m', 'm'], ('de',)): a family-name particle ('de Weerdt', 'van den Berg') is not a given name
+    def split(g, particles):   # 'm m de' -> (['m', 'm'], ('de',)): a family-name particle ('de Weerdt', 'van den Berg') is not a given name
         g = list(g)
         tail = []
-        while g and g[-1] in _NAME_PARTICLES:
+        while g and g[-1] in particles:
             tail.insert(0, g.pop())
         return g, tuple(tail)
-    (ga, pa), (gb, pb) = split(a), split(b)
-    if pa != pb:
-        return False
-    for x, y in ((ga, gb), (gb, ga)):
-        if x and y and all(len(t) == 1 for t in x) and any(len(t) > 1 for t in y) and len(y) <= len(x) \
-                and all(y[i][0] == x[i] for i in range(len(y))):
-            return True
+    # a lone 't' is the particle of "'t Hooft" or the last initial of 'M.J.T. Reinders': try both readings
+    for particles in (_NAME_PARTICLES, _NAME_PARTICLES - {'t'}):
+        (ga, pa), (gb, pb) = split(a, particles), split(b, particles)
+        if pa != pb:
+            continue
+        for x, y in ((ga, gb), (gb, ga)):
+            if x and y and all(len(t) == 1 for t in x) and any(len(t) > 1 for t in y) and len(y) <= len(x) \
+                    and all(y[i][0] == x[i] for i in range(len(y))):
+                return True
     return False
 
 
