@@ -41,3 +41,7 @@ Gate 4 before: 8 UNRESOLVED PIs (D-0149 gate). After: **7**. Hinman is closed; n
 
 **Wayback:** the shared slot answered one CDX query in about 8 minutes and one capture in about 12; the rest got no answer in the session.
 **Store:** the 8 changed rows were recorded into the real cmu evidence store (superseding the round-1 rows) and synced; the committed file equals the store export.
+
+## Searched, no source sweep (D-0191, 2026-12-17, task CMU-SNS-1217)
+Gate 4 before: 7 UNRESOLVED PIs. After: 1 (Angel Jordan). Six PIs carry `searched_no_source` (rounds 2: the D-0143 ladder and round 2, both 2026-12-11; every open year is logged in each PI's `gap_ladder`), recorded through the evidence store: Fatahalian 2020-2021 (away from CMU, absent from every CSD list and SCS/ECE catalog), Francis 2022-2024, Wang 2020-2022, Xiong 2018-2022 and Ji Zhang 2017 (years before a first faculty row; student/postdoc years), Stentz 2021-2024 (not on the RI lists or SCS catalogs 2021-2024; own pages robots-barred). Their papers of those years are not admitted.
+Left open: Angel Jordan 2017-2018, 2020-2022. The only genuine lines name him "University Professor Emeritus"; whether he is an emeritus PI (then those lines close the gap) or the chair-name years are dropped is the owner's pending ruling (CMU-CENSUS-JORDAN-1211), so no mark was written.
