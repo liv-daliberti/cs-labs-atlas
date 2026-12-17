@@ -57,12 +57,15 @@ def has_suffix(n):
     return any(t in SUFFIX for t in _toks(n)[1:])  # at the end ('Moore II.') or inside ('Elliot II Moore'): listing formats differ
 
 
-def display_name(rs, names, prefer_latin=False):
+def display_name(rs, names, prefer_latin=False, prefer_spelled=False):
     """The latest listed spelling; when the person is also listed without the generational suffix, the latest such
     spelling ('Charles Isbell', not 'Charles Isbell Jr.': ROADMAP #42). prefer_latin (a school whose profile ids join a
     Latin and a native-script spelling, [census].profile_id_pattern): the latest spelling with no CJK letters when one exists."""
     plain = [r['name'] for r in rs if not has_suffix(r['name'])]
     pool = plain or [rs[-1]['name']]
+    if prefer_spelled:   # opt-in [census].prefer_spelled_given (TU Delft 2026-12-16): 'Arie van Deursen', not the professors page's 'A. van Deursen'
+        spelled = [n for n in pool if len(toks(n)) >= 2 and len(toks(n)[0]) > 1]
+        pool = spelled or pool
     if prefer_latin:
         latin = [n for n in pool if not HAN_RUN.search(n)] or [r['name'] for r in rs if not HAN_RUN.search(r['name'])]
         if latin:
@@ -389,6 +392,29 @@ def reviewed_romanization(key):
     return out
 
 
+def initials_cover_given(a, b):
+    """Opt-in [census].initials_cover_given (TU Delft 2026-12-16): Dutch rosters print every baptismal initial ('M.M. de Weerdt', 'G.J.P.M. Houben',
+    'P.A.N. Bosman') while section pages print the name in use ('Mathijs', 'Geert-Jan', 'Peter'). One side all single-letter initials, the other's
+    spelled given names each starting with the initial in the same position (the name in use leads the initials). One school's listings only."""
+    def split(g):   # 'm m de' -> (['m', 'm'], ('de',)): a family-name particle ('de Weerdt', 'van den Berg') is not a given name
+        g = list(g)
+        tail = []
+        while g and g[-1] in _NAME_PARTICLES:
+            tail.insert(0, g.pop())
+        return g, tuple(tail)
+    (ga, pa), (gb, pb) = split(a), split(b)
+    if pa != pb:
+        return False
+    for x, y in ((ga, gb), (gb, ga)):
+        if x and y and all(len(t) == 1 for t in x) and any(len(t) > 1 for t in y) and len(y) <= len(x) \
+                and all(y[i][0] == x[i] for i in range(len(y))):
+            return True
+    return False
+
+
+_NAME_PARTICLES = {'van', 'von', 'de', 'der', 'den', 'het', 't', 'ter', 'ten', 'te', 'in', 'op', 'la', 'le', 'du', 'da', 'di', 'dos', 'das', 'del'}
+
+
 def given_compatible(a, b, fam):
     """Two given-name token lists of one family name in one school's faculty listings are one person when: the first
     given names are nickname-equal; one is a 3+ letter prefix of the other ('Raj' / 'Rajesh', 'Mack' / 'Mackillo',
@@ -446,7 +472,7 @@ def person_pointer(url):
     return urllib.parse.urlunsplit(('', host, path, parsed.query, parsed.fragment))
 
 
-def merge_people(rows, explicit_aliases=(), han_suffix=False, profile_id_rx=None):
+def merge_people(rows, explicit_aliases=(), han_suffix=False, profile_id_rx=None, initials_cover=False):
     """Group listing rows into persons: same family name and compatible given names (given_compatible); rows of one
     school only, never across schools. profile_id_rx ([census].profile_id_pattern): rows whose `profile` URL carries the same id
     under this pattern are one person on that site's own identifier (KAIST CS /people/view?idx=N: a Latin and a Hangul spelling of
@@ -466,13 +492,15 @@ def merge_people(rows, explicit_aliases=(), han_suffix=False, profile_id_rx=None
             g = next((g for g in by_fam[t[-1]] if profile and any(
                 person_pointer(q.get('profile') or q.get('homepage')) == profile for q in g['rows'])), None)
         else:
-            # Two names printed as separate rows of one listing page are two people, so the prefix rule never joins them (UNC and
-            # CU Boulder list 'Daniel Szafir, Danielle Szafir' side by side; 2026-12-17).
+            # Two names printed as separate rows of one listing page are two people, so neither the prefix rule nor the opt-in
+            # initials rule joins them (UNC and CU Boulder list 'Daniel Szafir, Danielle Szafir' side by side; 2026-12-17).
             def match(g):
                 for n in g['names']:
                     a = toks(K(n))[:-1]
-                    if given_compatible(a, t[:-1], t[-1]) and not (prefix_only(a, t[:-1]) and any(
-                            q['name'] == n and q.get('sha256') and q.get('sha256') == r.get('sha256') for q in g['rows'])):
+                    same_page = any(q['name'] == n and q.get('sha256') and q.get('sha256') == r.get('sha256') for q in g['rows'])
+                    if given_compatible(a, t[:-1], t[-1]) and not (prefix_only(a, t[:-1]) and same_page):
+                        return True
+                    if initials_cover and initials_cover_given(a, t[:-1]) and not same_page:
                         return True
                 return False
             g = next((g for g in by_fam[t[-1]] if not g.get('reviewed_profile_name') and match(g)), None)
@@ -607,9 +635,11 @@ def main(key):
                         if re.sub(r'^https?://orcid\.org/', '', o).rstrip('/') not in rejected_orcids]
     census, people, listing_rows, n = [], [], [], collections.Counter()
     pid_rx = S.field(cfg, 'census.profile_id_pattern', '') or None
-    groups = merge_people(reviewed_profile_names(key, rows), reviewed_name_aliases(key), han_suffix=bool(S.field(cfg, 'census.han_suffix_merge')), profile_id_rx=pid_rx)
+    groups = merge_people(reviewed_profile_names(key, rows), reviewed_name_aliases(key), han_suffix=bool(S.field(cfg, 'census.han_suffix_merge')), profile_id_rx=pid_rx,
+                          initials_cover=bool(S.field(cfg, 'census.initials_cover_given')))
+    spelled = bool(S.field(cfg, 'census.prefer_spelled_given'))
     rom = reviewed_romanization(key) if pid_rx else {}
-    labels = [display_name(g['rows'], g['names'], bool(pid_rx)) for g in groups]
+    labels = [display_name(g['rows'], g['names'], bool(pid_rx), spelled) for g in groups]
     duplicates = [name for name, count in collections.Counter(labels).items() if count > 1]
     if duplicates:
         raise ValueError('Distinct faculty profiles need reviewed unique names before census output: ' + ', '.join(duplicates))
@@ -617,7 +647,7 @@ def main(key):
         rs = [r for r in g['rows'] if lo <= r['year'] <= hi]
         if not rs:
             continue
-        name = display_name(rs, g['names'], bool(pid_rx))  # the latest spelling
+        name = display_name(rs, g['names'], bool(pid_rx), spelled)  # the latest spelling
         rom_rec = None
         if pid_rx and HAN_RUN.search(name):
             rx_ = re.compile(pid_rx)
