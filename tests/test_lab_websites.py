@@ -596,6 +596,17 @@ def test_faculty_cms_space_is_personal_despite_dedicated_university_host():
     assert W.site_kind('https://vision.example.edu/', domains=['example.edu']) == 'lab_site'
 
 
+@pytest.mark.parametrize('url', ['https://homepages.inf.ed.ac.uk/jcheney', 'https://blog.inf.ed.ac.uk/bfranke'])
+def test_shared_faculty_host_needs_group_content_for_lab_kind(url):
+    import lab_websites as W
+    assert W.site_kind(url, domains=['ed.ac.uk']) == 'pi_homepage'
+    assert W.site_kind(url, 'Programming Languages Research Group', domains=['ed.ac.uk']) == 'lab_site'
+    assert W.site_kind(url, domains=['ed.ac.uk'], lists_members=True) == 'lab_site'
+    assert W.site_kind('https://vision.ed.ac.uk/', domains=['ed.ac.uk']) == 'lab_site'
+    assert W.site_kind('https://blog.inf.ed.ac.uk/~person/', 'Research Group',
+                       domains=['ed.ac.uk'], lists_members=True) == 'pi_homepage'
+
+
 def test_faculty_cms_individual_research_output_is_not_a_homepage():
     import lab_websites as W
     assert 'selected_url_is_research_output' in W.selection_gaps('https://shi.buaa.edu.cn/wangzulin/en/lwcg/188339/content/22553.htm')

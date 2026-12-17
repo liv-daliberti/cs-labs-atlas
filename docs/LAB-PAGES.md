@@ -116,6 +116,8 @@ member facts. For other paths, a lab/group title or own heading, actual own memb
 or a dedicated school host outside the department hosts establishes a lab site. A publication title, prospective
 recruitment text, or another group's link does not establish an own roster. Classify an archived source's underlying
 site and recognize URL-encoded personal paths; retain the recorded source URL and bytes.
+Shared faculty `homepages` and `blog` hosts require the same own-heading or actual-member evidence;
+their hostname alone does not establish a dedicated lab host.
 
 The website register's historical `pi_homepage_only_no_lab_site` code describes the selected homepage fallback;
 it does not prove that no separate lab site exists anywhere. Its `coverage: website` describes website evidence,
