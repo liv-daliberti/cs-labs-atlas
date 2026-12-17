@@ -1,8 +1,6 @@
 # Buffalo paper coverage, 2016–2026
 
-Measured after 30 manually corroborated identity reviews (producer job 32969377). Seven additional source-reviewed identity decisions are queued for a separate native pass; they are not yet included in these counts. Formal accuracy review remains open.
-
-Every one of the 171 current native PI groups is accounted for. 123 have eligible Buffalo papers; the package contains 4,194 unique papers and 4,755 professor–paper relations.
+Every one of the 171 current native PI groups is accounted for. 126 have eligible Buffalo papers; the package contains 4,197 unique papers and 4,758 professor–paper relations.
 
 Roster reconciliation: 102 original faculty records; 171 currently expected groups; 0 previously issued IDs missing; ready for review: True.
 
@@ -36,7 +34,7 @@ These are evidence-supported records, not a guarantee that every publication has
 | Chang Wen Chen | 108 | 292 | found |
 | Changxu (Sean) Wu | 14 | 22 | found |
 | Changyou Chen | 129 | 218 | found |
-| Charlie Carlson | 0 | 0 | Bibliographic identity unresolved; continue own-page and per-paper identity search. |
+| Charlie Carlson | 1 | 0 | found |
 | Chen Wang | 43 | 133 | found |
 | Chi Zhou | 20 | 17 | found |
 | Chris Proctor | 12 | 0 | found |
@@ -114,7 +112,7 @@ These are evidence-supported records, not a guarantee that every publication has
 | Mostafa Mohammed | 0 | 0 | Bibliographic identity unresolved; continue own-page and per-paper identity search. |
 | Mostafa Nouh | 5 | 6 | found |
 | Murat Demirbas | 28 | 44 | found |
-| Naeem Maroof | 0 | 0 | Bibliographic identity unresolved; continue own-page and per-paper identity search. |
+| Naeem Maroof | 1 | 0 | found |
 | Nalini Ratha | 72 | 101 | found |
 | Nasrin Akhter | 0 | 14 | No currently admitted Buffalo paper. Inspect the identity, affiliation and appointment search funnel; this is not a claim of publication absence. |
 | Nazmus Sakib | 0 | 0 | Bibliographic identity unresolved; continue own-page and per-paper identity search. |
@@ -165,7 +163,7 @@ These are evidence-supported records, not a guarantee that every publication has
 | Wenyao Xu | 229 | 170 | found |
 | Werner Ceusters | 0 | 28 | No currently admitted Buffalo paper. Inspect the identity, affiliation and appointment search funnel; this is not a claim of publication absence. |
 | Xi Lu | 7 | 21 | found |
-| Xianghang (Scott) Mi | 0 | 0 | Bibliographic identity unresolved; continue own-page and per-paper identity search. |
+| Xianghang (Scott) Mi | 1 | 0 | found |
 | Xiangyu Guo | 2 | 92 | found |
 | Xiao Liang | 0 | 54 | No currently admitted Buffalo paper. Inspect the identity, affiliation and appointment search funnel; this is not a claim of publication absence. |
 | Xiaoliang Zhang | 0 | 0 | Bibliographic identity unresolved; continue own-page and per-paper identity search. |

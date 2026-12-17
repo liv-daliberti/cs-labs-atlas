@@ -20,6 +20,7 @@ sfu_tmp=$("$CS_ATLAS_PY" -c "import atlas_paths as P; print(P.school_part('sfu',
 export TMPDIR="$sfu_tmp/job-${SLURM_JOB_ID:?}"
 mkdir -p "$TMPDIR"
 export SQLITE_TMPDIR="$TMPDIR"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/sfu-20261216/apply_reviewed_merges.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/sfu-20261216/apply_reviewed_identities.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" sfu --force
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/sfu-20261216/all_author_profiles.py"
