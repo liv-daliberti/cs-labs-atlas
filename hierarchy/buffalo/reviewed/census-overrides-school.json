@@ -1563,29 +1563,54 @@
    "interpretation_limit": "Single source-proved role/responsibility point. Preserve all native qualified titles, departments, aliases, IDs, year/rank/period arrays and other fields. No new provider bindings, employment starts or coverage counts."
   },
   "not_pi_reason": null,
-  "unproven_years": [
-   2022,
-   2023,
-   2024
-  ],
-  "why_unproven": "Source ladder worked once (SNS round 1, 2026-12-17; no earlier ladder round): CSE adjunct/affiliated/emeriti/main lists of 2022-2024 read, profile and Philosophy CDX empty. Still open: catalogs and annual reports not yet read. R-PAP-01: these years prove nothing.",
   "gap_ladder": {
-   "2022": [
-    "step 1 (SNS round, 2026-12-17): stored CSE adjunct-list captures read for the year, none names the PI (adjunct list 2022-05-20, 2022-10-02, 2023-02-03, 2023-12-10, 2024-04-17, 2024-09-19); also affiliated, emeriti and main faculty-directory captures of 2022-2024 in the capture stores: no mention",
-    "step 4: CDX for the PI's adjunct profile URL, 2022, 2023 and 2024 separately and 2022-2024 together: no 200 capture",
-    "step 2: CDX prefix for the Philosophy home unit's people pages (philosophy.buffalo.edu/people/), 2022-2024: no 200 capture; guessed faculty-list URLs on philosophy.buffalo.edu and artsci.buffalo.edu/philosophy: none"
-   ],
-   "2023": [
-    "step 1 (SNS round, 2026-12-17): stored CSE adjunct-list captures read for the year, none names the PI (adjunct list 2022-05-20, 2022-10-02, 2023-02-03, 2023-12-10, 2024-04-17, 2024-09-19); also affiliated, emeriti and main faculty-directory captures of 2022-2024 in the capture stores: no mention",
-    "step 4: CDX for the PI's adjunct profile URL, 2022, 2023 and 2024 separately and 2022-2024 together: no 200 capture",
-    "step 2: CDX prefix for the Philosophy home unit's people pages (philosophy.buffalo.edu/people/), 2022-2024: no 200 capture; guessed faculty-list URLs on philosophy.buffalo.edu and artsci.buffalo.edu/philosophy: none"
-   ],
-   "2024": [
-    "step 1 (SNS round, 2026-12-17): stored CSE adjunct-list captures read for the year, none names the PI (adjunct list 2022-05-20, 2022-10-02, 2023-02-03, 2023-12-10, 2024-04-17, 2024-09-19); also affiliated, emeriti and main faculty-directory captures of 2022-2024 in the capture stores: no mention",
-    "step 4: CDX for the PI's adjunct profile URL, 2022, 2023 and 2024 separately and 2022-2024 together: no 200 capture",
-    "step 2: CDX prefix for the Philosophy home unit's people pages (philosophy.buffalo.edu/people/), 2022-2024: no 200 capture; guessed faculty-list URLs on philosophy.buffalo.edu and artsci.buffalo.edu/philosophy: none"
-   ]
-  }
+   "2022": "closed by his own Philosophy faculty-directory profile capture of 2022 (own page naming the departmental professor title, D-0148/D-0151 own-page rule)",
+   "2023": "closed by his own Philosophy faculty-directory profile capture of 2023 (own page naming the departmental professor title, D-0148/D-0151 own-page rule)",
+   "2024": "closed by his own Philosophy faculty-directory profile capture of 2024 (own page naming the departmental professor title, D-0148/D-0151 own-page rule)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_buffalo_barry_smith",
+    "start": "2016",
+    "end": null,
+    "asof": "2024-05-27",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220705132627id_/https://www.buffalo.edu/cas/philosophy/faculty/faculty_directory/smith-b.html",
+      "sha256": "ab265a3b9877487859c781a8b467465e606d2d48a5897100b759b0c72913ee3d",
+      "quote": "SUNY Distinguished Professor of Philosophy and Julian Park Chair Department of Philosophy",
+      "observed": "2022-07-05",
+      "kind": "profile_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230508085026id_/https://www.buffalo.edu/cas/philosophy/faculty/faculty_directory/smith-b.html",
+      "sha256": "602d4f4759538878acf90a21e3f7f2cae5b2999387f0e1a74e782fbfdb014381",
+      "quote": "SUNY Distinguished Professor of Philosophy and Julian Park Chair Department of Philosophy",
+      "observed": "2023-05-08",
+      "kind": "profile_capture",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240527164551id_/https://www.buffalo.edu/cas/philosophy/faculty/faculty_directory/smith-b.html",
+      "sha256": "7b9920f524e8358ddf59507c293bca2b495d5c4c0aecd0e892fce1601bd3cc6a",
+      "quote": "SUNY Distinguished Professor of Philosophy Julian Park Chair Department of Philosophy",
+      "observed": "2024-05-27",
+      "kind": "profile_capture",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Bridged by the stage-4 source ladder (D-0143), SNS extra round 2026-12-17: listed 2016-2021 and 2025-2026 (CSE adjunct/affiliate lists); 2022, 2023 and 2024 are closed by his own dated Philosophy faculty-directory profile (SUNY Distinguished Professor of Philosophy, Department of Philosophy), one capture per year. Earlier rounds had searched philosophy.buffalo.edu and artsci URLs; the live path is www.buffalo.edu/cas/philosophy/faculty/faculty_directory/smith-b.html. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Mike Buckley": {
   "is_pi": true,
