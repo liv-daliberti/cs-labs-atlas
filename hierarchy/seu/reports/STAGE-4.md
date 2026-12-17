@@ -40,3 +40,18 @@ Gate 4 before: 37 open. After: 7 open (4 PIs with only 2020 left, 3 Cyber PIs wi
 **Still UNRESOLVED (2020):** 沈典, 王万元, 杨淳沨 (the same notice lists them as 讲师, not a professor title; owner decision whether a named 计软智 teacher counts), 张柏礼 (named in no 2020 item).
 
 **Not used:** the list pages stop at about 2021-08/10 (page 11 of each category redirects to .psp, which the kit does not follow); the 2020 items older than that exist only in the categories scanned above.
+
+## Searched-no-source sweep (D-0191, 2026-12-17)
+
+Gate 4 before: 7 open (round 3 cherry-picked from agent/seu-s4l3, which was not yet on main). After: 3 open.
+
+**Extra round (Cyber school lists, Wayback through the kit).** The cached 2019-2023 CDX of cyber.seu.edu.cn (2074 URLs) lists the school's own faculty and supervisor list columns; nobody had fetched them.
+- 2019-01-14 capture of `cyber.seu.edu.cn/18201/list.htm` (学院教师: 正高/副高/中级 lists): names 曹玖新 and 陶军 (正高) and 胡轶宁 (副高). The 2019-02-21 capture of `yjsds_22371/list.htm` (研究生导师) names the same three. Closes 2019 for all three (`gap_year_evidence`, kind department_roster_other_copy).
+- 2022-07-05 capture of the English faculty list `wa_en/21593/list.htm`: "Professors: ... Cao Jiuxin ... Tao Jun ..." and "Associate professors: ... Hu Yining ...". Names are pinyin, each unique in the list, ranks equal the Chinese 2019 ranks. Closes 2022 for 陶军 and 胡轶宁 (曹玖新's 2022 was already proven).
+- Not usable: the 2023-11-28 captures of `tzgg/list16.psp` and the other `.psp` lists are script shells with no list rows; `tzgg/list10.psp` (captured 2021) lists 2017-2018 items; live `cs.seu.edu.cn/22646/list11.psp` is an empty shell. The faculty and supervisor columns have no capture after 2019 (CDX 2019-2023).
+
+**Marked SEARCHED_NO_SOURCE (D-0191):**
+- 曹玖新 2023 (rounds 2); 陶军 2021, 2023 (rounds 2); 胡轶宁 2021, 2023 (rounds 2): round 1 (profile URL eras, domain CDX) and this round searched those years; no list, notice or profile capture dates them.
+- 张柏礼 2020 (rounds 3): rounds 1-3 searched 2020 (department CDX and stored captures, own profiles, 2020 news items and the 2020-12-11 tutor-selection notice); no source names him.
+
+**Left open (owner decision):** 沈典, 王万元, 杨淳沨 2020. The dated 2020-12-11 notice lists them as 讲师 (lecturer), a named 计软智 teacher but not a professor title. Marking them SNS would say no source exists, which is untrue; the owner should rule whether a named lecturer counts.
