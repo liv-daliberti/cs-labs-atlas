@@ -136,8 +136,8 @@
   {
    "pi": "ZHIQIANG LIN",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://trustees.osu.edu/sites/default/files/documents/2022/11/Certified%20Resolutions%20Formatted.pdf: ok_wayback; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2023%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202023.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2024%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202024_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:01:57+00:00",
    "checks": [
     {
@@ -185,6 +185,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:57+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhiqlin.github.io",
+     "at": "2026-12-17T15:26:39+00:00",
+     "sha256": "0b830f0f28c685d1fd6153384dd3fb6d3fa829cc28c5eba6639d0d3e383c97f1",
+     "name_quote": "Zhiqiang Lin",
+     "tie_quote": "Cybersecurity and Digital Trust (ICDT) at The Ohio State University (OSU). I am also the founding director",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
     }
    ],
    "places_checked": [
@@ -194,17 +206,44 @@
    "checked_at": "2026-12-13T13:01:57+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://zhiqlin.github.io",
+   "kind": "pi_homepage",
+   "sha256": "0b830f0f28c685d1fd6153384dd3fb6d3fa829cc28c5eba6639d0d3e383c97f1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhiqlin.github.io",
+     "at": "2026-12-17T15:26:39+00:00",
+     "sha256": "0b830f0f28c685d1fd6153384dd3fb6d3fa829cc28c5eba6639d0d3e383c97f1",
+     "name_quote": "Zhiqiang Lin",
+     "tie_quote": "Cybersecurity and Digital Trust (ICDT) at The Ohio State University (OSU). I am also the founding director",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "zhiqiang lin homepage last updated thu sep 17 22 11 41 edt 2026 about research teaching serv"
   },
   {
    "pi": "YU SU",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://trustees.osu.edu/sites/default/files/documents/2025/08/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20August%202025_updated.pdf: ok_wayback; department_listing https://trustees.osu.edu/sites/default/files/documents/2022/11/Certified%20Resolutions%20Formatted.pdf: ok_wayback; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2023%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202023.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2024%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202024_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:01:04+00:00",
    "checks": [
     {
@@ -262,6 +301,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:04+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ysu1989.github.io",
+     "at": "2026-12-17T15:26:38+00:00",
+     "sha256": "9a58d592dab8a4c1c05172f9c536094a777c3a0aa2d77d73e4260c8afe0965d2",
+     "name_quote": "Yu Su",
+     "tie_quote": "Department of Computer Science and Engineering, The Ohio State University, where I co-direct the OSU NLP group,",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
     }
    ],
    "places_checked": [
@@ -271,11 +322,38 @@
    "checked_at": "2026-12-13T13:01:04+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://ysu1989.github.io",
+   "kind": "pi_homepage",
+   "sha256": "9a58d592dab8a4c1c05172f9c536094a777c3a0aa2d77d73e4260c8afe0965d2",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ysu1989.github.io",
+     "at": "2026-12-17T15:26:38+00:00",
+     "sha256": "9a58d592dab8a4c1c05172f9c536094a777c3a0aa2d77d73e4260c8afe0965d2",
+     "name_quote": "Yu Su",
+     "tie_quote": "Department of Computer Science and Engineering, The Ohio State University, where I co-direct the OSU NLP group,",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "yu su homepage the ohio state university yu su home cv news experience awards student"
   },
   {
    "pi": "Michael Bond",
@@ -402,8 +480,8 @@
   {
    "pi": "RAEF BASSILY",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://trustees.osu.edu/sites/default/files/documents/2024/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202024_0.pdf: ok_wayback; department_listing https://trustees.osu.edu/sites/default/files/documents/2023/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202023.pdf: ok_wayback; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:02:06+00:00",
    "checks": [
     {
@@ -449,6 +527,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:02:06+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/rbassily",
+     "at": "2026-12-17T15:26:39+00:00",
+     "sha256": "74bb5427464ac3ae3c6ab4392a8b864fb27278ac4bcde04ea452f8be2baddfe6",
+     "name_quote": "Raef Bassily",
+     "tie_quote": "Science & Engineering, TDAI core faculty, The Ohio State University email: bassily.1@osu.edu About me",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
     }
    ],
    "places_checked": [
@@ -458,11 +548,38 @@
    "checked_at": "2026-12-13T13:02:06+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/rbassily",
+   "kind": "pi_homepage",
+   "sha256": "74bb5427464ac3ae3c6ab4392a8b864fb27278ac4bcde04ea452f8be2baddfe6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/rbassily",
+     "at": "2026-12-17T15:26:39+00:00",
+     "sha256": "74bb5427464ac3ae3c6ab4392a8b864fb27278ac4bcde04ea452f8be2baddfe6",
+     "name_quote": "Raef Bassily",
+     "tie_quote": "Science & Engineering, TDAI core faculty, The Ohio State University email: bassily.1@osu.edu About me",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "raef bassily search this site embedded files skip to main content skip to navigation raef ba"
   },
   {
    "pi": "Golrokh Mirzaei",
@@ -528,8 +645,8 @@
   {
    "pi": "ROGER CRAWFIS",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://trustees.osu.edu/sites/default/files/documents/2023/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202023.pdf: ok_wayback; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2024%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202024_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; his own page https://web.cse.ohio-state.edu/~crawfis.3/ now forwards to the CSE directory on cse.osu.edu (robots names ClaudeBot Disallow: /); the only archived copy (2023-06-09) prints the Ohio State post but never the name in words (only the address 'crawfis [dot] 3'), so the stored page cannot carry the full name; the official CSE profile cse.osu.edu/people/crawfis.3 bars our crawler by name; no other site found. Held for an ownership review.",
    "audited_at": "2026-12-13T13:02:02+00:00",
    "checks": [
     {
@@ -571,6 +688,22 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:02:02+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20230629204844id_/https://trustees.osu.edu/sites/default/files/documents/2023/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202023.pdf",
+     "at": "2026-12-17T15:56:06+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "714e7808f00dd8113d3514d5e798c7133947652268a9bae95b1b42463a4ea075",
+     "quote": "ROGER CRAWFIS, Associate Professor, Department of Computer Science and Engineering, FPL for Fall 2023"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20230609020813id_/https://web.cse.ohio-state.edu/~crawfis.3/",
+     "at": "2026-12-17T15:56:06+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "5a68805e092d134148e49373a2ae2806268593ac67aaa11a64bd8f7a7f37f899",
+     "quote": "I am an Associate Professor in the Computer Science and Engineering Department at The Ohio State University"
     }
    ],
    "places_checked": [
@@ -582,9 +715,21 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
+   "reason_type": "site_unavailable",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; his own page https://web.cse.ohio-state.edu/~crawfis.3/ now forwards to the CSE directory on cse.osu.edu (robots names ClaudeBot Disallow: /); the only archived copy (2023-06-09) prints the Ohio State post but never the name in words (only the address 'crawfis [dot] 3'), so the stored page cannot carry the full name; the official CSE profile cse.osu.edu/people/crawfis.3 bars our crawler by name; no other site found. Held for an ownership review.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20230629204844id_/https://trustees.osu.edu/sites/default/files/documents/2023/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202023.pdf",
+     "sha256": "714e7808f00dd8113d3514d5e798c7133947652268a9bae95b1b42463a4ea075",
+     "quote": "ROGER CRAWFIS, Associate Professor, Department of Computer Science and Engineering, FPL for Fall 2023"
+    },
+    {
+     "url": "https://web.archive.org/web/20230609020813id_/https://web.cse.ohio-state.edu/~crawfis.3/",
+     "sha256": "5a68805e092d134148e49373a2ae2806268593ac67aaa11a64bd8f7a7f37f899",
+     "quote": "I am an Associate Professor in the Computer Science and Engineering Department at The Ohio State University"
+    }
+   ]
   },
   {
    "pi": "JIM DAVIS",
@@ -900,8 +1045,8 @@
   {
    "pi": "RAGHU MACHIRAJU",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://trustees.osu.edu/sites/default/files/documents/2025/12/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20December%202025_0.pdf: ok_wayback; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2023%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202023.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2024%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202024_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:01:06+00:00",
    "checks": [
     {
@@ -943,6 +1088,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2024%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202024_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:06+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.cse.ohio-state.edu/~machiraju.1/",
+     "at": "2026-12-17T15:43:59+00:00",
+     "sha256": "0ab5691ec848430913cbf0cab353b9ec1d6e445c8d8f1308a40e3525d5dedfde",
+     "name_quote": "Raghu Machiraju",
+     "tie_quote": "Raghu Machiraju serves on the faculty at The Ohio State University in the Department of Biomedical Informatics",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; read from the archived copy of the site from the PI's years at Ohio State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240226053139id_/https://web.cse.ohio-state.edu/~machiraju.1/."
     }
    ],
    "places_checked": [
@@ -952,11 +1109,38 @@
    "checked_at": "2026-12-13T13:01:06+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.cse.ohio-state.edu/~machiraju.1/",
+   "kind": "pi_homepage",
+   "sha256": "0ab5691ec848430913cbf0cab353b9ec1d6e445c8d8f1308a40e3525d5dedfde",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.cse.ohio-state.edu/~machiraju.1/",
+     "at": "2026-12-17T15:43:59+00:00",
+     "sha256": "0ab5691ec848430913cbf0cab353b9ec1d6e445c8d8f1308a40e3525d5dedfde",
+     "name_quote": "Raghu Machiraju",
+     "tie_quote": "Raghu Machiraju serves on the faculty at The Ohio State University in the Department of Biomedical Informatics",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; read from the archived copy of the site from the PI's years at Ohio State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240226053139id_/https://web.cse.ohio-state.edu/~machiraju.1/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State; read from the archived copy of the site from the PI's years at Ohio State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240226053139id_/https://web.cse.ohio-state.edu/~machiraju.1/.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "raghu machiraju raghu machiraju serves on the faculty at the ohio state university in the depar"
   },
   {
    "pi": "SRINIVASAN PARTHASARATHY",
@@ -1117,6 +1301,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:02:13+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/oksanachkrebtii/",
+     "at": "2026-12-17T15:23:53+00:00",
+     "sha256": "34f1f9f42ed7e295cc9ab81e5c0db2e0d89f2a9be5443ffcde0e4f53673f6dbd",
+     "name_quote": "Oksana Chkrebtii",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/chkrebtii.1 (sha 866b9123cfbd) links 'Professional Website' next to this person to https://u.osu.edu/oksanachkrebtii/."
     }
    ],
    "places_checked": [
@@ -1136,29 +1332,40 @@
    "people_page": "https://u.osu.edu/oksanachkrebtii/students/",
    "alumni_page": null,
    "pubs_page": "https://u.osu.edu/oksanachkrebtii/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://stat.osu.edu/people/chkrebtii.1",
-   "sha256": "45d4a27d478be970a80f6be75d86cc1f2097511ce8ec115ad5f998afbd894ff2",
+   "sha256": "34f1f9f42ed7e295cc9ab81e5c0db2e0d89f2a9be5443ffcde0e4f53673f6dbd",
    "evidence": {
     "url": "https://u.osu.edu/oksanachkrebtii/",
-    "sha256": "45d4a27d478be970a80f6be75d86cc1f2097511ce8ec115ad5f998afbd894ff2",
+    "sha256": "34f1f9f42ed7e295cc9ab81e5c0db2e0d89f2a9be5443ffcde0e4f53673f6dbd",
     "quote": "Oksana Chkrebtii Ohio State nav bar Skip to main content The Ohio State Univ"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://u.osu.edu/oksanachkrebtii/",
-     "at": "2026-12-13T13:02:05+00:00",
-     "result": "listed",
-     "anchor": "Professional Website",
-     "on": "https://stat.osu.edu/people/chkrebtii.1"
+     "at": "2026-12-17T15:23:53+00:00",
+     "sha256": "34f1f9f42ed7e295cc9ab81e5c0db2e0d89f2a9be5443ffcde0e4f53673f6dbd",
+     "name_quote": "Oksana Chkrebtii",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/chkrebtii.1 (sha 866b9123cfbd) links 'Professional Website' next to this person to https://u.osu.edu/oksanachkrebtii/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://stat.osu.edu/people/chkrebtii.1 (sha 866b9123cfbd) links 'Professional Website' next to this person to https://u.osu.edu/oksanachkrebtii/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://u.osu.edu/oksanachkrebtii/",
+    "rejected_url": null
+   },
    "verification_quote": "oksana chkrebtii ohio state nav bar skip to main content the ohio state university help buckeyel"
   },
   {
@@ -1172,16 +1379,58 @@
   {
    "pi": "Radu Herbei",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/herbei.1/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "9aa2c031efafc38e449b949a1c615c37c06addb84f966fbee6888cbd39bd14f8",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/herbei.1/",
+     "at": "2026-12-17T15:24:42+00:00",
+     "sha256": "9aa2c031efafc38e449b949a1c615c37c06addb84f966fbee6888cbd39bd14f8",
+     "name_quote": "Radu Herbei",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/herbei.1 (sha b799415871e6) links 'Professional Website' next to this person to https://u.osu.edu/herbei.1/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://stat.osu.edu/people/herbei.1 (sha b799415871e6) links 'Professional Website' next to this person to https://u.osu.edu/herbei.1/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/herbei.1/",
+     "at": "2026-12-17T15:24:42+00:00",
+     "sha256": "9aa2c031efafc38e449b949a1c615c37c06addb84f966fbee6888cbd39bd14f8",
+     "name_quote": "Radu Herbei",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/herbei.1 (sha b799415871e6) links 'Professional Website' next to this person to https://u.osu.edu/herbei.1/."
+    }
+   ],
+   "verification_quote": "radu herbei professor of statistics ohio state nav bar skip to main content the ohio state "
   },
   {
    "pi": "Sebastian Kurtek",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://stat.osu.edu/people: ok; school_profile https://stat.osu.edu/people/kurtek.1: ok; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2023%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202023.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2024%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202024_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; 1 further dated checks retained.",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the Statistics profile https://stat.osu.edu/people/kurtek.1 has no website link; his older address www.asc.ohio-state.edu/kurtek.1/ refused us (HTTP 403, host recorded as blocked 2026-12-11), so it was not worked around.",
    "audited_at": "2026-12-13T13:01:11+00:00",
    "checks": [
     {
@@ -1235,6 +1484,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:11+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://stat.osu.edu/people/kurtek.1",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2bec20208f602667ea14631753f3b18e75eca1cb9f6f90ae22b7956c00169a82",
+     "quote": "Sebastian Kurtek Sebastian Kurtek Sebastian Kurtek Contact Information Job Title Professor of Statistics Email"
     }
    ],
    "places_checked": [
@@ -1247,41 +1504,192 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the Statistics profile https://stat.osu.edu/people/kurtek.1 has no website link; his older address www.asc.ohio-state.edu/kurtek.1/ refused us (HTTP 403, host recorded as blocked 2026-12-11), so it was not worked around.",
+   "review_sources": [
+    {
+     "url": "https://stat.osu.edu/people/kurtek.1",
+     "sha256": "2bec20208f602667ea14631753f3b18e75eca1cb9f6f90ae22b7956c00169a82",
+     "quote": "Sebastian Kurtek Sebastian Kurtek Sebastian Kurtek Contact Information Job Title Professor of Statistics Email"
+    }
+   ]
   },
   {
    "pi": "Yoonkyung Lee",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/lee.2272/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "dd1a241b09f33864f0bfc32fb28b00c92bbb940c19d8b73f697b7ba52d491b2f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/lee.2272/",
+     "at": "2026-12-17T15:24:42+00:00",
+     "sha256": "dd1a241b09f33864f0bfc32fb28b00c92bbb940c19d8b73f697b7ba52d491b2f",
+     "name_quote": "Yoonkyung Lee",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/lee.2272 (sha bd1f454e95ac) links 'Professional Website' next to this person to https://u.osu.edu/lee.2272/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://stat.osu.edu/people/lee.2272 (sha bd1f454e95ac) links 'Professional Website' next to this person to https://u.osu.edu/lee.2272/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/lee.2272/",
+     "at": "2026-12-17T15:24:42+00:00",
+     "sha256": "dd1a241b09f33864f0bfc32fb28b00c92bbb940c19d8b73f697b7ba52d491b2f",
+     "name_quote": "Yoonkyung Lee",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/lee.2272 (sha bd1f454e95ac) links 'Professional Website' next to this person to https://u.osu.edu/lee.2272/."
+    }
+   ],
+   "verification_quote": "yoonkyung lee professor of statistics ohio state nav bar skip to main content the ohio state "
   },
   {
    "pi": "Shili Lin",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "host_access_blocked",
+   "rejected_reason": "Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; the Statistics profile https://stat.osu.edu/people/lin.328 links http://www.stat.osu.edu/~shili/, which forwards to her site https://www.asc.ohio-state.edu/lin.328/ (a frameset whose content pages are on www.asc.ohio-state.edu, a host that answered HTTP 403 to our crawler and is recorded as blocked on 2026-12-11); the content pages (titlepage.html) could not be read and the block was not worked around.",
+   "reason_type": "access_blocked",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; the Statistics profile https://stat.osu.edu/people/lin.328 links http://www.stat.osu.edu/~shili/, which forwards to her site https://www.asc.ohio-state.edu/lin.328/ (a frameset whose content pages are on www.asc.ohio-state.edu, a host that answered HTTP 403 to our crawler and is recorded as blocked on 2026-12-11); the content pages (titlepage.html) could not be read and the block was not worked around.",
+   "review_sources": [
+    {
+     "url": "https://stat.osu.edu/people/lin.328",
+     "sha256": "4177f6a056455048b84dbfb557429ab08d591d766177e6ff47180e0cd2570add",
+     "quote": "Shili Lin Shili Lin Shili Lin Contact Information Job Title Professor of Statistics Email"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://stat.osu.edu/people/lin.328",
+     "at": "2026-12-17T15:56:06+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "4177f6a056455048b84dbfb557429ab08d591d766177e6ff47180e0cd2570add",
+     "quote": "Shili Lin Shili Lin Shili Lin Contact Information Job Title Professor of Statistics Email"
+    }
    ]
   },
   {
    "pi": "Sally Paganin",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://salleuska.github.io",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "3e4786481e2195a7e2a9f112ddd8b8a225efb5883e7bf1ea7681e9108dbfa2ec",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://salleuska.github.io",
+     "at": "2026-12-17T15:24:46+00:00",
+     "sha256": "3e4786481e2195a7e2a9f112ddd8b8a225efb5883e7bf1ea7681e9108dbfa2ec",
+     "name_quote": "Sally Paganin",
+     "tie_quote": "stuff CV Sally Paganin Assistant Professor @ The Ohio State University I am an Assistant Professor of Statistics",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/paganin.1 (sha ba89a22473fb) links 'Professional Website' next to this person to https://salleuska.github.io."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://stat.osu.edu/people/paganin.1 (sha ba89a22473fb) links 'Professional Website' next to this person to https://salleuska.github.io.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://salleuska.github.io",
+     "at": "2026-12-17T15:24:46+00:00",
+     "sha256": "3e4786481e2195a7e2a9f112ddd8b8a225efb5883e7bf1ea7681e9108dbfa2ec",
+     "name_quote": "Sally Paganin",
+     "tie_quote": "stuff CV Sally Paganin Assistant Professor @ The Ohio State University I am an Assistant Professor of Statistics",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/paganin.1 (sha ba89a22473fb) links 'Professional Website' next to this person to https://salleuska.github.io."
+    }
+   ],
+   "verification_quote": "sally paganin home about publications other academic stuff cv sally paganin assistant profess"
   },
   {
    "pi": "Subhadeep Paul",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/subhadeep/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "db203dc70ed643407adef1fbc323dc90350f1cf8735e991a9301136a234c34ed",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/subhadeep/",
+     "at": "2026-12-17T15:24:46+00:00",
+     "sha256": "db203dc70ed643407adef1fbc323dc90350f1cf8735e991a9301136a234c34ed",
+     "name_quote": "Subhadeep Paul",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/paul.963 (sha 749b7521af68) links 'Professional Website' next to this person to https://u.osu.edu/subhadeep/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://stat.osu.edu/people/paul.963 (sha 749b7521af68) links 'Professional Website' next to this person to https://u.osu.edu/subhadeep/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/subhadeep/",
+     "at": "2026-12-17T15:24:46+00:00",
+     "sha256": "db203dc70ed643407adef1fbc323dc90350f1cf8735e991a9301136a234c34ed",
+     "name_quote": "Subhadeep Paul",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/paul.963 (sha 749b7521af68) links 'Professional Website' next to this person to https://u.osu.edu/subhadeep/."
+    }
+   ],
+   "verification_quote": "subhadeep paul associate professor of statistics ohio state nav bar skip to main content the o"
   },
   {
    "pi": "Jennifer Sinnott",
@@ -1392,10 +1800,52 @@
   {
    "pi": "Yuan Zhang",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://www.asc.ohio-state.edu/zhang.7824/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "131a0b3703c3f77729baa1070389012101723270032dd5cad762552c60c412b0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.asc.ohio-state.edu/zhang.7824/",
+     "at": "2026-12-17T15:24:46+00:00",
+     "sha256": "131a0b3703c3f77729baa1070389012101723270032dd5cad762552c60c412b0",
+     "name_quote": "Yuan Zhang",
+     "tie_quote": "Associate Professor Department of Statistics The Ohio State University Address 440G Cockins Hall 1958 Neil",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/zhang.7824 (sha e87164479cbc) links 'Professional Website' next to this person to https://www.asc.ohio-state.edu/zhang.7824/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://stat.osu.edu/people/zhang.7824 (sha e87164479cbc) links 'Professional Website' next to this person to https://www.asc.ohio-state.edu/zhang.7824/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.asc.ohio-state.edu/zhang.7824/",
+     "at": "2026-12-17T15:24:46+00:00",
+     "sha256": "131a0b3703c3f77729baa1070389012101723270032dd5cad762552c60c412b0",
+     "name_quote": "Yuan Zhang",
+     "tie_quote": "Associate Professor Department of Statistics The Ohio State University Address 440G Cockins Hall 1958 Neil",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://stat.osu.edu/people/zhang.7824 (sha e87164479cbc) links 'Professional Website' next to this person to https://www.asc.ohio-state.edu/zhang.7824/."
+    }
+   ],
+   "verification_quote": "yuan zhang homepage welcome to yuan homepage yuan zhang associate professor department of "
   },
   {
    "pi": "Hyunwoo Park",
@@ -1563,8 +2013,8 @@
   {
    "pi": "Xinmiao Zhang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): school_profile https://tdai.osu.edu/people/zhang.8952: ok; dblp_person_url https://dblp.org/pid/80/3657: person_not_in_dump_extract; pi_evidence_url https://tdai.osu.edu/people/zhang.8952: listed; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2023%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202023.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; 2 further dated checks retained.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; her VLSI System Architecture Lab https://vlsiarc.engineering.osu.edu answers robots.txt with a 301 that needs policy review (the kit refused it), and the sibling engineering.osu.edu/ece.osu.edu hosts name ClaudeBot Disallow: /; the lab site was therefore not read.",
    "audited_at": "2026-12-13T13:01:09+00:00",
    "checks": [
     {
@@ -1616,6 +2066,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:09+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/zhang.8952",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "bf899577f377a3539c9080bff3c3776643ba9aaa4b7e8c7ddff1597afecccb1a",
+     "quote": "Associate Professor, Electrical and Computer Engineering, and Computer Science and Enginee"
     }
    ],
    "places_checked": [
@@ -1629,9 +2087,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; her VLSI System Architecture Lab https://vlsiarc.engineering.osu.edu answers robots.txt with a 301 that needs policy review (the kit refused it), and the sibling engineering.osu.edu/ece.osu.edu hosts name ClaudeBot Disallow: /; the lab site was therefore not read.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/zhang.8952",
+     "sha256": "bf899577f377a3539c9080bff3c3776643ba9aaa4b7e8c7ddff1597afecccb1a",
+     "quote": "Associate Professor, Electrical and Computer Engineering, and Computer Science and Enginee"
+    }
+   ]
   },
   {
    "pi": "Chen Chen",
@@ -1812,6 +2277,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:23+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hallng.github.io/Profile/",
+     "at": "2026-12-17T15:23:53+00:00",
+     "sha256": "1cebdb521c2f5e0264e93ff36895b0719df3eb41818c939b441d4b89acda9b83",
+     "name_quote": "Nicholas G. Hall",
+     "tie_quote": "Service Awards CV Fisher College of Business · The Ohio State University Nicholas G. Hall Berry Family Professor",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://fisher.osu.edu/people/hall.33 (sha 41104af10ea4) links 'Personal Website' next to this person to https://hallng.github.io/Profile/."
     }
    ],
    "places_checked": [
@@ -1831,7 +2308,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://hallng.github.io/Profile/#publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://fisher.osu.edu/people/hall.33",
    "sha256": "1cebdb521c2f5e0264e93ff36895b0719df3eb41818c939b441d4b89acda9b83",
    "evidence": {
@@ -1842,26 +2319,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://hallng.github.io/Profile/",
-     "at": "2026-12-13T13:01:16+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://fisher.osu.edu/people/hall.33"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://hallng.github.io/Profile/",
-     "at": "2026-12-13T13:01:16+00:00",
-     "result": "listed",
-     "anchor": "Professor Nicholas G. Hall",
-     "on": "https://fisher.osu.edu/people/hall.33"
+     "at": "2026-12-17T15:23:53+00:00",
+     "sha256": "1cebdb521c2f5e0264e93ff36895b0719df3eb41818c939b441d4b89acda9b83",
+     "name_quote": "Nicholas G. Hall",
+     "tie_quote": "Service Awards CV Fisher College of Business · The Ohio State University Nicholas G. Hall Berry Family Professor",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://fisher.osu.edu/people/hall.33 (sha 41104af10ea4) links 'Personal Website' next to this person to https://hallng.github.io/Profile/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://fisher.osu.edu/people/hall.33 (sha 41104af10ea4) links 'Personal Website' next to this person to https://hallng.github.io/Profile/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://hallng.github.io/Profile/",
+    "rejected_url": null
+   },
    "verification_quote": "nicholas hall berry family professor of operations management nicholas hall home research pub"
   },
   {
@@ -1936,6 +2416,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:02:14+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhengjoycewang.wixsite.com/mysite",
+     "at": "2026-12-17T15:20:14+00:00",
+     "sha256": "362f13b2ffb08cc0b362d58a16006b4aec1359caf8db8d75928b9eeab1190f15",
+     "name_quote": "Zheng Joyce Wang",
+     "tie_quote": "Wang, Professor School of Communication, The Ohio State University Home About Me Journal Articles Books",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://cog.osu.edu/people/wang.1243 (sha be7a8e427405) links 'Professional Website' next to this person to https://zhengjoycewang.wixsite.com/mysite."
     }
    ],
    "places_checked": [
@@ -1954,29 +2446,40 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cog.osu.edu/people/wang.1243",
-   "sha256": "e48e7ecb8ad6c2ace246acda3e5ae5fef350084a8582ff717757fa12a0c28f60",
+   "sha256": "362f13b2ffb08cc0b362d58a16006b4aec1359caf8db8d75928b9eeab1190f15",
    "evidence": {
     "url": "https://zhengjoycewang.wixsite.com/mysite",
-    "sha256": "e48e7ecb8ad6c2ace246acda3e5ae5fef350084a8582ff717757fa12a0c28f60",
+    "sha256": "362f13b2ffb08cc0b362d58a16006b4aec1359caf8db8d75928b9eeab1190f15",
     "quote": "Home | Joyce Wang Research top of page This website was built on Wix. Create"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://zhengjoycewang.wixsite.com/mysite",
-     "at": "2026-12-13T13:02:09+00:00",
-     "result": "listed",
-     "anchor": "Professional Website",
-     "on": "https://cog.osu.edu/people/wang.1243"
+     "at": "2026-12-17T15:20:14+00:00",
+     "sha256": "362f13b2ffb08cc0b362d58a16006b4aec1359caf8db8d75928b9eeab1190f15",
+     "name_quote": "Zheng Joyce Wang",
+     "tie_quote": "Wang, Professor School of Communication, The Ohio State University Home About Me Journal Articles Books",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://cog.osu.edu/people/wang.1243 (sha be7a8e427405) links 'Professional Website' next to this person to https://zhengjoycewang.wixsite.com/mysite."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cog.osu.edu/people/wang.1243 (sha be7a8e427405) links 'Professional Website' next to this person to https://zhengjoycewang.wixsite.com/mysite.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://zhengjoycewang.wixsite.com/mysite",
+    "rejected_url": null
+   },
    "unverified_reason": "stored page does not carry the PI full name (surname present)"
   },
   {
@@ -2551,6 +3054,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:02:25+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.math.osu.edu/xing.205/home.html",
+     "at": "2026-12-17T15:23:54+00:00",
+     "sha256": "01e29110d1bebf6474d193221d3be4795f48a989bc266c52e9327ef57805e997",
+     "name_quote": "Yulong Xing",
+     "tie_quote": "Xing Contact Info. Department of Mathematics The Ohio State University 100 Math Tower 231 West 18th Avenue",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official profile https://math.osu.edu/people/xing.205 (sha 4a78fdf064b6) links 'Professional Website' to https://people.math.osu.edu/xing.205/, the person's own site; its page home.html names the person and the Ohio State department."
     }
    ],
    "places_checked": [
@@ -2569,7 +3084,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "01e29110d1bebf6474d193221d3be4795f48a989bc266c52e9327ef57805e997",
    "evidence": {
@@ -2577,12 +3092,32 @@
     "sha256": "01e29110d1bebf6474d193221d3be4795f48a989bc266c52e9327ef57805e997",
     "quote": "Yulong Xing -- Home Home Yulong Xing Contact Info. Department of Mathem"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.math.osu.edu/xing.205/home.html",
+     "at": "2026-12-17T15:23:54+00:00",
+     "sha256": "01e29110d1bebf6474d193221d3be4795f48a989bc266c52e9327ef57805e997",
+     "name_quote": "Yulong Xing",
+     "tie_quote": "Xing Contact Info. Department of Mathematics The Ohio State University 100 Math Tower 231 West 18th Avenue",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official profile https://math.osu.edu/people/xing.205 (sha 4a78fdf064b6) links 'Professional Website' to https://people.math.osu.edu/xing.205/, the person's own site; its page home.html names the person and the Ohio State department."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official profile https://math.osu.edu/people/xing.205 (sha 4a78fdf064b6) links 'Professional Website' to https://people.math.osu.edu/xing.205/, the person's own site; its page home.html names the person and the Ohio State department.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.math.osu.edu/xing.205/home.html",
+    "rejected_url": null
+   },
    "verification_quote": "yulong xing home home yulong xing contact info department of mathematics the ohio state uni"
   },
   {
@@ -2679,6 +3214,18 @@
      "source_capture_url": null,
      "provenance": "recovered_from_cached_listing_card",
      "source_quote": "Michael White"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/white.1240/",
+     "at": "2026-12-17T15:23:52+00:00",
+     "sha256": "f44d0a4da878079fa9eea840e5c25ce409e1fd05bb385b257b105636d6d1d2f2",
+     "name_quote": "Michael White",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://linguistics.osu.edu/people/white.1240 (sha 112330d5dd12) links 'Professional Website' next to this person to https://u.osu.edu/white.1240/."
     }
    ],
    "places_checked": [
@@ -2697,7 +3244,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://u.osu.edu/white.1240/papers/",
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://u.osu.edu/white.1240/",
    "sha256": "f44d0a4da878079fa9eea840e5c25ce409e1fd05bb385b257b105636d6d1d2f2",
    "evidence": {
@@ -2708,23 +3255,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://u.osu.edu/white.1240/",
-     "on": "https://u.osu.edu/white.1240/",
-     "at": "2026-12-13T13:02:25+00:00",
-     "result": "listed",
-     "anchor": "Michael White",
-     "linked_url": "https://u.osu.edu/white.1240/",
-     "source_sha256": "f44d0a4da878079fa9eea840e5c25ce409e1fd05bb385b257b105636d6d1d2f2",
-     "source_capture_url": null,
-     "provenance": "recovered_from_cached_listing_card",
-     "source_quote": "Michael White"
+     "at": "2026-12-17T15:23:52+00:00",
+     "sha256": "f44d0a4da878079fa9eea840e5c25ce409e1fd05bb385b257b105636d6d1d2f2",
+     "name_quote": "Michael White",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://linguistics.osu.edu/people/white.1240 (sha 112330d5dd12) links 'Professional Website' next to this person to https://u.osu.edu/white.1240/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://linguistics.osu.edu/people/white.1240 (sha 112330d5dd12) links 'Professional Website' next to this person to https://u.osu.edu/white.1240/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://u.osu.edu/white.1240/",
+    "rejected_url": null
+   },
    "verification_quote": "michael white professor department of linguistics ohio state nav bar skip to main content the"
   },
   {
@@ -2796,8 +3349,8 @@
   {
    "pi": "William Schuler",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://linguistics.osu.edu/people/schuler.77: ok; department_listing_link https://www.asc.ohio-state.edu/schuler.77/: listed; school_profile https://linguistics.osu.edu/people/schuler.77: ok; school_profile_link https://u.osu.edu/pragmatics/: listed; 7 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:01:20+00:00",
    "checks": [
     {
@@ -2898,6 +3451,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:20+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.asc.ohio-state.edu/schuler.77/",
+     "at": "2026-12-17T15:39:09+00:00",
+     "sha256": "2629d847bef5a332b5bdc15c42b8c5bfe8cd717d4bab87084d7a71926f3e8120",
+     "name_quote": "William Schuler",
+     "tie_quote": "Distinguished Professor and Chair, Department of Linguistics, The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official profile https://linguistics.osu.edu/people/schuler.77 (sha 2af40ae85d29) lists this Ohio State-hosted personal site (www.asc.ohio-state.edu/schuler.77/); it is the person's own site at the school (Ohio State's own host), not another institution, and names the Ohio State post."
     }
    ],
    "places_checked": [
@@ -2914,11 +3479,11 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "url": "https://www.asc.ohio-state.edu/schuler.77/",
-   "kind": "other_institution_site",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://linguistics.osu.edu/people/schuler.77",
    "sha256": "2629d847bef5a332b5bdc15c42b8c5bfe8cd717d4bab87084d7a71926f3e8120",
    "evidence": {
@@ -2926,17 +3491,40 @@
     "sha256": "2629d847bef5a332b5bdc15c42b8c5bfe8cd717d4bab87084d7a71926f3e8120",
     "quote": "William Schuler William Schuler PECASE awardee ( more info , pic ) Arts and"
    },
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.asc.ohio-state.edu/schuler.77/",
+     "at": "2026-12-17T15:39:09+00:00",
+     "sha256": "2629d847bef5a332b5bdc15c42b8c5bfe8cd717d4bab87084d7a71926f3e8120",
+     "name_quote": "William Schuler",
+     "tie_quote": "Distinguished Professor and Chair, Department of Linguistics, The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official profile https://linguistics.osu.edu/people/schuler.77 (sha 2af40ae85d29) lists this Ohio State-hosted personal site (www.asc.ohio-state.edu/schuler.77/); it is the person's own site at the school (Ohio State's own host), not another institution, and names the Ohio State post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official profile https://linguistics.osu.edu/people/schuler.77 (sha 2af40ae85d29) lists this Ohio State-hosted personal site (www.asc.ohio-state.edu/schuler.77/); it is the person's own site at the school (Ohio State's own host), not another institution, and names the Ohio State post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_at_other_institution",
+    "url": "https://www.asc.ohio-state.edu/schuler.77/",
+    "rejected_url": null
+   },
+   "verification_quote": "william schuler william schuler pecase awardee more info pic arts and sciences distinguished pr"
   },
   {
    "pi": "Ningchuan Xiao",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://geography.osu.edu/people/xiao.37: ok; school_profile https://geography.osu.edu/people/xiao.37: ok; school_profile_link http://u.osu.edu/xiao.37/: listed; pi_evidence_url https://geography.osu.edu/people/xiao.37: listed; 5 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:01:44+00:00",
    "checks": [
     {
@@ -3019,6 +3607,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:44+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/xiao.37/",
+     "at": "2026-12-17T15:20:10+00:00",
+     "sha256": "18c1af5ce855ece2106bf487a14c9ccfc21384126865e320fe583cf50a116235",
+     "name_quote": "Ningchuan Xiao",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://geography.osu.edu/people/xiao.37 (sha c3254fd90d6d) links 'Professional Website' next to this person to http://u.osu.edu/xiao.37/; the page of that site naming the person is https://u.osu.edu/xiao.37/."
     }
    ],
    "places_checked": [
@@ -3032,11 +3632,38 @@
    "checked_at": "2026-12-13T13:01:44+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://u.osu.edu/xiao.37/",
+   "kind": "pi_homepage",
+   "sha256": "18c1af5ce855ece2106bf487a14c9ccfc21384126865e320fe583cf50a116235",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/xiao.37/",
+     "at": "2026-12-17T15:20:10+00:00",
+     "sha256": "18c1af5ce855ece2106bf487a14c9ccfc21384126865e320fe583cf50a116235",
+     "name_quote": "Ningchuan Xiao",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://geography.osu.edu/people/xiao.37 (sha c3254fd90d6d) links 'Professional Website' next to this person to http://u.osu.edu/xiao.37/; the page of that site naming the person is https://u.osu.edu/xiao.37/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://geography.osu.edu/people/xiao.37 (sha c3254fd90d6d) links 'Professional Website' next to this person to http://u.osu.edu/xiao.37/; the page of that site naming the person is https://u.osu.edu/xiao.37/.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "ningchuan xiao department of geography ohio state nav bar skip to main content the ohio state "
   },
   {
    "pi": "Wei Xu",
@@ -3209,8 +3836,8 @@
   {
    "pi": "Wei-Lun Chao",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:01:12+00:00",
    "checks": [
     {
@@ -3282,6 +3909,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:12+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/wei-lun-harry-chao",
+     "at": "2026-12-17T15:23:54+00:00",
+     "sha256": "ac40e83cbde45746ce7a31f8f27409c751a5f8746b87db1173a2e1e18e2e51c2",
+     "name_quote": "Wei-Lun (Harry) Chao",
+     "tie_quote": "joining BU, I spent 6.5 wonderful years at the Ohio State University (OSU), where I was an Associate Professor",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The person's own homepage, recorded as the roster evidence page for this PI; it names the person and the Ohio State post. The official CSE profile host (cse.osu.edu) bars our crawler by name, so no official link could be read."
     }
    ],
    "places_checked": [
@@ -3294,11 +3933,11 @@
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
    "url": "https://sites.google.com/view/wei-lun-harry-chao",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://sites.google.com/view/wei-lun-harry-chao/group-members",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "ac40e83cbde45746ce7a31f8f27409c751a5f8746b87db1173a2e1e18e2e51c2",
    "evidence": {
@@ -3306,12 +3945,32 @@
     "sha256": "ac40e83cbde45746ce7a31f8f27409c751a5f8746b87db1173a2e1e18e2e51c2",
     "quote": "ion (by topics) Opening Teaching Slides 趙偉崙 Wei-Lun (Harry) Chao's Website About Me I am a n Ass ociate Professor with tenur"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/wei-lun-harry-chao",
+     "at": "2026-12-17T15:23:54+00:00",
+     "sha256": "ac40e83cbde45746ce7a31f8f27409c751a5f8746b87db1173a2e1e18e2e51c2",
+     "name_quote": "Wei-Lun (Harry) Chao",
+     "tie_quote": "joining BU, I spent 6.5 wonderful years at the Ohio State University (OSU), where I was an Associate Professor",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The person's own homepage, recorded as the roster evidence page for this PI; it names the person and the Ohio State post. The official CSE profile host (cse.osu.edu) bars our crawler by name, so no official link could be read."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The person's own homepage, recorded as the roster evidence page for this PI; it names the person and the Ohio State post. The official CSE profile host (cse.osu.edu) bars our crawler by name, so no official link could be read.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://sites.google.com/view/wei-lun-harry-chao",
+    "rejected_url": null
+   },
    "verification_quote": "tion by years publication by topics opening teaching slides wei lun chao website about me am ass ociate professor with tenure in the department of elect"
   },
   {
@@ -3370,6 +4029,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2025%2F12%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520December%25202025_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:24+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/sachinkumar",
+     "at": "2026-12-17T15:23:53+00:00",
+     "sha256": "3b8b46e2ed72c8829b1dae1835884ce3c3d2ab43d3db0f61c3b5122238f337f6",
+     "name_quote": "Sachin Kumar",
+     "tie_quote": "| Alphaxiv I am an Assistant Professor at The Ohio State University. My research interests broadly include",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The person's own homepage, recorded as the roster evidence page for this PI; it names the person and the Ohio State post. The official CSE profile host (cse.osu.edu) bars our crawler by name, so no official link could be read."
     }
    ],
    "places_checked": [
@@ -3385,7 +4056,7 @@
    "people_page": "https://sites.google.com/view/sachinkumar",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "3b8b46e2ed72c8829b1dae1835884ce3c3d2ab43d3db0f61c3b5122238f337f6",
    "evidence": {
@@ -3393,20 +4064,71 @@
     "sha256": "3b8b46e2ed72c8829b1dae1835884ce3c3d2ab43d3db0f61c3b5122238f337f6",
     "quote": "Sachin Kumar Search this site Embedded Files Skip to main content Skip t"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/sachinkumar",
+     "at": "2026-12-17T15:23:53+00:00",
+     "sha256": "3b8b46e2ed72c8829b1dae1835884ce3c3d2ab43d3db0f61c3b5122238f337f6",
+     "name_quote": "Sachin Kumar",
+     "tie_quote": "| Alphaxiv I am an Assistant Professor at The Ohio State University. My research interests broadly include",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The person's own homepage, recorded as the roster evidence page for this PI; it names the person and the Ohio State post. The official CSE profile host (cse.osu.edu) bars our crawler by name, so no official link could be read."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The person's own homepage, recorded as the roster evidence page for this PI; it names the person and the Ohio State post. The official CSE profile host (cse.osu.edu) bars our crawler by name, so no official link could be read.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/sachinkumar",
+    "rejected_url": null
+   },
    "verification_quote": "sachin kumar search this site embedded files skip to main content skip to navigation sachin "
   },
   {
    "pi": "Tanya Berger-Wolf",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "host_blocked_by_robots",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; she leads the Imageomics Institute, whose site https://imageomics.osu.edu/ bars our crawler by name in its robots.txt (ClaudeBot Disallow: /), so it was not read; no personal site exists in the search results.",
+   "reason_type": "access_blocked",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; she leads the Imageomics Institute, whose site https://imageomics.osu.edu/ bars our crawler by name in its robots.txt (ClaudeBot Disallow: /), so it was not read; no personal site exists in the search results.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/berger-wolf.1",
+     "sha256": "be346bf897335c556be6a4e7b7bc087a3c3abcc3afb909dd7ec32d4a3da337b9",
+     "quote": "Tanya Berger-Wolf Contact Information Job Title TDAI Director; Professor, Computer Science"
+    },
+    {
+     "url": "https://imageomics.osu.edu/robots.txt",
+     "sha256": "04b318a68cc51858e51eaafd9e14af6743b0b0268678540d7a7082b2d7b69381",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/berger-wolf.1",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "be346bf897335c556be6a4e7b7bc087a3c3abcc3afb909dd7ec32d4a3da337b9",
+     "quote": "Tanya Berger-Wolf Contact Information Job Title TDAI Director; Professor, Computer Science"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://imageomics.osu.edu/robots.txt",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "04b318a68cc51858e51eaafd9e14af6743b0b0268678540d7a7082b2d7b69381",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    }
    ]
   },
   {
@@ -3420,25 +4142,127 @@
   {
    "pi": "Xia Ning",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/ning.104/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "929670616379a02d8e310177b5052404e86d659a6619f0a19f44156235170b34",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/ning.104/",
+     "at": "2026-12-17T15:20:03+00:00",
+     "sha256": "929670616379a02d8e310177b5052404e86d659a6619f0a19f44156235170b34",
+     "name_quote": "Xia Ning",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/ning.104 (sha 6c89a26283d9) links 'Professional Website' next to this person to http://u.osu.edu/ning.104/; the page of that site naming the person is https://u.osu.edu/ning.104/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://tdai.osu.edu/people/ning.104 (sha 6c89a26283d9) links 'Professional Website' next to this person to http://u.osu.edu/ning.104/; the page of that site naming the person is https://u.osu.edu/ning.104/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/ning.104/",
+     "at": "2026-12-17T15:20:03+00:00",
+     "sha256": "929670616379a02d8e310177b5052404e86d659a6619f0a19f44156235170b34",
+     "name_quote": "Xia Ning",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/ning.104 (sha 6c89a26283d9) links 'Professional Website' next to this person to http://u.osu.edu/ning.104/; the page of that site naming the person is https://u.osu.edu/ning.104/."
+    }
+   ],
+   "verification_quote": "welcome to ning lab research education publications members xia ning pi current postdocs and graduate students software datasets ctkg clinical trial"
   },
   {
    "pi": "Ping Zhang",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://web.cse.ohio-state.edu/~zhang.10631/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "4140555865ca7cccc06ebf2dc216d79779c6aaeef8b97b0a25694dc57bb5de2d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.cse.ohio-state.edu/~zhang.10631/",
+     "at": "2026-12-17T15:39:09+00:00",
+     "sha256": "4140555865ca7cccc06ebf2dc216d79779c6aaeef8b97b0a25694dc57bb5de2d",
+     "name_quote": "Ping Zhang",
+     "tie_quote": "Associate Professor Department of Computer Science and Engineering Department of Biomedical Informatics The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official TDAI profile https://tdai.osu.edu/people/zhang.10631 links the Professional Website https://web.cse.ohio-state.edu/~zhang.10631/. The live address now forwards to the CSE directory on cse.osu.edu, which bars our crawler by name; read from the archived copy https://web.archive.org/web/20240501162310id_/https://web.cse.ohio-state.edu/~zhang.10631/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official TDAI profile https://tdai.osu.edu/people/zhang.10631 links the Professional Website https://web.cse.ohio-state.edu/~zhang.10631/. The live address now forwards to the CSE directory on cse.osu.edu, which bars our crawler by name; read from the archived copy https://web.archive.org/web/20240501162310id_/https://web.cse.ohio-state.edu/~zhang.10631/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.cse.ohio-state.edu/~zhang.10631/",
+     "at": "2026-12-17T15:39:09+00:00",
+     "sha256": "4140555865ca7cccc06ebf2dc216d79779c6aaeef8b97b0a25694dc57bb5de2d",
+     "name_quote": "Ping Zhang",
+     "tie_quote": "Associate Professor Department of Computer Science and Engineering Department of Biomedical Informatics The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official TDAI profile https://tdai.osu.edu/people/zhang.10631 links the Professional Website https://web.cse.ohio-state.edu/~zhang.10631/. The live address now forwards to the CSE directory on cse.osu.edu, which bars our crawler by name; read from the archived copy https://web.archive.org/web/20240501162310id_/https://web.cse.ohio-state.edu/~zhang.10631/."
+    }
+   ],
+   "verification_quote": "ping zhang profile home about lab research publications patents services talks teaching co"
   },
   {
    "pi": "Spyros Blanas",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "site_dead_no_wayback",
+   "rejected_reason": "Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; the TDAI profile links 'Professional Website' http://web.cse.ohio-state.edu/~sblanas/, which now forwards to the CSE directory on cse.osu.edu (robots.txt of that host names ClaudeBot Disallow: /); the Wayback CDX check of the exact address 2018-2026 on 2026-12-17 found no 200 capture; no other site found.",
+   "reason_type": "site_unavailable",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; the TDAI profile links 'Professional Website' http://web.cse.ohio-state.edu/~sblanas/, which now forwards to the CSE directory on cse.osu.edu (robots.txt of that host names ClaudeBot Disallow: /); the Wayback CDX check of the exact address 2018-2026 on 2026-12-17 found no 200 capture; no other site found.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/blanas.2",
+     "sha256": "0d30896f42681cdb05badc4f8d8387175c7433ba6037b83c22a68f316d17cb9f",
+     "quote": "Professional Website"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/blanas.2",
+     "at": "2026-12-17T15:56:06+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "0d30896f42681cdb05badc4f8d8387175c7433ba6037b83c22a68f316d17cb9f",
+     "quote": "Professional Website"
+    }
    ]
   },
   {
@@ -3452,10 +4276,52 @@
   {
    "pi": "Zeyu Guo",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://zeyuguo.bitbucket.io/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "df6f4f867b25e98e55292a7f5e8f7f524da6d1fc573c6d5b3ec3132cc57c1634",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zeyuguo.bitbucket.io/",
+     "at": "2026-12-17T15:20:07+00:00",
+     "sha256": "df6f4f867b25e98e55292a7f5e8f7f524da6d1fc573c6d5b3ec3132cc57c1634",
+     "name_quote": "Zeyu Guo",
+     "tie_quote": "The Ohio State University Zeyu Guo Assistant Professor · Computer",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/guo.2148 (sha 14d492338e05) links 'Professional Website' next to this person to https://zeyuguo.bitbucket.io/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://tdai.osu.edu/people/guo.2148 (sha 14d492338e05) links 'Professional Website' next to this person to https://zeyuguo.bitbucket.io/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zeyuguo.bitbucket.io/",
+     "at": "2026-12-17T15:20:07+00:00",
+     "sha256": "df6f4f867b25e98e55292a7f5e8f7f524da6d1fc573c6d5b3ec3132cc57c1634",
+     "name_quote": "Zeyu Guo",
+     "tie_quote": "The Ohio State University Zeyu Guo Assistant Professor · Computer",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/guo.2148 (sha 14d492338e05) links 'Professional Website' next to this person to https://zeyuguo.bitbucket.io/."
+    }
+   ],
+   "verification_quote": "zeyu guo the ohio state university the ohio state university zeyu guo assistant professo"
   },
   {
    "pi": "Arnab Nandi",
@@ -3484,10 +4350,52 @@
   {
    "pi": "Ness Shroff",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/shroff-11/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "f49803cafefed8b38d0765d620f9a3b3905867f6117b0c1c2dd33c391722edb0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/shroff-11/",
+     "at": "2026-12-17T15:28:14+00:00",
+     "sha256": "f49803cafefed8b38d0765d620f9a3b3905867f6117b0c1c2dd33c391722edb0",
+     "name_quote": "Ness B. Shroff",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/shroff-11/",
+     "at": "2026-12-17T15:28:14+00:00",
+     "sha256": "f49803cafefed8b38d0765d620f9a3b3905867f6117b0c1c2dd33c391722edb0",
+     "name_quote": "Ness B. Shroff",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verification_quote": "ness shroff electrical and computer engineering and computer science and engineering ohio s"
   },
   {
    "pi": "Donald Williamson",
@@ -3508,26 +4416,152 @@
   {
    "pi": "Xiaodong Zhang",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://xiaodongzhang1911.github.io",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "94245c8c709e9e4c52126f6c1978631dd2ba2efa11be897c637304b9bb298ba3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xiaodongzhang1911.github.io",
+     "at": "2026-12-17T15:26:45+00:00",
+     "sha256": "94245c8c709e9e4c52126f6c1978631dd2ba2efa11be897c637304b9bb298ba3",
+     "name_quote": "Xiaodong Zhang",
+     "tie_quote": "Department of Computer Science and Engineering The Ohio State University Columbus, OH 43210, U.S.A. Office",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xiaodongzhang1911.github.io",
+     "at": "2026-12-17T15:26:45+00:00",
+     "sha256": "94245c8c709e9e4c52126f6c1978631dd2ba2efa11be897c637304b9bb298ba3",
+     "name_quote": "Xiaodong Zhang",
+     "tie_quote": "Department of Computer Science and Engineering The Ohio State University Columbus, OH 43210, U.S.A. Office",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verification_quote": "xiaodong zhang of cse at the ohio state university xiaodong zhang robert critchfield professor"
   },
   {
    "pi": "Xueru Zhang",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://xueruzhang.github.io",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "4f6601ce0f51601b28ca8d6012bb0cd4d0543c5f5695ff4e19a91d7a9ec493f1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xueruzhang.github.io",
+     "at": "2026-12-17T15:26:40+00:00",
+     "sha256": "4f6601ce0f51601b28ca8d6012bb0cd4d0543c5f5695ff4e19a91d7a9ec493f1",
+     "name_quote": "Xueru Zhang",
+     "tie_quote": "Department of Computer Science and Engineering at The Ohio State University. I am also affiliated with the Translational",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xueruzhang.github.io",
+     "at": "2026-12-17T15:26:40+00:00",
+     "sha256": "4f6601ce0f51601b28ca8d6012bb0cd4d0543c5f5695ff4e19a91d7a9ec493f1",
+     "name_quote": "Xueru Zhang",
+     "tie_quote": "Department of Computer Science and Engineering at The Ohio State University. I am also affiliated with the Translational",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verification_quote": "xueru zhang xueru zhang navigation publication ethic lab teaching am an assistant professor"
   },
   {
    "pi": "Ting Zhu",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/zhu1/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "e6b4c78b9c35d6baa8a67e430b1726043127604554accdca522c29dd04400393",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/zhu1/",
+     "at": "2026-12-17T15:26:45+00:00",
+     "sha256": "e6b4c78b9c35d6baa8a67e430b1726043127604554accdca522c29dd04400393",
+     "name_quote": "Ting Zhu",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/zhu1/",
+     "at": "2026-12-17T15:26:45+00:00",
+     "sha256": "e6b4c78b9c35d6baa8a67e430b1726043127604554accdca522c29dd04400393",
+     "name_quote": "Ting Zhu",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verification_quote": "ting zhu ohio state nav bar skip to main content the ohio state university help buckeyel"
   },
   {
    "pi": "Abdollah Shafieezadeh",
@@ -3812,202 +4846,1012 @@
   {
    "pi": "Michael Groeber",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile links only to the department profile; the ISE site (ise.osu.edu) bars our crawler by name so its pages could not be read.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile links only to the department profile; the ISE site (ise.osu.edu) bars our crawler by name so its pages could not be read.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/groeber.9",
+     "sha256": "ace8fceb5685b0803bc7a9532cf0294c8d3e5be7fffb312af3dfaf16a997a685",
+     "quote": "Michael Groeber Contact Information Job Title Associate Professor, Integrated Systems Engi"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/groeber.9",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "ace8fceb5685b0803bc7a9532cf0294c8d3e5be7fffb312af3dfaf16a997a685",
+     "quote": "Michael Groeber Contact Information Job Title Associate Professor, Integrated Systems Engi"
+    }
    ]
   },
   {
    "pi": "Michael Rayo",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; he is listed as faculty on the Cognitive Systems Engineering Laboratory site https://u.osu.edu/csel/member-directory/ (read), but no page states he leads it; that site is a department lab, not his own.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; he is listed as faculty on the Cognitive Systems Engineering Laboratory site https://u.osu.edu/csel/member-directory/ (read), but no page states he leads it; that site is a department lab, not his own.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/rayo.3",
+     "sha256": "bf0d291e71dec431340b5d4e33c34f17afc8a9e98d75e9b57868b9dc42d41fd4",
+     "quote": "Michael Rayo Contact Information Job Title Associate Professor, Integrated Systems Enginee"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/rayo.3",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "bf0d291e71dec431340b5d4e33c34f17afc8a9e98d75e9b57868b9dc42d41fd4",
+     "quote": "Michael Rayo Contact Information Job Title Associate Professor, Integrated Systems Enginee"
+    }
    ]
   },
   {
    "pi": "Naleef Fareed",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only the College of Medicine faculty profile page; the CATALYST center site is a center he does not lead.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only the College of Medicine faculty profile page; the CATALYST center site is a center he does not lead.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/fareed.5",
+     "sha256": "58cb8c8a161f36c19962b2dd9f7fe09cbf727e5a5ac0e1f4c03d37f794e83e81",
+     "quote": "Naleef Fareed Contact Information Job Title Assistant Professor, Biomedical Informatics"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/fareed.5",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "58cb8c8a161f36c19962b2dd9f7fe09cbf727e5a5ac0e1f4c03d37f794e83e81",
+     "quote": "Naleef Fareed Contact Information Job Title Assistant Professor, Biomedical Informatics"
+    }
    ]
   },
   {
    "pi": "Nathan Craig",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only a Twitter account; the Fisher profile is a university profile card.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only a Twitter account; the Fisher profile is a university profile card.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/craig.186",
+     "sha256": "59dbfe20451ae0f1b54621ec537f63b22fc534a883166f23b61a0a37397aac92",
+     "quote": "Nathan Craig Nathan Craig Contact Information Job Title Associate Professor, Operations an"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/craig.186",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "59dbfe20451ae0f1b54621ec537f63b22fc534a883166f23b61a0a37397aac92",
+     "quote": "Nathan Craig Nathan Craig Contact Information Job Title Associate Professor, Operations an"
+    }
    ]
   },
   {
    "pi": "Patrick Bradley",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://bradleylab.science/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "613372d67b8aec301a187aa8f0c280560aefd3b21c004940713ad2d26d23994e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://bradleylab.science/",
+     "at": "2026-12-17T15:19:18+00:00",
+     "sha256": "613372d67b8aec301a187aa8f0c280560aefd3b21c004940713ad2d26d23994e",
+     "name_quote": "Patrick H. Bradley",
+     "tie_quote": "human microbiomes more precisely. We are part of Ohio State’s Department of Microbiology, Infectious Diseases",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/bradley.720 (sha eb621f2e88de) links 'Professional Website' next to this person to https://bradleylab.science/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://tdai.osu.edu/people/bradley.720 (sha eb621f2e88de) links 'Professional Website' next to this person to https://bradleylab.science/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://bradleylab.science/",
+     "at": "2026-12-17T15:19:18+00:00",
+     "sha256": "613372d67b8aec301a187aa8f0c280560aefd3b21c004940713ad2d26d23994e",
+     "name_quote": "Patrick H. Bradley",
+     "tie_quote": "human microbiomes more precisely. We are part of Ohio State’s Department of Microbiology, Infectious Diseases",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/bradley.720 (sha eb621f2e88de) links 'Professional Website' next to this person to https://bradleylab.science/."
+    }
+   ],
+   "verification_quote": "ley kathryn kananen larry beaver connor skaggs justin north patrick bradley pdf cite doi optimizing strain selection for association studies under hard cos"
   },
   {
    "pi": "Qadeer Ahmed",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the MAE site (mae.osu.edu) bars our crawler by name; the web search returned only university profiles and a CV.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the MAE site (mae.osu.edu) bars our crawler by name; the web search returned only university profiles and a CV.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/ahmed.358",
+     "sha256": "406511b8ce7a26d110d1843e7cdf178a6c34e67a479b6efa94f617a6fa91d752",
+     "quote": "Qadeer Ahmed Contact Information Job Title Assistant Professor, Mechanical and Aerospace E"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/ahmed.358",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "406511b8ce7a26d110d1843e7cdf178a6c34e67a479b6efa94f617a6fa91d752",
+     "quote": "Qadeer Ahmed Contact Information Job Title Assistant Professor, Mechanical and Aerospace E"
+    }
    ]
   },
   {
    "pi": "Ranthony Clark",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://www.ranthonyclark.com/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "8d17640b2a88602c93657a533be8e61a4faee746d68dd8d21283083b976cddee",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ranthonyclark.com/",
+     "at": "2026-12-17T15:19:19+00:00",
+     "sha256": "8d17640b2a88602c93657a533be8e61a4faee746d68dd8d21283083b976cddee",
+     "name_quote": "RANTHONY A. CLARK",
+     "tie_quote": "joined the Department of Mathematics at 'The' Ohio State University as an Assistant Professor in August",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/clark.4687 (sha 64a7fe65545e) links 'Professional Website' next to this person to https://www.ranthonyclark.com/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://math.osu.edu/people/clark.4687 (sha 64a7fe65545e) links 'Professional Website' next to this person to https://www.ranthonyclark.com/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ranthonyclark.com/",
+     "at": "2026-12-17T15:19:19+00:00",
+     "sha256": "8d17640b2a88602c93657a533be8e61a4faee746d68dd8d21283083b976cddee",
+     "name_quote": "RANTHONY A. CLARK",
+     "tie_quote": "joined the Department of Mathematics at 'The' Ohio State University as an Assistant Professor in August",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/clark.4687 (sha 64a7fe65545e) links 'Professional Website' next to this person to https://www.ranthonyclark.com/."
+    }
+   ],
+   "verification_quote": "ranthony clark ph home ranthony clark ph home home ranthony clark phd assistant professor of m"
   },
   {
    "pi": "Raymond Gao",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only Wexner Medical Center and College of Medicine profile pages.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only Wexner Medical Center and College of Medicine profile pages.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/gao.1671",
+     "sha256": "7c1c2bb30794e893d7a850c7ca9a941a4a0760ea815fe6786701ba00a1a6b7b8",
+     "quote": "Raymond Gao Contact Information Job Title Associate Professor, Department of Ophthalmology"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/gao.1671",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "7c1c2bb30794e893d7a850c7ca9a941a4a0760ea815fe6786701ba00a1a6b7b8",
+     "quote": "Raymond Gao Contact Information Job Title Associate Professor, Department of Ophthalmology"
+    }
    ]
   },
   {
    "pi": "Rebecca Morley",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://www.asc.ohio-state.edu/morley.33/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "129d2de713258d983ed94fda6a6d5f12ce16f49c8b4d8b1044812c04db783153",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.asc.ohio-state.edu/morley.33/",
+     "at": "2026-12-17T15:19:22+00:00",
+     "sha256": "129d2de713258d983ed94fda6a6d5f12ce16f49c8b4d8b1044812c04db783153",
+     "name_quote": "Rebecca Morley",
+     "tie_quote": "Associate Professor Department of Linguistics The Ohio State University Oxley Hall 1712 Neil Ave. The Ohio",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://linguistics.osu.edu/people/morley.33 (sha a39b49f3133c) links 'Professional Website' next to this person to http://www.ling.ohio-state.edu/~morley.33; the page of that site naming the person is https://www.asc.ohio-state.edu/morley.33/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://linguistics.osu.edu/people/morley.33 (sha a39b49f3133c) links 'Professional Website' next to this person to http://www.ling.ohio-state.edu/~morley.33; the page of that site naming the person is https://www.asc.ohio-state.edu/morley.33/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.asc.ohio-state.edu/morley.33/",
+     "at": "2026-12-17T15:19:22+00:00",
+     "sha256": "129d2de713258d983ed94fda6a6d5f12ce16f49c8b4d8b1044812c04db783153",
+     "name_quote": "Rebecca Morley",
+     "tie_quote": "Associate Professor Department of Linguistics The Ohio State University Oxley Hall 1712 Neil Ave. The Ohio",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://linguistics.osu.edu/people/morley.33 (sha a39b49f3133c) links 'Professional Website' next to this person to http://www.ling.ohio-state.edu/~morley.33; the page of that site naming the person is https://www.asc.ohio-state.edu/morley.33/."
+    }
+   ],
+   "verification_quote": "rebecca morley rebecca morley associate professor department of linguistics the ohio state uni"
   },
   {
    "pi": "Rongjun Qin",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/qin.324/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "b573b6bb46cfbb9b477a1328702deeac37b0530fe43d858b7b1197200a9eefc1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/qin.324/",
+     "at": "2026-12-17T15:19:23+00:00",
+     "sha256": "b573b6bb46cfbb9b477a1328702deeac37b0530fe43d858b7b1197200a9eefc1",
+     "name_quote": "Rongjun Qin",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/qin.324 (sha 458a67afede6) links 'Professional Website' next to this person to https://u.osu.edu/qin.324/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://tdai.osu.edu/people/qin.324 (sha 458a67afede6) links 'Professional Website' next to this person to https://u.osu.edu/qin.324/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/qin.324/",
+     "at": "2026-12-17T15:19:23+00:00",
+     "sha256": "b573b6bb46cfbb9b477a1328702deeac37b0530fe43d858b7b1197200a9eefc1",
+     "name_quote": "Rongjun Qin",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/qin.324 (sha 458a67afede6) links 'Professional Website' next to this person to https://u.osu.edu/qin.324/."
+    }
+   ],
+   "verification_quote": "blications software codes equipment opportunities team news rongjun qin ph professor full co director sensing driven collaborative science cop tdai dep"
   },
   {
    "pi": "Roy Joshua",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://people.math.osu.edu/joshua.1/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "d24552d14f984faeee5eccf17e4bd23ee590991d4ccabd10524c936b7326fae6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.math.osu.edu/joshua.1/",
+     "at": "2026-12-17T15:19:23+00:00",
+     "sha256": "d24552d14f984faeee5eccf17e4bd23ee590991d4ccabd10524c936b7326fae6",
+     "name_quote": "Roy Joshua",
+     "tie_quote": "Department of Mathematics Ohio State Links Math Dept home page Weekly Calendar Arithmetic",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/joshua.1 (sha 9bb041f81196) links 'Professional Website' next to this person to https://people.math.osu.edu/joshua.1/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://math.osu.edu/people/joshua.1 (sha 9bb041f81196) links 'Professional Website' next to this person to https://people.math.osu.edu/joshua.1/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.math.osu.edu/joshua.1/",
+     "at": "2026-12-17T15:19:23+00:00",
+     "sha256": "d24552d14f984faeee5eccf17e4bd23ee590991d4ccabd10524c936b7326fae6",
+     "name_quote": "Roy Joshua",
+     "tie_quote": "Department of Mathematics Ohio State Links Math Dept home page Weekly Calendar Arithmetic",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/joshua.1 (sha 9bb041f81196) links 'Professional Website' next to this person to https://people.math.osu.edu/joshua.1/."
+    }
+   ],
+   "verification_quote": "home page for roy joshua department of mathematics ohio state links math dept home page weekly calendar "
   },
   {
    "pi": "Sam Davanloo Tajbakhsh",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/davanloo/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "586f7f765e397ade831cab27ba8b68a339a1613646969fb58f50888d31d8af1c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/davanloo/",
+     "at": "2026-12-17T15:19:30+00:00",
+     "sha256": "586f7f765e397ade831cab27ba8b68a339a1613646969fb58f50888d31d8af1c",
+     "name_quote": "Sam Davanloo Tajbakhsh",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/davanloo.1 (sha 96c5ea3f5157) links 'Professional Website' next to this person to http://u.osu.edu/davanloo; the page of that site naming the person is https://u.osu.edu/davanloo/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://tdai.osu.edu/people/davanloo.1 (sha 96c5ea3f5157) links 'Professional Website' next to this person to http://u.osu.edu/davanloo; the page of that site naming the person is https://u.osu.edu/davanloo/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/davanloo/",
+     "at": "2026-12-17T15:19:30+00:00",
+     "sha256": "586f7f765e397ade831cab27ba8b68a339a1613646969fb58f50888d31d8af1c",
+     "name_quote": "Sam Davanloo Tajbakhsh",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/davanloo.1 (sha 96c5ea3f5157) links 'Professional Website' next to this person to http://u.osu.edu/davanloo; the page of that site naming the person is https://u.osu.edu/davanloo/."
+    }
+   ],
+   "verification_quote": "sam davanloo tajbakhsh associate professor ohio state nav bar skip to main content the ohio state univ"
   },
   {
    "pi": "Samantha Krening",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; she is listed as faculty on the Cognitive Systems Engineering Laboratory site https://u.osu.edu/csel/member-directory/ (read), but no page states she leads it; that site is a department lab, not her own.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; she is listed as faculty on the Cognitive Systems Engineering Laboratory site https://u.osu.edu/csel/member-directory/ (read), but no page states she leads it; that site is a department lab, not her own.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/krening.2",
+     "sha256": "c09c252a3e20ee1c369c6284972dd9ebe83ce380cb9f94758615e858bb0d626f",
+     "quote": "Samantha Krening Contact Information Job Title Assistant Professor, Cognitive Systems Engi"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/krening.2",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "c09c252a3e20ee1c369c6284972dd9ebe83ce380cb9f94758615e858bb0d626f",
+     "quote": "Samantha Krening Contact Information Job Title Assistant Professor, Cognitive Systems Engi"
+    }
    ]
   },
   {
    "pi": "Sami Khanal",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://agsensing.osu.edu/people",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "fa814ff9d524f587bea9186b4d8270ede18e9c31a2b752fca6a1a06d0933ba39",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://agsensing.osu.edu/people",
+     "at": "2026-12-17T15:19:36+00:00",
+     "sha256": "fa814ff9d524f587bea9186b4d8270ede18e9c31a2b752fca6a1a06d0933ba39",
+     "name_quote": "Sami Khanal",
+     "tie_quote": "Skip to main content The Ohio State University Help BuckeyeLink Map Find People Webmail",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/khanal.3 (sha fbe3d35af0c0) links 'Professional Website' next to this person to https://agsensing.osu.edu/; the page of that site naming the person is https://agsensing.osu.edu/people."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://tdai.osu.edu/people/khanal.3 (sha fbe3d35af0c0) links 'Professional Website' next to this person to https://agsensing.osu.edu/; the page of that site naming the person is https://agsensing.osu.edu/people.",
+   "reason": "Captured lab/group website.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://agsensing.osu.edu/people",
+     "at": "2026-12-17T15:19:36+00:00",
+     "sha256": "fa814ff9d524f587bea9186b4d8270ede18e9c31a2b752fca6a1a06d0933ba39",
+     "name_quote": "Sami Khanal",
+     "tie_quote": "Skip to main content The Ohio State University Help BuckeyeLink Map Find People Webmail",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/khanal.3 (sha fbe3d35af0c0) links 'Professional Website' next to this person to https://agsensing.osu.edu/; the page of that site naming the person is https://agsensing.osu.edu/people."
+    }
+   ],
+   "verification_quote": "dcrumb navigation home people people principal investigator sami khanal ph position associate professor current members arshad ansari position phd stud"
   },
   {
    "pi": "Samuel Clark",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://samclark.net/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "e3a322e9924fd36800cce3a83c897e30971407172c5524155822533dc86971bb",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://samclark.net/",
+     "at": "2026-12-17T15:20:14+00:00",
+     "sha256": "e3a322e9924fd36800cce3a83c897e30971407172c5524155822533dc86971bb",
+     "name_quote": "Samuel J. Clark",
+     "tie_quote": "professor in the Department of Sociology at The Ohio State University (OSU). I am a faculty affiliate of",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://samclark.net/ (sha e3a322e9924f) links 'Professional Website' next to this person to https://samclark.net/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://samclark.net/ (sha e3a322e9924f) links 'Professional Website' next to this person to https://samclark.net/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://samclark.net/",
+     "at": "2026-12-17T15:20:14+00:00",
+     "sha256": "e3a322e9924fd36800cce3a83c897e30971407172c5524155822533dc86971bb",
+     "name_quote": "Samuel J. Clark",
+     "tie_quote": "professor in the Department of Sociology at The Ohio State University (OSU). I am a faculty affiliate of",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://samclark.net/ (sha e3a322e9924f) links 'Professional Website' next to this person to https://samclark.net/."
+    }
+   ],
+   "verification_quote": "samuel clark demographer academic cv bibliography projects talks software osu sociology bibl"
   },
   {
    "pi": "Saurabh Rahurkar",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/rahurkar.1",
+     "sha256": "df59b2ccf8526e2e16249b1bd7eaa6ac332c3d168b8a7f698f5c76c8ac4a774e",
+     "quote": "Saurabh Rahurkar Contact Information Job Title Assistant Professor, Biomedical Informatics"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/rahurkar.1",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "df59b2ccf8526e2e16249b1bd7eaa6ac332c3d168b8a7f698f5c76c8ac4a774e",
+     "quote": "Saurabh Rahurkar Contact Information Job Title Assistant Professor, Biomedical Informatics"
+    }
    ]
   },
   {
    "pi": "Sean Downey",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/hclab/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "994c91a880c2449cfc44911f16b8bd096ff12dca78b73bd584b1ec9749539cf4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/hclab/",
+     "at": "2026-12-17T15:28:21+00:00",
+     "sha256": "994c91a880c2449cfc44911f16b8bd096ff12dca78b73bd584b1ec9749539cf4",
+     "name_quote": "Sean Downey",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie.",
+   "reason": "Captured lab/group website.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/hclab/",
+     "at": "2026-12-17T15:28:21+00:00",
+     "sha256": "994c91a880c2449cfc44911f16b8bd096ff12dca78b73bd584b1ec9749539cf4",
+     "name_quote": "Sean Downey",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verification_quote": " of america july 2021 humans influences on food webs people sean downey shane scaggs jensan allred luxin yin publications software about hcl the human "
   },
   {
    "pi": "Sergei Chmutov",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://people.math.osu.edu/chmutov.1/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "72a95d59ca6d499e9b1cbfd7402d09500b1da0f6aac0e8b59309a6d1b1a92628",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.math.osu.edu/chmutov.1/",
+     "at": "2026-12-17T15:19:36+00:00",
+     "sha256": "72a95d59ca6d499e9b1cbfd7402d09500b1da0f6aac0e8b59309a6d1b1a92628",
+     "name_quote": "Sergei Chmutov",
+     "tie_quote": "Sergei Chmutov The Ohio State University, Mansfield Campus, 1760 University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/chmutov.1 (sha 5896c5af9b72) links 'Professional Website' next to this person to https://people.math.osu.edu/chmutov.1/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://math.osu.edu/people/chmutov.1 (sha 5896c5af9b72) links 'Professional Website' next to this person to https://people.math.osu.edu/chmutov.1/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.math.osu.edu/chmutov.1/",
+     "at": "2026-12-17T15:19:36+00:00",
+     "sha256": "72a95d59ca6d499e9b1cbfd7402d09500b1da0f6aac0e8b59309a6d1b1a92628",
+     "name_quote": "Sergei Chmutov",
+     "tie_quote": "Sergei Chmutov The Ohio State University, Mansfield Campus, 1760 University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/chmutov.1 (sha 5896c5af9b72) links 'Professional Website' next to this person to https://people.math.osu.edu/chmutov.1/."
+    }
+   ],
+   "verification_quote": "chmutov sergei home page sergei chmutov the ohio state university mansfield campus 1760 university drive mansfield oh 4"
   },
   {
    "pi": "Shadrick Addy",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://www.shadrickaddy.com/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "ec73309c513957994219c8bc8d375ff04eaa44eec1c81be78a4b3d4167b35d8c",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.shadrickaddy.com/",
+     "at": "2026-12-17T15:19:37+00:00",
+     "sha256": "ec73309c513957994219c8bc8d375ff04eaa44eec1c81be78a4b3d4167b35d8c",
+     "name_quote": "Shadrick Addy",
+     "tie_quote": "cultural and social impact, I transitioned to The Ohio State University as a Visiting Assistant Professor.",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/addy.29 (sha 2bd6c7569ceb) links 'Professional Website' next to this person to https://www.shadrickaddy.com/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://tdai.osu.edu/people/addy.29 (sha 2bd6c7569ceb) links 'Professional Website' next to this person to https://www.shadrickaddy.com/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.shadrickaddy.com/",
+     "at": "2026-12-17T15:19:37+00:00",
+     "sha256": "ec73309c513957994219c8bc8d375ff04eaa44eec1c81be78a4b3d4167b35d8c",
+     "name_quote": "Shadrick Addy",
+     "tie_quote": "cultural and social impact, I transitioned to The Ohio State University as a Visiting Assistant Professor.",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://tdai.osu.edu/people/addy.29 (sha 2bd6c7569ceb) links 'Professional Website' next to this person to https://www.shadrickaddy.com/."
+    }
+   ],
+   "verification_quote": "shadrick addy designer educator about me design teach design music shadrick addy designer edu"
   },
   {
    "pi": "Steven Quiring",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/quiring.10/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "99e659a8f3a609b2efc6e1d4cd590623d4298357255de3280d6e1c37b3a6e247",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/quiring.10/",
+     "at": "2026-12-17T15:28:24+00:00",
+     "sha256": "99e659a8f3a609b2efc6e1d4cd590623d4298357255de3280d6e1c37b3a6e247",
+     "name_quote": "Steven M. Quiring",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/quiring.10/",
+     "at": "2026-12-17T15:28:24+00:00",
+     "sha256": "99e659a8f3a609b2efc6e1d4cd590623d4298357255de3280d6e1c37b3a6e247",
+     "name_quote": "Steven M. Quiring",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verification_quote": "steven quiring climatologist ohio state nav bar skip to main content the ohio state university"
   },
   {
    "pi": "Theodore Allen",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile \"Professional Website\" link http://www.blying.com/id1.html answers 404 and does not name the person; no other site found.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the profile \"Professional Website\" link http://www.blying.com/id1.html answers 404 and does not name the person; no other site found.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/allen.515",
+     "sha256": "2755cad46a02c9313870443dd9f6f3bec095cf12d31f41e07c79b9e585a2f2f8",
+     "quote": "Theodore Allen Contact Information Job Title Professor, Integrated Systems Engineering"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/allen.515",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "2755cad46a02c9313870443dd9f6f3bec095cf12d31f41e07c79b9e585a2f2f8",
+     "quote": "Theodore Allen Contact Information Job Title Professor, Integrated Systems Engineering"
+    }
    ]
   },
   {
    "pi": "Thomas O'Leary-Roseberry",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://tomoleary.github.io/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "97917a26f989b5036997dbecbcf0d2afca3ec969876cb249c1a78b37a88b01bb",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://tomoleary.github.io/",
+     "at": "2026-12-17T15:19:59+00:00",
+     "sha256": "97917a26f989b5036997dbecbcf0d2afca3ec969876cb249c1a78b37a88b01bb",
+     "name_quote": "Thomas O'Leary-Roseberry",
+     "tie_quote": "Optimization, Simulation and Operator Learning. Follow Columbus, Ohio Email LinkedIn GitHub Google Scholar ResearchGate",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/oleary-roseberry.1 (sha 8075b4e5c065) links 'Professional Website' next to this person to https://tomoleary.github.io/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://math.osu.edu/people/oleary-roseberry.1 (sha 8075b4e5c065) links 'Professional Website' next to this person to https://tomoleary.github.io/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://tomoleary.github.io/",
+     "at": "2026-12-17T15:19:59+00:00",
+     "sha256": "97917a26f989b5036997dbecbcf0d2afca3ec969876cb249c1a78b37a88b01bb",
+     "name_quote": "Thomas O'Leary-Roseberry",
+     "tie_quote": "Optimization, Simulation and Operator Learning. Follow Columbus, Ohio Email LinkedIn GitHub Google Scholar ResearchGate",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/oleary-roseberry.1 (sha 8075b4e5c065) links 'Professional Website' next to this person to https://tomoleary.github.io/."
+    }
+   ],
+   "verification_quote": "about thomas leary roseberry you are using an outdated browser please upgrade your browser to improve your e"
   },
   {
    "pi": "Waleed Muhanna",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "no_web_presence_found",
+   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link is a LinkedIn page; the legacy address fisher.osu.edu/~muhanna.1/ forwards to the Fisher profile card, and no archived copy of a separate site was found.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link is a LinkedIn page; the legacy address fisher.osu.edu/~muhanna.1/ forwards to the Fisher profile card, and no archived copy of a separate site was found.",
+   "review_sources": [
+    {
+     "url": "https://tdai.osu.edu/people/muhanna.1",
+     "sha256": "91d194dc5ba7d4e5088809ffc7caf6a6af8c16eec302a1e7cf4f40a1baacc980",
+     "quote": "Waleed Muhanna Contact Information Job Title Professor, Accounting & Management Informatio"
+    }
+   ],
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://tdai.osu.edu/people/muhanna.1",
+     "at": "2026-12-17T15:39:25+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "91d194dc5ba7d4e5088809ffc7caf6a6af8c16eec302a1e7cf4f40a1baacc980",
+     "quote": "Waleed Muhanna Contact Information Job Title Professor, Accounting & Management Informatio"
+    }
    ]
   },
   {
    "pi": "Wonjun Lee",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://wonjunee.github.io",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "407c1532c040580dbdf633a2ff70b9f76e1593543a624b3b80b632fc8f24487d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wonjunee.github.io",
+     "at": "2026-12-17T15:20:00+00:00",
+     "sha256": "407c1532c040580dbdf633a2ff70b9f76e1593543a624b3b80b632fc8f24487d",
+     "name_quote": "Wonjun Lee",
+     "tie_quote": "Assistant Professor Department of Mathematics The Ohio State University Office : Math Tower MW548 About I",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/lee.8222 (sha f5bfb02fe59e) links 'Professional Website' next to this person to https://wonjunee.github.io."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://math.osu.edu/people/lee.8222 (sha f5bfb02fe59e) links 'Professional Website' next to this person to https://wonjunee.github.io.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wonjunee.github.io",
+     "at": "2026-12-17T15:20:00+00:00",
+     "sha256": "407c1532c040580dbdf633a2ff70b9f76e1593543a624b3b80b632fc8f24487d",
+     "name_quote": "Wonjun Lee",
+     "tie_quote": "Assistant Professor Department of Mathematics The Ohio State University Office : Math Tower MW548 About I",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/lee.8222 (sha f5bfb02fe59e) links 'Professional Website' next to this person to https://wonjunee.github.io."
+    }
+   ],
+   "verification_quote": "wonjun lee wonjun lee assistant professor department of mathematics the ohio state univers"
   },
   {
    "pi": "Xiaolin Cheng",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/chenglab/people/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "7cde5feb37e61031dfb9d0ac509a652a038278f96bde1dcc0a508f1b08b7fcf9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/chenglab/people/",
+     "at": "2026-12-17T15:28:19+00:00",
+     "sha256": "7cde5feb37e61031dfb9d0ac509a652a038278f96bde1dcc0a508f1b08b7fcf9",
+     "name_quote": "Xiaolin Cheng",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/chenglab/people/",
+     "at": "2026-12-17T15:28:19+00:00",
+     "sha256": "7cde5feb37e61031dfb9d0ac509a652a038278f96bde1dcc0a508f1b08b7fcf9",
+     "name_quote": "Xiaolin Cheng",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verification_quote": "ople publications research people principal investigator dr xiaolin cheng postdoctoral 2008 university of california san diego phd 2004 the stony brook u"
   },
   {
    "pi": "Yanlan Liu",
@@ -4020,18 +5864,102 @@
   {
    "pi": "Yingbin Liang",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://sites.google.com/view/yingbinliang/home",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "2a59b29e622408fb20812e6db8090aba27b596e205f632527def71037098b2ef",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/yingbinliang/home",
+     "at": "2026-12-17T15:26:41+00:00",
+     "sha256": "2a59b29e622408fb20812e6db8090aba27b596e205f632527def71037098b2ef",
+     "name_quote": "Yingbin Liang",
+     "tie_quote": "Translational Data Analytics Institute (TDAI) The Ohio State University Office: DL 606 Email: liang.889@osu.edu",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/yingbinliang/home",
+     "at": "2026-12-17T15:26:41+00:00",
+     "sha256": "2a59b29e622408fb20812e6db8090aba27b596e205f632527def71037098b2ef",
+     "name_quote": "Yingbin Liang",
+     "tie_quote": "Translational Data Analytics Institute (TDAI) The Ohio State University Office: DL 606 Email: liang.889@osu.edu",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State returned this personal page; the stored page prints the full name and the Ohio State tie."
+    }
+   ],
+   "verification_quote": "yingbin liang website search this site embedded files skip to main content skip to navigation"
   },
   {
    "pi": "Zhenzhen Huang",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://sites.google.com/view/zhenzhenhuang",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "d288bdb8ae50880ccff4336a80c626321b79a865df7ae96cb41b418ae74d9d49",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/zhenzhenhuang",
+     "at": "2026-12-17T15:20:07+00:00",
+     "sha256": "d288bdb8ae50880ccff4336a80c626321b79a865df7ae96cb41b418ae74d9d49",
+     "name_quote": "Zhenzhen Huang",
+     "tie_quote": "Zhenzhen Huang Department of Mathematics The Ohio State University 231 W. 18th Ave. Columbus, OH 43210",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/huang.5890 (sha 84f5a668473c) links 'Professional Website' next to this person to https://sites.google.com/view/zhenzhenhuang."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://math.osu.edu/people/huang.5890 (sha 84f5a668473c) links 'Professional Website' next to this person to https://sites.google.com/view/zhenzhenhuang.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/zhenzhenhuang",
+     "at": "2026-12-17T15:20:07+00:00",
+     "sha256": "d288bdb8ae50880ccff4336a80c626321b79a865df7ae96cb41b418ae74d9d49",
+     "name_quote": "Zhenzhen Huang",
+     "tie_quote": "Zhenzhen Huang Department of Mathematics The Ohio State University 231 W. 18th Ave. Columbus, OH 43210",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official page https://math.osu.edu/people/huang.5890 (sha 84f5a668473c) links 'Professional Website' next to this person to https://sites.google.com/view/zhenzhenhuang."
+    }
+   ],
+   "verification_quote": "zhenzhen huang ph asa search this site embedded files skip to main content skip to navigation "
   }
  ]
 }
