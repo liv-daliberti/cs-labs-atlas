@@ -106,7 +106,7 @@ legacy_sweep = ""
 [census]
 computing_departments = ["ST", "INSY", "ESE", "ME", "QCE", "DIAM"]
 center_units = []
-profile_id_pattern = ''
+profile_id_pattern = '(?:staff\.tudelft\.nl/(?:en/|nl/)?|tudelft\.nl/(?:en/)?staff/)([A-Za-z][A-Za-z.\-]*[A-Za-z])/?$'   # TU Delft staff-page slug ('G.J.P.M.Houben'): one id on staff.tudelft.nl/en/ (to 2019) and www.tudelft.nl/staff/ (2019-); 2026-12-16
 home_units = { "Software Technology" = 'software technology|\bST\b|algorithmics|embedded systems|networked systems|programming languages|software engineering|data-intensive|quantum computer science', "Intelligent Systems" = 'intelligent systems|\binsy\b|pattern recognition|distributed systems|interactive intelligence|multimedia computing|web information systems|cyber security|computer graphics|visualization|sequential decision', "Electrical Sustainable Energy" = 'electrical sustainable energy|\bese\b|dc systems', "Microelectronics" = 'microelectronics|\bme\b|circuits and systems|signal processing systems|bioelectronics|electronic instrumentation', "Quantum and Computer Engineering" = 'quantum (?:and|&) computer engineering|\bqce\b|computer engineering|quantum engineering', "Applied Mathematics" = 'applied mathematics|\bdiam\b|numerical analysis|mathematical physics|statistics' }
 rank_words = { ladder = '\bprofessors\b|\bhoogleraren\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*prof', teaching = '\bteaching\s+professor|\blecturer\b|\bdocent\b|\bsenior\s+lecturer', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bsenior\s+researcher|\bresearcher\b', adjunct = '\badjunct\b|\bhonorary\s+professor|\bpart[\s-]time\s+professor|\bhoogleraar\s+buitengewoon|\bextraordinary\s+professor' }
 

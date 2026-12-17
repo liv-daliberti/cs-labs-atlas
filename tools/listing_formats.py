@@ -9678,11 +9678,22 @@ def ucdavis_cs_any(h):
 FORMATS['ucdavis_cs_any'] = (ucdavis_cs_any, re.compile(r'<h3[^>]*>\s*Department Faculty\s*</h3>|vm-teaser__position'))
 
 
+# Dutch academic titles printed before a name ('Prof.dr.ir. A.J. van der Veen', 'Prof. dr. F.A.Oliehoek', 'Dr. ir. Rafael Bidarra', 'dr.ir.'): they are
+# not part of the name (NTU / ETH precedent). The quote keeps the printed form; the census then joins 'A. Hanjalic' to 'Alan Hanjalic' by its initials rule.
+_TUDELFT_TITLES = re.compile(r'^(?:(?:[Pp]rof|[Dd]rs?|[Ii]r|[Mm]r|[Ii]ng|[Ee]m)(?:\.\s*|\s+))+(?=[A-Z])')
+
+
+def _tudelft_bare_name(name):
+    bare = _TUDELFT_TITLES.sub('', name).strip()
+    bare = re.sub(r'(?<=\.)(?=[A-Z][a-z])', ' ', bare)   # 'F.A.Oliehoek' -> 'F.A. Oliehoek'
+    return bare if len(bare.split()) >= 2 or '.' in bare else name
+
+
 def _tudelft_entry(name, chair, heading, dept, link):
     """One TU Delft professor row. The rank word comes from the page's own heading ('Professors', 'Emeritus Professors', 'Hoogleraren'), the chair group
     and (2021-) the department heading are the page's own lines. Contact cells (phone, e-mail) are never read; the quote is the verbatim excerpts."""
     titles = [t for t in (heading, chair, dept) if t]
-    return dict(name_listed=name, titles=titles, homepage=None, profile=link, quote_parts=[p for p in (name, chair, dept, heading) if p])
+    return dict(name_listed=_tudelft_bare_name(name), titles=titles, homepage=None, profile=link, quote_parts=[p for p in (name, chair, dept, heading) if p], quote_name=name)
 
 
 def tudelft_professors_table(h):
@@ -9769,6 +9780,8 @@ FORMATS['tudelft_professors_any'] = (tudelft_professors_any, re.compile(r'(?!)')
 
 _TUDELFT_RANK = re.compile(r'^(?:\((?:affiliated|adjunct|part-time)\)\s*)?(?:(?:full|associate|assistant|emeritus|visiting|adjunct|honorary|guest|part-time|extraordinary)\s+)*(?:professor|lecturer)\b'
                            r'|^(?:hoogleraar|universitair\s+(?:hoofd)?docent)\b', re.I)
+# Page chrome and headings that can sit on the line before a heading-like 'Professor' ('Sluit zoek' = close search, 2023-2026 CGV page; 'Faculty staff').
+_TUDELFT_CHROME = re.compile(r'^(?:sluit\s+(?:zoek|menu)|zoeken|search|menu|people|faculty(?:\s+staff)?|staff|english|nederlands|contact|home|professors?|hoogleraren)$', re.I)
 _TUDELFT_NAME = re.compile(r"^(?:(?:Prof|Dr|Ir|Drs|Mr|Ing|MSc|PhD)\.?\s*)*[^\W\d_][^\d@:;|/]{1,58}$")
 
 
@@ -9807,21 +9820,27 @@ def tudelft_people_lines(h):
     uses its own template, but all print one person as a name line followed at once by a title line ('Full Professor', 'assistant professor (tenure track)',
     'Professor', '(Affiliated) Full Professor @ CEL'). The format reads the page's text lines and keeps a name line whose next line is a professor or lecturer title.
     Postdocs, PhD candidates, guests and staff are not kept; office, e-mail and phone lines are never read."""
-    soup = BeautifulSoup(h, 'html.parser')
-    for t in soup(['script', 'style', 'noscript', 'nav', 'header', 'footer']):
-        t.decompose()
-    lines = [' '.join(x.split()) for x in soup.get_text('\n').split('\n')]
-    lines = [x for x in lines if x]
-    out = []
-    for i in range(1, len(lines)):
-        title = lines[i]
-        if len(title) > 80 or not _TUDELFT_RANK.search(title):
-            continue
-        name = lines[i - 1]
-        if not _TUDELFT_NAME.match(name) or _TUDELFT_RANK.search(name) or len(name.split()) > 6:
-            continue
-        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=None, quote_parts=[name, title]))
-    return out
+    def rows(drop):
+        soup = BeautifulSoup(h, 'html.parser')
+        for t in soup(drop):
+            t.decompose()
+        lines = [' '.join(x.split()) for x in soup.get_text('\n').split('\n')]
+        lines = [x for x in lines if x]
+        out = []
+        for i in range(1, len(lines)):
+            title = lines[i]
+            if len(title) > 80 or not _TUDELFT_RANK.search(title):
+                continue
+            name = lines[i - 1]
+            if not _TUDELFT_NAME.match(name) or _TUDELFT_RANK.search(name) or len(name.split()) > 6 or _TUDELFT_CHROME.match(name):
+                continue
+            out.append(dict(name_listed=_tudelft_bare_name(name), titles=[title], homepage=None, profile=None, quote_parts=[name, title], quote_name=name))
+        return out
+    # 2019-2023 TYPO3 section pages leave a <header> unclosed, so html.parser nests the whole people list in it and dropping header/nav/footer drops
+    # every person (Algorithmics 2019-2023 parsed to 0 rows, found 2026-12-16). Read the page with only script/style removed when that finds more.
+    strict = rows(['script', 'style', 'noscript', 'nav', 'header', 'footer'])
+    loose = rows(['script', 'style', 'noscript'])
+    return loose if len(loose) > len(strict) else strict
 
 
 FORMATS['tudelft_people_lines'] = (tudelft_people_lines, re.compile(r'(?!)'))
