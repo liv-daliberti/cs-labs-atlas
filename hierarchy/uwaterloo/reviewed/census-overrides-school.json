@@ -381,7 +381,7 @@
     {
      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
-     "quote": "Timothy Chan Professor tmchan@uwaterloo.ca"
+     "quote": ".ca"
     }
    ]
   },
@@ -402,7 +402,7 @@
     {
      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
-     "quote": "Timothy Chan Professor tmchan@uwaterloo.ca"
+     "quote": ".ca"
     }
    ],
    "actual_retained_provider_record": {
@@ -650,7 +650,49 @@
     "observed": "2026-08-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_kirsten_morris",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190722205936id_/https://uwaterloo.ca/applied-mathematics/people-profiles",
+      "sha256": "5be9b44975ea1291f461372d9bd3eff6636a36332946a65f1bec9c5f79ebec73",
+      "quote": "Kirsten Morris Professor",
+      "observed": "2019-07-22",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20240422222056id_/https://uwaterloo.ca/mechanical-mechatronics-engineering/contacts",
+      "sha256": "d59d7aee4ece9bb3fbe82700db130498f42ad10a73058b17a19ed170d35f8ff6",
+      "quote": "Kirsten Morris Professor",
+      "observed": "2024-04-22",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20250319125750id_/https://uwaterloo.ca/mechanical-mechatronics-engineering/contacts",
+      "sha256": "bb13b1746e757a9d04c8e353e36b498718aac7ae3694006faef9ba34889678e0",
+      "quote": "Kirsten Morris Professor",
+      "observed": "2025-03-19",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://uwaterloo.ca/mechanical-mechatronics-engineering/contacts",
+      "sha256": "85e8c33f7bd13fab2c893d9e4b124382f5e59f695f1f1dcd66a42fabcc0b9b5e",
+      "quote": "Kirsten Morris Professor, Applied Mathematics",
+      "observed": "2026-12-03T15:18:45",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2019-2026: listings, and for the gap years [2024, 2025] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Luis A. Ricardez-Sandoval": {
   "home_department": "Chemical Engineering",
@@ -1019,7 +1061,17 @@
     "quote": "Paul Fieguth Professor and Department Chair"
    }
   ],
-  "why_home_department": "Listed with a professor title on this unit's own page or as a member of it: Systems Design Engineering (claude-cohort-stage3-1204, 2026-12-08)."
+  "why_home_department": "Listed with a professor title on this unit's own page or as a member of it: Systems Design Engineering (claude-cohort-stage3-1204, 2026-12-08).",
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2020, 2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Gregor Richards": {
   "home_department": "Computer Science",
@@ -1089,7 +1141,11 @@
     "observed": "2026-02-02",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Douglas Stebila": {
   "home_department": "Combinatorics and Optimization",
@@ -1203,7 +1259,11 @@
     "quote": "Shalev Ben-David Associate Professor"
    }
   ],
-  "why_home_department": "Primary academic department Computer Science, as this page names it; the unit that listed them first is an institute or a cross-listing (claude-cohort-stage3-1204, 2026-12-08)."
+  "why_home_department": "Primary academic department Computer Science, as this page names it; the unit that listed them first is an institute or a cross-listing (claude-cohort-stage3-1204, 2026-12-08).",
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Jonathan Li": {
   "home_department": "Geography and Environmental Management",
@@ -1316,7 +1376,11 @@
     "quote": "Ian McKillop Associate Professor Emeritus Associate Professor, Management and Systems Inaugural JW Graham Research Chair in Health Information Systems Jointly appointed to the David R Cheriton School of Computer Science"
    }
   ],
-  "why_home_department": "Primary academic department School of Public Health Sciences, as this page names it; the unit that listed them first is an institute or a cross-listing (claude-cohort-stage3-1204, 2026-12-08)."
+  "why_home_department": "Primary academic department School of Public Health Sciences, as this page names it; the unit that listed them first is an institute or a cross-listing (claude-cohort-stage3-1204, 2026-12-08).",
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 1 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Rob Gorbet": {
   "home_department": "Knowledge Integration",
@@ -1375,7 +1439,17 @@
     "observed": "2026-04-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 1 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2020, 2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "James Tung": {
   "home_department": "Mechanical and Mechatronics Engineering",
@@ -1397,7 +1471,56 @@
     "quote": "Dr. Lennart Nacke Professor"
    }
   ],
-  "why_home_department": "Primary academic department Stratford School of Interaction Design and Business, as this page names it; the unit that listed them first is an institute or a cross-listing (claude-cohort-stage3-1204, 2026-12-08)."
+  "why_home_department": "Primary academic department Stratford School of Interaction Design and Business, as this page names it; the unit that listed them first is an institute or a cross-listing (claude-cohort-stage3-1204, 2026-12-08).",
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_lennart_nacke",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-04-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20171015133020id_/https://cs.uwaterloo.ca/about/people/",
+      "sha256": "d435d7dceb83b195c2c79c3d97cc66116000fc1d0113e6cf5fff02d10af79dd5",
+      "quote": "Lennart Nacke Associate Professor, Drama and Speech Communication",
+      "observed": "2017-10-15",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180123195144id_/http://hcigames.com:80/researchers/lennart-nacke/",
+      "sha256": "def4e7501a8444e608c278a51bd85922abcacb96b8c8bb7020fda1751caeb093",
+      "quote": "Lennart E. Nacke is an Associate Professor",
+      "observed": "2018-01-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190105120800id_/http://hcigames.com:80/researchers/lennart-nacke/",
+      "sha256": "e6ebc067ccf2c906792c0e7cec617ce641dc128640a6dc92c672415f4cff8bf5",
+      "quote": "Lennart E. Nacke is an Associate Professor",
+      "observed": "2019-01-05",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240117031210id_/https://acagamic.com/",
+      "sha256": "048ae5a03eda13508ea247560a711d5c036dcb29b7d9a8c13d2cfa5d07321937",
+      "quote": "Lennart Nacke, PhD Professor",
+      "observed": "2024-01-17",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260413073843id_/https://uwaterloo.ca/systems-design-engineering/contacts",
+      "sha256": "b21d7eb4d2505e90e4de353143a1f20d39b38e79e189a63e6bbe0de48b909359",
+      "quote": "Lennart Nacke Associate Professor",
+      "observed": "2026-04-13",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2017-2026: listings, and for the gap years [2018, 2019, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Marius Hofert": {
   "openalex": [
@@ -1412,7 +1535,11 @@
     "observed": "2022-12-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Christiane Lemieux": {
   "openalex": [
@@ -1427,7 +1554,11 @@
     "observed": "2026-01-20",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Paul Marriott": {
   "openalex": [
@@ -1442,7 +1573,11 @@
     "observed": "2025-10-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Wayne Oldford": {
   "openalex": [
@@ -1457,7 +1592,11 @@
     "observed": "2020-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "David Saunders": {
   "openalex": [
@@ -1472,7 +1611,11 @@
     "observed": "2026-10-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Ruodu Wang": {
   "openalex": [
@@ -1487,7 +1630,11 @@
     "observed": "2026-08-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Tony Wirjanto": {
   "openalex": [
@@ -1502,7 +1649,11 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Yeying Zhu": {
   "openalex": [
@@ -1517,7 +1668,11 @@
     "observed": "2026-03-31",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Mu Zhu": {
   "openalex": [
@@ -1532,7 +1687,11 @@
     "observed": "2025-06-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Ryan Browne": {
   "openalex": [
@@ -1547,7 +1706,11 @@
     "observed": "2026-04-27",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Amir Keyvan Khandani": {
   "openalex": [
@@ -1562,7 +1725,15 @@
     "observed": "2025-01-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "John Long": {
   "openalex": [
@@ -1577,7 +1748,15 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Daniel Miller": {
   "openalex": [
@@ -1607,7 +1786,15 @@
     "observed": "2025-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Catherine Burns": {
   "openalex": [
@@ -1622,7 +1809,17 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2020, 2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Jonathan Kofman": {
   "openalex": [
@@ -1652,7 +1849,17 @@
     "observed": "2026-03-25",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2020, 2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Ning Jiang": {
   "openalex": [
@@ -1682,7 +1889,11 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Christopher Batty": {
   "openalex": [
@@ -1697,7 +1908,11 @@
     "observed": "2026-01-14",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Sanjeev Bedi": {
   "openalex": [
@@ -1727,7 +1942,11 @@
     "observed": "2025-11-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Lila Kari": {
   "openalex": [
@@ -1742,7 +1961,11 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Jochen Koenemann": {
   "openalex": [
@@ -1757,7 +1980,12 @@
     "observed": "2025-07-17",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018,
+   2019
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Ondřej Lhoták": {
   "openalex": [
@@ -1772,7 +2000,11 @@
     "observed": "2026-06-29",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Stephen Mann": {
   "openalex": [
@@ -1787,7 +2019,11 @@
     "observed": "2025-10-27",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Justin Wan": {
   "openalex": [
@@ -1802,7 +2038,11 @@
     "observed": "2026-08-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Alexander Schied": {
   "openalex": [
@@ -1817,7 +2057,11 @@
     "observed": "2026-04-29",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Andrew Doxey": {
   "openalex": [
@@ -1832,7 +2076,11 @@
     "observed": "2026-01-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 1 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Andre Unger": {
   "openalex": [
@@ -2192,7 +2440,11 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Ewen MacDonald": {
   "openalex": [
@@ -2231,5 +2483,1452 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Mark Crowley": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_mark_crowley",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-08-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160328072923id_/https://uwaterloo.ca/electrical-computer-engineering/people-profiles",
+      "sha256": "210555b7a32aaac6e71645a7a61ca66d5829e1aaf2ba326cdcc0636cd5e4922c",
+      "quote": "Mark Crowley Assistant Professor",
+      "observed": "2016-03-28",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180411220056id_/https://markcrowley.ca/",
+      "sha256": "1262b37edc994e35337fbaef81363b0777f82ba9eb9e80b3e4d140e1c17adf3d",
+      "quote": "Mark Crowley Assistant Professor",
+      "observed": "2018-04-11",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190720220504id_/https://markcrowley.ca/",
+      "sha256": "2f3683d2432997a4c0a4242f3f87509807897d5402b386a7c931792d978e47b9",
+      "quote": "Mark Crowley Assistant Professor",
+      "observed": "2019-07-20",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200806214451id_/https://markcrowley.ca/",
+      "sha256": "96ad048f336f54567ba486b4ec9a0f13657046f07bce6e29c631a1d46bf7b1b6",
+      "quote": "Mark Crowley Assistant Professor",
+      "observed": "2020-08-06",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260813114613id_/https://uwaterloo.ca/electrical-computer-engineering/contacts",
+      "sha256": "640ee1b9ffc6159254d78058b0b514ecf751e0b1d38ffaba793d3b9a79f3b0c5",
+      "quote": "Mark Crowley Associate Professor",
+      "observed": "2026-08-13",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018, 2019, 2020] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Krzysztof Czarnecki": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_krzysztof_czarnecki",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-08-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160328072923id_/https://uwaterloo.ca/electrical-computer-engineering/people-profiles",
+      "sha256": "210555b7a32aaac6e71645a7a61ca66d5829e1aaf2ba326cdcc0636cd5e4922c",
+      "quote": "Krzysztof Czarnecki, PEng Professor, NSERC/Bank of Nova Scotia Industrial Research Chair",
+      "observed": "2016-03-28",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20181117011441id_/https://gsd.uwaterloo.ca/kczarnec",
+      "sha256": "b7d0b793a3cda8745d908fc8efd685e136156a53093b807fb614b7f16329b631",
+      "quote": "Krzysztof Czarnecki, Ph.D., P.Eng. Professor of Electrical and Computer Engineering Ph",
+      "observed": "2018-11-17",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190524211150id_/https://gsd.uwaterloo.ca/kczarnec",
+      "sha256": "b7d0b793a3cda8745d908fc8efd685e136156a53093b807fb614b7f16329b631",
+      "quote": "Krzysztof Czarnecki, Ph.D., P.Eng. Professor of Electrical and Computer Engineering Ph",
+      "observed": "2019-05-24",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200612080421id_/https://gsd.uwaterloo.ca/kczarnec",
+      "sha256": "b7d0b793a3cda8745d908fc8efd685e136156a53093b807fb614b7f16329b631",
+      "quote": "Krzysztof Czarnecki, Ph.D., P.Eng. Professor of Electrical and Computer Engineering Ph",
+      "observed": "2020-06-12",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260813114613id_/https://uwaterloo.ca/electrical-computer-engineering/contacts",
+      "sha256": "640ee1b9ffc6159254d78058b0b514ecf751e0b1d38ffaba793d3b9a79f3b0c5",
+      "quote": "Krzysztof Czarnecki Professor, University Research Chair, and Associate Director of WatCAR",
+      "observed": "2026-08-13",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018, 2019, 2020] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Patrick Lam": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_patrick_lam",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-08-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160328072923id_/https://uwaterloo.ca/electrical-computer-engineering/people-profiles",
+      "sha256": "210555b7a32aaac6e71645a7a61ca66d5829e1aaf2ba326cdcc0636cd5e4922c",
+      "quote": "Patrick Lam, PEng Associate Professor and Associate Director of Software Engineering",
+      "observed": "2016-03-28",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180317124712id_/https://patricklam.ca/",
+      "sha256": "3218edcc5ab2336408bf753f6b0a94f7edfdcc2b7425b4a68a32c55f10bc75b3",
+      "quote": "Patrick Lam Associate Professor",
+      "observed": "2018-03-17",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260813114613id_/https://uwaterloo.ca/electrical-computer-engineering/contacts",
+      "sha256": "640ee1b9ffc6159254d78058b0b514ecf751e0b1d38ffaba793d3b9a79f3b0c5",
+      "quote": "Patrick Lam Associate Professor",
+      "observed": "2026-08-13",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Xuemin (Sherman) Shen": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_xuemin_sherman_shen",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-08-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160328072923id_/https://uwaterloo.ca/electrical-computer-engineering/people-profiles",
+      "sha256": "210555b7a32aaac6e71645a7a61ca66d5829e1aaf2ba326cdcc0636cd5e4922c",
+      "quote": "Xuemin (Sherman) Shen, FIEEE, PEng Professor, Associate Chair for Graduate Studies",
+      "observed": "2016-03-28",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180115091747id_/http://bbcr.uwaterloo.ca:80/~xshen/",
+      "sha256": "e4866568e36b211d7f8d1621b1847143d103480c26b666f6e4efe5e65b823666",
+      "quote": "Xuemin (Sherman) Shen University Professor",
+      "observed": "2018-01-15",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190301075736id_/http://bbcr.uwaterloo.ca:80/~xshen/",
+      "sha256": "e4866568e36b211d7f8d1621b1847143d103480c26b666f6e4efe5e65b823666",
+      "quote": "Xuemin (Sherman) Shen University Professor",
+      "observed": "2019-03-01",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200105134940id_/http://bbcr.uwaterloo.ca:80/~xshen/",
+      "sha256": "e4866568e36b211d7f8d1621b1847143d103480c26b666f6e4efe5e65b823666",
+      "quote": "Xuemin (Sherman) Shen University Professor",
+      "observed": "2020-01-05",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210430045449id_/http://bbcr.uwaterloo.ca/~xshen/",
+      "sha256": "752227e5e65a8aaa67ac7f8eb5ab7fe23c7c6c1fd0a0cf441b48672a11a07015",
+      "quote": "Xuemin (Sherman) Shen University Professor",
+      "observed": "2021-04-30",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220120012832id_/http://bbcr.uwaterloo.ca/~xshen/",
+      "sha256": "18e4080d2419dddb5465f511a8964893cb47d137c71e9ae0e27e1eea27b0b333",
+      "quote": "Xuemin (Sherman) Shen University Professor",
+      "observed": "2022-01-20",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260813114613id_/https://uwaterloo.ca/electrical-computer-engineering/contacts",
+      "sha256": "640ee1b9ffc6159254d78058b0b514ecf751e0b1d38ffaba793d3b9a79f3b0c5",
+      "quote": "Xuemin (Sherman) Shen University Professor Emeritus",
+      "observed": "2026-08-13",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018, 2019, 2020, 2021, 2022] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Weihua Zhuang": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_weihua_zhuang",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-08-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160328072923id_/https://uwaterloo.ca/electrical-computer-engineering/people-profiles",
+      "sha256": "210555b7a32aaac6e71645a7a61ca66d5829e1aaf2ba326cdcc0636cd5e4922c",
+      "quote": "Weihua Zhuang, FIEEE, PEng Professor, Tier I Canada Research Chair in Wireless Communication Networks",
+      "observed": "2016-03-28",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180501112322id_/http://bbcr.uwaterloo.ca:80/~wzhuang/index.html",
+      "sha256": "136491e7d2b1c603e0a9ef540a732d9aa0d92d60225140a14df2fc69e8b7c897",
+      "quote": "Weihua Zhuang (莊衛華, 庄卫华) Professor",
+      "observed": "2018-05-01",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190406192415id_/http://bbcr.uwaterloo.ca:80/~wzhuang/index.html",
+      "sha256": "136491e7d2b1c603e0a9ef540a732d9aa0d92d60225140a14df2fc69e8b7c897",
+      "quote": "Weihua Zhuang (莊衛華, 庄卫华) Professor",
+      "observed": "2019-04-06",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200115083212id_/http://bbcr.uwaterloo.ca:80/~wzhuang/index.html",
+      "sha256": "a18935f0aed177a5003350e679375acb3e699f461b0fd4af15fd5bf3104a971d",
+      "quote": "Weihua Zhuang (莊衛華, 庄卫华) Professor",
+      "observed": "2020-01-15",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210512091436id_/http://bbcr.uwaterloo.ca/~wzhuang/index.html",
+      "sha256": "ef0d44f833d485940c7d8d56dc62fd513cc0e7a7f6bf926d2ab3eed461742191",
+      "quote": "Weihua Zhuang (莊衛華, 庄卫华) Professor",
+      "observed": "2021-05-12",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220625174537id_/http://bbcr.uwaterloo.ca/~wzhuang/index.html",
+      "sha256": "3aeb758a7b75a72d1c32ca376a3c35a55e10d57d727981fe4c9a7c2c9fa54a45",
+      "quote": "Weihua Zhuang (莊衛華, 庄卫华) University Professor",
+      "observed": "2022-06-25",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260813114613id_/https://uwaterloo.ca/electrical-computer-engineering/contacts",
+      "sha256": "640ee1b9ffc6159254d78058b0b514ecf751e0b1d38ffaba793d3b9a79f3b0c5",
+      "quote": "Weihua Zhuang University Professor and University Research Chair",
+      "observed": "2026-08-13",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018, 2019, 2020, 2021, 2022] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Therese Biedl": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_therese_biedl",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Therese Biedl Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180714034008id_/https://cs.uwaterloo.ca/~biedl/",
+      "sha256": "bdb52e1c2f8b201cc701af88c99cfe130309d13837ee89f436838a5b4991a5af",
+      "quote": "Therese Biedl Professor",
+      "observed": "2018-07-14",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Therese Biedl Professor",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Raouf Boutaba": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_raouf_boutaba",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Raouf Boutaba Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180124233651id_/http://rboutaba.cs.uwaterloo.ca:80/",
+      "sha256": "3384bcf3075f25c699632ca3d9a8d27c0a7fa9cb6950ee05dc17151da56efe53",
+      "quote": "Raouf Boutaba Associate Dean (Research), Faculty of Mathematics Professor",
+      "observed": "2018-01-24",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Raouf Boutaba Professor, and Director of the Cheriton School of Computer Science",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Gordon Cormack": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_gordon_cormack",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Gordon Cormack Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20181116120401id_/https://plg.uwaterloo.ca/~gvcormac/",
+      "sha256": "f1dfff3250dc8d2fe39518a91610dc8be223130dea8a99c1cf32b0e970996f79",
+      "quote": "Gordon V. Cormack Professor",
+      "observed": "2018-11-16",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Gordon Cormack Professor Emeritus / Adjunct Professor",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Peter Forsyth": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_peter_forsyth",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-08-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Peter Forsyth Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20181117021315id_/https://cs.uwaterloo.ca/~paforsyt/",
+      "sha256": "6e13431808546dac970a9b89d9bc85eca5a2e17d1f26123845b8c88631cc1623",
+      "quote": "Peter A. Forsyth Professor",
+      "observed": "2018-11-17",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260815074459id_/https://uwaterloo.ca/statistics-and-actuarial-science/contacts",
+      "sha256": "10d2e0feb542ed05c7e21e295f62b6609374066f8b0db164119a8806bea67a5a",
+      "quote": "Peter Forsyth Professor, Cheriton School of Computer Science",
+      "observed": "2026-08-15",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Michael Godfrey": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_michael_godfrey",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Michael Godfrey Associate Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20181102035700id_/https://plg.uwaterloo.ca/~migod/",
+      "sha256": "90a90a0837c6b3348536e8f4b15a485bf4e92da495841eb0eb408700e71b48da",
+      "quote": "Michael W. Godfrey PhD, Associate Professor",
+      "observed": "2018-11-02",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Michael Godfrey Professor and Director of Undergraduate Studies",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Lukasz Golab": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_lukasz_golab",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Lukasz Golab Assistant Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180108154323id_/http://www.engineering.uwaterloo.ca:80/~lgolab/",
+      "sha256": "b2f0fdfb23432debc2ab0b0330946883bc408e5fd5babc356a202ea49a85a062",
+      "quote": "Lukasz Golab Associate Professor",
+      "observed": "2018-01-08",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Lukasz Golab Professor, Management Sciences",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "George Labahn": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_george_labahn",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "George Labahn Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20181117015143id_/https://cs.uwaterloo.ca/~glabahn/",
+      "sha256": "4c4dd9dab8828295d69018dbdb13039d964156283e0b3ffc5ebc28557a84f889",
+      "quote": "George Labahn Director Symbolic Computation Group Professor",
+      "observed": "2018-11-17",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "George Labahn Professor Emeritus / Adjunct Professor",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Edith Law": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_edith_law",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Edith Law Assistant Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180114204432id_/http://edithlaw.ca:80/",
+      "sha256": "945c5eba092a9a789b2dd67feb995e18c5b6b02ff5d4de66a6d3bac0fa3bf840",
+      "quote": "Edith Law Assistant Professor",
+      "observed": "2018-01-14",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Edith Law Associate Professor",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Ming Li": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_ming_li",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Ming Li Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180815232841id_/https://cs.uwaterloo.ca/~mli/",
+      "sha256": "0c8fcb139cc57c613690725a5d9b89887019d61e2c99b47b01512de345fe1919",
+      "quote": "Ming Li Canada Research Chair in Bioinformatics University Professor",
+      "observed": "2018-08-15",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Ming Li Professor Emeritus / Adjunct Professor",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Prabhakar Ragde": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_prabhakar_ragde",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Prabhakar Ragde Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180614180951id_/https://cs.uwaterloo.ca/~plragde/",
+      "sha256": "56d23404fc8f3a7c44696614f96bff46b3102d281b8545bc0f3fe93338e5a5fe",
+      "quote": "Prabhakar Ragde I'm a Professor",
+      "observed": "2018-06-14",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Prabhakar Ragde Professor Emeritus",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Jeffrey Shallit": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_jeffrey_shallit",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Jeffrey Shallit Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180520012439id_/https://cs.uwaterloo.ca/~shallit/",
+      "sha256": "11a3b89cb931610c7ce11137bc0a09e4e95e63f8b7f50d4b91319b45516d224a",
+      "quote": "Jeffrey O. Shallit Professor",
+      "observed": "2018-05-20",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Jeffrey Shallit Professor Emeritus / Adjunct Professor",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Stephen Watt": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_stephen_watt",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+      "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+      "quote": "Stephen M. Watt Professor",
+      "observed": "2016-09-04",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180621072334id_/http://www.csd.uwo.ca:80/~watt/",
+      "sha256": "7050a0300566da3289211084879d47e9aef15e2bd81cd2bdbdf5f0426a4bdef6",
+      "quote": "Stephen M. Watt Stephen M. Watt, PhD, DSc h.c., ICD.D Distinguished University Professor",
+      "observed": "2018-06-21",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Stephen Watt Professor",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Omid Abari": {
+  "periods": [
+   {
+    "id": "override_period_gaps_uwaterloo_omid_abari",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-03-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20171015133020id_/https://cs.uwaterloo.ca/about/people/",
+      "sha256": "d435d7dceb83b195c2c79c3d97cc66116000fc1d0113e6cf5fff02d10af79dd5",
+      "quote": "Omid Abari Assistant Professor",
+      "observed": "2017-10-15",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180105182308id_/http://www.mit.edu:80/~abari/",
+      "sha256": "002138337b81586450aa241626192766b1921457d6744d05d6d258bb7f5da7ee",
+      "quote": "Omid Abari Assistant Professor",
+      "observed": "2018-01-05",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260309093358id_/https://uwaterloo.ca/computer-science/contacts",
+      "sha256": "e76773ad766b082ed9394f2bae48f8a4cb390c484371c177f03025b98ecedeb2",
+      "quote": "Omid Abari Adjunct Assistant Professor",
+      "observed": "2026-03-09",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2017-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/uwaterloo/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Jun Cai": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Shoja'eddin Chenouri": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ali Ghodsi": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Mark Aagaard": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Otman Basir": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Kankar Bhattacharya": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Claudio Canizares": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Werner Dietl": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ehab El-Saadany": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Sebastian Fischmeister": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Vincent Gaudet": {
+  "unproven_years": [
+   2018,
+   2019,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Catherine Gebotys": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Wojciech Golab": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Guang Gong": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Anwar Hasan": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Pin-Han Ho": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Mehrdad Kazerani": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Andrew Kennings": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ravi Mazumdar": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Oleg Michailovich": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Patrick Mitran": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Christopher Nielsen": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Hiren Patel": {
+  "unproven_years": [
+   2020,
+   2021
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2020, 2021]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Rodolfo Pellizzoni": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Derek Rayside": {
+  "unproven_years": [
+   2018,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Catherine Rosenberg": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Manoj Sachdev": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Magdy Salama": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Stephen L. Smith": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ladan Tahvildari": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Lin Tan": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Zhou Wang": {
+  "unproven_years": [
+   2018,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Paul Ward": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "En-Hui Yang": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Nasser Lashgarian Azad": {
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2020, 2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "David Clausi": {
+  "unproven_years": [
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Chris Eliasmith": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "John McPhee": {
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2020, 2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Kumaraswamy Ponnambalam": {
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2020, 2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Hamid Tizhoosh": {
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Alexander Wong": {
+  "unproven_years": [
+   2018,
+   2020
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2020]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "John Zelek": {
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Shi Cao": {
+  "unproven_years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Joanne Atlee": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Shai Ben-David": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Daniel Berry": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Eric Blais": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Tim Brecht": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Dan Brown": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Peter Buhr": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Jonathan Buss": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Charles Clarke": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Robin Cohen": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Thomas F. Coleman": {
+  "unproven_years": [
+   2017,
+   2018,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Mark Giesbrecht": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ian Goldberg": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Sergey Gorbunov": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Urs Hengartner": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Jesse Hoey": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ihab F. Ilyas": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Craig S. Kaplan": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Martin Karsten": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Srinivasan Keshav": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Edward Lank": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Kate Larson": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Lap Chi Lau": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 12 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Yuying Li": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Jimmy Lin": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Anna Lubiw": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Richard Mann": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Alfred Menezes": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ian Munro": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Naomi Nishimura": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Jeff Orchard": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Pascal Poupart": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ken Salem": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Semih Salihoğlu": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Éric Schost": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Mark Smucker": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 1 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Arne Storjohann": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "David Toman": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Richard Trefler": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Peter van Beek": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Olga Vechtomova": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 2 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Daniel Vogel": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Grant Weddell": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Bernard Wong": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Arie Gurfinkel": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Samer Al-Kiswany": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Mark Hancock": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 3 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Florian Kerschbaum": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ali José Mashtizadeh": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Meiyappan (Mei) Nagappan": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Yaoliang Yu": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  }
 }
