@@ -475,7 +475,42 @@
     "observed": "2025-04-07",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_baoxin_li",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160330223045id_/http://cidse.engineering.asu.edu:80/facultyandresearch/directory/faculty/",
+      "sha256": "a51a402bd9fd2ac346d719dd4b7a3a5d6bd8f924448f83ca7fa2b86d9952e5f2",
+      "quote": "Li, Baoxin [...] Professor",
+      "observed": "2016-03-30",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20230328205156id_/https://search.asu.edu/profile/747601",
+      "sha256": "f73b30ef975186cf2db87bea44c6b4e9e5df07e6f5f86fdc644430d17daa7884",
+      "quote": "Baoxin Li Assoc Dir (ACD) & Professor",
+      "observed": "2023-03-28",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "Baoxin Li [...] Professor Emeritus",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2023] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Baoyu Zhou": {
   "openalex": [
@@ -1540,7 +1575,42 @@
     "observed": "2026-05-21",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_heewook_lee",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191015032810id_/https://cidse.engineering.asu.edu/faculty/",
+      "sha256": "3d0ba5a75b3a70a4d19bdc2f8e4d03a01a824ea0c27b455585332ffdb2ee5cc4",
+      "quote": "Heewook Lee [...] Assistant Professor [...] Computer Science and Engineering",
+      "observed": "2019-10-15",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250125094451id_/https://search.asu.edu/profile/3505050",
+      "sha256": "560414eaa4468c84d75a470fa5f6f5691a8b47a46f96fa6cdabed5cf8afc1057",
+      "quote": "Heewook Lee Assistant Professor",
+      "observed": "2025-01-25",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "Heewook Lee [...] Assistant Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2019-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Heni Ben Amor": {
   "openalex": [
@@ -1660,7 +1730,42 @@
     "observed": "2026-02-06",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_ivan_sanchez_esqueda",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191020151650id_/https://ecee.engineering.asu.edu/directory-page/",
+      "sha256": "272388f2b6fb09e220c819788aa0678d0881ec84ae80b72f903168d0cf324e3f",
+      "quote": "Ivan Sanchez Esqueda [...] Assistant Professor",
+      "observed": "2019-10-20",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20221122004033id_/https://search.asu.edu/profile/746311",
+      "sha256": "e1c578be82a71e4baf80fe29e6e0dcb286678534a70a4f4f16bb09580435b361",
+      "quote": "Ivan Sanchez Esqueda Asst Professor",
+      "observed": "2022-11-22",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1663&rank_group=1&client=asuis",
+      "sha256": "4dc42a608ac76e8680c706221ef508be1439f743cb362fcd976fb6454beb1e7d",
+      "quote": "Ivan Sanchez Esqueda [...] Associate Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2019-2026: listings, and for the gap years [2022] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Jae-sun Seo": {
   "openalex": [
@@ -1750,7 +1855,42 @@
     "observed": "2026-10-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_jedidiah_crandall",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20201023044909id_/https://cidse.engineering.asu.edu/faculty/",
+      "sha256": "5d4719c43fd51460cb0223fec70618f2f67623a4857a3df29a26add77b2717c5",
+      "quote": "Jedidiah Crandall [...] Associate Professor",
+      "observed": "2020-10-23",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250101081220id_/https://search.asu.edu/profile/3584805",
+      "sha256": "3ad52c354e440e1b85f50d6cd3bc9907831852a14fcb81bbe8071d5becbeda49",
+      "quote": "Jedidiah Crandall Associate Professor",
+      "observed": "2025-01-01",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "Jedidiah Crandall [...] Associate Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2020-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Jeff Zhang": {
   "openalex": [
@@ -2050,7 +2190,49 @@
     "observed": "2026-08-06",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_k_selcuk_candan",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160330223045id_/http://cidse.engineering.asu.edu:80/facultyandresearch/directory/faculty/",
+      "sha256": "a51a402bd9fd2ac346d719dd4b7a3a5d6bd8f924448f83ca7fa2b86d9952e5f2",
+      "quote": "Candan, K. Selçuk [...] Professor",
+      "observed": "2016-03-30",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20190109233401id_/http://aria.asu.edu/candan/",
+      "sha256": "dffdb22011fff84e1290032fb08071af0da1fa3904a2d1eae003a1a46f1205ec",
+      "quote": "K. Selcuk Candan Professor of Computer Science and Engineering Home Research Teaching Service CV and Publicatio",
+      "observed": "2019-01-09",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200123145811id_/http://aria.asu.edu:80/candan/",
+      "sha256": "5aae2921b1e9c668a24fee140dec3dc11587ced70e6af79240c252d4b7a93264",
+      "quote": "K. Selcuk Candan Professor of Computer Science and Engineering Home Research Teaching Service CV and Publicatio",
+      "observed": "2020-01-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "K. Selcuk Candan [...] President's Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2019, 2020] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Katina Michael": {
   "openalex": [
@@ -2350,7 +2532,42 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_martin_reisslein",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160407062315id_/http://ecee.engineering.asu.edu:80/directory/?",
+      "sha256": "d3f8de422fd3f8e9cd1b4edf43110c1220b90aefc6f2f80509ca703ce2df14f4",
+      "quote": "Martin Reisslein [...] Professor",
+      "observed": "2016-04-07",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20221207232428id_/https://search.asu.edu/profile/287028",
+      "sha256": "27875e34b968120cd2cd7cc86e82056a57dd8b844ef2eb820a3ddcf630375b83",
+      "quote": "Martin Reisslein Professor",
+      "observed": "2022-12-07",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1663&rank_group=1&client=asuis",
+      "sha256": "4dc42a608ac76e8680c706221ef508be1439f743cb362fcd976fb6454beb1e7d",
+      "quote": "Martin Reisslein [...] Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Mary Anderson-Rowland": {
   "openalex": [
@@ -2410,7 +2627,42 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_michael_kozicki",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160407062315id_/http://ecee.engineering.asu.edu:80/directory/?",
+      "sha256": "d3f8de422fd3f8e9cd1b4edf43110c1220b90aefc6f2f80509ca703ce2df14f4",
+      "quote": "Michael Kozicki [...] Professor",
+      "observed": "2016-04-07",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20220808142916id_/https://search.asu.edu/profile/57492",
+      "sha256": "d06474062ad4838484ae1d4125ecb89930123dbd2e5db2d57d77d4885fef584d",
+      "quote": "Michael Kozicki Professor",
+      "observed": "2022-08-08",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1663&rank_group=1&client=asuis",
+      "sha256": "4dc42a608ac76e8680c706221ef508be1439f743cb362fcd976fb6454beb1e7d",
+      "quote": "Michael Kozicki [...] Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2022] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Michael Saks": {
   "openalex": [
@@ -2575,7 +2827,42 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_ni_trieu",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20201023044909id_/https://cidse.engineering.asu.edu/faculty/",
+      "sha256": "5d4719c43fd51460cb0223fec70618f2f67623a4857a3df29a26add77b2717c5",
+      "quote": "Ni Trieu [...] Assistant Professor [...] Computer Science and Engineering",
+      "observed": "2020-10-23",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250319034923id_/https://search.asu.edu/profile/3720292",
+      "sha256": "5cd1162b225eeca15394f0de59e38e05cad30fa45295d898a59089a6e00caed1",
+      "quote": "Ni Trieu Assistant Professor",
+      "observed": "2025-03-19",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "Ni Trieu [...] Assistant Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2020-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Nicholas D. Duran": {
   "openalex": [
@@ -2980,7 +3267,42 @@
     "observed": "2026-04-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_ross_maciejewski",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160330223045id_/http://cidse.engineering.asu.edu:80/facultyandresearch/directory/faculty/",
+      "sha256": "a51a402bd9fd2ac346d719dd4b7a3a5d6bd8f924448f83ca7fa2b86d9952e5f2",
+      "quote": "Maciejewski, Ross [...] Assistant Professor",
+      "observed": "2016-03-30",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250318100649id_/https://search.asu.edu/profile/1783228",
+      "sha256": "a11ddaefd8301264e287b6b71bbbbf431243d6649d0d0503a2cc7b8e92d8efc7",
+      "quote": "Ross Maciejewski Director and Professor",
+      "observed": "2025-03-18",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "Ross Maciejewski [...] School Director and Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Ruoyu Wang": {
   "openalex": [
@@ -3265,7 +3587,42 @@
     "observed": "2026-06-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_stephanie_forrest",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://catalog.asu.edu/sites/g/files/litvpz4586/files/2023-03/2018-19_faculty_archive_list.pdf",
+      "sha256": "86191a7c4b5cd15c87708a4656065e28a7e1d17fce842d95a2c971f8ba1bb477",
+      "quote": "Forrest, Stephanie Professor CIDSE Computer Sci & Engr",
+      "observed": "2018-07-01",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250119091818id_/https://search.asu.edu/profile/3182641",
+      "sha256": "8dcca41c1c2844b4b97b2efaa058715ff2d6b380541c06d07e1d9d4f0b88f72b",
+      "quote": "Stephanie Forrest Center Director and Professor",
+      "observed": "2025-01-19",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "Stephanie Forrest [...] Center Director and Regents Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2018-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Stephanie Gil": {
   "openalex": [
@@ -3385,7 +3742,42 @@
     "observed": "2026-03-20",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_suren_jayasuriya",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191020151650id_/https://ecee.engineering.asu.edu/directory-page/",
+      "sha256": "272388f2b6fb09e220c819788aa0678d0881ec84ae80b72f903168d0cf324e3f",
+      "quote": "Suren Jayasuriya [...] Assistant Professor [...] Joint appointment with the School of Arts, Media and Engineering",
+      "observed": "2019-10-20",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250125161704id_/https://search.asu.edu/profile/3183646",
+      "sha256": "8d98f7d5af69dce7d51a855be08b60fe6a950e820f87b0fbf2078dd547e6d885",
+      "quote": "Suren Jayasuriya Assistant Professor",
+      "observed": "2025-01-25",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1663&rank_group=1&client=asuis",
+      "sha256": "4dc42a608ac76e8680c706221ef508be1439f743cb362fcd976fb6454beb1e7d",
+      "quote": "Suren Jayasuriya [...] Associate Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2019-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Suzanne W. Dietrich": {
   "openalex": [
@@ -3475,7 +3867,42 @@
     "observed": "2026-03-21",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_teresa_wu",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160330223045id_/http://cidse.engineering.asu.edu:80/facultyandresearch/directory/faculty/",
+      "sha256": "a51a402bd9fd2ac346d719dd4b7a3a5d6bd8f924448f83ca7fa2b86d9952e5f2",
+      "quote": "Wu, Teresa [...] Professor",
+      "observed": "2016-03-30",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250213101412id_/https://search.asu.edu/profile/342678",
+      "sha256": "29d4655890ef22b9c1eabd09ea75eb6be3ba046b914dbe6b5e7d67c8184cead8",
+      "quote": "Teresa Wu President's Professor",
+      "observed": "2025-02-13",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "Teresa Wu [...] Vice Dean and President's Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Thomas D. Parsons": {
   "openalex": [
@@ -4090,7 +4517,42 @@
     "observed": "2026-01-04",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_zilin_jiang",
+    "start": "2022",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220307230529id_/https://scai.engineering.asu.edu/faculty/",
+      "sha256": "987ebc39ac671a11e7d08f124b2969ce64e4adea4137eb698a54abea0a87142e",
+      "quote": "Zilin Jiang [...] Assistant Professor [...] Joint appointment with School of Mathematical and Statistical Sciences",
+      "observed": "2022-03-07",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250125025853id_/https://search.asu.edu/profile/3691673",
+      "sha256": "c8facb283ba78f009ca50920611d488020f396d4905b3af1c764446540dc1101",
+      "quote": "Zilin Jiang Assistant Professor",
+      "observed": "2025-01-25",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "Zilin Jiang [...] Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2022-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Jianping Zeng": {
   "openalex": [
@@ -4325,7 +4787,25 @@
     "observed": "2026-03-29",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_cv_asu_jnaneshwar_das",
+    "start": "2018-07",
+    "end": null,
+    "asof": "2026-12-13",
+    "datePrecision": "month",
+    "evidence": [
+     {
+      "url": "https://search.asu.edu/profile/3327973/cv",
+      "sha256": "dfdb84070bc3d1b41dd2fed236d0802cf60b31d2e4ad0c872dcae0a2b4171919",
+      "quote": "Associate Research Professor, School of Earth and Space Exploration July 2018 — current Arizona State University Tempe, AZ • Director of the Distributed Robotic Exploration and Mapping Systems (DREAMS) Laboratory",
+      "observed": "2026-12-13T10:14:58"
+     }
+    ]
+   }
+  ],
+  "why_periods": "claude-asu-papers-1216 2026-12-17: the PI's own CV on his ASU Search profile (the census-additions source, same sha256) dates the research-rank PI appointment 'Associate Research Professor, School of Earth and Space Exploration July 2018 — current' and his DREAMS Laboratory directorship. Start 2018-07, no end claimed (current at the 2026-12-13 capture). He had no department-listing years, so all 19 identity-tied ASU works were outside the appointment."
  },
  "Ying-Chen (Daphne) Chen": {
   "openalex": [
@@ -4769,7 +5249,12 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "aliases": [
+   "Mohammadreza F. Imani",
+   "Mohammadreza Imani"
+  ],
+  "why_aliases": "claude-asu-papers-1216 2026-12-17: the reviewed OpenAlex author A5058567223 (see why_openalex) publishes only as 'Mohammadreza F. Imani' / 'Imani, Mohammadreza F.' (F. = Faghih), so the listed full name 'Seyedmohammadreza Faghih Imani' produced 0 name hits and 0 lab papers. Byline evidence with the ASU unit: https://api.openalex.org/works/W4415194307 (sha256 7cd8b57c17ceba3de244e545e738445a4c3fd42756853dc45fd00ee310e8b928): 'Mohammadreza F. Imani | School of Electrical, Computer and Energy Engineering, Arizona State University, Tempe, AZ, USA'."
  },
  "Bruno Sinopoli": {
   "openalex": [
@@ -4921,5 +5406,96 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Stephen Yau": {
+  "periods": [
+   {
+    "id": "override_period_gaps_asu_stephen_yau",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191015032810id_/https://cidse.engineering.asu.edu/faculty/",
+      "sha256": "3d0ba5a75b3a70a4d19bdc2f8e4d03a01a824ea0c27b455585332ffdb2ee5cc4",
+      "quote": "Stephen Yau [...] Professor [...] Computer Science and Engineering",
+      "observed": "2019-10-15",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250318095640id_/https://search.asu.edu/profile/94570",
+      "sha256": "80641a7832100d3f5bfb55714bec69d6a77e2e970c1ee8bd4c6ac6515faf4ee6",
+      "quote": "Stephen Yau Professor",
+      "observed": "2025-03-18",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+      "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1",
+      "quote": "Stephen Yau [...] Professor",
+      "observed": "2026-12-10",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2019-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/asu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Yinfang Chen": {
+  "orcid": [
+   "0009-0003-5408-2347"
+  ],
+  "why_orcid": "claude-asu-papers-1216 2026-12-17: the PI's own homepage https://yinfangchen.github.io/ (saved schools/asu/raw/identity-sources/yinfangchen-homepage.html, sha256 de64359d4bfec3987584d1e70682c5a96c0f51cf364c29e7b7e7898525365b9b) names her as SCAI Assistant Professor at ASU (yinfang AT asu DOT edu) and lists sameAs https://orcid.org/0009-0003-5408-2347.",
+  "orcid_evidence": [
+   {
+    "url": "https://yinfangchen.github.io/",
+    "raw_path": "schools/asu/raw/identity-sources/yinfangchen-homepage.html",
+    "sha256": "de64359d4bfec3987584d1e70682c5a96c0f51cf364c29e7b7e7898525365b9b",
+    "quote": "Yinfang Chen — Assistant Professor at Arizona State University (SCAI). AI agents for autonomous clouds, environments and benchmarks for agents, and systems for agentic AI.\", \"headline\": \"About\", \"sameAs\": [\"https://orcid.org/0009-0003-5408-2347\""
+   }
+  ],
+  "openalex": [
+   "https://openalex.org/A5159977648"
+  ],
+  "why_openalex": "claude-asu-papers-1216 2026-12-17 (after the independent stage-5 audit, which failed the earlier no_papers hold): A5159977648 'Yinfang Chen' (no ORCID; created for one 2026 work) sits on W7223918223 'CyberDual: AI Attackers versus AI Code Reviewers in Real Software Maintenance' with UIUC + Arizona State University; the PI's own publications page https://yinfangchen.github.io/publications/ lists that paper with her name. Her ORCID-linked author A5084297995 carries only UIUC/earlier work. DBLP pid/137/9792 is still not bound (mixed with a 2013 optics namesake).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7223918223",
+    "sha256": "30077c7b031f25b4d02ca9a8cb3968ab9dde7c2d511000db1e14aef092e05a15",
+    "quote": "Chen, Yinfang | University of Illinois Urbana-Champaign Arizona State University",
+    "observed": "2026-12-17",
+    "raw_path": "schools/asu/raw/identity-sources/openalex-W7223918223.json"
+   },
+   {
+    "url": "https://yinfangchen.github.io/publications/",
+    "sha256": "409c43c5ba9a1e014da5ddf1ca0eab83cd3fcb355d84ee1f9d91fa98b9c098f0",
+    "quote": "CyberDual: AI Attackers versus AI Code Reviewers in Real-World Software Maintenance Chenyuan Yang*, Hwiwon Lee*, Jongseong Kim, Yihan Yang, Dongjun Kim, Yinfang Chen , and Lingming Zhang arXiv preprint arXiv:2610.34435 , Oct 2026",
+    "observed": "2026-12-17",
+    "raw_path": "schools/asu/raw/identity-sources/yinfangchen-publications.html"
+   }
+  ]
+ },
+ "Zihan Zhang": {
+  "no_identity": true,
+  "why_no_identity": "claude-asu-papers-1216 2026-12-17: listed only in the 2026 ASU Search SCAI faculty directory (Assistant Professor). No OpenAlex work under the name carries an ASU affiliation (OpenAlex name hits are namesakes; worker review scratch/asu-papers-1216/logs/identity-asu.md); the DBLP 'Zihan Zhang' persons are not tied to this PI by any affiliation or page. The homepage zihan-zhang.com is empty both raw (sha256 c32aaf7bfd546718c0ca6d480b02566d94a61701a563aa31395d5bc11612ade2) and Selenium-rendered (asu capture store js_render, dom sha256 0dc4559396523db1d29ee00b366d6eecb3a87475dff26ca667a4725001c5f11c: only 'Do Not Sell or Share My Personal Information'), so no ORCID or DBLP link can be read. New 2026 hire with no attributable ASU work; no papers are attributed.",
+  "no_papers": true,
+  "why_no_papers": "claude-asu-papers-1216 2026-12-17: 2026 hire (only listing year 2026), no identifier can be sourced (see why_no_identity) and no ASU-affiliated work under the name."
+ },
+ "Jun Jason Zhang": {
+  "dblp_drop": [
+   "https://dblp.org/pid/45/8759"
+  ],
+  "orcid_drop": [
+   "0000-0001-6908-2671",
+   "0000-0003-3792-9510"
+  ],
+  "why_dblp_drop": "claude-asu-papers-1216 2026-12-17: the only listing is the 2023-24 ASU catalog faculty archive line 'Zhang, Jun Assistant Professor Sch of Elect, Computer & Energy Engr' (sha256 4a22d76d...). dblp_ids bound DBLP pid/45/8759 ('Jun Jason Zhang', 'Jun Zhang 0040') on its affiliation note 'Arizona State University, Tempe, AZ, USA', but the same local-dump record (dblp-2026-09-01) lists Wuhan University (School of Electrical Engineering and Automation), CAS Institute of Automation and University of Denver ECE, homepage mysite.du.edu/~jzhan107; its 108 titles give 0 ASU-affiliated works in 2016-2026 (funnel school_affiliated 6 name hits, identity 0). That person is not shown to be the 2023 ASU ECEE assistant professor 'Zhang, Jun'; the pid and its two ORCIDs are dropped for this PI.",
+  "no_identity": true,
+  "why_no_identity": "claude-asu-papers-1216 2026-12-17: one 2023 catalog line 'Zhang, Jun' (ECEE Assistant Professor) is the only source; 'Jun Zhang' is too common to bind by name (220 DBLP candidates), the one affiliation-bound DBLP person is a Wuhan/Denver researcher (see why_dblp_drop), and no OpenAlex author under the name carries an ASU ECEE affiliation tied to a 2023 appointment. Searched DBLP dump, OpenAlex school sweep and the worker review (scratch/asu-papers-1216/logs/identity-asu.md). Name 'Jun Jason Zhang' came from that DBLP binding, not from an ASU source.",
+  "no_papers": true,
+  "why_no_papers": "claude-asu-papers-1216 2026-12-17: no identifier can be sourced for the 2023-only listing 'Zhang, Jun' (see why_no_identity); no papers are attributed."
  }
 }

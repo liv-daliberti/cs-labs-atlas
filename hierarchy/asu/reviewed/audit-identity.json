@@ -1,0 +1,52 @@
+{
+ "school": "asu",
+ "cls": "identity",
+ "stage": "5",
+ "drawn_at": "2026-12-17T10:38:14Z",
+ "seed": "4d3fbdcb4822",
+ "n": 50,
+ "worker": "claude-asu-papers-1216",
+ "population": {
+  "Yinfang Chen": "30a1ca1495226a64",
+  "Zihan Zhang": "af4f1c372be0baf5",
+  "Jun Jason Zhang": "00f0ba73d62f9b95"
+ },
+ "sample": [
+  "Jun Jason Zhang",
+  "Yinfang Chen",
+  "Zihan Zhang"
+ ],
+ "sample_hash": "90424b4df4b6d4f1",
+ "reviewer": "sonnet-independent-reviewer (fresh subagent, claude-asu-papers-1216 2026-12-17)",
+ "verdicts": [
+  {
+   "name": "Jun Jason Zhang",
+   "verdict": "pass",
+   "evidence": "Local DBLP pid 45/8759 (names 'Jun Jason Zhang'/'Jun Zhang 0040', ORCID 0000-0001-6908-2671 and 0000-0003-3792-9510, homepage mysite.du.edu/~jzhan107) lists affiliations Wuhan Univ, CAS Automation, Univ of Denver and a bare 'Arizona State University, Tempe, AZ, USA' entry (likely a past degree/stint); its 2019-2026 pubs (e.g. TSG 2024, TSG 2026) are Wuhan/State-Grid-style power-systems work with no ASU ECEE appointment signal. OpenAlex A5007781850 (that ORCID) affiliations: Wuhan Univ 2023-2026, Shanghai Univ 2024, Beijing Union Univ 2023, Denver 2016-2019, CAS 2018-2021; no ASU. OpenAlex author search 'Jun Zhang' with ASU affiliation returns only Jeff Jun Zhang (Fluor/Harvard/NYU, a different person) and no ECEE-tied author; works search (ASU raw affiliation + 'Jun Zhang', 2022-2025) gave 6 hits, none ASU ECEE (physics/environment/sports namesakes). search.asu.edu has no readable profile. No source read identifies which Jun Zhang the 2023 catalog line is, so the no-identity hold stands; the Wuhan/Denver person is plausibly not the ASU person but the DBLP ASU affiliation entry is unexplained.",
+   "fixed": false,
+   "reviewed_by": "sonnet-independent-reviewer (fresh subagent, claude-asu-papers-1216 2026-12-17)",
+   "seed": "4d3fbdcb4822",
+   "sample_hash": "90424b4df4b6d4f1"
+  },
+  {
+   "name": "Yinfang Chen",
+   "verdict": "fail",
+   "evidence": "Homepage https://yinfangchen.github.io/ confirms 'Aug 10, 2026 I am joining the School of Computing and Augmented Intelligence (SCAI) at Arizona State University as an Assistant Professor in Fall 2026!' and lists ORCID 0009-0003-5408-2347 (OpenAlex A5084297995, 14 works, all UIUC or earlier affiliations, no ASU). BUT OpenAlex author A5159977648 'Yinfang Chen' (affiliations: UIUC 2026 and Arizona State University 2026) is on work W7223918223, 2026, 'CyberDual: AI Attackers versus AI Code Reviewers in Real Software Maintenance' (arXiv 2610.34435, doi 10.48550/arxiv.2610.34435), where every author, including Yinfang Chen, carries institutions UIUC + Arizona State University. The paper is listed on her own homepage publications page (https://yinfangchen.github.io/publications/ contains 'CyberDual'), so it is hers. So the row's claim that no 2026 work carries an ASU affiliation is disproved: a 2026 ASU-affiliated paper exists (split OpenAlex author id A5159977648, no ORCID attached). Fix: bind A5159977648 to this PI (via homepage-listed paper) and attribute W7223918223.",
+   "fixed": true,
+   "fix": "claude-asu-papers-1216 2026-12-17: no_papers removed; A5159977648 bound as reviewed OpenAlex id with evidence; W7223918223 added to post-snapshot-works.json (verified on arXiv 2610.34435v1 page 1 and her publications page).",
+   "reviewed_by": "sonnet-independent-reviewer (fresh subagent, claude-asu-papers-1216 2026-12-17)",
+   "seed": "4d3fbdcb4822",
+   "sample_hash": "90424b4df4b6d4f1"
+  },
+  {
+   "name": "Zihan Zhang",
+   "verdict": "pass",
+   "evidence": "OpenAlex authors filtered by name 'Zihan Zhang' and ASU affiliation (institution I55732556): count 0; free-text search 'Zihan Zhang Arizona State' returned no author with a 2025/2026 ASU affiliation. search.asu.edu profile search URL returned 404 and the generic search page rendered no results server-side, so no ASU Search profile could be read. Homepage zihan-zhang.com was recorded empty by the worker (not refetched). No identity or ASU papers found that the row missed; the hold stands as unproven-wrong.",
+   "fixed": false,
+   "reviewed_by": "sonnet-independent-reviewer (fresh subagent, claude-asu-papers-1216 2026-12-17)",
+   "seed": "4d3fbdcb4822",
+   "sample_hash": "90424b4df4b6d4f1"
+  }
+ ],
+ "reviewed_at": "2026-12-17T10:40:30Z"
+}

@@ -1,0 +1,67 @@
+{
+ "John Femiani": {
+  "papers": {
+   "code": "no_appointment_coverage",
+   "why": "Only department-listing year is 2016; no reviewed faculty period. His reviewed OpenAlex author yields 2 ASU-affiliated, identity-tied works, both 2017, after the last listing year, so the build (R-PAP-01) attributes none. Stage 4 (periods_school extend/deep) has not proven a 2017 appointment; this is a bounded appointment result, not a claim of no output. Revisit if stage 4 closes 2017.",
+   "reviewed_at": "2026-12-17",
+   "reviewed_by": "claude-asu-papers-1216",
+   "sources_checked": [
+    "schools/asu/derived/pis.json funnel",
+    "census listings 2016",
+    "reviewed OpenAlex id (census-overrides why_openalex)"
+   ]
+  }
+ },
+ "Anshuman Razdan": {
+  "papers": {
+   "code": "no_appointment_coverage",
+   "why": "Listed 2016 and 2021-2023; no reviewed period. Of 4 ASU-affiliated name hits, 2 are tied to him by identity: one in 2020 (a gap year between the 2016 and 2021 listings that no dated capture has proven yet) and one in 2024 (after the last listing). The build attributes none. Bounded by the stage-4 gap search, not a claim of no output; revisit when the gap step reaches him.",
+   "reviewed_at": "2026-12-17",
+   "reviewed_by": "claude-asu-papers-1216",
+   "sources_checked": [
+    "schools/asu/derived/pis.json funnel",
+    "census listings",
+    "reviewed OpenAlex id"
+   ]
+  }
+ },
+ "Jesus Villalobos": {
+  "papers": {
+   "code": "duplicate_row_papers_on_other_row",
+   "why": "Very likely the same person as 'Rene Villalobos' (listed 2016-2023, 20 lab papers): both rows carry the same reviewed OpenAlex author A5033726419 whose raw names include 'Jesus Rene Villalobos', 'J. Rene Villalobos' and 'Rene Villalobos', with ORCID 0000-0003-2530-9760 (also on DBLP pid/61/2805 'Jesus Rene Villalobos'). The build keeps each work on one row, so the shared works sit on Rene Villalobos's lab. A census merge is not recorded because no single saved ASU page names both forms (merge rule: shared DBLP pid on both rows or a quoted page).",
+   "reviewed_at": "2026-12-17",
+   "reviewed_by": "claude-asu-papers-1216",
+   "sources_checked": [
+    "schools/asu/derived/pis.json (both rows)",
+    "reviewed OpenAlex id A5033726419",
+    "scratch/asu-papers-1216/logs/identity-asu.md"
+   ]
+  }
+ },
+ "Ying-Chen (Daphne) Chen": {
+  "papers": {
+   "code": "joined_after_window",
+   "why": "Listed only in 2026 (ECEE Assistant Professor). Her reviewed OpenAlex author A5004987247 has 6 identity-tied ASU-affiliated works, all 2023-2025, before her first faculty listing (a pre-faculty ASU role is not a PI appointment). No 2026 work is tied yet; future works will match.",
+   "reviewed_at": "2026-12-17",
+   "reviewed_by": "claude-asu-papers-1216",
+   "sources_checked": [
+    "schools/asu/derived/pis.json funnel",
+    "2026 ASU Search ECEE listing",
+    "reviewed OpenAlex id"
+   ]
+  }
+ },
+ "Anne Gelb": {
+  "papers": {
+   "code": "no_appointment_coverage",
+   "why": "Reviewed period 2007-2016 at ASU (her Dartmouth page, census-overrides periods evidence sha256 627b17fb...: '2007-2016: Professor, Department of Mathematics and Statistics, Arizona State University'); she has no ASU listing year in the window. Her DBLP+ORCID anchors give 77 DBLP titles, but no 2016 work lists ASU, so nothing falls in 2016 with the school on her byline.",
+   "reviewed_at": "2026-12-17",
+   "reviewed_by": "claude-asu-papers-1216",
+   "sources_checked": [
+    "census-overrides periods evidence (https://math.dartmouth.edu/~annegelb/)",
+    "DBLP person page (local dump)",
+    "schools/asu/derived/pis.json funnel"
+   ]
+  }
+ }
+}
