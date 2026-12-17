@@ -1,0 +1,48 @@
+{
+  "status": "INDEPENDENT_SOURCE_COHORT_CODE_REVIEW_AND_NATIVE_READONLY_COMPATIBILITY_VERIFIED_PENDING_STANDARD_TESTED_LANDING",
+  "problem": "Website registers iterated stale scientific PI packages while Stage3 and per-PI state tools use the accepted census cohort. PKU has182 accepted source PIs and179 in its retained scientific package.",
+  "result": "Build website rows from native stage_gate.pis_of, preserve unique supported prior package spellings/order, and leave genuinely new or ambiguous rows pending. No admission, identity, period, scientific-package, gate-rule or timestamp changes.",
+  "implementation_commits": [
+    "0c2993260",
+    "7ded27af617b958fd8783acc11abf887984aedf9"
+  ],
+  "tool": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/stage3-next-fivec-1216/tools/lab_websites.py",
+    "sha256": "87684d955a1058db27f125fd48be51d267218bea534fd9102da3e779ca913dcc"
+  },
+  "tests": {
+    "seven_new_regressions": "accepted additions, package-only fallback, authoritative empty census, displayed aliases, excluded rows, ambiguous alias ownership and canonical-name reservation",
+    "focused_result": "61 passed: test_lab_websites.py and test_stage_gate_person_groups.py",
+    "standard_full_suite": "Required at normal tested landing; not claimed by this report."
+  },
+  "independent_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-fivec-website-cohort-independent-20261216/FINAL-INDEPENDENT-GENERIC-WEBSITE-COHORT-CODE-REVIEW.json",
+    "sha256": "422fc652866482bc02a344b128120a132c409db1cb681cc0d67baeaf0045dc41"
+  },
+  "native_compatibility": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/native-website-cohort/FOLLOWUP-NATIVE-COMPATIBILITY-RECEIPT-32968032.json",
+    "sha256": "43f351c5f8869667d6e1d1eee5fa2a72415b0ec6e60b45d9c8254d8409e07ed8"
+  },
+  "comparison_scope": {
+    "built_schools": 104,
+    "unbuilt_school": "korea",
+    "unbuilt_behavior": "Both baseline and corrected native builders refuse missing scientific PI package. No fake rows or waiver.",
+    "old_native_stage3_count_preserved": {
+      "pass_count": 50,
+      "fail_count": 55
+    },
+    "ambiguous_HIT_legacy_alias": "Read-only projected row remains pending rather than borrowing another person audit; no canonical write."
+  },
+  "preservation": {
+    "canonical_writes": 0,
+    "scientific_packages_changed": false,
+    "focused_canonical_bytes_and_mtimes_exact": true,
+    "concurrent_foreign_changes": "Original all105 conservation receipt retained; successor explicitly records unrelated Sydney canonical changes rather than restoring or hiding them."
+  },
+  "failed_jobs_preserved": {
+    "32967743": "Original104 successful comparisons plus one missing unbuilt Korea PI package; not called a successful job.",
+    "32967851": "Unbuilt native refusal verified; unrelated concurrent Sydney census changed old all105 preimage guard. No canonical writes or restoration.",
+    "32968032": "Corrected focused preservation and exact original native compatibility followup verified."
+  },
+  "stage3_completion_claim": false
+}
