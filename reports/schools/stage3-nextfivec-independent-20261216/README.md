@@ -1,4 +1,4 @@
-**Result:** Read-only independent Stage3 baseline inventory completed for NJU, TAU, SEU, PKU and OSU. No draws, signatures or human verdicts.
+**Result:** Read-only five-school inventory complete; Ohio State cohort-coverage omissions found and handed to the source author. No draws, signatures or human audit verdicts.
 **Landed:** not landed; branch `agent/stage3-nextfivec-independent-1216`, based on D21.
 **Numbers:**
 
@@ -10,7 +10,8 @@
 | PKU | 182 | 179 | 179 | 29 |
 | OSU | 37 | 33 | 0 | 51 |
 
-**Owner decisions:** none.
+**Owner decisions:** Prioritize Ohio State whole-cohort completeness before audit; 37 accepted names are not a completeness claim.
+**Source findings:** Eric Fosler-Lussier has actual ordinary CSE professor proof beyond the accepted37. TDAI247 supplies18 further CSE-title entries outside37 for full role review; these are not18 automatic admissions. All17 current Linguistics faculty profiles were personally read, exposing additional computational-method candidate leads. TAU retainedhome50 sources were read without a draw/signature; an initial Jonatan qualifier concern was resolved by an actual owned source.
 **Caveats:**
 - Both home and website audits enforce for these onboarding schools. Native default retains an unchanged existing document, actual worker and seed; actual sample is min(50, frozen population).
 - Every observed source/SCI byte hash and mtime remained unchanged. Raw-bank metadata presence is not source readability/ownership approval; frozen classes and actual-source review remain required.
