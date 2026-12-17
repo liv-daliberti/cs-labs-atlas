@@ -617,6 +617,151 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 2 DBLP-indexed of 40 school works, share 0.05, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Daniel Bennett Daniel.Bennett monash edu Psychology - Lecturer Turner Inst for Brain & Mental Health Monash Data Futures Institute Person: Academic, Research",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5029927753",
+     "https://openalex.org/A5124290737"
+    ],
+    "school_works": 40,
+    "dblp_indexed": 2,
+    "share": 0.05,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5029927753",
+      "basis": "full name: Daniel Bennett",
+      "works": 37,
+      "dblp_indexed": 2,
+      "years": [
+       2021,
+       2026
+      ],
+      "names": [
+       "Daniel Bennett",
+       "D Bennett",
+       "D. Bennett"
+      ],
+      "orcids": [
+       "0000-0001-6608-9026"
+      ],
+      "venues": [
+       "Addictive Behaviors Reports",
+       "Journal of Behavioral Addictions",
+       "The Lancet Psychiatry"
+      ],
+      "dblp_examples": [
+       {
+        "oa": "https://openalex.org/W4200010021",
+        "year": 2021,
+        "title": "Affect-congruent attention modulates generalized reward expectations",
+        "venue": null
+       },
+       {
+        "oa": "https://openalex.org/W4390046223",
+        "year": 2023,
+        "title": "Affect-congruent attention modulates generalized reward expectations",
+        "venue": "PLoS Computational Biology"
+       }
+      ],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W3132147413",
+        "year": 2021,
+        "title": "A recurring reproduction error in the administration of the Generalized Anxiety Disorder scale",
+        "venue": "The Lancet Psychiatry"
+       },
+       {
+        "oa": "https://openalex.org/W3162046098",
+        "year": 2021,
+        "title": "Value-free reinforcement learning: policy optimization as a minimal model of operant behavior",
+        "venue": "Current Opinion in Behavioral Sciences"
+       }
+      ]
+     },
+     {
+      "author": "https://openalex.org/A5124290737",
+      "basis": "full name: Daniel Brian Bennett",
+      "works": 3,
+      "dblp_indexed": 0,
+      "years": [
+       2026,
+       2026
+      ],
+      "names": [
+       "D. Bennett",
+       "Daniel Brian Bennett"
+      ],
+      "orcids": [],
+      "venues": [
+       "Sleep Medicine",
+       "Behavioural Public Policy"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W7126032745",
+        "year": 2026,
+        "title": "The Impact of Sleep Loss on Decision Making - Opening the Cognitive Black Box",
+        "venue": "Sleep Medicine"
+       },
+       {
+        "oa": "https://openalex.org/W7126087345",
+        "year": 2026,
+        "title": "Sleep Restriction Increases Propensity to Seek Instrumental Information during Decision Making",
+        "venue": "Sleep Medicine"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 14,
+    "why": "14 candidates, none names the school",
+    "candidate_pids": [
+     "https://dblp.org/pid/59/6878",
+     "https://dblp.org/pid/74/4616",
+     "https://dblp.org/pid/35/11420",
+     "https://dblp.org/pid/160/4665",
+     "https://dblp.org/pid/131/5478",
+     "https://dblp.org/pid/215/2422",
+     "https://dblp.org/pid/76/903",
+     "https://dblp.org/pid/163/8848"
+    ],
+    "candidates_max_window": 26
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "Daniel Harabor": {
@@ -1037,6 +1182,94 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 0 DBLP-indexed of 24 school works, share 0.0, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Greg Bamber Greg.Bamber monash edu Department of Management - Professor Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5018194210"
+    ],
+    "school_works": 24,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5018194210",
+      "basis": "full name: Greg J. Bamber",
+      "works": 24,
+      "dblp_indexed": 0,
+      "years": [
+       2016,
+       2025
+      ],
+      "names": [
+       "Greg J. Bamber",
+       "Greg J Bamber",
+       "Greg Bamber"
+      ],
+      "orcids": [
+       "0000-0001-6646-3065"
+      ],
+      "venues": [
+       "Personnel Review",
+       "Journal of Health Organization and Management",
+       "Human Resource Management Journal"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W2500925849",
+        "year": 2016,
+        "title": "Reshaping the Role of the Tribunal as Third Party in Australian Workplace Conflict Resolution",
+        "venue": "Palgrave Macmillan UK eBooks"
+       },
+       {
+        "oa": "https://openalex.org/W2527815622",
+        "year": 2016,
+        "title": "Process redesign for time-based emergency admission targets",
+        "venue": "Journal of Health Organization and Management"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 0,
+    "why": "no candidate",
+    "candidate_pids": [],
+    "candidates_max_window": 0
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "Gro Bjerknes": {
@@ -1117,6 +1350,141 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 0 DBLP-indexed of 132 school works, share 0.0, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20250714000043id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "7fcde5b45ba5911067949d6381e0c87a800cd537589cd97b94c9d462d891bb9f",
+     "quote": "Ha Hong Bui Ha.Bui monash edu Civil & Environmental Engineering - Professor Person: Academic",
+     "observed": "20250714000043",
+     "source_database": "/n/fs/resemble/homogenizing-science/schools/monash/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "7fcde5b45ba5911067949d6381e0c87a800cd537589cd97b94c9d462d891bb9f",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5068687167",
+     "https://openalex.org/A5133571554"
+    ],
+    "school_works": 132,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5068687167",
+      "basis": "full name: Ha H. Bui",
+      "works": 120,
+      "dblp_indexed": 0,
+      "years": [
+       2016,
+       2026
+      ],
+      "names": [
+       "Ha H. Bui",
+       "Ha Hong Bui",
+       "Ha Bui"
+      ],
+      "orcids": [
+       "0000-0001-8071-5433"
+      ],
+      "venues": [
+       "Computers and Geotechnics",
+       "Lecture notes in civil engineering",
+       "International Journal of Plasticity"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W2229597305",
+        "year": 2016,
+        "title": "Constitutive modelling of compaction localisation in porous sandstones",
+        "venue": "International Journal of Rock Mechanics and Mining Sciences"
+       },
+       {
+        "oa": "https://openalex.org/W2232516833",
+        "year": 2016,
+        "title": "Numerical modelling of laboratory soil desiccation cracking using UDEC with a mix-mode cohesive fracture model",
+        "venue": "Engineering Geology"
+       }
+      ]
+     },
+     {
+      "author": "https://openalex.org/A5133571554",
+      "basis": "full name: Ha H. Bui",
+      "works": 12,
+      "dblp_indexed": 0,
+      "years": [
+       2026,
+       2026
+      ],
+      "names": [
+       "Ha H. Bui",
+       "Ha Hong Bui"
+      ],
+      "orcids": [
+       "0000-0001-8071-5433"
+      ],
+      "venues": [
+       "Springer eBooks",
+       "Canadian Geotechnical Journal",
+       "Lecture notes in civil engineering"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W7127417033",
+        "year": 2026,
+        "title": "Assessment of Vehicle Stability Processes Under Unsteady Flow Conditions",
+        "venue": "Journal of Flood Risk Management"
+       },
+       {
+        "oa": "https://openalex.org/W7127575193",
+        "year": 2026,
+        "title": "Modelling Earthquake-Induced Large Deformation of Geomaterials Using the Mesh-Free SPH Method",
+        "venue": "Springer eBooks"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 8,
+    "why": "8 candidates, none names the school",
+    "candidate_pids": [
+     "https://dblp.org/pid/157/8091",
+     "https://dblp.org/pid/182/2697",
+     "https://dblp.org/pid/51/3717",
+     "https://dblp.org/pid/208/4394",
+     "https://dblp.org/pid/278/1472",
+     "https://dblp.org/pid/336/6723",
+     "https://dblp.org/pid/240/3733",
+     "https://dblp.org/pid/329/9040"
+    ],
+    "candidates_max_window": 10
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "Heiko Dietrich": {
@@ -1417,6 +1785,103 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 0 DBLP-indexed of 30 school works, share 0.0, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "John Bradley John.Bradley monash edu Monash Indigenous Studies Centre - Associate Professor Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5031286175"
+    ],
+    "school_works": 30,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5031286175",
+      "basis": "full name: John Bradley",
+      "works": 30,
+      "dblp_indexed": 0,
+      "years": [
+       2016,
+       2024
+      ],
+      "names": [
+       "John Bradley",
+       "John J. Bradley",
+       "Bradley, John J"
+      ],
+      "orcids": [
+       "0000-0002-0356-6945"
+      ],
+      "venues": [
+       "Springer eBooks",
+       "Oceania",
+       "Australian Archaeology"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W2537998926",
+        "year": 2016,
+        "title": "‘Who do you want to kill?’ Affectual and relational understandings at a sorcery rock art site in the southwest Gulf of Carpentaria, northern Australia",
+        "venue": "Journal of the Royal Anthropological Institute"
+       },
+       {
+        "oa": "https://openalex.org/W2547626087",
+        "year": 2016,
+        "title": "\"That painting is now telling us something\": Negotiating and apprehending contemporary meaning in Yanyuwa rock art, Northern Australia",
+        "venue": null
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 18,
+    "why": "18 candidates, none names the school",
+    "candidate_pids": [
+     "https://dblp.org/pid/05/8509",
+     "https://dblp.org/pid/365/6411",
+     "https://dblp.org/pid/93/6230",
+     "https://dblp.org/pid/28/2386",
+     "https://dblp.org/pid/267/3764",
+     "https://dblp.org/pid/25/5807",
+     "https://dblp.org/pid/24/2354",
+     "https://dblp.org/pid/270/4465"
+    ],
+    "candidates_max_window": 12
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "John Grundy": {
@@ -1668,6 +2133,184 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 1 DBLP-indexed of 213 school works, share 0.005, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Kelly-Ann Allen Kelly-Ann.Allen monash edu School of Educational Psychology & Counselling - Associate Professor Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5019513024",
+     "https://openalex.org/A5123861769",
+     "https://openalex.org/A5123978283"
+    ],
+    "school_works": 213,
+    "dblp_indexed": 1,
+    "share": 0.005,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5019513024",
+      "basis": "full name: Kelly-Ann Allen",
+      "works": 204,
+      "dblp_indexed": 1,
+      "years": [
+       2017,
+       2026
+      ],
+      "names": [
+       "Kelly-Ann Allen",
+       "Kelly A. Allen",
+       "Kelly‐Ann Allen"
+      ],
+      "orcids": [
+       "0000-0002-6813-0034"
+      ],
+      "venues": [
+       "Journal of University Teaching and Learning Practice",
+       "Springer eBooks",
+       "Sustainable development goals series"
+      ],
+      "dblp_examples": [
+       {
+        "oa": "https://openalex.org/W4393050788",
+        "year": 2024,
+        "title": "Caught in the web: a meta-analysis of Internet addiction, excessive daytime sleepiness and depressive symptoms in adolescents",
+        "venue": "Information Technology and People"
+       }
+      ],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W2610714226",
+        "year": 2017,
+        "title": "Sustainability in Health care by allocating resources effectively (SHARE) 1: introducing a series of papers reporting an investigation of disinvestmen",
+        "venue": "BMC Health Services Research"
+       },
+       {
+        "oa": "https://openalex.org/W2611559493",
+        "year": 2017,
+        "title": "Sustainability in Health care by Allocating Resources Effectively (SHARE) 2: identifying opportunities for disinvestment in a local healthcare setting",
+        "venue": "BMC Health Services Research"
+       }
+      ]
+     },
+     {
+      "author": "https://openalex.org/A5123978283",
+      "basis": "full name: Kelly-Ann Allen",
+      "works": 6,
+      "dblp_indexed": 0,
+      "years": [
+       2026,
+       2026
+      ],
+      "names": [
+       "Kelly-Ann Allen",
+       "Kelly‐Ann Allen"
+      ],
+      "orcids": [
+       "0000-0002-6813-0034"
+      ],
+      "venues": [
+       "Springer eBooks",
+       "Educational Psychology Review",
+       "School Mental Health"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W7119505896",
+        "year": 2026,
+        "title": "Associations Between Teacher-Student Relationship Quality and Middle and Secondary School Teachers’ Wellbeing: A Systematic Review",
+        "venue": "Educational Psychology Review"
+       },
+       {
+        "oa": "https://openalex.org/W7125780759",
+        "year": 2026,
+        "title": "Towards a Future of Gentle Academics: Policy, Practice and Patiences",
+        "venue": "Springer eBooks"
+       }
+      ]
+     },
+     {
+      "author": "https://openalex.org/A5123861769",
+      "basis": "full name: Kelly-Ann Allen",
+      "works": 3,
+      "dblp_indexed": 0,
+      "years": [
+       2026,
+       2026
+      ],
+      "names": [
+       "Kelly-Ann Allen"
+      ],
+      "orcids": [
+       "0000-0002-6813-0034"
+      ],
+      "venues": [
+       "Springer eBooks",
+       "Journal of University Teaching and Learning Practice"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W7125707143",
+        "year": 2026,
+        "title": "Academia Needs More Gentle Academics",
+        "venue": "Springer eBooks"
+       },
+       {
+        "oa": "https://openalex.org/W7125772684",
+        "year": 2026,
+        "title": "Principle 5: Be Generous with Others, Be Kind",
+        "venue": "Springer eBooks"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 11,
+    "why": "11 candidates, none names the school",
+    "candidate_pids": [
+     "https://dblp.org/pid/410/7685",
+     "https://dblp.org/pid/194/6827",
+     "https://dblp.org/pid/41/796",
+     "https://dblp.org/pid/120/9221",
+     "https://dblp.org/pid/80/6455",
+     "https://dblp.org/pid/36/7865",
+     "https://dblp.org/pid/398/2636",
+     "https://dblp.org/pid/31/5367"
+    ],
+    "candidates_max_window": 4
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "Kirsten Ellis": {
@@ -1868,6 +2511,112 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 8 DBLP-indexed of 47 school works, share 0.17, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Mark Andrejevic Mark.Andrejevic monash edu Communications & Media Studies - Professor Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5014625061"
+    ],
+    "school_works": 47,
+    "dblp_indexed": 8,
+    "share": 0.17,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5014625061",
+      "basis": "full name: Mark Andrejevic",
+      "works": 47,
+      "dblp_indexed": 8,
+      "years": [
+       2016,
+       2026
+      ],
+      "names": [
+       "Mark Andrejevic",
+       "Andrejevic, Mark"
+      ],
+      "orcids": [
+       "0000-0002-6096-1060"
+      ],
+      "venues": [
+       "Television & New Media",
+       "New Media & Society",
+       "Media International Australia"
+      ],
+      "dblp_examples": [
+       {
+        "oa": "https://openalex.org/W2981402113",
+        "year": 2020,
+        "title": "From pre-emption to slowness: Assessing the contrasting temporalities of data-driven predictive policing",
+        "venue": "New Media & Society"
+       },
+       {
+        "oa": "https://openalex.org/W3036440735",
+        "year": 2020,
+        "title": "Shareable and un-sharable knowledge",
+        "venue": "Big Data & Society"
+       }
+      ],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W2412774767",
+        "year": 2016,
+        "title": "The Jouissance of Trump",
+        "venue": "Television & New Media"
+       },
+       {
+        "oa": "https://openalex.org/W2985936223",
+        "year": 2019,
+        "title": "Facial recognition technology in schools: critical questions and concerns",
+        "venue": "Learning Media and Technology"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 3,
+    "why": "name only: https://dblp.org/pid/115/8795 carries the name but no school affiliation or homepage and 0 records with the school's decided PIs",
+    "candidate_pids": [
+     "https://dblp.org/pid/78/3774",
+     "https://dblp.org/pid/115/8795",
+     "https://dblp.org/pid/72/1809"
+    ],
+    "candidates_max_window": 9,
+    "held_name_only": "https://dblp.org/pid/115/8795",
+    "rule": "unique_exact_name"
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "Mark Wallace": {
@@ -1968,6 +2717,110 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 17 DBLP-indexed of 177 school works, share 0.096, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Mehrdad Arashpour Mehrdad.Arashpour monash edu Civil Engineering - Associate Professor Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5008300007"
+    ],
+    "school_works": 177,
+    "dblp_indexed": 17,
+    "share": 0.096,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5008300007",
+      "basis": "full name: Mehrdad Arashpour",
+      "works": 177,
+      "dblp_indexed": 17,
+      "years": [
+       2018,
+       2026
+      ],
+      "names": [
+       "Mehrdad Arashpour",
+       "Arashpour M."
+      ],
+      "orcids": [
+       "0000-0003-4148-3160"
+      ],
+      "venues": [
+       "Journal of Construction Engineering and Management",
+       "Waste Management",
+       "Automation in Construction"
+      ],
+      "dblp_examples": [
+       {
+        "oa": "https://openalex.org/W2940863912",
+        "year": 2019,
+        "title": "A simulation model for investigation of operation of elevator’s up-peak",
+        "venue": "Journal of Simulation"
+       },
+       {
+        "oa": "https://openalex.org/W3135887287",
+        "year": 2021,
+        "title": "Automatic far‐field camera calibration for construction scene analysis",
+        "venue": "Computer-Aided Civil and Infrastructure Engineering"
+       }
+      ],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W2800082333",
+        "year": 2018,
+        "title": "Assessing the Influence of Virtuality on the Effectiveness of Engineering Project Networks: “Big Five Theory” Perspective",
+        "venue": "Journal of Construction Engineering and Management"
+       },
+       {
+        "oa": "https://openalex.org/W2803693227",
+        "year": 2018,
+        "title": "Analysis of Citation Networks in Building Information Modeling Research",
+        "venue": "Journal of Construction Engineering and Management"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 1,
+    "why": "name only: https://dblp.org/pid/150/9851 carries the name but no school affiliation or homepage and 1 records with the school's decided PIs",
+    "candidate_pids": [
+     "https://dblp.org/pid/150/9851"
+    ],
+    "candidates_max_window": 16,
+    "held_name_only": "https://dblp.org/pid/150/9851",
+    "rule": "unique_name"
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "Michael Burke": {
@@ -2156,6 +3009,114 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 2 DBLP-indexed of 11 school works, share 0.182, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Paul Burgess Paul.Burgess monash edu Law Academic - Senior Lecturer Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5007800991"
+    ],
+    "school_works": 11,
+    "dblp_indexed": 2,
+    "share": 0.182,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5007800991",
+      "basis": "full name: Paul Burgess",
+      "works": 11,
+      "dblp_indexed": 2,
+      "years": [
+       2021,
+       2026
+      ],
+      "names": [
+       "Paul Burgess",
+       "Burgess, Paul"
+      ],
+      "orcids": [
+       "0000-0002-5674-1735"
+      ],
+      "venues": [
+       "Law Technology and Humans",
+       "Edinburgh Law Review",
+       "AI & Society"
+      ],
+      "dblp_examples": [
+       {
+        "oa": "https://openalex.org/W3139261288",
+        "year": 2021,
+        "title": "Algorithmic augmentation of democracy: considering whether technology can enhance the concepts of democracy and the rule of law through four hypotheti",
+        "venue": "AI & Society"
+       },
+       {
+        "oa": "https://openalex.org/W7166804888",
+        "year": 2026,
+        "title": "LePREC: Reasoning as Classification over Structured Factors for Assessing Relevance of Legal Issues",
+        "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)"
+       }
+      ],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W3124458927",
+        "year": 2021,
+        "title": "You Say it Best When You Say Nothing At All: “[the Rule of Law]”",
+        "venue": "Edinburgh Law Review"
+       },
+       {
+        "oa": "https://openalex.org/W3145189445",
+        "year": 2021,
+        "title": "The City of London: Dominance, Democracy, and the Rule of Law?",
+        "venue": "European yearbook of constitutional law"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 7,
+    "why": "7 candidates, none names the school",
+    "candidate_pids": [
+     "https://dblp.org/pid/59/9010",
+     "https://dblp.org/pid/02/8267",
+     "https://dblp.org/pid/36/8039",
+     "https://dblp.org/pid/47/4697",
+     "https://dblp.org/pid/38/1134",
+     "https://dblp.org/pid/224/8416",
+     "https://dblp.org/pid/75/3150"
+    ],
+    "candidates_max_window": 6
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "Peter Stuckey": {
@@ -2816,6 +3777,94 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 0 DBLP-indexed of 44 school works, share 0.0, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Traude Beilharz Traude.Beilharz monash edu Biochemistry & Molecular Biology - Professor Monash Biomedicine Discovery Institute Monash Data Futures Institute Person: Academic, Research",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5013708479"
+    ],
+    "school_works": 44,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5013708479",
+      "basis": "full name: Traude H. Beilharz",
+      "works": 44,
+      "dblp_indexed": 0,
+      "years": [
+       2016,
+       2026
+      ],
+      "names": [
+       "Traude H. Beilharz",
+       "Traude H Beilharz",
+       "Traude Beilharz"
+      ],
+      "orcids": [
+       "0000-0002-8942-9502"
+      ],
+      "venues": [
+       "Cell Reports",
+       "Nature",
+       "Genetics"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W2302755037",
+        "year": 2016,
+        "title": "Role of miRNAs and alternative mRNA 3′-end cleavage and polyadenylation of their mRNA targets in cardiomyocyte hypertrophy",
+        "venue": "Biochimica et Biophysica Acta (BBA) - Gene Regulatory Mechanisms"
+       },
+       {
+        "oa": "https://openalex.org/W2502378892",
+        "year": 2016,
+        "title": "Dynamics of ribosome scanning and recycling revealed by translation complex profiling",
+        "venue": "Nature"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 0,
+    "why": "no candidate",
+    "candidate_pids": [],
+    "candidates_max_window": 0
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "Victor Bunster": {
@@ -2836,6 +3885,94 @@
    "reviewed_by": "codex-monash-papers-20261217",
    "reviewed_on": "2026-12-17",
    "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+  },
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 0 DBLP-indexed of 16 school works, share 0.0, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Victor Bunster Victor.Bunster monash edu Department of Architecture - Lecturer Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5042513781"
+    ],
+    "school_works": 16,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5042513781",
+      "basis": "full name: Victor Bunster",
+      "works": 16,
+      "dblp_indexed": 0,
+      "years": [
+       2020,
+       2026
+      ],
+      "names": [
+       "Victor Bunster",
+       "V Bunster",
+       "V. Bunster"
+      ],
+      "orcids": [
+       "0000-0002-7665-4567"
+      ],
+      "venues": [
+       "Energy and Buildings",
+       "IOP Conference Series Earth and Environmental Science",
+       "Journal of Building Engineering"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W3107574839",
+        "year": 2020,
+        "title": "A web-based tool for streamlining environmental decision-making in building design",
+        "venue": "IOP Conference Series Earth and Environmental Science"
+       },
+       {
+        "oa": "https://openalex.org/W3215505996",
+        "year": 2021,
+        "title": "Thermal and environmental evaluation of mid-rise social housing retrofit under different climate conditions",
+        "venue": "Journal of Building Engineering"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 0,
+    "why": "no candidate",
+    "candidate_pids": [],
+    "candidates_max_window": 0
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
   }
  },
  "Vincent Lee": {
@@ -3967,6 +5104,632 @@
    "original_faculty_and_source_rows_retained": true,
    "person_identity_not_rejected": true,
    "no_domestic_appointment_inferred": true
+  }
+ },
+ "Zanfina Ademi Delaney": {
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives too_few_school_works: 0 DBLP-indexed of 0 school works, share 0.0, and no source-decided DBLP person with at least five window publications. Computing scope remains unresolved; low or unmatched output is not proof of no computing research.",
+  "computing_scope_review": {
+   "decision": "held_pending_computing_evidence",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Zanfina Ademi Delaney Zanfina.Ademi monash edu Centre for Medicine Use and Safety - Professor Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "too_few_school_works",
+    "ids": [],
+    "school_works": 0,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 0,
+    "why": "no candidate",
+    "candidate_pids": [],
+    "candidates_max_window": 0
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
+  }
+ },
+ "Jacqui Alexander": {
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives too_few_school_works: 0 DBLP-indexed of 5 school works, share 0.0, and no source-decided DBLP person with at least five window publications. Computing scope remains unresolved; low or unmatched output is not proof of no computing research.",
+  "computing_scope_review": {
+   "decision": "held_pending_computing_evidence",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Jacqui Alexander Jacqui.Alexander monash edu Department of Architecture - Senior Lecturer Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "too_few_school_works",
+    "ids": [
+     "https://openalex.org/A5011258232"
+    ],
+    "school_works": 5,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5011258232",
+      "basis": "full name: Jacqui Alexander",
+      "works": 5,
+      "dblp_indexed": 0,
+      "years": [
+       2018,
+       2023
+      ],
+      "names": [
+       "Jacqui Alexander"
+      ],
+      "orcids": [
+       "0000-0002-2229-2222"
+      ],
+      "venues": [
+       "Architectural Research Quarterly",
+       "Urban Science",
+       "The Design Journal"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W2891282210",
+        "year": 2018,
+        "title": "Domesticity On-Demand: The Architectural and Urban Implications of Airbnb in Melbourne, Australia",
+        "venue": "Urban Science"
+       },
+       {
+        "oa": "https://openalex.org/W2994171287",
+        "year": 2019,
+        "title": "Ethnographic Documentary as a Translator of Architecture and Urban Research: Perspectives on an Australian-Italian Intercultural Experience",
+        "venue": "The Design Journal"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 5,
+    "why": "5 candidates, none names the school",
+    "candidate_pids": [
+     "https://dblp.org/pid/132/1782",
+     "https://dblp.org/pid/271/8945",
+     "https://dblp.org/pid/172/9793",
+     "https://dblp.org/pid/158/2259",
+     "https://dblp.org/pid/336/1837"
+    ],
+    "candidates_max_window": 9
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
+  }
+ },
+ "Dharmalingam Arunachalam": {
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 0 DBLP-indexed of 41 school works, share 0.0, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Dharmalingam Arunachalam Dharma.Arunachalam monash edu Sociology - Professor Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5005880920"
+    ],
+    "school_works": 41,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5005880920",
+      "basis": "full name: Dharmalingam Arunachalam",
+      "works": 41,
+      "dblp_indexed": 0,
+      "years": [
+       2017,
+       2026
+      ],
+      "names": [
+       "Dharma Arunachalam",
+       "Dharmalingam Arunachalam"
+      ],
+      "orcids": [
+       "0000-0003-2949-7199"
+      ],
+      "venues": [
+       "Springer eBooks",
+       "Migration, minorities and modernity",
+       "Journal of Biosocial Science"
+      ],
+      "dblp_examples": [],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W2621216482",
+        "year": 2017,
+        "title": "INTIMATE PARTNER VIOLENCE AND CONTRACEPTIVE USE IN INDIA: THE MODERATING INFLUENCE OF CONFLICTING FERTILITY PREFERENCES AND CONTRACEPTIVE INTENTIONS",
+        "venue": "Journal of Biosocial Science"
+       },
+       {
+        "oa": "https://openalex.org/W2767276229",
+        "year": 2017,
+        "title": "Measuring housing and transportation affordability: A case study of Melbourne, Australia",
+        "venue": "Journal of Transport Geography"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 0,
+    "why": "no candidate",
+    "candidate_pids": [],
+    "candidates_max_window": 0
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
+  }
+ },
+ "Joanna Batstone": {
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives too_few_school_works: 0 DBLP-indexed of 0 school works, share 0.0, and no source-decided DBLP person with at least five window publications. Computing scope remains unresolved; low or unmatched output is not proof of no computing research.",
+  "computing_scope_review": {
+   "decision": "held_pending_computing_evidence",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Joanna Batstone Joanna.Batstone monash edu Monash Data Futures Institute - Professor & Director Victorian Heart Institute (VHI) Person: Practice",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "too_few_school_works",
+    "ids": [],
+    "school_works": 0,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 1,
+    "why": "name only: https://dblp.org/pid/169/3477 carries the name but no school affiliation or homepage and 0 records with the school's decided PIs",
+    "candidate_pids": [
+     "https://dblp.org/pid/169/3477"
+    ],
+    "candidates_max_window": 0,
+    "held_name_only": "https://dblp.org/pid/169/3477",
+    "rule": "unique_name"
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
+  }
+ },
+ "Daniel Black": {
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives too_few_school_works: 0 DBLP-indexed of 0 school works, share 0.0, and no source-decided DBLP person with at least five window publications. Computing scope remains unresolved; low or unmatched output is not proof of no computing research.",
+  "computing_scope_review": {
+   "decision": "held_pending_computing_evidence",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Daniel Black Daniel.Black monash edu Communications & Media Studies - Senior Lecturer Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "too_few_school_works",
+    "ids": [],
+    "school_works": 0,
+    "dblp_indexed": 0,
+    "share": 0.0,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 9,
+    "why": "name only: https://dblp.org/pid/314/7584 carries the name but no school affiliation or homepage and 0 records with the school's decided PIs",
+    "candidate_pids": [
+     "https://dblp.org/pid/00/7273",
+     "https://dblp.org/pid/120/2044",
+     "https://dblp.org/pid/63/6401",
+     "https://dblp.org/pid/35/11420",
+     "https://dblp.org/pid/332/5120",
+     "https://dblp.org/pid/98/1081",
+     "https://dblp.org/pid/314/7584",
+     "https://dblp.org/pid/156/6247"
+    ],
+    "candidates_max_window": 3,
+    "held_name_only": "https://dblp.org/pid/314/7584",
+    "rule": "unique_exact_name"
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
+  }
+ },
+ "Jo Blannin": {
+  "exclude": true,
+  "why": "This retained card on the broadened IT Pure organisation page explicitly places the ordinary faculty role in another academic unit. That shared page supplies no Faculty of IT appointment. Applying the existing affiliated-faculty computing rule gives not_computing: 1 DBLP-indexed of 22 school works, share 0.045, and no source-decided DBLP person with at least five window publications. The existing computing-share threshold does not admit this outside-unit faculty entry.",
+  "computing_scope_review": {
+   "decision": "faculty_not_computing_under_existing_test",
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20240802142453id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "8692a4b478244558c0d11bf4b2aad55cd687b865316bb6534bf46e8137aa1340",
+     "quote": "Jo Blannin Jo.Blannin monash edu School of Curriculum Teaching & Inclusive Education - Senior Lecturer Monash Data Futures Institute Person: Academic",
+     "observed": "20240802142453",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true,
+     "decoded_body_sha256": "80b60de471aa63ea8c5083bfaea521015eac20dda83c8ae021aa597b01a6ecbe",
+     "kind": "source_checked_non_IT_ordinary_role_on_broader_portal"
+    }
+   ],
+   "computing_test": {
+    "result": "not_computing",
+    "ids": [
+     "https://openalex.org/A5090701950"
+    ],
+    "school_works": 22,
+    "dblp_indexed": 1,
+    "share": 0.045,
+    "thresholds": {
+     "dblp_indexed": 5,
+     "share": 0.2,
+     "min_works_for_negative": 8
+    },
+    "namesake_orcids": false,
+    "excluded": [],
+    "authors": [
+     {
+      "author": "https://openalex.org/A5090701950",
+      "basis": "full name: Joanne Blannin",
+      "works": 22,
+      "dblp_indexed": 1,
+      "years": [
+       2020,
+       2026
+      ],
+      "names": [
+       "Joanne Blannin",
+       "Jo Blannin",
+       "Blannin, Jo"
+      ],
+      "orcids": [
+       "0000-0002-0260-8082"
+      ],
+      "venues": [
+       "Emerald Group Publishing Limited eBooks",
+       "ASCILITE Publications",
+       "International Electronic Journal of Mathematics Education"
+      ],
+      "dblp_examples": [
+       {
+        "oa": "https://openalex.org/W4406376270",
+        "year": 2025,
+        "title": "Factors influencing the use of digital technologies in primary mathematics teaching: Voices from Chinese educators",
+        "venue": "Education and Information Technologies"
+       }
+      ],
+      "other_examples": [
+       {
+        "oa": "https://openalex.org/W3091057061",
+        "year": 2020,
+        "title": "Teachers as Embedded Practitioner-Researchers in Innovative Learning Environments",
+        "venue": "Center for Educational Policy Studies Journal"
+       },
+       {
+        "oa": "https://openalex.org/W3197928026",
+        "year": 2021,
+        "title": "Positioning the technologies curriculum: a snapshot of Australian initial teacher education programs",
+        "venue": "The Australian Educational Researcher"
+       }
+      ]
+     }
+    ],
+    "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+   },
+   "selected_dblp": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 2,
+    "why": "name only: https://dblp.org/pid/214/6859 carries the name but no school affiliation or homepage and 0 records with the school's decided PIs",
+    "candidate_pids": [
+     "https://dblp.org/pid/214/6859",
+     "https://dblp.org/pid/325/8399"
+    ],
+    "candidates_max_window": 5,
+    "held_name_only": "https://dblp.org/pid/214/6859",
+    "rule": "unique_exact_name"
+   },
+   "thresholds_unchanged": true,
+   "source_role_records_preserved": true,
+   "person_identity_not_rejected": true
+  }
+ },
+ "Kimbal Marriott": {
+  "aliases": [
+   "Kim Marriott"
+  ],
+  "dblp": [
+   "https://dblp.org/pid/m/KimMarriott"
+  ],
+  "orcid": [
+   "0000-0002-9813-0377"
+  ],
+  "why_dblp": "The exact official Kimbal Marriott professor card prints Kim.Marriott@monash.edu. The retained personally owned Kim Marriott homepage prints the identical institutional contact and Caulfield School of IT, Monash University. The existing original local DBLP Kim Marriott record owns that exact homepage and ORCID 0000-0002-9813-0377. This is an explicit contact/homepage bridge between literal English names, not a nickname guess.",
+  "owned_name_alias_review": {
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "why": "The exact official Kimbal Marriott professor card prints Kim.Marriott@monash.edu. The retained personally owned Kim Marriott homepage prints the identical institutional contact and Caulfield School of IT, Monash University. The existing original local DBLP Kim Marriott record owns that exact homepage and ORCID 0000-0002-9813-0377. This is an explicit contact/homepage bridge between literal English names, not a nickname guess.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20191114191047id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/?page=2",
+     "sha256": "9a138c1d95d796353e8f6c315c84f7d7e12982ca81443e2bfe40072cd4e527ed",
+     "quote": "Kimbal Marriott Kim.Marriott@monash.edu Computer Human Interaction and Creativity (CHIC) - Professor Person: Academic",
+     "observed": "20191114191047",
+     "source_database": "/n/fs/resemble/homogenizing-science/schools/monash/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true
+    },
+    {
+     "url": "https://web.archive.org/web/20240416062500id_/https://users.monash.edu/~marriott/shadowfax/",
+     "sha256": "481432cfbe81899eb10f4c1fb2777306f628ca6e9f9979e996c1be98cb43e8e2",
+     "quote": "Contact Details Kim Marriott / Kim.Marriott@monash.edu Phone: (+61 3) 9905 5525 e -mail: Kim.Marriott@monash.edu h -mail: Caulfield School of IT, Monash University, Vic 3800, Australia.",
+     "observed": "20240416062500",
+     "source_database": "/n/fs/resemble/homogenizing-science/schools/monash/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "retained_provider": {
+    "pid": "https://dblp.org/pid/m/KimMarriott",
+    "names": [
+     "Kim Marriott"
+    ],
+    "affiliations": [
+     {
+      "text": "Monash University, Melbourne, Australia",
+      "former": false
+     }
+    ],
+    "urls": [
+     "http://users.monash.edu/~marriott/shadowfax/",
+     "https://scholar.google.com/citations?user=sAjKW6oAAAAJ",
+     "https://dl.acm.org/profile/81320492504",
+     "https://zbmath.org/authors/?q=ai:marriott.kim",
+     "https://orcid.org/0000-0002-9813-0377",
+     "https://www.wikidata.org/entity/Q88207960",
+     "https://www.wikidata.org/entity/Q130816592"
+    ],
+    "orcid": [
+     "0000-0002-9813-0377"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ],
+    "disambiguation": false,
+    "pubs_by_year": {
+     "2016": 6,
+     "2017": 9,
+     "2018": 13,
+     "2019": 13,
+     "2020": 15,
+     "2021": 11,
+     "2022": 7,
+     "2023": 9,
+     "2024": 9,
+     "2025": 14,
+     "2026": 8
+    },
+    "n_window": 114,
+    "n_all": 306
+   }
+  },
+  "identity_binding_review": {
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "basis": "The exact official Kimbal Marriott professor card prints Kim.Marriott@monash.edu. The retained personally owned Kim Marriott homepage prints the identical institutional contact and Caulfield School of IT, Monash University. The existing original local DBLP Kim Marriott record owns that exact homepage and ORCID 0000-0002-9813-0377. This is an explicit contact/homepage bridge between literal English names, not a nickname guess."
+  }
+ },
+ "Aamir Cheema": {
+  "aliases": [
+   "Muhammad Aamir Cheema"
+  ],
+  "dblp": [
+   "https://dblp.org/pid/55/5690"
+  ],
+  "orcid": [
+   "0000-0003-2139-9121"
+  ],
+  "why_dblp": "The official Aamir Cheema Associate Professor card and the personally owned Muhammad Aamir Cheema biography display the exact institutional contact aamir.cheema@monash.edu (case-normalized). The owned biography names Monash Faculty of IT and its Software Systems and Cybersecurity department; its exact Email image is retained and visually read. The retained local DBLP Muhammad Aamir Cheema record owns that same homepage and ORCID 0000-0003-2139-9121. This adds a literal English name form through an explicit contact/homepage bridge, without inferring appointment dates.",
+  "owned_name_alias_review": {
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "why": "The official Aamir Cheema Associate Professor card and the personally owned Muhammad Aamir Cheema biography display the exact institutional contact aamir.cheema@monash.edu (case-normalized). The owned biography names Monash Faculty of IT and its Software Systems and Cybersecurity department; its exact Email image is retained and visually read. The retained local DBLP Muhammad Aamir Cheema record owns that same homepage and ORCID 0000-0003-2139-9121. This adds a literal English name form through an explicit contact/homepage bridge, without inferring appointment dates.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20191023053520id_/https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/",
+     "sha256": "7f58d051eaa8fbccfc685c937482d73b5dc88fce1124382db8f60507715c0d36",
+     "quote": "Aamir Cheema Aamir.Cheema@monash.edu Cyber Security & Systems - Associate Professor Person: Academic",
+     "observed": "20191023053520",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-class-author-by-tau-75/frozen-final/native-originals/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true
+    },
+    {
+     "url": "https://www.aamircheema.com/",
+     "sha256": "63d1f7d4bc51ab043c2a9fde8a743428e52160b47e40aa1b9ca594c1ad2a0761",
+     "observed": "2026-12-17T05:43:36",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-papers-20261217/overlay/school-data/monash/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true,
+     "quote": "Bio: Muhammad Aamir Cheema is Professor and Head of the Department of Software Systems and Cybersecurity at Monash University."
+    },
+    {
+     "url": "https://www.aamircheema.com/images/email.jpg",
+     "sha256": "e1cf53dd4e1761cea861bb35f5648c82b7c45a86743555125128cee789a02354",
+     "observed": "2026-12-17T05:45:10",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/monash-papers-20261217/overlay/school-data/monash/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true,
+     "quote": "aamir.cheema@monash.edu",
+     "media_type": "image/jpeg",
+     "review_method": "Direct visual transcription of the retained Email image linked by the owned biography; original image inspected."
+    }
+   ],
+   "retained_provider": {
+    "pid": "https://dblp.org/pid/55/5690",
+    "names": [
+     "Muhammad Aamir Cheema"
+    ],
+    "affiliations": [
+     {
+      "text": "Monash University, Melbourne, VIC, Australia",
+      "former": false
+     }
+    ],
+    "urls": [
+     "http://www.aamircheema.com/",
+     "https://scholar.google.com/citations?user=chWbG70AAAAJ",
+     "https://orcid.org/0000-0003-2139-9121",
+     "https://www.wikidata.org/entity/Q125263033"
+    ],
+    "orcid": [
+     "0000-0003-2139-9121"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ],
+    "disambiguation": false,
+    "pubs_by_year": {
+     "2016": 12,
+     "2017": 8,
+     "2018": 12,
+     "2019": 4,
+     "2020": 14,
+     "2021": 15,
+     "2022": 13,
+     "2023": 19,
+     "2024": 13,
+     "2025": 11,
+     "2026": 7
+    },
+    "n_window": 128,
+    "n_all": 172
+   }
+  },
+  "identity_binding_review": {
+   "reviewed_by": "codex-monash-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "basis": "The official Aamir Cheema Associate Professor card and the personally owned Muhammad Aamir Cheema biography display the exact institutional contact aamir.cheema@monash.edu (case-normalized). The owned biography names Monash Faculty of IT and its Software Systems and Cybersecurity department; its exact Email image is retained and visually read. The retained local DBLP Muhammad Aamir Cheema record owns that same homepage and ORCID 0000-0003-2139-9121. This adds a literal English name form through an explicit contact/homepage bridge, without inferring appointment dates."
   }
  }
 }
