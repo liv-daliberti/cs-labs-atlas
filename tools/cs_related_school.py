@@ -500,6 +500,15 @@ def unit_host_use(key, url):
     return S.host_use(key, urlsplit(original if '://' in original else 'https://' + original).hostname or '')
 
 
+def latest_in_years(rows, years):
+    """The newest CDX row whose year is in `years` ([census] unit_latest_years, e.g. [2024, 2025, 2026]) or None: the Wayback stand-in for a live listing page when the host takes no live
+    requests (the D-0147 'live page' slot of a wayback-only host, owner round 4 2026-12-17). Rows with equal timestamps keep the first."""
+    if not years:
+        return None
+    ok = [r for r in rows if int(r['timestamp'][:4]) in set(years)]
+    return max(ok, key=lambda r: r['timestamp']) if ok else None
+
+
 def units(key):
     cfg = S.get(key); c = W.con(key)
     n = collections.Counter(); per_unit = {}
@@ -523,11 +532,13 @@ def units(key):
             if PAGER_CHILD.search(url):  # a pager child (/page/N/, ?page=N) is followed from its first page's capture by unit_pages_of, never queried on its own
                 continue
             sampled = (cfg.get('census') or {}).get('unit_wayback_years')   # owner-sampled years (Northeastern D-0066); None = every year
-            for r in W.cdx_rows(c, re.sub(r'^https?://', '', url), collapse='timestamp:4'):
+            cdx_ = W.cdx_rows(c, re.sub(r'^https?://', '', url), collapse='timestamp:4')
+            latest_ = latest_in_years(cdx_, (cfg.get('census') or {}).get('unit_latest_years'))
+            for r in cdx_:
                 if unit_host_use(key, r['original']) == 'none':
                     n['barred_archive_target'] += 1
                     continue
-                if sampled and int(r['timestamp'][:4]) not in sampled:
+                if sampled and int(r['timestamp'][:4]) not in sampled and r is not latest_:
                     continue
                 plan.append((u['code'], url, r))
     for code, url, r in unit_fetch_order(plan):

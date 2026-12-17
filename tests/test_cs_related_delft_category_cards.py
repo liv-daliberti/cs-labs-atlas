@@ -57,3 +57,10 @@ def test_card_with_non_faculty_category_is_no_evidence():
 def test_department_head_with_prof_title():
     t = "Students\nprof.dr.ir. J. Hellendoorn (Hans)Open or Close\nCategory:\nDepartment head\nPhone:\n"
     assert rows(t) == [('Hans Hellendoorn', 'Professor', 'full')]
+
+
+def test_latest_in_years_picks_newest_row_of_the_window():
+    rows = [dict(timestamp='20190101000000'), dict(timestamp='20240301000000'), dict(timestamp='20251101000000'), dict(timestamp='20230101000000')]
+    assert C.latest_in_years(rows, [2024, 2025, 2026]) is rows[2]
+    assert C.latest_in_years(rows, [2026]) is None
+    assert C.latest_in_years(rows, None) is None
