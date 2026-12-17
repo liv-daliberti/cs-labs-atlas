@@ -26,3 +26,7 @@ Periods written (reviewed `s4_addperiods_20261217`):
 
 Left open: Hilmar Lapp (census rank 'other', Director of Informatics; no faculty rank; `why_no_period` written).
 Traps checked: no Duke Kunshan row used; rows of other employers (NYU, UT, Chicago, Michigan State, Boston College, UC Irvine, HKPolyU) never start a Duke period; a previous rank is part of the period, not all of it; emeritus rows none found.
+
+Gap PI (same task): Stefan M Goetz, gaps 2023 and 2025, one ladder round logged in `gap_ladder`, not closed. 2023: the four stored ece.duke.edu/faculty captures of 2023 do not list him; the profile URL has no capture between 2022 and 2024-09-20. 2025: the stored 2025 ECE people captures of the page that holds his surname range do not list him, and the 2025-01-14 profile capture is a page-not-found body. Wayback CDX for the Psychiatry profile URL timed out in the shared queue (no result). Not marked searched_no_source in this report: the report shows one ladder round for these years, so D-0191 needs a second (suggested: psychiatry.duke.edu people list and Scholars@Duke news for 2023 and 2025).
+
+Gate 4 after (this worktree): open = Goetz (gaps) and Hilmar Lapp (no faculty rank).
