@@ -1287,14 +1287,25 @@
   "unproven_years": [
    2020
   ],
-  "why_unproven": "Source ladder worked once (SNS round 1, 2026-12-17; no earlier ladder round): all 2020 COMP staff-list captures omit him, profile and index CDX have no 2020 copy. Needs a second round (catalog, annual report, news) before D-0191 marking. R-PAP-01.",
+  "why_unproven": "Two ladder rounds worked (SNS 2026-12-17: stored 2020 lists, profile and index CDX; extra round: other 2020 department pages, new-era profile URL, news/seminar search, robots-barred Scholars Hub and CV). No dated source for 2020 found; marked searched_no_source (D-0191). R-PAP-01.",
   "gap_ladder": {
    "2020": [
     "step 1 (SNS round, 2026-12-17): the four stored COMP staff-list captures of 2020 (2020-07-01, 08-13, 09-22, 12-03, staffs/index/1) list the chair professors (Li, Cao, Zhang) but not him; he is listed 2017-2019 and again from 2021 (2021-05-01 capture)",
     "step 1: CDX 2019-2021 for staffs/index: only the 2019-04-18 capture; no 2020 copy under other URL forms",
     "step 5: his profile page detail/6764 has one capture, 2019-12-21; none in 2020",
-    "step 3/4: no dated catalog or JSON found; the Emeritus/Honorary/Adjunct/Visiting list URL is not in any capture store"
+    "step 3/4: no dated catalog or JSON found; the Emeritus/Honorary/Adjunct/Visiting list URL is not in any capture store",
+    "step 2 (SNS extra round, 2026-12-17): CDX prefix www.comp.polyu.edu.hk/en-us/staffs/* in 2020 (57 URLs): the department root /staffs/ (capture 2020-07-01) and /staffs/research (2020-10-24) read, neither names him; detail pages of 2020 exist for other staff but none for his profile id (detail/6764: only 2019-12-21); the Emeritus/Honorary/Adjunct/Visiting list has no 2020 capture",
+    "step 3: new-era staff page www.polyu.edu.hk/comp/people/academic-staff/prof-raynal-michel/ and the older-case URL: CDX 2019-2021, 0 captures; the live copy gives only the present title (Distinguished Visiting Chair Professor in Distributed Computing), no span",
+    "step 3: PolyU Scholars Hub profile (research.polyu.edu.hk) and his own CV on team.inria.fr: both barred by robots for our crawler (not fetched); the 2019-05 COMP research seminar page names him Distinguished Chair Professor but is 2019; no 2020 PolyU news item, seminar or annual report found by web search"
    ]
+  },
+  "searched_no_source": {
+   "years": [
+    2020
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "Listed 2017-2019 and from 2021; every 2020 COMP staff-list copy (four lists, root and research pages) omits him, his profile has no 2020 capture, and no dated PolyU page, catalog or news item of 2020 names him; Scholars Hub and his CV are robots-barred."
   }
  }
 }

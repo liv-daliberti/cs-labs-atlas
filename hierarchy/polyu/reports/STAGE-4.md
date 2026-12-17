@@ -28,3 +28,8 @@ No end: no retirement or departure statement was found (D-0148).
 ## Searched-no-source sweep (claude-polyu-sns-1217, 2026-12-17, D-0191)
 
 RAYNAL Michel 2020: no earlier ladder round existed, so it is not markable. One round done: the four stored 2020 COMP staff lists omit him (he is listed 2017-2019 and from 2021), and the profile and index CDX have no 2020 copy. Left open with its log; a second round (annual report, news) would allow marking.
+
+## SNS leftovers extra round (claude-sns2-1217, 2026-12-17, D-0191)
+
+- RAYNAL Michel 2020: second round done, not closed, MARKED searched_no_source (rounds 2: the earlier SNS round plus this one). New this round: CDX prefix of the department's staff site for 2020 (57 URLs; the root page 2020-07-01 and /staffs/research 2020-10-24 read, no mention of him), new-era profile URL (no capture 2019-2021), live profile (present title only, no span), web search for 2020 news/seminar/annual report (none). His own CV (team.inria.fr, "Distinguished Chair Professor ... (2017-2020)") and the PolyU Scholars Hub are barred by robots for our crawler, so neither was fetched; owner could rule on the CV span if robots changes.
+- Gate 4: 1 open -> 0 (searched_no_source 1).
