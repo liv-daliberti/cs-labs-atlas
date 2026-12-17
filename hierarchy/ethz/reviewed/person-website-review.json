@@ -122,28 +122,6 @@
    "note": "Personal site sferrazza.cc; states he is an incoming assistant professor at ETH Zurich (new arrival). Fetched live with labpage_audit.Kit (key 'epfl', live-only, robots honoured) via person_fetch.follow."
   },
   {
-   "person": "Kristina Shea",
-   "url": "https://edac.ethz.ch/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T05:00:00+00:00",
-   "sha256": "66bcd1c8f0ee82e8ceeb1c998536dba364ed44cd7f59c1e67cce0aad5a9e3aca",
-   "name_quote": "Prof. Kristina Shea is the head of Engineering Design and Computing Laboratory (EDAC)",
-   "tie_quote": "Engineering Design and Computing Laboratory | ETH Zurich",
-   "note": "found via ETH people profile/DBLP/web search; fetched live with curl (robots.txt checked by hand, no AI-agent rules; the project Kit returned robots-unknown for ETH hosts, so sha256 is of the curl body, not in a capture store); page names the PI and ETH Zurich"
-  },
-  {
-   "person": "Paul Tackley",
-   "url": "http://jupiter.ethz.ch/~pjt/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T05:00:00+00:00",
-   "sha256": "f8173aae5f218d5c88b570050cef37e3b0243bff270f83aaa3674a8d1e8dd501",
-   "name_quote": "Paul Tackley's Home Page Paul J. Tackley, Professor",
-   "tie_quote": "Institute of Geophysics, Department of Earth Sciences, ETH Zurich",
-   "note": "found via ETH people profile/DBLP/web search; fetched live with curl (robots.txt checked by hand, no AI-agent rules; the project Kit returned robots-unknown for ETH hosts, so sha256 is of the curl body, not in a capture store); page names the PI and ETH Zurich"
-  },
-  {
    "person": "Marco Pavone",
    "decision": "absence",
    "reason_code": "site_at_other_institution",
@@ -610,105 +588,6 @@
    "note": "curl live; syssec.ethz.ch People page; two census spellings of one person, same finding for both | group heading: System Security Group | lists members: True"
   },
   {
-   "person": "Angelika Steger",
-   "url": "https://as.inf.ethz.ch/people/index.html",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T12:00:00+00:00",
-   "sha256": "4a6f6d77d695b7845032b0ebe638c12f6fbe305226365607d01b10fb0a0c1329",
-   "name_quote": "Steger, Angelika, Prof.",
-   "tie_quote": "Department of Computer Science | Institute of Theoretical Computer Science",
-   "note": "curl live; group people page lists professor plus members | group heading: Combinatorial Structures and Algorithms | lists members: True"
-  },
-  {
-   "person": "Fan Yang",
-   "url": "https://sml.inf.ethz.ch/group/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T12:00:00+00:00",
-   "sha256": "4dfe737fc5c43229006ac432de7076c96bcfbeb38050e56aaf844cb231eca7f2",
-   "name_quote": "Current members of the group ordered by start date current Fanny Yang Professor",
-   "tie_quote": "SML group at ETH Department of Computer Science, ETH Zurich. Welcome to the website of the Statistical Machine Learning group at ETH Zurich!",
-   "note": "curl live; person is Fanny Yang (census record 'Fan Yang'); group page lists members | group heading: Statistical Machine Learning group | lists members: True"
-  },
-  {
-   "person": "Valerio Mante",
-   "url": "https://www.ini.uzh.ch/en/research/groups/mante.html",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T12:00:00+00:00",
-   "sha256": "0cb8496db1f87a24cbfb7ed2ca2928299df25155d88e3cbde4572c969eb80fe5",
-   "name_quote": "Neural Computation and Cognition Research in the Mante lab aims to uncover how complex cognitive abilities",
-   "tie_quote": "The Institute of Neuroinformatics (INI) was established at the University of Zurich and ETH Zurich at the end of 1995 (INI home https://www.ini.uzh.ch/en.html; Mante group page itself carries only the INI/UZH heading)",
-   "note": "non-ETH hosts: ini.uzh.ch robots.txt has only 'User-agent: *' Disallow of unrelated paths plus msnbot; no rule for ClaudeBot/anthropic-ai. Also https://mantelab.github.io/nccweb/team.html (sha256 1a826bff85d5d597ad6cd67d4145bdf23e6ec5f41c8bcb77d8c911c83513bf80, 'Valerio Mante Professor' with team list); github.io serves no robots.txt. ETH tie rests on the joint UZH/ETH institute; weakest tie in this file, auditor should judge | group heading: Neural Computation and Cognition (Mante lab, INI) | lists members: True"
-  },
-  {
-   "person": "Thomas Hofmann",
-   "url": "https://da.inf.ethz.ch/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T08:00:00+00:00",
-   "sha256": "58c5cf7838390480a70bc92396837771216ec66bc803f884690385f9f1e83ea9",
-   "name_quote": "Thomas Hofmann answers this topic and other related questions in his interview with",
-   "tie_quote": "The Institute for Machine Learning at ETH Zurich is partnering with",
-   "note": "Data Analytics Lab (Hofmann) is a React single-page app: raw HTML has only <title>Data Analytics Lab</title>; quotes and sha256 are from its static JS bundle https://da.inf.ethz.ch/static/js/main.ae291676.js (fetched by curl, no Selenium); /people route also 200. Prior 'no website' was wrong. | group heading: Data Analytics Lab | lists members: False"
-  },
-  {
-   "person": "Ankit Singla",
-   "url": "https://nd.ethz.ch/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T08:00:00+00:00",
-   "sha256": "e631c39772ea0fa680d0be97ff7e308ad093bd93850c6e1ccfe201e9a2cfab1c",
-   "name_quote": "The Network Design lab, led by Ankit Singla",
-   "tie_quote": "We reside within the Systems Group in the Department of Computer Science at ETH",
-   "note": "Network Design Lab, curl live (home page; /people.html lists Singla as group leader since January 2016 with PhD students). | group heading: Network Design Lab | lists members: True"
-  },
-  {
-   "person": "Mennatallah El-Assady",
-   "url": "https://ivia.ethz.ch/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T08:00:00+00:00",
-   "sha256": "ea060a7f70c66f45bfc8191a6af975494aaeeba5fe445ce2e8d21657c980ade7",
-   "name_quote": "IVIA Lab at ETH Zurich led by Prof. Mennatallah El-Assady",
-   "tie_quote": "IVIA Lab at ETH Zurich led by Prof. Mennatallah El-Assady",
-   "note": "IVIA Lab is a JS single-page app; quotes and sha256 are from the raw HTML meta description (curl, no Selenium). /people also answers 200. | group heading: IVIA Lab | lists members: False"
-  },
-  {
-   "person": "Melanie Nicole Zeilinger",
-   "url": "https://idsc.ethz.ch/research-zeilinger.html",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T08:00:00+00:00",
-   "sha256": "6c591c5236d56fb6d3938dd22f6212814951feae2bca38101c0e9a312cd0add9",
-   "name_quote": "Research Zeilinger",
-   "tie_quote": "The goal of our research is to make high performance control available for safety-critical systems",
-   "note": "IDSC page 'Research Zeilinger' (curl live) describes the group research and links to the Intelligent Control Systems site https://ics.mavt.ethz.ch/ (group of IDSC, D-MAVT; the-group.html says 'Our group is part of the Institute for Dynamic Systems and Control (IDSC)'). Page text does not spell out the first name; the ics site is JS-assembled. | group heading: Research Zeilinger | lists members: False"
-  },
-  {
-   "person": "Yuansi Chen",
-   "url": "https://people.math.ethz.ch/~chenyua/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T08:00:00+00:00",
-   "sha256": "878324532dfe45990249fce59442e398c8eb2a1eac0e9b891ca344bc311e693c",
-   "name_quote": "Personal Homepage of Yuansi Chen",
-   "tie_quote": "I am an associate professor in the Seminar for Statistics of ETH D-MATH",
-   "note": "Personal homepage on ETH D-MATH host, curl live; linked from the D-MATH people directory entry (math.ethz.ch/the-department/people.html?u=chenyua). Lists research and teaching; no group-member list. | group heading:  | lists members: False"
-  },
-  {
-   "person": "Marina Krstic Marinkovic",
-   "url": "https://itp.phys.ethz.ch/research/comp/clft.html",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T08:00:00+00:00",
-   "sha256": "dad73153d07109f0b7ba5c726c8b795eb990989ac398ec5772788ab2981baeb2",
-   "name_quote": "Professor Marinkovic, Marina, Prof. Dr.",
-   "tie_quote": "Institute for Theoretical Physics | ETH Zurich",
-   "note": "Group page 'Computational Lattice Field Theory / High-performance and computational physics', curl live; lists postdocs and doctoral students. | group heading: Computational Lattice Field Theory | lists members: True"
-  },
-  {
    "person": "Peter Müller",
    "url": "https://www.pm.inf.ethz.ch/",
    "decision": "website_found",
@@ -718,17 +597,6 @@
    "name_quote": "Peter Müller won the Dahl–Nygaard Senior Award",
    "tie_quote": "Programming Methodology Group | ETH Zurich (D-INFK, Institute for Programming Languages and Systems); Peter Müller has been named an ACM Fellow",
    "note": "Group homepage on ETH host, fetched live with curl (ETH hosts have no robots rules against us); linked from inf.ethz.ch/research/programming-languages-software-engineering.html. People page https://www.pm.inf.ethz.ch/people.html exists (member list is JS-built). | group heading: Programming Methodology Group : Overview and News | lists members: True"
-  },
-  {
-   "person": "Christoph Schwab",
-   "url": "https://math.ethz.ch/sam/the-institute/people/christoph-schwab.html",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T06:40:00+00:00",
-   "sha256": "3a3a04363a81bdb6f2ae13344a7d519794c52953d51e08de061ad08781ccb86e",
-   "name_quote": "Christoph Schwab – Seminar for Applied Mathematics | ETH Zurich",
-   "tie_quote": "Seminar for Applied Mathematics | ETH Zurich ... Christoph Schwab ... ETH Zurich D-MATH / SAM Rämistrasse 101 HG G 58.3",
-   "note": "ETH person page on the SAM site (listed under Professors at https://math.ethz.ch/sam/the-institute/people.html), fetched live; institute-level site, profile card lists contact only (no own group site found). | group heading: Seminar for Applied Mathematics | lists members: False"
   },
   {
    "person": "Fisher Yu",
@@ -746,34 +614,12 @@
    ]
   },
   {
-   "person": "Patrick Cheridito",
-   "url": "https://people.math.ethz.ch/~patrickc/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T07:00:00+00:00",
-   "sha256": "2215d7a08c42a88230c9fc61d3d4125afeadc3b90258b13000e1283e1b308ee4",
-   "name_quote": "Patrick Cheridito Professor of Mathematics at ETH Zurich",
-   "tie_quote": "Director of RiskLab Switzerland Director of ETH's FinsureTech Hub",
-   "note": "JS app (static HTML is title/meta only). Rendered with Selenium (headless Firefox 140 ESR, geckodriver 0.37.1, 12 s wait, project UA) on a Slurm compute node; sha256 is of the rendered DOM (page_source). Rendered body text lists Home, Publications, Preprints, Teaching, Lecture Notes, Editorial Boards, the name/titles above, Member of ETH's AI Center. people.math.ethz.ch and math.ethz.ch robots.txt = 404/no rules. No member list. | group heading: Director of RiskLab Switzerland | lists members: False"
-  },
-  {
    "person": "Peter Müller",
    "url": "https://www.pm.inf.ethz.ch/",
    "decision": "verified",
    "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
    "reviewed_on": "2026-11-25",
    "reason": "the live page (sha256 c27f145a...) reads \"Programming Methodology Group | ETH Zurich (D-INFK ...); Peter Müller won the Dahl-Nygaard Senior Award\"; the stored discovery capture is a stub"
-  },
-  {
-   "person": "Mathieu Luisier",
-   "url": "https://iis.ee.ethz.ch/research/research-groups/nano-tcad.html",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T07:24:30Z",
-   "sha256": "97eccb1615a7416150778d56d9411e3f37daf9593ed4e97a095477dbc56ab91f",
-   "name_quote": "Prof. M. Luisier",
-   "tie_quote": "Nano-TCAD – Integrated Systems Laboratory | ETH Zurich",
-   "note": "ETH IIS group page; own site https://nano-tcad.ee.ethz.ch/ also exists | group heading: Nano-TCAD"
   },
   {
    "person": "Christoph Studer",
@@ -785,28 +631,6 @@
    "name_quote": "The IIP Group is led by Prof. Christoph Studer and is part of the Integrated Systems Laboratory in the Department of Electrical Engineering at ETH Zurich.",
    "tie_quote": "Homepage – Integrated Information Processing | ETH Zurich",
    "note": "own group site iip.ethz.ch | group heading: Integrated Information Processing (IIP)"
-  },
-  {
-   "person": "Lars Lindemann",
-   "url": "https://control.ee.ethz.ch/people/profile.lars-lindemann.html",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T07:24:35Z",
-   "sha256": "52c819422bbaf433042158161012b14b65a654dd7faf81219c9a92501a5f9f8f",
-   "name_quote": "Prof. Dr. Lars Lindemann",
-   "tie_quote": "Prof. Dr. Lars Lindemann – Automatic Control Laboratory | ETH Zurich",
-   "note": "own ETH profile page; no separate group site reachable (sites.google.com redirected to a login, not used); lab home says 'The lab has three faculties: John Lygeros (head), Florian Dörfler, and Lars Lindemann' | group heading: Automatic Control Laboratory (IfA)"
-  },
-  {
-   "person": "Stefano Mintchev",
-   "url": "https://www.wsl.ch/en/projects/cyber-canopy-exploration-robots/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T07:42:51Z",
-   "sha256": "d35034db0261c2157da062bb7763be9f1398d0d5b4565f300d6fd1ec1a2f2678",
-   "name_quote": "Project lead Stefano Mintchev",
-   "tie_quote": "Swiss Federal Institute of Technology Zurich",
-   "note": "Found via web search; erl.ethz.ch no longer resolves (NXDOMAIN) and the WSL Environmental Robotics Lab and staff pages return 404; WSL CYbER project page (lab project, cooperation with ETH Zurich) is the live page naming him | group heading: CYbER - Canopy Exploration Robots"
   },
   {
    "person": "Michalis Kokologiannakis",
@@ -831,17 +655,6 @@
     "https://web.archive.org/cdx/search/cdx?url=www.inf.ethz.ch/personal/thomahol/",
     "https://www.inf.ethz.ch/people/person-detail.holenstein.html"
    ]
-  },
-  {
-   "person": "Peter Widmayer",
-   "url": "https://web.archive.org/web/20060628220121id_/http://www.inf.ethz.ch:80/personal/widmayer/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T08:25:41+00:00",
-   "sha256": "e6b5119e8de9f1ed920684cc067f1e4d372a905e36b449e7e5050b59dd6a98a0",
-   "name_quote": "Prof. Dr. Peter Widmayer",
-   "tie_quote": "Institute for Theoretical Computer Science ETH Zentrum",
-   "note": "historical: Wayback capture 20060628220121 of the ETH-era site http://www.inf.ethz.ch:80/personal/widmayer/ | group heading: Peter Widmayer, Institute for Theoretical Computer Science, ETH Zentrum | original_url: http://www.inf.ethz.ch:80/personal/widmayer/ | capture_ts: 20060628220121"
   },
   {
    "person": "Mohsen Ghaffari",
@@ -916,17 +729,6 @@
    ]
   },
   {
-   "person": "Qiuting Huang",
-   "url": "https://web.archive.org/web/20150310155429id_/http://www.iis.ee.ethz.ch:80/research/analog.en.html",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T08:08:38Z",
-   "sha256": "4c1f531b6743c2b28fb13d36332347fe91884002f9e84573131bd16c16414935",
-   "name_quote": "The analog and mixed signal design group lead by Prof. Qiuting Huang",
-   "tie_quote": "The Integrated Systems Laboratory is a research and education unit in the Department of Information Technology and Electrical Engineering of the Swiss Federal Institute of Technology Zurich (ETH Zurich).",
-   "note": "historical: Wayback capture 20150310155429 of the ETH-era site http://www.iis.ee.ethz.ch:80/research/analog.en.html | group heading: Analog and Mixed Signal Design | ETH tie quoted from the same site's home page capture 20150511103215 (http://www.iis.ee.ethz.ch:80/); page itself carries huang@iis.ee.ethz.ch | original_url: http://www.iis.ee.ethz.ch:80/research/analog.en.html | capture_ts: 20150310155429"
-  },
-  {
    "person": "Maryam Kamgarpour",
    "url": "",
    "decision": "absence",
@@ -962,17 +764,6 @@
    "sources": [
     "https://web.archive.org/web/20181123160529id_/http://pi.ethz.ch/"
    ]
-  },
-  {
-   "person": "Juan Carrasquilla Alvarez",
-   "url": "https://carrasqu.github.io/",
-   "decision": "website_found",
-   "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
-   "at": "2026-11-25T08:00:00+00:00",
-   "sha256": "0db941cf74e15ce0dbac72a2f608e3497bfed23fb88e23cb9accd61af5947a04",
-   "name_quote": "Juan Felipe Carrasquilla Alvarez",
-   "tie_quote": "Juan Felipe Carrasquilla Alvarez",
-   "note": "his own personal homepage (live, github.io has no robots rules); the page carries no ETH tie (a stale personal page): the ETH appointment rests on the listings, not on this page"
   },
   {
    "person": "Adrian Perrig",
@@ -3691,6 +3482,503 @@
      "decision": "website_found",
      "url": "https://web.archive.org/web/20210509020639id_/https://mhsl.hest.ethz.ch/",
      "sha256": "62e85bde6d653599560c213852b6456d315d7ccbab7c7f8493d0b7b3ab2fa532",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Fan Yang",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://sml.inf.ethz.ch/group/",
+   "sha256": "4dfe737fc5c43229006ac432de7076c96bcfbeb38050e56aaf844cb231eca7f2",
+   "name_quote": "Current members of the group ordered by start date current Fanny Yang Professor",
+   "tie_quote": "SML group at ETH",
+   "reason": "Census rows Fan Yang and Fanny Yang are one person. (1) Official ETH D-INFK who-is-who listing (observed 2026-11-24, sha 4d655b4c...) prints \"Yang, Fan, Prof. Dr.\" CAB G 19.1, fan.yang@inf.ethz.ch and does NOT list any Fanny Yang. (2) Official D-INFK faculty page capture of 2026-05-06 (sha 974de5ce...) lists \"Fanny Yang Assistant Professor ... machine learning (theory and reliability), non-parametric and high-dimensional statistics\" and no Fan Yang. (3) A web search shows the May 2026 ETH Board appointment notice (admin.ch) naming Fan Yang, tenure-track assistant professor in D-INFK, promoted to associate professor, research on ML robustness with an SNSF Starting Grant. The SML group site, which Fanny Yang leads, lists \"Fanny Yang Professor\". Caveat: the Fan Yang census row carries dblp pid 29/3081-92 and ORCID 0000-0002-4452-4979, while Fanny Yang row has dblp 126/4852 held; which of these identifiers is hers was not checked (dblp/orcid not contacted). Census not changed.",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://sml.inf.ethz.ch/group/",
+     "sha256": "4dfe737fc5c43229006ac432de7076c96bcfbeb38050e56aaf844cb231eca7f2",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Thomas Hofmann",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20180919131527id_/http://www.da.inf.ethz.ch/",
+   "sha256": "808c05f706ad6df6b8b8573b0b7b04d79446766fd42c9fd021633f2215f74895",
+   "name_quote": "Thomas Hofmann has been listed as a top 100 Digital Shaper in Switzerland 2017",
+   "tie_quote": "The Institute for Machine Learning at ETH Zurich is partnering with CSEM",
+   "reason": "Data Analytics Laboratory site (da.inf.ethz.ch), archived 2018-09-19 (the live site is a script-rendered app with empty text; its 2021 and 2025 captures are empty too). Official D-INFK research page \"Data Management & Machine Learning\" lists Thomas Hofmann Full Professor with a Website link whose href is http://www.da.inf.ethz.ch/people/ThomasHofmann/ (anchor \"Website\", right after his name).",
+   "binding_source": {
+    "url": "https://inf.ethz.ch/research/data-management-machine-learning.html",
+    "sha256": "c5255d5baee5c2af127c9f251ae223379caa710731627f391958b045dcb91ab4",
+    "quote": "Thomas Hofmann Full Professor Website machine learning"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://da.inf.ethz.ch/",
+     "sha256": "58c5cf7838390480a70bc92396837771216ec66bc803f884690385f9f1e83ea9",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Lars Lindemann",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://larslindemann1989.github.io/ast-group/lars-lindemann.html",
+   "sha256": "022f903b4a952ca710d03289b2af692d7e89a78b019ac3bc7a02f42e008159d6",
+   "name_quote": "Lars Lindemann is an Assistant Professor at the Automatic Control Laboratory at ETH Zürich, where he leads the Algorithmic Systems Theory (AST) Group",
+   "tie_quote": "Assistant Professor of Algorithmic Systems Theory · ETH Zürich",
+   "reason": "AST Group site (home page sha 0f5a7ea4... prints \"Algorithmic Systems Theory Group Automatic Control Laboratory · ETH Zürich\", llindemann@ethz.ch). Found by web search (alphaxiv profile links it); the ETH D-ITET faculty detail page (ee.ethz.ch ...MzY4OTYz) lists him as professor but its stored text is a shell and does not link the site, so the tie is the site naming the ETH post and his ETH email. The lab people-profile card previously recorded is not the site.",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://control.ee.ethz.ch/people/profile.lars-lindemann.html",
+     "sha256": "52c819422bbaf433042158161012b14b65a654dd7faf81219c9a92501a5f9f8f",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Juan Carrasquilla Alvarez",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://quantumai.phys.ethz.ch/",
+   "sha256": "c4e85da53412352e1f90aadc830b8e85ac793fb45545d168073d5d3068e421cd",
+   "name_quote": "The group of Juan Carrasquilla at the Institute for Theoretical Physics, ETH Zurich",
+   "tie_quote": "Institute for Theoretical Physics, ETH Zurich",
+   "reason": "Quantum AI Lab site on phys.ethz.ch, the group he leads; it links his official D-PHYS profile (www.phys.ethz.ch/the-department/people/person-detail.jcarrasquill.html) and his ETH email prefix matches the who-is-who listing (jcarrasquill@ethz.ch). Replaces carrasqu.github.io, an old personal page with no ETH tie.",
+   "binding_source": {
+    "url": "https://ethz.ch/en/the-eth-zurich/organisation/who-is-who/phys.html",
+    "sha256": "a37057eafa505efce7447ad67d2c3d946592a67b08998b501d2633ef7caaedf0",
+    "quote": "Carrasquilla Alvarez, Juan, Prof. Dr."
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://carrasqu.github.io/",
+     "sha256": "0db941cf74e15ce0dbac72a2f608e3497bfed23fb88e23cb9accd61af5947a04",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Kristina Shea",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://edac.ethz.ch/",
+   "sha256": "66bcd1c8f0ee82e8ceeb1c998536dba364ed44cd7f59c1e67cce0aad5a9e3aca",
+   "name_quote": "Engineering Design and Computing Laboratory",
+   "tie_quote": "Engineering Design and Computing Laboratory",
+   "reason": "The official D-MAVT professors listing shows \"Shea, Kristina, Prof. Dr. Contact Website\" and its Website link (alphabetical order of the listing links) is https://edac.ethz.ch/. The site text never prints her name (title and news only), so the binding is the official link.",
+   "binding_source": {
+    "url": "https://mavt.ethz.ch/people/faculty/professors.html",
+    "sha256": "e52312a7b9c0bde6bef37d21f2acbd9beca905ea60467b6e9d8f5b9fef7bf8e7",
+    "quote": "Shea, Kristina, Prof. Dr. Contact Website"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://edac.ethz.ch/",
+     "sha256": "66bcd1c8f0ee82e8ceeb1c998536dba364ed44cd7f59c1e67cce0aad5a9e3aca",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Melanie Nicole Zeilinger",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://idsc.ethz.ch/research-zeilinger.html",
+   "sha256": "6c591c5236d56fb6d3938dd22f6212814951feae2bca38101c0e9a312cd0add9",
+   "name_quote": "Research Zeilinger",
+   "tie_quote": "Institute for Dynamic Systems and Control",
+   "reason": "The official D-MAVT professors listing links \"Website\" after \"Zeilinger, Melanie, Prof. Dr.\" to idsc.ethz.ch/research-zeilinger.html (same pattern as the accepted Frazzoli and Onder rows). The page prints only the surname.",
+   "binding_source": {
+    "url": "https://mavt.ethz.ch/people/faculty/professors.html",
+    "sha256": "e52312a7b9c0bde6bef37d21f2acbd9beca905ea60467b6e9d8f5b9fef7bf8e7",
+    "quote": "Zeilinger, Melanie, Prof. Dr. Contact Website"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://idsc.ethz.ch/research-zeilinger.html",
+     "sha256": "6c591c5236d56fb6d3938dd22f6212814951feae2bca38101c0e9a312cd0add9",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Marina Krstic Marinkovic",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://itp.phys.ethz.ch/research/comp/clft.html",
+   "sha256": "dad73153d07109f0b7ba5c726c8b795eb990989ac398ec5772788ab2981baeb2",
+   "name_quote": "Marinkovic, Marina, Prof. Dr.",
+   "tie_quote": "Computational Lattice Field Theory",
+   "reason": "Same person id: the official D-PHYS who-is-who link for \"Krstic Marinkovic, Marina, Prof. Dr.\" ends in details.MjUwMjQy..., and the group page link \"Marinkovic, Marina, Prof. Dr.\" (Professor of the Computational Lattice Field Theory group, an ETH ITP page) is person-detail.MjUwMjQy... .",
+   "binding_source": {
+    "url": "https://ethz.ch/en/the-eth-zurich/organisation/who-is-who/phys.html",
+    "sha256": "a37057eafa505efce7447ad67d2c3d946592a67b08998b501d2633ef7caaedf0",
+    "quote": "Krstic Marinkovic, Marina, Prof. Dr."
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://itp.phys.ethz.ch/research/comp/clft.html",
+     "sha256": "dad73153d07109f0b7ba5c726c8b795eb990989ac398ec5772788ab2981baeb2",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Mathieu Luisier",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://iis.ee.ethz.ch/research/research-groups/nano-tcad.html",
+   "sha256": "97eccb1615a7416150778d56d9411e3f37daf9593ed4e97a095477dbc56ab91f",
+   "name_quote": "Computational Nanoelectronics (Prof. M. Luisier)",
+   "tie_quote": "Integrated Systems Laboratory",
+   "reason": "The Nano-TCAD group he co-leads; this IIS page is its ETH-hosted group page with his Computational Nanoelectronics subgroup (the group host nano-tcad.ethz.ch is robots-refused and was not read). Official IIS group list names him as co-lead beside the group link.",
+   "binding_source": {
+    "url": "https://iis.ee.ethz.ch/research/research-groups.html",
+    "sha256": "12b6e787b700f10a897693704f5e1fe5701b21ab7032b25a082e7e48caeeddcc",
+    "quote": "The Nano-TCAD Group lead by Prof. Mathieu Luisier and Prof. Andreas Schenk"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://iis.ee.ethz.ch/research/research-groups/nano-tcad.html",
+     "sha256": "97eccb1615a7416150778d56d9411e3f37daf9593ed4e97a095477dbc56ab91f",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Valerio Mante",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://www.ini.uzh.ch/en/research/groups/mante.html",
+   "sha256": "802d426fdcfd1c82b4eac3f1864e419a23772790cc0e135399f86d647163bb02",
+   "name_quote": "Mante, Valerio",
+   "tie_quote": "Research in the Mante lab aims to uncover",
+   "reason": "He IS listed as ETH faculty: the official D-ITET professors page (captures 2022-2025, sha 1a2103fa... for 2022) lists \"Valerio Mante ... Institute of Neuroinformatics ... Prof.\" and its \"Contact details\" link is https://www.ini.uzh.ch/en/research/groups/mante.html. The group page is his lab (UZH host, joint UZH/ETH institute) but does not itself print ETH; the binding is the ETH listing link. No stage-2 problem found.",
+   "binding_source": {
+    "url": "https://web.archive.org/web/20221016135318id_/https://ee.ethz.ch/the-department/faculty.html",
+    "sha256": "1a2103fae1b257d3bc84cd5ec37ff8b34a31ecf47650356b077788c201f9c294",
+    "quote": "Valerio Mante Behavioural and neural mechanisms of learning and cognition"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://www.ini.uzh.ch/en/research/groups/mante.html",
+     "sha256": "0cb8496db1f87a24cbfb7ed2ca2928299df25155d88e3cbde4572c969eb80fe5",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Paul Tackley",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20250815194007id_/http://jupiter.ethz.ch/~pjt/",
+   "sha256": "a1f84131b7e1b5aa0aa93798579fd08dcdd522aee0ffb0d87cd410868fea636e",
+   "name_quote": "Paul J. Tackley, Professor",
+   "tie_quote": "Institute of Geophysics, Department of Earth Sciences, ETH Zurich",
+   "reason": "His own home page on jupiter.ethz.ch (live fetch refused by the kit; Wayback capture of 2025-08-15 read through the kit). Page names the ETH post.",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "http://jupiter.ethz.ch/~pjt/",
+     "sha256": "f8173aae5f218d5c88b570050cef37e3b0243bff270f83aaa3674a8d1e8dd501",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Yuansi Chen",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20241214122619id_/http://people.math.ethz.ch/~chenyua/",
+   "sha256": "9b50ce8e0ce2477e6a960367660c3524e280221fb342c83f621a86d8d9b41fc2",
+   "name_quote": "Yuansi Chen About me",
+   "tie_quote": "I am an associate professor in the Seminar for Statistics of ETH D-MATH",
+   "reason": "His own home page on people.math.ethz.ch (live refused by the kit; Wayback capture of 2024-12-14 read through the kit). The official SfS people page lists Yuansi Chen under Professors (sha 6b1c05c1...).",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://people.math.ethz.ch/~chenyua/",
+     "sha256": "878324532dfe45990249fce59442e398c8eb2a1eac0e9b891ca344bc311e693c",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Peter Widmayer",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20060714153017id_/http://www.inf.ethz.ch:80/personal/widmayer/",
+   "sha256": "e6b5119e8de9f1ed920684cc067f1e4d372a905e36b449e7e5050b59dd6a98a0",
+   "name_quote": "Prof. Dr. Peter Widmayer",
+   "tie_quote": "Institute for Theoretical Computer Science ETH Zentrum",
+   "reason": "His personal page at www.inf.ethz.ch/personal/widmayer/, Wayback capture of 2006-07-14 (the 2006-06-28 capture recorded earlier is not stored; this capture has the same bytes, sha e6b5119e8d...). Names him and ETH; also lists widmayer@inf.ethz.ch. The register records inf.ethz.ch person-detail persid=78614 as the listing (not re-read by me).",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://web.archive.org/web/20060628220121id_/http://www.inf.ethz.ch:80/personal/widmayer/",
+     "sha256": "e6b5119e8de9f1ed920684cc067f1e4d372a905e36b449e7e5050b59dd6a98a0",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Qiuting Huang",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20150310155429id_/http://www.iis.ee.ethz.ch:80/research/analog.en.html",
+   "sha256": "4c1f531b6743c2b28fb13d36332347fe91884002f9e84573131bd16c16414935",
+   "name_quote": "The analog and mixed signal design group lead by Prof. Qiuting Huang",
+   "tie_quote": "Prof. Qiuting Huang specializes in the analysis, design and optimization of state-of-the-art integrated circuits",
+   "reason": "Analog and mixed-signal design group page of the group he led, archived 2015-03-10 (page text does not print ETH; it sits on the ETH IIS host iis.ee.ethz.ch). Binding: the official D-ITET faculty page (2016 capture) lists Qiuting Huang with the Integrated Systems Laboratory and links http://www.iis.ee.ethz.ch/ beside him. The 2015 capture was reached with the 2015-03 date window.",
+   "binding_source": {
+    "url": "https://web.archive.org/web/20160405024015id_/https://www.ee.ethz.ch/the-department/faculty.html",
+    "sha256": "908a83a7d868136daf057797e833702062326be245d81bd42a8fd97999aa4b6d",
+    "quote": "Qiuting Huang Integrated Systems Laboratory"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://web.archive.org/web/20150310155429id_/http://www.iis.ee.ethz.ch:80/research/analog.en.html",
+     "sha256": "4c1f531b6743c2b28fb13d36332347fe91884002f9e84573131bd16c16414935",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Patrick Cheridito",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20210513122127id_/http://people.math.ethz.ch/~patrickc/",
+   "sha256": "1dd013fdd09ffa23d72860bf9b86685a8974745f800868dc8654c93dbd296277",
+   "name_quote": "Patrick Cheridito Home",
+   "tie_quote": "Professor in the Mathematics Department of ETH Zurich",
+   "reason": "His own home page, Wayback capture of 2021-05-13 (found with the 2017-2022 window; the 2025 capture is a script-rendered app with no readable text, and the live host is refused by the kit).",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://people.math.ethz.ch/~patrickc/",
+     "sha256": "2215d7a08c42a88230c9fc61d3d4125afeadc3b90258b13000e1283e1b308ee4",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Stefano Mintchev",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20230529122047id_/https://www.wsl.ch/en/about-wsl/organisation/research-units/community-ecology/plant-animal-interactions/environmental-robotics-lab.html",
+   "sha256": "c3795f67cf2df3072044a93d6d6c436c28343a41bea612be6f15e8c749402879",
+   "name_quote": "Head: Prof. Dr. Stefano Mintchev",
+   "tie_quote": "We are a motivated and creative team of roboticists affiliated with ETH and WSL",
+   "reason": "Environmental Robotics Lab group page on wsl.ch, which he heads (the live address now answers 301 and the kit does not follow it; Wayback capture of 2023-05-29 read through the kit). The page names the ETH affiliation. Replaces the WSL CYbER project page recorded earlier, which is not his own site.",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://www.wsl.ch/en/projects/cyber-canopy-exploration-robots/",
+     "sha256": "d35034db0261c2157da062bb7763be9f1398d0d5b4565f300d6fd1ec1a2f2678",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Angelika Steger",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "absence",
+   "url": "https://as.inf.ethz.ch/people/index.html",
+   "reason_code": "host_access_blocked",
+   "reason": "Her group site as.inf.ethz.ch (Combinatorial Structures and Algorithms) exists and is linked from the official D-INFK Theory & Algorithms research page, but the kit refuses the host: live fetch of https://as.inf.ethz.ch/people/index.html and of /robots.txt both answer \"not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked\", and the Wayback step answers \"the site bars us in its robots.txt, so archived copies are not used either\". No stored copy of the recorded sha 4a6f6d77... is readable as a page naming her. The older address www.ti.inf.ethz.ch/as/people/steger/ (Wayback 2025-06-09) is a \"page does not exist\" shell.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20211019012926id_/https://inf.ethz.ch/research/theory-algorithms.html",
+     "sha256": "e0896344abe252ae99c931afec8f523e990f20575d278a5b7aa86c49193158d6",
+     "quote": "Angelika Steger Professor Website algorithms, combinatorics"
+    }
+   ],
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://as.inf.ethz.ch/people/index.html",
+     "sha256": "4a6f6d77d695b7845032b0ebe638c12f6fbe305226365607d01b10fb0a0c1329",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Ankit Singla",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "absence",
+   "url": "https://nd.ethz.ch/",
+   "reason_code": "host_access_blocked",
+   "reason": "Network Design lab site nd.ethz.ch exists (earlier hand record read it: \"The Network Design lab, led by Ankit Singla\") but the kit refuses it: live fetch gives \"not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked\", and Wayback answers \"the site bars us in its robots.txt, so archived copies are not used either\". The stored robots.txt for nd.ethz.ch reads only \"User-agent: * Disallow: /\" (generic, naming no crawler of ours), so under D-0141 it should not bind, yet the kit still refuses. No official page that links nd.ethz.ch could be read: the D-INFK faculty listing shows only \"More details\", the D-INFK Computer Systems research page has no 2018-2021 capture, and the current ETH Systems Group pages no longer list him.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20211019011355id_/https://inf.ethz.ch/people/faculty/faculty.html",
+     "sha256": "ea88841547eae46026531e74f506cfe3a7bc365db01411dfdc65b13acd7666ec",
+     "quote": "Ankit Singla Assistant Professor"
+    }
+   ],
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://nd.ethz.ch/",
+     "sha256": "e631c39772ea0fa680d0be97ff7e308ad093bd93850c6e1ccfe201e9a2cfab1c",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Christoph Schwab",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-unresolved",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:49:43+00:00",
+   "decision": "absence",
+   "url": "https://math.ethz.ch/sam/the-institute/people/christoph-schwab.html",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read: SAM institute people list and his SAM profile card (name, phone, office only), the ETH D-MATH who-is-who listing (name, email, office, details link) and the web. None links a personal or group site; he is not head of SAM. people.math.ethz.ch/~schwab and www.sam.math.ethz.ch/~schwab are refused/redirected for the kit and Wayback holds no 200 capture of people.math.ethz.ch/~schwab/ (http and https, 2016-2026 windows), so a personal page cannot be shown to exist or be read.",
+   "sources": [
+    {
+     "url": "https://math.ethz.ch/sam/the-institute/people.html",
+     "sha256": "ae7a6c68753699533e66d272a7aece59a3528ba204cdc71eee1eeb36b635261f",
+     "quote": "Schwab, Christoph HG G 57.1"
+    },
+    {
+     "url": "https://ethz.ch/en/the-eth-zurich/organisation/who-is-who/math.html",
+     "sha256": "18bab8a1c82891d688c3eec1431f523385337b64e140181d2f70c60ebeeb7f16",
+     "quote": "Schwab, Christoph, Prof. Dr."
+    }
+   ],
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://math.ethz.ch/sam/the-institute/people/christoph-schwab.html",
+     "sha256": "3a3a04363a81bdb6f2ae13344a7d519794c52953d51e08de061ad08781ccb86e",
+     "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
+     "reviewed_on": null,
+     "reason": null
+    }
+   ]
+  },
+  {
+   "person": "Mennatallah El-Assady",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-ethz-elassady",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T17:55:11+00:00",
+   "decision": "website_found",
+   "url": "https://ivia.ethz.ch/",
+   "sha256": "1f51e30171d94e11f5e7eb10c31ddae357b1a5cc66b881ef31abcbccad9f396a",
+   "name_quote": "The lab is led by Prof. Mennatallah El-Assady",
+   "tie_quote": "Our IVIA research lab is part of the Visual Computing Institute at the Department of Computer Science of ETH Zurich",
+   "reason": "Coordinator 2026-12-17: ivia.ethz.ch is script-rendered (the plain live capture has empty text). Rendered with tools/js_render_capture.py (Slurm job 32977774; DOM stored in the school capture store, table js_render, sha 1f51e30171d94e11f5e7eb10c31ddae357b1a5cc66b881ef31abcbccad9f396a). The rendered home page names her as the lab's leader and ties the lab to D-INFK, ETH Zurich. The official D-INFK Visual Computing list also links it ('Menna El-Assady Assistant Professor E-mail Website' -> https://ivia.ethz.ch/, sha b84e581986d818472a7b2cd6f0bb2a1082da47d024f494e422efc592523c9c77).",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://ivia.ethz.ch/",
+     "sha256": "ea060a7f70c66f45bfc8191a6af975494aaeeba5fe445ce2e8d21657c980ade7",
      "reviewer": "claude-ethz-1124 (worker hand record; subject to the independent website audit)",
      "reviewed_on": null,
      "reason": null
