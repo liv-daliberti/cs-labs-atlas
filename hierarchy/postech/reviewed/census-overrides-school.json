@@ -164,12 +164,63 @@
  },
  "Jong Kim": {
   "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022
+   2018
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "SNS extra round 2026-12-17: 2019-2022 closed by the stored CSE faculty-page captures (gap_year_evidence). 2018 stays open: the cse.postech.ac.kr/member/professor/ page has no Wayback 200 capture before 2019-03-02 (CDX 2017-2018 empty for slash, no-slash and /member/ prefix), and the older phome.postech.ac.kr roster era has no 2018 capture in the stores. R-PAP-01: 2018 proves nothing.",
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20190302104403id_/http://cse.postech.ac.kr/member/professor/",
+    "sha256": "2d05a78b33462bf89d33e8516a0ef76be26730a726319cf8c427d5a76e223e74",
+    "quote": "김종 교수 [...] 연구실 High Performance Computing Lab 전공분야 System, Network, Information Security, Privacy Protection, Dependable computing, Embedded System/Software, Parallel & Distributed Computing",
+    "observed": "2019-03-02",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2019
+    ],
+    "note": "CSE faculty page (교수 section, 'Faculty' list) names 김종 교수 with the research areas and lab (High Performance Computing Lab) that the 2017 and 2023 faculty cards give for Kim, Jong; same CSE department and professor title."
+   },
+   {
+    "url": "https://web.archive.org/web/20200617164848id_/https://cse.postech.ac.kr/member/professor/",
+    "sha256": "02f18ac2cc06c05f13349bcce34595b8dac234e1539ff92844ce3aa4de8e5257",
+    "quote": "김종 교수 [...] 연구실 High Performance Computing Lab 전공분야 System, Network, Information Security, Privacy Protection, Dependable computing, Embedded System/Software, Parallel & Distributed Computing",
+    "observed": "2020-06-17",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2020
+    ],
+    "note": "CSE faculty page (교수 section, 'Faculty' list) names 김종 교수 with the research areas and lab (High Performance Computing Lab) that the 2017 and 2023 faculty cards give for Kim, Jong; same CSE department and professor title."
+   },
+   {
+    "url": "https://web.archive.org/web/20210306232514id_/https://cse.postech.ac.kr/member/professor/",
+    "sha256": "70019098067b33b0820dd71c313026d0901faa13406d53569272f2934e1811d0",
+    "quote": "김종 교수 [...] 연구실 High Performance Computing Lab 전공분야 System, Network, Information Security, Privacy Protection, Dependable computing, Embedded System/Software, Parallel & Distributed Computing",
+    "observed": "2021-03-06",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2021
+    ],
+    "note": "CSE faculty page (교수 section, 'Faculty' list) names 김종 교수 with the research areas and lab (High Performance Computing Lab) that the 2017 and 2023 faculty cards give for Kim, Jong; same CSE department and professor title."
+   },
+   {
+    "url": "https://web.archive.org/web/20220520202401id_/https://cse.postech.ac.kr/member/professor/",
+    "sha256": "f3719f07ea4dde3a63ec960e20746c01f8b87990b1a3508acb1084c088c9640b",
+    "quote": "김종 교수 [...] 연구실 High Performance Computing Lab 전공분야 System, Network, Information Security, Privacy Protection, Dependable computing, Embedded System/Software, Parallel & Distributed Computing",
+    "observed": "2022-05-20",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2022
+    ],
+    "note": "CSE faculty page (교수 section, 'Faculty' list) names 김종 교수 with the research areas and lab (High Performance Computing Lab) that the 2017 and 2023 faculty cards give for Kim, Jong; same CSE department and professor title."
+   }
+  ],
+  "gap_ladder": {
+   "2018": [
+    "step 1: CDX 2017-2018 for cse.postech.ac.kr/member/professor (with and without slash) and the /member/ prefix: 0 captures",
+    "step 1/2: CDX prefix phome.postech.ac.kr/user/indexSub.action?codyMenuSeq=18681 (the 2016 CSE faculty page) for 2017-2018: 0 captures; the monthly 2017-2018 captures of phome indexSub.action carry no siteId=cse query",
+    "step 1: stored CSE homepage capture 2018-03-07 (cse.postech.ac.kr/) lists no faculty; phome.postech.ac.kr siteId=cse captures are 2016 only",
+    "step 3: the Research Human Resources Guide 2017 card (observed 2017) and the 2023 faculty directory are annual PDFs dated 2017 and 2023, not 2018; no 2018 or 2019 edition found",
+    "step 5: PI homepage hpc.postech.ac.kr: CDX 2018-2022 searched by the first pass, no dated capture naming a title"
+   ]
+  }
  }
 }
