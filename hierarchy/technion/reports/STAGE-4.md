@@ -106,3 +106,9 @@ Tamar 2018; Gilboa 2018; Levin 2018-2021; Orda 2020; Steinberg 2019-2021; Tal 20
 The ECE `media` REST route does not exist (404). The Technion main site blog has Hebrew posts whose `posts` dates before 2019 can be 1900; the English feed dates are sound.
 `webee.technion.ac.il` prefix CDX for 2018-2020 (course and syllabus pages) returned 503 repeatedly and was stopped. No Technion or ECE annual-report PDF URL was found.
 Hebrew searches for Levin, Tal, Steinberg, Zelnik-Manor, Crammer, Bobrowski, Cassuto, Moses, Levron, Orda found no professor-titled item in 2018-2021.
+
+## Searched-no-source sweep (D-0191, 2026-12-17)
+
+Gate 4 before: 15 open PIs. After (this branch): 0 open; 15 PIs carry `searched_no_source` (2 ladder rounds each; round 1 and round 2 searches are logged per year in `gap_ladder`).
+Marked: Cassuto 2018; Cohen 2018; Crammer 2018-2020; Gilboa 2018; Levin 2018-2021; Levron 2020; Moses 2018; Orda 2020; Silberstein 2019; Steinberg 2019-2021; Tal 2018-2021; Zelnik-Manor 2019-2021; Bobrowski 2018-2020; Soudry 2018-2019; Tamar 2018.
+No extra round was run: every PI-year was searched by both rounds (ECE list CDX variants, own-page captures, Technion and ECE news feeds in Hebrew and English). Not searched by either round (recorded for the owner): the Hebrew faculty book and any Technion catalog or Viterbi annual report PDF, for which no URL was found. Papers of these PI-years are not admitted (D-0191).
