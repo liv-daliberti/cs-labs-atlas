@@ -688,8 +688,8 @@
   {
    "pi": "Juexiao Zhou",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.joshuachou.ink/about/: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:32:05+00:00",
    "checks": [
     {
@@ -718,6 +718,18 @@
      "url": null,
      "at": "2026-12-17T03:32:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.joshuachou.ink/about/",
+     "at": "2026-12-17T06:24:08+00:00",
+     "sha256": "023241086f4464cbdd8f6eb6abb33dc5b4eab14ba7beff0e72fbb6ff45cb5c96",
+     "name_quote": "Juexiao Zhou",
+     "tie_quote": "Juexiao Zhou 周觉晓 Tenure-track Assistant Professor @CUHK-Shenzhen Healthcare Ethical AI Lab, HEAL (意为“治愈”，技术创新助力延长人类寿命)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official SDS profile https://sds.cuhk.edu.cn/en/teacher/2085 (Wayback capture 20260113, sha 54f10b9976306305c45641e47c64c05a3695580bbb81d60195db9c5cf48d2a12) lists \"Personal Website https://www.joshuachou.ink/about/\"; the site (HEAL lab) prints his name and CUHK-Shenzhen post."
     }
    ],
    "places_checked": [
@@ -726,11 +738,38 @@
    "checked_at": "2026-12-17T03:32:05+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.joshuachou.ink/about/",
+   "kind": "pi_homepage",
+   "sha256": "023241086f4464cbdd8f6eb6abb33dc5b4eab14ba7beff0e72fbb6ff45cb5c96",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.joshuachou.ink/about/",
+     "at": "2026-12-17T06:24:08+00:00",
+     "sha256": "023241086f4464cbdd8f6eb6abb33dc5b4eab14ba7beff0e72fbb6ff45cb5c96",
+     "name_quote": "Juexiao Zhou",
+     "tie_quote": "Juexiao Zhou 周觉晓 Tenure-track Assistant Professor @CUHK-Shenzhen Healthcare Ethical AI Lab, HEAL (意为“治愈”，技术创新助力延长人类寿命)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official SDS profile https://sds.cuhk.edu.cn/en/teacher/2085 (Wayback capture 20260113, sha 54f10b9976306305c45641e47c64c05a3695580bbb81d60195db9c5cf48d2a12) lists \"Personal Website https://www.joshuachou.ink/about/\"; the site (HEAL lab) prints his name and CUHK-Shenzhen post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official SDS profile https://sds.cuhk.edu.cn/en/teacher/2085 (Wayback capture 20260113, sha 54f10b9976306305c45641e47c64c05a3695580bbb81d60195db9c5cf48d2a12) lists \"Personal Website https://www.joshuachou.ink/about/\"; the site (HEAL lab) prints his name and CUHK-Shenzhen post.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "eal heal home about me publications posts openings calendar juexiao zhou tenure track assistant professor cuhk shenzhen ealthcare thical ab heal school "
   },
   {
    "pi": "Jun Han",
@@ -2269,8 +2308,8 @@
   {
    "pi": "Andre Milzarek",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Read the official SDS profile (Wayback capture 20260224): it has no Personal Website field or link; one web search for the name + CUHK-Shenzhen returned only the SDS and mscds profile pages and no personal or lab site.",
    "audited_at": "2026-12-17T03:32:57+00:00",
    "checks": [
     {
@@ -2290,17 +2329,30 @@
      "url": null,
      "at": "2026-12-17T03:32:57+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sds.cuhk.edu.cn/en/teacher/64",
+     "at": "2026-12-17T06:48:13+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "dc9f172c03428e45351150da964c3723a21dcaf336f25ac68ab6cf91e826f4bf",
+     "quote": "Research Field Nonsmooth Optimization, Large-Scale and Stochastic Optimization, Second Order Methods and Theory Email andremilzarek@cuhk.edu.cn"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the official SDS profile (Wayback capture 20260224): it has no Personal Website field or link; one web search for the name + CUHK-Shenzhen returned only the SDS and mscds profile pages and no personal or lab site.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://sds.cuhk.edu.cn/en/teacher/64",
+     "sha256": "dc9f172c03428e45351150da964c3723a21dcaf336f25ac68ab6cf91e826f4bf",
+     "quote": "Research Field Nonsmooth Optimization, Large-Scale and Stochastic Optimization, Second Order Methods and Theory Email andremilzarek@cuhk.edu.cn"
+    }
    ]
   },
   {
@@ -2343,8 +2395,8 @@
   {
    "pi": "Gallego, Guillermo",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Read the official SDS profile (Wayback capture 20260901): no Personal Website field; one web search for the name + CUHK-Shenzhen found no personal or lab site.",
    "audited_at": "2026-12-17T03:34:22+00:00",
    "checks": [
     {
@@ -2364,17 +2416,30 @@
      "url": null,
      "at": "2026-12-17T03:34:22+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sds.cuhk.edu.cn/en/teacher/568",
+     "at": "2026-12-17T06:48:13+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3e75bf8e496418ed328371e6392252a5d892882811d5cb005ecf7eff0246aabf",
+     "quote": "Research Field Dynamic Pricing, Discrete Choice Models, Assortment Optimization, Pricing Analytics, Dynamic Programming Email"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the official SDS profile (Wayback capture 20260901): no Personal Website field; one web search for the name + CUHK-Shenzhen found no personal or lab site.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://sds.cuhk.edu.cn/en/teacher/568",
+     "sha256": "3e75bf8e496418ed328371e6392252a5d892882811d5cb005ecf7eff0246aabf",
+     "quote": "Research Field Dynamic Pricing, Discrete Choice Models, Assortment Optimization, Pricing Analytics, Dynamic Programming Email"
+    }
    ]
   },
   {
@@ -2491,8 +2556,8 @@
   {
    "pi": "Satoshi Nakamura",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Read the official SDS profile (Wayback capture 20250915): no Personal Website field; one web search for the name + CUHK-Shenzhen found only the profile, Wikipedia and ACL Anthology pages, no personal or lab site.",
    "audited_at": "2026-12-17T03:33:12+00:00",
    "checks": [
     {
@@ -2512,17 +2577,30 @@
      "url": null,
      "at": "2026-12-17T03:33:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sds.cuhk.edu.cn/en/teacher/1185",
+     "at": "2026-12-17T06:54:25+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "487e8f414af0cb5e22330b9fc857c3a68f137168ab3a53ce6f76f327e680c802",
+     "quote": "Research Field Artificial Intelligence, Spoken Language Processing Email snakamura@cuhk.edu.cn"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the official SDS profile (Wayback capture 20250915): no Personal Website field; one web search for the name + CUHK-Shenzhen found only the profile, Wikipedia and ACL Anthology pages, no personal or lab site.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://sds.cuhk.edu.cn/en/teacher/1185",
+     "sha256": "487e8f414af0cb5e22330b9fc857c3a68f137168ab3a53ce6f76f327e680c802",
+     "quote": "Research Field Artificial Intelligence, Spoken Language Processing Email snakamura@cuhk.edu.cn"
+    }
    ]
   },
   {
@@ -3112,6 +3190,19 @@
      "result": "ok",
      "on": "https://jicongfan.github.io/",
      "sha256": "d99aace78fddd12e74684a6e7e0a0b0a8810a8c1cbc4dcb43e26296b027411e5"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://jicongfan.github.io/",
+     "on": "https://sds.cuhk.edu.cn/en/teacher/331",
+     "at": "20260214215446",
+     "result": "listed",
+     "anchor": "https://jicongfan.github.io/",
+     "linked_url": "https://jicongfan.github.io/",
+     "href": "https://jicongfan.github.io/",
+     "source_sha256": "dc83667eb72e111dc8abdb68090f1b86c0d54d3f6ab9e523c90e35ad35943311",
+     "source_capture_url": "https://web.archive.org/web/20260214215446id_/https://sds.cuhk.edu.cn/en/teacher/331",
+     "provenance": "recovered_from_archived_official_profile"
     }
    ],
    "places_checked": [
@@ -3131,15 +3222,29 @@
    "alumni_page": null,
    "pubs_page": "https://jicongfan.github.io/publications/",
    "found_via": "pi_evidence_url",
-   "listed_on": null,
+   "listed_on": "https://sds.cuhk.edu.cn/en/teacher/331",
    "sha256": "fd5e17e93865d2a921e04f7d63017f1500376d919b20518bbbf250ee79635a39",
    "evidence": {
     "url": "https://jicongfan.github.io/",
     "sha256": "fd5e17e93865d2a921e04f7d63017f1500376d919b20518bbbf250ee79635a39",
     "quote": "Jicong Fan | Machine Learning · CUHK-Shenzhen Skip to content Jicong F"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://jicongfan.github.io/",
+     "on": "https://sds.cuhk.edu.cn/en/teacher/331",
+     "at": "20260214215446",
+     "result": "listed",
+     "anchor": "https://jicongfan.github.io/",
+     "linked_url": "https://jicongfan.github.io/",
+     "href": "https://jicongfan.github.io/",
+     "source_sha256": "dc83667eb72e111dc8abdb68090f1b86c0d54d3f6ab9e523c90e35ad35943311",
+     "source_capture_url": "https://web.archive.org/web/20260214215446id_/https://sds.cuhk.edu.cn/en/teacher/331",
+     "provenance": "recovered_from_archived_official_profile"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
@@ -3308,6 +3413,19 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "2e0a28e75cd82aa0e4d83c84baf6cbf5892695a1785cf80019df880be5334b36"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://fangyixiang.github.io/",
+     "on": "https://sds.cuhk.edu.cn/en/teacher/431",
+     "at": "20260112230644",
+     "result": "listed",
+     "anchor": "https://fangyixiang.github.io/",
+     "linked_url": "https://fangyixiang.github.io/",
+     "href": "https://fangyixiang.github.io/",
+     "source_sha256": "4079d75d4377751d51a5b8eec5e50e653ed5f9e6c15964cf3a26243a0dd91fbb",
+     "source_capture_url": "https://web.archive.org/web/20260112230644id_/https://sds.cuhk.edu.cn/en/teacher/431",
+     "provenance": "recovered_from_archived_official_profile"
     }
    ],
    "places_checked": [
@@ -3324,15 +3442,29 @@
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "pi_evidence_url",
-   "listed_on": null,
+   "listed_on": "https://sds.cuhk.edu.cn/en/teacher/431",
    "sha256": "216d8df816a708b49c2cceb152b80b4d3a93a26e3f6b390941dc6c75e023502e",
    "evidence": {
     "url": "https://fangyixiang.github.io/",
     "sha256": "216d8df816a708b49c2cceb152b80b4d3a93a26e3f6b390941dc6c75e023502e",
     "quote": "Yixiang Fang's Homepage Yixiang Fang | Home | Research | Publications |"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://fangyixiang.github.io/",
+     "on": "https://sds.cuhk.edu.cn/en/teacher/431",
+     "at": "20260112230644",
+     "result": "listed",
+     "anchor": "https://fangyixiang.github.io/",
+     "linked_url": "https://fangyixiang.github.io/",
+     "href": "https://fangyixiang.github.io/",
+     "source_sha256": "4079d75d4377751d51a5b8eec5e50e653ed5f9e6c15964cf3a26243a0dd91fbb",
+     "source_capture_url": "https://web.archive.org/web/20260112230644id_/https://sds.cuhk.edu.cn/en/teacher/431",
+     "provenance": "recovered_from_archived_official_profile"
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
@@ -3416,8 +3548,8 @@
   {
    "pi": "Tao Lin",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:34:23+00:00",
    "checks": [
     {
@@ -3437,18 +3569,55 @@
      "url": null,
      "at": "2026-12-17T03:34:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://tao-l.github.io/",
+     "at": "2026-12-17T07:00:48+00:00",
+     "sha256": "9ca6fecf26f80713f866909efc315eb894e2a1ac19fead59f1b37ea327e3b998",
+     "name_quote": "Tao Lin",
+     "tie_quote": "Presidential Young Fellow, School of Data Science, The Chinese University of Hong Kong, Shenzhen About Me Contact: lintao@cuhk.edu.cn I am an",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official SDS profile https://sds.cuhk.edu.cn/en/teacher/2240 (Wayback capture 20260208, sha ae6c8af8e98ce4a58a843fdfd3f1dd2e8252d5991624d14ce026be2546ce6b19) lists \"Personal Website https://tao-l.github.io/\"."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://tao-l.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "9ca6fecf26f80713f866909efc315eb894e2a1ac19fead59f1b37ea327e3b998",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://tao-l.github.io/",
+     "at": "2026-12-17T07:00:48+00:00",
+     "sha256": "9ca6fecf26f80713f866909efc315eb894e2a1ac19fead59f1b37ea327e3b998",
+     "name_quote": "Tao Lin",
+     "tie_quote": "Presidential Young Fellow, School of Data Science, The Chinese University of Hong Kong, Shenzhen About Me Contact: lintao@cuhk.edu.cn I am an",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official SDS profile https://sds.cuhk.edu.cn/en/teacher/2240 (Wayback capture 20260208, sha ae6c8af8e98ce4a58a843fdfd3f1dd2e8252d5991624d14ce026be2546ce6b19) lists \"Personal Website https://tao-l.github.io/\"."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official SDS profile https://sds.cuhk.edu.cn/en/teacher/2240 (Wayback capture 20260208, sha ae6c8af8e98ce4a58a843fdfd3f1dd2e8252d5991624d14ce026be2546ce6b19) lists \"Personal Website https://tao-l.github.io/\".",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "tao lin homepage tao lin open menu close menu about news research publications talks te"
   },
   {
    "pi": "Minghua Chen",
