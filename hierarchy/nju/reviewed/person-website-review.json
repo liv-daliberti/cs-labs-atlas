@@ -56,23 +56,6 @@
    "reviewer": "claude-cohort-stage3-1204",
    "reviewed_on": "2026-12-08",
    "at": "2026-12-08T19:27:33+00:00",
-   "person": "陈道蓄",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Their official Nanjing University profile (stored) links no personal or group website, and a web search for the person and Nanjing University (2026-12-08) found none; the profile is their only page of their own.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://cs.nju.edu.cn/58/29/c2645a153641/page.htm",
-     "sha256": "cea4d72c800029844a30e0c4af91863db2bf8879ab3b9164b1867072c68e297e",
-     "quote": "陈道蓄 (博导) 发布时间"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
    "person": "潘金贵",
    "decision": "absence",
    "reason_code": "profile_only_no_homepage",
@@ -1438,23 +1421,6 @@
      "url": "https://cs.nju.edu.cn/c9/69/c2640a51561/page.htm",
      "sha256": "ce4b7e9f602f42ad686e981dc247fa4d56adcb1a41fa85b7e03ab3fd14a75d78",
      "quote": "李 宁 (博士) 发布时间"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-s3-1216-nju-fix14",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T12:00:00+00:00",
-   "person": "瞿裕忠",
-   "decision": "absence",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "Raw page read: http://cs.nju.edu.cn/qyz redirects (301, then 302 to https) to https://cs.nju.edu.cn/qyz/, a 200 page whose raw HTML is only a title and an empty <body class=\"building\">. No script, refresh or links forward anywhere. Archived copies (2016, 2020) were just as empty. Kept.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://cs.nju.edu.cn/58/0a/c2639a153610/page.htm",
-     "sha256": "a6ceff506f6029de0fa8dece7086f60cc1ec17839227b6794bc7462d9e87201e",
-     "quote": "瞿裕忠 (博导) 发布时间"
     }
    ]
   },
@@ -4184,6 +4150,57 @@
      "reviewer": "claude-s3-1216-nju-fix14",
      "reviewed_on": "2026-12-17",
      "reason": "His own personal page (with a 中文简历 link). The address on his official profile (cs.nju.edu.cn/yuy/) is a meta-refresh forward to http://lamda.nju.edu.cn/yuy/; the live host answers only a cookie-check redirect the kit does not follow, so the archived copy of 2020-07-19 is read (Wayback, kit 2026-12-17). Page header: 'Yang Yu @ NJUCS'."
+    }
+   ]
+  },
+  {
+   "person": "陈道蓄",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-nju-auditfix",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T16:48:20+00:00",
+   "decision": "website_found",
+   "url": "https://dislab.nju.edu.cn/people/",
+   "sha256": "2c14a51a6443205736de5fbb729b49a6cb82cda2dfba96a65b8243a5120f6d1f",
+   "name_quote": "负责人 陈道蓄 教授、博导",
+   "tie_quote": "E-mail : cdx@nju.edu.cn",
+   "reason": "Site of the lab he leads (分布式计算与并行处理实验室, NJU host dislab.nju.edu.cn): the team page names him 负责人 with his nju.edu.cn email. Found by the websites audit r3 (claude-s3-1216-audit-nju-websites-r3); replaces the profile_only row.",
+   "superseded_rows": [
+    {
+     "decision": "absence",
+     "url": "",
+     "sha256": null,
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-08",
+     "reason": "Their official Nanjing University profile (stored) links no personal or group website, and a web search for the person and Nanjing University (2026-12-08) found none; the profile is their only page of their own."
+    }
+   ]
+  },
+  {
+   "person": "瞿裕忠",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-nju-auditfix",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T16:48:20+00:00",
+   "decision": "absence",
+   "url": "https://cs.nju.edu.cn/58/0a/c2639a153610/page.htm",
+   "reason_code": "host_access_blocked",
+   "reason": "He leads the Websoft Research Group, whose site and his page are on ws.nju.edu.cn (search titles 'Websoft: Yuzhong Qu', http://ws.nju.edu.cn/~yzqu, 'He is leading the Websoft Research Group at Nanjing University'). The kit refuses ws.nju.edu.cn (robots, AI opt-out or block; checked 2026-12-17), so the site could not be read or stored; nothing was read by another route. His official CS profile link cs.nju.edu.cn/qyz/ is an empty 'building' page. Replaces site_dead_no_wayback after the websites audit r3.",
+   "sources": [
+    {
+     "url": "https://cs.nju.edu.cn/58/0a/c2639a153610/page.htm",
+     "sha256": "a6ceff506f6029de0fa8dece7086f60cc1ec17839227b6794bc7462d9e87201e",
+     "quote": "瞿裕忠 (博导) 发布时间"
+    }
+   ],
+   "superseded_rows": [
+    {
+     "decision": "absence",
+     "url": "",
+     "sha256": null,
+     "reviewer": "claude-s3-1216-nju-fix14",
+     "reviewed_on": "2026-12-17",
+     "reason": "Raw page read: http://cs.nju.edu.cn/qyz redirects (301, then 302 to https) to https://cs.nju.edu.cn/qyz/, a 200 page whose raw HTML is only a title and an empty <body class=\"building\">. No script, refresh or links forward anywhere. Archived copies (2016, 2020) were just as empty. Kept."
     }
    ]
   }
