@@ -33,3 +33,7 @@ Gate 4 after (this worktree): open = Goetz (gaps) and Hilmar Lapp (no faculty ra
 
 ## Coordinator: Hilmar Lapp (claude-s4-1217, 2026-12-17, D-0198, D-0200)
 Gate 4 before: 2 open. After: 1 (Goetz, gap years 2023 and 2025, needs a second ladder round). Lapp was admitted at stage 3 as Director of Informatics (census rank "other"). Under D-0200(1) his period covers that post: 2014-2025, from his own ORCID employment row (Duke University, Center for Genomic and Computational Biology, "Director of Informatics", start 2014-06, end 2025-09). The row was read from the stored copy `affiliationGroups.json` (sha256 07d3d0f8...), quoted with its roleTitle, startDate and endDate slices; orcid.org was not contacted.
+
+## Last item: Stefan M Goetz gap years 2023 and 2025 (2026-12-17, D-0187, D-0151)
+
+Closed by his own official Scholars@Duke academic-experience page, read live through the project kit (sha256 865b3e1b... in `schools/duke/raw/school-captures.sqlite`, table live): "Assistant Professor in Psychiatry and Behavioral Sciences · 2021 - Present" (and "Assistant Professor in Neurosurgery · 2020 - Present"). A dated span with a professor rank that explicitly runs to the present proves 2023 and 2025 (D-0151(1)); recorded as gap_year_evidence kind profile_career_span, and both years leave `unproven_years`. Nothing was marked searched_no_source.
