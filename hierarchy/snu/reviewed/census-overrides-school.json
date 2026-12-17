@@ -813,7 +813,8 @@
     "step 2 (other pages): gsds.snu.ac.kr prefix CDX 2022-2023: only people-post/<slug> pages of three other PIs (2023-09-28) and the people/ lists; his profile gsds.snu.ac.kr/snu__professor/sang-min-park/ is archived 2022-08-16 only (closes 2022)",
     "step 3 (catalogs): none found for 2023",
     "step 4 (JSON): none",
-    "step 5 (own page): gsai.snu.ac.kr/snu__professor/<name> pages return 404 live; snucm.elsevierpure.com profile returns 404 live; no career span with years found"
+    "step 5 (own page): gsai.snu.ac.kr/snu__professor/<name> pages return 404 live; snucm.elsevierpure.com profile returns 404 live; no career span with years found",
+    "Round 2: gsai 2023 profile CDX (4 rows) lacks him; GSDS 2023 lists omit him; biomed.snu.ac.kr is robots-blocked; ipus 'Park, Sang Min' is a different person. Round 2 (2026-12-17): www.snu.ac.kr is barred (robots group names ClaudeBot), so SNU news/awards/yoram there are unusable; imai.snu.ac.kr CDX 2018-2025 has 0 rows."
    ]
   }
  },
@@ -1497,19 +1498,32 @@
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
   ],
-  "unproven_years": [
-   2024
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): the AIP lists of 2024 omit him and his own profile gives a career span without per-rank years. The year stays UNRESOLVED.",
   "gap_ladder": {
-   "2024": [
-    "step 1 (other copies): gsai.snu.ac.kr faculty list captured 2024-09-15 and 2024-10-06 does not name him; only 2022-2023 and 2025-2026 lists do",
-    "step 2 (other pages): his own profile pages on gsai.snu.ac.kr (live 2026-12-09) state '2009-present Assistant, Associate Professor, Professor, Seoul National University' with no per-rank years (proves nothing, D-0151); marg.snu.ac.kr 2024 captures (2024-02-21, 2024-06-02) are 118-byte redirect stubs; CSE English faculty list of 2024 does not name him",
-    "step 3 (catalogs): none found",
-    "step 4 (JSON): none",
-    "step 5 (own page): see step 2"
-   ]
-  }
+   "2024": "closed: profile_capture https://gsai.snu.ac.kr/snu__professor/%EC%9D%B4%EA%B5%90%EA%B5%AC/ (observed 2024-09-15)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_pi_21092129",
+    "start": "2022",
+    "end": null,
+    "asof": "2024-09-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20240915225505id_/https://gsai.snu.ac.kr/snu__professor/%EC%9D%B4%EA%B5%90%EA%B5%AC/",
+      "sha256": "ebf8558c6b9c8abd25ec6aa77673bd63eff55866fc640edef7144f1bd1324b02",
+      "quote": "교수진 Lee, Kyogu Professor",
+      "observed": "2024-09-15",
+      "kind": "profile_capture",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "2024 bridged by his profile on the AI program site (gsai.snu.ac.kr), captured 2024-09-15, headed 교수진: 'Lee, Kyogu Professor' (D-0143 ladder round 2, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "이재성": {
   "home_department": "Medicine",
@@ -2249,19 +2263,32 @@
   }
  },
  "Bernhard Egger": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): CSE department pages, the College of Engineering directory and CSE lab/news pages of 2018 were read (steps 1-5, see gap_ladder); none names this PI with a professor title in 2018. The year stays UNRESOLVED.",
   "gap_ladder": {
-   "2018": [
-    "step 1 (other copies): cse.snu.ac.kr/en/people/faculty and /people/faculty have no 200 capture in 2018 (exact-URL CDX 2026-12-02; prefix CDX of cse.snu.ac.kr 2018, 77 urls, 2026-12-17: no /people/faculty, no /en/people/faculty/<id>, no /en/professor/<slug>)",
-    "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
-    "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
-    "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
-    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
-   ]
-  }
+   "2018": "closed: profile_capture http://csap.snu.ac.kr:80/bernhard (observed 2018-01-13)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_bernhard_egger",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-01-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180113023313id_/http://csap.snu.ac.kr:80/bernhard",
+      "sha256": "2fff3c55d1ba4c07886c1219c0986b3f05c47af7368198c6dc1cfebcb10a4174",
+      "quote": "Bernhard Egger is an associate professor at the Department of Computer Science and Engineering at Seoul National University",
+      "observed": "2018-01-13",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by his own page csap.snu.ac.kr/bernhard captured 2018-01-13: associate professor at the Department of CSE, SNU (own page, D-0148).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Hyeonsang Eom": {
   "periods": [
@@ -2320,19 +2347,43 @@
   }
  },
  "Wha Sook Jeon": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): CSE department pages, the College of Engineering directory and CSE lab/news pages of 2018 were read (steps 1-5, see gap_ladder); none names this PI with a professor title in 2018. The year stays UNRESOLVED.",
   "gap_ladder": {
-   "2018": [
-    "step 1 (other copies): cse.snu.ac.kr/en/people/faculty and /people/faculty have no 200 capture in 2018 (exact-URL CDX 2026-12-02; prefix CDX of cse.snu.ac.kr 2018, 77 urls, 2026-12-17: no /people/faculty, no /en/people/faculty/<id>, no /en/professor/<slug>)",
-    "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
-    "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
-    "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
-    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
-   ]
-  }
+   "2018": "closed: profile_career_span https://cse.snu.ac.kr/en/people/emeritus-faculty/57 (observed 2026-12-17)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_wha_sook_jeon",
+    "start": "2016",
+    "end": "2025",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://cse.snu.ac.kr/en/people/emeritus-faculty/57",
+      "sha256": "d9c72d16c6d4f70ee8329beefee4ae57fbd5f53dcf1b91d2e349d6c144d2134e",
+      "quote": "Emeritus Faculty Wha Sook Jeon Professor",
+      "observed": "2026-12-17",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://cse.snu.ac.kr/en/people/emeritus-faculty/57",
+      "sha256": "d9c72d16c6d4f70ee8329beefee4ae57fbd5f53dcf1b91d2e349d6c144d2134e",
+      "quote": "Service Period 1999-03-01 - 2025-08-31",
+      "observed": "2026-12-17",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by the CSE department's own page for her (live 2026-12-17): 'Professor' with 'Service Period 1999-03-01 - 2025-08-31' (a dated service span with rank at the department, D-0151); flagged for the coordinator because the page is the emeritus listing. Coordinator 2026-12-17: end 2025 from the stated service end 2025-08-31 (retirement closes the period, D-0148).",
+    "reviewed": "s4_ladder_20261217",
+    "endDatePrecision": "year"
+   }
+  ]
  },
  "Chong-kwon Kim": {
   "periods": [
@@ -2569,7 +2620,8 @@
     "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
     "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
     "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
-    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
+    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)",
+    "Round 2: own emeritus page cse.snu.ac.kr/en/people/emeritus-faculty/109 (live 2026-12-17) gives Service Period 1992-02-01 - 2020-02-28 but names no rank; per D-0151 a span without rank proves nothing. Candidate for owner ruling. Round 2 (2026-12-17): www.snu.ac.kr is barred (robots group names ClaudeBot), so SNU news/awards/yoram there are unusable; imai.snu.ac.kr CDX 2018-2025 has 0 rows."
    ]
   }
  },
@@ -2584,7 +2636,8 @@
     "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
     "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
     "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
-    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
+    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)",
+    "Round 2: faculty/76 (Wayback 2026-08-11) says Professor with no career span; soar.snu.ac.kr 2018-03-22 home names no person; no dated 2018 page naming him found. Round 2 (2026-12-17): www.snu.ac.kr is barred (robots group names ClaudeBot), so SNU news/awards/yoram there are unusable; imai.snu.ac.kr CDX 2018-2025 has 0 rows."
    ]
   }
  },
@@ -2665,7 +2718,8 @@
     "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
     "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
     "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
-    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
+    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)",
+    "Round 2: emeritus page emeritus-faculty/15 names Professor but gives no service period; nothing dated 2018 found. Round 2 (2026-12-17): www.snu.ac.kr is barred (robots group names ClaudeBot), so SNU news/awards/yoram there are unusable; imai.snu.ac.kr CDX 2018-2025 has 0 rows."
    ]
   }
  },

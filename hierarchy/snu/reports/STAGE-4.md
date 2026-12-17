@@ -45,3 +45,7 @@ University": a dated career span with rank (D-0151, `profile_career_span`), cove
 
 Not reachable: the 서울대학교 요람 (annual catalog) and SNU main-host news (snu.ac.kr, now.snu.ac.kr) for 2018 were not searched; the
 College of Engineering directory pages beyond 8 are not in the Wayback.
+
+## Source ladder round 2 (D-0143, 2026-12-17, task SNU-S4L2-1217)
+
+Open 7 -> 4. Closed: Egger 2018 (own page csap.snu.ac.kr/bernhard, capture 2018-01-13, "associate professor" in CSE); Lee Kyogu 2024 (AIP profile capture 2024-09-15, "Professor"); Wha Sook Jeon 2018 (own CSE emeritus page: Professor, service period 1999-2025; borderline, flagged for owner). Still open: Min, Moon, Shin 2018 and Park Sang-min 2023; each gap_ladder lists what was searched. www.snu.ac.kr is barred by a ClaudeBot robots rule.
