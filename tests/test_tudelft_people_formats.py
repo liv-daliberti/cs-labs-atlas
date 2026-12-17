@@ -94,3 +94,49 @@ def test_graphics_people_keeps_professor_and_faculty_blocks_only():
     rows = tudelft_graphics_people(GRAPHICS_2017)
     assert [r['name_listed'] for r in rows] == ['Elmar Eisemann', 'Rafael Bidarra', 'Klaus Hildebrandt', 'Anna Vilanova']
     assert {r['division'] for r in rows} == {'Professor', 'Faculty'}
+
+
+SERG_2025 = ('<h1>People </h1><h3 id="faculty">Faculty</h3><div class="card-deck"><div class="card"><div class="card-body"><div class="card-title"><a href="https://x.example/">Carolin Brandt</a></div>'
+             '<p class="card-text">Human- and Developer-centered Software Engineering</p></div></div><div class="card"><div class="card-body"><div class="card-title">Andy Zaidman</div>'
+             '<p class="card-text">Software Testing, Software Evolution. Head of</p><p>Department of Software Technology</p></div></div></div><p><!-- deck --></p>'
+             '<div class="card-deck"><div class="card"><div class="card-body"><div class="card-title">Burcu Kulahcioglu Ozkan</div><p class="card-text">Software Testing</p></div></div></div>'
+             '<h3>Part Time Faculty</h3><div class="card"><div class="card-title">Luís Cruz</div><p class="card-text">Green SE, AI Engineering</p></div>'
+             '<h3>Postdocs</h3><div class="card"><div class="card-title">Xutong Liu</div><p class="card-text">Software testing</p></div>'
+             '<h3>Alumni</h3><div class="card"><div class="card-title">Fabio Palomba</div><p class="card-text">Associate professor</p></div>')
+
+
+def test_serg_blocks_keep_faculty_blocks_only():
+    rows = F.tudelft_people_blocks(SERG_2025)
+    names = [(e['name_listed'], e['division']) for e in rows]
+    assert names == [('Carolin Brandt', 'Faculty'), ('Andy Zaidman', 'Faculty'), ('Burcu Kulahcioglu Ozkan', 'Faculty'), ('Luís Cruz', 'Part Time Faculty')]
+    assert all(e['titles'] == [] for e in rows)   # no rank printed: membership evidence, rank 'other'
+
+
+def test_blocks_rank_heading_and_printed_rank():
+    html = '<h3>Associate professors</h3><p>Jérémie Decouchant</p><p>Resilient systems</p><h3>Faculty</h3><p>Stefanie Roos</p><p>Assistant Professor</p>'
+    rows = [(e['name_listed'], e['titles']) for e in F.tudelft_people_blocks(html)]
+    assert rows == [('Jérémie Decouchant', ['Associate professors']), ('Stefanie Roos', ['Assistant Professor'])]
+
+
+def test_union_keeps_both_readers_once():
+    html = ('<h3>Associate Professors</h3><p>Marco Zuniga</p><p>IoT</p><h3>Faculty</h3><p>Koen Langendoen</p><p>full professor and group chair</p>'
+            '<p>Marco Zuniga</p><p>associate professor</p>')
+    rows = [(e['name_listed'], e['titles']) for e in F.tudelft_people_union(html)]
+    assert ('Koen Langendoen', ['full professor and group chair']) in rows
+    assert sum(n == 'Marco Zuniga' for n, _ in rows) == 1
+
+
+CVLAB_2022 = ('<h1>People</h1><h3>Faculty</h3><a class="card card--blue" href="/x/jan"><section class="card__content"><h3>Jan van Gemert</h3> Heads the Computer Vision Lab</section></a>'
+              '<a class="card card--blue" href="/x/hayley"><section class="card__content"><h3>Hayley Hung</h3></section></a>'
+              '<h3>Senior research staff</h3><a class="card"><section class="card__content"><h3>Hamdi Dibeklioglu</h3></section></a>'
+              '<h3>Junior research staff</h3><a class="card"><section class="card__content"><h3>Hesam Araghi</h3></section></a>')
+
+
+def test_card_h3_names_are_people_not_headings_and_junior_staff_is_dropped():
+    rows = [(e['name_listed'], e['division']) for e in F.tudelft_people_blocks(CVLAB_2022)]
+    assert rows == [('Jan van Gemert', 'Faculty'), ('Hayley Hung', 'Faculty'), ('Hamdi Dibeklioglu', 'Senior research staff')]
+
+
+def test_page_chrome_close_search_is_not_a_name():
+    html = '<p>Close search</p><p>Professor</p><p>Alan Hanjalic</p><p>Professor</p>'
+    assert [e['name_listed'] for e in F.tudelft_people_lines(html)] == ['Alan Hanjalic']

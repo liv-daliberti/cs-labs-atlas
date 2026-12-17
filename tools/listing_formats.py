@@ -45,7 +45,7 @@ formats
 import html as H
 import json
 import re
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 from urllib.parse import urljoin, urlsplit
 
 TAG = re.compile(r'<[^>]+>')
@@ -9781,7 +9781,7 @@ FORMATS['tudelft_professors_any'] = (tudelft_professors_any, re.compile(r'(?!)')
 _TUDELFT_RANK = re.compile(r'^(?:\((?:affiliated|adjunct|part-time)\)\s*)?(?:(?:full|associate|assistant|emeritus|visiting|adjunct|honorary|guest|part-time|extraordinary)\s+)*(?:professor|lecturer)\b'
                            r'|^(?:hoogleraar|universitair\s+(?:hoofd)?docent)\b', re.I)
 # Page chrome and headings that can sit on the line before a heading-like 'Professor' ('Sluit zoek' = close search, 2023-2026 CGV page; 'Faculty staff').
-_TUDELFT_CHROME = re.compile(r'^(?:sluit\s+(?:zoek|menu)|zoeken|search|menu|people|faculty(?:\s+staff)?|staff|english|nederlands|contact|home|professors?|hoogleraren)$', re.I)
+_TUDELFT_CHROME = re.compile(r'^(?:close\s+search|sluit\s+(?:zoek|menu)|zoeken|search|menu|people|faculty(?:\s+staff)?|staff|english|nederlands|contact|home|professors?|hoogleraren)$', re.I)
 _TUDELFT_NAME = re.compile(r"^(?:(?:Prof|Dr|Ir|Drs|Mr|Ing|MSc|PhD)\.?\s*)*[^\W\d_][^\d@:;|/]{1,58}$")
 
 
@@ -9924,6 +9924,82 @@ def tudelft_graphics_people(h):
 
 
 FORMATS['tudelft_graphics_people'] = (tudelft_graphics_people, re.compile(r'(?!)'))
+
+
+_TUDELFT_FACULTY_HEAD = re.compile(r'^(?:(?:part[\s-]*time|affiliated|associate|assistant|full|senior|permanent|academic|scientific|tenured|tenure[\s-]*track)\s+)*(?:faculty|staff|professors?|hoogleraren|senior\s+research\s+staff|academic\s+staff|scientific\s+staff|(?:associate|assistant)\s+professors?|staff\s+members|members|group\s+members)$', re.I)
+_TUDELFT_OTHER_HEAD = re.compile(r'^(?:post[\s-]*docs?|postdoc(?:toral)?(?:\s+(?:researchers?|fellows?))?|ph\.?d\.?(?:\s+(?:candidates?|students?|researchers?))?|ph\.?d|doctoral\s+(?:candidates?|students?)|support(?:\s+staff)?|system\s+support|secretar(?:y|ies|iat)|guests?|visitors?|visiting\s+(?:researchers?|scholars?)|msc\s+students?|bsc\s+students?|students?|alumni|former\s+(?:staff|members|staff\s+and\s+students)|technical\s+staff|management\s+support|researchers?|lecturers?|teaching\s+staff|emerit(?:us|i)(?:\s+professors?)?|honorary\s+(?:professors?|members)|affiliated\s+members|external\s+members|contact|publications|research|education)$', re.I)
+
+
+_TUDELFT_NOT_A_NAME = re.compile(r'\b(?:department|group|university|universiteit|technology|laboratory|lab|institute|systems|engineering|computing|science|sciences|retired|follow\s+us|netherlands|faculty|centre|center|school|research|software|intelligence|security|vacancies)\b', re.I)
+
+
+def tudelft_people_blocks(h):
+    """TU Delft section People pages that group people under a heading ('Faculty', 'Part Time Faculty', 'Professors', 'Associate professors', ...) and print per person a
+    name line plus ONE descriptor line (research keywords, a role such as 'Group leader', or a rank): the Software Engineering group site se.ewi.tudelft.nl/people
+    (card deck, h3 headings: Faculty, Part Time Faculty, Postdocs, PhD Students, Support, Alumni) and sites built like it. The page is read as lines in document order; an
+    h2-h4 heading starts a block, and only a faculty-type heading ('Faculty', 'Part Time Faculty', 'Professors', 'Associate professors', 'Staff') keeps its names, every other heading
+    (Postdocs, PhD Students, Alumni, ...) ends the block. In a block a name line is taken, then the next line is its descriptor (kept as the title only when it prints a professor/lecturer
+    rank, else the person has no title and the block heading is the division: membership evidence, rank 'other'). A heading that itself prints a rank ('Associate professors')
+    is the title of every name under it. Descriptor lines that wrap ('Head of' / 'Department of Software Technology') are skipped by the name test. Contact lines are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    for t in soup(['script', 'style', 'noscript', 'nav', 'header', 'footer']):
+        t.decompose()
+    toks = []   # (is_heading, text)
+    for el in soup.find_all(string=True):
+        txt = ' '.join(str(el).split())
+        if not txt or el.parent is None or isinstance(el, Comment):
+            continue
+        # a card's own h3 is the person's name ('<section class="card__content"><h3>Jan van Gemert</h3> Heads the Computer Vision Lab'), not a group heading
+        is_head = any(p.name in ('h2', 'h3', 'h4') for p in el.parents) and not any(
+            'card__content' in (p.get('class') or []) or 'card' in (p.get('class') or []) for p in el.parents if p.name in ('section', 'a', 'div'))
+        if is_head and toks and toks[-1][0]:
+            toks[-1] = (True, toks[-1][1] + ' ' + txt)
+        else:
+            toks.append((is_head, txt))
+    out, block, rank_head, i = [], None, None, 0
+    while i < len(toks):
+        is_head, ln = toks[i]
+        if is_head:
+            if _TUDELFT_FACULTY_HEAD.match(ln) and len(ln) < 40:
+                block = ln
+                rank_head = ln if re.match(r'^(?:part[\s-]*time\s+|affiliated\s+)?(?:(?:associate|assistant|full)\s+)?professors?$', ln, re.I) else None
+            else:
+                block = None
+            i += 1
+            continue
+        if block is None:
+            i += 1
+            continue
+        if _TUDELFT_NAME.match(ln) and len(ln.split()) <= 6 and not _TUDELFT_CHROME.match(ln) and not _TUDELFT_RANK.search(ln) and not ln.startswith('(') \
+                and not _TUDELFT_NOT_A_NAME.search(ln) and not _TUDELFT_OTHER_HEAD.match(ln):
+            nxt = toks[i + 1] if i + 1 < len(toks) and not toks[i + 1][0] else None
+            title = nxt[1] if nxt and _TUDELFT_RANK.search(nxt[1]) and len(nxt[1]) <= 80 else rank_head
+            out.append(dict(name_listed=_tudelft_bare_name(ln), titles=[title] if title else [], homepage=None, profile=None, division=block,
+                            quote_parts=[ln, title] if title and title != rank_head else [ln], quote_name=ln))
+            i += 2 if nxt else 1   # name line + its descriptor line (a heading or the page end is not a descriptor)
+            continue
+        i += 1
+    return out
+
+
+FORMATS['tudelft_people_blocks'] = (tudelft_people_blocks, re.compile(r'(?!)'))
+
+
+def tudelft_people_union(h):
+    """Section People pages whose template mixes rank lines (name line + 'assistant professor') and headed blocks ('Associate Professors' + names): the entries of both readers,
+    each person once (a ranked entry wins over the heading-only one), then the names-only form when neither finds anyone."""
+    seen, out = {}, []
+    for e in tudelft_people_lines(h) + tudelft_people_blocks(h):
+        k = e['name_listed'].casefold()
+        if k not in seen:
+            seen[k] = len(out)
+            out.append(e)
+        elif not out[seen[k]]['titles'] and e['titles']:
+            out[seen[k]] = e
+    return out or tudelft_names_only(h)
+
+
+FORMATS['tudelft_people_union'] = (tudelft_people_union, re.compile(r'(?!)'))
 
 
 def _ncsu_text(el):
