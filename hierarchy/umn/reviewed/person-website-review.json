@@ -74,6 +74,18 @@
    "reason": "Own site favonia.org (formerly linked from his CS&E profile https://cse.umn.edu/cs/favonia). The site prints only the single name \"Favonia\", not the registered full name: ownership review needed, no alias added."
   },
   {
+   "person": "Richard Maclin",
+   "url": "https://www.d.umn.edu/~rmaclin/",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T09:23:45+00:00",
+   "sha256": "667ee58d547e3067848d82c635496797b49d25ded202bf9026653085e924b7f3",
+   "name_quote": "Rich Maclin",
+   "tie_quote": "Professor Department of Computer Science 320 Heller Hall University of Minnesota-Duluth",
+   "reason": "Own homepage linked as \"Personal Website\" from his official SCSE card https://scse.d.umn.edu/faculty-staff/richard-maclin. The page prints \"Rich Maclin\", not the registered \"Richard Maclin\": ownership review needed, no alias added."
+  },
+  {
    "person": "Rui Zhang",
    "url": "https://ruizhang.umn.edu/people",
    "decision": "website_found",
@@ -374,6 +386,23 @@
    ]
   },
   {
+   "person": "Murti V. Salapaka",
+   "url": "https://web.archive.org/web/20191226050040id_/http://nanodynamics.ece.umn.edu/",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T10:12:08+00:00",
+   "sha256": "5cdbd28a91e90d444b4b7865d5df84f87ae0b723265020e0d98d3a31df9ad060",
+   "name_quote": "Salapaka Lab",
+   "tie_quote": "Salapaka Research Group Site",
+   "tie_source": {
+    "url": "https://cse.umn.edu/ece/murti-salapaka",
+    "sha256": "314ea4400e8956a22324d3729c6171e49bf987818e5447ff5f15ddadb864388d",
+    "links_to": "http://nanodynamics.ece.umn.edu/"
+   },
+   "reason": "His lab site nanodynamics.ece.umn.edu, linked as \"Salapaka Research Group Site\" from his official ECE profile https://cse.umn.edu/ece/murti-salapaka. The live host cannot be read (TLS failure) and the newest archive copies are an empty JavaScript shell; the Wayback copy of 2019-12-26 prints \"Salapaka Lab\" (his surname only, not the full registered name): ownership review needed, no alias added."
+  },
+  {
    "person": "Demoz Gebre-Egziabher",
    "url": "https://cse.umn.edu/aem/demoz-gebre-egziabher",
    "decision": "absence",
@@ -474,6 +503,28 @@
    "name_quote": "Jaideep Srivastava Professor, Computer Science and Engineering",
    "tie_quote": "COLLEGE OF SCIENCE AND ENGINEERING",
    "reason": "His page on the SOBACO lab site (sobaco.umn.edu, a University of Minnesota lab he directs: \"Jaideep Srivastava directs a laboratory focusing on research in web mining...\"), linked from the official CS&E faculty listing https://www.cs.umn.edu/people/faculty; the live host forwards elsewhere, so the stored Wayback copy of 2015-09-08 is used."
+  },
+  {
+   "person": "Neda Saeedloei",
+   "url": "https://web.archive.org/web/20170713132618id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty-staff",
+   "decision": "absence",
+   "reason_code": "site_at_other_institution",
+   "reason": "UMD Computer Science faculty list (Wayback 2017-07-13) shows her as Assistant Professor in Heller Hall; its link to her UMD profile (scse.d.umn.edu .../faculty-staff/dr-neda-saeedloei) has no 200 Wayback capture in 2015-2024 (CDX check 2026-12-17), so no personal-site link from her UMD card could be read. One web search (name + University of Minnesota Duluth + homepage, 2026-12-17) found no personal homepage from her UMD years; it returned her current Towson University faculty card (Associate Professor, Computer & Information Sciences, publications to 2018), so she has left UMD. The Towson card is a profile, not an own site, and does not name UMD. No own site naming UMD was found.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T11:21:00+00:00",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20170713132618id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty-staff",
+     "sha256": "b7bbfaf435d74d8dfd41c7d3b07c3cfc566e3576640129d745c2c78b5f744480",
+     "quote": "Dr. Neda Saeedloei Assistant Professor 311 Heller Hall"
+    },
+    {
+     "url": "https://www.towson.edu/fcsm/departments/computerinfosci/facultystaff/neda-saeedloei.html",
+     "sha256": "96cbceaed535697b2c38a7f188e7f43ff52fa438495e87d238ea7f3a39e95f63",
+     "quote": "Neda Saeedloei Associate Professor"
+    }
+   ]
   },
   {
    "person": "Abhishek Chandra",
@@ -1877,30 +1928,6 @@
    "name_quote": "Shuzhong Zhang",
    "tie_quote": "Department of Industrial & Systems Engineering University of Minnesota 207 Church Street SE Minneapolis, MN 55455 Email:",
    "reason": "Found by a web search for \"Shuzhong Zhang University of Minnesota\": the result list names https://sites.google.com/umn.edu/shuzhong-zhang as this person's own homepage or the lab/group they co-lead; the fetched page prints the full name and ties it to the University of Minnesota."
-  },
-  {
-   "person": "Richard Maclin",
-   "reviewer": "claude-s3-1216-ownership-reviewer-umn",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T11:02:03+00:00",
-   "decision": "website_found",
-   "url": "https://www.d.umn.edu/~rmaclin/",
-   "sha256": "667ee58d547e3067848d82c635496797b49d25ded202bf9026653085e924b7f3",
-   "name_quote": "Rich Maclin Address Info Professor Department of Computer Science",
-   "tie_quote": "University of Minnesota-Duluth",
-   "reason": "Independent ownership review (retain): Own homepage (Rich Maclin, Professor, CS, UMD, with his publications and student pages). Official UMD SCSE faculty card for Richard Maclin has anchor 'Personal Website' with href https://www.d.umn.edu/~rmaclin/. Quote verified on the live capture."
-  },
-  {
-   "person": "Murti V. Salapaka",
-   "reviewer": "claude-s3-1216-ownership-reviewer-umn",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T11:02:03+00:00",
-   "decision": "website_found",
-   "url": "https://web.archive.org/web/20191226050040id_/http://nanodynamics.ece.umn.edu/",
-   "sha256": "5cdbd28a91e90d444b4b7865d5df84f87ae0b723265020e0d98d3a31df9ad060",
-   "name_quote": "Salapaka Lab Home Research Focus",
-   "tie_quote": "Salapaka Lab Home Research Focus",
-   "reason": "Independent ownership review (retain): Own lab site; the page is an Angular shell (placeholders only) and prints only 'Salapaka Lab', never his full name. Official UMN ECE profile of Murti Salapaka carries the link 'Salapaka Research Group Site', href http://nanodynamics.ece.umn.edu/ (this site). No capture naming him in full was found: live host is robots-blocked; Wayback has the 2019 shell, a 2024-04-18 capture of the successor host salapakalab.ece.umn.edu that is empty (0 chars, sha 4c5b0579...), and no capture of guessed data/*.json files. A full-name 'fix' was not obtainable."
   }
  ]
 }
