@@ -4092,41 +4092,93 @@
   },
   {
    "person": "金志权",
-   "url": "https://web.archive.org/web/20170207185145id_/http://software.nju.edu.cn:80/zhiquanjin/",
-   "decision": "pending",
-   "reviewer": "codex-eighth-five-measured-20261212",
-   "reviewed_on": "2026-12-13",
-   "reason": "The exact 2017 personal page names the existing native person but has no source-proven NJU appointment clause. Keep the actual archived URL including :80, preserve the named roster link, and leave the own-site/school tie unresolved; do not retain an absence conclusion.",
+   "url": "https://web.archive.org/web/20170208092227id_/http://software.nju.edu.cn/zhiquanjin/personal.htm",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T15:38:50+00:00",
+   "sha256": "8fdc9d94ae4b2aab84268c0dad3739e8fadd1552fe2d036e7efa213c4ddc8d29",
+   "name_quote": "金志权，教授",
+   "tie_quote": "1962年毕业于南京大学数学系",
+   "reason": "His own personal-home-page site (home page 2017 capture: 欢迎访问金志权个人主页, sha 66917ecd97b7...) is hosted on NJU's Software Institute host software.nju.edu.cn/zhiquanjin/, the unit whose 2016 faculty page lists 金志权（教授） (sha 8db78b03f22a...); its 个人简介 page prints 金志权，教授 and his NJU degree. Page prints no explicit appointment clause; the tie is the NJU host plus the unit's own listing."
+  },
+  {
+   "person": "郑光",
+   "url": "https://sgos.nju.edu.cn/zg/list.htm",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the official School of Geography and Ocean Science profile (Professor, ESSI, Nanjing University) and every link on it: it links only a UW workshop page (sites.uw.edu/nanjingu, a 2019/2023 student exchange workshop that never names him), a Google Earth Engine building-height viewer, videos and course book links; none is his own or a group-he-leads site. WebSearch 2026-12-17 in Chinese (郑光 南京大学 地理与海洋科学学院 课题组 主页) and English (Guang Zheng Nanjing University ESSI lidar lab homepage; nju-eco-lidar github.io) found only the NJU profile, X-MOL/ResearchGate/Google Scholar profile cards and the UW RSGAL news item; no lab or personal site.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T15:38:50+00:00",
    "sources": [
     {
-     "url": "https://web.archive.org/web/20170207185145id_/http://software.nju.edu.cn:80/zhiquanjin/",
-     "sha256": "66917ecd97b70fe29e0a841dbdb31e71ad55d1cef790ff89af0dfaa8b0113cef",
-     "quote": "欢迎访问金志权个人主页"
-    }
-   ],
-   "prior_reviews": [
+     "url": "https://sgos.nju.edu.cn/zg/list.htm",
+     "sha256": "d541cabca7d10ad87c688bbaffc5ce4717455cdbb54b1b1df4cd456dbbc930be",
+     "quote": "Dr. Guang Zheng is a Professor at the International Institute for Earth System Science (ESSI) at Nanjing University"
+    },
     {
-     "reviewer": "claude-cohort-stage3-1204",
-     "reviewed_on": "2026-12-08",
-     "at": "2026-12-08T19:27:33+00:00",
-     "person": "金志权",
-     "decision": "absence",
-     "reason_code": "profile_only_no_homepage",
-     "reason": "Their official Nanjing University profile (stored) links no personal or group website, and a web search for the person and Nanjing University (2026-12-08) found none; the profile is their only page of their own.",
-     "url": "",
-     "sources": [
-      {
-       "url": "https://cs.nju.edu.cn/ca/18/c2645a51736/page.htm",
-       "sha256": "44f611385a035851e032106d6d12a04683fbb3ccf9995bedf9b63436f913570e",
-       "quote": "金志权 发布时间"
-      }
-     ]
+     "url": "https://sites.uw.edu/nanjingu/",
+     "sha256": "9a334f88eb863a542c38fda30ba392ca4da77899001d2a2b14b6560795b9dc27",
+     "quote": "School of Geography and Ocean Sciences at Nanjing University"
     }
-   ],
-   "native_person_ids": [
-    "nju_fac_name-3d72e0d9ebdf2f25c5c992ac"
-   ],
-   "independent_source_review": "codex-g3-cispa-independent-1213"
+   ]
+  },
+  {
+   "person": "陈春林",
+   "url": "https://sme.nju.edu.cn/ccl/list.htm",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Read the official School of Management and Engineering profile (教授, 副院长, 机器学习与智能决策中心主任) and its links: it links no personal or group website (only site navigation). WebSearch 2026-12-17 in Chinese (陈春林 南京大学 工程管理学院 机器学习与智能决策中心 主页 强化学习) and English (Chunlin Chen Nanjing University reinforcement learning homepage clchen@nju.edu.cn) found only the profile pages on sme.nju.edu.cn, news items, Baidu/Weixin baike and a ResearchGate card; no site of his own or of the centre he directs.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T15:38:50+00:00",
+   "sources": [
+    {
+     "url": "https://sme.nju.edu.cn/ccl/list.htm",
+     "sha256": "a629164c18ef86913b340e6f76ad5877c4403b1a4e1c78006521eb4d3adbe642",
+     "quote": "陈春林 教授 工程管理学院 学位：博士 职务：副院长"
+    }
+   ]
+  },
+  {
+   "person": "陈浩",
+   "url": "https://vision.nju.edu.cn/84/d8/c29470a492760/page.htm",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "His page is a people entry on the CITE & VISION LAB site (vision.nju.edu.cn), a lab led by others (he writes that he works with Prof. Xun Cao and Prof. Zhan Ma); it is a profile card, not a site he leads. Its links are paper PDFs and two paper-project pages (njuvision.github.io/Karma, /Mamba) that are not his own homepage. WebSearch 2026-12-17 in Chinese (Hao Chen 陈浩 南京大学 电子科学与工程学院 助理教授 视频流媒体 主页) and English (Hao Chen Nanjing University adaptive video streaming personal website github.io) found only this page, the ESE faculty list, alphaXiv and Google Scholar cards; no personal or group site.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T15:38:50+00:00",
+   "sources": [
+    {
+     "url": "https://vision.nju.edu.cn/84/d8/c29470a492760/page.htm",
+     "sha256": "c8e96effe179c816b82f131314ebb3a3a0435e9b700ea520b60613d0df6a7343",
+     "quote": "I am now an assistant professor in the CITE & VISION LAB, Nanjing University"
+    }
+   ]
+  },
+  {
+   "person": "王皓",
+   "url": "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
+   "decision": "absence",
+   "reason_code": "no_web_presence_found",
+   "reason": "Hao Wang (王皓) held the NJU Department of Computer Science and Technology assistant professorship 2015.3-2018.11 and is now a professor at Wuhan University; the only page found is his WHU university profile (jszy.whu.edu.cn), a profile card that links no personal or lab site. WebSearch 2026-12-17 in Chinese (王皓 南京大学 计算机科学与技术系 助理研究员 2015 武汉大学) and English (Hao Wang Wuhan University School of Computer Science formerly Nanjing University homepage github.io) returned no personal homepage, lab site or NJU-era page of his; one Wayback request for the NJU CS faculty list of 2016-2018 did not return in the shared throttle window.",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T15:38:50+00:00",
+   "sources": [
+    {
+     "url": "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
+     "sha256": "aac157014a84c5d517086c00c2d00de51782a80c1ca3078793f118ce69f53efb",
+     "quote": "2015.3 -- 2018.11 Nanjing University (NJU) Department of Computer Science and Technology Assistant Professor"
+    },
+    {
+     "url": "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
+     "sha256": "aac157014a84c5d517086c00c2d00de51782a80c1ca3078793f118ce69f53efb",
+     "quote": "School/Department:School of Computer Science Administrative Position:Professor"
+    }
+   ]
   }
  ]
 }
