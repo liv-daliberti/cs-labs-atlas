@@ -12,3 +12,7 @@ Gate 4: 94 -> 88 open.
 
 Held: 55 periods built on the PIs' own ORCID employment rows (stored captures; ORCID was not contacted). docs/SCHOOL-PROCESS.md says
 ORCID is not a usable period source, so they wait on agent/hust-s4add for the owner's ruling.
+
+**ORCID-based periods landed (D-0195, owner 'use best judgement', 2026-12-17).** The 55 periods built on the PIs' own ORCID employment
+rows (role at HUST, start year; read from copies already in schools/hust/raw/school-captures.sqlite, ORCID never contacted) now
+count as D-0189 rung-1 statements. Gate 4: 88 -> 33 open (10 no-listing-year PIs left, see why_no_period; 23 first-pass items).
