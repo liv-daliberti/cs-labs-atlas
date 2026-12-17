@@ -1,0 +1,40 @@
+{
+ "Fei Yu": {
+  "periods": [
+   {
+    "id": "override_period_deep_unc_fei_yu",
+    "start": "2018",
+    "end": null,
+    "asof": "2024-10-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181006121203id_/http://catalog.unc.edu:80/undergraduate/schools-college/information-library-science/",
+      "sha256": "52e76be91fd1518930fd6945bb27884256ae69c7aff90c0ca86e0f4e9c0506ef",
+      "quote": "Fei Yu [...] Assistant Professors",
+      "observed": "2018-10-06",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20241013124701id_/https://sils.unc.edu/people/fei-yu/",
+      "sha256": "a8a72edd2bc081029a20e48cf99ac6c83d936f8ff00148edf459537aa8b9d79d",
+      "quote": "Fei Yu Fei Yu October 25, 2023 By kgyan Fei Yu Assistant Professor",
+      "observed": "2024-10-13",
+      "kind": "unit_page_capture"
+     }
+    ],
+    "note": "Bridged: listings plus dated captures for the gap years [2024] (hierarchy/unc/deep-gap-evidence.json). Start is a lower bound; no end is claimed.",
+    "reviewed": "periods_school_deep_20261104"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures in the second look (tools/periods_school.py deep)."
+ },
+ "He Huang": {
+  "unproven_years": [
+   2021,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ }
+}
