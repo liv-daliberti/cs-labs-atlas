@@ -10002,6 +10002,66 @@ def tudelft_people_union(h):
 FORMATS['tudelft_people_union'] = (tudelft_people_union, re.compile(r'(?!)'))
 
 
+_TUDELFT_ROOM = re.compile(r'^(?:HB|EWI|B|S|LB|PB)?\s*\d{1,2}[.\s]\d{2,3}(?:\.\d+)?\b|^(?:HB|EWI|LB)\s*\d', re.I)
+
+
+def tudelft_room_lines(h):
+    """Embedded Software group site (es.ewi.tudelft.nl/people.html, 2016-2018): text headings 'Full professors', 'Assistant Professors', 'Postdocs', ... and per person a name line
+    ('prof.dr. Koen Langendoen', 'dr. RangaRao Venkatesha Prasad (VP)', 'Marco Zuniga, PhD.') followed by the room line ('HB 09.310') and contact lines. Only names under a faculty
+    heading whose next line is a room line are kept, the heading is the title as printed; the room line is read only to recognise the name line, never stored, and phone and
+    e-mail lines are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    for t in soup(['script', 'style', 'noscript']):
+        t.decompose()
+    lines = [' '.join(x.split()) for x in soup.get_text('\n').split('\n')]
+    lines = [x for x in lines if x]
+    out, block = [], None
+    for i, ln in enumerate(lines):
+        if _TUDELFT_FACULTY_HEAD.match(ln) and len(ln) < 40:
+            block = ln
+        elif ln.lower() in ('home', 'people', 'research', 'teaching', 'publications', 'software', 'education', 'contact'):
+            continue   # menu entries and each person's 'Publications' link are not group headings
+        elif _TUDELFT_OTHER_HEAD.match(ln) and len(ln) < 60:
+            block = None
+        elif block and i + 1 < len(lines) and _TUDELFT_ROOM.match(lines[i + 1]) and _TUDELFT_NAME.match(ln) and len(ln.split()) <= 8:
+            bare = re.sub(r'\s*\([^)]*\)', '', ln)
+            bare = re.sub(r',?\s*(?:PhD|Ph\.D)\.?\s*$', '', bare)
+            out.append(dict(name_listed=_tudelft_bare_name(bare.strip()), titles=[block] if re.search(r'professor', block, re.I) else [], homepage=None, profile=None,
+                            division=block, quote_parts=[ln, block], quote_name=ln))
+    return out
+
+
+FORMATS['tudelft_room_lines'] = (tudelft_room_lines, re.compile(r'(?!)'))
+
+
+_TUDELFT_DR_NAME = re.compile(r'^(?:(?:prof|dr|ir|drs|mr|ing)\.?\s*)+(?:ir\.\s*)?([^\W\d_][^\d@:;|/()]{3,50})$', re.I)
+
+
+def tudelft_faculty_titled_lines(h):
+    """SERG group site on TWiki (swerl.tudelft.nl/bin/view/Main/PeopleInvolved, 2015-2018): the text headings 'Faculty', 'Postdocs', 'PhD Students', 'Support', 'Former Group Members'
+    and under 'Faculty' one line per person with the academic titles as printed ('prof. dr. Arie van Deursen', 'dr. ir. Felienne Hermans'); fte and affiliation fragments ('(0.2 fte)',
+    '(also with', 'Infotron', ')') are separate lines and are skipped. Names are kept only inside the Faculty block (membership evidence; the printed rank word 'professor' is absent, so no title)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    for t in soup(['script', 'style', 'noscript']):
+        t.decompose()
+    lines = [' '.join(x.split()) for x in soup.get_text('\n').split('\n')]
+    lines = [x for x in lines if x]
+    out, block = [], False
+    for ln in lines:
+        if ln.lower() == 'faculty':
+            block = True
+        elif block and (_TUDELFT_OTHER_HEAD.match(ln) or re.match(r'^former\s', ln, re.I)):
+            block = False
+        elif block:
+            m = _TUDELFT_DR_NAME.match(ln)
+            if m and len(ln.split()) <= 8:
+                out.append(dict(name_listed=_tudelft_bare_name(ln), titles=[], homepage=None, profile=None, division='Faculty', quote_parts=[ln], quote_name=ln))
+    return out
+
+
+FORMATS['tudelft_faculty_titled_lines'] = (tudelft_faculty_titled_lines, re.compile(r'(?!)'))
+
+
 def _ncsu_text(el):
     return ' '.join(el.get_text(' ', strip=True).split())
 

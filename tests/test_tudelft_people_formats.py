@@ -140,3 +140,24 @@ def test_card_h3_names_are_people_not_headings_and_junior_staff_is_dropped():
 def test_page_chrome_close_search_is_not_a_name():
     html = '<p>Close search</p><p>Professor</p><p>Alan Hanjalic</p><p>Professor</p>'
     assert [e['name_listed'] for e in F.tudelft_people_lines(html)] == ['Alan Hanjalic']
+
+
+ES_2016 = ('<h2>Full professors</h2><p>prof.dr. Koen Langendoen</p><p>HB 09.310</p><p>Room:</p><p>+31 15 278 7666</p><p>Telephone:</p><p>person@tudelft.nl</p><p>E-mail:</p><p>Personal home page</p><p>Publications</p>'
+           '<p>prof.dr.ir. Ignas Niemegeers (retired)</p><p>HB 09.140</p><p>Publications</p><h2>Assistant Professors</h2><p>Marco Zuniga, PhD.</p><p>HB 09.300</p><p>Publications</p>'
+           '<h2>Postdocs</h2><p>dr. Jeroen Keiren (1 day/week)</p><p>HB 09.300</p>')
+
+
+def test_es_room_lines_keep_faculty_headings_only_and_no_contact():
+    rows = F.tudelft_room_lines(ES_2016)
+    assert [(e['name_listed'], e['titles']) for e in rows] == [('Koen Langendoen', ['Full professors']), ('Ignas Niemegeers', ['Full professors']), ('Marco Zuniga', ['Assistant Professors'])]
+    assert all('@' not in str(e) and 'HB 09' not in str(e) for e in rows)
+
+
+SWERL_2018 = ('<h2>People</h2><h3>Faculty</h3><ul><li>prof. dr. Arie van Deursen</li><li>dr. Mauricio Aniche</li><li>dr. ir. Felienne Hermans</li><li>prof. dr. ir. Rini van Solingen</li>'
+              '<li>(0.2 fte)</li></ul><h3>Postdocs</h3><ul><li>dr. Xavier Devroey</li></ul><h3>Former Group Members</h3><ul><li>prof. dr. Eelco Visser</li></ul>')
+
+
+def test_swerl_faculty_titled_lines_stop_at_next_heading_and_skip_fte():
+    rows = F.tudelft_faculty_titled_lines(SWERL_2018)
+    assert [e['name_listed'] for e in rows] == ['Arie van Deursen', 'Mauricio Aniche', 'Felienne Hermans', 'Rini van Solingen']
+    assert rows[0]['quote_parts'] == ['prof. dr. Arie van Deursen']
