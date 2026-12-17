@@ -401,7 +401,33 @@
    }
   ],
   "why_home_department": "Listed with a professor title in the School of Data Science faculty directory; the second evidence item is a page of the same host that names the School. Owner note: the census says \"Associate Professor\" while the SDS directory prints \"Research Associate Professor\".",
-  "why_no_period": "No qualifying source: the school's own pages (SDS profile 2024-10 and roster 2025-05) give the title 'Research Associate Professor' (research track, not a ladder or full-rank 研究员 rank under D-0005); the profile says he joined CUHK-Shenzhen in Aug. 2016 with no rank. The 'Associate Professor' title exists only in a self-entered ORCID row, which is not usable until the owner rules. Owner call: does Research Associate Professor count?"
+  "periods": [
+   {
+    "id": "override_period_s4add_cuhksz_wenye_li",
+    "start": "2016",
+    "end": null,
+    "asof": "2024-10-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20241013081653id_/https://sds.cuhk.edu.cn/en/teacher/317",
+      "sha256": "fa32b70142093611b4592cdc6a8afe49e60c8c4837341346436fd67b695bcf79",
+      "quote": "In Aug. 2016, he joined The Chinese University of Hong Kong (Shenzhen) and Shenzhen Research Institute of Big Data (SRIBD). Prof. Li’s research focuses on machine learning",
+      "observed": "2024-10-13",
+      "kind": "explicit_appointment_statement"
+     },
+     {
+      "url": "https://web.archive.org/web/20241013081653id_/https://sds.cuhk.edu.cn/en/teacher/317",
+      "sha256": "fa32b70142093611b4592cdc6a8afe49e60c8c4837341346436fd67b695bcf79",
+      "quote": "LI, Wenye Research Associate Professor",
+      "observed": "2024-10-13",
+      "kind": "explicit_appointment_statement"
+     }
+    ],
+    "note": "D-0189 rung 1 under the owner's 'best judgement; case by case' rule for CUHK-SZ borderline PIs (D-0185, which keeps him as a PI in the SDS full-time faculty): his official SDS profile states he joined CUHK(SZ) in Aug. 2016 and titles him Research Associate Professor (research track); DBLP's dump lists CUHK SSE Shenzhen after Macao Polytechnic 2009-2016. Owner may reverse: if research-track titles do not count, he stays open; if the 2016 joining (shared with SRIBD) needs a dated rank, the start falls to 2024 (this capture). No end (D-0148).",
+    "reviewed": "s4_addperiods_20261217_coord"
+   }
+  ]
  },
  "Arnulf Jentzen": {
   "home_department": "Data Science",
@@ -2521,7 +2547,41 @@
    }
   ],
   "why_home_department": "The official SSE profile of 'PUN, Simon' (Associate Professor; lists M.O. Pun papers and his Multi-Carrier Techniques book) states he joined the School of Science and Engineering in 2015; both quotes are from that one page. No page found prints 'Man-On' beside 'Simon'; the link rests on the 'M.O. Pun' authorship and the CUHK(SZ) lab roles in his ORCID bio. PI status unchanged. Owner to confirm identity.",
-  "why_no_period": "No qualifying source naming this name: the census row rests on an ORCID public record (not usable). The school's SSE roster (2021-09-17 onward) and profile list 'PUN, Simon Associate Professor', but no stored school page links the name Man-On to Simon, so identity is not proven here; the census row's own rank is 'other' (laboratory director)."
+  "why_identity_period": "The official SSE profile of 'PUN, Simon' (captured 2025-12-11) lists his works as 'M.O. Pun': the 2007 book 'Multi-Carrier Techniques For Broadband Wireless Communications' (with M. Morelli and C.-C. Kuo) and 2024 IEEE TGRS papers (GCD-DDPM, DF4LCZ, SAM-Assisted Remote Sensing Imagery Semantic Segmentation, Multilevel Multimodal Fusion Transformer, Cloud Removal in Ultra-Resolution Remote Sensing Imagery). DBLP's own dump (dblp-2026-09-01, read locally) credits every one of these to 'Man-On Pun', so the profile is this PI's (coordinator claude-s4-1217, 2026-12-17; owner may reverse).",
+  "periods": [
+   {
+    "id": "override_period_s4add_cuhksz_man_on_pun",
+    "start": "2015",
+    "end": null,
+    "asof": "2025-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20251211125145id_/https://sse.cuhk.edu.cn/en/faculty/simonpun",
+      "sha256": "e4fd56568f59e9dad55901d4aa80d5f4078c3c4b6ad1d7a2b2a616a5a84936e3",
+      "quote": "In 2015, he joined the School of Science and Engineering at The Chinese University of Hong Kong, Shenzhen.",
+      "observed": "2025-12-11",
+      "kind": "explicit_appointment_statement"
+     },
+     {
+      "url": "https://web.archive.org/web/20251211125145id_/https://sse.cuhk.edu.cn/en/faculty/simonpun",
+      "sha256": "e4fd56568f59e9dad55901d4aa80d5f4078c3c4b6ad1d7a2b2a616a5a84936e3",
+      "quote": "PUN, Simon Associate Professor",
+      "observed": "2025-12-11",
+      "kind": "explicit_appointment_statement"
+     },
+     {
+      "url": "https://web.archive.org/web/20251211125145id_/https://sse.cuhk.edu.cn/en/faculty/simonpun",
+      "sha256": "e4fd56568f59e9dad55901d4aa80d5f4078c3c4b6ad1d7a2b2a616a5a84936e3",
+      "quote": "He was the Assistant Dean (Student Affairs) of the School of Science and Engineering from 2016 to 2019.",
+      "observed": "2025-12-11",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "D-0189 rung 1, read as for SYSU Yanlin Wang: the PI's official school profile states the join year (2015) and gives his professor rank (Associate Professor) on the same page; he came from industry labs (MERL, Huawei), and served as the school's Assistant Dean 2016-2019. Identity: why_identity_period. No end: no retirement or departure statement found (D-0148). Earliest dated roster row with the rank is 2021-09-17 (SSE teacher-search), the fallback start if the owner reads D-0189 strictly.",
+    "reviewed": "s4_addperiods_20261217_coord"
+   }
+  ]
  },
  "Zhizheng Wu": {
   "home_department": "Data Science",

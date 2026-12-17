@@ -15,3 +15,13 @@ from school pages only; no ORCID row is used as a source.
 - Ends: none; no retirement or departure statement was found (D-0148).
 - Left open (2): Wenye Li (the school's pages say Research Associate Professor; rank question for the owner) and Man-On PUN
   (no stored page links the name to the SSE profile of Simon Pun; identity question already recorded in the census row).
+
+## Last two no-listing-year PIs (coordinator claude-s4-1217, 2026-12-17)
+
+- Man-On PUN: start 2015. Identity: the official SSE profile of 'PUN, Simon' lists his works as 'M.O. Pun' (the 2007 Multi-Carrier
+  Techniques book and five 2024 IEEE TGRS papers); DBLP's dump (read locally) credits every one to 'Man-On Pun'. The profile states he
+  joined SSE in 2015 and titles him Associate Professor (Assistant Dean 2016-2019). Strict D-0189 fallback: 2021 (first dated roster row).
+- Wenye Li: start 2016 under the owner's case-by-case rule for CUHK-SZ (D-0185): his SDS profile says he joined CUHK(SZ) and SRIBD in
+  Aug. 2016 and titles him Research Associate Professor. Owner may reverse (research track; fallback start 2024).
+
+Gate 4: 2 -> 0 open (pass).
