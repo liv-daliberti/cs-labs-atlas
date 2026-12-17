@@ -10721,8 +10721,8 @@
   {
    "pi": "Georgios B. Giannakis",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cse.umn.edu/college/faculty-and-staff/honors-and-awards-2019: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T04:34:20+00:00",
    "checks": [
     {
@@ -10751,6 +10751,18 @@
      "url": null,
      "at": "2026-12-17T04:34:20+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://spincom.umn.edu/people",
+     "at": "2026-12-17T08:02:49+00:00",
+     "sha256": "536b4389f60a492965c7799403864bb872cc463d6af3c360ac408393d557083e",
+     "name_quote": "Director Professor Georgios B. Giannakis ADC Chair in Wireless Telecommunications",
+     "tie_quote": "Experts@Minnesota profile page",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Re-sweep: SPiNCOM group site spincom.umn.edu (Overview: \"a group of about 20-25 people affiliated with the ECE Dept. at the University of Minnesota\"); its People page names him Director, with the full name; the earlier home/overview pages print only \"Georgios B. Giannakis\" in a footer line."
     }
    ],
    "places_checked": [
@@ -10759,11 +10771,38 @@
    "checked_at": "2026-12-17T04:34:19+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://spincom.umn.edu/people",
+   "kind": "lab_site",
+   "sha256": "536b4389f60a492965c7799403864bb872cc463d6af3c360ac408393d557083e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://spincom.umn.edu/people",
+     "at": "2026-12-17T08:02:49+00:00",
+     "sha256": "536b4389f60a492965c7799403864bb872cc463d6af3c360ac408393d557083e",
+     "name_quote": "Director Professor Georgios B. Giannakis ADC Chair in Wireless Telecommunications",
+     "tie_quote": "Experts@Minnesota profile page",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Re-sweep: SPiNCOM group site spincom.umn.edu (Overview: \"a group of about 20-25 people affiliated with the ECE Dept. at the University of Minnesota\"); its People page names him Director, with the full name; the earlier home/overview pages print only \"Georgios B. Giannakis\" in a footer line."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Re-sweep: SPiNCOM group site spincom.umn.edu (Overview: \"a group of about 20-25 people affiliated with the ECE Dept. at the University of Minnesota\"); its People page names him Director, with the full name; the earlier home/overview pages print only \"Georgios B. Giannakis\" in a footer line.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "orking and communications spincom people director professor georgios giannakis adc chair in wireless telecommunications home page experts minnesota profile pa"
   },
   {
    "pi": "Gilad Lerman",
@@ -16580,6 +16619,18 @@
      "capture_url": "https://web.archive.org/web/20210318101852id_/http://users.stat.umn.edu/~chatt019/",
      "sha256": "2f4f3797bd81b3399838ac3c7a9f6b4db5b6bb6194f6a52c4acdacf0fceca315",
      "final_url": "https://web.archive.org/web/20210318101852id_/http://users.stat.umn.edu/~chatt019/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231114214118id_/http://ansuchatterjee.com/",
+     "at": "2026-12-17T08:02:49+00:00",
+     "sha256": "ab5535093d473181b2367f8fc09e8700d83a2835e1db483d3c884bdedc308361",
+     "name_quote": "Snigdhansu (Ansu) Chatterjee",
+     "tie_quote": "School of Statistics, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site ansuchatterjee.com, Wayback copy of 2023-11-14 from his Minnesota years; the official profile (users.stat.umn.edu/~chatt019/) is a redirect stub to this site. He has since moved to UMBC (snigchat.github.io lists UMBC), so the live site is not used."
     }
    ],
    "places_checked": [
@@ -16591,14 +16642,14 @@
    "checked_at": "2026-12-17T05:18:27+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://users.stat.umn.edu/~chatt019/",
+   "url": "https://web.archive.org/web/20231114214118id_/http://ansuchatterjee.com/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cla.umn.edu/about/directory/profile/chatt019",
-   "sha256": "2f4f3797bd81b3399838ac3c7a9f6b4db5b6bb6194f6a52c4acdacf0fceca315",
+   "sha256": "ab5535093d473181b2367f8fc09e8700d83a2835e1db483d3c884bdedc308361",
    "evidence": {
     "url": "http://users.stat.umn.edu/~chatt019/",
     "sha256": "2f4f3797bd81b3399838ac3c7a9f6b4db5b6bb6194f6a52c4acdacf0fceca315",
@@ -16608,19 +16659,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://users.stat.umn.edu/~chatt019/",
-     "at": "2026-12-17T04:59:00+00:00",
-     "result": "listed",
-     "anchor": "My home page",
-     "on": "https://cla.umn.edu/about/directory/profile/chatt019"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20231114214118id_/http://ansuchatterjee.com/",
+     "at": "2026-12-17T08:02:49+00:00",
+     "sha256": "ab5535093d473181b2367f8fc09e8700d83a2835e1db483d3c884bdedc308361",
+     "name_quote": "Snigdhansu (Ansu) Chatterjee",
+     "tie_quote": "School of Statistics, University of Minnesota",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site ansuchatterjee.com, Wayback copy of 2023-11-14 from his Minnesota years; the official profile (users.stat.umn.edu/~chatt019/) is a redirect stub to this site. He has since moved to UMBC (snigchat.github.io lists UMBC), so the live site is not used."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site ansuchatterjee.com, Wayback copy of 2023-11-14 from his Minnesota years; the official profile (users.stat.umn.edu/~chatt019/) is a redirect stub to this site. He has since moved to UMBC (snigchat.github.io lists UMBC), so the live site is not used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://users.stat.umn.edu/~chatt019/",
+    "rejected_url": null
+   },
+   "verification_quote": "h current projects my students publications teaching search snigdhansu chatterjee school of statistics university of minnesota contact information 313 ford hall "
   },
   {
    "pi": "Lucy E. Dunne",
