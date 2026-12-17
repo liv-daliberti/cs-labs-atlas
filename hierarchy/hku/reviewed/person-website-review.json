@@ -62,18 +62,6 @@
    "reason": "Independent ownership review (retain): elink.eee.hku.hk is the EEE department teaching-and-learning site (HKUmoodle, MSc, UG links), not her site: replace. The same EEE profile (email chngai@eee.hku.hk) links anchor 'HKU IoT Lab (Research Group)' -> https://www.eee.hku.hk/~iotlab/, which 302-redirects to https://web.ece.hku.hk/~iotlab/ (fetched live, stored, sha256 above); the lab page names Dr. Edith Ngai with that same email. Registered name carries '(EEE)' disambiguator; page says 'Edith Ngai'."
   },
   {
-   "person": "N. Mamoulis",
-   "url": "http://i.cs.hku.hk/~nikos/",
-   "decision": "website_found",
-   "sha256": "3a900b54020a6065e321b8ab831d069382134ffbf1177b47606676e7ad3d16ca",
-   "name_quote": "Nikos Mamoulis",
-   "tie_quote": "Honorary Professor Department of Computer Science University of Hong Kong",
-   "reason": "His own HKU-hosted page (i.cs.hku.hk/~nikos, Wayback capture 2025-09-11; the HKU CS profile of 2019 lists him as Honorary Professor and links his Ioannina homepage). The page names the HKU post and says he has moved to Ioannina; this is the HKU-era own site, not the current other-institution site.",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T07:53:27+00:00"
-  },
-  {
    "person": "Edmund Y.M. (EEE) Lam",
    "url": "https://www.eee.hku.hk/~elam/",
    "decision": "website_found",
@@ -81,18 +69,6 @@
    "name_quote": "Edmund Y. Lam",
    "tie_quote": "Director of Imaging Systems Laboratory, The University of Hong Kong",
    "reason": "The official EEE profile https://www.eee.hku.hk/people/elam/ (Wayback 2025-01-22, sha d441836e56f8) lists Web: https://www.eee.hku.hk/~elam/; the page (Wayback 2025-06-17) names the person and the HKU posts.",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T07:53:27+00:00"
-  },
-  {
-   "person": "Hayden KH. (EEE) So",
-   "url": "https://www.eee.hku.hk/~hso",
-   "decision": "website_found",
-   "sha256": "687949e7869fce091d317252b254afea69d02c0568c16c8135ab5f9325635c72",
-   "name_quote": "Hayden Kwok-Hay So",
-   "tie_quote": "Associate Professor Department of Electrical and Electronic Engineering University of Hong Kong",
-   "reason": "The official EEE profile https://www.eee.hku.hk/people/hso/ (Wayback 2024-10-08, sha 8d602043a700) lists Web: https://www.eee.hku.hk/~hso; the page (Wayback 2024-09-01) names the person and the HKU post and says he leads the CASR lab.",
    "reviewer": "claude-s3-1216-websites",
    "reviewed_on": "2026-12-17",
    "at": "2026-12-17T07:53:27+00:00"
@@ -1203,6 +1179,30 @@
      "quote": "User-agent: ClaudeBot Disallow: /"
     }
    ]
+  },
+  {
+   "person": "N. Mamoulis",
+   "reviewer": "claude-s3-1216-ownership-reviewer-hku-b",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T08:13:55+00:00",
+   "decision": "website_found",
+   "url": "http://i.cs.hku.hk/~nikos/",
+   "sha256": "3a900b54020a6065e321b8ab831d069382134ffbf1177b47606676e7ad3d16ca",
+   "name_quote": "Nikos Mamoulis Honorary Professor Department of Computer Science University of Hong Kong",
+   "tie_quote": "I have moved to the Department of Computer Science and Engineering, University of Ioannina",
+   "reason": "Independent ownership review (retain): Official HKU CS staff profile (Wayback 2016-11-13; 'Professor N. Mamoulis', Email nikos@cs.hku.hk rendered 'nikoscs.hku.hk') has link anchor 'http://www.cs.hku.hk/~nikos' with the same href; i.cs.hku.hk is the HKU CS host for that ~nikos path and the selected page (Wayback 2025-09-11) carries E-mail nikos@cs.hku.hk. Page prints 'Nikos Mamoulis'; register holds HKU initials form. HKU-era own site, now says he moved to Ioannina; tie to HKU via the page's HKU Honorary Professor header and the HKU profile."
+  },
+  {
+   "person": "Hayden KH. (EEE) So",
+   "reviewer": "claude-s3-1216-ownership-reviewer-hku-b",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T08:13:55+00:00",
+   "decision": "website_found",
+   "url": "https://www.eee.hku.hk/~hso",
+   "sha256": "687949e7869fce091d317252b254afea69d02c0568c16c8135ab5f9325635c72",
+   "name_quote": "Hayden Kwok-Hay So",
+   "tie_quote": "I lead the research effort of the Computer Architecture & System Research Lab (CASR)",
+   "reason": "Independent ownership review (retain): Official HKU EEE profile of 'Prof. Hayden K.H. So' (Associate Professor) lists 'Web: https://www.eee.hku.hk/~hso'; stored text shows the address (no separate href captured in the link list, so binding is the printed address on the official profile). Page prints full name, EEE post and the CASR lab."
   }
  ]
 }
