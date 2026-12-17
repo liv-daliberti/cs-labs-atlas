@@ -3756,15 +3756,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://maja-mataric.web.app",
-     "at": "2026-12-08T20:44:52+00:00",
+     "url": "https://maja-mataric.web.app/",
+     "at": "2026-12-17T23:18:12+00:00",
      "sha256": "129b12b0071d111e9affea80346d459b3b6bebb90a0bcbe2701a4afd0d16903f",
-     "name_quote": "Maja J Matarić",
+     "name_quote": "Maja Matarić",
      "tie_quote": "founder and director of the Interaction Lab at the University of Southern California",
-     "reviewer": "claude-cohort-stage3-1204",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "Her own site (the official profile links her Interaction Lab site). The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
+     "reviewed_on": "2026-12-17",
+     "note": "Her own homepage (linked as \"Personal Website\" from her official USC profile); the page is JavaScript-built, so the stored evidence is a browser render (job 32985747, claude-s3-1216) whose text names her and her USC post."
     }
    ],
    "places_checked": [
@@ -3777,46 +3777,57 @@
    "checked_at": "2026-12-04T19:39:33+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://maja-mataric.web.app",
+   "url": "https://maja-mataric.web.app/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "web_search_reviewed",
-   "listed_on": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Mataric&fname=Maja",
    "sha256": "129b12b0071d111e9affea80346d459b3b6bebb90a0bcbe2701a4afd0d16903f",
-   "evidence": {
-    "url": "https://maja-mataric.web.app",
-    "sha256": "ca80db72d7b47f1cb3db812e5a4a9b413d13e73f55df7c67485ac463366107a4",
-    "quote": "Maja Matarić"
-   },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://maja-mataric.web.app",
-     "at": "2026-12-08T20:44:52+00:00",
+     "url": "https://maja-mataric.web.app/",
+     "at": "2026-12-17T23:18:12+00:00",
      "sha256": "129b12b0071d111e9affea80346d459b3b6bebb90a0bcbe2701a4afd0d16903f",
-     "name_quote": "Maja J Matarić",
+     "name_quote": "Maja Matarić",
      "tie_quote": "founder and director of the Interaction Lab at the University of Southern California",
-     "reviewer": "claude-cohort-stage3-1204",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "Her own site (the official profile links her Interaction Lab site). The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
+     "reviewed_on": "2026-12-17",
+     "note": "Her own homepage (linked as \"Personal Website\" from her official USC profile); the page is JavaScript-built, so the stored evidence is a browser render (job 32985747, claude-s3-1216) whose text names her and her USC post."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Her own site (the official profile links her Interaction Lab site). The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256).",
+   "verification_reason": "Her own homepage (linked as \"Personal Website\" from her official USC profile); the page is JavaScript-built, so the stored evidence is a browser render (job 32985747, claude-s3-1216) whose text names her and her USC post.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://maja-mataric.web.app",
-    "rejected_url": null
+    "sha256": "129b12b0071d111e9affea80346d459b3b6bebb90a0bcbe2701a4afd0d16903f",
+    "verified": false,
+    "unverified_reason": "no stored capture with matching original bytes to check against"
    },
-   "unverified_reason": "no stored capture with matching original bytes to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://maja-mataric.web.app/",
+    "sha256": "129b12b0071d111e9affea80346d459b3b6bebb90a0bcbe2701a4afd0d16903f",
+    "name_quote": "Maja Matarić",
+    "tie_quote": "founder and director of the Interaction Lab at the University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-17",
+    "why": "Her own homepage (linked as \"Personal Website\" from her official USC profile); the page is JavaScript-built, so the stored evidence is a browser render (job 32985747, claude-s3-1216) whose text names her and her USC post.",
+    "selected_url": "https://maja-mataric.web.app/",
+    "selected_sha256": "129b12b0071d111e9affea80346d459b3b6bebb90a0bcbe2701a4afd0d16903f"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Dennis James McLeod",

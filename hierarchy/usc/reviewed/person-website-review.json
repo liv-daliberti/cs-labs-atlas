@@ -41,18 +41,6 @@
    "reviewer": "claude-cohort-stage3-1204",
    "reviewed_on": "2026-12-08",
    "at": "2026-12-08T20:44:52+00:00",
-   "person": "Maja Mataric",
-   "decision": "website_found",
-   "url": "https://maja-mataric.web.app",
-   "sha256": "129b12b0071d111e9affea80346d459b3b6bebb90a0bcbe2701a4afd0d16903f",
-   "name_quote": "Maja J Matarić",
-   "tie_quote": "founder and director of the Interaction Lab at the University of Southern California",
-   "reason": "Her own site (the official profile links her Interaction Lab site). The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T20:44:52+00:00",
    "person": "Shahram Ghandeharizadeh",
    "decision": "website_found",
    "url": "https://www.flslab.org",
@@ -2666,6 +2654,29 @@
      "reviewer": "claude-cohort-stage3-1204",
      "reviewed_on": "2026-12-08",
      "reason": "The personal website his official profile links (viterbi-web.usc.edu/~shaddin/) cannot be read: the host refuses us (HTTP 403, recorded as blocked), and its newest archived copy does not show his name with USC."
+    }
+   ]
+  },
+  {
+   "person": "Maja Mataric",
+   "role": "pi",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T23:18:12+00:00",
+   "decision": "website_found",
+   "url": "https://maja-mataric.web.app/",
+   "sha256": "129b12b0071d111e9affea80346d459b3b6bebb90a0bcbe2701a4afd0d16903f",
+   "name_quote": "Maja Matarić",
+   "tie_quote": "founder and director of the Interaction Lab at the University of Southern California",
+   "reason": "Her own homepage (linked as \"Personal Website\" from her official USC profile); the page is JavaScript-built, so the stored evidence is a browser render (job 32985747, claude-s3-1216) whose text names her and her USC post.",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://maja-mataric.web.app",
+     "sha256": "129b12b0071d111e9affea80346d459b3b6bebb90a0bcbe2701a4afd0d16903f",
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-08",
+     "reason": "Her own site (the official profile links her Interaction Lab site). The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
     }
    ]
   }
