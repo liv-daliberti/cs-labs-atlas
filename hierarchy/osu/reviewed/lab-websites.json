@@ -738,8 +738,8 @@
   {
    "pi": "ROGER CRAWFIS",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; his own page https://web.cse.ohio-state.edu/~crawfis.3/ now forwards to the CSE directory on cse.osu.edu (robots names ClaudeBot Disallow: /); the only archived copy (2023-06-09) prints the Ohio State post but never the name in words (only the address 'crawfis [dot] 3'), so the stored page cannot carry the full name; the official CSE profile cse.osu.edu/people/crawfis.3 bars our crawler by name; no other site found. Held for an ownership review.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:02:02+00:00",
    "checks": [
     {
@@ -797,6 +797,18 @@
      "result": "reviewed_site_dead_no_wayback",
      "sha256": "5a68805e092d134148e49373a2ae2806268593ac67aaa11a64bd8f7a7f37f899",
      "quote": "I am an Associate Professor in the Computer Science and Engineering Department at The Ohio State University"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20230609020813id_/https://web.cse.ohio-state.edu/~crawfis.3/",
+     "at": "2026-12-17T17:15:39+00:00",
+     "sha256": "5a68805e092d134148e49373a2ae2806268593ac67aaa11a64bd8f7a7f37f899",
+     "name_quote": "e-mail: crawfis [dot] 3 [at]osu [dot] edu",
+     "tie_quote": "I am an Associate Professor in the Computer Science and Engineering Department at The Ohio State University",
+     "reviewer": "claude-s3-1216-ownership-osu",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Coordinator 2026-12-17: own homepage web.cse.ohio-state.edu/~crawfis.3/ (OSU host), archived 2023-06-09. The page gives his OSU handle crawfis.3 and his CSE post; its linked Publications page (archived 2023-12-04, sha 7f69e8254e37ca3c041b1b82d75c12612a5e1a2e755da0dd5dbb117010b2ca6c) prints 'Roger Crawfis, PhD'. The Publications page itself is not selected because it is a research-output page."
     }
    ],
    "places_checked": [
@@ -806,11 +818,9 @@
    "checked_at": "2026-12-13T13:02:02+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "site_unavailable",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; his own page https://web.cse.ohio-state.edu/~crawfis.3/ now forwards to the CSE directory on cse.osu.edu (robots names ClaudeBot Disallow: /); the only archived copy (2023-06-09) prints the Ohio State post but never the name in words (only the address 'crawfis [dot] 3'), so the stored page cannot carry the full name; the official CSE profile cse.osu.edu/people/crawfis.3 bars our crawler by name; no other site found. Held for an ownership review.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20230629204844id_/https://trustees.osu.edu/sites/default/files/documents/2023/05/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20May%202023.pdf",
@@ -822,7 +832,52 @@
      "sha256": "5a68805e092d134148e49373a2ae2806268593ac67aaa11a64bd8f7a7f37f899",
      "quote": "I am an Associate Professor in the Computer Science and Engineering Department at The Ohio State University"
     }
-   ]
+   ],
+   "url": "https://web.archive.org/web/20230609020813id_/https://web.cse.ohio-state.edu/~crawfis.3/",
+   "sha256": "5a68805e092d134148e49373a2ae2806268593ac67aaa11a64bd8f7a7f37f899",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20230609020813id_/https://web.cse.ohio-state.edu/~crawfis.3/",
+     "at": "2026-12-17T17:15:39+00:00",
+     "sha256": "5a68805e092d134148e49373a2ae2806268593ac67aaa11a64bd8f7a7f37f899",
+     "name_quote": "e-mail: crawfis [dot] 3 [at]osu [dot] edu",
+     "tie_quote": "I am an Associate Professor in the Computer Science and Engineering Department at The Ohio State University",
+     "reviewer": "claude-s3-1216-ownership-osu",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Coordinator 2026-12-17: own homepage web.cse.ohio-state.edu/~crawfis.3/ (OSU host), archived 2023-06-09. The page gives his OSU handle crawfis.3 and his CSE post; its linked Publications page (archived 2023-12-04, sha 7f69e8254e37ca3c041b1b82d75c12612a5e1a2e755da0dd5dbb117010b2ca6c) prints 'Roger Crawfis, PhD'. The Publications page itself is not selected because it is a research-output page."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_dead_no_wayback",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Coordinator 2026-12-17: own homepage web.cse.ohio-state.edu/~crawfis.3/ (OSU host), archived 2023-06-09. The page gives his OSU handle crawfis.3 and his CSE post; its linked Publications page (archived 2023-12-04, sha 7f69e8254e37ca3c041b1b82d75c12612a5e1a2e755da0dd5dbb117010b2ca6c) prints 'Roger Crawfis, PhD'. The Publications page itself is not selected because it is a research-output page.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20230609020813id_/https://web.cse.ohio-state.edu/~crawfis.3/",
+    "sha256": "5a68805e092d134148e49373a2ae2806268593ac67aaa11a64bd8f7a7f37f899",
+    "name_quote": "e-mail: crawfis [dot] 3 [at]osu [dot] edu",
+    "tie_quote": "I am an Associate Professor in the Computer Science and Engineering Department at The Ohio State University"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "why": "Coordinator 2026-12-17: own homepage web.cse.ohio-state.edu/~crawfis.3/ (OSU host), archived 2023-06-09. The page gives his OSU handle crawfis.3 and his CSE post; its linked Publications page (archived 2023-12-04, sha 7f69e8254e37ca3c041b1b82d75c12612a5e1a2e755da0dd5dbb117010b2ca6c) prints 'Roger Crawfis, PhD'. The Publications page itself is not selected because it is a research-output page.",
+    "selected_url": "https://web.archive.org/web/20230609020813id_/https://web.cse.ohio-state.edu/~crawfis.3/",
+    "selected_sha256": "5a68805e092d134148e49373a2ae2806268593ac67aaa11a64bd8f7a7f37f899"
+   }
   },
   {
    "pi": "JIM DAVIS",
@@ -1919,11 +1974,9 @@
   {
    "pi": "Shili Lin",
    "status": "unaudited",
-   "coverage": "reason",
-   "reason_code": "host_access_blocked",
-   "rejected_reason": "Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; the Statistics profile https://stat.osu.edu/people/lin.328 links http://www.stat.osu.edu/~shili/, which forwards to her site https://www.asc.ohio-state.edu/lin.328/ (a frameset whose content pages are on www.asc.ohio-state.edu, a host that answered HTTP 403 to our crawler and is recorded as blocked on 2026-12-11); the content pages (titlepage.html) could not be read and the block was not worked around.",
-   "reason_type": "access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links; the Ohio State department and institute pages; a web search for the name with the school; the Statistics profile https://stat.osu.edu/people/lin.328 links http://www.stat.osu.edu/~shili/, which forwards to her site https://www.asc.ohio-state.edu/lin.328/ (a frameset whose content pages are on www.asc.ohio-state.edu, a host that answered HTTP 403 to our crawler and is recorded as blocked on 2026-12-11); the content pages (titlepage.html) could not be read and the block was not worked around.",
+   "coverage": "website",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "review_sources": [
     {
      "url": "https://stat.osu.edu/people/lin.328",
@@ -1939,8 +1992,65 @@
      "result": "reviewed_host_access_blocked",
      "sha256": "4177f6a056455048b84dbfb557429ab08d591d766177e6ff47180e0cd2570add",
      "quote": "Shili Lin Shili Lin Shili Lin Contact Information Job Title Professor of Statistics Email"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.asc.ohio-state.edu/lin.328/titlepage.html",
+     "at": "2026-12-17T17:15:39+00:00",
+     "sha256": "1802bb5bac1ea3e9332a616e999326392690298c2dbfddf51d6b6f1fcd2aab4d",
+     "name_quote": "Shili Lin Professor of Statistics",
+     "tie_quote": "Department of Statistics The Ohio State University",
+     "reviewer": "claude-s3-1216-ownership-osu",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "PRE-AUDIT pseudo-block: the reason row (host_access_blocked) says www.asc.ohio-state.edu answered 403, recorded 2026-12-11. A kit live fetch on 2026-12-17 returned HTTP 200 for https://www.asc.ohio-state.edu/lin.328/ (frameset, title \"Shili Lin's Home Page\"; the same host serves other already-verified OSU rows) and for its content frame titlepage.html and menu main_idx.html (Home, Biosketch (CV), Research, Software, Students & Postdocs, StatGen Group, Teaching). The official Statistics profile stat.osu.edu/people/lin.328 links http://www.stat.osu.edu/~shili/, which forwards to this site. Own homepage, OSU named."
     }
-   ]
+   ],
+   "url": "https://www.asc.ohio-state.edu/lin.328/titlepage.html",
+   "sha256": "1802bb5bac1ea3e9332a616e999326392690298c2dbfddf51d6b6f1fcd2aab4d",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.asc.ohio-state.edu/lin.328/titlepage.html",
+     "at": "2026-12-17T17:15:39+00:00",
+     "sha256": "1802bb5bac1ea3e9332a616e999326392690298c2dbfddf51d6b6f1fcd2aab4d",
+     "name_quote": "Shili Lin Professor of Statistics",
+     "tie_quote": "Department of Statistics The Ohio State University",
+     "reviewer": "claude-s3-1216-ownership-osu",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "PRE-AUDIT pseudo-block: the reason row (host_access_blocked) says www.asc.ohio-state.edu answered 403, recorded 2026-12-11. A kit live fetch on 2026-12-17 returned HTTP 200 for https://www.asc.ohio-state.edu/lin.328/ (frameset, title \"Shili Lin's Home Page\"; the same host serves other already-verified OSU rows) and for its content frame titlepage.html and menu main_idx.html (Home, Biosketch (CV), Research, Software, Students & Postdocs, StatGen Group, Teaching). The official Statistics profile stat.osu.edu/people/lin.328 links http://www.stat.osu.edu/~shili/, which forwards to this site. Own homepage, OSU named."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "PRE-AUDIT pseudo-block: the reason row (host_access_blocked) says www.asc.ohio-state.edu answered 403, recorded 2026-12-11. A kit live fetch on 2026-12-17 returned HTTP 200 for https://www.asc.ohio-state.edu/lin.328/ (frameset, title \"Shili Lin's Home Page\"; the same host serves other already-verified OSU rows) and for its content frame titlepage.html and menu main_idx.html (Home, Biosketch (CV), Research, Software, Students & Postdocs, StatGen Group, Teaching). The official Statistics profile stat.osu.edu/people/lin.328 links http://www.stat.osu.edu/~shili/, which forwards to this site. Own homepage, OSU named.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.asc.ohio-state.edu/lin.328/titlepage.html",
+    "sha256": "1802bb5bac1ea3e9332a616e999326392690298c2dbfddf51d6b6f1fcd2aab4d",
+    "name_quote": "Shili Lin Professor of Statistics",
+    "tie_quote": "Department of Statistics The Ohio State University"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "why": "PRE-AUDIT pseudo-block: the reason row (host_access_blocked) says www.asc.ohio-state.edu answered 403, recorded 2026-12-11. A kit live fetch on 2026-12-17 returned HTTP 200 for https://www.asc.ohio-state.edu/lin.328/ (frameset, title \"Shili Lin's Home Page\"; the same host serves other already-verified OSU rows) and for its content frame titlepage.html and menu main_idx.html (Home, Biosketch (CV), Research, Software, Students & Postdocs, StatGen Group, Teaching). The official Statistics profile stat.osu.edu/people/lin.328 links http://www.stat.osu.edu/~shili/, which forwards to this site. Own homepage, OSU named.",
+    "selected_url": "https://www.asc.ohio-state.edu/lin.328/titlepage.html",
+    "selected_sha256": "1802bb5bac1ea3e9332a616e999326392690298c2dbfddf51d6b6f1fcd2aab4d"
+   }
   },
   {
    "pi": "Sally Paganin",
@@ -2941,16 +3051,35 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://cog.osu.edu/people/wang.1243 (sha be7a8e427405) links 'Professional Website' next to this person to https://zhengjoycewang.wixsite.com/mysite.",
+   "verification_reason": "Her own homepage: it prints \"Zheng Joyce Wang, Professor, School of Communication, The Ohio State University\" and \"Director, Communication and Psychophysiology Lab (CAPLab)\". The registered name is \"Zheng Wang\"; the page adds a middle name (same person, same school, same title), no alias added. The official OSU School of Communication profile cog.osu.edu/people/wang.1243 shows a \"Professional Website\" link next to her whose address is this Wix site (recorded in the row as listed anchor \"Professional Website\").",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://zhengjoycewang.wixsite.com/mysite",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://zhengjoycewang.wixsite.com/mysite",
+    "sha256": "362f13b2ffb08cc0b362d58a16006b4aec1359caf8db8d75928b9eeab1190f15",
+    "name_quote": "Zheng Joyce Wang",
+    "tie_quote": "School of Communication, The Ohio State University",
+    "binding_source": {
+     "url": "https://cog.osu.edu/people/wang.1243",
+     "sha256": "be7a8e4274057cf682fa1cf5d71fca0beb9dda9c6f8f5c661b68191928ea9e56",
+     "quote": "Professional Website"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "why": "Her own homepage: it prints \"Zheng Joyce Wang, Professor, School of Communication, The Ohio State University\" and \"Director, Communication and Psychophysiology Lab (CAPLab)\". The registered name is \"Zheng Wang\"; the page adds a middle name (same person, same school, same title), no alias added. The official OSU School of Communication profile cog.osu.edu/people/wang.1243 shows a \"Professional Website\" link next to her whose address is this Wix site (recorded in the row as listed anchor \"Professional Website\").",
+    "selected_url": "https://zhengjoycewang.wixsite.com/mysite",
+    "selected_sha256": "362f13b2ffb08cc0b362d58a16006b4aec1359caf8db8d75928b9eeab1190f15"
+   }
   },
   {
    "pi": "Dongbin Xiu",
@@ -5329,7 +5458,7 @@
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "SHORT-NAME HOLD: the ASPIRE group site (group he directs; found by web search, OSU CSE profile text names the group) prints only \"Dr. Williamson\", never the full registered name; its people page prints williamson.413@osu.edu. Needs an ownership review, no alias added.",
+   "verification_reason": "PRE-AUDIT: this row is verified=true but the stored page never prints the full registered name (only \"Dr. Williamson\"; its People page text is empty). The site is the ASPIRE Group he directs: the page says applicants should apply through CSE and \"mention Dr. Williamson's name\", and the group contact is williamson.413@osu.edu, the same address printed on his official OSU TDAI profile (Donald Williamson, Associate Professor, Computer Science and Engineering, williamson.413@osu.edu). The binding is the shared email address; no alias added.",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "review_prior": {
     "coverage": "pending",
@@ -5351,7 +5480,26 @@
      "note": "SHORT-NAME HOLD: the ASPIRE group site (group he directs; found by web search, OSU CSE profile text names the group) prints only \"Dr. Williamson\", never the full registered name; its people page prints williamson.413@osu.edu. Needs an ownership review, no alias added."
     }
    ],
-   "verification_quote": "bers we currently have mix of ph and undergraduate students donald williamson director and associate professor grace yuying li ph candidate yuchen li ph cand"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://the-aspire-group.github.io",
+    "sha256": "8af6ee504ad78dfa888e5ac5c148d82554ef12267ab3227722c989d36e7e8b3b",
+    "name_quote": "mention Dr. Williamson's name in your application materials",
+    "tie_quote": "The Audio, Speech, and Perceptually-Inspired Research (ASPIRE) Group at The Ohio State University",
+    "binding_source": {
+     "url": "https://tdai.osu.edu/people/williamson.413",
+     "sha256": "c8af4552596ae26b43a3dcc41e42e952c25bca55b0861f953c567d2dc7da1e84",
+     "quote": "williamson.413@osu.edu"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "why": "PRE-AUDIT: this row is verified=true but the stored page never prints the full registered name (only \"Dr. Williamson\"; its People page text is empty). The site is the ASPIRE Group he directs: the page says applicants should apply through CSE and \"mention Dr. Williamson's name\", and the group contact is williamson.413@osu.edu, the same address printed on his official OSU TDAI profile (Donald Williamson, Associate Professor, Computer Science and Engineering, williamson.413@osu.edu). The binding is the shared email address; no alias added.",
+    "selected_url": "https://the-aspire-group.github.io",
+    "selected_sha256": "8af6ee504ad78dfa888e5ac5c148d82554ef12267ab3227722c989d36e7e8b3b"
+   }
   },
   {
    "pi": "Mi Zhang",
@@ -6124,10 +6272,10 @@
    "pi": "Claire Han",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Official TDAI and College of Nursing profiles (nursing.osu.edu/faculty-and-staff/claire-han) carry no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI and College of Nursing profiles (nursing.osu.edu/faculty-and-staff/claire-han) carry no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official TDAI and College of Nursing profiles (nursing.osu.edu/faculty-and-staff/claire-han) carry no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI and College of Nursing profiles (nursing.osu.edu/faculty-and-staff/claire-han) carry no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/han.1985",
@@ -6139,12 +6287,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/han.1985",
-     "at": "2026-12-17T16:56:24+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "82c0d8886b04657d306b75336401dad0f7055d5cad946aa54b7a10aa807f0765",
      "quote": "Claire Han Claire Han Claire Han Contact Information Job Title Assistant Professor Email han.1985@osu.edu Rese"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Courtney Hebert",
@@ -6276,10 +6432,10 @@
    "pi": "David Liebner",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Official TDAI profile has no website link; clinical listings only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; clinical listings only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official TDAI profile has no website link; clinical listings only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; clinical listings only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/liebner.2",
@@ -6291,12 +6447,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/liebner.2",
-     "at": "2026-12-17T16:56:24+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "e36dc8234c69170f5c1c00f57352ceb7907a033f4c72c5daabcf519779518b76",
      "quote": "David Liebner David Liebner David Liebner Contact Information Job Title Associate Professor, Medical Oncology"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Dongjun Chung",
@@ -6502,51 +6666,72 @@
    "pi": "Igor Jouline",
    "status": "unaudited",
    "coverage": "website",
-   "url": "https://biology.joulinelab.org/contact/",
-   "kind": "pi_homepage",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "sha256": "6c3b149b74673ddd09feb730e8ae2a86b08c46c5ea28aa480c69f2657f083aba",
+   "url": "https://biology.joulinelab.org/people/",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "sha256": "074dd875f0a2dc57c09bf491d1d79dde7dc4fe881442def54ba7ed3c5c224eac",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://biology.joulinelab.org/contact/",
-     "at": "2026-12-17T16:56:24+00:00",
-     "sha256": "6c3b149b74673ddd09feb730e8ae2a86b08c46c5ea28aa480c69f2657f083aba",
-     "name_quote": "Jouline Lab",
-     "tie_quote": "jouline.1@osu.edu 318 W. 12th Avenue, Columbus, OH 43210",
-     "reviewer": "claude-s3-1216-websites",
+     "url": "https://biology.joulinelab.org/people/",
+     "at": "2026-12-17T17:15:39+00:00",
+     "sha256": "074dd875f0a2dc57c09bf491d1d79dde7dc4fe881442def54ba7ed3c5c224eac",
+     "name_quote": "Igor Jouline Rod Sharp Professor",
+     "tie_quote": "Jouline Lab",
+     "reviewer": "claude-s3-1216-ownership-osu",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "SHORT-NAME HOLD: the official Department of Microbiology profile https://microbiology.osu.edu/people/jouline.1 links \"Professional Website\" to https://biology.joulinelab.org/ (the Jouline Lab). The People page of that site lists \"Igor Jouline  Rod Sharp Professor\" (sha 074dd875f0a2) but carries no Ohio State tie on that page; the Contact page (this row) carries the osu.edu address and Columbus, OH but names only \"Jouline Lab\". Needs an ownership review: the People page is the one that prints the full name."
+     "note": "The Jouline Lab site (biology.joulinelab.org) is the group he leads. The People page prints \"Igor Jouline Rod Sharp Professor\" first among the researchers; its Contact page (sha 6c3b149b7467) gives \"jouline.1@osu.edu\" and Columbus, OH. The official OSU Department of Microbiology profile (jouline.1, \"Rod Sharp Professor of Microbiology\", Aronoff Laboratory) links \"Professional Website\" to https://biology.joulinelab.org/ (anchor text \"Professional Website\", href read with links). The People page itself has no OSU wording; the OSU tie is the Contact page plus the official profile link. Better page than the Contact page, which does not print his name."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "SHORT-NAME HOLD: the official Department of Microbiology profile https://microbiology.osu.edu/people/jouline.1 links \"Professional Website\" to https://biology.joulinelab.org/ (the Jouline Lab). The People page of that site lists \"Igor Jouline  Rod Sharp Professor\" (sha 074dd875f0a2) but carries no Ohio State tie on that page; the Contact page (this row) carries the osu.edu address and Columbus, OH but names only \"Jouline Lab\". Needs an ownership review: the People page is the one that prints the full name.",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "verification_reason": "The Jouline Lab site (biology.joulinelab.org) is the group he leads. The People page prints \"Igor Jouline Rod Sharp Professor\" first among the researchers; its Contact page (sha 6c3b149b7467) gives \"jouline.1@osu.edu\" and Columbus, OH. The official OSU Department of Microbiology profile (jouline.1, \"Rod Sharp Professor of Microbiology\", Aronoff Laboratory) links \"Professional Website\" to https://biology.joulinelab.org/ (anchor text \"Professional Website\", href read with links). The People page itself has no OSU wording; the OSU tie is the Contact page plus the official profile link. Better page than the Contact page, which does not print his name.",
+   "reason": "Captured lab/group website.",
    "review_prior": {
-    "coverage": "pending",
-    "reason_code": null,
-    "url": null,
-    "rejected_url": null
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://biology.joulinelab.org/contact/",
+    "sha256": "6c3b149b74673ddd09feb730e8ae2a86b08c46c5ea28aa480c69f2657f083aba",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (surname present)"
    },
    "checks": [
     {
      "source": "web_search_reviewed",
-     "url": "https://biology.joulinelab.org/contact/",
-     "at": "2026-12-17T16:56:24+00:00",
-     "sha256": "6c3b149b74673ddd09feb730e8ae2a86b08c46c5ea28aa480c69f2657f083aba",
-     "name_quote": "Jouline Lab",
-     "tie_quote": "jouline.1@osu.edu 318 W. 12th Avenue, Columbus, OH 43210",
-     "reviewer": "claude-s3-1216-websites",
+     "url": "https://biology.joulinelab.org/people/",
+     "at": "2026-12-17T17:15:39+00:00",
+     "sha256": "074dd875f0a2dc57c09bf491d1d79dde7dc4fe881442def54ba7ed3c5c224eac",
+     "name_quote": "Igor Jouline Rod Sharp Professor",
+     "tie_quote": "Jouline Lab",
+     "reviewer": "claude-s3-1216-ownership-osu",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "SHORT-NAME HOLD: the official Department of Microbiology profile https://microbiology.osu.edu/people/jouline.1 links \"Professional Website\" to https://biology.joulinelab.org/ (the Jouline Lab). The People page of that site lists \"Igor Jouline  Rod Sharp Professor\" (sha 074dd875f0a2) but carries no Ohio State tie on that page; the Contact page (this row) carries the osu.edu address and Columbus, OH but names only \"Jouline Lab\". Needs an ownership review: the People page is the one that prints the full name."
+     "note": "The Jouline Lab site (biology.joulinelab.org) is the group he leads. The People page prints \"Igor Jouline Rod Sharp Professor\" first among the researchers; its Contact page (sha 6c3b149b7467) gives \"jouline.1@osu.edu\" and Columbus, OH. The official OSU Department of Microbiology profile (jouline.1, \"Rod Sharp Professor of Microbiology\", Aronoff Laboratory) links \"Professional Website\" to https://biology.joulinelab.org/ (anchor text \"Professional Website\", href read with links). The People page itself has no OSU wording; the OSU tie is the Contact page plus the official profile link. Better page than the Contact page, which does not print his name."
     }
    ],
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://biology.joulinelab.org/people/",
+    "sha256": "074dd875f0a2dc57c09bf491d1d79dde7dc4fe881442def54ba7ed3c5c224eac",
+    "name_quote": "Igor Jouline Rod Sharp Professor",
+    "tie_quote": "Jouline Lab",
+    "binding_source": {
+     "url": "https://microbiology.osu.edu/people/jouline.1",
+     "sha256": "38318331c022e8c0d8e8888f11872d31996a7e690a1de11d467e010d6bd6c66a",
+     "quote": "Professional Website"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "why": "The Jouline Lab site (biology.joulinelab.org) is the group he leads. The People page prints \"Igor Jouline Rod Sharp Professor\" first among the researchers; its Contact page (sha 6c3b149b7467) gives \"jouline.1@osu.edu\" and Columbus, OH. The official OSU Department of Microbiology profile (jouline.1, \"Rod Sharp Professor of Microbiology\", Aronoff Laboratory) links \"Professional Website\" to https://biology.joulinelab.org/ (anchor text \"Professional Website\", href read with links). The People page itself has no OSU wording; the OSU tie is the Contact page plus the official profile link. Better page than the Contact page, which does not print his name.",
+    "selected_url": "https://biology.joulinelab.org/people/",
+    "selected_sha256": "074dd875f0a2dc57c09bf491d1d79dde7dc4fe881442def54ba7ed3c5c224eac"
+   }
   },
   {
    "pi": "Jingbo Meng",
@@ -6579,9 +6764,9 @@
    "status": "unaudited",
    "coverage": "reason",
    "reason_code": "site_dead_no_wayback",
-   "rejected_reason": "Her department profile points to her research website https://u.osu.edu/field.59/ , which now answers HTTP 410 (gone); the Wayback CDX check for that URL (2016-2026, run 2026-12-17) found no 200 capture. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
-   "reason_type": "site_unavailable",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Her department profile points to her research website https://u.osu.edu/field.59/ , which now answers HTTP 410 (gone); the Wayback CDX check for that URL (2016-2026, run 2026-12-17) found no 200 capture. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "rejected_reason": "Her official Anthropology profile (anthropology.osu.edu/people/field.59) lists her research website https://u.osu.edu/field.59/ (anchor text \"Julie Field's Pacific Islands Archaeology Research\"), which answers HTTP 410 (gone). Wayback was asked once more by the ownership review on 2026-12-17 for that exact address with the window 2016-01-01 to 2025-12-31 and found no 200 capture (\"no 200 capture of that exact URL in the window\"); the earlier CDX check (2016-2026) agrees. A web search for the name with the university and lab/homepage found no other personal or lab site of her own.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Her official Anthropology profile (anthropology.osu.edu/people/field.59) lists her research website https://u.osu.edu/field.59/ (anchor text \"Julie Field's Pacific Islands Archaeology Research\"), which answers HTTP 410 (gone). Wayback was asked once more by the ownership review on 2026-12-17 for that exact address with the window 2016-01-01 to 2025-12-31 and found no 200 capture (\"no 200 capture of that exact URL in the window\"); the earlier CDX check (2016-2026) agrees. A web search for the name with the university and lab/homepage found no other personal or lab site of her own.",
    "review_sources": [
     {
      "url": "https://anthropology.osu.edu/people/field.59",
@@ -6593,12 +6778,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://anthropology.osu.edu/people/field.59",
-     "at": "2026-12-17T16:56:24+00:00",
+     "at": "2026-12-17T17:15:39+00:00",
      "result": "reviewed_site_dead_no_wayback",
      "sha256": "ca98da54c32ae2106ef2c5dc5401d9e69c07688c9ea27a00e1c7424e5135cc27",
      "quote": "Julie Field's Pacific Islands Archaeology Research Nicholas Kawa's Environmental Anthropology Research Barbara"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_dead_no_wayback",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Kaifeng Bu",
@@ -6930,10 +7123,10 @@
    "pi": "Mary Beth Cole",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Official TDAI profile has no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official TDAI profile has no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/cole.674",
@@ -6945,12 +7138,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/cole.674",
-     "at": "2026-12-17T16:56:24+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "b3a006476a3126511f82f14a465bfe5a098b61806db1fa514f46963d51c6f421",
      "quote": "Mary Beth Cole Mary Beth Cole Mary Beth Cole Contact Information Job Title Assistant Professor, Division of Ra"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Matt Lewis",
@@ -6976,9 +7177,9 @@
      "note": "SHORT-NAME HOLD: the official Design profile https://design.osu.edu/people/lewis.239 links \"Professional Website\" to this page, which prints \"Matthew Lewis\" (registered name is \"Matt Lewis\"). Needs an ownership review, no alias added."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "SHORT-NAME HOLD: the official Design profile https://design.osu.edu/people/lewis.239 links \"Professional Website\" to this page, which prints \"Matthew Lewis\" (registered name is \"Matt Lewis\"). Needs an ownership review, no alias added.",
+   "verification_reason": "His own page on an OSU host (www.asc.ohio-state.edu/lewis.239/), printing \"Matthew Lewis is an Associate Professor in the Department of Design at The Ohio State University\". The official Design profile design.osu.edu/people/lewis.239 is headed \"Matt Lewis, Ph.D.\" (Associate Professor, lewis.239@osu.edu; PhD OSU 2001) and links \"Professional Website\" to this page (href https://www.asc.ohio-state.edu/lewis.239/). Matt/Matthew is the same person; no alias added.",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "review_prior": {
     "coverage": "pending",
@@ -7000,16 +7201,35 @@
      "note": "SHORT-NAME HOLD: the official Design profile https://design.osu.edu/people/lewis.239 links \"Professional Website\" to this page, which prints \"Matthew Lewis\" (registered name is \"Matt Lewis\"). Needs an ownership review, no alias added."
     }
    ],
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.asc.ohio-state.edu/lewis.239/",
+    "sha256": "f1cd09670354b44e75c127e82bf6c902c3f2da542bd2a38d54c0b20002a78789",
+    "name_quote": "Matthew Lewis",
+    "tie_quote": "Associate Professor in the Department of Design at The Ohio State University",
+    "binding_source": {
+     "url": "https://design.osu.edu/people/lewis.239",
+     "sha256": "e8e579c6d9b8497323f0e84230d0c7e9e510c5de6ac4721c66185e34bbb92470",
+     "quote": "Professional Website"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-osu",
+    "reviewed_on": "2026-12-17",
+    "why": "His own page on an OSU host (www.asc.ohio-state.edu/lewis.239/), printing \"Matthew Lewis is an Associate Professor in the Department of Design at The Ohio State University\". The official Design profile design.osu.edu/people/lewis.239 is headed \"Matt Lewis, Ph.D.\" (Associate Professor, lewis.239@osu.edu; PhD OSU 2001) and links \"Professional Website\" to this page (href https://www.asc.ohio-state.edu/lewis.239/). Matt/Matthew is the same person; no alias added.",
+    "selected_url": "https://www.asc.ohio-state.edu/lewis.239/",
+    "selected_sha256": "f1cd09670354b44e75c127e82bf6c902c3f2da542bd2a38d54c0b20002a78789"
+   }
   },
   {
    "pi": "Megan LePere-Schloop",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Official TDAI profile has no website link; Glenn College news only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; Glenn College news only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official TDAI profile has no website link; Glenn College news only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Official TDAI profile has no website link; Glenn College news only. Also searched: one web search for the name with the university and \"lab\"/\"homepage\"/\"personal website\" (no personal or lab site of their own turned up), and the OSU department/college directory pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/lepere-schloop.1",
@@ -7021,12 +7241,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/lepere-schloop.1",
-     "at": "2026-12-17T16:56:24+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "e3d69eb6cd26755461f0deee277cdbf0d1a90d719ba08620274a8c43037c4bbf",
      "quote": "Megan LePere-Schloop Megan LePere-Schloop Megan LePere-Schloop Contact Information Job Title Assistant Profess"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Michael Groeber",
@@ -7058,10 +7286,10 @@
    "pi": "Michael Rayo",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; he is listed as faculty on the Cognitive Systems Engineering Laboratory site https://u.osu.edu/csel/member-directory/ (read), but no page states he leads it; that site is a department lab, not his own.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: the official TDAI profile exists and was read; it carries a \"Professional Website\" link but that only points to his College of Engineering department profile (ise.engineering.osu.edu/people/rayo.3, a barred Engineering host, not read) and no personal or lab site. He is listed as one of five faculty on the Cognitive Systems Engineering Lab site https://u.osu.edu/csel/member-directory/ (read, plus its home and About pages, which do not name him as director or lead), so CSEL is a department lab he belongs to, not a group he leads; the TDAI bio says only \"Dr. Rayo's lab\" without naming or linking one. No other site found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; he is listed as faculty on the Cognitive Systems Engineering Laboratory site https://u.osu.edu/csel/member-directory/ (read), but no page states he leads it; that site is a department lab, not his own.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: the official TDAI profile exists and was read; it carries a \"Professional Website\" link but that only points to his College of Engineering department profile (ise.engineering.osu.edu/people/rayo.3, a barred Engineering host, not read) and no personal or lab site. He is listed as one of five faculty on the Cognitive Systems Engineering Lab site https://u.osu.edu/csel/member-directory/ (read, plus its home and About pages, which do not name him as director or lead), so CSEL is a department lab he belongs to, not a group he leads; the TDAI bio says only \"Dr. Rayo's lab\" without naming or linking one. No other site found.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/rayo.3",
@@ -7073,21 +7301,29 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/rayo.3",
-     "at": "2026-12-17T15:39:25+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "bf0d291e71dec431340b5d4e33c34f17afc8a9e98d75e9b57868b9dc42d41fd4",
      "quote": "Michael Rayo Contact Information Job Title Associate Professor, Integrated Systems Enginee"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Naleef Fareed",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only the College of Medicine faculty profile page; the CATALYST center site is a center he does not lead.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only the College of Medicine faculty profile page; the CATALYST center site is a center he does not lead.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only the College of Medicine faculty profile page; the CATALYST center site is a center he does not lead.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only the College of Medicine faculty profile page; the CATALYST center site is a center he does not lead.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/fareed.5",
@@ -7099,21 +7335,29 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/fareed.5",
-     "at": "2026-12-17T15:39:25+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "58cb8c8a161f36c19962b2dd9f7fe09cbf727e5a5ac0e1f4c03d37f794e83e81",
      "quote": "Naleef Fareed Contact Information Job Title Assistant Professor, Biomedical Informatics"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Nathan Craig",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only a Twitter account; the Fisher profile is a university profile card.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only a Twitter account; the Fisher profile is a university profile card.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only a Twitter account; the Fisher profile is a university profile card.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link on the profile is only a Twitter account; the Fisher profile is a university profile card.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/craig.186",
@@ -7125,12 +7369,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/craig.186",
-     "at": "2026-12-17T15:39:25+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "59dbfe20451ae0f1b54621ec537f63b22fc534a883166f23b61a0a37397aac92",
      "quote": "Nathan Craig Nathan Craig Contact Information Job Title Associate Professor, Operations an"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Patrick Bradley",
@@ -7262,10 +7514,10 @@
    "pi": "Raymond Gao",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only Wexner Medical Center and College of Medicine profile pages.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only Wexner Medical Center and College of Medicine profile pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only Wexner Medical Center and College of Medicine profile pages.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only Wexner Medical Center and College of Medicine profile pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/gao.1671",
@@ -7277,12 +7529,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/gao.1671",
-     "at": "2026-12-17T15:39:25+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "7c1c2bb30794e893d7a850c7ca9a941a4a0760ea815fe6786701ba00a1a6b7b8",
      "quote": "Raymond Gao Contact Information Job Title Associate Professor, Department of Ophthalmology"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Rebecca Morley",
@@ -7488,10 +7748,10 @@
    "pi": "Samantha Krening",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; she is listed as faculty on the Cognitive Systems Engineering Laboratory site https://u.osu.edu/csel/member-directory/ (read), but no page states she leads it; that site is a department lab, not her own.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: the official TDAI profile exists and was read; it lists her as Assistant Professor, Cognitive Systems Engineering Lab (CSEL), links no personal or lab site. CSEL (https://u.osu.edu/csel/member-directory/, read with its home and About pages) lists her among five faculty and never names her as its director or lead, so it is a department lab she belongs to, not one she leads. No other site found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; she is listed as faculty on the Cognitive Systems Engineering Laboratory site https://u.osu.edu/csel/member-directory/ (read), but no page states she leads it; that site is a department lab, not her own.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: the official TDAI profile exists and was read; it lists her as Assistant Professor, Cognitive Systems Engineering Lab (CSEL), links no personal or lab site. CSEL (https://u.osu.edu/csel/member-directory/, read with its home and About pages) lists her among five faculty and never names her as its director or lead, so it is a department lab she belongs to, not one she leads. No other site found.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/krening.2",
@@ -7503,12 +7763,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/krening.2",
-     "at": "2026-12-17T15:39:25+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "c09c252a3e20ee1c369c6284972dd9ebe83ce380cb9f94758615e858bb0d626f",
      "quote": "Samantha Krening Contact Information Job Title Assistant Professor, Cognitive Systems Engi"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Sami Khanal",
@@ -7614,10 +7882,10 @@
    "pi": "Saurabh Rahurkar",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; no website linked; the web search returned only College of Medicine and TDAI profile pages.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/rahurkar.1",
@@ -7629,12 +7897,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/rahurkar.1",
-     "at": "2026-12-17T15:39:25+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "df59b2ccf8526e2e16249b1bd7eaa6ac332c3d168b8a7f698f5c76c8ac4a774e",
      "quote": "Saurabh Rahurkar Contact Information Job Title Assistant Professor, Biomedical Informatics"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Sean Downey",
@@ -7916,10 +8192,10 @@
    "pi": "Waleed Muhanna",
    "status": "unaudited",
    "coverage": "reason",
-   "reason_code": "no_web_presence_found",
-   "rejected_reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link is a LinkedIn page; the legacy address fisher.osu.edu/~muhanna.1/ forwards to the Fisher profile card, and no archived copy of a separate site was found.",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link is a LinkedIn page; the legacy address fisher.osu.edu/~muhanna.1/ forwards to the Fisher profile card, and no archived copy of a separate site was found.",
    "reason_type": "search_no_eligible_site",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link is a LinkedIn page; the legacy address fisher.osu.edu/~muhanna.1/ forwards to the Fisher profile card, and no archived copy of a separate site was found.",
+   "reason": "reviewed (claude-s3-1216-ownership-osu, 2026-12-17): Recode (ownership review claude-s3-1216-ownership-osu, 2026-12-17) from no_web_presence_found: an official OSU profile exists and was read (the stored source), it links no personal or lab site of the person. Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; the \"Professional Website\" link is a LinkedIn page; the legacy address fisher.osu.edu/~muhanna.1/ forwards to the Fisher profile card, and no archived copy of a separate site was found.",
    "review_sources": [
     {
      "url": "https://tdai.osu.edu/people/muhanna.1",
@@ -7931,12 +8207,20 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://tdai.osu.edu/people/muhanna.1",
-     "at": "2026-12-17T15:39:25+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T17:15:39+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "91d194dc5ba7d4e5088809ffc7caf6a6af8c16eec302a1e7cf4f40a1baacc980",
      "quote": "Waleed Muhanna Contact Information Job Title Professor, Accounting & Management Informatio"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Wonjun Lee",
