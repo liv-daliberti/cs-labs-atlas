@@ -49,3 +49,9 @@ College of Engineering directory pages beyond 8 are not in the Wayback.
 ## Source ladder round 2 (D-0143, 2026-12-17, task SNU-S4L2-1217)
 
 Open 7 -> 4. Closed: Egger 2018 (own page csap.snu.ac.kr/bernhard, capture 2018-01-13, "associate professor" in CSE); Lee Kyogu 2024 (AIP profile capture 2024-09-15, "Professor"); Wha Sook Jeon 2018 (own CSE emeritus page: Professor, service period 1999-2025; borderline, flagged for owner). Still open: Min, Moon, Shin 2018 and Park Sang-min 2023; each gap_ladder lists what was searched. www.snu.ac.kr is barred by a ClaudeBot robots rule.
+
+## Searched-no-source sweep (claude-snu-sns-1217, 2026-12-17, D-0191)
+
+Two ladder rounds (round 1 and round 2 above) searched every open year and logged each source kind in `gap_ladder`; no extra round was run.
+Marked searched_no_source (rounds 2): Sang Lyul Min 2018, Byung-Ro Moon 2018, Yeong Gil Shin 2018, 박상민 2023. Their papers of those years are not admitted.
+Owner note: Min's emeritus page gives a service period 1992-2020 with no rank; a ruling that a service period without a rank proves the years would close his 2018 (and Shin's, Moon's if similar pages appear).
