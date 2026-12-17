@@ -1063,11 +1063,9 @@
   ],
   "why_home_department": "Listed with a professor title on this unit's own page or as a member of it: Systems Design Engineering (claude-cohort-stage3-1204, 2026-12-08).",
   "unproven_years": [
-   2021,
-   2022,
    2023
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department rosters, calendars, archived JSON and the Ontario salary disclosure (D-0188, 2017-2020 files) searched; still open [2021, 2022, 2023]; log in gap_ladder. Closed per year: [2017, 2018, 2019, 2020] (gap_year_evidence).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2023]; log in gap_ladder.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
@@ -1111,29 +1109,41 @@
     "proves_years": [
      2019
     ]
+   },
+   {
+    "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2021",
+    "sha256": "baee121bba56e81e4ca87fe3b9d7ae3085906f1b36b3fca747f7d57a868ce5c1",
+    "quote": "FIEGUTH PAUL Professor 241,785.40 431.12",
+    "observed": "2021-12-31",
+    "kind": "official_salary_disclosure",
+    "coverage": "calendar year 2021 (Ontario Public Sector Salary Disclosure; dataset range 2021-01-01 to 2021-12-31)",
+    "proves_years": [
+     2021
+    ]
+   },
+   {
+    "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+    "sha256": "2c8c185ac57e8dcbda7f0446a3986e31fb03a6ebc012718a98454844dce430d1",
+    "quote": "FIEGUTH PAUL Professor $242,332.08 $562.36",
+    "observed": "2022-12-31",
+    "kind": "official_salary_disclosure",
+    "coverage": "calendar year 2022 (Ontario Public Sector Salary Disclosure; dataset range 2022-01-01 to 2022-12-31)",
+    "proves_years": [
+     2022
+    ]
    }
   ],
   "gap_ladder": {
    "2017": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
    "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
    "2019": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/3cc8129f-377a-4377-85b2-bedc83a75de9/resource/42130f2c-ed1e-4e19-96c1-c4048e4e86c9/download/en-2019-pssd-compendium.csv",
-   "2021": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2021 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2021 dataset); not used"
-   ],
-   "2022": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
-   ],
+   "2021": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2021",
+   "2022": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
    "2023": [
     "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2023 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2023 dataset); not used"
+    "round 3: Waterloo-published salary disclosure page uwaterloo.ca/about/accountability/salary-disclosure-2023 (stored): no row with a professor title for this PI (absent, or an administrative title only); SYDE/ECE own-page CDX for 2022-2023 found no capture for 2023"
    ]
   }
  },
@@ -1350,13 +1360,14 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2018]; log in gap_ladder.",
   "gap_ladder": {
    "2018": [
     "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2018 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ]
   }
  },
@@ -1563,7 +1574,7 @@
    2018,
    2023
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): still open [2017, 2018, 2023]; log in gap_ladder; closed per year in gap_year_evidence.",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2017, 2018, 2023]; log in gap_ladder.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
@@ -1611,20 +1622,22 @@
     "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2017 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2017 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2017 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ],
    "2018": [
     "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2018 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ],
    "2022": "closed by own SYDE profile page captured 2022-06-25",
    "2023": [
     "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2023 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2023 dataset); not used"
+    "round 3: Waterloo-published salary disclosure page uwaterloo.ca/about/accountability/salary-disclosure-2023 (stored): no row with a professor title for this PI (absent, or an administrative title only); SYDE/ECE own-page CDX for 2022-2023 found no capture for 2023"
    ]
   }
  },
@@ -2397,7 +2410,7 @@
   "unproven_years": [
    2023
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): still open [2023]; log in gap_ladder; closed per year in gap_year_evidence.",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2023]; log in gap_ladder.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
@@ -2470,7 +2483,7 @@
     "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2023 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2023 dataset); not used"
+    "round 3: Waterloo-published salary disclosure page uwaterloo.ca/about/accountability/salary-disclosure-2023 (stored): no row with a professor title for this PI (absent, or an administrative title only); SYDE/ECE own-page CDX for 2022-2023 found no capture for 2023"
    ]
   }
  },
@@ -2503,81 +2516,99 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2022,
-   2023
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department rosters, calendars, archived JSON and the Ontario salary disclosure (D-0188, 2017-2020 files) searched; still open [2022, 2023]; log in gap_ladder. Closed per year: [2017, 2018, 2019, 2020, 2021] (gap_year_evidence).",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
-    "quote": "Our People - Full-time Faculty: Bryan Tripp, Associate Professor",
-    "observed": "2019-11-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2019
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
-    "quote": "Our People - Full-time Faculty: Bryan Tripp, Associate Professor and Director of the BME Program",
-    "observed": "2020-08-11",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2020
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
-    "quote": "Our People - Full-time Faculty: Bryan Tripp, Associate Professor and Director of the BME Program",
-    "observed": "2021-03-03",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2021
-    ]
-   },
-   {
-    "url": "https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
-    "sha256": "5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff",
-    "quote": "Universities,Tripp,Bryan Patrick,136243.88,443.36,University of Waterloo,Associate Professor,2017",
-    "observed": "2017-12-31",
-    "kind": "official_salary_disclosure",
-    "coverage": "calendar year 2017 (Ontario Public Sector Salary Disclosure; dataset range 2017-01-01 to 2017-12-31)",
-    "proves_years": [
-     2017
-    ]
-   },
-   {
-    "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
-    "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
-    "quote": "Universities,Tripp,Bryan Patrick,142892.12,421.68,University of Waterloo,Associate Professor,2018",
-    "observed": "2018-12-31",
-    "kind": "official_salary_disclosure",
-    "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
-    "proves_years": [
-     2018
-    ]
-   }
-  ],
   "gap_ladder": {
    "2017": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
    "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
-   "2022": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
-   ],
-   "2023": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2023 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2023 dataset); not used"
-   ]
-  }
+   "2022": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+   "2023": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2023"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_bryan_tripp",
+    "start": "2016",
+    "end": null,
+    "asof": "2023-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
+      "quote": "Our People - Full-time Faculty: Bryan Tripp, Associate Professor",
+      "observed": "2019-11-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
+      "quote": "Our People - Full-time Faculty: Bryan Tripp, Associate Professor and Director of the BME Program",
+      "observed": "2020-08-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
+      "quote": "Our People - Full-time Faculty: Bryan Tripp, Associate Professor and Director of the BME Program",
+      "observed": "2021-03-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
+      "sha256": "5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff",
+      "quote": "Universities,Tripp,Bryan Patrick,136243.88,443.36,University of Waterloo,Associate Professor,2017",
+      "observed": "2017-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2017 (Ontario Public Sector Salary Disclosure; dataset range 2017-01-01 to 2017-12-31)",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Tripp,Bryan Patrick,142892.12,421.68,University of Waterloo,Associate Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+      "sha256": "2c8c185ac57e8dcbda7f0446a3986e31fb03a6ebc012718a98454844dce430d1",
+      "quote": "TRIPP BRYAN PATRICK Associate Professor $175,309.16 $582.64",
+      "observed": "2022-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2022 (Ontario Public Sector Salary Disclosure; dataset range 2022-01-01 to 2022-12-31)",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2023",
+      "sha256": "6d48522080dc360b5d16790725df532e6b48ecd486832c45adb37b234882efcb",
+      "quote": "TRIPP BRYAN PATRICK Associate Professor 179768.24 695.76",
+      "observed": "2023-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2023 (Ontario Public Sector Salary Disclosure; dataset range 2023-01-01 to 2023-12-31)",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Ning Jiang": {
   "openalex": [
@@ -2710,13 +2741,14 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2018]; log in gap_ladder.",
   "gap_ladder": {
    "2018": [
     "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2018 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ]
   }
  },
@@ -3385,18 +3417,33 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwaterloo/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (STAT): CDX 2018 prefix uwaterloo.ca/statistics-and-actuarial-science/*: only about/people/group/58 (Doctoral students, 2018-11-18, sha efa6a3ec36ea806a07bf0d74fb3653c62161187e4e6bfe64d1a5), per-person pages of two emeriti and the home page; Faculty groups 46/47/66-69 and people-profiles have no 2018 capture",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_ben_feng",
+    "start": "2017",
+    "end": null,
+    "asof": "2018-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Feng,Mingbin (Ben),115349.24,340.4,University of Waterloo,Assistant Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2017.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Ewen MacDonald": {
   "openalex": [
@@ -4245,19 +4292,33 @@
   ]
  },
  "Ali Ghodsi": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
-    "step 1-2 (STAT): CDX 2018 prefix uwaterloo.ca/statistics-and-actuarial-science/*: only about/people/group/58 (Doctoral students, 2018-11-18, sha efa6a3ec36ea806a07bf0d74fb3653c62161187e4e6bfe64d1a5), per-person pages of two emeriti and the home page; Faculty groups 46/47/66-69 and people-profiles have no 2018 capture",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_ali_ghodsi",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Ghodsi Boushehri,Ali,148968.2,439.56,University of Waterloo,Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Mark Aagaard": {
   "gap_ladder": {
@@ -4572,37 +4633,40 @@
    2021,
    2022
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018, 2019, 2020, 2021, 2022]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2018, 2019, 2020, 2021, 2022]; log in gap_ladder.",
   "gap_ladder": {
    "2018": [
     "step 1-2 (ECE): CDX 2017-2023 for ECE about/people, about/people/group/28 (Full-time faculty), our-people, faculty-and-staff-0, research/areas-research, people-profiles, contacts: no 200 capture in 2018 except our-people 2018-10-29 (index page, no names; sha a3a53a72a8f216379eb3ad26cb3fe5791b287ad82fdf9adc60cb2619667d6ebf) and per-person pages (deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2018 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ],
    "2019": [
     "step 1-2 (ECE): CDX 2017-2023 for ECE about/people, about/people/group/28 (Full-time faculty), our-people, faculty-and-staff-0, research/areas-research, people-profiles, contacts: no 200 capture in 2018 except our-people 2018-10-29 (index page, no names; sha a3a53a72a8f216379eb3ad26cb3fe5791b287ad82fdf9adc60cb2619667d6ebf) and per-person pages (deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2019 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2019 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2019 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ],
    "2020": [
     "step 1-2 (ECE): CDX 2017-2023 for ECE about/people, about/people/group/28 (Full-time faculty), our-people, faculty-and-staff-0, research/areas-research, people-profiles, contacts: no 200 capture in 2018 except our-people 2018-10-29 (index page, no names; sha a3a53a72a8f216379eb3ad26cb3fe5791b287ad82fdf9adc60cb2619667d6ebf) and per-person pages (deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2020 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2020 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2020 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ],
    "2021": [
     "step 1-2 (ECE): CDX 2017-2023 for ECE about/people, about/people/group/28 (Full-time faculty), our-people, faculty-and-staff-0, research/areas-research, people-profiles, contacts: no 200 capture in 2018 except our-people 2018-10-29 (index page, no names; sha a3a53a72a8f216379eb3ad26cb3fe5791b287ad82fdf9adc60cb2619667d6ebf) and per-person pages (deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2021 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2021 dataset); not used"
+    "round 3: Waterloo-published salary disclosure page uwaterloo.ca/about/accountability/salary-disclosure-2021 (stored): no row with a professor title for this PI (absent, or an administrative title only); SYDE/ECE own-page CDX for 2022-2023 found no capture for 2021"
    ],
    "2022": [
     "step 1-2 (ECE): CDX 2017-2023 for ECE about/people, about/people/group/28 (Full-time faculty), our-people, faculty-and-staff-0, research/areas-research, people-profiles, contacts: no 200 capture in 2018 except our-people 2018-10-29 (index page, no names; sha a3a53a72a8f216379eb3ad26cb3fe5791b287ad82fdf9adc60cb2619667d6ebf) and per-person pages (deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
+    "round 3: Waterloo-published salary disclosure page uwaterloo.ca/about/accountability/salary-disclosure-2022 (stored): no row with a professor title for this PI (absent, or an administrative title only); SYDE/ECE own-page CDX for 2022-2023 found no capture for 2022"
    ]
   }
  },
@@ -4757,14 +4821,15 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2018]; log in gap_ladder.",
   "gap_ladder": {
    "2018": [
     "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
     "step 1-2 (ECE): CDX 2017-2023 for ECE about/people, about/people/group/28 (Full-time faculty), our-people, faculty-and-staff-0, research/areas-research, people-profiles, contacts: no 200 capture in 2018 except our-people 2018-10-29 (index page, no names; sha a3a53a72a8f216379eb3ad26cb3fe5791b287ad82fdf9adc60cb2619667d6ebf) and per-person pages (deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2018 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ]
   }
  },
@@ -4838,60 +4903,73 @@
   ]
  },
  "Anwar Hasan": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. Closed per year by dated department lists: [2019, 2020, 2021, 2022] (gap_year_evidence). The remaining years prove nothing (R-PAP-01).",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20190821133051id_/https://uwaterloo.ca/electrical-computer-engineering/about/people/group/28",
-    "sha256": "563a5c76be450f05a80a850ca919ec26879823b90d00b4876725b44d065c80d2",
-    "quote": "Our People - Full-time faculty: Anwar Hasan, Professor",
-    "observed": "2019-08-21",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2019
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20200814141521id_/https://uwaterloo.ca/electrical-computer-engineering/about/people",
-    "sha256": "57f1ccbd79615df9d1eb78561be657d7b8dd5bdf6a6226fc67d3213563bf6876",
-    "quote": "Our People - Full-time faculty: Anwar Hasan, Professor",
-    "observed": "2020-08-14",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2020
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20210117220909id_/https://uwaterloo.ca/electrical-computer-engineering/about/people/group/28",
-    "sha256": "a53b6438d3ea0f6b8e02e6ab353a9eae3ab3b641de19970f00d23c92f29ac19b",
-    "quote": "Our People - Full-time faculty: Anwar Hasan, Professor",
-    "observed": "2021-01-17",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2021
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20220625042430id_/https://uwaterloo.ca/electrical-computer-engineering/about/people/group/28",
-    "sha256": "ae0119a2827b2fca544bafb35990368fca0b962a02a0e0317b6abec0b7c8cc39",
-    "quote": "Our People - Full-time faculty: Anwar Hasan, Professor",
-    "observed": "2022-06-25",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2022
-    ]
-   }
-  ],
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (ECE): CDX 2017-2023 for ECE about/people, about/people/group/28 (Full-time faculty), our-people, faculty-and-staff-0, research/areas-research, people-profiles, contacts: no 200 capture in 2018 except our-people 2018-10-29 (index page, no names; sha a3a53a72a8f216379eb3ad26cb3fe5791b287ad82fdf9adc60cb2619667d6ebf) and per-person pages (deep)",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_anwar_hasan",
+    "start": "2016",
+    "end": null,
+    "asof": "2022-06-25",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190821133051id_/https://uwaterloo.ca/electrical-computer-engineering/about/people/group/28",
+      "sha256": "563a5c76be450f05a80a850ca919ec26879823b90d00b4876725b44d065c80d2",
+      "quote": "Our People - Full-time faculty: Anwar Hasan, Professor",
+      "observed": "2019-08-21",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200814141521id_/https://uwaterloo.ca/electrical-computer-engineering/about/people",
+      "sha256": "57f1ccbd79615df9d1eb78561be657d7b8dd5bdf6a6226fc67d3213563bf6876",
+      "quote": "Our People - Full-time faculty: Anwar Hasan, Professor",
+      "observed": "2020-08-14",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210117220909id_/https://uwaterloo.ca/electrical-computer-engineering/about/people/group/28",
+      "sha256": "a53b6438d3ea0f6b8e02e6ab353a9eae3ab3b641de19970f00d23c92f29ac19b",
+      "quote": "Our People - Full-time faculty: Anwar Hasan, Professor",
+      "observed": "2021-01-17",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220625042430id_/https://uwaterloo.ca/electrical-computer-engineering/about/people/group/28",
+      "sha256": "ae0119a2827b2fca544bafb35990368fca0b962a02a0e0317b6abec0b7c8cc39",
+      "quote": "Our People - Full-time faculty: Anwar Hasan, Professor",
+      "observed": "2022-06-25",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Hasan,Anwarul,215076.88,623.72,University of Waterloo,Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Pin-Han Ho": {
   "gap_ladder": {
@@ -6055,207 +6133,278 @@
   ]
  },
  "Nasser Lashgarian Azad": {
-  "unproven_years": [
-   2017,
-   2018,
-   2022,
-   2023
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2017, 2018, 2022, 2023]; the log is in gap_ladder. Closed per year by dated department lists: [2019, 2020, 2021] (gap_year_evidence). The remaining years prove nothing (R-PAP-01).",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
-    "quote": "Our People - Full-time Faculty: Nasser Lashgarian Azad, Associate Professor",
-    "observed": "2019-11-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2019
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
-    "quote": "Our People - Full-time Faculty: Nasser Lashgarian Azad, Associate Professor",
-    "observed": "2020-08-11",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2020
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
-    "quote": "Our People - Full-time Faculty: Nasser Lashgarian Azad, Associate Professor",
-    "observed": "2021-03-03",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2021
-    ]
-   }
-  ],
-  "gap_ladder": {
-   "2017": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2017 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ],
-   "2018": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ],
-   "2022": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
-   ],
-   "2023": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2023 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2023 dataset); not used"
-   ]
-  }
- },
- "David Clausi": {
-  "unproven_years": [
-   2023
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2023]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
-  "gap_ladder": {
-   "2023": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2023 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2023 dataset); not used"
-   ]
-  }
- },
- "Chris Eliasmith": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. Closed per year by dated department lists: [2019, 2020] (gap_year_evidence). The remaining years prove nothing (R-PAP-01).",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
-    "quote": "Our People - Full-time Faculty: Chris Eliasmith, Professor and Tier 1 Canada Research Chair",
-    "observed": "2019-11-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2019
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
-    "quote": "Our People - Full-time Faculty: Chris Eliasmith, Professor and Tier 1 Canada Research Chair",
-    "observed": "2020-08-11",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2020
-    ]
-   }
-  ],
-  "gap_ladder": {
-   "2018": [
-    "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
- },
- "John McPhee": {
-  "unproven_years": [
-   2022,
-   2023
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department rosters, calendars, archived JSON and the Ontario salary disclosure (D-0188, 2017-2020 files) searched; still open [2022, 2023]; log in gap_ladder. Closed per year: [2017, 2018, 2019, 2020, 2021] (gap_year_evidence).",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
-    "quote": "Our People - Full-time Faculty: John McPhee, Professor and Tier 1 Canada Research Chair",
-    "observed": "2019-11-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2019
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
-    "quote": "Our People - Full-time Faculty: John McPhee, Professor and Tier 1 Canada Research Chair",
-    "observed": "2020-08-11",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2020
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
-    "quote": "Our People - Full-time Faculty: John McPhee, Professor and Tier 1 Canada Research Chair",
-    "observed": "2021-03-03",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2021
-    ]
-   },
-   {
-    "url": "https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
-    "sha256": "5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff",
-    "quote": "Universities,Mcphee,John,217464.64,667.48,University of Waterloo,Professor,2017",
-    "observed": "2017-12-31",
-    "kind": "official_salary_disclosure",
-    "coverage": "calendar year 2017 (Ontario Public Sector Salary Disclosure; dataset range 2017-01-01 to 2017-12-31)",
-    "proves_years": [
-     2017
-    ]
-   },
-   {
-    "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
-    "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
-    "quote": "Universities,Mcphee,John,228935.04,624.48,University of Waterloo,Professor,2018",
-    "observed": "2018-12-31",
-    "kind": "official_salary_disclosure",
-    "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
-    "proves_years": [
-     2018
-    ]
-   }
-  ],
   "gap_ladder": {
    "2017": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
    "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
-   "2022": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
-   ],
-   "2023": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2023 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2023 dataset); not used"
-   ]
-  }
+   "2022": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+   "2023": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2023"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_nasser_lashgarian_azad",
+    "start": "2016",
+    "end": null,
+    "asof": "2023-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
+      "quote": "Our People - Full-time Faculty: Nasser Lashgarian Azad, Associate Professor",
+      "observed": "2019-11-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
+      "quote": "Our People - Full-time Faculty: Nasser Lashgarian Azad, Associate Professor",
+      "observed": "2020-08-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
+      "quote": "Our People - Full-time Faculty: Nasser Lashgarian Azad, Associate Professor",
+      "observed": "2021-03-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
+      "sha256": "5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff",
+      "quote": "Universities,Lashgarian Azad,Nasser,140241.44,195.6,University of Waterloo,Associate Professor,2017",
+      "observed": "2017-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2017 (Ontario Public Sector Salary Disclosure; dataset range 2017-01-01 to 2017-12-31)",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Lashgarian Azad,Nasser,147309.64,186.2,University of Waterloo,Associate Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+      "sha256": "2c8c185ac57e8dcbda7f0446a3986e31fb03a6ebc012718a98454844dce430d1",
+      "quote": "LASHGARIAN AZAD NASSER Associate Professor $175,247.92 $608.08",
+      "observed": "2022-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2022 (Ontario Public Sector Salary Disclosure; dataset range 2022-01-01 to 2022-12-31)",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2023",
+      "sha256": "6d48522080dc360b5d16790725df532e6b48ecd486832c45adb37b234882efcb",
+      "quote": "LASHGARIAN AZAD NASSER Associate Professor 187883.36 727.68",
+      "observed": "2023-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2023 (Ontario Public Sector Salary Disclosure; dataset range 2023-01-01 to 2023-12-31)",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
+ },
+ "David Clausi": {
+  "gap_ladder": {
+   "2023": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2023"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_david_clausi",
+    "start": "2016",
+    "end": null,
+    "asof": "2023-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2023",
+      "sha256": "6d48522080dc360b5d16790725df532e6b48ecd486832c45adb37b234882efcb",
+      "quote": "CLAUSI DAVID A. Professor 242725.44 928.36",
+      "observed": "2023-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2023 (Ontario Public Sector Salary Disclosure; dataset range 2023-01-01 to 2023-12-31)",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
+ },
+ "Chris Eliasmith": {
+  "gap_ladder": {
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_chris_eliasmith",
+    "start": "2016",
+    "end": null,
+    "asof": "2020-08-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
+      "quote": "Our People - Full-time Faculty: Chris Eliasmith, Professor and Tier 1 Canada Research Chair",
+      "observed": "2019-11-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
+      "quote": "Our People - Full-time Faculty: Chris Eliasmith, Professor and Tier 1 Canada Research Chair",
+      "observed": "2020-08-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Eliasmith,Christopher,196801.68,551.48,University of Waterloo,Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
+ },
+ "John McPhee": {
+  "gap_ladder": {
+   "2017": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+   "2022": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+   "2023": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2023"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_john_mcphee",
+    "start": "2016",
+    "end": null,
+    "asof": "2023-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
+      "quote": "Our People - Full-time Faculty: John McPhee, Professor and Tier 1 Canada Research Chair",
+      "observed": "2019-11-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
+      "quote": "Our People - Full-time Faculty: John McPhee, Professor and Tier 1 Canada Research Chair",
+      "observed": "2020-08-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
+      "quote": "Our People - Full-time Faculty: John McPhee, Professor and Tier 1 Canada Research Chair",
+      "observed": "2021-03-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
+      "sha256": "5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff",
+      "quote": "Universities,Mcphee,John,217464.64,667.48,University of Waterloo,Professor,2017",
+      "observed": "2017-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2017 (Ontario Public Sector Salary Disclosure; dataset range 2017-01-01 to 2017-12-31)",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Mcphee,John,228935.04,624.48,University of Waterloo,Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+      "sha256": "2c8c185ac57e8dcbda7f0446a3986e31fb03a6ebc012718a98454844dce430d1",
+      "quote": "MCPHEE JOHN Professor $252,851.88 $823.96",
+      "observed": "2022-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2022 (Ontario Public Sector Salary Disclosure; dataset range 2022-01-01 to 2022-12-31)",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2023",
+      "sha256": "6d48522080dc360b5d16790725df532e6b48ecd486832c45adb37b234882efcb",
+      "quote": "MCPHEE JOHN Professor 264411.60 968.92",
+      "observed": "2023-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2023 (Ontario Public Sector Salary Disclosure; dataset range 2023-01-01 to 2023-12-31)",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Kumaraswamy Ponnambalam": {
   "unproven_years": [
-   2017,
-   2022,
-   2023
+   2017
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department rosters, calendars, archived JSON and the Ontario salary disclosure (D-0188, 2017-2020 files) searched; still open [2017, 2022, 2023]; log in gap_ladder. Closed per year: [2018, 2019, 2020, 2021] (gap_year_evidence).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2017]; log in gap_ladder.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
@@ -6297,6 +6446,28 @@
     "proves_years": [
      2018
     ]
+   },
+   {
+    "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+    "sha256": "2c8c185ac57e8dcbda7f0446a3986e31fb03a6ebc012718a98454844dce430d1",
+    "quote": "PONNAMBALAM KUMARASWAMY Professor $195,823.16 $678.28",
+    "observed": "2022-12-31",
+    "kind": "official_salary_disclosure",
+    "coverage": "calendar year 2022 (Ontario Public Sector Salary Disclosure; dataset range 2022-01-01 to 2022-12-31)",
+    "proves_years": [
+     2022
+    ]
+   },
+   {
+    "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2023",
+    "sha256": "6d48522080dc360b5d16790725df532e6b48ecd486832c45adb37b234882efcb",
+    "quote": "PONNAMBALAM KUMARASWAMY Professor 205697.32 535.40",
+    "observed": "2023-12-31",
+    "kind": "official_salary_disclosure",
+    "coverage": "calendar year 2023 (Ontario Public Sector Salary Disclosure; dataset range 2023-01-01 to 2023-12-31)",
+    "proves_years": [
+     2023
+    ]
    }
   ],
   "gap_ladder": {
@@ -6304,21 +6475,12 @@
     "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2017 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2017 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2017 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ],
    "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
-   "2022": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
-   ],
-   "2023": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2023 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2023 dataset); not used"
-   ]
+   "2022": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+   "2023": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2023"
   }
  },
  "Hamid Tizhoosh": {
@@ -6327,7 +6489,7 @@
    2018,
    2022
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2017, 2018, 2022]; the log is in gap_ladder. Closed per year by dated department lists: [2019, 2020, 2021] (gap_year_evidence). The remaining years prove nothing (R-PAP-01).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2017, 2018, 2022]; log in gap_ladder.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
@@ -6366,21 +6528,23 @@
     "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2017 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2017 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2017 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ],
    "2018": [
     "step 1-2 (ECE): CDX 2017-2023 for ECE about/people, about/people/group/28 (Full-time faculty), our-people, faculty-and-staff-0, research/areas-research, people-profiles, contacts: no 200 capture in 2018 except our-people 2018-10-29 (index page, no names; sha a3a53a72a8f216379eb3ad26cb3fe5791b287ad82fdf9adc60cb2619667d6ebf) and per-person pages (deep)",
     "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2018 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ],
    "2022": [
     "step 1-2 (ECE): CDX 2017-2023 for ECE about/people, about/people/group/28 (Full-time faculty), our-people, faculty-and-staff-0, research/areas-research, people-profiles, contacts: no 200 capture in 2018 except our-people 2018-10-29 (index page, no names; sha a3a53a72a8f216379eb3ad26cb3fe5791b287ad82fdf9adc60cb2619667d6ebf) and per-person pages (deep)",
     "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
+    "round 3: Waterloo-published salary disclosure page uwaterloo.ca/about/accountability/salary-disclosure-2022 (stored): no row with a professor title for this PI (absent, or an administrative title only); SYDE/ECE own-page CDX for 2022-2023 found no capture for 2022"
    ]
   }
  },
@@ -6424,134 +6588,160 @@
   ]
  },
  "John Zelek": {
-  "unproven_years": [
-   2022
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department rosters, calendars, archived JSON and the Ontario salary disclosure (D-0188, 2017-2020 files) searched; still open [2022]; log in gap_ladder. Closed per year: [2017, 2018, 2019, 2021] (gap_year_evidence).",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
-    "quote": "Our People - Full-time Faculty: John Zelek, Associate Professor",
-    "observed": "2019-11-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2019
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
-    "quote": "Our People - Full-time Faculty: John Zelek, Associate Professor",
-    "observed": "2021-03-03",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2021
-    ]
-   },
-   {
-    "url": "https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
-    "sha256": "5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff",
-    "quote": "Universities,Zelek,John,174193.44,394.44,University of Waterloo,Associate Professor,2017",
-    "observed": "2017-12-31",
-    "kind": "official_salary_disclosure",
-    "coverage": "calendar year 2017 (Ontario Public Sector Salary Disclosure; dataset range 2017-01-01 to 2017-12-31)",
-    "proves_years": [
-     2017
-    ]
-   },
-   {
-    "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
-    "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
-    "quote": "Universities,Zelek,John,178894.52,371.84,University of Waterloo,Associate Professor,2018",
-    "observed": "2018-12-31",
-    "kind": "official_salary_disclosure",
-    "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
-    "proves_years": [
-     2018
-    ]
-   }
-  ],
   "gap_ladder": {
    "2017": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
    "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
-   "2022": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
-   ]
-  }
+   "2022": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2022"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_john_zelek",
+    "start": "2016",
+    "end": null,
+    "asof": "2022-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
+      "quote": "Our People - Full-time Faculty: John Zelek, Associate Professor",
+      "observed": "2019-11-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
+      "quote": "Our People - Full-time Faculty: John Zelek, Associate Professor",
+      "observed": "2021-03-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
+      "sha256": "5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff",
+      "quote": "Universities,Zelek,John,174193.44,394.44,University of Waterloo,Associate Professor,2017",
+      "observed": "2017-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2017 (Ontario Public Sector Salary Disclosure; dataset range 2017-01-01 to 2017-12-31)",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Zelek,John,178894.52,371.84,University of Waterloo,Associate Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+      "sha256": "2c8c185ac57e8dcbda7f0446a3986e31fb03a6ebc012718a98454844dce430d1",
+      "quote": "ZELEK JOHN Associate Professor $196,056.56 $485.16",
+      "observed": "2022-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2022 (Ontario Public Sector Salary Disclosure; dataset range 2022-01-01 to 2022-12-31)",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Shi Cao": {
-  "unproven_years": [
-   2022
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department rosters, calendars, archived JSON and the Ontario salary disclosure (D-0188, 2017-2020 files) searched; still open [2022]; log in gap_ladder. Closed per year: [2017, 2018, 2019, 2020, 2021] (gap_year_evidence).",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
-    "quote": "Our People - Full-time Faculty: Shi Cao, Assistant Professor",
-    "observed": "2019-11-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2019
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
-    "quote": "Our People - Full-time Faculty: Shi Cao, Assistant Professor",
-    "observed": "2020-08-11",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2020
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
-    "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
-    "quote": "Our People - Full-time Faculty: Shi Cao, Associate Professor",
-    "observed": "2021-03-03",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2021
-    ]
-   },
-   {
-    "url": "https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
-    "sha256": "5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff",
-    "quote": "Universities,Cao,Shi,113940.04,158.92,University of Waterloo,Assistant Professor,2017",
-    "observed": "2017-12-31",
-    "kind": "official_salary_disclosure",
-    "coverage": "calendar year 2017 (Ontario Public Sector Salary Disclosure; dataset range 2017-01-01 to 2017-12-31)",
-    "proves_years": [
-     2017
-    ]
-   },
-   {
-    "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
-    "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
-    "quote": "Universities,Cao,Shi,120219.28,152,University of Waterloo,Assistant Professor,2018",
-    "observed": "2018-12-31",
-    "kind": "official_salary_disclosure",
-    "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
-    "proves_years": [
-     2018
-    ]
-   }
-  ],
   "gap_ladder": {
    "2017": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
    "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
-   "2022": [
-    "step 1-2 (SYDE): CDX 2018-2023 prefix and exact for SYDE about/people, about/people/group/{24,34,38,53}, people-profiles, contacts: roster captures exist only 2019-11, 2020-08, 2021-03 (used); none in 2017, 2018, 2022 or 2023",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
-   ]
-  }
+   "2022": "closed by official_salary_disclosure (D-0188): https://uwaterloo.ca/about/accountability/salary-disclosure-2022"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_shi_cao",
+    "start": "2016",
+    "end": null,
+    "asof": "2022-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191122183550id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "480c7b37f6c40a29877eef3445d04337efa01f81f63565aa9eb98c35ecad10ff",
+      "quote": "Our People - Full-time Faculty: Shi Cao, Assistant Professor",
+      "observed": "2019-11-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200811135137id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "2d63441fa5975150fe48db36abe1be92f90c8c7e699b7628b99919f49e01cc8b",
+      "quote": "Our People - Full-time Faculty: Shi Cao, Assistant Professor",
+      "observed": "2020-08-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210303190005id_/https://uwaterloo.ca/systems-design-engineering/about/people/group/34",
+      "sha256": "faf848fce9718ad4462416ee3fc19d040255c67b758b429ddede5919d0a50bcb",
+      "quote": "Our People - Full-time Faculty: Shi Cao, Associate Professor",
+      "observed": "2021-03-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
+      "sha256": "5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff",
+      "quote": "Universities,Cao,Shi,113940.04,158.92,University of Waterloo,Assistant Professor,2017",
+      "observed": "2017-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2017 (Ontario Public Sector Salary Disclosure; dataset range 2017-01-01 to 2017-12-31)",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Cao,Shi,120219.28,152,University of Waterloo,Assistant Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://uwaterloo.ca/about/accountability/salary-disclosure-2022",
+      "sha256": "2c8c185ac57e8dcbda7f0446a3986e31fb03a6ebc012718a98454844dce430d1",
+      "quote": "CAO SHI Associate Professor $147,073.42 $506.96",
+      "observed": "2022-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2022 (Ontario Public Sector Salary Disclosure; dataset range 2022-01-01 to 2022-12-31)",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Joanne Atlee": {
   "gap_ladder": {
@@ -6670,30 +6860,46 @@
   ]
  },
  "Tim Brecht": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_tim_brecht",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Brecht,Timothy,187572.64,237.2,University of Waterloo,Associate Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Dan Brown": {
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2018]; log in gap_ladder.",
   "gap_ladder": {
    "2018": [
     "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2018 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ]
   }
  },
@@ -6759,13 +6965,14 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2018]; log in gap_ladder.",
   "gap_ladder": {
    "2018": [
     "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2018 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ]
   }
  },
@@ -6803,7 +7010,7 @@
    2022,
    2023
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department rosters, calendars, archived JSON and the Ontario salary disclosure (D-0188, 2017-2020 files) searched; still open [2022, 2023]; log in gap_ladder. Closed per year: [2017, 2018] (gap_year_evidence).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2022, 2023]; log in gap_ladder.",
   "gap_ladder": {
    "2017": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/4f347400-1469-494b-9523-3d9de65dc3f5/resource/b1076b41-7c66-473b-80a1-5e88d93002c6/download/en-2017-pssd-compendium.csv",
    "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
@@ -6811,13 +7018,13 @@
     "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2022 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2022 dataset); not used"
+    "round 3: Waterloo-published salary disclosure page uwaterloo.ca/about/accountability/salary-disclosure-2022 (stored): no row with a professor title for this PI (absent, or an administrative title only); SYDE/ECE own-page CDX for 2022-2023 found no capture for 2022"
    ],
    "2023": [
     "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario salary disclosure for 2023 is served only by the ontario.ca search page behind a bot challenge (data.ontario.ca has no 2023 dataset); not used"
+    "round 3: Waterloo-published salary disclosure page uwaterloo.ca/about/accountability/salary-disclosure-2023 (stored): no row with a professor title for this PI (absent, or an administrative title only); SYDE/ECE own-page CDX for 2022-2023 found no capture for 2023"
    ]
   },
   "gap_year_evidence": [
@@ -6907,13 +7114,14 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143, D-0188, D-0190): rosters, calendars, salary disclosures 2017-2023 searched; still open [2018]; log in gap_ladder.",
   "gap_ladder": {
    "2018": [
     "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
     "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
     "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
+    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven",
+    "round 3 (D-0190): name rule re-applied to the 2018 Ontario file: still no single matching professor row, or ambiguous/different person, or department differs across the gap"
    ]
   }
  },
@@ -6976,18 +7184,33 @@
   ]
  },
  "Ihab F. Ilyas": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_ihab_f_ilyas",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Ilyas Kaldas,Ihab F.,200492.88,572.44,University of Waterloo,Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Craig S. Kaplan": {
   "gap_ladder": {
@@ -7106,18 +7329,33 @@
   ]
  },
  "Kate Larson": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_kate_larson",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Larson,Katherine,176497.44,232.6,University of Waterloo,Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Lap Chi Lau": {
   "gap_ladder": {
@@ -7294,18 +7532,33 @@
   ]
  },
  "Ian Munro": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_ian_munro",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Munro,James Ian,242904.12,6.83,University of Waterloo,Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Naomi Nishimura": {
   "gap_ladder": {
@@ -7337,18 +7590,33 @@
   ]
  },
  "Jeff Orchard": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_jeff_orchard",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Orchard,Jeffery,178103.16,504.92,University of Waterloo,Associate Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Pascal Poupart": {
   "gap_ladder": {
@@ -7380,18 +7648,33 @@
   ]
  },
  "Ken Salem": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_ken_salem",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Salem,Kenneth,212044.92,265.04,University of Waterloo,Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Semih Salihoğlu": {
   "gap_ladder": {
@@ -7568,18 +7851,33 @@
   ]
  },
  "Peter van Beek": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): department roster copies, other department pages, calendars and archived JSON searched for [2018]; the log is in gap_ladder. The remaining years prove nothing (R-PAP-01).",
   "gap_ladder": {
-   "2018": [
-    "step 1-2 (CS): CDX (2016-2026 and 2018-only, exact and prefix) for cs.uwaterloo.ca/about/people, /about/people/faculty, /contacts, /faculty-staff/contacts, uwaterloo.ca/computer-science/{contacts,people-profiles,profiles,about/our-people}: no 200 capture in 2018; the only 2018 copies under cs.uwaterloo.ca/about/people/ are group/26-42 (student groups, no names; the Faculty group/48-49 is not archived in 2018) and per-person pages (all tried by deep)",
-    "step 3: Waterloo undergraduate calendar (ugradcalendar.uwaterloo.ca 2016-17 Faculty Members page says \"please visit the faculty department websites\") and graduate calendar pages (2018 captures) list no faculty; no annual report/faculty list found in capture stores; step 4: no JSON/API roster endpoints on these Drupal 7 sites",
-    "step 5: per-person pages: the deep step found no dated capture naming the PI with a professor title",
-    "step 3 (D-0188): Ontario Public Sector Salary Disclosure, calendar year 2018 (data.ontario.ca compendium CSV, stored): no single University of Waterloo professor row with this full given and family name (nickname/short given name, no row, or several rows), or the department before and after the gap differs; not proven"
-   ]
-  }
+   "2018": "closed by official_salary_disclosure (D-0188): https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwaterloo_peter_van_beek",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://data.ontario.ca/dataset/90bf08b0-d2c6-42e7-8888-02cb43b6d532/resource/761dd087-27b2-4953-bfba-2fe4dff99c2c/download/en-2018-pssd-compendium.csv",
+      "sha256": "5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31",
+      "quote": "Universities,Van Beek,Peter,202726,256.44,University of Waterloo,Professor,2018",
+      "observed": "2018-12-31",
+      "kind": "official_salary_disclosure",
+      "coverage": "calendar year 2018 (Ontario Public Sector Salary Disclosure; dataset range 2018-01-01 to 2018-12-31)",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143, D-0188): listed years 2016.. with every gap year proven by dated department lists or the Ontario salary disclosure (employer University of Waterloo, professor title, unique name match).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  },
  "Olga Vechtomova": {
   "gap_ladder": {

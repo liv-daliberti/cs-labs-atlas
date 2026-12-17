@@ -54,3 +54,17 @@ Gate 4 on this worktree: 126 open after round 1, 30 after round 2 (period 25 -> 
   Ponnambalam, El-Saadany), several rows, or a department change across the gap (Golab, Tizhoosh). Years 2021-2023: the ontario.ca disclosure is a search page behind a
   bot challenge and data.ontario.ca has no 2021-2023 dataset, so Fieguth 2021-23, Burns/McPhee/Tripp/Clausi/Coleman 2022-23 and similar stay open.
 - Dated news items (D-0151) were not used: the salary disclosure closed Oezsu and Ma directly.
+
+## Source ladder round 3 (D-0143, D-0188, D-0190, 2026-12-17, claude-uwaterloo-s4l-1217)
+
+Gate 4 on this worktree: 30 open after round 2, 13 after round 3 (period 121 -> 138, gap_unresolved 30 -> 13).
+
+- **D-0190 name variants (2018, Ontario file):** Brecht (Timothy), Larson (Katherine), Orchard (Jeffery), Salem (Kenneth), Eliasmith (Christopher), Hasan (Anwarul),
+  Munro (James Ian), Feng (Mingbin (Ben)), each the only family-name row with that initial, same department before and after. Dan Brown, Charles Clarke, Shalev Ben-David untouched.
+- **Waterloo-published salary disclosure pages** (uwaterloo.ca/about/accountability/salary-disclosure-2021, -2022, -2023; HTML tables, fetched through the kit, stored in `live`;
+  sha256 baee121b..., 2c8c185a..., 6d485220... in the evidence items), same D-0188 rule: Fieguth 2021-22, Tripp 2022-23, McPhee 2022-23, Ponnambalam 2022-23, Zelek 2022, Cao 2022, Clausi 2023,
+  Azad 2017/18/22/23 (surname "Lashgarian Azad"), plus compound surnames in the 2018 Ontario file (Ghodsi Boushehri, Ilyas Kaldas, Van Beek).
+- **Still open (13):** El-Saadany 2018-22 (no Waterloo row any year; adjunct), Tizhoosh 2017-18 (SYDE then ECE, department changed) and 2022 (no row), Golab 2018 (ECE then CS),
+  Burns and Fieguth 2023 (only administrative titles in the disclosure; no own page dated 2023), Scott 2017/18/2023, Ponnambalam 2017, Coleman 2022-23, Day, Gorbunov 2018 (no row),
+  Dan Brown and Charles Clarke 2018 (ambiguous), Shalev Ben-David 2018 (the row is Shai).
+- The SYDE `contacts/` CDX queries (Burns, Tripp, McPhee, Cao, Clausi) found no 2022-2023 captures. Daily Bulletin items were not searched.
