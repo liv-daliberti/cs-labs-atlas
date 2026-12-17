@@ -4288,8 +4288,8 @@
   {
    "pi": "Douglas Dunham",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official SCSE directory card read: \"Professor Emeritus Retired\", no personal-site link on it, no lab or group led. A retired emeritus, not a lab leader.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T04:55:14+00:00",
    "checks": [
     {
@@ -4369,12 +4369,16 @@
      "final_url": "https://web.archive.org/web/20201217050736id_/https://scse.d.umn.edu/computer-science-department/faculty-staff/dr-douglas-dunham"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
-     "at": "2026-12-17T09:23:45+00:00",
-     "result": "reviewed_emeritus_or_admin_no_lab",
-     "sha256": "e74f31752c507de4e4d9207b82604f41c3ac08386bd848cc4c3bd3cdcd9f66aa",
-     "quote": "Professional Title Professor Emeritus Retired"
+     "source": "web_search_reviewed",
+     "url": "https://www.d.umn.edu/~ddunham/",
+     "at": "2026-12-17T11:25:51+00:00",
+     "sha256": "5073caa90eada877885ffc4f271c4a6f1faba0e8055a4c24ee617fd551333eec",
+     "name_quote": "Doug Dunham Email: ddunham@d.umn.edu",
+     "tie_quote": "University of Minnesota Duluth",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): Fix for websites audit r2 fail (umn-websites-r2.json). Own homepage (Doug Dunham, Department of Computer Science, University of Minnesota Duluth, Professor Emeritus retired 2017 after 40 years at UMD, papers and talks list); read live 2026-12-17 (www.d.umn.edu robots.txt has generic rules only, none name our crawler, D-0141). The official UMD CS faculty & staff directory (Wayback 2017-07-13) lists 'Dr. Douglas Dunham Professor 333 Heller Hall (HH)' with the same email ddunham@d.umn.edu that the homepage prints. Coordinator review (claude-s3-1216)."
     }
    ],
    "places_checked": [
@@ -4386,18 +4390,61 @@
    "checked_at": "2026-12-17T04:55:13+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
-   "rejected_reason": "Official SCSE directory card read: \"Professor Emeritus Retired\", no personal-site link on it, no lab or group led. A retired emeritus, not a lab leader.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://www.d.umn.edu/~ddunham/",
+   "kind": "pi_homepage",
+   "people_page": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
+   "sha256": "5073caa90eada877885ffc4f271c4a6f1faba0e8055a4c24ee617fd551333eec",
+   "evidence": {
+    "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
+    "sha256": "e74f31752c507de4e4d9207b82604f41c3ac08386bd848cc4c3bd3cdcd9f66aa",
+    "quote": "Douglas Dunham | University of Minnesota Duluth Skip to main content Go to"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
-     "sha256": "e74f31752c507de4e4d9207b82604f41c3ac08386bd848cc4c3bd3cdcd9f66aa",
-     "quote": "Professional Title Professor Emeritus Retired"
+     "source": "web_search_reviewed",
+     "url": "https://www.d.umn.edu/~ddunham/",
+     "at": "2026-12-17T11:25:51+00:00",
+     "sha256": "5073caa90eada877885ffc4f271c4a6f1faba0e8055a4c24ee617fd551333eec",
+     "name_quote": "Doug Dunham Email: ddunham@d.umn.edu",
+     "tie_quote": "University of Minnesota Duluth",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): Fix for websites audit r2 fail (umn-websites-r2.json). Own homepage (Doug Dunham, Department of Computer Science, University of Minnesota Duluth, Professor Emeritus retired 2017 after 40 years at UMD, papers and talks list); read live 2026-12-17 (www.d.umn.edu robots.txt has generic rules only, none name our crawler, D-0141). The official UMD CS faculty & staff directory (Wayback 2017-07-13) lists 'Dr. Douglas Dunham Professor 333 Heller Hall (HH)' with the same email ddunham@d.umn.edu that the homepage prints. Coordinator review (claude-s3-1216)."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Fix for websites audit r2 fail (umn-websites-r2.json). Own homepage (Doug Dunham, Department of Computer Science, University of Minnesota Duluth, Professor Emeritus retired 2017 after 40 years at UMD, papers and talks list); read live 2026-12-17 (www.d.umn.edu robots.txt has generic rules only, none name our crawler, D-0141). The official UMD CS faculty & staff directory (Wayback 2017-07-13) lists 'Dr. Douglas Dunham Professor 333 Heller Hall (HH)' with the same email ddunham@d.umn.edu that the homepage prints. Coordinator review (claude-s3-1216).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-17",
+    "why": "Owned page names the PI by a short form ('Doug Dunham Email: ddunham@d.umn.edu') the full-name verifier cannot match; official source https://web.archive.org/web/20170713132618id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty-staff binds it to the registered person ('ddunham@d.umn.edu'). Fix for websites audit r2 fail (umn-websites-r2.json). Own homepage (Doug Dunham, Department of Computer Science, University of Minnesota Duluth, Professor Emeritus retired 2017 after 40 years at UMD, papers and talks list); read live 2026-12-17 (www.d.umn.edu robots.txt has generic rules only, none name our crawler, D-0141). The official UMD CS faculty & staff directory (Wayback 2017-07-13) lists 'Dr. Douglas Dunham Professor 333 Heller Hall (HH)' with the same email ddunham@d.umn.edu that the homepage prints. Coordinator review (claude-s3-1216).",
+    "selected_url": "https://www.d.umn.edu/~ddunham/",
+    "selected_sha256": "5073caa90eada877885ffc4f271c4a6f1faba0e8055a4c24ee617fd551333eec",
+    "name_quote": "Doug Dunham Email: ddunham@d.umn.edu",
+    "tie_quote": "University of Minnesota Duluth",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20170713132618id_/https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty-staff",
+     "sha256": "b7bbfaf435d74d8dfd41c7d3b07c3cfc566e3576640129d745c2c78b5f744480",
+     "quote": "ddunham@d.umn.edu"
+    }
+   },
+   "verification_quote": "Doug Dunham Email: ddunham@d.umn.edu",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Arshia Khan",
@@ -6625,7 +6672,7 @@
    "pi": "Feng Qian",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~fengqian/. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read; no other own site on an allowed host was found.",
+   "reason": "reviewed (claude-s3-1216, 2026-12-17): Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~fengqian/, his UMN-years site. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read and archived copies are not used. Corrected after websites audit r2: he also has a current own homepage on an allowed host, https://feng-qian.github.io/ (read 2026-12-17), but it is his USC-era site (\"associate professor ... at University of Southern California\", IMMERSE Lab at USC ECE), does not name the University of Minnesota, and no UMN page links it; his CV gives the UMN appointment as 08/2021-08/2023. It is not selected as his UMN website.",
    "audited_at": "2026-12-17T04:34:00+00:00",
    "checks": [
     {
@@ -6712,7 +6759,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://cse.umn.edu/cs/feng-qian",
-     "at": "2026-12-17T09:23:45+00:00",
+     "at": "2026-12-17T11:25:51+00:00",
      "result": "reviewed_host_blocked_by_robots",
      "sha256": "c24f0bd7f3c2f9509d93ed4e3a1a482becc210775c06fd88bdf411121772951f",
      "quote": "Personal website"
@@ -6720,10 +6767,18 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www-users.cse.umn.edu/robots.txt",
-     "at": "2026-12-17T09:23:45+00:00",
+     "at": "2026-12-17T11:25:51+00:00",
      "result": "reviewed_host_blocked_by_robots",
      "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
      "quote": "User-agent: ClaudeBot"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://feng-qian.github.io/",
+     "at": "2026-12-17T11:25:51+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "f5c6b02513f39ddf0c6b411e8b20d5add59de6e1d483be5f9c8f8f32ad6b61bf",
+     "quote": "at University of Southern California"
     }
    ],
    "places_checked": [
@@ -6738,7 +6793,7 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://cse.umn.edu/cs/feng-qian",
-   "rejected_reason": "Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~fengqian/. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read; no other own site on an allowed host was found.",
+   "rejected_reason": "Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~fengqian/, his UMN-years site. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read and archived copies are not used. Corrected after websites audit r2: he also has a current own homepage on an allowed host, https://feng-qian.github.io/ (read 2026-12-17), but it is his USC-era site (\"associate professor ... at University of Southern California\", IMMERSE Lab at USC ECE), does not name the University of Minnesota, and no UMN page links it; his CV gives the UMN appointment as 08/2021-08/2023. It is not selected as his UMN website.",
    "reason_type": "access_blocked",
    "review_sources": [
     {
@@ -6750,6 +6805,11 @@
      "url": "https://www-users.cse.umn.edu/robots.txt",
      "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
      "quote": "User-agent: ClaudeBot"
+    },
+    {
+     "url": "https://feng-qian.github.io/",
+     "sha256": "f5c6b02513f39ddf0c6b411e8b20d5add59de6e1d483be5f9c8f8f32ad6b61bf",
+     "quote": "at University of Southern California"
     }
    ]
   },

@@ -110,28 +110,6 @@
    "reason": "Own homepage www.d.umn.edu/~tcolburn/ (the card https://scse.d.umn.edu/faculty-staff/tim-colburn links d.umn.edu/~tcolburn as \"Personal Website\"); home page does not print his name in words (only his rank and department; sub-page hours.html reads \"Tim Colburn's Spring 2020 Schedule\"): ownership review needed."
   },
   {
-   "person": "Feng Qian",
-   "url": "https://cse.umn.edu/cs/feng-qian",
-   "decision": "absence",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~fengqian/. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read; no other own site on an allowed host was found.",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T09:23:45+00:00",
-   "sources": [
-    {
-     "url": "https://cse.umn.edu/cs/feng-qian",
-     "sha256": "c24f0bd7f3c2f9509d93ed4e3a1a482becc210775c06fd88bdf411121772951f",
-     "quote": "Personal website"
-    },
-    {
-     "url": "https://www-users.cse.umn.edu/robots.txt",
-     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
-     "quote": "User-agent: ClaudeBot"
-    }
-   ]
-  },
-  {
    "person": "Hyun Soo Park",
    "url": "https://cse.umn.edu/cs/hyun-soo-park",
    "decision": "absence",
@@ -150,23 +128,6 @@
      "url": "https://www-users.cse.umn.edu/robots.txt",
      "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
      "quote": "User-agent: ClaudeBot"
-    }
-   ]
-  },
-  {
-   "person": "Douglas Dunham",
-   "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
-   "decision": "absence",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "Official SCSE directory card read: \"Professor Emeritus Retired\", no personal-site link on it, no lab or group led. A retired emeritus, not a lab leader.",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T09:23:45+00:00",
-   "sources": [
-    {
-     "url": "https://scse.d.umn.edu/faculty-staff/douglas-dunham",
-     "sha256": "e74f31752c507de4e4d9207b82604f41c3ac08386bd848cc4c3bd3cdcd9f66aa",
-     "quote": "Professional Title Professor Emeritus Retired"
     }
    ]
   },
@@ -1928,6 +1889,45 @@
    "name_quote": "Shuzhong Zhang",
    "tie_quote": "Department of Industrial & Systems Engineering University of Minnesota 207 Church Street SE Minneapolis, MN 55455 Email:",
    "reason": "Found by a web search for \"Shuzhong Zhang University of Minnesota\": the result list names https://sites.google.com/umn.edu/shuzhong-zhang as this person's own homepage or the lab/group they co-lead; the fetched page prints the full name and ties it to the University of Minnesota."
+  },
+  {
+   "person": "Douglas Dunham",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T11:25:51+00:00",
+   "decision": "website_found",
+   "url": "https://www.d.umn.edu/~ddunham/",
+   "sha256": "5073caa90eada877885ffc4f271c4a6f1faba0e8055a4c24ee617fd551333eec",
+   "name_quote": "Doug Dunham Email: ddunham@d.umn.edu",
+   "tie_quote": "University of Minnesota Duluth",
+   "reason": "Independent ownership review (retain): Fix for websites audit r2 fail (umn-websites-r2.json). Own homepage (Doug Dunham, Department of Computer Science, University of Minnesota Duluth, Professor Emeritus retired 2017 after 40 years at UMD, papers and talks list); read live 2026-12-17 (www.d.umn.edu robots.txt has generic rules only, none name our crawler, D-0141). The official UMD CS faculty & staff directory (Wayback 2017-07-13) lists 'Dr. Douglas Dunham Professor 333 Heller Hall (HH)' with the same email ddunham@d.umn.edu that the homepage prints. Coordinator review (claude-s3-1216)."
+  },
+  {
+   "person": "Feng Qian",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T11:25:51+00:00",
+   "decision": "absence",
+   "url": "https://cse.umn.edu/cs/feng-qian",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Official CS&E profile read: it links his \"Personal website\" https://www-users.cse.umn.edu/~fengqian/, his UMN-years site. That host's robots.txt names ClaudeBot (and anthropic-ai) with Disallow, so the site is not read and archived copies are not used. Corrected after websites audit r2: he also has a current own homepage on an allowed host, https://feng-qian.github.io/ (read 2026-12-17), but it is his USC-era site (\"associate professor ... at University of Southern California\", IMMERSE Lab at USC ECE), does not name the University of Minnesota, and no UMN page links it; his CV gives the UMN appointment as 08/2021-08/2023. It is not selected as his UMN website.",
+   "sources": [
+    {
+     "url": "https://cse.umn.edu/cs/feng-qian",
+     "sha256": "c24f0bd7f3c2f9509d93ed4e3a1a482becc210775c06fd88bdf411121772951f",
+     "quote": "Personal website"
+    },
+    {
+     "url": "https://www-users.cse.umn.edu/robots.txt",
+     "sha256": "ea2ad461f586803a8084f82192d759950b80ea3861c0357ba476b5b2cda1c490",
+     "quote": "User-agent: ClaudeBot"
+    },
+    {
+     "url": "https://feng-qian.github.io/",
+     "sha256": "f5c6b02513f39ddf0c6b411e8b20d5add59de6e1d483be5f9c8f8f32ad6b61bf",
+     "quote": "at University of Southern California"
+    }
+   ]
   }
  ]
 }
