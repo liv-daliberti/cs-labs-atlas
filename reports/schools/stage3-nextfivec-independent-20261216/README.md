@@ -1,17 +1,14 @@
-**Result:** OSU provider-specific excluded50 native PASS; PKU home50 and website50 source reviews complete with exact repairs pending. Narrow inherited identifier/local-key proposals approved.
-**Landed:** review branch only; root owns canonical activation and dev publication.
+**Result:** SEU fresh homes50 independently passes; PKU source classes reviewed and native samples pending record; OSU expanded-cohort excluded50 passes. No canonical activation.
+**Landed:** Not landed; report-only commits on agent/stage3-nextfivec-independent-1216.
 **Numbers:**
-
-| reviewed class | personally checked | native signed |
-|---|---:|---:|
-| PKU homes | 50 | 0 |
-| PKU websites | 50 | 0 |
-| OSU exact provider-specific exclusions | 50 | 50 pass, 0 fail |
-| OSU inherited identifier/local-key proposals | 2 | no audit requested |
-
-**Owner decisions:** PKU source author must repair the four actual own-roster kind conflicts and qualified home-source omissions in a frozen successor. Root owns all cohort/SCI promotion decisions.
+| Review | Result |
+| --- | --- |
+| SEU fresh native homes | 50 pass, 0 fail |
+| PKU source-class review | 81 website kinds, 109 home qualifications |
+| OSU native excluded sample | 50 pass, 0 fail |
+**Owner decisions:** None.
 **Caveats:**
-- OSU sample accepts bounded source-specific unresolved evidence; it does not certify university coverage, resolve provider identities, approve the full125 SCI delta, or pass Stage3. Same-name official faculty admissions and unresolved provider selectors stay distinct.
-- PKU old source freezes/unsigned samples remain exact; pure-kind issues are not fabricated wrong-person/URL/false-reason failures. Scientific179/source182 distinction is preserved; canonical staleness is not inferred from clone copy times.
-- Canonical/source writes were zero. Old failed/signed/unsigned histories and unrelated complete objects were conserved. Missing originals and permission stops remain explicit limits.
-**Files:** `PKU-TWO-SAMPLES-OSU-EXCLUDED50-AND-NARROW-IDENTITY-REVIEWS.json` embeds complete completed review documents and immutable scratch pins. Earlier reports preserve prior source approvals, SEU rejected history and Edinburgh/Columbia100 home findings.
+- SEU activation requires the revised exact plan/script and independent private rehearsal; root owns canonical activation.
+- PKU formal-primary uncertainties stay qualified; native recording completion is reported separately.
+- OSU full125 SCI successor and university coverage are not approved by excluded-sample or narrow identity/period receipts.
+**Files:** SEU-HOMES50-FINAL-INDEPENDENT-APPROVAL.json; SEU-HOMES50-EXACT-NATIVE-SIGNED-AUDIT.json; PKU-WHOLE81-KIND-AND-109-HOME-SOURCE-CLASS-REVIEW.json; OSU-EXACT-LEGACY-IDENTIFIERS-AND-PERIOD-AUTHORITY-REVIEW.json.
