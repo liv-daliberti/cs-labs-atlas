@@ -1058,5 +1058,38 @@
   "approval_commit": "17a969012",
   "independently_reviewed_by": "codex-fresh-reviewer-20261213",
   "scope": "Exact source-local21cwu/11chenshu ownership; source facts only, no provider IDs or bibliography adoption."
- }
+ },
+ "native_pi_merges": [
+  {
+   "canonical": "Yizhou 俞益州 Yu",
+   "aliases": [
+    "Y.Z. Yu"
+   ],
+   "person_ids": [
+    "hku_fac_yizhou-yu",
+    "hku_fac_y-z-yu"
+   ],
+   "reviewed_by": "claude-s3-1216",
+   "reviewed_on": "2026-12-17",
+   "gate_counts_once": true,
+   "why": "One HKU CS professor: the old CS listing (academic.jsp, 2016-2021) prints the initialed form 'Y.Z. Yu' and links it to profile.jsp?teacher=yzyu; the new listing (academic-staff, 2021-2026) prints 'Yu, Yizhou' and links it to /people/academic-staff/yzyu; the same teacher id yzyu owns the homepage i.cs.hku.hk/~yzyu/, which prints 'Yizhou Yu ... Department of Computer Science, The University of Hong Kong'. Same unit, contiguous years (2016-2021 / 2021-2026). Found by the stage-3 websites worker; keep both person IDs and all dated listing evidence.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160523171657id_/http://www.cs.hku.hk:80/people/academic.jsp",
+     "sha256": "d2536dc09ef0d2a40df365493afee7f4bdc2925d8c415eaf1bae274dd2e5773c",
+     "quote": "Y.Z. Yu Associate Professors"
+    },
+    {
+     "url": "https://web.archive.org/web/20210922103613id_/https://www.cs.hku.hk/people/academic-staff",
+     "sha256": "17112408fe6d45e0226e1ff35ae89b5e3ff58a14e55d354022a2e36ca0060f6a",
+     "quote": "Yu, Yizhou Professor"
+    },
+    {
+     "url": "https://i.cs.hku.hk/~yzyu/",
+     "sha256": "cdfd54095e4c8796cb77f17a7d07a191c6e146c4a13484f2826d5d546f3540ec",
+     "quote": "Yizhou Yu is a chair professor and the director of AI Lab in the Department of Computer Science at the University of Hong Kong"
+    }
+   ]
+  }
+ ]
 }
