@@ -170,7 +170,15 @@
     "observed": "2025-01-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucf/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2019, 2020, 2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Brian F. Goldiez": {
   "openalex": [
@@ -391,7 +399,7 @@
    {
     "url": "https://api.openalex.org/works/W7155685326",
     "sha256": "25af95d0e7ddc4739b7815246078295a04849e8a73b93a72453020b8cb0f8a6c",
-    "quote": "Jaeyoung Jay Lee | School of Traffic and Transportation Engineering, Central South University, Changsha, Hunan 410075, China; Department of Civil, Environmental & Construction Engineering, University of Central Florida, Orlando, FL 32816, USA. Electronic address: jaylee.spirit@gmail.com",
+    "quote": "Jaeyoung Jay Lee | School of Traffic and Transportation Engineering, Central South University, Changsha, Hunan 410075, China; Department of Civil, Environmental & Construction Engineering, University of Central Florida, Orlando, FL 32816, USA. Electronic address",
     "observed": "2026-04-26",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucf/openalex-sweep.sqlite)"
    }
@@ -1425,5 +1433,129 @@
     "source": "Retained UCF OpenAlex sweep; exact full-name authorship reviewed 2026-12-16"
    }
   ]
+ },
+ "Luigi E. Perotti": {
+  "periods": [
+   {
+    "id": "override_period_gaps_ucf_luigi_e_perotti",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-12",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20240806181759id_/https://www.cecs.ucf.edu/faculty-directory/",
+      "sha256": "ab816561e54d8520fddfd28f4c6d58ca3264528cd8eaf52ed4776bd9ba050362",
+      "quote": "Luigi Perotti Assistant Professor",
+      "observed": "2024-08-06",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250807104033id_/https://www.cecs.ucf.edu/faculty-directory/",
+      "sha256": "05e977fbeff2e8fe478ad700fbab69838d7c7ad32b4846abe40816f2edab3c82",
+      "quote": "Luigi Perotti Assistant Professor",
+      "observed": "2025-08-07",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://www.cecs.ucf.edu/faculty-directory/",
+      "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08",
+      "quote": "Luigi Perotti Associate Professor",
+      "observed": "2026-12-12",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2024-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/ucf/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Luigi Perotti": {
+  "periods": [
+   {
+    "id": "override_period_gaps_ucf_luigi_perotti",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-12",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20240806181759id_/https://www.cecs.ucf.edu/faculty-directory/",
+      "sha256": "ab816561e54d8520fddfd28f4c6d58ca3264528cd8eaf52ed4776bd9ba050362",
+      "quote": "Luigi Perotti Assistant Professor",
+      "observed": "2024-08-06",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250807104033id_/https://www.cecs.ucf.edu/faculty-directory/",
+      "sha256": "05e977fbeff2e8fe478ad700fbab69838d7c7ad32b4846abe40816f2edab3c82",
+      "quote": "Luigi Perotti Assistant Professor",
+      "observed": "2025-08-07",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://www.cecs.ucf.edu/faculty-directory/",
+      "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08",
+      "quote": "Luigi Perotti Associate Professor",
+      "observed": "2026-12-12",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2024-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/ucf/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Gavriel Salvendy": {
+  "unproven_years": [
+   2022
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Murat Yuksel": {
+  "periods": [
+   {
+    "id": "override_period_deep_ucf_murat_yuksel",
+    "start": "2021",
+    "end": null,
+    "asof": "2025-02-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20210127064933id_/https://creol.ucf.edu/people/faculty/",
+      "sha256": "5a274199e55092ced92b2290bca393c50181c9af3d2adef82d06f5a714f389ae",
+      "quote": "Murat Yuksel Associate Professor of Electrical and Computer Engineering Visiting & Adjunct Faculty Umar Piracha Adjun",
+      "observed": "2021-01-27",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20230207061337id_/https://www.ece.ucf.edu/person/murat-yuksel/",
+      "sha256": "a1dae4f37ee6f66143652a2ef21a3d0353d64d03eb382bd6547957a3f852a42d",
+      "quote": "Murat Yuksel Professor",
+      "observed": "2023-02-07",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240225095012id_/https://www.ece.ucf.edu/person/murat-yuksel/",
+      "sha256": "1fb1a8aa372ba7f453784e27b0387c2923a6247874e250135b63269d92f9ccc7",
+      "quote": "Murat Yuksel Professor",
+      "observed": "2024-02-25",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20250211095049id_/https://www.ece.ucf.edu/person/murat-yuksel/",
+      "sha256": "4f41b348305117e4e5776c32696da19cf0e2ea6741b3b8cf831882852b88dd7e",
+      "quote": "Murat Yuksel Professor",
+      "observed": "2025-02-11",
+      "kind": "unit_page_capture"
+     }
+    ],
+    "note": "Bridged: listings plus dated captures for the gap years [2023, 2024, 2025] (hierarchy/ucf/deep-gap-evidence.json). Start is a lower bound; no end is claimed.",
+    "reviewed": "periods_school_deep_20261104"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures in the second look (tools/periods_school.py deep)."
  }
 }
