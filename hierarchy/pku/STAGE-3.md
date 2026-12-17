@@ -1,0 +1,7 @@
+# Peking University — Stage 3
+
+Native gates 0–3 pass with no open Stage 3 items. The source and home cohorts each contain 182 people. Independent native default home50 and website50 audits both pass 50/50; the reviewer did not author the repairs. The scientific package of 179 PIs remains byte-for-byte unchanged: this Stage 3 completion does not project additional source records into the scientific package.
+
+Actual guarded canonical job 32972515 used the exact independently reviewed and rehearsed V7 script and normally tested source commit 607c1cf8316c11a35c902f6f511c298e1f74447c (10,072 tests passed, 25 skipped). It faithfully appended 92 HTTP captures and three typed DOM rows, verified all 226 current selected/latest reviewed original authorities, reproduced the approved home182 in two ordinary builds, and installed the exact two signed independent audits. Four older retained ownership checks remain explicitly unread historical metadata; current captured alternatives establish ownership without those old checks. Their original bodies and old observation dates are not certified.
+
+All older raw rows, schemas, policy tables, scientific inputs and the shared home ledger remain exact. Current and previous audits, previous complete homes, authority coverage, root authorization, exact code/plan and preservation receipts are archived under reports/schools/stage3-next-fivec-20261216/completed54-and-osu125-20261217/pku/.
