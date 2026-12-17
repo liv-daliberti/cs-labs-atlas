@@ -933,7 +933,7 @@ def unit_pages(key):
                 if rawz and k.startswith('ntu.edu.sg/'):   # NTU unit pages: the page's own name + title rows (listing_formats.ntu_*), not the 300-characters heuristic
                     nt = LF_ntu_text(W.body(rawz).decode('utf-8', 'replace'))
                     flat_ = nt or flat_
-                if delft_format and k.startswith('tudelft.nl/'):   # [cs_related] unit_page_format = "tudelft": the page's own name + rank rows (delft_rows_text)
+                if delft_format and k.startswith(('tudelft.nl/', 'dcsc.tudelft.nl')):   # [cs_related] unit_page_format = "tudelft": the page's own name + rank rows (delft_rows_text)
                     flat_ = delft_rows_text(txt) or flat_
                 out.append((codes.get(k, dept), cap, sha, str(ts), flat_))
     for url, at, st, sha, raw in c.execute('select url, fetched_at, status, sha256, raw_zlib from live'):
