@@ -71,7 +71,7 @@
    {
     "url": "https://web.archive.org/web/20230525173616id_/https://linguistics.osu.edu/people/demarneffe.1",
     "sha256": "6ac5ad09e44f9ee4f99c6afd1222fdb628fdc4b765292c0ab955cc3b4221f377",
-    "quote": "Marie-Catherine de Marneffe Associate Professor demarneffe.1@osu.edu"
+    "quote": "Marie-Catherine de Marneffe Associate Professor"
    },
    {
     "url": "https://web.archive.org/web/20230525173616id_/https://linguistics.osu.edu/people/demarneffe.1",
@@ -1133,7 +1133,11 @@
    {
     "url": "https://tdai.osu.edu/people/machiraju.1",
     "sha256": "21c1f9d74c82480e2e608a29d1f3572ac3b776b34998ec9eb04d19390ef633c6",
-    "quote": "Raghu Machiraju Contact Information Job Title Professor, Biomedical Informatics Email machiraju.1@osu.edu Professional Website Department: Biomedical Informatics, College of Medicine; Computer Science and Engineering, College of Engineering"
+    "quote": "Raghu Machiraju Contact Information Job Title Professor, Biomedical Informatics Email",
+    "quotes": [
+     "Raghu Machiraju Contact Information Job Title Professor, Biomedical Informatics Email",
+     "Professional Website Department: Biomedical Informatics, College of Medicine; Computer Science and Engineering, College of Engineering"
+    ]
    }
   ],
   "primary_unresolved": [
@@ -1148,7 +1152,11 @@
    {
     "url": "https://tdai.osu.edu/people/parthasarathy.2",
     "sha256": "5932c4421d398e190bd7884491481aaf935f00881b97ac3dcf2ae3d9505371ca",
-    "quote": "Srinivasan Parthasarathy Contact Information Job Title Professor, Computer Science & Engineering and Biomedical Informatics Email parthasarathy.2@osu.edu Professional Website Department: Computer Science and Engineering, College of Engineering; Biomedical Informatics, College of Medicine"
+    "quote": "Srinivasan Parthasarathy Contact Information Job Title Professor, Computer Science & Engineering and Biomedical Informatics Email",
+    "quotes": [
+     "Srinivasan Parthasarathy Contact Information Job Title Professor, Computer Science & Engineering and Biomedical Informatics Email",
+     "Professional Website Department: Computer Science and Engineering, College of Engineering; Biomedical Informatics, College of Medicine"
+    ]
    }
   ],
   "primary_unresolved": [
@@ -1596,5 +1604,55 @@
    }
   ],
   "why_home_department": "Official OSU page names only Mathematics for the professor appointment; no second ordinary unit named (12-17 rescan)."
+ },
+ "Nicholas G. Hall": {
+  "periods": [
+   {
+    "id": "override_period_gaps_osu_nicholas_g_hall",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-12",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170113094112id_/https://fisher.osu.edu/directory",
+      "sha256": "0e24fe889abf0c859e6dd77a8966a627a1b4ee68e2c6cdde767b9830ba4e2baa",
+      "quote": "Nicholas Hall Professor of Management Sciences View ",
+      "observed": "2017-01-13",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20230209053149id_/https://fisher.osu.edu/people/hall.33",
+      "sha256": "1b8e0398ad7da804638c7db70f4b0a54d5cac72ebd9807b02a32ad99f91a063b",
+      "quote": "Nicholas G. Hall is a professor",
+      "observed": "2023-02-09",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://fisher.osu.edu/directory?page=6",
+      "sha256": "640a3df171f5edeed1bb297e096894f95578b342ab2c2714eca1d0b32765906a",
+      "quote": "Nicholas G. Hall Berry Family Professor of Operations Management Operations and Business Analytics Email ",
+      "observed": "2026-12-12",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2017-2026: listings, and for the gap years [2023] dated Wayback captures naming the PI with a professor title (hierarchy/osu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "YU SU": {
+  "unproven_years": [
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Hyunwoo Park": {
+  "unproven_years": [
+   2020
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2020]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  }
 }
