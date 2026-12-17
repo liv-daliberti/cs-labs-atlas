@@ -298,12 +298,10 @@
   }
  },
  "Wei Chen": {
-  "openalex": [
-   "https://openalex.org/A5100344582"
-  ],
+  "openalex": [],
   "orcid": [],
   "aliases": [],
-  "why_openalex": "2026-10-30 (reviewed): unique name match under family name and first given name among the school's OpenAlex authors: 63 school works 2024-2026, raw names ['Wei Chen', 'Chen Wei'], ORCID ['0000-0003-3720-718X'], venues ['IEEE Transactions on Neural Systems and Rehabilitation Engineering', 'IEEE Sensors Journal', 'Biomedical Signal Processing and Control', 'Bioengineering']; 1 other name match(es) set aside (other ORCID, ended before the first listing, an initial-only name, or under a fifth of the works)",
+  "why_openalex": "Reviewed hold: A5100344582 is a known mixed author record. The self-owned primary-profile ORCID is retained as source evidence only; competing observed ORCIDs prevent global ownership. No retained exact work passed the strict single-identifier review. Existing independent per-work evidence remains available.",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W4415351711",
@@ -397,6 +395,98 @@
    ],
    "openalex": [],
    "scope": "Exact selected-source measurement context only; not a global person/provider adoption."
+  },
+  "mixed_identity_source_review": {
+   "reviewed_by": "codex-sydney-papers-20261216",
+   "reviewed_on": "2026-12-16",
+   "decision": "hold_global_author_binding",
+   "primary_evidence": [
+    {
+     "url": "https://profiles.sydney.edu.au/wei.chenbme?nsh",
+     "sha256": "40730d89581609176168863ef709cd6f7dfbe408c04e7270cf0e123fbaf4afd6",
+     "quote": "0000-0003-3720-718X",
+     "observed": "2026-12-13T10:38:24",
+     "source_person_heading": "Professor Wei Chen"
+    }
+   ],
+   "original_mixed_source_review": {
+    "decision": "mixed_source_record",
+    "reviewed_by": "codex-next5-asu-sydney-author-1213",
+    "reviewed_on": "2026-12-13",
+    "basis": "exact_matching_orcid_authorship_with_conflicting_observed_orcids",
+    "primary_evidence": [
+     {
+      "url": "https://profiles.sydney.edu.au/wei.chenbme?nsh",
+      "sha256": "40730d89581609176168863ef709cd6f7dfbe408c04e7270cf0e123fbaf4afd6",
+      "quote": "0000-0003-3720-718X",
+      "observed": "2026-12-13T10:38:24",
+      "source_person_heading": "Professor Wei Chen"
+     }
+    ],
+    "provider_original": {
+     "author_id": "https://openalex.org/A5100344582",
+     "orcid": "https://orcid.org/0000-0003-3720-718X",
+     "raw_author_name": "Wei Chen",
+     "year": 2024,
+     "page": 8,
+     "source_database": "/n/fs/resemble/homogenizing-science/schools/sydney/raw/openalex-sweep.sqlite",
+     "raw_page_sha256": "053853d5328a1fcaa00ab46e6f4678e37728491ffcfcf66a913f3786beca172a",
+     "work_index": 96,
+     "authorship_index": 8,
+     "work_record_sha256": "a5ca47f37663041a36d8ef5c06764ed9b2f01229fe5d08fc21f509b7f83f0ae6",
+     "original_authorship": {
+      "author": {
+       "display_name": "Wei Chen",
+       "id": "https://openalex.org/A5100344582",
+       "orcid": "https://orcid.org/0000-0003-3720-718X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3720-718X",
+        "https://orcid.org/0009-0003-6498-0829"
+       ]
+      },
+      "author_position": "last",
+      "institutions": [
+       {
+        "country_code": "AU",
+        "display_name": "The University of Sydney",
+        "id": "https://openalex.org/I129604602",
+        "lineage": [
+         "https://openalex.org/I129604602"
+        ],
+        "ror": "https://ror.org/0384j8v12",
+        "type": "education"
+       },
+       {
+        "country_code": "CN",
+        "display_name": "Fudan University",
+        "id": "https://openalex.org/I24943067",
+        "lineage": [
+         "https://openalex.org/I24943067"
+        ],
+        "ror": "https://ror.org/013q1eq08",
+        "type": "education"
+       }
+      ],
+      "raw_affiliation_strings": [
+       "School of Biomedical Engineering, The University of Sydney, Camperdown, NSW, Australia",
+       "Department of Electronic Engineering, School of Information Science and Technology, Center for Intelligent Medical Electronics, Fudan University, Shanghai, China",
+       "Human Phenome Institute, Fudan University, Shanghai, China"
+      ],
+      "raw_author_name": "Wei Chen",
+      "is_corresponding": false
+     },
+     "work_id": "https://openalex.org/W4391791406",
+     "publication_date": "2024-01-01"
+    },
+    "raw_original_observed_orcids": [
+     "https://orcid.org/0000-0003-3720-718X",
+     "https://orcid.org/0009-0003-6498-0829"
+    ],
+    "interpretation_limit": "The original matching-ORCID bridge receipt remains preserved. It does not anchor unrelated works under this mixed OpenAlex ID."
+   },
+   "candidate_works_reviewed": 403,
+   "positive_exact_works": 0,
+   "review_proof_sha256": "59e75f74666146ce839590ddcf7a4c707ff51f3651b2059c172a3796865b7305"
   }
  },
  "Huaming Chen": {
