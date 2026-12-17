@@ -911,18 +911,6 @@
    "reviewer": "claude-s3-1216-nju-fix14",
    "reviewed_on": "2026-12-17",
    "at": "2026-12-17T12:00:00+00:00",
-   "person": "俞扬",
-   "decision": "website_found",
-   "url": "https://web.archive.org/web/20200719042729id_/http://lamda.nju.edu.cn/yuy/",
-   "sha256": "b46c6fa1589b4f41fa1c7722a5d70ed0aa5ca7e4a2fef80f6379ddb53fe7a888",
-   "name_quote": "Yang Yu (Y. Yu)",
-   "tie_quote": "Professor LAMDA Group School of Artificial Intelligence National Key Laboratory for Novel Software Technology Nanjing University",
-   "reason": "His own personal page (with a 中文简历 link). The address on his official profile (cs.nju.edu.cn/yuy/) is a meta-refresh forward to http://lamda.nju.edu.cn/yuy/; the live host answers only a cookie-check redirect the kit does not follow, so the archived copy of 2020-07-19 is read (Wayback, kit 2026-12-17). Page header: 'Yang Yu @ NJUCS'."
-  },
-  {
-   "reviewer": "claude-s3-1216-nju-fix14",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T12:00:00+00:00",
    "person": "袁晓彤",
    "decision": "absence",
    "reason_code": "host_challenge_no_wayback",
@@ -947,18 +935,6 @@
    "name_quote": "Jiaqi Zheng",
    "tie_quote": "School of Computer Science Nanjing University",
    "reason": "His own homepage. The address on his official profile (cs.nju.edu.cn/jzheng/) is not an empty page: its raw HTML is a script (window.location) forwarding to https://jzheng369.github.io/. Read live 2026-12-17; the page itself lists 'Web: https://cs.nju.edu.cn/jzheng'."
-  },
-  {
-   "reviewer": "claude-s3-1216-nju-fix14",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T12:00:00+00:00",
-   "person": "杨已彪",
-   "decision": "website_found",
-   "url": "https://yangyibiao.github.io/",
-   "sha256": "3318b81bda88918b7547d827a457a7926818a37e56e7444611a761afa010e966",
-   "name_quote": "Yibiao YANG (杨已彪)",
-   "tie_quote": "at the School of Computer Science, Nanjing University",
-   "reason": "His own homepage. The address on his official profile (cs.nju.edu.cn/yangyibiao/) is not a challenge: its raw HTML is a 'waiting...' page with a script that forwards the browser to https://yangyibiao.github.io/. Read live 2026-12-17."
   },
   {
    "reviewer": "claude-s3-1216-nju-fix14",
@@ -4162,6 +4138,52 @@
      "url": "https://jszy.whu.edu.cn/wanghao6/en/index.htm",
      "sha256": "aac157014a84c5d517086c00c2d00de51782a80c1ca3078793f118ce69f53efb",
      "quote": "School/Department:School of Computer Science Administrative Position:Professor"
+    }
+   ]
+  },
+  {
+   "person": "杨已彪",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-nju-check",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T16:40:03+00:00",
+   "decision": "website_found",
+   "url": "https://yangyibiao.github.io/",
+   "sha256": "3318b81bda88918b7547d827a457a7926818a37e56e7444611a761afa010e966",
+   "name_quote": "Yibiao YANG (杨已彪)",
+   "tie_quote": "at the School of Computer Science, Nanjing University",
+   "reason": "Own homepage; the official cs.nju.edu.cn/yangyibiao/ page forwards to it (document.location). Page prints his Chinese name and his NJU CS post. Coordinator check 2026-12-17 after the websites audit r2 fail.",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://yangyibiao.github.io/",
+     "sha256": "3318b81bda88918b7547d827a457a7926818a37e56e7444611a761afa010e966",
+     "reviewer": "claude-s3-1216-nju-fix14",
+     "reviewed_on": "2026-12-17",
+     "reason": "His own homepage. The address on his official profile (cs.nju.edu.cn/yangyibiao/) is not a challenge: its raw HTML is a 'waiting...' page with a script that forwards the browser to https://yangyibiao.github.io/. Read live 2026-12-17."
+    }
+   ]
+  },
+  {
+   "person": "俞扬",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-nju-check",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T16:40:03+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20200719042729id_/http://lamda.nju.edu.cn/yuy/",
+   "sha256": "b46c6fa1589b4f41fa1c7722a5d70ed0aa5ca7e4a2fef80f6379ddb53fe7a888",
+   "name_quote": "Yang Yu (Y. Yu)",
+   "tie_quote": "Professor LAMDA Group School of Artificial Intelligence National Key Laboratory for Novel Software Technology Nanjing University",
+   "reason": "Own homepage in the LAMDA group site; the official cs.nju.edu.cn/yuy/ page meta-refreshes to lamda.nju.edu.cn/yuy/ (live answers a cookie-check 302, so the 2020 Wayback copy is used). Page prints the English name Yang Yu (俞扬 is the registered name) with his NJU AI professorship.",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://web.archive.org/web/20200719042729id_/http://lamda.nju.edu.cn/yuy/",
+     "sha256": "b46c6fa1589b4f41fa1c7722a5d70ed0aa5ca7e4a2fef80f6379ddb53fe7a888",
+     "reviewer": "claude-s3-1216-nju-fix14",
+     "reviewed_on": "2026-12-17",
+     "reason": "His own personal page (with a 中文简历 link). The address on his official profile (cs.nju.edu.cn/yuy/) is a meta-refresh forward to http://lamda.nju.edu.cn/yuy/; the live host answers only a cookie-check redirect the kit does not follow, so the archived copy of 2020-07-19 is read (Wayback, kit 2026-12-17). Page header: 'Yang Yu @ NJUCS'."
     }
    ]
   }
