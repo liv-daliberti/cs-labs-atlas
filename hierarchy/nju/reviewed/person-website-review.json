@@ -908,30 +908,25 @@
    "reason": "His own homepage (title 'Huiyuan Lai — Homepage'), found by a web search and linked from his profile."
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "俞扬",
-   "decision": "absence",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "The address on their official profile (cs.nju.edu.cn/yuy, which forwards to www.lamda.nju.edu.cn/yuy/) answers only a cookie-check redirect; the newest archived copy is not readable either, so no page of it can be quoted.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20181010002342id_/https://cs.nju.edu.cn/c9/3d/c2640a51517/page.htm",
-     "sha256": "b8f499d9c74a5a82962521a4e03e58ec320e5553f02db300342cd679e119a2e2",
-     "quote": "俞扬 (博导) 发稿时间"
-    }
-   ]
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20200719042729id_/http://lamda.nju.edu.cn/yuy/",
+   "sha256": "b46c6fa1589b4f41fa1c7722a5d70ed0aa5ca7e4a2fef80f6379ddb53fe7a888",
+   "name_quote": "Yang Yu (Y. Yu)",
+   "tie_quote": "Professor LAMDA Group School of Artificial Intelligence National Key Laboratory for Novel Software Technology Nanjing University",
+   "reason": "His own personal page (with a 中文简历 link). The address on his official profile (cs.nju.edu.cn/yuy/) is a meta-refresh forward to http://lamda.nju.edu.cn/yuy/; the live host answers only a cookie-check redirect the kit does not follow, so the archived copy of 2020-07-19 is read (Wayback, kit 2026-12-17). Page header: 'Yang Yu @ NJUCS'."
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "袁晓彤",
    "decision": "absence",
    "reason_code": "host_challenge_no_wayback",
-   "reason": "The address on their official profile (sites.google.com/site/xtyuan19) redirects to a sign-in page; the newest archived copy is not readable either, so no page of it can be quoted.",
+   "reason": "Official profile lists sites.google.com/site/xtyuan19. The kit's live fetch gets a 302 to accounts.google.com/ServiceLogin (a sign-in wall, not followed); Wayback 2018-2022 for that address gave no result (look-up timed out on the shared throttle, not completed). Kept; no readable page of his site.",
    "url": "",
    "sources": [
     {
@@ -942,64 +937,49 @@
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "郑嘉琦",
-   "decision": "absence",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "The address on their official profile (cs.nju.edu.cn/jzheng/) serves an empty, script-rendered page; the newest archived copy is not readable either, so no page of it can be quoted.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://cs.nju.edu.cn/96/44/c56396a235076/page.htm",
-     "sha256": "470001ad2326e2b1b9a81652652c99bb2d6a1d7c936d48339571ede6d92b97c3",
-     "quote": "郑嘉琦（长聘副教授、博导） 发布时间"
-    }
-   ]
+   "decision": "website_found",
+   "url": "https://jzheng369.github.io/",
+   "sha256": "65ec044442bc12d0ea7f5c7be7bc61b2697bfce8dcdf689497028f2baa21b36b",
+   "name_quote": "Jiaqi Zheng",
+   "tie_quote": "School of Computer Science Nanjing University",
+   "reason": "His own homepage. The address on his official profile (cs.nju.edu.cn/jzheng/) is not an empty page: its raw HTML is a script (window.location) forwarding to https://jzheng369.github.io/. Read live 2026-12-17; the page itself lists 'Web: https://cs.nju.edu.cn/jzheng'."
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "杨已彪",
-   "decision": "absence",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "The address on their official profile (cs.nju.edu.cn/yangyibiao/) serves only a script 'waiting...' gate; the newest archived copy is not readable either, so no page of it can be quoted.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://cs.nju.edu.cn/6f/93/c56396a159635/page.htm",
-     "sha256": "1d3386623f890cd3655b7a8d4a2046dce9be0a4708a6f2060b7aaaffaf87d38b",
-     "quote": "杨已彪（准聘助理教授、博导） 发布时间"
-    }
-   ]
+   "decision": "website_found",
+   "url": "https://yangyibiao.github.io/",
+   "sha256": "3318b81bda88918b7547d827a457a7926818a37e56e7444611a761afa010e966",
+   "name_quote": "Yibiao YANG (杨已彪)",
+   "tie_quote": "at the School of Computer Science, Nanjing University",
+   "reason": "His own homepage. The address on his official profile (cs.nju.edu.cn/yangyibiao/) is not a challenge: its raw HTML is a 'waiting...' page with a script that forwards the browser to https://yangyibiao.github.io/. Read live 2026-12-17."
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "张贺",
-   "decision": "absence",
-   "reason_code": "host_access_blocked",
-   "reason": "His homepage on softeng.nju.edu.cn (linked from his profile) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host, and the archived copy only redirects.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20260701060915id_/https://software.nju.edu.cn//hezhang/index.html",
-     "sha256": "12d202637fe5f0fa4410022c17c43818a3b1cfd0fb1dc43e9ba024bf1763f059",
-     "quote": "张贺 软件学院"
-    }
-   ]
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20260701060915id_/https://software.nju.edu.cn//hezhang/index.html",
+   "sha256": "12d202637fe5f0fa4410022c17c43818a3b1cfd0fb1dc43e9ba024bf1763f059",
+   "name_quote": "张贺 软件学院",
+   "tie_quote": "博士（Ph.D），南京大学软件工程教授、博士生导师",
+   "reason": "His personal homepage on the school host (software.nju.edu.cn/hezhang/), listed as his link in the school's faculty listing (szll/szdw, 张 贺 -> //hezhang/index.html). The live host is refused by the kit (robots answers with a redirect), but this archived capture (2026-07-01) reads as 200 and names him and his post at Nanjing University. The earlier row called the archived copy a redirect; it is not."
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "荣国平",
    "decision": "absence",
    "reason_code": "host_access_blocked",
-   "reason": "The page his profile links on softeng.nju.edu.cn cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; there is no archived copy.",
+   "reason": "His entry in the school's faculty listing links software.nju.edu.cn//ronggp/index.html. The kit refuses software.nju.edu.cn live (robots.txt answers 302). I got no readable archived capture of his page (Wayback look-up deferred/slow), so the block stands. Contrast 张贺 on the same host, whose archived page did read. Kept.",
    "url": "",
    "sources": [
     {
@@ -1010,13 +990,13 @@
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "聂长海",
    "decision": "absence",
    "reason_code": "host_access_blocked",
-   "reason": "His homepage gist.nju.edu.cn/~changhai/ (linked from his profile) sits behind the campus network gate (status 483), and the archived copy does not show his name.",
+   "reason": "His profile links gist.nju.edu.cn/~changhai/. The kit refuses that host (not fetched; its robots record is status 483, the campus-network gate, fetched 2026-12-04), and the archived copy read earlier does not show his name. Kept.",
    "url": "",
    "sources": [
     {
@@ -1027,30 +1007,30 @@
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "石守谦",
    "decision": "absence",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "His homepage shishouqian.cn bars all crawlers in robots.txt, so it is not read, and the lab site nju-slab.cn refuses us with no archived copy.",
+   "reason_code": "host_access_blocked",
+   "reason": "His homepage shishouqian.cn: the kit refuses the host (live fetch of the site and of robots.txt returns 'not fetched'); its stored robots.txt body is only 'User-agent: * Disallow: /' (a generic rule, which by D-0106/D-0141 does not bind), so the old code host_blocked_by_robots does not hold up, but the refusal stands and I did not read the host another way. His lab site nju-slab.cn: its robots record is a 301, also refused. Code changed to host_access_blocked. He is listed in the school's faculty listing as 准聘副教授.",
    "url": "",
    "sources": [
     {
-     "url": "https://shishouqian.cn/robots.txt",
-     "sha256": "133e4db054e73a10017a1f429c80c35cd5bfa9c3a1aba581b364ecc459c48a4b",
-     "quote": "User-agent: * Disallow: /"
+     "url": "https://web.archive.org/web/20260304034050id_/https://software.nju.edu.cn//szll/szdw/index.html",
+     "sha256": "3fc9435a21a3910ff8314980102f5484a744a8de4b54640bfebfc852d9972011",
+     "quote": "石守"
     }
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "华景煜",
    "decision": "absence",
    "reason_code": "site_dead_no_wayback",
-   "reason": "The site his profile links (cosec.nju.edu.cn) answers 404 or a maintenance page and has no archived copy that names him.",
+   "reason": "His profile links http://cosec.nju.edu.cn/index.php. Live it redirects to https://cosec.nju.edu.cn/index.php, which answers 404 (read 2026-12-17; robots record also 404). No archived copy that names him was found. Kept.",
    "url": "",
    "sources": [
     {
@@ -1061,13 +1041,13 @@
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "夏睿",
    "decision": "absence",
    "reason_code": "site_dead_no_wayback",
-   "reason": "The homepage his profile and search results give (rxiacn.github.io) answers 404 and has no archived copy.",
+   "reason": "His profile links rxiacn.github.io; live fetch 2026-12-17 answers 404 (GitHub Pages not found). Wayback 2020-2026 for that address: 'no 200 capture of that exact URL in the window' (2026-12-17). Kept.",
    "url": "",
    "sources": [
     {
@@ -1078,13 +1058,13 @@
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "吕月明",
    "decision": "absence",
    "reason_code": "site_dead_no_wayback",
-   "reason": "The personal site his profile links (yueming-ai.top) answers 404, and its archived copy does not show his name and Nanjing University.",
+   "reason": "His profile links yueming-ai.top; live fetch 2026-12-17 answers 404, and its archived copy does not show his name and Nanjing University. Kept.",
    "url": "",
    "sources": [
     {
@@ -1486,13 +1466,13 @@
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "瞿裕忠",
    "decision": "absence",
    "reason_code": "site_dead_no_wayback",
-   "reason": "Their official profile prints the homepage address http://cs.nju.edu.cn/qyz (as text, not a link). That address serves an empty untitled page ('无标题文档', body class 'building') live, and its archived copies (2016 and 2020) are just as empty, so no page of it names them.",
+   "reason": "Raw page read: http://cs.nju.edu.cn/qyz redirects (301, then 302 to https) to https://cs.nju.edu.cn/qyz/, a 200 page whose raw HTML is only a title and an empty <body class=\"building\">. No script, refresh or links forward anywhere. Archived copies (2016, 2020) were just as empty. Kept.",
    "url": "",
    "sources": [
     {
@@ -1503,13 +1483,13 @@
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "吴小兵",
    "decision": "absence",
    "reason_code": "site_dead_no_wayback",
-   "reason": "Their official profile prints the homepage address http://cs.nju.edu.cn/wuxb (as text, not a link). That address serves an empty untitled page ('无标题文档', body class 'building') live, and its archived copies (2016 and 2020) are just as empty, so no page of it names them.",
+   "reason": "Raw page read: https://cs.nju.edu.cn/wuxb/ is the identical empty 'building' page (same sha256 as /qyz/), no forward or links. Archived copies (2016, 2020) were just as empty. Kept.",
    "url": "",
    "sources": [
     {
@@ -1520,15 +1500,20 @@
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
+   "reviewer": "claude-s3-1216-nju-fix14",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T12:00:00+00:00",
    "person": "柏文阳",
    "decision": "absence",
    "reason_code": "site_dead_no_wayback",
-   "reason": "Their official profile prints the homepage address http://cs.nju.edu.cn/bowenyang (as text, not a link). That address serves only a 2002 FrontPage metadata stub live, and its archived copies (2016 and 2020) are just as empty, so no page of it names them.",
+   "reason": "Raw page read: https://cs.nju.edu.cn/bowenyang/ serves only a FrontPage metadata stub dated 2002 ('欢迎访问我的主页', no body, no forward). Archived copies (2016, 2020) were just as empty. Kept.",
    "url": "",
    "sources": [
+    {
+     "url": "https://cs.nju.edu.cn/bowenyang/",
+     "sha256": "1f5874d1d5cf6000244835ea21a0c737b9088681419aa18cc818ab3f18eab682",
+     "quote": "欢迎访问我的主页"
+    },
     {
      "url": "https://cs.nju.edu.cn/c9/4d/c2640a51533/page.htm",
      "sha256": "2f569142f7132a209e2c49d42f0fc40cba078c12c5447e7884669633e5a91a08",
