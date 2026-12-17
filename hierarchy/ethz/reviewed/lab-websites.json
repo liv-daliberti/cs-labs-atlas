@@ -22126,8 +22126,8 @@
   {
    "pi": "Konrad Schindler",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ethz.ch/en/the-eth-zurich/organisation/who-is-who/baug.html: ok; department_listing https://inf.ethz.ch/people/faculty/affiliated-faculty.html: ok; dblp_person_url https://dblp.org/pid/73/488: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-3172-9246/person.json: no_urls.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T03:37:18+00:00",
    "checks": [
     {
@@ -22162,6 +22162,18 @@
      "at": "2026-11-25T03:37:18+00:00",
      "result": "no_urls",
      "sha256": "1946e13765e4d315a3aaf9a38332d5428c86877d31aa37f7a1b10b689b12dbb0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://prs.igp.ethz.ch/group/people.html",
+     "at": "2026-12-17T19:25:10+00:00",
+     "sha256": "e621d4f6d08ab4fcffd7e6a2813980beec3f5844703477c4a915a18a98c665cc",
+     "name_quote": "Schindler, Konrad, Prof. Dr.",
+     "tie_quote": "ETH Zurich D-BAUG IGP Photogrammetry & Remote Sensing",
+     "reviewer": "claude-s3-1216-ethz-jsr",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Photogrammetry and Remote Sensing group (D-BAUG IGP) that he heads; JS-rendered people page (render job 32979225, claude-s3-1216) lists him under \"Professor (Head of Group)\". The group home renders no person names, so the group people page is selected."
     }
    ],
    "places_checked": [
@@ -22172,11 +22184,59 @@
    "checked_at": "2026-11-25T03:37:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://prs.igp.ethz.ch/group/people.html",
+   "sha256": "e621d4f6d08ab4fcffd7e6a2813980beec3f5844703477c4a915a18a98c665cc",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://prs.igp.ethz.ch/group/people.html",
+     "at": "2026-12-17T19:25:10+00:00",
+     "sha256": "e621d4f6d08ab4fcffd7e6a2813980beec3f5844703477c4a915a18a98c665cc",
+     "name_quote": "Schindler, Konrad, Prof. Dr.",
+     "tie_quote": "ETH Zurich D-BAUG IGP Photogrammetry & Remote Sensing",
+     "reviewer": "claude-s3-1216-ethz-jsr",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Photogrammetry and Remote Sensing group (D-BAUG IGP) that he heads; JS-rendered people page (render job 32979225, claude-s3-1216) lists him under \"Professor (Head of Group)\". The group home renders no person names, so the group people page is selected."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Photogrammetry and Remote Sensing group (D-BAUG IGP) that he heads; JS-rendered people page (render job 32979225, claude-s3-1216) lists him under \"Professor (Head of Group)\". The group home renders no person names, so the group people page is selected.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-jsr",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://prs.igp.ethz.ch/group/people.html",
+    "sha256": "e621d4f6d08ab4fcffd7e6a2813980beec3f5844703477c4a915a18a98c665cc",
+    "name_quote": "Schindler, Konrad, Prof. Dr.",
+    "tie_quote": "ETH Zurich D-BAUG IGP Photogrammetry & Remote Sensing",
+    "binding_source": {
+     "url": "https://prs.igp.ethz.ch/group/people.html",
+     "sha256": "e621d4f6d08ab4fcffd7e6a2813980beec3f5844703477c4a915a18a98c665cc",
+     "quote": "Professor (Head of Group)"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-jsr",
+    "reviewed_on": "2026-12-17",
+    "why": "Photogrammetry and Remote Sensing group (D-BAUG IGP) that he heads; JS-rendered people page (render job 32979225, claude-s3-1216) lists him under \"Professor (Head of Group)\". The group home renders no person names, so the group people page is selected.",
+    "selected_url": "https://prs.igp.ethz.ch/group/people.html",
+    "selected_sha256": "e621d4f6d08ab4fcffd7e6a2813980beec3f5844703477c4a915a18a98c665cc"
+   }
   },
   {
    "pi": "Jörg Stelling",
@@ -22288,8 +22348,8 @@
   {
    "pi": "Ulrik Brandes",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ethz.ch/en/the-eth-zurich/organisation/who-is-who/gess.html: ok; department_listing https://inf.ethz.ch/people/faculty/affiliated-faculty.html: ok; dblp_person_url https://dblp.org/pid/b/UlrikBrandes: listed; candidate_site https://www.turing.ethz.ch/people/directory-board/prof--dr--ulrik-brandes.html: robots_unknown; 1 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-25T02:55:10+00:00",
    "checks": [
     {
@@ -22334,6 +22394,18 @@
      "at": "2026-11-25T02:55:10+00:00",
      "result": "no_urls",
      "sha256": "5ead1da8208468b9910f7434ce728407f4c1fd0d5a711ddd052427bd612fbbfc"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sn.ethz.ch/",
+     "at": "2026-12-17T19:25:10+00:00",
+     "sha256": "c07f57c54a056d3222fb69b80849ba496cbb5e33b9fa5de104f9fe40f27dad06",
+     "name_quote": "Ulrik Brandes, Co-Director",
+     "tie_quote": "ETH Zurich D-GESS Social Networks Lab",
+     "reviewer": "claude-s3-1216-ethz-jsr",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Social Networks Lab (D-GESS) home, JS-rendered (job 32979225): contact block names him Co-Director (with Christoph Stadtfeld), team menu has the Brandes Group. A group he co-leads."
     }
    ],
    "places_checked": [
@@ -22345,11 +22417,54 @@
    "checked_at": "2026-11-25T02:55:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sn.ethz.ch/",
+   "sha256": "c07f57c54a056d3222fb69b80849ba496cbb5e33b9fa5de104f9fe40f27dad06",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sn.ethz.ch/",
+     "at": "2026-12-17T19:25:10+00:00",
+     "sha256": "c07f57c54a056d3222fb69b80849ba496cbb5e33b9fa5de104f9fe40f27dad06",
+     "name_quote": "Ulrik Brandes, Co-Director",
+     "tie_quote": "ETH Zurich D-GESS Social Networks Lab",
+     "reviewer": "claude-s3-1216-ethz-jsr",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Social Networks Lab (D-GESS) home, JS-rendered (job 32979225): contact block names him Co-Director (with Christoph Stadtfeld), team menu has the Brandes Group. A group he co-leads."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Social Networks Lab (D-GESS) home, JS-rendered (job 32979225): contact block names him Co-Director (with Christoph Stadtfeld), team menu has the Brandes Group. A group he co-leads.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-ethz-jsr",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://sn.ethz.ch/",
+    "sha256": "c07f57c54a056d3222fb69b80849ba496cbb5e33b9fa5de104f9fe40f27dad06",
+    "name_quote": "Ulrik Brandes, Co-Director",
+    "tie_quote": "ETH Zurich D-GESS Social Networks Lab"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ethz-jsr",
+    "reviewed_on": "2026-12-17",
+    "why": "Social Networks Lab (D-GESS) home, JS-rendered (job 32979225): contact block names him Co-Director (with Christoph Stadtfeld), team menu has the Brandes Group. A group he co-leads.",
+    "selected_url": "https://sn.ethz.ch/",
+    "selected_sha256": "c07f57c54a056d3222fb69b80849ba496cbb5e33b9fa5de104f9fe40f27dad06"
+   }
   },
   {
    "pi": "Dirk Helbing",
