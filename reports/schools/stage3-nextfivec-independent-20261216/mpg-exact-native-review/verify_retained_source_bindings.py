@@ -1,5 +1,5 @@
 """Independent read-only verification of full MPG scientific delta and every edition date source."""
-import pathlib,json,gzip,zlib,sqlite3,hashlib,collections,subprocess,re,copy,unicodedata
+import pathlib,json,gzip,zlib,sqlite3,hashlib,collections,subprocess,re,unicodedata
 import atlas_paths as P
 B=P.SCRATCH/'stage3-next-fivec-20261216';D=B/'root/mpg-guarded-native-v1';O=B/'independent/mpg-exact-native-science-and-code-review-v1';O.mkdir(exist_ok=True)
 def h(p):return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
