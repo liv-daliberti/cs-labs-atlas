@@ -3829,7 +3829,12 @@
     "round 2 (2026-12-11): grawww.nju.edu.cn 导师名单 list (/1046/list.htm) is captured 2017-02-07 (sha256 ee282e9e605b82be093fe04ffe0d8b2f002c1f6d044380334d5d31edfbde86ae) and 2021-05-12 (sha256 9b55730734d0774f8525a1d882efce31ee5a5ce632ea9c4a31a856951272a413) but its list body is '<!-- No Data -->' (names sit in the login-gated 研究生导师申报系统); no capture names any SE PI. Per-PI index.html slugs on software.nju.edu.cn tried for zt and dongshao: 2024 onward only.",
     "round 3 (2026-12-11): the 2023-06-10 grawww /1046/list.htm capture (sha256 0487f2068011a9da8744fa64bf664b78232534f7ef2901b2060a1395b5d914ac) is stored and its 导师名单 body is empty (login-gated), so it names no one. Cached CDX answers for the per-PI slugs mxp, fenggh, fuxiao, fengliu, beijia, liujia, hezhang, wangjq, qinliu, luobin were re-read in both URL forms (slug/ and //slug/index.html): none has a capture in 2017, 2021 or 2023 except fenggh/index.html 2021-10-17 and luobin/ (shells for 2021). The 2017-06-18 SE committee page (id=6) names the PI-listed members without a professor title, so it proves no rank."
    ]
-  }
+  },
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "not_faculty_of_this_school",
+  "why": "Admitted at stage 2 from a Software Institute page that lists him only under the heading 其他校内任课教师 (teachers from other on-campus units), which is not an appointment or a doctoral-supervisor listing. No 2026 CS, Software, AI, Intelligence Science or ISE roster names him, and no captured official page names an appointing unit or a group he leads; a Software Engineering lab staff list found by search describes a part-time teaching-administration researcher born 1952. Not a PI. Reversible if a source shows a ladder appointment or a group he leads at NJU.",
+  "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI after the stage-3 homes audit r3 failed his Software Institute home (same handling as tudarmstadt D-0183). The home is held unresolved in home-department-decisions.json for the record."
  },
  "郑滔": {
   "periods": [
