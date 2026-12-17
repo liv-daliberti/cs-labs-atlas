@@ -12,3 +12,7 @@
 - PKU formal-primary reporting uncertainties stay qualified; its179 scientific package is conserved while Stage3source/home182 is reviewed.
 - OSU full125 SCI successor and university coverage are not approved by excluded-sample or narrow identity/period receipts.
 **Files:** SEU-HOMES50-FINAL-INDEPENDENT-APPROVAL.json; SEU-HOMES50-EXACT-NATIVE-SIGNED-AUDIT.json; PKU-WHOLE81-KIND-AND-109-HOME-SOURCE-CLASS-REVIEW.json; OSU-EXACT-LEGACY-IDENTIFIERS-AND-PERIOD-AUTHORITY-REVIEW.json.
+
+SEU’s distinct V3 private activation rehearsal passed with G0–3 clear, all69 protected inputs/shared ledger exact, both real signed documents preserved, and only the approved9 HTTP plus1 typed capture append. The original V2 failed rehearsal remains preserved. Canonical activation still requires root’s tested landing/runtime and authorization.
+
+Ohio State’s exact native125 science materialization is independently approved against actual canonical12 and prior accepted37: the prior37 complete objects remain exact, the only canonical12 object correction is Pratola’s existing local person key, and all new88 global identifiers/periods are empty. Both ordinary native builds match. This finite approval does not certify full university/historical coverage, a replay script, or Stage3 home/website completion.
