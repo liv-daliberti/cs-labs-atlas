@@ -108,7 +108,8 @@ computing_departments = ["ST", "INSY", "ESE", "ME", "QCE", "DIAM"]
 center_units = []
 profile_id_pattern = '(?:staff\.tudelft\.nl/(?:en/|nl/)?|tudelft\.nl/(?:en/)?staff/)([A-Za-z][A-Za-z.\-]*[A-Za-z])/?$'   # TU Delft staff-page slug ('G.J.P.M.Houben'): one id on staff.tudelft.nl/en/ (to 2019) and www.tudelft.nl/staff/ (2019-); 2026-12-16
 initials_cover_given = true   # 'M.M. de Weerdt' (professors page, every baptismal initial) is 'Mathijs de Weerdt' (section page): census_build.initials_cover_given
-unit_wayback_years = [2016, 2019, 2022]   # D-0147 (applies D-0066): affiliated units sample these Wayback years; unsampled unit years are reported listing gaps
+unit_wayback_years = [2016, 2019, 2022]
+unit_latest_years = [2024, 2025, 2026]   # D-0147 (applies D-0066): affiliated units sample these Wayback years; unsampled unit years are reported listing gaps
 prefer_spelled_given = true    # label a person by the latest spelled-out given name, not the professors page's initials
 home_units = { "Software Technology" = 'software technology|\bST\b|algorithmics|embedded systems|networked systems|programming languages|software engineering|data-intensive|quantum computer science', "Intelligent Systems" = 'intelligent systems|\binsy\b|pattern recognition|distributed systems|interactive intelligence|multimedia computing|web information systems|cyber security|computer graphics|visualization|sequential decision', "Electrical Sustainable Energy" = 'electrical sustainable energy|\bese\b|dc systems', "Microelectronics" = 'microelectronics|\bme\b|circuits and systems|signal processing systems|bioelectronics|electronic instrumentation', "Quantum and Computer Engineering" = 'quantum (?:and|&) computer engineering|\bqce\b|computer engineering|quantum engineering', "Applied Mathematics" = 'applied mathematics|\bdiam\b|numerical analysis|mathematical physics|statistics' }
 rank_words = { ladder = '\bprofessors\b|\bhoogleraren\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*prof', teaching = '\bteaching\s+professor|\blecturer\b|\bdocent\b|\bsenior\s+lecturer', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bsenior\s+researcher|\bresearcher\b', adjunct = '\badjunct\b|\bhonorary\s+professor|\bpart[\s-]time\s+professor|\bhoogleraar\s+buitengewoon|\bextraordinary\s+professor' }
@@ -748,6 +749,9 @@ url = "https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems
 listings = [
   "https://www.tudelft.nl/en/tpm/about-the-faculty/departments/engineering-systems-and-services/people/",
   "https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/full-professors",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/associate-professors",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/engineering-systems-and-services/people/assistant-professors",
 ]
 
 [[affiliated_units]]
@@ -757,6 +761,9 @@ url = "https://www.tudelft.nl/en/tpm/our-faculty/departments/multi-actor-systems
 listings = [
   "https://www.tudelft.nl/en/tpm/about-the-faculty/departments/multi-actor-systems/people/",
   "https://www.tudelft.nl/en/tpm/our-faculty/departments/multi-actor-systems/people",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/multi-actor-systems/people/professors",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/multi-actor-systems/people/associate-professors",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/multi-actor-systems/people/assistant-professors",
 ]
 
 [[affiliated_units]]
@@ -767,6 +774,10 @@ listings = [
   "https://www.tudelft.nl/en/tpm/about-the-faculty/departments/values-technology-and-innovation/people/",
   "https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people",
   "https://www.tudelft.nl/en/tpm/about-the-faculty/departments/values-technology-and-innovation/sections/economics-of-technology-and-innovation/people/",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people/full-professors",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people/affiliated-full-professors",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people/associate-professors",
+  "https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/people/assistant-professors",
 ]
 
 [[affiliated_units]]
@@ -957,7 +968,9 @@ listings = []
 code = "MICRO"
 name = "Department of Microelectronics"
 url = "http://ei.ewi.tudelft.nl/People/bio.php?id=128"
-listings = []
+listings = [
+  "http://www.microelectronics.tudelft.nl/People/",
+]
 
 [[affiliated_units]]
 code = "DSC"
