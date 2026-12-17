@@ -1,0 +1,1941 @@
+{
+  "core_faculty": 70,
+  "accepted_additions": 69,
+  "accepted_source_facets": 136,
+  "native_professors": 136,
+  "all_current_accepted_faculty_represented": true,
+  "legacy_native_professors": 139,
+  "all_legacy_professor_labels_accounted_for": true,
+  "existing_reviewed_legacy_exclusions": [
+    {
+      "professor": "An Thai Le",
+      "existing_reviewed_reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt.",
+      "source_override": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://www.ias.informatik.tu-darmstadt.de/Team/AnThaiLe",
+            "sha256": "de2f7bd9171be18757a7a03ef239859871539b6b0ca4f85e902408a30de127f9",
+            "quote": "I defended my Ph.D. at TU Darmstadt in August 2025"
+          },
+          {
+            "url": "https://web.archive.org/web/20260815035129id_/https://www.informatik.tu-darmstadt.de/fb20/professuren_und_gruppenleitungen/index.de.jsp",
+            "sha256": "e143007054606fca84d71b57cb85e911919678f9b0eb6fdeacbec41dc049ae93",
+            "quote": "Prof. Jan Peters, Ph.D. Intelligente Autonome Systeme (IAS)"
+          }
+        ],
+        "why_home_department": "Not ladder faculty (stage-2 PI basis: group work). Worked in the Intelligent Autonomous Systems (IAS) group of TU Darmstadt; the second/last item is the Fachbereich Informatik professors page that lists this group, so the group belongs to the Department of Computer Science.",
+        "is_pi": false,
+        "exclude": true,
+        "reason_code": "researcher_not_group_leader",
+        "why": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt.",
+        "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI after the stage-3 homes review flagged a non-ladder, non-leader role (same shape as PSU Don Welch, D-0159). The home fields recorded earlier are kept for the record."
+      }
+    },
+    {
+      "professor": "Boris Belousov",
+      "existing_reviewed_reason": "Admitted at stage 2 on thesis supervision listed on his IAS page; a researcher 'adjunct to IAS' (now DFKI) who supervises theses within Jan Peters's group, not the leader of a group of his own. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt.",
+      "source_override": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://www.ias.informatik.tu-darmstadt.de/Team/BorisBelousov",
+            "sha256": "2ae6afeb5d3c32c3fe1fa0972ab50508e1d20c7ede17e49941254e9af50c7c77",
+            "quote": "TU Darmstadt, Intelligent Autonomous Systems (IAS), Computer Science Department"
+          },
+          {
+            "url": "https://www.ias.informatik.tu-darmstadt.de/Team/BorisBelousov",
+            "sha256": "2ae6afeb5d3c32c3fe1fa0972ab50508e1d20c7ede17e49941254e9af50c7c77",
+            "quote": "Boris Belousov has graduated but remains adjunct to IAS"
+          },
+          {
+            "url": "https://web.archive.org/web/20260815035129id_/https://www.informatik.tu-darmstadt.de/fb20/professuren_und_gruppenleitungen/index.de.jsp",
+            "sha256": "e143007054606fca84d71b57cb85e911919678f9b0eb6fdeacbec41dc049ae93",
+            "quote": "Prof. Jan Peters, Ph.D. Intelligente Autonome Systeme (IAS)"
+          }
+        ],
+        "why_home_department": "Not ladder faculty (stage-2 PI basis: group work). Worked in the Intelligent Autonomous Systems (IAS) group of TU Darmstadt; the second/last item is the Fachbereich Informatik professors page that lists this group, so the group belongs to the Department of Computer Science.",
+        "is_pi": false,
+        "exclude": true,
+        "reason_code": "researcher_not_group_leader",
+        "why": "Admitted at stage 2 on thesis supervision listed on his IAS page; a researcher 'adjunct to IAS' (now DFKI) who supervises theses within Jan Peters's group, not the leader of a group of his own. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt.",
+        "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI after the stage-3 homes review flagged a non-ladder, non-leader role (same shape as PSU Don Welch, D-0159). The home fields recorded earlier are kept for the record."
+      }
+    },
+    {
+      "professor": "Tristan Miller",
+      "existing_reviewed_reason": "Admitted at stage 2 on M.Sc. theses supervised while a senior research scientist at UKP (2011-2019, Iryna Gurevych's lab); a researcher in another PI's group, now at the University of Manitoba, not a group leader at TU Darmstadt. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt.",
+      "source_override": {
+        "home_department": "Computer Science",
+        "home_department_evidence": [
+          {
+            "url": "https://www.nothingisreal.com/miller_cv.pdf",
+            "sha256": "a09bbb5bd4d60403b389f823a18ac7059ab485ea126e6d07148ec89a5303cc4e",
+            "quote": "2011–2018 Research scientist Ubiquitous Knowledge Processing Lab Technische Universität Darmstadt"
+          },
+          {
+            "url": "https://www.tu-darmstadt.de/media/daa_responsives_design/01_die_universitaet_medien/aktuelles_6/publikationen_km/fortschrittsbericht/fortschrittsbericht_2018/Fortschritt_2018_deutsch_doppel.pdf",
+            "sha256": "4bb49bd8cf27b5904292d625ad128f1b7725eb28447ec7a96c63e35739aac44a",
+            "quote": "Experten für Argument Mining: Johannes Daxenberger, Christian Stab und Tristan Miller"
+          },
+          {
+            "url": "https://web.archive.org/web/20260815035129id_/https://www.informatik.tu-darmstadt.de/fb20/professuren_und_gruppenleitungen/index.de.jsp",
+            "sha256": "e143007054606fca84d71b57cb85e911919678f9b0eb6fdeacbec41dc049ae93",
+            "quote": "Prof.‘in Dr. Iryna Gurevych Ubiquitäre Wissensverarbeitung (UKP)"
+          }
+        ],
+        "why_home_department": "Not ladder faculty (stage-2 PI basis: group work). Worked in the Ubiquitous Knowledge Processing (UKP) group of TU Darmstadt; the second/last item is the Fachbereich Informatik professors page that lists this group, so the group belongs to the Department of Computer Science.",
+        "is_pi": false,
+        "exclude": true,
+        "reason_code": "researcher_not_group_leader",
+        "why": "Admitted at stage 2 on M.Sc. theses supervised while a senior research scientist at UKP (2011-2019, Iryna Gurevych's lab); a researcher in another PI's group, now at the University of Manitoba, not a group leader at TU Darmstadt. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt.",
+        "review_note": "Owner decision 2026-12-17 (claude-s3-1216, stage 3, D-0156): drop as PI after the stage-3 homes review flagged a non-ladder, non-leader role (same shape as PSU Don Welch, D-0159). The home fields recorded earlier are kept for the record."
+      }
+    }
+  ],
+  "source_to_native": [
+    {
+      "source_label": "Jan Bender",
+      "collection_person_id": "tudarmstadt_fac_jan-bender",
+      "native_professor": "Jan Bender"
+    },
+    {
+      "source_label": "Chris Biemann",
+      "collection_person_id": "tudarmstadt_fac_chris-biemann",
+      "native_professor": "Chris Biemann"
+    },
+    {
+      "source_label": "Christian Bischof",
+      "collection_person_id": "tudarmstadt_fac_christian-bischof",
+      "native_professor": "Christian Bischof"
+    },
+    {
+      "source_label": "Alejandro P. Buchmann",
+      "collection_person_id": "tudarmstadt_fac_alejandro-p-buchmann",
+      "native_professor": "Alejandro P. Buchmann"
+    },
+    {
+      "source_label": "Johannes Buchmann",
+      "collection_person_id": "tudarmstadt_fac_johannes-buchmann",
+      "native_professor": "Johannes Buchmann"
+    },
+    {
+      "source_label": "Peter Buxmann",
+      "collection_person_id": "tudarmstadt_fac_peter-buxmann",
+      "native_professor": "Peter Buxmann"
+    },
+    {
+      "source_label": "Patrick Eugster",
+      "collection_person_id": "tudarmstadt_fac_patrick-eugster",
+      "native_professor": "Patrick Eugster"
+    },
+    {
+      "source_label": "Dieter Fellner",
+      "collection_person_id": "tudarmstadt_fac_dieter-fellner",
+      "native_professor": "Dieter Fellner"
+    },
+    {
+      "source_label": "Marc Fischlin",
+      "collection_person_id": "tudarmstadt_fac_marc-fischlin",
+      "native_professor": "Marc Fischlin"
+    },
+    {
+      "source_label": "Johannes Fürnkranz",
+      "collection_person_id": "tudarmstadt_fac_johannes-furnkranz",
+      "native_professor": "Johannes Fürnkranz"
+    },
+    {
+      "source_label": "Michael Goesele",
+      "collection_person_id": "tudarmstadt_fac_michael-goesele",
+      "native_professor": "Michael Goesele"
+    },
+    {
+      "source_label": "Iryna Gurevych",
+      "collection_person_id": "tudarmstadt_fac_iryna-gurevych",
+      "native_professor": "Iryna Gurevych"
+    },
+    {
+      "source_label": "Reiner Hähnle",
+      "collection_person_id": "tudarmstadt_fac_reiner-hahnle",
+      "native_professor": "Reiner Hähnle"
+    },
+    {
+      "source_label": "Matthias Hollick",
+      "collection_person_id": "tudarmstadt_fac_matthias-hollick",
+      "native_professor": "Matthias Hollick"
+    },
+    {
+      "source_label": "Stefan Katzenbeisser",
+      "collection_person_id": "tudarmstadt_fac_stefan-katzenbeisser",
+      "native_professor": "Stefan Katzenbeisser"
+    },
+    {
+      "source_label": "Andreas Koch",
+      "collection_person_id": "tudarmstadt_fac_andreas-koch",
+      "native_professor": "Andreas Koch"
+    },
+    {
+      "source_label": "Arjan Kuijper",
+      "collection_person_id": "tudarmstadt_fac_arjan-kuijper",
+      "native_professor": "Arjan Kuijper"
+    },
+    {
+      "source_label": "Heiko Mantel",
+      "collection_person_id": "tudarmstadt_fac_heiko-mantel",
+      "native_professor": "Heiko Mantel"
+    },
+    {
+      "source_label": "Mira Mezini",
+      "collection_person_id": "tudarmstadt_fac_mira-mezini",
+      "native_professor": "Mira Mezini"
+    },
+    {
+      "source_label": "Max Mühlhäuser",
+      "collection_person_id": "tudarmstadt_fac_max-muhlhauser",
+      "native_professor": "Max Mühlhäuser"
+    },
+    {
+      "source_label": "Gerhard Neumann",
+      "collection_person_id": "tudarmstadt_fac_gerhard-neumann",
+      "native_professor": "Gerhard Neumann"
+    },
+    {
+      "source_label": "Jan Peters",
+      "collection_person_id": "tudarmstadt_fac_jan-peters",
+      "native_professor": "Jan Peters"
+    },
+    {
+      "source_label": "Stefan Roth",
+      "collection_person_id": "tudarmstadt_fac_stefan-roth",
+      "native_professor": "Stefan Roth"
+    },
+    {
+      "source_label": "Ahmad-Reza Sadeghi",
+      "collection_person_id": "tudarmstadt_fac_ahmad-reza-sadeghi",
+      "native_professor": "Ahmad-Reza Sadeghi"
+    },
+    {
+      "source_label": "Andy Schürr",
+      "collection_person_id": "tudarmstadt_fac_andy-schurr",
+      "native_professor": "Andy Schürr"
+    },
+    {
+      "source_label": "Ralf Steinmetz",
+      "collection_person_id": "tudarmstadt_fac_ralf-steinmetz",
+      "native_professor": "Ralf Steinmetz"
+    },
+    {
+      "source_label": "Oskar von Stryk",
+      "collection_person_id": "tudarmstadt_fac_oskar-von-stryk",
+      "native_professor": "Oskar von Stryk"
+    },
+    {
+      "source_label": "Neeraj Suri",
+      "collection_person_id": "tudarmstadt_fac_neeraj-suri",
+      "native_professor": "Neeraj Suri"
+    },
+    {
+      "source_label": "Melanie Volkamer",
+      "collection_person_id": "tudarmstadt_fac_melanie-volkamer",
+      "native_professor": "Melanie Volkamer"
+    },
+    {
+      "source_label": "Michael Waidner",
+      "collection_person_id": "tudarmstadt_fac_michael-waidner",
+      "native_professor": "Michael Waidner"
+    },
+    {
+      "source_label": "Karsten Weihe",
+      "collection_person_id": "tudarmstadt_fac_karsten-weihe",
+      "native_professor": "Karsten Weihe"
+    },
+    {
+      "source_label": "Felix Wolf",
+      "collection_person_id": "tudarmstadt_fac_felix-wolf",
+      "native_professor": "Felix Wolf"
+    },
+    {
+      "source_label": "Michael Pradel",
+      "collection_person_id": "tudarmstadt_fac_michael-pradel",
+      "native_professor": "Michael Pradel"
+    },
+    {
+      "source_label": "Thomas Schneider",
+      "collection_person_id": "tudarmstadt_fac_thomas-schneider",
+      "native_professor": "Thomas Schneider"
+    },
+    {
+      "source_label": "Jürgen Adamy",
+      "collection_person_id": "tudarmstadt_fac_jurgen-adamy",
+      "native_professor": "Jürgen Adamy"
+    },
+    {
+      "source_label": "Carsten Binnig",
+      "collection_person_id": "tudarmstadt_fac_carsten-binnig",
+      "native_professor": "Carsten Binnig"
+    },
+    {
+      "source_label": "Kristian Kersting",
+      "collection_person_id": "tudarmstadt_fac_kristian-kersting",
+      "native_professor": "Kristian Kersting"
+    },
+    {
+      "source_label": "Guido Salvaneschi",
+      "collection_person_id": "tudarmstadt_fac_guido-salvaneschi",
+      "native_professor": "Guido Salvaneschi"
+    },
+    {
+      "source_label": "Sebastian Faust",
+      "collection_person_id": "tudarmstadt_fac_sebastian-faust",
+      "native_professor": "Sebastian Faust"
+    },
+    {
+      "source_label": "Christian Reuter",
+      "collection_person_id": "tudarmstadt_fac_christian-reuter",
+      "native_professor": "Christian Reuter"
+    },
+    {
+      "source_label": "Marie-Christine Jakobs",
+      "collection_person_id": "tudarmstadt_fac_marie-christine-jakobs",
+      "native_professor": "Marie-Christine Jakobs"
+    },
+    {
+      "source_label": "Jean Paul Degabriele",
+      "collection_person_id": "tudarmstadt_fac_jean-paul-degabriele",
+      "native_professor": "Jean Paul Degabriele"
+    },
+    {
+      "source_label": "Steffen Eger",
+      "collection_person_id": "tudarmstadt_fac_steffen-eger",
+      "native_professor": "Steffen Eger"
+    },
+    {
+      "source_label": "Kirstin Peters",
+      "collection_person_id": "tudarmstadt_fac_kirstin-peters",
+      "native_professor": "Kirstin Peters"
+    },
+    {
+      "source_label": "Georgia Chalvatzaki",
+      "collection_person_id": "tudarmstadt_fac_georgia-chalvatzaki",
+      "native_professor": "Georgia Chalvatzaki"
+    },
+    {
+      "source_label": "Ivan Habernal",
+      "collection_person_id": "tudarmstadt_fac_ivan-habernal",
+      "native_professor": "Ivan Habernal"
+    },
+    {
+      "source_label": "Anirban Mukhopadhyay",
+      "collection_person_id": "tudarmstadt_fac_anirban-mukhopadhyay",
+      "native_professor": "Anirban Mukhopadhyay"
+    },
+    {
+      "source_label": "Zsolt István",
+      "collection_person_id": "tudarmstadt_fac_zsolt-istvan",
+      "native_professor": "Zsolt István"
+    },
+    {
+      "source_label": "Dorothea Koert",
+      "collection_person_id": "tudarmstadt_fac_dorothea-koert",
+      "native_professor": "Dorothea Koert"
+    },
+    {
+      "source_label": "Mariami Gachechiladze",
+      "collection_person_id": "tudarmstadt_fac_mariami-gachechiladze",
+      "native_professor": "Mariami Gachechiladze"
+    },
+    {
+      "source_label": "Björn Scheuermann",
+      "collection_person_id": "tudarmstadt_fac_bjorn-scheuermann",
+      "native_professor": "Björn Scheuermann"
+    },
+    {
+      "source_label": "Jan Gugenheimer",
+      "collection_person_id": "tudarmstadt_fac_jan-gugenheimer",
+      "native_professor": "Jan Gugenheimer"
+    },
+    {
+      "source_label": "Dominik L. Michels",
+      "collection_person_id": "tudarmstadt_fac_dominik-l-michels",
+      "native_professor": "Dominik L. Michels"
+    },
+    {
+      "source_label": "Marco Zimmerling",
+      "collection_person_id": "tudarmstadt_fac_marco-zimmerling",
+      "native_professor": "Marco Zimmerling"
+    },
+    {
+      "source_label": "Anna Rohrbach",
+      "collection_person_id": "tudarmstadt_fac_anna-rohrbach",
+      "native_professor": "Anna Rohrbach"
+    },
+    {
+      "source_label": "Marcus Rohrbach",
+      "collection_person_id": "tudarmstadt_fac_marcus-rohrbach",
+      "native_professor": "Marcus Rohrbach"
+    },
+    {
+      "source_label": "Justus Thies",
+      "collection_person_id": "tudarmstadt_fac_justus-thies",
+      "native_professor": "Justus Thies"
+    },
+    {
+      "source_label": "Roderich Groß",
+      "collection_person_id": "tudarmstadt_fac_roderich-gro",
+      "native_professor": "Roderich Groß"
+    },
+    {
+      "source_label": "Amir Moradi",
+      "collection_person_id": "tudarmstadt_fac_amir-moradi",
+      "native_professor": "Amir Moradi"
+    },
+    {
+      "source_label": "Constantin Rothkopf",
+      "collection_person_id": "tudarmstadt_fac_constantin-rothkopf",
+      "native_professor": "Constantin Rothkopf"
+    },
+    {
+      "source_label": "Angela Yu",
+      "collection_person_id": "tudarmstadt_fac_angela-yu",
+      "native_professor": "Angela Yu"
+    },
+    {
+      "source_label": "Simone Schaub-Meyer",
+      "collection_person_id": "tudarmstadt_fac_simone-schaub-meyer",
+      "native_professor": "Simone Schaub-Meyer"
+    },
+    {
+      "source_label": "Florian Müller",
+      "collection_person_id": "tudarmstadt_fac_florian-muller",
+      "native_professor": "Florian Müller"
+    },
+    {
+      "source_label": "Mohammad Emtiyaz Khan",
+      "collection_person_id": "tudarmstadt_fac_mohammad-emtiyaz-khan",
+      "native_professor": "Mohammad Emtiyaz Khan"
+    },
+    {
+      "source_label": "Naser Damer",
+      "collection_person_id": "tudarmstadt_fac_naser-damer",
+      "native_professor": "Naser Damer"
+    },
+    {
+      "source_label": "Simone Balloccu",
+      "collection_person_id": "tudarmstadt_fac_simone-balloccu",
+      "native_professor": "Simone Balloccu"
+    },
+    {
+      "source_label": "Shaoxiong Ji",
+      "collection_person_id": "tudarmstadt_fac_shaoxiong-ji",
+      "native_professor": "Shaoxiong Ji"
+    },
+    {
+      "source_label": "Andrés Goens",
+      "collection_person_id": "tudarmstadt_fac_andres-goens",
+      "native_professor": "Andrés Goens"
+    },
+    {
+      "source_label": "Adi Akavia",
+      "collection_person_id": "tudarmstadt_fac_adi-akavia",
+      "native_professor": "Adi Akavia"
+    },
+    {
+      "source_label": "Amir Shaikhha",
+      "collection_person_id": "tudarmstadt_fac_amir-shaikhha",
+      "native_professor": "Amir Shaikhha"
+    },
+    {
+      "source_label": "Elmar Rueckert",
+      "collection_person_id": "tudarmstadt_source_elmar_rueckert",
+      "native_professor": "Elmar Rueckert"
+    },
+    {
+      "source_label": "Davide Tateo",
+      "collection_person_id": "tudarmstadt_source_davide_tateo",
+      "native_professor": "Davide Tateo"
+    },
+    {
+      "source_label": "Anna C. Bakenecker",
+      "collection_person_id": "tudarmstadt_source_anna_c_bakenecker",
+      "native_professor": "Anna C. Bakenecker"
+    },
+    {
+      "source_label": "Oliver Boine-Frankenheim",
+      "collection_person_id": "tudarmstadt_source_oliver_boine_frankenheim",
+      "native_professor": "Oliver Boine-Frankenheim"
+    },
+    {
+      "source_label": "Herbert De Gersem",
+      "collection_person_id": "tudarmstadt_source_herbert_de_gersem",
+      "native_professor": "Herbert De Gersem"
+    },
+    {
+      "source_label": "Rolf Findeisen",
+      "collection_person_id": "tudarmstadt_source_rolf_findeisen",
+      "native_professor": "Rolf Findeisen"
+    },
+    {
+      "source_label": "Christian Hochberger",
+      "collection_person_id": "tudarmstadt_source_christian_hochberger",
+      "native_professor": "Christian Hochberger"
+    },
+    {
+      "source_label": "Klaus Hofmann",
+      "collection_person_id": "tudarmstadt_source_klaus_hofmann",
+      "native_professor": "Klaus Hofmann"
+    },
+    {
+      "source_label": "Christoph Hoog Antink",
+      "collection_person_id": "tudarmstadt_source_christoph_hoog_antink",
+      "native_professor": "Christoph Hoog Antink"
+    },
+    {
+      "source_label": "Vahid Jamali",
+      "collection_person_id": "tudarmstadt_source_vahid_jamali",
+      "native_professor": "Vahid Jamali"
+    },
+    {
+      "source_label": "Tran Quoc Khanh",
+      "collection_person_id": "tudarmstadt_source_tran_quoc_khanh",
+      "native_professor": "Tran Quoc Khanh"
+    },
+    {
+      "source_label": "Anja Klein",
+      "collection_person_id": "tudarmstadt_source_anja_klein",
+      "native_professor": "Anja Klein"
+    },
+    {
+      "source_label": "Harald Klingbeil",
+      "collection_person_id": "tudarmstadt_source_harald_klingbeil",
+      "native_professor": "Harald Klingbeil"
+    },
+    {
+      "source_label": "Heinz Koeppl",
+      "collection_person_id": "tudarmstadt_source_heinz_koeppl",
+      "native_professor": "Heinz Koeppl"
+    },
+    {
+      "source_label": "Felix Krahmer",
+      "collection_person_id": "tudarmstadt_source_felix_krahmer",
+      "native_professor": "Felix Krahmer"
+    },
+    {
+      "source_label": "Mario Kupnik",
+      "collection_person_id": "tudarmstadt_source_mario_kupnik",
+      "native_professor": "Mario Kupnik"
+    },
+    {
+      "source_label": "Holger Maune",
+      "collection_person_id": "tudarmstadt_source_holger_maune",
+      "native_professor": "Holger Maune"
+    },
+    {
+      "source_label": "Markus Meinert",
+      "collection_person_id": "tudarmstadt_source_markus_meinert",
+      "native_professor": "Markus Meinert"
+    },
+    {
+      "source_label": "Michael Muma",
+      "collection_person_id": "tudarmstadt_source_michael_muma",
+      "native_professor": "Michael Muma"
+    },
+    {
+      "source_label": "Marius Pesavento",
+      "collection_person_id": "tudarmstadt_source_marius_pesavento",
+      "native_professor": "Marius Pesavento"
+    },
+    {
+      "source_label": "Sebastian Schöps",
+      "collection_person_id": "tudarmstadt_source_sebastian_schops",
+      "native_professor": "Sebastian Schöps"
+    },
+    {
+      "source_label": "Florian Steinke",
+      "collection_person_id": "tudarmstadt_source_florian_steinke",
+      "native_professor": "Florian Steinke"
+    },
+    {
+      "source_label": "Grace Li Zhang",
+      "collection_person_id": "tudarmstadt_source_grace_li_zhang",
+      "native_professor": "Grace Li Zhang"
+    },
+    {
+      "source_label": "Abdelhak M. Zoubir",
+      "collection_person_id": "tudarmstadt_source_abdelhak_m_zoubir",
+      "native_professor": "Abdelhak M. Zoubir"
+    },
+    {
+      "source_label": "Tobias Meuser",
+      "collection_person_id": "tudarmstadt_source_tobias_meuser",
+      "native_professor": "Tobias Meuser"
+    },
+    {
+      "source_label": "Mariia Seleznova",
+      "collection_person_id": "tudarmstadt_source_mariia_seleznova",
+      "native_professor": "Mariia Seleznova"
+    },
+    {
+      "source_label": "Tatiana Tatarenko",
+      "collection_person_id": "tudarmstadt_source_tatiana_tatarenko",
+      "native_professor": "Tatiana Tatarenko"
+    },
+    {
+      "source_label": "Marc Pfetsch",
+      "collection_person_id": "tudarmstadt_source_marc_pfetsch",
+      "native_professor": "Marc Pfetsch"
+    },
+    {
+      "source_label": "Meike Hatzel",
+      "collection_person_id": "tudarmstadt_source_meike_hatzel",
+      "native_professor": "Meike Hatzel"
+    },
+    {
+      "source_label": "Pascal Schweitzer",
+      "collection_person_id": "tudarmstadt_source_pascal_schweitzer",
+      "native_professor": "Pascal Schweitzer"
+    },
+    {
+      "source_label": "Evelyn Gius",
+      "collection_person_id": "tudarmstadt_source_evelyn_gius",
+      "native_professor": "Evelyn Gius"
+    },
+    {
+      "source_label": "Thomas S. A. Wallis",
+      "collection_person_id": "tudarmstadt_source_thomas_s_a_wallis",
+      "native_professor": "Thomas S. A. Wallis"
+    },
+    {
+      "source_label": "David Richter",
+      "collection_person_id": "tudarmstadt_source_david_richter",
+      "native_professor": "David Richter"
+    },
+    {
+      "source_label": "Yvonne Späck-Leigsnering",
+      "collection_person_id": "tudarmstadt_source_yvonne_spack_leigsnering",
+      "native_professor": "Yvonne Späck-Leigsnering"
+    },
+    {
+      "source_label": "Ulrich Kohlenbach",
+      "collection_person_id": "tudarmstadt_source_ulrich_kohlenbach",
+      "native_professor": "Ulrich Kohlenbach"
+    },
+    {
+      "source_label": "Martin Otto",
+      "collection_person_id": "tudarmstadt_source_martin_otto",
+      "native_professor": "Martin Otto"
+    },
+    {
+      "source_label": "Petra Gehring",
+      "collection_person_id": "tudarmstadt_source_petra_gehring",
+      "native_professor": "Petra Gehring"
+    },
+    {
+      "source_label": "Andrea Rapp",
+      "collection_person_id": "tudarmstadt_source_andrea_rapp",
+      "native_professor": "Andrea Rapp"
+    },
+    {
+      "source_label": "Jan Giesselmann",
+      "collection_person_id": "tudarmstadt_source_jan_giesselmann",
+      "native_professor": "Jan Giesselmann"
+    },
+    {
+      "source_label": "Steven Peters",
+      "collection_person_id": "tudarmstadt_source_steven_peters",
+      "native_professor": "Steven Peters"
+    },
+    {
+      "source_label": "Yves Burkhardt",
+      "collection_person_id": "tudarmstadt_source_yves_burkhardt",
+      "native_professor": "Yves Burkhardt"
+    },
+    {
+      "source_label": "Dorota Iwaszczuk",
+      "collection_person_id": "tudarmstadt_source_dorota_iwaszczuk",
+      "native_professor": "Dorota Iwaszczuk"
+    },
+    {
+      "source_label": "Ralf Elbert",
+      "collection_person_id": "tudarmstadt_source_ralf_elbert",
+      "native_professor": "Ralf Elbert"
+    },
+    {
+      "source_label": "Michael Schneider",
+      "collection_person_id": "tudarmstadt_source_michael_schneider",
+      "native_professor": "Michael Schneider"
+    },
+    {
+      "source_label": "David Hausheer",
+      "collection_person_id": "tudarmstadt_source_david_hausheer",
+      "native_professor": "David Hausheer"
+    },
+    {
+      "source_label": "Frank Jäkel",
+      "collection_person_id": "tudarmstadt_source_frank_jakel",
+      "native_professor": "Frank Jäkel"
+    },
+    {
+      "source_label": "Ralf Kundel",
+      "collection_person_id": "tudarmstadt_source_ralf_kundel",
+      "native_professor": "Ralf Kundel"
+    },
+    {
+      "source_label": "Dimitrios Loukrezis",
+      "collection_person_id": "tudarmstadt_source_dimitrios_loukrezis",
+      "native_professor": "Dimitrios Loukrezis"
+    },
+    {
+      "source_label": "Stefan Ulbrich",
+      "collection_person_id": "tudarmstadt_source_stefan_ulbrich",
+      "native_professor": "Stefan Ulbrich"
+    },
+    {
+      "source_label": "Josef Wiemeyer",
+      "collection_person_id": "tudarmstadt_source_josef_wiemeyer",
+      "native_professor": "Josef Wiemeyer"
+    },
+    {
+      "source_label": "Hermann Winner",
+      "collection_person_id": "tudarmstadt_source_hermann_winner",
+      "native_professor": "Hermann Winner"
+    },
+    {
+      "source_label": "Michael Schäfer",
+      "collection_person_id": "tudarmstadt_source_michael_schafer",
+      "native_professor": "Michael Schäfer"
+    },
+    {
+      "source_label": "Ruth Stock-Homburg",
+      "collection_person_id": "tudarmstadt_source_ruth_stock_homburg",
+      "native_professor": "Ruth Stock-Homburg"
+    },
+    {
+      "source_label": "Yann Disser",
+      "collection_person_id": "tudarmstadt_source_yann_disser",
+      "native_professor": "Yann Disser"
+    },
+    {
+      "source_label": "Alexandra Schwartz",
+      "collection_person_id": "tudarmstadt_source_alexandra_schwartz",
+      "native_professor": "Alexandra Schwartz"
+    },
+    {
+      "source_label": "Simon Emde",
+      "collection_person_id": "tudarmstadt_source_simon_emde",
+      "native_professor": "Simon Emde"
+    },
+    {
+      "source_label": "Andre Seyfarth",
+      "collection_person_id": "tudarmstadt_source_andre_seyfarth",
+      "native_professor": "Andre Seyfarth"
+    },
+    {
+      "source_label": "Hiba Arnaout",
+      "collection_person_id": "tudarmstadt_source_hiba_arnaout",
+      "native_professor": "Hiba Arnaout"
+    },
+    {
+      "source_label": "Christian Stab",
+      "collection_person_id": "tudarmstadt_source_christian_stab",
+      "native_professor": "Christian Stab"
+    },
+    {
+      "source_label": "Johannes Daxenberger",
+      "collection_person_id": "tudarmstadt_source_johannes_daxenberger",
+      "native_professor": "Johannes Daxenberger"
+    },
+    {
+      "source_label": "Alexander Hück",
+      "collection_person_id": "tudarmstadt_source_alexander_huck",
+      "native_professor": "Alexander Hück"
+    },
+    {
+      "source_label": "Leonardo Solis-Vasquez",
+      "collection_person_id": "tudarmstadt_source_leonardo_solis_vasquez",
+      "native_professor": "Leonardo Solis-Vasquez"
+    },
+    {
+      "source_label": "Martin Schmitz",
+      "collection_person_id": "tudarmstadt_source_martin_schmitz",
+      "native_professor": "Martin Schmitz"
+    },
+    {
+      "source_label": "Bastian Bloessl",
+      "collection_person_id": "tudarmstadt_source_bastian_bloessl",
+      "native_professor": "Bastian Bloessl"
+    },
+    {
+      "source_label": "Tolga Arul",
+      "collection_person_id": "tudarmstadt_source_tolga_arul",
+      "native_professor": "Tolga Arul"
+    },
+    {
+      "source_label": "Anna-Katharina Wickert",
+      "collection_person_id": "tudarmstadt_source_anna_katharina_wickert",
+      "native_professor": "Anna-Katharina Wickert"
+    }
+  ],
+  "duplicate_rows_consolidated": [],
+  "duplicate_source_facets": 0,
+  "source_facets_per_native": {
+    "Abdelhak M. Zoubir": [
+      {
+        "source_label": "Abdelhak M. Zoubir",
+        "collection_person_id": "tudarmstadt_source_abdelhak_m_zoubir",
+        "native_professor": "Abdelhak M. Zoubir"
+      }
+    ],
+    "Adi Akavia": [
+      {
+        "source_label": "Adi Akavia",
+        "collection_person_id": "tudarmstadt_fac_adi-akavia",
+        "native_professor": "Adi Akavia"
+      }
+    ],
+    "Ahmad-Reza Sadeghi": [
+      {
+        "source_label": "Ahmad-Reza Sadeghi",
+        "collection_person_id": "tudarmstadt_fac_ahmad-reza-sadeghi",
+        "native_professor": "Ahmad-Reza Sadeghi"
+      }
+    ],
+    "Alejandro P. Buchmann": [
+      {
+        "source_label": "Alejandro P. Buchmann",
+        "collection_person_id": "tudarmstadt_fac_alejandro-p-buchmann",
+        "native_professor": "Alejandro P. Buchmann"
+      }
+    ],
+    "Alexander Hück": [
+      {
+        "source_label": "Alexander Hück",
+        "collection_person_id": "tudarmstadt_source_alexander_huck",
+        "native_professor": "Alexander Hück"
+      }
+    ],
+    "Alexandra Schwartz": [
+      {
+        "source_label": "Alexandra Schwartz",
+        "collection_person_id": "tudarmstadt_source_alexandra_schwartz",
+        "native_professor": "Alexandra Schwartz"
+      }
+    ],
+    "Amir Moradi": [
+      {
+        "source_label": "Amir Moradi",
+        "collection_person_id": "tudarmstadt_fac_amir-moradi",
+        "native_professor": "Amir Moradi"
+      }
+    ],
+    "Amir Shaikhha": [
+      {
+        "source_label": "Amir Shaikhha",
+        "collection_person_id": "tudarmstadt_fac_amir-shaikhha",
+        "native_professor": "Amir Shaikhha"
+      }
+    ],
+    "Andre Seyfarth": [
+      {
+        "source_label": "Andre Seyfarth",
+        "collection_person_id": "tudarmstadt_source_andre_seyfarth",
+        "native_professor": "Andre Seyfarth"
+      }
+    ],
+    "Andrea Rapp": [
+      {
+        "source_label": "Andrea Rapp",
+        "collection_person_id": "tudarmstadt_source_andrea_rapp",
+        "native_professor": "Andrea Rapp"
+      }
+    ],
+    "Andreas Koch": [
+      {
+        "source_label": "Andreas Koch",
+        "collection_person_id": "tudarmstadt_fac_andreas-koch",
+        "native_professor": "Andreas Koch"
+      }
+    ],
+    "Andrés Goens": [
+      {
+        "source_label": "Andrés Goens",
+        "collection_person_id": "tudarmstadt_fac_andres-goens",
+        "native_professor": "Andrés Goens"
+      }
+    ],
+    "Andy Schürr": [
+      {
+        "source_label": "Andy Schürr",
+        "collection_person_id": "tudarmstadt_fac_andy-schurr",
+        "native_professor": "Andy Schürr"
+      }
+    ],
+    "Angela Yu": [
+      {
+        "source_label": "Angela Yu",
+        "collection_person_id": "tudarmstadt_fac_angela-yu",
+        "native_professor": "Angela Yu"
+      }
+    ],
+    "Anirban Mukhopadhyay": [
+      {
+        "source_label": "Anirban Mukhopadhyay",
+        "collection_person_id": "tudarmstadt_fac_anirban-mukhopadhyay",
+        "native_professor": "Anirban Mukhopadhyay"
+      }
+    ],
+    "Anja Klein": [
+      {
+        "source_label": "Anja Klein",
+        "collection_person_id": "tudarmstadt_source_anja_klein",
+        "native_professor": "Anja Klein"
+      }
+    ],
+    "Anna C. Bakenecker": [
+      {
+        "source_label": "Anna C. Bakenecker",
+        "collection_person_id": "tudarmstadt_source_anna_c_bakenecker",
+        "native_professor": "Anna C. Bakenecker"
+      }
+    ],
+    "Anna Rohrbach": [
+      {
+        "source_label": "Anna Rohrbach",
+        "collection_person_id": "tudarmstadt_fac_anna-rohrbach",
+        "native_professor": "Anna Rohrbach"
+      }
+    ],
+    "Anna-Katharina Wickert": [
+      {
+        "source_label": "Anna-Katharina Wickert",
+        "collection_person_id": "tudarmstadt_source_anna_katharina_wickert",
+        "native_professor": "Anna-Katharina Wickert"
+      }
+    ],
+    "Arjan Kuijper": [
+      {
+        "source_label": "Arjan Kuijper",
+        "collection_person_id": "tudarmstadt_fac_arjan-kuijper",
+        "native_professor": "Arjan Kuijper"
+      }
+    ],
+    "Bastian Bloessl": [
+      {
+        "source_label": "Bastian Bloessl",
+        "collection_person_id": "tudarmstadt_source_bastian_bloessl",
+        "native_professor": "Bastian Bloessl"
+      }
+    ],
+    "Björn Scheuermann": [
+      {
+        "source_label": "Björn Scheuermann",
+        "collection_person_id": "tudarmstadt_fac_bjorn-scheuermann",
+        "native_professor": "Björn Scheuermann"
+      }
+    ],
+    "Carsten Binnig": [
+      {
+        "source_label": "Carsten Binnig",
+        "collection_person_id": "tudarmstadt_fac_carsten-binnig",
+        "native_professor": "Carsten Binnig"
+      }
+    ],
+    "Chris Biemann": [
+      {
+        "source_label": "Chris Biemann",
+        "collection_person_id": "tudarmstadt_fac_chris-biemann",
+        "native_professor": "Chris Biemann"
+      }
+    ],
+    "Christian Bischof": [
+      {
+        "source_label": "Christian Bischof",
+        "collection_person_id": "tudarmstadt_fac_christian-bischof",
+        "native_professor": "Christian Bischof"
+      }
+    ],
+    "Christian Hochberger": [
+      {
+        "source_label": "Christian Hochberger",
+        "collection_person_id": "tudarmstadt_source_christian_hochberger",
+        "native_professor": "Christian Hochberger"
+      }
+    ],
+    "Christian Reuter": [
+      {
+        "source_label": "Christian Reuter",
+        "collection_person_id": "tudarmstadt_fac_christian-reuter",
+        "native_professor": "Christian Reuter"
+      }
+    ],
+    "Christian Stab": [
+      {
+        "source_label": "Christian Stab",
+        "collection_person_id": "tudarmstadt_source_christian_stab",
+        "native_professor": "Christian Stab"
+      }
+    ],
+    "Christoph Hoog Antink": [
+      {
+        "source_label": "Christoph Hoog Antink",
+        "collection_person_id": "tudarmstadt_source_christoph_hoog_antink",
+        "native_professor": "Christoph Hoog Antink"
+      }
+    ],
+    "Constantin Rothkopf": [
+      {
+        "source_label": "Constantin Rothkopf",
+        "collection_person_id": "tudarmstadt_fac_constantin-rothkopf",
+        "native_professor": "Constantin Rothkopf"
+      }
+    ],
+    "David Hausheer": [
+      {
+        "source_label": "David Hausheer",
+        "collection_person_id": "tudarmstadt_source_david_hausheer",
+        "native_professor": "David Hausheer"
+      }
+    ],
+    "David Richter": [
+      {
+        "source_label": "David Richter",
+        "collection_person_id": "tudarmstadt_source_david_richter",
+        "native_professor": "David Richter"
+      }
+    ],
+    "Davide Tateo": [
+      {
+        "source_label": "Davide Tateo",
+        "collection_person_id": "tudarmstadt_source_davide_tateo",
+        "native_professor": "Davide Tateo"
+      }
+    ],
+    "Dieter Fellner": [
+      {
+        "source_label": "Dieter Fellner",
+        "collection_person_id": "tudarmstadt_fac_dieter-fellner",
+        "native_professor": "Dieter Fellner"
+      }
+    ],
+    "Dimitrios Loukrezis": [
+      {
+        "source_label": "Dimitrios Loukrezis",
+        "collection_person_id": "tudarmstadt_source_dimitrios_loukrezis",
+        "native_professor": "Dimitrios Loukrezis"
+      }
+    ],
+    "Dominik L. Michels": [
+      {
+        "source_label": "Dominik L. Michels",
+        "collection_person_id": "tudarmstadt_fac_dominik-l-michels",
+        "native_professor": "Dominik L. Michels"
+      }
+    ],
+    "Dorota Iwaszczuk": [
+      {
+        "source_label": "Dorota Iwaszczuk",
+        "collection_person_id": "tudarmstadt_source_dorota_iwaszczuk",
+        "native_professor": "Dorota Iwaszczuk"
+      }
+    ],
+    "Dorothea Koert": [
+      {
+        "source_label": "Dorothea Koert",
+        "collection_person_id": "tudarmstadt_fac_dorothea-koert",
+        "native_professor": "Dorothea Koert"
+      }
+    ],
+    "Elmar Rueckert": [
+      {
+        "source_label": "Elmar Rueckert",
+        "collection_person_id": "tudarmstadt_source_elmar_rueckert",
+        "native_professor": "Elmar Rueckert"
+      }
+    ],
+    "Evelyn Gius": [
+      {
+        "source_label": "Evelyn Gius",
+        "collection_person_id": "tudarmstadt_source_evelyn_gius",
+        "native_professor": "Evelyn Gius"
+      }
+    ],
+    "Felix Krahmer": [
+      {
+        "source_label": "Felix Krahmer",
+        "collection_person_id": "tudarmstadt_source_felix_krahmer",
+        "native_professor": "Felix Krahmer"
+      }
+    ],
+    "Felix Wolf": [
+      {
+        "source_label": "Felix Wolf",
+        "collection_person_id": "tudarmstadt_fac_felix-wolf",
+        "native_professor": "Felix Wolf"
+      }
+    ],
+    "Florian Müller": [
+      {
+        "source_label": "Florian Müller",
+        "collection_person_id": "tudarmstadt_fac_florian-muller",
+        "native_professor": "Florian Müller"
+      }
+    ],
+    "Florian Steinke": [
+      {
+        "source_label": "Florian Steinke",
+        "collection_person_id": "tudarmstadt_source_florian_steinke",
+        "native_professor": "Florian Steinke"
+      }
+    ],
+    "Frank Jäkel": [
+      {
+        "source_label": "Frank Jäkel",
+        "collection_person_id": "tudarmstadt_source_frank_jakel",
+        "native_professor": "Frank Jäkel"
+      }
+    ],
+    "Georgia Chalvatzaki": [
+      {
+        "source_label": "Georgia Chalvatzaki",
+        "collection_person_id": "tudarmstadt_fac_georgia-chalvatzaki",
+        "native_professor": "Georgia Chalvatzaki"
+      }
+    ],
+    "Gerhard Neumann": [
+      {
+        "source_label": "Gerhard Neumann",
+        "collection_person_id": "tudarmstadt_fac_gerhard-neumann",
+        "native_professor": "Gerhard Neumann"
+      }
+    ],
+    "Grace Li Zhang": [
+      {
+        "source_label": "Grace Li Zhang",
+        "collection_person_id": "tudarmstadt_source_grace_li_zhang",
+        "native_professor": "Grace Li Zhang"
+      }
+    ],
+    "Guido Salvaneschi": [
+      {
+        "source_label": "Guido Salvaneschi",
+        "collection_person_id": "tudarmstadt_fac_guido-salvaneschi",
+        "native_professor": "Guido Salvaneschi"
+      }
+    ],
+    "Harald Klingbeil": [
+      {
+        "source_label": "Harald Klingbeil",
+        "collection_person_id": "tudarmstadt_source_harald_klingbeil",
+        "native_professor": "Harald Klingbeil"
+      }
+    ],
+    "Heiko Mantel": [
+      {
+        "source_label": "Heiko Mantel",
+        "collection_person_id": "tudarmstadt_fac_heiko-mantel",
+        "native_professor": "Heiko Mantel"
+      }
+    ],
+    "Heinz Koeppl": [
+      {
+        "source_label": "Heinz Koeppl",
+        "collection_person_id": "tudarmstadt_source_heinz_koeppl",
+        "native_professor": "Heinz Koeppl"
+      }
+    ],
+    "Herbert De Gersem": [
+      {
+        "source_label": "Herbert De Gersem",
+        "collection_person_id": "tudarmstadt_source_herbert_de_gersem",
+        "native_professor": "Herbert De Gersem"
+      }
+    ],
+    "Hermann Winner": [
+      {
+        "source_label": "Hermann Winner",
+        "collection_person_id": "tudarmstadt_source_hermann_winner",
+        "native_professor": "Hermann Winner"
+      }
+    ],
+    "Hiba Arnaout": [
+      {
+        "source_label": "Hiba Arnaout",
+        "collection_person_id": "tudarmstadt_source_hiba_arnaout",
+        "native_professor": "Hiba Arnaout"
+      }
+    ],
+    "Holger Maune": [
+      {
+        "source_label": "Holger Maune",
+        "collection_person_id": "tudarmstadt_source_holger_maune",
+        "native_professor": "Holger Maune"
+      }
+    ],
+    "Iryna Gurevych": [
+      {
+        "source_label": "Iryna Gurevych",
+        "collection_person_id": "tudarmstadt_fac_iryna-gurevych",
+        "native_professor": "Iryna Gurevych"
+      }
+    ],
+    "Ivan Habernal": [
+      {
+        "source_label": "Ivan Habernal",
+        "collection_person_id": "tudarmstadt_fac_ivan-habernal",
+        "native_professor": "Ivan Habernal"
+      }
+    ],
+    "Jan Bender": [
+      {
+        "source_label": "Jan Bender",
+        "collection_person_id": "tudarmstadt_fac_jan-bender",
+        "native_professor": "Jan Bender"
+      }
+    ],
+    "Jan Giesselmann": [
+      {
+        "source_label": "Jan Giesselmann",
+        "collection_person_id": "tudarmstadt_source_jan_giesselmann",
+        "native_professor": "Jan Giesselmann"
+      }
+    ],
+    "Jan Gugenheimer": [
+      {
+        "source_label": "Jan Gugenheimer",
+        "collection_person_id": "tudarmstadt_fac_jan-gugenheimer",
+        "native_professor": "Jan Gugenheimer"
+      }
+    ],
+    "Jan Peters": [
+      {
+        "source_label": "Jan Peters",
+        "collection_person_id": "tudarmstadt_fac_jan-peters",
+        "native_professor": "Jan Peters"
+      }
+    ],
+    "Jean Paul Degabriele": [
+      {
+        "source_label": "Jean Paul Degabriele",
+        "collection_person_id": "tudarmstadt_fac_jean-paul-degabriele",
+        "native_professor": "Jean Paul Degabriele"
+      }
+    ],
+    "Johannes Buchmann": [
+      {
+        "source_label": "Johannes Buchmann",
+        "collection_person_id": "tudarmstadt_fac_johannes-buchmann",
+        "native_professor": "Johannes Buchmann"
+      }
+    ],
+    "Johannes Daxenberger": [
+      {
+        "source_label": "Johannes Daxenberger",
+        "collection_person_id": "tudarmstadt_source_johannes_daxenberger",
+        "native_professor": "Johannes Daxenberger"
+      }
+    ],
+    "Johannes Fürnkranz": [
+      {
+        "source_label": "Johannes Fürnkranz",
+        "collection_person_id": "tudarmstadt_fac_johannes-furnkranz",
+        "native_professor": "Johannes Fürnkranz"
+      }
+    ],
+    "Josef Wiemeyer": [
+      {
+        "source_label": "Josef Wiemeyer",
+        "collection_person_id": "tudarmstadt_source_josef_wiemeyer",
+        "native_professor": "Josef Wiemeyer"
+      }
+    ],
+    "Justus Thies": [
+      {
+        "source_label": "Justus Thies",
+        "collection_person_id": "tudarmstadt_fac_justus-thies",
+        "native_professor": "Justus Thies"
+      }
+    ],
+    "Jürgen Adamy": [
+      {
+        "source_label": "Jürgen Adamy",
+        "collection_person_id": "tudarmstadt_fac_jurgen-adamy",
+        "native_professor": "Jürgen Adamy"
+      }
+    ],
+    "Karsten Weihe": [
+      {
+        "source_label": "Karsten Weihe",
+        "collection_person_id": "tudarmstadt_fac_karsten-weihe",
+        "native_professor": "Karsten Weihe"
+      }
+    ],
+    "Kirstin Peters": [
+      {
+        "source_label": "Kirstin Peters",
+        "collection_person_id": "tudarmstadt_fac_kirstin-peters",
+        "native_professor": "Kirstin Peters"
+      }
+    ],
+    "Klaus Hofmann": [
+      {
+        "source_label": "Klaus Hofmann",
+        "collection_person_id": "tudarmstadt_source_klaus_hofmann",
+        "native_professor": "Klaus Hofmann"
+      }
+    ],
+    "Kristian Kersting": [
+      {
+        "source_label": "Kristian Kersting",
+        "collection_person_id": "tudarmstadt_fac_kristian-kersting",
+        "native_professor": "Kristian Kersting"
+      }
+    ],
+    "Leonardo Solis-Vasquez": [
+      {
+        "source_label": "Leonardo Solis-Vasquez",
+        "collection_person_id": "tudarmstadt_source_leonardo_solis_vasquez",
+        "native_professor": "Leonardo Solis-Vasquez"
+      }
+    ],
+    "Marc Fischlin": [
+      {
+        "source_label": "Marc Fischlin",
+        "collection_person_id": "tudarmstadt_fac_marc-fischlin",
+        "native_professor": "Marc Fischlin"
+      }
+    ],
+    "Marc Pfetsch": [
+      {
+        "source_label": "Marc Pfetsch",
+        "collection_person_id": "tudarmstadt_source_marc_pfetsch",
+        "native_professor": "Marc Pfetsch"
+      }
+    ],
+    "Marco Zimmerling": [
+      {
+        "source_label": "Marco Zimmerling",
+        "collection_person_id": "tudarmstadt_fac_marco-zimmerling",
+        "native_professor": "Marco Zimmerling"
+      }
+    ],
+    "Marcus Rohrbach": [
+      {
+        "source_label": "Marcus Rohrbach",
+        "collection_person_id": "tudarmstadt_fac_marcus-rohrbach",
+        "native_professor": "Marcus Rohrbach"
+      }
+    ],
+    "Mariami Gachechiladze": [
+      {
+        "source_label": "Mariami Gachechiladze",
+        "collection_person_id": "tudarmstadt_fac_mariami-gachechiladze",
+        "native_professor": "Mariami Gachechiladze"
+      }
+    ],
+    "Marie-Christine Jakobs": [
+      {
+        "source_label": "Marie-Christine Jakobs",
+        "collection_person_id": "tudarmstadt_fac_marie-christine-jakobs",
+        "native_professor": "Marie-Christine Jakobs"
+      }
+    ],
+    "Mariia Seleznova": [
+      {
+        "source_label": "Mariia Seleznova",
+        "collection_person_id": "tudarmstadt_source_mariia_seleznova",
+        "native_professor": "Mariia Seleznova"
+      }
+    ],
+    "Mario Kupnik": [
+      {
+        "source_label": "Mario Kupnik",
+        "collection_person_id": "tudarmstadt_source_mario_kupnik",
+        "native_professor": "Mario Kupnik"
+      }
+    ],
+    "Marius Pesavento": [
+      {
+        "source_label": "Marius Pesavento",
+        "collection_person_id": "tudarmstadt_source_marius_pesavento",
+        "native_professor": "Marius Pesavento"
+      }
+    ],
+    "Markus Meinert": [
+      {
+        "source_label": "Markus Meinert",
+        "collection_person_id": "tudarmstadt_source_markus_meinert",
+        "native_professor": "Markus Meinert"
+      }
+    ],
+    "Martin Otto": [
+      {
+        "source_label": "Martin Otto",
+        "collection_person_id": "tudarmstadt_source_martin_otto",
+        "native_professor": "Martin Otto"
+      }
+    ],
+    "Martin Schmitz": [
+      {
+        "source_label": "Martin Schmitz",
+        "collection_person_id": "tudarmstadt_source_martin_schmitz",
+        "native_professor": "Martin Schmitz"
+      }
+    ],
+    "Matthias Hollick": [
+      {
+        "source_label": "Matthias Hollick",
+        "collection_person_id": "tudarmstadt_fac_matthias-hollick",
+        "native_professor": "Matthias Hollick"
+      }
+    ],
+    "Max Mühlhäuser": [
+      {
+        "source_label": "Max Mühlhäuser",
+        "collection_person_id": "tudarmstadt_fac_max-muhlhauser",
+        "native_professor": "Max Mühlhäuser"
+      }
+    ],
+    "Meike Hatzel": [
+      {
+        "source_label": "Meike Hatzel",
+        "collection_person_id": "tudarmstadt_source_meike_hatzel",
+        "native_professor": "Meike Hatzel"
+      }
+    ],
+    "Melanie Volkamer": [
+      {
+        "source_label": "Melanie Volkamer",
+        "collection_person_id": "tudarmstadt_fac_melanie-volkamer",
+        "native_professor": "Melanie Volkamer"
+      }
+    ],
+    "Michael Goesele": [
+      {
+        "source_label": "Michael Goesele",
+        "collection_person_id": "tudarmstadt_fac_michael-goesele",
+        "native_professor": "Michael Goesele"
+      }
+    ],
+    "Michael Muma": [
+      {
+        "source_label": "Michael Muma",
+        "collection_person_id": "tudarmstadt_source_michael_muma",
+        "native_professor": "Michael Muma"
+      }
+    ],
+    "Michael Pradel": [
+      {
+        "source_label": "Michael Pradel",
+        "collection_person_id": "tudarmstadt_fac_michael-pradel",
+        "native_professor": "Michael Pradel"
+      }
+    ],
+    "Michael Schneider": [
+      {
+        "source_label": "Michael Schneider",
+        "collection_person_id": "tudarmstadt_source_michael_schneider",
+        "native_professor": "Michael Schneider"
+      }
+    ],
+    "Michael Schäfer": [
+      {
+        "source_label": "Michael Schäfer",
+        "collection_person_id": "tudarmstadt_source_michael_schafer",
+        "native_professor": "Michael Schäfer"
+      }
+    ],
+    "Michael Waidner": [
+      {
+        "source_label": "Michael Waidner",
+        "collection_person_id": "tudarmstadt_fac_michael-waidner",
+        "native_professor": "Michael Waidner"
+      }
+    ],
+    "Mira Mezini": [
+      {
+        "source_label": "Mira Mezini",
+        "collection_person_id": "tudarmstadt_fac_mira-mezini",
+        "native_professor": "Mira Mezini"
+      }
+    ],
+    "Mohammad Emtiyaz Khan": [
+      {
+        "source_label": "Mohammad Emtiyaz Khan",
+        "collection_person_id": "tudarmstadt_fac_mohammad-emtiyaz-khan",
+        "native_professor": "Mohammad Emtiyaz Khan"
+      }
+    ],
+    "Naser Damer": [
+      {
+        "source_label": "Naser Damer",
+        "collection_person_id": "tudarmstadt_fac_naser-damer",
+        "native_professor": "Naser Damer"
+      }
+    ],
+    "Neeraj Suri": [
+      {
+        "source_label": "Neeraj Suri",
+        "collection_person_id": "tudarmstadt_fac_neeraj-suri",
+        "native_professor": "Neeraj Suri"
+      }
+    ],
+    "Oliver Boine-Frankenheim": [
+      {
+        "source_label": "Oliver Boine-Frankenheim",
+        "collection_person_id": "tudarmstadt_source_oliver_boine_frankenheim",
+        "native_professor": "Oliver Boine-Frankenheim"
+      }
+    ],
+    "Oskar von Stryk": [
+      {
+        "source_label": "Oskar von Stryk",
+        "collection_person_id": "tudarmstadt_fac_oskar-von-stryk",
+        "native_professor": "Oskar von Stryk"
+      }
+    ],
+    "Pascal Schweitzer": [
+      {
+        "source_label": "Pascal Schweitzer",
+        "collection_person_id": "tudarmstadt_source_pascal_schweitzer",
+        "native_professor": "Pascal Schweitzer"
+      }
+    ],
+    "Patrick Eugster": [
+      {
+        "source_label": "Patrick Eugster",
+        "collection_person_id": "tudarmstadt_fac_patrick-eugster",
+        "native_professor": "Patrick Eugster"
+      }
+    ],
+    "Peter Buxmann": [
+      {
+        "source_label": "Peter Buxmann",
+        "collection_person_id": "tudarmstadt_fac_peter-buxmann",
+        "native_professor": "Peter Buxmann"
+      }
+    ],
+    "Petra Gehring": [
+      {
+        "source_label": "Petra Gehring",
+        "collection_person_id": "tudarmstadt_source_petra_gehring",
+        "native_professor": "Petra Gehring"
+      }
+    ],
+    "Ralf Elbert": [
+      {
+        "source_label": "Ralf Elbert",
+        "collection_person_id": "tudarmstadt_source_ralf_elbert",
+        "native_professor": "Ralf Elbert"
+      }
+    ],
+    "Ralf Kundel": [
+      {
+        "source_label": "Ralf Kundel",
+        "collection_person_id": "tudarmstadt_source_ralf_kundel",
+        "native_professor": "Ralf Kundel"
+      }
+    ],
+    "Ralf Steinmetz": [
+      {
+        "source_label": "Ralf Steinmetz",
+        "collection_person_id": "tudarmstadt_fac_ralf-steinmetz",
+        "native_professor": "Ralf Steinmetz"
+      }
+    ],
+    "Reiner Hähnle": [
+      {
+        "source_label": "Reiner Hähnle",
+        "collection_person_id": "tudarmstadt_fac_reiner-hahnle",
+        "native_professor": "Reiner Hähnle"
+      }
+    ],
+    "Roderich Groß": [
+      {
+        "source_label": "Roderich Groß",
+        "collection_person_id": "tudarmstadt_fac_roderich-gro",
+        "native_professor": "Roderich Groß"
+      }
+    ],
+    "Rolf Findeisen": [
+      {
+        "source_label": "Rolf Findeisen",
+        "collection_person_id": "tudarmstadt_source_rolf_findeisen",
+        "native_professor": "Rolf Findeisen"
+      }
+    ],
+    "Ruth Stock-Homburg": [
+      {
+        "source_label": "Ruth Stock-Homburg",
+        "collection_person_id": "tudarmstadt_source_ruth_stock_homburg",
+        "native_professor": "Ruth Stock-Homburg"
+      }
+    ],
+    "Sebastian Faust": [
+      {
+        "source_label": "Sebastian Faust",
+        "collection_person_id": "tudarmstadt_fac_sebastian-faust",
+        "native_professor": "Sebastian Faust"
+      }
+    ],
+    "Sebastian Schöps": [
+      {
+        "source_label": "Sebastian Schöps",
+        "collection_person_id": "tudarmstadt_source_sebastian_schops",
+        "native_professor": "Sebastian Schöps"
+      }
+    ],
+    "Shaoxiong Ji": [
+      {
+        "source_label": "Shaoxiong Ji",
+        "collection_person_id": "tudarmstadt_fac_shaoxiong-ji",
+        "native_professor": "Shaoxiong Ji"
+      }
+    ],
+    "Simon Emde": [
+      {
+        "source_label": "Simon Emde",
+        "collection_person_id": "tudarmstadt_source_simon_emde",
+        "native_professor": "Simon Emde"
+      }
+    ],
+    "Simone Balloccu": [
+      {
+        "source_label": "Simone Balloccu",
+        "collection_person_id": "tudarmstadt_fac_simone-balloccu",
+        "native_professor": "Simone Balloccu"
+      }
+    ],
+    "Simone Schaub-Meyer": [
+      {
+        "source_label": "Simone Schaub-Meyer",
+        "collection_person_id": "tudarmstadt_fac_simone-schaub-meyer",
+        "native_professor": "Simone Schaub-Meyer"
+      }
+    ],
+    "Stefan Katzenbeisser": [
+      {
+        "source_label": "Stefan Katzenbeisser",
+        "collection_person_id": "tudarmstadt_fac_stefan-katzenbeisser",
+        "native_professor": "Stefan Katzenbeisser"
+      }
+    ],
+    "Stefan Roth": [
+      {
+        "source_label": "Stefan Roth",
+        "collection_person_id": "tudarmstadt_fac_stefan-roth",
+        "native_professor": "Stefan Roth"
+      }
+    ],
+    "Stefan Ulbrich": [
+      {
+        "source_label": "Stefan Ulbrich",
+        "collection_person_id": "tudarmstadt_source_stefan_ulbrich",
+        "native_professor": "Stefan Ulbrich"
+      }
+    ],
+    "Steffen Eger": [
+      {
+        "source_label": "Steffen Eger",
+        "collection_person_id": "tudarmstadt_fac_steffen-eger",
+        "native_professor": "Steffen Eger"
+      }
+    ],
+    "Steven Peters": [
+      {
+        "source_label": "Steven Peters",
+        "collection_person_id": "tudarmstadt_source_steven_peters",
+        "native_professor": "Steven Peters"
+      }
+    ],
+    "Tatiana Tatarenko": [
+      {
+        "source_label": "Tatiana Tatarenko",
+        "collection_person_id": "tudarmstadt_source_tatiana_tatarenko",
+        "native_professor": "Tatiana Tatarenko"
+      }
+    ],
+    "Thomas S. A. Wallis": [
+      {
+        "source_label": "Thomas S. A. Wallis",
+        "collection_person_id": "tudarmstadt_source_thomas_s_a_wallis",
+        "native_professor": "Thomas S. A. Wallis"
+      }
+    ],
+    "Thomas Schneider": [
+      {
+        "source_label": "Thomas Schneider",
+        "collection_person_id": "tudarmstadt_fac_thomas-schneider",
+        "native_professor": "Thomas Schneider"
+      }
+    ],
+    "Tobias Meuser": [
+      {
+        "source_label": "Tobias Meuser",
+        "collection_person_id": "tudarmstadt_source_tobias_meuser",
+        "native_professor": "Tobias Meuser"
+      }
+    ],
+    "Tolga Arul": [
+      {
+        "source_label": "Tolga Arul",
+        "collection_person_id": "tudarmstadt_source_tolga_arul",
+        "native_professor": "Tolga Arul"
+      }
+    ],
+    "Tran Quoc Khanh": [
+      {
+        "source_label": "Tran Quoc Khanh",
+        "collection_person_id": "tudarmstadt_source_tran_quoc_khanh",
+        "native_professor": "Tran Quoc Khanh"
+      }
+    ],
+    "Ulrich Kohlenbach": [
+      {
+        "source_label": "Ulrich Kohlenbach",
+        "collection_person_id": "tudarmstadt_source_ulrich_kohlenbach",
+        "native_professor": "Ulrich Kohlenbach"
+      }
+    ],
+    "Vahid Jamali": [
+      {
+        "source_label": "Vahid Jamali",
+        "collection_person_id": "tudarmstadt_source_vahid_jamali",
+        "native_professor": "Vahid Jamali"
+      }
+    ],
+    "Yann Disser": [
+      {
+        "source_label": "Yann Disser",
+        "collection_person_id": "tudarmstadt_source_yann_disser",
+        "native_professor": "Yann Disser"
+      }
+    ],
+    "Yves Burkhardt": [
+      {
+        "source_label": "Yves Burkhardt",
+        "collection_person_id": "tudarmstadt_source_yves_burkhardt",
+        "native_professor": "Yves Burkhardt"
+      }
+    ],
+    "Yvonne Späck-Leigsnering": [
+      {
+        "source_label": "Yvonne Späck-Leigsnering",
+        "collection_person_id": "tudarmstadt_source_yvonne_spack_leigsnering",
+        "native_professor": "Yvonne Späck-Leigsnering"
+      }
+    ],
+    "Zsolt István": [
+      {
+        "source_label": "Zsolt István",
+        "collection_person_id": "tudarmstadt_fac_zsolt-istvan",
+        "native_professor": "Zsolt István"
+      }
+    ]
+  },
+  "initial_publication_associations": 4068,
+  "before_role_refresh_publication_associations": 4385,
+  "all_distinct_prior_associations_compared": 4395,
+  "current_publication_associations": 4639,
+  "exact_edition_replacements": [
+    {
+      "pi": "Ahmad-Reza Sadeghi",
+      "previous_lead": "https://openalex.org/W4221164739",
+      "current_leads": [
+        "https://openalex.org/W7166164350"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    },
+    {
+      "pi": "Kristian Kersting",
+      "previous_lead": "https://openalex.org/W6949328300",
+      "current_leads": [
+        "https://openalex.org/W4415797081"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    },
+    {
+      "pi": "Kristian Kersting",
+      "previous_lead": "https://openalex.org/W6968189973",
+      "current_leads": [
+        "https://openalex.org/W4415797293"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    },
+    {
+      "pi": "Iryna Gurevych",
+      "previous_lead": "https://openalex.org/W7127539673",
+      "current_leads": [
+        "https://openalex.org/W7140101836"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    },
+    {
+      "pi": "Naser Damer",
+      "previous_lead": "https://openalex.org/W7159012608",
+      "current_leads": [
+        "https://openalex.org/W7165026535"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    },
+    {
+      "pi": "Georgia Chalvatzaki",
+      "previous_lead": "https://openalex.org/W7161158789",
+      "current_leads": [
+        "https://openalex.org/W7220987350"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    },
+    {
+      "pi": "Marcus Rohrbach",
+      "previous_lead": "https://openalex.org/W7161158789",
+      "current_leads": [
+        "https://openalex.org/W7220987350"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    },
+    {
+      "pi": "Anna Rohrbach",
+      "previous_lead": "https://openalex.org/W7161158789",
+      "current_leads": [
+        "https://openalex.org/W7220987350"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    },
+    {
+      "pi": "Naser Damer",
+      "previous_lead": "https://openalex.org/W7164346347",
+      "current_leads": [
+        "https://openalex.org/W7165020582"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    },
+    {
+      "pi": "Naser Damer",
+      "previous_lead": "https://openalex.org/W7164372311",
+      "current_leads": [
+        "https://openalex.org/W7165017511"
+      ],
+      "basis": "Exact identifier, DOI or retained edition, same PI."
+    }
+  ],
+  "source_supported_existing_rule_exclusions": [
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7155036684",
+        "doi": "10.48550/arxiv.2604.17800",
+        "title": "ReFineVLA: Multimodal Reasoning-Aware Generalist Robotic Policies via Teacher-Guided Fine-Tuning"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    },
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7160275355",
+        "doi": "10.48550/arxiv.2605.01928",
+        "title": "Training Non-Differentiable Networks via Optimal Transport"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    },
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7160633833",
+        "doi": "10.1103/f3jn-7wcp",
+        "title": "Rarity of rocket-driven Penrose extraction in Kerr spacetime"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    },
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7204472163",
+        "doi": "10.48550/arxiv.2608.25830",
+        "title": "Anytime Global Tensor Motion Planning"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    },
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7214759799",
+        "doi": "10.48550/arxiv.2609.32465",
+        "title": "PolyStepOR: Learning to Decide Without Optimal Decisions"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    },
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7214794769",
+        "doi": "10.48550/arxiv.2609.32855",
+        "title": "FINE: Future-Informed Navigation Encoding for Data-Efficient Vision-Language Navigation"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    },
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7165383970",
+        "doi": "10.48550/arxiv.2606.20246",
+        "title": "Finetuning Vision-Language-Action Models Requires Fewer Layers Than You Think"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    },
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7164036006",
+        "doi": "10.48550/arxiv.2606.08094",
+        "title": "vla.cpp: A Unified Inference Runtime for Vision-Language-Action Models"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    },
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7214035147",
+        "doi": "10.48550/arxiv.2609.24433",
+        "title": "FoldQuantVLA: Native Low-Bit Quantization of Vision-Language-Action Models via Consistent Folding"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    },
+    {
+      "professor": "An Thai Le",
+      "paper": {
+        "work": null,
+        "oa": "https://openalex.org/W7155398818",
+        "doi": "10.48550/arxiv.2604.20744",
+        "title": "AAC: Admissible-by-Architecture Differentiable Landmark Compression for ALT"
+      },
+      "basis": "Existing owner-approved faculty exclusion from peer Stage3 review; earlier private candidate only.",
+      "reason": "Admitted at stage 2 on his own site's line that he co-advises students at IAS, TU Darmstadt; he holds no TU Darmstadt appointment now (robotics faculty at VinUniversity) and was a doctoral/postdoctoral researcher at IAS, not a group leader. Not a PI. Reversible if a source shows he led his own group at TU Darmstadt."
+    }
+  ],
+  "unexplained_publication_losses": [],
+  "initial_checkpoint_sha256": "c63c0591043f63c7bf4475ba7b8cfd569b2af98ee62fa01a4e7d0b49b5a53ed7",
+  "source_hashes": {
+    "pis.json": "0ce093b5a93d87d023f9995333992d6366603484d8ba2e6e157611a4e08e7546",
+    "census-faculty.json": "82cf6aca66e297ffec4170fed263332f1d9f39079df5b59fdb63bbec4de0956d",
+    "census-additions.json": "ed9f57413bdc1a5dab4ecc0e42a619859b76f4308698f794d54922f195a7e671",
+    "lab_papers.jsonl.gz": "9595b301f5c4f6587544e5cff2eda22bea17a65a9522a2714424b155ae490247"
+  },
+  "scope": "Existing TUDARMSTADT legal-university/computing faculty/window/snapshot criteria; source facts retained, no appointment inference or formal research release."
+}
