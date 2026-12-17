@@ -1,0 +1,63 @@
+{
+  "status": "INDEPENDENT_ACTUAL_V4_GUARD_FUNCTIONS_READONLY_CHECK_PASS",
+  "script_sha256": "6609f6b0a46e53bfd8e0d5879f613d03c96ae2f683ba7cfd55fea6eb89c3f289",
+  "cases": [
+    {
+      "case": "/n/fs/resemble/homogenizing-science/code/reports/schools/easy-wins-20261126/table.csv",
+      "denied": true
+    },
+    {
+      "case": "/n/fs/resemble/homogenizing-science/schools/mpg/reviewed/lab-websites.json",
+      "denied": true
+    },
+    {
+      "case": "/n/fs/resemble/homogenizing-science/code/schools/mpg.toml",
+      "denied": true
+    },
+    {
+      "case": "/n/fs/resemble/homogenizing-science/schools/mpg/store/catalog.sqlite",
+      "denied": true
+    },
+    {
+      "case": "owned derived JSON",
+      "denied": false
+    },
+    {
+      "case": "own receipt",
+      "denied": false
+    },
+    {
+      "case": "read foreign",
+      "denied": false
+    },
+    {
+      "case": "foreign rename",
+      "denied": true
+    },
+    {
+      "case": "network",
+      "denied": true
+    },
+    {
+      "case": "git read",
+      "denied": false
+    },
+    {
+      "case": "git reset",
+      "denied": true
+    },
+    {
+      "case": "PDF stdout",
+      "denied": false
+    },
+    {
+      "case": "PDF foreign write",
+      "denied": true
+    }
+  ],
+  "bare_native_SQLite_connection_physically_readonly": true,
+  "source_bank_size_and_mtime_exact": true,
+  "actual_canonical_invocation": false,
+  "no_network_or_canonical_writes": true,
+  "limits": "AST-extracted actual guard functions tested in independent process; not a claim same-script canonical/private invocation was executed."
+}
