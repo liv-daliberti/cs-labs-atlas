@@ -72,3 +72,25 @@ His existing admission and all unresolved years are preserved pending that revie
 The restartable search job, raw receipts and source-context checks live in
 `scratch/s4-1210/stonybrook-ladder/`. Search completion still requires evidence review before any
 reviewed period can be written. No PI-year has been closed by this preflight. Nothing has been landed.
+
+
+## Source ladder round 2 (D-0143, D-0189, D-0191, 2026-12-17)
+
+Gate 4 before: 3 open (Steven Skiena no period; Rajarsi Gupta gap 2023; George Teodoro gaps 2017, 2018, 2023).
+After (with the D-0191 gate code of branch agent/s4-sns-1217, not yet on main): 0 open; 43 reviewed periods, 1 searched_no_source PI.
+Without that code the gate shows 1 open (Teodoro).
+
+- **Rajarsi Gupta, 2023: closed.** The BMI `/people/faculty` page, Wayback capture 2023-08-05 (sha256 b2fe5025...fd27, stored in
+  schools/stonybrook/raw/school-captures.sqlite), names him "Assistant Professor, Department of Biomedical Informatics". The
+  `/people` roster has no 2023 capture; the round-1 index query had not covered `/people/faculty`. Reviewed period 2020 to open.
+- **Steven Skiena, no period: D-0189 rung 2 (lower bound 2016).** His own page and the stored captures give no appointment year.
+  The earliest dated official source stored is the Fall 2016 Graduate Bulletin ("Skiena, Steven3, Professor"; footnote 3 =
+  Department of Computer Science). Earlier editions: CDX queries for gradbulletin 2014-2016 returned repeated 503 and were not read;
+  retry later could move the start earlier. Papers before 2016 are not admitted (fail closed).
+- **George Teodoro, 2017/2018/2023: searched_no_source (D-0191, 2 rounds).** The preflight conflict is confirmed: the BMI roster
+  captures (2016 to 2024) and the 2023-08-05 faculty page all print "Assistant Professor, Department of Computer Science, UnB
+  University of Brazil", and his own profile calls him an Affiliated Collaborator. No BMI roster capture exists for 2017 or 2018;
+  BMI homepages of 2017-06-20 and 2018-09-01 list no faculty; none of the ten stored graduate bulletins names him. No year is
+  proven; his papers of those years are not admitted. His admission as a Stony Brook PI is itself questionable (owner review).
+- Round-1 branch agent/stonybrook-s4l (Codex preflight) was cherry-picked; its Teodoro `appointment_source_review` is kept as is.
+- Not completed: a CDX lookup for www.stonybrookmedicine.edu/bmi (2017-2018) hit repeated 503/504 and is not logged as searched.
