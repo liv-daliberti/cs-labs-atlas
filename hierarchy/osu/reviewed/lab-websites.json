@@ -1145,8 +1145,8 @@
   {
    "pi": "SRINIVASAN PARTHASARATHY",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://trustees.osu.edu/sites/default/files/documents/2025/12/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20December%202025_0.pdf: ok_wayback; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2023%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202023.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2024%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202024_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T13:01:59+00:00",
    "checks": [
     {
@@ -1188,6 +1188,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ftrustees.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fdocuments%2F2024%2F05%2FCertified%2520Resolutions%2520Formatted%2520with%2520signatures%2520-%2520May%25202024_0.pdf&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T13:01:59+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.cse.ohio-state.edu/~parthasarathy.2/",
+     "at": "2026-12-17T15:58:29+00:00",
+     "sha256": "bf0ac51beabef1b4bd607d44ef48471d40070a7308b923c44a591d9972f64d7d",
+     "name_quote": "Srinivasan Parthasarathy",
+     "tie_quote": "and Department of Biomedical Informatics The Ohio State University 395 Dreese Lab 2015 Neil Ave Columbus,",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; read from the archived copy of the site from the PI's years at Ohio State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240420072755id_/https://web.cse.ohio-state.edu/~parthasarathy.2/."
     }
    ],
    "places_checked": [
@@ -1197,11 +1209,38 @@
    "checked_at": "2026-12-13T13:01:59+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.cse.ohio-state.edu/~parthasarathy.2/",
+   "kind": "pi_homepage",
+   "sha256": "bf0ac51beabef1b4bd607d44ef48471d40070a7308b923c44a591d9972f64d7d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.cse.ohio-state.edu/~parthasarathy.2/",
+     "at": "2026-12-17T15:58:29+00:00",
+     "sha256": "bf0ac51beabef1b4bd607d44ef48471d40070a7308b923c44a591d9972f64d7d",
+     "name_quote": "Srinivasan Parthasarathy",
+     "tie_quote": "and Department of Biomedical Informatics The Ohio State University 395 Dreese Lab 2015 Neil Ave Columbus,",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; read from the archived copy of the site from the PI's years at Ohio State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240420072755id_/https://web.cse.ohio-state.edu/~parthasarathy.2/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State; read from the archived copy of the site from the PI's years at Ohio State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240420072755id_/https://web.cse.ohio-state.edu/~parthasarathy.2/.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "srinivasan parthasarathy home page srini normal srinivasan parthasarath 157 791 2009 04 20t14 24 00z 201"
   },
   {
    "pi": "Dena Asta",
@@ -5856,10 +5895,52 @@
   {
    "pi": "Yanlan Liu",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://u.osu.edu/liu.9367/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "a859375fba817b02c15f062e30ebb1996bc0364e63299df1c0e5c17beac5e649",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/liu.9367/",
+     "at": "2026-12-17T16:07:29+00:00",
+     "sha256": "a859375fba817b02c15f062e30ebb1996bc0364e63299df1c0e5c17beac5e649",
+     "name_quote": "Yanlan Liu",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; read from the archived copy of the site from the PI's years at Ohio State. The live address no longer answers (status 410); read from the archived copy https://web.archive.org/web/20250712235345id_/https://u.osu.edu/liu.9367/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name and Ohio State; read from the archived copy of the site from the PI's years at Ohio State. The live address no longer answers (status 410); read from the archived copy https://web.archive.org/web/20250712235345id_/https://u.osu.edu/liu.9367/.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://u.osu.edu/liu.9367/",
+     "at": "2026-12-17T16:07:29+00:00",
+     "sha256": "a859375fba817b02c15f062e30ebb1996bc0364e63299df1c0e5c17beac5e649",
+     "name_quote": "Yanlan Liu",
+     "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Found by a web search for the name and Ohio State; read from the archived copy of the site from the PI's years at Ohio State. The live address no longer answers (status 410); read from the archived copy https://web.archive.org/web/20250712235345id_/https://u.osu.edu/liu.9367/."
+    }
+   ],
+   "verification_quote": "ng join welcome welcome to the ecohydrology group led by dr yanlan liu we are ecohydrologists interested in how vegetation and hydrological processes "
   },
   {
    "pi": "Yingbin Liang",
