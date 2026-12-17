@@ -32,7 +32,7 @@ phase() {
     date -u +%FT%TZ > "$checkpoint/$name.done"
 }
 phase census-initial census_build.py yale
-phase homes home_departments_school.py yale
+# Retain the frozen home review; YALE-S3-1214 owns that work.
 phase dblp-identities dblp_ids_school.py yale
 phase census-identities census_build.py yale
 phase dblp-bibliographies dblp_dump_persons.py yale
