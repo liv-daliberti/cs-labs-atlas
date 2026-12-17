@@ -10,7 +10,8 @@ the rendered DOM and the raw pre-render HTML are both stored in the school's cap
 Environment (not installed system-wide): `scratch/jsrender-venv` (python -m venv from env/atlas, `pip install selenium` = 4.52.0), geckodriver 0.37.1 fetched by Selenium Manager into `scratch/jsrender-venv/cache/geckodriver/linux64/0.37.1/geckodriver` (sha256 f831b7e61454804e8a307edd951bf8a5f373efe3f718e75454a6485a51f6e39f), Firefox 140.17.0esr (/usr/bin/firefox).
 Run on a compute node (the login node's sandbox cannot start a browser), e.g. Slurm `-p all --mem=4G --time=00:20:00`:
 ```
-export JSRENDER_GECKODRIVER=<geckodriver> HOME=<scratch dir> PYTHONPATH=scratch/jsrender-venv/lib/python3.12/site-packages
+export JSRENDER_GECKODRIVER=<geckodriver> HOME=<scratch dir> TMPDIR=<writable dir on shared scratch> PYTHONPATH=scratch/jsrender-venv/lib/python3.12/site-packages
 env/atlas/bin/python tools/js_render_capture.py <school> <url> [<url> ...] [--wait-css SEL] [--cap N] [--gap S] [--wait S]
 ```
+TMPDIR must be writable on the compute node: without it geckodriver exits with status 64 ("Unable to write to temporary directory; consider --profile-root"), seen 2026-12-17 on node016.
 Read a capture with `js_render_capture.stored(con, url)` (hashes verified). Parse the rendered DOM with a format in `tools/listing_formats.py` (fixture test) like any listing.
