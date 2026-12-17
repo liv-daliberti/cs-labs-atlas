@@ -81,7 +81,13 @@ def pis_of(key):
     # a name a reviewed native merge names is kept even when its basis repeats another row's: dropping it made merge_census_rows
     # refuse the merge, and the gate fell back to every unmerged row (USC 2026-12-08: 'Nestor Perez-Arancibia', 188 rows instead of 183)
     merge_names = {n for m in (_al.get('native_pi_merges', []) if isinstance(_al, dict) else []) for n in [m.get('canonical'), *(m.get('aliases') or [])] if n}
+    # a reviewed is_pi (census overrides) admits a row as the build's merge_census_rows does: leaving it out made the merge refuse a reviewed native
+    # merge naming that row, and the gate fell back to every unmerged row (ASU 2026-12-17: 'Mojdeh Hedman', 319 rows instead of the build's 311)
+    _ov_pi = CO.section(key, lambda n, s=None: P.data(n, s))
     for x in cen + add:
+        _rev = _ov_pi.get(x['name']) or {}
+        if not x.get('is_pi') and _rev.get('is_pi'):
+            x = {**x, 'is_pi': True, 'pi_basis': x.get('pi_basis') or _rev.get('pi_basis')}
         if x.get('is_pi'):
             basis = x.get('pi_basis') or {}
             source_key = None

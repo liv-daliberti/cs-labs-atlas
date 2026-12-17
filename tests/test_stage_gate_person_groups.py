@@ -35,3 +35,16 @@ def test_a_broken_reviewed_merge_keeps_census_rows(monkeypatch):
     ev = [dict(url='u', sha256='a' * 64, quote='q')]
     setup(monkeypatch, [census_row('A One', collection_person_id='a')], [dict(canonical='A One', aliases=['Gone Name'], reviewed_by='r', why='w', evidence=ev)])
     assert [x['name'] for x in G.pis_of('t')] == ['A One']
+
+
+def test_reviewed_is_pi_row_joins_its_reviewed_merge(monkeypatch):
+    # ASU 2026-12-17: 'Mojdeh Hedman' is a PI only by a reviewed is_pi override; the gate must admit it as the build does, or the
+    # reviewed native merge is refused and every unmerged row comes back (319 gate PIs for the build's 311)
+    ev = [dict(url='u', sha256='a' * 64, quote='q')]
+    basis = dict(url='u', sha256='b' * 64, quote='Hedman, Mojdeh Associate Professor')
+    rows = [census_row('Mojdeh Khorsand', collection_person_id='a'), dict(name='Mojdeh Hedman', aliases=[], is_pi=False, dblp=[], orcid=[], sources=[], pi_basis=None, collection_person_id='b'),
+            census_row('Wei Chen', collection_person_id='c')]
+    setup(monkeypatch, rows, [dict(canonical='Mojdeh Khorsand', aliases=['Mojdeh Hedman'], reviewed_by='r', why='w', evidence=ev)])
+    monkeypatch.setattr(G.CO, 'section', lambda *a, **k: {'Mojdeh Hedman': dict(is_pi=True, pi_basis=basis)})
+    out = {x['name']: x for x in G.pis_of('t')}
+    assert sorted(out) == ['Mojdeh Khorsand', 'Wei Chen'] and out['Mojdeh Khorsand']['aliases'] == ['Mojdeh Hedman']
