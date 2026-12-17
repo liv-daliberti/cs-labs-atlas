@@ -262,198 +262,1317 @@
   ]
  },
  "Bin Zhu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_bin_zhu",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-2297-0828/affiliationGroups.json",
+      "sha256": "07c76734fbb774bfb1573aca217e0a16cb4c2b8e8711dfe76a465d064b80dac8",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Intelligent Systems Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"12\",\"day\":\"23\",\"year\":\"2019\"",
+      "observed": "2026-12-14T03:10:31",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Assistant Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2019-12-23"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Assistant Professor' at  with start date 2019-12-23; period starts in 2019. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2019 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Changan Zhao": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_changan_zhao",
+    "start": "2013",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-1792-0589/affiliationGroups.json",
+      "sha256": "e02d60da9fbeb8371a680e2b73dba18b3a3d877e556e585885696fd75fed9015",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Teacher/Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"Mathematics\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"26\",\"year\":\"2013\"",
+      "observed": "2026-12-14T04:07:52",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Teacher/Associate Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2013-02-26"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Teacher/Associate Professor' at  with start date 2013-02-26; period starts in 2013. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2013 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Dan Zeng": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_dan_zeng",
+    "start": "2025",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-9036-7791/affiliationGroups.json",
+      "sha256": "3554eb9641caa6481f6cb8b1489f9db172c832ba12174f8f38282f4aa6fb981a",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Artificial Intelligence\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"12\",\"day\":\"26\",\"year\":\"2025\"",
+      "observed": "2026-12-14T04:09:55",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2025-12-26"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2025-12-26; period starts in 2025. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2025 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Bo Gu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_bo_gu",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0556-2769/affiliationGroups.json",
+      "sha256": "e9aa3e59c64fdd2289469428104b677dff5faa3dc3bd0169beb854846573efdb",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Shenzhen\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Intelligent Systems Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"04\",\"day\":\"10\",\"year\":\"2024\"",
+      "observed": "2026-12-14T03:10:51",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2024-04-10"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor' at  with start date 2024-04-10; period starts in 2024. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2024 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Chuan Chen": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_chuan_chen",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-7048-3445/affiliationGroups.json",
+      "sha256": "3f0ab9f7a46dc510f8315461ee1be753efaf861a7d90926f58e0051883f2ee02",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Computer Science and Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"01\",\"year\":\"2021\"",
+      "observed": "2026-12-14T04:09:30",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2021-01-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2021-01-01; period starts in 2021. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2021 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Hongwei Wang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_hongwei_wang",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-3581-8892/affiliationGroups.json",
+      "sha256": "ca05e7a20ce74d6df44e9bc1a0567547c588af12d07c44780406cc0632740b22",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"Zhongshan Ophthalmic Center\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"\",\"year\":\"2017\"",
+      "observed": "2026-12-14T04:18:14",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2017-07"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2017-07; period starts in 2017. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2017 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Haotian Lin": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_haotian_lin",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-4672-9721/affiliationGroups.json",
+      "sha256": "71349267ec424a45763cfd933eeaffa475aab5a58a5e255a98d4d37ec318365b",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University Zhongshan Ophthalmic Center\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"194038\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"185874\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"11\",\"day\":\"\",\"year\":\"2016\"",
+      "observed": "2026-12-14T04:17:00",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Professor",
+      "school": "Sun Yat-Sen University Zhongshan Ophthalmic Center",
+      "start_date_as_entered": "2016-11"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor' at  with start date 2016-11; period starts in 2016. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2016 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Li Chen": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_li_chen",
+    "start": "2010",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-1725-1901/affiliationGroups.json",
+      "sha256": "37e31369dc28ca204536b70b98b6b94509866362b25c3bdf9472abe6e3b24754",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Head of Department/Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Information Science and Technology\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"01\",\"year\":\"2010\"",
+      "observed": "2026-12-14T04:29:35",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Head of Department/Associate Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2010-02-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Head of Department/Associate Professor' at  with start date 2010-02-01; period starts in 2010. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2010 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Liang Chen": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_liang_chen",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0009-0005-9682-0672/affiliationGroups.json",
+      "sha256": "57a6f079bbb82e045f3ce47c65bc79587821f1c55efb7a4df0307a3bd6e74062",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Computer Science and Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"01\",\"year\":\"2019\"",
+      "observed": "2026-12-14T04:30:49",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2019-07-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2019-07-01; period starts in 2019. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2019 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Liang Lin": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_liang_lin",
+    "start": "2014",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-2248-3755/affiliationGroups.json",
+      "sha256": "6164a8ce5e7ee8f155f508b5b4f50f9db7d6c21431d48800e23bdd44fd89d3ed",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Full Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Computer Science and Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"grid.12981.33\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"GRID\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"437299\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"01\",\"year\":\"2014\"",
+      "observed": "2026-12-14T04:31:14",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Full Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2014-01-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Full Professor' at  with start date 2014-01-01; period starts in 2014. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2014 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Mingwei Liu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_mingwei_liu",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-3462-997X/affiliationGroups.json",
+      "sha256": "10238e321f7d363230bfb79d877f7f352627b8a62c872ee79d554992833f8f92",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Software Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"06\",\"day\":\"19\",\"year\":\"2024\"",
+      "observed": "2026-12-14T04:35:22",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2024-06-19"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2024-06-19; period starts in 2024. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2024 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Qi Zhao": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_qi_zhao",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-8683-6145/affiliationGroups.json",
+      "sha256": "3d377e97fa8ac59afd923d832b98162cbf348a910292e73cb633f6e427f6d6ea",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University Cancer Center \",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor \",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"Bioinformatics Center \",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":null,\"disambiguationSource\":null,\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":null,\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"12\",\"day\":\"06\",\"year\":\"2019\"",
+      "observed": "2026-12-14T04:37:44",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-Sen University Cancer Center",
+      "start_date_as_entered": "2019-12-06"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2019-12-06; period starts in 2019. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2019 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Qing Gao": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "why_no_period": "Round 3 (D-0195): the PI's own ORCID employment row for SYSU was read from the stored copy in schools/sysu/raw/school-captures.sqlite and does not qualify: no start year on the SYSU row, so it gives no appointment year. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
  },
  "Sheng Yue": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_sheng_yue",
+    "start": "2025",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0009-0001-3416-8181/affiliationGroups.json",
+      "sha256": "1986f0e3fe1886f2eee54af63f13d3fce6c6029510096e9812950da6cd267eec",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Cyber Science and Technology\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"14\",\"year\":\"2025\"",
+      "observed": "2026-12-14T04:44:07",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2025-01-14"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2025-01-14; period starts in 2025. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2025 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Wei Lu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_wei_lu",
+    "start": "2007",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-4068-1766/affiliationGroups.json",
+      "sha256": "bd72d6ab5622e80cd6416fcccda3e1a065532e898d65ba9306f02843a9802708",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Computer Science and Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"12\",\"year\":\"2007\"",
+      "observed": "2026-12-14T04:50:19",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2007-07-12"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor' at  with start date 2007-07-12; period starts in 2007. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2007 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Yang Yu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_yang_yu",
+    "start": "2002",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-4091-6035/affiliationGroups.json",
+      "sha256": "2998f6026a291f38a49e4159ed8ba955a03b2cefbb2b3432672bb42b49ebc87d",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Software Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"10\",\"day\":\"01\",\"year\":\"2002\"",
+      "observed": "2026-12-14T05:04:06",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2002-10-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor' at  with start date 2002-10-01; period starts in 2002. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2002 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Dan Huang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_dan_huang",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-5582-1031/affiliationGroups.json",
+      "sha256": "1569f80741765b151def62a1628722777a0b7209a6ad73e382f0c5bfa0efb77a",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Computer Science and Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"12\",\"day\":\"\",\"year\":\"2019\"",
+      "observed": "2026-12-14T04:09:43",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2019-12"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2019-12; period starts in 2019. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2019 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Di Tang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_di_tang",
+    "start": "2025",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-7031-3315/affiliationGroups.json",
+      "sha256": "e90c986713b6ff317f9a7e91c9ec0e2da0dedb1b84db9b995daadb217c62a65a",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"Cyber Science and Technology\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"14\",\"year\":\"2025\"",
+      "observed": "2026-12-14T04:10:26",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2025-01-14"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2025-01-14; period starts in 2025. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2025 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Di Wu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_di_wu",
+    "start": "2009",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-9433-7725/affiliationGroups.json",
+      "sha256": "55c0cf02419e2682e7d315548438f87e1157d59727e783c86135cfc57d909547",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Computer Science and Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"\",\"year\":\"2009\"",
+      "observed": "2026-12-14T04:10:39",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2009-07"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor' at  with start date 2009-07; period starts in 2009. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2009 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Fangguo Zhang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "why_no_period": "Round 3 (D-0195): the PI's own ORCID employment row for SYSU was read from the stored copy in schools/sysu/raw/school-captures.sqlite and does not qualify: no start year on the SYSU row, so it gives no appointment year. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
  },
  "Jiangsu Du": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_jiangsu_du",
+    "start": "2025",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-4707-9492/affiliationGroups.json",
+      "sha256": "ff1b83c1a1e8f1f3121066e89b38f2fda19903437089f78413d87044f1e10f14",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Asscoiate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Computer Science and Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"\",\"year\":\"2025\"",
+      "observed": "2026-12-14T04:21:07",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Asscoiate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2025-09"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Asscoiate Professor' at  with start date 2025-09; period starts in 2025. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2025 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Jun Tao": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_jun_tao",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-4247-3490/affiliationGroups.json",
+      "sha256": "ff594e4fcc24bb9f0c68cfc190b4123aa19f29d2d14466f1f26717b6b6411a77",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University \",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Data and Computer Science\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":null,\"disambiguationSource\":null,\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":null,\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"14\",\"year\":\"2018\"",
+      "observed": "2026-12-14T04:25:09",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2018-09-14"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2018-09-14; period starts in 2018. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2018 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Ning Tan": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_ning_tan",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0710-6409/affiliationGroups.json",
+      "sha256": "ae6ddb9dd99a302b15eb1c862b9f22eb6c9c1b82451d91b7aca0bdd967d439e6",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Data and Computer Science\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"17\",\"year\":\"2018\"",
+      "observed": "2026-12-14T04:35:40",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2018-09-17"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2018-09-17; period starts in 2018. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2018 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Weigang Wu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "why_no_period": "Round 3 (D-0195): the PI's own ORCID employment row for SYSU was read from the stored copy in schools/sysu/raw/school-captures.sqlite and does not qualify: no start year on the SYSU row, so it gives no appointment year. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
  },
  "Hai Wan": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_hai_wan",
+    "start": "2000",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-5357-9130/affiliationGroups.json",
+      "sha256": "0ac9eec11efef51e38f690ba5e91376ef8de26d8b7b825ccb6c81905d1d45546",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of data and computer science\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":null,\"disambiguationSource\":null,\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":null,\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"01\",\"year\":\"2000\"",
+      "observed": "2026-12-14T04:59:33",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2000-07-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate professor' at  with start date 2000-07-01; period starts in 2000. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2000 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Wei Wang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_wei_wang",
+    "start": "2015",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-9485-583X/affiliationGroups.json",
+      "sha256": "951dca854c3670d5524fc41c404e963bef289b6ec76ed9603ef25ac9da26f132",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University First Affiliated Hospital\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"Department of Medical Ultrasound\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"71068\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"66753\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"12\",\"day\":\"01\",\"year\":\"2015\"",
+      "observed": "2026-12-14T04:50:51",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Assistant Professor",
+      "school": "Sun Yat-sen University First Affiliated Hospital",
+      "start_date_as_entered": "2015-12-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Assistant Professor' at  with start date 2015-12-01; period starts in 2015. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2015 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Ming Li": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_ming_li",
+    "start": "2013",
+    "end": "2018",
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-6406-1983/affiliationGroups.json",
+      "sha256": "785880c93ea781be7573d735b8bb09efd19c4de6c4078a3a09afe3bbecada792",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"SYSU-CMU Joint Institute of Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"\",\"year\":\"2013\"",
+      "observed": "2026-12-14T04:34:57",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/7/defaultAffiliation",
+      "role": "Assistant Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2013-09"
+     },
+     {
+      "url": "https://orcid.org/0000-0002-6406-1983/affiliationGroups.json",
+      "sha256": "785880c93ea781be7573d735b8bb09efd19c4de6c4078a3a09afe3bbecada792",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Electronics and Information Technology\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"04\",\"day\":\"\",\"year\":\"2017\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null},\"endDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"\",\"year\":\"2018\"",
+      "observed": "2026-12-14T04:34:57",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/4/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2017-04",
+      "end_date_as_entered": "2018"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Assistant Professor' at  with start date 2013-09; period starts in 2013. The same record dates the end of the  row to 2018, so the period ends 2018 (D-0148). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2013 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Xianwei Zhang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
  },
  "Zhilin Zhao": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
  },
  "Li Shen": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
  },
  "Feng Gao": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source. Rank named is Professor of Medical AI at the Sixth Affiliated Hospital of SYSU; no year."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source. Rank named is Professor of Medical AI at the Sixth Affiliated Hospital of SYSU; no year."
  },
  "Shan Wang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
  },
  "Yongmei Liu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
  },
  "Yun Zhang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_yun_zhang",
+    "start": "2022",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-9457-7801/affiliationGroups.json",
+      "sha256": "9258d22f637731ed6b408bf0f1e89244de3ab68a5b9878d4c5e3ab2497edcaf1",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Shenzhen\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Electronics and Communication Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"11\",\"day\":\"01\",\"year\":\"2022\"",
+      "observed": "2026-12-14T06:17:24",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2022-11-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor' at  with start date 2022-11-01; period starts in 2022. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2022 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Zhen Wang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_zhen_wang",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-8140-8782/affiliationGroups.json",
+      "sha256": "06f5174e5a5c563ba4dca123df45e82fb5306be7fed4191c5a21531a8ac20e5f",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"Computer Science\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"http://dx.doi.org/10.13039/501100002402\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"FUNDREF\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"376705\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"05\",\"day\":\"09\",\"year\":\"2023\"",
+      "observed": "2026-12-14T06:40:12",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2023-05-09"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2023-05-09; period starts in 2023. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2023 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Jiangtao Ren": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_jiangtao_ren",
+    "start": "2003",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-2827-8322/affiliationGroups.json",
+      "sha256": "291243b6b7c801c9b6fe13f4195d68be3a653c3ad4dbf947b9300c4117bbdc4e",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Data and Computer Science\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"grid.12981.33\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"GRID\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"437299\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"01\",\"year\":\"2003\"",
+      "observed": "2026-12-14T06:25:55",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2003-07-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2003-07-01; period starts in 2003. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2003 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Yuxin Su": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_yuxin_su",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-3338-8561/affiliationGroups.json",
+      "sha256": "44e1cf447a93f26f285953ed7e9015c062fe2d246a85233173816105632d250f",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Software Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"13\",\"year\":\"2021\"",
+      "observed": "2026-12-14T06:29:06",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Assistant Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2021-07-13"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Assistant Professor' at  with start date 2021-07-13; period starts in 2021. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2021 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Wuhui Chen": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "why_no_period": "Round 3 (D-0195): the PI's own ORCID employment row for SYSU was read from the stored copy in schools/sysu/raw/school-captures.sqlite and does not qualify: no start year on the SYSU row, so it gives no appointment year. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
  },
  "Zhichao Lu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_zhichao_lu",
+    "start": "2022",
+    "end": "2023",
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-4618-3573/affiliationGroups.json",
+      "sha256": "08d8f3056390d7074c51919d1b43ffcff2f5537dbfec90c120df104175aac772",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University First Affiliated Hospital\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Zhuhai\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Software Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"71068\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"66753\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"08\",\"year\":\"2022\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null},\"endDate\":{\"errors\":[],\"month\":\"10\",\"day\":\"16\",\"year\":\"2023\"",
+      "observed": "2026-12-14T06:52:24",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Assistant Professor",
+      "school": "Sun Yat-sen University First Affiliated Hospital",
+      "start_date_as_entered": "2022-09-08",
+      "end_date_as_entered": "2023"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Assistant Professor' at  with start date 2022-09-08; period starts in 2022. The same record dates the end of the  row to 2023, so the period ends 2023 (D-0148). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2022 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Jun Li": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
+  "periods": [
+   {
+    "id": "override_period_addsysu_jun_li",
+    "start": "2014",
+    "end": "2022",
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-1613-9448/affiliationGroups.json",
+      "sha256": "f14889e5de8017e6f8a6aeefd6a3d7c3af5a8618dd4c450ddf5587efd03bf90d",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor, Doctoral Supervisors\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Geography and Planning\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"\",\"year\":\"2014\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null},\"endDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"\",\"year\":\"2022\"",
+      "observed": "2026-12-14T04:24:38",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/7/defaultAffiliation",
+      "role": "Professor, Doctoral Supervisors",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2014-01",
+      "end_date_as_entered": "2022"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor, Doctoral Supervisors' at  with start date 2014-01; period starts in 2014. The same record dates the end of the  row to 2022, so the period ends 2022 (D-0148). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2014 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Zibin Zheng": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "why_no_period": "Round 3 (D-0195): the PI's own ORCID employment row for SYSU was read from the stored copy in schools/sysu/raw/school-captures.sqlite and does not qualify: no start year on the SYSU rows (Professor, Deputy Dean), so it gives no appointment year. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
  },
  "Peijia Zheng": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_peijia_zheng",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0979-8613/affiliationGroups.json",
+      "sha256": "69ae39315eb67e51a076d8532b0ad6631ff967dfc4a7298d67c69fa48cd35826",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Computer Science and Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"01\",\"year\":\"2020\"",
+      "observed": "2026-12-14T07:03:02",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2020-01-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2020-01-01; period starts in 2020. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2020 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Jing Qin": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_jing_qin",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-8327-8846/affiliationGroups.json",
+      "sha256": "cc51e20a871e70b140bd1f964cef6b8e67e8de3ccb8df8e94aca3218fd6deb64",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Pharmaceutical Sciences (Shenzhen)\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"grid.12981.33\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"GRID\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"437299\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"02\",\"year\":\"2018\"",
+      "observed": "2026-12-14T07:12:07",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/4/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2018-07-02"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2018-07-02; period starts in 2018. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2018 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Huawei Huang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_huawei_huang",
+    "start": "2025",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-7035-6446/affiliationGroups.json",
+      "sha256": "391448607950d6a286c2c18411fcf4c4b2edb72e0f0665bcd2a0f7e7dfafea12",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"SSE\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"\",\"year\":\"2025\"",
+      "observed": "2026-12-14T07:12:57",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2025-03"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor' at  with start date 2025-03; period starts in 2025. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2025 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Chen Xiong": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_chen_xiong",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0855-4764/affiliationGroups.json",
+      "sha256": "c32f2fbd104576ceae21bc7c605752e392efd8b4346f692a5649015f7b2f57a5",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Shenzhen\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Intelligent Systems Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"\",\"year\":\"2023\"",
+      "observed": "2026-12-14T07:18:05",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2023-02"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2023-02; period starts in 2023. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2023 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Bingpeng Zhou": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_bingpeng_zhou",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-3764-6609/affiliationGroups.json",
+      "sha256": "5471b8152cac7d72ad7841730c678b0423a9c5f2384791afc406fc7bf590aadb",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associated Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Electronics and Communication Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"23\",\"year\":\"2020\"",
+      "observed": "2026-12-14T07:18:23",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "role": "Associated Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2020-03-23"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associated Professor' at  with start date 2020-03-23; period starts in 2020. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2020 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Xuerong Yang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_xuerong_yang",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0429-0116/affiliationGroups.json",
+      "sha256": "60bf691300d9999e5f01df945e17bf382c353dc6167f4bf275d6a8e2273b1e8f",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Shenzhen\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Aeronautics and Astronautics\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"grid.12981.33\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"GRID\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"437299\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"08\",\"day\":\"01\",\"year\":\"2019\"",
+      "observed": "2026-12-14T07:19:38",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2019-08-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor' at  with start date 2019-08-01; period starts in 2019. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2019 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Zigui Jiang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_zigui_jiang",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-3349-5383/affiliationGroups.json",
+      "sha256": "9d5b5f503836bca1dfe559d0b03d336b0e9e2fb4dfc6b0935e5d6051b8d9303a",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Software Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"grid.12981.33\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"GRID\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"437299\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"08\",\"day\":\"01\",\"year\":\"2019\"",
+      "observed": "2026-12-14T07:21:30",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2019-08-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2019-08-01; period starts in 2019. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2019 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "wan Quan Liu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "why_no_period": "Round 3 (D-0195): the PI's own ORCID employment row for SYSU was read from the stored copy in schools/sysu/raw/school-captures.sqlite and does not qualify: no start year on the SYSU row, so it gives no appointment year. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
  },
  "Yilang Shen": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_yilang_shen",
+    "start": "2022",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-9699-8551/affiliationGroups.json",
+      "sha256": "ea26e906a7ac8e5698202cdc1b10500822fbaae1a85d8501480adffa4ade300e",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University - Zhuhai Campus\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Zhuhai\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Geospatial Engineering and Science\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"212170\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"203437\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"\",\"year\":\"2022\"",
+      "observed": "2026-12-14T07:26:54",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University - Zhuhai Campus",
+      "start_date_as_entered": "2022-09"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2022-09; period starts in 2022. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2022 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Shaolin Liao": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_shaolin_liao",
+    "start": "2021",
+    "end": "2023",
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-4432-3448/affiliationGroups.json",
+      "sha256": "8fec44cfd28a74187e35790338c4c3122ebce2f0475f9798936a3fc68b82a4cc",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Tenured Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"26\",\"year\":\"2021\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null},\"endDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"26\",\"year\":\"2023\"",
+      "observed": "2026-12-14T07:23:53",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/4/defaultAffiliation",
+      "role": "Tenured Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2021-02-26",
+      "end_date_as_entered": "2023"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Tenured Professor' at  with start date 2021-02-26; period starts in 2021. The same record dates the end of the  row to 2023, so the period ends 2023 (D-0148). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2021 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Ying SHEN（沈颖）": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_ying_shen",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-3220-904X/affiliationGroups.json",
+      "sha256": "22c92bd043861ed57c5a767bb9a85b02b9d6f6de9e385fc3102f3cb3b7b168e0",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Computer Science and Engineering\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":null,\"disambiguationSource\":null,\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":null,\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2020\"",
+      "observed": "2026-12-14T05:55:05",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2020-03-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2020-03-01; period starts in 2020. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2020 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Guocan Feng": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_guocan_feng",
+    "start": "1988",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-0097-5591/affiliationGroups.json",
+      "sha256": "2fdb3620ac939dafc6a3aa291738e1b461db508a4c1c5bc8fbbbba2125f2e878",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong Province\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor, \",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Mathematics\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":null,\"disambiguationSource\":null,\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":null,\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"01\",\"year\":\"1988\"",
+      "observed": "2026-12-14T06:13:37",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Professor,",
+      "school": "Sun yat-sen University",
+      "start_date_as_entered": "1988-07-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor,' at  with start date 1988-07-01; period starts in 1988. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 1988 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Xingcheng Liu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_xingcheng_liu",
+    "start": "1989",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-1836-2205/affiliationGroups.json",
+      "sha256": "54b4abea8d0e96d927d022b58961bef2b5bf3aab80b46b73420c817f39589a45",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"Dept of Elec. & Comm. Engr.\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"http://dx.doi.org/10.13039/501100002402\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"FUNDREF\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"376705\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"05\",\"day\":\"17\",\"year\":\"1989\"",
+      "observed": "2026-12-14T05:07:07",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "1989-05-17"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Professor' at  with start date 1989-05-17; period starts in 1989. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 1989 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Jianhua Yang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_jianhua_yang",
+    "start": "2010",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-3863-2786/affiliationGroups.json",
+      "sha256": "bdbf887272387d8af4da794a6138a2f2f8274f5a0e1fdccaa440ba0d81163b89",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Life Sciences\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"12\",\"day\":\"30\",\"year\":\"2010\"",
+      "observed": "2026-12-14T05:10:31",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2010-12-30"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2010-12-30; period starts in 2010. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2010 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Tianqi Wei": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_tianqi_wei",
+    "start": "2022",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-9602-4861/affiliationGroups.json",
+      "sha256": "1146c5de575ab908cda169cbf93ee2c0a9314fe5869c390580f7d74bee857848",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-Sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Zhuhai\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Artificial Intelligence\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"26469\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"RINGGOLD\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"24873\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"21\",\"year\":\"2022\"",
+      "observed": "2026-12-14T04:48:39",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-Sen University",
+      "start_date_as_entered": "2022-02-21"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2022-02-21; period starts in 2022. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2022 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Wei Liu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_wei_liu",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-8778-7082/affiliationGroups.json",
+      "sha256": "f5772f3a3dd5ca0251364b4997cf49318a505cbcc227848c0f8a4f7c984a683a",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Asocciate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Artificial Intelligence\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":null,\"disambiguationSource\":null,\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":null,\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"05\",\"day\":\"05\",\"year\":\"2023\"",
+      "observed": "2026-12-14T04:50:07",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Asocciate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2023-05-05"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Asocciate Professor' at  with start date 2023-05-05; period starts in 2023. End open (no dated departure or retirement found; the row's entered end year is in the future and is not used). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2023 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Huaijie Zhu": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_huaijie_zhu",
+    "start": "1988",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-8263-9032/affiliationGroups.json",
+      "sha256": "b9590475cfa541656419a34f412d5057d1977ca26836dbb5c4f84eccdd7a55a0",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Guangzhou\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"associate professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"AI\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"10\",\"day\":\"\",\"year\":\"1988\"",
+      "observed": "2026-12-14T07:17:32",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "associate professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "1988-10"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'associate professor' at  with start date 1988-10; period starts in 1988. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 1988 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Zhenhui Peng": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_zhenhui_peng",
+    "start": "2025",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-5700-3136/affiliationGroups.json",
+      "sha256": "9ce9133aceef361b08eb53183b7b723710acf6ca8aaf09fbb079376f6cf899d1",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Zhuhai\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Artificial Intelligence\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"04\",\"day\":\"01\",\"year\":\"2025\"",
+      "observed": "2026-12-14T07:24:18",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Associate Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2025-04-01"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Associate Professor' at  with start date 2025-04-01; period starts in 2025. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2025 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Juepeng Zheng": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "periods": [
+   {
+    "id": "override_period_addsysu_juepeng_zheng",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-4403-593X/affiliationGroups.json",
+      "sha256": "087a04b70d3f3a05ce9e0404c72799f72667aba24950694285b61b2fcd0ceda3",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Sun Yat-sen University\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Zhuhai\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"Guangdong\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CN\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"CN\",\"departmentName\":{\"errors\":[],\"value\":\"School of Artifiicial Intelligence\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/0064kty71\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139973\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"04\",\"day\":\"20\",\"year\":\"2024\"",
+      "observed": "2026-12-14T07:27:31",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "role": "Assistant Professor",
+      "school": "Sun Yat-sen University",
+      "start_date_as_entered": "2024-04-20"
+     }
+    ],
+    "note": "D-0195/D-0189 rule 1: the PI's own public ORCID employment record, read from the copy stored in schools/sysu/raw/school-captures.sqlite (fetched 2026-12-14), states role 'Assistant Professor' at  with start date 2024-04-20; period starts in 2024. End open (no dated departure or retirement found). Self-entered record; the row combines the entered start year with the title as entered, so papers before 2024 are not admitted.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Zhuangbin Chen": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
+  "why_no_period": "Round 3 (D-0195): the PI's own ORCID employment row for SYSU was read from the stored copy in schools/sysu/raw/school-captures.sqlite and does not qualify: no start year on the SYSU row, so it gives no appointment year. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone."
  },
  "Yulan Guo": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
  },
  "Chao Gou": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
  },
  "Keze Wang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source."
  },
  "Eun-Young Kang": {
-  "why_no_period": "Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source. Her page lists SYSU teaching in 2014-2018 and a former tenured associate professor post (Foreign Faculty) with no appointment dates; a teaching list is not an appointment statement."
+  "why_no_period": "Round 3 (D-0195/D-0189): the stored copy of the PI's own page (schools/sysu/raw/school-captures.sqlite, fetched 2026-12-14) states the SYSU rank only as current ('currently'/'is a') with no year, so it is an undated bio and does not count; no dated capture of it is stored. Searched for D-0189 rung 1 and rung 2 sources and found none usable. The census admitted this PI on an undated source (ORCID self-entered employment rows, which the owner has not ruled on, so they are not an appointment statement). The school capture stores (raw/school-captures.sqlite, listings/raw/captures.sqlite) hold no dated SYSU roster or profile naming the PI. SYSU department hosts (cse, sse, sai, seit) answer robots.txt with 403 and are Wayback-only; the Wayback CDX for cse.sysu.edu.cn/personnel/teacher1 returned no captures, and the two stored cse personnel captures (2024-12-13) list only two research staff by name. The roster pages are Chinese and the census name is English only, so no roster entry could be tied to this PI by name alone. The PI's own page was read: it names the rank at SYSU but gives no appointment year or career span, and its capture is 2026-12-14, so it is not a dated earlier source. Her page lists SYSU teaching in 2014-2018 and a former tenured associate professor post (Foreign Faculty) with no appointment dates; a teaching list is not an appointment statement."
  }
 }

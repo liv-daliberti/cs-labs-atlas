@@ -14,3 +14,17 @@ Ends: Jiachi Chen 2025, Teng Huang 2026, Yongping Pan 2024, Lin Chen 2025, èƒ¡å¸
 Open (65): every other PI. The ORCID rows are not used (owner ruling pending). SYSU department hosts are Wayback-only (robots 403); the CDX for the cse roster returned nothing, the stored cse captures hold no PI names, and Chinese rosters cannot be tied to English census names without more identifiers. Each open PI has `why_no_period`.
 
 Gate 4 on this worktree: open 75 -> 65.
+
+## Round 3: periods from stored ORCID employment rows (D-0195, 2026-12-17)
+Gate 4 open "no period, listing years []": 65 -> 17. 48 PIs now have a reviewed period (`s4_addperiods_20261217`), all `explicit_appointment_statement` from the PI's own employment row in the stored copy of their ORCID affiliationGroups.json (schools/sysu/raw/school-captures.sqlite, table live; nothing fetched). Each row names SYSU (or an SYSU hospital or cancer center), a faculty rank (D-0196) and a start year.
+
+| start year | PIs |
+|---|---|
+| 1988-2009 | Guocan Feng, Huaijie Zhu, Xingcheng Liu, Hai Wan, Yang Yu, Jiangtao Ren, Wei Lu, Di Wu |
+| 2010-2019 | 18 PIs (e.g. Li Chen 2010, Ming Li 2013, Liang Lin 2014, Haotian Lin 2016) |
+| 2020-2025 | 22 PIs |
+
+Ends (dated on the same record, D-0148): Ming Li 2018, Jun Li 2022, Zhichao Lu 2023, Shaolin Liao 2023. Wei Liu's row carries an end year of 2035; it is a planned term, not used, so the period is open. Rank rows that are not faculty (postdoc, instructor, research associate, visiting, adjunct) were skipped; the start is the earliest qualifying SYSU row.
+Caveat: a row such as Professor from 1988 combines the entered employment start with the title as entered; the rank may be later than the start year. The start year is only a lower bound for admitting papers.
+
+Open (17): seven PIs whose stored SYSU ORCID row has no start year (Qing Gao, Fangguo Zhang, Weigang Wu, Wuhui Chen, Zibin Zheng, wan Quan Liu, Zhuangbin Chen); ten whose stored own page states the rank only as current with no year and has no dated capture stored (Xianwei Zhang, Zhilin Zhao, Li Shen, Feng Gao, Shan Wang, Yongmei Liu, Yulan Guo, Chao Gou, Keze Wang, Eun-Young Kang). Each has its reasons in `why_no_period`.
