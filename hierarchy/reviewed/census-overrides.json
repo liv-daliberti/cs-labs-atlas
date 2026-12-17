@@ -5913,10 +5913,6 @@
     "Veronica F. Hinman"
    ],
    "why_aliases": "byline variants recorded by the CMU gap research (gap-evidence.json)",
-   "unproven_years": [
-    2025
-   ],
-   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [] are proven in gap_year_evidence; years [2025] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01). Wayback CDX attempt 2026-12-11 through the kit (exact-URL query for the PI's own or lab page): no answer within 8 minutes (shared slot), stopped per coordinator ruling.",
    "dblp": [
     "https://dblp.org/pid/301/8854"
    ],
@@ -5926,11 +5922,20 @@
    ],
    "why_openalex": "2026-11-11 (stage 5 identity review): OpenAlex A5049293538 (55 works 2016-2026, 46 Carnegie Mellon University, ORCID 0000-0003-3414-1357; sea star/sea urchin genomics); DBLP 301/8854 'Veronica F. Hinman' shares 4 of 5 titles.",
    "gap_ladder": {
-    "2025": [
-     "steps 1-3: no stored 2025 capture of the CBD or Biological Sciences pages names her",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
-    ]
-   }
+    "2025": "closed (round 2): department_page_same_year 2025-04-26, CMU Biological Sciences faculty page, under \"Adjunct Faculty\": \"Veronica Hinman Professor of Biology, Director Whitney Laboratory for Marine Bioscience\". She left the headship for the University of Florida Whitney Laboratory on 2025-01-01 (UF release 2024-07-26), so 2025 is an adjunct listing, not a ladder year (owner decision, see report)."
+   },
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20250426012327id_/https://www.cmu.edu/bio/people/faculty/",
+     "sha256": "ec5b6ee5e740564be23293a4ca491cb93f62a47184892fbd023a78f5b34e910b",
+     "quote": "Adjunct Faculty ... Veronica Hinman Professor of Biology, Director Whitney Laboratory for Marine Bioscience",
+     "observed": "2025-04-26",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2025
+     ]
+    }
+   ]
   },
   "C. Joel McManus": {
    "aliases": [
@@ -12268,11 +12273,13 @@
     "2022": "closed (D-0149): department_page_same_year 2022-05-25: \"Fatahalian,\" (https://csd.cmu.edu/directory/faculty)",
     "2020": [
      "steps 1-3: the CSD faculty list captures of this year (2020-10-31; 2021-04-20, 2021-10-16) do not name him, and the SCS and ECE course catalogs of 2020-2022 do not list him; only 2022 (adjunct, CSD list) is sourced",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
+     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): live own page https://www.cs.cmu.edu/~kayvonf/ (stored 2026-12-11, sha 421389fddeb9...) is a \"Moved to Stanford\" redirect stub with no year; the course page host 15418.courses.cs.cmu.edu does not resolve and the www.cs.cmu.edu/~ paths are robots-barred for the live kit; public Stanford course pages list him as instructor of CS348K (Spring 2020) and CS248 (Winter 2020), so he was away from CMU in these years (not a stored capture, not cited). Wayback CDX for his own page: no answer in the session."
     ],
     "2021": [
      "steps 1-3: the CSD faculty list captures of this year (2020-10-31; 2021-04-20, 2021-10-16) do not name him, and the SCS and ECE course catalogs of 2020-2022 do not list him; only 2022 (adjunct, CSD list) is sourced",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
+     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): live own page https://www.cs.cmu.edu/~kayvonf/ (stored 2026-12-11, sha 421389fddeb9...) is a \"Moved to Stanford\" redirect stub with no year; the course page host 15418.courses.cs.cmu.edu does not resolve and the www.cs.cmu.edu/~ paths are robots-barred for the live kit; public Stanford course pages list him as instructor of CS348K (Spring 2020) and CS248 (Winter 2020), so he was away from CMU in these years (not a stored capture, not cited). Wayback CDX for his own page: no answer in the session."
     ]
    }
   },
@@ -12298,13 +12305,16 @@
    "gap_ladder": {
     "2025": "closed (D-0149): archived_json 2025-08-26: \"Jonathan Francis Faculty | Courtesy Faculty | Robotics Institute\" (https://www.cs.cmu.edu/directory/api/v1/all.json)",
     "2022": [
-     "steps 1-3: no stored capture of this year names him; he appears as a PhD student 2019-2021 (the span starts from those student rows) and the first faculty-title source is the 2025 directory JSON (Courtesy Faculty)"
+     "steps 1-3: no stored capture of this year names him; he appears as a PhD student 2019-2021 (the span starts from those student rows) and the first faculty-title source is the 2025 directory JSON (Courtesy Faculty)",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): no own-page career span with rank found; first faculty title is the 2025 directory JSON (courtesy). Span artefact (task S4-SPAN-PRESTUDENT-1211): student rows 2019-2021 start the span."
     ],
     "2023": [
-     "steps 1-3: no stored capture of this year names him; he appears as a PhD student 2019-2021 (the span starts from those student rows) and the first faculty-title source is the 2025 directory JSON (Courtesy Faculty)"
+     "steps 1-3: no stored capture of this year names him; he appears as a PhD student 2019-2021 (the span starts from those student rows) and the first faculty-title source is the 2025 directory JSON (Courtesy Faculty)",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): no own-page career span with rank found; first faculty title is the 2025 directory JSON (courtesy). Span artefact (task S4-SPAN-PRESTUDENT-1211): student rows 2019-2021 start the span."
     ],
     "2024": [
-     "steps 1-3: no stored capture of this year names him; he appears as a PhD student 2019-2021 (the span starts from those student rows) and the first faculty-title source is the 2025 directory JSON (Courtesy Faculty)"
+     "steps 1-3: no stored capture of this year names him; he appears as a PhD student 2019-2021 (the span starts from those student rows) and the first faculty-title source is the 2025 directory JSON (Courtesy Faculty)",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): no own-page career span with rank found; first faculty title is the 2025 directory JSON (courtesy). Span artefact (task S4-SPAN-PRESTUDENT-1211): student rows 2019-2021 start the span."
     ]
    }
   },
@@ -12664,54 +12674,31 @@
    }
   },
   "Angel Jordan": {
-   "gap_year_evidence": [
-    {
-     "url": "https://web.archive.org/web/20201031022857id_/https://csd.cmu.edu/directory/faculty",
-     "sha256": "96cd7c3aacbb17976f7590b3d8a380c3cf205c932ed778c39160c89beab2a9f3",
-     "quote": "Angel Jordan Professor of Computer Science",
-     "observed": "2020-10-31",
-     "kind": "department_page_same_year",
-     "proves_years": [
-      2020
-     ]
-    },
-    {
-     "url": "https://web.archive.org/web/20210420112437id_/https://csd.cmu.edu/directory/faculty",
-     "sha256": "ffbd56a3225db1afefb8f5629063fd6ac49627cb1250c79e2a0f41946c9e5bf3",
-     "quote": "Angel Jordan Professor of Computer Science",
-     "observed": "2021-04-20",
-     "kind": "department_page_same_year",
-     "proves_years": [
-      2021
-     ]
-    },
-    {
-     "url": "https://web.archive.org/web/20220525050402id_/https://csd.cmu.edu/directory/faculty",
-     "sha256": "72e9a2c915d593262b8eb345a460d25f0bf31606b72eff703a63876bdbeac8b0",
-     "quote": "Angel Jordan University Professor of Computer Science",
-     "observed": "2022-05-25",
-     "kind": "department_page_same_year",
-     "proves_years": [
-      2022
-     ]
-    }
-   ],
    "gap_ladder": {
-    "2020": "closed (D-0149): department_page_same_year 2020-10-31: \"Angel Jordan Professor of Computer Science\" (https://csd.cmu.edu/directory/faculty)",
-    "2021": "closed (D-0149): department_page_same_year 2021-04-20: \"Angel Jordan Professor of Computer Science\" (https://csd.cmu.edu/directory/faculty)",
-    "2022": "closed (D-0149): department_page_same_year 2022-05-25: \"Angel Jordan University Professor of Computer Science\" (https://csd.cmu.edu/directory/faculty)",
     "2017": [
-     "step 3: SCS catalog emeritus line (see why_unproven); not accepted under the coordinator ruling 2026-12-11 (census basis is mostly ladder)"
+     "round 2 step 1-3: only emeritus lines exist (SCS catalog 2017-04-01, 2017-10-01, 2018-04-03; ISRI affiliated-faculty 2017-02-25, 2017-08-01, 2019-10-01, 2021-06-19, 2022-02-02: \"Angel Jordan University Professor Emeritus\"); every \"Angel Jordan Professor\" line is the chair of another person"
     ],
     "2018": [
-     "step 3: SCS catalog emeritus line (see why_unproven); not accepted under the coordinator ruling 2026-12-11 (census basis is mostly ladder)"
+     "round 2 step 1-3: only emeritus lines exist (SCS catalog 2017-04-01, 2017-10-01, 2018-04-03; ISRI affiliated-faculty 2017-02-25, 2017-08-01, 2019-10-01, 2021-06-19, 2022-02-02: \"Angel Jordan University Professor Emeritus\"); every \"Angel Jordan Professor\" line is the chair of another person"
+    ],
+    "2020": [
+     "round 2 step 1-3: only emeritus lines exist (SCS catalog 2017-04-01, 2017-10-01, 2018-04-03; ISRI affiliated-faculty 2017-02-25, 2017-08-01, 2019-10-01, 2021-06-19, 2022-02-02: \"Angel Jordan University Professor Emeritus\"); every \"Angel Jordan Professor\" line is the chair of another person"
+    ],
+    "2021": [
+     "round 2 step 1-3: only emeritus lines exist (SCS catalog 2017-04-01, 2017-10-01, 2018-04-03; ISRI affiliated-faculty 2017-02-25, 2017-08-01, 2019-10-01, 2021-06-19, 2022-02-02: \"Angel Jordan University Professor Emeritus\"); every \"Angel Jordan Professor\" line is the chair of another person"
+    ],
+    "2022": [
+     "round 2 step 1-3: only emeritus lines exist (SCS catalog 2017-04-01, 2017-10-01, 2018-04-03; ISRI affiliated-faculty 2017-02-25, 2017-08-01, 2019-10-01, 2021-06-19, 2022-02-02: \"Angel Jordan University Professor Emeritus\"); every \"Angel Jordan Professor\" line is the chair of another person"
     ]
    },
    "unproven_years": [
     2017,
-    2018
+    2018,
+    2020,
+    2021,
+    2022
    ],
-   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149): 2020-2022 are proven in gap_year_evidence (CSD faculty list). 2017 and 2018 stay UNRESOLVED: the SCS course catalog captured 2017-04-01 and 2018-04-03 lists him only as \"University Professor Emeritus, Robotics Institute\". Coordinator ruling 2026-12-11 accepts emeritus-only listings only where the PI's census basis or rank is itself emeritus; Jordan's is mostly ladder (emeritus only in 2016), so these years are not closed. They prove nothing (R-PAP-01)."
+   "why_unproven": "Round 2 (CMU-S4L2-1211, 2026-12-11): the three round-1 items for 2020-2022 are WITHDRAWN: the CSD lines \"Sandholm, Tuomas Angel Jordan Professor of Computer Science\" name the endowed chair \"Angel Jordan Professor\" (held by Sandholm), not the person Angel Jordan. The same chair-name trap produced his census 2019 and 2023 \"ladder\" listings (the quote in his census basis is Sandholm's line). Every genuine line about him says \"University Professor Emeritus\" (SCS catalog 2016-2018, ISRI affiliated-faculty 2016-2022). His census basis is therefore not ladder; the owner decides whether to reclassify him as emeritus (then the emeritus listings close the gap) or drop the chair-name years. They prove nothing as ladder years (R-PAP-01)."
   },
   "Michael Kaess": {
    "gap_year_evidence": [
@@ -13188,19 +13175,23 @@
     "2025": "closed (D-0149): archived_json 2025-08-26: \"Anthony Stentz Faculty | Courtesy Faculty | Robotics Institute\" (https://www.cs.cmu.edu/directory/api/v1/all.json)",
     "2021": [
      "steps 1-3: the RI faculty list captures 2021-04-13, 2022-03-19, 2022-10-26, 2023-03-27, 2023-09-21, 2024-03-29 and 2024-10-01 do not name him, and the SCS catalog of 2021-2024 does not list him",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
+     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): own page www.cs.cmu.edu/~axs and the RI person page are robots-barred for the live kit; the CMU library finding-aid record calls him \"adjunct faculty with the Field Robotics Center\" (undated); a CMU announcement (2015) says he would take a leave and remain regular faculty. No dated 2021-2024 source found. Wayback CDX for ~axs 2021-2024: no answer in the session."
     ],
     "2022": [
      "steps 1-3: the RI faculty list captures 2021-04-13, 2022-03-19, 2022-10-26, 2023-03-27, 2023-09-21, 2024-03-29 and 2024-10-01 do not name him, and the SCS catalog of 2021-2024 does not list him",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
+     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): own page www.cs.cmu.edu/~axs and the RI person page are robots-barred for the live kit; the CMU library finding-aid record calls him \"adjunct faculty with the Field Robotics Center\" (undated); a CMU announcement (2015) says he would take a leave and remain regular faculty. No dated 2021-2024 source found. Wayback CDX for ~axs 2021-2024: no answer in the session."
     ],
     "2023": [
      "steps 1-3: the RI faculty list captures 2021-04-13, 2022-03-19, 2022-10-26, 2023-03-27, 2023-09-21, 2024-03-29 and 2024-10-01 do not name him, and the SCS catalog of 2021-2024 does not list him",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
+     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): own page www.cs.cmu.edu/~axs and the RI person page are robots-barred for the live kit; the CMU library finding-aid record calls him \"adjunct faculty with the Field Robotics Center\" (undated); a CMU announcement (2015) says he would take a leave and remain regular faculty. No dated 2021-2024 source found. Wayback CDX for ~axs 2021-2024: no answer in the session."
     ],
     "2024": [
      "steps 1-3: the RI faculty list captures 2021-04-13, 2022-03-19, 2022-10-26, 2023-03-27, 2023-09-21, 2024-03-29 and 2024-10-01 do not name him, and the SCS catalog of 2021-2024 does not list him",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
+     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): own page www.cs.cmu.edu/~axs and the RI person page are robots-barred for the live kit; the CMU library finding-aid record calls him \"adjunct faculty with the Field Robotics Center\" (undated); a CMU announcement (2015) says he would take a leave and remain regular faculty. No dated 2021-2024 source found. Wayback CDX for ~axs 2021-2024: no answer in the session."
     ]
    }
   },
@@ -13349,15 +13340,18 @@
     "2023": "closed (D-0149): department_page_same_year 2023-09-21: \"Wenshan Wang Systems Scientist\" (https://www.ri.cmu.edu/people/faculty/)",
     "2020": [
      "steps 1-3: the RI faculty and special-faculty captures of this year do not name him (postdoc 2018-2019; first Systems Scientist source is the RI faculty list of 2023-09-21, which proves 2023)",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
+     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): own page / AirLab members page: no stored capture; RI faculty list first names him 2023-09-21 (Systems Scientist), 2019-05-04 special-faculty list names him Postdoctoral Fellow. No career-span statement with rank found."
     ],
     "2021": [
      "steps 1-3: the RI faculty and special-faculty captures of this year do not name him (postdoc 2018-2019; first Systems Scientist source is the RI faculty list of 2023-09-21, which proves 2023)",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
+     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): own page / AirLab members page: no stored capture; RI faculty list first names him 2023-09-21 (Systems Scientist), 2019-05-04 special-faculty list names him Postdoctoral Fellow. No career-span statement with rank found."
     ],
     "2022": [
      "steps 1-3: the RI faculty and special-faculty captures of this year do not name him (postdoc 2018-2019; first Systems Scientist source is the RI faculty list of 2023-09-21, which proves 2023)",
-     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped"
+     "step 5: kit CDX query for the PI's own/lab page 2026-12-11 got no answer in 8 minutes (shared Wayback slot); stopped",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): own page / AirLab members page: no stored capture; RI faculty list first names him 2023-09-21 (Systems Scientist), 2019-05-04 special-faculty list names him Postdoctoral Fellow. No career-span statement with rank found."
     ]
    }
   },
@@ -13372,19 +13366,24 @@
    "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [] are proven in gap_year_evidence; years [2018, 2019, 2020, 2021, 2022] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01). The census span starts from 2016-2017 PhD-student rows; his first professor listing is 2023. Not a professor-gap search result; the span rule (pi_years) is logged as a separate tool task (coordinator 2026-12-11), so these years stay open.",
    "gap_ladder": {
     "2018": [
-     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): no stored source names him a professor before 2023; span artefact from 2016-2017 student rows (task S4-SPAN-PRESTUDENT-1211); not closed."
     ],
     "2019": [
-     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): no stored source names him a professor before 2023; span artefact from 2016-2017 student rows (task S4-SPAN-PRESTUDENT-1211); not closed."
     ],
     "2020": [
-     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): no stored source names him a professor before 2023; span artefact from 2016-2017 student rows (task S4-SPAN-PRESTUDENT-1211); not closed."
     ],
     "2021": [
-     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): no stored source names him a professor before 2023; span artefact from 2016-2017 student rows (task S4-SPAN-PRESTUDENT-1211); not closed."
     ],
     "2022": [
-     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): no stored source names him a professor before 2023; span artefact from 2016-2017 student rows (task S4-SPAN-PRESTUDENT-1211); not closed."
     ]
    }
   },
@@ -13445,7 +13444,8 @@
    "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [] are proven in gap_year_evidence; years [2017] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01). The census span starts from a 2016 student row; he is a postdoc in 2019 and a Systems Scientist from 2020. The span rule (pi_years) is logged as a separate tool task (coordinator 2026-12-11), so 2017 stays open.",
    "gap_ladder": {
     "2017": [
-     "steps 1-3: no stored 2017 capture names him; the census span starts from his 2016 student row and he is a Postdoctoral Fellow in 2019 and a Systems Scientist from 2020 (RI faculty list)"
+     "steps 1-3: no stored 2017 capture names him; the census span starts from his 2016 student row and he is a Postdoctoral Fellow in 2019 and a Systems Scientist from 2020 (RI faculty list)",
+     "Round 2 (CMU-S4L2-1211, 2026-12-11): no stored 2017 source names him faculty; span artefact from a 2016 student row (task S4-SPAN-PRESTUDENT-1211); not closed."
     ]
    }
   },

@@ -25,3 +25,19 @@ Gate 4 before: 46 UNRESOLVED PIs. After: **8** (38 PIs closed; nothing marked ac
 **Wayback:** one kit CDX attempt (exact URL of the PI's own or lab page for Hinman 2025, Fatahalian 2020-21, Wang 2020-22, Stentz 2021-24) got no answer in 8 minutes from the shared slot; stopped. Xiong, Ji Zhang, Francis and Wang stay open on the span rule (pi_years), a separate tool task.
 
 **Store:** the 52 changed rows were recorded into the real cmu evidence store and synced; the committed view equals the store export.
+
+## Source ladder round 2 (D-0143, D-0148, D-0149, D-0151, 2026-12-11)
+Gate 4 before: 8 UNRESOLVED PIs (D-0149 gate). After: **7**. Hinman is closed; nothing is marked accepted. Gate run with the D-0149 gate (`agent/s4-gate-partial`) on this worktree's files.
+
+**Closed.** Veronica Hinman 2025: the Wayback capture of the Biological Sciences faculty page of 2025-04-26 lists her under "Adjunct Faculty" as "Professor of Biology, Director Whitney Laboratory for Marine Bioscience" (stored, sha256 ec5b6ee5...). She left the headship for the University of Florida's Whitney Laboratory on 2025-01-01 (UF release, 2024-07-26), so 2025 is an adjunct listing, not a ladder year (owner decision).
+
+**Correction of round 1 (Angel Jordan).** Round 1 closed Jordan 2020-2022 on CSD lists reading "Sandholm, Tuomas Angel Jordan Professor of Computer Science". "Angel Jordan Professor" is an endowed chair (Sandholm; in ECE Grover and Fanti), not the person. Those three items are withdrawn. The same chair-name trap is the source of his census 2019 and 2023 "ladder" listings. Every genuine line about him says "University Professor Emeritus" (SCS catalog 2016-2018, ISRI affiliated-faculty 2016-2022). He stays UNRESOLVED for 2017, 2018, 2020, 2021, 2022; the owner decides whether he is an emeritus PI (then those lines close the gap) or the chair-name years are dropped.
+
+**Still UNRESOLVED (7).**
+- Fatahalian 2020-2021: his own page (live) is a "Moved to Stanford" stub with no year; the course host does not resolve; the `~` paths are robots-barred for the live kit. Public Stanford course pages show him teaching there in 2020 (not stored, not cited). He was probably away from CMU these years. Wayback CDX for his page: no answer in the session.
+- Stentz 2021-2024: own page and RI person page robots-barred (live); no dated source. Wayback CDX: no answer.
+- Wang 2020-2022: no own-page span; first RI faculty row 2023-09-21. Francis 2022-2024, Xiong 2018-2022, Ji Zhang 2017: span artefacts from student rows (S4-SPAN-PRESTUDENT-1211); no source names them faculty.
+- Jordan: see above.
+
+**Wayback:** the shared slot answered one CDX query in about 8 minutes and one capture in about 12; the rest got no answer in the session.
+**Store:** the 8 changed rows were recorded into the real cmu evidence store (superseding the round-1 rows) and synced; the committed file equals the store export.
