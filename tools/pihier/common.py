@@ -102,6 +102,21 @@ def school_scope_work(w, school):
     return gate_related(w, gate, joint_appointments(school)) if gate else w
 
 
+def school_work_view(school):
+    """Scope one input scan using a single read of its reviewed appointments.
+
+    Reviewed inputs are fixed for a native build. Keep this view local to the
+    scan, so a later build reads new decisions rather than a process-wide cache.
+    """
+    gate = related_gate(school)
+    joint = joint_appointments(school) if gate else {}
+
+    def view(work):
+        return gate_related(work, gate, joint) if gate else work
+
+    return view
+
+
 def excluded_school_only(authorship, school):
     """Excluded-campus raw text cannot borrow a derived primary ID or another author's affiliation."""
     explicit = _S.field(_S.get(school), 'affiliation.excluded_regex')
