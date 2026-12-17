@@ -30,11 +30,53 @@
   "why_periods": "Gap years closed by dated captures in the second look (tools/periods_school.py deep)."
  },
  "He Huang": {
-  "unproven_years": [
-   2021,
-   2022,
-   2023
-  ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2021": "official_catalog: UNC Graduate School catalog, Joint Department of Biomedical Engineering page, 'Professors' list, capture 2021-04-13",
+   "2022": "official_catalog: UNC Graduate School catalog, Joint Department of Biomedical Engineering page, 'Professors' list, capture 2022-02-01",
+   "2023": "official_catalog: UNC Graduate School catalog, Joint Department of Biomedical Engineering page, 'Professors' list, capture 2023-06-13"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_unc_he_huang",
+    "start": "2020",
+    "end": null,
+    "asof": "2023-06-13",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20210413083005id_/https://catalog.unc.edu/graduate/schools-departments/biomedical-engineering/",
+      "sha256": "b8f570dc16531c9f2e7173aab9997970af14f6b0e505ffe3a9003768bb2ea781",
+      "quote": "Professors ... He (Helen) Huang, Rehabilitation Engineering; Neural-Machine Interface, Wearer-Robot Interaction, Prosthetics/Exoskeleton, Human-Machine Symbiosis",
+      "observed": "2021-04-13",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220201044918id_/https://catalog.unc.edu/graduate/schools-departments/biomedical-engineering/",
+      "sha256": "9eb60c3983ed37fa03ff2ed09f81d3b0c0f69bfcc9a249f3ed7ff98442020654",
+      "quote": "Professors ... He (Helen) Huang, Rehabilitation Engineering; Neural-Machine Interface, Wearer-Robot Interaction, Prosthetics/Exoskeleton, Human-Machine Symbiosis",
+      "observed": "2022-02-01",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230613154442id_/https://catalog.unc.edu/graduate/schools-departments/biomedical-engineering/",
+      "sha256": "96c2f63eb4e48aee8bbabbd96e4b7fd288fe4079dc96321c56aa2e37a528f3e7",
+      "quote": "Professors ... Caterina Gallippi, Shawn Gomez, Edward Grant, Helen Huang, Leaf Huang, Michael Jay",
+      "observed": "2023-06-13",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Bridged by the stage-4 source ladder (D-0143): listed 2020 (2020-21 graduate catalog) and 2024; 2021-2023 are closed by dated captures of the graduate catalog's Biomedical Engineering faculty page naming her under Professors. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ]
  }
 }
