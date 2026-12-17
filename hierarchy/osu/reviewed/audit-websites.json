@@ -186,6 +186,460 @@
   "Zeyu Guo"
  ],
  "sample_hash": "d131a2998d948898",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-1216-rev-osu-websites-r3b",
+ "verdicts": [
+  {
+   "name": "Alice Li",
+   "verdict": "pass",
+   "evidence": "https://u.osu.edu/aliceli/ : \"I joined the Fisher College of Business at the Ohio State University in 2017.\" Own u.osu.edu homepage (Marketing, Fisher); a personal page, accepted as the PI homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Alper Yilmaz",
+   "verdict": "pass",
+   "evidence": "https://u.osu.edu/pcvlab/ : \"Photogrammetric Computer Vision Lab. Research Lab. directed by Dr. Alper Yilmaz\" under \"The Ohio State University: College of Engineering\". Lab he directs.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Alvaro Montenegro",
+   "verdict": "pass",
+   "evidence": "Read TDAI profile https://tdai.osu.edu/people/montenegro.8 with links: its 'Professional Website' link is only a LinkedIn pub URL. u.osu.edu/montenegro.8/ is an empty template (\"montenegro.8's Blog Just another u.osu.edu site\"). Two web searches (name+Ohio State geography homepage; name+github.io/sites.google/lab) found only OSU directory profiles and unrelated people. No own site found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Andrea Contigiani",
+   "verdict": "pass",
+   "evidence": "https://www.andreacontigiani.org/ : \"I am an Assistant Professor of Management and Human Resources at the Fisher College of Business, Ohio State University.\" Own domain.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Anna Yesypenko",
+   "verdict": "pass",
+   "evidence": "https://annayesy.github.io/ : \"Assistant Professor, Department of Mathematics — The Ohio State University\" and \"My group develops scalable algorithms for PDE simulation\". Own site, leads a group.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Ayaz Hyder",
+   "verdict": "fail",
+   "evidence": "Stored page https://u.osu.edu/hyder.22/cv/ is the CV subpage: \"CV CV for Ayaz Hyder\" (banner: Computational Epidemiology Lab, College of Public Health). A CV page is not a homepage. Correct row URL: https://u.osu.edu/hyder.22/ (home, read via kit: \"Welcome to the Computational Epidemiology Lab at The Ohio State University.\").",
+   "fixed": true,
+   "fix_note": "fixed 2026-12-17 (claude-s3-1216): url set to the lab site root https://u.osu.edu/hyder.22/ (sha d7d60870...), CV page kept as binding source.",
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Claire Han",
+   "verdict": "pass",
+   "evidence": "Read TDAI profile https://tdai.osu.edu/people/han.1985 with links (only generic TDAI/LinkedIn links, no personal site; row cites nursing profile too, not in the store). u.osu.edu/han.1985/ answers 404. Two web searches (name+Ohio State nursing personal website; name+github.io/sites.google/lab) returned only nursing.osu.edu, coms.osu.edu, tdai profiles and a UW spotlight. No own site found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "David Sivakoff",
+   "verdict": "pass",
+   "evidence": "https://people.math.osu.edu/sivakoff.2/ : \"I am a professor at The Ohio State University with a joint appointment in the Department of Statistics and the Department of Mathematics.\" Own faculty homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Dhabaleswar Panda",
+   "verdict": "pass",
+   "evidence": "Stored archived copy (Wayback 2024-05-13) of web.cse.ohio-state.edu/~panda.2/ : \"I am a Professor and University Distinguished Scholar of Computer Science and Engineering at The Ohio State University. I lead the Network-Based Computing Research Group.\" Own page naming OSU and a group he leads (read from store, nothing fetched).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Donald Williamson",
+   "verdict": "pass",
+   "evidence": "https://the-aspire-group.github.io : \"The Audio, Speech, and Perceptually-Inspired Research (ASPIRE) Group at The Ohio State University\" ; \"mention Dr. Williamson's name in your application materials\". Group site of the PI, names OSU.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Dongjun Chung",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/site/statdchung/ : \"Chung Research Group ... Dongjun Chung, Ph.D. Professor, Department of Biomedical Informatics, College of Medicine, The Ohio State University\". Own group site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "ERIC FOSLER-LUSSIER",
+   "verdict": "pass",
+   "evidence": "https://efosler.github.io : \"Professor, Department of Computer Science & Engineering ... The Ohio State University\" ; \"My students and I work in a number of areas in speech and language processing\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Feng Qin",
+   "verdict": "pass",
+   "evidence": "Stored Wayback copy (2022-11-29) of web.cse.ohio-state.edu/~qin.34/index.htm : \"I am an Associate Professor in the Department of Computer Science and Engineering. Before joining The Ohio State University...\". His own homepage (read from store).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Han-Wei Shen",
+   "verdict": "pass",
+   "evidence": "Stored Wayback copy (2024-04-14) of web.cse.ohio-state.edu/~shen.94/hwshen/Welcome.html : \"I am the head of the Graphics and Visualization Study (GRAVITY) research group.\" and \"Full Professor of Computer Science and Engineering at The Ohio State University\".",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Harmony Bench",
+   "verdict": "pass",
+   "evidence": "https://u.osu.edu/bench.9/ : \"Harmony Bench, PhD dance, media, and performance studies\" ; \"Guest editor: Harmony Bench (The Ohio State University)\". Own u.osu.edu site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "JIM DAVIS",
+   "verdict": "pass",
+   "evidence": "Stored Wayback copy (2024-03-02) of web.cse.ohio-state.edu/~davis.1719/ : \"I will away from OSU for sabbatical ... (I will not be taking any new students in my research lab)\" ; \"Jim Davis is a Full Professor in the Dept. of Computer Science and Engineering\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Julie Field",
+   "verdict": "pass",
+   "evidence": "Archived (2025-12-26) https://u.osu.edu/juliefieldresearch/ : \"The Ohio State University: College of Arts and Sciences Julie S. Field Current research in a world of islands...\". Her own research site; archived copy acceptable.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Kellie Archer",
+   "verdict": "pass",
+   "evidence": "Read official profile https://cph.osu.edu/people/karcher with links: Links are CV / Resume, PubMed, 'Github page' (https://github.com/kelliejarcher, a profile), Google Scholar, ORCID. kelliejarcher.github.io answers 404; u.osu.edu/archer.43/ is an empty template (\"archer.43's Blog Just another u.osu.edu site\"). Two web searches (name+personal website; name+github.io/sites.google/lab) found only OSU/CPH profiles, Wikipedia and CV. No own site found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Linfeng Zhang",
+   "verdict": "pass",
+   "evidence": "https://www.linfengzhang.com/ : \"Assistant Professor Department of Mathematics The Ohio State University\". Own domain.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Marie-Catherine de Marneffe",
+   "verdict": "pass",
+   "evidence": "Stored Wayback copy (2016-10-12) of ling.ohio-state.edu/~mcdm/ : \"I am an assistant professor in Linguistics at The Ohio State University.\" Her own homepage, archived copy acceptable.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Martijn IJtsma",
+   "verdict": "pass",
+   "evidence": "https://mijtsma.github.io : \"I am an associate professor in the Integrated Systems Engineering department at the Ohio State University\" ; \"My lab develops new computational methods\". Own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Mary Beth Cole",
+   "verdict": "pass",
+   "evidence": "Read TDAI profile https://tdai.osu.edu/people/cole.674 with links: only generic links plus mailto mary.cole@osumc.edu; bio \"Dr. Cole is an Assistant Professor in the Division of Radiologic Sciences and Therapy\". u.osu.edu/cole.674/ answers 410; Wayback check of it (2012-2026) found no 200 capture. Two web searches (name+Ohio State personal website; name+github.io/sites.google/lab) found only the TDAI profile and unrelated people (Megan Cole Brahim, BU). No own site found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Matthew T. Pratola",
+   "verdict": "pass",
+   "evidence": "Stored Wayback copy (2023-12-09) of matthewpratola.com : \"Matthew T. Pratola Associate Professor, Dept. Of Statistics, The Ohio State University\". Own domain.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Mi Zhang",
+   "verdict": "pass",
+   "evidence": "https://mi-zhang.github.io/ : \"I am an Associate Professor of Computer Science at The Ohio State University and the Director of OSU AIoT and Machine Learning Systems Lab.\"",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Michael White",
+   "verdict": "pass",
+   "evidence": "https://u.osu.edu/white.1240/ : \"Michael White Professor, Department of Linguistics\" under the Ohio State banner; own course/research u.osu.edu site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Naleef Fareed",
+   "verdict": "pass",
+   "evidence": "https://u.osu.edu/achieve/study-team/ : \"Naleef Fareed, PhD, MBA, Principal Investigator ... Associate Professor at The Ohio State University Department of Biomedical Informatics\". Sub-page of the ACHIEVE study site he leads as PI (not a CV/profile card); passes.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Nathan Craig",
+   "verdict": "pass",
+   "evidence": "https://www.craigintel.com/ : \"Nate Craig is a professor at The Ohio State University's Fisher College of Business researching artificial intelligence, machine learning, and business analytics.\" Own domain (consulting/speaking site) naming OSU.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Ness Shroff",
+   "verdict": "pass",
+   "evidence": "https://u.osu.edu/shroff-11/ : \"Ness B. Shroff Ohio Eminent Scholar in Networking and Communications Chaired Professor of ECE and CSE\" with People/Research Projects tabs. Own u.osu.edu site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Nicholas G. Hall",
+   "verdict": "pass",
+   "evidence": "https://hallng.github.io/Profile/ : \"Welcome to my faculty homepage\" ; \"Berry Family Professor of Operations Management ... Fisher College of Business, The Ohio State University\".",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Oksana Chkrebtii",
+   "verdict": "pass",
+   "evidence": "https://u.osu.edu/oksanachkrebtii/ : \"I am an associate professor in the Department of Statistics at the Ohio State University\" with About/Students/Publications tabs.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Patrick Bradley",
+   "verdict": "pass",
+   "evidence": "https://bradleylab.science/ : \"We are part of Ohio State's Department of Microbiology, Infectious Diseases Institute, and Center of Microbiome Science.\" Publications list shows Patrick H. Bradley as senior author of the Bradley Lab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "RAEF BASSILY",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/rbassily : \"Associate Professor, Computer Science & Engineering, TDAI core faculty, The Ohio State University\". Own Google site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "RAGHU MACHIRAJU",
+   "verdict": "pass",
+   "evidence": "Stored Wayback copy (2024-02-26) of web.cse.ohio-state.edu/~machiraju.1/ : \"Raghu Machiraju serves on the faculty at The Ohio State University in the Department of Biomedical Informatics and the Department of Computer Science and Engineering.\" Own personal page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "ROGER CRAWFIS",
+   "verdict": "pass",
+   "evidence": "Stored Wayback copy (2023-06-09) of web.cse.ohio-state.edu/~crawfis.3/ : \"Welcome to my home page. I am an Associate Professor in the Computer Science and Engineering Department at The Ohio State University.\"",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Ranthony Clark",
+   "verdict": "pass",
+   "evidence": "https://www.ranthonyclark.com/ : \"I joined the Department of Mathematics at 'The' Ohio State University as an Assistant Professor in August 2026.\" Own domain.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Rebecca Morley",
+   "verdict": "pass",
+   "evidence": "https://www.asc.ohio-state.edu/morley.33/ : \"Rebecca Morley Associate Professor Department of Linguistics The Ohio State University\". Own faculty page hosted by the department (ASC web space), her personal page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Sachin Kumar",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/sachinkumar : \"I am an Assistant Professor at The Ohio State University.\" with 'My Group' and 'Prospective Students' tabs.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Samuel Clark",
+   "verdict": "pass",
+   "evidence": "https://samclark.net/ : \"I work as a professor in the Department of Sociology at The Ohio State University (OSU).\" Own domain.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Shili Lin",
+   "verdict": "pass",
+   "evidence": "https://www.asc.ohio-state.edu/lin.328/titlepage.html : \"Shili Lin Professor of Statistics Department of Statistics The Ohio State University\". Her own page (not a profile card).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Steven Quiring",
+   "verdict": "pass",
+   "evidence": "https://u.osu.edu/quiring.10/ : \"Steven M. Quiring | Climatologist\" with Research/Grad Students/Postdocs tabs under the Ohio State banner; own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Tanya Berger-Wolf",
+   "verdict": "fail",
+   "evidence": "Row says imageomics.osu.edu (barred) was the only lab site, but her group's site is on a different host, https://imageomics.org/ (linked from her TDAI profile as 'Imageomics Institute'; kit read it with robots honoured, status 200). https://imageomics.org/about/faculty-staff/ : \"Dr. Tanya Berger-Wolf Institute Director Translational Data Analytics Institute; Computer Science and Engineering; ... The Ohio State University\". Correct value: url https://imageomics.org/ (institute she directs, names OSU on the faculty page). u.osu.edu/berger-wolf.1/ is 410.",
+   "fixed": true,
+   "fix_note": "fixed 2026-12-17 (claude-s3-1216): url set to https://imageomics.org/about/faculty-staff/ (sha f1110890...), the Imageomics Institute site she directs.",
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Ting Zhu",
+   "verdict": "pass",
+   "evidence": "https://u.osu.edu/zhu1/ : \"I am an associate professor in the Department of Computer Science and Engineering (CSE) at The Ohio State University.\" Own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Wonjun Lee",
+   "verdict": "pass",
+   "evidence": "https://wonjunee.github.io : \"I am currently an Assistant Professor at the Mathematics Department, the Ohio State University (OSU), starting in Fall 2025.\"",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Xiaodong Zhang",
+   "verdict": "pass",
+   "evidence": "https://xiaodongzhang1911.github.io : \"Robert M. Critchfield Professor in Engineering, working in the Department of Computer Science and Engineering at the Ohio State University. At his High Performance Computing and Software Laboratory...\". Own github.io page (engineering.osu.edu appears only as a printed text URL; not fetched).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Xinmiao Zhang",
+   "verdict": "pass",
+   "evidence": "Read TDAI profile https://tdai.osu.edu/people/zhang.8952 with links: no website link. Her lab site vlsiarc.engineering.osu.edu and people.engineering.osu.edu are on barred engineering.osu.edu hosts: blocked, not fetched (correct for that host). u.osu.edu/zhang.8952/ is an empty template (\"Hello world! ... Welcome to u.osu.edu\"). Two web searches (name+VLSI homepage; name+github.io/sites.google/personal website) found only OSU profiles, IEEE CAS and Wikipedia. No other own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Xueru Zhang",
+   "verdict": "pass",
+   "evidence": "https://xueruzhang.github.io : \"At OSU, I lead the Ethical and Trustworthy Human-Intelligent Computing (ETHIC) Lab\".",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Yingbin Liang",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/view/yingbinliang/home : \"Yingbin Liang's Website Professor, Department of Electrical and Computer Engineering ... The Ohio State University\" ; \"Dr. Yingbin Liang 's lab will have multiple PhD positions\".",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Yuan Zhang",
+   "verdict": "pass",
+   "evidence": "https://www.asc.ohio-state.edu/zhang.7824/ : \"Welcome to Yuan's homepage! Yuan Zhang Associate Professor Department of Statistics The Ohio State University\".",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "ZHIQIANG LIN",
+   "verdict": "pass",
+   "evidence": "https://zhiqlin.github.io : \"I am a Distinguished Professor of Engineering in the Department of Computer Science and Engineering (CSE), and the director of Institute for Cybersecurity and Digital Trust (ICDT) at The Ohio State University\" and founding director of SecLab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  },
+  {
+   "name": "Zeyu Guo",
+   "verdict": "pass",
+   "evidence": "https://zeyuguo.bitbucket.io/ : \"I am an Assistant Professor in the Department of Computer Science and Engineering at The Ohio State University.\" Own page with People tab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rev-osu-websites-r3b",
+   "seed": "3e0627cfd1a7",
+   "sample_hash": "d131a2998d948898"
+  }
+ ],
+ "reviewed_at": "2026-12-17T19:18:25Z"
 }
