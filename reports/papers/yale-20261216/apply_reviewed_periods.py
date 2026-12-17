@@ -30,6 +30,9 @@ def main():
         if overrides.get(name, {}).get('periods'):
             raise RuntimeError('Refuse to overwrite an existing appointment review')
         overrides[name] = {**overrides.get(name, {}), **review}
+    if os.environ.get('YALE_REVIEW_VALIDATE_ONLY') == '1':
+        print('All reviewed primary bytes and quotes verified; no writes')
+        return
     target.write_text(json.dumps(overrides, ensure_ascii=False, indent=1) + '\n')
     print(json.dumps({'private_reviewed_periods': len(draft['decisions']), 'canonical_changes': 0}))
 

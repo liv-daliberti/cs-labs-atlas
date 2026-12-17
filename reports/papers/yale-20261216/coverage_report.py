@@ -30,6 +30,13 @@ def main():
     for name, digest in saved['outputs'].items():
         if digest:
             assert hashlib.sha256((receipt.parent / name).read_bytes()).hexdigest() == digest
+    original = json.loads((out / 'initial-native-pis.json').read_text())
+    issued_ids = {i for p in original for i in p.get('personIds') or []}
+    rebuilt_ids = {i for p in pis for i in p.get('personIds') or []}
+    roster = dict(original_professors=len(original), native_groups=len(pis),
+                  missing_issued_person_ids=sorted(issued_ids - rebuilt_ids),
+                  count_matches_original=len(original) == len(pis))
+    roster['ready_for_review'] = roster['count_matches_original'] and not roster['missing_issued_person_ids']
     rows = []
     for pi in sorted(pis, key=lambda p: p['pi']):
         bibliography = {q['key']: q for pid in pi.get('dblp') or []
@@ -59,7 +66,7 @@ def main():
             recovery_counts = [dict(step=a, status=b, records=c) for a, b, c in db.execute(
                 'select step,status,count(*) from tries group by step,status order by step,status')]
     summary = dict(school='yale', measured_at=datetime.now(timezone.utc).isoformat(),
-                   window=[2016, 2026], professors=len(rows), professors_with_eligible_papers=sum(bool(r['eligible_papers']) for r in rows),
+                   window=[2016, 2026], roster_reconciliation=roster, professors=len(rows), professors_with_eligible_papers=sum(bool(r['eligible_papers']) for r in rows),
                    professor_paper_relations=len(papers), unique_papers=len({p.get('work') or p.get('oa') for p in papers}),
                    unresolved_professors=[r['professor'] for r in rows if not r['eligible_papers']],
                    all_professors_accounted_for=True, universal_publication_completeness_claim=False,
@@ -67,9 +74,10 @@ def main():
                    recovery=recovery_counts, professors_detail=rows)
     (out / 'coverage.json').write_text(json.dumps(summary, indent=1, ensure_ascii=False) + '\n')
     lines = ['# Yale paper coverage, 2016–2026', '',
-             f"Every one of the {len(rows)} native professors is accounted for. "
+             f"Every one of the {len(rows)} native PI groups is accounted for. "
              f"{summary['professors_with_eligible_papers']} have eligible Yale papers; "
              f"the package contains {summary['unique_papers']:,} unique papers and {len(papers):,} professor–paper relations.", '',
+             f"Roster reconciliation: {len(original)} original faculty records; {len(roster['missing_issued_person_ids'])} previously issued IDs missing; ready for review: {roster['ready_for_review']}.", '',
              'These are evidence-supported records, not a guarantee that every publication has been found. '
              'A zero below means no eligible paper is currently admitted, not that the professor published nothing.', '',
              '| Professor | Eligible Yale papers | DBLP window records | Search status |',

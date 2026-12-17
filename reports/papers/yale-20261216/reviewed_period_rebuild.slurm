@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=yale-reviewed-periods
+#SBATCH --job-name=yale-final-private-review
 #SBATCH --partition=all
 #SBATCH --account=mltheory
 #SBATCH --exclude=node302,node014,node805,node808
@@ -20,10 +20,12 @@ yale_tmp=$("$CS_ATLAS_PY" -c "import atlas_paths as P; print(P.school_part('yale
 export TMPDIR="$yale_tmp/job-${SLURM_JOB_ID:?}"
 mkdir -p "$TMPDIR"
 export SQLITE_TMPDIR="$TMPDIR"
+export YALE_IDENTITY_REVIEW_FILE=additional-identity-review-draft.json
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/yale-20261216/apply_reviewed_identities.py"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/yale-20261216/apply_reviewed_merges.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/yale-20261216/apply_reviewed_periods.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" yale --force
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/yale-20261216/all_author_profiles.py"
-"$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/pi_hierarchy.py" yale --force
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/paper_code.py" status yale --write > "$YALE_RUN_DIR/code-status.json"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/validate.py" yale --json "$YALE_RUN_DIR/validation.json"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/yale-20261216/coverage_report.py"

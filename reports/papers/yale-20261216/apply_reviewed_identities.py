@@ -14,7 +14,7 @@ def main():
     run = Path(os.environ['YALE_RUN_DIR']).resolve()
     if Path(os.environ['CS_ATLAS_CODE']).resolve() != run / 'private':
         raise RuntimeError('This experiment may write only its private overlay')
-    draft = json.loads((Path(__file__).parent / 'identity-review-draft.json').read_text())
+    draft = json.loads((Path(__file__).parent / os.environ.get('YALE_IDENTITY_REVIEW_FILE', 'identity-review-draft.json')).read_text())
     targets = {a for d in draft['decisions'].values() for a in d['openalex']}
     native_evidence = evidence('yale', targets)
     if targets - native_evidence.keys():
@@ -36,9 +36,14 @@ def main():
                           'why_openalex': '2026-12-16 manually reviewed: ' + decision['why'],
                           'openalex_evidence': [dict(native_evidence[a], source='Frozen Yale institutional OpenAlex sweep; sorted-key JSON work record') for a in decision['openalex']],
                           'identity_review_evidence': decision['review_evidence'],
-                          'reviewed_by': decision['reviewed_by'], 'reviewed_on': decision['reviewed_on']}
+                          'reviewed_by': decision['reviewed_by'], 'reviewed_on': decision['reviewed_on'],
+                          **({'aliases': list(dict.fromkeys((bindings.get(name, {}).get('aliases') or []) + decision['aliases']))} if decision.get('aliases') else {})}
     target.write_text(json.dumps(bindings, ensure_ascii=False, indent=1) + '\n')
-    P.data_w('openalex-identity-review.json', 'yale').write_text(json.dumps(draft, ensure_ascii=False, indent=1) + '\n')
+    review_path = P.data_w('openalex-identity-review.json', 'yale')
+    combined = json.loads(review_path.read_text()) if review_path.exists() else dict(school='yale', decisions={})
+    combined['decisions'].update(draft['decisions'])
+    combined['status'] = draft['status']
+    review_path.write_text(json.dumps(combined, ensure_ascii=False, indent=1) + '\n')
     print(json.dumps({'private_identity_bindings': len(draft['decisions']), 'new_appointment_intervals': 0}))
 
 
