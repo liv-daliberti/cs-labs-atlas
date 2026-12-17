@@ -433,10 +433,32 @@
    ],
    "why": "Exact original OA worksW2619331983 DOI10.1109/icse.2017.54 andW2749587018 DOI10.1145/3095021 match owned publication titles plus expanded full author bylines. Existing native CSE card contact kwang@ropas.snu.ac.kr matches own explicitly obfuscated kwang@ropas[.snu.ac.kr] (literal bracket removal, not name matching), same office phone and native bilingual 이광근/Kwangkeun Yi. Do not grant the OA-propagated ORCID without separate ownership proof."
   },
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_kwangkeun_yi",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-10-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181011041611id_/https://cse.snu.ac.kr/en/",
+      "sha256": "0bb4cabfaae0ed0a6fbc9a07cd2765e22fcc2b391d784bd61d9c4c85b82f5a7d",
+      "quote": "이광근 교수님의 강연",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year https://cse.snu.ac.kr/en/ (observed 2018-10-11)"
+  }
  },
  "Nam Soo Kim": {
   "home_department": "Department of Electrical and Computer Engineering",
@@ -520,7 +542,33 @@
     "quote": "김선 / 교수 생물정보 및 생명정보 공과대학 컴퓨터공학부"
    }
   ],
-  "why_home_department": "The GSDS collaborating-faculty card names 공과대학 컴퓨터공학부 (Department of Computer Science and Engineering); GSDS is the collaborating program, kept as an also."
+  "why_home_department": "The GSDS collaborating-faculty card names 공과대학 컴퓨터공학부 (Department of Computer Science and Engineering); GSDS is the collaborating program, kept as an also.",
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_sun_kim",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-04-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180411201234id_/http://eng.snu.ac.kr:80/professor?&title=&page=3",
+      "sha256": "042fd3efab11b29f3d182eab48a9cd8812e23223a7d86d65aa624127582558c1",
+      "quote": "김선 소속 : 컴퓨터공학부| 지위 : 교수",
+      "observed": "2018-04-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year http://eng.snu.ac.kr:80/professor?&title=&page=3 (observed 2018-04-11)"
+  }
  },
  "Taekyoung Kwon": {
   "home_department": "Department of Computer Science and Engineering",
@@ -743,10 +791,31 @@
   ],
   "why_home_department": "Reporting unit stays the AIP listing; the GSDS collaborating-faculty card (2020-21) names the academic unit 의과대학 의과학과 (Department of Biomedical Sciences), so the primary appointment is not stated and both units are kept (homes audit fail 2026-12-04 pattern: a program roster must not discard the named academic department).",
   "unproven_years": [
-   2022,
    2023
   ],
-  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): 2022 is closed by the GSDS profile page of 2022-08-16; 2023 has no dated page naming him (GSDS 2023 lists omit him; AIP lists name him only from 2024). The year stays UNRESOLVED.",
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20220816045308id_/https://gsds.snu.ac.kr/snu__professor/sang-min-park/",
+    "sha256": "530ed977b6dd0ef7949d22fa31159b7d15790b00b052e206eb5dc1569dbbeb27",
+    "quote": "박상민 Professor",
+    "observed": "2022-08-16",
+    "kind": "profile_capture",
+    "proves_years": [
+     2022
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2022": "closed: profile_capture https://gsds.snu.ac.kr/snu__professor/sang-min-park/ (observed 2022-08-16)",
+   "2023": [
+    "step 1 (other copies): GSDS faculty list gsds.snu.ac.kr/people/faculty/ 2023-06-05 and /people/principle/ 2023-06-05 (non-full-time faculty page) do not name him; AIP list gsai.snu.ac.kr 2023-04-01 and 2023-09-24 do not name him",
+    "step 2 (other pages): gsds.snu.ac.kr prefix CDX 2022-2023: only people-post/<slug> pages of three other PIs (2023-09-28) and the people/ lists; his profile gsds.snu.ac.kr/snu__professor/sang-min-park/ is archived 2022-08-16 only (closes 2022)",
+    "step 3 (catalogs): none found for 2023",
+    "step 4 (JSON): none",
+    "step 5 (own page): gsai.snu.ac.kr/snu__professor/<name> pages return 404 live; snucm.elsevierpure.com profile returns 404 live; no career span with years found"
+   ]
+  }
  },
  "박소정": {
   "home_department": "Graduate School of Business",
@@ -1313,10 +1382,32 @@
   "also_home_departments": [
    "Interdisciplinary Program in Artificial Intelligence"
   ],
-  "unproven_years": [
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_pi_17535612",
+    "start": "2022",
+    "end": null,
+    "asof": "2026-12-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://gsai.snu.ac.kr/snu__professor/%eb%b0%95%ea%b1%b4%ec%9b%85-2/",
+      "sha256": "d70d562937b42b937770112ebb70f85c339d87fb0346b80dd47bccec0fcc5a4b",
+      "quote": "2022-현재 Assistant Professor, Department of Statistics, Seoul National University",
+      "observed": "2026-12-09",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "2024 bridged by the PI's own profile on the AI program site: a dated career span with rank (2022-present, Assistant Professor, Department of Statistics, SNU) covers 2022-2026 (D-0151). Start is the first listing year.",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 1 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2024": "closed: profile_career_span https://gsai.snu.ac.kr/snu__professor/%eb%b0%95%ea%b1%b4%ec%9b%85-2/ (observed 2026-12-09)"
+  }
  },
  "백대현": {
   "home_department": "Biological Sciences",
@@ -1409,7 +1500,16 @@
   "unproven_years": [
    2024
   ],
-  "why_unproven": "Second look 2026-11-04: 1 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): the AIP lists of 2024 omit him and his own profile gives a career span without per-rank years. The year stays UNRESOLVED.",
+  "gap_ladder": {
+   "2024": [
+    "step 1 (other copies): gsai.snu.ac.kr faculty list captured 2024-09-15 and 2024-10-06 does not name him; only 2022-2023 and 2025-2026 lists do",
+    "step 2 (other pages): his own profile pages on gsai.snu.ac.kr (live 2026-12-09) state '2009-present Assistant, Associate Professor, Professor, Seoul National University' with no per-rank years (proves nothing, D-0151); marg.snu.ac.kr 2024 captures (2024-02-21, 2024-06-02) are 118-byte redirect stubs; CSE English faculty list of 2024 does not name him",
+    "step 3 (catalogs): none found",
+    "step 4 (JSON): none",
+    "step 5 (own page): see step 2"
+   ]
+  }
  },
  "이재성": {
   "home_department": "Medicine",
@@ -2083,153 +2183,658 @@
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Yanghee Choi": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_yanghee_choi",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-03-25",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180325182420id_/http://eng.snu.ac.kr:80/professor?&title=&language=en&page=5",
+      "sha256": "e931387351d056f1c9585d8b3183402a98372e546620b950aacee2b3b75ffd8a",
+      "quote": "Yanghee Choi Department : Department of Computer Science and Engineering| Position : Full Professor",
+      "observed": "2018-03-25",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by the College of Engineering professor directory (English), captured 2018-03-25: Department of Computer Science and Engineering, Full Professor (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year http://eng.snu.ac.kr:80/professor?&title=&language=en&page=5 (observed 2018-03-25)"
+  }
  },
  "Byung-Gon Chun": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_byung_gon_chun",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-10-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180117205930id_/https://cse.snu.ac.kr/professor/%EC%A0%84%EB%B3%91%EA%B3%A4",
+      "sha256": "3858432df115e79fe7699dd92711ef319f43969f5eea182b8b208a017d00a82c",
+      "quote": "홈 › 구성원 › 교수진 › 전병곤 부교수",
+      "observed": "2018-01-17",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011041611id_/https://cse.snu.ac.kr/en/",
+      "sha256": "0bb4cabfaae0ed0a6fbc9a07cd2765e22fcc2b391d784bd61d9c4c85b82f5a7d",
+      "quote": "Prof. Byung-Gon Chun's Nemo, selected as ASF open source incubation project",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year https://cse.snu.ac.kr/en/ (observed 2018-10-11)"
+  }
  },
  "Bernhard Egger": {
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): CSE department pages, the College of Engineering directory and CSE lab/news pages of 2018 were read (steps 1-5, see gap_ladder); none names this PI with a professor title in 2018. The year stays UNRESOLVED.",
+  "gap_ladder": {
+   "2018": [
+    "step 1 (other copies): cse.snu.ac.kr/en/people/faculty and /people/faculty have no 200 capture in 2018 (exact-URL CDX 2026-12-02; prefix CDX of cse.snu.ac.kr 2018, 77 urls, 2026-12-17: no /people/faculty, no /en/people/faculty/<id>, no /en/professor/<slug>)",
+    "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
+    "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
+    "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
+    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
+   ]
+  }
  },
  "Hyeonsang Eom": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_hyeonsang_eom",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-01-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180117204428id_/https://cse.snu.ac.kr/professor/%EC%97%84%ED%98%84%EC%83%81",
+      "sha256": "902a97eaa699b5436b085fb5b33ea9e15d5a35ca8a3651d0dac2b8d8ec7e87c2",
+      "quote": "홈 › 구성원 › 교수진 › 엄현상 교수",
+      "observed": "2018-01-17",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: profile_capture https://cse.snu.ac.kr/professor/%EC%97%84%ED%98%84%EC%83%81 (observed 2018-01-17)"
+  }
  },
  "Soonhoi Ha": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_soonhoi_ha",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-10-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181011041611id_/https://cse.snu.ac.kr/en/",
+      "sha256": "0bb4cabfaae0ed0a6fbc9a07cd2765e22fcc2b391d784bd61d9c4c85b82f5a7d",
+      "quote": "하순회 교수 연구진, LPIRC 2018에서 우수한 성적 거둬",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year https://cse.snu.ac.kr/en/ (observed 2018-10-11)"
+  }
  },
  "Wha Sook Jeon": {
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): CSE department pages, the College of Engineering directory and CSE lab/news pages of 2018 were read (steps 1-5, see gap_ladder); none names this PI with a professor title in 2018. The year stays UNRESOLVED.",
+  "gap_ladder": {
+   "2018": [
+    "step 1 (other copies): cse.snu.ac.kr/en/people/faculty and /people/faculty have no 200 capture in 2018 (exact-URL CDX 2026-12-02; prefix CDX of cse.snu.ac.kr 2018, 77 urls, 2026-12-17: no /people/faculty, no /en/people/faculty/<id>, no /en/professor/<slug>)",
+    "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
+    "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
+    "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
+    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
+   ]
+  }
  },
  "Chong-kwon Kim": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_chong_kwon_kim",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-04-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180411201239id_/http://eng.snu.ac.kr:80/professor?&title=&page=4",
+      "sha256": "33a1bee45603d3c78842bd5ae7b555ba449d1c9f83d251bcaf886c6f79575cb2",
+      "quote": "김종권 소속 : 컴퓨터공학부| 지위 : 교수",
+      "observed": "2018-04-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year http://eng.snu.ac.kr:80/professor?&title=&page=4 (observed 2018-04-11)"
+  }
  },
  "Gunhee Kim": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_gunhee_kim",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-04-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180411201234id_/http://eng.snu.ac.kr:80/professor?&title=&page=3",
+      "sha256": "042fd3efab11b29f3d182eab48a9cd8812e23223a7d86d65aa624127582558c1",
+      "quote": "김건희 소속 : 컴퓨터공학부| 지위 : 조교수",
+      "observed": "2018-04-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year http://eng.snu.ac.kr:80/professor?&title=&page=3 (observed 2018-04-11)"
+  }
  },
  "Hyoung-Joo Kim": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_hyoung_joo_kim",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-04-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180411201239id_/http://eng.snu.ac.kr:80/professor?&title=&page=4",
+      "sha256": "33a1bee45603d3c78842bd5ae7b555ba449d1c9f83d251bcaf886c6f79575cb2",
+      "quote": "김형주 소속 : 컴퓨터공학부| 지위 : 교수",
+      "observed": "2018-04-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year http://eng.snu.ac.kr:80/professor?&title=&page=4 (observed 2018-04-11)"
+  }
  },
  "Jihong Kim": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_jihong_kim",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-04-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180411201239id_/http://eng.snu.ac.kr:80/professor?&title=&page=4",
+      "sha256": "33a1bee45603d3c78842bd5ae7b555ba449d1c9f83d251bcaf886c6f79575cb2",
+      "quote": "김지홍 소속 : 컴퓨터공학부| 지위 : 교수",
+      "observed": "2018-04-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year http://eng.snu.ac.kr:80/professor?&title=&page=4 (observed 2018-04-11)"
+  }
  },
  "Myung-Soo Kim": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_myung_soo_kim",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-04-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180411200850id_/http://eng.snu.ac.kr:80/professor?&title=&page=5",
+      "sha256": "33975d1b47909c099a82817d3c6e30dfd262187b22dfcdc7f2cb81f124618ab2",
+      "quote": "김명수 소속 : 컴퓨터공학부| 지위 : 교수",
+      "observed": "2018-04-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year http://eng.snu.ac.kr:80/professor?&title=&page=5 (observed 2018-04-11)"
+  }
  },
  "Chang-Gun Lee": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_chang_gun_lee",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-01-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180117201706id_/https://cse.snu.ac.kr/lab/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9C%A0%EB%B9%84%EC%BF%BC%ED%84%B0%EC%8A%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B5%AC%EC%8B%A4",
+      "sha256": "9f753b3d50014ad84018b0a76cee6575e261b77f7f95dfcb6f6e9a99a693edbd",
+      "quote": "실시간 유비쿼터스 시스템 연구실 교수: 이창건",
+      "observed": "2018-01-17",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by the 2018 CSE laboratory page naming the lab professor (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year https://cse.snu.ac.kr/lab/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9C%A0%EB%B9%84%EC%BF%BC%ED%84%B0%EC%8A%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B5%AC%EC%8B%A4 (observed 2018-01-17)"
+  }
  },
  "Jaejin Lee": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_jaejin_lee",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-10-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181011041611id_/https://cse.snu.ac.kr/en/",
+      "sha256": "0bb4cabfaae0ed0a6fbc9a07cd2765e22fcc2b391d784bd61d9c4c85b82f5a7d",
+      "quote": "Prof. Kunsoo Park and Jaejin Lee's lab",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year https://cse.snu.ac.kr/en/ (observed 2018-10-11)"
+  }
  },
  "Jehee Lee": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_jehee_lee",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-10-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181011041611id_/https://cse.snu.ac.kr/en/",
+      "sha256": "0bb4cabfaae0ed0a6fbc9a07cd2765e22fcc2b391d784bd61d9c4c85b82f5a7d",
+      "quote": "이제희교수 연구진, POSNA에서",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year https://cse.snu.ac.kr/en/ (observed 2018-10-11)"
+  }
  },
  "Sang Lyul Min": {
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): CSE department pages, the College of Engineering directory and CSE lab/news pages of 2018 were read (steps 1-5, see gap_ladder); none names this PI with a professor title in 2018. The year stays UNRESOLVED.",
+  "gap_ladder": {
+   "2018": [
+    "step 1 (other copies): cse.snu.ac.kr/en/people/faculty and /people/faculty have no 200 capture in 2018 (exact-URL CDX 2026-12-02; prefix CDX of cse.snu.ac.kr 2018, 77 urls, 2026-12-17: no /people/faculty, no /en/people/faculty/<id>, no /en/professor/<slug>)",
+    "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
+    "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
+    "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
+    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
+   ]
+  }
  },
  "Byung-Ro Moon": {
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): CSE department pages, the College of Engineering directory and CSE lab/news pages of 2018 were read (steps 1-5, see gap_ladder); none names this PI with a professor title in 2018. The year stays UNRESOLVED.",
+  "gap_ladder": {
+   "2018": [
+    "step 1 (other copies): cse.snu.ac.kr/en/people/faculty and /people/faculty have no 200 capture in 2018 (exact-URL CDX 2026-12-02; prefix CDX of cse.snu.ac.kr 2018, 77 urls, 2026-12-17: no /people/faculty, no /en/people/faculty/<id>, no /en/professor/<slug>)",
+    "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
+    "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
+    "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
+    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
+   ]
+  }
  },
  "Kunsoo Park": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_kunsoo_park",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-10-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180316171816id_/https://cse.snu.ac.kr/professor/%EB%B0%95%EA%B7%BC%EC%88%98",
+      "sha256": "8617ed4c9fb04ef6713de83255188294d466de8f2a3a7d58edf3af891f246e78",
+      "quote": "홈 › 구성원 › 교수진 › 박근수 교수",
+      "observed": "2018-03-16",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011041611id_/https://cse.snu.ac.kr/en/",
+      "sha256": "0bb4cabfaae0ed0a6fbc9a07cd2765e22fcc2b391d784bd61d9c4c85b82f5a7d",
+      "quote": "Prof. Kunsoo Park and Jaejin Lee's lab",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year https://cse.snu.ac.kr/en/ (observed 2018-10-11)"
+  }
  },
  "Srinivasa Rao Satti": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_srinivasa_rao_satti",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-01-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180117205344id_/https://cse.snu.ac.kr/professor/%EC%8A%A4%EB%A6%AC%EB%8B%88%EB%B0%94%EC%82%AC-%EB%9D%BC%EC%98%A4-%EC%82%AC%ED%8B%B0",
+      "sha256": "946529916439ed933b64e9867a294d05fedb26c72c1d992bca28c2585da02a55",
+      "quote": "홈 › 구성원 › 교수진 › 스리니바사 라오 사티 부교수",
+      "observed": "2018-01-17",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: profile_capture https://cse.snu.ac.kr/professor/%EC%8A%A4%EB%A6%AC%EB%8B%88%EB%B0%94%EC%82%AC-%EB%9D%BC%EC%98%A4-%EC%82%AC%ED%8B%B0 (observed 2018-01-17)"
+  }
  },
  "Yeong Gil Shin": {
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder worked 2026-12-17 (D-0143): CSE department pages, the College of Engineering directory and CSE lab/news pages of 2018 were read (steps 1-5, see gap_ladder); none names this PI with a professor title in 2018. The year stays UNRESOLVED.",
+  "gap_ladder": {
+   "2018": [
+    "step 1 (other copies): cse.snu.ac.kr/en/people/faculty and /people/faculty have no 200 capture in 2018 (exact-URL CDX 2026-12-02; prefix CDX of cse.snu.ac.kr 2018, 77 urls, 2026-12-17: no /people/faculty, no /en/people/faculty/<id>, no /en/professor/<slug>)",
+    "step 2 (other department pages): read CSE 2018 captures: home 2018-03-31 and 2018-08-19, /en/ 2018-10-11, /en/people 2018-01-25, 13 lab/research-group/research-center pages (2018-01-17..03-17), 10 /professor/<name> pages, news.xml and department-notices.xml (2018-10): none names this PI with a professor title; College of Engineering professor directory eng.snu.ac.kr/professor 2018 (Korean pages 1-8 of 63 up to the surname Kim, English pages 1-8 of 64 up to Chun, 2018-03/04/05): this PI is not on an archived page; department-filtered directory pages are archived as error pages",
+    "step 3 (dated catalogs/reports): no 2018 catalog, annual report or handbook of cse. or eng.snu.ac.kr found in the prefix CDX answers; the SNU yoram on the main snu.ac.kr host was not searched",
+    "step 4 (JSON/feeds): cse news.xml 2018-10-10 (news only); eng professor.xml 2018-03-25 holds directory page 1 only",
+    "step 5 (per-person pages): periods_school deep tried 9 URLs earlier; no new profile-URL era found at the 2018 CSE site (Drupal /professor/<Korean name> exists only for 10 professors)"
+   ]
+  }
  },
  "Heon Young Yeom": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_heon_young_yeom",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-01-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180117194324id_/https://cse.snu.ac.kr/professor/%EC%97%BC%ED%97%8C%EC%98%81",
+      "sha256": "c10c8258f86c3dd78497176a9287edcbc74dfd48fdc0e42d9e894b5ac077eabe",
+      "quote": "홈 › 구성원 › 교수진 › 염헌영 교수",
+      "observed": "2018-01-17",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: profile_capture https://cse.snu.ac.kr/professor/%EC%97%BC%ED%97%8C%EC%98%81 (observed 2018-01-17)"
+  }
  },
  "Sungjoo Yoo": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_sungjoo_yoo",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-01-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180117160503id_/https://cse.snu.ac.kr/lab/%EC%BB%B4%ED%93%A8%ED%8C%85-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%EC%97%B0%EA%B5%AC%EC%8B%A4",
+      "sha256": "9e03e4fdfa9338b241017c179e6b82fa389c2ed9207eb9fb4885697e9a6f6588",
+      "quote": "컴퓨팅 메모리 구조 연구실 교수: 유승주",
+      "observed": "2018-01-17",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by the 2018 CSE laboratory page naming the lab professor (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: department_page_same_year https://cse.snu.ac.kr/lab/%EC%BB%B4%ED%93%A8%ED%8C%85-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%EC%97%B0%EA%B5%AC%EC%8B%A4 (observed 2018-01-17)"
+  }
  },
  "Jae W. Lee": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_jae_w_lee",
+    "start": "2017",
+    "end": null,
+    "asof": "2018-01-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180117205926id_/https://cse.snu.ac.kr/professor/%EC%9D%B4%EC%9E%AC%EC%9A%B1",
+      "sha256": "038593796be56a118a7fe038c54031d017e7f1516089d6f327f0ebb009f9f411",
+      "quote": "홈 › 구성원 › 교수진 › 이재욱 부교수",
+      "observed": "2018-01-17",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged by dated 2018 CSE department pages / College of Engineering professor directory captured in 2018 (D-0143 ladder, 2026-12-17).",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed: profile_capture https://cse.snu.ac.kr/professor/%EC%9D%B4%EC%9E%AC%EC%9A%B1 (observed 2018-01-17)"
+  }
  },
  "Hyung-Sin Kim": {
-  "unproven_years": [
-   2022
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_hyung_sin_kim",
+    "start": "2020",
+    "end": null,
+    "asof": "2022-01-16",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+      "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+      "quote": "김형신 Assistant Professor",
+      "observed": "2022-01-16",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "2022 bridged by the Graduate School of Data Science faculty list captured 2022-01-16 (Assistant Professor); GSDS opened 2020-03.",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2022": "closed: department_roster_other_copy https://gsds.snu.ac.kr/faculty/ (observed 2022-01-16)"
+  }
  },
  "Seunggeun Lee": {
-  "unproven_years": [
-   2022
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_seunggeun_lee",
+    "start": "2020",
+    "end": null,
+    "asof": "2022-01-16",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+      "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+      "quote": "이승근 Associate Professor",
+      "observed": "2022-01-16",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "Gap years bridged by the stage-4 source ladder (D-0143, 2026-12-17); see each evidence item.",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2022": "closed: department_roster_other_copy https://gsds.snu.ac.kr/faculty/ (observed 2022-01-16)"
+  }
  },
  "Joonseok Lee": {
-  "unproven_years": [
-   2022
+  "periods": [
+   {
+    "id": "override_period_ladder_snu_joonseok_lee",
+    "start": "2021",
+    "end": null,
+    "asof": "2022-01-16",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220116181134id_/https://gsds.snu.ac.kr/faculty/",
+      "sha256": "c8565e456b01c18e1ea3d1daa530c5bd08c6a081eee389c517f5bde62e86da95",
+      "quote": "이준석 Assistant Professor",
+      "observed": "2022-01-16",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "Gap years bridged by the stage-4 source ladder (D-0143, 2026-12-17); see each evidence item.",
+    "reviewed": "s4_ladder_20261217"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2022": "closed: department_roster_other_copy https://gsds.snu.ac.kr/faculty/ (observed 2022-01-16)"
+  }
  }
 }
