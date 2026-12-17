@@ -2018,6 +2018,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "031e8bb87b5a50b4ac71f11a45681128da4284b077dd5fccff32e0037f4fa468"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://i.cs.hku.hk/~pun/",
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "031e8bb87b5a50b4ac71f11a45681128da4284b077dd5fccff32e0037f4fa468",
+     "name_quote": "Dr K H Pun BSc(HK)",
+     "tie_quote": "HONORARY ASSOCIATE PROFESSOR",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): Own homepage hosted on HKU CS server (i.cs.hku.hk), titled Dr K H Pun. Official HKU CS staff profile (same email pun@cs.hku.hk, verified quote) carries a link with anchor text 'https://www.cs.hku.hk/~pun' whose href is https://i.cs.hku.hk/~pun/. Initials form K.H. is why the full-name verifier cannot match."
     }
    ],
    "places_checked": [
@@ -2034,7 +2046,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.cs.hku.hk/index.php/people/academic-staff/pun",
    "sha256": "031e8bb87b5a50b4ac71f11a45681128da4284b077dd5fccff32e0037f4fa468",
    "evidence": {
@@ -2045,27 +2057,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://i.cs.hku.hk/~pun/",
-     "at": "2026-12-17T03:35:36+00:00",
-     "result": "listed",
-     "anchor": "https://www.cs.hku.hk/~pun",
-     "on": "https://www.cs.hku.hk/index.php/people/academic-staff/pun"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://i.cs.hku.hk/~pun/",
-     "at": "2026-12-17T03:35:40+00:00",
-     "result": "listed",
-     "anchor": "https://www.cs.hku.hk/~pun",
-     "on": "https://cs.hku.hk/index.php/people/academic-staff/pun"
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "031e8bb87b5a50b4ac71f11a45681128da4284b077dd5fccff32e0037f4fa468",
+     "name_quote": "Dr K H Pun BSc(HK)",
+     "tie_quote": "HONORARY ASSOCIATE PROFESSOR",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): Own homepage hosted on HKU CS server (i.cs.hku.hk), titled Dr K H Pun. Official HKU CS staff profile (same email pun@cs.hku.hk, verified quote) carries a link with anchor text 'https://www.cs.hku.hk/~pun' whose href is https://i.cs.hku.hk/~pun/. Initials form K.H. is why the full-name verifier cannot match."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Own homepage hosted on HKU CS server (i.cs.hku.hk), titled Dr K H Pun. Official HKU CS staff profile (same email pun@cs.hku.hk, verified quote) carries a link with anchor text 'https://www.cs.hku.hk/~pun' whose href is https://i.cs.hku.hk/~pun/. Initials form K.H. is why the full-name verifier cannot match.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://i.cs.hku.hk/~pun/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+    "reviewed_on": "2026-12-17",
+    "why": "Owned page names the PI by a short form ('Dr K H Pun BSc(HK)') the full-name verifier cannot match; official source https://www.cs.hku.hk/index.php/people/academic-staff/pun binds it to the registered person ('https://www.cs.hku.hk/~pun'). Own homepage hosted on HKU CS server (i.cs.hku.hk), titled Dr K H Pun. Official HKU CS staff profile (same email pun@cs.hku.hk, verified quote) carries a link with anchor text 'https://www.cs.hku.hk/~pun' whose href is https://i.cs.hku.hk/~pun/. Initials form K.H. is why the full-name verifier cannot match.",
+    "selected_url": "https://i.cs.hku.hk/~pun/",
+    "selected_sha256": "031e8bb87b5a50b4ac71f11a45681128da4284b077dd5fccff32e0037f4fa468",
+    "name_quote": "Dr K H Pun BSc(HK)",
+    "tie_quote": "HONORARY ASSOCIATE PROFESSOR",
+    "binding_source": {
+     "url": "https://www.cs.hku.hk/index.php/people/academic-staff/pun",
+     "sha256": "0df0308434bc78e9d87f49d92e39e29c0d578e478a0dbb66b51ae5f6105f39a3",
+     "quote": "https://www.cs.hku.hk/~pun"
+    }
+   },
+   "verification_quote": "Dr K H Pun BSc(HK)",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "H.F. Ting",
@@ -2172,6 +2202,18 @@
      "at": "2026-12-17T03:58:41+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://i.cs.hku.hk/~hfting/",
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "1f44af885455bc080837161fb2f9993b6c229e5ccdc3c1954fb9d854c6c30e2d",
+     "name_quote": "H.F. Ting B.Sc.(CUHK)",
+     "tie_quote": "Dr. Ting has taught at the Chinese University of Hong Kong before joining this department",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): Own homepage on HKU CS server. Official HKU CS staff profile (email hfting@cs.hku.hk) links anchor text 'https://www.cs.hku.hk/~hfting' with href https://i.cs.hku.hk/~hfting/. Page text carries the registered name 'H.F. Ting' verbatim; retained with binding in case the verifier rejects initials."
     }
    ],
    "places_checked": [
@@ -2189,7 +2231,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.cs.hku.hk/index.php/people/academic-staff/hfting",
    "sha256": "1f44af885455bc080837161fb2f9993b6c229e5ccdc3c1954fb9d854c6c30e2d",
    "evidence": {
@@ -2200,27 +2242,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://i.cs.hku.hk/~hfting/",
-     "at": "2026-12-17T03:57:35+00:00",
-     "result": "listed",
-     "anchor": "https://www.cs.hku.hk/~hfting",
-     "on": "https://www.cs.hku.hk/index.php/people/academic-staff/hfting"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://i.cs.hku.hk/~hfting/",
-     "at": "2026-12-17T03:57:39+00:00",
-     "result": "listed",
-     "anchor": "https://www.cs.hku.hk/~hfting",
-     "on": "https://cs.hku.hk/index.php/people/academic-staff/hfting"
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "1f44af885455bc080837161fb2f9993b6c229e5ccdc3c1954fb9d854c6c30e2d",
+     "name_quote": "H.F. Ting B.Sc.(CUHK)",
+     "tie_quote": "Dr. Ting has taught at the Chinese University of Hong Kong before joining this department",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): Own homepage on HKU CS server. Official HKU CS staff profile (email hfting@cs.hku.hk) links anchor text 'https://www.cs.hku.hk/~hfting' with href https://i.cs.hku.hk/~hfting/. Page text carries the registered name 'H.F. Ting' verbatim; retained with binding in case the verifier rejects initials."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Own homepage on HKU CS server. Official HKU CS staff profile (email hfting@cs.hku.hk) links anchor text 'https://www.cs.hku.hk/~hfting' with href https://i.cs.hku.hk/~hfting/. Page text carries the registered name 'H.F. Ting' verbatim; retained with binding in case the verifier rejects initials.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://i.cs.hku.hk/~hfting/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+    "reviewed_on": "2026-12-17",
+    "why": "Owned page names the PI by a short form ('H.F. Ting B.Sc.(CUHK)') the full-name verifier cannot match; official source https://www.cs.hku.hk/index.php/people/academic-staff/hfting binds it to the registered person ('https://www.cs.hku.hk/~hfting'). Own homepage on HKU CS server. Official HKU CS staff profile (email hfting@cs.hku.hk) links anchor text 'https://www.cs.hku.hk/~hfting' with href https://i.cs.hku.hk/~hfting/. Page text carries the registered name 'H.F. Ting' verbatim; retained with binding in case the verifier rejects initials.",
+    "selected_url": "https://i.cs.hku.hk/~hfting/",
+    "selected_sha256": "1f44af885455bc080837161fb2f9993b6c229e5ccdc3c1954fb9d854c6c30e2d",
+    "name_quote": "H.F. Ting B.Sc.(CUHK)",
+    "tie_quote": "Dr. Ting has taught at the Chinese University of Hong Kong before joining this department",
+    "binding_source": {
+     "url": "https://www.cs.hku.hk/index.php/people/academic-staff/hfting",
+     "sha256": "e94148b6446094f9ddd519360bac569065385727f981e111a98fb1f09dc72ef1",
+     "quote": "https://www.cs.hku.hk/~hfting"
+    }
+   },
+   "verification_quote": "H.F. Ting B.Sc.(CUHK)",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "L.Y. Wei",
@@ -2289,6 +2349,18 @@
      "result": "ok",
      "on": "http://www.liyiwei.org/",
      "sha256": "09d12dac7488a868df33493f7a928dcf5c04d3a1f8e1d7b86ba3d04dd02f9f42"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.liyiwei.org/",
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "11701612c5419aaa845228ca3969c5549dc773840979f055ef39f43c2d066757",
+     "name_quote": "Li-Yi Wei 魏立一",
+     "tie_quote": "a professor with the University of Hong Kong",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): Li-Yi Wei's personal site (since moved from HKU to industry). Archived 2017 official HKU CS profile of 'Dr. L.Y. Wei PhD Stanford Associate Professor' lists Homepage http://www.liyiwei.org/ (and says he is leaving HKU). His site's own bio page (stored live copy) says 'a professor with the University of Hong Kong', tying the site to HKU. Homepage text names 'Li-Yi Wei' (not initials L.Y.)."
     }
    ],
    "places_checked": [
@@ -2306,7 +2378,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://www.liyiwei.org/papers/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "http://www.cs.hku.hk/people/profile.jsp?teacher=lywei",
    "sha256": "11701612c5419aaa845228ca3969c5549dc773840979f055ef39f43c2d066757",
    "evidence": {
@@ -2317,19 +2389,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://www.liyiwei.org/",
-     "at": "2026-12-17T04:42:13+00:00",
-     "result": "listed",
-     "anchor": "http://www.liyiwei.org/",
-     "on": "http://www.cs.hku.hk/people/profile.jsp?teacher=lywei"
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "11701612c5419aaa845228ca3969c5549dc773840979f055ef39f43c2d066757",
+     "name_quote": "Li-Yi Wei 魏立一",
+     "tie_quote": "a professor with the University of Hong Kong",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): Li-Yi Wei's personal site (since moved from HKU to industry). Archived 2017 official HKU CS profile of 'Dr. L.Y. Wei PhD Stanford Associate Professor' lists Homepage http://www.liyiwei.org/ (and says he is leaving HKU). His site's own bio page (stored live copy) says 'a professor with the University of Hong Kong', tying the site to HKU. Homepage text names 'Li-Yi Wei' (not initials L.Y.)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Li-Yi Wei's personal site (since moved from HKU to industry). Archived 2017 official HKU CS profile of 'Dr. L.Y. Wei PhD Stanford Associate Professor' lists Homepage http://www.liyiwei.org/ (and says he is leaving HKU). His site's own bio page (stored live copy) says 'a professor with the University of Hong Kong', tying the site to HKU. Homepage text names 'Li-Yi Wei' (not initials L.Y.).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.liyiwei.org/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+    "reviewed_on": "2026-12-17",
+    "why": "Owned page names the PI by a short form ('Li-Yi Wei 魏立一') the full-name verifier cannot match; official source https://web.archive.org/web/20170915001020id_/http://www.cs.hku.hk:80/people/profile.jsp?teacher=lywei binds it to the registered person ('Homepage: http://www.liyiwei.org/'). Li-Yi Wei's personal site (since moved from HKU to industry). Archived 2017 official HKU CS profile of 'Dr. L.Y. Wei PhD Stanford Associate Professor' lists Homepage http://www.liyiwei.org/ (and says he is leaving HKU). His site's own bio page (stored live copy) says 'a professor with the University of Hong Kong', tying the site to HKU. Homepage text names 'Li-Yi Wei' (not initials L.Y.).",
+    "selected_url": "http://www.liyiwei.org/",
+    "selected_sha256": "11701612c5419aaa845228ca3969c5549dc773840979f055ef39f43c2d066757",
+    "name_quote": "Li-Yi Wei 魏立一",
+    "tie_quote": "a professor with the University of Hong Kong",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20170915001020id_/http://www.cs.hku.hk:80/people/profile.jsp?teacher=lywei",
+     "sha256": "22f822693d55fc5009b2835258d19447ee4d782fe0ea7a1ca1b157018f98e228",
+     "quote": "Homepage: http://www.liyiwei.org/"
+    }
+   },
+   "verification_quote": "Li-Yi Wei 魏立一",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Kenneth K.Y. 黃君義 Wong",
@@ -3237,8 +3335,8 @@
   {
    "pi": "T.H. Tse",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:56:55+00:00",
    "checks": [
     {
@@ -3363,6 +3461,18 @@
      "skipped": [
       "school_profile_link"
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://i.cs.hku.hk/~tse/TSEgroup.html",
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "863b912d754a2c23881d0155210b8806c64bf206f20ee6ae1cc9413f5b856efc",
+     "name_quote": "Prof. T.H. Tse",
+     "tie_quote": "The Software Engineering Group at The University of Hong Kong",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): TSEgroup.html is the Software Engineering Group page on HKU CS server (links 'Prof. T.H. Tse'). The official profile links the homepage, not the group page directly; the group page is linked one hop on from the homepage. Registered name T.H. Tse appears verbatim on the page."
     }
    ],
    "places_checked": [
@@ -3377,11 +3487,11 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://i.cs.hku.hk/~tse/TSEgroup.html",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "pi_evidence_url",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "863b912d754a2c23881d0155210b8806c64bf206f20ee6ae1cc9413f5b856efc",
    "evidence": {
@@ -3389,13 +3499,48 @@
     "sha256": "863b912d754a2c23881d0155210b8806c64bf206f20ee6ae1cc9413f5b856efc",
     "quote": "rs in high-quality journals and conferences, including IEEE TSE , IEEE TSC , Inf Sci , CACM , ACM TOSEM , ICSE , FSE , and"
    },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://i.cs.hku.hk/~tse/TSEgroup.html",
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "863b912d754a2c23881d0155210b8806c64bf206f20ee6ae1cc9413f5b856efc",
+     "name_quote": "Prof. T.H. Tse",
+     "tie_quote": "The Software Engineering Group at The University of Hong Kong",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): TSEgroup.html is the Software Engineering Group page on HKU CS server (links 'Prof. T.H. Tse'). The official profile links the homepage, not the group page directly; the group page is linked one hop on from the homepage. Registered name T.H. Tse appears verbatim on the page."
+    }
+   ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): TSEgroup.html is the Software Engineering Group page on HKU CS server (links 'Prof. T.H. Tse'). The official profile links the homepage, not the group page directly; the group page is linked one hop on from the homepage. Registered name T.H. Tse appears verbatim on the page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://i.cs.hku.hk/~tse/TSEgroup.html",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+    "reviewed_on": "2026-12-17",
+    "why": "Owned page names the PI by a short form ('Prof. T.H. Tse') the full-name verifier cannot match; official source https://www.cs.hku.hk/index.php/people/academic-staff/tse binds it to the registered person ('https://cs.hku.hk/~tse'). TSEgroup.html is the Software Engineering Group page on HKU CS server (links 'Prof. T.H. Tse'). The official profile links the homepage, not the group page directly; the group page is linked one hop on from the homepage. Registered name T.H. Tse appears verbatim on the page.",
+    "selected_url": "https://i.cs.hku.hk/~tse/TSEgroup.html",
+    "selected_sha256": "863b912d754a2c23881d0155210b8806c64bf206f20ee6ae1cc9413f5b856efc",
+    "name_quote": "Prof. T.H. Tse",
+    "tie_quote": "The Software Engineering Group at The University of Hong Kong",
+    "binding_source": {
+     "url": "https://www.cs.hku.hk/index.php/people/academic-staff/tse",
+     "sha256": "ff1bfc55bd9d6695f7af1af6e0e0f1b69e7607942307a4541688fa4e54077b4b",
+     "quote": "https://cs.hku.hk/~tse"
+    }
+   },
+   "verification_quote": "Prof. T.H. Tse",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ruibang 羅銳邦 Luo",
@@ -6699,8 +6844,8 @@
   {
    "pi": "Edith C.H. (EEE) Ngai",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T05:12:01+00:00",
    "checks": [
     {
@@ -6783,6 +6928,18 @@
      "via": "school_profile_link",
      "sha256": "2603b156903400e8dcf0eda504ba0950914200bf3c769206b8453cc5e05ff0b7",
      "final_url": "https://www.hku.hk/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.ece.hku.hk/~iotlab/",
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "d3f389aa17c8e88996ef7c5a63357db6e0b8ddea7ac9956ca1bafafa66746ab0",
+     "name_quote": "Please contact Dr. Edith Ngai at chngai@eee.hku.hk",
+     "tie_quote": "WELCOME TO HKU IoT LAB",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): elink.eee.hku.hk is the EEE department teaching-and-learning site (HKUmoodle, MSc, UG links), not her site: replace. The same EEE profile (email chngai@eee.hku.hk) links anchor 'HKU IoT Lab (Research Group)' -> https://www.eee.hku.hk/~iotlab/, which 302-redirects to https://web.ece.hku.hk/~iotlab/ (fetched live, stored, sha256 above); the lab page names Dr. Edith Ngai with that same email. Registered name carries '(EEE)' disambiguator; page says 'Edith Ngai'."
     }
    ],
    "places_checked": [
@@ -6794,14 +6951,14 @@
    "checked_at": "2026-12-17T05:12:01+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://elink.eee.hku.hk",
-   "kind": "lab_site",
+   "url": "https://web.ece.hku.hk/~iotlab/",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.eee.hku.hk/people/echngai/",
-   "sha256": "92051a85f792049b17cceae72dcbfe36ddc4cb5a6f57e435a2ccde42d08463fe",
+   "sha256": "d3f389aa17c8e88996ef7c5a63357db6e0b8ddea7ac9956ca1bafafa66746ab0",
    "evidence": {
     "url": "https://elink.eee.hku.hk/",
     "sha256": "92051a85f792049b17cceae72dcbfe36ddc4cb5a6f57e435a2ccde42d08463fe",
@@ -6811,19 +6968,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://elink.eee.hku.hk",
-     "at": "2026-12-17T04:53:12+00:00",
-     "result": "listed",
-     "anchor": "e.link (Department T&L Website)",
-     "on": "https://www.eee.hku.hk/people/echngai/"
+     "source": "web_search_reviewed",
+     "url": "https://web.ece.hku.hk/~iotlab/",
+     "at": "2026-12-17T07:22:37+00:00",
+     "sha256": "d3f389aa17c8e88996ef7c5a63357db6e0b8ddea7ac9956ca1bafafa66746ab0",
+     "name_quote": "Please contact Dr. Edith Ngai at chngai@eee.hku.hk",
+     "tie_quote": "WELCOME TO HKU IoT LAB",
+     "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Independent ownership review (retain): elink.eee.hku.hk is the EEE department teaching-and-learning site (HKUmoodle, MSc, UG links), not her site: replace. The same EEE profile (email chngai@eee.hku.hk) links anchor 'HKU IoT Lab (Research Group)' -> https://www.eee.hku.hk/~iotlab/, which 302-redirects to https://web.ece.hku.hk/~iotlab/ (fetched live, stored, sha256 above); the lab page names Dr. Edith Ngai with that same email. Registered name carries '(EEE)' disambiguator; page says 'Edith Ngai'."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): elink.eee.hku.hk is the EEE department teaching-and-learning site (HKUmoodle, MSc, UG links), not her site: replace. The same EEE profile (email chngai@eee.hku.hk) links anchor 'HKU IoT Lab (Research Group)' -> https://www.eee.hku.hk/~iotlab/, which 302-redirects to https://web.ece.hku.hk/~iotlab/ (fetched live, stored, sha256 above); the lab page names Dr. Edith Ngai with that same email. Registered name carries '(EEE)' disambiguator; page says 'Edith Ngai'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.ece.hku.hk/~iotlab/",
+    "rejected_url": null
+   },
+   "verification_quote": "Please contact Dr. Edith Ngai at chngai@eee.hku.hk",
+   "retained_review": {
+    "reviewer": "claude-s3-1216-ownership-reviewer-hku",
+    "reviewed_on": "2026-12-17",
+    "why": "Owned page names the PI by a short form ('Please contact Dr. Edith Ngai at chngai@eee.hku.hk') the full-name verifier cannot match; official source https://web.archive.org/web/20260225003713id_/https://www.eee.hku.hk/people/echngai/ binds it to the registered person ('HKU IoT Lab (Research Group)'). elink.eee.hku.hk is the EEE department teaching-and-learning site (HKUmoodle, MSc, UG links), not her site: replace. The same EEE profile (email chngai@eee.hku.hk) links anchor 'HKU IoT Lab (Research Group)' -> https://www.eee.hku.hk/~iotlab/, which 302-redirects to https://web.ece.hku.hk/~iotlab/ (fetched live, stored, sha256 above); the lab page names Dr. Edith Ngai with that same email. Registered name carries '(EEE)' disambiguator; page says 'Edith Ngai'.",
+    "selected_url": "https://web.ece.hku.hk/~iotlab/",
+    "selected_sha256": "d3f389aa17c8e88996ef7c5a63357db6e0b8ddea7ac9956ca1bafafa66746ab0",
+    "name_quote": "Please contact Dr. Edith Ngai at chngai@eee.hku.hk",
+    "tie_quote": "WELCOME TO HKU IoT LAB",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260225003713id_/https://www.eee.hku.hk/people/echngai/",
+     "sha256": "351fc8a6e43156da1e2c6eab0fa6868248672999e40ee7f384b3f4c3c7577a88",
+     "quote": "HKU IoT Lab (Research Group)"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Evan Yifan (EEE) Peng",
