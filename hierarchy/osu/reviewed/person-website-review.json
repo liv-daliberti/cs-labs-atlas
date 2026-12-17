@@ -122,18 +122,6 @@
    "reason": "Found by web search (search); the page itself prints the full name and an Ohio State tie."
   },
   {
-   "person": "Ayaz Hyder",
-   "url": "https://u.osu.edu/hyder.22/cv/",
-   "decision": "website_found",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T16:29:51+00:00",
-   "sha256": "a3b557afdf43210b313511ffe65a2c1d72140268dc1c76c345191d71d5198d52",
-   "name_quote": "Ayaz Hyder",
-   "tie_quote": "Ohio State nav bar Skip to main content The Ohio State University",
-   "reason": "The official College of Public Health profile https://cph.osu.edu/people/ahyder links \"Research group website\" to https://u.osu.edu/hyder.22/ ; this page of that site names the person."
-  },
-  {
    "person": "Aylin Yener",
    "url": "https://aylinyener.github.io/",
    "decision": "website_found",
@@ -1996,34 +1984,6 @@
    ]
   },
   {
-   "person": "Tanya Berger-Wolf",
-   "role": "pi",
-   "reviewer": "claude-s3-1216-osu-reasons2",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T19:07:52+00:00",
-   "decision": "absence",
-   "url": "https://tdai.osu.edu/people/berger-wolf.1",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Tanya Berger-Wolf\" Ohio State homepage; \"Tanya Berger-Wolf\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. Imageomics (imageomics.osu.edu) is a barred host; u.osu.edu/berger-wolf.1 gives 410 with no Wayback copy. Searches returned only OSU profiles (eeob, steamfactory). Earlier rows: reviewed (claude-s3-1216-osu-reasons, 2026-12-17): Re-checked 2026-12-17: she leads the Imageomics Institute (imageomics.osu.edu bars ClaudeBot, not read); u.osu.edu/berger-wolf.1/ answers 410 and has no Wayback 200 capture (2012-2025); searches in English found only OSU profiles (tdai, cse, eeob, steamfactory) and no personal domain.",
-   "sources": [
-    {
-     "url": "https://tdai.osu.edu/people/berger-wolf.1",
-     "sha256": "be346bf897335c556be6a4e7b7bc087a3c3abcc3afb909dd7ec32d4a3da337b9",
-     "quote": "Tanya Berger-Wolf Contact Information Job Title TDAI Director; Professor, Computer Science and Engineering; Evolution, Ecology, and Organismal Biology; and Electrical and Computer Engineering"
-    }
-   ],
-   "superseded_rows": [
-    {
-     "decision": "absence",
-     "url": "https://tdai.osu.edu/people/berger-wolf.1",
-     "sha256": null,
-     "reviewer": "claude-s3-1216-osu-reasons",
-     "reviewed_on": "2026-12-17",
-     "reason": "Re-checked 2026-12-17: she leads the Imageomics Institute (imageomics.osu.edu bars ClaudeBot, not read); u.osu.edu/berger-wolf.1/ answers 410 and has no Wayback 200 capture (2012-2025); searches in English found only OSU profiles (tdai, cse, eeob, steamfactory) and no personal domain."
-    }
-   ]
-  },
-  {
    "person": "Theodore Allen",
    "role": "pi",
    "reviewer": "claude-s3-1216-osu-reasons2",
@@ -2076,6 +2036,57 @@
      "reviewer": "claude-s3-1216-websites",
      "reviewed_on": "2026-12-17",
      "reason": "Searched: the official profile and its links (no personal or lab site linked); the Ohio State department and institute pages; a web search for the name with the school; her VLSI System Architecture Lab https://vlsiarc.engineering.osu.edu answers robots.txt with a 301 that needs policy review (the kit refused it), and the sibling engineering.osu.edu/ece.osu.edu hosts name ClaudeBot Disallow: /; the lab site was therefore not read."
+    }
+   ]
+  },
+  {
+   "person": "Ayaz Hyder",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-osu-r3fix",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T19:18:22+00:00",
+   "decision": "website_found",
+   "url": "https://u.osu.edu/hyder.22/",
+   "sha256": "d7d60870432df3ac7f660abd7c4d6725657fa6de357f073346c94f45f4fca558",
+   "name_quote": "ayaz.hyder on Facebook",
+   "tie_quote": "Welcome to the Computational Epidemiology Lab at The Ohio State University",
+   "reason": "Audit osu websites r3 fail: the selected page was the CV sub-page; the site root is his Computational Epidemiology Lab home (same u.osu.edu/hyder.22 site, CV page names him).",
+   "binding_source": {
+    "url": "https://u.osu.edu/hyder.22/cv/",
+    "sha256": "a3b557afdf43210b313511ffe65a2c1d72140268dc1c76c345191d71d5198d52",
+    "quote": "CV for Ayaz Hyder"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://u.osu.edu/hyder.22/cv/",
+     "sha256": "a3b557afdf43210b313511ffe65a2c1d72140268dc1c76c345191d71d5198d52",
+     "reviewer": "claude-s3-1216-websites",
+     "reviewed_on": "2026-12-17",
+     "reason": "The official College of Public Health profile https://cph.osu.edu/people/ahyder links \"Research group website\" to https://u.osu.edu/hyder.22/ ; this page of that site names the person."
+    }
+   ]
+  },
+  {
+   "person": "Tanya Berger-Wolf",
+   "role": "pi",
+   "reviewer": "claude-s3-1216-osu-r3fix",
+   "reviewed_on": "2026-12-17",
+   "at": "2026-12-17T19:18:22+00:00",
+   "decision": "website_found",
+   "url": "https://imageomics.org/about/faculty-staff/",
+   "sha256": "f11108903175a2fd5b4d24107a2a2d414ed5797f153d7b435deb7d814c49188e",
+   "name_quote": "Dr. Tanya Berger-Wolf Institute Director",
+   "tie_quote": "Evolution, Ecology, and Organismal Biology; The Ohio State University",
+   "reason": "Audit osu websites r3 fail: she directs the Imageomics Institute; its own site imageomics.org (not the barred imageomics.osu.edu host; kit read it, robots honoured) names her Institute Director at Ohio State. The site root names no people, so the institute faculty page is selected.",
+   "superseded_rows": [
+    {
+     "decision": "absence",
+     "url": "https://tdai.osu.edu/people/berger-wolf.1",
+     "sha256": null,
+     "reviewer": "claude-s3-1216-osu-reasons2",
+     "reviewed_on": "2026-12-17",
+     "reason": "Second sweep 2026-12-17: official profile read and prints no website; two web searches run (\"Tanya Berger-Wolf\" Ohio State homepage; \"Tanya Berger-Wolf\" personal website OR lab OR research group), no personal domain, github.io, sites.google or u.osu.edu lab site of his or hers turned up. Imageomics (imageomics.osu.edu) is a barred host; u.osu.edu/berger-wolf.1 gives 410 with no Wayback copy. Searches returned only OSU profiles (eeob, steamfactory). Earlier rows: reviewed (claude-s3-1216-osu-reasons, 2026-12-17): Re-checked 2026-12-17: she leads the Imageomics Institute (imageomics.osu.edu bars ClaudeBot, not read); u.osu.edu/berger-wolf.1/ answers 410 and has no Wayback 200 capture (2012-2025); searches in English found only OSU profiles (tdai, cse, eeob, steamfactory) and no personal domain."
     }
    ]
   }
