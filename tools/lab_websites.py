@@ -336,15 +336,28 @@ def website_pi_rows(school):
         previous = json.load(f)
     if not any(P.data(n, school).exists() for n in ('census-faculty.json', 'census-additions.json')):
         return previous  # package-only legacy inputs and fixtures
+    from collections import Counter
     from stage_gate import pis_of
+    cohort = pis_of(school)
+    canonical = {person['name'] for person in cohort}
+    if len(canonical) != len(cohort):
+        raise ValueError('Accepted website cohort contains duplicate canonical names')
+    owners = Counter(n for person in cohort for n in {person['name'], *(person.get('aliases') or [])})
     indexed = {p['pi']: p for p in previous}
     accepted = {}
-    for person in pis_of(school):
+    for person in cohort:
         names = [person['name'], *(person.get('aliases') or [])]
-        key = next((n for n in names if n in indexed), person['name'])
+        key = person['name']
+        if key not in indexed:
+            key = next((n for n in names[1:] if n in indexed and n not in canonical and owners[n] == 1), key)
         row = dict(indexed.get(key) or {}, pi=key)
         row['names'] = list(dict.fromkeys([*(row.get('names') or []), *names]))
         accepted[key] = row
+    # Ambiguous spellings cannot lend one old audit or reviewed website to two
+    # distinct accepted people, including through the package's own aliases.
+    all_owners = Counter(n for row in accepted.values() for n in set(row['names']) | {row['pi']})
+    for key, row in accepted.items():
+        row['names'] = [n for n in row['names'] if n == key or all_owners[n] == 1]
     order = [p['pi'] for p in previous if p['pi'] in accepted]
     order.extend(n for n in accepted if n not in indexed)
     return [accepted[n] for n in dict.fromkeys(order)]

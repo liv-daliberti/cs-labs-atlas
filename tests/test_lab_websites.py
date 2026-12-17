@@ -185,6 +185,24 @@ def test_empty_accepted_cohort_does_not_restore_old_package_pis(tmp_path, monkey
     assert W.build('cohort-fixture')['labs'] == []
 
 
+@pytest.mark.parametrize('package_key,census,expected', [
+    ('Shared Legacy', [{'name': 'Alice Alpha', 'is_pi': True, 'aliases': ['Shared Legacy']},
+                       {'name': 'Bob Beta', 'is_pi': True, 'aliases': ['Shared Legacy']}],
+     {'Alice Alpha': 'pending', 'Bob Beta': 'pending'}),
+    ('Bob Beta', [{'name': 'Alice Alpha', 'is_pi': True, 'aliases': ['Bob Beta']},
+                  {'name': 'Bob Beta', 'is_pi': True}],
+     {'Alice Alpha': 'pending', 'Bob Beta': 'website'}),
+])
+def test_ambiguous_alias_cannot_drop_a_pi_or_lend_another_persons_audit(
+        tmp_path, monkeypatch, package_key, census, expected):
+    website_cohort_fixture(tmp_path, monkeypatch, [{'pi': package_key}], census)
+    with gzip.open(tmp_path / 'labpage-audit.jsonl.gz', 'wt') as f:
+        f.write(json.dumps(dict(record(), pi=package_key)) + '\n')
+    doc = W.build('cohort-fixture')
+    assert {r['pi']: r['coverage'] for r in doc['labs']} == expected
+    assert doc['pi_keys'] == sorted(expected)
+
+
 def test_research_group_detail_is_a_lab_site_but_group_index_is_not():
     assert W.site_kind('https://institute.example/en/research/groups/ada') == 'lab_site'
     assert W.site_kind('https://institute.example/en/research/groups/') == 'pi_homepage'
