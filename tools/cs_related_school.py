@@ -655,9 +655,240 @@ def directory_entry_text(html, url, flat):
     return DirectoryEntryText(' '.join(rows), owner_spans) if rows else None
 
 
+# ---- TU Delft unit pages (charter opt-in [cs_related] unit_page_format = "tudelft"; 2026-12-17) -------------------------------------------------
+# Delft prints the rank as a section HEADING ('Associate Professors') before the names, or on the line after the name ('Assistant Professor'), puts titles and
+# baptismal initials in front of each name ('Dr. ing. J. (Jens) Kober', 'Prof. dr. R. (Robert) Babuska', 'Dr. ir. J.C.F. de Winter', 'Prof. dr. Giaccardi, E.') and
+# the generic 'name ... Professor within 60 characters' matcher reads none of that. delft_rows_text() reads the page's own LINES (the stored capture text) into one
+# row per person that carries a rank: '<name as used> <rank> Profile'. Every part of a row is a verbatim line of the page (`parts`); the rows are kept in `delft_rows`.
+DELFT_PREFIX = re.compile(r'^(?:(?:prof|dr|ir|ing|drs|mr|dipl|msc|ph\.?d)(?:\.\s*|\s+))+', re.I)
+DELFT_SUFFIX = re.compile(r'[,\s]+(?:msc|phd|ph\.d|ma|bsc|mba)\.?$', re.I)
+DELFT_PARTICLES = {'van', 'von', 'de', 'der', 'den', 'het', 't', "'t", 'ter', 'ten', 'te', 'in', 'op', 'la', 'le', 'du', 'da', 'di', 'dos', 'das', 'del', 'el', 'al'}
+DELFT_RANK_HEAD = re.compile(r'^(?:(?:full|associate|assistant|part[- ]?time|visiting|adjunct|extraordinary|honorary|endowed)(?:\s+and\s+|\s+))*(?:professors|hoogleraren)(?:\s+(?:emeriti|emeritus))?$', re.I)
+DELFT_SUBRANK = re.compile(r'^(full|associate|assistant|visiting and part[- ]?time|part[- ]?time|visiting)$', re.I)
+DELFT_NONFAC_HEAD = re.compile(r'^(?:post-?docs?(?:\s+and\s+researchers)?|researchers?(?:\s+and\s+post-?docs?)?|phd(?:\s+(?:candidates?|students?))?|support(?:\s+staff)?|technical(?:\s+support)?(?:\s+staff)?|'
+                               r'secretar\w+|(?:academic\s+)?guests?|master\s+students|visiting\s+scientists|alumni|former\s+.*|management(?:\s+team)?|office|'
+                               r'executive\s+secretary|teachers?|technicians?|students?|guest\s+(?:professors?|lecturers?))$', re.I)
+DELFT_FACULTY_HEAD = re.compile(r'^(?:faculty|faculty\s+staff|academic\s+staff|staff|(?:senior\s+)?scientific\s+staff|the\s+scientists)$', re.I)   # members without a printed rank: the heading ends the previous rank block
+DELFT_LECTURER_HEAD = re.compile(r'^lecturers$', re.I)   # singular 'Assistant Professor' / 'Lecturer' is a person's printed rank, never a heading
+DELFT_EMERITUS_HEAD = re.compile(r'^emerit\w+$', re.I)
+DELFT_PRINTED_RANK = re.compile(r'^(?:position:\s*)?(?:(?:part[- ]?time|parttime|visiting|adjunct|associate|assistant|asistant|full|affiliated|honorary|emeritus|extraordinary)\s+)*professor\b(?!\s+(?:emerit))', re.I)
+DELFT_PRINTED_EMERITUS = re.compile(r'^(?:position:\s*)?(?:professor\s+emerit\w*|emerit\w+\s+professor)\b', re.I)
+DELFT_PRINTED_NONFAC = re.compile(r'^(?:position:\s*)?(?:phd|ph\.d|post-?doc|researcher|guest|secretar|technician|lab\b|management|department manager|senior researcher|scientific|teacher|student|engineer|programmer|advisor|adviser|coordinator|assistant\s+lab)', re.I)
+DELFT_PRINTED_LECTURER = re.compile(r'^(?:position:\s*)?(?:senior\s+|assistant\s+)?lecturer\b', re.I)
+DELFT_ROLE_LINE = re.compile(r'\b(?:manager|secretary|secretaries|officer|coordinator|technician|director|advis[eo]r|controller|administrator|head|leader|assistant|analyst|developer|engineer|librarian|policy|communication)\b', re.I)
+DELFT_BAD_WORDS = re.compile(r'\b(?:section|group|head|department|professor|faculty|research|chair|lab|laboratory|institute|centre|center|education|master|bachelor|staff|team|support|contact|room|position|expertise|and|of|the|for|in|'
+                             r'interaction|vehicles?|systems?|robotics?|control|learning|engineering|design|energy|sciences?|mathematics|dynamics|intelligent|autonomous|technology|technical|policy|governance|'
+                             r'management|analysis|simulation|networks?|data|computer|quantum|power|materials?|structures?|mechanics|transport|science|society|innovation|human|robot|software|hardware|news|agenda|vacancies|mission|vision|about)\b', re.I)
+
+
+def _delft_parse_name(line):
+    """(kind, expanded name, initials, family) of a printed Delft name line, or None when the line is not a person's name.
+    kind 'full': the name as used is printed (expanded 'Jens Kober' from 'Dr. ing. J. (Jens) Kober', or 'Eleonora Papadimitriou');
+    kind 'initials': only baptismal initials are printed ('Dr. ir. J.C.F. de Winter', 'Dr. Ghodrat, S.')."""
+    s = ' '.join(line.split())
+    if not s or len(s) > 90 or re.search(r'[\d@:;/|]', s):
+        return None
+    titled = bool(DELFT_PREFIX.match(s))
+    s = DELFT_PREFIX.sub('', s).strip()
+    s = DELFT_SUFFIX.sub('', s).strip()
+    s = re.sub(r'^(?:prof|dr|ir|ing|msc)\.\s*', '', s, flags=re.I).strip()
+    if not s or len(s.split()) > 7:
+        return None
+    m = re.fullmatch(r"((?:[A-Z][A-Za-z]?\.?)+)\s*\(([A-Z][\w'’. -]*?)\)\s+(\S.*)", s)   # 'J. (Jens) Kober', 'T.J. (Timo) Heimovaara', 'H.S. (Harjot Singh) Saluja'
+    if m and re.search(r'[A-Z]\.|^[A-Z]{1,6}$', m.group(1)):
+        given, fam = m.group(2).strip(), m.group(3).strip()
+        if not _delft_family_ok(fam):
+            return None
+        return 'full', f'{given} {fam}', re.sub(r'[^A-Za-z]', '', m.group(1)).lower(), fam
+    m = re.fullmatch(r"(\S.*?),\s*((?:[A-Z]\.\s*)+)([a-z' ]*)", s)   # 'Giaccardi, E.', 'Grondelle, E.D. van'
+    if m:
+        fam = (m.group(3).strip() + ' ' + m.group(1).strip()).strip()
+        if not _delft_family_ok(fam):
+            return None
+        return 'initials', f"{re.sub(r'[^A-Za-z]', '', m.group(2))} {fam}", re.sub(r'[^A-Za-z]', '', m.group(2)).lower(), fam
+    m = re.fullmatch(r"((?:[A-Z]\.){1,6})\s*(\S.*)", s)   # 'J.C.F. de Winter', 'L.Y.J. Wong'
+    if m:
+        fam = m.group(2).strip()
+        if not _delft_family_ok(fam):
+            return None
+        return 'initials', f"{m.group(1)} {fam}", re.sub(r'[^A-Za-z]', '', m.group(1)).lower(), fam
+    words = s.split()
+    if len(words) >= 2 and all((w[:1].isupper() or w.lower() in DELFT_PARTICLES) and not re.search(r'[,.]', w.rstrip('.')) for w in words) \
+            and not DELFT_BAD_WORDS.search(s) and not any(len(w) == 1 for w in words):
+        return ('full' if titled else 'plain'), s, '', ' '.join(words[1:])   # 'plain': no title or initials printed (a plain 'Given Family' line)
+    return None
+
+
+def _delft_family_ok(fam):
+    words = fam.split()
+    return bool(words) and len(words) <= 5 and bool(re.search(r'[a-z]', fam)) and all(w[:1].isupper() or w.lower() in DELFT_PARTICLES for w in words) and not DELFT_BAD_WORDS.search(fam)
+
+
+class DelftRows(str):
+    """Verification text of a Delft unit page (one 'name rank Profile' row per ranked person) with its rows: [(start, end, row dict)]."""
+
+    def __new__(cls, value, rows):
+        result = super().__new__(cls, value)
+        result.delft_rows = rows
+        return result
+
+
+def delft_rows_text(text):
+    """The page's own people rows (see the block comment above), or None when no ranked person is read. `text` is the stored capture text."""
+    lines = [' '.join(x.split()) for x in (text or '').split('\n')]
+    lines = [x for x in lines if x]
+    state, head, rows, seen, used = 'none', None, [], set(), set()   # state: 'rank' (a rank heading), 'lecturer', 'none', 'nonfac'; used: lines read as a person's printed rank
+    for i, ln in enumerate(lines):
+        low = ln.lower().rstrip(':')
+        if i in used:
+            continue
+        if len(ln) < 40 and (DELFT_PRINTED_RANK.match(ln) or DELFT_PRINTED_EMERITUS.match(ln) or DELFT_PRINTED_LECTURER.match(ln)) and not _delft_parse_name(ln):
+            # a rank line that is no person's descriptor opens a block ('Professor' / '(Head of Group)' / 'Prof.dr. P. Bauer': the ESE staff pages print the rank BEFORE the name)
+            state, head = ('lecturer', 'Lecturer') if DELFT_PRINTED_LECTURER.match(ln) else ('rank', 'Professor Emeritus' if DELFT_PRINTED_EMERITUS.match(ln) else re.sub(r'^position:\s*', '', ln, flags=re.I).strip())
+            continue
+        if len(ln) < 60 and DELFT_RANK_HEAD.fullmatch(low):
+            state, head = 'rank', ('Professor Emeritus' if re.search(r'emerit', low) else re.sub(r'professors$', 'Professor', ln.strip().rstrip(':'), flags=re.I).replace('Professors', 'Professor'))
+            continue
+        if state == 'rank' and DELFT_SUBRANK.fullmatch(low):
+            sub = low.title().replace('Part-Time', 'Part-time')
+            head = f'{sub} Professor'
+            continue
+        if len(ln) < 60 and DELFT_NONFAC_HEAD.fullmatch(low):
+            state, head = 'nonfac', None
+            continue
+        if len(ln) < 60 and DELFT_FACULTY_HEAD.fullmatch(low):
+            state, head = 'none', None
+            continue
+        if len(ln) < 60 and DELFT_LECTURER_HEAD.fullmatch(low):
+            state, head = 'lecturer', 'Lecturer'
+            continue
+        if len(ln) < 40 and DELFT_EMERITUS_HEAD.fullmatch(low):
+            state, head = 'rank', 'Professor Emeritus'
+            continue
+        parsed = _delft_parse_name(ln)
+        if not parsed:
+            continue
+        kind, expanded, initials, fam = parsed
+        rank, parts = None, [ln]
+        for j in range(i + 1, min(i + 3, len(lines))):
+            nxt = lines[j]
+            if _delft_parse_name(nxt) and not DELFT_PRINTED_RANK.match(nxt):
+                break
+            nl = nxt.lower().rstrip(':')
+            if len(nxt) < 60 and (DELFT_RANK_HEAD.fullmatch(nl) or DELFT_NONFAC_HEAD.fullmatch(nl) or DELFT_FACULTY_HEAD.fullmatch(nl) or DELFT_LECTURER_HEAD.fullmatch(nl) or DELFT_EMERITUS_HEAD.fullmatch(nl)):
+                break   # the next line is a section heading, not this person's descriptor
+            if DELFT_PRINTED_EMERITUS.match(nxt):
+                rank, parts = 'Professor Emeritus', [ln, nxt[:80]]
+                used.add(j)
+                break
+            if DELFT_PRINTED_RANK.match(nxt):
+                rank, parts = DELFT_PRINTED_RANK.match(nxt).group(0).replace('Position:', '').replace('position:', '').strip(), [ln, nxt[:80]]
+                used.add(j)
+                break
+            if DELFT_PRINTED_LECTURER.match(nxt):
+                rank, parts = 'Lecturer', [ln, nxt[:80]]
+                used.add(j)
+                break
+            if DELFT_PRINTED_NONFAC.match(nxt):
+                rank = ''
+                break
+        if rank is None:
+            if state in ('rank', 'lecturer') and head and not (kind == 'plain' and i + 1 < len(lines) and len(lines[i + 1].split()) <= 6 and DELFT_ROLE_LINE.search(lines[i + 1])
+                                                              and not DELFT_PRINTED_RANK.match(lines[i + 1]) and not _delft_parse_name(lines[i + 1])):
+                rank, parts = head, [ln]
+            elif state == 'none' and re.match(r'(?:prof)\b', ln, re.I):
+                rank = 'Professor Emeritus' if re.search(r'emerit', ' '.join(lines[i + 1:i + 3]), re.I) else 'Professor'
+        if not rank:
+            continue
+        key = (expanded.casefold(), rank.casefold())
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append(dict(printed=ln, name=expanded, kind=kind, initials=initials, family=fam, rank=rank, parts=parts))
+    if not rows:
+        return None
+    out, spans, pos = [], [], 0
+    for r in rows:
+        t = f"{r['name']} {r['rank']} Profile"
+        spans.append((pos, pos + len(t), r))
+        out.append(t)
+        pos += len(t) + 1
+    return DelftRows(' '.join(out), spans)
+
+
+def delft_row_of(flat, start):
+    """The row dict of a DelftRows text covering offset `start` (None for any other text)."""
+    return next((r for a, b, r in getattr(flat, 'delft_rows', ()) if a <= start < b), None)
+
+
+def _name_compact(parts):
+    return ''.join(toks(' '.join(parts))) if parts else ''
+
+
+def delft_row_evidence(pages, names, pool=(), teaching_title=''):
+    """Evidence from Delft unit rows that the literal matcher cannot read: a hyphen or space variant of the family name ('Alonso Mora' / 'Alonso-Mora') and initials-only rows.
+    Initials rows count only when census_build.initials_cover_given(candidate given names, printed initials) holds, the family name (with particles) is equal AND no OTHER
+    person of the school's candidates and census covers the same initials and family (`pool`: [[name forms of one person]]); the evidence says `initials_match: true`."""
+    from census_build import initials_cover_given
+    teaching = re.compile(teaching_title, re.I) if teaching_title else None
+    forms = []
+    for n in names:
+        t = toks(n)
+        if len(t) >= 2:
+            forms.append(t)
+    if not forms:
+        return []
+    own = {_name_compact([t[0]] + t[1:]) for t in forms} | {_name_compact([t[0]] + t[-1:]) for t in forms}
+
+    def covers(given, row):   # does `given` (candidate given tokens) cover the row's printed initials + family
+        return initials_cover_given(given, list(row['initials']))
+
+    def splits(t):   # every (given, family) split of a token list
+        return [(t[:k], t[k:]) for k in range(1, len(t))]
+
+    def row_family(r):
+        return _name_compact(toks(r['family']))
+
+    ev = []
+    for unit, url, sha, obs, flat in pages:
+        for a, b, r in getattr(flat, 'delft_rows', ()):
+            hit = None
+            rk = _name_compact(toks(r['name']))
+            if r['kind'] in ('full', 'plain'):
+                for t in forms:
+                    if rk in {_name_compact([t[0]] + t[1:]), _name_compact([t[0]] + t[-1:])} or rk == _name_compact(t):
+                        hit = 'name'
+                        break
+            else:
+                rf = row_family(r)
+                for t in forms:
+                    for given, fam in splits(t):
+                        if _name_compact(fam) == rf and covers(given, r):
+                            hit = 'initials'
+                if hit == 'initials':
+                    for person in pool:
+                        pf = [toks(x) for x in person]
+                        if any(_name_compact([x[0]] + x[1:]) in own or _name_compact([x[0]] + x[-1:]) in own for x in pf if len(x) >= 2):
+                            continue   # this is the same person (another name form of the candidate)
+                        if any(_name_compact(fam) == rf and covers(given, r) for x in pf for given, fam in splits(x) if len(x) >= 2):
+                            hit = 'ambiguous'
+                            break
+            if hit not in ('name', 'initials'):
+                continue
+            q = f"{r['name']} {r['rank']}"
+            e = dict(unit=unit, url=url, sha256=sha, observed=obs, quote=q, quote_parts=r['parts'],
+                     ladder=bool(PROF_T.search(r['rank'])) and not NOT_LADDER.search(r['rank']) and not (teaching and teaching.search(r['rank'])))
+            if hit == 'initials':
+                e['initials_match'] = True
+            ev.append(e)
+    return ev
+
+
+
 def unit_pages(key):
     """(unit code, url, sha256, observed, flat text) of every stored 2016-2026 unit capture and live page."""
     cfg = S.get(key); c = W.con(key)
+    delft_format = S.field(cfg, 'cs_related.unit_page_format') == 'tudelft'
     codes = {}
     for u in cfg.get('affiliated_units') or []:
         for url in u.get('listings') or []:
@@ -685,6 +916,8 @@ def unit_pages(key):
                 if rawz and k.startswith('ntu.edu.sg/'):   # NTU unit pages: the page's own name + title rows (listing_formats.ntu_*), not the 300-characters heuristic
                     nt = LF_ntu_text(W.body(rawz).decode('utf-8', 'replace'))
                     flat_ = nt or flat_
+                if delft_format and k.startswith('tudelft.nl/'):   # [cs_related] unit_page_format = "tudelft": the page's own name + rank rows (delft_rows_text)
+                    flat_ = delft_rows_text(txt) or flat_
                 out.append((codes.get(k, dept), cap, sha, str(ts), flat_))
     for url, at, st, sha, raw in c.execute('select url, fetched_at, status, sha256, raw_zlib from live'):
         if unit_host_use(key, url) != 'live':
@@ -910,6 +1143,9 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
             if hit is True:
                 break
             if hit:
+                row = delft_row_of(flat, m.start())
+                if row:   # a Delft unit row: the verbatim page lines it was built from
+                    hit['quote_parts'] = row['parts']
                 ev.append(hit)
                 break
     return ev
@@ -1973,6 +2209,8 @@ def review(key):
         for form in scope_forms[id(c)]:
             words = gwords(form)
             by_family_name[words[-1] if words else form].append(c)
+    delft_pool = [list(scope_forms[id(c_)]) for c_ in cands if c_.get('source') != SIG.KIND] + [
+        [x['name'], *(x.get('aliases') or [])] for x in census.values()]   # every other person of the school (initials-only uniqueness guard)
     for c in cands:
         if c.get('source') == SIG.KIND:
             decision = SIG.exclusion(c)
@@ -2131,7 +2369,11 @@ def review(key):
         else:
             # hand rows are keyed by the name the reviewer wrote, which may be an alias (Northeastern 2026-11-25: 'Miriam E. Leeser'
             # was dropped because only the canonical name was looked up)
-            fac = faculty_evidence(pages, names, TEACHING) + [e for k in dict.fromkeys(' '.join(toks(n)) for n in names) for e in hand.get(k, [])]
+            fac = faculty_evidence(pages, names, TEACHING)
+            if any(hasattr(p[4], 'delft_rows') for p in pages):   # Delft unit rows the literal matcher cannot read (hyphen variants, initials-only rows)
+                have = {(e['url'], e['quote']) for e in fac}
+                fac += [e for e in delft_row_evidence(pages, names, delft_pool, TEACHING) if (e['url'], e['quote']) not in have]
+            fac += [e for k in dict.fromkeys(' '.join(toks(n)) for n in names) for e in hand.get(k, [])]
         lad = [e for e in fac if e['ladder']]
         group_basis = next((e for name in names for e in group_reviews.get(' '.join(toks(name)), [])
                             if any(_group_role_match(f, e)
