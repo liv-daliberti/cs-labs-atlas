@@ -1,6 +1,6 @@
-**Result:** Read-only five-school inventory complete; Ohio State cohort-coverage omissions found and handed to the source author. No draws, signatures or human audit verdicts.
+**Result:** TAU default50 actual-source review complete, signature held for one kind-class correction. Ohio State exact16 source-only admissions approved; cohort completeness remains open. No new audit signatures.
 **Landed:** not landed; branch `agent/stage3-nextfivec-independent-1216`, based on D21.
-**Numbers:**
+**D21 baseline numbers (not current completion counts):**
 
 | school | native PIs | accepted home population | website population | Stage3 open |
 |---|---:|---:|---:|---:|
@@ -16,5 +16,5 @@
 - Both home and website audits enforce for these onboarding schools. Native default retains an unchanged existing document, actual worker and seed; actual sample is min(50, frozen population).
 - Every observed source/SCI byte hash and mtime remained unchanged. Raw-bank metadata presence is not source readability/ownership approval; frozen classes and actual-source review remain required.
 - Inventory32967014 stopped on an unregistered optional route before any native writes; failure and partial artifacts remain preserved. Corrected registered-route run32967026 completed.
-**Additional approvals:** Exact Eric positive source proposal approved; PKU3 source/home afterobjects approved (179 old fullobjects identical, 3 added). These are source approvals, not native audit or scientific PI projection approvals.
+**Additional approvals:** Exact OSU16 V3 official-source admission proposals approved, with no global IDs or unproved aliases; Tanya/Xia/Ping home selection still pending. PKU3 source/home afterobjects approved (179 old fullobjects identical, 3 added); broad scientific projection unapproved. TAU existing home50 remains native-valid and is bound to actual full source reread. TAU website50 found no wrong-person/false-reason failure; Uri Stemmer’s actual current PhD roster supports lab kind and awaits author class correction. Failed draw-wrapper32967521 preserved; recovery32967563 reused the sole existing native draw, seed and unsigned document.
 **Files:** `REVIEW-WORKFLOW.json`; completed scratch inventory `/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/native-baseline-D21-r2/READONLY-FIVE-SCHOOL-NATIVE-BASELINE-INVENTORY.json`, SHA256 `0c6e582c4d099a4d06085d2afe6d6c8f5fc920ae0c91cdb473f1aefec8d4e11c`.
