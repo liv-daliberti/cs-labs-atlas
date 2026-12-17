@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=cuhksz-identity-sources
+#SBATCH --job-name=cuhksz-faculty-sources
 #SBATCH --partition=all
 #SBATCH --account=mltheory
 #SBATCH --exclude=node302,node014,node805,node808
@@ -20,7 +20,4 @@ cuhksz_tmp=$("$CS_ATLAS_PY" -c "import atlas_paths as P; print(P.school_part('cu
 export TMPDIR="$cuhksz_tmp/job-${SLURM_JOB_ID:?}"
 mkdir -p "$TMPDIR"
 export SQLITE_TMPDIR="$TMPDIR"
-for CUHKSZ_IDENTITY_SECTION in public-record.json affiliationGroups.json; do
-  export CUHKSZ_IDENTITY_SECTION
-  "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/cuhksz-20261216/collect_faculty_followup.py"
-done
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/cuhksz-20261216/collect_faculty_followup.py"
