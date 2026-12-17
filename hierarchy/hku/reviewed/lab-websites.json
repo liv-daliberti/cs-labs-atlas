@@ -473,9 +473,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official profile https://www.cs.hku.hk/people/academic-staff/twlam/ publishes the user name/address twlam@cs.hku.hk; the personal-page address https://i.cs.hku.hk/~twlam/ (the school's ~user pattern) answers with this person's own page.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://i.cs.hku.hk/~twlam/",
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "tak wah lam twlam normal tw lam 26 2017 11 28t09 14 00z 2017 11 28t09 14 00z 625 3569 29 41"
@@ -638,7 +638,7 @@
    "pi": "N. Mamoulis",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name N. Mamoulis (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:57:28+00:00",
    "checks": [
     {
@@ -719,6 +719,18 @@
      "on": "http://www.cs.uoi.gr/~nikos",
      "capture_url": "https://web.archive.org/web/20260116115025id_/https://www.cs.uoi.gr/~nikos/publications.html",
      "sha256": "44b095222126ea15268c907e2a40094f14266393488dd7d216e6737a1ddd6b85"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://i.cs.hku.hk/~nikos/",
+     "at": "2026-12-17T07:53:27+00:00",
+     "sha256": "3a900b54020a6065e321b8ab831d069382134ffbf1177b47606676e7ad3d16ca",
+     "name_quote": "Nikos Mamoulis",
+     "tie_quote": "Honorary Professor Department of Computer Science University of Hong Kong",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own HKU-hosted page (i.cs.hku.hk/~nikos, Wayback capture 2025-09-11; the HKU CS profile of 2019 lists him as Honorary Professor and links his Ioannina homepage). The page names the HKU post and says he has moved to Ioannina; this is the HKU-era own site, not the current other-institution site."
     }
    ],
    "places_checked": [
@@ -732,13 +744,46 @@
    "checked_at": "2026-12-17T03:57:28+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "http://i.cs.hku.hk/~nikos/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "http://www.cs.uoi.gr/~nikos/publications.html",
+   "found_via": "web_search_reviewed",
+   "listed_on": "http://www.cs.hku.hk/people/profile.jsp?teacher=nikos",
+   "sha256": "3a900b54020a6065e321b8ab831d069382134ffbf1177b47606676e7ad3d16ca",
+   "evidence": {
+    "url": "http://www.cs.uoi.gr/~nikos",
+    "sha256": "7059727226efe92e4578ee1c1b0c529ff5baf44bb3e12491fab1824b1040027a",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://i.cs.hku.hk/~nikos/",
+     "at": "2026-12-17T07:53:27+00:00",
+     "sha256": "3a900b54020a6065e321b8ab831d069382134ffbf1177b47606676e7ad3d16ca",
+     "name_quote": "Nikos Mamoulis",
+     "tie_quote": "Honorary Professor Department of Computer Science University of Hong Kong",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own HKU-hosted page (i.cs.hku.hk/~nikos, Wayback capture 2025-09-11; the HKU CS profile of 2019 lists him as Honorary Professor and links his Ioannina homepage). The page names the HKU post and says he has moved to Ioannina; this is the HKU-era own site, not the current other-institution site."
+    }
    ],
-   "rejected_url": "http://www.cs.uoi.gr/~nikos",
-   "rejected_reason": "stored page does not name N. Mamoulis (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "His own HKU-hosted page (i.cs.hku.hk/~nikos, Wayback capture 2025-09-11; the HKU CS profile of 2019 lists him as Honorary Professor and links his Ioannina homepage). The page names the HKU post and says he has moved to Ioannina; this is the HKU-era own site, not the current other-institution site.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.cs.uoi.gr/~nikos",
+    "rejected_url": null
+   },
+   "unverified_reason": "stored page does not carry the PI full name (surname present)"
   },
   {
    "pi": "C.L. Wang",
@@ -975,7 +1020,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://i.cs.hku.hk/~yzyu/",
+    "url": "https://cs.hku.hk/~yzyu",
     "rejected_url": null
    },
    "verification_quote": "professor yizhou yu home page yizhou yu chair professor 325 chow yei ching building department of c"
@@ -1322,7 +1367,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://i.cs.hku.hk/~kpchan/",
+    "url": "https://www.cs.hku.hk/~kpchan",
     "rejected_url": null
    },
    "verification_quote": "dr kwok ping chan kwok ping chan sc eng ph hk associate professor address department of computer "
@@ -1667,7 +1712,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://qici.weebly.com",
+    "url": "http://qift.weebly.com/",
     "rejected_url": null
    },
    "verification_quote": "tions postdoctoral fellowships phd positions people faculty giulio chiribella ravishankar ramanathan yuxiang yang qi zhao postdoctoral fellows yadong wu sapt"
@@ -2624,8 +2669,8 @@
    "verification_reason": "The official page https://ai.hku.hk/index.php/people/academic-staff/kykwong (sha 176ad367d18d) links 'https://www.cs.hku.hk/~kykwong' next to this person to https://www.cs.hku.hk/~kykwong; the page of that site naming the person is https://i.cs.hku.hk/~kykwong/.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://i.cs.hku.hk/~kykwong/",
+    "reason_code": "lab_site",
+    "url": "https://visionlab.cs.hku.hk/",
     "rejected_url": null
    },
    "verification_quote": "blications professional teaching people personal links prof kenneth wong beng cuhk mphil phd cambridge professor school of computing and data science th"
@@ -2771,7 +2816,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://i.cs.hku.hk/~cwu/",
+    "url": "https://www.cs.hku.hk/~chenshu",
     "rejected_url": null
    },
    "verification_quote": "chuan wu home navigation home research publications teaching bio cv our team professor b"
@@ -3047,7 +3092,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://i.cs.hku.hk/~heming/",
+    "url": "https://www.cs.hku.hk/~heming",
     "rejected_url": null
    },
    "verification_quote": "heming cui department of computer science the university of hong kong hku room 421 chow ye"
@@ -3810,8 +3855,8 @@
   {
    "pi": "Hao (SWSA) Luo",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Listed in the CS staff listing (2019 archived copy) with a profile card only; the current post is Assistant Professor in Social Work and Social Administration with a courtesy appointment in CS (the SWSA profile host does not resolve from here, so it could not be read). One web search for the full name with HKU and 'homepage' found only HKU profile pages and no own site.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Retried 2026-12-17: the SWSA profile https://www.socialwork.hku.hk/haoluo/ (linked from the CS staff listing) was read from its Wayback copy of 2024-08-03 (live fetch refused by the kit: host robots unreadable). It is a department profile card (bio, publication list, Google Scholar and CV links) on the department's template, not a personal or group site; it links no site of her own, and no group site found in one web search. The CS listings of 2019, 2023 and 2024 show a profile card only.",
    "audited_at": "2026-12-17T04:13:27+00:00",
    "checks": [
     {
@@ -3881,9 +3926,17 @@
     },
     {
      "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240803195916id_/https://www.socialwork.hku.hk/haoluo/",
+     "at": "2026-12-17T08:04:05+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0b9fe75cbb6123f2dc86045748ef73c9054c9a5f2189208628800120ef93e5cc",
+     "quote": "Prof. Hao Luo is an Assistant Professor at the Department of Social Work and Social Administration"
+    },
+    {
+     "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20190402014756id_/http://www.cs.hku.hk:80/people/academic.jsp",
-     "at": "2026-12-17T05:48:54+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-17T08:04:05+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "bbe0b0ca6c7c0d01228f9d307d3c08ab69f7a7b21eaee6610f1e0491541b7e64",
      "quote": "Luo, H. Assistant Professor CJT-521 Luo, R. Ass"
     }
@@ -3900,8 +3953,13 @@
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Listed in the CS staff listing (2019 archived copy) with a profile card only; the current post is Assistant Professor in Social Work and Social Administration with a courtesy appointment in CS (the SWSA profile host does not resolve from here, so it could not be read). One web search for the full name with HKU and 'homepage' found only HKU profile pages and no own site.",
+   "rejected_reason": "Retried 2026-12-17: the SWSA profile https://www.socialwork.hku.hk/haoluo/ (linked from the CS staff listing) was read from its Wayback copy of 2024-08-03 (live fetch refused by the kit: host robots unreadable). It is a department profile card (bio, publication list, Google Scholar and CV links) on the department's template, not a personal or group site; it links no site of her own, and no group site found in one web search. The CS listings of 2019, 2023 and 2024 show a profile card only.",
    "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240803195916id_/https://www.socialwork.hku.hk/haoluo/",
+     "sha256": "0b9fe75cbb6123f2dc86045748ef73c9054c9a5f2189208628800120ef93e5cc",
+     "quote": "Prof. Hao Luo is an Assistant Professor at the Department of Social Work and Social Administration"
+    },
     {
      "url": "https://web.archive.org/web/20190402014756id_/http://www.cs.hku.hk:80/people/academic.jsp",
      "sha256": "bbe0b0ca6c7c0d01228f9d307d3c08ab69f7a7b21eaee6610f1e0491541b7e64",
@@ -4078,7 +4136,7 @@
    "verification_reason": "The official profile https://ai.hku.hk/index.php/people/academic-staff/jpan publishes the user name jpan; the personal-page address https://i.cs.hku.hk/~jpan/ (the school's ~user pattern) forwards to https://sites.google.com/site/panjia/, the person's own page.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://sites.google.com/site/panjia/",
     "rejected_url": null
    },
@@ -4260,7 +4318,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "http://luoping.me",
+    "url": "https://www.cds.hku.hk/",
     "rejected_url": null
    },
    "verification_quote": "ping luo search ping luo ping luo home news talks publications members projects contact "
@@ -4590,9 +4648,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://ai.hku.hk/index.php/people/academic-staff/taku (sha fb410b680880) links 'https://www.cs.hku.hk/~taku' next to this person to https://www.cs.hku.hk/~taku; the page of that site naming the person is https://i.cs.hku.hk/~taku/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://i.cs.hku.hk/~taku/",
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "taku komura homepage taku komura dsc university of tokyo 2000 professor am professor of com"
@@ -4772,7 +4830,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://ikekonglp.github.io/",
+    "url": "https://www.cds.hku.hk/",
     "rejected_url": null
    },
    "verification_quote": "lingpeng kong home group publications contact lingpeng kong am an assistant professor in the "
@@ -4953,7 +5011,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://sites.google.com/view/chaoh",
+    "url": "https://www.cds.hku.hk/",
     "rejected_url": null
    },
    "verification_quote": "s honors more home publications group join us awards honors chao huang assistant professor data intelligence lab hku department of computer science in"
@@ -5118,7 +5176,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://i.cs.hku.hk/~cqian/",
+    "url": "https://i.cs.hku.hk/~cqian",
     "rejected_url": null
    },
    "verification_quote": "chenxiong qian home chenxiong qian assistant professor the university of hong kong cqian at cs"
@@ -5394,7 +5452,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://yangyx09.github.io/",
+    "url": "https://www.cs.hku.hk/~yuxiang",
     "rejected_url": null
    },
    "verification_quote": "yuxiang yang homepage home publications projects team teaching cv yuxiang yang assistant pro"
@@ -5524,9 +5582,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official AI&DS profile https://ai.hku.hk/index.php/people/academic-staff/tyu links https://www.cs.hku.hk/~tyu, a page that forwards (meta refresh) to https://taoyds.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://taoyds.github.io/",
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "tao yu home tao yu assistant professor department of computer science musketeers found"
@@ -5743,7 +5801,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://i.cs.hku.hk/~hszhao/",
+    "url": "https://sail.ai.hku.hk",
     "rejected_url": null
    },
    "verification_quote": "hengshuang zhao hengshuang zhao home publication lab award service talk more hengshuang zhao as"
@@ -5907,7 +5965,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://leuchine.github.io/",
+    "url": "http://leuchine.github.io/",
     "rejected_url": null
    },
    "verification_quote": "qi liu homepage search qi liu homepage qi liu homepage home experience award publicati"
@@ -6207,7 +6265,7 @@
    "verification_reason": "The official page https://www.cs.hku.hk/people/academic-staff/zhaoqi/ (sha ee97b1405088) links 'https://qizhao-quantum.github.io/' next to this person to https://qizhao-quantum.github.io/.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://qizhao-quantum.github.io/",
     "rejected_url": null
    },
@@ -6338,9 +6396,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://datascience.hku.hk/people/difan-zou/ (sha 939e192ccf25) links 'Github' next to this person to https://difanzou.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://difanzou.github.io/",
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "difan zou you are using an outdated browser please upgrade your browser to improve your e"
@@ -6520,7 +6578,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://people.eecs.berkeley.edu/~yima/",
+    "url": "https://www.cds.hku.hk/",
     "rejected_url": null
    },
    "verification_quote": "homepage of professor yi ma university of california berkeley department of electrical engineering and comp"
@@ -6675,8 +6733,8 @@
   {
    "pi": "Edmund Y.M. (EEE) Lam",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cs.hku.hk/people/academic-staff: ok_wayback; department_listing https://cs.hku.hk/people/academic-staff: ok_wayback; school_profile https://www.eee.hku.hk/people/elam/: wayback_only_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T04:12:59+00:00",
    "checks": [
     {
@@ -6722,6 +6780,18 @@
      "url": null,
      "at": "2026-12-17T04:12:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.eee.hku.hk/~elam/",
+     "at": "2026-12-17T07:53:27+00:00",
+     "sha256": "db69e7572d3ce56b87ba00a91d8474d84eead9e59bd9df69186b704d3f7e309e",
+     "name_quote": "Edmund Y. Lam",
+     "tie_quote": "Director of Imaging Systems Laboratory, The University of Hong Kong",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official EEE profile https://www.eee.hku.hk/people/elam/ (Wayback 2025-01-22, sha d441836e56f8) lists Web: https://www.eee.hku.hk/~elam/; the page (Wayback 2025-06-17) names the person and the HKU posts."
     }
    ],
    "places_checked": [
@@ -6731,11 +6801,38 @@
    "checked_at": "2026-12-17T04:12:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.eee.hku.hk/~elam/",
+   "kind": "pi_homepage",
+   "sha256": "db69e7572d3ce56b87ba00a91d8474d84eead9e59bd9df69186b704d3f7e309e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.eee.hku.hk/~elam/",
+     "at": "2026-12-17T07:53:27+00:00",
+     "sha256": "db69e7572d3ce56b87ba00a91d8474d84eead9e59bd9df69186b704d3f7e309e",
+     "name_quote": "Edmund Y. Lam",
+     "tie_quote": "Director of Imaging Systems Laboratory, The University of Hong Kong",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official EEE profile https://www.eee.hku.hk/people/elam/ (Wayback 2025-01-22, sha d441836e56f8) lists Web: https://www.eee.hku.hk/~elam/; the page (Wayback 2025-06-17) names the person and the HKU posts."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official EEE profile https://www.eee.hku.hk/people/elam/ (Wayback 2025-01-22, sha d441836e56f8) lists Web: https://www.eee.hku.hk/~elam/; the page (Wayback 2025-06-17) names the person and the HKU posts.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "edmund lam edmund lam home biography cv videos research group publications opportunities s"
   },
   {
    "pi": "Xihui (EEE) Liu",
@@ -6834,9 +6931,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://datascience.hku.hk/people/xihui-liu/ (sha b01d996452aa) links 'Github' next to this person to https://xh-liu.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://xh-liu.github.io/",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "xihui liu xihui liu home publications group awards and services teaching xihui liu assist"
@@ -7280,9 +7377,9 @@
    "verified_by": "hand_review",
    "verification_reason": "Found by one web search for the person's name and HKU; the page itself prints the full name and the University of Hong Kong post.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://xjqi.github.io",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "xiaojuan qi xiaojuan qi associate professor chow yei ching building rm 518 dept of electric"
@@ -7290,8 +7387,8 @@
   {
    "pi": "Hayden KH. (EEE) So",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://www.cs.hku.hk/people/academic-staff: ok_wayback; department_listing https://cs.hku.hk/people/academic-staff: ok_wayback; school_profile https://www.eee.hku.hk/people/hso/: wayback_only_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T05:12:12+00:00",
    "checks": [
     {
@@ -7337,6 +7434,18 @@
      "url": null,
      "at": "2026-12-17T05:12:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.eee.hku.hk/~hso",
+     "at": "2026-12-17T07:53:27+00:00",
+     "sha256": "687949e7869fce091d317252b254afea69d02c0568c16c8135ab5f9325635c72",
+     "name_quote": "Hayden Kwok-Hay So",
+     "tie_quote": "Associate Professor Department of Electrical and Electronic Engineering University of Hong Kong",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official EEE profile https://www.eee.hku.hk/people/hso/ (Wayback 2024-10-08, sha 8d602043a700) lists Web: https://www.eee.hku.hk/~hso; the page (Wayback 2024-09-01) names the person and the HKU post and says he leads the CASR lab."
     }
    ],
    "places_checked": [
@@ -7346,11 +7455,38 @@
    "checked_at": "2026-12-17T05:12:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.eee.hku.hk/~hso",
+   "kind": "pi_homepage",
+   "sha256": "687949e7869fce091d317252b254afea69d02c0568c16c8135ab5f9325635c72",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.eee.hku.hk/~hso",
+     "at": "2026-12-17T07:53:27+00:00",
+     "sha256": "687949e7869fce091d317252b254afea69d02c0568c16c8135ab5f9325635c72",
+     "name_quote": "Hayden Kwok-Hay So",
+     "tie_quote": "Associate Professor Department of Electrical and Electronic Engineering University of Hong Kong",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official EEE profile https://www.eee.hku.hk/people/hso/ (Wayback 2024-10-08, sha 8d602043a700) lists Web: https://www.eee.hku.hk/~hso; the page (Wayback 2024-09-01) names the person and the HKU post and says he leads the CASR lab."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official EEE profile https://www.eee.hku.hk/people/hso/ (Wayback 2024-10-08, sha 8d602043a700) lists Web: https://www.eee.hku.hk/~hso; the page (Wayback 2024-09-01) names the person and the HKU post and says he leads the CASR lab.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "unverified_reason": "stored page does not carry the PI full name (surname present)"
   },
   {
    "pi": "Yingyu 梁穎宇 Liang",
@@ -7477,9 +7613,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://datascience.hku.hk/people/yingyu-liang/ (sha 2ddfcba6edd2) links 'Github' next to this person to https://yingyuliang.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://yingyuliang.github.io/",
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "yingyu liang home teaching advising publications activities links about me cv research state"
@@ -7768,7 +7904,7 @@
    "verification_reason": "The official page https://www.cs.hku.hk/people/academic-staff/chenyi/ (sha 8fd9e2e4d755) links 'https://sites.google.com/view/chenyi1' next to this person to https://sites.google.com/view/chenyi1.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://sites.google.com/view/chenyi1",
     "rejected_url": null
    },
@@ -8436,9 +8572,9 @@
    "verified_by": "hand_review",
    "verification_reason": "Found by one web search for the person's name and HKU; the page itself prints the full name and the University of Hong Kong post.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://yuancaohku.github.io",
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "yuan cao homepage yuan cao assistant professor division of ai data science school of com"
@@ -8573,8 +8709,8 @@
    "verification_reason": "The official AI&DS profile https://ai.hku.hk/index.php/people/academic-staff/kaihan links the Visual AI Lab https://visailab.github.io/, whose page says the website has moved to https://visual-ai.github.io/.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://visual-ai.github.io/",
+    "reason_code": "lab_site",
+    "url": "https://visailab.github.io/",
     "rejected_url": null
    },
    "verification_quote": "games visual ai lab vail is research group directed by prof kai han working on computer vision machine learning and artificial intelligence at scho"
@@ -10383,9 +10519,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://saasweb.hku.hk/staff/gdli (sha 994dc214498b) links 'More details' next to this person to https://gdli-stat.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://gdli-stat.github.io/",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "ching useful links blending statistics and machine learning guodong li professor department of statistics actuarial science school of computing and da"
@@ -10529,7 +10665,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://saasresearch.hku.hk/~gyin/",
+    "url": "https://www.maps.hku.hk/?type=Locations&id=52&lang=en&name=Run%20Run%20Shaw%20Building",
     "rejected_url": null
    },
    "verification_quote": "professor guosheng yin home publication journals conferences books google scholar teaching probability"
@@ -10665,7 +10801,7 @@
    "verification_reason": "The official page https://saasweb.hku.hk/staff/lfeng (sha 9aa779bf5036) links 'More details' next to this person to https://lfengstat.github.io/.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://lfengstat.github.io/",
     "rejected_url": null
    },
@@ -10804,7 +10940,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://saasresearch.hku.hk/~mhofert/",
+    "url": "https://saasresearch.hku.hk/~mhofert",
     "rejected_url": null
    },
    "verification_quote": "marius hofert marius hofert department of statistics and actuarial science school of computin"
@@ -11122,9 +11258,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://saasweb.hku.hk/staff/yczhu (sha 940c45439908) links 'More details' next to this person to https://sites.google.com/view/yichenzhu/home.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://sites.google.com/view/yichenzhu/home",
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "yichen zhu search this site embedded files skip to main content skip to navigation yichen "
@@ -11208,9 +11344,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The official page https://saasweb.hku.hk/staff/yugu (sha 6b9c6f387ad9) links 'More details' next to this person to https://yugu-stat.github.io/.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://yugu-stat.github.io/",
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "about me yu gu homepage you are using an outdated browser please upgrade your browser to impro"
@@ -11515,7 +11651,7 @@
    "verification_reason": "The official page https://www.dase.hku.hk/people/academic-staff (sha 5bdafa26c4a6) links 'https://jiayangli-nu.github.io/' next to this person to https://jiayangli-nu.github.io/.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://jiayangli-nu.github.io/",
     "rejected_url": null
    },
@@ -12348,7 +12484,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
-    "url": "https://ati.hku.hk/about/",
+    "url": "https://ati.hku.hk/",
     "rejected_url": null
    },
    "verification_quote": "atory at michigan state university that was founded by prof ning xi in 1997 and moved to the university of hong kong in 2015 vision the recent adva"
@@ -12798,7 +12934,7 @@
    "verification_reason": "The official page https://www.dase.hku.hk/people/academic-staff (sha 5bdafa26c4a6) links 'https://fangnizhang.github.io/' next to this person to https://fangnizhang.github.io/.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://fangnizhang.github.io/",
     "rejected_url": null
    },
@@ -13024,7 +13160,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://agentic-intelligence-lab.org/",
+    "url": "https://www.dase.hku.hk/people/j-y-chen",
     "rejected_url": null
    },
    "verification_quote": "telligence current openings if interested please contact dr jiayu chen directly the ph application system accepts submissions year round we are active"
@@ -13188,8 +13324,8 @@
    "verification_reason": "The official page https://www.dase.hku.hk/people/s-c-lin (sha 06045e0937a1) links 'personal website' next to this person to https://sites.google.com/view/shaochong.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://sites.google.com/view/shaochong",
+    "reason_code": "lab_site",
+    "url": "http://sites.google.com/view/shaochong",
     "rejected_url": null
    },
    "verification_quote": "shaochong lin search this site embedded files skip to main content skip to navigation shaocho"
@@ -13627,7 +13763,7 @@
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
-    "url": "https://kalunor.dase.hku.hk/people",
+    "url": "https://kalunor.dase.hku.hk/",
     "rejected_url": null
    },
    "verification_quote": "people calvin or kalun top of page home people research facilities team activities awards and ho"
@@ -13699,9 +13835,9 @@
    "verified_by": "hand_review",
    "verification_reason": "The person's own site (found through the census record, which cites it); its page prints the full name and the University of Hong Kong post. No official page that could be read links it.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://hongyangdu.github.io/",
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "hi am hongyang du hongyang du website you are using an outdated browser please upgrade your brows"
@@ -13709,8 +13845,8 @@
   {
    "pi": "Yuhan Liu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): The official HKU CS profile lists the person's own site http://yuhan-liu.me/. The kit's polite live fetch (2026-12-17) was refused: the host's robots.txt cannot be read (HTTPS certificate verification fails with a hostname mismatch, recorded in the capture store robots table), so no permission to fetch exists and the site was not read; the only Wayback capture (2026-10-31) has an empty body. The refusal is not worked around.",
    "audited_at": "2026-12-17T05:02:44+00:00",
    "checks": [
     {
@@ -13763,6 +13899,22 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "5c75f44cc8a87535aab54a8347d0c657ebf05fc6ea25888fabeaa212fed89c71"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.hku.hk/people/academic-staff/yuhanl/",
+     "at": "2026-12-17T07:53:27+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "671a6dfe96b62eb7aeb6929f2ff2c3c59d8c46cdf672273cfc8247e33bec1999",
+     "quote": "http://yuhan-liu.me/"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://yuhan-liu.me/robots.txt",
+     "at": "2026-12-17T07:53:27+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": null,
+     "quote": "Hostname mismatch, certificate is not valid for"
     }
    ],
    "places_checked": [
@@ -13774,35 +13926,22 @@
    "checked_at": "2026-12-17T05:02:44+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://yuhan-liu.me/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.cs.hku.hk/people/academic-staff/yuhanl/",
-   "sha256": "5c75f44cc8a87535aab54a8347d0c657ebf05fc6ea25888fabeaa212fed89c71",
-   "evidence": {
-    "url": "http://yuhan-liu.me/",
-    "sha256": "5c75f44cc8a87535aab54a8347d0c657ebf05fc6ea25888fabeaa212fed89c71",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "http://yuhan-liu.me/",
-     "at": "2026-12-17T05:02:41+00:00",
-     "result": "listed",
-     "anchor": "http://yuhan-liu.me/",
-     "on": "https://www.cs.hku.hk/people/academic-staff/yuhanl/"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "rejected_url": "http://yuhan-liu.me/",
+   "rejected_reason": "The official HKU CS profile lists the person's own site http://yuhan-liu.me/. The kit's polite live fetch (2026-12-17) was refused: the host's robots.txt cannot be read (HTTPS certificate verification fails with a hostname mismatch, recorded in the capture store robots table), so no permission to fetch exists and the site was not read; the only Wayback capture (2026-10-31) has an empty body. The refusal is not worked around.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://www.cs.hku.hk/people/academic-staff/yuhanl/",
+     "sha256": "671a6dfe96b62eb7aeb6929f2ff2c3c59d8c46cdf672273cfc8247e33bec1999",
+     "quote": "http://yuhan-liu.me/"
+    },
+    {
+     "url": "https://yuhan-liu.me/robots.txt",
+     "quote": "Hostname mismatch, certificate is not valid for"
+    }
+   ]
   },
   {
    "pi": "Wenjie Huang",
@@ -13972,7 +14111,7 @@
    "verification_reason": "The official page https://www.dase.hku.hk/people/academic-staff (sha 5bdafa26c4a6) links 'wenjiehuangwayne.github.io/' next to this person to https://wenjiehuangwayne.github.io/.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://wenjiehuangwayne.github.io/",
     "rejected_url": null
    },
@@ -14045,9 +14184,9 @@
    "verified_by": "hand_review",
    "verification_reason": "Found by one web search for the person's name and HKU; the page itself prints the full name and the University of Hong Kong post. Page on the site of the lab he directs (Adaptive Robotic Controls Lab).",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "https://arclab.hku.hk/PengLu.html",
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "tware videos open positions contact us lab director prof dr peng lu phd tu delft email lupeng hku hk university website phone 852 39102548 google s"
@@ -14119,9 +14258,9 @@
    "verified_by": "hand_review",
    "verification_reason": "Found by one web search for the person's name and HKU; the page itself prints the full name and the University of Hong Kong post. Own site at another institution that lists the HKU Chair Professor years.",
    "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://sites.google.com/view/michael-ng-math/home",
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
     "rejected_url": null
    },
    "verification_quote": "t page home about project page more home about project page michael ng dean of science dr elizabeth law endowed professor in data science chair profes"
@@ -14337,8 +14476,8 @@
    "verification_reason": "Own page on the school's Faculty of Education host (www.fe.hku.hk), found through the census record, which cites it; its page prints the full name and the University of Hong Kong. No official profile link was read.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "http://www.fe.hku.hk/mwanghku/",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://kmel-lab.org/website/index.html",
     "rejected_url": null
    },
    "verification_quote": "maggie wang minhong wang maggie wang normal maggie 1351 18182 2006 09 18t06 43 00z 2025 08 02t10 45 00z "
