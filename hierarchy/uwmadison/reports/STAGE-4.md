@@ -29,3 +29,7 @@ closing sources are UW-Madison's own dated catalog (the Guide), found by CDX und
 - Guide graduate Information program page, 2018-19 edition (captured 2018-06-09, "Assistant Professors Royston, Senchyne"): 2018 for Royston.
 - ECE directory capture 2017-09-11 ("Barry D. Vanveen, Lynn H. Matthias Professor"; the census had not matched the spelling): 2017 for Van Veen.
 Edition rule: an academic-year edition counts for the calendar year of its capture date.
+
+## Searched-no-source sweep (claude-uwmadison-sns-1217, 2026-12-17, D-0191)
+
+- Rebecca Willett 2019: MARKED searched_no_source (2 rounds: the ladder round's ISyE guide catalog, then the stored 2019 CS and ECE faculty lists, which omit her; the CS affiliate list has no 2019 capture). Her papers of 2019 are not admitted.
