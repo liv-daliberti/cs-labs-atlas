@@ -4,6 +4,7 @@ import json
 import os
 import re
 import sqlite3
+import subprocess
 import zlib
 from pathlib import Path
 
@@ -28,9 +29,16 @@ def main():
             if not row or row[0] != source['sha256']:
                 raise RuntimeError('Reviewed primary source changed: ' + name)
             raw = zlib.decompress(row[1])
-            text = re.sub(r'\s+', ' ', BeautifulSoup(raw, 'html.parser').get_text(' ', strip=True))
+            if raw.startswith(b'%PDF'):
+                text = subprocess.run(['pdftotext', '-layout', '-', '-'], input=raw,
+                                      stdout=subprocess.PIPE, check=True).stdout.decode()
+            else:
+                text = BeautifulSoup(raw, 'html.parser').get_text(' ', strip=True)
+            text = re.sub(r'\s+', ' ', text).strip()
             if hashlib.sha256(raw).hexdigest() != source['sha256'] or source['quote'] not in text:
                 raise RuntimeError('Primary source hash or literal quotation failed: ' + name)
+            if source.get('date_evidence', {}).get('quote') and source['date_evidence']['quote'] not in text:
+                raise RuntimeError('Source-owned role date or update date does not verify: ' + name)
             if archived:
                 stamp = re.search(r'/web/(\d{14})', source['url'])
                 if not stamp or int(stamp[1][:4]) != source['supported_appointment_year']:
