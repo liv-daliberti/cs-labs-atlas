@@ -386,7 +386,38 @@
   "identity_binding_review": {
    "reviewed_by": "codex-cityu-papers-20261217",
    "reviewed_on": "2026-12-17",
-   "basis": "Existing evidence-supported school identity rules; source and per-work admission gates retained. No faculty, home, rank, responsibility or appointment change."
+   "basis": "Named source constraints reject unsupported derived identifiers; existing faculty role/home decisions retained."
+  },
+  "dblp_drop": [
+   "https://dblp.org/pid/30/1296-1"
+  ],
+  "dblp_identity_rejection": {
+   "reviewed_by": "codex-cityu-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "why": "The proposed DBLP record is only C. W. Li 0001 in Mathematics, with no 2016–2026 records. Initials plus a school label do not establish the identity of the full-name Chaojie Li EE faculty row. This unsupported derived choice is rejected pending direct owned evidence; no alternative person is inferred.",
+   "provider_record": {
+    "pid": "https://dblp.org/pid/30/1296-1",
+    "basis": "school_affiliation",
+    "url": "https://dblp.org/pid/30/1296-1",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "0bca22b2308ba58b1181665d6ceea83e6762c354fa9c3e574faf0d2d861be575",
+    "quote": "City University of Hong Kong, Department of Mathematics, Hong Kong",
+    "orcid": [],
+    "names": [
+     "C. W. Li 0001"
+    ],
+    "candidates": 44,
+    "n_window": 0
+   },
+   "primary_evidence": [
+    {
+     "url": "https://www.ee.cityu.edu.hk/people/academic_staff/faculty",
+     "sha256": "a3ee0a56879c0af8093932e8b153ea72ff9c45d83732b366a8209b7c25ae120c",
+     "quote": "Prof. LI, Chaojie Assistant Professor BE. CQU, M.E CQU, Ph.D RMIT, IEEE Member Research Interests: AI-agent-based renewable energy integration, next-generation AIoT-enabled battery systems, distributed optimization and control in power grids",
+     "kind": "unit_listing:EE",
+     "observed": "2026-12-09T21:34:47"
+    }
+   ]
   }
  },
  "Chee Wei 陳志為 TAN": {
@@ -2259,7 +2290,7 @@
   "identity_binding_review": {
    "reviewed_by": "codex-cityu-papers-20261217",
    "reviewed_on": "2026-12-17",
-   "basis": "Existing identity rules retained; separately reviewed literal primary-source appointment intervals. No source-owner faculty eligibility, home, rank or responsibility change."
+   "basis": "Literal primary-source English name alias and compatible unique school profile, with supported appointment interval. Ordinary per-work rules retained."
   },
   "periods": [
    {
@@ -2285,13 +2316,45 @@
     "note": "Explicit joining date in the named academic biography, with the ordinary faculty role stated on that same retained institutional/owned page. Current confirmation ends at the source capture; no undated listing or degree year supplies this interval.",
     "asof": "2026-12-14"
    }
-  ]
+  ],
+  "aliases": [
+   "Chi Wan Sung"
+  ],
+  "openalex": [
+   "https://openalex.org/A5047626052"
+  ],
+  "why_openalex": "Retained institutional biography explicitly identifies Albert C W Sung as Chi Wan Sung. The school author statistics have one full-name-compatible profile under this literal owned name. All captured work years fit the separately source-reviewed faculty interval. The ordinary unique-full-name proposal rule accepts this profile.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7128619534",
+    "sha256": "61df766e51d0210cdc51a46c462b6bf9f05f4bb79310683debb39a563e50d47e",
+    "quote": "Chi Wan Sung | Department of Electrical Engineering, City University of Hong Kong, Hong Kong",
+    "observed": "2026-02-11",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/cityu/openalex-sweep.sqlite)"
+   }
+  ],
+  "owned_name_alias_review": {
+   "reviewed_by": "codex-cityu-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "primary_evidence": [
+    {
+     "url": "https://www.ee.cityu.edu.hk/~cwsung/",
+     "sha256": "c7324cd0ce39583ec0e344a30d5f144c792a91c3ddd16170d95bf9e44b248d1d",
+     "quote": "Chi Wan (Albert) Sung received his B.Eng, M.Phil and Ph.D in Information Engineering from the Chinese University of Hong Kong in 1993, 1995, and 1998, respectively. He joined City University of Hong Kong in 2000, and is now an Associate Professor of the Department of Electrical Engineering . He was the Major Programme Leader of Bachelor of Engineer",
+     "observed": "2026-12-14T03:45:03",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/cityu-papers-20261216/overlay/school-data/cityu/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "why": "Literal English name/nickname on the same owned institutional biography, not an inferred romanization."
+  }
  },
  "Kelvin S Y Yuen": {
   "identity_binding_review": {
    "reviewed_by": "codex-cityu-papers-20261217",
    "reviewed_on": "2026-12-17",
-   "basis": "Existing identity rules retained; separately reviewed literal primary-source appointment intervals. No source-owner faculty eligibility, home, rank or responsibility change."
+   "basis": "Literal primary-source English name alias and compatible unique school profile, with supported appointment interval. Ordinary per-work rules retained."
   },
   "periods": [
    {
@@ -2317,6 +2380,86 @@
     "note": "Explicit joining date in the named academic biography, with the ordinary faculty role stated on that same retained institutional/owned page. Current confirmation ends at the source capture; no undated listing or degree year supplies this interval.",
     "asof": "2026-12-14"
    }
-  ]
+  ],
+  "aliases": [
+   "Shiu Yin Yuen"
+  ],
+  "openalex": [
+   "https://openalex.org/A5091162383"
+  ],
+  "why_openalex": "Retained institutional biography explicitly identifies Kelvin S Y Yuen as Shiu Yin Yuen. The school author statistics have one full-name-compatible profile under this literal owned name. All captured work years fit the separately source-reviewed faculty interval. The profile ends in 2025, which is not a namesake conflict: the primary page states CityU employment since March 1992; the first roster observation in 2026 supplies no arrival date.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7116726035",
+    "sha256": "fa3e434a423be4fef1687dc040460fdc48f26c20c84a6763ea2d8776c4d2342e",
+    "quote": "Shiu Yin Yuen | Department of Electrical Engineering, City University of Hong Kong, Hong Kong, China",
+    "observed": "2025-12-22",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/cityu/openalex-sweep.sqlite)"
+   }
+  ],
+  "owned_name_alias_review": {
+   "reviewed_by": "codex-cityu-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "primary_evidence": [
+    {
+     "url": "https://www.ee.cityu.edu.hk/~syyuen/",
+     "sha256": "a1c98658ebdefcede42fceed20ac707215e0b0fa7bf1e9ae4caa5db167863aa8",
+     "quote": "Shiu Yin Yuen, Kelvin was born in Hong Kong. He was awarded the Associateship (AP) in Electronic Engineering by the Hong Kong Polytechnic (now Hong Kong Polytechnic University) in November 1985, and became the first person to be awarded the MPhil Degree by the Polytechnic in November 1988. He was awarded the Doctorial degree (DPhil) from the School",
+     "observed": "2026-12-14T03:46:16",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/cityu-papers-20261216/overlay/school-data/cityu/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "why": "Literal English name/nickname on the same owned institutional biography, not an inferred romanization."
+  }
+ },
+ "Katie K H Chan": {
+  "dblp_drop": [
+   "https://dblp.org/pid/c/WingKwonChan"
+  ],
+  "dblp_identity_rejection": {
+   "reviewed_by": "codex-cityu-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "why": "The DBLP record explicitly names Wing Kwong Chan/Wing-Kwong Chan/W. K. Chan and the CS department. The source-owned EE faculty row is Katie K H Chan; the same record is correctly assigned to the separately accepted Wing Kwong Ricky Chan. These are distinct faculty, not aliases.",
+   "provider_record": {
+    "pid": "https://dblp.org/pid/c/WingKwonChan",
+    "basis": "school_affiliation",
+    "url": "https://dblp.org/pid/c/WingKwonChan",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "41e36935c5a1078d164e2e495c6f79ee96b67babf3567316f0c5d952115009ef",
+    "quote": "City University of Hong Kong, Department of Computer Science, Hong Kong",
+    "orcid": [
+     "0000-0001-7726-6235"
+    ],
+    "names": [
+     "Wing Kwong Chan",
+     "Wing-Kwong Chan",
+     "W. K. Chan 0001"
+    ],
+    "candidates": 34,
+    "n_window": 102
+   },
+   "primary_evidence": [
+    {
+     "url": "https://www.ee.cityu.edu.hk/people/academic_staff/faculty",
+     "sha256": "a3ee0a56879c0af8093932e8b153ea72ff9c45d83732b366a8209b7c25ae120c",
+     "quote": "Prof. CHAN, Katie K H Associate Professor B.Eng. (InfoE) HKU, M.PH USC, Ph.D. UCLA Research Interests: Bioinformatics, Computational Biology, Big Data Analysis",
+     "kind": "unit_listing:EE",
+     "observed": "2026-12-09T21:34:47"
+    }
+   ]
+  },
+  "orcid_drop": [
+   "0000-0001-7726-6235"
+  ],
+  "not_openalex": [
+   "https://openalex.org/A5020936420"
+  ],
+  "identity_binding_review": {
+   "reviewed_by": "codex-cityu-papers-20261217",
+   "reviewed_on": "2026-12-17",
+   "basis": "Named source constraints reject unsupported derived identifiers; existing faculty role/home decisions retained."
+  }
  }
 }
