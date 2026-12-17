@@ -131,3 +131,30 @@ Task NJU-S4L3-1211. Gate 4 before: 20 open (19 PIs with a D-0080 department-year
 - The 2017-06-18 SE committee page (`id=6`, stored) lists committee members with no professor title: not proof.
 - 王帅: untouched (no split, as instructed). Still UNRESOLVED 2018-2025 pending NJU-CENSUS-DRIFT-1211.
 Each affected `gap_ladder` year carries a "round 3" line. The 2017-only PIs have no known slug and no 2017 SE list copy exists.
+
+## Searched-no-source sweep (D-0191, D-0193; 2026-12-17)
+
+Task NJU-SNS-1217 (claude-s4-1217). Gate 4 before: 15 open (14 PIs with a D-0080 Software Institute department-year gap, plus 王帅 2018-2025).
+Gate 4 after: **0 open** (258 contiguous_listings, 22 period, 1 searched_no_source).
+
+**Round 4: SE homepage news (D-0151), the source kind no earlier round read.** Cached CDX answers for `software.nju.edu.cn/` list homepage
+captures in 2017, 2021 and 2023; eight were fetched through the kit and stored: 2017-06-08, 2017-09-10, 2021-04-13, 2021-09-25, 2021-11-01,
+2023-04-13, 2023-09-22, 2023-11-06 (the 2021-06-03 one was already stored). Each carries the 学院新闻 / 动态信息 items with printed dates.
+
+Closed, with a source:
+- **金志权 2017**: his own page on the SE host (`software.nju.edu.cn/zhiquanjin/personal.htm`, capture 2017-02-08) reads "金志权，教授". The 2016-2019
+  SE faculty lists link this slug; earlier rounds only followed slugs from the 2020+ lists. Added to his period as a `profile_capture` item.
+  Caveat for the owner: the CS retired-staff list (离退休人员) also names him, and the page has no appointment dates.
+- **张贺 2021**: a dated SE news item of 2021-08-09 (homepage capture 2021-09-25) says "由南京大学软件研发效能（DevOps+）实验室主任张贺教授主持的...".
+  Added to his period as a `dated_official_news` item.
+
+Marked SEARCHED_NO_SOURCE (4 rounds: ladder 12-10, rounds 2 and 3 of 12-11, this news round; each year's `gap_ladder` carries all four):
+骆斌 2021; 陈佩佩, 赵志宏, 费祥林, 王浩然, 黄卫华 2017; 张贺 2023; 郑滔, 邵栋, 贝佳 2017/2021/2023; 刘嘉, 潘敏学, 伏晓 2021/2023.
+No archived SE faculty list exists for those years, the grawww supervisor lists are login-gated and empty, no per-person page was captured in them,
+and the news round names none of these PIs with a title. 张贺's 2023: the banner "张贺教授团队..." is still on the 2023-04-13 capture but is the
+same undated banner as in 2021, so it is not used.
+
+**王帅 2018-2025 marked with 2 rounds** (ladder 12-10, plus an exact CDX of `is.nju.edu.cn/ws/main.htm`: one capture, 2025-11-27, no NJU start year;
+`/ws/` none). The CS 王帅 is listed only 2016-2017 and the IS 王帅 (PhD 2020, earlier at Tencent) only in 2025-2026, so the census most likely
+merges two people. Splitting them (NJU-CENSUS-DRIFT-1211) would remove the gap rather than mark it; the owner may prefer that. Marking fails closed:
+no 王帅 paper of 2018-2025 is admitted.
