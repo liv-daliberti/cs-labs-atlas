@@ -120,3 +120,24 @@ The fresh private gate receipt is
 the actual 65 remaining years are listed in `remaining-phase4.json`. It uses
 the branch's WHU reviewed-file resolver and unchanged native derived inputs.
 The native 233-PI file remains byte-identical.
+
+## Source ladder (D-0143, 2026-12-17, claude-whu-s4l-1217)
+
+**Salvage review.** The 33 unlanded Codex commits of `agent/whu-s4l-resume-1211` were cherry-picked onto main
+(gate 4: 109 -> 49 open; `tools/` untouched by that branch). All 127 new evidence items were re-checked: sha256 present
+in the school store (16 originals that lived only under `scratch/` were re-fetched through the kit into
+`schools/whu/raw/school-captures.sqlite`; the two live pages came back with different bytes, so their items were re-bound
+to the stored copy, old hash kept as `codex_sha256`), quote verbatim and a substring of the stored page, a professor rank
+(教授/副教授/研究员) in the quote, and every proved year not later than the capture year unless a career span states it.
+Nothing was dropped. Contact text in older quotes was trimmed by the scrub.
+
+**Round 2.** Wayback CDX prefix enumeration of cs.whu.edu.cn for 2019 (369 URLs), 2020 (9,303) and 2021 (303); gs.whu.edu.cn 2021
+(428); yz.whu.edu.cn 2021 (0). Read: teacherinfo.aspx?id=303 (2021-09-29), jiaoshi_list category 57 (adjunct professors),
+rencai_list 112, gs 导师队伍 index (policy documents only). Closed: 刘华俊 2021 (own faculty page, 副教授, kind profile_capture).
+Not read (enumerated only): 121 news_show.aspx captures of 2021, 116 of 2019, 70 gs.whu.edu.cn attachments.
+cs.whu.edu.cn live robots answers 403, so no live fetch.
+
+**searched_no_source (D-0191).** 48 PIs now carry `searched_no_source` for their 2019/2021 gap years (rounds 2: Codex 2026-12-11 and this
+round; every step logged in each PI's `gap_ladder`). 郑鹏's 2020 gap is not covered (one round). Gate support is pending on main.
+
+Gate 4 on this branch: 49 -> 48 open (all 48 carry `searched_no_source`, which the gate will count once D-0191 support lands).
