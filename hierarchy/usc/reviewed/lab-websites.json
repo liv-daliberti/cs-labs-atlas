@@ -876,8 +876,8 @@
   {
    "pi": "Ilias Diakonikolas",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): They have left USC: their own site now gives a post at UW Madison. The USC listing that named them is older; no USC site of theirs is current.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T22:13:50+00:00",
    "checks": [
     {
@@ -912,6 +912,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "be6172c9afde3282d4759028524ec139f10ea034d2598eb12e3abfeaeea2a9b9",
      "quote": "I am the Stephen C. Kleene professor in the CS department at UW Madison"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.iliasdiakonikolas.org/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "be6172c9afde3282d4759028524ec139f10ea034d2598eb12e3abfeaeea2a9b9",
+     "name_quote": "Ilias Diakonikolas Home Research Overview Bio",
+     "tie_quote": "Prior to joining UW, I was Andrew and Erna Viterbi Early Career Chair in Computer Science at USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (read live 2026-12-17); he has left USC for UW Madison but the page names his USC post. Counts under the 12-17 rule (own site at any institution naming this school)."
     }
    ],
    "places_checked": [
@@ -920,24 +932,68 @@
    "checked_at": "2026-12-04T22:13:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left USC: their own site now gives a post at UW Madison. The USC listing that named them is older; no USC site of theirs is current.",
    "review_sources": [
     {
      "url": "https://www.iliasdiakonikolas.org",
      "sha256": "be6172c9afde3282d4759028524ec139f10ea034d2598eb12e3abfeaeea2a9b9",
      "quote": "I am the Stephen C. Kleene professor in the CS department at UW Madison"
     }
-   ]
+   ],
+   "url": "https://www.iliasdiakonikolas.org/",
+   "sha256": "be6172c9afde3282d4759028524ec139f10ea034d2598eb12e3abfeaeea2a9b9",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.iliasdiakonikolas.org/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "be6172c9afde3282d4759028524ec139f10ea034d2598eb12e3abfeaeea2a9b9",
+     "name_quote": "Ilias Diakonikolas Home Research Overview Bio",
+     "tie_quote": "Prior to joining UW, I was Andrew and Erna Viterbi Early Career Chair in Computer Science at USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (read live 2026-12-17); he has left USC for UW Madison but the page names his USC post. Counts under the 12-17 rule (own site at any institution naming this school)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage (read live 2026-12-17); he has left USC for UW Madison but the page names his USC post. Counts under the 12-17 rule (own site at any institution naming this school).",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.iliasdiakonikolas.org/",
+    "sha256": "be6172c9afde3282d4759028524ec139f10ea034d2598eb12e3abfeaeea2a9b9",
+    "name_quote": "Ilias Diakonikolas Home Research Overview Bio",
+    "tie_quote": "Prior to joining UW, I was Andrew and Erna Viterbi Early Career Chair in Computer Science at USC"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own homepage (read live 2026-12-17); he has left USC for UW Madison but the page names his USC post. Counts under the 12-17 rule (own site at any institution naming this school).",
+    "selected_url": "https://www.iliasdiakonikolas.org/",
+    "selected_sha256": "be6172c9afde3282d4759028524ec139f10ea034d2598eb12e3abfeaeea2a9b9"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Shaddin Dughmi",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The personal website his official profile links (viterbi-web.usc.edu/~shaddin/) cannot be read: the host refuses us (HTTP 403, recorded as blocked), and its newest archived copy does not show his name with USC.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T19:21:18+00:00",
    "checks": [
     {
@@ -995,6 +1051,18 @@
      "result": "reviewed_host_access_blocked",
      "sha256": "9555dc7f90b41322b4d124c607212b88fc812787aeae8cace67913320688cf47",
      "quote": "Shaddin Faris Dughmi Associate Professor of Computer Science Education Doctoral Degree, Computer Science, Stanford"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.shaddin.com/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "ff67e02c6bbdecfedb02c91ffd80d9c0bb3882c743e27dda880d8c303ab3cb55",
+     "name_quote": "Shaddin Dughmi Associate Professor Theory Group Department of Computer Science University of Southern California",
+     "tie_quote": "Shaddin Dughmi is an Associate Professor in the Department of Computer Science at USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage shaddin.com: the school-linked address viterbi-web.usc.edu/~shaddin/ forwards to it (meta refresh, Wayback copy 2026-08-24; the viterbi-web host is blocked in our record, so the forward was read from the archive and the target read live 2026-12-17)."
     }
    ],
    "places_checked": [
@@ -1006,18 +1074,61 @@
    "checked_at": "2026-12-04T19:21:18+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://viterbi-web.usc.edu/~shaddin/",
-   "rejected_reason": "The personal website his official profile links (viterbi-web.usc.edu/~shaddin/) cannot be read: the host refuses us (HTTP 403, recorded as blocked), and its newest archived copy does not show his name with USC.",
-   "reason_type": "access_blocked",
    "review_sources": [
     {
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Dughmi&fname=Shaddin",
      "sha256": "9555dc7f90b41322b4d124c607212b88fc812787aeae8cace67913320688cf47",
      "quote": "Shaddin Faris Dughmi Associate Professor of Computer Science Education Doctoral Degree, Computer Science, Stanford"
     }
-   ]
+   ],
+   "url": "https://www.shaddin.com/",
+   "sha256": "ff67e02c6bbdecfedb02c91ffd80d9c0bb3882c743e27dda880d8c303ab3cb55",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.shaddin.com/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "ff67e02c6bbdecfedb02c91ffd80d9c0bb3882c743e27dda880d8c303ab3cb55",
+     "name_quote": "Shaddin Dughmi Associate Professor Theory Group Department of Computer Science University of Southern California",
+     "tie_quote": "Shaddin Dughmi is an Associate Professor in the Department of Computer Science at USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage shaddin.com: the school-linked address viterbi-web.usc.edu/~shaddin/ forwards to it (meta refresh, Wayback copy 2026-08-24; the viterbi-web host is blocked in our record, so the forward was read from the archive and the target read live 2026-12-17)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage shaddin.com: the school-linked address viterbi-web.usc.edu/~shaddin/ forwards to it (meta refresh, Wayback copy 2026-08-24; the viterbi-web host is blocked in our record, so the forward was read from the archive and the target read live 2026-12-17).",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.shaddin.com/",
+    "sha256": "ff67e02c6bbdecfedb02c91ffd80d9c0bb3882c743e27dda880d8c303ab3cb55",
+    "name_quote": "Shaddin Dughmi Associate Professor Theory Group Department of Computer Science University of Southern California",
+    "tie_quote": "Shaddin Dughmi is an Associate Professor in the Department of Computer Science at USC"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own homepage shaddin.com: the school-linked address viterbi-web.usc.edu/~shaddin/ forwards to it (meta refresh, Wayback copy 2026-08-24; the viterbi-web host is blocked in our record, so the forward was read from the archive and the target read live 2026-12-17).",
+    "selected_url": "https://www.shaddin.com/",
+    "selected_sha256": "ff67e02c6bbdecfedb02c91ffd80d9c0bb3882c743e27dda880d8c303ab3cb55"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Emilio Ferrara",
@@ -1761,10 +1872,69 @@
   {
    "pi": "Ellis Horowitz",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://ellishorowitz.com/",
+   "sha256": "6837630c949448391541f0b8f641a3b8078fe4f65c08bf2845af373306514763",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ellishorowitz.com/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "6837630c949448391541f0b8f641a3b8078fe4f65c08bf2845af373306514763",
+     "name_quote": "Ellis Horowitz Emeritus Professor of Computer Science & Electrical Engineering",
+     "tie_quote": "Emeritus Professor of Computer Science and Electrical Engineering at the University of Southern California",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage, linked as \"Personal Website\" from his official CS profile (cs.usc.edu profile read live 2026-12-17); site read live 2026-12-17, HTTP 200, prints full name and the USC post."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ellishorowitz.com/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "6837630c949448391541f0b8f641a3b8078fe4f65c08bf2845af373306514763",
+     "name_quote": "Ellis Horowitz Emeritus Professor of Computer Science & Electrical Engineering",
+     "tie_quote": "Emeritus Professor of Computer Science and Electrical Engineering at the University of Southern California",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage, linked as \"Personal Website\" from his official CS profile (cs.usc.edu profile read live 2026-12-17); site read live 2026-12-17, HTTP 200, prints full name and the USC post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage, linked as \"Personal Website\" from his official CS profile (cs.usc.edu profile read live 2026-12-17); site read live 2026-12-17, HTTP 200, prints full name and the USC post.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://ellishorowitz.com/",
+    "sha256": "6837630c949448391541f0b8f641a3b8078fe4f65c08bf2845af373306514763",
+    "name_quote": "Ellis Horowitz Emeritus Professor of Computer Science & Electrical Engineering",
+    "tie_quote": "Emeritus Professor of Computer Science and Electrical Engineering at the University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own homepage, linked as \"Personal Website\" from his official CS profile (cs.usc.edu profile read live 2026-12-17); site read live 2026-12-17, HTTP 200, prints full name and the USC post.",
+    "selected_url": "https://ellishorowitz.com/",
+    "selected_sha256": "6837630c949448391541f0b8f641a3b8078fe4f65c08bf2845af373306514763"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ming-Deh A. Huang",
@@ -2478,8 +2648,8 @@
   {
    "pi": "Carl F Kesselman",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links only his ISI directory entry, and a web search (2026-12-08) found none.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T22:07:36+00:00",
    "checks": [
     {
@@ -2529,6 +2699,18 @@
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "fc1aa92a1252f81f17693036e1f068c6655f1c4999a2ba046b16c7c24c0e56d9",
      "quote": "Carl F Kesselman William H. Keck Professor of Engineering and Professor of Industrial and Systems Engineering,"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.isi.edu/isr/about/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "daecb96bedc2aeff5c2187afec9e1a97944747c17c32a79a335c1b4aa26f876b",
+     "name_quote": "Carl KesselmanDirector, Informatics Systems Research Division",
+     "tie_quote": "Information Sciences Institute Fellow",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "About page of the USC ISI Informatics Systems Research Division site (isi.edu/isr), which he directs (page text \"Carl Kesselman\" then \"Director, Informatics Systems Research Division\", no space in the extracted text). Found by web search 2026-12-17; his official CS profile links only his ISI directory entry (not a site). A division he leads counts as a group site. Read live 2026-12-17."
     }
    ],
    "places_checked": [
@@ -2539,18 +2721,62 @@
    "checked_at": "2026-12-04T22:07:36+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links only his ISI directory entry, and a web search (2026-12-08) found none.",
    "review_sources": [
     {
      "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Kesselman&fname=Carl",
      "sha256": "fc1aa92a1252f81f17693036e1f068c6655f1c4999a2ba046b16c7c24c0e56d9",
      "quote": "Carl F Kesselman William H. Keck Professor of Engineering and Professor of Industrial and Systems Engineering,"
     }
-   ]
+   ],
+   "url": "https://www.isi.edu/isr/about/",
+   "sha256": "daecb96bedc2aeff5c2187afec9e1a97944747c17c32a79a335c1b4aa26f876b",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.isi.edu/isr/about/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "daecb96bedc2aeff5c2187afec9e1a97944747c17c32a79a335c1b4aa26f876b",
+     "name_quote": "Carl KesselmanDirector, Informatics Systems Research Division",
+     "tie_quote": "Information Sciences Institute Fellow",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "About page of the USC ISI Informatics Systems Research Division site (isi.edu/isr), which he directs (page text \"Carl Kesselman\" then \"Director, Informatics Systems Research Division\", no space in the extracted text). Found by web search 2026-12-17; his official CS profile links only his ISI directory entry (not a site). A division he leads counts as a group site. Read live 2026-12-17."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "About page of the USC ISI Informatics Systems Research Division site (isi.edu/isr), which he directs (page text \"Carl Kesselman\" then \"Director, Informatics Systems Research Division\", no space in the extracted text). Found by web search 2026-12-17; his official CS profile links only his ISI directory entry (not a site). A division he leads counts as a group site. Read live 2026-12-17.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.isi.edu/isr/about/",
+    "sha256": "daecb96bedc2aeff5c2187afec9e1a97944747c17c32a79a335c1b4aa26f876b",
+    "name_quote": "Carl KesselmanDirector, Informatics Systems Research Division",
+    "tie_quote": "Information Sciences Institute Fellow"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "About page of the USC ISI Informatics Systems Research Division site (isi.edu/isr), which he directs (page text \"Carl Kesselman\" then \"Director, Informatics Systems Research Division\", no space in the extracted text). Found by web search 2026-12-17; his official CS profile links only his ISI directory entry (not a site). A division he leads counts as a group site. Read live 2026-12-17.",
+    "selected_url": "https://www.isi.edu/isr/about/",
+    "selected_sha256": "daecb96bedc2aeff5c2187afec9e1a97944747c17c32a79a335c1b4aa26f876b"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Kevin Knight",
@@ -2616,18 +2842,136 @@
   {
    "pi": "Sven Koenig",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://idm-lab.org/",
+   "sha256": "54f994a73d8162d480ae658bc9ade04925a5d0069edfeb8855dc00a9ae6e64ae",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://idm-lab.org/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "54f994a73d8162d480ae658bc9ade04925a5d0069edfeb8855dc00a9ae6e64ae",
+     "name_quote": "Home Page of Sven Koenig",
+     "tie_quote": "Professor Computer Science Department University of Southern California (USC)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (idm-lab.org), linked as \"Personal Website\" from his official CS profile; read live 2026-12-17."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://idm-lab.org/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "54f994a73d8162d480ae658bc9ade04925a5d0069edfeb8855dc00a9ae6e64ae",
+     "name_quote": "Home Page of Sven Koenig",
+     "tie_quote": "Professor Computer Science Department University of Southern California (USC)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (idm-lab.org), linked as \"Personal Website\" from his official CS profile; read live 2026-12-17."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage (idm-lab.org), linked as \"Personal Website\" from his official CS profile; read live 2026-12-17.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://idm-lab.org/",
+    "sha256": "54f994a73d8162d480ae658bc9ade04925a5d0069edfeb8855dc00a9ae6e64ae",
+    "name_quote": "Home Page of Sven Koenig",
+    "tie_quote": "Professor Computer Science Department University of Southern California (USC)"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own homepage (idm-lab.org), linked as \"Personal Website\" from his official CS profile; read live 2026-12-17.",
+    "selected_url": "https://idm-lab.org/",
+    "selected_sha256": "54f994a73d8162d480ae658bc9ade04925a5d0069edfeb8855dc00a9ae6e64ae"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Aleksandra Korolova",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://web.archive.org/web/20220508110743id_/https://www.korolova.com/",
+   "sha256": "a98622c919acc1e9228f9981151547c7cce31d09f9d5b6f0819b9917e5837f1c",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220508110743id_/https://www.korolova.com/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "a98622c919acc1e9228f9981151547c7cce31d09f9d5b6f0819b9917e5837f1c",
+     "name_quote": "Aleksandra Korolova I am a WiSE Gabilan Assistant Professor of Computer Science at USC",
+     "tie_quote": "WiSE Gabilan Assistant Professor of Computer Science at USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own site korolova.com as archived 2022-05-08 (Wayback id_ copy, her USC years); it prints her full name and her USC post. Her official USC CS profile links the site as \"Personal Website\". The live site now gives Princeton only."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220508110743id_/https://www.korolova.com/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "a98622c919acc1e9228f9981151547c7cce31d09f9d5b6f0819b9917e5837f1c",
+     "name_quote": "Aleksandra Korolova I am a WiSE Gabilan Assistant Professor of Computer Science at USC",
+     "tie_quote": "WiSE Gabilan Assistant Professor of Computer Science at USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own site korolova.com as archived 2022-05-08 (Wayback id_ copy, her USC years); it prints her full name and her USC post. Her official USC CS profile links the site as \"Personal Website\". The live site now gives Princeton only."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own site korolova.com as archived 2022-05-08 (Wayback id_ copy, her USC years); it prints her full name and her USC post. Her official USC CS profile links the site as \"Personal Website\". The live site now gives Princeton only.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20220508110743id_/https://www.korolova.com/",
+    "sha256": "a98622c919acc1e9228f9981151547c7cce31d09f9d5b6f0819b9917e5837f1c",
+    "name_quote": "Aleksandra Korolova I am a WiSE Gabilan Assistant Professor of Computer Science at USC",
+    "tie_quote": "WiSE Gabilan Assistant Professor of Computer Science at USC"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "Her own site korolova.com as archived 2022-05-08 (Wayback id_ copy, her USC years); it prints her full name and her USC post. Her official USC CS profile links the site as \"Personal Website\". The live site now gives Princeton only.",
+    "selected_url": "https://web.archive.org/web/20220508110743id_/https://www.korolova.com/",
+    "selected_sha256": "a98622c919acc1e9228f9981151547c7cce31d09f9d5b6f0819b9917e5837f1c"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Bhaskar Krishnamachari",
@@ -4786,10 +5130,69 @@
   {
    "pi": "Paul S. Rosenbloom",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://sites.usc.edu/rosenbloom/",
+   "sha256": "68bd5cef9bc3cd8812aef3d416718a8e26c799a07f6b14b07d1685148be38999",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/rosenbloom/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "68bd5cef9bc3cd8812aef3d416718a8e26c799a07f6b14b07d1685148be38999",
+     "name_quote": "Paul S. Rosenbloom",
+     "tie_quote": "Professor Emeritus of Computer Science at the University of Southern California (USC)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site on sites.usc.edu, linked as \"Personal Website\" from his official CS profile; read live 2026-12-17 (robots permit under D-0106/D-0141: no rule names our crawler)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/rosenbloom/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "68bd5cef9bc3cd8812aef3d416718a8e26c799a07f6b14b07d1685148be38999",
+     "name_quote": "Paul S. Rosenbloom",
+     "tie_quote": "Professor Emeritus of Computer Science at the University of Southern California (USC)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site on sites.usc.edu, linked as \"Personal Website\" from his official CS profile; read live 2026-12-17 (robots permit under D-0106/D-0141: no rule names our crawler)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site on sites.usc.edu, linked as \"Personal Website\" from his official CS profile; read live 2026-12-17 (robots permit under D-0106/D-0141: no rule names our crawler).",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://sites.usc.edu/rosenbloom/",
+    "sha256": "68bd5cef9bc3cd8812aef3d416718a8e26c799a07f6b14b07d1685148be38999",
+    "name_quote": "Paul S. Rosenbloom",
+    "tie_quote": "Professor Emeritus of Computer Science at the University of Southern California (USC)"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own site on sites.usc.edu, linked as \"Personal Website\" from his official CS profile; read live 2026-12-17 (robots permit under D-0106/D-0141: no rule names our crawler).",
+    "selected_url": "https://sites.usc.edu/rosenbloom/",
+    "selected_sha256": "68bd5cef9bc3cd8812aef3d416718a8e26c799a07f6b14b07d1685148be38999"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Stefan Kai Schaal",
@@ -4870,8 +5273,8 @@
   {
    "pi": "Fei Sha",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The personal site a web search found (shafei.github.io) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; there is no archived copy.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T22:13:47+00:00",
    "checks": [
     {
@@ -4905,6 +5308,18 @@
      "result": "reviewed_host_access_blocked",
      "sha256": "8d944bce0e8a1119256b47b39b0365d4ad1f534207bb04a558c1ce5d2f9c1d16",
      "quote": "Fei Sha Zohrab A. Kaprielian Fellow in Engineering and Professor of Computer Science and Biological Sciences"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.feisha.org/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "d7df2711a243e36db5ea4e8933cb17697153b84c77e4e3516f8fb8d0d02bf42a",
+     "name_quote": "Fei Sha Scientist and engineer in artificial intelligence and machine learning",
+     "tie_quote": "I was a Professor of Computer Science at University of Southern California (USC)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (shafei.github.io forwards to feisha.org), read live 2026-12-17 under D-0106 (earlier reviewer refused the host on a redirecting robots.txt). Current post is Meta, but the page names his USC professorship."
     }
    ],
    "places_checked": [
@@ -4914,18 +5329,62 @@
    "checked_at": "2026-12-04T22:13:47+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The personal site a web search found (shafei.github.io) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; there is no archived copy.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20200522040535id_/https://www.cs.usc.edu/directory/faculty/",
      "sha256": "8d944bce0e8a1119256b47b39b0365d4ad1f534207bb04a558c1ce5d2f9c1d16",
      "quote": "Fei Sha Zohrab A. Kaprielian Fellow in Engineering and Professor of Computer Science and Biological Sciences"
     }
-   ]
+   ],
+   "url": "https://www.feisha.org/",
+   "sha256": "d7df2711a243e36db5ea4e8933cb17697153b84c77e4e3516f8fb8d0d02bf42a",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.feisha.org/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "d7df2711a243e36db5ea4e8933cb17697153b84c77e4e3516f8fb8d0d02bf42a",
+     "name_quote": "Fei Sha Scientist and engineer in artificial intelligence and machine learning",
+     "tie_quote": "I was a Professor of Computer Science at University of Southern California (USC)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (shafei.github.io forwards to feisha.org), read live 2026-12-17 under D-0106 (earlier reviewer refused the host on a redirecting robots.txt). Current post is Meta, but the page names his USC professorship."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage (shafei.github.io forwards to feisha.org), read live 2026-12-17 under D-0106 (earlier reviewer refused the host on a redirecting robots.txt). Current post is Meta, but the page names his USC professorship.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.feisha.org/",
+    "sha256": "d7df2711a243e36db5ea4e8933cb17697153b84c77e4e3516f8fb8d0d02bf42a",
+    "name_quote": "Fei Sha Scientist and engineer in artificial intelligence and machine learning",
+    "tie_quote": "I was a Professor of Computer Science at University of Southern California (USC)"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own homepage (shafei.github.io forwards to feisha.org), read live 2026-12-17 under D-0106 (earlier reviewer refused the host on a redirecting robots.txt). Current post is Meta, but the page names his USC professorship.",
+    "selected_url": "https://www.feisha.org/",
+    "selected_sha256": "d7df2711a243e36db5ea4e8933cb17697153b84c77e4e3516f8fb8d0d02bf42a"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Cyrus Shahabi",
@@ -5206,8 +5665,8 @@
   {
    "pi": "Milind Tambe",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): They have left USC: their own site now gives a post at Harvard University. The USC listing that named them is older; no USC site of theirs is current.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T21:18:28+00:00",
    "checks": [
     {
@@ -5235,6 +5694,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "444e0f8379c1bbfc27489031c1879f1e6d51a21a9f7e950389412f8e2b81ee80",
      "quote": "Milind Tambe is the Gordon McKay Professor of Computer Science at Harvard University"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://teamcore.seas.harvard.edu/tambe/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "444e0f8379c1bbfc27489031c1879f1e6d51a21a9f7e950389412f8e2b81ee80",
+     "name_quote": "Milind Tambe",
+     "tie_quote": "Prior to Harvard, Prof. Tambe was the Helen N and Emmett H Jones Professor in Engineering at the University of Southern California (USC)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own page on the Teamcore lab site he leads (Harvard), read live 2026-12-17; it names his USC professorship and USC CAIS co-directorship. Own site at another institution naming this school counts."
     }
    ],
    "places_checked": [
@@ -5243,26 +5714,129 @@
    "checked_at": "2026-12-04T21:18:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left USC: their own site now gives a post at Harvard University. The USC listing that named them is older; no USC site of theirs is current.",
    "review_sources": [
     {
      "url": "https://teamcore.seas.harvard.edu/tambe/",
      "sha256": "444e0f8379c1bbfc27489031c1879f1e6d51a21a9f7e950389412f8e2b81ee80",
      "quote": "Milind Tambe is the Gordon McKay Professor of Computer Science at Harvard University"
     }
-   ]
+   ],
+   "url": "https://teamcore.seas.harvard.edu/tambe/",
+   "sha256": "444e0f8379c1bbfc27489031c1879f1e6d51a21a9f7e950389412f8e2b81ee80",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://teamcore.seas.harvard.edu/tambe/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "444e0f8379c1bbfc27489031c1879f1e6d51a21a9f7e950389412f8e2b81ee80",
+     "name_quote": "Milind Tambe",
+     "tie_quote": "Prior to Harvard, Prof. Tambe was the Helen N and Emmett H Jones Professor in Engineering at the University of Southern California (USC)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own page on the Teamcore lab site he leads (Harvard), read live 2026-12-17; it names his USC professorship and USC CAIS co-directorship. Own site at another institution naming this school counts."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own page on the Teamcore lab site he leads (Harvard), read live 2026-12-17; it names his USC professorship and USC CAIS co-directorship. Own site at another institution naming this school counts.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://teamcore.seas.harvard.edu/tambe/",
+    "sha256": "444e0f8379c1bbfc27489031c1879f1e6d51a21a9f7e950389412f8e2b81ee80",
+    "name_quote": "Milind Tambe",
+    "tie_quote": "Prior to Harvard, Prof. Tambe was the Helen N and Emmett H Jones Professor in Engineering at the University of Southern California (USC)"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own page on the Teamcore lab site he leads (Harvard), read live 2026-12-17; it names his USC professorship and USC CAIS co-directorship. Own site at another institution naming this school counts.",
+    "selected_url": "https://teamcore.seas.harvard.edu/tambe/",
+    "selected_sha256": "444e0f8379c1bbfc27489031c1879f1e6d51a21a9f7e950389412f8e2b81ee80"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Shang-Hua Teng",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://web.archive.org/web/20261204053853id_/https://viterbi-web.usc.edu/~shanghua/",
+   "sha256": "58cc7ef51dba746bb4d91d17ffe47d2de519ef5fcf5fbc29dc57178abe912dde",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261204053853id_/https://viterbi-web.usc.edu/~shanghua/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "58cc7ef51dba746bb4d91d17ffe47d2de519ef5fcf5fbc29dc57178abe912dde",
+     "name_quote": "Shang-Hua Teng University Professor and Seeley G. Mudd Professor of Computer Science and Mathematics",
+     "tie_quote": "Computer Science Department Viterbi School of Engineering University of Southern California",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage viterbi-web.usc.edu/~shanghua/, linked as \"Personal Website\" from his official CS profile; the live host is blocked in our record (HTTP 403 receipt), so the Wayback copy of 2026-12-04 is used (the host robots.txt is 404, no rule names our crawler)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261204053853id_/https://viterbi-web.usc.edu/~shanghua/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "58cc7ef51dba746bb4d91d17ffe47d2de519ef5fcf5fbc29dc57178abe912dde",
+     "name_quote": "Shang-Hua Teng University Professor and Seeley G. Mudd Professor of Computer Science and Mathematics",
+     "tie_quote": "Computer Science Department Viterbi School of Engineering University of Southern California",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage viterbi-web.usc.edu/~shanghua/, linked as \"Personal Website\" from his official CS profile; the live host is blocked in our record (HTTP 403 receipt), so the Wayback copy of 2026-12-04 is used (the host robots.txt is 404, no rule names our crawler)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage viterbi-web.usc.edu/~shanghua/, linked as \"Personal Website\" from his official CS profile; the live host is blocked in our record (HTTP 403 receipt), so the Wayback copy of 2026-12-04 is used (the host robots.txt is 404, no rule names our crawler).",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20261204053853id_/https://viterbi-web.usc.edu/~shanghua/",
+    "sha256": "58cc7ef51dba746bb4d91d17ffe47d2de519ef5fcf5fbc29dc57178abe912dde",
+    "name_quote": "Shang-Hua Teng University Professor and Seeley G. Mudd Professor of Computer Science and Mathematics",
+    "tie_quote": "Computer Science Department Viterbi School of Engineering University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own homepage viterbi-web.usc.edu/~shanghua/, linked as \"Personal Website\" from his official CS profile; the live host is blocked in our record (HTTP 403 receipt), so the Wayback copy of 2026-12-04 is used (the host robots.txt is 404, no rule names our crawler).",
+    "selected_url": "https://web.archive.org/web/20261204053853id_/https://viterbi-web.usc.edu/~shanghua/",
+    "selected_sha256": "58cc7ef51dba746bb4d91d17ffe47d2de519ef5fcf5fbc29dc57178abe912dde"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Francisco Valero-Cuevas",
@@ -5640,10 +6214,69 @@
   {
    "pi": "Michael S. Waterman",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://dornsife.usc.edu/msw/",
+   "sha256": "4c924cadcc70cff6df6100286377a4afd0480b3f6ebe5cd0f99756979dd2f7ec",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dornsife.usc.edu/msw/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "4c924cadcc70cff6df6100286377a4afd0480b3f6ebe5cd0f99756979dd2f7ec",
+     "name_quote": "Michael Waterman is University Professor Emeritus at the University of Southern California",
+     "tie_quote": "He came to USC in 1982",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site on USC Dornsife (dornsife.usc.edu/msw/, title \"Michael S Waterman\"), found by web search 2026-12-17 (official CS profile links no site); read live, HTTP 200. Prints \"Michael Waterman\" and \"Michael S Waterman\"; registered forms are Michael S. Waterman / Michael Waterman."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dornsife.usc.edu/msw/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "4c924cadcc70cff6df6100286377a4afd0480b3f6ebe5cd0f99756979dd2f7ec",
+     "name_quote": "Michael Waterman is University Professor Emeritus at the University of Southern California",
+     "tie_quote": "He came to USC in 1982",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own site on USC Dornsife (dornsife.usc.edu/msw/, title \"Michael S Waterman\"), found by web search 2026-12-17 (official CS profile links no site); read live, HTTP 200. Prints \"Michael Waterman\" and \"Michael S Waterman\"; registered forms are Michael S. Waterman / Michael Waterman."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site on USC Dornsife (dornsife.usc.edu/msw/, title \"Michael S Waterman\"), found by web search 2026-12-17 (official CS profile links no site); read live, HTTP 200. Prints \"Michael Waterman\" and \"Michael S Waterman\"; registered forms are Michael S. Waterman / Michael Waterman.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://dornsife.usc.edu/msw/",
+    "sha256": "4c924cadcc70cff6df6100286377a4afd0480b3f6ebe5cd0f99756979dd2f7ec",
+    "name_quote": "Michael Waterman is University Professor Emeritus at the University of Southern California",
+    "tie_quote": "He came to USC in 1982"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own site on USC Dornsife (dornsife.usc.edu/msw/, title \"Michael S Waterman\"), found by web search 2026-12-17 (official CS profile links no site); read live, HTTP 200. Prints \"Michael Waterman\" and \"Michael S Waterman\"; registered forms are Michael S. Waterman / Michael Waterman.",
+    "selected_url": "https://dornsife.usc.edu/msw/",
+    "selected_sha256": "4c924cadcc70cff6df6100286377a4afd0480b3f6ebe5cd0f99756979dd2f7ec"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "John P. Wilson",
@@ -6892,8 +7525,8 @@
   {
    "pi": "Bistra Dilkina",
    "status": "found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links only social-media accounts and school pages, and a web search (2026-12-08) found none. She co-directs the USC Center for AI in Society, whose front page is the center's, not hers.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T20:40:59+00:00",
    "checks": [
     {
@@ -6987,6 +7620,18 @@
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "e55ffd71f7aeabb5944ec1a16dab14035faffccf9480adbe9f4a9eadb33d766f",
      "quote": "Bistra Dilkina Dr. Allen and Charlotte Ginsburg Early Career Chair in Computer Science and Associate Professor"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cais.usc.edu/our-people/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "cd2220f8265f7c5e97c405fbac837d4ddc3a66eb27588dde770fdd599d3ebbb3",
+     "name_quote": "Directors Bistra Dilkina Dr. Allen and Charlotte Ginsburg Early Career Chair in Computer Science",
+     "tie_quote": "Associate Professor of Computer Science in the USC Viterbi School of Engineering",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "USC Center for AI in Society (cais.usc.edu), which she co-directs (page lists her under Directors; a student line says \"CAIS co-director Bistra Dilkina\"). Her official CS profile links it as \"Research Website\" (href https://www.cais.usc.edu/). Read live 2026-12-17."
     }
    ],
    "places_checked": [
@@ -7003,18 +7648,61 @@
    "checked_at": "2026-12-04T20:40:59+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "rejected_url": "https://www.cais.usc.edu/",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links only social-media accounts and school pages, and a web search (2026-12-08) found none. She co-directs the USC Center for AI in Society, whose front page is the center's, not hers.",
-   "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Dilkina&fname=Bistra",
      "sha256": "e55ffd71f7aeabb5944ec1a16dab14035faffccf9480adbe9f4a9eadb33d766f",
      "quote": "Bistra Dilkina Dr. Allen and Charlotte Ginsburg Early Career Chair in Computer Science and Associate Professor"
     }
-   ]
+   ],
+   "url": "https://www.cais.usc.edu/our-people/",
+   "sha256": "cd2220f8265f7c5e97c405fbac837d4ddc3a66eb27588dde770fdd599d3ebbb3",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cais.usc.edu/our-people/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "cd2220f8265f7c5e97c405fbac837d4ddc3a66eb27588dde770fdd599d3ebbb3",
+     "name_quote": "Directors Bistra Dilkina Dr. Allen and Charlotte Ginsburg Early Career Chair in Computer Science",
+     "tie_quote": "Associate Professor of Computer Science in the USC Viterbi School of Engineering",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "USC Center for AI in Society (cais.usc.edu), which she co-directs (page lists her under Directors; a student line says \"CAIS co-director Bistra Dilkina\"). Her official CS profile links it as \"Research Website\" (href https://www.cais.usc.edu/). Read live 2026-12-17."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "USC Center for AI in Society (cais.usc.edu), which she co-directs (page lists her under Directors; a student line says \"CAIS co-director Bistra Dilkina\"). Her official CS profile links it as \"Research Website\" (href https://www.cais.usc.edu/). Read live 2026-12-17.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.cais.usc.edu/our-people/",
+    "sha256": "cd2220f8265f7c5e97c405fbac837d4ddc3a66eb27588dde770fdd599d3ebbb3",
+    "name_quote": "Directors Bistra Dilkina Dr. Allen and Charlotte Ginsburg Early Career Chair in Computer Science",
+    "tie_quote": "Associate Professor of Computer Science in the USC Viterbi School of Engineering"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "USC Center for AI in Society (cais.usc.edu), which she co-directs (page lists her under Directors; a student line says \"CAIS co-director Bistra Dilkina\"). Her official CS profile links it as \"Research Website\" (href https://www.cais.usc.edu/). Read live 2026-12-17.",
+    "selected_url": "https://www.cais.usc.edu/our-people/",
+    "selected_sha256": "cd2220f8265f7c5e97c405fbac837d4ddc3a66eb27588dde770fdd599d3ebbb3"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Phebe Vayanos",
@@ -7485,10 +8173,74 @@
   {
    "pi": "Sean (Xiang) Ren",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://www.seanre.com/",
+   "sha256": "ee14797c43dfbafa3b3c527954caff8586a345c95ebd4650ce5f283e6e42a7b5",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.seanre.com/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "ee14797c43dfbafa3b3c527954caff8586a345c95ebd4650ce5f283e6e42a7b5",
+     "name_quote": "Xiang Ren (Sean Ren)",
+     "tie_quote": "Associate Professor in Computer Science and the Andrew and Erna Viterbi Early Career Chair at USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own homepage; prints \"Xiang Ren (Sean Ren)\", not the registered string. Official USC CS profile links it with anchor \"Personal Website\" (href https://www.seanre.com/) and lists Sean (Xiang) Ren. Read live 2026-12-17."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.seanre.com/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "ee14797c43dfbafa3b3c527954caff8586a345c95ebd4650ce5f283e6e42a7b5",
+     "name_quote": "Xiang Ren (Sean Ren)",
+     "tie_quote": "Associate Professor in Computer Science and the Andrew and Erna Viterbi Early Career Chair at USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own homepage; prints \"Xiang Ren (Sean Ren)\", not the registered string. Official USC CS profile links it with anchor \"Personal Website\" (href https://www.seanre.com/) and lists Sean (Xiang) Ren. Read live 2026-12-17."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own homepage; prints \"Xiang Ren (Sean Ren)\", not the registered string. Official USC CS profile links it with anchor \"Personal Website\" (href https://www.seanre.com/) and lists Sean (Xiang) Ren. Read live 2026-12-17.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.seanre.com/",
+    "sha256": "ee14797c43dfbafa3b3c527954caff8586a345c95ebd4650ce5f283e6e42a7b5",
+    "name_quote": "Xiang Ren (Sean Ren)",
+    "tie_quote": "Associate Professor in Computer Science and the Andrew and Erna Viterbi Early Career Chair at USC",
+    "binding_source": {
+     "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Ren&fname=Xiang",
+     "sha256": "ec77170f3a27c5d59cb3abfb1b4df10dd077f5f88e22d09c9cfcd61518f54711",
+     "quote": "Personal Website"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "Own homepage; prints \"Xiang Ren (Sean Ren)\", not the registered string. Official USC CS profile links it with anchor \"Personal Website\" (href https://www.seanre.com/) and lists Sean (Xiang) Ren. Read live 2026-12-17.",
+    "selected_url": "https://www.seanre.com/",
+    "selected_sha256": "ee14797c43dfbafa3b3c527954caff8586a345c95ebd4650ce5f283e6e42a7b5"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Tianshu Sun",
@@ -8976,8 +9728,8 @@
   {
    "pi": "Filip Ilievski",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): They have left USC: their own site now gives a post at Vrije Universiteit Amsterdam. The USC listing that named them is older; no USC site of theirs is current.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T22:38:43+00:00",
    "checks": [
     {
@@ -9005,6 +9757,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "cafca49c69930e710a83e588db2dc48b21a4a994e00163cb10e453b3858679d3",
      "quote": "Asst Professor (Sr.) at Vrije Universiteit Amsterdam"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ilievski.info/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "cafca49c69930e710a83e588db2dc48b21a4a994e00163cb10e453b3858679d3",
+     "name_quote": "Filip Ilievski Assistant Professor of Commonsense AI",
+     "tie_quote": "Research Assistant Professor, USC Computer Science (2022-2023)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (read live 2026-12-17); now at VU Amsterdam, page lists his USC posts."
     }
    ],
    "places_checked": [
@@ -9013,18 +9777,62 @@
    "checked_at": "2026-12-04T22:38:43+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left USC: their own site now gives a post at Vrije Universiteit Amsterdam. The USC listing that named them is older; no USC site of theirs is current.",
    "review_sources": [
     {
      "url": "http://www.ilievski.info/",
      "sha256": "cafca49c69930e710a83e588db2dc48b21a4a994e00163cb10e453b3858679d3",
      "quote": "Asst Professor (Sr.) at Vrije Universiteit Amsterdam"
     }
-   ]
+   ],
+   "url": "https://www.ilievski.info/",
+   "sha256": "cafca49c69930e710a83e588db2dc48b21a4a994e00163cb10e453b3858679d3",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.ilievski.info/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "cafca49c69930e710a83e588db2dc48b21a4a994e00163cb10e453b3858679d3",
+     "name_quote": "Filip Ilievski Assistant Professor of Commonsense AI",
+     "tie_quote": "Research Assistant Professor, USC Computer Science (2022-2023)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (read live 2026-12-17); now at VU Amsterdam, page lists his USC posts."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage (read live 2026-12-17); now at VU Amsterdam, page lists his USC posts.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.ilievski.info/",
+    "sha256": "cafca49c69930e710a83e588db2dc48b21a4a994e00163cb10e453b3858679d3",
+    "name_quote": "Filip Ilievski Assistant Professor of Commonsense AI",
+    "tie_quote": "Research Assistant Professor, USC Computer Science (2022-2023)"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own homepage (read live 2026-12-17); now at VU Amsterdam, page lists his USC posts.",
+    "selected_url": "https://www.ilievski.info/",
+    "selected_sha256": "cafca49c69930e710a83e588db2dc48b21a4a994e00163cb10e453b3858679d3"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Robin Jia",
@@ -9728,8 +10536,8 @@
   {
    "pi": "Somil Bansal",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): They have left USC: their own site now gives a post at Stanford. The USC listing that named them is older; no USC site of theirs is current.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T20:06:15+00:00",
    "checks": [
     {
@@ -9770,6 +10578,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "84d10175e1e60a218a27f77d69cb9ecf759aa1a1e806fd18fd04288ac95f4672",
      "quote": "I am an assistant professor in the Department of Aeronautics and Astronautics at Stanford"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://smlbansal.github.io/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "84d10175e1e60a218a27f77d69cb9ecf759aa1a1e806fd18fd04288ac95f4672",
+     "name_quote": "Somil Bansal Medium I am an assistant professor",
+     "tie_quote": "I was an assistant professor in the ECE department at the University of Southern California",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (read live 2026-12-17); now at Stanford, page names his USC post."
     }
    ],
    "places_checked": [
@@ -9779,24 +10599,68 @@
    "checked_at": "2026-12-04T20:06:15+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left USC: their own site now gives a post at Stanford. The USC listing that named them is older; no USC site of theirs is current.",
    "review_sources": [
     {
      "url": "https://smlbansal.github.io/",
      "sha256": "84d10175e1e60a218a27f77d69cb9ecf759aa1a1e806fd18fd04288ac95f4672",
      "quote": "I am an assistant professor in the Department of Aeronautics and Astronautics at Stanford"
     }
-   ]
+   ],
+   "url": "https://smlbansal.github.io/",
+   "sha256": "84d10175e1e60a218a27f77d69cb9ecf759aa1a1e806fd18fd04288ac95f4672",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://smlbansal.github.io/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "84d10175e1e60a218a27f77d69cb9ecf759aa1a1e806fd18fd04288ac95f4672",
+     "name_quote": "Somil Bansal Medium I am an assistant professor",
+     "tie_quote": "I was an assistant professor in the ECE department at the University of Southern California",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (read live 2026-12-17); now at Stanford, page names his USC post."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage (read live 2026-12-17); now at Stanford, page names his USC post.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://smlbansal.github.io/",
+    "sha256": "84d10175e1e60a218a27f77d69cb9ecf759aa1a1e806fd18fd04288ac95f4672",
+    "name_quote": "Somil Bansal Medium I am an assistant professor",
+    "tie_quote": "I was an assistant professor in the ECE department at the University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His own homepage (read live 2026-12-17); now at Stanford, page names his USC post.",
+    "selected_url": "https://smlbansal.github.io/",
+    "selected_sha256": "84d10175e1e60a218a27f77d69cb9ecf759aa1a1e806fd18fd04288ac95f4672"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Quan Nguyen",
    "status": "found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The lab site his official profile links (sites.usc.edu/quann) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T22:38:17+00:00",
    "checks": [
     {
@@ -9891,6 +10755,18 @@
      "result": "reviewed_host_access_blocked",
      "sha256": "7ca3cc77ad060c98f4cb66d47471f79a1c7631f8f78aeab17b80c70f7c38bc1f",
      "quote": "Quan Nguyen Associate Professor of Aerospace and Mechanical Engineering and Computer Science Education"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/quann/people/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "ad8c47fc6901f1d89513d92d373e00a8c7057fce54e7f2685bc3ca8461292844",
+     "name_quote": "Quan Nguyen, Assistant Professor of Aerospace and Mechanical Engineering",
+     "tie_quote": "Viterbi School of Engineering – Department of Aerospace and Mechanical Engineering",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The Dynamic Robotics and Control Lab site, linked as \"Research Website\" from his official CS profile; its People page lists him as the lab faculty with his students. Read live 2026-12-17."
     }
    ],
    "places_checked": [
@@ -9905,18 +10781,61 @@
    "checked_at": "2026-12-04T22:38:17+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "rejected_url": "https://sites.usc.edu/quann/",
-   "rejected_reason": "The lab site his official profile links (sites.usc.edu/quann) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
-   "reason_type": "access_blocked",
    "review_sources": [
     {
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Nguyen&fname=Quan",
      "sha256": "7ca3cc77ad060c98f4cb66d47471f79a1c7631f8f78aeab17b80c70f7c38bc1f",
      "quote": "Quan Nguyen Associate Professor of Aerospace and Mechanical Engineering and Computer Science Education"
     }
-   ]
+   ],
+   "url": "https://sites.usc.edu/quann/people/",
+   "sha256": "ad8c47fc6901f1d89513d92d373e00a8c7057fce54e7f2685bc3ca8461292844",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/quann/people/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "ad8c47fc6901f1d89513d92d373e00a8c7057fce54e7f2685bc3ca8461292844",
+     "name_quote": "Quan Nguyen, Assistant Professor of Aerospace and Mechanical Engineering",
+     "tie_quote": "Viterbi School of Engineering – Department of Aerospace and Mechanical Engineering",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The Dynamic Robotics and Control Lab site, linked as \"Research Website\" from his official CS profile; its People page lists him as the lab faculty with his students. Read live 2026-12-17."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The Dynamic Robotics and Control Lab site, linked as \"Research Website\" from his official CS profile; its People page lists him as the lab faculty with his students. Read live 2026-12-17.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://sites.usc.edu/quann/people/",
+    "sha256": "ad8c47fc6901f1d89513d92d373e00a8c7057fce54e7f2685bc3ca8461292844",
+    "name_quote": "Quan Nguyen, Assistant Professor of Aerospace and Mechanical Engineering",
+    "tie_quote": "Viterbi School of Engineering – Department of Aerospace and Mechanical Engineering"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "The Dynamic Robotics and Control Lab site, linked as \"Research Website\" from his official CS profile; its People page lists him as the lab faculty with his students. Read live 2026-12-17.",
+    "selected_url": "https://sites.usc.edu/quann/people/",
+    "selected_sha256": "ad8c47fc6901f1d89513d92d373e00a8c7057fce54e7f2685bc3ca8461292844"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Dani Yogatama",
@@ -11235,16 +12154,36 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://www.cs.usc.edu/directory/faculty/profile/?lname=Biyik&fname=Erdem (sha 316fefab0833) links 'Personal Website' next to this person to https://ebiyik.github.io/.",
+   "verification_reason": "Own homepage; spells the name with dotless i (Bıyık), registered form is Biyik. Official USC CS profile links it with anchor \"Personal Website\" (href https://ebiyik.github.io/). Page also says he leads the Lira Lab. Read live 2026-12-17.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "https://liralab.usc.edu/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://ebiyik.github.io/",
+    "sha256": "49dcefcd5d439fb3bcddaaff1530789f9fb5e4bba210a9e84b18458df40f0957",
+    "name_quote": "Erdem Bıyık",
+    "tie_quote": "assistant professor of computer science at the University of Southern California",
+    "binding_source": {
+     "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Biyik&fname=Erdem",
+     "sha256": "316fefab08332da4a9b31e2c4240d20a51e502921cc5abb61c861f74d1614567",
+     "quote": "Personal Website"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "Own homepage; spells the name with dotless i (Bıyık), registered form is Biyik. Official USC CS profile links it with anchor \"Personal Website\" (href https://ebiyik.github.io/). Page also says he leads the Lira Lab. Read live 2026-12-17.",
+    "selected_url": "https://ebiyik.github.io/",
+    "selected_sha256": "49dcefcd5d439fb3bcddaaff1530789f9fb5e4bba210a9e84b18458df40f0957"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ruishan Liu",
@@ -12885,14 +13824,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://evi-micha.github.io",
-     "at": "2026-12-08T20:44:52+00:00",
-     "sha256": "9bbdc29e16d295aff475b60559dbf95a10ce3600280c4fcb4a76f36eb3333ef1",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "466c33a776e840d2a1fb4d237a5024cc131091e1a8880dd49f8871538867242c",
      "name_quote": "Evi Micha Assistant Professor Computer Science University of Southern California",
-     "tie_quote": "Evi Micha Assistant Professor Computer Science University of Southern California",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Assistant Professor in the Thomas Lord Department of Computer Science at the University of Southern California",
+     "reviewer": "claude-s3-1216/usc-gaps",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "Her own homepage (found by a web search, 2026-12-08). The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
+     "reviewed_on": "2026-12-17",
+     "note": "Her own homepage, linked as \"Personal Website\" from her official CS profile (profile lists her as Paraskevi Micha); read live 2026-12-17."
     }
    ],
    "places_checked": [
@@ -12910,40 +13849,51 @@
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "web_search_reviewed",
-   "listed_on": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Micha&fname=Paraskevi",
-   "sha256": "9bbdc29e16d295aff475b60559dbf95a10ce3600280c4fcb4a76f36eb3333ef1",
-   "evidence": {
-    "url": "https://evi-micha.github.io",
-    "sha256": "466c33a776e840d2a1fb4d237a5024cc131091e1a8880dd49f8871538867242c",
-    "quote": "Evi Micha - Homepage Evi Micha Assistant Professor Computer Science U"
-   },
+   "sha256": "466c33a776e840d2a1fb4d237a5024cc131091e1a8880dd49f8871538867242c",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
      "url": "https://evi-micha.github.io",
-     "at": "2026-12-08T20:44:52+00:00",
-     "sha256": "9bbdc29e16d295aff475b60559dbf95a10ce3600280c4fcb4a76f36eb3333ef1",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "466c33a776e840d2a1fb4d237a5024cc131091e1a8880dd49f8871538867242c",
      "name_quote": "Evi Micha Assistant Professor Computer Science University of Southern California",
-     "tie_quote": "Evi Micha Assistant Professor Computer Science University of Southern California",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Assistant Professor in the Thomas Lord Department of Computer Science at the University of Southern California",
+     "reviewer": "claude-s3-1216/usc-gaps",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "Her own homepage (found by a web search, 2026-12-08). The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
+     "reviewed_on": "2026-12-17",
+     "note": "Her own homepage, linked as \"Personal Website\" from her official CS profile (profile lists her as Paraskevi Micha); read live 2026-12-17."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Her own homepage (found by a web search, 2026-12-08). The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256).",
+   "verification_reason": "Her own homepage, linked as \"Personal Website\" from her official CS profile (profile lists her as Paraskevi Micha); read live 2026-12-17.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://evi-micha.github.io",
-    "rejected_url": null
+    "sha256": "9bbdc29e16d295aff475b60559dbf95a10ce3600280c4fcb4a76f36eb3333ef1",
+    "verified": false,
+    "unverified_reason": "no stored capture with matching original bytes to check against"
    },
-   "unverified_reason": "no stored capture with matching original bytes to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://evi-micha.github.io",
+    "sha256": "466c33a776e840d2a1fb4d237a5024cc131091e1a8880dd49f8871538867242c",
+    "name_quote": "Evi Micha Assistant Professor Computer Science University of Southern California",
+    "tie_quote": "Assistant Professor in the Thomas Lord Department of Computer Science at the University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "Her own homepage, linked as \"Personal Website\" from her official CS profile (profile lists her as Paraskevi Micha); read live 2026-12-17.",
+    "selected_url": "https://evi-micha.github.io",
+    "selected_sha256": "466c33a776e840d2a1fb4d237a5024cc131091e1a8880dd49f8871538867242c"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Corey E. Baker",
@@ -14446,8 +15396,8 @@
   {
    "pi": "Burcin Becerik-Gerber",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): No profile page of hers is stored; the USC listing that named her links no site. The iLAB site (i-lab.usc.edu) that a web search gave as her lab does not print her name, even rendered, so it cannot be tied to her; no other site was found (2026-12-08).",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T18:44:14+00:00",
    "checks": [
     {
@@ -14481,6 +15431,18 @@
      "result": "reviewed_no_web_presence_found",
      "sha256": "0dcf275683fc488e5faceccfa59438789dad8fc74244f6e85be31dfcb047e15d",
      "quote": "Burcin Becerik-Gerber Professor of Civil and Environmental Engineering"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.i-lab.usc.edu/current-researchers",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "f233836e29ca208ab9c3ec31765f26fe9547d397d9f8f4fe0006e78e432633bd",
+     "name_quote": "Burcin Becerik-Gerber Dr. Burcin Becerik-Gerber is a professor and Chair of Sonny Astani Department of Civil and Environmental Engineering",
+     "tie_quote": "Ph.D. candidate in Civil & Environmental Engineering at the University of Southern California (USC), advised by Dr. Burcin Becerik-Gerber",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The iLAB site (i-lab.usc.edu): its Current Researchers page lists her as faculty, founder and Director of USC CENTIENTS, with her advisees. Earlier reviewer found the home page (JS-built) without her name; this sub-page prints it in static text. Read live 2026-12-17. No official profile link was readable (viterbi.usc.edu bars ClaudeBot), so the lab-to-person tie rests on the page itself."
     }
    ],
    "places_checked": [
@@ -14490,18 +15452,62 @@
    "checked_at": "2026-12-04T18:44:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "No profile page of hers is stored; the USC listing that named her links no site. The iLAB site (i-lab.usc.edu) that a web search gave as her lab does not print her name, even rendered, so it cannot be tied to her; no other site was found (2026-12-08).",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20200522020751id_/https://viterbi.usc.edu/directory/faculty/",
      "sha256": "0dcf275683fc488e5faceccfa59438789dad8fc74244f6e85be31dfcb047e15d",
      "quote": "Burcin Becerik-Gerber Professor of Civil and Environmental Engineering"
     }
-   ]
+   ],
+   "url": "https://www.i-lab.usc.edu/current-researchers",
+   "sha256": "f233836e29ca208ab9c3ec31765f26fe9547d397d9f8f4fe0006e78e432633bd",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.i-lab.usc.edu/current-researchers",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "f233836e29ca208ab9c3ec31765f26fe9547d397d9f8f4fe0006e78e432633bd",
+     "name_quote": "Burcin Becerik-Gerber Dr. Burcin Becerik-Gerber is a professor and Chair of Sonny Astani Department of Civil and Environmental Engineering",
+     "tie_quote": "Ph.D. candidate in Civil & Environmental Engineering at the University of Southern California (USC), advised by Dr. Burcin Becerik-Gerber",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The iLAB site (i-lab.usc.edu): its Current Researchers page lists her as faculty, founder and Director of USC CENTIENTS, with her advisees. Earlier reviewer found the home page (JS-built) without her name; this sub-page prints it in static text. Read live 2026-12-17. No official profile link was readable (viterbi.usc.edu bars ClaudeBot), so the lab-to-person tie rests on the page itself."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The iLAB site (i-lab.usc.edu): its Current Researchers page lists her as faculty, founder and Director of USC CENTIENTS, with her advisees. Earlier reviewer found the home page (JS-built) without her name; this sub-page prints it in static text. Read live 2026-12-17. No official profile link was readable (viterbi.usc.edu bars ClaudeBot), so the lab-to-person tie rests on the page itself.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.i-lab.usc.edu/current-researchers",
+    "sha256": "f233836e29ca208ab9c3ec31765f26fe9547d397d9f8f4fe0006e78e432633bd",
+    "name_quote": "Burcin Becerik-Gerber Dr. Burcin Becerik-Gerber is a professor and Chair of Sonny Astani Department of Civil and Environmental Engineering",
+    "tie_quote": "Ph.D. candidate in Civil & Environmental Engineering at the University of Southern California (USC), advised by Dr. Burcin Becerik-Gerber"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "The iLAB site (i-lab.usc.edu): its Current Researchers page lists her as faculty, founder and Director of USC CENTIENTS, with her advisees. Earlier reviewer found the home page (JS-built) without her name; this sub-page prints it in static text. Read live 2026-12-17. No official profile link was readable (viterbi.usc.edu bars ClaudeBot), so the lab-to-person tie rests on the page itself.",
+    "selected_url": "https://www.i-lab.usc.edu/current-researchers",
+    "selected_sha256": "f233836e29ca208ab9c3ec31765f26fe9547d397d9f8f4fe0006e78e432633bd"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Daniel A. Lidar",
@@ -15322,8 +16328,8 @@
   {
    "pi": "Mike Shuo-Wei Chen",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The lab site a web search found (sites.usc.edu/swchen/) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T21:50:28+00:00",
    "checks": [
     {
@@ -15358,6 +16364,18 @@
      "result": "reviewed_host_access_blocked",
      "sha256": "5b0a6c1be4073c0e0b3d5ce89e4448e6b2891abd8f0b18eaf4d8d60b2588d2dd",
      "quote": "Shuo-Wei (Mike) Chen Colleen and Roberto Padovani Early Career Chair in Electrical and Computer Engineering and Associate Professor of Electrical and Computer Engineering"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/swchen/people/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "48738093b04a8c7b94ab680def9faefb42c1441582b4123f7065131583a907d4",
+     "name_quote": "Principal Investigator: Mike Shuo-Wei Chen",
+     "tie_quote": "Mike Shuo-Wei Chen is currently a Professor at Electrical Engineering Department, USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His group site \"Mike Chen's Group\" (sites.usc.edu/swchen), People page names him Principal Investigator with the registered full name. Read live 2026-12-17 (earlier reviewer could not read sites.usc.edu; robots there is a redirect, which D-0106 lifts)."
     }
    ],
    "places_checked": [
@@ -15367,18 +16385,62 @@
    "checked_at": "2026-12-04T21:50:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The lab site a web search found (sites.usc.edu/swchen/) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20200808054910id_/https://minghsiehece.usc.edu/directory/faculty/",
      "sha256": "5b0a6c1be4073c0e0b3d5ce89e4448e6b2891abd8f0b18eaf4d8d60b2588d2dd",
      "quote": "Shuo-Wei (Mike) Chen Colleen and Roberto Padovani Early Career Chair in Electrical and Computer Engineering and Associate Professor of Electrical and Computer Engineering"
     }
-   ]
+   ],
+   "url": "https://sites.usc.edu/swchen/people/",
+   "sha256": "48738093b04a8c7b94ab680def9faefb42c1441582b4123f7065131583a907d4",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/swchen/people/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "48738093b04a8c7b94ab680def9faefb42c1441582b4123f7065131583a907d4",
+     "name_quote": "Principal Investigator: Mike Shuo-Wei Chen",
+     "tie_quote": "Mike Shuo-Wei Chen is currently a Professor at Electrical Engineering Department, USC",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His group site \"Mike Chen's Group\" (sites.usc.edu/swchen), People page names him Principal Investigator with the registered full name. Read live 2026-12-17 (earlier reviewer could not read sites.usc.edu; robots there is a redirect, which D-0106 lifts)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His group site \"Mike Chen's Group\" (sites.usc.edu/swchen), People page names him Principal Investigator with the registered full name. Read live 2026-12-17 (earlier reviewer could not read sites.usc.edu; robots there is a redirect, which D-0106 lifts).",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://sites.usc.edu/swchen/people/",
+    "sha256": "48738093b04a8c7b94ab680def9faefb42c1441582b4123f7065131583a907d4",
+    "name_quote": "Principal Investigator: Mike Shuo-Wei Chen",
+    "tie_quote": "Mike Shuo-Wei Chen is currently a Professor at Electrical Engineering Department, USC"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "His group site \"Mike Chen's Group\" (sites.usc.edu/swchen), People page names him Principal Investigator with the registered full name. Read live 2026-12-17 (earlier reviewer could not read sites.usc.edu; robots there is a redirect, which D-0106 lifts).",
+    "selected_url": "https://sites.usc.edu/swchen/people/",
+    "selected_sha256": "48738093b04a8c7b94ab680def9faefb42c1441582b4123f7065131583a907d4"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Peng Shi",
@@ -16139,8 +17201,8 @@
   {
    "pi": "Timothy M. Pinkston",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links only a Wikipedia article about him, and a web search (2026-12-08) found none.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T22:38:45+00:00",
    "checks": [
     {
@@ -16174,6 +17236,18 @@
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "8df82008b423bdebf56bb4f63eae56bb2b73fb6789bb1d8521e2faba1fb62c79",
      "quote": "Timothy M. Pinkston George Pfleger Chair in Electrical and Computer Engineering and Professor of Electrical and"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/smartlab/people/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "b80791d1c7a06b1142a4edb110983a1e3472470f8d19767252c1533c221a6a73",
+     "name_quote": "SMART LAB DIRECTOR Timothy Pinkston",
+     "tie_quote": "PAST SMART MEMBERS (USC STUDENTS AND POSTDOCS)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "SMART Lab (sites.usc.edu/smartlab), whose People page names him lab director as \"Timothy Pinkston\" (registered forms Timothy M./Timothy Mark Pinkston). His official ECE profile links it with anchor \"Research Website\" (href https://sites.usc.edu/smartlab/). Read live 2026-12-17."
     }
    ],
    "places_checked": [
@@ -16183,18 +17257,67 @@
    "checked_at": "2026-12-04T22:38:45+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links only a Wikipedia article about him, and a web search (2026-12-08) found none.",
    "review_sources": [
     {
      "url": "https://minghsiehece.usc.edu/directory/faculty/profile/?lname=Pinkston&fname=Timothy",
      "sha256": "8df82008b423bdebf56bb4f63eae56bb2b73fb6789bb1d8521e2faba1fb62c79",
      "quote": "Timothy M. Pinkston George Pfleger Chair in Electrical and Computer Engineering and Professor of Electrical and"
     }
-   ]
+   ],
+   "url": "https://sites.usc.edu/smartlab/people/",
+   "sha256": "b80791d1c7a06b1142a4edb110983a1e3472470f8d19767252c1533c221a6a73",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/smartlab/people/",
+     "at": "2026-12-17T23:08:20+00:00",
+     "sha256": "b80791d1c7a06b1142a4edb110983a1e3472470f8d19767252c1533c221a6a73",
+     "name_quote": "SMART LAB DIRECTOR Timothy Pinkston",
+     "tie_quote": "PAST SMART MEMBERS (USC STUDENTS AND POSTDOCS)",
+     "reviewer": "claude-s3-1216/usc-gaps",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "SMART Lab (sites.usc.edu/smartlab), whose People page names him lab director as \"Timothy Pinkston\" (registered forms Timothy M./Timothy Mark Pinkston). His official ECE profile links it with anchor \"Research Website\" (href https://sites.usc.edu/smartlab/). Read live 2026-12-17."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "SMART Lab (sites.usc.edu/smartlab), whose People page names him lab director as \"Timothy Pinkston\" (registered forms Timothy M./Timothy Mark Pinkston). His official ECE profile links it with anchor \"Research Website\" (href https://sites.usc.edu/smartlab/). Read live 2026-12-17.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://sites.usc.edu/smartlab/people/",
+    "sha256": "b80791d1c7a06b1142a4edb110983a1e3472470f8d19767252c1533c221a6a73",
+    "name_quote": "SMART LAB DIRECTOR Timothy Pinkston",
+    "tie_quote": "PAST SMART MEMBERS (USC STUDENTS AND POSTDOCS)",
+    "binding_source": {
+     "url": "https://minghsiehece.usc.edu/directory/faculty/profile/?lname=Pinkston&fname=Timothy",
+     "sha256": "8df82008b423bdebf56bb4f63eae56bb2b73fb6789bb1d8521e2faba1fb62c79",
+     "quote": "Research Website"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216/usc-gaps",
+    "reviewed_on": "2026-12-17",
+    "why": "SMART Lab (sites.usc.edu/smartlab), whose People page names him lab director as \"Timothy Pinkston\" (registered forms Timothy M./Timothy Mark Pinkston). His official ECE profile links it with anchor \"Research Website\" (href https://sites.usc.edu/smartlab/). Read live 2026-12-17.",
+    "selected_url": "https://sites.usc.edu/smartlab/people/",
+    "selected_sha256": "b80791d1c7a06b1142a4edb110983a1e3472470f8d19767252c1533c221a6a73"
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Vasilis Z. Marmarelis",
