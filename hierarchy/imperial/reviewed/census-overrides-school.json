@@ -671,7 +671,30 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (research fellow at Imperial and City); not a faculty rank, so no period is written. Re-checked 2026-12-17 under D-0196: research fellows are not a faculty rank, and the stored ORCID rows (D-0195) name no faculty post; stays open."
+  "periods": [
+   {
+    "id": "override_period_addimperial_jonathan_passerat_palmbach",
+    "start": "2014",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-3178-9502/affiliationGroups.json",
+      "sha256": "b7da2150f92c4b58f487e9e8c07e489d6a0776293881dd5ffc7d5a3e187cc246",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Imperial College London\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"London\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":null,\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"GB\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Research Fellow\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"GB\",\"departmentName\":{\"errors\":[],\"value\":\"Computing\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/041kmwe10\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139517\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"\",\"year\":\"2014\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-15T18:40:24",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Research Fellow",
+      "school": "Imperial College London",
+      "start_date_as_entered": "2014-01"
+     }
+    ],
+    "note": "D-0198: census rank 'research' (Research Fellow at Imperial). The PI's own stored ORCID employment row states Research Fellow, Computing, Imperial College London, start 2014, no end date; period over that research-fellow post starts 2014, end open. The Flashbots row (2022-) is another employer and does not close the Imperial post.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "José A. Carrillo": {
   "openalex": [
@@ -2100,12 +2123,58 @@
   ]
  },
  "Fabrizio Russo": {
-  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (Research Fellow); not a faculty rank, so no period is written (owner rule needed if research fellows are to count). Re-checked 2026-12-17 under D-0196: research fellows are not a faculty rank, and the stored ORCID rows (D-0195) name no faculty post; stays open."
+  "periods": [
+   {
+    "id": "override_period_addimperial_fabrizio_russo",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://briziorusso.github.io/files/pdf/CV%20FR%20edu.pdf",
+      "sha256": "ac8427f37d933efb8ba557ebe55aba4432ef94cc64545a95e2a9122eab1a23ac",
+      "quote": "Full‐time: Sep 2026‐present",
+      "observed": "2026-12-17T17:35:21",
+      "kind": "explicit_appointment_statement",
+      "quotes": [
+       "Imperial College London Research Fellow (AI), Imperial Policy Forum",
+       "Full‐time: Sep 2026‐present"
+      ]
+     }
+    ],
+    "note": "D-0198: census rank 'research' (Imperial Policy Forum Research Fellowship). The PI's own CV (linked from his homepage) lists, on one line of its Work Experience table (layout read), under Imperial College London 'Research Fellow (AI), Imperial Policy Forum, Full-time: Sep 2026-present'; period over that fellowship starts 2026, end open. His earlier Research Associate (Mar 2025-Aug 2026), Research Assistant and PhD rows are not the fellowship post and are not counted. His stored ORCID record has no employment rows.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Ovidiu Șerban": {
-  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (Research Fellow, Data Science Institute); not a faculty rank, so no period is written. Re-checked 2026-12-17 under D-0196: research fellows are not a faculty rank, and the stored ORCID rows (D-0195) name no faculty post; stays open."
+  "why_no_period": "s4add4 2026-12-17: census rank 'research' (Research Fellow, Data Science Institute). His own stored ORCID record has one Imperial College London employment row with no role title and no start year; his homepage (stored 2026-12-15) names the Research Fellow post with no date; no dated official listing is stored. D-0198 needs a dated own statement, ORCID row with start year, or official dated listing, so no year is written. Candidate sources not yet tried: dated Imperial DSI staff pages in Wayback."
  },
  "Shamsuddeen Hassan Muhammad": {
-  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (fellowship titles only); not a faculty rank, so no period is written. Re-checked 2026-12-17 under D-0196: research fellows are not a faculty rank, and the stored ORCID rows (D-0195) name no faculty post; stays open."
+  "periods": [
+   {
+    "id": "override_period_addimperial_shamsuddeen_hassan_muhammad",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7708-0799/affiliationGroups.json",
+      "sha256": "6b390210d21696d891db5889be1923458916fb00b1a5ca212a7f85c47433b73f",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"Imperial College London\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"London\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"England\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"GB\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Advanced Research fello\",\"required\":true,\"getRequiredMessage\":null},\"countryForDisplay\":\"GB\",\"departmentName\":{\"errors\":[],\"value\":\"Computer Science\",\"required\":true,\"getRequiredMessage\":null},\"affiliationType\":{\"errors\":[],\"value\":\"employment\",\"required\":true,\"getRequiredMessage\":null},\"disambiguatedAffiliationSourceId\":{\"errors\":[],\"value\":\"https://ror.org/041kmwe10\",\"required\":true,\"getRequiredMessage\":null},\"disambiguationSource\":{\"errors\":[],\"value\":\"ROR\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedCity\":null,\"orgDisambiguatedCountry\":null,\"orgDisambiguatedId\":{\"errors\":[],\"value\":\"2139517\",\"required\":true,\"getRequiredMessage\":null},\"orgDisambiguatedName\":null,\"orgDisambiguatedRegion\":null,\"orgDisambiguatedUrl\":null,\"affiliationTypeForDisplay\":null,\"startDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"15\",\"year\":\"2024\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-15T17:34:40",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "role": "Advanced Research fello",
+      "school": "Imperial College London",
+      "start_date_as_entered": "2024-02-15"
+     }
+    ],
+    "note": "D-0198: census rank 'research' (fellowship at Imperial). The PI's own stored ORCID employment row states 'Advanced Research fello' (as entered) in Computer Science at Imperial College London, start 2024, no end date; period over that fellowship starts 2024, end open. The Bayero University lecturer row (2012-) is another employer.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  }
 }
