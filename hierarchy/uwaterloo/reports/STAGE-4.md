@@ -36,3 +36,21 @@ Gate 4 on this worktree: 127 open before, 126 after (gap_unresolved 125 -> 124, 
   No annual report with a faculty list was found in the capture stores.
 - Not reachable through the kit: the Ontario Public Sector Salary Disclosure for 2018 (data.ontario.ca, University of Waterloo "Professor" rows) is a dated
   official list that names almost every PI with a professor title for calendar 2018 but gives no department; it is a large CSV, so it is reported for an owner ruling.
+
+## Source ladder round 2 (D-0143, D-0188, 2026-12-17, claude-uwaterloo-s4l-1217)
+
+Gate 4 on this worktree: 126 open after round 1, 30 after round 2 (period 25 -> 121, gap_unresolved 124 -> 30; the two no-period PIs Bin Ma and Tamer Oezsu now have periods).
+
+- **Ontario Public Sector Salary Disclosure (D-0188, kind `official_salary_disclosure`).** Compendium CSVs fetched through the kit from data.ontario.ca
+  (robots checked, crawl delay honoured), stored in schools/uwaterloo/raw/school-captures.sqlite table `live`:
+  2017 sha256 5b8d08cfc6ed3857f76971bd46fb7295db7c8681fd7399e83726a98a4d22b4ff, 2018 5c28147877729f478b6aa6d294b65edda469c1834c4df9204c9b23f9ab62ce31,
+  2019 474f1ca1c627261009c2956027dd4f038767a77b02deceb5ef06bf9ecccac01b, 2020 be9c2ca58d423a80ba8c3164064653f372904408e95dab9e4d42f057e47d173b.
+  A year is proven when exactly one University of Waterloo row has the PI's full family name and given name, the title is Professor, Associate Professor or
+  Assistant Professor (college titles and lecturers excluded) and the PI's department listings before and after the gap share a department. The quote is the CSV row itself.
+  113 PI-years closed (2018 mostly; SYDE 2017; Fieguth/Tizhoosh/El-Saadany years in 2019-2020 where a row exists).
+- **Own SYDE pages dated 2022:** Burns (2022-11-25) and Scott (2022-06-25), kind `profile_capture`.
+- **Not proven (30 PIs):** nickname or short given names in the CSV (Tim/Timothy Brecht, Kate/Katherine Larson, Jeff/Jeffery Orchard, Ken/Kenneth Salem,
+  Chris/Christopher Eliasmith, Anwar/Anwarul Hasan, Ian/James Ian Munro, Dan Brown, Charles Clarke), no row (Ghodsi, Day, Gorbunov, Ilyas, van Beek, Azad,
+  Ponnambalam, El-Saadany), several rows, or a department change across the gap (Golab, Tizhoosh). Years 2021-2023: the ontario.ca disclosure is a search page behind a
+  bot challenge and data.ontario.ca has no 2021-2023 dataset, so Fieguth 2021-23, Burns/McPhee/Tripp/Clausi/Coleman 2022-23 and similar stay open.
+- Dated news items (D-0151) were not used: the salary disclosure closed Oezsu and Ma directly.
