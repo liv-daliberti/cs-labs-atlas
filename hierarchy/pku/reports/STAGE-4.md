@@ -49,3 +49,14 @@ prints each item's date in its meta tag. Closed by a 2018 item naming the PI wit
 Still UNRESOLVED (2018): 陈晓鸥 周秉锋 穆亚东 高良才 孙薇薇 张行功 胡玮. Their 2018 items (conference reports, EMNLP/ACM MM/SIGGRAPH Asia) say only "老师" with no title,
 which does not prove a rank. 2018 notices (tzgg, 4 items): none. The WICT team detail pages are script shells (no profile text). 穆亚东 appears in no 2018 WICT item.
 Not tried: 2018 graduate supervisor notices on cs.pku.edu.cn / grs (Wayback, slow); web searches for the other homepages found nothing in round 2.
+
+## Searched-no-source sweep (D-0191, 2026-12-17)
+
+Gate 4 before: 9 open (round 3, the 2018 news-item round, cherry-picked from agent/pku-s4l3, which was not yet on main, takes 12 to 7 WICT PIs; 孙俊 and 邹磊 showed as "no period", the same 2018 WICT gap with no ladder log). After: 0 open.
+
+**Extra round.**
+- 邹磊 2018 closed (kind `news_item`): the stored WICT item of 2018-06-20 "北大计算机所的邹磊教授受聘为大数据分析与应用技术国家工程实验室技术委员会委员" (also items of 2018-05-10 and 2018-10-18 call him 教授). Round 3's name list had missed him.
+- Wayback CDX prefix queries for 2018, the "still to try" of round 2, through the kit: `www.icst.pku.edu.cn/team/`, `/xztd/`, `/index.php` (the Team CMS routes) and `wict.pku.edu.cn/` all answered 200 with no rows. No 2018 capture of the WICT team list or any per-person page exists.
+- 孙俊: not named in any of the 97 2018 news items; his xstd_01 detail page is an undated live profile (教授, no span).
+
+**Marked SEARCHED_NO_SOURCE (2018, rounds 4: department-year CDX, own pages and graduate lists, news items, this prefix round):** 陈晓鸥, 周秉锋, 穆亚东, 高良才, 孙薇薇, 张行功, 胡玮 (2018 news items call them only "老师", no title) and 孙俊 (named in no 2018 source). Each has the 2018 log in `gap_ladder`.
