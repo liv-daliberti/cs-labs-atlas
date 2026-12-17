@@ -181,10 +181,26 @@
    }
   ],
   "why_home_department": "R-HOME-01 class screen (stage-3 homes): the current listing row was an honorary/visiting/adjunct line; the CS staff listing captured 2016-04-01 lists the person as Associate Professor as Dr. L.C.K. Hui (under the Associate Professors header; later honorary lines print Hui, C.K. Lucas) in the Department of Computer Science (ladder years), so the home stays Computer Science with a ladder-year quote. The unit is named by the same page footer (second evidence item).",
-  "unproven_years": [
-   2018
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180114071854id_/http://www.cs.hku.hk:80/people/academic.jsp",
+    "sha256": "3d30b81967b0c01021d1ecfb530d51b615f66cf2129a5a7c4b6fc334fa28366c",
+    "quote": "Associate Professors Dr. H.T.H. Chan BEng(CompSc) Programme Director Dr. K.P. Chan Dr. R.C.K. Cheng MPhil/PhD Programme Director Dr. G. Chiribella Dr. K.P. Chow MSc(CompSc) Programme Director Dr. L.C.K. Hui Dr. H.F. Ting",
+    "observed": "2018-01-14",
+    "proves_years": [
+     2018
+    ],
+    "kind": "department_roster_other_copy",
+    "note": "Department of Computer Science staff list (academic.jsp) captured 2018-01-14, stored in schools/hku/raw/school-captures.sqlite (captures). It lists Dr. L.C.K. Hui under the Associate Professors header, the same form the 2016 and 2017 lists use. The first-pass gap tool read the Mar 2018 and later copies, where he is already gone from the main list (honorary from 2019).",
+    "reviewed_by": "claude-hku-sns-1218",
+    "reviewed_on": "2026-12-18"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": [
+    "step 1: other copies of cs.hku.hk/people/academic.jsp: the 2018-01-14 copy (stored, listings read it as not-yet-listed) names him Associate Professor; CLOSED (D-0149 gap_year_evidence)"
+   ]
+  }
  },
  "C.L. Wang": {
   "source_role_corrections": {
@@ -2662,10 +2678,41 @@
   "also_home_departments": [
    "Computer Science"
   ],
-  "unproven_years": [
-   2021,
-   2022
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20210506025151id_/https://www.cs.hku.hk/people/academic-staff",
+    "sha256": "c0516b18e78165996cb5438cb267d205f8e716f98e1f091249f4fb1acaf06259",
+    "quote": "Honorary / by courtesy Scholars Cheung, D.W.L. - Honorary Professor Cheung, Paul - Honorary Professor Luo, H. - Assistant Professor (by courtesy)",
+    "observed": "2021-05-06",
+    "proves_years": [
+     2021
+    ],
+    "kind": "department_roster_other_copy",
+    "note": "HKU CS academic-staff list (stored, schools/hku/raw/school-captures.sqlite). Her row 'Luo, H. - Assistant Professor (by courtesy)' is the cross-appointment of the SWSA Assistant Professor: the same 'Luo, H.' (CJT-521, Assistant Professor) is in the 2019-20 main list and 'Luo, Hao (SWSA) Assistant Professor' in 2023-24; no other Luo, H. appears in any year.",
+    "reviewed_by": "claude-hku-sns-1218",
+    "reviewed_on": "2026-12-18"
+   },
+   {
+    "url": "https://web.archive.org/web/20220303020745id_/https://www.cs.hku.hk/people/academic-staff/",
+    "sha256": "9c738177eb53d0072d183cd979bf5ec11a89cf0483def87d76d7117bee711624",
+    "quote": "Honorary / by courtesy Scholars Cheung, D.W.L. - Honorary Professor Cheung, Paul - Honorary Professor Luo, H. - Assistant Professor (by courtesy)",
+    "observed": "2022-03-03",
+    "proves_years": [
+     2022
+    ],
+    "kind": "department_roster_other_copy",
+    "note": "HKU CS academic-staff list (stored, schools/hku/raw/school-captures.sqlite). Her row 'Luo, H. - Assistant Professor (by courtesy)' is the cross-appointment of the SWSA Assistant Professor: the same 'Luo, H.' (CJT-521, Assistant Professor) is in the 2019-20 main list and 'Luo, Hao (SWSA) Assistant Professor' in 2023-24; no other Luo, H. appears in any year.",
+    "reviewed_by": "claude-hku-sns-1218",
+    "reviewed_on": "2026-12-18"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 1 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2021": [
+    "step 1/2: CS academic-staff list copies 2021-05, 06, 07 name 'Luo, H. - Assistant Professor (by courtesy)'; CLOSED (D-0149)"
+   ],
+   "2022": [
+    "step 1/2: CS academic-staff list copies 2022-03..07 name 'Luo, H. - Assistant Professor (by courtesy)'; CLOSED (D-0149). The 2022-09 FoSS biography also names her Assistant Professor in SWSA at HKU"
+   ]
+  }
  }
 }
