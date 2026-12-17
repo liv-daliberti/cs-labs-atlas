@@ -24,3 +24,11 @@ Research Fellow captures); Cosmin Badea (part-time / casual teaching titles); Co
 Muhammad (research fellows, not faculty ranks).
 
 Gate 4 (worktree): 37 open before, 14 open after.
+
+## Rulings D-0195/D-0196 applied (2026-12-17)
+
+Gate 4 before: 14 open. After: 5 open.
+
+- D-0196, Colin Bicknell: his own staff profile (memento 2016-03-23) states "Clinical Senior Lecturer ... Imperial College London, Jan 2009 -present"; a Clinical Senior Lecturer is a faculty rank, so a period starts 2009 (kind profile_career_span, no end).
+- D-0195, 8 PIs: period start from the PI's own ORCID employment row (Imperial College London, a faculty rank, a start year), read only from the copies stored in `schools/imperial/raw/school-captures.sqlite` (live table, affiliationGroups.json; orcid.org not contacted). Evidence quotes the role title, with the json pointer of the row. Starts are self-entered lower bounds, no end: Geoffrey Li 2020 (Professor, Chair), Thulasi Mylvaganam 2017 (Lecturer; her 2016-17 profile captures show Research Fellow, consistent), Jose Escribano Macias 2023 (Assistant Professor), Dandan Zhang 2023, Guang Yang 2023 (Associate Professor; the Imperial row, not his earlier St George's or postdoc rows), Eiman Kanjo 2023 (Professor), Eleonora Giunchiglia 2024, Rolandos Alexandros Potamias 2025 (Assistant Professor).
+- Left open (5): Fabrizio Russo, Jonathan Passerat-Palmbach, Ovidiu Serban, Shamsuddeen Hassan Muhammad are research fellows (D-0196 excludes them) with no faculty row in their stored ORCID copies. Cosmin Badea: his ORCID rows say Lecturer from 2019-10/2021-10 but his own dated profile shows casual and part-time teaching titles in 2021-2024; the contradiction is recorded in `why_no_period` and the owner should rule.

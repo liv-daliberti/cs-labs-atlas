@@ -215,7 +215,26 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): profile colin.bicknell (capture 2016-03-23) shows Clinical Senior Lecturer and Hon Consultant Vascular Surgeon, Imperial College London, Jan 2009-present (a dated NHS-linked clinical academic grade; the census classifies the rank as 'other'). Not written as a period: owner to rule whether Clinical Senior Lecturer / Clinical Reader count as faculty ranks."
+  "periods": [
+   {
+    "id": "override_period_s4rule_imperial_colin_bicknell",
+    "start": "2009",
+    "end": null,
+    "asof": "2016-03-23",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160323054542id_/http://www.imperial.ac.uk:80/people/colin.bicknell",
+      "sha256": "96bdfa3802b872cb9993cfdd8dea44ebec8e7a9803203e75088f8fbe62395da2",
+      "quote": "Clinical Senior Lecturer and Hon Consultant Vascular Surgeon, Imperial College London, Jan 2009 –present",
+      "observed": "2016-03-23",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "D-0196 (Clinical Senior Lecturer is a faculty rank): own dated staff profile (memento 2016-03-23) states the post from Jan 2009 to present. No end claimed.",
+    "reviewed": "s4_rule_20261217"
+   }
+  ]
  },
  "Cosmin Badea": {
   "openalex": [
@@ -231,7 +250,7 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): profile cosmin.badea10 read at four captures (2021-09 Casual student demonstrator; 2022-05 Casual visiting lecturer; 2023-01 and 2024-04 Part Time Lecturer in Philosophy in the Centre for Languages, Culture and Communication): part-time / casual teaching titles, not a faculty rank. A Lecturer in AI and Ethics appointment appears only in the ORCID row (not usable)."
+  "why_no_period": "2026-12-17 (D-0189 add-periods): profile cosmin.badea10 read at four captures (2021-09 Casual student demonstrator; 2022-05 Casual visiting lecturer; 2023-01 and 2024-04 Part Time Lecturer in Philosophy in the Centre for Languages, Culture and Communication): part-time / casual teaching titles, not a faculty rank. A Lecturer in AI and Ethics appointment appears only in the ORCID row (not usable). Re-checked 2026-12-17 under D-0195/D-0196: his stored ORCID rows do give 'Lecturer in Artificial Intelligence and Ethics' from 2019-10 and a Lecturer post from 2021-10, but his own dated staff profile shows casual student demonstrator (2021-09), casual visiting lecturer (2022-05) and part-time lecturer (2023-01, 2024-04); the self-entered Lecturer rows contradict it, so no faculty start year is accepted. Left open for the owner."
  },
  "Céline Mougenot": {
   "openalex": [
@@ -289,7 +308,27 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived www.imperial.ac.uk/people profile found in the Wayback CDX prefix index for slugs d.zhang or dandan.zhang (2016-2026); the only census source is a self-entered ORCID row, which is not an appointment statement."
+  "periods": [
+   {
+    "id": "override_period_s4rule_imperial_dandan_zhang",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7649-7605/affiliationGroups.json",
+      "sha256": "5ebb4eff5c1666d386a0d03f82d1d5f8e3f073e58f1d51f88d807920c2008668",
+      "quote": "Assistant Professor",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/imperial/raw/school-captures.sqlite (orcid.org not contacted): Imperial College London, Assistant Professor, start 2023-09. Start is the self-entered start year, a lower bound; no end claimed.",
+    "reviewed": "s4_rule_20261217"
+   }
+  ]
  },
  "Daniel S. Elson": {
   "openalex": [
@@ -320,7 +359,27 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): profile e.kanjo has a single Wayback 200 capture (2024-09-12) but the kit's stored capture came back without a body; no readable dated capture; only census source is an ORCID row (not usable)."
+  "periods": [
+   {
+    "id": "override_period_s4rule_imperial_eiman_kanjo",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-1720-0661/affiliationGroups.json",
+      "sha256": "d4e70e0fde3890d056b47ccbefe434b22bbd791ac9d065f4cd40cad9d226e4c1",
+      "quote": "Professor",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/imperial/raw/school-captures.sqlite (orcid.org not contacted): Imperial College London, Professor, start 2023-01. Start is the self-entered start year, a lower bound; no end claimed.",
+    "reviewed": "s4_rule_20261217"
+   }
+  ]
  },
  "Eleonora Giunchiglia": {
   "openalex": [
@@ -336,7 +395,27 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived www.imperial.ac.uk/people profile found in the Wayback CDX prefix index (e.* slugs, 2016-2026); only census source is an ORCID row (not usable)."
+  "periods": [
+   {
+    "id": "override_period_s4rule_imperial_eleonora_giunchiglia",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-9313-753X/affiliationGroups.json",
+      "sha256": "3f4b75a96c4fa7a2835a58aa2658a7e4f26274184fa760c594a87c6987dc47a1",
+      "quote": "Assistant Professor",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/imperial/raw/school-captures.sqlite (orcid.org not contacted): Imperial College London, Assistant Professor, start 2024-06. Start is the self-entered start year, a lower bound; no end claimed.",
+    "reviewed": "s4_rule_20261217"
+   }
+  ]
  },
  "Eric E. Keaveny": {
   "openalex": [
@@ -397,7 +476,27 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived imperial.ac.uk/people profile under a g.li or geoffrey.li slug in the Wayback CDX prefix index (2016-2026); only census source is an ORCID row (not usable)."
+  "periods": [
+   {
+    "id": "override_period_s4rule_imperial_geoffrey_li",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-7894-2415/affiliationGroups.json",
+      "sha256": "0a5c88d428db113473e5126b3dedf9d72e877bc2d16ee0dc04f55b444dd1a635",
+      "quote": "Professor, Chair in Wireless Systems",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/imperial/raw/school-captures.sqlite (orcid.org not contacted): Imperial College London, Professor, Chair in Wireless Systems, start 2020-10. Start is the self-entered start year, a lower bound; no end claimed.",
+    "reviewed": "s4_rule_20261217"
+   }
+  ]
  },
  "Giordano Scarciotti": {
   "openalex": [
@@ -556,7 +655,7 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (research fellow at Imperial and City); not a faculty rank, so no period is written."
+  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (research fellow at Imperial and City); not a faculty rank, so no period is written. Re-checked 2026-12-17 under D-0196: research fellows are not a faculty rank, and the stored ORCID rows (D-0195) name no faculty post; stays open."
  },
  "José A. Carrillo": {
   "openalex": [
@@ -1023,7 +1122,27 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived imperial.ac.uk/people profile (r.potamias, rolandos.potamias) in the Wayback CDX prefix index; only census source is an ORCID row (not usable)."
+  "periods": [
+   {
+    "id": "override_period_s4rule_imperial_rolandos_alexandros_potamias",
+    "start": "2025",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0049-2589/affiliationGroups.json",
+      "sha256": "f35f3eed504fa918d059f61212ffc745b0b8bfe333c939a03446ab2ebd288b4a",
+      "quote": "Assistant Professor",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/imperial/raw/school-captures.sqlite (orcid.org not contacted): Imperial College London, Assistant Professor, start 2025-09. Start is the self-entered start year, a lower bound; no end claimed.",
+    "reviewed": "s4_rule_20261217"
+   }
+  ]
  },
  "Seth Flaxman": {
   "openalex": [
@@ -1276,7 +1395,27 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): profile thulasi.mylvaganam06 captured 2016-08 and 2017-04 only, both Research Fellow (not a faculty rank); no later capture under that slug and no t.mylvaganam or thulasi.mylvaganam capture in the CDX index."
+  "periods": [
+   {
+    "id": "override_period_s4rule_imperial_thulasi_mylvaganam",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-1993-4607/affiliationGroups.json",
+      "sha256": "cea47bd5fdb5ccf12a05d9b5276ea371cce1ba4393d748e9493881f1ecc5d1f1",
+      "quote": "Lecturer of Control and Multi-Agent Systems",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/imperial/raw/school-captures.sqlite (orcid.org not contacted): Imperial College London, Lecturer of Control and Multi-Agent Systems, start 2017-08. Start is the self-entered start year, a lower bound; no end claimed.",
+    "reviewed": "s4_rule_20261217"
+   }
+  ]
  },
  "Yulong Gao": {
   "openalex": [
@@ -1883,18 +2022,58 @@
   ]
  },
  "Guang Yang": {
-  "why_no_period": "2026-12-17 (D-0189 add-periods): no archived imperial.ac.uk/people profile under g.yang or guang.yang in the Wayback CDX prefix index (2016-2026); only census source is an ORCID row (not usable). Name hits in the stored Computing listings were not confirmed as this person."
+  "periods": [
+   {
+    "id": "override_period_s4rule_imperial_guang_yang",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7344-7733/affiliationGroups.json",
+      "sha256": "b76ad83c92a086d3108ac7fb40fd87da00d2b73f9acd6f798ce6190c34a9eb43",
+      "quote": "Associate Professor",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/3/defaultAffiliation"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/imperial/raw/school-captures.sqlite (orcid.org not contacted): Imperial College London, Associate Professor, start 2023-07. Start is the self-entered start year, a lower bound; no end claimed.",
+    "reviewed": "s4_rule_20261217"
+   }
+  ]
  },
  "Jose Escribano Macias": {
-  "why_no_period": "2026-12-17 (D-0189 add-periods): only archived profile is jose.escribano-macias11 (earliest 2017-08, a doctoral-student era slug) and j.escribano; the 2017 capture was not read to completion and no readable capture shows a faculty rank; only census source is an ORCID row (not usable)."
+  "periods": [
+   {
+    "id": "override_period_s4rule_imperial_jose_escribano_macias",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-8472-7498/affiliationGroups.json",
+      "sha256": "3397aa20d11049bd257893e0e7b46bd36792efa797fbbc10c1910cd094ac3209",
+      "quote": "Assistant Professor",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/imperial/raw/school-captures.sqlite (orcid.org not contacted): Imperial College London, Assistant Professor, start 2023-06. Start is the self-entered start year, a lower bound; no end claimed.",
+    "reviewed": "s4_rule_20261217"
+   }
+  ]
  },
  "Fabrizio Russo": {
-  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (Research Fellow); not a faculty rank, so no period is written (owner rule needed if research fellows are to count)."
+  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (Research Fellow); not a faculty rank, so no period is written (owner rule needed if research fellows are to count). Re-checked 2026-12-17 under D-0196: research fellows are not a faculty rank, and the stored ORCID rows (D-0195) name no faculty post; stays open."
  },
  "Ovidiu Șerban": {
-  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (Research Fellow, Data Science Institute); not a faculty rank, so no period is written."
+  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (Research Fellow, Data Science Institute); not a faculty rank, so no period is written. Re-checked 2026-12-17 under D-0196: research fellows are not a faculty rank, and the stored ORCID rows (D-0195) name no faculty post; stays open."
  },
  "Shamsuddeen Hassan Muhammad": {
-  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (fellowship titles only); not a faculty rank, so no period is written."
+  "why_no_period": "2026-12-17 (D-0189 add-periods): census rank is research (fellowship titles only); not a faculty rank, so no period is written. Re-checked 2026-12-17 under D-0196: research fellows are not a faculty rank, and the stored ORCID rows (D-0195) name no faculty post; stays open."
  }
 }
