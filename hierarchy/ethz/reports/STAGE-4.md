@@ -39,3 +39,23 @@ Closed (evidence in `gap_year_evidence` and in each PI's override period; kind i
 Caveats on the evidence: (a) the course and group pages were read live through the kit (a past-semester page that is still online), not from a dated capture, so `observed` is the semester date the page prints, not a fetch date; (b) the kit cannot extract PDF text, so a quote check against the stored text of an annual-report PDF needs pdftotext on the stored bytes.
 
 Still UNRESOLVED (24). ITET 2018: Benini, Doerfler, Goeksel, Hahnloser, Huang, Kozerke, Lapidoth, Loeliger, Luisier, Pruessmann, Stampanoni, Van Gool, Wittneben, Kamgarpour. INFK 2017: Alonso, T. Gross, Hofmann, Maurer, Mueller, Norrie, Pollefeys, Pueschel, Roscoe, Raetsch. Each had its catalogue entry (only in the barred vvz) as the likely proof; no other dated source naming them was found.
+
+## Source ladder round 3: dated news items (D-0143, D-0151, 2026-12-11)
+
+Gate 4 open: 24 before, 20 after (10 ITET 2018, 9 INFK 2017, plus see list below).
+
+Found: the D-ITET and D-INFK news channels have year and month index pages (ee.ethz.ch/news-and-events/d-itet-news-channel/2018/MM.html,
+inf.ethz.ch/news-and-events/spotlights/infk-news-channel/2017/MM.html; robots 404 = no rules). All 71 item pages of the two channels in the gap
+years were read, plus the 10 ETH-News items shown on each of the 24 monthly index pages of 2017 and 2018.
+Closed (kind `news_item`, in `gap_year_evidence` and the period evidence; the item's own date printed on the page is `observed`):
+- Benini 2018: 2018-03-16 "Prof. Luca Benini from the IIS won the best paper award at SAS 2018".
+- Kozerke 2018: 2018-05-25 "Prof. Sebastian Kozerke was named Fellow of the Society of Cardiovascular Magnetic Resonance".
+- Huang 2018: 2018-09-19 "Analog and Mixed-Signal Design Group of Prof. Qiuting Huang".
+- Rätsch 2017: 2017-04-04 "We welcome you to ETH, Prof. Rätsch" (INFK news channel).
+
+Still UNRESOLVED: ITET 2018: Dörfler, Göksel, Hahnloser, Lapidoth, Loeliger, Luisier, Pruessmann, Stampanoni, Van Gool, Wittneben, Kamgarpour.
+INFK 2017: Alonso, T. Gross, Hofmann, Maurer, Mueller, Norrie, Pollefeys, Pueschel, Roscoe. No channel item or ETH-News item in the first-page sample names them with Prof. in the gap year
+(Stampanoni's only item is 2017-09 "appointments", not 2018). Moser's lecture archive (moser-isi.ethz.ch) lists IT2 "jointly with Prof. Amos Lapidoth" for 2017 and 2019 but not 2018.
+Course pages named by web search (people.ee.ethz.ch/~rs/, old.control.ee.ethz.ch/lectures.html) answer 404 or are not fetchable through the kit.
+Wayback of vvz lecturer pages: one exact CDX query (dozent.view, dozide 10034378, 2018S) returned 0 rows; see report for the prefix query result.
+Not reachable: vvz.ethz.ch live (robots 403), research-collection (D-0141 block).
