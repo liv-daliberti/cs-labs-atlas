@@ -1,0 +1,313 @@
+{
+  "status": "SEU_PRIVATE_REHEARSAL_PASS",
+  "script_sha256": "80edbd84efb414a9e66f3bd739402628eeecc9bf68ee57295fe8a3bc21327a35",
+  "plan_sha256": "ea32817f4bd9bfc3ce393469ecc581cf80527ee837d94e30fe943187176ab48b",
+  "root": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/author-seu-activation/guarded-activation-v3/rehearsals/independent-v3-1712",
+  "at_utc": "2026-12-17T05:58:05.416823+00:00",
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 24,
+      "snapshot_works": 194849
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [
+            "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+          ],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 1,
+      "roster_years_partial": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 1298,
+      "accepted": 105,
+      "census_alias": 153,
+      "faculty_not_computing": 423,
+      "not_faculty_listed": 32,
+      "research_or_other_rank": 19,
+      "excluded_unresolved": 768,
+      "faculty_no_pi_evidence": 19,
+      "excluded_unresolved_by_reason": {
+        "computing_hand_review_pending": 1,
+        "no_source_covers_window": 710,
+        "identity_collision": 57
+      },
+      "audit_sample": 50,
+      "audit_failed": 0,
+      "audit_seed": "seu-classfix-20261129-b9402163",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    "3": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 202,
+      "homes": 202,
+      "audit_homes_rows": 202,
+      "audit_homes_sample": 50,
+      "audit_homes_failed": 0,
+      "audit_homes_seed": "seu-homes-s3-r5-20261202",
+      "audit_websites_rows": 202,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 0,
+      "audit_websites_seed": "seu-websites-s3-r3-20261202"
+    }
+  },
+  "native_audit_findings": {
+    "homes": [
+      [],
+      {
+        "audit_homes_rows": 202,
+        "audit_homes_sample": 50,
+        "audit_homes_failed": 0,
+        "audit_homes_seed": "seu-homes-s3-r5-20261202"
+      }
+    ],
+    "websites": [
+      [],
+      {
+        "audit_websites_rows": 202,
+        "audit_websites_sample": 50,
+        "audit_websites_failed": 0,
+        "audit_websites_seed": "seu-websites-s3-r3-20261202"
+      }
+    ]
+  },
+  "native_stage3_counts": {
+    "done": 202,
+    "excluded_with_reason": 0,
+    "open": 0,
+    "open_ratchet_only": 0
+  },
+  "native_stage3_school_items": [],
+  "required_positive_originals_appended": [
+    {
+      "pi": "张竞慧",
+      "id": 817,
+      "sha256": "1bc9533476ac78b0a9fa0c11edfb61f2b3135276295f1f7c30b46f8d014c247a",
+      "source_tuple": {
+        "id": 818,
+        "url": "https://seu-zhangjh.github.io/",
+        "final_url": "https://seu-zhangjh.github.io/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T00:29:28+00:00",
+        "status": 200,
+        "sha256": "1bc9533476ac78b0a9fa0c11edfb61f2b3135276295f1f7c30b46f8d014c247a",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "张金霞",
+      "id": 818,
+      "sha256": "228b761a6789ca9df0fe5a4fd6a11ffddb258069cd61cd4033886b2704c5c8f9",
+      "source_tuple": {
+        "id": 830,
+        "url": "https://jinxiazhang99.github.io",
+        "final_url": "https://jinxiazhang99.github.io/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T02:15:57+00:00",
+        "status": 200,
+        "sha256": "228b761a6789ca9df0fe5a4fd6a11ffddb258069cd61cd4033886b2704c5c8f9",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "黎仁蔚",
+      "id": 819,
+      "sha256": "5edbb7a3a679593507e29808e18c04e86cb1539809eb6526a1948a732fd240be",
+      "source_tuple": {
+        "id": 833,
+        "url": "https://cs.seu.edu.cn/fanlab/",
+        "final_url": "https://cs.seu.edu.cn/fanlab/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T02:16:03+00:00",
+        "status": 200,
+        "sha256": "5edbb7a3a679593507e29808e18c04e86cb1539809eb6526a1948a732fd240be",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "陈阳",
+      "id": 820,
+      "sha256": "7a03eb216a41bedca70301f672ae4c36f7aeaf7783af150bb60fe4becfb62e60",
+      "source_tuple": {
+        "id": 845,
+        "url": "https://cs.seu.edu.cn/edulab/",
+        "final_url": "https://cs.seu.edu.cn/edulab/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T02:41:34+00:00",
+        "status": 200,
+        "sha256": "7a03eb216a41bedca70301f672ae4c36f7aeaf7783af150bb60fe4becfb62e60",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "苏金亚",
+      "id": 821,
+      "sha256": "963d628e2d7723cfa584644c95434d195fb41d4b6b884bdb18bd8835182ee8ad",
+      "source_tuple": {
+        "id": 836,
+        "url": "http://www.seumscl.com/person.asp?id=24",
+        "final_url": "http://www.seumscl.com/person.asp?id=24",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T02:21:30+00:00",
+        "status": 200,
+        "sha256": "963d628e2d7723cfa584644c95434d195fb41d4b6b884bdb18bd8835182ee8ad",
+        "content_type": "text/html; Charset=gb2312",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "付俊杰",
+      "id": 822,
+      "sha256": "9870513ec3c0ae95f3fc5c79532015b4f3f5c08130365ca0be081a791883a7b0",
+      "source_tuple": {
+        "id": 832,
+        "url": "https://junjiefu.github.io/",
+        "final_url": "https://junjiefu.github.io/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T02:16:00+00:00",
+        "status": 200,
+        "sha256": "9870513ec3c0ae95f3fc5c79532015b4f3f5c08130365ca0be081a791883a7b0",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "李古月",
+      "id": 823,
+      "sha256": "c0f85b675606fbdb8fdabd5d2bf32cf5347597e9a4ff6844992edbea97bbb483",
+      "source_tuple": {
+        "id": 822,
+        "url": "https://jiushihema.github.io/pls_lab/members/",
+        "final_url": "https://jiushihema.github.io/pls_lab/members/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T00:29:38+00:00",
+        "status": 200,
+        "sha256": "c0f85b675606fbdb8fdabd5d2bf32cf5347597e9a4ff6844992edbea97bbb483",
+        "content_type": "text/html; charset=utf-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "陆慧敏",
+      "id": 824,
+      "sha256": "cd2ce9ecdf9ef8441aa5c30734596854634d6813184092d3532fb96088fcd8df",
+      "source_tuple": {
+        "id": 824,
+        "url": "https://ericlab.org/",
+        "final_url": "https://ericlab.org/",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T00:51:02+00:00",
+        "status": 200,
+        "sha256": "cd2ce9ecdf9ef8441aa5c30734596854634d6813184092d3532fb96088fcd8df",
+        "content_type": "text/html; charset=UTF-8",
+        "error": null,
+        "copied_from": null
+      }
+    },
+    {
+      "pi": "肖国辉",
+      "id": 825,
+      "sha256": "d04dfe7624c88a2dee4e5f5ed0b646ee52cac5b7d55f23a5ed8ee0571de91134",
+      "source_tuple": {
+        "id": 846,
+        "url": "https://cs.seu.edu.cn/edulab/22979/list.htm",
+        "final_url": "https://cs.seu.edu.cn/edulab/22979/list.htm",
+        "capture_url": null,
+        "fetched_at": "2026-12-17T02:44:31+00:00",
+        "status": 200,
+        "sha256": "d04dfe7624c88a2dee4e5f5ed0b646ee52cac5b7d55f23a5ed8ee0571de91134",
+        "content_type": "text/html",
+        "error": null,
+        "copied_from": null
+      }
+    }
+  ],
+  "required_positive_typed_originals_appended": [
+    {
+      "pi": "王帅 [shuaiwang]",
+      "source_tuple": {
+        "url": "http://www.seu-sail.com/",
+        "fetched_at": "2026-12-16T21:23:13",
+        "status": "ok",
+        "raw_http": 200,
+        "raw_sha256": "e5c49665330fc11fdc1807e91e11f00c83122c358bb200b4cb90c04c11a6c205",
+        "dom_sha256": "8beec8874e1d12d30b64ecccb1dea17a8be4e2d4661488d1a3e102c3a38ebd99",
+        "resources": "[\"http://at.alicdn.com/t/font_1623819_3g3arzgtlmk.css\", \"http://www.seu-sail.com/css/app.c9fec68e.css\", \"http://www.seu-sail.com/js/app.1ebb0c0b.js\", \"http://www.seu-sail.com/css/chunk-vendors.ba9b0e28.css\", \"http://www.seu-sail.com/js/chunk-vendors.110bf939.js\", \"http://www.seu-sail.com/css/about.e1703d36.css\", \"http://www.seu-sail.com/css/about~application~home~news~publication~publicationDate~research~resource~students.a5ba95f6.css\", \"http://www.seu-sail.com/css/application.a3366ed9.css\", \"http://www.seu-sail.com/css/news.67130046.css\", \"http://www.seu-sail.com/css/join-us.93de56de.css\", \"http://www.seu-sail.com/css/home.894f011f.css\", \"http://www.seu-sail.com/favicon.ico\", \"http://www.seu-sail.com/css/people.54fe1086.css\", \"http://www.seu-sail.com/css/publication.58d60925.css\", \"http://www.seu-sail.com/css/publicationDate.a66c5750.css\", \"http://www.seu-sail.com/css/research.eda47803.css\", \"http://www.seu-sail.com/css/resource.ab44054e.css\", \"http://www.seu-sail.com/css/about~application~home~news~publication~publicationDate~research~resource~students.a5ba95f6.css\", \"http://www.seu-sail.com/css/home.894f011f.css\", \"http://www.seu-sail.com/js/about~application~home~news~publication~publicationDate~research~resource~students.aedd4f86.js\", \"http://www.seu-sail.com/js/home.566e749e.js\", \"http://www.seu-sail.com/css/students.282f289d.css\", \"http://www.seu-sail.com/js/about.033604d4.js\", \"http://www.seu-sail.com/js/about~application~home~news~publication~publicationDate~research~resource~students.aedd4f86.js\", \"http://www.seu-sail.com/js/about~application~news~publication~publicationDate~research~resource~students.8ab5da50.js\", \"http://www.seu-sail.com/js/application.b6291f12.js\", \"http://www.seu-sail.com/fonts/element-icons.535877f5.woff\", \"http://www.seu-sail.com/img/logo.c3c08649.png\", \"http://www.seu-sail.com/img/sensing.2c54c4e6.jpg\", \"http://www.seu-sail.com/img/wangshuai.3c813d61.jpg\", \"http://www.seu-sail.com/img/liborui.1d95e6a6.png\", \"http://www.seu-sail.com/img/tongxin.49b1ab32.jpg\", \"http://www.seu-sail.com/img/bigdata.a3bfacb5.jpg\", \"http://www.seu-sail.com/img/linli.e0d53a8f.jpeg\", \"http://www.seu-sail.com/img/logo_seu.88342560.png\", \"http://www.seu-sail.com/img/building2.0acad994.jpg\", \"http://www.seu-sail.com/img/students4.950d742d.jpg\", \"http://www.seu-sail.com/img/students5.59f47477.jpg\", \"http://www.seu-sail.com/img/students2.9c703e00.jpg\", \"http://www.seu-sail.com/img/students3.7820f41c.jpg\", \"http://www.seu-sail.com/js/home.566e749e.js\", \"http://www.seu-sail.com/js/join-us.e67fe96f.js\", \"http://www.seu-sail.com/js/news.3c7284dc.js\", \"http://www.seu-sail.com/js/people.2eba0ddb.js\", \"http://www.seu-sail.com/js/publication.1a2b9dc9.js\", \"http://www.seu-sail.com/js/publicationDate.60edfc41.js\", \"http://www.seu-sail.com/js/research.2294563b.js\", \"http://www.seu-sail.com/js/resource.c89faa41.js\", \"http://www.seu-sail.com/js/students.be10c541.js\"]",
+        "tool": "js_render_capture/1",
+        "browser": "firefox 153.8.0",
+        "driver": "geckodriver 0.37.1",
+        "wait_css": null,
+        "note": null
+      },
+      "sha256": "8beec8874e1d12d30b64ecccb1dea17a8be4e2d4661488d1a3e102c3a38ebd99"
+    }
+  ],
+  "protected_science_home_bytes_mtimes_exact": true,
+  "protected_input_count": 69,
+  "entire_shared_home_ledger_bytes_mtime_exact": true,
+  "all_old_raw_fulltuples_policy_tables_exact": true,
+  "old_audit_history_verbatim_archived": true,
+  "exact_reviewed_home_source_sha256": "a977235406d022a6c0724ba6b0326d1c510765456e57d5049ad2def9ac301875",
+  "exact_reviewed_home202_sha256": "a91b61c14df87810ec82005e870225f878f8ea6dcdda70b08b2cadb0369dec07",
+  "only_two_reviewed_home_objects_changed_and_other200_exact": true,
+  "both_independent_native_audit_documents_exact": true,
+  "reviewed_runtime_module_sha256": {
+    "tools/atlas_paths.py": "fcb9973ed5b8a9a91f46a28e9bcc0ff50b97f48de0be8cfca5f1232cbafc4dd6",
+    "tools/lab_websites.py": "e4df8adb5dc515caa46f63248c72bba24f9b911bf2fdd60848af192caec5c961",
+    "tools/home_departments_school.py": "44c5759d1c5d99a4bb4faeecb0ba4d1b501a2f79b0b466a548d73d060cb60838",
+    "tools/census_overrides.py": "06c2e24d6bb2426693034bbcd8579a278fbf911f12ca392473724c5589f16ea7",
+    "tools/stage_audit.py": "6d5f4f1774b53d5d6bb9b7d0669f0cf8eb3c4c043c80c981cc330c0941558598",
+    "tools/stage_gate.py": "39f8095f270212cab7df677e797d518f6e8c5e22762619037afb5c5be23c66f1",
+    "tools/pi_states.py": "5724459ec881b1345fe8d8e55b4c74069379a8e451ea45824238fa04c7585719",
+    "tools/school_config.py": "d64957da077db9e2c2a35c58e09302d03483ee0b563123cc9440b0284bdc5f3f",
+    "schools/seu.toml": "97d8828e4864277a1ff7fc9b6ba80cb5efdedfe1141c89b752a7923cbcf9f5a0",
+    "hierarchy/labpage-tools-princeton-mit/lpcap.py": "c7b3dfc0a3199e831c64d6d3e2feacb8495175cf7dba7a86b02c5caac1aca965"
+  },
+  "network_requests": 0,
+  "audit_draw_or_signature": false,
+  "canonical_writes": false
+}

@@ -1,0 +1,127 @@
+{
+  "status": "INDEPENDENT_SEU_PLAN_SCRIPT_AND_REHEARSAL_APPROVED",
+  "reviewer": "codex-stage3-nextfivec-independent-20261216",
+  "school": "seu",
+  "script_sha256": "80edbd84efb414a9e66f3bd739402628eeecc9bf68ee57295fe8a3bc21327a35",
+  "plan_sha256": "ea32817f4bd9bfc3ce393469ecc581cf80527ee837d94e30fe943187176ab48b",
+  "passing_independent_private_rehearsal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/author-seu-activation/guarded-activation-v3/independent-rehearsal-output-v3-1712/RECEIPT.json",
+    "sha256": "a000fe1a0c970b0b9b5816bac7324b23d410858145d2266252b6581d5227872d"
+  },
+  "always_final_canonical_preservation": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/author-seu-activation/guarded-activation-v3/independent-rehearsal-output-v3-1712/ALWAYS-FINAL-CANONICAL-PRESERVATION-CHECK.json",
+    "sha256": "19434228162f573da39b5c47007cd3d0ea6519722366d6a1e7f4294007c5c505"
+  },
+  "independent_static_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/stage3-next-fivec-20261216/independent/seu-activation-v3-static-review/INDEPENDENT-EXACT-V3-SCHEMA-SUCCESSOR-STATIC-REVIEW.json",
+    "sha256": "8f209095d1999ef3ca84ec197c7f213dbb273a4c6dba33a283bf85e5118ffba3"
+  },
+  "actual_job": 32971368,
+  "snapshot_commit": "43fc0757ed64aab0450965a4f1a83d42c6f04085",
+  "independently_recomputed_full_native_schema_and_multiset_preservation": {
+    "RAW": {
+      "captures": 9
+    },
+    "SCHOOL-RAW": {
+      "js_render": 1
+    }
+  },
+  "all_other_raw_policy_tables_exact": true,
+  "native_gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 24,
+      "snapshot_works": 194849
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [
+            "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+          ],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 1,
+      "roster_years_partial": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 1298,
+      "accepted": 105,
+      "census_alias": 153,
+      "faculty_not_computing": 423,
+      "not_faculty_listed": 32,
+      "research_or_other_rank": 19,
+      "excluded_unresolved": 768,
+      "faculty_no_pi_evidence": 19,
+      "excluded_unresolved_by_reason": {
+        "computing_hand_review_pending": 1,
+        "no_source_covers_window": 710,
+        "identity_collision": 57
+      },
+      "audit_sample": 50,
+      "audit_failed": 0,
+      "audit_seed": "seu-classfix-20261129-b9402163",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    "3": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 202,
+      "homes": 202,
+      "audit_homes_rows": 202,
+      "audit_homes_sample": 50,
+      "audit_homes_failed": 0,
+      "audit_homes_seed": "seu-homes-s3-r5-20261202",
+      "audit_websites_rows": 202,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 0,
+      "audit_websites_seed": "seu-websites-s3-r3-20261202"
+    }
+  },
+  "native_audit_findings": {
+    "homes": [],
+    "websites": []
+  },
+  "protected_science_home_inputs": 69,
+  "all_69_bytes_and_mtimes_exact": true,
+  "entire_shared_ledger_exact": true,
+  "exact_two_home_corrections_and_other200_exact": true,
+  "exact_both_signed_native_documents_adopted": true,
+  "canonical_writes": 0,
+  "source_writes": 0,
+  "new_draw_or_signature": false,
+  "canonical_authorization": false,
+  "limits": [
+    "Root must authorize actual tested landing and runtime module equality before canonical activation.",
+    "Original V2 failed receipt/private clone/script/plan remain preserved; this is a distinct necessary schema-corrected rehearsal, with no source or audit reroll."
+  ]
+}
