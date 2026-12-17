@@ -20,3 +20,6 @@ Gate 4 before: 王东 [2020, 2022, 2023, 2024]. After: [2020, 2022, 2023]. No ga
 - 2024 is now a `gap_year_evidence` item (D-0149): School of Software list capture 2024-12-06, "王东 WANG Dong ... Associate Professor".
 - 2020, 2022, 2023: CDX cs.sjtu.edu.cn/PeopleDetail.aspx?id=313 (11 captures) was a lead from a search; the 2024-07-14 capture is another person (Xinbing Wang). His own 2025 CS page gives rank and institute but no career span (D-0151). Nothing else is stored for those years; the Wayback slot answers one request per several minutes.
 - Open question for the owner: a Chinese-language SEIEE or School of Software roster of 2020, 2022 or 2023 would close them; its URL era is not known.
+
+## Searched, no source sweep (D-0191, 2026-12-17, task SJTU-SNS-1217)
+Gate 4 before: 1 UNRESOLVED PI (王东 2020, 2022, 2023). After: pass (0 open). The "not tried" School of Software host (se.sjtu.edu.cn, CDX prefix 2020-2023: 392 URLs) was read in this round, so nothing was marked: 王东 is closed by School of Software captures through the kit: teacherlist id=5 (副高级 list) 2020-02-22, teacherdetail id=19 2022-10-05 ("王东（副教授/博士生导师）"), Data/List/people 2023-10-02 ("职位：副教授/博士生导师"), all in `gap_year_evidence` (2024 was already there). The 2020 list heading is the rank tier 副高级, not a title word; flagged for the reviewer.
