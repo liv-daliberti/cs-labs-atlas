@@ -331,8 +331,8 @@
   {
    "pi": "David Zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:32:04+00:00",
    "checks": [
     {
@@ -352,24 +352,61 @@
      "url": null,
      "at": "2026-12-17T03:32:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www4.comp.polyu.edu.hk/~csdzhang/",
+     "at": "2026-12-17T09:28:47+00:00",
+     "sha256": "bc03f7fc161a2e6d22d25e6b6e564c3ede111cfd4d0a634cedad8d8b68116402",
+     "name_quote": "David Zhang graduated in Computer Science from Peking University",
+     "tie_quote": "X.Q. Deng Presidential Chair Professor in CUHKSZ",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own personal page (hosted on the PolyU server), found by web search (the SDS directory lists 'ZHANG, David (Joint Appointment: SDS & SAI)', Wayback 2026-02-17; his SDS/SAI profile pages (teacher/107) have no Wayback capture, CDX checked 2026-12-17). Read live: prints his name and his X.Q. Deng Presidential Chair Professor post at CUHKSZ with a Shenzhen phone and davidzhang@cuhk.edu.cn."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "http://www4.comp.polyu.edu.hk/~csdzhang/",
+   "kind": "pi_homepage",
+   "sha256": "bc03f7fc161a2e6d22d25e6b6e564c3ede111cfd4d0a634cedad8d8b68116402",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www4.comp.polyu.edu.hk/~csdzhang/",
+     "at": "2026-12-17T09:28:47+00:00",
+     "sha256": "bc03f7fc161a2e6d22d25e6b6e564c3ede111cfd4d0a634cedad8d8b68116402",
+     "name_quote": "David Zhang graduated in Computer Science from Peking University",
+     "tie_quote": "X.Q. Deng Presidential Chair Professor in CUHKSZ",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own personal page (hosted on the PolyU server), found by web search (the SDS directory lists 'ZHANG, David (Joint Appointment: SDS & SAI)', Wayback 2026-02-17; his SDS/SAI profile pages (teacher/107) have no Wayback capture, CDX checked 2026-12-17). Read live: prints his name and his X.Q. Deng Presidential Chair Professor post at CUHKSZ with a Shenzhen phone and davidzhang@cuhk.edu.cn."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own personal page (hosted on the PolyU server), found by web search (the SDS directory lists 'ZHANG, David (Joint Appointment: SDS & SAI)', Wayback 2026-02-17; his SDS/SAI profile pages (teacher/107) have no Wayback capture, CDX checked 2026-12-17). Read live: prints his name and his X.Q. Deng Presidential Chair Professor post at CUHKSZ with a Shenzhen phone and davidzhang@cuhk.edu.cn.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "welcome to prof david zhang homepage chair professor 2005 2018 emeritus professor 2008 in polyu deng presid"
   },
   {
    "pi": "Fangxin Wang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T03:32:05+00:00",
    "checks": [
     {
@@ -389,18 +426,55 @@
      "url": null,
      "at": "2026-12-17T03:32:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mypage.cuhk.edu.cn/academics/wangfangxin/",
+     "at": "2026-12-17T08:33:21+00:00",
+     "sha256": "4cd03d945f2c1889f6434ad5979c08e5138e4cc96c7ec55dd2690af9c0bc6b5e",
+     "name_quote": "Fangxin Wang Assistant Professor, Ph.D Presidential Young Fellow",
+     "tie_quote": "He leads the Network and Artificial Intelligence System (NAIS) Lab of the Chinese University of Hong Kong, Shenzhen",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site (he leads the NAIS Lab) linked from the official SSE teacher directory (Wayback capture 2021-09-17, sse.cuhk.edu.cn/en/teacher-search?alphabet=149: 'WANG, Fangxin ... Personal Website: https://mypage.cuhk.edu.cn/academics/wangfangxin/'); wayback-only host (robots unreadable); read from the Wayback capture of 2026-09-01. (His old sfu.ca/~fangxinw page is 404.)"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://mypage.cuhk.edu.cn/academics/wangfangxin/",
+   "kind": "lab_site",
+   "sha256": "4cd03d945f2c1889f6434ad5979c08e5138e4cc96c7ec55dd2690af9c0bc6b5e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mypage.cuhk.edu.cn/academics/wangfangxin/",
+     "at": "2026-12-17T08:33:21+00:00",
+     "sha256": "4cd03d945f2c1889f6434ad5979c08e5138e4cc96c7ec55dd2690af9c0bc6b5e",
+     "name_quote": "Fangxin Wang Assistant Professor, Ph.D Presidential Young Fellow",
+     "tie_quote": "He leads the Network and Artificial Intelligence System (NAIS) Lab of the Chinese University of Hong Kong, Shenzhen",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site (he leads the NAIS Lab) linked from the official SSE teacher directory (Wayback capture 2021-09-17, sse.cuhk.edu.cn/en/teacher-search?alphabet=149: 'WANG, Fangxin ... Personal Website: https://mypage.cuhk.edu.cn/academics/wangfangxin/'); wayback-only host (robots unreadable); read from the Wayback capture of 2026-09-01. (His old sfu.ca/~fangxinw page is 404.)"
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own site (he leads the NAIS Lab) linked from the official SSE teacher directory (Wayback capture 2021-09-17, sse.cuhk.edu.cn/en/teacher-search?alphabet=149: 'WANG, Fangxin ... Personal Website: https://mypage.cuhk.edu.cn/academics/wangfangxin/'); wayback-only host (robots unreadable); read from the Wayback capture of 2026-09-01. (His old sfu.ca/~fangxinw page is 404.)",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "fangxin wang network and artificial intelligence system lab network and artificial intellige"
   },
   {
    "pi": "Fangxun ZHONG",
@@ -553,8 +627,8 @@
   {
    "pi": "Haizhou Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:33:09+00:00",
    "checks": [
     {
@@ -574,18 +648,55 @@
      "url": null,
      "at": "2026-12-17T03:33:09+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.colips.org/~eleliha/",
+     "at": "2026-12-17T09:36:08+00:00",
+     "sha256": "01cda5948a95cc6e2c2b1be645fa10801551dbb2ab5843933b9ace4f5e61d43f",
+     "name_quote": "Haizhou Li, IEEE Fellow, Presidential Chair Professor",
+     "tie_quote": "Personal Website https://colips.org/~eleliha/ Email haizhouli@cuhk.edu.cn",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own personal page listed as 'Personal Website https://colips.org/~eleliha/' on his official SAI profile sai.cuhk.edu.cn/en/teacher/102 (Wayback capture 2026-01-23). Read live 2026-12-17 (colips.org redirects to www.colips.org): prints his name, his Dean / X.Q. Deng Presidential Chair post at the School of Artificial Intelligence, CUHK-Shenzhen, and links his school page."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://www.colips.org/~eleliha/",
+   "kind": "pi_homepage",
+   "sha256": "01cda5948a95cc6e2c2b1be645fa10801551dbb2ab5843933b9ace4f5e61d43f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.colips.org/~eleliha/",
+     "at": "2026-12-17T09:36:08+00:00",
+     "sha256": "01cda5948a95cc6e2c2b1be645fa10801551dbb2ab5843933b9ace4f5e61d43f",
+     "name_quote": "Haizhou Li, IEEE Fellow, Presidential Chair Professor",
+     "tie_quote": "Personal Website https://colips.org/~eleliha/ Email haizhouli@cuhk.edu.cn",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own personal page listed as 'Personal Website https://colips.org/~eleliha/' on his official SAI profile sai.cuhk.edu.cn/en/teacher/102 (Wayback capture 2026-01-23). Read live 2026-12-17 (colips.org redirects to www.colips.org): prints his name, his Dean / X.Q. Deng Presidential Chair post at the School of Artificial Intelligence, CUHK-Shenzhen, and links his school page."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own personal page listed as 'Personal Website https://colips.org/~eleliha/' on his official SAI profile sai.cuhk.edu.cn/en/teacher/102 (Wayback capture 2026-01-23). Read live 2026-12-17 (colips.org redirects to www.colips.org): prints his name, his Dean / X.Q. Deng Presidential Chair post at the School of Artificial Intelligence, CUHK-Shenzhen, and links his school page.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "lse false false en sg zh cn none microsoftinternetexplorer4 haizhou li ieee fellow presidential chair professor school of artificial intelligence the "
   },
   {
    "pi": "Jakwang Kim",
@@ -861,8 +972,8 @@
   {
    "pi": "Li Qiu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T03:32:54+00:00",
    "checks": [
     {
@@ -882,18 +993,55 @@
      "url": null,
      "at": "2026-12-17T03:32:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://myweb.cuhk.edu.cn/qiuli",
+     "at": "2026-12-17T09:40:22+00:00",
+     "sha256": "3e062cf9e4d8f336f9f47ef0bf9ad18ea381c5fbc80e3f1c1a33f0e288b9d18e",
+     "name_quote": "Professor Li Qiu received the Ph.D. degree",
+     "tie_quote": "Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/qiuli Email qiuli@cuhk.edu.cn",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site on the school's personal-site platform (wayback-only host, robots unreadable), listed as 'Personal Website (CUHK-Shenzhen)' on his official SSE profile sse.cuhk.edu.cn/en/faculty/qiuli (Wayback capture 2026-12-15). Read from the Wayback capture of 2026-12-15: prints his name and that he joined CUHK-Shenzhen in 2024 as Presidential Chair Professor."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://myweb.cuhk.edu.cn/qiuli",
+   "kind": "lab_site",
+   "sha256": "3e062cf9e4d8f336f9f47ef0bf9ad18ea381c5fbc80e3f1c1a33f0e288b9d18e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://myweb.cuhk.edu.cn/qiuli",
+     "at": "2026-12-17T09:40:22+00:00",
+     "sha256": "3e062cf9e4d8f336f9f47ef0bf9ad18ea381c5fbc80e3f1c1a33f0e288b9d18e",
+     "name_quote": "Professor Li Qiu received the Ph.D. degree",
+     "tie_quote": "Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/qiuli Email qiuli@cuhk.edu.cn",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site on the school's personal-site platform (wayback-only host, robots unreadable), listed as 'Personal Website (CUHK-Shenzhen)' on his official SSE profile sse.cuhk.edu.cn/en/faculty/qiuli (Wayback capture 2026-12-15). Read from the Wayback capture of 2026-12-15: prints his name and that he joined CUHK-Shenzhen in 2024 as Presidential Chair Professor."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own site on the school's personal-site platform (wayback-only host, robots unreadable), listed as 'Personal Website (CUHK-Shenzhen)' on his official SSE profile sse.cuhk.edu.cn/en/faculty/qiuli (Wayback capture 2026-12-15). Read from the Wayback capture of 2026-12-15: prints his name and that he joined CUHK-Shenzhen in 2024 as Presidential Chair Professor.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "ffice address phone teaching area other biography professor li qiu received the ph degree in electrical engineering from the university of toronto"
   },
   {
    "pi": "Liyan Xie",
@@ -1194,8 +1342,8 @@
   {
    "pi": "Qilin Sun",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:32:55+00:00",
    "checks": [
     {
@@ -1215,18 +1363,55 @@
      "url": null,
      "at": "2026-12-17T03:32:55+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.x-mol.com/groups/sun_qilin_imaging",
+     "at": "2026-12-17T08:17:49+00:00",
+     "sha256": "0a95477a9dbc36395799b576f58c799bdae4ff15a080481ccfb60eb3b0d3e8f3",
+     "name_quote": "孙启霖 助理教授",
+     "tie_quote": "孙启霖，博士，香港中文大学（深圳）数据科学学院助理教授",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Group site (Advanced Computational Imaging Lab of CUHK-Shenzhen, he is the lab's PI) linked as 'Personal Website' by his official SDS profile (sds.cuhk.edu.cn/en/teacher/489, Wayback capture 2026-08-11). Chinese-language page on the x-mol group platform; read live."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://www.x-mol.com/groups/sun_qilin_imaging",
+   "kind": "pi_homepage",
+   "sha256": "0a95477a9dbc36395799b576f58c799bdae4ff15a080481ccfb60eb3b0d3e8f3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.x-mol.com/groups/sun_qilin_imaging",
+     "at": "2026-12-17T08:17:49+00:00",
+     "sha256": "0a95477a9dbc36395799b576f58c799bdae4ff15a080481ccfb60eb3b0d3e8f3",
+     "name_quote": "孙启霖 助理教授",
+     "tie_quote": "孙启霖，博士，香港中文大学（深圳）数据科学学院助理教授",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Group site (Advanced Computational Imaging Lab of CUHK-Shenzhen, he is the lab's PI) linked as 'Personal Website' by his official SDS profile (sds.cuhk.edu.cn/en/teacher/489, Wayback capture 2026-08-11). Chinese-language page on the x-mol group platform; read live."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Group site (Advanced Computational Imaging Lab of CUHK-Shenzhen, he is the lab's PI) linked as 'Personal Website' by his official SDS profile (sds.cuhk.edu.cn/en/teacher/489, Wayback capture 2026-08-11). Chinese-language page on the x-mol group platform; read live.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
   },
   {
    "pi": "Rui Chen",
@@ -1949,8 +2134,8 @@
   {
    "pi": "Yuhua Jin",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:34:21+00:00",
    "checks": [
     {
@@ -1970,18 +2155,55 @@
      "url": null,
      "at": "2026-12-17T03:34:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ultra-jin.com/",
+     "at": "2026-12-17T08:59:46+00:00",
+     "sha256": "e939269dcdf7df24344db132167f388b6cd49f58eb75ef168b7b165a73c5ed73",
+     "name_quote": "My name is Yuhua Jin",
+     "tie_quote": "Personal Website https://ultra-jin.com/ Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/jinyuhua Email yuhuajin@cuhk.edu.cn",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site listed as 'Personal Website https://ultra-jin.com/' on his official SSE profile sse.cuhk.edu.cn/en/faculty/jinyuhua (Wayback capture 2025-12-11). The site, read live, prints his name and that he joined CUHK-Shenzhen as an Assistant Professor in the School of Science and Engineering."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://ultra-jin.com/",
+   "kind": "pi_homepage",
+   "sha256": "e939269dcdf7df24344db132167f388b6cd49f58eb75ef168b7b165a73c5ed73",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ultra-jin.com/",
+     "at": "2026-12-17T08:59:46+00:00",
+     "sha256": "e939269dcdf7df24344db132167f388b6cd49f58eb75ef168b7b165a73c5ed73",
+     "name_quote": "My name is Yuhua Jin",
+     "tie_quote": "Personal Website https://ultra-jin.com/ Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/jinyuhua Email yuhuajin@cuhk.edu.cn",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site listed as 'Personal Website https://ultra-jin.com/' on his official SSE profile sse.cuhk.edu.cn/en/faculty/jinyuhua (Wayback capture 2025-12-11). The site, read live, prints his name and that he joined CUHK-Shenzhen as an Assistant Professor in the School of Science and Engineering."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own site listed as 'Personal Website https://ultra-jin.com/' on his official SSE profile sse.cuhk.edu.cn/en/faculty/jinyuhua (Wayback capture 2025-12-11). The site, read live, prints his name and that he joined CUHK-Shenzhen as an Assistant Professor in the School of Science and Engineering.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "yuhua jin mit researcher freelance musician street dancer mit researcher freelance musici"
   },
   {
    "pi": "Z.L. Sun, Z. Sun",
@@ -2252,8 +2474,8 @@
   {
    "pi": "Tinghuan Chen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T04:08:00+00:00",
    "checks": [
     {
@@ -2273,18 +2495,55 @@
      "url": null,
      "at": "2026-12-17T04:08:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mypage.cuhk.edu.cn/academics/chentinghuan/",
+     "at": "2026-12-17T09:48:15+00:00",
+     "sha256": "4d777b2b67ece3f3844aaedde6c96e2fe0d8d9734107ca6fedc1ed35841fb3ef",
+     "name_quote": "Tinghuan Chen Assistant Professor",
+     "tie_quote": "Personal Website (CUHK-Shenzhen) https://mypage.cuhk.edu.cn/academics/chentinghuan/ Email chentinghuan@cuhk.edu.cn",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site listed as 'Personal Website (CUHK-Shenzhen) https://mypage.cuhk.edu.cn/academics/chentinghuan/' on his official SSE profile sse.cuhk.edu.cn/en/faculty/chentinghuan (Wayback capture 2025-12-21). Wayback-only host (robots unreadable); read from the Wayback capture of 2026-08-11: prints his name and SSE CUHK-Shenzhen post."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://mypage.cuhk.edu.cn/academics/chentinghuan/",
+   "kind": "lab_site",
+   "sha256": "4d777b2b67ece3f3844aaedde6c96e2fe0d8d9734107ca6fedc1ed35841fb3ef",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mypage.cuhk.edu.cn/academics/chentinghuan/",
+     "at": "2026-12-17T09:48:15+00:00",
+     "sha256": "4d777b2b67ece3f3844aaedde6c96e2fe0d8d9734107ca6fedc1ed35841fb3ef",
+     "name_quote": "Tinghuan Chen Assistant Professor",
+     "tie_quote": "Personal Website (CUHK-Shenzhen) https://mypage.cuhk.edu.cn/academics/chentinghuan/ Email chentinghuan@cuhk.edu.cn",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site listed as 'Personal Website (CUHK-Shenzhen) https://mypage.cuhk.edu.cn/academics/chentinghuan/' on his official SSE profile sse.cuhk.edu.cn/en/faculty/chentinghuan (Wayback capture 2025-12-21). Wayback-only host (robots unreadable); read from the Wayback capture of 2026-08-11: prints his name and SSE CUHK-Shenzhen post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own site listed as 'Personal Website (CUHK-Shenzhen) https://mypage.cuhk.edu.cn/academics/chentinghuan/' on his official SSE profile sse.cuhk.edu.cn/en/faculty/chentinghuan (Wayback capture 2025-12-21). Wayback-only host (robots unreadable); read from the Wayback capture of 2026-08-11: prints his name and SSE CUHK-Shenzhen post.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "tinghuan chen tinghuan chen about publications research team resource teaching services calen"
   },
   {
    "pi": "Hsien-Da Huang",
@@ -2363,8 +2622,8 @@
   {
    "pi": "Ying-Chih Chiang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T03:32:56+00:00",
    "checks": [
     {
@@ -2384,24 +2643,61 @@
      "url": null,
      "at": "2026-12-17T03:32:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mypage.cuhk.edu.cn/academics/chiangyc/about.html",
+     "at": "2026-12-17T09:56:07+00:00",
+     "sha256": "931c115d581bcb9ccf39f0c6ad624174ed0b5b21a0e848b6c4e6dc8faebd4fb0",
+     "name_quote": "Dr. Ying-Chih Chiang",
+     "tie_quote": "© Y.-C. Chiang, Kobilka Institute of Innovative Drug Discovery, School of Medicine, The Chinese University of Hong Kong (Shenzhen)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own PI-lab page, listed as 'Personal Website https://mypage.cuhk.edu.cn/academics/chiangyc/about.html' on his official SSE profile sse.cuhk.edu.cn/en/faculty/chiangyingchih (Wayback capture 2025-12-11). Wayback-only host (robots unreadable); read from the Wayback capture of 2025-03-17: prints his name, his School of Medicine assistant professorship and adjunct SSE post at CUHK-Shenzhen."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://mypage.cuhk.edu.cn/academics/chiangyc/about.html",
+   "kind": "lab_site",
+   "sha256": "931c115d581bcb9ccf39f0c6ad624174ed0b5b21a0e848b6c4e6dc8faebd4fb0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mypage.cuhk.edu.cn/academics/chiangyc/about.html",
+     "at": "2026-12-17T09:56:07+00:00",
+     "sha256": "931c115d581bcb9ccf39f0c6ad624174ed0b5b21a0e848b6c4e6dc8faebd4fb0",
+     "name_quote": "Dr. Ying-Chih Chiang",
+     "tie_quote": "© Y.-C. Chiang, Kobilka Institute of Innovative Drug Discovery, School of Medicine, The Chinese University of Hong Kong (Shenzhen)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own PI-lab page, listed as 'Personal Website https://mypage.cuhk.edu.cn/academics/chiangyc/about.html' on his official SSE profile sse.cuhk.edu.cn/en/faculty/chiangyingchih (Wayback capture 2025-12-11). Wayback-only host (robots unreadable); read from the Wayback capture of 2025-03-17: prints his name, his School of Medicine assistant professorship and adjunct SSE post at CUHK-Shenzhen."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own PI-lab page, listed as 'Personal Website https://mypage.cuhk.edu.cn/academics/chiangyc/about.html' on his official SSE profile sse.cuhk.edu.cn/en/faculty/chiangyingchih (Wayback capture 2025-12-11). Wayback-only host (robots unreadable); read from the Wayback capture of 2025-03-17: prints his name, his School of Medicine assistant professorship and adjunct SSE post at CUHK-Shenzhen.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "ying chih chiang pi lab publications dr ying chih chiang contact room 705 tu building 2001 longx"
   },
   {
    "pi": "Arnulf Jentzen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:32:56+00:00",
    "checks": [
     {
@@ -2421,18 +2717,55 @@
      "url": null,
      "at": "2026-12-17T03:32:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.uni-muenster.de/AMM/Jentzen/Mitarbeiter/Jentzen.shtml",
+     "at": "2026-12-17T08:23:55+00:00",
+     "sha256": "6b133d98480e40bd3c02a43d6cb97ca08291422906dcaad95fd6981f0ad7bcc0",
+     "name_quote": "Arnulf Jentzen The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), China University of Münster, Germany",
+     "tie_quote": "Students and postdoctoral researchers who are interested to join my research group at the Chinese University of Hong Kong, Shenzhen in China and at the University of Münster in Germany are welcome to approach me by e-mail",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own staff/group page on the Münster Jentzen working-group site (the group he leads); found by web search. It is a joint page that names his CUHK-Shenzhen post (heading 'The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), China'), his research group at CUHK-Shenzhen, and gives his School of Data Science & School of Artificial Intelligence, CUHK-Shenzhen address. Read live 2026-12-17. Hosted at another institution but it names this school and the post here (brief step 5); owner may rule differently on the coordinator's other-institution ruling."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://www.uni-muenster.de/AMM/Jentzen/Mitarbeiter/Jentzen.shtml",
+   "kind": "pi_homepage",
+   "sha256": "6b133d98480e40bd3c02a43d6cb97ca08291422906dcaad95fd6981f0ad7bcc0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.uni-muenster.de/AMM/Jentzen/Mitarbeiter/Jentzen.shtml",
+     "at": "2026-12-17T08:23:55+00:00",
+     "sha256": "6b133d98480e40bd3c02a43d6cb97ca08291422906dcaad95fd6981f0ad7bcc0",
+     "name_quote": "Arnulf Jentzen The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), China University of Münster, Germany",
+     "tie_quote": "Students and postdoctoral researchers who are interested to join my research group at the Chinese University of Hong Kong, Shenzhen in China and at the University of Münster in Germany are welcome to approach me by e-mail",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own staff/group page on the Münster Jentzen working-group site (the group he leads); found by web search. It is a joint page that names his CUHK-Shenzhen post (heading 'The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), China'), his research group at CUHK-Shenzhen, and gives his School of Data Science & School of Artificial Intelligence, CUHK-Shenzhen address. Read live 2026-12-17. Hosted at another institution but it names this school and the post here (brief step 5); owner may rule differently on the coordinator's other-institution ruling."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own staff/group page on the Münster Jentzen working-group site (the group he leads); found by web search. It is a joint page that names his CUHK-Shenzhen post (heading 'The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), China'), his research group at CUHK-Shenzhen, and gives his School of Data Science & School of Artificial Intelligence, CUHK-Shenzhen address. Read live 2026-12-17. Hosted at another institution but it names this school and the post here (brief step 5); owner may rule differently on the coordinator's other-institution ruling.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "prof dr arnulf jentzen angewandte mathematik munster zum inhalt zur hauptnavigation zur zielgruppennav"
   },
   {
    "pi": "Tianwei Yu",
@@ -2635,8 +2968,8 @@
   {
    "pi": "Wang, Xiao-Ping",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): The official SSE profile (Wayback capture 2026-01-24) lists only 'Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/wangxiaoping'. myweb.cuhk.edu.cn is wayback-only (robots unreadable) and the Wayback CDX check of 2026-12-17 found no 200 capture of that URL, so the site cannot be read.",
    "audited_at": "2026-12-17T03:34:21+00:00",
    "checks": [
     {
@@ -2656,17 +2989,30 @@
      "url": null,
      "at": "2026-12-17T03:34:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sse.cuhk.edu.cn/en/faculty/wangxiaoping",
+     "at": "2026-12-17T09:50:35+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "33df02b3b3c06f4ea1ca3c896b2e01c3ce4cc429326439da17900ba3f6be9a7e",
+     "quote": "Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/wangxiaoping Email wangxiaoping@cuhk.edu.cn"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "The official SSE profile (Wayback capture 2026-01-24) lists only 'Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/wangxiaoping'. myweb.cuhk.edu.cn is wayback-only (robots unreadable) and the Wayback CDX check of 2026-12-17 found no 200 capture of that URL, so the site cannot be read.",
+   "reason_type": "site_unavailable",
+   "review_sources": [
+    {
+     "url": "https://sse.cuhk.edu.cn/en/faculty/wangxiaoping",
+     "sha256": "33df02b3b3c06f4ea1ca3c896b2e01c3ce4cc429326439da17900ba3f6be9a7e",
+     "quote": "Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/wangxiaoping Email wangxiaoping@cuhk.edu.cn"
+    }
    ]
   },
   {
@@ -2796,8 +3142,8 @@
   {
    "pi": "Shixiong Chen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Read the official profile (Wayback capture 2025-11-09): it has no personal-website field or link; one web search for the name + CUHK-Shenzhen returned the School of Medicine profile (English and Chinese), SIAT news and bibliographic listings, no personal or lab site",
    "audited_at": "2026-12-17T04:08:00+00:00",
    "checks": [
     {
@@ -2817,17 +3163,30 @@
      "url": null,
      "at": "2026-12-17T04:08:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://med.cuhk.edu.cn/en/teacher/1062",
+     "at": "2026-12-17T09:20:29+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e3cbd29e580ef225b07c10aa580f530285ab5674be369fe3365e7acc55de5997",
+     "quote": "Email chenshixiong@cuhk.edu.cn Biography Prof Shixiong CHEN received his bachelor’s and master’s degrees"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the official profile (Wayback capture 2025-11-09): it has no personal-website field or link; one web search for the name + CUHK-Shenzhen returned the School of Medicine profile (English and Chinese), SIAT news and bibliographic listings, no personal or lab site",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://med.cuhk.edu.cn/en/teacher/1062",
+     "sha256": "e3cbd29e580ef225b07c10aa580f530285ab5674be369fe3365e7acc55de5997",
+     "quote": "Email chenshixiong@cuhk.edu.cn Biography Prof Shixiong CHEN received his bachelor’s and master’s degrees"
+    }
    ]
   },
   {
@@ -2883,8 +3242,8 @@
   {
    "pi": "Yutian Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Read the official profile (Wayback capture 2025-03-18): it has no personal-website field or link; one web search for the name + CUHK-Shenzhen returned only other CUHK-Shenzhen people's pages, no personal or lab site for him",
    "audited_at": "2026-12-17T03:33:13+00:00",
    "checks": [
     {
@@ -2904,17 +3263,30 @@
      "url": null,
      "at": "2026-12-17T03:33:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sse.cuhk.edu.cn/en/faculty/liyutian",
+     "at": "2026-12-17T08:41:17+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2bb3a402ea600088c0eb2491e56c61baa82a1c51a6abf2c3f4d6b58c93c717aa",
+     "quote": "Email liyutian@cuhk.edu.cn Biography Prof. LI Yutian received his B.Sc. degree"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the official profile (Wayback capture 2025-03-18): it has no personal-website field or link; one web search for the name + CUHK-Shenzhen returned only other CUHK-Shenzhen people's pages, no personal or lab site for him",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://sse.cuhk.edu.cn/en/faculty/liyutian",
+     "sha256": "2bb3a402ea600088c0eb2491e56c61baa82a1c51a6abf2c3f4d6b58c93c717aa",
+     "quote": "Email liyutian@cuhk.edu.cn Biography Prof. LI Yutian received his B.Sc. degree"
+    }
    ]
   },
   {
@@ -2994,8 +3366,8 @@
   {
    "pi": "Kai Zhou",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): The official SSE profile (Wayback capture 2026-01-24) lists 'Personal Website https://www.fias.science/en/fellows/detail/zhou-kai/' (a Frankfurt Institute for Advanced Studies fellows card, not his site) and 'Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/zhoukai'. myweb.cuhk.edu.cn is wayback-only (robots unreadable) and the Wayback CDX check of 2026-12-17 found no 200 capture of myweb.cuhk.edu.cn/zhoukai, so the site cannot be read.",
    "audited_at": "2026-12-17T03:33:14+00:00",
    "checks": [
     {
@@ -3015,17 +3387,30 @@
      "url": null,
      "at": "2026-12-17T03:33:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sse.cuhk.edu.cn/en/faculty/zhoukai",
+     "at": "2026-12-17T09:42:07+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "3c7e62c1fa5e38078e9756422c335d5b2ef53c13d9b566c326e9eef5086b87aa",
+     "quote": "Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/zhoukai Email zhoukai@cuhk.edu.cn"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "The official SSE profile (Wayback capture 2026-01-24) lists 'Personal Website https://www.fias.science/en/fellows/detail/zhou-kai/' (a Frankfurt Institute for Advanced Studies fellows card, not his site) and 'Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/zhoukai'. myweb.cuhk.edu.cn is wayback-only (robots unreadable) and the Wayback CDX check of 2026-12-17 found no 200 capture of myweb.cuhk.edu.cn/zhoukai, so the site cannot be read.",
+   "reason_type": "site_unavailable",
+   "review_sources": [
+    {
+     "url": "https://sse.cuhk.edu.cn/en/faculty/zhoukai",
+     "sha256": "3c7e62c1fa5e38078e9756422c335d5b2ef53c13d9b566c326e9eef5086b87aa",
+     "quote": "Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/zhoukai Email zhoukai@cuhk.edu.cn"
+    }
    ]
   },
   {
@@ -3105,8 +3490,8 @@
   {
    "pi": "Pooi Yuen Kam",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Read the official SAI profile (Wayback capture 2026-04-18) and the SSE profile (capture 2025-04-21): the only 'Personal Website' field points to his ORCID record, an identity index page (never fetched), not a site; the SSE profile links only ORCID. One web search for the name + CUHK-Shenzhen returned the SAI profile, NUS pages, Wikipedia and ORCID, no personal or lab site.",
    "audited_at": "2026-12-17T03:33:35+00:00",
    "checks": [
     {
@@ -3126,17 +3511,30 @@
      "url": null,
      "at": "2026-12-17T03:33:35+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sai.cuhk.edu.cn/en/teacher/159",
+     "at": "2026-12-17T09:36:08+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7a30126fbdb57e77ab850421f5dc2df0c296cc493709e48166f314e3d1401ee0",
+     "quote": "Personal Website https://orcid.org/0000-0001-5543-5034 Email pykam@cuhk.edu.cn"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the official SAI profile (Wayback capture 2026-04-18) and the SSE profile (capture 2025-04-21): the only 'Personal Website' field points to his ORCID record, an identity index page (never fetched), not a site; the SSE profile links only ORCID. One web search for the name + CUHK-Shenzhen returned the SAI profile, NUS pages, Wikipedia and ORCID, no personal or lab site.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://sai.cuhk.edu.cn/en/teacher/159",
+     "sha256": "7a30126fbdb57e77ab850421f5dc2df0c296cc493709e48166f314e3d1401ee0",
+     "quote": "Personal Website https://orcid.org/0000-0001-5543-5034 Email pykam@cuhk.edu.cn"
+    }
    ]
   },
   {
@@ -3187,16 +3585,29 @@
      "sha256": "f7ed5283b61dd6629a62dda7e5be035ef11fa9d4380fd5cb90e2af69b26a37d6"
     },
     {
+     "source": "school_profile_link",
+     "url": "https://bxiangwang.github.io/",
+     "on": "https://sds.cuhk.edu.cn/en/teacher/330",
+     "at": "20251212184441",
+     "result": "listed",
+     "anchor": "http://bxiangwang.github.io",
+     "linked_url": "http://bxiangwang.github.io",
+     "href": "http://bxiangwang.github.io",
+     "source_sha256": "97b42447426a351d3bc568ac097f5d8baccc32603797f2e283e195d9a9a910d3",
+     "source_capture_url": "https://web.archive.org/web/20251212184441id_/https://sds.cuhk.edu.cn/en/teacher/330",
+     "provenance": "recovered_from_archived_official_profile"
+    },
+    {
      "source": "web_search_reviewed",
      "url": "https://bxiangwang.github.io/",
-     "at": "2026-12-17T08:10:25+00:00",
+     "at": "2026-12-17T08:36:58+00:00",
      "sha256": "9dc820a7f88bd0b54bece1ab97a346e2d13162fb6d074bf8d6bcce9880442311",
      "name_quote": "Baoxiang Wang Home Publication",
-     "tie_quote": "I am an associate professor at the School of Data Science, The Chinese University of Hong Kong, Shenzhen.",
+     "tie_quote": "Personal Website http://bxiangwang.github.io Email bxiangwang@cuhk.edu.cn",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Own site; read with the kit (sha in the row) and it names the PI and ties them to CUHK-Shenzhen. Replaces the school profile card or an unreviewed discovery fallback in the register."
+     "note": "Own site, listed as 'Personal Website http://bxiangwang.github.io' on his official SDS profile sds.cuhk.edu.cn/en/teacher/330 (Wayback capture 2025-12-12). The site, read live, prints his name and that he is an associate professor at the School of Data Science, CUHK-Shenzhen."
     }
    ],
    "places_checked": [
@@ -3213,7 +3624,7 @@
    "alumni_page": null,
    "pubs_page": "https://bxiangwang.github.io/publications/",
    "found_via": "web_search_reviewed",
-   "listed_on": null,
+   "listed_on": "https://sds.cuhk.edu.cn/en/teacher/330",
    "sha256": "9dc820a7f88bd0b54bece1ab97a346e2d13162fb6d074bf8d6bcce9880442311",
    "evidence": {
     "url": "https://bxiangwang.github.io/",
@@ -3225,21 +3636,21 @@
     {
      "source": "web_search_reviewed",
      "url": "https://bxiangwang.github.io/",
-     "at": "2026-12-17T08:10:25+00:00",
+     "at": "2026-12-17T08:36:58+00:00",
      "sha256": "9dc820a7f88bd0b54bece1ab97a346e2d13162fb6d074bf8d6bcce9880442311",
      "name_quote": "Baoxiang Wang Home Publication",
-     "tie_quote": "I am an associate professor at the School of Data Science, The Chinese University of Hong Kong, Shenzhen.",
+     "tie_quote": "Personal Website http://bxiangwang.github.io Email bxiangwang@cuhk.edu.cn",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Own site; read with the kit (sha in the row) and it names the PI and ties them to CUHK-Shenzhen. Replaces the school profile card or an unreviewed discovery fallback in the register."
+     "note": "Own site, listed as 'Personal Website http://bxiangwang.github.io' on his official SDS profile sds.cuhk.edu.cn/en/teacher/330 (Wayback capture 2025-12-12). The site, read live, prints his name and that he is an associate professor at the School of Data Science, CUHK-Shenzhen."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Own site; read with the kit (sha in the row) and it names the PI and ties them to CUHK-Shenzhen. Replaces the school profile card or an unreviewed discovery fallback in the register.",
+   "verification_reason": "Own site, listed as 'Personal Website http://bxiangwang.github.io' on his official SDS profile sds.cuhk.edu.cn/en/teacher/330 (Wayback capture 2025-12-12). The site, read live, prints his name and that he is an associate professor at the School of Data Science, CUHK-Shenzhen.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
@@ -4067,14 +4478,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://www.mhchen.com/",
-     "at": "2026-12-17T08:10:25+00:00",
+     "at": "2026-12-17T08:13:24+00:00",
      "sha256": "543057c846bc480b1f66b81769b92d9a7932d7f6ad3e16dc53b6b4178aaf23b1",
      "name_quote": "Minghua Chen, Presidential Chair Professor",
-     "tie_quote": "School of Data Science The Chinese University of Hong Kong (Shenzhen)",
+     "tie_quote": "Personal Website https://www.mhchen.com/ Email minghua@cuhk.edu.cn",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Own site; read with the kit (sha in the row) and it names the PI and ties them to CUHK-Shenzhen. Replaces the school profile card or an unreviewed discovery fallback in the register. Also a CUHK-SZ PI per the SDS directory (Wayback 2025-12-25: 'CHEN, Minghua Presidential Chair Professor'); on leave at CityU."
+     "note": "The official SDS profile sds.cuhk.edu.cn/en/teacher/2234 (Wayback capture 2026-08-11) lists 'Personal Website https://www.mhchen.com/'; the SDS directory (Wayback 2025-12-25) lists 'CHEN, Minghua Presidential Chair Professor'. The site, read live, prints his name, the DANCE lab he directs and the School of Data Science, CUHK (Shenzhen) with a CUHK-SZ office."
     }
    ],
    "places_checked": [
@@ -4105,21 +4516,21 @@
     {
      "source": "web_search_reviewed",
      "url": "https://www.mhchen.com/",
-     "at": "2026-12-17T08:10:25+00:00",
+     "at": "2026-12-17T08:13:24+00:00",
      "sha256": "543057c846bc480b1f66b81769b92d9a7932d7f6ad3e16dc53b6b4178aaf23b1",
      "name_quote": "Minghua Chen, Presidential Chair Professor",
-     "tie_quote": "School of Data Science The Chinese University of Hong Kong (Shenzhen)",
+     "tie_quote": "Personal Website https://www.mhchen.com/ Email minghua@cuhk.edu.cn",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Own site; read with the kit (sha in the row) and it names the PI and ties them to CUHK-Shenzhen. Replaces the school profile card or an unreviewed discovery fallback in the register. Also a CUHK-SZ PI per the SDS directory (Wayback 2025-12-25: 'CHEN, Minghua Presidential Chair Professor'); on leave at CityU."
+     "note": "The official SDS profile sds.cuhk.edu.cn/en/teacher/2234 (Wayback capture 2026-08-11) lists 'Personal Website https://www.mhchen.com/'; the SDS directory (Wayback 2025-12-25) lists 'CHEN, Minghua Presidential Chair Professor'. The site, read live, prints his name, the DANCE lab he directs and the School of Data Science, CUHK (Shenzhen) with a CUHK-SZ office."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Own site; read with the kit (sha in the row) and it names the PI and ties them to CUHK-Shenzhen. Replaces the school profile card or an unreviewed discovery fallback in the register. Also a CUHK-SZ PI per the SDS directory (Wayback 2025-12-25: 'CHEN, Minghua Presidential Chair Professor'); on leave at CityU.",
+   "verification_reason": "The official SDS profile sds.cuhk.edu.cn/en/teacher/2234 (Wayback capture 2026-08-11) lists 'Personal Website https://www.mhchen.com/'; the SDS directory (Wayback 2025-12-25) lists 'CHEN, Minghua Presidential Chair Professor'. The site, read live, prints his name, the DANCE lab he directs and the School of Data Science, CUHK (Shenzhen) with a CUHK-SZ office.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
@@ -4494,16 +4905,29 @@
      "sha256": "eb0ce60cd9bbb30dfaf2df19c963fc3b18840e6dd7b53f2867e8285583fcc96c"
     },
     {
+     "source": "school_profile_link",
+     "url": "https://yyou1996.github.io/",
+     "on": "https://sse.cuhk.edu.cn/en/faculty/youyuning",
+     "at": "20251211110631",
+     "result": "listed",
+     "anchor": "https://yyou1996.github.io",
+     "linked_url": "https://yyou1996.github.io",
+     "href": "https://yyou1996.github.io",
+     "source_sha256": "d5129a25ecaef67ab3e54a03f423f17b3b038221618d2b26428d1603c6a97eda",
+     "source_capture_url": "https://web.archive.org/web/20251211110631id_/https://sse.cuhk.edu.cn/en/faculty/youyuning",
+     "provenance": "recovered_from_archived_official_profile"
+    },
+    {
      "source": "web_search_reviewed",
      "url": "https://yyou1996.github.io/",
-     "at": "2026-12-17T08:10:25+00:00",
+     "at": "2026-12-17T09:17:16+00:00",
      "sha256": "0513c752108c3a7f28d00247d5d10c979448d3727852086841a4945b1cdbbb38",
      "name_quote": "Yuning You (游宇宁)",
-     "tie_quote": "I am an assistant professor in the School of Science and Engineering at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen).",
+     "tie_quote": "Personal Website https://yyou1996.github.io Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/ynyou Email ynyou@cuhk.edu.cn",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Own site; read with the kit (sha in the row) and it names the PI and ties them to CUHK-Shenzhen. Replaces the school profile card or an unreviewed discovery fallback in the register."
+     "note": "Own site (You Lab), listed as 'Personal Website https://yyou1996.github.io' on his official SSE profile sse.cuhk.edu.cn/en/faculty/youyuning (Wayback capture 2025-12-11). The site, read live, prints his name and that he is an assistant professor at SSE, CUHK-Shenzhen, leading the AI for Life Sciences Laboratory."
     }
    ],
    "places_checked": [
@@ -4520,7 +4944,7 @@
    "alumni_page": null,
    "pubs_page": "https://yyou1996.github.io/publications/",
    "found_via": "web_search_reviewed",
-   "listed_on": null,
+   "listed_on": "https://sse.cuhk.edu.cn/en/faculty/youyuning",
    "sha256": "0513c752108c3a7f28d00247d5d10c979448d3727852086841a4945b1cdbbb38",
    "evidence": {
     "url": "https://yyou1996.github.io/",
@@ -4532,21 +4956,21 @@
     {
      "source": "web_search_reviewed",
      "url": "https://yyou1996.github.io/",
-     "at": "2026-12-17T08:10:25+00:00",
+     "at": "2026-12-17T09:17:16+00:00",
      "sha256": "0513c752108c3a7f28d00247d5d10c979448d3727852086841a4945b1cdbbb38",
      "name_quote": "Yuning You (游宇宁)",
-     "tie_quote": "I am an assistant professor in the School of Science and Engineering at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen).",
+     "tie_quote": "Personal Website https://yyou1996.github.io Personal Website (CUHK-Shenzhen) https://myweb.cuhk.edu.cn/ynyou Email ynyou@cuhk.edu.cn",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Own site; read with the kit (sha in the row) and it names the PI and ties them to CUHK-Shenzhen. Replaces the school profile card or an unreviewed discovery fallback in the register."
+     "note": "Own site (You Lab), listed as 'Personal Website https://yyou1996.github.io' on his official SSE profile sse.cuhk.edu.cn/en/faculty/youyuning (Wayback capture 2025-12-11). The site, read live, prints his name and that he is an assistant professor at SSE, CUHK-Shenzhen, leading the AI for Life Sciences Laboratory."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Own site; read with the kit (sha in the row) and it names the PI and ties them to CUHK-Shenzhen. Replaces the school profile card or an unreviewed discovery fallback in the register.",
+   "verification_reason": "Own site (You Lab), listed as 'Personal Website https://yyou1996.github.io' on his official SSE profile sse.cuhk.edu.cn/en/faculty/youyuning (Wayback capture 2025-12-11). The site, read live, prints his name and that he is an assistant professor at SSE, CUHK-Shenzhen, leading the AI for Life Sciences Laboratory.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
@@ -4966,8 +5390,8 @@
   {
    "pi": "Chenye WU",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T03:33:01+00:00",
    "checks": [
     {
@@ -4987,18 +5411,55 @@
      "url": null,
      "at": "2026-12-17T03:33:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.wuchenye.cn/",
+     "at": "2026-12-17T08:50:11+00:00",
+     "sha256": "4040984144892fd8e5be884562f78594dde9bfad1c737a8c513f67b894bf8d39",
+     "name_quote": "Chenye Wu 吴辰晔",
+     "tie_quote": "WU, Chenye Assistant Professor Assistant Dean (Education), Presidential Young Fellow",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site (ENLIGHT Lab), linked as http://www.wuchenye.cn from his official SSE profile sse.cuhk.edu.cn/en/faculty/wuchenye (Wayback capture 2025-09-15) and from the SSE directory (Wayback 2021-09-17). Read live (http redirects to https://www.wuchenye.cn/): prints his name and 'Assistant Professor · School of Science and Engineering, CUHK-Shenzhen'."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://www.wuchenye.cn/",
+   "kind": "pi_homepage",
+   "sha256": "4040984144892fd8e5be884562f78594dde9bfad1c737a8c513f67b894bf8d39",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.wuchenye.cn/",
+     "at": "2026-12-17T08:50:11+00:00",
+     "sha256": "4040984144892fd8e5be884562f78594dde9bfad1c737a8c513f67b894bf8d39",
+     "name_quote": "Chenye Wu 吴辰晔",
+     "tie_quote": "WU, Chenye Assistant Professor Assistant Dean (Education), Presidential Young Fellow",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own site (ENLIGHT Lab), linked as http://www.wuchenye.cn from his official SSE profile sse.cuhk.edu.cn/en/faculty/wuchenye (Wayback capture 2025-09-15) and from the SSE directory (Wayback 2021-09-17). Read live (http redirects to https://www.wuchenye.cn/): prints his name and 'Assistant Professor · School of Science and Engineering, CUHK-Shenzhen'."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own site (ENLIGHT Lab), linked as http://www.wuchenye.cn from his official SSE profile sse.cuhk.edu.cn/en/faculty/wuchenye (Wayback capture 2025-09-15) and from the SSE directory (Wayback 2021-09-17). Read live (http redirects to https://www.wuchenye.cn/): prints his name and 'Assistant Professor · School of Science and Engineering, CUHK-Shenzhen'.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "chenye wu cuhk shenzhen chenye wu asst prof asst dean cuhk shenzhen shenzhen loop area in"
   },
   {
    "pi": "Man-On PUN",
@@ -5583,8 +6044,8 @@
   {
    "pi": "Costas Courcoubetis",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Read the official SDS profile (Wayback capture 2026-08-24): no Personal Website field or link. One web search for the name + CUHK-Shenzhen returned the SDS profile, SUTD/csauthors listings and only his older personal page at Athens University of Economics and Business (www2.aueb.gr/users/courcou), a former institution that does not tie him to CUHK-Shenzhen.",
    "audited_at": "2026-12-17T03:33:21+00:00",
    "checks": [
     {
@@ -5604,17 +6065,30 @@
      "url": null,
      "at": "2026-12-17T03:33:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sds.cuhk.edu.cn/en/teacher/473",
+     "at": "2026-12-17T08:13:32+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "243eefa7ca9589886c24dd480dd90399b695d1f5eb56c62b471fd921527e26ef",
+     "quote": "Email costas@cuhk.edu.cn Office Room 615, Teaching Complex C"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
+   "rejected_reason": "Read the official SDS profile (Wayback capture 2026-08-24): no Personal Website field or link. One web search for the name + CUHK-Shenzhen returned the SDS profile, SUTD/csauthors listings and only his older personal page at Athens University of Economics and Business (www2.aueb.gr/users/courcou), a former institution that does not tie him to CUHK-Shenzhen.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://sds.cuhk.edu.cn/en/teacher/473",
+     "sha256": "243eefa7ca9589886c24dd480dd90399b695d1f5eb56c62b471fd921527e26ef",
+     "quote": "Email costas@cuhk.edu.cn Office Room 615, Teaching Complex C"
+    }
    ]
   },
   {
