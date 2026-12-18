@@ -375,6 +375,26 @@
     "observed": "2026-04-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsb/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_enoch_yeung_2020_open",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200408072627id_/https://engineering.ucsb.edu/people/directory",
+      "sha256": "428fae741c379f5e4222eb7176085cd361168139604a34ce942f2f54ff6d6f9b",
+      "quote": "Enoch Yeung Assistant Professor Mechanical Engineering",
+      "observed": "2020-04-08",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "D-0189 rung 2 (2026-12-17): earliest dated official capture naming the PI as Assistant Professor, Mechanical Engineering at UCSB: Wayback capture 2020-04-08 of the College of Engineering people directory. Lower bound: the PI's own ORCID row carries no dates and no earlier dated source is stored. Current official profile lists him as Associate Professor. No end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
   ]
  },
  "Forrest Brewer": {
@@ -555,6 +575,31 @@
     "observed": "2026-02-27",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsb/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_matthew_b_jones_1996_open",
+    "start": "1996",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0077-4738/affiliationGroups.json",
+      "sha256": "398d4c98852ec4ec86bbe332178c68b8698a04923f9c6fd1b2be20a7ad38a4ce",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"University of California Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Director of Informatics R&D\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"University of California Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Director of Informatics R&D\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"01\",\"year\":\"1996\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ]
+     }
+    ],
+    "note": "D-0198/D-0200 (2026-12-17): admitted on a research-responsibility basis (Director of Informatics Research and Development, NCEAS). The PI's own ORCID employment row, read from the copy stored in schools/ucsb/raw/school-captures.sqlite (orcid.org not contacted): University of California Santa Barbara, National Center for Ecological Analysis and Synthesis, Director of Informatics R&D, start 1996-01. The period covers that admitted post, not a ladder rank. Start is the self-entered start year, a lower bound; no end claimed. Identity: the PI's own page lists this ORCID and the NCEAS title.",
+    "reviewed": "s4_addperiods_20261218"
+   }
   ]
  },
  "Norah E. Dunbar": {
@@ -616,6 +661,31 @@
     "quote": "Paul J. Atzberger | University of California, Santa Barbara, Santa Barbara, CA, USA",
     "observed": "2026-02-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/ucsb/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_paul_atzberger_2006_open",
+    "start": "2006",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-6806-8069/affiliationGroups.json",
+      "sha256": "6931e389b5129cbf1740181fb30f60c621e5c9ca1bf1a52485199e9c8d727c86",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"University of California\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"University of California\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"01\",\"year\":\"2006\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ]
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/ucsb/raw/school-captures.sqlite (orcid.org not contacted): University of California, Santa Barbara, Mathematics, Professor, start 2006-07. Start is the self-entered start year, a lower bound; no end claimed. Identity: the row names the Santa Barbara campus and the Mathematics unit of the census page (CSE programme faculty table); the same ORCID is the reviewed OpenAlex identity binding for this PI.",
+    "reviewed": "s4_addperiods_20261218"
    }
   ]
  },
@@ -980,6 +1050,142 @@
     "sha256": "2c8c72761a6165604ae8c2ec3bd63cc9ef8beecfe0ac83d210564efa44c296d5",
     "quote": "Axiomatic Foundations and Algorithms for Deciding Semantic Equivalences of SQL Queries.",
     "source": "dblp-2026-09-01.xml.gz"
+   }
+  ]
+ },
+ "Danielle Harlow": {
+  "periods": [
+   {
+    "id": "override_period_danielle_harlow_2007_open",
+    "start": "2007",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-6721-7659/affiliationGroups.json",
+      "sha256": "8b7e5936d2600e4447bf4a28ed8afe223274b3b0a19ee399c794b5bf8d545d7d",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"University of California Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"University of California Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"01\",\"year\":\"2007\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ]
+     },
+     {
+      "url": "https://orcid.org/0000-0001-6721-7659/affiliationGroups.json",
+      "sha256": "8b7e5936d2600e4447bf4a28ed8afe223274b3b0a19ee399c794b5bf8d545d7d",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"University of California Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"University of California Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"01\",\"year\":\"2014\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ]
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment rows, read from the copy stored in schools/ucsb/raw/school-captures.sqlite (orcid.org not contacted): University of California Santa Barbara, Assistant Professor from 2007-07, then Associate Professor from 2014-07 with no end. The Assistant row's own end date (2014-06-31) is the promotion, not a departure. Start is the self-entered start year, a lower bound; no end claimed. Identity: same ORCID name and the Santa Barbara Education unit of the census page.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
+ },
+ "Miriam Metzger": {
+  "periods": [
+   {
+    "id": "override_period_miriam_metzger_1997_open",
+    "start": "1997",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-8433-8604/affiliationGroups.json",
+      "sha256": "5137bf8f92d2273685759e863a3366864df5d6e9838c6a3e89509b2e9db617f2",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"University of California Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"University of California Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Santa Barbara\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"US\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"\",\"day\":\"\",\"year\":\"1997\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ]
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment row, read from the copy stored in schools/ucsb/raw/school-captures.sqlite (orcid.org not contacted): University of California Santa Barbara, Communication, Professor, start 1997 (no month or day). Start is the self-entered start year, a lower bound; no end claimed. Identity: same name, school and Communication unit as the census page.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
+ },
+ "John Martinis": {
+  "periods": [
+   {
+    "id": "override_period_john_martinis_2004_open",
+    "start": "2004",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.physics.ucsb.edu/~martinisgroup/people.shtml",
+      "sha256": "65f3f4d5372182cb288a87559c916693dac43b6e3533849d747b125e4ac4b4cf",
+      "quote": "Professor at UC Santa Barbara since 2004",
+      "observed": "2026-12-15",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "D-0151 (2026-12-17): own research-group people page on the UCSB physics host (stored capture, kit fetch), PI line: 'Professor at UC Santa Barbara since 2004'. Start is the stated year (month not given). Official profile https://www.physics.ucsb.edu/people/john-martinis lists him as Distinguished Professor. No departure stated; no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
+ },
+ "Scott T Grafton": {
+  "periods": [
+   {
+    "id": "override_period_scott_t_grafton_2006_open",
+    "start": "2006",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://psych.ucsb.edu/people/emeriti/scott-grafton",
+      "sha256": "1c4a73ce5284e756cc1c21519c8992213b2c9f02fe718f4a3f6bc9ad788b6fd2",
+      "quote": "Distinguished Recall Professor",
+      "observed": "2026-12-15",
+      "kind": "explicit_appointment_statement",
+      "quotes": [
+       "Distinguished Recall Professor",
+       "He joined the UCSB faculty in 2006"
+      ]
+     }
+    ],
+    "note": "D-0198 (2026-12-17): admitted on a research-responsibility basis (director of the Action Lab, Psychological & Brain Sciences); this period covers his UCSB faculty post. Official department profile (stored capture, kit fetch): 'He joined the UCSB faculty in 2006', title Distinguished Recall Professor. The page sits under the department's emeriti listing; no retirement year is stated, so no end is claimed (D-0148, D-0197: post-retirement recall years are not claimed as dated here beyond the last source).",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
+ },
+ "Jeff Moehlis": {
+  "periods": [
+   {
+    "id": "override_period_jeff_moehlis_2020_open",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200408072627id_/https://engineering.ucsb.edu/people/directory",
+      "sha256": "428fae741c379f5e4222eb7176085cd361168139604a34ce942f2f54ff6d6f9b",
+      "quote": "Jeff Moehlis Professor",
+      "observed": "2020-04-08",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "D-0189 rung 2 (2026-12-17): earliest dated official capture naming the PI as Professor at UCSB: Wayback capture 2020-04-08 of the College of Engineering people directory (Mechanical Engineering). Lower bound: his stored ORCID record has no employment rows and no earlier dated source is stored. No end claimed.",
+    "reviewed": "s4_addperiods_20261218"
    }
   ]
  }
