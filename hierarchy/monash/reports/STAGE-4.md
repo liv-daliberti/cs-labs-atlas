@@ -44,3 +44,24 @@ Judgement calls (see owner decisions in the report). "Dr" only: the FIT find-a-r
 ### Coordinator review (2026-12-18)
 
 All 84 new gap-year items were re-checked against the stored captures (quote pieces joined by " | " are each verbatim). Accepted: Julian Garcia Gallego 2021 from a "Dr" card on the same find-a-researcher roster that gave his other years (D-0203). Note for stage 3: "Yan Tat Wong" and "Yan Wong" are two census names for one ECSE Senior Lecturer and share evidence here; a PI merge is a stage-3 decision.
+
+## Source ladder round 2 (D-0143, D-0191, 2026-12-18, task MONASH-S4RES2-1218)
+
+Gate 4 open: 17 before, 0 after (`gate4_wt.py monash`: 14 PIs closed with `gap_year_evidence`, 3 closed as `searched_no_source`). Every new item (23) was re-checked against the stored capture: sha256 present in school-captures.sqlite, each quoted piece (joined with " [...] ") present in the capture text, capture year equal to `proves_years`, observed equal to the memento date. Quotes carry the name and the title only; the portal pages print the staff address next to the name and it was left out.
+
+Method. Round 1 had searched the unit staff lists; round 2 went to the research.monash.edu portal (person pages `/en/persons/<name>` and the ECSE persons list), one whole-window CDX per URL (cached in the school store), then read the capture in the hole year.
+
+| Source (dated captures, observed = memento date) | PI-years closed |
+|---|---|
+| research.monash.edu person pages, ECSE: Kulic 2024-04-13 and 2025-03-22, Viterbo 2024-06-05 and 2025-06-13, Yi Hong 2024-04-18 and 2025-05-14, Yuce 2024-01-07 and 2025-03-05, Corcoran 2024-05-20 and 2025-04-17, Saunderson 2024-05-24 and 2025-06-22, Parthiban 2024-03-03 and 2025-06-17, Marzbanrad 2024-05-27 and 2025-06-19 | 2024: 8, 2025: 8 |
+| research.monash.edu ECSE persons list (2024-06-18, 2025-06-18: "Electrical and Computer Systems Engineering - Associate Professor"); Harandi has no person-page capture under the portal slug | 2024: 1, 2025: 1 (Harandi) |
+| research.monash.edu person pages, EBS 2023: Cook 2023-11-30, Pantelous 2023-09-26, Hyndman 2023-03-14, Ackermann 2023-03-06 | 2023: 4 |
+| research.monash.edu person page, Haffari 2021-03-02 ("Assoc Professor", Department of Data Science & AI) | 2021: 1 |
+
+Judgement calls. "Dr" rows count as listings (D-0203): Corcoran 2024, Saunderson 2024 and 2025, Marzbanrad 2024 and 2025, Ackermann 2023 (all print a Senior Lecturer or fellowship title and the unit on the page). Name variants: the portal prints "Mehmet Yuce" (census Mehmet Rasit Yuce), "Raj Parthiban" (census Rajendran Parthiban; slug rajendran-parthiban), "Mehrtash Tafazzoli Harandi" (census Mehrtash Harandi; the ECSE staff page of 2019-2023 links the same person), "Athanasios Pantelous", "Rob Hyndman"; each is the same person on the same unit. Marzbanrad's earlier "Researcher spotlight" is still not used; her portal person pages are.
+
+### D-0191 marks (`searched_no_source`, rounds 2): 2020 for Vincent Lee, Misita Anwar, Xin Ma
+Round 1 read every 2020 FIT, HCC, DSAI, SSC, COSI and EBS page and the find-a-researcher copies (half-sample rosters). Round 2 asked for their portal person pages over the whole window: Vincent Lee 12 captures (2019-07, 2019-10, then 2021-05 onward), Xin Ma 12 (2019-12, then 2021-02 onward), Misita Anwar 12 (2019-07 to 2019-12, then 2021-02 onward): none in 2020. The portal unit lists have no 2020 capture for the FIT and EBS persons pages (round 1 CDX), and no 2020 news or event page naming them with a title is stored. No dated catalog or report is stored. Each `gap_ladder` 2020 entry logs both rounds; the three years are listed in `searched_no_source` (rounds 2, D-0191). Papers of those years are not admitted.
+
+### Not reachable
+Monash handbook and engineering/business annual reports (round 1 and 2): none stored or found for the hole years.
