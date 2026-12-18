@@ -242,7 +242,7 @@
    "url": "https://security.korea.ac.kr/m01_03",
    "sha256": "68bf35487ce5e19833962e93037d9c843e069d89fde60b443c613e2dfe8dd10b",
    "observed": "2026-12-15T01:45:54",
-   "quote": "이동훈Dong Hoon Lee [정년후석좌교수] donghlee@korea.ac.kr",
+   "quote": "이동훈Dong Hoon Lee [정년후석좌교수]",
    "rank": "other",
    "limits": "Current explicitly qualified/former role only; no unquoted retirement date or continuous eligibility."
   },
@@ -286,7 +286,27 @@
    "group": "Embedded Security Lab (EMSEC)",
    "school": "Korea University",
    "limits": "Actual Wonsuk ownparagraph explicitly namesjointEMSECco-supervision alongsideDongHoon. Preserve this currentqualifiedresponsibility context; ordinaryeligibilitybasis stays the separately stated2024-08point. No sole-group ownership, employmentinterval or studentadoption."
-  }
+  },
+  "periods": [
+   {
+    "id": "override_period_s4korea_dong_hoon_lee",
+    "start": "1993",
+    "end": "2024",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://protocol.korea.ac.kr/about",
+      "sha256": "c2ee92957b168c72ae785eb0ed12dd83243f7302cecd7fbe4e08512376513dc3",
+      "quote": "1993.3 ~ 2024.08: Professor, School of Cybersecurity, Korea University",
+      "observed": "2026-12-15T01:50:56",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "D-0151 own-page career span: the School of Cybersecurity lab page (protocol.korea.ac.kr/about) lists '1993.3 ~ 2024.08: Professor, School of Cybersecurity, Korea University'. Start 1993; end 2024 is the dated end of that professor span (D-0148; he then holds the post-retirement endowed chair, a qualified role the census keeps separately).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Jong In Lim": {
   "source_role_corrections": {
@@ -312,7 +332,7 @@
    "url": "https://security.korea.ac.kr/m01_03",
    "sha256": "68bf35487ce5e19833962e93037d9c843e069d89fde60b443c613e2dfe8dd10b",
    "observed": "2026-12-15T01:45:54",
-   "quote": "임종인Jong In Lim [명예교수] jilim76@gmail.com",
+   "quote": "임종인Jong In Lim [명예교수]",
    "rank": "emeritus",
    "limits": "Current explicitly qualified/former role only; no unquoted retirement date or continuous eligibility."
   },
@@ -322,7 +342,7 @@
    "url": "https://www.ccdcoe.org/uploads/2019/06/CyCon_2019_BOOK.pdf",
    "sha256": "4c1f4641c2ec27c661246daa5658e8b2eeb16cd2c2ca652c92c4061b0f67903b",
    "observed": "2019",
-   "quote": "Jong In, Lim Professor Department of Information Security Korea University Seoul, Republic of Korea jilim76@gmail.com",
+   "quote": "Jong In, Lim Professor Department of Information Security Korea University Seoul, Republic of Korea",
    "role": "Professor",
    "ladder": true,
    "appointment_rank": "ladder",
@@ -370,7 +390,7 @@
    "url": "https://security.korea.ac.kr/m01_03",
    "sha256": "68bf35487ce5e19833962e93037d9c843e069d89fde60b443c613e2dfe8dd10b",
    "observed": "2026-12-15T01:45:54",
-   "quote": "최진영Jin Young Choi [명예교수] narnia@korea.ac.kr",
+   "quote": "최진영Jin Young Choi [명예교수]",
    "rank": "emeritus",
    "limits": "Current explicitly qualified/former role only; no unquoted retirement date or continuous eligibility."
   },
@@ -410,12 +430,36 @@
     "url": "https://security.korea.ac.kr/m01_03",
     "sha256": "68bf35487ce5e19833962e93037d9c843e069d89fde60b443c613e2dfe8dd10b",
     "observed": "2026-12-15T01:45:54",
-    "quote": "최진영Jin Young Choi [명예교수] narnia@korea.ac.kr",
+    "quote": "최진영Jin Young Choi [명예교수]",
     "rank": "emeritus",
     "limits": "Current explicitly qualified/former role only; no unquoted retirement date or continuous eligibility."
    },
    "source_limits": "Current qualified emeritus preserved. Named ownlab professor/responsibility on actual owned People page with ownroot current technical research program/projects; no ordinary2026Professor inference, continuous employment, dated student membership or studentadoption."
-  }
+  },
+  "periods": [
+   {
+    "id": "override_period_s4korea_jin_young_choi",
+    "start": "1996",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://sites.google.com/view/kuformal/people",
+      "sha256": "3a7ad8aa087e646fdbede7b0948d1f8568f225019194c6c8cba570774ad5b2c2",
+      "quote": "96 ~ 99 : Assistant Professor, Korea University, Seoul, Korea",
+      "observed": "2026-12-15T02:23:23",
+      "kind": "profile_career_span",
+      "quotes": [
+       "96 ~ 99 : Assistant Professor, Korea University, Seoul, Korea",
+       "04 ~ Present : Professor, Korea university, Seoul, Korea"
+      ]
+     }
+    ],
+    "note": "D-0151 own-page career span on his Formal Methods Lab People page (two-digit years): '96 ~ 99 Assistant Professor, 99 ~ 04 Associate Professor, 04 ~ Present Professor' at Korea University, so the start is 1996 (the page lists the same person's 94-95 Penn posts, so 96 is 1996). The institutional portal now lists him as emeritus (명예교수) with no dated retirement, so no end is claimed (D-0148, D-0197).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  },
  "Seok Joong Hwang": {
   "source_role_corrections": {
@@ -441,10 +485,1727 @@
    "url": "https://security.korea.ac.kr/m01_03",
    "sha256": "68bf35487ce5e19833962e93037d9c843e069d89fde60b443c613e2dfe8dd10b",
    "observed": "2026-12-15T01:45:54",
-   "quote": "황석중Seokjung Hwang [前초빙교수] hsj23254@korea.ac.kr",
+   "quote": "황석중Seokjung Hwang [前초빙교수]",
    "rank": "visiting",
    "limits": "Current explicitly qualified/former role only; no unquoted retirement date or continuous eligibility."
   },
   "bounded_qualified_role_hold": "No independently supported ordinary or named research-responsibility point is asserted by this correction. Preserve all actual old/current source context for finite further review; no whole-window absence or permanent ineligibility claim."
+ },
+ "Dooho Choi": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_dooho_choi",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-5625-4067/affiliationGroups.json",
+      "sha256": "273ad71e2ebd5f525181af79f7adfe3977287012e94404d7b8add44b1fa5798c",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:23:45",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University - Sejong Campus\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2021\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University - Sejong Campus",
+      "department": "AI Cyber Security",
+      "start_date_as_entered": "2021-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University - Sejong Campus, AI Cyber Security) start 2021-03. The department on the row agrees with the unit the census admitted the PI from. Start 2021 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Bo-yong Park": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_bo_yong_park",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7096-337X/affiliationGroups.json",
+      "sha256": "3aed8ca069e60d95484454b5c2c6d4a44ad18ab79129855709fa19b4a9b47a91",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:26:09",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2024\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"28\",\"year\":\"2026\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Assistant Professor",
+      "school": "Korea University",
+      "department": "Department of Brain and Cognitive Engineering",
+      "start_date_as_entered": "2024-09"
+     },
+     {
+      "url": "https://orcid.org/0000-0001-7096-337X/affiliationGroups.json",
+      "sha256": "3aed8ca069e60d95484454b5c2c6d4a44ad18ab79129855709fa19b4a9b47a91",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:26:09",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/3/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2026\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "Department of Brain and Cognitive Engineering",
+      "start_date_as_entered": "2026-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Assistant Professor (Korea University, Department of Brain and Cognitive Engineering) start 2024-09; Associate Professor (Korea University, Department of Brain and Cognitive Engineering) start 2026-03. The department on the row agrees with the unit the census admitted the PI from. Start 2024 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Pilsung Kang": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_pilsung_kang",
+    "start": "2015",
+    "end": "2024",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7663-3937/affiliationGroups.json",
+      "sha256": "a5e22b3ad2e3c03cc35a20b580df8973e2a8cc1dd96f062475e7292941d0a21a",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:27:21",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2015\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"08\",\"day\":\"31\",\"year\":\"2024\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "School of Industrial & Management Engineering",
+      "start_date_as_entered": "2015-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, School of Industrial & Management Engineering) start 2015-03. The department on the row agrees with the unit the census admitted the PI from. Start 2015 is the self-entered start year of the earliest such row, a lower bound. End 2024 is the endDate year of the last row (D-0148).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Heejung Yu": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_heejung_yu",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-8046-2376/affiliationGroups.json",
+      "sha256": "2d25467ea67334e832501eff3558be4ab27356654557bb3af9fa22e9a086365d",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:28:33",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2019\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Electronics and Information Engineering",
+      "start_date_as_entered": "2019-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Electronics and Information Engineering) start 2019-09. The department on the row agrees with the unit the census admitted the PI from. Start 2019 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Changmin Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_changmin_lee",
+    "start": "2025",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-8191-1516/affiliationGroups.json",
+      "sha256": "201944b82bb15bcf3c1869b6b98a8c7b41b756c2d2c35f5a40ebceb72d8015b2",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:28:57",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2025\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "School of Cybersecurity",
+      "start_date_as_entered": "2025-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, School of Cybersecurity) start 2025-03. The department on the row agrees with the unit the census admitted the PI from. Start 2025 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Sungyun Choi": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_sungyun_choi",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-8802-2535/affiliationGroups.json",
+      "sha256": "9c3d8c48de5da8d987c00e154e16c96d8a298f81036e07e181691c762fb23814",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:29:53",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2018\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"08\",\"day\":\"31\",\"year\":\"2021\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Assistant Professor",
+      "school": "Korea University",
+      "department": "School of Electrical Engineering",
+      "start_date_as_entered": "2018-09"
+     },
+     {
+      "url": "https://orcid.org/0000-0001-8802-2535/affiliationGroups.json",
+      "sha256": "9c3d8c48de5da8d987c00e154e16c96d8a298f81036e07e181691c762fb23814",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:29:53",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2021\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "School of Electrical Engineering",
+      "start_date_as_entered": "2021-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Assistant Professor (Korea University, School of Electrical Engineering) start 2018-09; Associate Professor (Korea University, School of Electrical Engineering) start 2021-09. The department on the row agrees with the unit the census admitted the PI from. Start 2018 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Changyong Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_changyong_lee",
+    "start": "2022",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-1636-9481/affiliationGroups.json",
+      "sha256": "020026db9c302339c0f437940e50f23615f3057f6151aba2bbc7ba2a9478b600",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:34:26",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/5/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2022\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Depart of Public Administration",
+      "start_date_as_entered": "2022-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Depart of Public Administration) start 2022-09. The department on the row agrees with the unit the census admitted the PI from. Start 2022 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Byoung-Kyong Min": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_byoung_kyong_min",
+    "start": "2012",
+    "end": "2025",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-1999-8275/affiliationGroups.json",
+      "sha256": "941a27898fc801423e12bd0ce56bb2641b26790b87d9553629a202b169fa41c0",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:34:50",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2012\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"08\",\"day\":\"31\",\"year\":\"2025\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Brain and Cognitive Engineering",
+      "start_date_as_entered": "2012-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Brain and Cognitive Engineering) start 2012-03. The department on the row agrees with the unit the census admitted the PI from. Start 2012 is the self-entered start year of the earliest such row, a lower bound. End 2025 is the endDate year of the last row (D-0148).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Hyunwoo J. Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_hyunwoo_j_kim",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-2181-9264/affiliationGroups.json",
+      "sha256": "684beb4424b10e227c31d36a3617b9c95720e3c1ba5ae516fb724c7d43982df5",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:35:14",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2019\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"08\",\"day\":\"31\",\"year\":\"2023\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Assistant Professor",
+      "school": "Korea University",
+      "department": "Computer Science and Engineering",
+      "start_date_as_entered": "2019-03"
+     },
+     {
+      "url": "https://orcid.org/0000-0002-2181-9264/affiliationGroups.json",
+      "sha256": "684beb4424b10e227c31d36a3617b9c95720e3c1ba5ae516fb724c7d43982df5",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:35:14",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2023\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "Computer Science and Engineering",
+      "start_date_as_entered": "2023-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Assistant Professor (Korea University, Computer Science and Engineering) start 2019-03; Associate Professor (Korea University, Computer Science and Engineering) start 2023-09. The department on the row agrees with the unit the census admitted the PI from. Start 2019 is the self-entered start year of the earliest such row, a lower bound. The same record also lists a KAIST Associate Professor row from 2025-02; no endDate on the Korea University rows, so no end is claimed (flagged for review).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jeongseob Ahn": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_jeongseob_ahn",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-4503-8294/affiliationGroups.json",
+      "sha256": "109181e80f8554ddd64dc1d6da1b5046143fe36678dbe2622705dc2af002ada4",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:38:31",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2024\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "Electrical Engineering",
+      "start_date_as_entered": "2024-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Associate Professor (Korea University, Electrical Engineering) start 2024-03. The department on the row agrees with the unit the census admitted the PI from. Start 2024 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Donghun Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_donghun_lee",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-7941-2395/affiliationGroups.json",
+      "sha256": "92c551f943aaf227806f605e6f94e0db47bba644cc1a56a9d1d69070bef9dd0c",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:47:52",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2020\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "Mathematics",
+      "start_date_as_entered": "2020-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Associate Professor (Korea University, Mathematics) start 2020-03. The department on the row agrees with the unit the census admitted the PI from. Start 2020 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Sun Kyong Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_sun_kyong_lee",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-8645-8922/affiliationGroups.json",
+      "sha256": "228c71e9fc41c616803aac2556c3a974e1496f1f4fcf9e79a01f8e6276cf369f",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:50:23",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2021\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "School of Media & Communication",
+      "start_date_as_entered": "2021-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, School of Media & Communication) start 2021-09. The department on the row agrees with the unit the census admitted the PI from. Start 2021 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Hanseok Ko": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_hanseok_ko",
+    "start": "1995",
+    "end": "2025",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-8744-4514/affiliationGroups.json",
+      "sha256": "e7be897e86ff9de1bf005da7e6551200e2901f93659d11805504be3242a2442e",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:50:33",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"1995\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"01\",\"day\":\"09\",\"year\":\"2025\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Electrical and Computer Engineering",
+      "start_date_as_entered": "1995-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Electrical and Computer Engineering) start 1995-03. The department on the row agrees with the unit the census admitted the PI from. Start 1995 is the self-entered start year of the earliest such row, a lower bound. End 2025 is the endDate year of the last row (D-0148).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jooyoung Park": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_jooyoung_park",
+    "start": "1993",
+    "end": "2023",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-8949-593X/affiliationGroups.json",
+      "sha256": "06f0ed6058147770b52325732ea7b9a7cb63b42e3a1e072125748e32f6b19868",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Prof.\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:51:05",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Prof.\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"1993\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"28\",\"year\":\"2023\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Prof.",
+      "school": "Korea University",
+      "department": "Department of Control & Instrumentation Engineering",
+      "start_date_as_entered": "1993-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Prof. (Korea University, Department of Control & Instrumentation Engineering) start 1993-03. The department on the row agrees with the unit the census admitted the PI from. Start 1993 is the self-entered start year of the earliest such row, a lower bound. End 2023 is the endDate year of the last row (D-0148).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jin Tae Kwak": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_jin_tae_kwak",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0287-4097/affiliationGroups.json",
+      "sha256": "f27529d2340cf85442426a364b2b28fef729f56bb9a339fdc2f0ae4c4bfb1f38",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:54:24",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2020\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"02\",\"day\":\"28\",\"year\":\"2025\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "Electrical Engineering",
+      "start_date_as_entered": "2020-09"
+     },
+     {
+      "url": "https://orcid.org/0000-0003-0287-4097/affiliationGroups.json",
+      "sha256": "f27529d2340cf85442426a364b2b28fef729f56bb9a339fdc2f0ae4c4bfb1f38",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:54:24",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/3/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2025\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Electrical Engineering",
+      "start_date_as_entered": "2025-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Associate Professor (Korea University, Electrical Engineering) start 2020-09; Professor (Korea University, Electrical Engineering) start 2025-03. The department on the row agrees with the unit the census admitted the PI from. Start 2020 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Junghee Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_junghee_lee",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0733-0136/affiliationGroups.json",
+      "sha256": "5f4f121aa7eac7ff4ef6b8c2892cf7c1710d70136130ea393e20dae296fa0537",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:56:29",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"\",\"year\":\"2019\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "School of Cybersecurity",
+      "start_date_as_entered": "2019-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, School of Cybersecurity) start 2019-03. The department on the row agrees with the unit the census admitted the PI from. Start 2019 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Hyung-Min Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_hyung_min_lee",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-1191-3553/affiliationGroups.json",
+      "sha256": "d1f60a3aa83a61d2e98c8db8307fbeceff7ce01973e4d1f25cda93b71c3ee9c8",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:58:22",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2017\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "Electrical Engineering",
+      "start_date_as_entered": "2017-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Associate Professor (Korea University, Electrical Engineering) start 2017-03. The department on the row agrees with the unit the census admitted the PI from. Start 2017 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Sungbin Lim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_sungbin_lim",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-2684-2022/affiliationGroups.json",
+      "sha256": "534ad326b6acaf794e77c62982946d8c85ea7e0236775cc65d688c65abe6e43c",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T23:01:30",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2023\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"08\",\"day\":\"31\",\"year\":\"2024\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Assistant Professor",
+      "school": "Korea University",
+      "department": "Department of Statistics",
+      "start_date_as_entered": "2023-03"
+     },
+     {
+      "url": "https://orcid.org/0000-0003-2684-2022/affiliationGroups.json",
+      "sha256": "534ad326b6acaf794e77c62982946d8c85ea7e0236775cc65d688c65abe6e43c",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T23:01:30",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/3/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2024\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "Department of Statistics",
+      "start_date_as_entered": "2024-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Assistant Professor (Korea University, Department of Statistics) start 2023-03; Associate Professor (Korea University, Department of Statistics) start 2024-09. The department on the row agrees with the unit the census admitted the PI from. Start 2023 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Wonsuk Choi": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_wonsuk_choi",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-3253-4827/affiliationGroups.json",
+      "sha256": "842054ecc89934f3d1a14da4f8050950fc980d395641be646b322f727f1ae649",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T23:03:30",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2023\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Assistant Professor",
+      "school": "Korea University",
+      "department": "Graduate School of Information Security",
+      "start_date_as_entered": "2023-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Assistant Professor (Korea University, Graduate School of Information Security) start 2023-03. The department on the row agrees with the unit the census admitted the PI from. Start 2023 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Namyoon Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_namyoon_lee",
+    "start": "2022",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-4321-4108/affiliationGroups.json",
+      "sha256": "4ead8e3fc16261416469b179cb3e1ffe3a3bfa1d91a2240ef85694f6251d483e",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T23:05:23",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2022\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "EE",
+      "start_date_as_entered": "2022-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Associate Professor (Korea University, EE) start 2022-03. The department on the row agrees with the unit the census admitted the PI from. Start 2022 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Gunwoo Noh": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_gunwoo_noh",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-4817-7932/affiliationGroups.json",
+      "sha256": "afb8d46c0a752ab12fc598b5f87e14113efea2b54dd0f49ac8398d34add2452f",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T23:07:21",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2021\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University",
+      "department": "Mechanical Engineering",
+      "start_date_as_entered": "2021-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Associate Professor (Korea University, Mechanical Engineering) start 2021-03. The department on the row agrees with the unit the census admitted the PI from. Start 2021 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Sangheon Pack": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_sangheon_pack",
+    "start": "2007",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-1085-1568/affiliationGroups.json",
+      "sha256": "ec551467d701cfa18854a9cb80f1ecde5270189b10298f5c0a18c0b898e961ea",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:33:38",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2007\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "School of Electrical Engineering",
+      "start_date_as_entered": "2007-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, School of Electrical Engineering) start 2007-03. The department on the row agrees with the unit the census admitted the PI from. Start 2007 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Chang-Su Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_chang_su_kim",
+    "start": "2005",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-4276-1831/affiliationGroups.json",
+      "sha256": "90de1b96d3107fde420092178daf307de96307f4ed091a523145c1c69ff3bc2e",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:38:04",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2005\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "School of Electrical Engineering",
+      "start_date_as_entered": "2005-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, School of Electrical Engineering) start 2005-09. The department on the row agrees with the unit the census admitted the PI from. Start 2005 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Hongchul Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_hongchul_lee",
+    "start": "1996",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-4407-0348/affiliationGroups.json",
+      "sha256": "7490282a6d714e16b7879268763f879f705bdf36805303563f49a730d192bbc2",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:38:16",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"1996\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Industrial and management engineering",
+      "start_date_as_entered": "1996-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Industrial and management engineering) start 1996-03. The department on the row agrees with the unit the census admitted the PI from. Start 1996 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Young-Chai Ko": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_young_chai_ko",
+    "start": "2004",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-1043-9028/affiliationGroups.json",
+      "sha256": "ed03aacdedca19a5caa7940743045eaafca79e5bf4b35a716e6580e1e9f0b0fd",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:56:59",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2004\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"12\",\"day\":\"31\",\"year\":\"2035\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "School of Electrical Engineering",
+      "start_date_as_entered": "2004-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, School of Electrical Engineering) start 2004-03. The department on the row agrees with the unit the census admitted the PI from. Start 2004 is the self-entered start year of the earliest such row, a lower bound. The row carries a scheduled endDate (2035) that is in the future; it is a planned date, not a departure, so no end is claimed.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jong-Kook Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_jong_kook_kim",
+    "start": "2007",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-1828-7807/affiliationGroups.json",
+      "sha256": "7e8b5afaf90a7c7fc0cd5d1ba41589bb10e84addb0e510a3aacb8ff6213968d5",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:59:17",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"\",\"year\":\"2007\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "ECE",
+      "start_date_as_entered": "2007-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, ECE) start 2007-03. The department on the row agrees with the unit the census admitted the PI from. Start 2007 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Myo Taeg Lim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_myo_taeg_lim",
+    "start": "1996",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-2990-8066/affiliationGroups.json",
+      "sha256": "00b6f5cddd987887a8b0963b35ab6f5c5e1093affabb24247f0ec12537fadd3c",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T23:02:34",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"1996\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Electrical Engineering",
+      "start_date_as_entered": "1996-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Electrical Engineering) start 1996-09. The department on the row agrees with the unit the census admitted the PI from. Start 1996 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Hwangnam Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_hwangnam_kim",
+    "start": "2006",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-4322-8518/affiliationGroups.json",
+      "sha256": "49d3163b3b71b4a89926a665f5211fd3766746f7e227b048c21a4a68ebeb5b9b",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T23:05:35",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2006\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Electrical Engineering",
+      "start_date_as_entered": "2006-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Electrical Engineering) start 2006-03. The department on the row agrees with the unit the census admitted the PI from. Start 2006 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Hong Seo Ryoo": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_hong_seo_ryoo",
+    "start": "2003",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-5456-8943/affiliationGroups.json",
+      "sha256": "eaf46fc6d479937591e2fc57485a7b27e657b417ba146ce5311f324f31e5bd20",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant, Associate and Full Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:23:37",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/1/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant, Associate and Full Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2003\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Assistant, Associate and Full Professor",
+      "school": "Korea University",
+      "department": "Industrial and Management Engineering",
+      "start_date_as_entered": "2003-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Assistant, Associate and Full Professor (Korea University, Industrial and Management Engineering) start 2003-09. The department on the row agrees with the unit the census admitted the PI from. Start 2003 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Sungkyu Seo": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_sungkyu_seo",
+    "start": "2008",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7990-7390/affiliationGroups.json",
+      "sha256": "8b22cb0ee735946b6a68e0ad43029fdfc369abb9d61b533a928965c468dd9342",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:28:25",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University - Sejeong Campus\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2008\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate Professor",
+      "school": "Korea University - Sejeong Campus",
+      "department": "Electronics and Information Engineering",
+      "start_date_as_entered": "2008-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Associate Professor (Korea University - Sejeong Campus, Electronics and Information Engineering) start 2008-03. The department on the row agrees with the unit the census admitted the PI from. Start 2008 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Junseok Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_junseok_kim",
+    "start": "2008",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-0484-9189/affiliationGroups.json",
+      "sha256": "2ceb4d7a56b50657533aa64816d998af92addee2bf727f7ae3a39373cca1628f",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:32:26",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2008\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Mathematics",
+      "start_date_as_entered": "2008-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Mathematics) start 2008-03. The department on the row agrees with the unit the census admitted the PI from. Start 2008 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Seungsang Oh": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_seungsang_oh",
+    "start": "2002",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-4975-9977/affiliationGroups.json",
+      "sha256": "b0994b97f51c1c1efffb0b92a8549cdd396da77e1f378eecd5f461b6585317f9",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T23:08:06",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"\",\"year\":\"2002\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Deptment of Mathematics",
+      "start_date_as_entered": "2002-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Deptment of Mathematics) start 2002-09. The department on the row agrees with the unit the census admitted the PI from. Start 2002 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jong-Hwan Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_jong_hwan_lee",
+    "start": "2009",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-8902-6009/affiliationGroups.json",
+      "sha256": "8faf5bb6523df3a2bc32a7b57399d10453c45a15af2a822dbf1e7141d10e9b33",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant, Associate, and Full Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:50:49",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Assistant, Associate, and Full Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2009\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Assistant, Associate, and Full Professor",
+      "school": "Korea University",
+      "department": "Brain and Cognitive Engineering",
+      "start_date_as_entered": "2009-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Assistant, Associate, and Full Professor (Korea University, Brain and Cognitive Engineering) start 2009-09. The department on the row agrees with the unit the census admitted the PI from. Start 2009 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Minho Jo": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_minho_jo",
+    "start": "2008",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7311-6459/affiliationGroups.json",
+      "sha256": "3f1b5e68f19a18131a7de9fe5e053aaffc9ec0e78b2f42e24e8e21347c879c0e",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:26:25",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University - Sejeong Campus\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"09\",\"day\":\"01\",\"year\":\"2008\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University - Sejeong Campus",
+      "department": "Department of Computer Science and Software Engineering",
+      "start_date_as_entered": "2008-09"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University - Sejeong Campus, Department of Computer Science and Software Engineering) start 2008-09. The department on the row agrees with the unit the census admitted the PI from. Start 2008 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Hyunhwan Jeong": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_hyunhwan_jeong",
+    "start": "2015",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7616-6531/affiliationGroups.json",
+      "sha256": "c2a897dfb8b22f41d106b78a08b3f468e626a6f4e51224c076e782af51e25877",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Associate professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:27:13",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Associate professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"\",\"year\":\"2015\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Associate professor",
+      "school": "Korea University",
+      "department": "Department of Control and Instrumentation Engineering",
+      "start_date_as_entered": "2015-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Associate professor (Korea University, Department of Control and Instrumentation Engineering) start 2015-03. The department on the row agrees with the unit the census admitted the PI from. Start 2015 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Joono Cheong": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_joono_cheong",
+    "start": "2005",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-6220-0513/affiliationGroups.json",
+      "sha256": "07d28d966f1150450090240e96b4c9d8b6d0f65d6dcc6e47bf51bddc1aa98d6f",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T22:43:10",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2005\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Control and Instrumentation Engineering",
+      "start_date_as_entered": "2005-03"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Control and Instrumentation Engineering) start 2005-03. The department on the row agrees with the unit the census admitted the PI from. Start 2005 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Shinsuk Park": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_shinsuk_park",
+    "start": "2004",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-3714-1061/affiliationGroups.json",
+      "sha256": "5773d6dfe1bc765bb5594fe9a192f785267757f4b6697b20bb468c378b6da48a",
+      "quote": "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T23:03:57",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"Korea University\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"\",\"day\":\"\",\"year\":\"2004\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ],
+      "role": "Professor",
+      "school": "Korea University",
+      "department": "Mechanical Engineering",
+      "start_date_as_entered": "2004"
+     }
+    ],
+    "note": "D-0195 (2026-12-17): the PI's own ORCID employment record, read from the copy stored in schools/korea/raw/school-captures.sqlite (orcid.org not contacted), names Korea University with faculty ranks: Professor (Korea University, Mechanical Engineering) start 2004. The department on the row agrees with the unit the census admitted the PI from. Start 2004 is the self-entered start year of the earliest such row, a lower bound. No endDate on the latest row: end open.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Sangkyun Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_sangkyun_lee",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://air.korea.ac.kr/members",
+      "sha256": "d76ffc093243ffaa031606cb8182d62d3898fd1eee7ec5de2eb03ed4f33a2623",
+      "quote": "Assistant Professor, Korea University , 2020 ~ 2021",
+      "observed": "2026-12-15T01:00:20",
+      "kind": "profile_career_span",
+      "quotes": [
+       "Assistant Professor, Korea University , 2020 ~ 2021",
+       "Associate Professor, Korea University , 2022 ~ current"
+      ]
+     }
+    ],
+    "note": "D-0151 own-lab-page career span (AIR Lab members page, group leader): Assistant Professor, Korea University 2020 ~ 2021, then Associate Professor 2022 ~ current. Start 2020; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Yong Sin Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_yong_sin_kim",
+    "start": "2014",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://oasis.korea.ac.kr/professor.html",
+      "sha256": "d5ead8350ac2e1b919063522a41db0f0ffe43898b2daf9a5f47dd6023f498cca",
+      "quote": "Prof. Yong Sin Kim",
+      "observed": "2026-12-15T01:11:48",
+      "kind": "explicit_appointment_statement",
+      "quotes": [
+       "Prof. Yong Sin Kim",
+       "In 2014, he joined the faculty of the School of Electrical Engineering, Korea University, Korea."
+      ]
+     }
+    ],
+    "note": "His own OASIS lab professor page, headed 'Prof. Yong Sin Kim', says 'In 2014, he joined the faculty of the School of Electrical Engineering, Korea University' (the page states no rank at joining; the same page and his stored ORCID row title him Professor). Start 2014; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jungheum Park": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_jungheum_park",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://dfrc.korea.ac.kr/aboutus_professor",
+      "sha256": "4d5d2774f1e20b7e04b3d78efb4779a06ea0e3242642a827359df107f3a52ec5",
+      "quote": "Jungheum Park (박정흠) Associate Professor School of Cybersecurity Korea University",
+      "observed": "2026-12-15T01:45:57",
+      "kind": "profile_career_span",
+      "quotes": [
+       "Jungheum Park (박정흠) Associate Professor School of Cybersecurity Korea University",
+       "2014, 2019 ~ 2021 고려대학교 정보보호연구원 연구교수",
+       "2021년 ~ Present 고려대학교 정보보호대학원 / 스마트보안학부, 사이버국방학과 조교수, 부교수"
+      ]
+     }
+    ],
+    "note": "D-0151/D-0196 own-page career span (DFRC professor page): 연구교수 (research professor, Institute of Information Security & Cryptology, Korea University) 2019 ~ 2021, then 조교수/부교수 in the School of Cybersecurity 2021 ~ Present; the research-professor years count (D-0196) and are contiguous with the ladder post, so the period starts 2019. A separate single 2014 research-professor stint is not claimed (not contiguous).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Nakju Doh": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_nakju_doh",
+    "start": "2006",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://perl.korea.ac.kr/member/professor",
+      "sha256": "2249d231885a8eba0426b4636b31a63283a3bd9d1c456b31d6465bc7d3a8d68f",
+      "quote": "2006.09 ~ 2011.02",
+      "observed": "2026-12-15T02:25:51",
+      "kind": "profile_career_span",
+      "quotes": [
+       "2006.09 ~ 2011.02",
+       "Assistant Professor, School of Electrical Engineering, Korea University, Korea",
+       "Associate Professor, School of Electrical Engineering, Korea University, Korea"
+      ]
+     }
+    ],
+    "note": "D-0151 own-lab-page career table (PERL, Professor page): nine dated rows pair in order with nine post rows; 2006.09 ~ 2011.02 pairs with 'Assistant Professor, School of Electrical Engineering, Korea University' and 2011.03 ~ Now with 'Associate Professor ...'. The pairing is by row order in two parallel lists (flagged for review). Start 2006; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Joongheon Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_joongheon_kim",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://sites.google.com/view/aimlab-kuee/members/joongheonkim",
+      "sha256": "89691a2a607ddd2699a3b06aa0639e9d1414d0be152f4628a494d3d73f7fbea8",
+      "quote": "has been with Korea University , Seoul, Korea, since September 2019, and he is currently a professor",
+      "observed": "2026-12-15T02:33:34",
+      "kind": "explicit_appointment_statement"
+     }
+    ],
+    "note": "His own AIM Lab page: 'Dr. Joongheon Kim ... has been with Korea University, Seoul, Korea, since September 2019, and he is currently a professor at the Department of Electrical Engineering'. Start 2019; no end (a visiting post at Seoul National University Hospital is additional, not a departure).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jaegul Choo": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_jaegul_choo",
+    "start": "2015",
+    "end": "2019",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://sites.google.com/site/jaegulchoo/bio",
+      "sha256": "c721f1f2c45dcc56566705fda415414a997ce3613a758a9e2fbcc661857aa7f7",
+      "quote": "He has been an assistant professor in the Dept. of Computer Science and Engineering at Korea University from 2015 to 2019 and then an associate professor in the Dept. of Artificial Intelligence at Korea University in 2019.",
+      "observed": "2026-12-15T00:37:05",
+      "kind": "profile_career_span",
+      "quotes": [
+       "He has been an assistant professor in the Dept. of Computer Science and Engineering at Korea University from 2015 to 2019 and then an associate professor in the Dept. of Artificial Intelligence at Korea University in 2019.",
+       "From 2020 to 2025, He has been an associate professor in the Kim Jaechul Graduate School of Artificial Intelligence at KAIST"
+      ]
+     }
+    ],
+    "note": "His own short bio (now headed KAIST): assistant professor at Korea University 2015 to 2019, then associate professor at Korea University in 2019, and from 2020 a KAIST appointment. Start 2015; end 2019 is the last Korea University year of the same record (D-0148).",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Choon Ki Ahn": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_choon_ki_ahn",
+    "start": "2012",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://control.korea.ac.kr/prof_eng.htm",
+      "sha256": "06c133bafc312a4d24be0a6691a9fe45985821b7a0402fdbb429b2b1964df889",
+      "quote": "Full Professor; Associate Professor; Assistant Professor; School of Electrical Engineering , Korea University, Seoul, Korea , Sep. 2012~",
+      "observed": "2026-12-15T00:40:43",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "His own profile page on the Control Lab site, Education/Career: 'Full Professor; Associate Professor; Assistant Professor; School of Electrical Engineering, Korea University, Seoul, Korea, Sep. 2012~'. Start 2012; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Daekyum Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_daekyum_kim",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://mintlab.korea.ac.kr/members/daekyum-kim",
+      "sha256": "c390965d4b610d8f9637c96e18450e567138d6bdd432ab72462af5309a1d8623",
+      "quote": "2023–Present Assistant Professor Korea University",
+      "observed": "2026-12-15T01:46:00",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "His MINT Lab member profile, Experience: '2023–Present Assistant Professor Korea University'. Start 2023; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Youngjoo Shin": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_youngjoo_shin",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://sites.google.com/view/icseclab/members/professor",
+      "sha256": "00b0d3c860fa7172033f0b9e60e92fa223584ec797456297aca3c41411afc264",
+      "quote": "Assistant Professor, Korea University, Seoul, Korea, 2020.9 - 2022.2",
+      "observed": "2026-12-14T23:20:14",
+      "kind": "profile_career_span",
+      "quotes": [
+       "Assistant Professor, Korea University, Seoul, Korea, 2020.9 - 2022.2",
+       "Associate Professor, Korea University, Seoul, Korea, 2022.3 - present"
+      ]
+     }
+    ],
+    "note": "His own CSL lab professor page, Professional Experience: Assistant Professor, Korea University 2020.9 - 2022.2, Associate Professor 2022.3 - present. Start 2020; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Insup Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_insup_lee",
+    "start": "2025",
+    "end": "2026",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://insuplee.github.io/files/cv_insuplee.pdf",
+      "sha256": "d7777ef14df755117ee50d1fb8765312211a1829a27a6f21eff5b88e328975b4",
+      "quote": "Lecturer, Computer Networks (SCS302, Fall 2025), Korea University",
+      "observed": "2026-12-15T01:46:20",
+      "kind": "profile_career_span",
+      "quotes": [
+       "Lecturer, Computer Networks (SCS302, Fall 2025), Korea University",
+       "Sep 2025 - Feb 2026"
+      ]
+     }
+    ],
+    "note": "D-0198 teaching basis: his own CV (Teaching Experience) lists 'Lecturer, Computer Networks (SCS302, Fall 2025), Korea University, Sep 2025 - Feb 2026'. The period covers that dated teaching post only: 2025 to 2026.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Wonjae Shin": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_wonjae_shin",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://sites.google.com/view/theshinlab/people/faculty",
+      "sha256": "1520ce67b5ccf8ebbf2c5e02e94573f217843e403a5bac15fdba915e99e934d2",
+      "quote": "Associate Professor, Korea University ( 고려대학교 ), '2 3.9 - 현재",
+      "observed": "2026-12-17T18:57:21",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "His own lab faculty page, Experience: \"Associate Professor, Korea University ( 고려대학교 ), '23.9 - 현재\" (the page's spacing splits the digits). Start 2023; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jong-Ok Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_jong_ok_kim",
+    "start": "2009",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://sites.google.com/a/icq.korea.ac.kr/iml/people/professor",
+      "sha256": "8c1737419899020289c2e44b17d384318015d53a2c67dff8a7f76bbd77c5bba4",
+      "quote": "2009 ~ Present, Professor, School of Electrical Engineering, Korea University, Korea",
+      "observed": "2026-12-17T18:57:23",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "His own IML lab professor page, Experience: '2009 ~ Present, Professor, School of Electrical Engineering, Korea University, Korea'. Start 2009; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Seung-Won Jung": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_seung_won_jung",
+    "start": "2020",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://sites.google.com/view/deepiplab/members/project-definition",
+      "sha256": "81525906c70bde6c1bb96bf14bb904c63b18e08108ef2163f26fc589b9434ee8",
+      "quote": "Mar. 2020 - Aug. 2020, Assistant Professor, School of Electrical Engineering, Korea University",
+      "observed": "2026-12-17T18:57:25",
+      "kind": "profile_career_span",
+      "quotes": [
+       "Mar. 2020 - Aug. 2020, Assistant Professor, School of Electrical Engineering, Korea University",
+       "Sep. 2020 - Aug. 2025, Associate Professor, School of Electrical Engineering, Korea University"
+      ]
+     }
+    ],
+    "note": "His own Deep Image Processing Lab professor page, Work Experience: Assistant Professor, School of Electrical Engineering, Korea University, Mar. 2020 - Aug. 2020, then Associate Professor Sep. 2020 - Aug. 2025, then Professor. Start 2020 (the earlier 2011-12 Research Professor and Lecturer posts at Korea University are separated by Samsung and Dongguk posts, so not contiguous and not claimed); no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Chulwoo Kim": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_chulwoo_kim",
+    "start": "2002",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://kilby2.korea.ac.kr/people/professor",
+      "sha256": "e867d76e1f7868972550d1067266b21ef1c4df9b645059b041816cd0dd236dc5",
+      "quote": "2002. 9 - present Professor, Dept. of Electronics and Computer Engineering Korea University",
+      "observed": "2026-12-17T18:57:25",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "His own AISL lab professor page, Experience: '2002. 9 - present Professor, Dept. of Electronics and Computer Engineering Korea University'. Start 2002; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Sang Hyun Lee": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_sang_hyun_lee",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://lics.korea.ac.kr/people",
+      "sha256": "295e067e91802fb0d33c1c0ff03c520dd936f48faa9ac00298fc0d1f5f8d6cb1",
+      "quote": "2017 - Present Professor, Korea University, Seoul, Korea",
+      "observed": "2026-12-17T19:01:56",
+      "kind": "profile_career_span",
+      "quotes": [
+       "2017 - Present Professor, Korea University, Seoul, Korea",
+       "2016 - 2017 Assistant Professor, Pusan National University, Busan, Korea"
+      ]
+     }
+    ],
+    "note": "His own LICS lab People page, Experience: '2017 - Present Professor, Korea University, Seoul, Korea' (preceded by Pusan National University 2016 - 2017). Start 2017; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Kyong Hwan Jin": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_kyong_hwan_jin",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ipa.korea.ac.kr/prof.html",
+      "sha256": "84b1cf28b8771793bcedff8d62c444dfa3f9e0bceb5cfc00c701bc3761ef4239",
+      "quote": "Associate Professor, Korea University, School of Electrical Engineering, Sep. 2023 - Current",
+      "observed": "2026-12-17T19:01:56",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "His own IPA lab Professor page, Work Experience: 'Associate Professor, Korea University, School of Electrical Engineering, Sep. 2023 - Current' (preceded by DGIST 2021-2023). Start 2023; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Youngsu Cha": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_youngsu_cha",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://sites.google.com/site/givemong/",
+      "sha256": "ffe7e7cff9f79bc0cd20abf30413bfeb99a73abd63ebb715dd83ff3379a4dcdc",
+      "quote": "Assistant Professor, Korea University, 2021-2022",
+      "observed": "2026-12-17T19:03:05",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "His own personal page, Experience: 'Associate Professor, Korea University, 2022-Present; Assistant Professor, Korea University, 2021-2022' (preceded by KIST posts). Start 2021; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
+ },
+ "Jongsun Park": {
+  "periods": [
+   {
+    "id": "override_period_s4korea_jongsun_park",
+    "start": "2008",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://faculty.korea.ac.kr/kufaculty/jongsun/index.do",
+      "sha256": "2be9d28897d637eef75065f2486f38e9cb1179b1418f2117bd0d0857df84952b",
+      "quote": "2008~Present Assistant/Associate/Full Professor, School of Electrical Engineering, Korea University, Seoul, Korea",
+      "observed": "2026-12-17T19:03:47",
+      "kind": "profile_career_span",
+      "quotes": [
+       "2008~Present Assistant/Associate/Full Professor, School of Electrical Engineering, Korea University, Seoul, Korea",
+       "He joined the Electrical Engineering faculty of the Korea University, Seoul, Korea, in 2008."
+      ]
+     }
+    ],
+    "note": "His profile on the Korea University faculty portal (faculty.korea.ac.kr), Experience: '2008~Present Assistant/Associate/Full Professor, School of Electrical Engineering, Korea University'; the biography repeats 'He joined the Electrical Engineering faculty of the Korea University ... in 2008'. Start 2008; no end.",
+    "reviewed": "s4_addperiods_20261217"
+   }
+  ]
  }
 }
