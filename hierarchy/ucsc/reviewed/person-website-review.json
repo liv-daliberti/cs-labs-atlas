@@ -2,6 +2,18 @@
  "school": "ucsc",
  "rows": [
   {
+   "person": "Vaggos Chatziafratis",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T08:45:00+00:00",
+   "url": "https://cs.stanford.edu/~vaggos/",
+   "decision": "website_found",
+   "sha256": "d27f86a1aab764e697d2c7fe0255727e05819499a772197234149b8915f6c865",
+   "name_quote": "Vaggos (Evangelos) Chatziafratis vaggos at cs.stanford.edu OR vaggos at ucsc.edu",
+   "tie_quote": "As of July 2021, I've joined UC Santa Cruz as an Assistant Professor in the CSE department.",
+   "reason": "Websites audit r1 fix (2026-12-18): his own homepage (kept at his former Stanford address) states his UCSC CSE appointment; cstheory.ucsc.edu is a multi-faculty group page he does not lead, so it was not his site."
+  },
+  {
    "person": "Abel Souza",
    "url": "https://asouza.io",
    "decision": "website_found",
@@ -533,18 +545,6 @@
    "name_quote": "his site Embedded Files Skip to main content Skip to navigation Prof. Sungjin Im Bio Teaching Publications Professional Activities Advising Funding Mi",
    "tie_quote": "ding Misc Sungjin Im Associate Professor Computer Science Engineering University of California, Santa Cruz Please note: I do not have a PhD opening for the Fall 2027. Sungjin I",
    "reason": "own site/group site the PI leads; read stored page"
-  },
-  {
-   "person": "Vaggos Chatziafratis",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T08:45:00+00:00",
-   "url": "https://cs.stanford.edu/~vaggos/",
-   "decision": "website_found",
-   "sha256": "d27f86a1aab764e697d2c7fe0255727e05819499a772197234149b8915f6c865",
-   "name_quote": "Vaggos (Evangelos) Chatziafratis vaggos at cs.stanford.edu OR vaggos at ucsc.edu",
-   "tie_quote": "As of July 2021, I've joined UC Santa Cruz as an Assistant Professor in the CSE department.",
-   "reason": "Websites audit r1 fix (2026-12-18): his own homepage (kept at his former Stanford address) states his UCSC CSE appointment; cstheory.ucsc.edu is a multi-faculty group page he does not lead, so it was not his site."
   },
   {
    "person": "Xin Eric Wang",
@@ -1582,6 +1582,30 @@
      "quote": "Prior to Robust.AI, she was a tenured professor at the University of California, Santa Cruz"
     }
    ]
+  },
+  {
+   "person": "Evangelos Chatziafratis",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T08:45:00+00:00",
+   "url": "https://cs.stanford.edu/~vaggos/",
+   "decision": "website_found",
+   "sha256": "d27f86a1aab764e697d2c7fe0255727e05819499a772197234149b8915f6c865",
+   "name_quote": "Vaggos (Evangelos) Chatziafratis vaggos at cs.stanford.edu OR vaggos at ucsc.edu",
+   "tie_quote": "As of July 2021, I've joined UC Santa Cruz as an Assistant Professor in the CSE department.",
+   "reason": "Websites audit r1 fix (2026-12-18): his own homepage (kept at his former Stanford address) states his UCSC CSE appointment; cstheory.ucsc.edu is a multi-faculty group page he does not lead, so it was not his site. Re-keyed 2026-12-18 from the old census name 'Vaggos Chatziafratis' to the register name."
+  },
+  {
+   "person": "J. J. Garcia-Luna-Aceves",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T09:10:00+00:00",
+   "url": "https://web.archive.org/web/20221204114236id_/http://users.soe.ucsc.edu/~jj/",
+   "decision": "website_found",
+   "sha256": "69678bf75df5406b47a883e72d4fae027fed397e4170c599f28d7d66bb6f5512",
+   "name_quote": "J.J. GARCIA-LUNA-ACEVES Distinguished Professor of Computer Science and Engineering",
+   "tie_quote": "Dr. Garcia-Luna-Aceves is a Disinguished Professor of Computer Science and Engineering at UCSC",
+   "reason": "Departed-PI rule (pre-audit sweep 2026-12-18): he joined the University of Toronto in 2023, so the register's current U of T profile does not count. His own UCSC homepage users.soe.ucsc.edu/~jj/ (linked from his campus-directory profile), read from the Wayback copy of 2022-12-04, from his UCSC years. The host's robots.txt is unreadable (SSL error), which does not bar (D-0106)."
   }
  ]
 }

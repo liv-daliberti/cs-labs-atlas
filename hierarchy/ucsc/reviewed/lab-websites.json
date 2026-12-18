@@ -108,7 +108,6 @@
   "Sung-Mo Kang",
   "Sungjin Im",
   "Suresh K Lodha",
-  "Swaminathan Vishwanathan",
   "Tracy Larrabee",
   "Tyler R Sorensen",
   "Wang-Chiew Tan",
@@ -1636,6 +1635,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fengineering.ucsc.edu%2Fpeople%2Fjj&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T09:40:48+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20221204114236id_/http://users.soe.ucsc.edu/~jj/",
+     "at": "2026-12-18T09:10:00+00:00",
+     "sha256": "69678bf75df5406b47a883e72d4fae027fed397e4170c599f28d7d66bb6f5512",
+     "name_quote": "J.J. GARCIA-LUNA-ACEVES Distinguished Professor of Computer Science and Engineering",
+     "tie_quote": "Dr. Garcia-Luna-Aceves is a Disinguished Professor of Computer Science and Engineering at UCSC",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Departed-PI rule (pre-audit sweep 2026-12-18): he joined the University of Toronto in 2023, so the register's current U of T profile does not count. His own UCSC homepage users.soe.ucsc.edu/~jj/ (linked from his campus-directory profile), read from the Wayback copy of 2022-12-04, from his UCSC years. The host's robots.txt is unreadable (SSL error), which does not bar (D-0106)."
     }
    ],
    "places_checked": [
@@ -1652,14 +1663,14 @@
    "checked_at": "2026-12-13T09:40:48+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.ece.utoronto.ca/people/garcia-luna-aceves-j-j/",
+   "url": "https://web.archive.org/web/20221204114236id_/http://users.soe.ucsc.edu/~jj/",
    "kind": "pi_homepage",
    "people_page": "https://www.ece.utoronto.ca/people/garcia-luna-aceves-j-j/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://campusdirectory.ucsc.edu/cd_detail?uid=jjaceves",
-   "sha256": "49ab6da4d5538d2c460ff9307a782dde6c8e70afdf3b8415d950cc65250147de",
+   "sha256": "69678bf75df5406b47a883e72d4fae027fed397e4170c599f28d7d66bb6f5512",
    "evidence": {
     "url": "https://www.ece.utoronto.ca/people/garcia-luna-aceves-j-j/",
     "sha256": "49ab6da4d5538d2c460ff9307a782dde6c8e70afdf3b8415d950cc65250147de",
@@ -1668,19 +1679,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.ece.utoronto.ca/people/garcia-luna-aceves-j-j/",
-     "at": "2026-12-13T09:40:43+00:00",
-     "result": "listed",
-     "anchor": "University of Toronto Home Page",
-     "on": "https://campusdirectory.ucsc.edu/cd_detail?uid=jjaceves"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20221204114236id_/http://users.soe.ucsc.edu/~jj/",
+     "at": "2026-12-18T09:10:00+00:00",
+     "sha256": "69678bf75df5406b47a883e72d4fae027fed397e4170c599f28d7d66bb6f5512",
+     "name_quote": "J.J. GARCIA-LUNA-ACEVES Distinguished Professor of Computer Science and Engineering",
+     "tie_quote": "Dr. Garcia-Luna-Aceves is a Disinguished Professor of Computer Science and Engineering at UCSC",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Departed-PI rule (pre-audit sweep 2026-12-18): he joined the University of Toronto in 2023, so the register's current U of T profile does not count. His own UCSC homepage users.soe.ucsc.edu/~jj/ (linked from his campus-directory profile), read from the Wayback copy of 2022-12-04, from his UCSC years. The host's robots.txt is unreadable (SSL error), which does not bar (D-0106)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "garcia luna aceves professor electrical computer engineering skip to content of engineering of hom"
+   "verified_by": "hand_review",
+   "verification_reason": "Departed-PI rule (pre-audit sweep 2026-12-18): he joined the University of Toronto in 2023, so the register's current U of T profile does not count. His own UCSC homepage users.soe.ucsc.edu/~jj/ (linked from his campus-directory profile), read from the Wayback copy of 2022-12-04, from his UCSC years. The host's robots.txt is unreadable (SSL error), which does not bar (D-0106).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.ece.utoronto.ca/people/garcia-luna-aceves-j-j/",
+    "rejected_url": null
+   },
+   "verification_quote": "prof jose joaquin garcia luna aceves garcia luna aceves distinguished professor of computer science and engineering "
   },
   {
    "pi": "Lise C Getoor",
@@ -6042,86 +6064,6 @@
    "verification_quote": "chen qian chen qian professor director of graduate programs department of computer scienc"
   },
   {
-   "pi": "Swaminathan Vishwanathan",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Same person as the registered 'S V N Vishwanathan'; WebSearch 2026-12-17 '\"S. V. N. Vishwanathan\" OR \"Vishy Vishwanathan\" UC Santa Cruz homepage' found only CITRIS/Academic Tree profiles and bibliographies, no personal site. Second search not possible (budget used up).",
-   "audited_at": "2026-12-13T09:42:04+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://registrar.ucsc.edu/catalog/archive/17-18/teaching-adm/index.html",
-     "at": "2026-12-13T09:41:54+00:00",
-     "result": "ok_wayback",
-     "capture_url": "https://web.archive.org/web/20181213000120id_/https://registrar.ucsc.edu/catalog/archive/17-18/teaching-adm/index.html",
-     "sha256": "f2d8a05ea92a414af649f78689002d7ee6b17bd468b89c41b7671a4e80bf897c",
-     "retained_source": "school-captures.sqlite:captures",
-     "source_url": "https://web.archive.org/web/20181213000120id_/https://registrar.ucsc.edu/catalog/archive/17-18/teaching-adm/index.html"
-    },
-    {
-     "source": "department_listing",
-     "url": "https://bpb-us-w2.wpmucdn.com/wordpress.ucsc.edu/dist/e/242/files/2025/08/2016-17-General-Catalog.pdf",
-     "at": "2026-12-13T09:41:54+00:00",
-     "result": "ok",
-     "sha256": "579fdf015a18f1d993c1715390df52738e6fe06abd495a1d8b47e7b2a1f99bc5",
-     "retained_source": "school-captures.sqlite:live",
-     "source_url": "https://bpb-us-w2.wpmucdn.com/wordpress.ucsc.edu/dist/e/242/files/2025/08/2016-17-General-Catalog.pdf"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-13T09:42:04+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-13T09:42:04+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-13T09:42:04+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "wayback_pending",
-     "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fengineering.ucsc.edu%2Fdepartments%2Fcomputer-science-and-engineering%2Ffaculty&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
-     "at": "2026-12-13T09:42:04+00:00",
-     "result": "wayback_deferred"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://engineering.ucsc.edu/departments/computer-science-and-engineering/people/",
-     "at": "2026-12-17T22:52:56+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "34616e2092103bda40279f9b069ba2f6374b0d2c4adb6ac733f1e5b41bd1fdd3",
-     "quote": "Skip to content ucsc.edu BE News Students Current Undergraduate Students Prospective Undergraduate Students Undergraduat"
-    }
-   ],
-   "places_checked": [
-    "department_listing:ok",
-    "department_listing:ok_wayback",
-    "wayback_pending:wayback_deferred"
-   ],
-   "checked_at": "2026-12-13T09:42:04+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Same person as the registered 'S V N Vishwanathan'; WebSearch 2026-12-17 '\"S. V. N. Vishwanathan\" OR \"Vishy Vishwanathan\" UC Santa Cruz homepage' found only CITRIS/Academic Tree profiles and bibliographies, no personal site. Second search not possible (budget used up).",
-   "review_sources": [
-    {
-     "url": "https://engineering.ucsc.edu/departments/computer-science-and-engineering/people/",
-     "sha256": "34616e2092103bda40279f9b069ba2f6374b0d2c4adb6ac733f1e5b41bd1fdd3",
-     "quote": "Skip to content ucsc.edu BE News Students Current Undergraduate Students Prospective Undergraduate Students Undergraduat"
-    }
-   ]
-  },
-  {
    "pi": "Alexander Lee Wolf",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
@@ -9239,8 +9181,8 @@
   {
    "pi": "Evangelos Chatziafratis",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T09:41:54+00:00",
    "checks": [
     {
@@ -9360,6 +9302,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fengineering.ucsc.edu%2Fdepartments%2Fcomputer-science-and-engineering%2Ffaculty&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T09:41:54+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.stanford.edu/~vaggos/",
+     "at": "2026-12-18T08:45:00+00:00",
+     "sha256": "d27f86a1aab764e697d2c7fe0255727e05819499a772197234149b8915f6c865",
+     "name_quote": "Vaggos (Evangelos) Chatziafratis vaggos at cs.stanford.edu OR vaggos at ucsc.edu",
+     "tie_quote": "As of July 2021, I've joined UC Santa Cruz as an Assistant Professor in the CSE department.",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Websites audit r1 fix (2026-12-18): his own homepage (kept at his former Stanford address) states his UCSC CSE appointment; cstheory.ucsc.edu is a multi-faculty group page he does not lead, so it was not his site. Re-keyed 2026-12-18 from the old census name 'Vaggos Chatziafratis' to the register name."
     }
    ],
    "places_checked": [
@@ -9377,14 +9331,14 @@
    "checked_at": "2026-12-13T09:41:54+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://cstheory.ucsc.edu/",
-   "kind": "lab_site",
+   "url": "https://cs.stanford.edu/~vaggos/",
+   "kind": "pi_homepage",
    "people_page": "https://cstheory.ucsc.edu/#faculty",
    "alumni_page": null,
    "pubs_page": "https://cstheory.ucsc.edu/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://campusdirectory.ucsc.edu/cd_detail?uid=evchatzi",
-   "sha256": "55541f0f0b65b970d607181a80ce04fc1ccf1b5ff427a0036b94d05426229338",
+   "sha256": "d27f86a1aab764e697d2c7fe0255727e05819499a772197234149b8915f6c865",
    "evidence": {
     "url": "https://cstheory.ucsc.edu/",
     "sha256": "55541f0f0b65b970d607181a80ce04fc1ccf1b5ff427a0036b94d05426229338",
@@ -9393,19 +9347,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://cstheory.ucsc.edu/",
-     "at": "2026-12-13T09:41:52+00:00",
-     "result": "listed",
-     "anchor": "UCSC webpage",
-     "on": "https://campusdirectory.ucsc.edu/cd_detail?uid=evchatzi"
+     "source": "web_search_reviewed",
+     "url": "https://cs.stanford.edu/~vaggos/",
+     "at": "2026-12-18T08:45:00+00:00",
+     "sha256": "d27f86a1aab764e697d2c7fe0255727e05819499a772197234149b8915f6c865",
+     "name_quote": "Vaggos (Evangelos) Chatziafratis vaggos at cs.stanford.edu OR vaggos at ucsc.edu",
+     "tie_quote": "As of July 2021, I've joined UC Santa Cruz as an Assistant Professor in the CSE department.",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Websites audit r1 fix (2026-12-18): his own homepage (kept at his former Stanford address) states his UCSC CSE appointment; cstheory.ucsc.edu is a multi-faculty group page he does not lead, so it was not his site. Re-keyed 2026-12-18 from the old census name 'Vaggos Chatziafratis' to the register name."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "mal verification logic computational ecology fairness in ml vaggos chatziafratis assistant professor approximation algorithms foundations of data science machin"
+   "verified_by": "hand_review",
+   "verification_reason": "Websites audit r1 fix (2026-12-18): his own homepage (kept at his former Stanford address) states his UCSC CSE appointment; cstheory.ucsc.edu is a multi-faculty group page he does not lead, so it was not his site. Re-keyed 2026-12-18 from the old census name 'Vaggos Chatziafratis' to the register name.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cstheory.ucsc.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "ts gtag js new date gtag config vaggos chatziafratis vaggos evangelos chatziafratis vaggos at cs stanford edu or vaggos at ucsc edu check also my google scholar as"
   },
   {
    "pi": "Liting Hu",
@@ -15473,8 +15438,8 @@
   {
    "pi": "Elin Carstensdottir",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Web searches 2026-12-17: \"Elin Carstensdottir UC Santa Cruz homepage\" and \"Elin Carstensdottir lab OR group OR personal website games narrative UCSC\" found no personal site. The only lead is the Interaction Dynamics Lab site idlab.sites.ucsc.edu (she is named its director in a search snippet), but the stored page is an unfilled default CMS stub (lorem ipsum, no person named), which is not a website. Not found: name.com/.org/.net, github.io, sites.google.com.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T09:43:56+00:00",
    "checks": [
     {
@@ -15533,12 +15498,16 @@
      "result": "wayback_deferred"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://idlab.sites.ucsc.edu/",
-     "at": "2026-12-17T22:32:22+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "3ef606bc165668135826659b644bae851ded547ccd4fa8f725a5e5164638e0ef",
-     "quote": "Interaction Dynamics Lab Storytelling, Simulation and Serious Games"
+     "source": "web_search_reviewed",
+     "url": "https://idlab.sites.ucsc.edu/people/",
+     "at": "2026-12-18T08:45:00+00:00",
+     "sha256": "4b458e6254cb902aa3b08e92b3815f43647d70a64371fcc2667fb6d4c144d7da",
+     "name_quote": "Interaction Dynamics Lab Storytelling, Simulation and Serious Games People Director Dr. Elin Carstensdottir",
+     "tie_quote": "Ben is a gameplay programmer attending UC Santa Cruz",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Websites audit r1 fix (2026-12-18): the lab she directs, on UCSC's sites.ucsc.edu host; its People page names her Director and its members are UCSC students. The lab's home page is an unfilled stub, so the People page is the site address."
     }
    ],
    "places_checked": [
@@ -15551,18 +15520,38 @@
    "checked_at": "2026-12-13T09:43:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Web searches 2026-12-17: \"Elin Carstensdottir UC Santa Cruz homepage\" and \"Elin Carstensdottir lab OR group OR personal website games narrative UCSC\" found no personal site. The only lead is the Interaction Dynamics Lab site idlab.sites.ucsc.edu (she is named its director in a search snippet), but the stored page is an unfilled default CMS stub (lorem ipsum, no person named), which is not a website. Not found: name.com/.org/.net, github.io, sites.google.com.",
-   "review_sources": [
+   "url": "https://idlab.sites.ucsc.edu/people/",
+   "kind": "lab_site",
+   "sha256": "4b458e6254cb902aa3b08e92b3815f43647d70a64371fcc2667fb6d4c144d7da",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://idlab.sites.ucsc.edu/",
-     "sha256": "3ef606bc165668135826659b644bae851ded547ccd4fa8f725a5e5164638e0ef",
-     "quote": "Interaction Dynamics Lab Storytelling, Simulation and Serious Games"
+     "source": "web_search_reviewed",
+     "url": "https://idlab.sites.ucsc.edu/people/",
+     "at": "2026-12-18T08:45:00+00:00",
+     "sha256": "4b458e6254cb902aa3b08e92b3815f43647d70a64371fcc2667fb6d4c144d7da",
+     "name_quote": "Interaction Dynamics Lab Storytelling, Simulation and Serious Games People Director Dr. Elin Carstensdottir",
+     "tie_quote": "Ben is a gameplay programmer attending UC Santa Cruz",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Websites audit r1 fix (2026-12-18): the lab she directs, on UCSC's sites.ucsc.edu host; its People page names her Director and its members are UCSC students. The lab's home page is an unfilled stub, so the People page is the site address."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Websites audit r1 fix (2026-12-18): the lab she directs, on UCSC's sites.ucsc.edu host; its People page names her Director and its members are UCSC students. The lab's home page is an unfilled stub, so the People page is the site address.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "torytelling simulation and serious games people director dr elin carstensdottir about elin postdoctoral fellows dr katelyn grasse katy is clinical research eng"
   },
   {
    "pi": "Norman Makoto Su",
