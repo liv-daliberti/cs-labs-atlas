@@ -1291,8 +1291,8 @@
   {
    "pi": "곽수하",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name 곽수하 (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "stored page does not name 곽수하 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
    "audited_at": "2026-12-13T10:11:47+00:00",
    "checks": [
     {
@@ -1358,15 +1358,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://cvlab.postech.ac.kr/",
-     "at": "2026-12-17T22:51:46+00:00",
-     "sha256": "a5ac69418731647eba38a9bae5f3b5e62581835013fc3b894ea4d46efe571a84",
-     "name_quote": "곽수하",
-     "tie_quote": "Contact News Members Research Publication Gallery Contact NEW POSTECH CV Lab. 오픈랩 안내 12월 15일 화요일 오후 5시 45분부터 공학 2동 3층, POSTECH CV",
+     "url": "https://suhakwak.github.io/",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "db5aa80a9d49b9269438da63d45b38ffa620189ca72a7be71f714002712de97b",
+     "name_quote": "Suha Kwak Publications Team CVLab @ POSTECH",
+     "tie_quote": "I am an associate professor of Artificial Intelligence at POSTECH",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site)."
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://suhakwak.github.io/; the card prints 'Kwak, Suha' beside 곽수하 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Suha Kwak' and the POSTECH post. Earlier row pointed to the group site cvlab.postech.ac.kr, which prints only the Hangul name."
     }
    ],
    "places_checked": [
@@ -1382,15 +1382,15 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site).",
+   "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://suhakwak.github.io/; the card prints 'Kwak, Suha' beside 곽수하 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Suha Kwak' and the POSTECH post. Earlier row pointed to the group site cvlab.postech.ac.kr, which prints only the Hangul name.",
    "review_prior": {
     "coverage": "pending",
-    "reason_code": "lab_site",
+    "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
-    "rejected_url": "https://cvlab.postech.ac.kr/"
+    "rejected_url": "https://suhakwak.github.io/"
    },
-   "rejected_url": "https://cvlab.postech.ac.kr/",
-   "rejected_reason": "stored page does not name 곽수하 (no surname on the page, none in the address) and the URL is also assigned to other PIs",
+   "rejected_url": "https://suhakwak.github.io/",
+   "rejected_reason": "stored page does not name 곽수하 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
    "evidence_gaps": [
     "website_rejected_page_does_not_name_pi"
    ]
@@ -1551,15 +1551,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://nlp.postech.ac.kr/people/current-members",
-     "at": "2026-12-17T22:51:46+00:00",
-     "sha256": "91d7419f5ab0c53b265d97445aa954b84d9540a756a892a4c5ab047979b98e63",
-     "name_quote": "김 형 훈",
-     "tie_quote": "Prof. Hyounghun Kim (김 형 훈) Tel: +82-54-279-2262 Email: h.kim@postech.ac.kr [Homepage] Ph.D. Students Jihyoung Jang ( 장 지 형 ) Topic: Conversation,",
+     "url": "https://hyounghk.github.io/",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "631847efce810db9ee98190e7f5f96262a6b03fcab610893457bd89f164d0354",
+     "name_quote": "Hyounghun Kim Email CV Twitter Github About Me",
+     "tie_quote": "I am an assistant professor at POSTECH GSAI/CSE, leading Language & Intelligence Lab (LIL)",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (sub page of the site)."
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://hyounghk.github.io/; the card prints 'Kim, Hyounghun' beside 김형훈 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Hyounghun Kim' leading the Language & Intelligence Lab at POSTECH."
     }
    ],
    "places_checked": [
@@ -1575,14 +1575,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (sub page of the site).",
+   "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://hyounghk.github.io/; the card prints 'Kim, Hyounghun' beside 김형훈 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Hyounghun Kim' leading the Language & Intelligence Lab at POSTECH.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
-    "rejected_url": "https://nlp.postech.ac.kr/people/current-members"
+    "rejected_url": "https://hyounghk.github.io/"
    },
-   "rejected_url": "https://nlp.postech.ac.kr/people/current-members",
+   "rejected_url": "https://hyounghk.github.io/",
    "rejected_reason": "stored page does not name 김형훈 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
    "evidence_gaps": [
     "website_rejected_page_does_not_name_pi"
@@ -1591,7 +1591,7 @@
   {
    "pi": "손진희",
    "status": "none_found",
-   "reason_code": "lab_site",
+   "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "stored page does not name 손진희 (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
    "audited_at": "2026-12-13T09:35:39+00:00",
    "checks": [
@@ -1624,15 +1624,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://cvlab.postech.ac.kr/",
-     "at": "2026-12-17T22:51:46+00:00",
-     "sha256": "a5ac69418731647eba38a9bae5f3b5e62581835013fc3b894ea4d46efe571a84",
-     "name_quote": "손진희",
-     "tie_quote": "Contact News Members Research Publication Gallery Contact NEW POSTECH CV Lab. 오픈랩 안내 12월 15일 화요일 오후 5시 45분부터 공학 2동 3층, POSTECH CV",
+     "url": "https://jeanyson.github.io/",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "db95e14c60cf224af0abe60d32d7a1acc7aadd6d479a06718e7c5fd5af08f98f",
+     "name_quote": "Jeany Son (손진희) Assistant Professor | AI / CSE | POSTECH",
+     "tie_quote": "I am an assistant professor in Graduate School of AI and Computer Science & Engineering at POSTECH",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site)."
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://jeanyson.github.io/; the card prints 'Son, Jeany' beside 손진희 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Jeany Son (손진희)' with the POSTECH post."
     }
    ],
    "places_checked": [
@@ -1645,14 +1645,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "verified_by": "hand_review",
-   "verification_reason": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site).",
+   "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://jeanyson.github.io/; the card prints 'Son, Jeany' beside 손진희 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Jeany Son (손진희)' with the POSTECH post.",
    "review_prior": {
     "coverage": "pending",
-    "reason_code": "lab_site",
+    "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
-    "rejected_url": "https://cvlab.postech.ac.kr/"
+    "rejected_url": "https://jeanyson.github.io/"
    },
-   "rejected_url": "https://cvlab.postech.ac.kr/",
+   "rejected_url": "https://jeanyson.github.io/",
    "rejected_reason": "stored page does not name 손진희 (no surname on the page, none in the address) and the URL is also assigned to other PIs",
    "evidence_gaps": [
     "website_rejected_page_does_not_name_pi"
@@ -1728,15 +1728,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://h2ci-lab.com/people",
-     "at": "2026-12-17T22:51:46+00:00",
-     "sha256": "9489b89745be92f094828dabbc4197d3f3a94fef1159c685eb1c27713765c2d5",
-     "name_quote": "조은경",
-     "tie_quote": "Collaborators Hyunjoo Na The Catholic University of Korea Inseok Hwang POSTECH Joel Wester University of Copenhagen Xi Lu University at Buffalo",
+     "url": "https://eunkyungjo.com/",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "2374a31253a87d45f0e32328a650d92f0b4fbc0ee8cd95ed5b25fa99e24fb7a4",
+     "name_quote": "Eunkyung Jo (조은경) Assistant Professor",
+     "tie_quote": "Dept. of CSE/GSAI POSTECH",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (sub page of the site)."
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://eunkyungjo.com/; the card prints 'Jo, Eunkyung' beside 조은경 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Eunkyung Jo (조은경)' and that she leads the H2CI Lab at POSTECH (lab site h2ci-lab.com also read: 'Led by Dr. Eunkyung Jo')."
     }
    ],
    "places_checked": [
@@ -1751,14 +1751,14 @@
    "coverage": "pending",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified_by": "hand_review",
-   "verification_reason": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (sub page of the site).",
+   "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://eunkyungjo.com/; the card prints 'Jo, Eunkyung' beside 조은경 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Eunkyung Jo (조은경)' and that she leads the H2CI Lab at POSTECH (lab site h2ci-lab.com also read: 'Led by Dr. Eunkyung Jo').",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": null,
-    "rejected_url": "https://h2ci-lab.com/people"
+    "rejected_url": "https://eunkyungjo.com/"
    },
-   "rejected_url": "https://h2ci-lab.com/people",
+   "rejected_url": "https://eunkyungjo.com/",
    "rejected_reason": "stored page does not name 조은경 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
    "evidence_gaps": [
     "website_rejected_page_does_not_name_pi"
@@ -3321,7 +3321,7 @@
    "pi": "Rock-Hyun Baek",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name Rock-Hyun Baek (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T09:37:49+00:00",
    "checks": [
     {
@@ -3353,15 +3353,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://sites.google.com/view/team-postech-ac-kr/awards",
-     "at": "2026-12-17T22:51:46+00:00",
-     "sha256": "f0ae5a66371de8183c180a6c8590c385d5f4a1f5e884cb24b11d0dceba1a3adf",
-     "name_quote": "백록현",
-     "tie_quote": "(2025년 chip design contest) 함범주 수상 김범만상 (최우수논문상) 이준종 수상 장려상 (POSTECH-EE 우수 연구성과 경진대회) 남기훈 수상 2024년 우수논문상 (2024년도 대한전자공학회 추계학술대회)",
+     "url": "https://sites.google.com/view/team-postech-ac-kr/members/present-members",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "f4e6b30d028052d5b1cf6957127f478551e0dcc9ae4b96aa060c685984df7f07",
+     "name_quote": "Members Rock-Hyun Baek, Ph.D. (Principle Investigator, PI)",
+     "tie_quote": "Associate Professor, Electrical Eng. & Semiconductor Eng., POSTECH",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "The official 2025 POSTECH Faculty Directory and Research Profiles (sha 243c14bd15f8, https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf) lists this site as the professor's Homepage; this page of the site prints the full name and POSTECH (sub page of the site)."
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints Homepage https://sites.google.com/view/teampostech-ac-kr/ for Baek, Rock-Hyun (EE) (kit status 302 on 2026-12-17, no hyphens); the TEAM lab Google Site (미래소자 및 회로 연구실) at sites.google.com/view/team-postech-ac-kr/ is the same lab; its Present Members page, read live 2026-12-17, lists him as Principal Investigator at POSTECH. Earlier row quoted only the Hangul name on the awards page."
     }
    ],
    "places_checked": [
@@ -3370,22 +3370,38 @@
    "checked_at": "2026-12-13T09:36:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://sites.google.com/view/team-postech-ac-kr/members/present-members",
+   "kind": "pi_homepage",
+   "sha256": "f4e6b30d028052d5b1cf6957127f478551e0dcc9ae4b96aa060c685984df7f07",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/team-postech-ac-kr/members/present-members",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "f4e6b30d028052d5b1cf6957127f478551e0dcc9ae4b96aa060c685984df7f07",
+     "name_quote": "Members Rock-Hyun Baek, Ph.D. (Principle Investigator, PI)",
+     "tie_quote": "Associate Professor, Electrical Eng. & Semiconductor Eng., POSTECH",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints Homepage https://sites.google.com/view/teampostech-ac-kr/ for Baek, Rock-Hyun (EE) (kit status 302 on 2026-12-17, no hyphens); the TEAM lab Google Site (미래소자 및 회로 연구실) at sites.google.com/view/team-postech-ac-kr/ is the same lab; its Present Members page, read live 2026-12-17, lists him as Principal Investigator at POSTECH. Earlier row quoted only the Hangul name on the awards page."
+    }
+   ],
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official 2025 POSTECH Faculty Directory and Research Profiles (sha 243c14bd15f8, https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf) lists this site as the professor's Homepage; this page of the site prints the full name and POSTECH (sub page of the site).",
+   "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints Homepage https://sites.google.com/view/teampostech-ac-kr/ for Baek, Rock-Hyun (EE) (kit status 302 on 2026-12-17, no hyphens); the TEAM lab Google Site (미래소자 및 회로 연구실) at sites.google.com/view/team-postech-ac-kr/ is the same lab; its Present Members page, read live 2026-12-17, lists him as Principal Investigator at POSTECH. Earlier row quoted only the Hangul name on the awards page.",
    "review_prior": {
-    "coverage": "pending",
+    "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": null,
-    "rejected_url": "https://sites.google.com/view/team-postech-ac-kr/awards"
+    "url": "https://sites.google.com/view/team-postech-ac-kr/members/present-members",
+    "rejected_url": null
    },
-   "rejected_url": "https://sites.google.com/view/team-postech-ac-kr/awards",
-   "rejected_reason": "stored page does not name Rock-Hyun Baek (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "verification_quote": "n journals conferences others project awards photos members rock hyun baek ph principle investigator pi mueunjae chair professor postech associate profess"
   },
   {
    "pi": "Jae-Yoon Sim",
@@ -3860,7 +3876,7 @@
    "pi": "Hwanjo Yu",
    "status": "found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Hwanjo Yu (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T10:13:52+00:00",
    "checks": [
     {
@@ -3927,15 +3943,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://di.postech.ac.kr/di/index.do",
-     "at": "2026-12-17T22:51:46+00:00",
-     "sha256": "ab3c7638792a4a1c67622fb52a5487551f5b9e2310a0c0ce14ec548007fbda51",
-     "name_quote": "hwanjoyu",
-     "tie_quote": "POSTECH Data Intelligence Lab 메뉴보기 About Join Us! Contact Info Research",
+     "url": "https://di.postech.ac.kr/di/mem/member.do",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "d8af4f5a2101da906467281511e8468f965ac1662266f3eeec482d0cf95b4570",
+     "name_quote": "FACULTY Hwanjo Yu (유환조) Position Professor",
+     "tie_quote": "POSTECH Data Intelligence Lab",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "The official 2025 POSTECH Faculty Directory and Research Profiles (sha 243c14bd15f8, https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf) lists this site as the professor's Homepage; this page of the site prints the full name and POSTECH (start page of the site)."
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage http://di.postech.ac.kr; which redirects (301/302, read live 2026-12-17) to the Data Intelligence Lab site; its Member page lists Hwanjo Yu (유환조) as faculty and the Contact page prints 'Prof. Hwanjo Yu'. Earlier row quoted only the email handle."
     }
    ],
    "places_checked": [
@@ -3947,21 +3963,46 @@
    "checked_at": "2026-12-13T10:13:52+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified_by": "hand_review",
-   "verification_reason": "The official 2025 POSTECH Faculty Directory and Research Profiles (sha 243c14bd15f8, https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf) lists this site as the professor's Homepage; this page of the site prints the full name and POSTECH (start page of the site).",
-   "review_prior": {
-    "coverage": "pending",
-    "reason_code": "lab_site",
-    "url": null,
-    "rejected_url": "https://di.postech.ac.kr/di/index.do"
+   "url": "https://di.postech.ac.kr/di/mem/member.do",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "d8af4f5a2101da906467281511e8468f965ac1662266f3eeec482d0cf95b4570",
+   "evidence": {
+    "url": "http://di.postech.ac.kr",
+    "sha256": "00d900746194bd46751a87f6de390c3665f3dcbaa224913122f30d9e06c46685",
+    "quote": "of Korea (790-784) Tel : +82-54-279-2941 hwanjoyu@postech.ac.kr Notice & News News Data Intelligence Lab Selected for AI"
    },
-   "rejected_url": "https://di.postech.ac.kr/di/index.do",
-   "rejected_reason": "stored page does not name Hwanjo Yu (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://di.postech.ac.kr/di/mem/member.do",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "d8af4f5a2101da906467281511e8468f965ac1662266f3eeec482d0cf95b4570",
+     "name_quote": "FACULTY Hwanjo Yu (유환조) Position Professor",
+     "tie_quote": "POSTECH Data Intelligence Lab",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage http://di.postech.ac.kr; which redirects (301/302, read live 2026-12-17) to the Data Intelligence Lab site; its Member page lists Hwanjo Yu (유환조) as faculty and the Contact page prints 'Prof. Hwanjo Yu'. Earlier row quoted only the email handle."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage http://di.postech.ac.kr; which redirects (301/302, read live 2026-12-17) to the Data Intelligence Lab site; its Member page lists Hwanjo Yu (유환조) as faculty and the Contact page prints 'Prof. Hwanjo Yu'. Earlier row quoted only the email handle.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://di.postech.ac.kr/di/mem/member.do",
+    "rejected_url": null
+   },
+   "verification_quote": " member publication board internal member professor faculty hwanjo yu position professor tel 82 54 279 2388 location rist 4407 mail hwanjoyupostech g"
   },
   {
    "pi": "Minsu Cho",
@@ -4514,7 +4555,7 @@
    "pi": "Yongjune Kim",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Yongjune Kim (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T09:44:19+00:00",
    "checks": [
     {
@@ -4546,15 +4587,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://iil.postech.ac.kr/",
-     "at": "2026-12-17T22:51:46+00:00",
-     "sha256": "23ec3ca054a0ee190e34ac451636ddf02c5768ce35aa9389f66130356c4ac1b9",
-     "name_quote": "김용준",
-     "tie_quote": "Embedded Files Skip to main content Skip to navigation iil @ POSTECH Home News People Research Publications Papers Patents Recognition",
+     "url": "https://iil.postech.ac.kr/people",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "2d17176b98e128cd8f97811a90e991e5ed05ce9cb610fc69c0ffec7023339d57",
+     "name_quote": "Principal Investigator Yongjune Kim (김용준) PhD, Carnegie Mellon University",
+     "tie_quote": "iil @ POSTECH Home News People",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "The official 2025 POSTECH Faculty Directory and Research Profiles (sha 243c14bd15f8, https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf) lists this site as the professor's Homepage; this page of the site prints the full name and POSTECH (start page of the site)."
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://iil.postech.ac.kr/; the Information and Intelligence Laboratory (iil @ POSTECH, EE/GSAI); its People page, read live 2026-12-17, lists Yongjune Kim as Principal Investigator."
     }
    ],
    "places_checked": [
@@ -4563,22 +4604,38 @@
    "checked_at": "2026-12-13T09:43:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://iil.postech.ac.kr/people",
+   "kind": "lab_site",
+   "sha256": "2d17176b98e128cd8f97811a90e991e5ed05ce9cb610fc69c0ffec7023339d57",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://iil.postech.ac.kr/people",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "2d17176b98e128cd8f97811a90e991e5ed05ce9cb610fc69c0ffec7023339d57",
+     "name_quote": "Principal Investigator Yongjune Kim (김용준) PhD, Carnegie Mellon University",
+     "tie_quote": "iil @ POSTECH Home News People",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://iil.postech.ac.kr/; the Information and Intelligence Laboratory (iil @ POSTECH, EE/GSAI); its People page, read live 2026-12-17, lists Yongjune Kim as Principal Investigator."
+    }
+   ],
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official 2025 POSTECH Faculty Directory and Research Profiles (sha 243c14bd15f8, https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf) lists this site as the professor's Homepage; this page of the site prints the full name and POSTECH (start page of the site).",
+   "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://iil.postech.ac.kr/; the Information and Intelligence Laboratory (iil @ POSTECH, EE/GSAI); its People page, read live 2026-12-17, lists Yongjune Kim as Principal Investigator.",
    "review_prior": {
-    "coverage": "pending",
+    "coverage": "website",
     "reason_code": "lab_site",
-    "url": null,
-    "rejected_url": "https://iil.postech.ac.kr/"
+    "url": "https://iil.postech.ac.kr/people",
+    "rejected_url": null
    },
-   "rejected_url": "https://iil.postech.ac.kr/",
-   "rejected_reason": "stored page does not name Yongjune Kim (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "verification_quote": "dia teaching openings contact people principal investigator yongjune kim phd carnegie mellon university ms bs seoul national university email yongjune p"
   },
   {
    "pi": "Wonyeol Lee",
@@ -6140,7 +6197,7 @@
    "pi": "Namyoon Lee",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Namyoon Lee (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T09:39:46+00:00",
    "checks": [
     {
@@ -6187,15 +6244,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://comx.postech.ac.kr/",
-     "at": "2026-12-17T22:51:46+00:00",
-     "sha256": "2cf3ce72d4f66d1987b2e9f94977c5fa29bf71e8f381d53fa7d97f1a12437fae",
-     "name_quote": "이남윤",
-     "tie_quote": "Conference Papers Patents Projects Board News Album Seminar POSTECH 전자전기공학과 통신 이론 연구실 Com-X 연구실 방문을 환영합니다. Com-X 연구실에서는 차세대 무선 통신",
+     "url": "https://comx.postech.ac.kr/members/professor",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "aaf91b2072c6cb382f0668d2bc31114921aa1e95a85fb5efb84d80006959c12d",
+     "name_quote": "Namyoon Lee (이남윤) Professor (Senior Member, IEEE)",
+     "tie_quote": "School of Electrical Engineering, POSTECH.",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "The official 2025 POSTECH Faculty Directory and Research Profiles (sha 243c14bd15f8, https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf) lists this site as the professor's Homepage; this page of the site prints the full name and POSTECH (start page of the site)."
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://comx.postech.ac.kr/; the Com-X Lab; its Members/Professor page, read live 2026-12-17 (robots permit it; earlier register note of a robots refusal is not current), prints 'Namyoon Lee (이남윤) Professor ... School of Electrical Engineering, POSTECH' with email nylee@postech.ac.kr as in the directory."
     }
    ],
    "places_checked": [
@@ -6206,22 +6263,38 @@
    "checked_at": "2026-12-13T09:39:46+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://comx.postech.ac.kr/members/professor",
+   "kind": "lab_site",
+   "sha256": "aaf91b2072c6cb382f0668d2bc31114921aa1e95a85fb5efb84d80006959c12d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://comx.postech.ac.kr/members/professor",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "aaf91b2072c6cb382f0668d2bc31114921aa1e95a85fb5efb84d80006959c12d",
+     "name_quote": "Namyoon Lee (이남윤) Professor (Senior Member, IEEE)",
+     "tie_quote": "School of Electrical Engineering, POSTECH.",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://comx.postech.ac.kr/; the Com-X Lab; its Members/Professor page, read live 2026-12-17 (robots permit it; earlier register note of a robots refusal is not current), prints 'Namyoon Lee (이남윤) Professor ... School of Electrical Engineering, POSTECH' with email nylee@postech.ac.kr as in the directory."
+    }
+   ],
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official 2025 POSTECH Faculty Directory and Research Profiles (sha 243c14bd15f8, https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf) lists this site as the professor's Homepage; this page of the site prints the full name and POSTECH (start page of the site).",
+   "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://comx.postech.ac.kr/; the Com-X Lab; its Members/Professor page, read live 2026-12-17 (robots permit it; earlier register note of a robots refusal is not current), prints 'Namyoon Lee (이남윤) Professor ... School of Electrical Engineering, POSTECH' with email nylee@postech.ac.kr as in the directory.",
    "review_prior": {
-    "coverage": "pending",
+    "coverage": "website",
     "reason_code": "lab_site",
-    "url": null,
-    "rejected_url": "https://comx.postech.ac.kr/"
+    "url": "https://comx.postech.ac.kr/members/professor",
+    "rejected_url": null
    },
-   "rejected_url": "https://comx.postech.ac.kr/",
-   "rejected_reason": "stored page does not name Namyoon Lee (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "verification_quote": "mbers professor professor professor current students alumni namyoon lee professor senior member ieee school of electrical engineering postech mail nyle"
   },
   {
    "pi": "Youngjoo Lee [POSTECH primary 6c89c43492f0]",
@@ -7432,7 +7505,7 @@
    "pi": "Son-Cheol, Yu",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Son-Cheol, Yu (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T09:43:07+00:00",
    "checks": [
     {
@@ -7486,15 +7559,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://hero.postech.ac.kr/hero/index.do",
-     "at": "2026-12-17T22:51:46+00:00",
-     "sha256": "3d158741e714c6be902876cbbf45d1529d2ae69bd3145b024e4accfaeaeec1d2",
-     "name_quote": "유선철",
-     "tie_quote": "Gyeongbuk Sea Grant POSTECH - KHNP Robot Research Center 오늘 하루 더 이상 보지 않기 배너 닫기 POSTECH",
+     "url": "https://hero.postech.ac.kr/hero/mem/member.do",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "8d92804cfafe81e15f1e9c7a02f077e0f344aa9af7afa3975e43db489e6ebff3",
+     "name_quote": "PROFESSOR Son-Cheol Yu (유선철) Position Professor",
+     "tie_quote": "POSTECH HERO Lab (극한환경로봇연구실)",
      "reviewer": "claude-s3-1216-websites",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site)."
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage http://hero.postech.ac.kr; which redirects (301, read live 2026-12-17) to the HERO Lab site; its Member page lists 'Son-Cheol Yu (유선철)' as Professor / lab manager (email sncyu@postech.ac.kr as in the directory)."
     }
    ],
    "places_checked": [
@@ -7506,22 +7579,38 @@
    "checked_at": "2026-12-13T09:43:07+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://hero.postech.ac.kr/hero/mem/member.do",
+   "kind": "lab_site",
+   "sha256": "8d92804cfafe81e15f1e9c7a02f077e0f344aa9af7afa3975e43db489e6ebff3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hero.postech.ac.kr/hero/mem/member.do",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "8d92804cfafe81e15f1e9c7a02f077e0f344aa9af7afa3975e43db489e6ebff3",
+     "name_quote": "PROFESSOR Son-Cheol Yu (유선철) Position Professor",
+     "tie_quote": "POSTECH HERO Lab (극한환경로봇연구실)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage http://hero.postech.ac.kr; which redirects (301, read live 2026-12-17) to the HERO Lab site; its Member page lists 'Son-Cheol Yu (유선철)' as Professor / lab manager (email sncyu@postech.ac.kr as in the directory)."
+    }
+   ],
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site).",
+   "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage http://hero.postech.ac.kr; which redirects (301, read live 2026-12-17) to the HERO Lab site; its Member page lists 'Son-Cheol Yu (유선철)' as Professor / lab manager (email sncyu@postech.ac.kr as in the directory).",
    "review_prior": {
-    "coverage": "pending",
+    "coverage": "website",
     "reason_code": "lab_site",
-    "url": null,
-    "rejected_url": "https://hero.postech.ac.kr/hero/index.do"
+    "url": "https://hero.postech.ac.kr/hero/mem/member.do",
+    "rejected_url": null
    },
-   "rejected_url": "https://hero.postech.ac.kr/hero/index.do",
-   "rejected_reason": "stored page does not name Son-Cheol, Yu (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "verification_quote": "ion facilities board member professor lab manager professor son cheol yu position professor tel 82 54 279 9504 location 105a research building ii mail s"
   },
   {
    "pi": "Sunggu Lee",
@@ -8273,8 +8362,8 @@
   {
    "pi": "Jae-Joon Kim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T09:45:02+00:00",
    "checks": [
     {
@@ -8294,18 +8383,55 @@
      "url": null,
      "at": "2026-12-13T09:45:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/kimjaejoon",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "6099c13487798e4ea66fa7b1197ee37e24252e46ccc438ac24c90617946e3bf3",
+     "name_quote": "Jae-Joon Kim Professor Department of Electrical and Computer Engineering Seoul National University",
+     "tie_quote": "I was a Professor at the Pohang University of Science and Technology, Pohang, South Korea from 2013 to 2021",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH directory no longer lists him (he left POSTECH for Seoul National University in 2021; register period 2013-02 to 2021-08). His POSTECH lab site dicelab.postech.ac.kr is dead (kit status -1 on 2026-12-17, and his own page says it 'is not active any more'). Web search \"Jae-Joon Kim\" POSTECH convergence IT engineering dicelab homepage found his own personal homepage sites.google.com/site/kimjaejoon, read live 2026-12-17: it prints 'Jae-Joon Kim' and 'I was a Professor at the Pohang University of Science and Technology ... from 2013 to 2021'. Own personal site naming the POSTECH post, at another institution."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://sites.google.com/site/kimjaejoon",
+   "kind": "pi_homepage",
+   "sha256": "6099c13487798e4ea66fa7b1197ee37e24252e46ccc438ac24c90617946e3bf3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/kimjaejoon",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "6099c13487798e4ea66fa7b1197ee37e24252e46ccc438ac24c90617946e3bf3",
+     "name_quote": "Jae-Joon Kim Professor Department of Electrical and Computer Engineering Seoul National University",
+     "tie_quote": "I was a Professor at the Pohang University of Science and Technology, Pohang, South Korea from 2013 to 2021",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH directory no longer lists him (he left POSTECH for Seoul National University in 2021; register period 2013-02 to 2021-08). His POSTECH lab site dicelab.postech.ac.kr is dead (kit status -1 on 2026-12-17, and his own page says it 'is not active any more'). Web search \"Jae-Joon Kim\" POSTECH convergence IT engineering dicelab homepage found his own personal homepage sites.google.com/site/kimjaejoon, read live 2026-12-17: it prints 'Jae-Joon Kim' and 'I was a Professor at the Pohang University of Science and Technology ... from 2013 to 2021'. Own personal site naming the POSTECH post, at another institution."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official 2025 POSTECH directory no longer lists him (he left POSTECH for Seoul National University in 2021; register period 2013-02 to 2021-08). His POSTECH lab site dicelab.postech.ac.kr is dead (kit status -1 on 2026-12-17, and his own page says it 'is not active any more'). Web search \"Jae-Joon Kim\" POSTECH convergence IT engineering dicelab homepage found his own personal homepage sites.google.com/site/kimjaejoon, read live 2026-12-17: it prints 'Jae-Joon Kim' and 'I was a Professor at the Pohang University of Science and Technology ... from 2013 to 2021'. Own personal site naming the POSTECH post, at another institution.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/site/kimjaejoon",
+    "rejected_url": null
+   },
+   "verification_quote": "jae joon kim search this site embedded files skip to main content skip to navigation jae joo"
   },
   {
    "pi": "Wan Kyun Chung",
@@ -9305,8 +9431,8 @@
   {
    "pi": "Kwang-Jae Kim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "no homepage or lab site at any source checked",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T09:41:44+00:00",
    "checks": [
     {
@@ -9326,18 +9452,55 @@
      "url": null,
      "at": "2026-12-13T09:41:44+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260809191329id_/http://quality2.postech.ac.kr/english/professor/",
+     "at": "2026-12-18T03:22:06+00:00",
+     "sha256": "395fbeabcc4aa8bbc0474128baa885bbc4b7d928aaefcaa3561cbfb55349be41",
+     "name_quote": "Professor Kwang-Jae Kim Industrial and Management Engineering, Pohang University of Science and Technology",
+     "tie_quote": "2005. 03. - present Professor, Department of Industrial and Management Engineering, POSTECH.",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH directory prints him as 'Kim, Kwang Jae' with Homepage quality.postech.ac.kr, whose Korean pages print only 김광재 (all 14 same-site pages read live 2026-12-17: no Latin name). Web search \"Kwang-Jae Kim\" POSTECH industrial management engineering quality systems laboratory found the English version of the same lab site, quality2.postech.ac.kr/english (live status -1 on 2026-12-17); its Professor page, read through Wayback (capture 2026-08-09, kit wayback), prints 'Professor Kwang-Jae Kim ... Pohang University of Science and Technology' for the Quality Systems Laboratory he leads (email kjk@postech.ac.kr as in the directory)."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "evidence_gaps": [
-    "no_dated_source_check",
-    "absence_reason_not_supported"
-   ]
+   "url": "https://web.archive.org/web/20260809191329id_/http://quality2.postech.ac.kr/english/professor/",
+   "kind": "pi_homepage",
+   "sha256": "395fbeabcc4aa8bbc0474128baa885bbc4b7d928aaefcaa3561cbfb55349be41",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260809191329id_/http://quality2.postech.ac.kr/english/professor/",
+     "at": "2026-12-18T03:22:06+00:00",
+     "sha256": "395fbeabcc4aa8bbc0474128baa885bbc4b7d928aaefcaa3561cbfb55349be41",
+     "name_quote": "Professor Kwang-Jae Kim Industrial and Management Engineering, Pohang University of Science and Technology",
+     "tie_quote": "2005. 03. - present Professor, Department of Industrial and Management Engineering, POSTECH.",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH directory prints him as 'Kim, Kwang Jae' with Homepage quality.postech.ac.kr, whose Korean pages print only 김광재 (all 14 same-site pages read live 2026-12-17: no Latin name). Web search \"Kwang-Jae Kim\" POSTECH industrial management engineering quality systems laboratory found the English version of the same lab site, quality2.postech.ac.kr/english (live status -1 on 2026-12-17); its Professor page, read through Wayback (capture 2026-08-09, kit wayback), prints 'Professor Kwang-Jae Kim ... Pohang University of Science and Technology' for the Quality Systems Laboratory he leads (email kjk@postech.ac.kr as in the directory)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official 2025 POSTECH directory prints him as 'Kim, Kwang Jae' with Homepage quality.postech.ac.kr, whose Korean pages print only 김광재 (all 14 same-site pages read live 2026-12-17: no Latin name). Web search \"Kwang-Jae Kim\" POSTECH industrial management engineering quality systems laboratory found the English version of the same lab site, quality2.postech.ac.kr/english (live status -1 on 2026-12-17); its Professor page, read through Wayback (capture 2026-08-09, kit wayback), prints 'Professor Kwang-Jae Kim ... Pohang University of Science and Technology' for the Quality Systems Laboratory he leads (email kjk@postech.ac.kr as in the directory).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260809191329id_/http://quality2.postech.ac.kr/english/professor/",
+    "rejected_url": null
+   },
+   "verification_quote": "gineering service quality engineering news korean professor kwang jae kim industrial and management engineering pohang university of science and technolo"
   },
   {
    "pi": "Tae-Hyun Oh",
