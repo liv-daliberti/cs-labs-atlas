@@ -70,3 +70,10 @@ Gate 4 before: 20 open ("no period": every listed PI had year holes and no stage
 - Witteveen: the Algorithmics list prints "emeritus professor" (2018-09-30) and "Full Professor, Emeritus" (2019-2023), while his
   own page (2020-10-30, still online 2025) says "full professor". 2020 is closed on the own page (D-0148); if the owner reads
   emeritus as retirement in 2018, his period ends 2018 and all later years drop (owner question).
+
+### Coordinator review (2026-12-18, claude-s4-1217)
+
+- All 35 gap_year_evidence items re-checked: each sha256 is in a tudelft store, every quote piece is in the capture text, and each capture year equals proves_years.
+- CGV 2024 (graphics.tudelft.nl/people, memento 2024-02-27): the page's "Faculty"/"Professor" headings are the same group roster the census already counts as a listing for 2016-2021, so the 2024 rows close like-for-like (as D-0205(2)); the adjacent 2023-12 and 2025-01 copies give the ranks.
+- Witteveen: the round-1 2020 closure (undated own-page bio) is replaced by a period 2016-2018. The Algorithmics group staff list (alg.ewi.tudelft.nl/people/staff-members) prints "Cees Witteveen, full professor, chair" from 2016-04-15 to 2018-03-28 and "Cees Witteveen, emeritus professor" on 2018-09-30; retirement on the institution's own page ends the period (D-0148(1)), and later "Full Professor, Emeritus" rows are not a faculty rank (D-0196).
+- Open after this round: Yorke-Smith 2020, Venkatesha Prasad 2024, Zuñiga Zamalloa 2024 (round 2 before any D-0191 mark); "Sluit zoek" (a Dutch interface label, "close search", parsed as a name: a stage-2 census row to drop, not a stage-4 item); Edoardo Charbon (periods on the unlanded branch agent/tudelft-papers-1216).
