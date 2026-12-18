@@ -409,6 +409,11 @@ def given_compatible(a, b, fam):
     return False
 
 
+def prefix_only(a, b):
+    """The given names are joined only by the 3+ letter prefix rule of given_compatible ('Daniel' / 'Danielle')."""
+    return bool(a and b) and a[0] != b[0] and not nick_ok(a[0], b[0]) and min(len(a[0]), len(b[0])) >= 3 and (a[0].startswith(b[0]) or b[0].startswith(a[0]))
+
+
 HAN_RUN = re.compile(r'[\u3400-\u9fff\uf900-\ufaff\u3040-\u30ff\uac00-\ud7af]+')
 
 
@@ -461,7 +466,16 @@ def merge_people(rows, explicit_aliases=(), han_suffix=False, profile_id_rx=None
             g = next((g for g in by_fam[t[-1]] if profile and any(
                 person_pointer(q.get('profile') or q.get('homepage')) == profile for q in g['rows'])), None)
         else:
-            g = next((g for g in by_fam[t[-1]] if not g.get('reviewed_profile_name') and any(given_compatible(toks(K(n))[:-1], t[:-1], t[-1]) for n in g['names'])), None)
+            # Two names printed as separate rows of one listing page are two people, so the prefix rule never joins them (UNC and
+            # CU Boulder list 'Daniel Szafir, Danielle Szafir' side by side; 2026-12-17).
+            def match(g):
+                for n in g['names']:
+                    a = toks(K(n))[:-1]
+                    if given_compatible(a, t[:-1], t[-1]) and not (prefix_only(a, t[:-1]) and any(
+                            q['name'] == n and q.get('sha256') and q.get('sha256') == r.get('sha256') for q in g['rows'])):
+                        return True
+                return False
+            g = next((g for g in by_fam[t[-1]] if not g.get('reviewed_profile_name') and match(g)), None)
         if g is None:
             g = dict(names=[], rows=[])
             if identity:
