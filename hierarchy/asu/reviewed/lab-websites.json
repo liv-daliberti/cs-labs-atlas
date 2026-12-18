@@ -1225,6 +1225,18 @@
      "result": "ok",
      "on": "http://chitta.orissalinks.com/#pubs",
      "sha256": "7abb466a667443bfa0fdae6dedda28ed02a90beb336f5a3a83821fbd02e09ac5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://chitta.orissalinks.com/#pubs",
+     "at": "2026-12-17",
+     "sha256": "104df51be94d48b02b3eb1157ab92eaf18ef33881f1b4aaafc9f86aac8d49648",
+     "name_quote": "chitta baral chitta baral professor school of computing ai rankings in our focus areas of ai",
+     "tie_quote": "curity and Embedded Systems: csrankings , usnews ) Ira A. Fulton Schools of Engineering , Arizona State University Brickyard Suite 572, 699 S. Mill Avenue Tempe , AZ 85281-8809, U.S.A. phone: 480-727-6047",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "This homepage links the PI's Cognition and Intelligence Lab site (https://cogintlab-asu.github.io/, also the research_group of the PI's ASU directory record; fetched 2026-12-17), but that site names the PI only as 'Baral' in author lists, never in full, so under the names-the-PI rule it cannot be the recorded site; this homepage ('Lead Cognition and Intelligence Lab') stays."
     }
    ],
    "places_checked": [
@@ -1243,7 +1255,7 @@
    "people_page": "https://chitta.orissalinks.com/www/#students",
    "alumni_page": null,
    "pubs_page": "https://chitta.orissalinks.com/www/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/231973",
    "sha256": "104df51be94d48b02b3eb1157ab92eaf18ef33881f1b4aaafc9f86aac8d49648",
    "evidence": {
@@ -1254,26 +1266,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://chitta.orissalinks.com/#pubs",
-     "at": "2026-12-17T02:46:37+00:00",
-     "result": "listed",
-     "anchor": "http://chitta.orissalinks.com/#pubs",
-     "on": "https://search.asu.edu/profile/231973"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://chitta.orissalinks.com/",
-     "at": "2026-12-17T02:46:37+00:00",
-     "result": "listed",
-     "anchor": "http://chitta.orissalinks.com/",
-     "on": "https://search.asu.edu/profile/231973"
+     "at": "2026-12-17",
+     "sha256": "104df51be94d48b02b3eb1157ab92eaf18ef33881f1b4aaafc9f86aac8d49648",
+     "name_quote": "chitta baral chitta baral professor school of computing ai rankings in our focus areas of ai",
+     "tie_quote": "curity and Embedded Systems: csrankings , usnews ) Ira A. Fulton Schools of Engineering , Arizona State University Brickyard Suite 572, 699 S. Mill Avenue Tempe , AZ 85281-8809, U.S.A. phone: 480-727-6047",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "This homepage links the PI's Cognition and Intelligence Lab site (https://cogintlab-asu.github.io/, also the research_group of the PI's ASU directory record; fetched 2026-12-17), but that site names the PI only as 'Baral' in author lists, never in full, so under the names-the-PI rule it cannot be the recorded site; this homepage ('Lead Cognition and Intelligence Lab') stays."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "This homepage links the PI's Cognition and Intelligence Lab site (https://cogintlab-asu.github.io/, also the research_group of the PI's ASU directory record; fetched 2026-12-17), but that site names the PI only as 'Baral' in author lists, never in full, so under the names-the-PI rule it cannot be the recorded site; this homepage ('Lead Cognition and Intelligence Lab') stays.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://chitta.orissalinks.com/#pubs",
+    "rejected_url": null
+   },
    "verification_quote": "chitta baral chitta baral professor school of computing ai rankings in our focus areas of ai"
   },
   {
@@ -1398,8 +1413,8 @@
   {
    "pi": "K. Selcuk Candan",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:06:50+00:00",
    "checks": [
     {
@@ -1492,6 +1507,18 @@
      "at": "2026-12-17T02:34:42+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://emitlab.github.io",
+     "at": "2026-12-18T03:16:58+00:00",
+     "sha256": "5ee3f3f53bf670275919d4a771fc314440d0144a516b6e59df8f88c027417acd",
+     "name_quote": "yline query optimization by abhinav gorantla pratanu mandal selcuk candan and maria luisa sapino has been accepted at the ieee international conference o",
+     "tie_quote": "EMITLab EMITLab SCAI · Arizona State University Research Mission Grants & Themes Projects ▾ CausalBench Engineering with Nature PanCommun",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page http://kscandan.site (capture sha256 3acaa037f536) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback http://kscandan.site: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -1504,14 +1531,14 @@
    "checked_at": "2026-12-17T02:34:42+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://kscandan.site",
-   "kind": "pi_homepage",
+   "url": "https://emitlab.github.io",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/20861",
-   "sha256": "3acaa037f536ae352880dc4ca246299e9374ca41c0eea3ac6b79e7cf0777bc34",
+   "sha256": "5ee3f3f53bf670275919d4a771fc314440d0144a516b6e59df8f88c027417acd",
    "evidence": {
     "url": "http://kscandan.site",
     "sha256": "3acaa037f536ae352880dc4ca246299e9374ca41c0eea3ac6b79e7cf0777bc34",
@@ -1520,26 +1547,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://kscandan.site",
-     "at": "2026-12-17T02:34:31+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/20861"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://kscandan.site",
-     "at": "2026-12-17T02:34:31+00:00",
-     "result": "listed",
-     "anchor": "https://kscandan.site",
-     "on": "https://search.asu.edu/profile/20861"
+     "source": "web_search_reviewed",
+     "url": "https://emitlab.github.io",
+     "at": "2026-12-18T03:16:58+00:00",
+     "sha256": "5ee3f3f53bf670275919d4a771fc314440d0144a516b6e59df8f88c027417acd",
+     "name_quote": "yline query optimization by abhinav gorantla pratanu mandal selcuk candan and maria luisa sapino has been accepted at the ieee international conference o",
+     "tie_quote": "EMITLab EMITLab SCAI · Arizona State University Research Mission Grants & Themes Projects ▾ CausalBench Engineering with Nature PanCommun",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page http://kscandan.site (capture sha256 3acaa037f536) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback http://kscandan.site: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "selcuk candan candan world of wonders selcuk candan professor of computer science and enginee"
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page http://kscandan.site (capture sha256 3acaa037f536) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback http://kscandan.site: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://emitlab.github.io",
+    "rejected_url": null
+   },
+   "verification_quote": "yline query optimization by abhinav gorantla pratanu mandal selcuk candan and maria luisa sapino has been accepted at the ieee international conference o"
   },
   {
    "pi": "Charles Colbourn",
@@ -2818,7 +2849,7 @@
    "pi": "Ashraf Gaffar",
    "status": "none_found",
    "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-asu-papers-1216, 2026-12-17): Left ASU for Iowa State University (Teaching Professor, Electrical and Computer Engineering). The PI's current pages (sources below, read 2026-12-17) are at the new institution, so no ASU lab website is recorded.",
+   "reason": "reviewed (claude-asu-papers-1216, 2026-12-17): Left ASU for Iowa State University (Teaching Professor). The PI's lab site, the Human-Computer Intelligence Laboratory (http://humancomputerintelligence.com/, the site the PI's archived ASU profile linked; fetched 2026-12-17), moved with the PI: it now describes the PI as a Teaching Professor at Iowa State and as formerly at ASU. No ASU lab website is recorded.",
    "audited_at": "2026-12-17T09:07:00+00:00",
    "checks": [
     {
@@ -2924,6 +2955,14 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "325504772275b5cc421048b6d88af56468e0fccf1b026e83a7c7d4592ac16abd",
      "quote": "Ashraf Gaffar - Teaching Professor [E CPE] - Faculty - Profile Expert Finder - Iowa State University"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://humancomputerintelligence.com/",
+     "at": "2026-12-17T00:00:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "0bfe0a4f2123422f556c4b35a51292cec5d331d86befd786a0190a4f53aa5a61",
+     "quote": "Human-Computer Intelligence Laboratory ... Dr. Gaffar is a Teaching Professor in the Department of Software Engineering at Iowa State University, USA. He was an Assistant Professor at Arizona State University."
     }
    ],
    "places_checked": [
@@ -2943,12 +2982,17 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "reason_type": "other_institution",
    "rejected_url": "https://cidse.engineering.asu.edu/ashraf-gaffar/",
-   "rejected_reason": "Left ASU for Iowa State University (Teaching Professor, Electrical and Computer Engineering). The PI's current pages (sources below, read 2026-12-17) are at the new institution, so no ASU lab website is recorded.",
+   "rejected_reason": "Left ASU for Iowa State University (Teaching Professor). The PI's lab site, the Human-Computer Intelligence Laboratory (http://humancomputerintelligence.com/, the site the PI's archived ASU profile linked; fetched 2026-12-17), moved with the PI: it now describes the PI as a Teaching Professor at Iowa State and as formerly at ASU. No ASU lab website is recorded.",
    "review_sources": [
     {
      "url": "https://engineering.iastate.edu/people/?p=5458",
      "sha256": "325504772275b5cc421048b6d88af56468e0fccf1b026e83a7c7d4592ac16abd",
      "quote": "Ashraf Gaffar - Teaching Professor [E CPE] - Faculty - Profile Expert Finder - Iowa State University"
+    },
+    {
+     "url": "http://humancomputerintelligence.com/",
+     "sha256": "0bfe0a4f2123422f556c4b35a51292cec5d331d86befd786a0190a4f53aa5a61",
+     "quote": "Human-Computer Intelligence Laboratory ... Dr. Gaffar is a Teaching Professor in the Department of Software Engineering at Iowa State University, USA. He was an Assistant Professor at Arizona State University."
     }
    ]
   },
@@ -4057,8 +4101,8 @@
   {
    "pi": "Joohyung Lee",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:07:06+00:00",
    "checks": [
     {
@@ -4214,7 +4258,7 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "url": "https://azreasoners.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "939e5baaa2f2ae37acb5b22d924ae6e1c254440e31d66559fe740aadc0611c4d",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -4237,7 +4281,7 @@
    "verification_reason": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://azreasoners.github.io/",
     "rejected_url": null
    },
@@ -4845,8 +4889,8 @@
   {
    "pi": "Huan Liu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:07:20+00:00",
    "checks": [
     {
@@ -4968,6 +5012,18 @@
      "result": "ok",
      "on": "https://faculty.engineering.asu.edu/huanliu/",
      "sha256": "cc15dd6829009ada9b5ce66571df62dcfb186d4444977dd8a1d8e6b14956af76"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://dmml.asu.edu/",
+     "at": "2026-12-18T03:16:58+00:00",
+     "sha256": "67e2661cefcbce5ef439e1d3b616ad69aa06d0a29eb92616d31379fa6a0a48f8",
+     "name_quote": "ntelligence at arizona state university is led by professor huan liu dmml develops computational methods for data mining machine learning and social",
+     "tie_quote": "nd Machine Learning Lab (DMML) — in the School of Computing and Augmented Intelligence at Arizona State University — is led by Professor Huan Liu . DMML develops computational methods for data mining, mac",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://faculty.engineering.asu.edu/huanliu/ (capture sha256 1f6211a96d11) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/huanliu/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -4982,14 +5038,14 @@
    "checked_at": "2026-12-17T02:50:08+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://faculty.engineering.asu.edu/huanliu/",
-   "kind": "pi_homepage",
+   "url": "http://dmml.asu.edu/",
+   "kind": "lab_site",
    "people_page": "https://faculty.engineering.asu.edu/huanliu/sample-page",
    "alumni_page": null,
    "pubs_page": "https://faculty.engineering.asu.edu/huanliu/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/255975",
-   "sha256": "1f6211a96d11b190ee08755f4d3552078094a62bcac93030a1f7af92ba18e02c",
+   "sha256": "67e2661cefcbce5ef439e1d3b616ad69aa06d0a29eb92616d31379fa6a0a48f8",
    "evidence": {
     "url": "https://faculty.engineering.asu.edu/huanliu/",
     "sha256": "1f6211a96d11b190ee08755f4d3552078094a62bcac93030a1f7af92ba18e02c",
@@ -4998,26 +5054,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://faculty.engineering.asu.edu/huanliu/",
-     "at": "2026-12-17T02:50:01+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/255975"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://faculty.engineering.asu.edu/huanliu/",
-     "at": "2026-12-17T02:50:01+00:00",
-     "result": "listed",
-     "anchor": "https://faculty.engineering.asu.edu/huanliu/",
-     "on": "https://search.asu.edu/profile/255975"
+     "source": "web_search_reviewed",
+     "url": "http://dmml.asu.edu/",
+     "at": "2026-12-18T03:16:58+00:00",
+     "sha256": "67e2661cefcbce5ef439e1d3b616ad69aa06d0a29eb92616d31379fa6a0a48f8",
+     "name_quote": "ntelligence at arizona state university is led by professor huan liu dmml develops computational methods for data mining machine learning and social",
+     "tie_quote": "nd Machine Learning Lab (DMML) — in the School of Computing and Augmented Intelligence at Arizona State University — is led by Professor Huan Liu . DMML develops computational methods for data mining, mac",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://faculty.engineering.asu.edu/huanliu/ (capture sha256 1f6211a96d11) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/huanliu/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "leges and schools sign in ira fulton schools of engineering huan liu home publications students awards services and patents courses tutorials talks "
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page https://faculty.engineering.asu.edu/huanliu/ (capture sha256 1f6211a96d11) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/huanliu/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://dmml.asu.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "ntelligence at arizona state university is led by professor huan liu dmml develops computational methods for data mining machine learning and social"
   },
   {
    "pi": "Ross Maciejewski",
@@ -6791,7 +6851,7 @@
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote."
+     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote. This homepage links the PI's Data Systems (DataSys) lab at https://www.datasyslab.net, which answered HTTP 404 on 2026-12-17, so this homepage stays the recorded site."
     }
    ],
    "places_checked": [
@@ -6826,12 +6886,12 @@
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote."
+     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote. This homepage links the PI's Data Systems (DataSys) lab at https://www.datasyslab.net, which answered HTTP 404 on 2026-12-17, so this homepage stays the recorded site."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote.",
+   "verification_reason": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote. This homepage links the PI's Data Systems (DataSys) lab at https://www.datasyslab.net, which answered HTTP 404 on 2026-12-17, so this homepage stays the recorded site.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
@@ -8305,7 +8365,7 @@
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote."
+     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote. The PI's ASU directory record also gives http://embedded.asu.edu/, which on 2026-12-17 redirected to https://ces.asu.edu/, a host that did not answer; this homepage stays the recorded site."
     }
    ],
    "places_checked": [
@@ -8334,12 +8394,12 @@
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote."
+     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote. The PI's ASU directory record also gives http://embedded.asu.edu/, which on 2026-12-17 redirected to https://ces.asu.edu/, a host that did not answer; this homepage stays the recorded site."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote.",
+   "verification_reason": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote. The PI's ASU directory record also gives http://embedded.asu.edu/, which on 2026-12-17 redirected to https://ces.asu.edu/, a host that did not answer; this homepage stays the recorded site.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
@@ -9901,8 +9961,8 @@
   {
    "pi": "Visar Berisha",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:07:43+00:00",
    "checks": [
     {
@@ -10032,15 +10092,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://visarberisha.github.io/",
-     "at": "2026-12-18T00:19:25+00:00",
-     "sha256": "95a83386bc39ecc578dbafaceb9ea778ef8961442d80a28d91b89dc4425759ea",
-     "name_quote": "Visar Berisha, PhD Visar Berisha About Me Research Publications",
-     "tie_quote": "Visar Berisha (website): http://visarberisha.github.io/",
+     "url": "https://visarberisha.github.io/group.html",
+     "at": "2026-12-18T03:17:01+00:00",
+     "sha256": "56f50c759ab64cffe7c7d79699073cd923cab3a05a970a99206c04ed73bf0a4d",
+     "name_quote": "visar berisha phd visar berisha about me research publications research group support current",
+     "tie_quote": "t Oregon Health and Sciences University Lingfeng Xu (PhD Student) Postdoctoral Researcher Arizona State University Rohit Voleti (PhD Student) Research Scientist Seekr Pouria Saidi (Postdoc) Research Fello",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1663&rank_group=1&client=asuis, capture sha256 4dc42a608ac7) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Lab site: the PI's own page https://visarberisha.github.io/ (capture sha256 95a83386bc39) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://visarberisha.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -10060,35 +10120,35 @@
    "pubs_page": null,
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "url": "https://visarberisha.github.io/",
-   "kind": "pi_homepage",
-   "sha256": "95a83386bc39ecc578dbafaceb9ea778ef8961442d80a28d91b89dc4425759ea",
+   "url": "https://visarberisha.github.io/group.html",
+   "kind": "lab_site",
+   "sha256": "56f50c759ab64cffe7c7d79699073cd923cab3a05a970a99206c04ed73bf0a4d",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://visarberisha.github.io/",
-     "at": "2026-12-18T00:19:25+00:00",
-     "sha256": "95a83386bc39ecc578dbafaceb9ea778ef8961442d80a28d91b89dc4425759ea",
-     "name_quote": "Visar Berisha, PhD Visar Berisha About Me Research Publications",
-     "tie_quote": "Visar Berisha (website): http://visarberisha.github.io/",
+     "url": "https://visarberisha.github.io/group.html",
+     "at": "2026-12-18T03:17:01+00:00",
+     "sha256": "56f50c759ab64cffe7c7d79699073cd923cab3a05a970a99206c04ed73bf0a4d",
+     "name_quote": "visar berisha phd visar berisha about me research publications research group support current",
+     "tie_quote": "t Oregon Health and Sciences University Lingfeng Xu (PhD Student) Postdoctoral Researcher Arizona State University Rohit Voleti (PhD Student) Research Scientist Seekr Pouria Saidi (Postdoc) Research Fello",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1663&rank_group=1&client=asuis, capture sha256 4dc42a608ac7) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Lab site: the PI's own page https://visarberisha.github.io/ (capture sha256 95a83386bc39) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://visarberisha.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1663&rank_group=1&client=asuis, capture sha256 4dc42a608ac7) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
+   "verification_reason": "Lab site: the PI's own page https://visarberisha.github.io/ (capture sha256 95a83386bc39) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://visarberisha.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://visarberisha.github.io/",
+    "reason_code": "lab_site",
+    "url": "https://visarberisha.github.io/group.html",
     "rejected_url": null
    },
-   "verification_quote": "visar berisha phd visar berisha about me research publications research group support visar b"
+   "verification_quote": "visar berisha phd visar berisha about me research publications research group support current"
   },
   {
    "pi": "Jennifer Blain Christen",
@@ -10212,8 +10272,8 @@
   {
    "pi": "Daniel Bliss",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:07:44+00:00",
    "checks": [
     {
@@ -10357,7 +10417,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://faculty.engineering.asu.edu/bliss/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -10391,7 +10451,7 @@
    "verification_reason": "His ASU profile (search.asu.edu/profile/2001925) links bliss.asu.edu, which forwards to bliss.engineering.asu.edu (stored 2026-12-17, sha 9ce358028aae: 'Dan Bliss | Professor in the School of Electrical, Computer and Energy Engineering'); that site's People link now lands on the lab site faculty.engineering.asu.edu/bliss/ (fetched 2026-12-17 under D-0106: the host's robots.txt is an HTML page). The register had picked wisca.asu.edu, a centre whose faculty list he heads but which is not his lab.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://faculty.engineering.asu.edu/bliss/",
     "rejected_url": null
    },
@@ -10644,8 +10704,8 @@
   {
    "pi": "Chaitali Chakrabarti",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:07:48+00:00",
    "checks": [
     {
@@ -10723,6 +10783,18 @@
      "result": "ok",
      "on": "https://faculty.engineering.asu.edu/chaitali",
      "sha256": "433342d348a242987147d146532e90c3b333327b3930ec4290c4aa981b362a7d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wisca.asu.edu/",
+     "at": "2026-12-18T03:17:14+00:00",
+     "sha256": "3b508d542b5f0fdf3166f3647fea7a7de6ba1dde2dc147a20f920b962a53f58b",
+     "name_quote": "program aug 10 2022 congratulations associate director prof chaitali chakrabarti for receiving this year joseph palais distinguished faculty scholar award sept ",
+     "tie_quote": "he Center for Wireless Information Systems and Computational Architectures (WISCA) places Arizona State University at the forefront of research and development for systems using wireless communications. I",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's ASU directory record says 'She is the associate director of the Center for Wireless Information Systems and Computational Architectures' linking https://wisca.engineering.asu.edu/ (webdir-profiles API, dept 1663, capture sha256 4dc42a608ac7), which redirects to wisca.asu.edu; the PI's own page links http://engineering.asu.edu/wisca/. WISCA is a centre the PI co-leads (Daniel Bliss directs it), the nearest the PI has to a lab site; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/chaitali: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -10736,14 +10808,14 @@
    "checked_at": "2026-12-17T05:15:30+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://faculty.engineering.asu.edu/chaitali",
-   "kind": "pi_homepage",
+   "url": "https://wisca.asu.edu/",
+   "kind": "lab_site",
    "people_page": "https://faculty.engineering.asu.edu/chaitali/students",
    "alumni_page": null,
    "pubs_page": "https://faculty.engineering.asu.edu/chaitali/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/22557",
-   "sha256": "d533a0b0df6bf67ac0993a2531a1a8c3907cc7de37068a4d2c3ae730bc85e1ae",
+   "sha256": "3b508d542b5f0fdf3166f3647fea7a7de6ba1dde2dc147a20f920b962a53f58b",
    "evidence": {
     "url": "https://faculty.engineering.asu.edu/chaitali",
     "sha256": "d533a0b0df6bf67ac0993a2531a1a8c3907cc7de37068a4d2c3ae730bc85e1ae",
@@ -10752,19 +10824,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://faculty.engineering.asu.edu/chaitali",
-     "at": "2026-12-17T05:15:23+00:00",
-     "result": "listed",
-     "anchor": "Personal Homepage",
-     "on": "https://search.asu.edu/profile/22557"
+     "source": "web_search_reviewed",
+     "url": "https://wisca.asu.edu/",
+     "at": "2026-12-18T03:17:14+00:00",
+     "sha256": "3b508d542b5f0fdf3166f3647fea7a7de6ba1dde2dc147a20f920b962a53f58b",
+     "name_quote": "program aug 10 2022 congratulations associate director prof chaitali chakrabarti for receiving this year joseph palais distinguished faculty scholar award sept ",
+     "tie_quote": "he Center for Wireless Information Systems and Computational Architectures (WISCA) places Arizona State University at the forefront of research and development for systems using wireless communications. I",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's ASU directory record says 'She is the associate director of the Center for Wireless Information Systems and Computational Architectures' linking https://wisca.engineering.asu.edu/ (webdir-profiles API, dept 1663, capture sha256 4dc42a608ac7), which redirects to wisca.asu.edu; the PI's own page links http://engineering.asu.edu/wisca/. WISCA is a centre the PI co-leads (Daniel Bliss directs it), the nearest the PI has to a lab site; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/chaitali: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "leges and schools sign in ira fulton schools of engineering chaitali chakrabarti home chaitali chakrabarti chaitali chakrabarti is the inaugural joseph and sand"
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's ASU directory record says 'She is the associate director of the Center for Wireless Information Systems and Computational Architectures' linking https://wisca.engineering.asu.edu/ (webdir-profiles API, dept 1663, capture sha256 4dc42a608ac7), which redirects to wisca.asu.edu; the PI's own page links http://engineering.asu.edu/wisca/. WISCA is a centre the PI co-leads (Daniel Bliss directs it), the nearest the PI has to a lab site; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/chaitali: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://wisca.asu.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "program aug 10 2022 congratulations associate director prof chaitali chakrabarti for receiving this year joseph palais distinguished faculty scholar award sept "
   },
   {
    "pi": "Lawrence Clark",
@@ -12180,8 +12263,8 @@
   {
    "pi": "Antonia Papandreou-Suppappola",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:07:53+00:00",
    "checks": [
     {
@@ -12274,6 +12357,18 @@
      "result": "ok",
      "on": "https://faculty.engineering.asu.edu/papandreou/",
      "sha256": "e916ff0f2387fb9a1fbe269deb6a3e4a6d1a96183bafaa63b13fec07326071a0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.engineering.asu.edu/papandreou/research-group",
+     "at": "2026-12-18T03:17:02+00:00",
+     "sha256": "792eff6f69e9ca69b78a3287b1b5f3945a07c8f50e18433779ac3a4ea8c70fe2",
+     "name_quote": "spins students antonia papandreou suppappola skip to main content report an accessibility problem asu home my asu colleges a",
+     "tie_quote": "rface Charge Currently: Associate Professor, School of Mathematical and Natural Sciences, Arizona State University Srija Chakraborty (December 2019) Dissertation: Advanced Processing of Multispectral Sate",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://faculty.engineering.asu.edu/papandreou/ (capture sha256 f0a03c79c855) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/papandreou/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -12286,14 +12381,14 @@
    "checked_at": "2026-12-17T05:27:38+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "https://faculty.engineering.asu.edu/papandreou/",
-   "kind": "pi_homepage",
+   "url": "https://faculty.engineering.asu.edu/papandreou/research-group",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://faculty.engineering.asu.edu/papandreou/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/230811",
-   "sha256": "f0a03c79c855777041ac173f32d5cfbe67190e688bbc45244481d379fc9c8a63",
+   "sha256": "792eff6f69e9ca69b78a3287b1b5f3945a07c8f50e18433779ac3a4ea8c70fe2",
    "evidence": {
     "url": "https://faculty.engineering.asu.edu/papandreou/",
     "sha256": "f0a03c79c855777041ac173f32d5cfbe67190e688bbc45244481d379fc9c8a63",
@@ -12302,18 +12397,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://faculty.engineering.asu.edu/papandreou/",
-     "at": "2026-12-17T05:27:31+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/230811"
+     "source": "web_search_reviewed",
+     "url": "https://faculty.engineering.asu.edu/papandreou/research-group",
+     "at": "2026-12-18T03:17:02+00:00",
+     "sha256": "792eff6f69e9ca69b78a3287b1b5f3945a07c8f50e18433779ac3a4ea8c70fe2",
+     "name_quote": "spins students antonia papandreou suppappola skip to main content report an accessibility problem asu home my asu colleges a",
+     "tie_quote": "rface Charge Currently: Associate Professor, School of Mathematical and Natural Sciences, Arizona State University Srija Chakraborty (December 2019) Dissertation: Advanced Processing of Multispectral Sate",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://faculty.engineering.asu.edu/papandreou/ (capture sha256 f0a03c79c855) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/papandreou/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "antonia papandreou suppappola antonia papandreou suppappola skip to main content report an accessibility prob"
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page https://faculty.engineering.asu.edu/papandreou/ (capture sha256 f0a03c79c855) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/papandreou/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://faculty.engineering.asu.edu/papandreou/research-group",
+    "rejected_url": null
+   },
+   "verification_quote": "spins students antonia papandreou suppappola skip to main content report an accessibility problem asu home my asu colleges a"
   },
   {
    "pi": "Martin Reisslein",
@@ -13768,6 +13875,18 @@
      "result": "ok",
      "on": "https://faculty.engineering.asu.edu/tepedelenlioglu/",
      "sha256": "d7aa8bb5772c4ead2873cfb5c72c83e7f2ef5246a2355b4510b09ef69d71a800"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.engineering.asu.edu/tepedelenlioglu/",
+     "at": "2026-12-17",
+     "sha256": "7ee630f48561d76d590d562fbdad299f8ed086849bd2b28cb6af491b56502a9b",
+     "name_quote": "cihan tepedelenlioglu cihan tepedelenlioglu skip to main content report an accessibility problem asu ",
+     "tie_quote": "edelenlioglu | Cihan Tepedelenlioglu Skip to main content Report an accessibility problem ASU Home My ASU Colleges and Schools Sign In Ira A. Fulton Schools of Engineering Cihan Teped",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The PI's ASU directory record also gives http://wireless.faculty.asu.edu/, which did not answer on 2026-12-17; this homepage stays the recorded site."
     }
    ],
    "places_checked": [
@@ -13786,7 +13905,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://faculty.engineering.asu.edu/tepedelenlioglu/publications-2",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/387036",
    "sha256": "7ee630f48561d76d590d562fbdad299f8ed086849bd2b28cb6af491b56502a9b",
    "evidence": {
@@ -13797,17 +13916,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://faculty.engineering.asu.edu/tepedelenlioglu/",
-     "at": "2026-12-17T04:54:01+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/387036"
+     "at": "2026-12-17",
+     "sha256": "7ee630f48561d76d590d562fbdad299f8ed086849bd2b28cb6af491b56502a9b",
+     "name_quote": "cihan tepedelenlioglu cihan tepedelenlioglu skip to main content report an accessibility problem asu ",
+     "tie_quote": "edelenlioglu | Cihan Tepedelenlioglu Skip to main content Report an accessibility problem ASU Home My ASU Colleges and Schools Sign In Ira A. Fulton Schools of Engineering Cihan Teped",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The PI's ASU directory record also gives http://wireless.faculty.asu.edu/, which did not answer on 2026-12-17; this homepage stays the recorded site."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The PI's ASU directory record also gives http://wireless.faculty.asu.edu/, which did not answer on 2026-12-17; this homepage stays the recorded site.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.engineering.asu.edu/tepedelenlioglu/",
+    "rejected_url": null
+   },
    "verification_quote": "cihan tepedelenlioglu cihan tepedelenlioglu skip to main content report an accessibility problem asu "
   },
   {
@@ -15114,8 +15245,8 @@
   {
    "pi": "Angelia Nedich",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:08:05+00:00",
    "checks": [
     {
@@ -15209,6 +15340,18 @@
      "on": "https://faculty.engineering.asu.edu/nedich/",
      "capture_url": "https://web.archive.org/web/20231206110905id_/https://angelia.engineering.asu.edu/publications/",
      "sha256": "3caa86629208397a9d474769cb36007e546e5eaa56cfe9c473f479991d4d3cc6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.engineering.asu.edu/nedich/research-group",
+     "at": "2026-12-18T03:17:03+00:00",
+     "sha256": "5759faa623122d9987df8f58e916e2b9fe86371e3bd523cfa09b596cc046d3ee",
+     "name_quote": "research group angelia nedich skip to main content report an accessibility problem asu home my asu colleges a",
+     "tie_quote": "Research Group | Angelia Nedich Skip to main content Report an accessibility problem ASU Home My ASU Colleges and Schools Sign In Ira A. Fulton Schools of Engineering Angelia Ned",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://faculty.engineering.asu.edu/nedich/ (capture sha256 56bf20a35e26) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/nedich/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -15224,14 +15367,14 @@
    "checked_at": "2026-12-17T05:55:27+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://faculty.engineering.asu.edu/nedich/",
-   "kind": "pi_homepage",
+   "url": "https://faculty.engineering.asu.edu/nedich/research-group",
+   "kind": "lab_site",
    "people_page": "https://faculty.engineering.asu.edu/nedich/research-group",
    "alumni_page": null,
    "pubs_page": "https://faculty.engineering.asu.edu/nedich/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/2934535",
-   "sha256": "56bf20a35e260cee86a6cd02cfa66739bc8381032f544d461c368f8f6f22f80b",
+   "sha256": "5759faa623122d9987df8f58e916e2b9fe86371e3bd523cfa09b596cc046d3ee",
    "evidence": {
     "url": "https://faculty.engineering.asu.edu/nedich/",
     "sha256": "56bf20a35e260cee86a6cd02cfa66739bc8381032f544d461c368f8f6f22f80b",
@@ -15240,18 +15383,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://faculty.engineering.asu.edu/nedich/",
-     "at": "2026-12-17T05:30:13+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/2934535"
+     "source": "web_search_reviewed",
+     "url": "https://faculty.engineering.asu.edu/nedich/research-group",
+     "at": "2026-12-18T03:17:03+00:00",
+     "sha256": "5759faa623122d9987df8f58e916e2b9fe86371e3bd523cfa09b596cc046d3ee",
+     "name_quote": "research group angelia nedich skip to main content report an accessibility problem asu home my asu colleges a",
+     "tie_quote": "Research Group | Angelia Nedich Skip to main content Report an accessibility problem ASU Home My ASU Colleges and Schools Sign In Ira A. Fulton Schools of Engineering Angelia Ned",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://faculty.engineering.asu.edu/nedich/ (capture sha256 56bf20a35e26) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/nedich/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "home angelia nedich skip to main content report an accessibility problem asu home my asu colleges a"
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page https://faculty.engineering.asu.edu/nedich/ (capture sha256 56bf20a35e26) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://faculty.engineering.asu.edu/nedich/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://faculty.engineering.asu.edu/nedich/research-group",
+    "rejected_url": null
+   },
+   "verification_quote": "research group angelia nedich skip to main content report an accessibility problem asu home my asu colleges a"
   },
   {
    "pi": "Anamitra Pal",
@@ -16587,8 +16742,8 @@
   {
    "pi": "Christopher Bryan",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:08:13+00:00",
    "checks": [
     {
@@ -16680,6 +16835,18 @@
      "result": "ok",
      "on": "https://chrisbryan.github.io/",
      "sha256": "345c314ad4c3feb17153b775ddac4bfd0f55a86ebcb6322ef3e20f320feea043"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://svl-at-asu.github.io/",
+     "at": "2026-12-18T03:17:02+00:00",
+     "sha256": "0736d7c74f711ebfdfeeed9ff8d686f9c3c3a9dc8fe1f125395a0ed3d86da654",
+     "name_quote": "nterfaces for data science under the direction of professor chris bryan our focuses include advanced interfaces for complex data explainable ai and usi",
+     "tie_quote": "Research --> (Pics) --> Welcome to the SVL @ ASU The Sonoran Visualization Laboratory at Arizona State University researches data visualization, human-computer interaction, and advanced interfaces for da",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's ASU directory record gives it as research_group (search.asu.edu webdir-profiles API, dept 1661, capture sha256 5b68cc8880a1; directory eid 3335256), and the PI's homepage https://chrisbryan.github.io/ says 'Head of the Sonoran Visualization Laboratory'; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://chrisbryan.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -16692,14 +16859,14 @@
    "checked_at": "2026-12-17T06:31:07+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "page_unparseable",
-   "url": "https://chrisbryan.github.io/",
-   "kind": "pi_homepage",
+   "url": "https://svl-at-asu.github.io/",
+   "kind": "lab_site",
    "people_page": "https://chrisbryan.github.io/",
    "alumni_page": null,
    "pubs_page": "https://chrisbryan.github.io/research/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/3335256",
-   "sha256": "a166aed3c8510cf700b5b7f70b16dfcd2daabc5f53a90aa79647d4f267a3ae95",
+   "sha256": "0736d7c74f711ebfdfeeed9ff8d686f9c3c3a9dc8fe1f125395a0ed3d86da654",
    "evidence": {
     "url": "https://chrisbryan.github.io/",
     "sha256": "a166aed3c8510cf700b5b7f70b16dfcd2daabc5f53a90aa79647d4f267a3ae95",
@@ -16708,26 +16875,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://chrisbryan.github.io/",
-     "at": "2026-12-17T06:30:59+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/3335256"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://chrisbryan.github.io/",
-     "at": "2026-12-17T06:30:59+00:00",
-     "result": "listed",
-     "anchor": "https://chrisbryan.github.io/",
-     "on": "https://search.asu.edu/profile/3335256"
+     "source": "web_search_reviewed",
+     "url": "https://svl-at-asu.github.io/",
+     "at": "2026-12-18T03:17:02+00:00",
+     "sha256": "0736d7c74f711ebfdfeeed9ff8d686f9c3c3a9dc8fe1f125395a0ed3d86da654",
+     "name_quote": "nterfaces for data science under the direction of professor chris bryan our focuses include advanced interfaces for complex data explainable ai and usi",
+     "tie_quote": "Research --> (Pics) --> Welcome to the SVL @ ASU The Sonoran Visualization Laboratory at Arizona State University researches data visualization, human-computer interaction, and advanced interfaces for da",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's ASU directory record gives it as research_group (search.asu.edu webdir-profiles API, dept 1661, capture sha256 5b68cc8880a1; directory eid 3335256), and the PI's homepage https://chrisbryan.github.io/ says 'Head of the Sonoran Visualization Laboratory'; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://chrisbryan.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "home chris bryan chris bryan associate professor in computer science school of computing and aug"
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's ASU directory record gives it as research_group (search.asu.edu webdir-profiles API, dept 1661, capture sha256 5b68cc8880a1; directory eid 3335256), and the PI's homepage https://chrisbryan.github.io/ says 'Head of the Sonoran Visualization Laboratory'; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://chrisbryan.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://svl-at-asu.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "nterfaces for data science under the direction of professor chris bryan our focuses include advanced interfaces for complex data explainable ai and usi"
   },
   {
    "pi": "Stephanie Forrest",
@@ -17162,8 +17333,8 @@
   {
    "pi": "Siddharth Srivastava",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:08:16+00:00",
    "checks": [
     {
@@ -17241,6 +17412,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "1ff92a19d305d99e1c88afbf3772ed05649ff8db80a416c5aad864d3909cf4ba"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://aair-lab.github.io/",
+     "at": "2026-12-18T03:17:02+00:00",
+     "sha256": "d7b591c1819593a98742eee7680b1a0d3034f2043793fe7a82fb7f4c3664a291",
+     "name_quote": "t of ai systems that can learn and plan https co hnbsya0uzh siddharth srivastava sidsrivast may 12 2024 congratulations to dr shah naman for successful phd defe",
+     "tie_quote": "Agents . Pulkit Verma, Siddharth Srivastava. Technical Report TR-ASUSCAI-2024-001, SCAI, Arizona State University, 2024. AI Assessment State/Action Abstractions User-Aligned Planning Generalized Planning",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://sidsrivast.github.io (capture sha256 1a3942c09dde) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://sidsrivast.github.io: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -17253,14 +17436,14 @@
    "checked_at": "2026-12-17T05:54:12+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://sidsrivast.github.io",
-   "kind": "pi_homepage",
+   "url": "https://aair-lab.github.io/",
+   "kind": "lab_site",
    "people_page": "https://sidsrivast.github.io",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/3169276",
-   "sha256": "1a3942c09dde0ac5d0fdfef823bff701f4a49d7ad1fd3c7dd137470af8a02267",
+   "sha256": "d7b591c1819593a98742eee7680b1a0d3034f2043793fe7a82fb7f4c3664a291",
    "evidence": {
     "url": "https://sidsrivast.github.io",
     "sha256": "1a3942c09dde0ac5d0fdfef823bff701f4a49d7ad1fd3c7dd137470af8a02267",
@@ -17269,19 +17452,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://sidsrivast.github.io",
-     "at": "2026-12-17T05:54:04+00:00",
-     "result": "listed",
-     "anchor": "Research Website",
-     "on": "https://search.asu.edu/profile/3169276"
+     "source": "web_search_reviewed",
+     "url": "https://aair-lab.github.io/",
+     "at": "2026-12-18T03:17:02+00:00",
+     "sha256": "d7b591c1819593a98742eee7680b1a0d3034f2043793fe7a82fb7f4c3664a291",
+     "name_quote": "t of ai systems that can learn and plan https co hnbsya0uzh siddharth srivastava sidsrivast may 12 2024 congratulations to dr shah naman for successful phd defe",
+     "tie_quote": "Agents . Pulkit Verma, Siddharth Srivastava. Technical Report TR-ASUSCAI-2024-001, SCAI, Arizona State University, 2024. AI Assessment State/Action Abstractions User-Aligned Planning Generalized Planning",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://sidsrivast.github.io (capture sha256 1a3942c09dde) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://sidsrivast.github.io: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "siddharth srivastava homepage of siddharth srivastava research service bio siddharth srivastava asso"
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page https://sidsrivast.github.io (capture sha256 1a3942c09dde) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://sidsrivast.github.io: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://aair-lab.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "t of ai systems that can learn and plan https co hnbsya0uzh siddharth srivastava sidsrivast may 12 2024 congratulations to dr shah naman for successful phd defe"
   },
   {
    "pi": "Ruoyu Wang",
@@ -17604,8 +17798,8 @@
   {
    "pi": "Gautam Dasarathy",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:08:19+00:00",
    "checks": [
     {
@@ -17699,6 +17893,18 @@
      "result": "ok",
      "on": "https://gautamdasarathy.com",
      "sha256": "d07cbc5e32aa6d57780c37b367f5ad6b64f972d33b7e8c799f04dd0844d7a1b5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gautamdasarathy.com/researchGroup.html",
+     "at": "2026-12-18T03:17:05+00:00",
+     "sha256": "7a5f0cb9c9cdfe76bf614ce55b9bd40e5fd98bb813ab564c40ea9d92244f9dde",
+     "name_quote": "gd group gautam dasarathy associate professor ecee graduate faculty scai arizona state university home re",
+     "tie_quote": "GD | Group Gautam Dasarathy Associate Professor, ECEE Graduate Faculty, SCAI --> Arizona State University Home Research & Publications Group Project Single PHD Students Gallery --> Contact Me -->",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://gautamdasarathy.com (capture sha256 4bef5de4d46a) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://gautamdasarathy.com: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -17712,14 +17918,14 @@
    "checked_at": "2026-12-17T05:55:53+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://gautamdasarathy.com",
-   "kind": "pi_homepage",
+   "url": "https://gautamdasarathy.com/researchGroup.html",
+   "kind": "lab_site",
    "people_page": "https://gautamdasarathy.com/researchGroup.html",
    "alumni_page": null,
    "pubs_page": "https://gautamdasarathy.com/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/1176368",
-   "sha256": "4bef5de4d46a7a3016dcbb2475c40786defeeafdef265861bebf8de373583252",
+   "sha256": "7a5f0cb9c9cdfe76bf614ce55b9bd40e5fd98bb813ab564c40ea9d92244f9dde",
    "evidence": {
     "url": "https://gautamdasarathy.com",
     "sha256": "4bef5de4d46a7a3016dcbb2475c40786defeeafdef265861bebf8de373583252",
@@ -17728,26 +17934,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://gautamdasarathy.com",
-     "at": "2026-12-17T05:55:37+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/1176368"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://gautamdasarathy.com",
-     "at": "2026-12-17T05:55:37+00:00",
-     "result": "listed",
-     "anchor": "http://gautamdasarathy.com",
-     "on": "https://search.asu.edu/profile/1176368"
+     "source": "web_search_reviewed",
+     "url": "https://gautamdasarathy.com/researchGroup.html",
+     "at": "2026-12-18T03:17:05+00:00",
+     "sha256": "7a5f0cb9c9cdfe76bf614ce55b9bd40e5fd98bb813ab564c40ea9d92244f9dde",
+     "name_quote": "gd group gautam dasarathy associate professor ecee graduate faculty scai arizona state university home re",
+     "tie_quote": "GD | Group Gautam Dasarathy Associate Professor, ECEE Graduate Faculty, SCAI --> Arizona State University Home Research & Publications Group Project Single PHD Students Gallery --> Contact Me -->",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://gautamdasarathy.com (capture sha256 4bef5de4d46a) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://gautamdasarathy.com: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "gautam dasarathy arizona state university gautam dasarathy associate professor ecee graduate fac"
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page https://gautamdasarathy.com (capture sha256 4bef5de4d46a) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://gautamdasarathy.com: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://gautamdasarathy.com/researchGroup.html",
+    "rejected_url": null
+   },
+   "verification_quote": "gd group gautam dasarathy associate professor ecee graduate faculty scai arizona state university home re"
   },
   {
    "pi": "Ariane Middel",
@@ -20222,8 +20432,8 @@
   {
    "pi": "Heewook Lee",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:08:28+00:00",
    "checks": [
     {
@@ -20331,7 +20541,7 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "url": "https://lee-cbg.github.io/teamcp/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "055ea46cd1b83b247ea33a51300c7f33d7ddaf7a6745924c8c6894cb0180baa2",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -20354,7 +20564,7 @@
    "verification_reason": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://lee-cbg.github.io/teamcp/",
     "rejected_url": null
    },
@@ -21093,8 +21303,8 @@
   {
    "pi": "Zhaoyang (Frank) Fan",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:08:36+00:00",
    "checks": [
     {
@@ -21170,6 +21380,18 @@
      "result": "ok",
      "on": "https://zhaoyangfan.wixsite.com/fanatasu",
      "sha256": "e697c9bb590e444298ebe44f0a4a161a4139624757b7862fdd4e1b7993c568fb"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhaoyangfan.wixsite.com/fanatasu",
+     "at": "2026-12-17",
+     "sha256": "e7349353a06bf62c3c4944e0baaf63d4712e6c6e3a9c84e46c06c6f2f8fb0f43",
+     "name_quote": "university po box 875706 650 tyler mall tempe az 85287 5706 zhaoyang fan asu edu office engrc 537 tel 480 965 2650 fan group asu 2022 by fan group asu p",
+     "tie_quote": "op of page This website was built on Wix. Create yours today. Get Started Z-FAN'S GROUP @ ASU Home Research Publications Contact More Use tab to navigate through the menu items. MAter",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The recorded page is the lab's own site: its title or heading reads 'Z-FAN'S GROUP @ ASU'. Found by discovery (linked from https://search.asu.edu/profile/268678); kind reviewed 2026-12-17 after the round-3 websites audit."
     }
    ],
    "places_checked": [
@@ -21183,11 +21405,11 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
    "url": "https://zhaoyangfan.wixsite.com/fanatasu",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://zhaoyangfan.wixsite.com/fanatasu/blank-3",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/268678",
    "sha256": "e7349353a06bf62c3c4944e0baaf63d4712e6c6e3a9c84e46c06c6f2f8fb0f43",
    "evidence": {
@@ -21198,25 +21420,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://zhaoyangfan.wixsite.com/fanatasu",
-     "at": "2026-12-17T05:39:09+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/268678"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://zhaoyangfan.wixsite.com/fanatasu",
-     "at": "2026-12-17T05:39:09+00:00",
-     "result": "listed",
-     "anchor": "https://zhaoyangfan.wixsite.com/fanatasu",
-     "on": "https://search.asu.edu/profile/268678"
+     "at": "2026-12-17",
+     "sha256": "e7349353a06bf62c3c4944e0baaf63d4712e6c6e3a9c84e46c06c6f2f8fb0f43",
+     "name_quote": "university po box 875706 650 tyler mall tempe az 85287 5706 zhaoyang fan asu edu office engrc 537 tel 480 965 2650 fan group asu 2022 by fan group asu p",
+     "tie_quote": "op of page This website was built on Wix. Create yours today. Get Started Z-FAN'S GROUP @ ASU Home Research Publications Contact More Use tab to navigate through the menu items. MAter",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The recorded page is the lab's own site: its title or heading reads 'Z-FAN'S GROUP @ ASU'. Found by discovery (linked from https://search.asu.edu/profile/268678); kind reviewed 2026-12-17 after the round-3 websites audit."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The recorded page is the lab's own site: its title or heading reads 'Z-FAN'S GROUP @ ASU'. Found by discovery (linked from https://search.asu.edu/profile/268678); kind reviewed 2026-12-17 after the round-3 websites audit.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://zhaoyangfan.wixsite.com/fanatasu",
+    "rejected_url": null
+   },
    "verification_quote": "university po box 875706 650 tyler mall tempe az 85287 5706 zhaoyang fan asu edu office engrc 537 tel 480 965 2650 fan group asu 2022 by fan group asu p"
   },
   {
@@ -22876,8 +23102,8 @@
   {
    "pi": "Yingzhen Yang",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:08:41+00:00",
    "checks": [
     {
@@ -22939,6 +23165,18 @@
      "via": "school_profile_link",
      "sha256": "1b137f8d699322d9b701bf4c8ea42d14fdf1037588910fb3c20b7166a5a37ca6",
      "final_url": "http://yingzhenyang.com/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://yingzhenyang.com/Lab/index.html",
+     "at": "2026-12-18T03:17:05+00:00",
+     "sha256": "5036ab62eaa46af3ebb8dfe57bc029e831a44b8d88eb6786b593987f08da0e7c",
+     "name_quote": "ucsd recent publications yancheng wang ping li dongfang sun yingzhen yang rgdm robust graph diffusion model advances in neural information processing sys",
+     "tie_quote": "linked from http://yingzhenyang.com",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page http://yingzhenyang.com (capture sha256 1b137f8d6993) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback http://yingzhenyang.com: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -22950,14 +23188,14 @@
    "checked_at": "2026-12-17T05:59:08+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "http://yingzhenyang.com",
-   "kind": "pi_homepage",
+   "url": "http://yingzhenyang.com/Lab/index.html",
+   "kind": "lab_site",
    "people_page": "http://yingzhenyang.com",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/3520440",
-   "sha256": "1b137f8d699322d9b701bf4c8ea42d14fdf1037588910fb3c20b7166a5a37ca6",
+   "sha256": "5036ab62eaa46af3ebb8dfe57bc029e831a44b8d88eb6786b593987f08da0e7c",
    "evidence": {
     "url": "http://yingzhenyang.com",
     "sha256": "1b137f8d699322d9b701bf4c8ea42d14fdf1037588910fb3c20b7166a5a37ca6",
@@ -22966,19 +23204,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://yingzhenyang.com",
-     "at": "2026-12-17T05:59:05+00:00",
-     "result": "listed",
-     "anchor": "http://yingzhenyang.com",
-     "on": "https://search.asu.edu/profile/3520440"
+     "source": "web_search_reviewed",
+     "url": "http://yingzhenyang.com/Lab/index.html",
+     "at": "2026-12-18T03:17:05+00:00",
+     "sha256": "5036ab62eaa46af3ebb8dfe57bc029e831a44b8d88eb6786b593987f08da0e7c",
+     "name_quote": "ucsd recent publications yancheng wang ping li dongfang sun yingzhen yang rgdm robust graph diffusion model advances in neural information processing sys",
+     "tie_quote": "linked from http://yingzhenyang.com",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page http://yingzhenyang.com (capture sha256 1b137f8d6993) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback http://yingzhenyang.com: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "yingzhen yang about me am an assistant professor at arizona state university my research cove"
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page http://yingzhenyang.com (capture sha256 1b137f8d6993) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback http://yingzhenyang.com: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://yingzhenyang.com/Lab/index.html",
+    "rejected_url": null
+   },
+   "verification_quote": "ucsd recent publications yancheng wang ping li dongfang sun yingzhen yang rgdm robust graph diffusion model advances in neural information processing sys"
   },
   {
    "pi": "Matthew Marinella",
@@ -24457,8 +24706,8 @@
   {
    "pi": "Nakul Gopalan",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:08:49+00:00",
    "checks": [
     {
@@ -24518,6 +24767,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "d3f08989b533b72fb89880be836baab5a81b4b2be53dba24e716980298573a4a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://logos-lab.github.io/",
+     "at": "2026-12-18T03:18:44+00:00",
+     "sha256": "e847f591976003618f654aa9975382d62e135079fb84c454d3a7a47f2e954e6e",
+     "name_quote": "dents to join the team if you an asu student please contact nakul gopalan for more details connect with us linkedin news sept 29 2026 keyframe mnemonics ",
+     "tie_quote": "ab. We are a robotics research group based within the School of Augmented Intelligence at Arizona State University . Our aim is to make robots adept at collaborating with people while augmenting human cap",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://nakulgopalan.github.io/ links https://logos-robotics-lab.github.io/ ('the Logos Robotics Lab at ASU'), which now redirects to https://logos-lab.github.io/; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://nakulgopalan.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -24529,14 +24790,14 @@
    "checked_at": "2026-12-17T05:56:34+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://nakulgopalan.github.io/",
-   "kind": "pi_homepage",
+   "url": "https://logos-lab.github.io/",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/4293865",
-   "sha256": "d3f08989b533b72fb89880be836baab5a81b4b2be53dba24e716980298573a4a",
+   "sha256": "e847f591976003618f654aa9975382d62e135079fb84c454d3a7a47f2e954e6e",
    "evidence": {
     "url": "https://nakulgopalan.github.io/",
     "sha256": "d3f08989b533b72fb89880be836baab5a81b4b2be53dba24e716980298573a4a",
@@ -24545,18 +24806,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://nakulgopalan.github.io/",
-     "at": "2026-12-17T05:56:30+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/4293865"
+     "source": "web_search_reviewed",
+     "url": "https://logos-lab.github.io/",
+     "at": "2026-12-18T03:18:44+00:00",
+     "sha256": "e847f591976003618f654aa9975382d62e135079fb84c454d3a7a47f2e954e6e",
+     "name_quote": "dents to join the team if you an asu student please contact nakul gopalan for more details connect with us linkedin news sept 29 2026 keyframe mnemonics ",
+     "tie_quote": "ab. We are a robotics research group based within the School of Augmented Intelligence at Arizona State University . Our aim is to make robots adept at collaborating with people while augmenting human cap",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://nakulgopalan.github.io/ links https://logos-robotics-lab.github.io/ ('the Logos Robotics Lab at ASU'), which now redirects to https://logos-lab.github.io/; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://nakulgopalan.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "nakul gopalan nakul gopalan am an assistant professor at the school of computing and artifici"
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page https://nakulgopalan.github.io/ links https://logos-robotics-lab.github.io/ ('the Logos Robotics Lab at ASU'), which now redirects to https://logos-lab.github.io/; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://nakulgopalan.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://logos-lab.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "dents to join the team if you an asu student please contact nakul gopalan for more details connect with us linkedin news sept 29 2026 keyframe mnemonics "
   },
   {
    "pi": "Lacy Greening",
@@ -25175,8 +25448,8 @@
   {
    "pi": "Hannah Kerner",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:08:53+00:00",
    "checks": [
     {
@@ -25224,15 +25497,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://hannah-rae.github.io/",
-     "at": "2026-12-18T00:19:55+00:00",
-     "sha256": "e31026acdf0bd96cc48c45e9eea8f377a549dcdaa17c2ef2ecadc3107771c215",
-     "name_quote": "Hannah Kerner Hannah Kerner Research Papers Code & data Group T",
-     "tie_quote": "Hannah Kerner (website): https://hannah-rae.github.io/",
+     "url": "https://hannah-rae.github.io/group/",
+     "at": "2026-12-18T03:17:09+00:00",
+     "sha256": "f2fb14a25857036f007ae391166a2b3b5ac71f2054cc3251b3804e75b50ea8fb",
+     "name_quote": "kerner lab hannah kerner hannah kerner research papers code data group teaching press contact kerner lab",
+     "tie_quote": "linked from https://hannah-rae.github.io/",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis, capture sha256 5b68cc8880a1) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Lab site: the PI's own page https://hannah-rae.github.io/ (capture sha256 e31026acdf0b) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://hannah-rae.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -25245,35 +25518,35 @@
    "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://hannah-rae.github.io/",
-   "kind": "pi_homepage",
-   "sha256": "e31026acdf0bd96cc48c45e9eea8f377a549dcdaa17c2ef2ecadc3107771c215",
+   "url": "https://hannah-rae.github.io/group/",
+   "kind": "lab_site",
+   "sha256": "f2fb14a25857036f007ae391166a2b3b5ac71f2054cc3251b3804e75b50ea8fb",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://hannah-rae.github.io/",
-     "at": "2026-12-18T00:19:55+00:00",
-     "sha256": "e31026acdf0bd96cc48c45e9eea8f377a549dcdaa17c2ef2ecadc3107771c215",
-     "name_quote": "Hannah Kerner Hannah Kerner Research Papers Code & data Group T",
-     "tie_quote": "Hannah Kerner (website): https://hannah-rae.github.io/",
+     "url": "https://hannah-rae.github.io/group/",
+     "at": "2026-12-18T03:17:09+00:00",
+     "sha256": "f2fb14a25857036f007ae391166a2b3b5ac71f2054cc3251b3804e75b50ea8fb",
+     "name_quote": "kerner lab hannah kerner hannah kerner research papers code data group teaching press contact kerner lab",
+     "tie_quote": "linked from https://hannah-rae.github.io/",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis, capture sha256 5b68cc8880a1) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Lab site: the PI's own page https://hannah-rae.github.io/ (capture sha256 e31026acdf0b) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://hannah-rae.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis, capture sha256 5b68cc8880a1) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
+   "verification_reason": "Lab site: the PI's own page https://hannah-rae.github.io/ (capture sha256 e31026acdf0b) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://hannah-rae.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://hannah-rae.github.io/",
+    "reason_code": "lab_site",
+    "url": "https://hannah-rae.github.io/group/",
     "rejected_url": null
    },
-   "verification_quote": "hannah kerner hannah kerner research papers code data group teaching press contact hannah ker"
+   "verification_quote": "kerner lab hannah kerner hannah kerner research papers code data group teaching press contact kerner lab"
   },
   {
    "pi": "Hokeun Kim",
@@ -28604,8 +28877,8 @@
   {
    "pi": "Eirini Eleni Tsiropoulou",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:19+00:00",
    "checks": [
     {
@@ -28682,6 +28955,18 @@
      "result": "ok",
      "on": "https://sites.google.com/view/eirini-eleni-tsiropoulou/home",
      "sha256": "27a0888ae6239f3fceb7d7755759ca3244131eb52f9308f4794110a51c208307"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/eirini-eleni-tsiropoulou/proton-lab",
+     "at": "2026-12-18T03:17:09+00:00",
+     "sha256": "fea4ab4f5239533df632e0e4bb6715eb14bba66243b26f7f3b44e0881bbe3ebb",
+     "name_quote": "eirini eleni tsiropoulou proton lab search this site embedded files skip to main content skip to navigat",
+     "tie_quote": "eni Tsiropoulou Associate Professor School of Electrical, Computer and Energy Engineering Arizona State University 650 E Tyler Mall, Tempe, AZ 85281 Office : GWC 430 PROTON Lab : GWC 439 E-address : eirin",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://sites.google.com/view/eirini-eleni-tsiropoulou/home (capture sha256 515fa1cdd97f) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://sites.google.com/view/eirini-eleni-tsiropoulou/home: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -28695,14 +28980,14 @@
    "checked_at": "2026-12-17T07:13:21+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://sites.google.com/view/eirini-eleni-tsiropoulou/home",
-   "kind": "pi_homepage",
+   "url": "https://sites.google.com/view/eirini-eleni-tsiropoulou/proton-lab",
+   "kind": "lab_site",
    "people_page": "https://sites.google.com/view/eirini-eleni-tsiropoulou/students",
    "alumni_page": null,
    "pubs_page": "https://sites.google.com/view/eirini-eleni-tsiropoulou/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/5136552",
-   "sha256": "515fa1cdd97f08a9d1903e4047bca6649496e9a25c39de029780eb5441eb4db6",
+   "sha256": "fea4ab4f5239533df632e0e4bb6715eb14bba66243b26f7f3b44e0881bbe3ebb",
    "evidence": {
     "url": "https://sites.google.com/view/eirini-eleni-tsiropoulou/home",
     "sha256": "515fa1cdd97f08a9d1903e4047bca6649496e9a25c39de029780eb5441eb4db6",
@@ -28711,19 +28996,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://sites.google.com/view/eirini-eleni-tsiropoulou/home",
-     "at": "2026-12-17T07:13:15+00:00",
-     "result": "listed",
-     "anchor": "https://sites.google.com/view/eirini-eleni-tsiropoulou/home",
-     "on": "https://search.asu.edu/profile/5136552"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/eirini-eleni-tsiropoulou/proton-lab",
+     "at": "2026-12-18T03:17:09+00:00",
+     "sha256": "fea4ab4f5239533df632e0e4bb6715eb14bba66243b26f7f3b44e0881bbe3ebb",
+     "name_quote": "eirini eleni tsiropoulou proton lab search this site embedded files skip to main content skip to navigat",
+     "tie_quote": "eni Tsiropoulou Associate Professor School of Electrical, Computer and Energy Engineering Arizona State University 650 E Tyler Mall, Tempe, AZ 85281 Office : GWC 430 PROTON Lab : GWC 439 E-address : eirin",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://sites.google.com/view/eirini-eleni-tsiropoulou/home (capture sha256 515fa1cdd97f) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://sites.google.com/view/eirini-eleni-tsiropoulou/home: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "eirini eleni tsiropoulou search this site embedded files skip to main content skip to navigation eirini "
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page https://sites.google.com/view/eirini-eleni-tsiropoulou/home (capture sha256 515fa1cdd97f) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://sites.google.com/view/eirini-eleni-tsiropoulou/home: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://sites.google.com/view/eirini-eleni-tsiropoulou/proton-lab",
+    "rejected_url": null
+   },
+   "verification_quote": "eirini eleni tsiropoulou proton lab search this site embedded files skip to main content skip to navigat"
   },
   {
    "pi": "Jeff Zhang",
@@ -29002,8 +29298,8 @@
   {
    "pi": "Yinfang Chen",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:21+00:00",
    "checks": [
     {
@@ -29078,6 +29374,18 @@
      "result": "ok",
      "on": "https://yinfangchen.github.io/",
      "sha256": "409c43c5ba9a1e014da5ddf1ca0eab83cd3fcb355d84ee1f9d91fa98b9c098f0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yinfangchen.github.io/lab/",
+     "at": "2026-12-18T03:17:10+00:00",
+     "sha256": "490d57df9dda0bef96cc89da8f8dacf084aeaad74d140567c738304692a42f25",
+     "name_quote": "inf lab yinfang chen yinfang chen toggle navigation about publications projects inf lab current teac",
+     "tie_quote": "dents to join the inf.lab in the School of Computing and Augmented Intelligence (SCAI) at Arizona State University. Who I am looking for You should be strong in at least one of these, and curious about th",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://yinfangchen.github.io/ (capture sha256 de64359d4bfe) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://yinfangchen.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -29090,14 +29398,14 @@
    "checked_at": "2026-12-17T07:31:55+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "page_unparseable",
-   "url": "https://yinfangchen.github.io/",
-   "kind": "pi_homepage",
+   "url": "https://yinfangchen.github.io/lab/",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://yinfangchen.github.io/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://search.asu.edu/profile/5811147",
-   "sha256": "de64359d4bfec3987584d1e70682c5a96c0f51cf364c29e7b7e7898525365b9b",
+   "sha256": "490d57df9dda0bef96cc89da8f8dacf084aeaad74d140567c738304692a42f25",
    "evidence": {
     "url": "https://yinfangchen.github.io/",
     "sha256": "de64359d4bfec3987584d1e70682c5a96c0f51cf364c29e7b7e7898525365b9b",
@@ -29106,26 +29414,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://yinfangchen.github.io/",
-     "at": "2026-12-17T07:31:48+00:00",
-     "result": "listed",
-     "on": "https://search.asu.edu/profile/5811147"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://yinfangchen.github.io/",
-     "at": "2026-12-17T07:31:48+00:00",
-     "result": "listed",
-     "anchor": "https://yinfangchen.github.io/",
-     "on": "https://search.asu.edu/profile/5811147"
+     "source": "web_search_reviewed",
+     "url": "https://yinfangchen.github.io/lab/",
+     "at": "2026-12-18T03:17:10+00:00",
+     "sha256": "490d57df9dda0bef96cc89da8f8dacf084aeaad74d140567c738304692a42f25",
+     "name_quote": "inf lab yinfang chen yinfang chen toggle navigation about publications projects inf lab current teac",
+     "tie_quote": "dents to join the inf.lab in the School of Computing and Augmented Intelligence (SCAI) at Arizona State University. Who I am looking for You should be strong in at least one of these, and curious about th",
+     "reviewer": "claude-asu-papers-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Lab site: the PI's own page https://yinfangchen.github.io/ (capture sha256 de64359d4bfe) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://yinfangchen.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "yinfang chen toggle navigation about current publications projects inf lab teaching yinfang "
+   "verified_by": "hand_review",
+   "verification_reason": "Lab site: the PI's own page https://yinfangchen.github.io/ (capture sha256 de64359d4bfe) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://yinfangchen.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://yinfangchen.github.io/lab/",
+    "rejected_url": null
+   },
+   "verification_quote": "inf lab yinfang chen yinfang chen toggle navigation about publications projects inf lab current teac"
   },
   {
    "pi": "Joshua Daymude",
@@ -30177,8 +30489,8 @@
   {
    "pi": "Daniel C. Jacobs",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -30219,15 +30531,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://danielcjacobs.com/",
-     "at": "2026-12-18T00:53:38+00:00",
-     "sha256": "0168426ca961da1fc437646a71a9ad6cab991d672e4530f3231615d98318b548",
-     "name_quote": "Daniel C. Jacobs – Astronomy Instrumentation for Fun and Profit Sk",
-     "tie_quote": "rnal Club Welcome! My name is Danny Jacobs, I am a professor of astrophysics at Arizona State University. In the Low Frequency Cosmology lab we observe high redshift cosmology at low r",
+     "url": "https://danielcjacobs.com/lab/",
+     "at": "2026-12-18T03:18:44+00:00",
+     "sha256": "b8a526c4607cac450af08ec4d214b50f82151d349219c562f918dd4894372375",
+     "name_quote": "lab daniel jacobs skip to content daniel jacobs main menu about academics cv and papers talks res",
+     "tie_quote": "ving more to the Interplanetary Lab. Interplanetary Lab I am the founding director of the ASU Interplanetary Lab , a center for small mission development and testing at ASU. For more",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote."
+     "note": "Lab site: the PI's own page https://danielcjacobs.com/ (capture sha256 0168426ca961) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://danielcjacobs.com/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -30239,35 +30551,35 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://danielcjacobs.com/",
-   "kind": "pi_homepage",
-   "sha256": "0168426ca961da1fc437646a71a9ad6cab991d672e4530f3231615d98318b548",
+   "url": "https://danielcjacobs.com/lab/",
+   "kind": "lab_site",
+   "sha256": "b8a526c4607cac450af08ec4d214b50f82151d349219c562f918dd4894372375",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://danielcjacobs.com/",
-     "at": "2026-12-18T00:53:38+00:00",
-     "sha256": "0168426ca961da1fc437646a71a9ad6cab991d672e4530f3231615d98318b548",
-     "name_quote": "Daniel C. Jacobs – Astronomy Instrumentation for Fun and Profit Sk",
-     "tie_quote": "rnal Club Welcome! My name is Danny Jacobs, I am a professor of astrophysics at Arizona State University. In the Low Frequency Cosmology lab we observe high redshift cosmology at low r",
+     "url": "https://danielcjacobs.com/lab/",
+     "at": "2026-12-18T03:18:44+00:00",
+     "sha256": "b8a526c4607cac450af08ec4d214b50f82151d349219c562f918dd4894372375",
+     "name_quote": "lab daniel jacobs skip to content daniel jacobs main menu about academics cv and papers talks res",
+     "tie_quote": "ving more to the Interplanetary Lab. Interplanetary Lab I am the founding director of the ASU Interplanetary Lab , a center for small mission development and testing at ASU. For more",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote."
+     "note": "Lab site: the PI's own page https://danielcjacobs.com/ (capture sha256 0168426ca961) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://danielcjacobs.com/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote.",
+   "verification_reason": "Lab site: the PI's own page https://danielcjacobs.com/ (capture sha256 0168426ca961) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://danielcjacobs.com/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://danielcjacobs.com/",
+    "reason_code": "lab_site",
+    "url": "https://danielcjacobs.com/lab/",
     "rejected_url": null
    },
-   "verification_quote": "daniel jacobs astronomy instrumentation for fun and profit skip to content daniel jacobs main"
+   "verification_quote": "lab daniel jacobs skip to content daniel jacobs main menu about academics cv and papers talks res"
   },
   {
    "pi": "Daniel E. Rivera",
@@ -30820,8 +31132,8 @@
   {
    "pi": "George Trichopoulos",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -30883,7 +31195,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://faculty.engineering.asu.edu/trichopoulos/people",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "149cd21c51c58add48ccf7c6655b6635068a486fc236a067b6323f068297382b",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -30906,7 +31218,7 @@
    "verification_reason": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1663&rank_group=1&client=asuis, capture sha256 4dc42a608ac7) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://faculty.engineering.asu.edu/trichopoulos/people",
     "rejected_url": null
    },
@@ -31701,8 +32013,8 @@
   {
    "pi": "Junfeng Zhao",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -31764,7 +32076,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://faculty.engineering.asu.edu/jzhao/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "dbe7a72e9870ef7aa43f9edd27b9a0a444e3f3eef8f002c78c3ad60c7d72c65a",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -31787,7 +32099,7 @@
    "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/4426390, capture sha256 f83c7f5aab47) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://faculty.engineering.asu.edu/jzhao/",
     "rejected_url": null
    },
@@ -31796,8 +32108,8 @@
   {
    "pi": "K. Hazel Kwon",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -31838,15 +32150,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://www.hazelkwon.org/home",
-     "at": "2026-12-18T00:27:26+00:00",
-     "sha256": "be76f09fcf81f8f1098e3ce4b5a3b922949c0e22f21d2331080f849549260a7e",
-     "name_quote": "ations Grant-Award-Recognitions Media Presence K. Hazel Kwon (권경희) professor founding director and lead resear",
-     "tie_quote": "profile https://search.asu.edu/profile/1949238 links https://www.hazelkwon.org/home https://www.hazelkwon.org/home\">https://www.hazelkwon.org/home &nbsp;&nbsp; Goog",
+     "url": "https://cronkite.asu.edu/about/centers-and-institutes/midas-lab/",
+     "at": "2026-12-18T03:17:12+00:00",
+     "sha256": "e5866e5d47539c67091c014ef95c25f036ba8b6c34fd27c4c94041cc456f6c8e",
+     "name_quote": "ust published in journalism mass communication quarterly dr hazel kwon received the top student collaborated paper award from international communicat",
+     "tie_quote": "of Journalism and Mass Communication Skip to main content Report an accessibility problem ASU Home My ASU Colleges and Schools Sign In Walter Cronkite School of Journalism and Mass Co",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/1949238, capture sha256 dd3ce9b9eb6f) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Lab site: the PI's own page https://www.hazelkwon.org/home (capture sha256 be76f09fcf81) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://www.hazelkwon.org/home: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -31858,35 +32170,35 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://www.hazelkwon.org/home",
-   "kind": "pi_homepage",
-   "sha256": "be76f09fcf81f8f1098e3ce4b5a3b922949c0e22f21d2331080f849549260a7e",
+   "url": "https://cronkite.asu.edu/about/centers-and-institutes/midas-lab/",
+   "kind": "lab_site",
+   "sha256": "e5866e5d47539c67091c014ef95c25f036ba8b6c34fd27c4c94041cc456f6c8e",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://www.hazelkwon.org/home",
-     "at": "2026-12-18T00:27:26+00:00",
-     "sha256": "be76f09fcf81f8f1098e3ce4b5a3b922949c0e22f21d2331080f849549260a7e",
-     "name_quote": "ations Grant-Award-Recognitions Media Presence K. Hazel Kwon (권경희) professor founding director and lead resear",
-     "tie_quote": "profile https://search.asu.edu/profile/1949238 links https://www.hazelkwon.org/home https://www.hazelkwon.org/home\">https://www.hazelkwon.org/home &nbsp;&nbsp; Goog",
+     "url": "https://cronkite.asu.edu/about/centers-and-institutes/midas-lab/",
+     "at": "2026-12-18T03:17:12+00:00",
+     "sha256": "e5866e5d47539c67091c014ef95c25f036ba8b6c34fd27c4c94041cc456f6c8e",
+     "name_quote": "ust published in journalism mass communication quarterly dr hazel kwon received the top student collaborated paper award from international communicat",
+     "tie_quote": "of Journalism and Mass Communication Skip to main content Report an accessibility problem ASU Home My ASU Colleges and Schools Sign In Walter Cronkite School of Journalism and Mass Co",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/1949238, capture sha256 dd3ce9b9eb6f) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Lab site: the PI's own page https://www.hazelkwon.org/home (capture sha256 be76f09fcf81) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://www.hazelkwon.org/home: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/1949238, capture sha256 dd3ce9b9eb6f) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
+   "verification_reason": "Lab site: the PI's own page https://www.hazelkwon.org/home (capture sha256 be76f09fcf81) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://www.hazelkwon.org/home: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://www.hazelkwon.org/home",
+    "reason_code": "lab_site",
+    "url": "https://cronkite.asu.edu/about/centers-and-institutes/midas-lab/",
     "rejected_url": null
    },
-   "verification_quote": "hazel kwon search this site embedded files skip to main content skip to navigation hazel k"
+   "verification_quote": "ust published in journalism mass communication quarterly dr hazel kwon received the top student collaborated paper award from international communicat"
   },
   {
    "pi": "Kuai Xu",
@@ -32056,8 +32368,8 @@
   {
    "pi": "Li Liu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -32119,7 +32431,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "http://liliulab.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "d1f4b166e79d5896fa6ce2619690177d1ced6b0b4a34bd36884ac1a7b2fa8793",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -32142,7 +32454,7 @@
    "verification_reason": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1534&rank_group=1&client=asuis, capture sha256 da08cd388919) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "http://liliulab.com/",
     "rejected_url": null
    },
@@ -32786,8 +33098,8 @@
   {
    "pi": "Thomas Sugar",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -32849,7 +33161,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://thomassugar.github.io/hmil/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "42ed2d17ff769a86c8c4b119bf55bc1a75728a91a3ce20044a2076a505213454",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -32872,7 +33184,7 @@
    "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/227786, capture sha256 ca6fc517c22e) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://thomassugar.github.io/hmil/",
     "rejected_url": null
    },
@@ -33071,8 +33383,8 @@
   {
    "pi": "Xi Yu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -33134,7 +33446,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/view/xyureka/people",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "a2a771a93b3a70f8f126988a4d5baa536dfedaf2bb91f6ddf94c4c51d3ec20ea",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -33157,7 +33469,7 @@
    "verification_reason": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://sites.google.com/view/xyureka/people",
     "rejected_url": null
    },
@@ -33331,8 +33643,8 @@
   {
    "pi": "Yan Chen",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -33394,7 +33706,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://faculty.engineering.asu.edu/yanchen/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "844f58601b18f30723144d91cbd8c5e8754e16924c35d89571757e7c2b018401",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -33417,7 +33729,7 @@
    "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/3019848, capture sha256 8f830ddae457) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://faculty.engineering.asu.edu/yanchen/",
     "rejected_url": null
    },
@@ -33793,7 +34105,7 @@
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/2294931, capture sha256 f5607dd52419) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/2294931, capture sha256 f5607dd52419) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields. The PI's site has a Group Members page (https://sites.google.com/site/zhexudavid00710/group-members, fetched 2026-12-17) that lists students but does not name the PI; the recorded research page of the same site names the PI and stays."
     }
    ],
    "places_checked": [
@@ -33821,12 +34133,12 @@
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/2294931, capture sha256 f5607dd52419) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/2294931, capture sha256 f5607dd52419) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields. The PI's site has a Group Members page (https://sites.google.com/site/zhexudavid00710/group-members, fetched 2026-12-17) that lists students but does not name the PI; the recorded research page of the same site names the PI and stays."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/2294931, capture sha256 f5607dd52419) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
+   "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/2294931, capture sha256 f5607dd52419) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields. The PI's site has a Group Members page (https://sites.google.com/site/zhexudavid00710/group-members, fetched 2026-12-17) that lists students but does not name the PI; the recorded research page of the same site names the PI and stays.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
@@ -33908,8 +34220,8 @@
   {
    "pi": "Spring Berman",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -33971,7 +34283,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://faculty.engineering.asu.edu/acs/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "09f5700afeab461ae0ac88916f4591192e495fad7730222a988e7896258fd5f0",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -33994,7 +34306,7 @@
    "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/1943720, capture sha256 d520f88d9a8f) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://faculty.engineering.asu.edu/acs/",
     "rejected_url": null
    },
@@ -34074,8 +34386,8 @@
   {
    "pi": "Wenlong Zhang",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -34137,7 +34449,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://home.riselab.info/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "30bb550d190e2786d9c8bacb436344e2c948e4e94e2b2351c0b1bec437b58385",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -34160,7 +34472,7 @@
    "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/2727367, capture sha256 226423430490) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://home.riselab.info/",
     "rejected_url": null
    },
@@ -34405,8 +34717,8 @@
   {
    "pi": "Hassan Ghasemzadeh",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -34468,7 +34780,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://ghasemzadeh.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "375fa4177f64aefc39cb3843df07d300d08cbc76cfe105e281b680e3996322c1",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -34491,7 +34803,7 @@
    "verification_reason": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1534&rank_group=1&client=asuis, capture sha256 da08cd388919) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://ghasemzadeh.com/",
     "rejected_url": null
    },
@@ -35890,8 +36202,8 @@
   {
    "pi": "Pooyan Fazli",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -35953,7 +36265,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://pooyanfazli.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "bbcba677c0abc1408efb3dfd9e171d17d6470a8c05314d70bdae9380d0e51f5e",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -35976,7 +36288,7 @@
    "verification_reason": "Official tie: the ASU directory record for the PI (https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1624&rank_group=1&client=asuis, capture sha256 058c83cfba28) gives website. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://pooyanfazli.com/",
     "rejected_url": null
    },
@@ -36446,8 +36758,8 @@
   {
    "pi": "Thurmon Lockhart",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -36509,7 +36821,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://faculty.engineering.asu.edu/lockhart/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "d87d633099529fac4b499043765b632811d33087e7e8df8b76b8b541e1c0955f",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -36532,7 +36844,7 @@
    "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/2413706, capture sha256 d3418861b06a) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://faculty.engineering.asu.edu/lockhart/",
     "rejected_url": null
    },
@@ -37148,8 +37460,8 @@
   {
    "pi": "Asif Salekin",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -37190,15 +37502,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://asalekin.github.io/",
-     "at": "2026-12-18T00:27:58+00:00",
-     "sha256": "bfb489eae6bc5d954111b268fc12c4b38d4446c8bfde1ee14ffc7c899467877f",
-     "name_quote": "Asif Salekin Toggle navigation Home Demos --> Publication UIS",
-     "tie_quote": "profile https://search.asu.edu/profile/5157614 links https://asalekin.github.io/ https://asalekin.github.io/\" aria-label=\"Go to user personal website\" data-ga-ev",
+     "url": "https://uislab.github.io/",
+     "at": "2026-12-18T03:17:13+00:00",
+     "sha256": "35b7ec50cce51b97fc6efca1e14faa1dc9379d8d97b3b7c839999380531a0ef6",
+     "name_quote": "s collaborate previous next meet the people supervisor prof asif salekin pi linkedin scholar leads uis lab research interests human centered ai mobile w",
+     "tie_quote": "linked from https://asalekin.github.io/",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/5157614, capture sha256 1cad848a19b7) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Lab site: the PI's own page https://asalekin.github.io/ (capture sha256 bfb489eae6bc) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://asalekin.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "places_checked": [
@@ -37210,35 +37522,35 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://asalekin.github.io/",
-   "kind": "pi_homepage",
-   "sha256": "bfb489eae6bc5d954111b268fc12c4b38d4446c8bfde1ee14ffc7c899467877f",
+   "url": "https://uislab.github.io/",
+   "kind": "lab_site",
+   "sha256": "35b7ec50cce51b97fc6efca1e14faa1dc9379d8d97b3b7c839999380531a0ef6",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://asalekin.github.io/",
-     "at": "2026-12-18T00:27:58+00:00",
-     "sha256": "bfb489eae6bc5d954111b268fc12c4b38d4446c8bfde1ee14ffc7c899467877f",
-     "name_quote": "Asif Salekin Toggle navigation Home Demos --> Publication UIS",
-     "tie_quote": "profile https://search.asu.edu/profile/5157614 links https://asalekin.github.io/ https://asalekin.github.io/\" aria-label=\"Go to user personal website\" data-ga-ev",
+     "url": "https://uislab.github.io/",
+     "at": "2026-12-18T03:17:13+00:00",
+     "sha256": "35b7ec50cce51b97fc6efca1e14faa1dc9379d8d97b3b7c839999380531a0ef6",
+     "name_quote": "s collaborate previous next meet the people supervisor prof asif salekin pi linkedin scholar leads uis lab research interests human centered ai mobile w",
+     "tie_quote": "linked from https://asalekin.github.io/",
      "reviewer": "claude-asu-papers-1216",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-17",
-     "note": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/5157614, capture sha256 1cad848a19b7) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields."
+     "note": "Lab site: the PI's own page https://asalekin.github.io/ (capture sha256 bfb489eae6bc) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://asalekin.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official tie: the PI's ASU profile (https://search.asu.edu/profile/5157614, capture sha256 1cad848a19b7) links it. The page (fetched 2026-12-18) names the PI. The first websites audit (2026-12-17) found discovery never read the directory and profile website fields.",
+   "verification_reason": "Lab site: the PI's own page https://asalekin.github.io/ (capture sha256 bfb489eae6bc) links it; the page (fetched 2026-12-18) names the PI. Replaces the PI-homepage fallback https://asalekin.github.io/: the round-3 websites audit (2026-12-17) found lab sites linked from the PI's own pages were not recorded.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://asalekin.github.io/",
+    "reason_code": "lab_site",
+    "url": "https://uislab.github.io/",
     "rejected_url": null
    },
-   "verification_quote": "asif salekin toggle navigation home demos publication uis lab experience projects education "
+   "verification_quote": "s collaborate previous next meet the people supervisor prof asif salekin pi linkedin scholar leads uis lab research interests human centered ai mobile w"
   },
   {
    "pi": "Rodrigo B. Platte",
@@ -37422,8 +37734,8 @@
   {
    "pi": "Jnaneshwar Das",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -37464,7 +37776,7 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "url": "https://dreams-lab.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "d29a252c8410c4c54036a6508a5a9c34de4f22af96a044edc7ddb75ce5bf57c8",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -37487,7 +37799,7 @@
    "verification_reason": "His ASU-hosted CV https://search.asu.edu/profile/3327973/cv (sha dfdb84070bc3, fetched 2026-12-13) gives 'WWW: https://dreams-lab.github.io/' under his School of Earth and Space Exploration address; the lab page (live, robots allowed, 2026-12-17) names him as lab director. Discovery missed it: its only checks were DBLP, ORCID and OpenAlex.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://dreams-lab.github.io/",
     "rejected_url": null
    },
@@ -38202,8 +38514,8 @@
   {
    "pi": "Hyunglae Lee",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-17T09:09:27+00:00",
    "checks": [
     {
@@ -38265,7 +38577,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/view/asuneurorobotics/people",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "9af7e72676da3c3e3094d7880eaf72816eaa73b753bd422cf07ad01baf34f358",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -38288,7 +38600,7 @@
    "verification_reason": "Found by web search on 2026-12-17; no ASU directory or profile field links it. The page (fetched 2026-12-18) names the PI and gives the Arizona State University affiliation quoted as tie_quote.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
+    "reason_code": "lab_site",
     "url": "https://sites.google.com/view/asuneurorobotics/people",
     "rejected_url": null
    },
