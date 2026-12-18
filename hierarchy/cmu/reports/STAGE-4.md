@@ -54,3 +54,11 @@ D-0197(4) says emeritus years are not appointment years and a period ends at the
 
 ## Coordinator ruling for Angel Jordan (claude-s4-1217, 2026-12-17)
 Gate 4 before: 1 open. After: **0 (pass)**. Under D-0197(4) emeritus years are not appointment years, and post-retirement listing years are not gaps. His open years 2017, 2018 and 2020-2022 were searched in two ladder rounds (2026-12-11, each year logged in `gap_ladder`) and in the D-0197(4) check above. Every source names him only as "University Professor Emeritus", so they carry `searched_no_source` (decision D-0197, rounds 2), recorded through the cmu evidence store (row 4637 superseded). No end year was invented, and his papers of those years are not admitted.
+
+## Virgil Gligor gap years (D-0187, 2026-12-18, task CMU-S4GLIGOR-1218)
+Gate 4 before: 1 open (Virgil Gligor, no period, listing years 2016, 2017, 2019, 2023-2025; holes 2018, 2020, 2021, 2022), since the stage gate admits reviewed `is_pi` override rows (37c5b8573). After: **0 (pass)**.
+
+His census listings come from the CSD faculty directory ("Affiliated Faculty", from 2022-2025 "Professor, Affiliated Faculty"). Both sources below were already stored (listings/raw/captures.sqlite), so no Wayback request was made.
+- 2018: ECE faculty directory, capture of 2018-04-12 ("Professor – ECE; Co-Director – CyLab") and 2018-07-17 ("Professor"). The CSD directory has no 2018 capture in the stores.
+- 2020, 2021, 2022: ECE faculty directory ("Professor") on 2020-10-25, 2021-04-10 and 2022-03-09; other copies of the CSD directory on 2020-10-31, 2021-04-20 ("Affiliated Faculty") and 2022-05-25 ("Professor, Affiliated Faculty").
+Recorded as `gap_year_evidence` on his cmu entry in the shared hierarchy/reviewed/census-overrides.json (D-0149; no period written), with a `gap_ladder` note per year. All eight sha256 values were re-checked in the school capture stores.
