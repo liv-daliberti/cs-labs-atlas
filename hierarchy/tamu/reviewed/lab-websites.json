@@ -39,7 +39,6 @@
   "Cheng Zhang",
   "Chia-Che Tsai",
   "Christiana Chamon",
-  "Christiana Garcia",
   "Costas Kravaris",
   "Costas N. Georghiades",
   "Daniel A. Jiménez",
@@ -9094,78 +9093,6 @@
    ]
   },
   {
-   "pi": "Christiana Garcia",
-   "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-tamu-1218, 2026-12-18): Left TAMU: now Virginia Tech. The sources below (stored captures) show the PI at the new institution, so no TAMU lab website is recorded.",
-   "audited_at": "2026-12-18T14:30:30+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/",
-     "at": "2026-12-13T07:48:27+00:00",
-     "result": "wayback_only_host"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": null,
-     "at": "2026-12-13T07:48:44+00:00",
-     "result": "no_dblp_person"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-12-13T07:48:44+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-12-13T07:48:44+00:00",
-     "result": "no_homepage_field_in_schema"
-    },
-    {
-     "source": "wayback_pending",
-     "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcatalog.tamu.edu%2Fgraduate%2Fcolleges-schools-interdisciplinary%2Fengineering%2Fcomputer-science%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
-     "at": "2026-12-13T07:48:44+00:00",
-     "result": "wayback_deferred"
-    },
-    {
-     "source": "wayback_pending",
-     "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fengineering.tamu.edu%2Fcse%2Fpeople%2Ffaculty&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
-     "at": "2026-12-13T07:48:44+00:00",
-     "result": "wayback_deferred"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://hci.icat.vt.edu/news/new-faculty-affiliates--christiana-garcia-and-jamie-sikora.html",
-     "at": "2026-12-18T00:00:00+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "4fef876815663f4ef87ff7ca69d9e86e15d05d4ea431c85c1ead6a090df9b12d",
-     "quote": "is a new assistant professor in the Bradley Department of Electrical and Computer Engineering."
-    }
-   ],
-   "places_checked": [
-    "department_listing:wayback_only_host",
-    "wayback_pending:wayback_deferred"
-   ],
-   "checked_at": "2026-12-13T07:48:44+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Left TAMU: now Virginia Tech. The sources below (stored captures) show the PI at the new institution, so no TAMU lab website is recorded.",
-   "review_sources": [
-    {
-     "url": "https://hci.icat.vt.edu/news/new-faculty-affiliates--christiana-garcia-and-jamie-sikora.html",
-     "sha256": "4fef876815663f4ef87ff7ca69d9e86e15d05d4ea431c85c1ead6a090df9b12d",
-     "quote": "is a new assistant professor in the Bradley Department of Electrical and Computer Engineering."
-    }
-   ]
-  },
-  {
    "pi": "Calvin Beideman",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
@@ -14058,16 +13985,16 @@
      "note": "DBLP person record link http://www.math.tamu.edu/~jml/; the page names the PI. Name form (hand review): the registry holds only the initials 'J. M.'; the page heading 'Joseph (JM) Landsberg' gives the same initials JM with the given name Joseph. The linked address http://www.math.tamu.edu/~jml/ redirects to https://people.tamu.edu/~jml/, where the page is stored."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "DBLP person record link http://www.math.tamu.edu/~jml/; the page names the PI. Name form (hand review): the registry holds only the initials 'J. M.'; the page heading 'Joseph (JM) Landsberg' gives the same initials JM with the given name Joseph. The linked address http://www.math.tamu.edu/~jml/ redirects to https://people.tamu.edu/~jml/, where the page is stored.",
+   "verification_reason": "reviewed name form 'Joseph (JM) Landsberg' (claude-tamu-1218): the registry holds only the initials 'J. M.'; the page heading 'Joseph (JM) Landsberg' gives the same initials JM with the given name Joseph",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verification_quote": "Joseph (JM) Landsberg"
   },
   {
    "pi": "Jaesung Lee",
@@ -15202,11 +15129,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250606092628id_/https://engineering.tamu.edu/profile-data.json",
+     "url": "https://web.archive.org/web/20260205035003id_/https://engineering.tamu.edu/profile-data.json",
      "at": "2026-12-18T00:00:00+00:00",
      "result": "reviewed_no_web_presence_found",
-     "sha256": "0db1763e1714eda507caefe8b2a4fe0f917e566d438849c563b18a6a55c77941",
-     "quote": "Lihi Idan Assistant Professor"
+     "sha256": "d4cb6a1eceab96191acd4bf0b26a8e88bfa33dd32f665ef5969c831c545bc70e",
+     "quote": "Lihi Idan [...] Assistant Professor, Industrial & Systems Engineering"
     }
    ],
    "places_checked": [
@@ -15224,10 +15151,10 @@
    "rejected_reason": "The former ISEN profile URL answers 404 and the research searches (batches b and h) found no personal or lab site; the last dated TAMU listing is attached.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20250606092628id_/https://engineering.tamu.edu/profile-data.json",
-     "sha256": "0db1763e1714eda507caefe8b2a4fe0f917e566d438849c563b18a6a55c77941",
-     "quote": "Lihi Idan Assistant Professor",
-     "observed_year": 2025
+     "url": "https://web.archive.org/web/20260205035003id_/https://engineering.tamu.edu/profile-data.json",
+     "sha256": "d4cb6a1eceab96191acd4bf0b26a8e88bfa33dd32f665ef5969c831c545bc70e",
+     "quote": "Lihi Idan [...] Assistant Professor, Industrial & Systems Engineering",
+     "observed_year": 2026
     }
    ]
   },
@@ -15930,16 +15857,16 @@
      "note": "Official tie: the PI's official profile https://engineering.tamu.edu/electrical/profiles/pkumar.html links http://cesg.tamu.edu/faculty/p-r-kumar/ as 'Research Website'. Name form (hand review): the registry holds only the initials 'P. R.', which the full-name rule cannot match; the page prints the same initials 'P.R. Kumar' (a CESG group page that the official profile itself links as 'Research Website'). The linked address http://cesg.tamu.edu/faculty/p-r-kumar/ redirects to https://cesg.tamu.edu/directory/p-r-kumar/, where the page is stored."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official tie: the PI's official profile https://engineering.tamu.edu/electrical/profiles/pkumar.html links http://cesg.tamu.edu/faculty/p-r-kumar/ as 'Research Website'. Name form (hand review): the registry holds only the initials 'P. R.', which the full-name rule cannot match; the page prints the same initials 'P.R. Kumar' (a CESG group page that the official profile itself links as 'Research Website'). The linked address http://cesg.tamu.edu/faculty/p-r-kumar/ redirects to https://cesg.tamu.edu/directory/p-r-kumar/, where the page is stored.",
+   "verification_reason": "reviewed name form 'P.R. Kumar' (claude-tamu-1218): the registry holds only the initials 'P. R.', which the full-name rule cannot match; the page prints the same initials 'P.R. Kumar' (a CESG group page that the official profile itself links as 'Research Website')",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verification_quote": "P.R. Kumar"
   },
   {
    "pi": "Peng Li",
@@ -18687,11 +18614,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20190324233756id_/https://engineering.tamu.edu/profile-data.json",
+     "url": "https://web.archive.org/web/20200316010935id_/https://engineering.tamu.edu/profile-data.json",
      "at": "2026-12-18T00:00:00+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
-     "sha256": "bbf7275b36c79cde4b18f5cef4303dd519baaa8d66dd177268c371b954ecd0c4",
-     "quote": "Edgar Sanchez-Sinencio TI Jack Kilby Chair Professor"
+     "sha256": "8effab0d2609034adea45e4415c2367429c4c5a531a4739f9d0807256b4898c2",
+     "quote": "Edgar Sanchez-Sinencio [...] TI Jack Kilby Chair Professor"
     },
     {
      "source": "reviewed_absence_source",
@@ -18732,10 +18659,10 @@
    "rejected_reason": "deceased (research search; notes: TAMU memorial: 'passed away on Nov. 20, 2020.' Page lists 'Texas A&M University' under his name (frozen homepage).). No current official profile; the last TAMU listing is attached.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20190324233756id_/https://engineering.tamu.edu/profile-data.json",
-     "sha256": "bbf7275b36c79cde4b18f5cef4303dd519baaa8d66dd177268c371b954ecd0c4",
-     "quote": "Edgar Sanchez-Sinencio TI Jack Kilby Chair Professor",
-     "observed_year": 2019
+     "url": "https://web.archive.org/web/20200316010935id_/https://engineering.tamu.edu/profile-data.json",
+     "sha256": "8effab0d2609034adea45e4415c2367429c4c5a531a4739f9d0807256b4898c2",
+     "quote": "Edgar Sanchez-Sinencio [...] TI Jack Kilby Chair Professor",
+     "observed_year": 2020
     },
     {
      "url": "https://engineering.tamu.edu/news/2020/11/leaving-a-legacy-remembering-dr-edgar-sanchez-sinencio.html"
@@ -21232,16 +21159,16 @@
      "note": "Official tie: the PI's official profile https://engineering.tamu.edu/ocean/profiles/witherden-freddie.html links https://wrg.engr.tamu.edu/ as 'Research Webpage'. Name form (hand review): the registry holds only the initials 'F.D.'; the group's Members page lists 'Freddie D. Witherden, Associate Professor, Group lead' (same initials F. D.), and the official profile URL is witherden-freddie."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official tie: the PI's official profile https://engineering.tamu.edu/ocean/profiles/witherden-freddie.html links https://wrg.engr.tamu.edu/ as 'Research Webpage'. Name form (hand review): the registry holds only the initials 'F.D.'; the group's Members page lists 'Freddie D. Witherden, Associate Professor, Group lead' (same initials F. D.), and the official profile URL is witherden-freddie.",
+   "verification_reason": "reviewed name form 'Freddie D. Witherden' (claude-tamu-1218): the registry holds only the initials 'F.D.'; the group's Members page lists 'Freddie D. Witherden, Associate Professor, Group lead' (same initials F. D.), and the official profile URL is witherden-freddie",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verification_quote": "Freddie D. Witherden"
   },
   {
    "pi": "Maryam Zahabi",
@@ -22209,7 +22136,7 @@
      "url": "https://www.tamu-mrsl.org/about",
      "at": "2026-12-18T15:17:35+00:00",
      "sha256": "1fd63af7e82247d3dc08c3628c30f04eeffb37972cf1dccc5eec8c05f3dd06f6",
-     "name_quote": "22. Jacob Carroll Undergraduate Student Steve Wright Professor, lab director Biosketch John Bosshard Lecturer, ETID ​ John Bosshard is a",
+     "name_quote": "22. Jacob Carroll Undergraduate Student Steve Wright Professor, lab director Biosketch John Bosshard Lecturer, E",
      "tie_quote": "Research Website: https://www.tamu-mrsl.org/ (https://engineering.tamu.edu/electrical/profiles/swright.html)",
      "reviewer": "claude-tamu-1218",
      "result": "primary_page_names_pi_and_uw",
@@ -22238,7 +22165,7 @@
      "url": "https://www.tamu-mrsl.org/about",
      "at": "2026-12-18T15:17:35+00:00",
      "sha256": "1fd63af7e82247d3dc08c3628c30f04eeffb37972cf1dccc5eec8c05f3dd06f6",
-     "name_quote": "22. Jacob Carroll Undergraduate Student Steve Wright Professor, lab director Biosketch John Bosshard Lecturer, ETID ​ John Bosshard is a",
+     "name_quote": "22. Jacob Carroll Undergraduate Student Steve Wright Professor, lab director Biosketch John Bosshard Lecturer, E",
      "tie_quote": "Research Website: https://www.tamu-mrsl.org/ (https://engineering.tamu.edu/electrical/profiles/swright.html)",
      "reviewer": "claude-tamu-1218",
      "result": "primary_page_names_pi_and_uw",
@@ -22246,16 +22173,16 @@
      "note": "Official tie: the PI's official profile https://engineering.tamu.edu/electrical/profiles/swright.html links https://www.tamu-mrsl.org/ as 'Research Website'. Name form (hand review): 'Steve' is the listed nickname of 'Steven' (pihier.names NICK); the lab's About page lists 'Steve Wright, Professor, lab director'. The stored page https://www.tamu-mrsl.org/about/ redirects to https://www.tamu-mrsl.org/about, where the page is stored."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official tie: the PI's official profile https://engineering.tamu.edu/electrical/profiles/swright.html links https://www.tamu-mrsl.org/ as 'Research Website'. Name form (hand review): 'Steve' is the listed nickname of 'Steven' (pihier.names NICK); the lab's About page lists 'Steve Wright, Professor, lab director'. The stored page https://www.tamu-mrsl.org/about/ redirects to https://www.tamu-mrsl.org/about, where the page is stored.",
+   "verification_reason": "reviewed name form 'Steve Wright' (claude-tamu-1218): 'Steve' is the listed nickname of 'Steven' (pihier.names NICK); the lab's About page lists 'Steve Wright, Professor, lab director'",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verification_quote": "Steve Wright"
   },
   {
    "pi": "Daniele Mortari",
@@ -24072,16 +23999,16 @@
      "note": "Official tie: the PI's official profile https://engineering.tamu.edu/biomedical/profiles/mcdougall-mary-p.html links http://nmrrf.engr.tamu.edu as 'Research Webpage'. Name form (hand review): the registered middle initial P. is written out as 'Preston' on the lab's People page. The stored page http://nmrrf.engr.tamu.edu/people redirects to https://nmrrf.engr.tamu.edu/people, where the page is stored."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Official tie: the PI's official profile https://engineering.tamu.edu/biomedical/profiles/mcdougall-mary-p.html links http://nmrrf.engr.tamu.edu as 'Research Webpage'. Name form (hand review): the registered middle initial P. is written out as 'Preston' on the lab's People page. The stored page http://nmrrf.engr.tamu.edu/people redirects to https://nmrrf.engr.tamu.edu/people, where the page is stored.",
+   "verification_reason": "reviewed name form 'Mary Preston McDougall' (claude-tamu-1218): the registered middle initial P. is written out as 'Preston' on the lab's People page",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verification_quote": "Mary Preston McDougall"
   },
   {
    "pi": "Takashi Yamauchi",
@@ -25257,11 +25184,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20190324233756id_/https://engineering.tamu.edu/profile-data.json",
+     "url": "https://web.archive.org/web/20200316010935id_/https://engineering.tamu.edu/profile-data.json",
      "at": "2026-12-18T00:00:00+00:00",
      "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "bbf7275b36c79cde4b18f5cef4303dd519baaa8d66dd177268c371b954ecd0c4",
-     "quote": "Shuguang (Robert) Cui Professor"
+     "sha256": "8effab0d2609034adea45e4415c2367429c4c5a531a4739f9d0807256b4898c2",
+     "quote": "Shuguang (Robert) Cui [...] Professor"
     }
    ],
    "places_checked": [
@@ -25288,10 +25215,10 @@
      "fetch": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='myweb.cuhk.edu.cn', port=443): Max retries exceeded with url: /cuishuguang (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))\"))"
     },
     {
-     "url": "https://web.archive.org/web/20190324233756id_/https://engineering.tamu.edu/profile-data.json",
-     "sha256": "bbf7275b36c79cde4b18f5cef4303dd519baaa8d66dd177268c371b954ecd0c4",
-     "quote": "Shuguang (Robert) Cui Professor",
-     "observed_year": 2019
+     "url": "https://web.archive.org/web/20200316010935id_/https://engineering.tamu.edu/profile-data.json",
+     "sha256": "8effab0d2609034adea45e4415c2367429c4c5a531a4739f9d0807256b4898c2",
+     "quote": "Shuguang (Robert) Cui [...] Professor",
+     "observed_year": 2020
     }
    ]
   },
@@ -25802,11 +25729,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220404102244id_/https://engineering.tamu.edu/profile-data.json",
+     "url": "https://web.archive.org/web/20250509164740id_/https://engineering.tamu.edu/profile-data.json",
      "at": "2026-12-18T00:00:00+00:00",
      "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "7abdbfa8c292974869815eb159c2fcb1b22b329925939eabfca7c36576b55325",
-     "quote": "Kyle DeMars Associate Professor"
+     "sha256": "086ca7bcc1e233e286327587408d65207e7a1b82fe9d8ccd56379898e8f5d08b",
+     "quote": "Kyle DeMars [...] Associate Professor, Aerospace Engineering"
     }
    ],
    "places_checked": [
@@ -25828,10 +25755,10 @@
      "fetch": "previous-host-refusal-no-retry"
     },
     {
-     "url": "https://web.archive.org/web/20220404102244id_/https://engineering.tamu.edu/profile-data.json",
-     "sha256": "7abdbfa8c292974869815eb159c2fcb1b22b329925939eabfca7c36576b55325",
-     "quote": "Kyle DeMars Associate Professor",
-     "observed_year": 2022
+     "url": "https://web.archive.org/web/20250509164740id_/https://engineering.tamu.edu/profile-data.json",
+     "sha256": "086ca7bcc1e233e286327587408d65207e7a1b82fe9d8ccd56379898e8f5d08b",
+     "quote": "Kyle DeMars [...] Associate Professor, Aerospace Engineering",
+     "observed_year": 2025
     }
    ]
   },
@@ -27446,11 +27373,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20190324233756id_/https://engineering.tamu.edu/profile-data.json",
+     "url": "https://web.archive.org/web/20200316010935id_/https://engineering.tamu.edu/profile-data.json",
      "at": "2026-12-18T00:00:00+00:00",
      "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "bbf7275b36c79cde4b18f5cef4303dd519baaa8d66dd177268c371b954ecd0c4",
-     "quote": "Seok Chang Ryu Assistant Professor"
+     "sha256": "8effab0d2609034adea45e4415c2367429c4c5a531a4739f9d0807256b4898c2",
+     "quote": "Seok Chang Ryu [...] Assistant Professor"
     }
    ],
    "places_checked": [
@@ -27477,10 +27404,10 @@
      "fetch": "RuntimeError('live host previously refused access: pure.ewha.ac.kr')"
     },
     {
-     "url": "https://web.archive.org/web/20190324233756id_/https://engineering.tamu.edu/profile-data.json",
-     "sha256": "bbf7275b36c79cde4b18f5cef4303dd519baaa8d66dd177268c371b954ecd0c4",
-     "quote": "Seok Chang Ryu Assistant Professor",
-     "observed_year": 2019
+     "url": "https://web.archive.org/web/20200316010935id_/https://engineering.tamu.edu/profile-data.json",
+     "sha256": "8effab0d2609034adea45e4415c2367429c4c5a531a4739f9d0807256b4898c2",
+     "quote": "Seok Chang Ryu [...] Assistant Professor",
+     "observed_year": 2020
     }
    ]
   },

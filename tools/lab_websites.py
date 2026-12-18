@@ -69,6 +69,19 @@ def capture_body_view(content):
     return content
 
 
+def name_form_on_page(body, form, person, why):
+    """A reviewed page form of the PI's name (person-website-review `name_form_review`): a non-empty reason, two or more words, the PI's
+    registered surname as one of its words, and the whole form contiguous in the page text (person_fetch.text_of on both sides)."""
+    from person_fetch import text_of
+    if not (form and str(why or '').strip()) or not isinstance(body, (bytes, bytearray)):
+        return False
+    words = text_of(str(form).encode()).split()
+    surname = (text_of(str(person).encode()).split() or [''])[-1]
+    if len(words) < 2 or len(surname) < 2 or surname not in words:
+        return False
+    return re.search(r'(?<![a-z0-9])' + re.escape(' '.join(words)) + r'(?![a-z0-9])', text_of(bytes(body))) is not None
+
+
 def verified_capture_view(content, sha):
     """Read only bytes whose stored transport digest matches their evidence SHA."""
     try:
@@ -1253,6 +1266,16 @@ def verify_websites(school, doc, near=None):
                      reviewed_kind=kind_review)
         if rv and rv['decision'] == 'verified' and (not rv.get('sha256') or rv['sha256'] == r.get('sha256')):
             r['verified'], r['verified_by'], r['verification_reason'] = True, 'hand_review', rv['reason']
+            r.pop('unverified_reason', None)
+            continue
+        nf = (rv or {}).get('name_form_review') or {}
+        if rv and rv['decision'] == 'website_found' and rv.get('reviewer') and body is not None and name_form_on_page(body, nf.get('page_form'), r['pi'], nf.get('why')):
+            # a reviewed page spelling of the PI's name the full-name rule cannot read (registered initials 'J. M.' printed 'Joseph (JM)',
+            # nickname 'Steve' for Steven, a written-out middle name): the reviewer records the form and why; it must stand verbatim on the
+            # stored page and carry the PI's surname (TAMU 2026-12-18)
+            r['verified'], r['verified_by'] = True, 'hand_review'
+            r['verification_reason'] = f"reviewed name form {nf['page_form']!r} ({rv['reviewer']}): {nf['why']}"
+            r['verification_quote'] = nf['page_form']
             r.pop('unverified_reason', None)
             continue
         if rv and rv['decision'] == 'unresolved':

@@ -87,3 +87,15 @@ def test_names_person_page_parenthesised_nickname_between_name_parts():
     assert names_person(b'<p>Kathryn (Katie) T. Stolee, PhD</p>', 'Kathryn Stolee')[0]
     assert not names_person(b'<p>Vincent (and his long-time colleague) Freeh</p>', 'Vincent Freeh')[0]
     assert not names_person(b'<p>Vincent Smith and (see) Ann Freeh</p>', 'Vincent Freeh')[0]
+
+
+def test_reviewed_name_form_must_stand_on_the_page_with_the_surname():
+    # TAMU 2026-12-18: registered 'J. M. Landsberg' (initials only) prints 'Joseph (JM) Landsberg'; 'Steven M. Wright' is 'Steve Wright' on his lab page
+    from lab_websites import name_form_on_page
+    why = 'same initials JM, given name Joseph'
+    assert name_form_on_page(b'<h1>Joseph (JM) Landsberg</h1> Owen professor', 'Joseph (JM) Landsberg', 'J. M. Landsberg', why)
+    assert name_form_on_page(b'<p>Steve Wright</p><p>Professor, lab director</p>', 'Steve Wright', 'Steven M. Wright', 'nickname')
+    assert not name_form_on_page(b'<h1>Joseph (JM) Landsberg</h1>', 'Joseph (JM) Landsberg', 'J. M. Landsberg', '')   # no reason recorded
+    assert not name_form_on_page(b'<p>Steve Wrighton</p>', 'Steve Wright', 'Steven M. Wright', 'nickname')             # not the whole word
+    assert not name_form_on_page(b'<p>Steve Jobs</p>', 'Steve Jobs', 'Steven M. Wright', 'nickname')                     # not the PI's surname
+    assert not name_form_on_page(b'<p>Professor Wright</p>', 'Wright', 'Steven M. Wright', 'surname only')               # one word is not a name form
