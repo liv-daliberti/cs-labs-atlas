@@ -1600,11 +1600,68 @@
     "observed": "2024-01-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
+  ],
+  "periods": [
+   {
+    "id": "override_period_rohitash_chandra_2017_2019",
+    "start": "2017",
+    "end": "2019",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.unsw.edu.au/staff/rohitash-chandra",
+      "sha256": "85717fc1b36e1d19711691ea6faaf6427e9b27ee09d2c1ba4e924871d90381bd",
+      "quote": "Prior to joining UNSW, Dr Chandra held a Chancellor's Research Fellowship at the University of Sydney (2017 - 2019).",
+      "observed": "2026-12-13",
+      "kind": "explicit_appointment_statement"
+     },
+     {
+      "url": "https://orcid.org/0000-0001-6353-1464/affiliationGroups.json",
+      "sha256": "1c93139ede3a765d614a6f01991d7d39a68267bd15a762047c8e86bc367fe466",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"University of Sydney\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Sydney\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"NSW\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"AU\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Chancellor's Fellow\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14",
+      "kind": "explicit_appointment_statement",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"University of Sydney\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Sydney\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"NSW\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"AU\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Chancellor's Fellow\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"03\",\"day\":\"01\",\"year\":\"2017\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}",
+       "\"endDate\":{\"errors\":[],\"month\":\"12\",\"day\":\"\",\"year\":\"2019\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ]
+     }
+    ],
+    "note": "D-0198 (2026-12-17): admitted on a research basis (University of Sydney honours supervision recorded in December 2018); this period covers that post, the Chancellor's (Research) Fellowship at the University of Sydney, Centre for Translational Data Science. Dated by his own UNSW staff profile (\"held a Chancellor's Research Fellowship at the University of Sydney (2017 - 2019)\") and by his own ORCID employment row, read from the stored copy in schools/sydney/raw/school-captures.sqlite (orcid.org not contacted): start 2017-03, end 2019-12. He then moved to UNSW (dated departure on the same record, D-0148). Start is a self-stated year.",
+    "reviewed": "s4_addperiods_20261218"
+   }
   ]
  },
  "Andrew John Hill": {
   "aliases": [
    "Andrew Hill"
+  ],
+  "periods": [
+   {
+    "id": "override_period_andrew_john_hill_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://profiles.sydney.edu.au/andrew.hill?nsh",
+      "sha256": "5e3fa68a2ba60c6e5c9d208c1869f676781abb97e74c56af78d238a263e644dd",
+      "quote": "Dr Andrew Hill is Program Lead of the Rio Tinto Sydney Innovation Hub in the Faculty of Engineering at the University of Sydney",
+      "observed": "2026-12-13",
+      "kind": "observed_current_statement",
+      "quotes": [
+       "Dr Andrew Hill is Program Lead of the Rio Tinto Sydney Innovation Hub in the Faculty of Engineering at the University of Sydney",
+       "Program Lead, Rio Tinto Partnership Faculty of Engineering"
+      ]
+     }
+    ],
+    "note": "D-0199 rung 3 (2026-12-17): admitted on a non-ladder basis (Program Lead of the Rio Tinto Sydney Innovation Hub, Faculty of Engineering; D-0200). Rungs 1 and 2 found no dated source in the stored captures (his profile bio carries no year; no ORCID copy is stored). The Wayback history of the profile page (kit CDX for profiles.sydney.edu.au/andrew.hill, from 2016) lists a single 200 capture, 2026-05-13, so no earlier dated copy exists. Lower bound: earliest dated source is our capture (D-0199) of his own official University of Sydney profile, stating the current post. No end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
   ]
  },
  "Adam Poulsen": {
@@ -1619,6 +1676,30 @@
     "quote": "Adam Poulsen | Brain and Mind Centre University of Sydney  Sydney New South Wales Australia",
     "observed": "2026-04-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_adam_poulsen_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://profiles.sydney.edu.au/adam.poulsen/grants?nsh",
+      "sha256": "e00ac8438c3973f37281cf30f70c6bc5f840060e88b8ed6acbb6472ba7ce079f",
+      "quote": "Sex technology to support sexuality for people with physical disability Australian Research Council (ARC) 1 Jul 2026",
+      "observed": "2026-12-14",
+      "kind": "earliest_dated_official_profile",
+      "quotes": [
+       "Sex technology to support sexuality for people with physical disability Australian Research Council (ARC) 1 Jul 2026",
+       "Member of the School of Architecture, Design and Planning"
+      ]
+     }
+    ],
+    "note": "D-0198 (2026-12-17): admitted on a research basis (ARC DECRA Fellow, School of Architecture, Design and Planning, University of Sydney; the census page names the DECRA project). Dated by the University of Sydney's own staff profile (stored copy, kit fetch), Funded research tab: the ARC grant 'Sex technology to support sexuality for people with physical disability', 1 Jul 2026, with the profile listing him as a member of the School of Architecture, Design and Planning. Lower bound: the grant start printed on the profile is the earliest dated source for this post; no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
    }
   ]
  },
@@ -1799,6 +1880,30 @@
     "quote": "Chentao Yue | Centre for IoT and Telecommunications, School of Electrical and Computer Engineering, The University of Sydney, NSW, Camperdown, Australia",
     "observed": "2026-02-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_chentao_yue_2025_open",
+    "start": "2025",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://chentaoyue.github.io/",
+      "sha256": "63b25d135d82d3a015f5f5e76299e9d31128e6aee643044908a08a0de0c21c5b",
+      "quote": "ARC DECRA 2025–2027: I hold an Australian Research Council Discovery Early Career Researcher Award as Sole Investigator.",
+      "observed": "2026-12-14",
+      "kind": "explicit_appointment_statement",
+      "quotes": [
+       "ARC DECRA 2025–2027: I hold an Australian Research Council Discovery Early Career Researcher Award as Sole Investigator.",
+       "Chentao Yue ARC DECRA Fellow The University of Sydney"
+      ]
+     }
+    ],
+    "note": "D-0198 (2026-12-17): admitted on a research basis (ARC DECRA Fellow, Faculty of Engineering, University of Sydney; official profile lists School of Electrical and Computer Engineering). The period covers that post. Own page (stored copy, kit fetch): 'ARC DECRA 2025–2027: I hold an Australian Research Council Discovery Early Career Researcher Award as Sole Investigator.', header 'Chentao Yue ARC DECRA Fellow The University of Sydney'. Start is the award's first year; 2027 is the award's scheduled end, not a departure, so no end is claimed.",
+    "reviewed": "s4_addperiods_20261218"
    }
   ]
  },
@@ -2186,7 +2291,7 @@
    {
     "url": "https://api.openalex.org/works/W7170091104",
     "sha256": "bfc78203f4eba15dd8b12209cfa5f4140cd57fcd5f9fe073c739f0b2c57378e0",
-    "quote": "Kalina Yacef | School of Computer Science, The University of Sydney, Sydney, NSW 2008, Australia. Electronic address: kalina.yacef@sydney.edu.au",
+    "quote": "Kalina Yacef | School of Computer Science, The University of Sydney, Sydney, NSW 2008, Australia. Electronic address",
     "observed": "2026-07-22",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
@@ -2886,7 +2991,7 @@
    {
     "url": "https://api.openalex.org/works/W7091405219",
     "sha256": "356c5d3ce9765018715acc3f76773d1fd5898724008d4a6759278aa702a4cf50",
-    "quote": "Luping Zhou | School of Electrical and Computer Engineering, The University of Sydney, Sydney, NSW, 2006, Australia. Electronic address: luping.zhou@sydney.edu.au",
+    "quote": "Luping Zhou | School of Electrical and Computer Engineering, The University of Sydney, Sydney, NSW, 2006, Australia. Electronic address",
     "observed": "2026-09-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    },
@@ -3240,7 +3345,7 @@
    {
     "url": "https://api.openalex.org/works/W4416174571",
     "sha256": "b6e1b06a96067c4aa19c66c03750a2621fdb396483df8e7ff021dfc97f863fdd",
-    "quote": "Adam G. Dunn | Sydney School of Public Health, Faculty of Medicine and Health, University of Sydney, Sydney, NSW, Australia. Electronic address: adam.dunn@sydney.edu.au",
+    "quote": "Adam G. Dunn | Sydney School of Public Health, Faculty of Medicine and Health, University of Sydney, Sydney, NSW, Australia. Electronic address",
     "observed": "2026-08-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    },
