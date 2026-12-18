@@ -71,3 +71,9 @@ Gate 4 open items 93 before, 19 after (18 PIs open for 2023, plus 丁世飞, who
 ### Coordinator review of IIE round 3 (2026-12-18, D-0207)
 
 Re-checked: the four 2023 own-profile captures (pieces joined by "; " are each verbatim; captures 2023-09 to 2023-12) and the three rows read from the 2021 supervisor-list image (陈克非 and 冯荣权 教授 客座博导, 姬东耀 副研究员 硕导), whose date is IIE's own upload stamp in the file URL (D-0207(1)). D-0191 marks: 69 PIs after three logged rounds (D-0207(2)). Left open: 18 PIs with an own UCAS profile URL whose CDX had not run (coordinator query running), and 丁世飞 (stage-3 basis question, D-0204).
+
+### IIE round 4 and close (2026-12-18, D-0208)
+
+- Coordinator whole-window Wayback CDX of the own UCAS profile URL for the 18 PIs still open for 2023 (刘延伟 刘超 刘银龙 吕红蕾 唐鼎 张妍 张棪 张顺亮 弭伟 徐艳云 李佟 李宏佳 李敏 李杨 李梅梅 王思叶 芦翔 韩春静): 2 to 12 captures each, none in 2023. Each is marked searched_no_source with rounds 4 (D-0191, D-0208(1)); the CDX result is logged in the PI's `gap_ladder` for 2023.
+- 丁世飞: his only CAS post is 研究员客座研究员 (guest) at ICT, beside his own post at China University of Mining and Technology. Set is_pi false in census-additions.json (D-0196, D-0204(2), D-0208(2)).
+- Gate 4: 19 open before, 0 after (contiguous listings 553, periods 92, searched_no_source 87).
