@@ -5685,7 +5685,19 @@
     "note": "D-0195 rung 1: the PI's own ORCID employment record states Assistant Professor of the Practice of Marine Conservation and Ecology at Duke University Marine Laboratory from 2013 (Associate Professor of the Practice 2017, Professor of the Practice 2022); end open. The earlier 2008-2013 Research Scientist row is not a faculty rank and is not counted. Practice-track professor title: owner may rule on it.",
     "reviewed": "s4_addperiods_20261217"
    }
-  ]
+  ],
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "teaching_title_not_ladder",
+  "evidence": [
+   {
+    "url": "https://nicholas.duke.edu/people/faculty/johnston",
+    "sha256": "ea8a300e376c4d34709c36cb2f15dbc27fb36531b70d1962975b9337860ed1ba",
+    "quote": "David Johnston Professor of the Practice of Marine Conservation Ecology Director & Chair, Duke Environmental Leadership (DEL-MEM) Program"
+   }
+  ],
+  "why": "Professor of the Practice is a teaching-track title (D-0209); no reviewed group or advisee evidence recorded.",
+  "review_note": "D-0209 (owner 2026-12-18): non-ladder / teaching-track titles are not PIs; coordinator claude-s3-1216 instruction. Reversible."
  },
  "Mark L. Palmeri": {
   "periods": [
@@ -5711,7 +5723,19 @@
     "note": "D-0195/D-0196 rung 1: the PI's own ORCID employment record states Assistant Research Professor (research-track professor title) at Duke Pratt School of Engineering, Biomedical Engineering, from 2007 (Professor of the Practice from 2020); end open.",
     "reviewed": "s4_addperiods_20261217"
    }
-  ]
+  ],
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "teaching_title_not_ladder",
+  "evidence": [
+   {
+    "url": "https://scholars.duke.edu/person/mark.palmeri",
+    "sha256": "d340fe940618cfdfa01304e5ced3b5208b662c3979cbb30a04e81eb1facd531d",
+    "quote": "Professor of the Practice in the Department of Biomedical Engineering · 2020 - Present Biomedical Engineering, Pratt School of Engineering"
+   }
+  ],
+  "why": "Scholars@Duke lists Professor of the Practice in Biomedical Engineering (teaching track, D-0209); the other appointment is Assistant Research Professor. No reviewed group evidence.",
+  "review_note": "D-0209 (owner 2026-12-18): non-ladder / teaching-track titles are not PIs; coordinator claude-s3-1216 instruction. Reversible."
  },
  "Saša Pekeč": {
   "periods": [
@@ -5920,7 +5944,19 @@
     "note": "D-0195 rung 1: the PI's own ORCID employment record states Assistant Professor (2009-2013) then Associate Professor (2014-2017) in Radiation Oncology at Duke University; the next row puts the PI at The Hong Kong Polytechnic University from 2017, so the period ends 2017 (D-0148 dated departure).",
     "reviewed": "s4_addperiods_20261217"
    }
-  ]
+  ],
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "adjunct_title_not_ladder",
+  "evidence": [
+   {
+    "url": "https://scholars.duke.edu/person/jing.cai",
+    "sha256": "13046b8a7fcce23acd333be1507d279a1e250b976de7b2d1c74bc43ce0654e12",
+    "quote": "Adjunct Associate Professor in the Radiation Oncology · 2017 - Present Radiation Oncology, Clinical Science Departments"
+   }
+  ],
+  "why": "Scholars@Duke lists only Adjunct Associate Professor in Radiation Oncology: adjunct, not a ladder appointment.",
+  "review_note": "D-0209 (owner 2026-12-18): non-ladder / teaching-track titles are not PIs; coordinator claude-s3-1216 instruction. Reversible."
  },
  "Jianfeng Lu": {
   "periods": [
@@ -6178,7 +6214,19 @@
     "note": "D-0198/D-0200(1): period over the post stage 3 admitted (Director of Informatics, Duke Center for Genomic and Computational Biology), from the PI's own ORCID employment row read from the stored copy (D-0195; orcid.org not contacted): start 2014-06, end 2025-09 (dated end on the same record, D-0148).",
     "reviewed": "s4_coordinator_20261217"
    }
-  ]
+  ],
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "staff_title_not_ladder",
+  "evidence": [
+   {
+    "url": "https://biostat.duke.edu/personnel/hilmar-lapp",
+    "sha256": "f79994c1b3a02945e33c35b2c0f2cda30cc944f0d2f132771458eee15d6d641a",
+    "quote": "Hilmar Lapp Hilmar Lapp Director of Informatics"
+   }
+  ],
+  "why": "Only title on record is Director of Informatics: a staff/administrative title, not a professor appointment.",
+  "review_note": "D-0209 (owner 2026-12-18): non-ladder / teaching-track titles are not PIs; coordinator claude-s3-1216 instruction. Reversible."
  },
  "Jian-Guo Liu": {
   "home_department": "Physics",
