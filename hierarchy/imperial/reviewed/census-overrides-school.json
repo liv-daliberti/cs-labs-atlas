@@ -184,7 +184,12 @@
     "observed": "2026-01-14",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "visiting_not_group_leader",
+  "why": "His current Imperial post is Visiting Reader in the Department of Metabolism, Digestion and Reproduction (official profile: 'Benny Lo Visiting Reader Department of Metabolism, Digestion and Reproduction - Faculty of Medicine'); no dated ladder listing or lab he leads at Imperial was found. Reversible if a dated listing shows him leading a group (e.g. his earlier Hamlyn Centre years).",
+  "review_note": "Owner decision 2026-12-18 (claude-s3-1216, stage 3, D-0156): drop as PI after the stage-3 homes review flagged a non-ladder or non-leader role with no lab at Imperial (owner: 'use best judgement based on labs'; same shape as tudarmstadt Belousov, D-0183). Existing fields kept for the record."
  },
  "Choon Hwai Yap": {
   "openalex": [
@@ -250,7 +255,12 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/imperial/openalex-sweep.sqlite)"
    }
   ],
-  "why_no_period": "2026-12-17 (D-0189 add-periods): profile cosmin.badea10 read at four captures (2021-09 Casual student demonstrator; 2022-05 Casual visiting lecturer; 2023-01 and 2024-04 Part Time Lecturer in Philosophy in the Centre for Languages, Culture and Communication): part-time / casual teaching titles, not a faculty rank. A Lecturer in AI and Ethics appointment appears only in the ORCID row (not usable). Re-checked 2026-12-17 under D-0195/D-0196: his stored ORCID rows do give 'Lecturer in Artificial Intelligence and Ethics' from 2019-10 and a Lecturer post from 2021-10, but his own dated staff profile shows casual student demonstrator (2021-09), casual visiting lecturer (2022-05) and part-time lecturer (2023-01, 2024-04); the self-entered Lecturer rows contradict it, so no faculty start year is accepted. Left open for the owner."
+  "why_no_period": "2026-12-17 (D-0189 add-periods): profile cosmin.badea10 read at four captures (2021-09 Casual student demonstrator; 2022-05 Casual visiting lecturer; 2023-01 and 2024-04 Part Time Lecturer in Philosophy in the Centre for Languages, Culture and Communication): part-time / casual teaching titles, not a faculty rank. A Lecturer in AI and Ethics appointment appears only in the ORCID row (not usable). Re-checked 2026-12-17 under D-0195/D-0196: his stored ORCID rows do give 'Lecturer in Artificial Intelligence and Ethics' from 2019-10 and a Lecturer post from 2021-10, but his own dated staff profile shows casual student demonstrator (2021-09), casual visiting lecturer (2022-05) and part-time lecturer (2023-01, 2024-04); the self-entered Lecturer rows contradict it, so no faculty start year is accepted. Left open for the owner.",
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "researcher_not_group_leader",
+  "why": "Lectures on AI ethics at Imperial (his site: 'Imperial College London . lecturer'), with his other roles at his company Ethicos AI and EC consortia; no lab or research group he leads at Imperial. Not a PI. Reversible if a source shows a group he leads.",
+  "review_note": "Owner decision 2026-12-18 (claude-s3-1216, stage 3, D-0156): drop as PI after the stage-3 homes review flagged a non-ladder or non-leader role with no lab at Imperial (owner: 'use best judgement based on labs'; same shape as tudarmstadt Belousov, D-0183). Existing fields kept for the record."
  },
  "Céline Mougenot": {
   "openalex": [
@@ -2146,7 +2156,12 @@
     "note": "D-0198: census rank 'research' (Imperial Policy Forum Research Fellowship). The PI's own CV (linked from his homepage) lists, on one line of its Work Experience table (layout read), under Imperial College London 'Research Fellow (AI), Imperial Policy Forum, Full-time: Sep 2026-present'; period over that fellowship starts 2026, end open. His earlier Research Associate (Mar 2025-Aug 2026), Research Assistant and PhD rows are not the fellowship post and are not counted. His stored ORCID record has no employment rows.",
     "reviewed": "s4_addperiods_20261217"
    }
-  ]
+  ],
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "researcher_not_group_leader",
+  "why": "Research Fellow (AI), Imperial Policy Forum, since Sep 2026 and Research Associate before (his CV: 'Research Fellow (AI), Imperial Policy Forum ... Full-time: Sep 2026-present'); a personal fellowship, not a lab he leads. Not a PI. Reversible if a source shows a group he leads.",
+  "review_note": "Owner decision 2026-12-18 (claude-s3-1216, stage 3, D-0156): drop as PI after the stage-3 homes review flagged a non-ladder or non-leader role with no lab at Imperial (owner: 'use best judgement based on labs'; same shape as tudarmstadt Belousov, D-0183). Existing fields kept for the record."
  },
  "Ovidiu Șerban": {
   "periods": [
@@ -2199,5 +2214,12 @@
     "reviewed": "s4_addperiods_20261217"
    }
   ]
+ },
+ "Paul Bilokon": {
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "visiting_not_group_leader",
+  "why": "Casual - Visiting Lecturer, Department of Mathematics (official profile); his only linked site is his company Thalesians. No lab or group he leads at Imperial. Not a PI.",
+  "review_note": "Owner decision 2026-12-18 (claude-s3-1216, stage 3, D-0156): drop as PI after the stage-3 homes review flagged a non-ladder or non-leader role with no lab at Imperial (owner: 'use best judgement based on labs'; same shape as tudarmstadt Belousov, D-0183). Existing fields kept for the record."
  }
 }
