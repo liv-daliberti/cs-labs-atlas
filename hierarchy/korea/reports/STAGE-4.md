@@ -1,0 +1,43 @@
+# Korea University: stage 4
+
+## Stage 4 periods for no-listing-year PIs (D-0189, D-0195..D-0200) - 2026-12-17
+
+Session claude-s4-1217 (task KOREA-S4-1217), branch agent/korea-s4b. Gate 4 had 77 open items, all "no period, listing years []"
+(census additions admitted on undated or 2026 sources). Each now has a reviewed period in `census-overrides-school.json`
+(`<name>.periods`, reviewed `s4_addperiods_20261217`), except two that stay open with `why_no_period`.
+
+| rung / kind | PIs | start years |
+|---|---|---|
+| own stored ORCID employment row (D-0195), `explicit_appointment_statement` | 37 | 1993-2025 |
+| own page or portal career span / appointment statement (D-0151), `profile_career_span`, `explicit_appointment_statement` | 20 | 1993-2025 |
+| earliest dated official capture, Wayback (D-0189 rung 2), `earliest_dated_official_profile` | 13 | 2017-2025 |
+| observed current statement (D-0199), `observed_current_statement` | 5 | 2026 |
+| left open | 2 | |
+
+Gate 4: 77 open before, 2 after (the two carry `why_no_period`).
+
+Notes on the choices:
+- ORCID rows were read only from the copies stored in `schools/korea/raw/school-captures.sqlite` (orcid.org never contacted). Each period quotes
+  the `affiliationName`, `roleTitle` and `startDate` (and `endDate`) slices of the same row, with the JSON pointer. Rows without a rank or without
+  a start year were not used for rung 1. A row that names a future endDate (Young-Chai Ko, 2035) is a planned date and ends nothing.
+- Ends: Pilsung Kang 2024, Hanseok Ko 2025, Jooyoung Park 2023, Byoung-Kyong Min 2025 (ORCID endDate), Dong Hoon Lee 2024 (own page span),
+  Jaegul Choo 2019 (own bio, then KAIST), Insup Lee 2026 (teaching post Sep 2025 - Feb 2026, D-0198). Emeritus PIs (Jin Young Choi, Jong In Lim)
+  have no dated retirement, so no end (D-0197).
+- D-0196: Jungheum Park's period starts 2019 with the 연구교수 (research professor) years 2019-2021 that run into his 조교수 post; a lone 2014
+  research-professor year is not contiguous and is not claimed. Seung-Won Jung starts with his 2020 assistant professorship (his 2011-12 Korea
+  University research-professor and lecturer posts are separated by Samsung and Dongguk posts).
+- Wayback was used through the kit's shared slot: CDX lists (from 2008) for the EE Korean and English faculty lists, the IE faculty and lab pages,
+  the math people pages, icps.korea.ac.kr/people, comsys-lab.github.io/people, the faculty-portal page of Jong In Lim and the Robot Intelligence
+  Lab page; earliest copies were fetched where they named the PI with a rank (EE Korean list 2024-10-09, EE English lists 2025-06-24 and
+  2025-08-07, IE lab pages 2017-08-21 and 2019-09-23, ICPS people page 2019-03-30, ComSys people page 2023-02-03, faculty-portal page 2017-10-04).
+  The English EE group page for computer engineering (gubun=5), the Korean list pages 2-5 and the IE faculty-list page copies carry no rank or
+  were never archived.
+- D-0199 (observed current statement, start = our 2026 capture year): Sung-Kwan Joo, Junhee Seok, Lynn Choi (EE official faculty lists),
+  Kyungjae Lee (own bio on the co-advised Robot Intelligence Lab page), Duhwan Mun (own ORCID biography; no Korea University employment row).
+- Flagged for review: Nakju Doh's start 2006 pairs two parallel lists (dates and posts) by row order; Hyunwoo J. Kim's ORCID shows a KAIST row from
+  2025-02 but no endDate on the Korea University rows, so no end is claimed; Yong Sin Kim's page says "In 2014, he joined the faculty" without a rank.
+
+Left open:
+- HeeSeok Kim: no rank on his ORCID row; the only page naming him a professor is a 2026 KU ROTC bulletin (not his own page or an official profile).
+- Jae-Bok Song: listed by the School of Mechanical Engineering under Emeritus Faculty; his census page is an academy-membership list (the year is
+  the membership year); no employment rows on his ORCID record.
