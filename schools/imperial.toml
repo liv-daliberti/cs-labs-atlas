@@ -87,7 +87,7 @@ unit_wayback_years = [2016, 2019, 2022]   # D-0147 (applies D-0066): affiliated 
 computing_departments = ["COMP"]
 center_units = []
 profile_id_pattern = ''
-home_units = { "Computing" = 'computing|computer science', "Electrical and Electronic Engineering" = 'electrical and electronic engineering' }
+home_units = { "Computing" = 'computing|computer science', "Electrical and Electronic Engineering" = 'electrical and electronic engineering', "Dyson School of Design Engineering" = '^dyson school of design engineering$', "Chemical Engineering" = '^chemical engineering$', "Bioengineering" = '^bioengineering$', "Surgery and Cancer" = '^surgery (?:and|&) cancer$', "Aeronautics" = '^aeronautics$', "Brain Sciences" = '^brain sciences$', "Business School" = '^business school$', "Mechanical Engineering" = '^mechanical engineering$', "Civil and Environmental Engineering" = '^civil and environmental engineering$', "Mathematics" = '^mathematics$', "Infectious Disease" = '^infectious disease$', "School of Public Health" = '^school of public health$' }
 rank_words = { ladder = '\b(?:professors?|associate professor|assistant professor|senior lecturers?|lecturers?|readers?)\b' }
 
 [sweep_check]
