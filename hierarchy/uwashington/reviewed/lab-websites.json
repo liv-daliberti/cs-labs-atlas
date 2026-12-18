@@ -75,7 +75,6 @@
   "Emily Tseng",
   "Emina Torlak",
   "Emma Spiro",
-  "Eric B. Larson",
   "Eric Shea-Brown",
   "Fei Xia",
   "Franzi Roesner",
@@ -382,9 +381,9 @@
   {
    "pi": "Magdalena Balazinska",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:29:29+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:40:58+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -470,6 +469,18 @@
      "result": "ok",
      "on": "https://db.cs.washington.edu/people/magda",
      "sha256": "bbde55d38e6c6e9432351baa7d093690a183892b17f5d2ff422357c0e78c9056"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://db.cs.washington.edu/people/magda",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "069e4f12a4b22123a709f06de5e63e3f1bf2b2030c0565ef451d81c91de61ce2",
+     "name_quote": "Magdalena Balazinska",
+     "tie_quote": "cs.washington.edu",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Her page on the UW Database Group site (db.cs.washington.edu), linked from her Allen School profile as \"Database Group\"; a group-hosted page for her, not a school directory card. The group home page (stored, sha 1211bd04) names her among authors."
     }
    ],
    "places_checked": [
@@ -486,11 +497,11 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://db.cs.washington.edu/people/magda",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://db.cs.washington.edu/people/magda/students",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
    "sha256": "069e4f12a4b22123a709f06de5e63e3f1bf2b2030c0565ef451d81c91de61ce2",
    "evidence": {
@@ -501,19 +512,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://db.cs.washington.edu/people/magda",
-     "at": "2026-11-22T22:40:56+00:00",
-     "result": "listed",
-     "anchor": "Faculty Webpage",
-     "on": "https://www.cs.washington.edu/people/faculty/magdalena-balazinska/"
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "069e4f12a4b22123a709f06de5e63e3f1bf2b2030c0565ef451d81c91de61ce2",
+     "name_quote": "Magdalena Balazinska",
+     "tie_quote": "cs.washington.edu",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Her page on the UW Database Group site (db.cs.washington.edu), linked from her Allen School profile as \"Database Group\"; a group-hosted page for her, not a school directory card. The group home page (stored, sha 1211bd04) names her among authors."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "magdalena balazinska uw database group skip to main content people projects courses nwds a"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Her page on the UW Database Group site (db.cs.washington.edu), linked from her Allen School profile as \"Database Group\"; a group-hosted page for her, not a school directory card. The group home page (stored, sha 1211bd04) names her among authors.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://db.cs.washington.edu/people/magda",
+    "rejected_url": null
+   },
+   "verification_quote": "magdalena balazinska uw database group skip to main content people projects courses nwds affiliates "
   },
   {
    "pi": "Paul Beame",
@@ -2708,9 +2730,9 @@
   {
    "pi": "James R. Lee",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.washington.edu/people/faculty-members/: ok; department_listing https://www.cs.washington.edu/people/faculty/: ok; school_profile https://www.cs.washington.edu/people/faculty/james-r-lee/: ok.",
-   "audited_at": "2026-11-24T02:30:14+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:41:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -2750,6 +2772,18 @@
      "url": "https://openalex.org/A5028879014",
      "at": "2026-11-22T22:41:06+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~jrl/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "7a361fb443a884a9a60dd4e57bd8c3b0d762a411a9a024a3ec26b109b9273141",
+     "name_quote": "James R. Lee",
+     "tie_quote": "Computer Science University of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage on homes.cs.washington.edu (jrl); names James R. Lee, Professor Computer Science, UW, UW Theory Group. Live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -2759,11 +2793,38 @@
    "checked_at": "2026-11-22T22:41:06+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://homes.cs.washington.edu/~jrl/",
+   "kind": "pi_homepage",
+   "sha256": "7a361fb443a884a9a60dd4e57bd8c3b0d762a411a9a024a3ec26b109b9273141",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~jrl/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "7a361fb443a884a9a60dd4e57bd8c3b0d762a411a9a024a3ec26b109b9273141",
+     "name_quote": "James R. Lee",
+     "tie_quote": "Computer Science University of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage on homes.cs.washington.edu (jrl); names James R. Lee, Professor Computer Science, UW, UW Theory Group. Live 2026-12-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage on homes.cs.washington.edu (jrl); names James R. Lee, Professor Computer Science, UW, UW Theory Group. Live 2026-12-18.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://homes.cs.washington.edu/~jrl/",
+    "rejected_url": null
+   },
+   "verification_quote": "james lee james lee home publications tcsmath old home publications tcsmath old affiliate"
   },
   {
    "pi": "Su-In Lee",
@@ -3929,8 +3990,8 @@
    "pi": "Matt Reynolds",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.washington.edu/people/adjunct/: ok; department_listing https://www.cs.washington.edu/people/faculty: ok; school_profile https://www.cs.washington.edu/people/faculty/reynolds-matt/: ok; school_profile_link https://people.ece.uw.edu/reynolds_matt/: listed.",
-   "audited_at": "2026-11-24T02:30:46+00:00",
+   "reason": "reviewed (claude-s3-1216, 2026-12-14): Its official page https://people.ece.uw.edu/reynolds_matt/ is the UW ECE department-template people page, which the charter's [web].profile_pages rule ('^people\\.ece\\.uw\\.edu/[^/]+/?$', 2026-11-22 independent audit) counts as an institutional profile card, never an own website (the 2026-12-18 sweep's 'own page' call is overruled by that rule). It links no lab or personal site (only the ECE research-projects index, papers and mail).",
+   "audited_at": "2026-11-23T00:27:13+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -3978,6 +4039,14 @@
      "url": "https://openalex.org/A5019543377",
      "at": "2026-11-23T00:27:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ece.uw.edu/reynolds_matt/",
+     "at": "2026-12-18T22:51:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "be45acc1bce50b1a5eca16bde3692c63646551b6236fe3d94848fea4ebc74fa7",
+     "quote": "Matt Reynolds"
     }
    ],
    "places_checked": [
@@ -3992,7 +4061,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Its official page https://people.ece.uw.edu/reynolds_matt/ is the UW ECE department-template people page, which the charter's [web].profile_pages rule ('^people\\.ece\\.uw\\.edu/[^/]+/?$', 2026-11-22 independent audit) counts as an institutional profile card, never an own website (the 2026-12-18 sweep's 'own page' call is overruled by that rule). It links no lab or personal site (only the ECE research-projects index, papers and mail).",
+   "review_sources": [
+    {
+     "url": "https://people.ece.uw.edu/reynolds_matt/",
+     "sha256": "be45acc1bce50b1a5eca16bde3692c63646551b6236fe3d94848fea4ebc74fa7",
+     "quote": "Matt Reynolds"
+    }
+   ]
   },
   {
    "pi": "Franzi Roesner",
@@ -5618,9 +5694,9 @@
   {
    "pi": "Payman Arabshahi",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.ece.uw.edu/people/faculty/: ok; school_profile https://people.ece.uw.edu/arabshahi/: ok; dblp_person_url https://dblp.org/pid/29/4257: no_homepage_url.",
-   "audited_at": "2026-11-24T02:31:10+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:44:58+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5653,6 +5729,18 @@
      "url": null,
      "at": "2026-11-22T22:44:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/paymana/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "1828bf33279dee2eb1f0a2eb3c0d297b065e418f915a97878bdbaafd25d65c36",
+     "name_quote": "Payman Arabshahi",
+     "tie_quote": "University of Washington Applied Physics Laboratory",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage faculty.washington.edu/paymana, the address printed as \"Research Web Page\" on his ECE page."
     }
    ],
    "places_checked": [
@@ -5663,11 +5751,38 @@
    "checked_at": "2026-11-22T22:44:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.washington.edu/paymana/",
+   "kind": "pi_homepage",
+   "sha256": "1828bf33279dee2eb1f0a2eb3c0d297b065e418f915a97878bdbaafd25d65c36",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/paymana/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "1828bf33279dee2eb1f0a2eb3c0d297b065e418f915a97878bdbaafd25d65c36",
+     "name_quote": "Payman Arabshahi",
+     "tie_quote": "University of Washington Applied Physics Laboratory",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage faculty.washington.edu/paymana, the address printed as \"Research Web Page\" on his ECE page."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage faculty.washington.edu/paymana, the address printed as \"Research Web Page\" on his ECE page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.washington.edu/paymana/",
+    "rejected_url": null
+   },
+   "verification_quote": "payman arabshahi university of washington skip to main content home classes papers projects pate"
   },
   {
    "pi": "Jeffrey Bilmes",
@@ -5930,8 +6045,8 @@
    "pi": "Maryam Fazel",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.washington.edu/people/adjunct/: ok; school_profile https://www.cs.washington.edu/people/faculty/fazel-maryam/: ok; school_profile_link https://people.ece.uw.edu/fazel_maryam/: listed; dblp_person_url https://dblp.org/pid/10/2309: no_homepage_url.",
-   "audited_at": "2026-11-24T02:31:15+00:00",
+   "reason": "reviewed (claude-s3-1216, 2026-12-14): Its official page https://people.ece.uw.edu/fazel_maryam/ is the UW ECE department-template people page, which the charter's [web].profile_pages rule ('^people\\.ece\\.uw\\.edu/[^/]+/?$', 2026-11-22 independent audit) counts as an institutional profile card, never an own website (the 2026-12-18 sweep's 'own page' call is overruled by that rule). It links institutes she co-leads (ADSI) and students' sites, no lab site of her own.",
+   "audited_at": "2026-11-23T00:27:18+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -5972,6 +6087,14 @@
      "url": null,
      "at": "2026-11-23T00:27:18+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ece.uw.edu/fazel_maryam/",
+     "at": "2026-12-18T22:51:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "35d25dbc9cc55ec91c600a3ed1b877ca97f745fe3867d445815e47d8732bf5f8",
+     "quote": "Maryam Fazel"
     }
    ],
    "places_checked": [
@@ -5987,7 +6110,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Its official page https://people.ece.uw.edu/fazel_maryam/ is the UW ECE department-template people page, which the charter's [web].profile_pages rule ('^people\\.ece\\.uw\\.edu/[^/]+/?$', 2026-11-22 independent audit) counts as an institutional profile card, never an own website (the 2026-12-18 sweep's 'own page' call is overruled by that rule). It links institutes she co-leads (ADSI) and students' sites, no lab site of her own.",
+   "review_sources": [
+    {
+     "url": "https://people.ece.uw.edu/fazel_maryam/",
+     "sha256": "35d25dbc9cc55ec91c600a3ed1b877ca97f745fe3867d445815e47d8732bf5f8",
+     "quote": "Maryam Fazel"
+    }
+   ]
   },
   {
    "pi": "Hannaneh Hajishirzi",
@@ -6141,9 +6271,9 @@
   {
    "pi": "Blake Hannaford",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.ece.uw.edu/people/faculty/: ok; school_profile https://people.ece.uw.edu/hannaford/: ok.",
-   "audited_at": "2026-11-24T02:31:17+00:00",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-1216, 2026-12-14): Its official page https://people.ece.uw.edu/hannaford/ is the UW ECE department-template people page, which the charter's [web].profile_pages rule ('^people\\.ece\\.uw\\.edu/[^/]+/?$', 2026-11-22 independent audit) counts as an institutional profile card, never an own website (the 2026-12-18 sweep's 'own page' call is overruled by that rule). It links his BioRobotics Lab at http://brl.ee.washington.edu/ ; the kit refused that host on 2026-12-18 (its robots.txt answers a 301, unreadable, so not a rule naming us); recorded, not worked around.",
+   "audited_at": "2026-11-22T22:44:55+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -6176,6 +6306,14 @@
      "url": "https://openalex.org/A5074967911",
      "at": "2026-11-22T22:44:55+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ece.uw.edu/hannaford/",
+     "at": "2026-12-18T22:51:20+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "0afd698cb155e136cdcac0ce844cb7ac2a4677a0597825d9fefa45553e7b4160",
+     "quote": "Blake Hannaford"
     }
    ],
    "places_checked": [
@@ -6187,16 +6325,23 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Its official page https://people.ece.uw.edu/hannaford/ is the UW ECE department-template people page, which the charter's [web].profile_pages rule ('^people\\.ece\\.uw\\.edu/[^/]+/?$', 2026-11-22 independent audit) counts as an institutional profile card, never an own website (the 2026-12-18 sweep's 'own page' call is overruled by that rule). It links his BioRobotics Lab at http://brl.ee.washington.edu/ ; the kit refused that host on 2026-12-18 (its robots.txt answers a 301, unreadable, so not a rule naming us); recorded, not worked around.",
+   "review_sources": [
+    {
+     "url": "https://people.ece.uw.edu/hannaford/",
+     "sha256": "0afd698cb155e136cdcac0ce844cb7ac2a4677a0597825d9fefa45553e7b4160",
+     "quote": "Blake Hannaford"
+    }
+   ]
   },
   {
    "pi": "Scott Hauck",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.washington.edu/people/adjunct/: ok; school_profile https://www.cs.washington.edu/people/faculty/hauck-scott/: ok; school_profile_link https://people.ece.uw.edu/hauck/: listed; dblp_person_url https://dblp.org/pid/h/ScottHauck: listed; 1 further dated checks retained.",
-   "audited_at": "2026-11-24T02:31:17+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-23T00:27:32+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -6241,6 +6386,18 @@
      "at": "2026-11-23T00:27:32+00:00",
      "result": "no_urls",
      "sha256": "f84bfd8052e15d3c5eaffcd6c63c53afa0fd233148712497956ab84db55cc0e3"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.uw.edu/hauck/acme.html",
+     "at": "2026-12-18T22:51:20+00:00",
+     "sha256": "6b740ce38ee4fecb1ab99699d15c92008887788ddd2d889b614a1d07c6b69225",
+     "name_quote": "Adaptive Computing Machines and Emulators Lab",
+     "tie_quote": "Researchers in the University of Washington's ACME Lab investigate the potential of FPGAs",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): The ACME lab page prints no person's name. It sits under his own /hauck/ path, and his ECE page (a department-template profile card per the charter) links it as his lab. The earlier selection people.ece.uw.edu/hauck/index.html is that same template card, which the charter regex misses only because of the index.html suffix."
     }
    ],
    "places_checked": [
@@ -6253,11 +6410,52 @@
    "checked_at": "2026-11-23T00:27:32+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://people.ece.uw.edu/hauck/acme.html",
+   "kind": "pi_homepage",
+   "sha256": "6b740ce38ee4fecb1ab99699d15c92008887788ddd2d889b614a1d07c6b69225",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.ece.uw.edu/hauck/acme.html",
+     "at": "2026-12-18T22:51:20+00:00",
+     "sha256": "6b740ce38ee4fecb1ab99699d15c92008887788ddd2d889b614a1d07c6b69225",
+     "name_quote": "Adaptive Computing Machines and Emulators Lab",
+     "tie_quote": "Researchers in the University of Washington's ACME Lab investigate the potential of FPGAs",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): The ACME lab page prints no person's name. It sits under his own /hauck/ path, and his ECE page (a department-template profile card per the charter) links it as his lab. The earlier selection people.ece.uw.edu/hauck/index.html is that same template card, which the charter regex misses only because of the index.html suffix."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The ACME lab page prints no person's name. It sits under his own /hauck/ path, and his ECE page (a department-template profile card per the charter) links it as his lab. The earlier selection people.ece.uw.edu/hauck/index.html is that same template card, which the charter regex misses only because of the index.html suffix.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.ece.uw.edu/hauck/acme.html",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Adaptive Computing Machines and Emulators Lab') the full-name verifier cannot match; official source https://people.ece.uw.edu/hauck/index.html binds it to the registered person ('Adaptive Computing Machines and Emulators Lab'). The ACME lab page prints no person's name. It sits under his own /hauck/ path, and his ECE page (a department-template profile card per the charter) links it as his lab. The earlier selection people.ece.uw.edu/hauck/index.html is that same template card, which the charter regex misses only because of the index.html suffix.",
+    "selected_url": "https://people.ece.uw.edu/hauck/acme.html",
+    "selected_sha256": "6b740ce38ee4fecb1ab99699d15c92008887788ddd2d889b614a1d07c6b69225",
+    "name_quote": "Adaptive Computing Machines and Emulators Lab",
+    "tie_quote": "Researchers in the University of Washington's ACME Lab investigate the potential of FPGAs",
+    "binding_source": {
+     "url": "https://people.ece.uw.edu/hauck/index.html",
+     "sha256": "35a47a413aa54f6dc5982aca5f1ce7fb2ef5924f0d08d7054cf2e359725a381c",
+     "quote": "Adaptive Computing Machines and Emulators Lab"
+    }
+   },
+   "verification_quote": "Adaptive Computing Machines and Emulators Lab"
   },
   {
    "pi": "Jenq-Neng Hwang",
@@ -6544,7 +6742,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:31:26+00:00",
+   "audited_at": "2026-11-23T00:29:00+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -6602,14 +6800,14 @@
     {
      "source": "web_search_reviewed",
      "url": "http://ssli.ee.washington.edu/people/mo/",
-     "at": "2026-11-23T00:28:59+00:00",
+     "at": "2026-12-18T22:46:28+00:00",
      "sha256": "f7c74c0d2b9dd5e1d1f36bd9bb88b0e77ce0115658d3e2086d2088a3db096783",
-     "name_quote": "Mari Ostendorf Professor, Electrical & Computer Engineering",
-     "tie_quote": "Mari Ostendorf joined the University of Washington Electrical & Computer Engineering Department in 1999",
-     "reviewer": "claude-labhunt-1121",
+     "name_quote": "Mari Ostendorf",
+     "tie_quote": "joined the University of Washington Electrical & Computer Engineering Department in 1999",
+     "reviewer": "claude-uwashington-sweep-1218",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-11-23",
-     "note": "DBLP-found PI homepage (archived capture https://web.archive.org/web/20211205043959id_/http://ssli.ee.washington.edu/people/mo/) whose page names her and UW ECE (owner ruling 2026-11-11)"
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Her own bio page on the SSLI lab site; stored copy read (host now refused by the kit on live fetch, robots), so no live check."
     }
    ],
    "places_checked": [
@@ -6641,28 +6839,28 @@
     {
      "source": "web_search_reviewed",
      "url": "http://ssli.ee.washington.edu/people/mo/",
-     "at": "2026-11-23T00:28:59+00:00",
+     "at": "2026-12-18T22:46:28+00:00",
      "sha256": "f7c74c0d2b9dd5e1d1f36bd9bb88b0e77ce0115658d3e2086d2088a3db096783",
-     "name_quote": "Mari Ostendorf Professor, Electrical & Computer Engineering",
-     "tie_quote": "Mari Ostendorf joined the University of Washington Electrical & Computer Engineering Department in 1999",
-     "reviewer": "claude-labhunt-1121",
+     "name_quote": "Mari Ostendorf",
+     "tie_quote": "joined the University of Washington Electrical & Computer Engineering Department in 1999",
+     "reviewer": "claude-uwashington-sweep-1218",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-11-23",
-     "note": "DBLP-found PI homepage (archived capture https://web.archive.org/web/20211205043959id_/http://ssli.ee.washington.edu/people/mo/) whose page names her and UW ECE (owner ruling 2026-11-11)"
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Her own bio page on the SSLI lab site; stored copy read (host now refused by the kit on live fetch, robots), so no live check."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "DBLP-found PI homepage (archived capture https://web.archive.org/web/20211205043959id_/http://ssli.ee.washington.edu/people/mo/) whose page names her and UW ECE (owner ruling 2026-11-11)",
+   "verification_reason": "Independent ownership review (fix): Her own bio page on the SSLI lab site; stored copy read (host now refused by the kit on live fetch, robots), so no live check.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "http://ssli.ee.washington.edu/people/mo/",
     "rejected_url": null
    },
-   "verification_quote": "mari ostendorf mari ostendorf professor electrical computer engineering mari ostendor"
+   "verification_quote": "mari ostendorf mari ostendorf professor electrical computer engineering mari ostendorf joined "
   },
   {
    "pi": "Radha Poovendran",
@@ -6921,9 +7119,9 @@
   {
    "pi": "James A. Ritcey",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (site_unavailable): department_listing https://www.ece.uw.edu/people/faculty/: ok; school_profile https://people.ece.uw.edu/ritcey/: ok; dblp_person_url https://dblp.org/pid/33/4999: listed; candidate_site https://catalyst.uw.edu/workspace/jar7/9217/45146: http_404.",
-   "audited_at": "2026-11-24T02:31:30+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216, 2026-12-14): Its official page https://people.ece.uw.edu/ritcey/ is the UW ECE department-template people page, which the charter's [web].profile_pages rule ('^people\\.ece\\.uw\\.edu/[^/]+/?$', 2026-11-22 independent audit) counts as an institutional profile card, never an own website (the 2026-12-18 sweep's 'own page' call is overruled by that rule). It links only Google Scholar and the ECE research-projects index.",
+   "audited_at": "2026-11-22T22:55:27+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -6969,6 +7167,14 @@
      "via": "dblp_person_url",
      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
      "final_url": "https://archive.catalyst.uw.edu:443/workspace/jar7/9217/45146"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://people.ece.uw.edu/ritcey/",
+     "at": "2026-12-18T22:51:20+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c8066408c6416d2f6dea5db4e930cff25816ed2fc27379097b8a68f1f7980c3f",
+     "quote": "James A. Ritcey"
     }
    ],
    "places_checked": [
@@ -6982,9 +7188,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "site_unavailable",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Its official page https://people.ece.uw.edu/ritcey/ is the UW ECE department-template people page, which the charter's [web].profile_pages rule ('^people\\.ece\\.uw\\.edu/[^/]+/?$', 2026-11-22 independent audit) counts as an institutional profile card, never an own website (the 2026-12-18 sweep's 'own page' call is overruled by that rule). It links only Google Scholar and the ECE research-projects index.",
+   "review_sources": [
+    {
+     "url": "https://people.ece.uw.edu/ritcey/",
+     "sha256": "c8066408c6416d2f6dea5db4e930cff25816ed2fc27379097b8a68f1f7980c3f",
+     "quote": "James A. Ritcey"
+    }
+   ]
   },
   {
    "pi": "Sumit Roy",
@@ -8101,9 +8314,9 @@
   {
    "pi": "Beth Kolko",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed new search (claude-labhunt-1121, 2026-11-23): the Tactical and Tactile Technology lab page her HCDE profile links names her nowhere (page and capture checked); a web search (2026-11-23) finds only her HCDE profile www.hcde.washington.edu/kolko, a GIX bio and an HCDE research archive; no personal or current lab homepage",
-   "audited_at": "2026-11-24T02:31:40+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:41:41+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -8171,6 +8384,18 @@
      "skipped": [
       "dblp_person_url"
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.hcelab.com/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "0d6d10d8f1de90527567a95c8d07c46d4ac48b8cb3bf9d045b51027716e2edd1",
+     "name_quote": "Beth Kolko CO-FOUNDER & CEO, SHIFT LABS HCDE Professor",
+     "tie_quote": "Beth Kolko CO-FOUNDER & CEO, SHIFT LABS HCDE Professor",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): REgroup (HCDE entrepreneurship group) site; lists Kolko on the team; her HCDE profile links it as \"REgroup\". Weaker than a named own lab: her Tactical and Tactile Technology lab page (depts.washington.edu/tatlab/) is JavaScript-only, no readable text: browser render needed."
     }
    ],
    "places_checked": [
@@ -8185,17 +8410,60 @@
    "checked_at": "2026-11-22T22:41:41+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "url": "https://www.hcelab.com/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "0d6d10d8f1de90527567a95c8d07c46d4ac48b8cb3bf9d045b51027716e2edd1",
+   "evidence": {
+    "url": "http://depts.washington.edu/tatlab/",
+    "sha256": "ca226d8f8131fdc3d25fe5b5e596fe6ec13d5090f046031eb3e4def1d516cc85",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.hcelab.com/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "0d6d10d8f1de90527567a95c8d07c46d4ac48b8cb3bf9d045b51027716e2edd1",
+     "name_quote": "Beth Kolko CO-FOUNDER & CEO, SHIFT LABS HCDE Professor",
+     "tie_quote": "Beth Kolko CO-FOUNDER & CEO, SHIFT LABS HCDE Professor",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): REgroup (HCDE entrepreneurship group) site; lists Kolko on the team; her HCDE profile links it as \"REgroup\". Weaker than a named own lab: her Tactical and Tactile Technology lab page (depts.washington.edu/tatlab/) is JavaScript-only, no readable text: browser render needed."
+    }
+   ],
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "rejected_url": "http://depts.washington.edu/tatlab/",
-   "rejected_reason": "the Tactical and Tactile Technology lab page her HCDE profile links names her nowhere (page and capture checked); a web search (2026-11-23) finds only her HCDE profile www.hcde.washington.edu/kolko, a GIX bio and an HCDE research archive; no personal or current lab homepage",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
-    "https://www.hcde.washington.edu/kolko",
-    "https://gix.uw.edu/about/people/beth-Kolko",
-    "https://hcde.washington.edu/research/archives/kolko"
-   ]
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): REgroup (HCDE entrepreneurship group) site; lists Kolko on the team; her HCDE profile links it as \"REgroup\". Weaker than a named own lab: her Tactical and Tactile Technology lab page (depts.washington.edu/tatlab/) is JavaScript-only, no readable text: browser render needed.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.hcelab.com/",
+    "rejected_url": null
+   },
+   "verification_quote": "Beth Kolko CO-FOUNDER & CEO, SHIFT LABS HCDE Professor",
+   "retained_review": {
+    "reviewer": "claude-uwashington-sweep-1218",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Beth Kolko CO-FOUNDER & CEO, SHIFT LABS HCDE Professor') the full-name verifier cannot match; official source https://www.hcde.washington.edu/kolko binds it to the registered person ('REgroup'). REgroup (HCDE entrepreneurship group) site; lists Kolko on the team; her HCDE profile links it as \"REgroup\". Weaker than a named own lab: her Tactical and Tactile Technology lab page (depts.washington.edu/tatlab/) is JavaScript-only, no readable text: browser render needed.",
+    "selected_url": "https://www.hcelab.com/",
+    "selected_sha256": "0d6d10d8f1de90527567a95c8d07c46d4ac48b8cb3bf9d045b51027716e2edd1",
+    "name_quote": "Beth Kolko CO-FOUNDER & CEO, SHIFT LABS HCDE Professor",
+    "tie_quote": "Beth Kolko CO-FOUNDER & CEO, SHIFT LABS HCDE Professor",
+    "binding_source": {
+     "url": "https://www.hcde.washington.edu/kolko",
+     "sha256": "0f961facdecaf4b8763d5d7c1da7a3fb511381a28229bfad6f0f5d09f3c2e58b",
+     "quote": "REgroup"
+    }
+   }
   },
   {
    "pi": "Charlotte P. Lee",
@@ -9131,9 +9399,9 @@
   {
    "pi": "Mark Zachry",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.hcde.washington.edu/faculty: ok; school_profile https://www.hcde.washington.edu/zachry: ok; school_profile_link http://rayhong.net/data/pdfs/2018_proc_CDQ1.pdf: listed; dblp_person_url https://dblp.org/pid/92/5627: no_homepage_url.",
-   "audited_at": "2026-11-24T02:31:46+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:42:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -9174,6 +9442,18 @@
      "url": null,
      "at": "2026-11-22T22:42:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/zachry/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "1e7356891e5f4adaede5b64007c1a2adf664684671d13b0cb0dc2eb2c26b8752",
+     "name_quote": "Mark Zachry is associate professor of technical communication at the University of Washington",
+     "tie_quote": "Mark Zachry is associate professor of technical communication at the University of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage faculty.washington.edu/zachry/ (netid zachry = official e-mail zachry@uw.edu); older but live and his own."
     }
    ],
    "places_checked": [
@@ -9185,11 +9465,38 @@
    "checked_at": "2026-11-22T22:42:49+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.washington.edu/zachry/",
+   "kind": "pi_homepage",
+   "sha256": "1e7356891e5f4adaede5b64007c1a2adf664684671d13b0cb0dc2eb2c26b8752",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/zachry/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "1e7356891e5f4adaede5b64007c1a2adf664684671d13b0cb0dc2eb2c26b8752",
+     "name_quote": "Mark Zachry is associate professor of technical communication at the University of Washington",
+     "tie_quote": "Mark Zachry is associate professor of technical communication at the University of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage faculty.washington.edu/zachry/ (netid zachry = official e-mail zachry@uw.edu); older but live and his own."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage faculty.washington.edu/zachry/ (netid zachry = official e-mail zachry@uw.edu); older but live and his own.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.washington.edu/zachry/",
+    "rejected_url": null
+   },
+   "verification_quote": "mark zachry mark zachry is associate professor of technical communication at the university"
   },
   {
    "pi": "Kurtis Heimerl",
@@ -10251,8 +10558,8 @@
    "pi": "Hala Annabi",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ischool.uw.edu/people/faculty: ok; school_profile https://ischool.uw.edu/people/faculty/profile/hpannabi: ok.",
-   "audited_at": "2026-11-24T02:32:09+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): iSchool profile links no site; faculty.washington.edu/hpannabi/ 404. Official profile read with links.",
+   "audited_at": "2026-11-22T22:41:22+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -10285,6 +10592,14 @@
      "url": "https://openalex.org/A5008665961",
      "at": "2026-11-22T22:41:22+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ischool.uw.edu/people/faculty/profile/hpannabi",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5d9c9d7be76b950b468e7d5e2de9590b0a2b6e69c42055229d81f8f7bc06a9d6",
+     "quote": "Hala Annabi"
     }
    ],
    "places_checked": [
@@ -10298,7 +10613,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "iSchool profile links no site; faculty.washington.edu/hpannabi/ 404. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://ischool.uw.edu/people/faculty/profile/hpannabi",
+     "sha256": "5d9c9d7be76b950b468e7d5e2de9590b0a2b6e69c42055229d81f8f7bc06a9d6",
+     "quote": "Hala Annabi"
+    }
+   ]
   },
   {
    "pi": "Katie Davis",
@@ -10424,28 +10746,28 @@
   {
    "pi": "Megan Finn",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-labhunt-1121, 2026-11-23): left UW in 2023 for American University (AU faculty page; her NBN bio: UW iSchool 2014-2023); the UW-era domain her profile links, meganfinn.org, now serves unrelated meditation content (fetched 2026-11-23, sha256 dc2f14e851f496037c65459ec09197e28ba55c471aec924fac8dac9b2d5b58a6); her current site meganfinn.com is of the American University appointment",
-   "audited_at": "2026-11-24T02:32:10+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Official profile links http://meganfinn.org/ ; live fetch shows a meditation/spam page (retaken domain), never counts. faculty.washington.edu/megfinn/ not tried beyond profile; no other site found.",
+   "audited_at": "2026-11-24T02:51:42+00:00",
    "checks": [
     {
      "source": "department_listing",
      "url": "https://ischool.uw.edu/people/faculty",
-     "at": "2026-11-22T22:42:56+00:00",
+     "at": "2026-11-24T02:51:40+00:00",
      "result": "ok",
      "sha256": "62c78a4e937f114c9525d21d9d2c2ef3712f8a4ebff7245dda9e9fdbc3848415"
     },
     {
      "source": "school_profile",
      "url": "https://ischool.uw.edu/people/faculty/profile/megfinn",
-     "at": "2026-11-22T22:42:58+00:00",
+     "at": "2026-11-24T02:51:41+00:00",
      "result": "ok",
      "sha256": "2351cb263ed8efb0902b35d03cf32f618894d60207228bf9290840c5d1bd8eeb"
     },
     {
      "source": "school_profile_link",
      "url": "http://meganfinn.org/",
-     "at": "2026-11-22T22:42:58+00:00",
+     "at": "2026-11-24T02:51:41+00:00",
      "result": "listed",
      "anchor": "Website",
      "on": "https://ischool.uw.edu/people/faculty/profile/megfinn"
@@ -10453,27 +10775,35 @@
     {
      "source": "dblp_person_url",
      "url": null,
-     "at": "2026-11-22T22:42:58+00:00",
+     "at": "2026-11-24T02:51:41+00:00",
      "result": "no_dblp_person"
     },
     {
      "source": "orcid_researcher_urls",
      "url": null,
-     "at": "2026-11-22T22:42:58+00:00",
+     "at": "2026-11-24T02:51:41+00:00",
      "result": "no_orcid"
     },
     {
      "source": "openalex_author",
      "url": "https://openalex.org/A5074662132",
-     "at": "2026-11-22T22:42:58+00:00",
+     "at": "2026-11-24T02:51:41+00:00",
      "result": "no_homepage_field_in_schema"
     },
     {
      "source": "candidate_site",
      "url": "http://meganfinn.org/",
-     "at": "2026-11-22T22:43:11+00:00",
+     "at": "2026-11-24T02:51:42+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ischool.uw.edu/people/faculty/profile/megfinn",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2351cb263ed8efb0902b35d03cf32f618894d60207228bf9290840c5d1bd8eeb",
+     "quote": "Megan Finn"
     }
    ],
    "places_checked": [
@@ -10482,26 +10812,28 @@
     "school_profile:ok",
     "school_profile_link:listed"
    ],
-   "checked_at": "2026-11-22T22:43:11+00:00",
+   "checked_at": "2026-11-24T02:51:42+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "other_institution",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "left UW in 2023 for American University (AU faculty page; her NBN bio: UW iSchool 2014-2023); the UW-era domain her profile links, meganfinn.org, now serves unrelated meditation content (fetched 2026-11-23, sha256 dc2f14e851f496037c65459ec09197e28ba55c471aec924fac8dac9b2d5b58a6); her current site meganfinn.com is of the American University appointment",
+   "rejected_reason": "Official profile links http://meganfinn.org/ ; live fetch shows a meditation/spam page (retaken domain), never counts. faculty.washington.edu/megfinn/ not tried beyond profile; no other site found.",
    "review_sources": [
-    "https://ischool.uw.edu/people/faculty/profile/megfinn",
-    "https://wwwprod103.american.edu/soc/faculty/finn.cfm",
-    "https://meganfinn.org/"
+    {
+     "url": "https://ischool.uw.edu/people/faculty/profile/megfinn",
+     "sha256": "2351cb263ed8efb0902b35d03cf32f618894d60207228bf9290840c5d1bd8eeb",
+     "quote": "Megan Finn"
+    }
    ]
   },
   {
    "pi": "Karen E. Fisher",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ischool.uw.edu/people/faculty: ok; school_profile https://ischool.uw.edu/people/faculty/profile/fisher: ok.",
-   "audited_at": "2026-11-24T02:32:10+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): iSchool profile links no site; faculty.washington.edu/fisher/ is a UW placeholder page with no content. Official profile read with links.",
+   "audited_at": "2026-11-22T22:45:17+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -10534,6 +10866,14 @@
      "url": "https://openalex.org/A5101998237",
      "at": "2026-11-22T22:45:17+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ischool.uw.edu/people/faculty/profile/fisher",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6e2480bad909186485510a3e5811171422146bc657d4b3e64280bc6904bbc7bf",
+     "quote": "Karen E. Fisher"
     }
    ],
    "places_checked": [
@@ -10547,7 +10887,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "iSchool profile links no site; faculty.washington.edu/fisher/ is a UW placeholder page with no content. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://ischool.uw.edu/people/faculty/profile/fisher",
+     "sha256": "6e2480bad909186485510a3e5811171422146bc657d4b3e64280bc6904bbc7bf",
+     "quote": "Karen E. Fisher"
+    }
+   ]
   },
   {
    "pi": "Batya Friedman",
@@ -11109,8 +11456,8 @@
    "pi": "Anna Lauren Hoffmann",
    "status": "none_found",
    "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ischool.uw.edu/people/faculty: ok; school_profile https://ischool.uw.edu/people/faculty/profile/alho: ok; school_profile_link http://annaeveryday.com: listed; candidate_site http://annaeveryday.com: robots_disallowed.",
-   "audited_at": "2026-11-24T02:32:22+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Official profile links http://annaeveryday.com (profile link anchor \"Website\"); the kit refused the live fetch (robots/AI opt-out or block), recorded and not worked around. No other own site found: UW host patterns tried per rules. faculty.washington.edu/alho/ answered 404.",
+   "audited_at": "2026-11-22T22:45:27+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11158,6 +11505,14 @@
      "at": "2026-11-22T22:45:27+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ischool.uw.edu/people/faculty/profile/alho",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "3d437a8f1210716c575e7addf9e174a66e5ada413a1fdb115fd722f3efcfd25f",
+     "quote": "Anna Lauren Hoffmann"
     }
    ],
    "places_checked": [
@@ -11173,7 +11528,14 @@
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official profile links http://annaeveryday.com (profile link anchor \"Website\"); the kit refused the live fetch (robots/AI opt-out or block), recorded and not worked around. No other own site found: UW host patterns tried per rules. faculty.washington.edu/alho/ answered 404.",
+   "review_sources": [
+    {
+     "url": "https://ischool.uw.edu/people/faculty/profile/alho",
+     "sha256": "3d437a8f1210716c575e7addf9e174a66e5ada413a1fdb115fd722f3efcfd25f",
+     "quote": "Anna Lauren Hoffmann"
+    }
+   ]
   },
   {
    "pi": "Bill Howe",
@@ -11480,9 +11842,9 @@
   {
    "pi": "Carole Palmer",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ischool.uw.edu/people/faculty: ok; school_profile https://ischool.uw.edu/people/faculty/profile/clpalmer: ok.",
-   "audited_at": "2026-11-24T02:32:37+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:44:21+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -11515,6 +11877,18 @@
      "url": "https://openalex.org/A5082602312",
      "at": "2026-11-22T22:44:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/clpalmer/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "53185992a2b1c06ab2aecc630485b3a014e413cc95caf269e01bc576c5ac98a7",
+     "name_quote": "Carole Palmer works in the areas of data curation",
+     "tie_quote": "Carole L. Palmer",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own iSchool-era homepage on faculty.washington.edu/<netid>/ (netid clpalmer = official profile e-mail clpalmer@uw.edu); pages About/CV/Contact; text names Carole Palmer and data curation, matching her profile."
     }
    ],
    "places_checked": [
@@ -11524,11 +11898,38 @@
    "checked_at": "2026-11-22T22:44:21+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.washington.edu/clpalmer/",
+   "kind": "pi_homepage",
+   "sha256": "53185992a2b1c06ab2aecc630485b3a014e413cc95caf269e01bc576c5ac98a7",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/clpalmer/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "53185992a2b1c06ab2aecc630485b3a014e413cc95caf269e01bc576c5ac98a7",
+     "name_quote": "Carole Palmer works in the areas of data curation",
+     "tie_quote": "Carole L. Palmer",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own iSchool-era homepage on faculty.washington.edu/<netid>/ (netid clpalmer = official profile e-mail clpalmer@uw.edu); pages About/CV/Contact; text names Carole Palmer and data curation, matching her profile."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own iSchool-era homepage on faculty.washington.edu/<netid>/ (netid clpalmer = official profile e-mail clpalmer@uw.edu); pages About/CV/Contact; text names Carole Palmer and data curation, matching her profile.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.washington.edu/clpalmer/",
+    "rejected_url": null
+   },
+   "verification_quote": "carole palmer information school university of washington about cv contact carole palmer abou"
   },
   {
    "pi": "Wanda Pratt",
@@ -12634,8 +13035,8 @@
    "pi": "Anind Dey",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-labhunt-1121, 2026-11-23): Dean and Professor of the UW Information School since 2018 (iSchool profile); his only personal site is the Carnegie Mellon homepage of his previous appointment, which names no UW tie (independent websites audit 2026-11-23); no UW-era homepage found",
-   "audited_at": "2026-11-24T02:32:53+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): CS and iSchool profiles link no site; faculty.washington.edu/anind/ 404; homes.cs.washington.edu/~anind/ is an empty index. Official profile read with links.",
+   "audited_at": "2026-11-22T22:46:22+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -12729,6 +13130,14 @@
      "url": "http://www.cs.cmu.edu/~anind/past_students.html",
      "at": "2026-11-22T22:46:22+00:00",
      "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.washington.edu/people/faculty/dey-anind/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3c76c6feb73ff18c73b83ed4b524734296d23038fe13e2ddb09b3d4055cf4be5",
+     "quote": "Anind Dey"
     }
    ],
    "places_checked": [
@@ -12750,10 +13159,13 @@
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "rejected_url": "http://www.cs.cmu.edu/~anind/",
-   "rejected_reason": "Dean and Professor of the UW Information School since 2018 (iSchool profile); his only personal site is the Carnegie Mellon homepage of his previous appointment, which names no UW tie (independent websites audit 2026-11-23); no UW-era homepage found",
+   "rejected_reason": "CS and iSchool profiles link no site; faculty.washington.edu/anind/ 404; homes.cs.washington.edu/~anind/ is an empty index. Official profile read with links.",
    "review_sources": [
-    "https://ischool.uw.edu/people/faculty/profile/anind",
-    "http://www.cs.cmu.edu/~anind/"
+    {
+     "url": "https://www.cs.washington.edu/people/faculty/dey-anind/",
+     "sha256": "3c76c6feb73ff18c73b83ed4b524734296d23038fe13e2ddb09b3d4055cf4be5",
+     "quote": "Anind Dey"
+    }
    ]
   },
   {
@@ -14942,9 +15354,9 @@
   {
    "pi": "Thomas S Richardson",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://stat.uw.edu/people/faculty: ok_wayback; school_profile https://stat.uw.edu/people/thomas-s-richardson: ok_wayback; school_profile_link https://www.stat.washington.edu/people/tsr/: listed; dblp_person_url https://dblp.org/pid/28/4283-1: person_not_in_dump_extract.",
-   "audited_at": "2026-11-24T02:33:24+00:00",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Official profile links https://www.stat.washington.edu/people/tsr/ (profile link anchor \"Personal Home Page\"); the kit refused the live fetch (robots.txt unreadable, host not reached), recorded and not worked around. No other own site found: UW host patterns tried per rules. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
+   "audited_at": "2026-11-23T04:48:23+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -14987,6 +15399,14 @@
      "url": null,
      "at": "2026-11-23T04:48:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://stat.uw.edu/people/thomas-s-richardson",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "cbe03e8a687bc890ca50668bbd030e4be4ed7b41e333b10ba2df449312cb402b",
+     "quote": "Thomas S Richardson"
     }
    ],
    "places_checked": [
@@ -15000,9 +15420,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official profile links https://www.stat.washington.edu/people/tsr/ (profile link anchor \"Personal Home Page\"); the kit refused the live fetch (robots.txt unreadable, host not reached), recorded and not worked around. No other own site found: UW host patterns tried per rules. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
+   "review_sources": [
+    {
+     "url": "https://stat.uw.edu/people/thomas-s-richardson",
+     "sha256": "cbe03e8a687bc890ca50668bbd030e4be4ed7b41e333b10ba2df449312cb402b",
+     "quote": "Thomas S Richardson"
+    }
+   ]
   },
   {
    "pi": "Ali Shojaie",
@@ -15688,8 +16115,8 @@
    "pi": "Ryan Calo",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.cs.washington.edu/people/adjunct/: ok; department_listing https://ischool.uw.edu/people/faculty: ok; school_profile https://www.cs.washington.edu/people/faculty/calo-ryan/: ok; school_profile_link https://www.law.uw.edu/directory/faculty/calo-ryan: listed; 3 further dated checks retained.",
-   "audited_at": "2026-11-24T02:33:34+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): profile links only the Law school directory card; faculty.washington.edu/rcalo/ 404; homes.cs.washington.edu/~ryancalo/ 404. Official profile read with links.",
+   "audited_at": "2026-11-22T22:46:44+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -15755,6 +16182,14 @@
      "url": null,
      "at": "2026-11-22T22:46:44+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.washington.edu/people/faculty/calo-ryan/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f54da28aa78a4d7dd7b97a57569fcc51cdb5d37eb4e3f4cc5250d889ddf8aa6b",
+     "quote": "Ryan Calo"
     }
    ],
    "places_checked": [
@@ -15770,14 +16205,21 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "profile links only the Law school directory card; faculty.washington.edu/rcalo/ 404; homes.cs.washington.edu/~ryancalo/ 404. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://www.cs.washington.edu/people/faculty/calo-ryan/",
+     "sha256": "f54da28aa78a4d7dd7b97a57569fcc51cdb5d37eb4e3f4cc5250d889ddf8aa6b",
+     "quote": "Ryan Calo"
+    }
+   ]
   },
   {
    "pi": "Jason Young",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ischool.uw.edu/people/faculty: ok; school_profile https://ischool.uw.edu/people/faculty/profile/youngjc2: ok.",
-   "audited_at": "2026-11-24T02:33:34+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): iSchool profile links no site; faculty.washington.edu/youngjc2/ is a UW placeholder page with no content. Official profile read with links.",
+   "audited_at": "2026-11-22T22:54:16+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -15810,6 +16252,14 @@
      "url": "https://openalex.org/A5012039174",
      "at": "2026-11-22T22:54:16+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ischool.uw.edu/people/faculty/profile/youngjc2",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "50059d95a1051127efaa4da0e211c6bf43786ae05910a4c3083c5a0f9c297212",
+     "quote": "Jason Young"
     }
    ],
    "places_checked": [
@@ -15823,7 +16273,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "iSchool profile links no site; faculty.washington.edu/youngjc2/ is a UW placeholder page with no content. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://ischool.uw.edu/people/faculty/profile/youngjc2",
+     "sha256": "50059d95a1051127efaa4da0e211c6bf43786ae05910a4c3083c5a0f9c297212",
+     "quote": "Jason Young"
+    }
+   ]
   },
   {
    "pi": "Sajjad Moazeni",
@@ -16865,9 +17322,9 @@
   {
    "pi": "Abel Rodriguez",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://stat.uw.edu/people/faculty: ok_wayback; school_profile https://stat.uw.edu/people/abel-rodriguez: ok_wayback.",
-   "audited_at": "2026-11-24T02:33:54+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:44:46+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -16902,6 +17359,18 @@
      "url": "https://openalex.org/A5105758910",
      "at": "2026-11-22T22:44:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.stat.washington.edu/people/abelrod/Home.html",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "c27e03cc9f4bc838d65e8d0f038826694bbe27c0329d5d4feee8d975da131e02",
+     "name_quote": "Abel Rodriguez Home About Research Teaching",
+     "tie_quote": "Professor of Statistics at the University of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage on the UW Statistics sites host (netid abelrod from his official stat.uw.edu profile e-mail abelrod@uw.edu); the official profile links it with anchor text \"Abel Rodriguez\" next to the label Homepage."
     }
    ],
    "places_checked": [
@@ -16911,11 +17380,38 @@
    "checked_at": "2026-11-22T22:44:46+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.stat.washington.edu/people/abelrod/Home.html",
+   "kind": "pi_homepage",
+   "sha256": "c27e03cc9f4bc838d65e8d0f038826694bbe27c0329d5d4feee8d975da131e02",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.stat.washington.edu/people/abelrod/Home.html",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "c27e03cc9f4bc838d65e8d0f038826694bbe27c0329d5d4feee8d975da131e02",
+     "name_quote": "Abel Rodriguez Home About Research Teaching",
+     "tie_quote": "Professor of Statistics at the University of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage on the UW Statistics sites host (netid abelrod from his official stat.uw.edu profile e-mail abelrod@uw.edu); the official profile links it with anchor text \"Abel Rodriguez\" next to the label Homepage."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage on the UW Statistics sites host (netid abelrod from his official stat.uw.edu profile e-mail abelrod@uw.edu); the official profile links it with anchor text \"Abel Rodriguez\" next to the label Homepage.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.stat.washington.edu/people/abelrod/Home.html",
+    "rejected_url": null
+   },
+   "verification_quote": "abel rodriguez abel rodriguez home about research teaching abel rodriguez home about research "
   },
   {
    "pi": "Jeff Nivala",
@@ -19413,8 +19909,8 @@
    "pi": "Mike Teodorescu",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ischool.uw.edu/people/faculty: ok; school_profile https://ischool.uw.edu/people/faculty/profile/miketeod: ok; dblp_person_url https://dblp.org/pid/274/1923: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-7330-832X/person.json: no_urls.",
-   "audited_at": "2026-11-24T02:34:21+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): iSchool profile links no own site; faculty.washington.edu/miketeod/ 404; one search found only iSchool/news pages. Official profile read with links.",
+   "audited_at": "2026-11-22T22:47:06+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -19448,6 +19944,14 @@
      "at": "2026-11-22T22:47:06+00:00",
      "result": "no_urls",
      "sha256": "d1bf58a2d9186be378f55745c9d6e23a741ddbacd075eec94441d9729fe7d7ae"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ischool.uw.edu/people/faculty/profile/miketeod",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "b1f6a9dc60f0fda46f88419cd51d87390946d5c25d0a56a45645225ba5d19704",
+     "quote": "Mike Teodorescu"
     }
    ],
    "places_checked": [
@@ -19463,7 +19967,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "iSchool profile links no own site; faculty.washington.edu/miketeod/ 404; one search found only iSchool/news pages. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://ischool.uw.edu/people/faculty/profile/miketeod",
+     "sha256": "b1f6a9dc60f0fda46f88419cd51d87390946d5c25d0a56a45645225ba5d19704",
+     "quote": "Mike Teodorescu"
+    }
+   ]
   },
   {
    "pi": "Lucy Wang",
@@ -21233,9 +21744,9 @@
   {
    "pi": "Andres Erbsen",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.cs.washington.edu/people/faculty-members/: ok; school_profile https://www.cs.washington.edu/people/faculty/erbsen-andres/: ok; school_profile_link https://andres.systems/: listed; dblp_person_url https://dblp.org/pid/222/4224: no_homepage_url; 2 further dated checks retained.",
-   "audited_at": "2026-11-24T02:34:43+00:00",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Official profile links https://andres.systems/ (profile link anchor \"Homepage\"); the kit refused the live fetch (robots/AI opt-out or block), recorded and not worked around. No other own site found: UW host patterns tried per rules.",
+   "audited_at": "2026-11-22T22:47:44+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -21284,6 +21795,14 @@
      "at": "2026-11-22T22:47:44+00:00",
      "result": "no_urls",
      "sha256": "2cc5b7fe4ca18bc0e22fc59d41513d1bc7fbb3704f9dc2ae00c058471816f4f3"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.washington.edu/people/faculty/erbsen-andres/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "eae0e821c768ea89cddaac20aa771aa560132e53b441ee16eaf2e9e61d178e8f",
+     "quote": "Andres Erbsen"
     }
    ],
    "places_checked": [
@@ -21301,14 +21820,21 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official profile links https://andres.systems/ (profile link anchor \"Homepage\"); the kit refused the live fetch (robots/AI opt-out or block), recorded and not worked around. No other own site found: UW host patterns tried per rules.",
+   "review_sources": [
+    {
+     "url": "https://www.cs.washington.edu/people/faculty/erbsen-andres/",
+     "sha256": "eae0e821c768ea89cddaac20aa771aa560132e53b441ee16eaf2e9e61d178e8f",
+     "quote": "Andres Erbsen"
+    }
+   ]
   },
   {
    "pi": "Brian P. Otis",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:34:44+00:00",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Official profile links http://wireless.ee.washington.edu/ (the \"Otis research group site\" / Wireless Sensing Group named on the EE profile card); the kit refused the live fetch (robots.txt unreadable, host not reached), recorded and not worked around. No other own site found: UW host patterns tried per rules. The selected url is the EE faculty profile card, so it is not a website. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
+   "audited_at": "2026-11-22T22:46:59+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -21412,17 +21938,12 @@
      "sha256": "867a6feeb74558621a7dc2561d7bac936e132f5288d2f98888b8a0982a04f2a6"
     },
     {
-     "source": "department_listing_link",
+     "source": "reviewed_absence_source",
      "url": "http://www2.ee.washington.edu/people/faculty/otis_brian/",
-     "on": "http://www2.ee.washington.edu:80/people/faculty/",
-     "at": "20170312171307",
-     "result": "listed",
-     "anchor": "Otis, Brian P.",
-     "linked_url": "http://www2.ee.washington.edu:80/people/faculty/otis_brian/",
-     "source_quote": "Otis, Brian P.",
-     "source_sha256": "26242f64a5bdc2c1348bbe9c355ae6498c8b3e1cae9aea26ec5c08946abb8354",
-     "source_capture_url": "https://web.archive.org/web/20170312171307id_/http://www2.ee.washington.edu:80/people/faculty/",
-     "provenance": "recovered_from_archived_department_listing"
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "867a6feeb74558621a7dc2561d7bac936e132f5288d2f98888b8a0982a04f2a6",
+     "quote": "Brian Otis"
     }
    ],
    "places_checked": [
@@ -21437,45 +21958,27 @@
     "school_profile_link:listed"
    ],
    "checked_at": "2026-11-22T22:46:49+00:00",
-   "students_page_status": "page_not_captured",
-   "papers_page_status": "no_pubs_page",
-   "url": "http://www2.ee.washington.edu/people/faculty/otis_brian/",
-   "kind": "pi_homepage",
-   "people_page": "http://www2.ee.washington.edu/people/faculty/otis_brian/",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "earlier_homepage_find",
-   "listed_on": "http://www2.ee.washington.edu:80/people/faculty/",
-   "sha256": "867a6feeb74558621a7dc2561d7bac936e132f5288d2f98888b8a0982a04f2a6",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "reason",
+   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "reason_type": "access_blocked",
+   "reason_scope": "Recorded search outcome; not proof no website exists.",
+   "rejected_reason": "Official profile links http://wireless.ee.washington.edu/ (the \"Otis research group site\" / Wireless Sensing Group named on the EE profile card); the kit refused the live fetch (robots.txt unreadable, host not reached), recorded and not worked around. No other own site found: UW host patterns tried per rules. The selected url is the EE faculty profile card, so it is not a website. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
+   "review_sources": [
     {
-     "source": "department_listing_link",
      "url": "http://www2.ee.washington.edu/people/faculty/otis_brian/",
-     "on": "http://www2.ee.washington.edu:80/people/faculty/",
-     "at": "20170312171307",
-     "result": "listed",
-     "anchor": "Otis, Brian P.",
-     "linked_url": "http://www2.ee.washington.edu:80/people/faculty/otis_brian/",
-     "source_quote": "Otis, Brian P.",
-     "source_sha256": "26242f64a5bdc2c1348bbe9c355ae6498c8b3e1cae9aea26ec5c08946abb8354",
-     "source_capture_url": "https://web.archive.org/web/20170312171307id_/http://www2.ee.washington.edu:80/people/faculty/",
-     "provenance": "recovered_from_archived_department_listing"
+     "sha256": "867a6feeb74558621a7dc2561d7bac936e132f5288d2f98888b8a0982a04f2a6",
+     "quote": "Brian Otis"
     }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "prof brian otis university of washington people faculty brian otis dr brian otis associate "
+   ]
   },
   {
    "pi": "Chun Yuan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bioe.uw.edu/faculty-staff/faculty-directory/: ok; dblp_person_url https://dblp.org/pid/00/4572-1: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-6154-5106/person.json: no_urls; orcid_researcher_urls https://orcid.org/0009-0009-1134-0442/person.json: no_urls.",
-   "audited_at": "2026-11-24T02:34:44+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-22T22:47:17+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -21509,6 +22012,18 @@
      "at": "2026-11-22T22:47:17+00:00",
      "result": "no_urls",
      "sha256": "f0f2149dacca3166e0f1aeb9949760365a0ec906f1ac2f7599bbb4bb13ee1e32"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://rad.uw.edu/research/vascular-imaging-laboratory",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "bb44588d0e370df490437cd34bf71ff61e78cfbe1aa724bbadeb2313f1427234",
+     "name_quote": "Chun Yuan, PhD",
+     "tie_quote": "Vascular Imaging Laboratory",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): UW Radiology Vascular Imaging Laboratory page: lab co-founded 1997 by Chun Yuan and co-directed by him until 2021 (now Professor Emeritus per search); lab page hosted by UW Radiology."
     }
    ],
    "places_checked": [
@@ -21519,11 +22034,38 @@
    "checked_at": "2026-11-22T22:47:17+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://rad.uw.edu/research/vascular-imaging-laboratory",
+   "kind": "lab_site",
+   "sha256": "bb44588d0e370df490437cd34bf71ff61e78cfbe1aa724bbadeb2313f1427234",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://rad.uw.edu/research/vascular-imaging-laboratory",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "bb44588d0e370df490437cd34bf71ff61e78cfbe1aa724bbadeb2313f1427234",
+     "name_quote": "Chun Yuan, PhD",
+     "tie_quote": "Vascular Imaging Laboratory",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): UW Radiology Vascular Imaging Laboratory page: lab co-founded 1997 by Chun Yuan and co-directed by him until 2021 (now Professor Emeritus per search); lab page hosted by UW Radiology."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): UW Radiology Vascular Imaging Laboratory page: lab co-founded 1997 by Chun Yuan and co-directed by him until 2021 (now Professor Emeritus per search); lab page hosted by UW Radiology.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://rad.uw.edu/research/vascular-imaging-laboratory",
+    "rejected_url": null
+   },
+   "verification_quote": "nter for atherosclerosis research co founded in 1997 by drs chun yuan phd and thomas hatsukami md and co directed by them till 2021 the lab has pione"
   },
   {
    "pi": "David R. Haynor",
@@ -21568,52 +22110,6 @@
     "orcid_researcher_urls:no_urls"
    ],
    "checked_at": "2026-11-23T00:29:13+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
-  },
-  {
-   "pi": "Eric B. Larson",
-   "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://math.washington.edu/people/faculty: ok; dblp_person_url https://dblp.org/pid/185/8584: no_homepage_url.",
-   "audited_at": "2026-11-24T02:34:44+00:00",
-   "checks": [
-    {
-     "source": "department_listing",
-     "url": "https://math.washington.edu/people/faculty",
-     "at": "2026-11-22T22:55:44+00:00",
-     "result": "ok",
-     "sha256": "ed647b4291df90ceb406befef12f4f503b11f5bac61efabf1fbdf451d387c767"
-    },
-    {
-     "source": "dblp_person_url",
-     "url": "https://dblp.org/pid/185/8584",
-     "at": "2026-11-22T22:55:45+00:00",
-     "result": "no_homepage_url"
-    },
-    {
-     "source": "orcid_researcher_urls",
-     "url": null,
-     "at": "2026-11-22T22:55:45+00:00",
-     "result": "no_orcid"
-    },
-    {
-     "source": "openalex_author",
-     "url": null,
-     "at": "2026-11-22T22:55:45+00:00",
-     "result": "no_homepage_field_in_schema"
-    }
-   ],
-   "places_checked": [
-    "dblp_person_url:no_homepage_url",
-    "department_listing:ok"
-   ],
-   "checked_at": "2026-11-22T22:55:45+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
@@ -22995,8 +23491,8 @@
    "pi": "Shi Chen",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://foster.uw.edu/faculty-research/directory/: ok; school_profile https://foster.uw.edu/faculty-research/directory/shi-chen/: ok; dblp_person_url https://dblp.org/pid/24/2311-7: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-8413-0870/person.json: no_urls.",
-   "audited_at": "2026-11-24T02:34:54+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Foster profile links no own site. Official profile read with links.",
+   "audited_at": "2026-11-22T22:56:33+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -23030,6 +23526,14 @@
      "at": "2026-11-22T22:56:33+00:00",
      "result": "no_urls",
      "sha256": "3a231e0afe12b8621e88a4670d61f03fa0501c8c85683db2fea8ed8539282f63"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://foster.uw.edu/faculty-research/directory/shi-chen/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7533d6fbe91b190b49ba507dc0a5739f753bd6e7288696947c14f87731ad4388",
+     "quote": "Shi Chen"
     }
    ],
    "places_checked": [
@@ -23045,7 +23549,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Foster profile links no own site. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://foster.uw.edu/faculty-research/directory/shi-chen/",
+     "sha256": "7533d6fbe91b190b49ba507dc0a5739f753bd6e7288696947c14f87731ad4388",
+     "quote": "Shi Chen"
+    }
+   ]
   },
   {
    "pi": "Shuai Huang",
@@ -23943,8 +24454,8 @@
    "pi": "Andrea L Hartzler",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bime.uw.edu/faculty/: ok; school_profile https://bime.uw.edu/faculty/andrea-hartzler/: ok; school_profile_link https://www.washington.edu/online/terms/: listed; dblp_person_url https://dblp.org/pid/10/2174: listed; 3 further dated checks retained.",
-   "audited_at": "2026-11-24T02:34:59+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): BIME profile links only Google Scholar; faculty.washington.edu/andreah/ is another person placeholder; one search found no lab site. Official profile read with links.",
+   "audited_at": "2026-11-22T22:47:34+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -24004,6 +24515,14 @@
      "at": "2026-11-22T22:47:34+00:00",
      "result": "no_urls",
      "sha256": "9b1bb12e5f2337cff9e5b3c6745ea29d69d0d5deee57a8317e0c387d1ec58f95"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://bime.uw.edu/faculty/andrea-hartzler/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "922bc89c202566bb35223129e4ef15e396f6d410daad700007c68cbb67e75fd3",
+     "quote": "Andrea Hartzler"
     }
    ],
    "places_checked": [
@@ -24019,10 +24538,17 @@
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
+   "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "BIME profile links only Google Scholar; faculty.washington.edu/andreah/ is another person placeholder; one search found no lab site. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://bime.uw.edu/faculty/andrea-hartzler/",
+     "sha256": "922bc89c202566bb35223129e4ef15e396f6d410daad700007c68cbb67e75fd3",
+     "quote": "Andrea Hartzler"
+    }
+   ]
   },
   {
    "pi": "Mehran Mesbahi",
@@ -24578,9 +25104,9 @@
   {
    "pi": "Herbert M. Sauro",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bioe.uw.edu/faculty-staff/faculty-directory/: ok; dblp_person_url https://dblp.org/pid/10/2495: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-3659-6817/person.json: listed.",
-   "audited_at": "2026-11-24T02:35:02+00:00",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): COE faculty-finder profile links \"Faculty Website\" http://www.sys-bio.org (Sauro lab). Live http answers 302 (kit does not follow), https://sys-bio.org/ refused by the kit (robots.txt unreadable, host not reached), recorded and not worked around. faculty.washington.edu/hsauro/ is an empty UW placeholder. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
+   "audited_at": "2026-11-22T22:51:16+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -24610,6 +25136,14 @@
      "urls": [
       "https://orcid.org/0000-0002-3659-6817"
      ]
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.engr.washington.edu/facultyfinder/herbert-sauro",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "f68481f0780457dfa19381d2dd5500299bc44897ce58c251e3a7cfbca2b55889",
+     "quote": "Herbert Sauro Associate Professor Bioengineering"
     }
    ],
    "places_checked": [
@@ -24622,16 +25156,23 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "COE faculty-finder profile links \"Faculty Website\" http://www.sys-bio.org (Sauro lab). Live http answers 302 (kit does not follow), https://sys-bio.org/ refused by the kit (robots.txt unreadable, host not reached), recorded and not worked around. faculty.washington.edu/hsauro/ is an empty UW placeholder. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
+   "review_sources": [
+    {
+     "url": "https://www.engr.washington.edu/facultyfinder/herbert-sauro",
+     "sha256": "f68481f0780457dfa19381d2dd5500299bc44897ce58c251e3a7cfbca2b55889",
+     "quote": "Herbert Sauro Associate Professor Bioengineering"
+    }
+   ]
   },
   {
    "pi": "Zelda B. Zabinsky",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ise.washington.edu/facultyfinder: ok.",
-   "audited_at": "2026-11-24T02:35:02+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:48:27+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -24657,6 +25198,18 @@
      "url": "https://openalex.org/A5056796690",
      "at": "2026-11-22T22:48:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/zelda/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "cb47c1197cefe5ce44f1d72cb0dc33608c8f3b16be47e65f75f997cc8e9acd3e",
+     "name_quote": "Zelda Zabinsky's Home Page",
+     "tie_quote": "Professor of Industrial Engineering at the University of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage faculty.washington.edu/zelda/ (netid zelda = published e-mail zelda@uw.edu per search of the ISE profile)."
     }
    ],
    "places_checked": [
@@ -24665,11 +25218,38 @@
    "checked_at": "2026-11-22T22:48:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.washington.edu/zelda/",
+   "kind": "pi_homepage",
+   "sha256": "cb47c1197cefe5ce44f1d72cb0dc33608c8f3b16be47e65f75f997cc8e9acd3e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/zelda/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "cb47c1197cefe5ce44f1d72cb0dc33608c8f3b16be47e65f75f997cc8e9acd3e",
+     "name_quote": "Zelda Zabinsky's Home Page",
+     "tie_quote": "Professor of Industrial Engineering at the University of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage faculty.washington.edu/zelda/ (netid zelda = published e-mail zelda@uw.edu per search of the ISE profile)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage faculty.washington.edu/zelda/ (netid zelda = published e-mail zelda@uw.edu per search of the ISE profile).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.washington.edu/zelda/",
+    "rejected_url": null
+   },
+   "verification_quote": "zelda zabinsky home page zelda zabinsky zelda zabinsky 2010 08 25t01 43 00z 2015 05 27t22 41 0"
   },
   {
    "pi": "Dmitriy Drusvyatskiy",
@@ -24941,9 +25521,9 @@
   {
    "pi": "Santosh Devasia",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.me.washington.edu/people/faculty: ok.",
-   "audited_at": "2026-11-24T02:35:03+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:47:39+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -24969,6 +25549,18 @@
      "url": "https://openalex.org/A5070381429",
      "at": "2026-11-22T22:47:39+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/devasia/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "aa45507426223b990e4a7927eb9457d213c4bdf55352c9dde17fda51110939df",
+     "name_quote": "Santosh Devasia",
+     "tie_quote": "Mechanical Eng. Dept., Box 352600 U of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage with research group, CV, students (faculty.washington.edu/devasia, netid devasia = official e-mail devasia@uw.edu)."
     }
    ],
    "places_checked": [
@@ -24977,11 +25569,38 @@
    "checked_at": "2026-11-22T22:47:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.washington.edu/devasia/",
+   "kind": "pi_homepage",
+   "sha256": "aa45507426223b990e4a7927eb9457d213c4bdf55352c9dde17fda51110939df",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/devasia/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "aa45507426223b990e4a7927eb9457d213c4bdf55352c9dde17fda51110939df",
+     "name_quote": "Santosh Devasia",
+     "tie_quote": "Mechanical Eng. Dept., Box 352600 U of Washington",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage with research group, CV, students (faculty.washington.edu/devasia, netid devasia = official e-mail devasia@uw.edu)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage with research group, CV, students (faculty.washington.edu/devasia, netid devasia = official e-mail devasia@uw.edu).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.washington.edu/devasia/",
+    "rejected_url": null
+   },
+   "verification_quote": "santosh devasia website home curriculum vitae research networks robotics manufacturing feedforw"
   },
   {
    "pi": "Ashis G. Banerjee",
@@ -26026,8 +26645,8 @@
    "pi": "Prashanth Rajivan",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ise.washington.edu/facultyfinder?page=1: ok; school_profile https://www.ise.washington.edu/facultyfinder/prashanth-rajivan: ok.",
-   "audited_at": "2026-11-24T02:35:10+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): ISE profile \"Faculty Website\" anchor points to Google Scholar only; faculty.washington.edu/prajivan/ 404; one search found no lab site. Official profile read with links.",
+   "audited_at": "2026-11-22T22:47:42+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -26060,6 +26679,14 @@
      "url": "https://openalex.org/A5068816674",
      "at": "2026-11-22T22:47:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.ise.washington.edu/facultyfinder/prashanth-rajivan",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5c61f4cbb190a7acb61de34ceb05fc1609ab9ff80294d67500f4050883e9d0b0",
+     "quote": "Prashanth Rajivan"
     }
    ],
    "places_checked": [
@@ -26073,7 +26700,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "ISE profile \"Faculty Website\" anchor points to Google Scholar only; faculty.washington.edu/prajivan/ 404; one search found no lab site. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://www.ise.washington.edu/facultyfinder/prashanth-rajivan",
+     "sha256": "5c61f4cbb190a7acb61de34ceb05fc1609ab9ff80294d67500f4050883e9d0b0",
+     "quote": "Prashanth Rajivan"
+    }
+   ]
   },
   {
    "pi": "Debabrata Dey",
@@ -26123,9 +26757,9 @@
   {
    "pi": "Amin Sayedi",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://foster.uw.edu/faculty-research/directory/: ok; school_profile https://foster.uw.edu/faculty-research/directory/amin-sayedi/: ok; school_profile_link http://www.sayedi.net/: listed; candidate_site http://www.sayedi.net/: robots_unknown.",
-   "audited_at": "2026-11-24T02:35:10+00:00",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Official profile links http://www.sayedi.net/ (profile link anchor \"Website\"); the kit refused the live fetch (robots.txt unreadable, host not reached), recorded and not worked around. No other own site found: UW host patterns tried per rules. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
+   "audited_at": "2026-11-22T22:49:02+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -26173,6 +26807,14 @@
      "at": "2026-11-22T22:49:02+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://foster.uw.edu/faculty-research/directory/amin-sayedi/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "c2c03906bbf2227c98cdca8e4bf7c88301b748d10421c4581cba67b4e92e4ea6",
+     "quote": "Amin Sayedi"
     }
    ],
    "places_checked": [
@@ -26185,17 +26827,24 @@
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
-   "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official profile links http://www.sayedi.net/ (profile link anchor \"Website\"); the kit refused the live fetch (robots.txt unreadable, host not reached), recorded and not worked around. No other own site found: UW host patterns tried per rules. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
+   "review_sources": [
+    {
+     "url": "https://foster.uw.edu/faculty-research/directory/amin-sayedi/",
+     "sha256": "c2c03906bbf2227c98cdca8e4bf7c88301b748d10421c4581cba67b4e92e4ea6",
+     "quote": "Amin Sayedi"
+    }
+   ]
   },
   {
    "pi": "Joseph L. Garbini",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.me.washington.edu/facultyfinder?page=1: ok; department_listing https://www.me.washington.edu/people/faculty: ok; school_profile https://www.me.washington.edu/people/faculty/joseph_garbini: ok.",
-   "audited_at": "2026-11-24T02:35:10+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): ME profile links no site; faculty.washington.edu/garbini/ 404. Official profile read with links.",
+   "audited_at": "2026-11-22T22:49:03+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -26235,6 +26884,14 @@
      "url": "https://openalex.org/A5041163608",
      "at": "2026-11-22T22:49:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.me.washington.edu/people/faculty/joseph_garbini",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e9f26ff3686dd7c6af54f59dc09b0332413a8e9f73877cf7032b56f300a3fa59",
+     "quote": "Joseph Garbini"
     }
    ],
    "places_checked": [
@@ -26248,7 +26905,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "ME profile links no site; faculty.washington.edu/garbini/ 404. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://www.me.washington.edu/people/faculty/joseph_garbini",
+     "sha256": "e9f26ff3686dd7c6af54f59dc09b0332413a8e9f73877cf7032b56f300a3fa59",
+     "quote": "Joseph Garbini"
+    }
+   ]
   },
   {
    "pi": "Ming Fan",
@@ -26363,8 +27027,8 @@
    "pi": "Chantel S. Prat",
    "status": "found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed new search (claude-labhunt-1121, 2026-11-23): the labs her Linguistics profile links (Linguistics Fieldwork Lab, Neuroplasticity & Language Lab directed by Qi Cheng, Linguistic Bias Working Group) do not name her; her other pages are institutional profiles (I-LABS bio, Psychology directory); chantelprat.com (fetched 2026-11-23, sha256 8f30ffe02a9a60baf7e3d934376c4360319d6f069927534e14eda5d997a9de2d) names her but states no University of Washington tie, so it does not count (owner ruling 2026-11-11)",
-   "audited_at": "2026-11-24T02:35:11+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Linguistics profile links only I-LABS faculty page (a directory card) and unrelated lab pages; faculty.washington.edu/csprat/ 404; one search found only I-LABS/psych cards.",
+   "audited_at": "2026-11-22T22:57:14+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -26468,6 +27132,14 @@
      "result": "ok",
      "on": "https://sites.uw.edu/nllab/",
      "sha256": "1cd73afa631751ec3efa1363f4d7801015237aabb3e89365560c9b8bc3e4cbeb"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://linguistics.washington.edu/people/chantel-prat",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "560a693fa4657867fc7755e11ab99ed79d1f4154922892f0d14ce6191258eb83",
+     "quote": "Chantel Prat"
     }
    ],
    "places_checked": [
@@ -26484,23 +27156,15 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://sites.uw.edu/nllab/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "rejected_url": "https://sites.uw.edu/fieldworklab/members/",
-   "rejected_reason": "the labs her Linguistics profile links (Linguistics Fieldwork Lab, Neuroplasticity & Language Lab directed by Qi Cheng, Linguistic Bias Working Group) do not name her; her other pages are institutional profiles (I-LABS bio, Psychology directory); chantelprat.com (fetched 2026-11-23, sha256 8f30ffe02a9a60baf7e3d934376c4360319d6f069927534e14eda5d997a9de2d) names her but states no University of Washington tie, so it does not count (owner ruling 2026-11-11)",
+   "rejected_url": "https://sites.uw.edu/nllab/",
+   "rejected_reason": "Linguistics profile links only I-LABS faculty page (a directory card) and unrelated lab pages; faculty.washington.edu/csprat/ 404; one search found only I-LABS/psych cards.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
-    "https://linguistics.washington.edu/people/chantel-prat",
-    "https://ilabs.uw.edu/institute-faculty/bio/i-labs-chantel-prat-phd",
-    "https://www.chantelprat.com/"
+    {
+     "url": "https://linguistics.washington.edu/people/chantel-prat",
+     "sha256": "560a693fa4657867fc7755e11ab99ed79d1f4154922892f0d14ce6191258eb83",
+     "quote": "Chantel Prat"
+    }
    ]
   },
   {
@@ -26616,8 +27280,8 @@
    "pi": "Kamran Moinzadeh",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://foster.uw.edu/faculty-research/directory/: ok; school_profile https://foster.uw.edu/faculty-research/directory/kamran-moinzadeh/: ok; dblp_person_url https://dblp.org/pid/31/4792: no_homepage_url.",
-   "audited_at": "2026-11-24T02:35:11+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Foster profile links no own site. Official profile read with links.",
+   "audited_at": "2026-11-22T22:57:15+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -26650,6 +27314,14 @@
      "url": "https://openalex.org/A5033636391",
      "at": "2026-11-22T22:57:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://foster.uw.edu/faculty-research/directory/kamran-moinzadeh/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "df1e0ac586e03a02ec9b7e5f045fdc18c66ce98777dcf598ca8a16440a9cc3c2",
+     "quote": "Kamran Moinzadeh"
     }
    ],
    "places_checked": [
@@ -26664,7 +27336,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Foster profile links no own site. Official profile read with links.",
+   "review_sources": [
+    {
+     "url": "https://foster.uw.edu/faculty-research/directory/kamran-moinzadeh/",
+     "sha256": "df1e0ac586e03a02ec9b7e5f045fdc18c66ce98777dcf598ca8a16440a9cc3c2",
+     "quote": "Kamran Moinzadeh"
+    }
+   ]
   },
   {
    "pi": "Krithika Manohar",
@@ -26832,9 +27511,9 @@
   {
    "pi": "Chiwei Yan",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ise.washington.edu/facultyfinder: ok.",
-   "audited_at": "2026-11-24T02:35:12+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:49:03+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -26860,6 +27539,18 @@
      "url": "https://openalex.org/A5009243454",
      "at": "2026-11-22T22:49:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yanchiwei.github.io/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "fb5c6e21c88a2505d6e84c371d17619a2d6013907fd100bf58686cc632d40012",
+     "name_quote": "Chiwei Yan",
+     "tie_quote": "Previously, he taught at the University of Washington Seattle",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own site; he has since moved to UC Berkeley but the page ties him to UW Seattle (UW years). Found by one web search."
     }
    ],
    "places_checked": [
@@ -26868,11 +27559,38 @@
    "checked_at": "2026-11-22T22:49:03+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://yanchiwei.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "fb5c6e21c88a2505d6e84c371d17619a2d6013907fd100bf58686cc632d40012",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yanchiwei.github.io/",
+     "at": "2026-12-18T22:46:28+00:00",
+     "sha256": "fb5c6e21c88a2505d6e84c371d17619a2d6013907fd100bf58686cc632d40012",
+     "name_quote": "Chiwei Yan",
+     "tie_quote": "Previously, he taught at the University of Washington Seattle",
+     "reviewer": "claude-uwashington-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own site; he has since moved to UC Berkeley but the page ties him to UW Seattle (UW years). Found by one web search."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own site; he has since moved to UC Berkeley but the page ties him to UW Seattle (UW years). Found by one web search.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://yanchiwei.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "chiwei yan home research datasets teaching students awards chiwei yan chiwei yan assistant"
   },
   {
    "pi": "Anshu Narang-Siddarth",
@@ -27150,8 +27868,8 @@
    "pi": "Duane Storti",
    "status": "found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed new search (claude-labhunt-1121, 2026-11-23): the Solheim Additive Manufacturing lab page (and its people pages) that his ME profile links names him nowhere; a web search (2026-11-23) finds only his ME profile pages (people/faculty/duane_storti, facultyfinder, research/faculty/storti); no lab or personal homepage of his own",
-   "audited_at": "2026-11-24T02:35:21+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): ME profile links no site; faculty.washington.edu/storti/ is a 2002 course page (ME 469), not a homepage or lab site. Official profile read with links.",
+   "audited_at": "2026-11-22T22:48:39+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -27257,6 +27975,14 @@
      "url": "https://depts.washington.edu/mstlab/people/alumni/",
      "at": "2026-11-22T22:48:39+00:00",
      "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.me.washington.edu/people/faculty/duane_storti",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "63ac55f3f02aeae9375190434c84ab9c346eb339d9ca9b3789aefd2192d09461",
+     "quote": "Duane Storti"
     }
    ],
    "places_checked": [
@@ -27276,13 +28002,15 @@
    "papers_page_status": "audited",
    "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "rejected_url": "https://depts.washington.edu/mstlab/",
-   "rejected_reason": "the Solheim Additive Manufacturing lab page (and its people pages) that his ME profile links names him nowhere; a web search (2026-11-23) finds only his ME profile pages (people/faculty/duane_storti, facultyfinder, research/faculty/storti); no lab or personal homepage of his own",
+   "rejected_reason": "ME profile links no site; faculty.washington.edu/storti/ is a 2002 course page (ME 469), not a homepage or lab site. Official profile read with links.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
-    "https://www.me.washington.edu/people/faculty/duane_storti",
-    "https://www.me.washington.edu/research/faculty/storti/index.html"
+    {
+     "url": "https://www.me.washington.edu/people/faculty/duane_storti",
+     "sha256": "63ac55f3f02aeae9375190434c84ab9c346eb339d9ca9b3789aefd2192d09461",
+     "quote": "Duane Storti"
+    }
    ]
   },
   {
@@ -27859,8 +28587,8 @@
    "pi": "Carlos Guestrin",
    "status": "found",
    "reason_code": "pi_left_school_site_moved",
-   "reason": "the address now redirects to https://guestrin.su.domains (another institution); the stored page is not the school-era site; the PI left the school",
-   "audited_at": "2026-11-24T02:35:28+00:00",
+   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Allen School profile lists homes.cs.washington.edu/~guestrin/ ; live fetch answers 301 (kit does not follow redirects; now at Stanford per one search). No stored UW-years copy read; Wayback not tried (not needed to decide beyond this).",
+   "audited_at": "2026-11-22T23:00:11+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -28047,6 +28775,14 @@
      "result": "ok",
      "on": "https://homes.cs.washington.edu/~guestrin/",
      "sha256": "78f765588273493b24083009838c48014376b628efc5f75525021b634003db03"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.washington.edu/people/faculty/guestrin",
+     "at": "2026-12-18T22:46:28+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "5bc59a2652b82a6ab676cb14280c2fc5b5cd8e8eea36bf0a9697b09c07688df8",
+     "quote": "Carlos Guestrin"
     }
    ],
    "places_checked": [
@@ -28066,10 +28802,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "rejected_url": "https://homes.cs.washington.edu/~guestrin/",
-   "rejected_reason": "the address now redirects to https://guestrin.su.domains (another institution); the stored page is not the school-era site",
-   "reason_type": "other_institution"
+   "rejected_reason": "Allen School profile lists homes.cs.washington.edu/~guestrin/ ; live fetch answers 301 (kit does not follow redirects; now at Stanford per one search). No stored UW-years copy read; Wayback not tried (not needed to decide beyond this).",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://www.cs.washington.edu/people/faculty/guestrin",
+     "sha256": "5bc59a2652b82a6ab676cb14280c2fc5b5cd8e8eea36bf0a9697b09c07688df8",
+     "quote": "Carlos Guestrin"
+    }
+   ]
   },
   {
    "pi": "Emily Bender",
