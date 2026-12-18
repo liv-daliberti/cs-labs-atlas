@@ -25860,8 +25860,8 @@
   {
    "pi": "Umit Yusuf Ogras",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their lab site (elab.ece.wisc.edu) cannot be read: the host answers automated requests with a challenge (HTTP 202), and its archived copies (2021-2026) do not show the full name with UW-Madison.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T22:50:49+00:00",
    "checks": [
     {
@@ -25890,12 +25890,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20201004111000id_/https://directory.engr.wisc.edu/ece",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_host_challenge_no_wayback",
-     "sha256": "4b7eb77686cd6bace358b0222518e6f42c91ba1f1af5f4d584759a2f1a2fd06a",
-     "quote": "Umit Ogras Associate Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260614094238id_/https://elab.ece.wisc.edu/about/",
+     "at": "2026-12-18T18:24:11+00:00",
+     "sha256": "6fad361f86260f8ade85fb8dbbd45a3abd6107299ecc8e56cfdb6b1d048cc862",
+     "name_quote": "People Faculty Umit Yusuf Ogras Position title: Associate Professor",
+     "tie_quote": "University of Wisconsin–Madison eLab: Energy Efficient Embedded Exploration",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Archived eLab people page (2026-06-14): he is the only faculty member listed, above the lab postdocs and PhD students, so it is his group. Live host answers with a challenge (202), so the archived copy is used."
     }
    ],
    "places_checked": [
@@ -25904,18 +25908,38 @@
    "checked_at": "2026-12-04T22:50:48+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their lab site (elab.ece.wisc.edu) cannot be read: the host answers automated requests with a challenge (HTTP 202), and its archived copies (2021-2026) do not show the full name with UW-Madison.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20260614094238id_/https://elab.ece.wisc.edu/about/",
+   "kind": "pi_homepage",
+   "sha256": "6fad361f86260f8ade85fb8dbbd45a3abd6107299ecc8e56cfdb6b1d048cc862",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20201004111000id_/https://directory.engr.wisc.edu/ece",
-     "sha256": "4b7eb77686cd6bace358b0222518e6f42c91ba1f1af5f4d584759a2f1a2fd06a",
-     "quote": "Umit Ogras Associate Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260614094238id_/https://elab.ece.wisc.edu/about/",
+     "at": "2026-12-18T18:24:11+00:00",
+     "sha256": "6fad361f86260f8ade85fb8dbbd45a3abd6107299ecc8e56cfdb6b1d048cc862",
+     "name_quote": "People Faculty Umit Yusuf Ogras Position title: Associate Professor",
+     "tie_quote": "University of Wisconsin–Madison eLab: Energy Efficient Embedded Exploration",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Archived eLab people page (2026-06-14): he is the only faculty member listed, above the lab postdocs and PhD students, so it is his group. Live host answers with a challenge (202), so the archived copy is used."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Archived eLab people page (2026-06-14): he is the only faculty member listed, above the lab postdocs and PhD students, so it is his group. Live host answers with a challenge (202), so the archived copy is used.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "lease esweek iomt design contest home people people faculty umit yusuf ogras position title associate professor email uogras wisc edu phone 608 263 9317 add"
   },
   {
    "pi": "Ramya Vinayak",
@@ -36266,8 +36290,8 @@
   {
    "pi": "Guilherme J. M. Rosa",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their lab site (rosalab.cals.wisc.edu) cannot be read: the host answers automated requests with a challenge (HTTP 202), and its archived copies (2021-2026) do not show the full name with UW-Madison.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T19:05:37+00:00",
    "checks": [
     {
@@ -36320,12 +36344,16 @@
      "final_url": "https://www.wisc.edu/"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20200403164021id_/https://biostat.wisc.edu/people/",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_host_challenge_no_wayback",
-     "sha256": "3a5256b04eacbfeaac093adc798e90b017095efd92b7fb1146f7e759ec830336",
-     "quote": "Guilherme J. M. Rosa Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260715154828id_/https://rosalab.cals.wisc.edu/people/",
+     "at": "2026-12-18T18:24:11+00:00",
+     "sha256": "0e4735225a7fafd1b37fb50fa29edbca96bff6436cbec42519e54539fd3a1496",
+     "name_quote": "Dr. Guilherme J. M. Rosa Principal Investigator",
+     "tie_quote": "Rosa Lab Animal & Dairy Sciences",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Archived Rosa Lab people page (2026-07-15) on the CALS host names him Principal Investigator; live host answers with a challenge (202)."
     }
    ],
    "places_checked": [
@@ -36338,18 +36366,38 @@
    "checked_at": "2026-12-04T19:05:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their lab site (rosalab.cals.wisc.edu) cannot be read: the host answers automated requests with a challenge (HTTP 202), and its archived copies (2021-2026) do not show the full name with UW-Madison.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20260715154828id_/https://rosalab.cals.wisc.edu/people/",
+   "kind": "pi_homepage",
+   "sha256": "0e4735225a7fafd1b37fb50fa29edbca96bff6436cbec42519e54539fd3a1496",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20200403164021id_/https://biostat.wisc.edu/people/",
-     "sha256": "3a5256b04eacbfeaac093adc798e90b017095efd92b7fb1146f7e759ec830336",
-     "quote": "Guilherme J. M. Rosa Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260715154828id_/https://rosalab.cals.wisc.edu/people/",
+     "at": "2026-12-18T18:24:11+00:00",
+     "sha256": "0e4735225a7fafd1b37fb50fa29edbca96bff6436cbec42519e54539fd3a1496",
+     "name_quote": "Dr. Guilherme J. M. Rosa Principal Investigator",
+     "tie_quote": "Rosa Lab Animal & Dairy Sciences",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Archived Rosa Lab people page (2026-07-15) on the CALS host names him Principal Investigator; live host answers with a challenge (202)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Archived Rosa Lab people page (2026-07-15) on the CALS host names him Principal Investigator; live host answers with a challenge (202).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": " to change your site experience people current personnel dr guilherme rosa principal investigator grosa wisc edu luara afonso de freitas januario postdoct"
   },
   {
    "pi": "Joseph S. Miller",
@@ -37979,8 +38027,8 @@
   {
    "pi": "Michael Zinn",
    "status": "none_found",
-   "reason_code": "host_challenge_no_wayback",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their lab site (reach.wisc.edu) cannot be read: the host answers automated requests with a challenge (HTTP 202), and its archived copies (2021-2026) do not show the full name with UW-Madison.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T23:09:23+00:00",
    "checks": [
     {
@@ -38016,12 +38064,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20200402131026id_/https://directory.engr.wisc.edu/me",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_host_challenge_no_wayback",
-     "sha256": "a5206317b8443f15c6517acbe09fbb6ba25d1e8049929e6edbb6e71c9483a599",
-     "quote": "Michael Zinn Associate Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260617002233id_/https://reach.wisc.edu/people/",
+     "at": "2026-12-18T18:24:11+00:00",
+     "sha256": "1fb4947816b343d3a9e74613a7514dd919814df147aa8a2f308f77ca3ad7b819",
+     "name_quote": "Principal Investigator (PI) Michael Zinn",
+     "tie_quote": "University of Wisconsin–Madison REACH Lab",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Archived REACH Lab people page (2026-06-17) names him PI; his 2024 directory profile links http://reach.wisc.edu/; live host answers with a challenge (202)."
     }
    ],
    "places_checked": [
@@ -38030,18 +38082,38 @@
    "checked_at": "2026-12-04T23:09:21+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their lab site (reach.wisc.edu) cannot be read: the host answers automated requests with a challenge (HTTP 202), and its archived copies (2021-2026) do not show the full name with UW-Madison.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20260617002233id_/https://reach.wisc.edu/people/",
+   "kind": "pi_homepage",
+   "sha256": "1fb4947816b343d3a9e74613a7514dd919814df147aa8a2f308f77ca3ad7b819",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20200402131026id_/https://directory.engr.wisc.edu/me",
-     "sha256": "a5206317b8443f15c6517acbe09fbb6ba25d1e8049929e6edbb6e71c9483a599",
-     "quote": "Michael Zinn Associate Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260617002233id_/https://reach.wisc.edu/people/",
+     "at": "2026-12-18T18:24:11+00:00",
+     "sha256": "1fb4947816b343d3a9e74613a7514dd919814df147aa8a2f308f77ca3ad7b819",
+     "name_quote": "Principal Investigator (PI) Michael Zinn",
+     "tie_quote": "University of Wisconsin–Madison REACH Lab",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Archived REACH Lab people page (2026-06-17) names him PI; his 2024 directory profile links http://reach.wisc.edu/; live host answers with a challenge (202)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Archived REACH Lab people page (2026-06-17) names him PI; his 2024 directory profile links http://reach.wisc.edu/; live host answers with a challenge (202).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "h publications home people people principal investigator pi michael zinn credentials associate professor position title department of mechanical enginee"
   },
   {
    "pi": "Sadhana Puntambekar",
