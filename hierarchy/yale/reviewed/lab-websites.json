@@ -158,7 +158,7 @@
    "pi": "Daniel Abadi",
    "status": "none_found",
    "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://cpsc.yale.edu/people/faculty: ok_wayback; department_listing_link http://cs-www.cs.yale.edu/homes/dna/: listed; school_profile http://cpsc.yale.edu/people/daniel-abadi: ok_wayback; school_profile_link http://cs-www.cs.yale.edu/homes/dna/: listed; 3 further dated checks retained.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): The Yale 'Website' link (cs-www.cs.yale.edu/homes/dna/) now redirects to his University of Maryland page, https://www.cs.umd.edu/~abadi/ (live 200, stored). His own site, but at another institution; the register keeps this class as a reason. One search found only Maryland pages.",
    "audited_at": "2026-12-14T16:09:43+00:00",
    "checks": [
     {
@@ -236,6 +236,22 @@
      "result": "ok",
      "on": "http://cs-www.cs.yale.edu/homes/dna/",
      "sha256": "3e9e1deaf8abf0b6e84ab83bb2825b53daa6905323e91b26aad359c9739ddca0"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.umd.edu/~abadi/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "0a4dc541c217ce0dc6bd6153e66a311984cf46ad12ea52cac59d5e6875687fe7",
+     "quote": "Darnell-Kanal Professor of Computer Science University of Maryland, College Park 8125 Paint Branch"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://cpsc.yale.edu/people/daniel-abadi",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "040d1d660dcdd24e62b50431147d5f8a3201f45d6a5e26430e2e855a0c5ae47f",
+     "quote": "Daniel Abadi Daniel Abadi, M.Phil Cambridge University Ph.D. M.I.T. Joined Yale 2007."
     }
    ],
    "places_checked": [
@@ -250,30 +266,30 @@
    "checked_at": "2026-12-14T16:09:43+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "http://cs-www.cs.yale.edu/homes/dna/",
-   "kind": "other_institution_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": "http://www.cs.umd.edu/~abadi/pubs/pubs.html",
-   "found_via": "department_listing_link",
-   "listed_on": "https://cpsc.yale.edu/people/faculty",
-   "sha256": "0a4dc541c217ce0dc6bd6153e66a311984cf46ad12ea52cac59d5e6875687fe7",
-   "evidence": {
-    "url": "http://cs-www.cs.yale.edu/homes/dna/",
-    "sha256": "0a4dc541c217ce0dc6bd6153e66a311984cf46ad12ea52cac59d5e6875687fe7",
-    "quote": "Daniel Abadi Daniel Abadi Darnell-Kanal Professor of Computer Science Un"
-   },
    "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
    "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_url": "http://cs-www.cs.yale.edu/homes/dna/",
+   "rejected_reason": "The Yale 'Website' link (cs-www.cs.yale.edu/homes/dna/) now redirects to his University of Maryland page, https://www.cs.umd.edu/~abadi/ (live 200, stored). His own site, but at another institution; the register keeps this class as a reason. One search found only Maryland pages.",
+   "review_sources": [
+    {
+     "url": "https://www.cs.umd.edu/~abadi/",
+     "sha256": "0a4dc541c217ce0dc6bd6153e66a311984cf46ad12ea52cac59d5e6875687fe7",
+     "quote": "Darnell-Kanal Professor of Computer Science University of Maryland, College Park 8125 Paint Branch"
+    },
+    {
+     "url": "http://cpsc.yale.edu/people/daniel-abadi",
+     "sha256": "040d1d660dcdd24e62b50431147d5f8a3201f45d6a5e26430e2e855a0c5ae47f",
+     "quote": "Daniel Abadi Daniel Abadi, M.Phil Cambridge University Ph.D. M.I.T. Joined Yale 2007."
+    }
+   ]
   },
   {
    "pi": "Dana Angluin",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/: ok_wayback; department_listing https://cpsc.yale.edu/people/faculty: ok_wayback; school_profile https://cpsc.yale.edu/people/dana-angluin: ok_wayback; school_profile https://engineering.yale.edu/academic-study/departments/computer-science/faculty/dana-angluin: ok.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): Official profile lists her as Professor Emeritus. Search \"Dana Angluin Yale University homepage OR lab\" found no own site; it mentioned a 'professor website' link on machinelearning.yale.edu/members/, a host the kit refuses today (not read), so a homepage may exist there.",
    "audited_at": "2026-12-14T16:00:21+00:00",
    "checks": [
     {
@@ -328,6 +344,14 @@
      "url": null,
      "at": "2026-12-14T16:00:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty/dana-angluin",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "b3978c4b99d123b0e3cad8eba5e2de13482e7a4c7a15408b068f05fd74b5009c",
+     "quote": "Emeritus of Computer Science Email Office Address: 51 Prospect St New Haven, CT 06511"
     }
    ],
    "places_checked": [
@@ -342,7 +366,14 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official profile lists her as Professor Emeritus. Search \"Dana Angluin Yale University homepage OR lab\" found no own site; it mentioned a 'professor website' link on machinelearning.yale.edu/members/, a host the kit refuses today (not read), so a homepage may exist there.",
+   "review_sources": [
+    {
+     "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty/dana-angluin",
+     "sha256": "b3978c4b99d123b0e3cad8eba5e2de13482e7a4c7a15408b068f05fd74b5009c",
+     "quote": "Emeritus of Computer Science Email Office Address: 51 Prospect St New Haven, CT 06511"
+    }
+   ]
   },
   {
    "pi": "James Aspnes",
@@ -1252,8 +1283,8 @@
   {
    "pi": "David Gelernter",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the YSM profile with its links (publication DOIs only; no Website link). The Yale Engineering profile answered 403 to the kit and the cs.yale.edu/cpsc.yale.edu hosts are refused (broken TLS), so those were not read. WebSearch \"David Gelernter Yale computer science homepage\" (2026-12-14) returned only Yale profile pages, ResearchGate, Wikipedia and discovery.org; no site of his or of a group he leads.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): Search \"David Gelernter Yale University homepage OR lab\" surfaced https://www.cs.yale.edu/ycis/people/gelernter.html (Yale Center for Internet Studies page). The kit refuses cs.yale.edu (cannot tell whether robots.txt is readable), so it was not read. Official profiles link no site. Wayback did not answer on 2026-12-18.",
    "audited_at": "2026-12-14T15:59:50+00:00",
    "checks": [
     {
@@ -1312,10 +1343,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://medicine.yale.edu/profile/david-gelernter/",
-     "at": "2026-12-14T19:00:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "818e8f12404e0dc5f906a9d77f6bdf1cf04c8dcf8d10e345da2754640c86b1d9",
-     "quote": "David Gelernter Professor of Computer Science"
+     "quote": "Gelernter Professor of Computer Science Cards Additional Titles Prof Computer Science"
     }
    ],
    "places_checked": [
@@ -1328,14 +1359,14 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the YSM profile with its links (publication DOIs only; no Website link). The Yale Engineering profile answered 403 to the kit and the cs.yale.edu/cpsc.yale.edu hosts are refused (broken TLS), so those were not read. WebSearch \"David Gelernter Yale computer science homepage\" (2026-12-14) returned only Yale profile pages, ResearchGate, Wikipedia and discovery.org; no site of his or of a group he leads.",
+   "rejected_reason": "Search \"David Gelernter Yale University homepage OR lab\" surfaced https://www.cs.yale.edu/ycis/people/gelernter.html (Yale Center for Internet Studies page). The kit refuses cs.yale.edu (cannot tell whether robots.txt is readable), so it was not read. Official profiles link no site. Wayback did not answer on 2026-12-18.",
    "review_sources": [
     {
      "url": "https://medicine.yale.edu/profile/david-gelernter/",
      "sha256": "818e8f12404e0dc5f906a9d77f6bdf1cf04c8dcf8d10e345da2754640c86b1d9",
-     "quote": "David Gelernter Professor of Computer Science"
+     "quote": "Gelernter Professor of Computer Science Cards Additional Titles Prof Computer Science"
     }
    ]
   },
@@ -1778,8 +1809,8 @@
   {
    "pi": "Vladimir Rokhlin",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/: ok_wayback; department_listing https://cpsc.yale.edu/people/faculty: ok_wayback; school_profile https://cpsc.yale.edu/people/vladimir-rokhlin: ok_wayback; school_profile https://engineering.yale.edu/academic-study/departments/computer-science/faculty/vladimir-rokhlin: ok.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): Search \"Vladimir Rokhlin Yale University homepage OR lab\" surfaced the Yale Mathematics page https://users.math.yale.edu/public_html/People/vr7.html (reported to carry a 'Personal webpage' link). The kit refuses users.math.yale.edu; not read. Wayback did not answer on 2026-12-18.",
    "audited_at": "2026-12-14T16:00:05+00:00",
    "checks": [
     {
@@ -1834,6 +1865,14 @@
      "url": null,
      "at": "2026-12-14T16:00:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty/vladimir-rokhlin",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "ad1b875db8e0e2b403e502e1ac1daf3f926cc0053ac93fe173c40f4d1c16fc0d",
+     "quote": "Rokhlin Arthur K. Watson Professor of Computer Science Additional Appointments Applied &"
     }
    ],
    "places_checked": [
@@ -1846,9 +1885,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Search \"Vladimir Rokhlin Yale University homepage OR lab\" surfaced the Yale Mathematics page https://users.math.yale.edu/public_html/People/vr7.html (reported to carry a 'Personal webpage' link). The kit refuses users.math.yale.edu; not read. Wayback did not answer on 2026-12-18.",
+   "review_sources": [
+    {
+     "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty/vladimir-rokhlin",
+     "sha256": "ad1b875db8e0e2b403e502e1ac1daf3f926cc0053ac93fe173c40f4d1c16fc0d",
+     "quote": "Rokhlin Arthur K. Watson Professor of Computer Science Additional Appointments Applied &"
+    }
+   ]
   },
   {
    "pi": "Holly Rushmeier",
@@ -2307,7 +2353,7 @@
    "pi": "Abraham Silberschatz",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/: ok_wayback; department_listing https://cpsc.yale.edu/people/faculty: ok_wayback; department_listing_link http://codex.cs.yale.edu/avi/: listed; school_profile https://cpsc.yale.edu/people/abraham-silberschatz: ok_wayback; 2 further dated checks retained.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): Official profile and department list link 'Website' http://codex.cs.yale.edu/avi/ (also found by search). The kit refuses codex.cs.yale.edu (live attempts refused/timed out, robots not readable), so it was not read. Wayback did not answer on 2026-12-18.",
    "audited_at": "2026-12-14T16:11:05+00:00",
    "checks": [
     {
@@ -2379,6 +2425,14 @@
      "at": "2026-12-14T16:11:05+00:00",
      "result": "robots_unknown",
      "via": "department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://cpsc.yale.edu/people/abraham-silberschatz",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "934ef58d521562ef144e91cb652feebf1e6a4908af6c49e9d66d9c2fb7130b87",
+     "quote": "Silberschatz Abraham Silberschatz, Ph.D. in Computer Science, State University of New"
     }
    ],
    "places_checked": [
@@ -2395,7 +2449,14 @@
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official profile and department list link 'Website' http://codex.cs.yale.edu/avi/ (also found by search). The kit refuses codex.cs.yale.edu (live attempts refused/timed out, robots not readable), so it was not read. Wayback did not answer on 2026-12-18.",
+   "review_sources": [
+    {
+     "url": "https://cpsc.yale.edu/people/abraham-silberschatz",
+     "sha256": "934ef58d521562ef144e91cb652feebf1e6a4908af6c49e9d66d9c2fb7130b87",
+     "quote": "Silberschatz Abraham Silberschatz, Ph.D. in Computer Science, State University of New"
+    }
+   ]
   },
   {
    "pi": "Daniel Spielman",
@@ -3571,8 +3632,8 @@
   {
    "pi": "John Lafferty",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/); it links no personal or group website. WebSearch \"John Lafferty Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T17:30:37+00:00",
    "checks": [
     {
@@ -3636,12 +3697,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "5b9f402185b2fbc9796f735469d116ea9053d54e0ad3a49607bb12dd8494b186",
-     "quote": "John Lafferty, *Rajit Manohar, *Drew McDermott (Emeritus), Dragomir Radev, Vladimir Rokhlin, †Holly Rushmeier, Brian Scassellati, Martin Schultz (Emeritus), Zhong Shao (Chair), Avi Silberschatz, Daniel Spielman, Leandros Tassiulas, *Y. Richard Yang, †Steven Zucker Associate Professor"
+     "source": "web_search_reviewed",
+     "url": "https://www.lafferty-lab.org/about",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "c9bea0e3380935a3b41a0641ec1036e4e24d3b44321d0a6c0586b21fdc8fdf52",
+     "name_quote": "John Lafferty Yale University Home About Research Publications Teaching Contact More Use",
+     "tie_quote": "Machine Learning and Neural Computation Group We pursue a broad range of topics in",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His group site lafferty-lab.org (301 from the bare domain to www), found by web search; its Contact page (stored sha 2cde9b13) gives Professor John Lafferty, Department of Statistics and Data Science, Kline Tower, e-mail john.lafferty@yale.edu. The official profile's link was statml.yale.edu, which the kit refuses (not read)."
     }
    ],
    "places_checked": [
@@ -3654,18 +3719,38 @@
    "checked_at": "2026-12-14T17:30:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/); it links no personal or group website. WebSearch \"John Lafferty Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
-   "review_sources": [
+   "url": "https://www.lafferty-lab.org/about",
+   "kind": "pi_homepage",
+   "sha256": "c9bea0e3380935a3b41a0641ec1036e4e24d3b44321d0a6c0586b21fdc8fdf52",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
-     "sha256": "5b9f402185b2fbc9796f735469d116ea9053d54e0ad3a49607bb12dd8494b186",
-     "quote": "John Lafferty, *Rajit Manohar, *Drew McDermott (Emeritus), Dragomir Radev, Vladimir Rokhlin, †Holly Rushmeier, Brian Scassellati, Martin Schultz (Emeritus), Zhong Shao (Chair), Avi Silberschatz, Daniel Spielman, Leandros Tassiulas, *Y. Richard Yang, †Steven Zucker Associate Professor"
+     "source": "web_search_reviewed",
+     "url": "https://www.lafferty-lab.org/about",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "c9bea0e3380935a3b41a0641ec1036e4e24d3b44321d0a6c0586b21fdc8fdf52",
+     "name_quote": "John Lafferty Yale University Home About Research Publications Teaching Contact More Use",
+     "tie_quote": "Machine Learning and Neural Computation Group We pursue a broad range of topics in",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His group site lafferty-lab.org (301 from the bare domain to www), found by web search; its Contact page (stored sha 2cde9b13) gives Professor John Lafferty, Department of Statistics and Data Science, Kline Tower, e-mail john.lafferty@yale.edu. The official profile's link was statml.yale.edu, which the kit refuses (not read)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): His group site lafferty-lab.org (301 from the bare domain to www), found by web search; its Contact page (stored sha 2cde9b13) gives Professor John Lafferty, Department of Statistics and Data Science, Kline Tower, e-mail john.lafferty@yale.edu. The official profile's link was statml.yale.edu, which the kit refuses (not read).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "about lafferty lab top of page john lafferty yale university home about research publications teaching contact more use tab "
   },
   {
    "pi": "Rajit Manohar",
@@ -3862,8 +3947,8 @@
   {
    "pi": "Wenjun Hu",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/); it links no personal or group website. WebSearch \"Wenjun Hu Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Wenjun Hu Yale University homepage OR lab\" found no own homepage or lab site. Only the catalog listing is stored; no profile card was checked.",
    "audited_at": "2026-12-14T17:26:08+00:00",
    "checks": [
     {
@@ -3896,11 +3981,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "5b9f402185b2fbc9796f735469d116ea9053d54e0ad3a49607bb12dd8494b186",
-     "quote": "Wenjun Hu"
+     "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "b42974ae5eb1f30cf5484873562d94b0c196db176a0be57c0e6df35317f88b92",
+     "quote": "Wenjun Hu, *Julian Jara-Ettinger, *Amin Karbasi, *Smita Krishnaswamy, *Sahand Negahban,"
     }
    ],
    "places_checked": [
@@ -3913,12 +3998,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/); it links no personal or group website. WebSearch \"Wenjun Hu Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "rejected_reason": "One web search \"Wenjun Hu Yale University homepage OR lab\" found no own homepage or lab site. Only the catalog listing is stored; no profile card was checked.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
-     "sha256": "5b9f402185b2fbc9796f735469d116ea9053d54e0ad3a49607bb12dd8494b186",
-     "quote": "Wenjun Hu"
+     "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+     "sha256": "b42974ae5eb1f30cf5484873562d94b0c196db176a0be57c0e6df35317f88b92",
+     "quote": "Wenjun Hu, *Julian Jara-Ettinger, *Amin Karbasi, *Smita Krishnaswamy, *Sahand Negahban,"
     }
    ]
   },
@@ -4083,7 +4168,7 @@
    "pi": "Amin Karbasi",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/: ok_wayback.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Amin Karbasi Yale homepage OR lab\" found no own homepage or lab site. Search shows he has since left Yale (Cisco); only the catalog listing is stored.",
    "audited_at": "2026-12-14T16:25:11+00:00",
    "checks": [
     {
@@ -4113,6 +4198,14 @@
      "url": null,
      "at": "2026-12-14T16:25:11+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "b42974ae5eb1f30cf5484873562d94b0c196db176a0be57c0e6df35317f88b92",
+     "quote": "Karbasi, *Smita Krishnaswamy, *Sahand Negahban, *Ruzica Piskac, Mariana Raykova, Jakub"
     }
    ],
    "places_checked": [
@@ -4125,7 +4218,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "One web search \"Amin Karbasi Yale homepage OR lab\" found no own homepage or lab site. Search shows he has since left Yale (Cisco); only the catalog listing is stored.",
+   "review_sources": [
+    {
+     "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+     "sha256": "b42974ae5eb1f30cf5484873562d94b0c196db176a0be57c0e6df35317f88b92",
+     "quote": "Karbasi, *Smita Krishnaswamy, *Sahand Negahban, *Ruzica Piskac, Mariana Raykova, Jakub"
+    }
+   ]
   },
   {
    "pi": "Smita Krishnaswamy",
@@ -4306,8 +4406,8 @@
   {
    "pi": "Sahand Negahban",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/); it links no personal or group website. WebSearch \"Sahand Negahban Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Sahand Negahban Yale University homepage OR lab\" found no own homepage or lab site.",
    "audited_at": "2026-12-14T16:20:36+00:00",
    "checks": [
     {
@@ -4340,11 +4440,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "5b9f402185b2fbc9796f735469d116ea9053d54e0ad3a49607bb12dd8494b186",
-     "quote": "Sahand Negahban"
+     "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "b42974ae5eb1f30cf5484873562d94b0c196db176a0be57c0e6df35317f88b92",
+     "quote": "Negahban, *Ruzica Piskac, Mariana Raykova, Jakub Szefer, *Marynel Vasquez Senior Research"
     }
    ],
    "places_checked": [
@@ -4357,20 +4457,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/); it links no personal or group website. WebSearch \"Sahand Negahban Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "rejected_reason": "One web search \"Sahand Negahban Yale University homepage OR lab\" found no own homepage or lab site.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
-     "sha256": "5b9f402185b2fbc9796f735469d116ea9053d54e0ad3a49607bb12dd8494b186",
-     "quote": "Sahand Negahban"
+     "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+     "sha256": "b42974ae5eb1f30cf5484873562d94b0c196db176a0be57c0e6df35317f88b92",
+     "quote": "Negahban, *Ruzica Piskac, Mariana Raykova, Jakub Szefer, *Marynel Vasquez Senior Research"
     }
    ]
   },
   {
    "pi": "Jakub Szefer",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/: ok_wayback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): His own page https://caslab.io/jakub/ (live 200) says 'Prior to joining Northwestern University I was a faculty ... at Yale University'; he is now at Northwestern. The Yale lab host caslab.csl.yale.edu timed out (not read). Search found nothing else.",
    "audited_at": "2026-12-14T16:23:59+00:00",
    "checks": [
     {
@@ -4400,6 +4500,22 @@
      "url": null,
      "at": "2026-12-14T16:23:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://caslab.io/jakub/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "9d56b50d9d191a75b95fe5eb592ccc0bbf8299fab9c3ae6e09e3378ae6609b99",
+     "quote": "Prior to joining Northwestern University I was a faculty in (then) Electrical Engineering department at Yale University. RESEARCH"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "b42974ae5eb1f30cf5484873562d94b0c196db176a0be57c0e6df35317f88b92",
+     "quote": "Szefer, *Marynel Vasquez Senior Research Scientists Robert Bjornson, Andrew Sherman"
     }
    ],
    "places_checked": [
@@ -4410,15 +4526,27 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "His own page https://caslab.io/jakub/ (live 200) says 'Prior to joining Northwestern University I was a faculty ... at Yale University'; he is now at Northwestern. The Yale lab host caslab.csl.yale.edu timed out (not read). Search found nothing else.",
+   "review_sources": [
+    {
+     "url": "https://caslab.io/jakub/",
+     "sha256": "9d56b50d9d191a75b95fe5eb592ccc0bbf8299fab9c3ae6e09e3378ae6609b99",
+     "quote": "Prior to joining Northwestern University I was a faculty in (then) Electrical Engineering department at Yale University. RESEARCH"
+    },
+    {
+     "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+     "sha256": "b42974ae5eb1f30cf5484873562d94b0c196db176a0be57c0e6df35317f88b92",
+     "quote": "Szefer, *Marynel Vasquez Senior Research Scientists Robert Bjornson, Andrew Sherman"
+    }
+   ]
   },
   {
    "pi": "Kyle Jensen",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://engineering.yale.edu/academic-study/departments/computer-science/faculty) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Kyle Jensen Yale University homepage OR lab\" found no own homepage or lab site. Results were school cards (som.yale.edu, engineering directory) and a GitHub profile; none counted.",
    "audited_at": "2026-12-14T17:30:56+00:00",
    "checks": [
     {
@@ -4460,10 +4588,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty",
-     "at": "2026-12-14T17:52:02+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "bc3e298326ab5acd43daf71e5b76511a2980f4c83e59ea400e11bc177044bc4c",
-     "quote": "Kyle Jensen Professor in the Practice of Entrepreneurship"
+     "quote": "Kyle Jensen Professor in the Practice of Entrepreneurship Edward Wittenstein Senior"
     }
    ],
    "places_checked": [
@@ -4477,12 +4605,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://engineering.yale.edu/academic-study/departments/computer-science/faculty) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "One web search \"Kyle Jensen Yale University homepage OR lab\" found no own homepage or lab site. Results were school cards (som.yale.edu, engineering directory) and a GitHub profile; none counted.",
    "review_sources": [
     {
      "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty",
      "sha256": "bc3e298326ab5acd43daf71e5b76511a2980f4c83e59ea400e11bc177044bc4c",
-     "quote": "Kyle Jensen Professor in the Practice of Entrepreneurship"
+     "quote": "Kyle Jensen Professor in the Practice of Entrepreneurship Edward Wittenstein Senior"
     }
    ]
   },
@@ -7875,8 +8003,8 @@
   {
    "pi": "Nicole Immorlica",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://engineering.yale.edu/academic-study/departments/computer-science/faculty); it links no personal or group website. WebSearch \"Nicole Immorlica Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T17:41:18+00:00",
    "checks": [
     {
@@ -7937,12 +8065,16 @@
      "sha256": "8e819d5887b8bb461e54e9bcecaf7c34d85a4df8688cb5709d71aa1056a68b37"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "bc3e298326ab5acd43daf71e5b76511a2980f4c83e59ea400e11bc177044bc4c",
-     "quote": "Nicole Immorlica Professor"
+     "source": "web_search_reviewed",
+     "url": "https://immorlica.com/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "b6f7336950543c8a453d06d12aca1ad0c5203a3d2ff69cf1ffc191f276ee5593",
+     "name_quote": "Nicole Immorlica Research Resume Teaching Advisees email: nicimm at gmail dot com",
+     "tie_quote": "Nicole Immorlica Research Resume Teaching Advisees email: nicimm at gmail dot com",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Her own personal site. Page text names her but not Yale (it still says Microsoft Research), so the tie is the official Yale Engineering profile, which links it as 'Website: Personal website' (href https://immorlica.com/). Live fetch of the profile is 403 today; the stored copy is from 2026-12-14. Her home page lists an Advisees page."
     }
    ],
    "places_checked": [
@@ -7955,18 +8087,60 @@
    "checked_at": "2026-12-14T17:41:18+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://immorlica.com/",
-   "rejected_reason": "Read the official page that lists this person (https://engineering.yale.edu/academic-study/departments/computer-science/faculty); it links no personal or group website. WebSearch \"Nicole Immorlica Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://immorlica.com/",
+   "kind": "pi_homepage",
+   "people_page": "https://immorlica.com/students.htm",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty/nicole-immorlica",
+   "sha256": "b6f7336950543c8a453d06d12aca1ad0c5203a3d2ff69cf1ffc191f276ee5593",
+   "evidence": {
+    "url": "https://immorlica.com/",
+    "sha256": "b6f7336950543c8a453d06d12aca1ad0c5203a3d2ff69cf1ffc191f276ee5593",
+    "quote": "Nicole Immorlica Nicole Immorlica Research Resume Teaching Advisees email: n"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty",
-     "sha256": "bc3e298326ab5acd43daf71e5b76511a2980f4c83e59ea400e11bc177044bc4c",
-     "quote": "Nicole Immorlica Professor"
+     "source": "web_search_reviewed",
+     "url": "https://immorlica.com/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "b6f7336950543c8a453d06d12aca1ad0c5203a3d2ff69cf1ffc191f276ee5593",
+     "name_quote": "Nicole Immorlica Research Resume Teaching Advisees email: nicimm at gmail dot com",
+     "tie_quote": "Nicole Immorlica Research Resume Teaching Advisees email: nicimm at gmail dot com",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Her own personal site. Page text names her but not Yale (it still says Microsoft Research), so the tie is the official Yale Engineering profile, which links it as 'Website: Personal website' (href https://immorlica.com/). Live fetch of the profile is 403 today; the stored copy is from 2026-12-14. Her home page lists an Advisees page."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Her own personal site. Page text names her but not Yale (it still says Microsoft Research), so the tie is the official Yale Engineering profile, which links it as 'Website: Personal website' (href https://immorlica.com/). Live fetch of the profile is 403 today; the stored copy is from 2026-12-14. Her home page lists an Advisees page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://immorlica.com/",
+    "rejected_url": null
+   },
+   "verification_quote": "Nicole Immorlica Research Resume Teaching Advisees email: nicimm at gmail dot com",
+   "retained_review": {
+    "reviewer": "claude-yale-sweep-1218",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Nicole Immorlica Research Resume Teaching Advisees email: nicimm at gmail dot com') the full-name verifier cannot match; official source https://engineering.yale.edu/academic-study/departments/computer-science/faculty/nicole-immorlica binds it to the registered person ('Personal website About Nicole Immorlica Degrees Ph.D., Massachusetts Institute of'). Her own personal site. Page text names her but not Yale (it still says Microsoft Research), so the tie is the official Yale Engineering profile, which links it as 'Website: Personal website' (href https://immorlica.com/). Live fetch of the profile is 403 today; the stored copy is from 2026-12-14. Her home page lists an Advisees page.",
+    "selected_url": "https://immorlica.com/",
+    "selected_sha256": "b6f7336950543c8a453d06d12aca1ad0c5203a3d2ff69cf1ffc191f276ee5593",
+    "name_quote": "Nicole Immorlica Research Resume Teaching Advisees email: nicimm at gmail dot com",
+    "tie_quote": "Nicole Immorlica Research Resume Teaching Advisees email: nicimm at gmail dot com",
+    "binding_source": {
+     "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty/nicole-immorlica",
+     "sha256": "b9890f36459005c9cd439df55064f094c56e256f0f58bd3781860417cbd48068",
+     "quote": "Personal website About Nicole Immorlica Degrees Ph.D., Massachusetts Institute of"
+    }
+   }
   },
   {
    "pi": "Kazuki Irie",
@@ -8080,8 +8254,8 @@
   {
    "pi": "Tara Boroushaki",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://engineering.yale.edu/academic-study/departments/computer-science/faculty: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T17:24:22+00:00",
    "checks": [
     {
@@ -8109,6 +8283,18 @@
      "url": null,
      "at": "2026-12-14T17:24:22+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.tara-boroushaki.com/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "d7262c46779f4c129582c2d5c001d411849210935f21a28e0c9ca07de96b0ca1",
+     "name_quote": "Tara Boroushaki Assistant Professor, Yale University PhD, MIT Sensing, Networking, & AI",
+     "tie_quote": "I am an Assistant Professor in Electrical & Computer Engineering at Yale University. I",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Her own site (Google Sites), found by web search; it states her Yale ECE post and e-mail tara.boroushaki@yale.edu. It links her lab 'Sensing, Networking and AI Lab (SNAIL)' at http://snail-yale.github.io (301 to https://snail-yale.github.io/, stored sha 9a5d75b6; that page does not name her in its text, so the homepage is the proven site; coordinator may prefer the lab site as the url). The register row said 'joined 2026, no site yet'."
     }
    ],
    "places_checked": [
@@ -8117,11 +8303,38 @@
    "checked_at": "2026-12-14T17:24:21+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.tara-boroushaki.com/",
+   "kind": "pi_homepage",
+   "sha256": "d7262c46779f4c129582c2d5c001d411849210935f21a28e0c9ca07de96b0ca1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.tara-boroushaki.com/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "d7262c46779f4c129582c2d5c001d411849210935f21a28e0c9ca07de96b0ca1",
+     "name_quote": "Tara Boroushaki Assistant Professor, Yale University PhD, MIT Sensing, Networking, & AI",
+     "tie_quote": "I am an Assistant Professor in Electrical & Computer Engineering at Yale University. I",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Her own site (Google Sites), found by web search; it states her Yale ECE post and e-mail tara.boroushaki@yale.edu. It links her lab 'Sensing, Networking and AI Lab (SNAIL)' at http://snail-yale.github.io (301 to https://snail-yale.github.io/, stored sha 9a5d75b6; that page does not name her in its text, so the homepage is the proven site; coordinator may prefer the lab site as the url). The register row said 'joined 2026, no site yet'."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Her own site (Google Sites), found by web search; it states her Yale ECE post and e-mail tara.boroushaki@yale.edu. It links her lab 'Sensing, Networking and AI Lab (SNAIL)' at http://snail-yale.github.io (301 to https://snail-yale.github.io/, stored sha 9a5d75b6; that page does not name her in its text, so the homepage is the proven site; coordinator may prefer the lab site as the url). The register row said 'joined 2026, no site yet'.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "tara boroushaki search this site embedded files skip to main content skip to navigation tara bo"
   },
   {
    "pi": "Yuejie Chi",
@@ -8814,7 +9027,7 @@
    "pi": "Scott J. Shapiro",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://engineering.yale.edu/academic-study/departments/computer-science/faculty); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Scott J. Shapiro Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Scott J. Shapiro Yale University homepage OR lab\" found no own homepage or lab site. Result is the Yale Law School faculty card (law.yale.edu); his CV names a Yale Cybersecurity Lab and Legal AI Lab but no site was found or read.",
    "audited_at": "2026-12-14T17:53:37+00:00",
    "checks": [
     {
@@ -8846,10 +9059,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty",
-     "at": "2026-12-14T17:52:02+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "bc3e298326ab5acd43daf71e5b76511a2980f4c83e59ea400e11bc177044bc4c",
-     "quote": "Scott J. Shapiro Charles F. Southmayd Professor"
+     "quote": "Shapiro Charles F. Southmayd Professor Leandros Tassiulas John C. Malone Professor Jamie"
     }
    ],
    "places_checked": [
@@ -8862,12 +9075,12 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://engineering.yale.edu/academic-study/departments/computer-science/faculty); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Scott J. Shapiro Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "rejected_reason": "One web search \"Scott J. Shapiro Yale University homepage OR lab\" found no own homepage or lab site. Result is the Yale Law School faculty card (law.yale.edu); his CV names a Yale Cybersecurity Lab and Legal AI Lab but no site was found or read.",
    "review_sources": [
     {
      "url": "https://engineering.yale.edu/academic-study/departments/computer-science/faculty",
      "sha256": "bc3e298326ab5acd43daf71e5b76511a2980f4c83e59ea400e11bc177044bc4c",
-     "quote": "Scott J. Shapiro Charles F. Southmayd Professor"
+     "quote": "Shapiro Charles F. Southmayd Professor Leandros Tassiulas John C. Malone Professor Jamie"
     }
    ]
   },
@@ -9465,7 +9678,7 @@
    "pi": "Aleksander Kubica",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the Yale Engineering profile with its links (email only, no Website or lab link). WebSearch \"Aleksander Kubica Yale quantum error correction group website\" and a \"Kubica group/lab\" search (2026-12-14) found only Yale pages (quantum.yale.edu research-area listing), UMD, talk and arXiv pages; no site of his or of a group he leads.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Aleksander Kubica Yale University homepage OR lab\" found no own homepage or lab site. Only the Yale Engineering directory card exists.",
    "audited_at": "2026-12-14T16:40:15+00:00",
    "checks": [
     {
@@ -9531,10 +9744,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/aleksander-kubica",
-     "at": "2026-12-14T19:00:00+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "22776247bb88cf15531e65dcb4668282e0e9b677bb17829520a99ce718211cfe",
-     "quote": "Aleksander Kubica Assistant Professor of Applied Physics"
+     "quote": "Kubica Assistant Professor of Applied Physics Email Office Address: 17 Hillhouse Avenue"
     }
    ],
    "places_checked": [
@@ -9549,13 +9762,13 @@
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "rejected_url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/aleksander-kubica",
-   "rejected_reason": "Read the Yale Engineering profile with its links (email only, no Website or lab link). WebSearch \"Aleksander Kubica Yale quantum error correction group website\" and a \"Kubica group/lab\" search (2026-12-14) found only Yale pages (quantum.yale.edu research-area listing), UMD, talk and arXiv pages; no site of his or of a group he leads.",
+   "rejected_reason": "One web search \"Aleksander Kubica Yale University homepage OR lab\" found no own homepage or lab site. Only the Yale Engineering directory card exists.",
    "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/aleksander-kubica",
      "sha256": "22776247bb88cf15531e65dcb4668282e0e9b677bb17829520a99ce718211cfe",
-     "quote": "Aleksander Kubica Assistant Professor of Applied Physics"
+     "quote": "Kubica Assistant Professor of Applied Physics Email Office Address: 17 Hillhouse Avenue"
     }
    ]
   },
@@ -9563,7 +9776,7 @@
    "pi": "Amy Justice",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://fds.yale.edu/people/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Amy Justice Yale University homepage OR lab\" found no own homepage or lab site. Results are cards, news and aggregators.",
    "audited_at": "2026-12-14T17:00:21+00:00",
    "checks": [
     {
@@ -9596,10 +9809,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://fds.yale.edu/people/",
-     "at": "2026-12-14T17:52:02+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "cd6e250393a850b0dac68bf32c4645fe70e99cbb6461f34d07b949b5855d815b",
-     "quote": "Amy C. Justice CNH Long Professor of Medicine and Public Health, Yale University"
+     "quote": "Amy Justice' NOT on the page"
     }
    ],
    "places_checked": [
@@ -9613,12 +9826,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://fds.yale.edu/people/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "One web search \"Amy Justice Yale University homepage OR lab\" found no own homepage or lab site. Results are cards, news and aggregators.",
    "review_sources": [
     {
      "url": "https://fds.yale.edu/people/",
      "sha256": "cd6e250393a850b0dac68bf32c4645fe70e99cbb6461f34d07b949b5855d815b",
-     "quote": "Amy C. Justice CNH Long Professor of Medicine and Public Health, Yale University"
+     "quote": "Amy Justice' NOT on the page"
     }
    ]
   },
@@ -9810,7 +10023,7 @@
    "pi": "Chi Liu",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://web.archive.org/web/20160904235822id_/http://seas.yale.edu:80/faculty-research/faculty-directory?page=1) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Chi Liu Yale PET imaging homepage OR lab\" found no own homepage or lab site. Search also reports he moves to Columbia in 2027.",
    "audited_at": "2026-12-14T17:00:35+00:00",
    "checks": [
     {
@@ -9884,11 +10097,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20160904235822id_/http://seas.yale.edu:80/faculty-research/faculty-directory?page=1",
-     "at": "2026-12-14T17:52:02+00:00",
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/chi-liu/",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "1e728e5e849c37dec79724e90700e77e6fd34b7704ce1156ba5166497fa1c5f3",
-     "quote": "Chi Liu Assistant Professor"
+     "sha256": "aff9b3d01e1c491670bd08ef8fcd1e24fff79341e005e120f47e0c599eb532cf",
+     "quote": "Chi Liu, PhD Professor of Radiology and Biomedical Imaging DownloadHi-Res Photo Cards"
     }
    ],
    "places_checked": [
@@ -9907,12 +10120,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://web.archive.org/web/20160904235822id_/http://seas.yale.edu:80/faculty-research/faculty-directory?page=1) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "One web search \"Chi Liu Yale PET imaging homepage OR lab\" found no own homepage or lab site. Search also reports he moves to Columbia in 2027.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20160904235822id_/http://seas.yale.edu:80/faculty-research/faculty-directory?page=1",
-     "sha256": "1e728e5e849c37dec79724e90700e77e6fd34b7704ce1156ba5166497fa1c5f3",
-     "quote": "Chi Liu Assistant Professor"
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/chi-liu/",
+     "sha256": "aff9b3d01e1c491670bd08ef8fcd1e24fff79341e005e120f47e0c599eb532cf",
+     "quote": "Chi Liu, PhD Professor of Radiology and Biomedical Imaging DownloadHi-Res Photo Cards"
     }
    ]
   },
@@ -9920,7 +10133,7 @@
    "pi": "Chiang-shan Ray Li",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/chiang-shan-li/); it links no personal or group website. WebSearch \"Chiang-shan Ray Li Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Chiang-shan Ray Li Yale University homepage OR lab\" found no own homepage or lab site. The stored profile card (fetched live again 200 today) lists no website.",
    "audited_at": "2026-12-14T16:40:19+00:00",
    "checks": [
     {
@@ -9969,10 +10182,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://medicine.yale.edu/profile/chiang-shan-li/",
-     "at": "2026-12-14T17:52:02+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "bbadf17e96cfee10f00b7af78d48810676911ce9c03913aa63e7efde7feb4af2",
-     "quote": "Professor of Psychiatry and of Neuroscience"
+     "quote": "Li, MD, PhD Professor of Psychiatry and of Neuroscience DownloadHi-Res Photo Cards"
     }
    ],
    "places_checked": [
@@ -9987,12 +10200,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/chiang-shan-li/); it links no personal or group website. WebSearch \"Chiang-shan Ray Li Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "rejected_reason": "One web search \"Chiang-shan Ray Li Yale University homepage OR lab\" found no own homepage or lab site. The stored profile card (fetched live again 200 today) lists no website.",
    "review_sources": [
     {
      "url": "https://medicine.yale.edu/profile/chiang-shan-li/",
      "sha256": "bbadf17e96cfee10f00b7af78d48810676911ce9c03913aa63e7efde7feb4af2",
-     "quote": "Professor of Psychiatry and of Neuroscience"
+     "quote": "Li, MD, PhD Professor of Psychiatry and of Neuroscience DownloadHi-Res Photo Cards"
     }
    ]
   },
@@ -10000,7 +10213,7 @@
    "pi": "David C. Glahn",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/david-glahn/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"David C. Glahn Yale University homepage OR lab\" found no own homepage or lab site. Search shows a Glahn Lab page under medicine.yale.edu/lab/glahn, but /lab/glahn/ and /people/ both answer 404 today; he has also moved to Boston Children's.",
    "audited_at": "2026-12-14T17:00:22+00:00",
    "checks": [
     {
@@ -10055,10 +10268,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://medicine.yale.edu/profile/david-glahn/",
-     "at": "2026-12-14T17:52:02+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "e73fb374c0ae8ce714b787736ff23232ddbe5b7abfdff9b1b8013f994f8e584a",
-     "quote": "Glahn co-direct the Neurocognition, Neurocomputation and Neurogenetics (n3) Division of the Department of Psychiatry at Yale University Medical School, and the Affective Disorders and Psychosis (ADAPTING) laboratory at the Olin Neuropsychiatric Research Center. In this capacity, he supervises an 11-strong research team comprised of junior faculty, postdoctoral fellows and research assistants."
+     "quote": "Glahn, PhD Professor Adjunct of Psychiatry DownloadHi-Res Photo About Research"
     }
    ],
    "places_checked": [
@@ -10074,12 +10287,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/david-glahn/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "One web search \"David C. Glahn Yale University homepage OR lab\" found no own homepage or lab site. Search shows a Glahn Lab page under medicine.yale.edu/lab/glahn, but /lab/glahn/ and /people/ both answer 404 today; he has also moved to Boston Children's.",
    "review_sources": [
     {
      "url": "https://medicine.yale.edu/profile/david-glahn/",
      "sha256": "e73fb374c0ae8ce714b787736ff23232ddbe5b7abfdff9b1b8013f994f8e584a",
-     "quote": "Glahn co-direct the Neurocognition, Neurocomputation and Neurogenetics (n3) Division of the Department of Psychiatry at Yale University Medical School, and the Affective Disorders and Psychosis (ADAPTING) laboratory at the Olin Neuropsychiatric Research Center. In this capacity, he supervises an 11-strong research team comprised of junior faculty, postdoctoral fellows and research assistants."
+     "quote": "Glahn, PhD Professor Adjunct of Psychiatry DownloadHi-Res Photo About Research"
     }
    ]
   },
@@ -10087,7 +10300,7 @@
    "pi": "David G. Rand",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://news.yale.edu/2016/02/25/first-instinct-women-are-more-altruistic-men: ok.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"David G. Rand Yale University homepage OR lab\" found no own homepage or lab site. Search shows he is now at Cornell/MIT; no Yale-tied own site found.",
    "audited_at": "2026-12-14T17:00:23+00:00",
    "checks": [
     {
@@ -10116,6 +10329,14 @@
      "url": null,
      "at": "2026-12-14T17:00:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://news.yale.edu/2016/02/25/first-instinct-women-are-more-altruistic-men",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "b7fabf6fe183ce440b5cc776c25a1621a2192e94b19240be4b3d928eb6ebd00e",
+     "quote": "Rand, associate professor of psychology and economics, and corresponding author of the"
     }
    ],
    "places_checked": [
@@ -10128,13 +10349,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "One web search \"David G. Rand Yale University homepage OR lab\" found no own homepage or lab site. Search shows he is now at Cornell/MIT; no Yale-tied own site found.",
+   "review_sources": [
+    {
+     "url": "https://news.yale.edu/2016/02/25/first-instinct-women-are-more-altruistic-men",
+     "sha256": "b7fabf6fe183ce440b5cc776c25a1621a2192e94b19240be4b3d928eb6ebd00e",
+     "quote": "Rand, associate professor of psychology and economics, and corresponding author of the"
+    }
+   ]
   },
   {
    "pi": "Dionysios S. Kalogerias",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://fds.yale.edu/people/); it links no personal or group website. WebSearch \"Dionysios S. Kalogerias Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T16:55:45+00:00",
    "checks": [
     {
@@ -10165,12 +10393,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://fds.yale.edu/people/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "cd6e250393a850b0dac68bf32c4645fe70e99cbb6461f34d07b949b5855d815b",
-     "quote": "Dionysis Kalogerias Assistant Professor of Electrical Engineering"
+     "source": "web_search_reviewed",
+     "url": "https://www.dkalogerias.org/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "8637b9bff033803204fd11200efd6a8244b37fbb4f2e4d35d63abb271ec08a75",
+     "name_quote": "Dionysis Kalogerias Yale | Department of ECE open menu Home Research Publications Group",
+     "tie_quote": "assistant professor with the Department of Electrical and Computer Engineering (ECE) at",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): His own site (director of the RADIO Lab at Yale ECE; e-mail dionysis.kalogerias@yale.edu). The page spells the first name 'Dionysis'; the Yale FAS new-faculty page is headed 'Dionysis Kalogerias' and says 'Dionysios Kalogerias joins Yale as an assistant professor of Electrical Engineering in July 2021', so both spellings are one Yale person. That page does not link the site; the tie is name plus appointment, found by one web search."
     }
    ],
    "places_checked": [
@@ -10179,18 +10411,52 @@
    "checked_at": "2026-12-14T16:55:44+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://fds.yale.edu/people/); it links no personal or group website. WebSearch \"Dionysios S. Kalogerias Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
-   "review_sources": [
+   "url": "https://www.dkalogerias.org/",
+   "kind": "pi_homepage",
+   "sha256": "8637b9bff033803204fd11200efd6a8244b37fbb4f2e4d35d63abb271ec08a75",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://fds.yale.edu/people/",
-     "sha256": "cd6e250393a850b0dac68bf32c4645fe70e99cbb6461f34d07b949b5855d815b",
-     "quote": "Dionysis Kalogerias Assistant Professor of Electrical Engineering"
+     "source": "web_search_reviewed",
+     "url": "https://www.dkalogerias.org/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "8637b9bff033803204fd11200efd6a8244b37fbb4f2e4d35d63abb271ec08a75",
+     "name_quote": "Dionysis Kalogerias Yale | Department of ECE open menu Home Research Publications Group",
+     "tie_quote": "assistant professor with the Department of Electrical and Computer Engineering (ECE) at",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): His own site (director of the RADIO Lab at Yale ECE; e-mail dionysis.kalogerias@yale.edu). The page spells the first name 'Dionysis'; the Yale FAS new-faculty page is headed 'Dionysis Kalogerias' and says 'Dionysios Kalogerias joins Yale as an assistant professor of Electrical Engineering in July 2021', so both spellings are one Yale person. That page does not link the site; the tie is name plus appointment, found by one web search."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): His own site (director of the RADIO Lab at Yale ECE; e-mail dionysis.kalogerias@yale.edu). The page spells the first name 'Dionysis'; the Yale FAS new-faculty page is headed 'Dionysis Kalogerias' and says 'Dionysios Kalogerias joins Yale as an assistant professor of Electrical Engineering in July 2021', so both spellings are one Yale person. That page does not link the site; the tie is name plus appointment, found by one web search.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-yale-sweep-1218",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Dionysis Kalogerias Yale | Department of ECE open menu Home Research Publications Group') the full-name verifier cannot match; official source https://fas.yale.edu/news-announcements/new-faculty-announcements/new-ladder-faculty-and-professors-2021-22/dionysis-kalogerias binds it to the registered person ('Dionysios Kalogerias joins Yale as an assistant professor of Electrical Engineering in July 2021. Dionysios'). His own site (director of the RADIO Lab at Yale ECE; e-mail dionysis.kalogerias@yale.edu). The page spells the first name 'Dionysis'; the Yale FAS new-faculty page is headed 'Dionysis Kalogerias' and says 'Dionysios Kalogerias joins Yale as an assistant professor of Electrical Engineering in July 2021', so both spellings are one Yale person. That page does not link the site; the tie is name plus appointment, found by one web search.",
+    "selected_url": "https://www.dkalogerias.org/",
+    "selected_sha256": "8637b9bff033803204fd11200efd6a8244b37fbb4f2e4d35d63abb271ec08a75",
+    "name_quote": "Dionysis Kalogerias Yale | Department of ECE open menu Home Research Publications Group",
+    "tie_quote": "assistant professor with the Department of Electrical and Computer Engineering (ECE) at",
+    "binding_source": {
+     "url": "https://fas.yale.edu/news-announcements/new-faculty-announcements/new-ladder-faculty-and-professors-2021-22/dionysis-kalogerias",
+     "sha256": "781dae8205865c64cba2c14def81c42543726ce979b06bcc5777c16e7fd9c3e1",
+     "quote": "Dionysios Kalogerias joins Yale as an assistant professor of Electrical Engineering in July 2021. Dionysios"
+    }
+   },
+   "verification_quote": "Dionysis Kalogerias Yale | Department of ECE open menu Home Research Publications Group"
   },
   {
    "pi": "Fan Li",
@@ -10281,8 +10547,8 @@
   {
    "pi": "Godfrey D. Pearlson",
    "status": "found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/godfrey-pearlson/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): The Institute of Living staff page (stored, live 200) prints 'Website: godfreypearlson.com'. The kit refuses godfreypearlson.com, so his own site was not read. The Olin Center page is a hospital page, not his site. Wayback did not answer on 2026-12-18.",
    "audited_at": "2026-12-14T16:55:51+00:00",
    "checks": [
     {
@@ -10352,11 +10618,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/profile/godfrey-pearlson/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "50cfffc179160e294ea5dd47fbc81f41bce34104f4f12442380f01a9898ab091",
-     "quote": "Professor of Psychiatry and of Neuroscience"
+     "url": "https://instituteofliving.org/health-professionals/olin-neuropsychiatry-research-center/staff/pearlson-godfrey",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "979841e1598487333e2f6d968cd5240a6d0691da19d9d87862899726fa88efb4",
+     "quote": "Website: godfreypearlson.com Godfrey"
     }
    ],
    "places_checked": [
@@ -10371,21 +10637,21 @@
    "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "rejected_url": "https://instituteofliving.org/health-professionals/olin-neuropsychiatry-research-center",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/godfrey-pearlson/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
-   "reason_type": "search_no_eligible_site",
+   "rejected_reason": "The Institute of Living staff page (stored, live 200) prints 'Website: godfreypearlson.com'. The kit refuses godfreypearlson.com, so his own site was not read. The Olin Center page is a hospital page, not his site. Wayback did not answer on 2026-12-18.",
+   "reason_type": "access_blocked",
    "review_sources": [
     {
-     "url": "https://medicine.yale.edu/profile/godfrey-pearlson/",
-     "sha256": "50cfffc179160e294ea5dd47fbc81f41bce34104f4f12442380f01a9898ab091",
-     "quote": "Professor of Psychiatry and of Neuroscience"
+     "url": "https://instituteofliving.org/health-professionals/olin-neuropsychiatry-research-center/staff/pearlson-godfrey",
+     "sha256": "979841e1598487333e2f6d968cd5240a6d0691da19d9d87862899726fa88efb4",
+     "quote": "Website: godfreypearlson.com Godfrey"
     }
    ]
   },
   {
    "pi": "Hemant D. Tagare",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://fds.yale.edu/people/: ok; dblp_person_url https://dblp.org/pid/82/2234: person_not_in_dump_extract.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): Search \"Hemant D. Tagare Yale University homepage OR lab\" found his own pages http://noodle.med.yale.edu/hdtag/profile.html and noodle.med.yale.edu/people.html (lab). The kit refuses noodle.med.yale.edu; not read. The live medicine.yale.edu profile (200) has no website link. Wayback did not answer on 2026-12-18.",
    "audited_at": "2026-12-14T16:55:52+00:00",
    "checks": [
     {
@@ -10414,6 +10680,14 @@
      "url": null,
      "at": "2026-12-14T16:55:52+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://fds.yale.edu/people/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "cd6e250393a850b0dac68bf32c4645fe70e99cbb6461f34d07b949b5855d815b",
+     "quote": "Tagare Professor of Radiology and Biomedical Imaging and of Biomedical Engineering"
     }
    ],
    "places_checked": [
@@ -10425,9 +10699,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Search \"Hemant D. Tagare Yale University homepage OR lab\" found his own pages http://noodle.med.yale.edu/hdtag/profile.html and noodle.med.yale.edu/people.html (lab). The kit refuses noodle.med.yale.edu; not read. The live medicine.yale.edu profile (200) has no website link. Wayback did not answer on 2026-12-18.",
+   "review_sources": [
+    {
+     "url": "https://fds.yale.edu/people/",
+     "sha256": "cd6e250393a850b0dac68bf32c4645fe70e99cbb6461f34d07b949b5855d815b",
+     "quote": "Tagare Professor of Radiology and Biomedical Imaging and of Biomedical Engineering"
+    }
+   ]
   },
   {
    "pi": "Hongyu Zhao",
@@ -10520,7 +10801,7 @@
    "pi": "James S. Duncan",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://web.archive.org/web/20160105051034id_/http://seas.yale.edu:80/faculty-research/faculty-directory); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"James S. Duncan Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"James S. Duncan Yale University homepage OR lab\" found no own homepage or lab site. Only cards and an old lab listing on medicine.yale.edu.",
    "audited_at": "2026-12-14T17:12:51+00:00",
    "checks": [
     {
@@ -10570,11 +10851,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20160105051034id_/http://seas.yale.edu:80/faculty-research/faculty-directory",
-     "at": "2026-12-14T17:52:02+00:00",
+     "url": "https://seas.yale.edu/faculty-research/faculty-directory/james-duncan",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "96d78010c881b51c8f74b2e0fb5c398300ac5724414cd52fca0ea9ce1cf94118",
-     "quote": "James Duncan Professor"
+     "sha256": "d5762c2380aa25d6860059e5d5544417beab7a89190e0b8a4e8d6775dc70ccf9",
+     "quote": "Duncan Ebenezer K. Hunt Professor of Biomedical Engineering, Electrical & Computer"
     }
    ],
    "places_checked": [
@@ -10590,12 +10871,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://web.archive.org/web/20160105051034id_/http://seas.yale.edu:80/faculty-research/faculty-directory); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"James S. Duncan Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "rejected_reason": "One web search \"James S. Duncan Yale University homepage OR lab\" found no own homepage or lab site. Only cards and an old lab listing on medicine.yale.edu.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20160105051034id_/http://seas.yale.edu:80/faculty-research/faculty-directory",
-     "sha256": "96d78010c881b51c8f74b2e0fb5c398300ac5724414cd52fca0ea9ce1cf94118",
-     "quote": "James Duncan Professor"
+     "url": "https://seas.yale.edu/faculty-research/faculty-directory/james-duncan",
+     "sha256": "d5762c2380aa25d6860059e5d5544417beab7a89190e0b8a4e8d6775dc70ccf9",
+     "quote": "Duncan Ebenezer K. Hunt Professor of Biomedical Engineering, Electrical & Computer"
     }
    ]
   },
@@ -10727,7 +11008,7 @@
    "pi": "Jihoon Kim",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the YSM profile with its links (only ORCID and publication links; no Website/Lab link) and the BIDS people listing. WebSearch \"Jihoon Kim Yale biomedical informatics data science lab\" (2026-12-14) returned only Yale profile and department pages, Scholar and alphaXiv; no site of his or of a group he leads.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Jihoon Kim Yale biomedical informatics homepage OR lab\" found no own homepage or lab site.",
    "audited_at": "2026-12-14T16:40:28+00:00",
    "checks": [
     {
@@ -10783,11 +11064,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/profile/jihoon-kim-jk2895/",
-     "at": "2026-12-14T19:00:00+00:00",
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/jihoon-kim-jk2895/",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "e1c0a2b8cb857cac2bd20984a738a08955dbbd4968b5c3ade79d0b368eea2e1e",
-     "quote": "Assistant Professor of Biomedical Informatics and Data Science"
+     "sha256": "4e0b48ae3a988c397367acb80e5b3a99e133ba16ea92f0f08c08f49e261d83c1",
+     "quote": "Jihoon Kim, PhD Assistant Professor of Biomedical Informatics and Data Science"
     }
    ],
    "places_checked": [
@@ -10804,12 +11085,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the YSM profile with its links (only ORCID and publication links; no Website/Lab link) and the BIDS people listing. WebSearch \"Jihoon Kim Yale biomedical informatics data science lab\" (2026-12-14) returned only Yale profile and department pages, Scholar and alphaXiv; no site of his or of a group he leads.",
+   "rejected_reason": "One web search \"Jihoon Kim Yale biomedical informatics homepage OR lab\" found no own homepage or lab site.",
    "review_sources": [
     {
-     "url": "https://medicine.yale.edu/profile/jihoon-kim-jk2895/",
-     "sha256": "e1c0a2b8cb857cac2bd20984a738a08955dbbd4968b5c3ade79d0b368eea2e1e",
-     "quote": "Assistant Professor of Biomedical Informatics and Data Science"
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/jihoon-kim-jk2895/",
+     "sha256": "4e0b48ae3a988c397367acb80e5b3a99e133ba16ea92f0f08c08f49e261d83c1",
+     "quote": "Jihoon Kim, PhD Assistant Professor of Biomedical Informatics and Data Science"
     }
    ]
   },
@@ -10903,7 +11184,7 @@
    "pi": "Michael J. Kane",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://bulletin.yale.edu/bulletins/publichealth/2018-2019/school-public-health-administration-and-faculty); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Michael J. Kane Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Michael J. Kane Yale University homepage OR lab\" found no own homepage or lab site. Only cards; a campuspress 'fdstest' page was a test page and was not used.",
    "audited_at": "2026-12-14T17:52:37+00:00",
    "checks": [
     {
@@ -10936,10 +11217,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://bulletin.yale.edu/bulletins/publichealth/2018-2019/school-public-health-administration-and-faculty",
-     "at": "2026-12-14T17:52:02+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "720737365bdbcdce3f600c3ff27dfcf1a35077584d56eb02b8b6b14d6c4917fe",
-     "quote": "Michael Kane, Ph.D., Assistant Professor"
+     "quote": "Kane, Ph.D., Assistant Professor Yong Kong, Ph.D., Research Scientist Tassos Kyriakides,"
     }
    ],
    "places_checked": [
@@ -10952,12 +11233,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://bulletin.yale.edu/bulletins/publichealth/2018-2019/school-public-health-administration-and-faculty); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Michael J. Kane Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "rejected_reason": "One web search \"Michael J. Kane Yale University homepage OR lab\" found no own homepage or lab site. Only cards; a campuspress 'fdstest' page was a test page and was not used.",
    "review_sources": [
     {
      "url": "https://bulletin.yale.edu/bulletins/publichealth/2018-2019/school-public-health-administration-and-faculty",
      "sha256": "720737365bdbcdce3f600c3ff27dfcf1a35077584d56eb02b8b6b14d6c4917fe",
-     "quote": "Michael Kane, Ph.D., Assistant Professor"
+     "quote": "Kane, Ph.D., Assistant Professor Yong Kong, Ph.D., Research Scientist Tassos Kyriakides,"
     }
    ]
   },
@@ -10965,7 +11246,7 @@
    "pi": "Mingkai Chen",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/ming-kai-chen/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Mingkai Chen Yale University homepage OR lab\" found no own homepage or lab site. The profile name is Ming-Kai Chen; only Yale cards found.",
    "audited_at": "2026-12-14T18:01:49+00:00",
    "checks": [
     {
@@ -11020,10 +11301,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://medicine.yale.edu/profile/ming-kai-chen/",
-     "at": "2026-12-14T17:52:02+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "aaf8d5d8c45b1b98d12fd9a8f7d8e2d6b0f26e139b692e488f831a26e5b5ace8",
-     "quote": "Professor of Radiology and Biomedical Imaging"
+     "quote": "Chen, MD, PhD Professor of Radiology and Biomedical Imaging DownloadHi-Res Photo Cards"
     }
    ],
    "places_checked": [
@@ -11039,20 +11320,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/ming-kai-chen/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "One web search \"Mingkai Chen Yale University homepage OR lab\" found no own homepage or lab site. The profile name is Ming-Kai Chen; only Yale cards found.",
    "review_sources": [
     {
      "url": "https://medicine.yale.edu/profile/ming-kai-chen/",
      "sha256": "aaf8d5d8c45b1b98d12fd9a8f7d8e2d6b0f26e139b692e488f831a26e5b5ace8",
-     "quote": "Professor of Radiology and Biomedical Imaging"
+     "quote": "Chen, MD, PhD Professor of Radiology and Biomedical Imaging DownloadHi-Res Photo Cards"
     }
    ]
   },
   {
    "pi": "Nicha C. Dvornek",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://web.archive.org/web/20220121163643id_/https://seas.yale.edu/faculty-research/faculty-directory); it links no personal or group website. WebSearch \"Nicha C. Dvornek Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): Search \"Nicha C. Dvornek Yale University homepage OR lab\" found her own site https://hellonicha.github.io/ (also hellonicha.com), linked from her Google Scholar profile. The kit refuses hellonicha.github.io; not read, so a homepage exists but its text is unread. Wayback did not answer on 2026-12-18.",
    "audited_at": "2026-12-14T18:07:04+00:00",
    "checks": [
     {
@@ -11093,11 +11374,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220121163643id_/https://seas.yale.edu/faculty-research/faculty-directory",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "dbdf4a4d2a97285b88320dbcaf732e971ef0c47d3b29887ca32b66ef3a0e3b61",
-     "quote": "Nicha Dvornek Assistant Professor"
+     "url": "https://seas.yale.edu/faculty-research/faculty-directory/nicha-dvornek",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "ec66f6d9e77dd2993a7375694fd62cea8aaad9027661632b8cda6f47844eb518",
+     "quote": "Dvornek Assistant Professor of Radiology & Biomedical Imaging & Biomedical Engineering"
     }
    ],
    "places_checked": [
@@ -11110,14 +11391,14 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://web.archive.org/web/20220121163643id_/https://seas.yale.edu/faculty-research/faculty-directory); it links no personal or group website. WebSearch \"Nicha C. Dvornek Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "rejected_reason": "Search \"Nicha C. Dvornek Yale University homepage OR lab\" found her own site https://hellonicha.github.io/ (also hellonicha.com), linked from her Google Scholar profile. The kit refuses hellonicha.github.io; not read, so a homepage exists but its text is unread. Wayback did not answer on 2026-12-18.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20220121163643id_/https://seas.yale.edu/faculty-research/faculty-directory",
-     "sha256": "dbdf4a4d2a97285b88320dbcaf732e971ef0c47d3b29887ca32b66ef3a0e3b61",
-     "quote": "Nicha Dvornek Assistant Professor"
+     "url": "https://seas.yale.edu/faculty-research/faculty-directory/nicha-dvornek",
+     "sha256": "ec66f6d9e77dd2993a7375694fd62cea8aaad9027661632b8cda6f47844eb518",
+     "quote": "Dvornek Assistant Professor of Radiology & Biomedical Imaging & Biomedical Engineering"
     }
    ]
   },
@@ -11210,8 +11491,8 @@
   {
    "pi": "Qing Lyu",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/qing-lyu/); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Qing Lyu Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T17:00:25+00:00",
    "checks": [
     {
@@ -11264,12 +11545,16 @@
      "final_url": "https://support.microsoft.com/en-us/internet-explorer/internet-explorer-help"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/profile/qing-lyu/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "1e058530fe1a9d55608b9071a7e0c91ebb65146ce45a73227e4500e7d68ec25b",
-     "quote": "Assistant Professor of Radiology and Biomedical Imaging"
+     "source": "web_search_reviewed",
+     "url": "https://qinglyu0828.github.io/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "b7df7d5677aa07807c8e0c133b4b10a1fb4776032823143cbaa7de7bfd619a97",
+     "name_quote": "Qing Lyu's Homepage Qing Lyu Department of Radiology and Biomedical Imaging, Yale School",
+     "tie_quote": "Assistant Professor of Department of Radiology and Biomedical Imaging, Yale School of",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Her own GitHub-Pages homepage, found by web search; it states her Yale School of Medicine post. Not linked from the stored Yale profile (that profile has no website field), so the tie is the page's own Yale statement plus the name."
     }
    ],
    "places_checked": [
@@ -11281,18 +11566,38 @@
    "checked_at": "2026-12-14T17:00:25+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/qing-lyu/); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Qing Lyu Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
-   "review_sources": [
+   "url": "https://qinglyu0828.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "b7df7d5677aa07807c8e0c133b4b10a1fb4776032823143cbaa7de7bfd619a97",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://medicine.yale.edu/profile/qing-lyu/",
-     "sha256": "1e058530fe1a9d55608b9071a7e0c91ebb65146ce45a73227e4500e7d68ec25b",
-     "quote": "Assistant Professor of Radiology and Biomedical Imaging"
+     "source": "web_search_reviewed",
+     "url": "https://qinglyu0828.github.io/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "b7df7d5677aa07807c8e0c133b4b10a1fb4776032823143cbaa7de7bfd619a97",
+     "name_quote": "Qing Lyu's Homepage Qing Lyu Department of Radiology and Biomedical Imaging, Yale School",
+     "tie_quote": "Assistant Professor of Department of Radiology and Biomedical Imaging, Yale School of",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Her own GitHub-Pages homepage, found by web search; it states her Yale School of Medicine post. Not linked from the stored Yale profile (that profile has no website field), so the tie is the page's own Yale statement plus the name."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Her own GitHub-Pages homepage, found by web search; it states her Yale School of Medicine post. Not linked from the stored Yale profile (that profile has no website field), so the tie is the page's own Yale statement plus the name.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "about me qing lyu homepage you are using an outdated browser please upgrade your browser to impro"
   },
   {
    "pi": "Rebecca Kramer-Bottiglio",
@@ -11448,8 +11753,8 @@
   {
    "pi": "Richard E. Carson",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): The YSM profile shows \"Yale PET Center View Lab Website\" -> https://petcenter.yale.edu (live fetch refused by the kit); a plain redirect check shows it forwards to medicine.yale.edu/pet/ and then to the Biomedical Imaging Institute PET Core page, which was read and does not name Carson (it is a core-facility page, not his group site). He is now emeritus. WebSearch \"Richard E. Carson Yale PET Center biomedical engineering website\" (2026-12-14) returned only Yale profile pages, IEEE, Wikipedia and Scholar.",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): Yale profile lists him as Professor Emeritus and Research Professor; search found no own site (PET Center pages are institutional).",
    "audited_at": "2026-12-14T17:27:51+00:00",
    "checks": [
     {
@@ -11491,18 +11796,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://medicine.yale.edu/profile/richard-carson/",
-     "at": "2026-12-14T19:00:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "706dad5785747e6c7b450d288aa5b9a10d3256ed4c84759df2883a994d1d8ee9",
-     "quote": "Professor Emeritus and Research Professor of Radiology & Biomedical Imaging and Biomedical Engineering"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/biomedical-imaging-institute/core-facilities/pet-core/",
-     "at": "2026-12-14T19:00:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "78a6cc69ad5e657e53185e2c828fd0a66c041f59c8fecdc5628329a33259c417",
-     "quote": "PET Core"
+     "quote": "Carson, PhD Professor Emeritus and Research Professor of Radiology & Biomedical Imaging"
     }
    ],
    "places_checked": [
@@ -11517,17 +11814,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The YSM profile shows \"Yale PET Center View Lab Website\" -> https://petcenter.yale.edu (live fetch refused by the kit); a plain redirect check shows it forwards to medicine.yale.edu/pet/ and then to the Biomedical Imaging Institute PET Core page, which was read and does not name Carson (it is a core-facility page, not his group site). He is now emeritus. WebSearch \"Richard E. Carson Yale PET Center biomedical engineering website\" (2026-12-14) returned only Yale profile pages, IEEE, Wikipedia and Scholar.",
+   "rejected_reason": "Yale profile lists him as Professor Emeritus and Research Professor; search found no own site (PET Center pages are institutional).",
    "review_sources": [
     {
      "url": "https://medicine.yale.edu/profile/richard-carson/",
      "sha256": "706dad5785747e6c7b450d288aa5b9a10d3256ed4c84759df2883a994d1d8ee9",
-     "quote": "Professor Emeritus and Research Professor of Radiology & Biomedical Imaging and Biomedical Engineering"
-    },
-    {
-     "url": "https://medicine.yale.edu/biomedical-imaging-institute/core-facilities/pet-core/",
-     "sha256": "78a6cc69ad5e657e53185e2c828fd0a66c041f59c8fecdc5628329a33259c417",
-     "quote": "PET Core"
+     "quote": "Carson, PhD Professor Emeritus and Research Professor of Radiology & Biomedical Imaging"
     }
    ]
   },
@@ -11712,8 +12004,8 @@
   {
    "pi": "Stefan Steinerberger",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://news.yale.edu/2018/02/15/yale-faculty-members-awarded-2018-sloan-research-fellowships: ok.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): Own page https://faculty.washington.edu/steinerb/ (live 200: Professor, University of Washington). He was at Yale 2014-2020 (CV found by search; Yale 2018 Sloan news stored). Yale math card on users.math.yale.edu is refused by the kit.",
    "audited_at": "2026-12-14T17:52:39+00:00",
    "checks": [
     {
@@ -11742,6 +12034,22 @@
      "url": null,
      "at": "2026-12-14T17:52:39+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://faculty.washington.edu/steinerb/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "c970a8322a3fc2ae14c6e6e1a2146d3864cdf91cd196719130d1b35373b5d22b",
+     "quote": "Stefan Steinerberger Professor of Mathematics Professor of Applied Mathematics University"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://news.yale.edu/2018/02/15/yale-faculty-members-awarded-2018-sloan-research-fellowships",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "7ebee8f0bf87fc105ad459c2d0b3d8740f624b8fd8a3a19b280a0d093a548f1a",
+     "quote": "Steinerberger, assistant professor of mathematics Steinberger’s main field of research is"
     }
    ],
    "places_checked": [
@@ -11752,9 +12060,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Own page https://faculty.washington.edu/steinerb/ (live 200: Professor, University of Washington). He was at Yale 2014-2020 (CV found by search; Yale 2018 Sloan news stored). Yale math card on users.math.yale.edu is refused by the kit.",
+   "review_sources": [
+    {
+     "url": "https://faculty.washington.edu/steinerb/",
+     "sha256": "c970a8322a3fc2ae14c6e6e1a2146d3864cdf91cd196719130d1b35373b5d22b",
+     "quote": "Stefan Steinerberger Professor of Mathematics Professor of Applied Mathematics University"
+    },
+    {
+     "url": "https://news.yale.edu/2018/02/15/yale-faculty-members-awarded-2018-sloan-research-fellowships",
+     "sha256": "7ebee8f0bf87fc105ad459c2d0b3d8740f624b8fd8a3a19b280a0d093a548f1a",
+     "quote": "Steinerberger, assistant professor of mathematics Steinberger’s main field of research is"
+    }
+   ]
   },
   {
    "pi": "Tauhid Zaman",
@@ -12794,8 +13114,8 @@
   {
    "pi": "Lawrence H. Staib",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/lawrence-staib/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): Search \"Lawrence H. Staib Yale University homepage OR lab\" found his own legacy page https://ipag.med.yale.edu/~staib/ and a Staib Lab entry on burd.yale.edu/labs. The kit refuses ipag.med.yale.edu; not read. Wayback did not answer on 2026-12-18.",
    "audited_at": "2026-12-14T17:00:26+00:00",
    "checks": [
     {
@@ -12850,10 +13170,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://medicine.yale.edu/profile/lawrence-staib/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
+     "at": "2026-12-18T23:38:21+00:00",
+     "result": "reviewed_host_access_blocked",
      "sha256": "80dd6ff4333d8e7da4a87cb0645fb56eee4c4605331664fece37208c8d43410c",
-     "quote": "Professor of Radiology and Biomedical Imaging, of Biomedical Engineering and of Electrical Engineering"
+     "quote": "Staib, PhD Professor of Radiology and Biomedical Imaging, of Biomedical Engineering and"
     }
    ],
    "places_checked": [
@@ -12867,22 +13187,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/lawrence-staib/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "Search \"Lawrence H. Staib Yale University homepage OR lab\" found his own legacy page https://ipag.med.yale.edu/~staib/ and a Staib Lab entry on burd.yale.edu/labs. The kit refuses ipag.med.yale.edu; not read. Wayback did not answer on 2026-12-18.",
    "review_sources": [
     {
      "url": "https://medicine.yale.edu/profile/lawrence-staib/",
      "sha256": "80dd6ff4333d8e7da4a87cb0645fb56eee4c4605331664fece37208c8d43410c",
-     "quote": "Professor of Radiology and Biomedical Imaging, of Biomedical Engineering and of Electrical Engineering"
+     "quote": "Staib, PhD Professor of Radiology and Biomedical Imaging, of Biomedical Engineering and"
     }
    ]
   },
   {
    "pi": "John A. Onofrey",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/john-onofrey/); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"John A. Onofrey Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T17:00:27+00:00",
    "checks": [
     {
@@ -12935,12 +13255,16 @@
      "final_url": "https://support.microsoft.com/en-us/internet-explorer/internet-explorer-help"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/profile/john-onofrey/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "df470728293616d8e0bab4bf1af2e71ff3cc9a8fb81e3b5aae8916cc94b1b4b2",
-     "quote": "Assistant Professor of Radiology & Biomedical Imaging and of Urology"
+     "source": "web_search_reviewed",
+     "url": "https://github.com/OnofreyLab",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "caa4c7ded9c5cd0c50f457231fa6246214149fdf5d49acd90613d6971551de8f",
+     "name_quote": "Onofrey Lab, Yale School of Medicine 9 followers john.onofrey@yale.edu Overview",
+     "tie_quote": "john.onofrey@yale.edu Overview Repositories Projects Packages People More Overview",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): The official Yale profile has a button 'View Lab Website' whose href is https://github.com/OnofreyLab; that GitHub organisation page reads 'Onofrey Lab, Yale School of Medicine, john.onofrey@yale.edu'. It is a code-repository page, not a conventional site: coordinator decides whether it counts as a lab site."
     }
    ],
    "places_checked": [
@@ -12952,18 +13276,52 @@
    "checked_at": "2026-12-14T17:00:27+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/john-onofrey/); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"John A. Onofrey Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
-   "review_sources": [
+   "url": "https://github.com/OnofreyLab",
+   "kind": "pi_homepage",
+   "sha256": "caa4c7ded9c5cd0c50f457231fa6246214149fdf5d49acd90613d6971551de8f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://github.com/OnofreyLab",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "caa4c7ded9c5cd0c50f457231fa6246214149fdf5d49acd90613d6971551de8f",
+     "name_quote": "Onofrey Lab, Yale School of Medicine 9 followers john.onofrey@yale.edu Overview",
+     "tie_quote": "john.onofrey@yale.edu Overview Repositories Projects Packages People More Overview",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): The official Yale profile has a button 'View Lab Website' whose href is https://github.com/OnofreyLab; that GitHub organisation page reads 'Onofrey Lab, Yale School of Medicine, john.onofrey@yale.edu'. It is a code-repository page, not a conventional site: coordinator decides whether it counts as a lab site."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official Yale profile has a button 'View Lab Website' whose href is https://github.com/OnofreyLab; that GitHub organisation page reads 'Onofrey Lab, Yale School of Medicine, john.onofrey@yale.edu'. It is a code-repository page, not a conventional site: coordinator decides whether it counts as a lab site.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Onofrey Lab, Yale School of Medicine 9 followers john.onofrey@yale.edu Overview",
+   "retained_review": {
+    "reviewer": "claude-yale-sweep-1218",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Onofrey Lab, Yale School of Medicine 9 followers john.onofrey@yale.edu Overview') the full-name verifier cannot match; official source https://medicine.yale.edu/profile/john-onofrey/ binds it to the registered person ('View Lab Website Academic Achievements & Community'). The official Yale profile has a button 'View Lab Website' whose href is https://github.com/OnofreyLab; that GitHub organisation page reads 'Onofrey Lab, Yale School of Medicine, john.onofrey@yale.edu'. It is a code-repository page, not a conventional site: coordinator decides whether it counts as a lab site.",
+    "selected_url": "https://github.com/OnofreyLab",
+    "selected_sha256": "caa4c7ded9c5cd0c50f457231fa6246214149fdf5d49acd90613d6971551de8f",
+    "name_quote": "Onofrey Lab, Yale School of Medicine 9 followers john.onofrey@yale.edu Overview",
+    "tie_quote": "john.onofrey@yale.edu Overview Repositories Projects Packages People More Overview",
+    "binding_source": {
      "url": "https://medicine.yale.edu/profile/john-onofrey/",
      "sha256": "df470728293616d8e0bab4bf1af2e71ff3cc9a8fb81e3b5aae8916cc94b1b4b2",
-     "quote": "Assistant Professor of Radiology & Biomedical Imaging and of Urology"
+     "quote": "View Lab Website Academic Achievements & Community"
     }
-   ]
+   }
   },
   {
    "pi": "K. Sudhir",
@@ -13054,8 +13412,8 @@
   {
    "pi": "Pamela Ventola",
    "status": "found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/pamela-ventola/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T18:07:33+00:00",
    "checks": [
     {
@@ -13170,12 +13528,16 @@
      "result": "2 of 2 alumni sub-pages fetched"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/profile/pamela-ventola/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "86ce72d4c82599de98e8892da58628850587063abbdfed746c4296fd593db8b5",
-     "quote": "Associate Professor Child Study Center"
+     "source": "web_search_reviewed",
+     "url": "https://medicine.yale.edu/childstudy/research/autism-and-neurodevelopment/ventola-lab/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "1f4955e9e0d341fc4b207dea36e0d7a68dc25ced40e599ed1819e2eb3b710bd8",
+     "name_quote": "The Ventola lab is led by Pamela Ventola, PhD, Assistant Professor in the Child Study",
+     "tie_quote": "Yale School of Medicine/ Child Study Center MENU MENU Child Study Center About Mission &",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Ventola Lab page on the Yale School of Medicine Child Study Center site, linked as 'Ventola Lab' from her official profile (stored sha 86ce72d4c825). It is a lab page on the school host, not a profile card. Coordinator may judge it the same class as other medicine.yale.edu lab pages."
     }
    ],
    "places_checked": [
@@ -13192,24 +13554,52 @@
    "checked_at": "2026-12-14T18:07:33+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "rejected_url": "https://medicine.yale.edu/childstudy/research/autism-and-neurodevelopment/ventola-lab/",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/pamela-ventola/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://medicine.yale.edu/childstudy/research/autism-and-neurodevelopment/ventola-lab/",
+   "kind": "pi_homepage",
+   "people_page": "https://medicine.yale.edu/childstudy/research/autism-and-neurodevelopment/llamb/team/",
+   "alumni_page": "https://medicine.yale.edu/childstudy/research/collaborative-labs/developmental-electrophysiology-lab/people/alumni/",
+   "pubs_page": "https://medicine.yale.edu/childstudy/research/autism-and-neurodevelopment/llamb/publications/",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://medicine.yale.edu/profile/pamela-ventola/",
+   "sha256": "1f4955e9e0d341fc4b207dea36e0d7a68dc25ced40e599ed1819e2eb3b710bd8",
+   "evidence": {
+    "url": "https://medicine.yale.edu/childstudy/research/autism-and-neurodevelopment/ventola-lab/",
+    "sha256": "1f4955e9e0d341fc4b207dea36e0d7a68dc25ced40e599ed1819e2eb3b710bd8",
+    "quote": "Ventola Lab | Child Study Center Skip to Main Content Yale School o"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://medicine.yale.edu/profile/pamela-ventola/",
-     "sha256": "86ce72d4c82599de98e8892da58628850587063abbdfed746c4296fd593db8b5",
-     "quote": "Associate Professor Child Study Center"
+     "source": "web_search_reviewed",
+     "url": "https://medicine.yale.edu/childstudy/research/autism-and-neurodevelopment/ventola-lab/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "1f4955e9e0d341fc4b207dea36e0d7a68dc25ced40e599ed1819e2eb3b710bd8",
+     "name_quote": "The Ventola lab is led by Pamela Ventola, PhD, Assistant Professor in the Child Study",
+     "tie_quote": "Yale School of Medicine/ Child Study Center MENU MENU Child Study Center About Mission &",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Ventola Lab page on the Yale School of Medicine Child Study Center site, linked as 'Ventola Lab' from her official profile (stored sha 86ce72d4c825). It is a lab page on the school host, not a profile card. Coordinator may judge it the same class as other medicine.yale.edu lab pages."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Ventola Lab page on the Yale School of Medicine Child Study Center site, linked as 'Ventola Lab' from her official profile (stored sha 86ce72d4c825). It is a lab page on the school host, not a profile card. Coordinator may judge it the same class as other medicine.yale.edu lab pages.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://medicine.yale.edu/childstudy/research/autism-and-neurodevelopment/ventola-lab/",
+    "rejected_url": null
+   },
+   "verification_quote": "re videoconferencing technologies the ventola lab is led by pamela ventola phd assistant professor in the child study center participant eligibility benef"
   },
   {
    "pi": "L. Elisa Celis",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://web.archive.org/web/20190821193042id_/https://statistics.yale.edu/people/faculty); it links no personal or group website. WebSearch \"L. Elisa Celis Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T18:12:35+00:00",
    "checks": [
     {
@@ -13273,12 +13663,16 @@
      "via": "department_listing_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20190821193042id_/https://statistics.yale.edu/people/faculty",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "54f7d092682b1cd940f17c8bfa75fb611f0b17ad480c2d9f1b9f585cf4343cb8",
-     "quote": "Elisa Celis Assistant Professor of Statistics & Data Science 24 Hillhouse Ave, New Haven, CT 06511-6814, Room 203 "
+     "source": "web_search_reviewed",
+     "url": "https://datascienceethics.wordpress.com/elisacelis/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "4f5b4b732c7299dea11338d72e71ba13f3ac328f4ac556490efae702b08c9754",
+     "name_quote": "Elisa Celis Elisa’s Publications Contact The Blog Elisa Celis I am an assistant professor",
+     "tie_quote": "assistant professor in the Statistics & Data Science department at Yale University. I",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Her personal page on the Data Science Ethics blog, found by web search. The (archived) Statistics & Data Science profile links 'Website' https://datascienceethics.org/elisacelis/, which now answers 404; the wordpress.com page is the same site and bio. The page prints 'Elisa Celis' (no L.); the Yale ISPS profile carries the same biography sentence."
     }
    ],
    "places_checked": [
@@ -13291,18 +13685,52 @@
    "checked_at": "2026-12-14T18:12:35+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://web.archive.org/web/20190821193042id_/https://statistics.yale.edu/people/faculty); it links no personal or group website. WebSearch \"L. Elisa Celis Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
-   "review_sources": [
+   "url": "https://datascienceethics.wordpress.com/elisacelis/",
+   "kind": "pi_homepage",
+   "sha256": "4f5b4b732c7299dea11338d72e71ba13f3ac328f4ac556490efae702b08c9754",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20190821193042id_/https://statistics.yale.edu/people/faculty",
-     "sha256": "54f7d092682b1cd940f17c8bfa75fb611f0b17ad480c2d9f1b9f585cf4343cb8",
-     "quote": "Elisa Celis Assistant Professor of Statistics & Data Science 24 Hillhouse Ave, New Haven, CT 06511-6814, Room 203 "
+     "source": "web_search_reviewed",
+     "url": "https://datascienceethics.wordpress.com/elisacelis/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "4f5b4b732c7299dea11338d72e71ba13f3ac328f4ac556490efae702b08c9754",
+     "name_quote": "Elisa Celis Elisa’s Publications Contact The Blog Elisa Celis I am an assistant professor",
+     "tie_quote": "assistant professor in the Statistics & Data Science department at Yale University. I",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Her personal page on the Data Science Ethics blog, found by web search. The (archived) Statistics & Data Science profile links 'Website' https://datascienceethics.org/elisacelis/, which now answers 404; the wordpress.com page is the same site and bio. The page prints 'Elisa Celis' (no L.); the Yale ISPS profile carries the same biography sentence."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Her personal page on the Data Science Ethics blog, found by web search. The (archived) Statistics & Data Science profile links 'Website' https://datascienceethics.org/elisacelis/, which now answers 404; the wordpress.com page is the same site and bio. The page prints 'Elisa Celis' (no L.); the Yale ISPS profile carries the same biography sentence.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "Elisa Celis Elisa’s Publications Contact The Blog Elisa Celis I am an assistant professor",
+   "retained_review": {
+    "reviewer": "claude-yale-sweep-1218",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Elisa Celis Elisa’s Publications Contact The Blog Elisa Celis I am an assistant professor') the full-name verifier cannot match; official source https://isps.yale.edu/profile/elisa-celis binds it to the registered person ('Elisa Celis is an assistant professor in the Statistics & Data Science Department who studies the manifestation of'). Her personal page on the Data Science Ethics blog, found by web search. The (archived) Statistics & Data Science profile links 'Website' https://datascienceethics.org/elisacelis/, which now answers 404; the wordpress.com page is the same site and bio. The page prints 'Elisa Celis' (no L.); the Yale ISPS profile carries the same biography sentence.",
+    "selected_url": "https://datascienceethics.wordpress.com/elisacelis/",
+    "selected_sha256": "4f5b4b732c7299dea11338d72e71ba13f3ac328f4ac556490efae702b08c9754",
+    "name_quote": "Elisa Celis Elisa’s Publications Contact The Blog Elisa Celis I am an assistant professor",
+    "tie_quote": "assistant professor in the Statistics & Data Science department at Yale University. I",
+    "binding_source": {
+     "url": "https://isps.yale.edu/profile/elisa-celis",
+     "sha256": "b16f038d7ad22b66741403487cdbdd2f7b28a0a29c94b5b6112452f78ea727e3",
+     "quote": "Elisa Celis is an assistant professor in the Statistics & Data Science Department who studies the manifestation of"
+    }
+   }
   },
   {
    "pi": "Qingyu Chen",
@@ -13860,8 +14288,8 @@
   {
    "pi": "Frank C. Keil",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://bulletin.yale.edu/sites/default/files/graduate-2024-2025.pdf) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T18:00:54+00:00",
    "checks": [
     {
@@ -13892,12 +14320,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://bulletin.yale.edu/sites/default/files/graduate-2024-2025.pdf",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "dcecd8532298298be80a1562ad926d85dfd8c1a9f553ef09b1a026148aaac247",
-     "quote": "Professors Claire Bowern, Veneeta Dayal, Robert Frank, Laurence Horn (Emeritus), Frank Keil"
+     "source": "web_search_reviewed",
+     "url": "https://cogdevlab.yale.edu/people/faculty",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "1bf9efaa01c9d017747e855120383fe93888f01d555d49f05398273b02a6b5f4",
+     "name_quote": "Professor Frank C. Keil (Ph.D., University of Pennsylvania, 1977) is the director of the",
+     "tie_quote": "is the director of the Cognition and Development lab. At the most general level I am",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Yale's Cognition and Development Lab site (cogdevlab.yale.edu), found by web search; the faculty page names him as director. The register reason was 'emeritus'; the lab site still lists him as director."
     }
    ],
    "places_checked": [
@@ -13906,18 +14338,38 @@
    "checked_at": "2026-12-14T18:00:52+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official page that lists this person (https://bulletin.yale.edu/sites/default/files/graduate-2024-2025.pdf) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
-   "review_sources": [
+   "url": "https://cogdevlab.yale.edu/people/faculty",
+   "kind": "pi_homepage",
+   "sha256": "1bf9efaa01c9d017747e855120383fe93888f01d555d49f05398273b02a6b5f4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://bulletin.yale.edu/sites/default/files/graduate-2024-2025.pdf",
-     "sha256": "dcecd8532298298be80a1562ad926d85dfd8c1a9f553ef09b1a026148aaac247",
-     "quote": "Professors Claire Bowern, Veneeta Dayal, Robert Frank, Laurence Horn (Emeritus), Frank Keil"
+     "source": "web_search_reviewed",
+     "url": "https://cogdevlab.yale.edu/people/faculty",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "1bf9efaa01c9d017747e855120383fe93888f01d555d49f05398273b02a6b5f4",
+     "name_quote": "Professor Frank C. Keil (Ph.D., University of Pennsylvania, 1977) is the director of the",
+     "tie_quote": "is the director of the Cognition and Development lab. At the most general level I am",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Yale's Cognition and Development Lab site (cogdevlab.yale.edu), found by web search; the faculty page names him as director. The register reason was 'emeritus'; the lab site still lists him as director."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Yale's Cognition and Development Lab site (cogdevlab.yale.edu), found by web search; the faculty page names him as director. The register reason was 'emeritus'; the lab site still lists him as director.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "emeritus_or_admin_no_lab",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": " parents for schools directions home people faculty faculty frank keil director professor frank keil ph university of pennsylvania 1977 is the directo"
   },
   {
    "pi": "Xiaofeng Liu",
@@ -14008,8 +14460,8 @@
   {
    "pi": "Robert A. McDougal",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/biomedical-informatics-data-science/people/); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Robert A. McDougal Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T18:00:59+00:00",
    "checks": [
     {
@@ -14064,12 +14516,16 @@
      "final_url": "https://support.microsoft.com/en-us/internet-explorer/internet-explorer-help"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/people/",
-     "at": "2026-12-14T17:52:02+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "88860d22aacb77be6c5edeb5ecca29723a8f4b6e1c2cbada6c24d7ae822a36e3",
-     "quote": "Robert A McDougal, PhD Associate Professor of Biostatistics"
+     "source": "web_search_reviewed",
+     "url": "https://ramcdougal.com/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "90e17330b58359360dc2e6d951967b99f7f17708477d8282df6c45eb7703b8ad",
+     "name_quote": "Robert A McDougal Research Publications Teaching Demos Misc Search Menu Research",
+     "tie_quote": "Assistant Professor in the Department of Biostatistics at Yale University focusing on",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own site (links 'McDougal Lab'), found by web search; it states his Yale Biostatistics post and Yale Center for Medical Informatics address. Name printed without the period (Robert A McDougal)."
     }
    ],
    "places_checked": [
@@ -14081,18 +14537,38 @@
    "checked_at": "2026-12-14T18:00:59+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/biomedical-informatics-data-science/people/); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Robert A. McDougal Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
-   "review_sources": [
+   "url": "https://ramcdougal.com/",
+   "kind": "pi_homepage",
+   "sha256": "90e17330b58359360dc2e6d951967b99f7f17708477d8282df6c45eb7703b8ad",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/people/",
-     "sha256": "88860d22aacb77be6c5edeb5ecca29723a8f4b6e1c2cbada6c24d7ae822a36e3",
-     "quote": "Robert A McDougal, PhD Associate Professor of Biostatistics"
+     "source": "web_search_reviewed",
+     "url": "https://ramcdougal.com/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "90e17330b58359360dc2e6d951967b99f7f17708477d8282df6c45eb7703b8ad",
+     "name_quote": "Robert A McDougal Research Publications Teaching Demos Misc Search Menu Research",
+     "tie_quote": "Assistant Professor in the Department of Biostatistics at Yale University focusing on",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own site (links 'McDougal Lab'), found by web search; it states his Yale Biostatistics post and Yale Center for Medical Informatics address. Name printed without the period (Robert A McDougal)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): His own site (links 'McDougal Lab'), found by web search; it states his Yale Biostatistics post and Yale Center for Medical Informatics address. Name printed without the period (Robert A McDougal).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "robert mcdougal robert mcdougal research publications teaching demos misc search menu research "
   },
   {
    "pi": "Lu Lu",
@@ -14415,7 +14891,7 @@
    "pi": "John C. Stendahl",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/john-stendahl/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"John C. Stendahl Yale University homepage OR lab\" found no own homepage or lab site.",
    "audited_at": "2026-12-14T17:00:29+00:00",
    "checks": [
     {
@@ -14470,10 +14946,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://medicine.yale.edu/profile/john-stendahl/",
-     "at": "2026-12-14T17:52:02+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "07fb35a8797b64e7c4140a08bc4f5258ca1a31bdb2f35bed4656046053c21980",
-     "quote": "Assistant Professor of Medicine (Cardiovascular Medicine)"
+     "quote": "Stendahl, MD, PhD Assistant Professor of Medicine (Cardiovascular Medicine)"
     }
    ],
    "places_checked": [
@@ -14489,12 +14965,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/john-stendahl/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "One web search \"John C. Stendahl Yale University homepage OR lab\" found no own homepage or lab site.",
    "review_sources": [
     {
      "url": "https://medicine.yale.edu/profile/john-stendahl/",
      "sha256": "07fb35a8797b64e7c4140a08bc4f5258ca1a31bdb2f35bed4656046053c21980",
-     "quote": "Assistant Professor of Medicine (Cardiovascular Medicine)"
+     "quote": "Stendahl, MD, PhD Assistant Professor of Medicine (Cardiovascular Medicine)"
     }
    ]
   },
@@ -14674,7 +15150,7 @@
    "pi": "Lucila Ohno-Machado",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/biomedical-informatics-data-science/people/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Lucila Ohno-Machado Yale University homepage OR lab\" found no own homepage or lab site. Department chair; search shows institutional pages only.",
    "audited_at": "2026-12-14T17:51:09+00:00",
    "checks": [
     {
@@ -14730,11 +15206,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/people/",
-     "at": "2026-12-14T17:52:02+00:00",
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/lucila-ohno-machado/",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "88860d22aacb77be6c5edeb5ecca29723a8f4b6e1c2cbada6c24d7ae822a36e3",
-     "quote": "Lucila Ohno-Machado, MD, MBA, PhD Waldemar von Zedtwitz Professor of Medicine and Biomedical Informatics and Data Science"
+     "sha256": "d14e5eef250f185e905dece30b3090a2d113898515e7442b535d1a2cbf39c928",
+     "quote": "Ohno-Machado, MD, MBA, PhD Waldemar von Zedtwitz Professor of Medicine and Biomedical"
     }
    ],
    "places_checked": [
@@ -14750,12 +15226,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/biomedical-informatics-data-science/people/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "One web search \"Lucila Ohno-Machado Yale University homepage OR lab\" found no own homepage or lab site. Department chair; search shows institutional pages only.",
    "review_sources": [
     {
-     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/people/",
-     "sha256": "88860d22aacb77be6c5edeb5ecca29723a8f4b6e1c2cbada6c24d7ae822a36e3",
-     "quote": "Lucila Ohno-Machado, MD, MBA, PhD Waldemar von Zedtwitz Professor of Medicine and Biomedical Informatics and Data Science"
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/lucila-ohno-machado/",
+     "sha256": "d14e5eef250f185e905dece30b3090a2d113898515e7442b535d1a2cbf39c928",
+     "quote": "Ohno-Machado, MD, MBA, PhD Waldemar von Zedtwitz Professor of Medicine and Biomedical"
     }
    ]
   },
@@ -15063,7 +15539,7 @@
    "pi": "Kei-Hoi Cheung",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): The YSM profile shows \"View Lab Website\" -> https://medicine.yale.edu/biomedical-informatics-data-science/, the department home page, which was read and does not name him (not a lab or personal site). WebSearch \"Kei-Hoi Cheung Yale biomedical informatics\" (2026-12-14) returned only Yale department pages, a Frontiers profile and news items; no site of his or of a group he leads.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Kei-Hoi Cheung Yale University homepage OR lab\" found no own homepage or lab site.",
    "audited_at": "2026-12-14T18:12:39+00:00",
    "checks": [
     {
@@ -15119,19 +15595,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/profile/kei-cheung/",
-     "at": "2026-12-14T19:00:00+00:00",
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/kei-cheung/",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "f7073cd504c224efcd8c72aaa5a1ea63c148e86f416b43719feaa68c09600797",
-     "quote": "Professor of Biomedical Informatics & Data Science"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/",
-     "at": "2026-12-14T19:00:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "1c81b61e6cbdf9a35cce6ad84d6862d55914939faa8b05d221461f62e9b5257e",
-     "quote": "Biomedical Informatics"
+     "sha256": "96a097e2903f588ca50a676186552b96a839403205e496e80df372ce67060f95",
+     "quote": "Cheung, PhD Professor of Biomedical Informatics & Data Science DownloadHi-Res Photo Cards"
     }
    ],
    "places_checked": [
@@ -15147,17 +15615,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "The YSM profile shows \"View Lab Website\" -> https://medicine.yale.edu/biomedical-informatics-data-science/, the department home page, which was read and does not name him (not a lab or personal site). WebSearch \"Kei-Hoi Cheung Yale biomedical informatics\" (2026-12-14) returned only Yale department pages, a Frontiers profile and news items; no site of his or of a group he leads.",
+   "rejected_reason": "One web search \"Kei-Hoi Cheung Yale University homepage OR lab\" found no own homepage or lab site.",
    "review_sources": [
     {
-     "url": "https://medicine.yale.edu/profile/kei-cheung/",
-     "sha256": "f7073cd504c224efcd8c72aaa5a1ea63c148e86f416b43719feaa68c09600797",
-     "quote": "Professor of Biomedical Informatics & Data Science"
-    },
-    {
-     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/",
-     "sha256": "1c81b61e6cbdf9a35cce6ad84d6862d55914939faa8b05d221461f62e9b5257e",
-     "quote": "Biomedical Informatics"
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/kei-cheung/",
+     "sha256": "96a097e2903f588ca50a676186552b96a839403205e496e80df372ce67060f95",
+     "quote": "Cheung, PhD Professor of Biomedical Informatics & Data Science DownloadHi-Res Photo Cards"
     }
    ]
   },
@@ -15165,7 +15628,7 @@
    "pi": "Jinsong Ouyang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/profile/jinsong-ouyang/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Jinsong Ouyang Yale University homepage OR lab\" found no own homepage or lab site.",
    "audited_at": "2026-12-14T18:12:41+00:00",
    "checks": [
     {
@@ -15220,10 +15683,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://medicine.yale.edu/profile/jinsong-ouyang/",
-     "at": "2026-12-14T17:52:02+00:00",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "2d936b489b47f9bd9e94ab70f151c0533a05f69192824c547e2367e3a50de5a0",
-     "quote": "Associate Professor of Radiology and Biomedical Imaging"
+     "quote": "Ouyang, PhD Associate Professor of Radiology and Biomedical Imaging DownloadHi-Res Photo"
     }
    ],
    "places_checked": [
@@ -15239,12 +15702,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/profile/jinsong-ouyang/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "One web search \"Jinsong Ouyang Yale University homepage OR lab\" found no own homepage or lab site.",
    "review_sources": [
     {
      "url": "https://medicine.yale.edu/profile/jinsong-ouyang/",
      "sha256": "2d936b489b47f9bd9e94ab70f151c0533a05f69192824c547e2367e3a50de5a0",
-     "quote": "Associate Professor of Radiology and Biomedical Imaging"
+     "quote": "Ouyang, PhD Associate Professor of Radiology and Biomedical Imaging DownloadHi-Res Photo"
     }
    ]
   },
@@ -15300,7 +15763,7 @@
    "pi": "Na Hong",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the official page that lists this person (https://medicine.yale.edu/biomedical-informatics-data-science/people/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "reason": "reviewed (claude-yale-sweep-1218, 2026-12-14): One web search \"Na Hong Yale University homepage OR lab\" found no own homepage or lab site.",
    "audited_at": "2026-12-14T18:01:17+00:00",
    "checks": [
     {
@@ -15356,11 +15819,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/people/",
-     "at": "2026-12-14T17:52:02+00:00",
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/na-hong/",
+     "at": "2026-12-18T23:38:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
-     "sha256": "88860d22aacb77be6c5edeb5ecca29723a8f4b6e1c2cbada6c24d7ae822a36e3",
-     "quote": "Na Hong, PhD Assistant Professor"
+     "sha256": "96a951d4c4756023e9bad2f3acad0a829a7a6dbb34469f8e948166f4f7a8e8c3",
+     "quote": "Na Hong, PhD Assistant Professor DownloadHi-Res Photo Cards Contact Info na.hong@yale.edu"
     }
    ],
    "places_checked": [
@@ -15376,12 +15839,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Read the official page that lists this person (https://medicine.yale.edu/biomedical-informatics-data-science/people/) and the linked-site sweep of the official Yale profile pages on 2026-12-14 (department, School of Medicine / SOM / Statistics profiles): none links a personal or group website.",
+   "rejected_reason": "One web search \"Na Hong Yale University homepage OR lab\" found no own homepage or lab site.",
    "review_sources": [
     {
-     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/people/",
-     "sha256": "88860d22aacb77be6c5edeb5ecca29723a8f4b6e1c2cbada6c24d7ae822a36e3",
-     "quote": "Na Hong, PhD Assistant Professor"
+     "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/na-hong/",
+     "sha256": "96a951d4c4756023e9bad2f3acad0a829a7a6dbb34469f8e948166f4f7a8e8c3",
+     "quote": "Na Hong, PhD Assistant Professor DownloadHi-Res Photo Cards Contact Info na.hong@yale.edu"
     }
    ]
   },
@@ -15676,8 +16139,8 @@
   {
    "pi": "Edward H. Kaplan",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): Read the SOM faculty profile with its links (publications and venture links, no personal or group site) and the YSPH CPPEE and engineering listings. https://faculty.som.yale.edu/edwardkaplan/ was refused by the kit (not fetched). WebSearch \"Edward H. Kaplan Yale School of Management operations research website\" (2026-12-14) returned only Yale profiles, INFORMS, Wikipedia, Scholar and a CV PDF; no site of his.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T18:16:35+00:00",
    "checks": [
     {
@@ -15742,12 +16205,16 @@
      "sha256": "83d66f8e6a9a7226ec491048d6c429b3d2c2079791bbdac7c3b199f3f221a6e5"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://som.yale.edu/faculty-research/faculty-directory/edward-h-kaplan",
-     "at": "2026-12-14T19:00:00+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "08d6f51b278132befb02bb32afc8067eaf4bbb0774f9654c886281e365668bc4",
-     "quote": "Edward H. Kaplan William N. and Marie A. Beach Professor of Operations Research"
+     "source": "web_search_reviewed",
+     "url": "https://faculty.som.yale.edu/edkaplan/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "661ac6b225fd9ce9e7ab90617ab6f2e9be86996f0a7730ffc7d886bb071cde11",
+     "name_quote": "Edward H. Kaplan William N. and Marie A. Beach Professor of Operations Research,",
+     "tie_quote": "Yale School of Management Faculty Edward H. Kaplan William N. and Marie A. Beach",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own faculty homepage on Yale's personal-page host (faculty.som.yale.edu/edkaplan/); the official SEAS profile links it as 'Faculty Page' (stored, sha fffd69de6b33). Live fetch 200. Supersedes the reason row; the 2026-12-14 audit already captured this site (sha 1682f287d45c)."
     }
    ],
    "places_checked": [
@@ -15760,18 +16227,46 @@
    "checked_at": "2026-12-14T18:16:35+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "http://faculty.som.yale.edu/edkaplan/",
-   "rejected_reason": "Read the SOM faculty profile with its links (publications and venture links, no personal or group site) and the YSPH CPPEE and engineering listings. https://faculty.som.yale.edu/edwardkaplan/ was refused by the kit (not fetched). WebSearch \"Edward H. Kaplan Yale School of Management operations research website\" (2026-12-14) returned only Yale profiles, INFORMS, Wikipedia, Scholar and a CV PDF; no site of his.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://faculty.som.yale.edu/edkaplan/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "https://faculty.som.yale.edu/edkaplan/papers/",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://seas.yale.edu/faculty-research/faculty-directory/edward-h-kaplan",
+   "sha256": "661ac6b225fd9ce9e7ab90617ab6f2e9be86996f0a7730ffc7d886bb071cde11",
+   "evidence": {
+    "url": "http://faculty.som.yale.edu/edkaplan/",
+    "sha256": "1682f287d45c9a14c3ea6d3ffb723c5fe10adc5616676cd7025cd0762b830aba",
+    "quote": "Edward H. Kaplan – William N. and Marie A. Beach Professor of Operations Res"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://som.yale.edu/faculty-research/faculty-directory/edward-h-kaplan",
-     "sha256": "08d6f51b278132befb02bb32afc8067eaf4bbb0774f9654c886281e365668bc4",
-     "quote": "Edward H. Kaplan William N. and Marie A. Beach Professor of Operations Research"
+     "source": "web_search_reviewed",
+     "url": "https://faculty.som.yale.edu/edkaplan/",
+     "at": "2026-12-18T23:38:21+00:00",
+     "sha256": "661ac6b225fd9ce9e7ab90617ab6f2e9be86996f0a7730ffc7d886bb071cde11",
+     "name_quote": "Edward H. Kaplan William N. and Marie A. Beach Professor of Operations Research,",
+     "tie_quote": "Yale School of Management Faculty Edward H. Kaplan William N. and Marie A. Beach",
+     "reviewer": "claude-yale-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own faculty homepage on Yale's personal-page host (faculty.som.yale.edu/edkaplan/); the official SEAS profile links it as 'Faculty Page' (stored, sha fffd69de6b33). Live fetch 200. Supersedes the reason row; the 2026-12-14 audit already captured this site (sha 1682f287d45c)."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): His own faculty homepage on Yale's personal-page host (faculty.som.yale.edu/edkaplan/); the official SEAS profile links it as 'Faculty Page' (stored, sha fffd69de6b33). Live fetch 200. Supersedes the reason row; the 2026-12-14 audit already captured this site (sha 1682f287d45c).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://faculty.som.yale.edu/edkaplan/",
+    "rejected_url": null
+   },
+   "verification_quote": "edward kaplan william and marie beach professor of operations research professor of public he"
   },
   {
    "pi": "Jasjeet S. Sekhon",
