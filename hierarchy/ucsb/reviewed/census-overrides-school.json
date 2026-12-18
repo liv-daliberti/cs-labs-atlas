@@ -2027,10 +2027,33 @@
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "John E. Bowers": {
-  "unproven_years": [
-   2017,
-   2018
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170203162122id_/https://www.tmp.ucsb.edu/faculty",
+    "sha256": "c62ac1c3305355186360b7aa2b9ddff78b2b482683b950599de5a22befd6bdbb",
+    "quote": "John E. Bowers Distinguished Professor, Electrical and Computer Engineering Distinguished Professor, Technology Management Progr",
+    "observed": "2017-02-03",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2017
+    ],
+    "note": "Technology Management Program faculty list, Wayback memento 2017-02-03 (the stored text cuts the last word)"
+   },
+   {
+    "url": "https://web.archive.org/web/20180105060401id_/http://www.materials.ucsb.edu:80/people/faculty",
+    "sha256": "afd6a58acca8cd277ea7693f85a758747c87a177837a9b5d42151f14a8c193d4",
+    "quote": "John Bowers NAE Fred Kavli Distinguished Professor, Electrical & Computer Engineering Disinguished Professor, Materials",
+    "observed": "2018-01-05",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2018
+    ],
+    "note": "Materials Department faculty list (www.materials.ucsb.edu/people/faculty), Wayback memento 2018-01-05 (the printed \"Disinguished\" is the page's spelling); a second memento, 2018-07-09 (sha c007cb1f), reads the same; email omitted from the quote"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 1: tmp.ucsb.edu/faculty has no 2018 200 capture (2017-07 and 2019-08 only); ece.ucsb.edu people/faculty, /faculty and Bowers profile URL variants: 0 captures 2017-2019. step 2: Materials faculty list mementos 2018-01-05 and 2018-07-09 name him with ECE and Materials professor titles; closed.",
+   "2017": "step 2: TMP faculty list memento 2017-02-03 names him with ECE and TMP Distinguished Professor titles; closed."
+  }
  }
 }
