@@ -325,8 +325,8 @@
   {
    "pi": "Murali Annavaram",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The lab site his official profile links (scip-lab.usc.edu) cannot be read: the host's robots.txt cannot be read (certificate error), so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T18:44:57+00:00",
    "checks": [
     {
@@ -398,6 +398,18 @@
      "result": "reviewed_host_access_blocked",
      "sha256": "b70304f44aa52fd6fb48e869c767be28e5d0de5825cc8dbea77025e599c71f88",
      "quote": "Murali Annavaram Lloyd F. Hunt Chair of Electrical Power Engineering and Professor of Electrical and Computing"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260520161334id_/https://realai.usc.edu/about.html",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "f44aab7c6e3d16272473fe37d758cebf6d5d63dfa9791bc7c6dc0cea6bb1f1c6",
+     "name_quote": "Leadership Team Murali Annavaram Center Director",
+     "tie_quote": "USC ECE-ISE Meta Center for Research and Education in AI and Learning",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "REAL@USC-Meta center about page (Wayback 2026-05-20) lists him as Center Director of a USC Viterbi center; his scip-lab.usc.edu archive is empty (JS). Center he directs, not a co-PI listing; coordinator may downgrade if centers do not count."
     }
    ],
    "places_checked": [
@@ -409,18 +421,61 @@
    "checked_at": "2026-12-04T18:44:57+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The lab site his official profile links (scip-lab.usc.edu) cannot be read: the host's robots.txt cannot be read (certificate error), so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
    "review_sources": [
     {
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Annavaram&fname=Murali",
      "sha256": "b70304f44aa52fd6fb48e869c767be28e5d0de5825cc8dbea77025e599c71f88",
      "quote": "Murali Annavaram Lloyd F. Hunt Chair of Electrical Power Engineering and Professor of Electrical and Computing"
     }
-   ]
+   ],
+   "url": "https://web.archive.org/web/20260520161334id_/https://realai.usc.edu/about.html",
+   "sha256": "f44aab7c6e3d16272473fe37d758cebf6d5d63dfa9791bc7c6dc0cea6bb1f1c6",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260520161334id_/https://realai.usc.edu/about.html",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "f44aab7c6e3d16272473fe37d758cebf6d5d63dfa9791bc7c6dc0cea6bb1f1c6",
+     "name_quote": "Leadership Team Murali Annavaram Center Director",
+     "tie_quote": "USC ECE-ISE Meta Center for Research and Education in AI and Learning",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "REAL@USC-Meta center about page (Wayback 2026-05-20) lists him as Center Director of a USC Viterbi center; his scip-lab.usc.edu archive is empty (JS). Center he directs, not a co-PI listing; coordinator may downgrade if centers do not count."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "REAL@USC-Meta center about page (Wayback 2026-05-20) lists him as Center Director of a USC Viterbi center; his scip-lab.usc.edu archive is empty (JS). Center he directs, not a co-PI listing; coordinator may downgrade if centers do not count.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "source_url": "https://web.archive.org/web/20260520161334id_/https://realai.usc.edu/about.html",
+    "sha256": "f44aab7c6e3d16272473fe37d758cebf6d5d63dfa9791bc7c6dc0cea6bb1f1c6",
+    "name_quote": "Leadership Team Murali Annavaram Center Director",
+    "tie_quote": "USC ECE-ISE Meta Center for Research and Education in AI and Learning"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "why": "REAL@USC-Meta center about page (Wayback 2026-05-20) lists him as Center Director of a USC Viterbi center; his scip-lab.usc.edu archive is empty (JS). Center he directs, not a co-PI listing; coordinator may downgrade if centers do not count.",
+    "selected_url": "https://web.archive.org/web/20260520161334id_/https://realai.usc.edu/about.html",
+    "selected_sha256": "f44aab7c6e3d16272473fe37d758cebf6d5d63dfa9791bc7c6dc0cea6bb1f1c6"
+   }
   },
   {
    "pi": "Nora Ayanian",
@@ -516,8 +571,8 @@
   {
    "pi": "Jernej Barbic",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The personal sites (viterbi-web.usc.edu/~jbarbic/ and jernejbarbic.com) cannot be read: the host's answers are refused or its robots.txt cannot be read (HTTP 403; certificate error); its newest archived copy does not show the full name with USC (USC Graphics, graphics.usc.edu, is a shared group page, not his own).",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T22:07:23+00:00",
    "checks": [
     {
@@ -598,6 +653,18 @@
      "result": "reviewed_host_access_blocked",
      "sha256": "d2e88a54b0ec05c2f46161bb86fa8f9c6caae4c03f73d960397350fd43fa8ab5",
      "quote": "Jernej Barbic Andrew and Erna Viterbi Early Career Chair and Professor of Computer Science Education Doctoral"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191121162948id_/http://run.usc.edu/mizar/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "9fbd80fc27f1a286b238c12df18c34b7b67d0d5901fe21750e9f720dfb1e14cd",
+     "name_quote": "Jernej Barbič: Exact Corotational Linear FEM Stiffness Matrix, Technical Report, Computer Science Department, USC",
+     "tie_quote": "Associate professor of computer science, University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "His own page run.usc.edu/mizar (Wayback 2019-11-21; viterbi hosts never fetched): USC associate professor, office SAL 240, lists his PhD/MS students. Name printed with the diacritic (Barbič) as the register name Barbic; no nickname."
     }
    ],
    "places_checked": [
@@ -612,18 +679,60 @@
    "checked_at": "2026-12-04T22:07:23+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "http://www.jernejbarbic.com",
-   "rejected_reason": "The personal sites (viterbi-web.usc.edu/~jbarbic/ and jernejbarbic.com) cannot be read: the host's answers are refused or its robots.txt cannot be read (HTTP 403; certificate error); its newest archived copy does not show the full name with USC (USC Graphics, graphics.usc.edu, is a shared group page, not his own).",
-   "reason_type": "access_blocked",
    "review_sources": [
     {
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Barbic&fname=Jernej",
      "sha256": "d2e88a54b0ec05c2f46161bb86fa8f9c6caae4c03f73d960397350fd43fa8ab5",
      "quote": "Jernej Barbic Andrew and Erna Viterbi Early Career Chair and Professor of Computer Science Education Doctoral"
     }
-   ]
+   ],
+   "url": "https://web.archive.org/web/20191121162948id_/http://run.usc.edu/mizar/",
+   "sha256": "9fbd80fc27f1a286b238c12df18c34b7b67d0d5901fe21750e9f720dfb1e14cd",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191121162948id_/http://run.usc.edu/mizar/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "9fbd80fc27f1a286b238c12df18c34b7b67d0d5901fe21750e9f720dfb1e14cd",
+     "name_quote": "Jernej Barbič: Exact Corotational Linear FEM Stiffness Matrix, Technical Report, Computer Science Department, USC",
+     "tie_quote": "Associate professor of computer science, University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "His own page run.usc.edu/mizar (Wayback 2019-11-21; viterbi hosts never fetched): USC associate professor, office SAL 240, lists his PhD/MS students. Name printed with the diacritic (Barbič) as the register name Barbic; no nickname."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own page run.usc.edu/mizar (Wayback 2019-11-21; viterbi hosts never fetched): USC associate professor, office SAL 240, lists his PhD/MS students. Name printed with the diacritic (Barbič) as the register name Barbic; no nickname.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "source_url": "https://web.archive.org/web/20191121162948id_/http://run.usc.edu/mizar/",
+    "sha256": "9fbd80fc27f1a286b238c12df18c34b7b67d0d5901fe21750e9f720dfb1e14cd",
+    "name_quote": "Jernej Barbič: Exact Corotational Linear FEM Stiffness Matrix, Technical Report, Computer Science Department, USC",
+    "tie_quote": "Associate professor of computer science, University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "why": "His own page run.usc.edu/mizar (Wayback 2019-11-21; viterbi hosts never fetched): USC associate professor, office SAL 240, lists his PhD/MS students. Name printed with the diacritic (Barbič) as the register name Barbic; no nickname.",
+    "selected_url": "https://web.archive.org/web/20191121162948id_/http://run.usc.edu/mizar/",
+    "selected_sha256": "9fbd80fc27f1a286b238c12df18c34b7b67d0d5901fe21750e9f720dfb1e14cd"
+   }
   },
   {
    "pi": "Irving Biederman",
@@ -696,6 +805,18 @@
      "capture_url": "https://web.archive.org/web/20170826060701id_/https://www.cs.usc.edu/people/faculty/joint-faculty/biederman-irving",
      "sha256": "39d4b32d2ac6f841a87f9bd024a2aae77fcf4aa4649cb2610884b83ed27aab89",
      "final_url": "https://web.archive.org/web/20170826060701id_/https://www.cs.usc.edu/people/faculty/joint-faculty/biederman-irving"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240523102213id_/http://geon.usc.edu/~biederman/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "7a450a08a7733a9639c5bb9a0775ffc4a01580d1695ecfc576946f7ec99eb297",
+     "name_quote": "Irving Biederman Harold W. Dornsife Professor of Neuroscience",
+     "tie_quote": "Director, Image Understanding Laboratory Contact Information: Mailing Address: University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "His own page geon.usc.edu/~biederman (Wayback 2024-05-23): Director, Image Understanding Laboratory, USC address, lab research overview."
     }
    ],
    "places_checked": [
@@ -707,44 +828,61 @@
    "checked_at": "2026-12-18T01:44:00+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.cs.usc.edu/people/faculty/joint-faculty/biederman-irving",
+   "url": "https://web.archive.org/web/20240523102213id_/http://geon.usc.edu/~biederman/",
    "kind": "pi_homepage",
-   "people_page": "https://www.cs.usc.edu/people/faculty/joint-faculty/biederman-irving",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.cs.usc.edu/people",
-   "sha256": "39d4b32d2ac6f841a87f9bd024a2aae77fcf4aa4649cb2610884b83ed27aab89",
-   "evidence": {
-    "url": "https://www.cs.usc.edu/people/faculty/joint-faculty/biederman-irving",
-    "sha256": "39d4b32d2ac6f841a87f9bd024a2aae77fcf4aa4649cb2610884b83ed27aab89",
-    "quote": "Biederman, Irving - USC Viterbi Department of Computer Science Skip t",
-    "capture_url": "https://web.archive.org/web/20170826060701id_/https://www.cs.usc.edu/people/faculty/joint-faculty/biederman-irving"
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "7a450a08a7733a9639c5bb9a0775ffc4a01580d1695ecfc576946f7ec99eb297",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.cs.usc.edu/people/faculty/joint-faculty/biederman-irving",
-     "at": "2026-12-18T01:27:54+00:00",
-     "result": "listed",
-     "anchor": "Biederman, Irving",
-     "on": "https://www.cs.usc.edu/people",
-     "sha256": "d3294df4eb86f3368703852c41365f931614d8cde46395e04d0f44e8aaeae8a7",
-     "capture_url": "https://web.archive.org/web/20170226043122id_/https://www.cs.usc.edu/people"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240523102213id_/http://geon.usc.edu/~biederman/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "7a450a08a7733a9639c5bb9a0775ffc4a01580d1695ecfc576946f7ec99eb297",
+     "name_quote": "Irving Biederman Harold W. Dornsife Professor of Neuroscience",
+     "tie_quote": "Director, Image Understanding Laboratory Contact Information: Mailing Address: University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "His own page geon.usc.edu/~biederman (Wayback 2024-05-23): Director, Image Understanding Laboratory, USC address, lab research overview."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "lication information people faculty joint faculty biederman irving biederman irving professor of psychology joint apppointment harold dornsife professor of "
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.cs.usc.edu/people/faculty/joint-faculty/biederman-irving",
+    "sha256": "39d4b32d2ac6f841a87f9bd024a2aae77fcf4aa4649cb2610884b83ed27aab89",
+    "verified": true,
+    "unverified_reason": null
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "His own page geon.usc.edu/~biederman (Wayback 2024-05-23): Director, Image Understanding Laboratory, USC address, lab research overview.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "source_url": "https://web.archive.org/web/20240523102213id_/http://geon.usc.edu/~biederman/",
+    "sha256": "7a450a08a7733a9639c5bb9a0775ffc4a01580d1695ecfc576946f7ec99eb297",
+    "name_quote": "Irving Biederman Harold W. Dornsife Professor of Neuroscience",
+    "tie_quote": "Director, Image Understanding Laboratory Contact Information: Mailing Address: University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "why": "His own page geon.usc.edu/~biederman (Wayback 2024-05-23): Director, Image Understanding Laboratory, USC address, lab research overview.",
+    "selected_url": "https://web.archive.org/web/20240523102213id_/http://geon.usc.edu/~biederman/",
+    "selected_sha256": "7a450a08a7733a9639c5bb9a0775ffc4a01580d1695ecfc576946f7ec99eb297"
+   }
   },
   {
    "pi": "Barry William Boehm",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): Died 2022-08-20; the only USC-hosted site is the Boehm Center for Systems and Software Engineering (csse.usc.edu, Wayback 2023-06-06), a memorial/successor center run by the family that prints him as Barry W. Boehm (not the register full name). No personal page found by earlier searches. Not a PI-run lab.",
    "audited_at": "2026-12-18T01:47:31+00:00",
    "checks": [
     {
@@ -832,6 +970,14 @@
      "capture_url": "https://web.archive.org/web/20170826060854id_/https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/boehm-barry",
      "sha256": "26683c3705dba5ef245d1414ee1250a27ebfcf453c7a70accdf56f199a97ae0d",
      "final_url": "https://web.archive.org/web/20170826060854id_/https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/boehm-barry"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20230606084742id_/http://csse.usc.edu/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "ba066ca2a8f06750d107239c11ef7bcd93ae017a1fff8e019bdde111e7bcfb42",
+     "quote": "Barry W. Boehm was a University of Southern California Distinguished Professor of Computer Science"
     }
    ],
    "places_checked": [
@@ -845,44 +991,32 @@
    "checked_at": "2026-12-18T01:47:29+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/boehm-barry",
-   "kind": "pi_homepage",
-   "people_page": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/boehm-barry",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.cs.usc.edu/people",
-   "sha256": "26683c3705dba5ef245d1414ee1250a27ebfcf453c7a70accdf56f199a97ae0d",
-   "evidence": {
-    "url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/boehm-barry",
-    "sha256": "26683c3705dba5ef245d1414ee1250a27ebfcf453c7a70accdf56f199a97ae0d",
-    "quote": "Boehm, Barry - USC Viterbi Department of Computer Science Skip to",
-    "capture_url": "https://web.archive.org/web/20170826060854id_/https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/boehm-barry"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/boehm-barry",
+   "rejected_reason": "Died 2022-08-20; the only USC-hosted site is the Boehm Center for Systems and Software Engineering (csse.usc.edu, Wayback 2023-06-06), a memorial/successor center run by the family that prints him as Barry W. Boehm (not the register full name). No personal page found by earlier searches. Not a PI-run lab.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/boehm-barry",
-     "at": "2026-12-18T01:28:01+00:00",
-     "result": "listed",
-     "anchor": "Boehm, Barry",
-     "on": "https://www.cs.usc.edu/people",
-     "sha256": "d3294df4eb86f3368703852c41365f931614d8cde46395e04d0f44e8aaeae8a7",
-     "capture_url": "https://web.archive.org/web/20170226043122id_/https://www.cs.usc.edu/people"
+     "url": "https://web.archive.org/web/20230606084742id_/http://csse.usc.edu/",
+     "sha256": "ba066ca2a8f06750d107239c11ef7bcd93ae017a1fff8e019bdde111e7bcfb42",
+     "quote": "Barry W. Boehm was a University of Southern California Distinguished Professor of Computer Science"
     }
    ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "formation people faculty tenured tenure track faculty boehm barry boehm barry trw professor of software engineering distinguished professor of computer"
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/boehm-barry",
+    "sha256": "26683c3705dba5ef245d1414ee1250a27ebfcf453c7a70accdf56f199a97ae0d",
+    "verified": true,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Melvin Breuer",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): Only an official USC EE faculty profile (archived ee.usc.edu/.../breuer.htm, 2016) found; it describes his group but links no site. Search \"Melvin Breuer USC electrical engineering home page\" found no personal page.",
    "audited_at": "2026-12-18T02:14:03+00:00",
    "checks": [
     {
@@ -958,6 +1092,14 @@
      "capture_url": "https://web.archive.org/web/20170526065107id_/https://www.cs.usc.edu/people/faculty/joint-faculty/breuer-melvin",
      "sha256": "1f13838900cd149a64d227fb53347f602a2f9db755b91bfbbdf4229b4292e806",
      "final_url": "https://web.archive.org/web/20170526065107id_/https://www.cs.usc.edu/people/faculty/joint-faculty/breuer-melvin"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20161003082343id_/http://ee.usc.edu/faculty_staff/faculty_directory/breuer.htm",
+     "at": "2026-12-18T05:37:50+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "247a151fb34d5b77ec92f2a918a2de1d7838a3190b1473a9f04d7e791c9d45eb",
+     "quote": "Melvin A. Breuer, Ph.D. - Professor"
     }
    ],
    "places_checked": [
@@ -970,31 +1112,26 @@
    "checked_at": "2026-12-18T02:14:03+00:00",
    "students_page_status": "page_not_captured",
    "papers_page_status": "no_pubs_page",
-   "url": "http://ee.usc.edu/faculty_staff/faculty_directory/breuer.htm",
-   "kind": "lab_site",
-   "people_page": "http://ee.usc.edu/faculty_staff/faculty_directory/breuer.htm",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.cs.usc.edu/people/faculty/joint-faculty/breuer-melvin",
-   "sha256": "247a151fb34d5b77ec92f2a918a2de1d7838a3190b1473a9f04d7e791c9d45eb",
-   "evidence": {},
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "http://ee.usc.edu/faculty_staff/faculty_directory/breuer.htm",
+   "rejected_reason": "Only an official USC EE faculty profile (archived ee.usc.edu/.../breuer.htm, 2016) found; it describes his group but links no site. Search \"Melvin Breuer USC electrical engineering home page\" found no personal page.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
     {
-     "source": "school_profile_link",
-     "url": "http://ee.usc.edu/faculty_staff/faculty_directory/breuer.htm",
-     "at": "2026-12-18T01:59:59+00:00",
-     "result": "listed",
-     "anchor": "Personal Page",
-     "on": "https://www.cs.usc.edu/people/faculty/joint-faculty/breuer-melvin"
+     "url": "https://web.archive.org/web/20161003082343id_/http://ee.usc.edu/faculty_staff/faculty_directory/breuer.htm",
+     "sha256": "247a151fb34d5b77ec92f2a918a2de1d7838a3190b1473a9f04d7e791c9d45eb",
+     "quote": "Melvin A. Breuer, Ph.D. - Professor"
     }
    ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "usc ming hsieh department of electrical engineering melvin breuer twitter facebook social media please enter your search term and submit the form"
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://ee.usc.edu/faculty_staff/faculty_directory/breuer.htm",
+    "sha256": "247a151fb34d5b77ec92f2a918a2de1d7838a3190b1473a9f04d7e791c9d45eb",
+    "verified": true,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Todd Andrew Brun",
@@ -1787,8 +1924,8 @@
   {
    "pi": "Panayiotis Georgiou",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): Only an official USC EE faculty profile (archived ee.usc.edu/.../georgiou.htm, 2016) is found; it is a profile, not a site; he is a member of the Signal Analysis and Interpretation Lab (SAIL, led by others). SAIL faculty page links this same profile as his Homepage. Earlier searches found no SCUBA lab site.",
    "audited_at": "2026-12-18T01:53:46+00:00",
    "checks": [
     {
@@ -1865,6 +2002,14 @@
      "url": "https://orcid.org/0000-0002-0790-7161/person.json",
      "at": "2026-12-18T01:53:45+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20161005182223id_/http://ee.usc.edu/faculty_staff/faculty_directory/georgiou.htm",
+     "at": "2026-12-18T05:37:50+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "9d4ba652a328b0607aba26ab5d9b15e14547d9c03b92a516dff17ec94f6a0a65",
+     "quote": "Panayiotis Georgiou, Ph.D. - Assistant Professor of Electrical Engineering"
     }
    ],
    "places_checked": [
@@ -1879,38 +2024,26 @@
    "checked_at": "2026-12-18T01:53:45+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.cs.usc.edu/people/faculty/joint-faculty/georgiou-panayiotis",
-   "kind": "pi_homepage",
-   "people_page": "https://www.cs.usc.edu/people/faculty/joint-faculty/georgiou-panayiotis",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.cs.usc.edu/people",
-   "sha256": "f89f5e2a2966b590c24e78856cb72d1afaa256d65dcee881a9c2052250d0429b",
-   "evidence": {
-    "url": "https://www.cs.usc.edu/people/faculty/joint-faculty/georgiou-panayiotis",
-    "sha256": "f89f5e2a2966b590c24e78856cb72d1afaa256d65dcee881a9c2052250d0429b",
-    "quote": "Georgiou, Panayiotis - USC Viterbi Department of Computer Science Sk",
-    "capture_url": "https://web.archive.org/web/20170826064846id_/https://www.cs.usc.edu/people/faculty/joint-faculty/georgiou-panayiotis"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://www.cs.usc.edu/people/faculty/joint-faculty/georgiou-panayiotis",
+   "rejected_reason": "Only an official USC EE faculty profile (archived ee.usc.edu/.../georgiou.htm, 2016) is found; it is a profile, not a site; he is a member of the Signal Analysis and Interpretation Lab (SAIL, led by others). SAIL faculty page links this same profile as his Homepage. Earlier searches found no SCUBA lab site.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.cs.usc.edu/people/faculty/joint-faculty/georgiou-panayiotis",
-     "at": "2026-12-18T01:28:01+00:00",
-     "result": "listed",
-     "anchor": "Georgiou, Panayiotis",
-     "on": "https://www.cs.usc.edu/people",
-     "sha256": "d3294df4eb86f3368703852c41365f931614d8cde46395e04d0f44e8aaeae8a7",
-     "capture_url": "https://web.archive.org/web/20170226043122id_/https://www.cs.usc.edu/people"
+     "url": "https://web.archive.org/web/20161005182223id_/http://ee.usc.edu/faculty_staff/faculty_directory/georgiou.htm",
+     "sha256": "9d4ba652a328b0607aba26ab5d9b15e14547d9c03b92a516dff17ec94f6a0a65",
+     "quote": "Panayiotis Georgiou, Ph.D. - Assistant Professor of Electrical Engineering"
     }
    ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "plication information people faculty joint faculty georgiou panayiotis georgiou panayiotis assistant professor of electrical engineering joint appointment emai"
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.cs.usc.edu/people/faculty/joint-faculty/georgiou-panayiotis",
+    "sha256": "f89f5e2a2966b590c24e78856cb72d1afaa256d65dcee881a9c2052250d0429b",
+    "verified": true,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Shahram Ghandeharizadeh",
@@ -3102,8 +3235,8 @@
   {
    "pi": "Ethan Benjamin Katz-Bassett",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): Left USC for Columbia in 2017. His homepage is now at Columbia (Wayback 2020 copy read: names USC only as his previous post); no USC-era page address was found by search \"Ethan Katz-Bassett USC homepage 2015 cs.usc.edu\".",
    "audited_at": "2026-12-18T02:01:35+00:00",
    "checks": [
     {
@@ -3170,6 +3303,14 @@
      "capture_url": "https://web.archive.org/web/20170826072056id_/https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/katz-bassett-ethan",
      "sha256": "455b53b468038f6f285004175d05ae8912917dc947c954535f3395dc90a89b0c",
      "final_url": "https://web.archive.org/web/20170826072056id_/https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/katz-bassett-ethan"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20200806012744id_/http://www.columbia.edu/~ebk2141/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "a64f365208f0473c10be27ffd1bdd4c69319a79dd10803bd4cd09dd97777f117",
+     "quote": "I was previously the Andrew and Erna Viterbi Early Career Chair in the Computer Science Department at the University of Southern California"
     }
    ],
    "places_checked": [
@@ -3181,38 +3322,26 @@
    "checked_at": "2026-12-18T02:01:34+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/katz-bassett-ethan",
-   "kind": "pi_homepage",
-   "people_page": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/katz-bassett-ethan",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.cs.usc.edu/people",
-   "sha256": "455b53b468038f6f285004175d05ae8912917dc947c954535f3395dc90a89b0c",
-   "evidence": {
-    "url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/katz-bassett-ethan",
-    "sha256": "455b53b468038f6f285004175d05ae8912917dc947c954535f3395dc90a89b0c",
-    "quote": "Katz-Bassett, Ethan - USC Viterbi Department of Computer Science Skip to",
-    "capture_url": "https://web.archive.org/web/20170826072056id_/https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/katz-bassett-ethan"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/katz-bassett-ethan",
+   "rejected_reason": "Left USC for Columbia in 2017. His homepage is now at Columbia (Wayback 2020 copy read: names USC only as his previous post); no USC-era page address was found by search \"Ethan Katz-Bassett USC homepage 2015 cs.usc.edu\".",
+   "reason_type": "other_institution",
+   "review_sources": [
     {
-     "source": "department_listing_link",
-     "url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/katz-bassett-ethan",
-     "at": "2026-12-18T01:45:54+00:00",
-     "result": "listed",
-     "anchor": "Katz-Bassett, Ethan",
-     "on": "https://www.cs.usc.edu/people",
-     "sha256": "d3294df4eb86f3368703852c41365f931614d8cde46395e04d0f44e8aaeae8a7",
-     "capture_url": "https://web.archive.org/web/20170226043122id_/https://www.cs.usc.edu/people"
+     "url": "https://web.archive.org/web/20200806012744id_/http://www.columbia.edu/~ebk2141/",
+     "sha256": "a64f365208f0473c10be27ffd1bdd4c69319a79dd10803bd4cd09dd97777f117",
+     "quote": "I was previously the Andrew and Erna Viterbi Early Career Chair in the Computer Science Department at the University of Southern California"
     }
    ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "on people faculty tenured tenure track faculty katz bassett ethan katz bassett ethan assistant professor andrew and erna viterbi early career chair email etha"
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.cs.usc.edu/people/faculty/tenured-tenure-track-faculty/katz-bassett-ethan",
+    "sha256": "455b53b468038f6f285004175d05ae8912917dc947c954535f3395dc90a89b0c",
+    "verified": true,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "David Kempe",
@@ -4106,8 +4235,8 @@
   {
    "pi": "Joseph J. Lim",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The lab site a web search found (clvrai.com) cannot be read: the host's robots.txt cannot be read (time-out), so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): Left USC; his CLVR lab site clvrai.com (Wayback 2026-08-16) now says the lab is at KAIST, Seoul. No USC-era site found by search. Same person as the other Joseph Lim row.",
    "audited_at": "2026-12-04T22:13:50+00:00",
    "checks": [
     {
@@ -4143,11 +4272,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20200522040535id_/https://www.cs.usc.edu/directory/faculty/",
-     "at": "2026-12-08T20:44:52+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "8d944bce0e8a1119256b47b39b0365d4ad1f534207bb04a558c1ce5d2f9c1d16",
-     "quote": "Joseph Lim Assistant Professor of Computer Science"
+     "url": "https://web.archive.org/web/20260816191151id_/https://www.clvrai.com/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "9cac1238c4502fd0d802b2dac53e5d2270732bb6db3c787e795194ba465c3419",
+     "quote": "lab at Korea Advanced Institute of Science and Technology (KAIST), in Seoul, led by Joseph J. Lim"
     }
    ],
    "places_checked": [
@@ -4159,16 +4288,24 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The lab site a web search found (clvrai.com) cannot be read: the host's robots.txt cannot be read (time-out), so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
+   "rejected_reason": "Left USC; his CLVR lab site clvrai.com (Wayback 2026-08-16) now says the lab is at KAIST, Seoul. No USC-era site found by search. Same person as the other Joseph Lim row.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20200522040535id_/https://www.cs.usc.edu/directory/faculty/",
-     "sha256": "8d944bce0e8a1119256b47b39b0365d4ad1f534207bb04a558c1ce5d2f9c1d16",
-     "quote": "Joseph Lim Assistant Professor of Computer Science"
+     "url": "https://web.archive.org/web/20260816191151id_/https://www.clvrai.com/",
+     "sha256": "9cac1238c4502fd0d802b2dac53e5d2270732bb6db3c787e795194ba465c3419",
+     "quote": "lab at Korea Advanced Institute of Science and Technology (KAIST), in Seoul, led by Joseph J. Lim"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Yan Liu",
@@ -13293,6 +13430,18 @@
      "via": "school_profile_link",
      "sha256": "8d2f0a6038781d2cfb14d2e8dc669dad67b6d6d731fc27ce7e0bf265a454e469",
      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/view/larslindemann/main-page&followup=https://sites.google.com/view/larslindemann/main-page&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1325018791:1797558463247012"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250625230240id_/https://sites.google.com/view/larslindemann/main-page",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "ab3a12002b5b80df9fe3c93e6b0199ae9e258b903e6b5f10d6d43aea5a8c8104",
+     "name_quote": "Lars Lindemann, Ph.D. Assistant Professor Department of Computer Science, University of Southern California",
+     "tie_quote": "Lars Lindemann, Ph.D. Assistant Professor Department of Computer Science, University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "His own Google Sites page (SAIDS Lab menu), Wayback copy 2025-06-25 (live copy is sign-in); prints his full name and USC CS appointment."
     }
    ],
    "places_checked": [
@@ -13304,38 +13453,56 @@
    "checked_at": "2026-12-18T01:47:43+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://sites.google.com/view/larslindemann/main-page",
+   "url": "https://web.archive.org/web/20250625230240id_/https://sites.google.com/view/larslindemann/main-page",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Lindemann&fname=Lars",
-   "sha256": "8d2f0a6038781d2cfb14d2e8dc669dad67b6d6d731fc27ce7e0bf265a454e469",
-   "evidence": {
-    "url": "https://sites.google.com/view/larslindemann/main-page",
-    "sha256": "8d2f0a6038781d2cfb14d2e8dc669dad67b6d6d731fc27ce7e0bf265a454e469",
-    "quote": null
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "ab3a12002b5b80df9fe3c93e6b0199ae9e258b903e6b5f10d6d43aea5a8c8104",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://sites.google.com/view/larslindemann/main-page",
-     "at": "2026-12-18T01:47:42+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Lindemann&fname=Lars"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250625230240id_/https://sites.google.com/view/larslindemann/main-page",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "ab3a12002b5b80df9fe3c93e6b0199ae9e258b903e6b5f10d6d43aea5a8c8104",
+     "name_quote": "Lars Lindemann, Ph.D. Assistant Professor Department of Computer Science, University of Southern California",
+     "tie_quote": "Lars Lindemann, Ph.D. Assistant Professor Department of Computer Science, University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "His own Google Sites page (SAIDS Lab menu), Wayback copy 2025-06-25 (live copy is sign-in); prints his full name and USC CS appointment."
     }
    ],
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "redirect_destination_needs_source_review"
-   ],
-   "verified": false,
-   "reason_type": "pending_redirect_review",
-   "unverified_reason": "redirect destination https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/view/larslindemann/main-page&followup=https://sites.google.com/view/larslindemann/main-page&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1325018791:1797558463247012 has no verified school tie; source review required"
+   "verified": true,
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/larslindemann/main-page",
+    "sha256": "8d2f0a6038781d2cfb14d2e8dc669dad67b6d6d731fc27ce7e0bf265a454e469",
+    "verified": false,
+    "unverified_reason": "redirect destination https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/view/larslindemann/main-page&followup=https://sites.google.com/view/larslindemann/main-page&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1325018791:1797558463247012 has no verified school tie; source review required"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "His own Google Sites page (SAIDS Lab menu), Wayback copy 2025-06-25 (live copy is sign-in); prints his full name and USC CS appointment.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "source_url": "https://web.archive.org/web/20250625230240id_/https://sites.google.com/view/larslindemann/main-page",
+    "sha256": "ab3a12002b5b80df9fe3c93e6b0199ae9e258b903e6b5f10d6d43aea5a8c8104",
+    "name_quote": "Lars Lindemann, Ph.D. Assistant Professor Department of Computer Science, University of Southern California",
+    "tie_quote": "Lars Lindemann, Ph.D. Assistant Professor Department of Computer Science, University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "why": "His own Google Sites page (SAIDS Lab menu), Wayback copy 2025-06-25 (live copy is sign-in); prints his full name and USC CS appointment.",
+    "selected_url": "https://web.archive.org/web/20250625230240id_/https://sites.google.com/view/larslindemann/main-page",
+    "selected_sha256": "ab3a12002b5b80df9fe3c93e6b0199ae9e258b903e6b5f10d6d43aea5a8c8104"
+   }
   },
   {
    "pi": "Harsha V. Madhyastha",
@@ -17863,8 +18030,8 @@
   {
    "pi": "K. Kirk Shung",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official profile is on viterbi.usc.edu, whose robots.txt bars AI crawlers, so it is not read; the USC listing that named them is cited instead. A web search (2026-12-08) found no personal or lab site.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T21:50:27+00:00",
    "checks": [
     {
@@ -17898,6 +18065,18 @@
      "result": "reviewed_no_web_presence_found",
      "sha256": "0dcf275683fc488e5faceccfa59438789dad8fc74244f6e85be31dfcb047e15d",
      "quote": "K. Kirk Shung Dwight C. and Hildagarde E. Baum Chair in Biomedical Engineering and Professor of Biomedical Engineering"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170520005543id_/http://www.usc.edu/dept/biomed/UTRC/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "9c7cab802b6a4d7e2847165d0c7a611ca769b30b5cf1b6e91e0d41eee15559b6",
+     "name_quote": "The director of the center, K. Kirk Shung, was selected",
+     "tie_quote": "Associated with the Department of Biomedical Engineering at the USC Viterbi School of Engineering",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "UTRC (Ultrasonic Transducer Resource Center) home, Wayback 2017-05-20, on www.usc.edu (not a viterbi host): he is the center director; also Dean's Professor in Biomedical Engineering."
     }
    ],
    "places_checked": [
@@ -17907,18 +18086,61 @@
    "checked_at": "2026-12-04T21:50:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official profile is on viterbi.usc.edu, whose robots.txt bars AI crawlers, so it is not read; the USC listing that named them is cited instead. A web search (2026-12-08) found no personal or lab site.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20200522020751id_/https://viterbi.usc.edu/directory/faculty/",
      "sha256": "0dcf275683fc488e5faceccfa59438789dad8fc74244f6e85be31dfcb047e15d",
      "quote": "K. Kirk Shung Dwight C. and Hildagarde E. Baum Chair in Biomedical Engineering and Professor of Biomedical Engineering"
     }
-   ]
+   ],
+   "url": "https://web.archive.org/web/20170520005543id_/http://www.usc.edu/dept/biomed/UTRC/",
+   "sha256": "9c7cab802b6a4d7e2847165d0c7a611ca769b30b5cf1b6e91e0d41eee15559b6",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170520005543id_/http://www.usc.edu/dept/biomed/UTRC/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "9c7cab802b6a4d7e2847165d0c7a611ca769b30b5cf1b6e91e0d41eee15559b6",
+     "name_quote": "The director of the center, K. Kirk Shung, was selected",
+     "tie_quote": "Associated with the Department of Biomedical Engineering at the USC Viterbi School of Engineering",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "UTRC (Ultrasonic Transducer Resource Center) home, Wayback 2017-05-20, on www.usc.edu (not a viterbi host): he is the center director; also Dean's Professor in Biomedical Engineering."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "UTRC (Ultrasonic Transducer Resource Center) home, Wayback 2017-05-20, on www.usc.edu (not a viterbi host): he is the center director; also Dean's Professor in Biomedical Engineering.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "source_url": "https://web.archive.org/web/20170520005543id_/http://www.usc.edu/dept/biomed/UTRC/",
+    "sha256": "9c7cab802b6a4d7e2847165d0c7a611ca769b30b5cf1b6e91e0d41eee15559b6",
+    "name_quote": "The director of the center, K. Kirk Shung, was selected",
+    "tie_quote": "Associated with the Department of Biomedical Engineering at the USC Viterbi School of Engineering"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "why": "UTRC (Ultrasonic Transducer Resource Center) home, Wayback 2017-05-20, on www.usc.edu (not a viterbi host): he is the center director; also Dean's Professor in Biomedical Engineering.",
+    "selected_url": "https://web.archive.org/web/20170520005543id_/http://www.usc.edu/dept/biomed/UTRC/",
+    "selected_sha256": "9c7cab802b6a4d7e2847165d0c7a611ca769b30b5cf1b6e91e0d41eee15559b6"
+   }
   },
   {
    "pi": "Keith M. Chugg",
@@ -20252,8 +20474,8 @@
   {
    "pi": "Dominique Duncan",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): They have left USC: their own site now gives a post at the University of Pennsylvania. The USC listing that named them is older; no USC site of theirs is current.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T21:50:31+00:00",
    "checks": [
     {
@@ -20287,6 +20509,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "7600c943b492506f8bb76aeacbd40d24b6d7a1aa16ac5099366baecbaf50dc9e",
      "quote": "Dr. Dominique Duncan is affiliated with the Departments of Neurology, Bioengineering, and Neurosurgery at the University of Pennsylvania"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250917150715id_/https://sites.usc.edu/duncanlab/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "8fda8a47305639c57fb3fb079a394694488c18357a8b36de0b047453c5d6e844",
+     "name_quote": "The PI, Dr. Dominique Duncan, is affiliated with the Department of Neurology",
+     "tie_quote": "USC Stevens Neuroimaging and Informatics Institute, University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "USC-era ICON lab site, Wayback 2025-09-17 (live answers 410). She has since moved to Penn, so the USC-era archived copy is used."
     }
    ],
    "places_checked": [
@@ -20295,18 +20529,61 @@
    "checked_at": "2026-12-04T21:50:31+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left USC: their own site now gives a post at the University of Pennsylvania. The USC listing that named them is older; no USC site of theirs is current.",
    "review_sources": [
     {
      "url": "https://www.med.upenn.edu/ICON-lab/",
      "sha256": "7600c943b492506f8bb76aeacbd40d24b6d7a1aa16ac5099366baecbaf50dc9e",
      "quote": "Dr. Dominique Duncan is affiliated with the Departments of Neurology, Bioengineering, and Neurosurgery at the University of Pennsylvania"
     }
-   ]
+   ],
+   "url": "https://web.archive.org/web/20250917150715id_/https://sites.usc.edu/duncanlab/",
+   "sha256": "8fda8a47305639c57fb3fb079a394694488c18357a8b36de0b047453c5d6e844",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250917150715id_/https://sites.usc.edu/duncanlab/",
+     "at": "2026-12-18T05:37:50+00:00",
+     "sha256": "8fda8a47305639c57fb3fb079a394694488c18357a8b36de0b047453c5d6e844",
+     "name_quote": "The PI, Dr. Dominique Duncan, is affiliated with the Department of Neurology",
+     "tie_quote": "USC Stevens Neuroimaging and Informatics Institute, University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "USC-era ICON lab site, Wayback 2025-09-17 (live answers 410). She has since moved to Penn, so the USC-era archived copy is used."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "USC-era ICON lab site, Wayback 2025-09-17 (live answers 410). She has since moved to Penn, so the USC-era archived copy is used.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "source_url": "https://web.archive.org/web/20250917150715id_/https://sites.usc.edu/duncanlab/",
+    "sha256": "8fda8a47305639c57fb3fb079a394694488c18357a8b36de0b047453c5d6e844",
+    "name_quote": "The PI, Dr. Dominique Duncan, is affiliated with the Department of Neurology",
+    "tie_quote": "USC Stevens Neuroimaging and Informatics Institute, University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-18",
+    "why": "USC-era ICON lab site, Wayback 2025-09-17 (live answers 410). She has since moved to Penn, so the USC-era archived copy is used.",
+    "selected_url": "https://web.archive.org/web/20250917150715id_/https://sites.usc.edu/duncanlab/",
+    "selected_sha256": "8fda8a47305639c57fb3fb079a394694488c18357a8b36de0b047453c5d6e844"
+   }
   },
   {
    "pi": "Justin P. Haldar",
