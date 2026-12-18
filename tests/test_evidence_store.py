@@ -171,6 +171,36 @@ def test_record_refusals(root, flagged_aa):
     assert E.check_view('aa', root, flagged_aa) == []   # a refused write changed nothing
 
 
+def test_retract_takes_a_row_out_and_logs_it(root, flagged_aa):
+    kw = dict(source='https://x.edu/why', decided_by='w1', stores_dir=flagged_aa)
+    e1 = E.record('aa', 'census-additions.json', {'name': 'Gone P', 'rank': 'Lecturer'}, **kw)
+    E.sync('aa', root, flagged_aa)
+    assert [x['name'] for x in json.loads((root / 'hierarchy/aa/reviewed/census-additions.json').read_text())] == ['Ann Lee', 'Zoë Ng', 'Gone P']
+    with pytest.raises(E.SourceOfTruth, match='--note'):
+        E.retract('aa', 'census-additions.json', e1, note='', **kw)
+    with pytest.raises(E.SourceOfTruth, match='not store-sourced'):
+        E.retract('bb', 'census-additions.json', e1, note='x', **kw)
+    with pytest.raises(E.SourceOfTruth, match='no decision row'):
+        E.retract('aa', 'census-additions.json', 10 ** 9, note='x', **kw)
+    rec = E.retract('aa', 'census-additions.json', e1, note='not a PI after review', reviewed_by='r1', **kw)
+    assert rec == {'name': 'Gone P', 'rank': 'Lecturer'}
+    assert E.sync('aa', root, flagged_aa) == ['census-additions.json']
+    assert [x['name'] for x in json.loads((root / 'hierarchy/aa/reviewed/census-additions.json').read_text())] == ['Ann Lee', 'Zoë Ng']
+    assert E.check_view('aa', root, flagged_aa) == []
+    with closing(sqlite3.connect(E.store_path('aa', flagged_aa))) as con:
+        log = con.execute('SELECT evidence_id, layer, decided_by, reviewed_by, note, old_record FROM retract_log').fetchall()
+        gone = con.execute('SELECT COUNT(*) FROM evidence WHERE id = ?', (e1,)).fetchone()[0]
+        assert E._logged_writes(con) == 2   # the add in write_log plus the retraction
+    assert gone == 0 and log == [(e1, 'census-additions.json', 'w1', 'r1', 'not a PI after review', '{"name":"Gone P","rank":"Lecturer"}')]
+
+
+def test_retract_is_a_phase_two_command_on_the_command_line(root, flagged_aa, monkeypatch):
+    e1 = E.record('aa', 'census-additions.json', {'name': 'Cli P'}, source='s', decided_by='w', stores_dir=flagged_aa)
+    rc = E.main(['retract', 'aa', '--layer', 'census-additions.json', '--supersede', str(e1), '--source', 's', '--decided-by', 'w', '--note', 'dup',
+                 '--store-dir', str(flagged_aa), '--root', str(root)])
+    assert rc == 0
+    assert 'Cli P' not in (root / 'hierarchy/aa/reviewed/census-additions.json').read_text()
+
 def test_import_never_overwrites_a_store_sourced_store(root, flagged_aa, tmp_path):
     with pytest.raises(E.SourceOfTruth, match='erase'):
         E.import_all(['aa'], dest=flagged_aa, root=root, log=lambda *_: None)

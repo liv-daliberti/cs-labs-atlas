@@ -10,6 +10,7 @@
            (`backup --loop` is the daily Slurm job fulltext-push/evidence-backup.slurm); restore puts one back (docs/EVIDENCE-STORE.md)
   add-layer <school> --layer NAME.json --shape list|map [--container-key K [--skeleton JSON]]   a new, empty layer in a store-sourced school's store
   set-meta <school> --layer F --key K --value JSON --source S --decided-by D   a top-level metadata key of a store-sourced file (meta_log)
+  retract  <school> --layer F --supersede ID --source S --decided-by D --note WHY   take one decision row out of a store-sourced school's own layer (retract_log keeps it)
   flagged  / find / record / sync / check   phase 2 (R3a): a school whose charter says [evidence] source = "store" writes its decisions HERE
            (record), and its reviewed JSON files are an export (sync) that check/pre-commit/doctor keep honest.
 Phase 1 builders read none of it; with the flag, readers still read the exported JSON view, so nothing downstream changes. Lossless rule: every decision keeps its original record as JSON (column `record`); the claim columns
@@ -981,14 +982,7 @@ def restore(school, from_file, stores_dir=None, force=False, log=print):
     sp = store_path(school, stores_dir)
     if sp.exists():
         with contextlib.closing(connect(sp)) as live, contextlib.closing(connect(from_file)) as old:
-            try:
-                nl = live.execute('SELECT COUNT(*) FROM write_log').fetchone()[0]
-            except sqlite3.OperationalError:
-                nl = 0
-            try:
-                no = old.execute('SELECT COUNT(*) FROM write_log').fetchone()[0]
-            except sqlite3.OperationalError:
-                no = 0
+            nl, no = _logged_writes(live), _logged_writes(old)
         if nl > no and not force:
             raise SourceOfTruth(f'{school}: the live store has {nl} logged writes, the backup {no}; restoring loses {nl - no}. Pass --force to do it anyway (the live file is kept as .pre-restore-*)')
         aside = sp.with_name(sp.name + '.pre-restore-' + datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ'))
@@ -1015,6 +1009,17 @@ def _find(con, layer, ident=None, entry_key=None, sub_key=None):
         q += ' AND e.sub_key = ?'
         a.append(sub_key)
     return con.execute(q + ' ORDER BY e.container, e.seq', a).fetchall()
+
+
+def _logged_writes(con):
+    """Decisions written through the API (write_log adds/supersedes plus retract_log retractions); 0 for a table an older store lacks."""
+    n = 0
+    for t in ('write_log', 'retract_log'):
+        try:
+            n += con.execute(f'SELECT COUNT(*) FROM {t}').fetchone()[0]
+        except sqlite3.OperationalError:
+            pass
+    return n
 
 
 def find(school, layer, key=None, text=None, stores_dir=None):
@@ -1135,6 +1140,43 @@ def record(school, layer, rec, *, source, decided_by, reviewed_by=None, supersed
             raise
     return eid
 
+
+
+def retract(school, layer, eid, *, source, decided_by, note, reviewed_by=None, stores_dir=None):
+    """Take one decision row out of a store-sourced school's own layer (a register row for a person who is no longer a PI, a stale duplicate key).
+    The row is deleted from `evidence` and kept whole in retract_log with `note` (required: why) and `source`; the layer hash follows the rendering.
+    Shared-file slices and whole-document rows are refused. Returns the retracted record."""
+    if source_of(school) != 'store':
+        raise SourceOfTruth(f'{school} is not store-sourced (schools/{school}.toml [evidence] source = "store"): edit its reviewed JSON files instead')
+    if not source or not decided_by or not note:
+        raise SourceOfTruth('a retraction needs --source, --decided-by and --note (why)')
+    sp = store_path(school, stores_dir)
+    if not sp.exists():
+        raise SourceOfTruth(f'{school}: no evidence store at {sp}')
+    with contextlib.closing(connect(sp)) as con:
+        create(con)   # idempotent: adds retract_log to an older store
+        con.execute('BEGIN IMMEDIATE')
+        try:
+            lay = con.execute('SELECT layer_id, containers FROM layer WHERE name = ? AND scope = ?', (layer, 'school')).fetchone()
+            if not lay:
+                raise SourceOfTruth(f'{school}: no layer {layer!r} in the store')
+            lid, conts = lay[0], json.loads(lay[1])
+            old = con.execute('SELECT id, container, seq, entry_key, sub_key, record FROM evidence WHERE id = ? AND layer_id = ?', (eid, lid)).fetchone()
+            if not old:
+                raise SourceOfTruth(f'{school}/{layer}: no decision row {eid}')
+            if conts[old[1]]['kind'] == 'doc':
+                raise SourceOfTruth(f'{layer} is a whole-document row: supersede it, do not retract it')
+            con.execute('INSERT INTO retract_log (evidence_id, layer, container, seq, entry_key, sub_key, at, decided_by, reviewed_by, source, note, old_record) '
+                        'VALUES (?,?,?,?,?,?,?,?,?,?,?,?)', (old[0], layer, old[1], old[2], old[3], old[4], now(), decided_by, reviewed_by, source, note, old[5]))
+            con.execute('DELETE FROM evidence WHERE id = ?', (eid,))
+            e = load_layers_con(con, sp)[layer]
+            text = render(e)
+            con.execute('UPDATE layer SET sha256 = ?, nbytes = ? WHERE layer_id = ?', (sha(text), len(text.encode()), lid))
+            con.execute('COMMIT')
+        except BaseException:
+            con.execute('ROLLBACK')
+            raise
+    return json.loads(old[5])
 
 
 def set_meta(school, layer, key, value, *, source, decided_by, reviewed_by=None, note=None, stores_dir=None):
@@ -1306,6 +1348,15 @@ def phase2(a, ap, root):
                 ch = sync(s, root, a.store_dir)
                 print(f'JSON view rewritten under {school_dir(s, root)}: {", ".join(ch) or "nothing changed"}; commit it on your branch')
             return 0
+        if a.cmd == 'retract':
+            if a.supersede is None:
+                ap.error('retract needs --supersede ID (the decision row to take out; `find` gives it)')
+            rec = retract(s, a.layer, a.supersede, source=a.source, decided_by=a.decided_by, note=a.note, reviewed_by=a.reviewed_by, stores_dir=a.store_dir)
+            print(f'{s}/{a.layer}: decision row {a.supersede} retracted ({json.dumps(rec, ensure_ascii=False)[:120]})')
+            if not a.no_sync:
+                ch = sync(s, root, a.store_dir)
+                print(f'JSON view rewritten under {school_dir(s, root)}: {", ".join(ch) or "nothing changed"}; commit it on your branch')
+            return 0
         if a.cmd == 'find':
             for i, c, q, ek, sk, rec in find(s, a.layer, a.key, a.text, a.store_dir):
                 print(json.dumps(dict(id=i, container=c, seq=q, entry_key=ek, sub_key=sk, record=rec), ensure_ascii=False))
@@ -1327,7 +1378,7 @@ def phase2(a, ap, root):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['import', 'export', 'verify', 'overlay', 'coverage', 'flagged', 'find', 'record', 'sync', 'check', 'backup', 'restore', 'adopt-shared', 'add-layer', 'set-meta'])
+    ap.add_argument('cmd', choices=['import', 'export', 'verify', 'overlay', 'coverage', 'flagged', 'find', 'record', 'sync', 'check', 'backup', 'restore', 'adopt-shared', 'add-layer', 'set-meta', 'retract'])
     ap.add_argument('schools', nargs='*')
     ap.add_argument('--all', action='store_true')
     ap.add_argument('--store-dir', help='default $CS_ATLAS_EVIDENCE_DIR or the stores dir')
@@ -1364,7 +1415,7 @@ def main(argv=None):
     ap.add_argument('--force', action='store_true', help='restore: even when the live store has more logged writes')
     a = ap.parse_args(argv)
     root = code_root(a.root)
-    if a.cmd in ('flagged', 'find', 'record', 'sync', 'check', 'backup', 'restore', 'adopt-shared', 'add-layer', 'set-meta'):
+    if a.cmd in ('flagged', 'find', 'record', 'sync', 'check', 'backup', 'restore', 'adopt-shared', 'add-layer', 'set-meta', 'retract'):
         # the JSON view is code: write and compare the checkout this tool runs from (your worktree), never the main checkout by accident
         return phase2(a, ap, Path(a.root) if a.root else Path(__file__).resolve().parents[1])
     schools = school_ids(root) if a.all else a.schools

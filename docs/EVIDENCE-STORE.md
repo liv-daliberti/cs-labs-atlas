@@ -134,6 +134,7 @@ bin/atlas evidence-store record michigan --layer census-additions.json \
 bin/atlas evidence-store record michigan --layer census-overrides-school.json --entry-key "Jane Doe" --record '{"aliases": [...]}' ...   # map layers: new key
 bin/atlas evidence-store record michigan --layer census-additions.json --supersede 1234 --record '{...}' ...                             # replace a row (the old record stays in write_log)
 bin/atlas evidence-store sync michigan      # (record already does it) rewrite the JSON view in YOUR worktree; then commit it on your branch and land
+bin/atlas evidence-store retract michigan --layer lab-websites.json --supersede 1234 --source https://... --decided-by <your session> --note 'why'   # take a row out (retract_log keeps it)
 ```
 `--record` is the entry exactly as the reviewed file holds it (a list item, or the value of a map entry); `--source` and `--decided-by` are mandatory and
 go to `write_log` (`evidence_id`, action add/supersede, time, decided_by, reviewed_by, source, old record) and to the claim columns the record does
