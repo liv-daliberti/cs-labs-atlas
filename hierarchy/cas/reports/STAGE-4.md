@@ -25,3 +25,14 @@ All 33 no-listing-year PIs worked; 32 now have periods, 1 stays open.
 - Rung 2, earliest Wayback capture of the PI's own page naming a qualifying post (lower bound): Yan Cai 2014, Jing Liu 2017, Xueqi Li 2021, Yixuan Cao 2021, Changde Du 2022, Liang Pang 2023, Fu Song 2023, Ji Qi 2024, Qi Cao 2024, Di Yao 2024, Xiang Ling 2024, Zhiyong Yang 2024, Jiwei Yan 2024, Fei Sun 2024, Yang Liu 2025, Jie An 2025, Yaojie Lu 2025, Jiahao Li 2026, George Barmpalias 2021, Huiguang He 2015 (NICA group leader, non-ladder basis, D-0198/D-0200).
 - Rung 3, no Wayback capture exists: Xianyang Li 2026.
 - Open: 丁世飞 (his stated CAS post is a guest researcher, 客座). Unread captures that could only move a start year earlier are noted in each period's note (Fei Sun 2023-01, Barmpalias 2019-2020, Ji Qi/Yang Liu 2022).
+
+## 2026-12-18 first-pass runner output (periods_school.py), reviewed by the coordinator
+
+The runner (fetch, extract, gaps, deep) was stopped during `deep` on 2026-12-18 after 759 per-PI records had proved no year (the IIE roster holes need department sources, not per-PI pages).
+
+- `faculty-periods.json`: eight no-listing-year PIs whose own pages state a dated CAS post. Each period was checked against its quote; four were corrected:
+  - Jun Wan 2015 (Assistant Professor, NLPR, CASIA, 01/2015; D-0202(2)), Chenxi Wang 2022 (ICT), Ruqing Zhang 2022 (ICT), Wei Li 2023 (ICT), Chuan Zhou 2015 (IIE, then the Academy of Mathematics and Systems Science).
+  - Yihong Wu: 2008 corrected to 2003 (Associate professor, Institute of Automation, Aug. 2003).
+  - Zixuan Li: 2025 corrected to 2023 (Assistant Professor, ICT, 2023-2025; D-0202(2)).
+  - Ernst Moritz Hahn: 2013-2017; the end comes from the same quote ("6/2013 - 10/2017: Research Associate Professor, ... Institute of Software").
+- `gap-year-evidence.json` and `department-gap-years.json`: the gaps step tried the IIE supervisor and research-staff pages for 2019, 2020, 2022 and 2023 and proved nothing. The stored 2022-2023 captures of `xsjy2020/dsjs2020/` are page shells without the supervisor list, though the 2021, 2024 and 2025 captures of the same URL carry it. The 223 IIE holes stay open for a department-first round.
