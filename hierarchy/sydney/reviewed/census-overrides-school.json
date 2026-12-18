@@ -185,7 +185,31 @@
      "preserve_original_ids_and_flags": true
     }
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Wei Li": {
   "dblp": [],
@@ -939,7 +963,45 @@
     "observed": "2024-12-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "f9fc37f6d0dc40a5edb9ea1e3a3f650a6a6578e95e0f5a7cd4971e3ac30031af",
+    "quote": "Associate Professor Uwe Roehm",
+    "observed": "2023-03-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "b9657a2f25abee0ca612daa6396b3a5ba122a72645d6c5072b1492ab9bded746",
+    "quote": "Associate Professor Uwe Roehm",
+    "observed": "2024-03-03",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Peter Eades": {
   "pi_basis": {
@@ -970,6 +1032,21 @@
    "source_limits": "Retain emeritus rank and every original observation. Current undated official group leadership is a2026retrieval point; no continuous period back to the group founding in2000. IVRG is jointly led and remains a collective; this does not attribute every group student to Eades or create a shared own-lab ID.",
    "reviewed_by": "codex-next5-sydney-rework-author-1213",
    "reviewed_on": "2026-12-13"
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+    "sha256": "92784f828d3e4cb8dac825559067cbf06cbf1488051a8f2154be539f01c07281",
+    "quote": "Peter EADES",
+    "observed": "2018-05-03",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2018
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed by department_page_same_year: https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php"
   }
  },
  "Chang Xu": {
@@ -1001,6 +1078,55 @@
    "source_limits": "Preserve the original ARC Principal Research Fellow/Associate Professor observation and research qualifier. The independent own-group proof supports PI eligibility without silently discarding that qualifier or borrowing an external faculty rank. Current Full Professor/ARC Future Fellow description is separate from the old card. The literal2017lecturer joining statement below does not authorize a continuous interval.",
    "reviewed_by": "codex-next5-sydney-rework-author-1213",
    "reviewed_on": "2026-12-13"
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+    "sha256": "92784f828d3e4cb8dac825559067cbf06cbf1488051a8f2154be539f01c07281",
+    "quote": "Chang XU",
+    "observed": "2018-05-03",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2018
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230130054217id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/image-processing.html",
+    "sha256": "02bb1f44e9cf0805103a22b431af55726823a163119edd49d449ff058311b81d",
+    "quote": "Dr Chang Xu",
+    "observed": "2023-01-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240423085859id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/image-processing.html",
+    "sha256": "4a071bbaf15550790fd3823b4c342a5ad6250952e4ac1452c6454ed1f6db89a5",
+    "quote": "Dr Chang Xu",
+    "observed": "2024-04-23",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed by department_page_same_year: https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230130054217id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/image-processing.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240423085859id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/image-processing.html",
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
   }
  },
  "William Umboh": {
@@ -1716,7 +1842,44 @@
     "observed": "2026-10-07",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "f9fc37f6d0dc40a5edb9ea1e3a3f650a6a6578e95e0f5a7cd4971e3ac30031af",
+    "quote": "Professor Alan Fekete",
+    "observed": "2023-03-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "b9657a2f25abee0ca612daa6396b3a5ba122a72645d6c5072b1492ab9bded746",
+    "quote": "Professor Alan Fekete",
+    "observed": "2024-03-03",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250123061029id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+    "sha256": "aa8490aa4aeb432e67a5130bf08591efe812c02e7f76a46b1192c5d7fb43d2fe",
+    "quote": "Professor Alan Fekete",
+    "observed": "2025-01-23",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2025
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2025": "closed by research_group_page_same_year: https://web.archive.org/web/20250123061029id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html"
+  }
  },
  "Albert Zomaya": {
   "openalex": [
@@ -1731,7 +1894,44 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230317183542id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-artificial-intelligence-and-software-engineering.html",
+    "sha256": "bcb7a73723c9c92ad4a5f9656e91bf7ee7eb316f89dc97b2d96e610e8e69fe0f",
+    "quote": "Professor Albert Zomaya",
+    "observed": "2023-03-17",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240304045936id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/centre-for-distributed-and-high-performance-computing.html",
+    "sha256": "58d4da39ac981ddabc2dc9d7dbbe0fcb8770bbb53abefe817855a05b18037f96",
+    "quote": "Professor Albert Y Zomaya",
+    "observed": "2024-03-04",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250427055602id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/centre-for-distributed-and-high-performance-computing.html",
+    "sha256": "f0054c22ce9cf71467dc196d625b68b65c5d8d6accfe3b0bfb527fac32cb6a2b",
+    "quote": "Professor Albert Y Zomaya",
+    "observed": "2025-04-27",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2025
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230317183542id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-artificial-intelligence-and-software-engineering.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240304045936id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/centre-for-distributed-and-high-performance-computing.html",
+   "2025": "closed by research_group_page_same_year: https://web.archive.org/web/20250427055602id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/centre-for-distributed-and-high-performance-computing.html"
+  }
  },
  "Ali Anaissi": {
   "openalex": [
@@ -1791,7 +1991,31 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Behnam Fahimnia": {
   "openalex": [
@@ -1851,7 +2075,44 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230317183542id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-artificial-intelligence-and-software-engineering.html",
+    "sha256": "bcb7a73723c9c92ad4a5f9656e91bf7ee7eb316f89dc97b2d96e610e8e69fe0f",
+    "quote": "Associate Professor Bing Zhou",
+    "observed": "2023-03-17",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240304045936id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/centre-for-distributed-and-high-performance-computing.html",
+    "sha256": "58d4da39ac981ddabc2dc9d7dbbe0fcb8770bbb53abefe817855a05b18037f96",
+    "quote": "Associate Professor Bing Bing Zhou",
+    "observed": "2024-03-04",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250427055602id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/centre-for-distributed-and-high-performance-computing.html",
+    "sha256": "f0054c22ce9cf71467dc196d625b68b65c5d8d6accfe3b0bfb527fac32cb6a2b",
+    "quote": "Associate Professor Bing Bing Zhou",
+    "observed": "2025-04-27",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2025
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230317183542id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-artificial-intelligence-and-software-engineering.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240304045936id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/centre-for-distributed-and-high-performance-computing.html",
+   "2025": "closed by research_group_page_same_year: https://web.archive.org/web/20250427055602id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/centre-for-distributed-and-high-performance-computing.html"
+  }
  },
  "Bob Kummerfeld": {
   "openalex": [
@@ -1995,7 +2256,49 @@
     "observed": "2026-02-09",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230207202440id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-human-adapted-interaction.html",
+    "sha256": "c9f911d45874f42e8a43fd505084a82a5ee189ac9f12f80e176b75d876d69599",
+    "quote": "Professor David Lowe",
+    "observed": "2023-02-07",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230207202440id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-human-adapted-interaction.html",
+   "2017": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2018": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2017,
+    2018,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Ding-Xuan Zhou": {
   "openalex": [
@@ -2040,7 +2343,45 @@
     "observed": "2026-01-19",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "f9fc37f6d0dc40a5edb9ea1e3a3f650a6a6578e95e0f5a7cd4971e3ac30031af",
+    "quote": "Associate Professor Fabio Ramos",
+    "observed": "2023-03-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "b9657a2f25abee0ca612daa6396b3a5ba122a72645d6c5072b1492ab9bded746",
+    "quote": "Associate Professor Fabio Ramos",
+    "observed": "2024-03-03",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Geoffrey M. Vasil": {
   "openalex": [
@@ -2070,7 +2411,46 @@
     "observed": "2026-02-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2020": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2021": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2022": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Hong Jin Kang": {
   "openalex": [
@@ -2115,7 +2495,45 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "f9fc37f6d0dc40a5edb9ea1e3a3f650a6a6578e95e0f5a7cd4971e3ac30031af",
+    "quote": "Associate Professor Irena Koprinska",
+    "observed": "2023-03-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "b9657a2f25abee0ca612daa6396b3a5ba122a72645d6c5072b1492ab9bded746",
+    "quote": "Associate Professor Irena Koprinska",
+    "observed": "2024-03-03",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Javid Atai": {
   "openalex": [
@@ -2130,7 +2548,61 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2017": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2018": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2019": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2020": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2021": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2022": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Jiangshan Yu": {
   "openalex": [
@@ -2160,7 +2632,45 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "f9fc37f6d0dc40a5edb9ea1e3a3f650a6a6578e95e0f5a7cd4971e3ac30031af",
+    "quote": "Associate Professor Jinman Kim",
+    "observed": "2023-03-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "b9657a2f25abee0ca612daa6396b3a5ba122a72645d6c5072b1492ab9bded746",
+    "quote": "Associate Professor Jinman Kim",
+    "observed": "2024-03-03",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Joachim Gudmundsson": {
   "openalex": [
@@ -2175,7 +2685,44 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230207105629id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "375d21fd029e06805fb58b02b145b018ed2e6c85a6048f1154ece06d47e4d9b8",
+    "quote": "Professor Joachim Gudmundsson",
+    "observed": "2023-02-07",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240417232510id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "b46801325a0b90c91248fe2385bdc8735a5fb52a1ab869708bffa8cb7abf521b",
+    "quote": "Professor Joachim Gudmundsson",
+    "observed": "2024-04-17",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250123081842id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "a6004a6a789dbb2f7d875704a0c97b6e11f9cca2fcb2636833350a8b93c2b7f1",
+    "quote": "Professor Joachim Gudmundsson",
+    "observed": "2025-01-23",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2025
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230207105629id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240417232510id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+   "2025": "closed by research_group_page_same_year: https://web.archive.org/web/20250123081842id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html"
+  }
  },
  "John Stavrakakis": {
   "openalex": [
@@ -2250,7 +2797,50 @@
     "observed": "2026-03-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+    "sha256": "92784f828d3e4cb8dac825559067cbf06cbf1488051a8f2154be539f01c07281",
+    "quote": "Josiah POON",
+    "observed": "2018-05-03",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2018
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230207202440id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-human-adapted-interaction.html",
+    "sha256": "c9f911d45874f42e8a43fd505084a82a5ee189ac9f12f80e176b75d876d69599",
+    "quote": "Dr Josiah Poon",
+    "observed": "2023-02-07",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed by department_page_same_year: https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230207202440id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-human-adapted-interaction.html",
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Judy Kay": {
   "openalex": [
@@ -2265,7 +2855,44 @@
     "observed": "2026-05-02",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "f9fc37f6d0dc40a5edb9ea1e3a3f650a6a6578e95e0f5a7cd4971e3ac30031af",
+    "quote": "Professor Judy Kay",
+    "observed": "2023-03-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "b9657a2f25abee0ca612daa6396b3a5ba122a72645d6c5072b1492ab9bded746",
+    "quote": "Professor Judy Kay",
+    "observed": "2024-03-03",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250123064725id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-computing-hcc.html",
+    "sha256": "08e6fbd9ab87355e21e594b754871c74016b35af2946064cda202d4cff3fbae6",
+    "quote": "Prof Judy Kay",
+    "observed": "2025-01-23",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2025
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2025": "closed by research_group_page_same_year: https://web.archive.org/web/20250123064725id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-computing-hcc.html"
+  }
  },
  "Julian Mestre": {
   "openalex": [
@@ -2280,7 +2907,55 @@
     "observed": "2026-02-07",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+    "sha256": "92784f828d3e4cb8dac825559067cbf06cbf1488051a8f2154be539f01c07281",
+    "quote": "Julian MESTRE",
+    "observed": "2018-05-03",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2018
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230207105629id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "375d21fd029e06805fb58b02b145b018ed2e6c85a6048f1154ece06d47e4d9b8",
+    "quote": "Dr Julian Mestre",
+    "observed": "2023-02-07",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240417232510id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "b46801325a0b90c91248fe2385bdc8735a5fb52a1ab869708bffa8cb7abf521b",
+    "quote": "Dr Julian Mestre",
+    "observed": "2024-04-17",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250123081842id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "a6004a6a789dbb2f7d875704a0c97b6e11f9cca2fcb2636833350a8b93c2b7f1",
+    "quote": "Dr Julian Mestre",
+    "observed": "2025-01-23",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2025
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed by department_page_same_year: https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230207105629id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240417232510id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+   "2025": "closed by research_group_page_same_year: https://web.archive.org/web/20250123081842id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html"
+  }
  },
  "Kalina Yacef": {
   "openalex": [
@@ -2295,7 +2970,45 @@
     "observed": "2026-07-22",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "f9fc37f6d0dc40a5edb9ea1e3a3f650a6a6578e95e0f5a7cd4971e3ac30031af",
+    "quote": "Associate Professor Kalina Yacef",
+    "observed": "2023-03-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "b9657a2f25abee0ca612daa6396b3a5ba122a72645d6c5072b1492ab9bded746",
+    "quote": "Associate Professor Kalina Yacef",
+    "observed": "2024-03-03",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Kanchana Thilakarathna": {
   "openalex": [
@@ -2715,7 +3428,31 @@
     "observed": "2026-10-07",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Sri AravindaKrishnan Thyagarajan": {
   "openalex": [
@@ -2805,7 +3542,44 @@
     "observed": "2026-01-26",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+    "sha256": "92784f828d3e4cb8dac825559067cbf06cbf1488051a8f2154be539f01c07281",
+    "quote": "Vincent GRAMOLI",
+    "observed": "2018-05-03",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2018
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed by department_page_same_year: https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Wei Bao": {
   "openalex": [
@@ -2820,7 +3594,44 @@
     "observed": "2026-03-14",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+    "sha256": "92784f828d3e4cb8dac825559067cbf06cbf1488051a8f2154be539f01c07281",
+    "quote": "Wei BAO",
+    "observed": "2018-05-03",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2018
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed by department_page_same_year: https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Weidong Xiao": {
   "openalex": [
@@ -2910,7 +3721,31 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "David Feng": {
   "openalex": [
@@ -3152,7 +3987,89 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200924110611id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "ca7c5e1f4540a86749e67210a68839495103b870ecfa77a7832529e9a463d7be",
+    "quote": "Professor Salah Sukkarieh",
+    "observed": "2020-09-24",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2020
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20210511065702id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "b3687241dd0a75d23a4054d86e47f9f2618bb3004ac582c33a0291f736e916b9",
+    "quote": "Salah Sukkarieh Professor",
+    "observed": "2021-05-11",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2021
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20220302160721id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "827e7f370a6c5c7ba8dbbe94a29725db88336adc37c0987e1fb616d8237e6262",
+    "quote": "Salah Sukkarieh Professor",
+    "observed": "2022-03-02",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2022
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230301060616id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "6516b02cdd482d6feeb37cabcd132136395136cd27e2ba95128be7279011a40d",
+    "quote": "Salah Sukkarieh Professor",
+    "observed": "2023-03-01",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240414070234id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "20c88a1069ae17de817a05bdc4d0a3450116a6e19085e888f1671bb1bf684efd",
+    "quote": "Salah Sukkarieh Professor",
+    "observed": "2024-04-14",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250224011439id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "825a8ace55d343508d935ae5fc3c493235cf15d03c10c1084b152880742c9ba0",
+    "quote": "Salah Sukkarieh Professor",
+    "observed": "2025-02-24",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2025
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2020": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20200924110611id_/https://robotics.sydney.edu.au/our-people/",
+   "2021": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20210511065702id_/https://robotics.sydney.edu.au/our-people/",
+   "2022": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20220302160721id_/https://robotics.sydney.edu.au/our-people/",
+   "2023": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20230301060616id_/https://robotics.sydney.edu.au/our-people/",
+   "2024": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20240414070234id_/https://robotics.sydney.edu.au/our-people/",
+   "2025": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20250224011439id_/https://robotics.sydney.edu.au/our-people/",
+   "2019": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2019
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Callum Parker": {
   "openalex": [
@@ -3242,7 +4159,87 @@
     "observed": "2026-02-06",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "f9fc37f6d0dc40a5edb9ea1e3a3f650a6a6578e95e0f5a7cd4971e3ac30031af",
+    "quote": "Associate Professor Alistair McEwan",
+    "observed": "2023-03-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+    "sha256": "b9657a2f25abee0ca612daa6396b3a5ba122a72645d6c5072b1492ab9bded746",
+    "quote": "Associate Professor Alistair McEwan",
+    "observed": "2024-03-03",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20200228190356id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-software-and-electronic-engineering.html",
+    "sha256": "25336aaac19186c33008245220996051efa0644aefc38242691abb58bd58b7a5",
+    "quote": "Associate Professor Alistair McEwan",
+    "observed": "2020-02-28",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2020
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250118081509id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-artificial-intelligence-and-software-engineering.html",
+    "sha256": "9c8b043ceda3e4b5cde05f887771023dbfd9be6e02af4cbef254168b9d046b8d",
+    "quote": "Professor Alistair McEwan",
+    "observed": "2025-01-18",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2025
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230330105802id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240303115212id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/human-centred-technology.html",
+   "2020": "closed by research_group_page_same_year: https://web.archive.org/web/20200228190356id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-software-and-electronic-engineering.html",
+   "2025": "closed by research_group_page_same_year: https://web.archive.org/web/20250118081509id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-artificial-intelligence-and-software-engineering.html",
+   "2017": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2018": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2019": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2021": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2022": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2017,
+    2018,
+    2019,
+    2021,
+    2022
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  },
  "Zhao Yang Dong": {
   "openalex": [
@@ -3317,7 +4314,77 @@
     "observed": "2026-09-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200924110611id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "ca7c5e1f4540a86749e67210a68839495103b870ecfa77a7832529e9a463d7be",
+    "quote": "Professor Stefan Williams",
+    "observed": "2020-09-24",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2020
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20210511065702id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "b3687241dd0a75d23a4054d86e47f9f2618bb3004ac582c33a0291f736e916b9",
+    "quote": "Stefan Williams Professor, Co-Director (SIRIS)",
+    "observed": "2021-05-11",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2021
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20220302160721id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "827e7f370a6c5c7ba8dbbe94a29725db88336adc37c0987e1fb616d8237e6262",
+    "quote": "Stefan Williams Professor, Co-Director (SIRIS)",
+    "observed": "2022-03-02",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2022
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230301060616id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "6516b02cdd482d6feeb37cabcd132136395136cd27e2ba95128be7279011a40d",
+    "quote": "Stefan Williams Professor, Co-Director (SIRIS)",
+    "observed": "2023-03-01",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240414070234id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "20c88a1069ae17de817a05bdc4d0a3450116a6e19085e888f1671bb1bf684efd",
+    "quote": "Stefan Williams Professor, Co-Director (SIRIS)",
+    "observed": "2024-04-14",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250224011439id_/https://robotics.sydney.edu.au/our-people/",
+    "sha256": "825a8ace55d343508d935ae5fc3c493235cf15d03c10c1084b152880742c9ba0",
+    "quote": "Stefan Williams Professor, Co-Director (SIRIS)",
+    "observed": "2025-02-24",
+    "kind": "research_centre_member_list_same_year",
+    "proves_years": [
+     2025
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2020": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20200924110611id_/https://robotics.sydney.edu.au/our-people/",
+   "2021": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20210511065702id_/https://robotics.sydney.edu.au/our-people/",
+   "2022": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20220302160721id_/https://robotics.sydney.edu.au/our-people/",
+   "2023": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20230301060616id_/https://robotics.sydney.edu.au/our-people/",
+   "2024": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20240414070234id_/https://robotics.sydney.edu.au/our-people/",
+   "2025": "closed by research_centre_member_list_same_year: https://web.archive.org/web/20250224011439id_/https://robotics.sydney.edu.au/our-people/"
+  }
  },
  "Marcus Carter": {
   "openalex": [
@@ -3885,5 +4952,329 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/sydney/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Ying Zhou": {
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+    "sha256": "92784f828d3e4cb8dac825559067cbf06cbf1488051a8f2154be539f01c07281",
+    "quote": "Ying ZHOU",
+    "observed": "2018-05-03",
+    "kind": "department_page_same_year",
+    "proves_years": [
+     2018
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed by department_page_same_year: https://web.archive.org/web/20180503094344id_/http://sydney.edu.au:80/engineering/it/about/people/list.php",
+   "2021": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2022": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
+ },
+ "Willy Zwaenepoel": {
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230331072413id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+    "sha256": "1fa69b779b5e7fc5fa73679c7428dce1178370cda3d07fa69829480e9b4c278e",
+    "quote": "Professor Willy Zwaenepoel",
+    "observed": "2023-03-31",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240418173306id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+    "sha256": "81157eff8427fe5dc2c08d0b62641f6fa32b966c65dec09723ee74c7cbcf0730",
+    "quote": "Professor Willy Zwaenepoel",
+    "observed": "2024-04-18",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250123061029id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+    "sha256": "aa8490aa4aeb432e67a5130bf08591efe812c02e7f76a46b1192c5d7fb43d2fe",
+    "quote": "Professor Willy Zwaenepoel",
+    "observed": "2025-01-23",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2025
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20210917102329id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+    "sha256": "66b96091de1d270b4cef8494475b7c428a1c3fc82fe6700e2c901264cd1d6350",
+    "quote": "Professor Willy Zwaenepoel",
+    "observed": "2021-09-17",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2021
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20220103142115id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+    "sha256": "c76b97ef3b22f34989365050a743e462ecdc7ac34cbc071407ff6031c173e63c",
+    "quote": "Professor Willy Zwaenepoel",
+    "observed": "2022-01-03",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2022
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230331072413id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240418173306id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+   "2025": "closed by research_group_page_same_year: https://web.archive.org/web/20250123061029id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+   "2021": "closed by research_group_page_same_year: https://web.archive.org/web/20210917102329id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+   "2022": "closed by research_group_page_same_year: https://web.archive.org/web/20220103142115id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/computer-and-systems-architecture.html",
+   "2020": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2020
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
+ },
+ "Seokhee Hong": {
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230330123655id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/visualisation.html",
+    "sha256": "0f76db1d0b3ea2df3c428028e7f23d9d80d884c8c8fc67863d7fbfeeff802d27",
+    "quote": "Professor Seokhee Hong",
+    "observed": "2023-03-30",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240417232510id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "b46801325a0b90c91248fe2385bdc8735a5fb52a1ab869708bffa8cb7abf521b",
+    "quote": "Professor Seokhee Hong",
+    "observed": "2024-04-17",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250123081842id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "a6004a6a789dbb2f7d875704a0c97b6e11f9cca2fcb2636833350a8b93c2b7f1",
+    "quote": "Professor Seokhee Hong",
+    "observed": "2025-01-23",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2025
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20210117092852id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "ecfdeb0a463f72c4bdbc78fa95863bce769cf5b0ce35ad483848e460091d5dd9",
+    "quote": "Professor Seokhee Hong",
+    "observed": "2021-01-17",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2021
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20220118034655id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+    "sha256": "9ce840ced3ef835fa7d2d154e652c8ad1fa9ce97b12e4f6147b16ea161746b32",
+    "quote": "Professor Seokhee Hong",
+    "observed": "2022-01-18",
+    "kind": "research_group_page_same_year",
+    "proves_years": [
+     2022
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed by research_group_page_same_year: https://web.archive.org/web/20230330123655id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/visualisation.html",
+   "2024": "closed by research_group_page_same_year: https://web.archive.org/web/20240417232510id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+   "2025": "closed by research_group_page_same_year: https://web.archive.org/web/20250123081842id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+   "2021": "closed by research_group_page_same_year: https://web.archive.org/web/20210117092852id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+   "2022": "closed by research_group_page_same_year: https://web.archive.org/web/20220118034655id_/https://www.sydney.edu.au/engineering/our-research/data-science-and-computer-engineering/algorithms.html",
+   "2019": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2020": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2019,
+    2020
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
+ },
+ "Jianguo Zhu": {
+  "gap_ladder": {
+   "2020": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2021": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2022": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
+ },
+ "Jing Qiu": {
+  "gap_ladder": {
+   "2022": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
+ },
+ "Peter Reimann": {
+  "gap_ladder": {
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
+ },
+ "R. Dietmar Müller": {
+  "gap_ladder": {
+   "2023": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2024": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ],
+   "2025": [
+    "round 1 (department level, 2026-12-18): CS academic-staff list (engineering/schools/school-of-computer-science/academic-staff.html and the older school-staff / our-people / academic-staff pages) is script-rendered from 2020 on (stored mementos 2022-2026 hold no names; the getMembersByCodeAndJobType API has no memento, CDX 0 rows); the 2018 School of IT academic list (list.php, 2018-05-03) and ACFR our-people mementos 2020-2025 were read; research-group and centre pages (algorithms, computer-and-systems-architecture, human-centred technology/computing, CHAI, CAISE, visualisation, image-processing, CDHPC) mementos of 2019-2025 were read: this PI is not named with a title there in this year",
+    "round 2 (per-PI, 2026-12-18): Sydney profile mementos (academic-staff/<name>.html, overview.json) are script shells with the title only in JSON and exist for few PIs and years (CDX prefix queries 2023); the stored profiles give the current title with no dated rank span; no own CV with a dated span for this PI is in the stores; ECE/AMME/other-faculty PIs have no school list memento in the gap years (the faculty-level our-people page is a script shell after 2019)"
+   ]
+  },
+  "searched_no_source": {
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "no dated source names the PI with a title in this year: the department staff list is script-rendered, group/centre pages and per-PI profile mementos do not name this PI"
+  }
  }
 }

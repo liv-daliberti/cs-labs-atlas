@@ -10,4 +10,4 @@ Round 2, per PI: official profile mementos of computing.smu.edu.sg exist only fr
 
 Marked searched_no_source (17 PIs; years 2018-2025 as listed in each override entry): no dated source names the PI in those years.
 
-Owner decision: confirm the 2019 poster as a dated source for Hwee Pink Tan (alternative: mark 2019).
+Coordinator ruling D-0203 (owner: "use best judgement"): the 2019 poster, a school-issued file with its own creation date, is a dated same-year source for Hwee Pink Tan 2019.
