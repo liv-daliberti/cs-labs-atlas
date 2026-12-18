@@ -40,3 +40,7 @@ Judgement calls (see owner decisions in the report). "Dr" only: the FIT find-a-r
 - EBS 2023 (Dianne Cook, Athanasios A. Pantelous, Rob J. Hyndman, Klaus Ackermann): the EBS staff directory has no 2023 capture; the research.monash.edu EBS persons list has none for 2023.
 - 2020: Vincent Lee, Misita Anwar, Xin Ma (no 2020 page names them; the 2020 roster captures are half samples). 2021: Reza Haffari (the DSAI machine-learning people page has no 2021 capture).
 - No year closed by D-0191 (`searched_no_source`): this is round 1 for these PI-years.
+
+### Coordinator review (2026-12-18)
+
+All 84 new gap-year items were re-checked against the stored captures (quote pieces joined by " | " are each verbatim). Accepted: Julian Garcia Gallego 2021 from a "Dr" card on the same find-a-researcher roster that gave his other years (D-0203). Note for stage 3: "Yan Tat Wong" and "Yan Wong" are two census names for one ECSE Senior Lecturer and share evidence here; a PI merge is a stage-3 decision.
