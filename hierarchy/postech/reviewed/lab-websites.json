@@ -6390,8 +6390,8 @@
   {
    "pi": "Youngjoo Lee [POSTECH primary 6c89c43492f0]",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-1216, 2026-12-18): Youngjoo Lee was at POSTECH 2017-2021 and is now at KAIST (his EPIC Lab page is the KAIST page). Wayback CDX check 2026-12-18 (slurm 32995013 and 32995528) for the 200 captures of https://sites.google.com/view/epiclab/member/yjlee and https://sites.google.com/view/epiclab/ in 2018-2021 found none; one WebSearch (2026-12-18) found no POSTECH-era address. No POSTECH-era copy exists.",
    "audited_at": "2026-12-13T09:44:36+00:00",
    "checks": [
     {
@@ -6422,16 +6422,12 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
      "url": "https://sites.google.com/view/epiclab/member/yjlee",
-     "at": "2026-12-17T23:24:22+00:00",
+     "at": "2026-12-18T07:30:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
      "sha256": "f536bd8be3009d2437e3fffd8ba296761c44dd869b196e19df576fe90d545541",
-     "name_quote": "Youngjoo Lee, Ph.D.",
-     "tie_quote": "KAIST, Daejeon, Korea [2021/03~2025/02] Associate Professor, Department of Electrical Engineering, POSTECH, Pohang, Korea [2017/02~2021/02] Assistant Professor, Department of Electrical Engineering, ",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own EPIC Lab site (lab member page, advisor); the page lists his POSTECH Assistant/Associate Professor posts 2015-2021 before KAIST (rule 1217B: own site names the post here)."
+     "quote": "[2017/02~2021/02] Assistant Professor, Department of Electrical Engineering, POSTECH, Pohang, Korea"
     }
    ],
    "places_checked": [
@@ -6440,38 +6436,18 @@
    "checked_at": "2026-12-13T09:44:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://sites.google.com/view/epiclab/member/yjlee",
-   "kind": "pi_homepage",
-   "sha256": "f536bd8be3009d2437e3fffd8ba296761c44dd869b196e19df576fe90d545541",
-   "found_via": "web_search_reviewed",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_reason": "Youngjoo Lee was at POSTECH 2017-2021 and is now at KAIST (his EPIC Lab page is the KAIST page). Wayback CDX check 2026-12-18 (slurm 32995013 and 32995528) for the 200 captures of https://sites.google.com/view/epiclab/member/yjlee and https://sites.google.com/view/epiclab/ in 2018-2021 found none; one WebSearch (2026-12-18) found no POSTECH-era address. No POSTECH-era copy exists.",
+   "review_sources": [
     {
-     "source": "web_search_reviewed",
      "url": "https://sites.google.com/view/epiclab/member/yjlee",
-     "at": "2026-12-17T23:24:22+00:00",
      "sha256": "f536bd8be3009d2437e3fffd8ba296761c44dd869b196e19df576fe90d545541",
-     "name_quote": "Youngjoo Lee, Ph.D.",
-     "tie_quote": "KAIST, Daejeon, Korea [2021/03~2025/02] Associate Professor, Department of Electrical Engineering, POSTECH, Pohang, Korea [2017/02~2021/02] Assistant Professor, Department of Electrical Engineering, ",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own EPIC Lab site (lab member page, advisor); the page lists his POSTECH Assistant/Associate Professor posts 2015-2021 before KAIST (rule 1217B: own site names the post here)."
+     "quote": "[2017/02~2021/02] Assistant Professor, Department of Electrical Engineering, POSTECH, Pohang, Korea"
     }
-   ],
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "His own EPIC Lab site (lab member page, advisor); the page lists his POSTECH Assistant/Associate Professor posts 2015-2021 before KAIST (rule 1217B: own site names the post here).",
-   "review_prior": {
-    "coverage": "reason",
-    "reason_code": "no_web_presence_found",
-    "url": null,
-    "rejected_url": null
-   },
-   "verification_quote": "nference proceedings patents opening gallery contact member youngjoo lee ph associate professor school of electrical engineering and department of ai sy"
+   ]
   },
   {
    "pi": "Jaesik Park [POSTECH primary 3bdce5ad6236]",
@@ -6517,15 +6493,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://jaesik.info/",
-     "at": "2026-12-17T23:24:22+00:00",
-     "sha256": "86f27c892620f2b0120e959d81a9a876a5640cf2b47086375a0857d7d7c74151",
+     "url": "https://web.archive.org/web/20221129180115id_/https://jaesik.info/",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "e149f62d0738ab76b7c2e7c13d6004289c9004addb47840bdd6f35e105986b42",
      "name_quote": "Jaesik Park",
-     "tie_quote": "rted by Google Season of Docs. 2019.04. I joined POSTECH as an Assistant Professor. 2018.12. I will serve as an Area Chair for ICCV 2019. 2018",
-     "reviewer": "claude-s3-1216-websites",
+     "tie_quote": "I am an Associate Professor at POSTECH",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own homepage jaesik.info names the POSTECH post ('I joined POSTECH as an Assistant Professor', 2019; moved to SNU in 2023); rule 1217B."
+     "reviewed_on": "2026-12-18",
+     "note": "He left POSTECH for SNU (2023); jaesik.info is his own site and now shows his current post. Wayback capture of 2022-11-29 (inside his POSTECH years 2019-2023; slurm 32995013) prints 'Jaesik Park' and 'I am an Associate Professor at POSTECH'. Replaces the current-site row."
     }
    ],
    "places_checked": [
@@ -6538,35 +6514,35 @@
    "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://jaesik.info/",
+   "url": "https://web.archive.org/web/20221129180115id_/https://jaesik.info/",
    "kind": "pi_homepage",
-   "sha256": "86f27c892620f2b0120e959d81a9a876a5640cf2b47086375a0857d7d7c74151",
+   "sha256": "e149f62d0738ab76b7c2e7c13d6004289c9004addb47840bdd6f35e105986b42",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://jaesik.info/",
-     "at": "2026-12-17T23:24:22+00:00",
-     "sha256": "86f27c892620f2b0120e959d81a9a876a5640cf2b47086375a0857d7d7c74151",
+     "url": "https://web.archive.org/web/20221129180115id_/https://jaesik.info/",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "e149f62d0738ab76b7c2e7c13d6004289c9004addb47840bdd6f35e105986b42",
      "name_quote": "Jaesik Park",
-     "tie_quote": "rted by Google Season of Docs. 2019.04. I joined POSTECH as an Assistant Professor. 2018.12. I will serve as an Area Chair for ICCV 2019. 2018",
-     "reviewer": "claude-s3-1216-websites",
+     "tie_quote": "I am an Associate Professor at POSTECH",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own homepage jaesik.info names the POSTECH post ('I joined POSTECH as an Assistant Professor', 2019; moved to SNU in 2023); rule 1217B."
+     "reviewed_on": "2026-12-18",
+     "note": "He left POSTECH for SNU (2023); jaesik.info is his own site and now shows his current post. Wayback capture of 2022-11-29 (inside his POSTECH years 2019-2023; slurm 32995013) prints 'Jaesik Park' and 'I am an Associate Professor at POSTECH'. Replaces the current-site row."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "His own homepage jaesik.info names the POSTECH post ('I joined POSTECH as an Assistant Professor', 2019; moved to SNU in 2023); rule 1217B.",
+   "verification_reason": "He left POSTECH for SNU (2023); jaesik.info is his own site and now shows his current post. Wayback capture of 2022-11-29 (inside his POSTECH years 2019-2023; slurm 32995013) prints 'Jaesik Park' and 'I am an Associate Professor at POSTECH'. Replaces the current-site row.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "profile_only_no_homepage",
     "url": null,
     "rejected_url": null
    },
-   "verification_quote": "jaesik park jaesik park menu publications lab contact jaesik park hello am prof jaesik park"
+   "verification_quote": "jaesik park jaesik park menu about me academic activities publications postech contact jaes"
   },
   {
    "pi": "Byungsub Kim",
@@ -8490,15 +8466,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://sites.google.com/site/kimjaejoon",
-     "at": "2026-12-18T01:43:20+00:00",
-     "sha256": "6099c13487798e4ea66fa7b1197ee37e24252e46ccc438ac24c90617946e3bf3",
-     "name_quote": "Jae-Joon Kim Professor Department of Electrical and Computer Engineering Seoul National University",
-     "tie_quote": "I was a Professor at the Pohang University of Science and Technology, Pohang, South Korea from 2013 to 2021",
-     "reviewer": "claude-s3-1216-websites",
+     "url": "https://web.archive.org/web/20201007230338id_/https://sites.google.com/site/kimjaejoon",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "b2e9bfeddc7f7b69ac22fc5c267ece5e7de3e67980dfb3c4d8908ec707de9211",
+     "name_quote": "Jae-Joon Kim",
+     "tie_quote": "Associate Professor Department of Creative IT Engineering (CiTE) Pohang University of Science and Technology (POSTECH)",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "The official 2025 POSTECH directory no longer lists him (he left POSTECH for Seoul National University in 2021; register period 2013-02 to 2021-08). His POSTECH lab site dicelab.postech.ac.kr is dead (kit status -1 on 2026-12-17, and his own page says it 'is not active any more'). Web search \"Jae-Joon Kim\" POSTECH convergence IT engineering dicelab homepage found his own personal homepage sites.google.com/site/kimjaejoon, read live 2026-12-17: it prints 'Jae-Joon Kim' and 'I was a Professor at the Pohang University of Science and Technology ... from 2013 to 2021'. Own personal site naming the POSTECH post, at another institution."
+     "reviewed_on": "2026-12-18",
+     "note": "Left POSTECH for SNU in 2021 (register period 2013-02 to 2021-08). His own Google Sites page, Wayback capture of 2020-10-07 (his POSTECH years; slurm 32995013), prints his name and the POSTECH post. Replaces the current-page row, which showed his SNU post. dicelab.postech.ac.kr was dead."
     }
    ],
    "places_checked": [],
@@ -8507,35 +8483,35 @@
    "papers_page_status": "no_lab_page",
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "url": "https://sites.google.com/site/kimjaejoon",
+   "url": "https://web.archive.org/web/20201007230338id_/https://sites.google.com/site/kimjaejoon",
    "kind": "pi_homepage",
-   "sha256": "6099c13487798e4ea66fa7b1197ee37e24252e46ccc438ac24c90617946e3bf3",
+   "sha256": "b2e9bfeddc7f7b69ac22fc5c267ece5e7de3e67980dfb3c4d8908ec707de9211",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://sites.google.com/site/kimjaejoon",
-     "at": "2026-12-18T01:43:20+00:00",
-     "sha256": "6099c13487798e4ea66fa7b1197ee37e24252e46ccc438ac24c90617946e3bf3",
-     "name_quote": "Jae-Joon Kim Professor Department of Electrical and Computer Engineering Seoul National University",
-     "tie_quote": "I was a Professor at the Pohang University of Science and Technology, Pohang, South Korea from 2013 to 2021",
-     "reviewer": "claude-s3-1216-websites",
+     "url": "https://web.archive.org/web/20201007230338id_/https://sites.google.com/site/kimjaejoon",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "b2e9bfeddc7f7b69ac22fc5c267ece5e7de3e67980dfb3c4d8908ec707de9211",
+     "name_quote": "Jae-Joon Kim",
+     "tie_quote": "Associate Professor Department of Creative IT Engineering (CiTE) Pohang University of Science and Technology (POSTECH)",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "The official 2025 POSTECH directory no longer lists him (he left POSTECH for Seoul National University in 2021; register period 2013-02 to 2021-08). His POSTECH lab site dicelab.postech.ac.kr is dead (kit status -1 on 2026-12-17, and his own page says it 'is not active any more'). Web search \"Jae-Joon Kim\" POSTECH convergence IT engineering dicelab homepage found his own personal homepage sites.google.com/site/kimjaejoon, read live 2026-12-17: it prints 'Jae-Joon Kim' and 'I was a Professor at the Pohang University of Science and Technology ... from 2013 to 2021'. Own personal site naming the POSTECH post, at another institution."
+     "reviewed_on": "2026-12-18",
+     "note": "Left POSTECH for SNU in 2021 (register period 2013-02 to 2021-08). His own Google Sites page, Wayback capture of 2020-10-07 (his POSTECH years; slurm 32995013), prints his name and the POSTECH post. Replaces the current-page row, which showed his SNU post. dicelab.postech.ac.kr was dead."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official 2025 POSTECH directory no longer lists him (he left POSTECH for Seoul National University in 2021; register period 2013-02 to 2021-08). His POSTECH lab site dicelab.postech.ac.kr is dead (kit status -1 on 2026-12-17, and his own page says it 'is not active any more'). Web search \"Jae-Joon Kim\" POSTECH convergence IT engineering dicelab homepage found his own personal homepage sites.google.com/site/kimjaejoon, read live 2026-12-17: it prints 'Jae-Joon Kim' and 'I was a Professor at the Pohang University of Science and Technology ... from 2013 to 2021'. Own personal site naming the POSTECH post, at another institution.",
+   "verification_reason": "Left POSTECH for SNU in 2021 (register period 2013-02 to 2021-08). His own Google Sites page, Wayback capture of 2020-10-07 (his POSTECH years; slurm 32995013), prints his name and the POSTECH post. Replaces the current-page row, which showed his SNU post. dicelab.postech.ac.kr was dead.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
    },
-   "verification_quote": "jae joon kim search this site embedded files skip to main content skip to navigation jae joo"
+   "verification_quote": "jae joon kim jae joon kim search this site about me jae joon kim associate professor departm"
   },
   {
    "pi": "Wan Kyun Chung",
@@ -8729,15 +8705,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://corelab.or.kr/~hanjun/",
-     "at": "2026-12-17T23:24:22+00:00",
-     "sha256": "98bcd4c78e916743ff187d8c633e5eb8fc2df547d4a94fa1291d6875fab0f2fe",
+     "url": "https://web.archive.org/web/20180820082144id_/https://corelab.or.kr/~hanjun/",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "b8d6bf84e1c7a6e5bb9b8215ca75f0d14ed3f79133266cc137973e2fbd671b4c",
      "name_quote": "Hanjun Kim",
-     "tie_quote": " System Design & Practice: 2021F, 2022S Teaching at POSTECH Compiler Design: 2013F, 2014F, 2015F, 2016S, 2017S, 2018S P",
-     "reviewer": "claude-s3-1216-websites",
+     "tie_quote": "Departments of Creative IT Engineering and Computer Science and Engineering, POSTECH",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own homepage (now at Yonsei) lists 'Teaching at POSTECH' courses 2013-2018; rule 1217B (own site naming the post here)."
+     "reviewed_on": "2026-12-18",
+     "note": "Now at Yonsei. His own homepage, Wayback capture of 2018-08-20 (POSTECH years; slurm 32995528; the 2019-09 capture already shows Yonsei), prints 'Hanjun Kim' and his POSTECH post. Replaces the current-site row."
     }
    ],
    "places_checked": [
@@ -8750,41 +8726,41 @@
    "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://corelab.or.kr/~hanjun/",
+   "url": "https://web.archive.org/web/20180820082144id_/https://corelab.or.kr/~hanjun/",
    "kind": "pi_homepage",
-   "sha256": "98bcd4c78e916743ff187d8c633e5eb8fc2df547d4a94fa1291d6875fab0f2fe",
+   "sha256": "b8d6bf84e1c7a6e5bb9b8215ca75f0d14ed3f79133266cc137973e2fbd671b4c",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://corelab.or.kr/~hanjun/",
-     "at": "2026-12-17T23:24:22+00:00",
-     "sha256": "98bcd4c78e916743ff187d8c633e5eb8fc2df547d4a94fa1291d6875fab0f2fe",
+     "url": "https://web.archive.org/web/20180820082144id_/https://corelab.or.kr/~hanjun/",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "b8d6bf84e1c7a6e5bb9b8215ca75f0d14ed3f79133266cc137973e2fbd671b4c",
      "name_quote": "Hanjun Kim",
-     "tie_quote": " System Design & Practice: 2021F, 2022S Teaching at POSTECH Compiler Design: 2013F, 2014F, 2015F, 2016S, 2017S, 2018S P",
-     "reviewer": "claude-s3-1216-websites",
+     "tie_quote": "Departments of Creative IT Engineering and Computer Science and Engineering, POSTECH",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own homepage (now at Yonsei) lists 'Teaching at POSTECH' courses 2013-2018; rule 1217B (own site naming the post here)."
+     "reviewed_on": "2026-12-18",
+     "note": "Now at Yonsei. His own homepage, Wayback capture of 2018-08-20 (POSTECH years; slurm 32995528; the 2019-09 capture already shows Yonsei), prints 'Hanjun Kim' and his POSTECH post. Replaces the current-site row."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "His own homepage (now at Yonsei) lists 'Teaching at POSTECH' courses 2013-2018; rule 1217B (own site naming the post here).",
+   "verification_reason": "Now at Yonsei. His own homepage, Wayback capture of 2018-08-20 (POSTECH years; slurm 32995528; the 2019-09 capture already shows Yonsei), prints 'Hanjun Kim' and his POSTECH post. Replaces the current-site row.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "profile_only_no_homepage",
     "url": null,
     "rejected_url": null
    },
-   "verification_quote": "hanjun kim hanjun kim professor school of electrical and electronic engineering yonsei uni"
+   "verification_quote": "hanjun kim hanjun kim associate professor departments of creative it engineering and compu"
   },
   {
    "pi": "Hyun Jong Yang",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-1216, 2026-12-18): Hyun Jong Yang was a POSTECH associate professor and has moved to Seoul National University; the stored AiSLab page says the lab moved. Wayback 2026-12-18 (slurm 32995013, 32995528): no 200 capture of aislab.postech.ac.kr/professor in 2019-2024; the 2024-12-01 capture of aislab.postech.ac.kr/ holds only the moved notice (321 chars), no name with POSTECH. No POSTECH-era copy printing his name and POSTECH.",
    "audited_at": "2026-12-13T09:45:19+00:00",
    "checks": [
     {
@@ -8806,59 +8782,48 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
      "url": "https://aislab.postech.ac.kr/professor",
-     "at": "2026-12-17T22:51:46+00:00",
+     "at": "2026-12-18T07:30:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
      "sha256": "2a20b7900ee1e75ef70de8e2f28a9317c316373a56504aa435dbfead24464f88",
-     "name_quote": "Hyun Jong Yang",
-     "tie_quote": "associate professor in the department of electrical engineering, Pohang University of Science and Technology (POSTECH), Pohang, Korea. He is a co-founder",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site)."
+     "quote": "AiSLab moved to the Department of Electrical and Computing Engineering in Seoul National University, Seoul."
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://aislab.postech.ac.kr/professor",
+     "at": "2026-12-18T07:30:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "2a20b7900ee1e75ef70de8e2f28a9317c316373a56504aa435dbfead24464f88",
+     "quote": "associate professor in the department of electrical engineering, Pohang University of Science and Technology (POSTECH)"
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "url": "https://aislab.postech.ac.kr/professor",
-   "kind": "lab_site",
-   "sha256": "2a20b7900ee1e75ef70de8e2f28a9317c316373a56504aa435dbfead24464f88",
-   "found_via": "web_search_reviewed",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_reason": "Hyun Jong Yang was a POSTECH associate professor and has moved to Seoul National University; the stored AiSLab page says the lab moved. Wayback 2026-12-18 (slurm 32995013, 32995528): no 200 capture of aislab.postech.ac.kr/professor in 2019-2024; the 2024-12-01 capture of aislab.postech.ac.kr/ holds only the moved notice (321 chars), no name with POSTECH. No POSTECH-era copy printing his name and POSTECH.",
+   "reason_type": "other_institution",
+   "review_sources": [
     {
-     "source": "web_search_reviewed",
      "url": "https://aislab.postech.ac.kr/professor",
-     "at": "2026-12-17T22:51:46+00:00",
      "sha256": "2a20b7900ee1e75ef70de8e2f28a9317c316373a56504aa435dbfead24464f88",
-     "name_quote": "Hyun Jong Yang",
-     "tie_quote": "associate professor in the department of electrical engineering, Pohang University of Science and Technology (POSTECH), Pohang, Korea. He is a co-founder",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site)."
+     "quote": "AiSLab moved to the Department of Electrical and Computing Engineering in Seoul National University, Seoul."
+    },
+    {
+     "url": "https://aislab.postech.ac.kr/professor",
+     "sha256": "2a20b7900ee1e75ef70de8e2f28a9317c316373a56504aa435dbfead24464f88",
+     "quote": "associate professor in the department of electrical engineering, Pohang University of Science and Technology (POSTECH)"
     }
-   ],
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site).",
-   "review_prior": {
-    "coverage": "pending",
-    "reason_code": "no_web_presence_found",
-    "url": null,
-    "rejected_url": null
-   },
-   "verification_quote": "ersity seoul link to the new homepage aislab professor prof hyun jong yang curriculum vitae dr hyun jong yang received the degree in electrical engineerin"
+   ]
   },
   {
    "pi": "Junil Choi [POSTECH primary 0b243b4807e7]",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-1216, 2026-12-18): Junil Choi was at POSTECH 2016-2019 and is now at KAIST (icl.kaist.ac.kr is the KAIST group page). Guessed POSTECH-era address http://icl.postech.ac.kr/: Wayback capture of 2019-07-22 exists but holds no text (0 chars; slurm 32995013, 2026-12-18). No other POSTECH-era address was found by one WebSearch.",
    "audited_at": "2026-12-13T09:45:28+00:00",
    "checks": [
     {
@@ -8942,16 +8907,12 @@
      "result": "0 of 0 alumni sub-pages fetched"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
      "url": "https://www.icl.kaist.ac.kr/people/professor",
-     "at": "2026-12-17T23:24:22+00:00",
+     "at": "2026-12-18T07:30:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
      "sha256": "3cc65cd9060e167ba12f107c344cd9f098f258626624aaa0fed4d5bf758182bd",
-     "name_quote": "Junil Choi",
-     "tie_quote": "f Texas at Austin from 2015 to 2016 and an assistant professor at POSTECH from 2016 to 2019. His research interests include the design and analysis of ",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His ICL group page at KAIST (he leads the lab; now KAIST) names the POSTECH assistant professor post 2016-2019; rule 1217B."
+     "quote": "POSTECH Assistant Professor Jul. 2016 - Aug. 2019"
     }
    ],
    "places_checked": [
@@ -8967,47 +8928,19 @@
    "checked_at": "2026-12-13T09:45:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://www.icl.kaist.ac.kr/people/professor",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": "https://www.icl.kaist.ac.kr/people/alumni",
-   "pubs_page": null,
-   "found_via": "web_search_reviewed",
-   "listed_on": "https://vtsociety.org/contact/junil-choi",
-   "sha256": "3cc65cd9060e167ba12f107c344cd9f098f258626624aaa0fed4d5bf758182bd",
-   "evidence": {
-    "url": "https://www.icl.kaist.ac.kr/",
-    "sha256": "a7e760ac868e6a26f8b55628aa8f4dbbe406e5eb1689c1bc5a1740275029923f",
-    "quote": "ckjin Choi ('17-'19) 2. Jihoon Cha ('19-'20) 3. Gyoseung Lee ('20-'21) 4. Hongjae Nam ('21-'23) 5. Hyeongjun Park ('23-'26)"
-   },
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "the PI left the school; the only site found is at the new institution, not this school's lab page",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_url": "https://www.icl.kaist.ac.kr/",
+   "rejected_reason": "Junil Choi was at POSTECH 2016-2019 and is now at KAIST (icl.kaist.ac.kr is the KAIST group page). Guessed POSTECH-era address http://icl.postech.ac.kr/: Wayback capture of 2019-07-22 exists but holds no text (0 chars; slurm 32995013, 2026-12-18). No other POSTECH-era address was found by one WebSearch.",
+   "review_sources": [
     {
-     "source": "web_search_reviewed",
      "url": "https://www.icl.kaist.ac.kr/people/professor",
-     "at": "2026-12-17T23:24:22+00:00",
      "sha256": "3cc65cd9060e167ba12f107c344cd9f098f258626624aaa0fed4d5bf758182bd",
-     "name_quote": "Junil Choi",
-     "tie_quote": "f Texas at Austin from 2015 to 2016 and an assistant professor at POSTECH from 2016 to 2019. His research interests include the design and analysis of ",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His ICL group page at KAIST (he leads the lab; now KAIST) names the POSTECH assistant professor post 2016-2019; rule 1217B."
+     "quote": "POSTECH Assistant Professor Jul. 2016 - Aug. 2019"
     }
-   ],
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "His ICL group page at KAIST (he leads the lab; now KAIST) names the POSTECH assistant professor post 2016-2019; rule 1217B.",
-   "review_prior": {
-    "coverage": "reason",
-    "reason_code": "pi_left_school_site_moved",
-    "url": "https://www.icl.kaist.ac.kr/",
-    "rejected_url": null
-   },
-   "verification_quote": "rnal papers conference papers patents gallery professor rof junil choi tenured associate professor school of electrical engineering korea advanced ins"
+   ]
   },
   {
    "pi": "Dong Gu Choi",
@@ -9422,15 +9355,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://cv.snu.ac.kr/index.php/~bhhan/",
-     "at": "2026-12-17T23:24:22+00:00",
-     "sha256": "dfa2b4b7ad712016d780dae22f8339597c660b1049bd73b882b9bcbe15b44fd9",
+     "url": "https://web.archive.org/web/20181213152431id_/http://cvlab.postech.ac.kr/~bhhan/",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "397806d5907aac4dcb854ceb11f03b43e4baffc40b529c041c2dad980fd53fcf",
      "name_quote": "Bohyung Han",
-     "tie_quote": "ap Research, CA, USA, 06/2018 – 08/2018 Associate Professor, Department of Computer Science and Engineering, POSTECH, Korea, 03/2014 – 08/2018 Visiting Faculty Researcher, Google Research, CA,",
-     "reviewer": "claude-s3-1216-websites",
+     "tie_quote": "Associate Professor Computer Vision Lab. Dept. of Computer Science and Engineering POSTECH",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own page on the SNU CVLab site (now at SNU) lists the POSTECH Assistant/Associate Professor posts and POSTECH Ph.D. students; rule 1217B."
+     "reviewed_on": "2026-12-18",
+     "note": "Left POSTECH for SNU in 2018. His POSTECH-era page cvlab.postech.ac.kr/~bhhan/, Wayback capture of 2018-12-13 (slurm 32995013; last capture in the window), prints 'Bohyung Han @ POSTECH' and his POSTECH post. Replaces the SNU page row."
     }
    ],
    "places_checked": [],
@@ -9439,35 +9372,35 @@
    "papers_page_status": "no_lab_page",
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "url": "https://cv.snu.ac.kr/index.php/~bhhan/",
+   "url": "https://web.archive.org/web/20181213152431id_/http://cvlab.postech.ac.kr/~bhhan/",
    "kind": "pi_homepage",
-   "sha256": "dfa2b4b7ad712016d780dae22f8339597c660b1049bd73b882b9bcbe15b44fd9",
+   "sha256": "397806d5907aac4dcb854ceb11f03b43e4baffc40b529c041c2dad980fd53fcf",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://cv.snu.ac.kr/index.php/~bhhan/",
-     "at": "2026-12-17T23:24:22+00:00",
-     "sha256": "dfa2b4b7ad712016d780dae22f8339597c660b1049bd73b882b9bcbe15b44fd9",
+     "url": "https://web.archive.org/web/20181213152431id_/http://cvlab.postech.ac.kr/~bhhan/",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "397806d5907aac4dcb854ceb11f03b43e4baffc40b529c041c2dad980fd53fcf",
      "name_quote": "Bohyung Han",
-     "tie_quote": "ap Research, CA, USA, 06/2018 – 08/2018 Associate Professor, Department of Computer Science and Engineering, POSTECH, Korea, 03/2014 – 08/2018 Visiting Faculty Researcher, Google Research, CA,",
-     "reviewer": "claude-s3-1216-websites",
+     "tie_quote": "Associate Professor Computer Vision Lab. Dept. of Computer Science and Engineering POSTECH",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own page on the SNU CVLab site (now at SNU) lists the POSTECH Assistant/Associate Professor posts and POSTECH Ph.D. students; rule 1217B."
+     "reviewed_on": "2026-12-18",
+     "note": "Left POSTECH for SNU in 2018. His POSTECH-era page cvlab.postech.ac.kr/~bhhan/, Wayback capture of 2018-12-13 (slurm 32995013; last capture in the window), prints 'Bohyung Han @ POSTECH' and his POSTECH post. Replaces the SNU page row."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "His own page on the SNU CVLab site (now at SNU) lists the POSTECH Assistant/Associate Professor posts and POSTECH Ph.D. students; rule 1217B.",
+   "verification_reason": "Left POSTECH for SNU in 2018. His POSTECH-era page cvlab.postech.ac.kr/~bhhan/, Wayback capture of 2018-12-13 (slurm 32995013; last capture in the window), prints 'Bohyung Han @ POSTECH' and his POSTECH post. Replaces the SNU page row.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
    },
-   "verification_quote": "bohyung han cvlab home news members faculty student alumni publication international domest"
+   "verification_quote": "bohyung han homepage bohyung han postech welcome associate professor computer vision lab de"
   },
   {
    "pi": "Jaeho Lee",
@@ -9670,15 +9603,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://ami.kaist.ac.kr/members/tae-hyun-oh",
-     "at": "2026-12-17T23:24:22+00:00",
-     "sha256": "5573f2e8d5dd04f94be4396f0050fc886095c7dde8895b3d7502771149b7c65e",
+     "url": "https://web.archive.org/web/20241127042002id_/https://ami.postech.ac.kr/members/tae-hyun-oh",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "c2c3b6494aacce63425e0d8bf4393e80d12da5fe4a00b99529ea0985b07ba043",
      "name_quote": "Tae-Hyun Oh",
-     "tie_quote": "jeon, Korea since 2025. Prior to KAIST, I joined Dept. of Elec. Eng. (adjunct with Grad. school of AI and Dept. of Creative IT Eng.), POSTECH, Korea as an Assistant Professor in 2020 and was appointed as an Associate Professor since 2023. I w",
-     "reviewer": "claude-s3-1216-websites",
+     "tie_quote": "I joined POSTECH as an assistant professor in 2020",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own member page on the AMI lab he leads (now KAIST); it names the POSTECH Assistant/Associate Professor posts 2020-2024; rule 1217B (the POSTECH-era site ami.postech.ac.kr is robots-refused: not worked around)."
+     "reviewed_on": "2026-12-18",
+     "note": "Now at KAIST (2025). His POSTECH lab member page, Wayback capture of 2024-11-27 (slurm 32995013), prints his name and the POSTECH post. Archived copy only; no live fetch of ami.postech.ac.kr (robots-refused earlier, not worked around). Replaces the KAIST page row."
     }
    ],
    "places_checked": [],
@@ -9687,35 +9620,35 @@
    "papers_page_status": "no_lab_page",
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "url": "https://ami.kaist.ac.kr/members/tae-hyun-oh",
+   "url": "https://web.archive.org/web/20241127042002id_/https://ami.postech.ac.kr/members/tae-hyun-oh",
    "kind": "pi_homepage",
-   "sha256": "5573f2e8d5dd04f94be4396f0050fc886095c7dde8895b3d7502771149b7c65e",
+   "sha256": "c2c3b6494aacce63425e0d8bf4393e80d12da5fe4a00b99529ea0985b07ba043",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://ami.kaist.ac.kr/members/tae-hyun-oh",
-     "at": "2026-12-17T23:24:22+00:00",
-     "sha256": "5573f2e8d5dd04f94be4396f0050fc886095c7dde8895b3d7502771149b7c65e",
+     "url": "https://web.archive.org/web/20241127042002id_/https://ami.postech.ac.kr/members/tae-hyun-oh",
+     "at": "2026-12-18T07:30:00+00:00",
+     "sha256": "c2c3b6494aacce63425e0d8bf4393e80d12da5fe4a00b99529ea0985b07ba043",
      "name_quote": "Tae-Hyun Oh",
-     "tie_quote": "jeon, Korea since 2025. Prior to KAIST, I joined Dept. of Elec. Eng. (adjunct with Grad. school of AI and Dept. of Creative IT Eng.), POSTECH, Korea as an Assistant Professor in 2020 and was appointed as an Associate Professor since 2023. I w",
-     "reviewer": "claude-s3-1216-websites",
+     "tie_quote": "I joined POSTECH as an assistant professor in 2020",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own member page on the AMI lab he leads (now KAIST); it names the POSTECH Assistant/Associate Professor posts 2020-2024; rule 1217B (the POSTECH-era site ami.postech.ac.kr is robots-refused: not worked around)."
+     "reviewed_on": "2026-12-18",
+     "note": "Now at KAIST (2025). His POSTECH lab member page, Wayback capture of 2024-11-27 (slurm 32995013), prints his name and the POSTECH post. Archived copy only; no live fetch of ami.postech.ac.kr (robots-refused earlier, not worked around). Replaces the KAIST page row."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "His own member page on the AMI lab he leads (now KAIST); it names the POSTECH Assistant/Associate Professor posts 2020-2024; rule 1217B (the POSTECH-era site ami.postech.ac.kr is robots-refused: not worked around).",
+   "verification_reason": "Now at KAIST (2025). His POSTECH lab member page, Wayback capture of 2024-11-27 (slurm 32995013), prints his name and the POSTECH post. Archived copy only; no live fetch of ami.postech.ac.kr (robots-refused earlier, not worked around). Replaces the KAIST page row.",
    "review_prior": {
     "coverage": "pending",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
    },
-   "verification_quote": "nced machine intelligence lab ami lab kaist members members tae hyun oh ph tae hyun oh ph status professor mail mailto thoh kaist ac kr gmail com resea"
+   "verification_quote": "tae hyun oh ph members members tae hyun oh ph tae hyun oh ph status professor mail taehyun "
   },
   {
    "pi": "Kweon, Jae Ryong",
