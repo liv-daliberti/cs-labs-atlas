@@ -2330,8 +2330,8 @@
   {
    "pi": "Kin Leung",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.imperial.ac.uk/computing/people/academic-staff/: ok_wayback; department_listing_link http://www.commsp.ee.ic.ac.uk/~kkleung/: listed; department_listing https://www.imperial.ac.uk/computing/people/photos/academic/: ok_wayback; department_listing_link http://www.doc.ic.ac.uk/~kkleung/: listed; 4 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T12:48:58+00:00",
    "checks": [
     {
@@ -2408,6 +2408,18 @@
      "url": "https://orcid.org/0000-0002-3860-6257/person.json",
      "at": "2026-12-18T12:48:58+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250917072630id_/http://www.commsp.ee.ic.ac.uk/~kkleung/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "e287e627cec13f5cd754af2e029756c9e804689ae1dc469cac65204f14a45efc",
+     "name_quote": "Welcome to Kin K. Leung's Home Page",
+     "tie_quote": "Tanaka Chair Professor (2004-now)",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage; page prints Kin K. Leung (register name Kin Leung). The Imperial computing academic-staff listing (sha f91291ab...) links this URL under anchor \"Professor Kin Leung\". Archived copy 2025-09-17."
     }
    ],
    "places_checked": [
@@ -2421,11 +2433,38 @@
    "checked_at": "2026-12-18T12:48:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20250917072630id_/http://www.commsp.ee.ic.ac.uk/~kkleung/",
+   "kind": "pi_homepage",
+   "sha256": "e287e627cec13f5cd754af2e029756c9e804689ae1dc469cac65204f14a45efc",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250917072630id_/http://www.commsp.ee.ic.ac.uk/~kkleung/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "e287e627cec13f5cd754af2e029756c9e804689ae1dc469cac65204f14a45efc",
+     "name_quote": "Welcome to Kin K. Leung's Home Page",
+     "tie_quote": "Tanaka Chair Professor (2004-now)",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage; page prints Kin K. Leung (register name Kin Leung). The Imperial computing academic-staff listing (sha f91291ab...) links this URL under anchor \"Professor Kin Leung\". Archived copy 2025-09-17."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage; page prints Kin K. Leung (register name Kin Leung). The Imperial computing academic-staff listing (sha f91291ab...) links this URL under anchor \"Professor Kin Leung\". Archived copy 2025-09-17.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "welcome to kin leung home page leung kin normal leung kin 18 225 2024 07 25t09 36 00z 2025 07 06t20 "
   },
   {
    "pi": "Alessio Lomuscio",
@@ -12955,8 +12994,8 @@
   {
    "pi": "Paul Bilokon",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-imperial-sweepW-1218, 2026-12-18): Coordinator 12-18: his Imperial profile (Casual - Visiting Lecturer, Mathematics) links only https://thalesians.com/, the site of a company he founded and runs as CEO, which is not his homepage or a research group he leads at Imperial; www.paulbilokon.com is refused by the kit (recorded, not worked around). No other own site found.",
    "audited_at": "2026-12-18T14:42:15+00:00",
    "checks": [
     {
@@ -13033,6 +13072,14 @@
      "source_sha256": "32d448e5e0a3f87fcf7e5bcfb5d4c8d9bd7db409c4b7f98a5d8c5a14b7140db5",
      "source_capture_url": null,
      "provenance": "recovered_from_cached_profile_html"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.imperial.ac.uk/people/paul.bilokon01",
+     "at": "2026-12-18T18:25:29+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "32d448e5e0a3f87fcf7e5bcfb5d4c8d9bd7db409c4b7f98a5d8c5a14b7140db5",
+     "quote": "Paul Bilokon Casual - Visiting Lecturer Department of Mathematics"
     }
    ],
    "places_checked": [
@@ -13047,44 +13094,18 @@
    "checked_at": "2026-12-18T14:42:15+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://thalesians.com/",
-   "kind": "lab_site",
-   "people_page": "https://thalesians.com/about/people/",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": "https://www.imperial.ac.uk/people/paul.bilokon01",
-   "sha256": "880dcb1470f885a964691ce0243a0d6e1dec382e6ab36dec0b8508abb7131912",
-   "evidence": {
-    "url": "https://thalesians.com/",
-    "sha256": "880dcb1470f885a964691ce0243a0d6e1dec382e6ab36dec0b8508abb7131912",
-    "quote": "lleled expertise in shipping. It is led by Oleksandr (Alex) Bilokon, an industry leader with decades of seagoing and managerial"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://thalesians.com/",
-     "on": "https://www.imperial.ac.uk/people/paul.bilokon01",
-     "at": "2026-12-18T14:42:07+00:00",
-     "result": "listed",
-     "anchor": "Thalesians Ltd (opens in a new tab) ⁠",
-     "linked_url": "https://www.thalesians.com/",
-     "source_sha256": "32d448e5e0a3f87fcf7e5bcfb5d4c8d9bd7db409c4b7f98a5d8c5a14b7140db5",
-     "source_capture_url": null,
-     "provenance": "recovered_from_cached_profile_html"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": true,
-   "verified_via": {
-    "source": "people_link",
-    "url": "https://thalesians.com/about/people/",
-    "sha256": "67874cbfa6b90bc5ec485817b405f1bc50d1783e9cfee8b576efe3bd30a7f6e4"
-   },
-   "verification_quote": " are the company most important resource board of directors paul bilokon phd ceo and founder of thalesians ltd previously served as director and head of"
+   "rejected_url": "https://thalesians.com/",
+   "rejected_reason": "Coordinator 12-18: his Imperial profile (Casual - Visiting Lecturer, Mathematics) links only https://thalesians.com/, the site of a company he founded and runs as CEO, which is not his homepage or a research group he leads at Imperial; www.paulbilokon.com is refused by the kit (recorded, not worked around). No other own site found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://www.imperial.ac.uk/people/paul.bilokon01",
+     "sha256": "32d448e5e0a3f87fcf7e5bcfb5d4c8d9bd7db409c4b7f98a5d8c5a14b7140db5",
+     "quote": "Paul Bilokon Casual - Visiting Lecturer Department of Mathematics"
+    }
+   ]
   },
   {
    "pi": "Roberto Bondesan",
@@ -14368,8 +14389,8 @@
   {
    "pi": "Colin J. Cotter",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official profile lists no personal link; his blog blogs.imperial.ac.uk/colinjcotter/ answered 410 on 2026-12-18 (archived copy requested); profiles.imperial.ac.uk/colin.cotter is a profile card.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T14:42:16+00:00",
    "checks": [
     {
@@ -14400,12 +14421,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/colin.cotter",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "ccbc3110dea851a280771d4c8066f673701f4b31ec0578cc3b9db9da6413c6db",
-     "quote": "Colin Cotter"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220705234223id_/https://blogs.imperial.ac.uk/colinjcotter/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "556dd2d57957ec37376ad7ffc090f510c92dfdb18c23702ca2685e4cd474070a",
+     "name_quote": "Imperial College London Colin Cotter",
+     "tie_quote": "Imperial blogs Colin Cotter",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): His own blog on the Imperial blogs host (title Colin Cotter, \"My Research\" posts). Live address answers 410 as of 2026-12-18; archived copy 2022-07-05. Blog, not a lab page; posts are 2014-2016."
     }
    ],
    "places_checked": [
@@ -14416,18 +14441,38 @@
    "checked_at": "2026-12-18T14:42:16+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official profile lists no personal link; his blog blogs.imperial.ac.uk/colinjcotter/ answered 410 on 2026-12-18 (archived copy requested); profiles.imperial.ac.uk/colin.cotter is a profile card.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20220705234223id_/https://blogs.imperial.ac.uk/colinjcotter/",
+   "kind": "pi_homepage",
+   "sha256": "556dd2d57957ec37376ad7ffc090f510c92dfdb18c23702ca2685e4cd474070a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/colin.cotter",
-     "sha256": "ccbc3110dea851a280771d4c8066f673701f4b31ec0578cc3b9db9da6413c6db",
-     "quote": "Colin Cotter"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20220705234223id_/https://blogs.imperial.ac.uk/colinjcotter/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "556dd2d57957ec37376ad7ffc090f510c92dfdb18c23702ca2685e4cd474070a",
+     "name_quote": "Imperial College London Colin Cotter",
+     "tie_quote": "Imperial blogs Colin Cotter",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): His own blog on the Imperial blogs host (title Colin Cotter, \"My Research\" posts). Live address answers 410 as of 2026-12-18; archived copy 2022-07-05. Blog, not a lab page; posts are 2014-2016."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): His own blog on the Imperial blogs host (title Colin Cotter, \"My Research\" posts). Live address answers 410 as of 2026-12-18; archived copy 2022-07-05. Blog, not a lab page; posts are 2014-2016.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "colin cotter applied mathematics and computational science skip to main content skip to blog"
   },
   {
    "pi": "David M. Evans",
@@ -14553,8 +14598,8 @@
   {
    "pi": "Jeroen S. W. Lamb",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): The official Imperial profile links http://www.ma.ic.ac.uk/~jswlamb/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T14:44:13+00:00",
    "checks": [
     {
@@ -14656,12 +14701,16 @@
      "sha256": "d840261c59cea224d8683bca3237c767ab432f690125930647e2575a1cb3a350"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/jsw.lamb",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "92d45a21fb81f9dc81db4742126344dc619176f77b8381977690f4448c80d5c7",
-     "quote": "www.ma.ic.ac.uk/~jswlamb"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250526025746id_/http://www.ma.ic.ac.uk/~jswlamb/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "dee13d6a00b9fa09ebba44da786b1d781693dd00f5d0479b3b6d36524eef1cc9",
+     "name_quote": "PROFESSOR JEROEN LAMB Professor in Mathematics",
+     "tie_quote": "Director of Research, Department of Mathematics",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): Page (also the DynamIC group home; lists staff, postdocs, PhD students) prints the short form \"Jeroen Lamb\", not \"Jeroen S. W. Lamb\". The official Imperial profile lists http://www.ma.ic.ac.uk/~jswlamb/ as an external link (anchor text is the URL itself). Archived copy 2025-05-26."
     }
    ],
    "places_checked": [
@@ -14675,18 +14724,53 @@
    "checked_at": "2026-12-18T14:44:13+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official Imperial profile links http://www.ma.ic.ac.uk/~jswlamb/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20250526025746id_/http://www.ma.ic.ac.uk/~jswlamb/",
+   "kind": "pi_homepage",
+   "sha256": "dee13d6a00b9fa09ebba44da786b1d781693dd00f5d0479b3b6d36524eef1cc9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/jsw.lamb",
-     "sha256": "92d45a21fb81f9dc81db4742126344dc619176f77b8381977690f4448c80d5c7",
-     "quote": "www.ma.ic.ac.uk/~jswlamb"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250526025746id_/http://www.ma.ic.ac.uk/~jswlamb/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "dee13d6a00b9fa09ebba44da786b1d781693dd00f5d0479b3b6d36524eef1cc9",
+     "name_quote": "PROFESSOR JEROEN LAMB Professor in Mathematics",
+     "tie_quote": "Director of Research, Department of Mathematics",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): Page (also the DynamIC group home; lists staff, postdocs, PhD students) prints the short form \"Jeroen Lamb\", not \"Jeroen S. W. Lamb\". The official Imperial profile lists http://www.ma.ic.ac.uk/~jswlamb/ as an external link (anchor text is the URL itself). Archived copy 2025-05-26."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Page (also the DynamIC group home; lists staff, postdocs, PhD students) prints the short form \"Jeroen Lamb\", not \"Jeroen S. W. Lamb\". The official Imperial profile lists http://www.ma.ic.ac.uk/~jswlamb/ as an external link (anchor text is the URL itself). Archived copy 2025-05-26.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "PROFESSOR JEROEN LAMB Professor in Mathematics",
+   "retained_review": {
+    "reviewer": "claude-imperial-sweepW-1218",
+    "reviewed_on": "2026-12-18",
+    "why": "Owned page names the PI by a short form ('PROFESSOR JEROEN LAMB Professor in Mathematics') the full-name verifier cannot match; official source https://profiles.imperial.ac.uk/jsw.lamb binds it to the registered person ('http://www.ma.ic.ac.uk/~jswlamb/'). Page (also the DynamIC group home; lists staff, postdocs, PhD students) prints the short form \"Jeroen Lamb\", not \"Jeroen S. W. Lamb\". The official Imperial profile lists http://www.ma.ic.ac.uk/~jswlamb/ as an external link (anchor text is the URL itself). Archived copy 2025-05-26.",
+    "selected_url": "https://web.archive.org/web/20250526025746id_/http://www.ma.ic.ac.uk/~jswlamb/",
+    "selected_sha256": "dee13d6a00b9fa09ebba44da786b1d781693dd00f5d0479b3b6d36524eef1cc9",
+    "name_quote": "PROFESSOR JEROEN LAMB Professor in Mathematics",
+    "tie_quote": "Director of Research, Department of Mathematics",
+    "binding_source": {
+     "url": "https://profiles.imperial.ac.uk/jsw.lamb",
+     "sha256": "8359289064df8f3aea058564ab3993f2b3f85b2aca3024abe312421109d22c17",
+     "quote": "http://www.ma.ic.ac.uk/~jswlamb/"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "John W. Barrett",
@@ -14962,7 +15046,7 @@
    "pi": "Niall M. Adams",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): The official Imperial profile links http://stats.ma.ic.ac.uk/~nadams; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "reason": "reviewed (claude-imperial-sweepW-1218, 2026-12-18): The official Imperial profile links http://stats.ma.ic.ac.uk/~nadams; our live fetch was refused (stored robots/status gives no usable permission: 301/403/TLS error), so the page was not read. CDX check 2026-12-18 found no 200 capture of http://stats.ma.ic.ac.uk/~nadams in 2018-2025. An archived copy was sought and none exists in 2018-2025, so the page could not be read at all. Not proof the site has no content.",
    "audited_at": "2026-12-18T14:46:47+00:00",
    "checks": [
     {
@@ -15091,10 +15175,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://profiles.imperial.ac.uk/n.adams",
-     "at": "2026-12-18T17:08:47+00:00",
+     "at": "2026-12-18T18:25:29+00:00",
      "result": "reviewed_host_access_blocked",
-     "sha256": "0db06d32a15f777484fa7bbebf25ee5aa7bbe0fd79397df369bb65f831684e14",
-     "quote": "stats.ma.ic.ac.uk/~nadams"
+     "sha256": "d8f73f188244c0f1f4a9df06d4215cfba3d8729a649cb2607bd9bafcbd4428ef",
+     "quote": "http://stats.ma.ic.ac.uk/~nadams"
     }
    ],
    "places_checked": [
@@ -15122,13 +15206,13 @@
     "pubs_page": null
    },
    "rejected_url": "https://www.imperial.ac.uk/visit/",
-   "rejected_reason": "The official Imperial profile links http://stats.ma.ic.ac.uk/~nadams; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "rejected_reason": "The official Imperial profile links http://stats.ma.ic.ac.uk/~nadams; our live fetch was refused (stored robots/status gives no usable permission: 301/403/TLS error), so the page was not read. CDX check 2026-12-18 found no 200 capture of http://stats.ma.ic.ac.uk/~nadams in 2018-2025. An archived copy was sought and none exists in 2018-2025, so the page could not be read at all. Not proof the site has no content.",
    "reason_type": "access_blocked",
    "review_sources": [
     {
      "url": "https://profiles.imperial.ac.uk/n.adams",
-     "sha256": "0db06d32a15f777484fa7bbebf25ee5aa7bbe0fd79397df369bb65f831684e14",
-     "quote": "stats.ma.ic.ac.uk/~nadams"
+     "sha256": "d8f73f188244c0f1f4a9df06d4215cfba3d8729a649cb2607bd9bafcbd4428ef",
+     "quote": "http://stats.ma.ic.ac.uk/~nadams"
     }
    ]
   },
@@ -15136,7 +15220,7 @@
    "pi": "Nicholas A. Heard",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): The official Imperial profile links http://stats.ma.ic.ac.uk/~naheard/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "reason": "reviewed (claude-imperial-sweepW-1218, 2026-12-18): The official Imperial profile links http://stats.ma.ic.ac.uk/~naheard/; our live fetch was refused (stored robots/status gives no usable permission: 301/403/TLS error), so the page was not read. CDX check 2026-12-18 found no 200 capture of http://stats.ma.ic.ac.uk/~naheard/ in 2018-2025. An archived copy was sought and none exists in 2018-2025, so the page could not be read at all. Not proof the site has no content.",
    "audited_at": "2026-12-18T14:41:52+00:00",
    "checks": [
     {
@@ -15169,7 +15253,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://profiles.imperial.ac.uk/n.heard",
-     "at": "2026-12-18T17:08:47+00:00",
+     "at": "2026-12-18T18:25:29+00:00",
      "result": "reviewed_host_access_blocked",
      "sha256": "d161cae46956223393cf7aa170b74dcbf1496cf6458a1ef22839d181eaa34639",
      "quote": "stats.ma.ic.ac.uk/~naheard"
@@ -15187,7 +15271,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official Imperial profile links http://stats.ma.ic.ac.uk/~naheard/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "rejected_reason": "The official Imperial profile links http://stats.ma.ic.ac.uk/~naheard/; our live fetch was refused (stored robots/status gives no usable permission: 301/403/TLS error), so the page was not read. CDX check 2026-12-18 found no 200 capture of http://stats.ma.ic.ac.uk/~naheard/ in 2018-2025. An archived copy was sought and none exists in 2018-2025, so the page could not be read at all. Not proof the site has no content.",
    "review_sources": [
     {
      "url": "https://profiles.imperial.ac.uk/n.heard",
@@ -15459,8 +15543,8 @@
   {
    "pi": "Harry Zheng",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): The official Imperial profile links http://www.ma.ic.ac.uk/~hz; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T13:18:29+00:00",
    "checks": [
     {
@@ -15529,12 +15613,16 @@
      "sha256": "d840261c59cea224d8683bca3237c767ab432f690125930647e2575a1cb3a350"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/h.zheng",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "4efc261d652ffc32393a1690895b2308b844be49c2aadc60b30fc14970abb1af",
-     "quote": "www.ma.ic.ac.uk/~hz"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250708134356id_/http://www.ma.ic.ac.uk/~hz",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "935f5b2505e47efe09da08d620add289957eccd3951ba318130c6bc35701d309",
+     "name_quote": "Harry Zheng Professor of Mathematics",
+     "tie_quote": "Department of Mathematics, Imperial College, London SW7 2BZ",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on Imperial maths host; the official profile h.zheng links this URL. Archived copy 2025-07-08."
     }
    ],
    "places_checked": [
@@ -15547,18 +15635,38 @@
    "checked_at": "2026-12-18T13:18:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official Imperial profile links http://www.ma.ic.ac.uk/~hz; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20250708134356id_/http://www.ma.ic.ac.uk/~hz",
+   "kind": "pi_homepage",
+   "sha256": "935f5b2505e47efe09da08d620add289957eccd3951ba318130c6bc35701d309",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/h.zheng",
-     "sha256": "4efc261d652ffc32393a1690895b2308b844be49c2aadc60b30fc14970abb1af",
-     "quote": "www.ma.ic.ac.uk/~hz"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250708134356id_/http://www.ma.ic.ac.uk/~hz",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "935f5b2505e47efe09da08d620add289957eccd3951ba318130c6bc35701d309",
+     "name_quote": "Harry Zheng Professor of Mathematics",
+     "tie_quote": "Department of Mathematics, Imperial College, London SW7 2BZ",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on Imperial maths host; the official profile h.zheng links this URL. Archived copy 2025-07-08."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage on Imperial maths host; the official profile h.zheng links this URL. Archived copy 2025-07-08.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "harry zheng zheng harry normal zheng harry 2022 04 27t16 27 00z 2022 05 27t12 10 00z 234 22"
   },
   {
    "pi": "Dante Kalise",
@@ -15662,8 +15770,8 @@
   {
    "pi": "Andrew Duncan",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): The official Imperial profile links http://wwwf.imperial.ac.uk/~aduncan/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T13:18:30+00:00",
    "checks": [
     {
@@ -15694,12 +15802,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/a.duncan",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "7877f3e1df47e282b07814940f1d47c32ea08ec2d0918cd0853cf33aed92da92",
-     "quote": "http://wwwf.imperial.ac.uk/~aduncan/"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210513040132id_/http://wwwf.imperial.ac.uk/~aduncan/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "d6bc19b987abaf6a73621ba6a2b32f16d2d38c1489f2127930b3fc502c354601",
+     "name_quote": "Andrew B. Duncan Lecturer in Statistics and Data Centric Engineering",
+     "tie_quote": "Imperial College London & The Alan Turing Institute",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on wwwf.imperial.ac.uk, page prints Andrew B. Duncan (register name Andrew Duncan); official profile a.duncan links the URL. Archived copy 2021-05-13 (2021 capture; page also has a Research Group tab)."
     }
    ],
    "places_checked": [
@@ -15708,24 +15820,44 @@
    "checked_at": "2026-12-18T13:18:29+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official Imperial profile links http://wwwf.imperial.ac.uk/~aduncan/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20210513040132id_/http://wwwf.imperial.ac.uk/~aduncan/",
+   "kind": "pi_homepage",
+   "sha256": "d6bc19b987abaf6a73621ba6a2b32f16d2d38c1489f2127930b3fc502c354601",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/a.duncan",
-     "sha256": "7877f3e1df47e282b07814940f1d47c32ea08ec2d0918cd0853cf33aed92da92",
-     "quote": "http://wwwf.imperial.ac.uk/~aduncan/"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210513040132id_/http://wwwf.imperial.ac.uk/~aduncan/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "d6bc19b987abaf6a73621ba6a2b32f16d2d38c1489f2127930b3fc502c354601",
+     "name_quote": "Andrew B. Duncan Lecturer in Statistics and Data Centric Engineering",
+     "tie_quote": "Imperial College London & The Alan Turing Institute",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on wwwf.imperial.ac.uk, page prints Andrew B. Duncan (register name Andrew Duncan); official profile a.duncan links the URL. Archived copy 2021-05-13 (2021 capture; page also has a Research Group tab)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage on wwwf.imperial.ac.uk, page prints Andrew B. Duncan (register name Andrew Duncan); official profile a.duncan links the URL. Archived copy 2021-05-13 (2021 capture; page also has a Research Group tab).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "andrew duncan search andrew duncan home projects publications research group teaching andrew "
   },
   {
    "pi": "Sheehan Olver",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): The official Imperial profile links http://wwwf.imperial.ac.uk/~solver/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T14:44:14+00:00",
    "checks": [
     {
@@ -15756,12 +15888,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/s.olver",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "731d2042462d2769a24208ba84b4f6c972068b56ac1b00c3bf5f0354a2e0c2c7",
-     "quote": "Personal web page"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210509122927id_/http://wwwf.imperial.ac.uk/~solver/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "621f8d1158310a5fcee9e5232800935723b77cae61bf6fa03053268540307b06",
+     "name_quote": "Dr Sheehan Olver Reader",
+     "tie_quote": "Department of Mathematics Imperial College London, SW7 2AZ",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on wwwf.imperial.ac.uk; official profile s.olver links it as \"Personal web page\". Archived copy 2021-05-09."
     }
    ],
    "places_checked": [
@@ -15771,18 +15907,38 @@
    "checked_at": "2026-12-18T14:44:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official Imperial profile links http://wwwf.imperial.ac.uk/~solver/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20210509122927id_/http://wwwf.imperial.ac.uk/~solver/",
+   "kind": "pi_homepage",
+   "sha256": "621f8d1158310a5fcee9e5232800935723b77cae61bf6fa03053268540307b06",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/s.olver",
-     "sha256": "731d2042462d2769a24208ba84b4f6c972068b56ac1b00c3bf5f0354a2e0c2c7",
-     "quote": "Personal web page"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20210509122927id_/http://wwwf.imperial.ac.uk/~solver/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "621f8d1158310a5fcee9e5232800935723b77cae61bf6fa03053268540307b06",
+     "name_quote": "Dr Sheehan Olver Reader",
+     "tie_quote": "Department of Mathematics Imperial College London, SW7 2AZ",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on wwwf.imperial.ac.uk; official profile s.olver links it as \"Personal web page\". Archived copy 2021-05-09."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage on wwwf.imperial.ac.uk; official profile s.olver links it as \"Personal web page\". Archived copy 2021-05-09.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "sheehan olver dr sheehan olver reader department of mathematics imperial college london sw7 2"
   },
   {
    "pi": "Sarah Filippi",
@@ -15994,8 +16150,8 @@
   {
    "pi": "Cristopher Salvi",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official profile links only GitHub and Logos Research; his personal site crispitagorico.github.io answered 404 on 2026-12-18 (an archived copy is requested). Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T13:18:33+00:00",
    "checks": [
     {
@@ -16026,12 +16182,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/c.salvi",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "3aa838d87c269e11795b17851a1d65d44f9ecf23912a9506edca84c92e3988d9",
-     "quote": "Cristopher Salvi"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240602210020id_/https://crispitagorico.github.io/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "35fd0e1add2fa99863efae0e492ffae7692a8f10b22c9c8d2f61b4f931e4ec34",
+     "name_quote": "Cristopher Salvi I am a Lecturer",
+     "tie_quote": "Department of Mathematics at Imperial College London",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own academic site (AcademicPages) naming him and his Imperial maths post; lists his PhD students and postdocs. Live site answered 404 on 2026-12-18; archived copy 2024-06-02. Note: official profile links GitHub and Logos Research, not this site, so the tie to Imperial is the page text itself."
     }
    ],
    "places_checked": [
@@ -16040,18 +16200,38 @@
    "checked_at": "2026-12-18T13:18:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official profile links only GitHub and Logos Research; his personal site crispitagorico.github.io answered 404 on 2026-12-18 (an archived copy is requested). Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20240602210020id_/https://crispitagorico.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "35fd0e1add2fa99863efae0e492ffae7692a8f10b22c9c8d2f61b4f931e4ec34",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/c.salvi",
-     "sha256": "3aa838d87c269e11795b17851a1d65d44f9ecf23912a9506edca84c92e3988d9",
-     "quote": "Cristopher Salvi"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240602210020id_/https://crispitagorico.github.io/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "35fd0e1add2fa99863efae0e492ffae7692a8f10b22c9c8d2f61b4f931e4ec34",
+     "name_quote": "Cristopher Salvi I am a Lecturer",
+     "tie_quote": "Department of Mathematics at Imperial College London",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own academic site (AcademicPages) naming him and his Imperial maths post; lists his PhD students and postdocs. Live site answered 404 on 2026-12-18; archived copy 2024-06-02. Note: official profile links GitHub and Logos Research, not this site, so the tie to Imperial is the page text itself."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own academic site (AcademicPages) naming him and his Imperial maths post; lists his PhD students and postdocs. Live site answered 404 on 2026-12-18; archived copy 2024-06-02. Note: official profile links GitHub and Logos Research, not this site, so the tie to Imperial is the page text itself.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "cristopher salvi home you are using an outdated browser please upgrade your browser to improve y"
   },
   {
    "pi": "Eric E. Keaveny",
@@ -19559,7 +19739,7 @@
    "pi": "Eiman Kanjo",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): The official Imperial profile links http://www.smartsesninglab.com/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "reason": "reviewed (claude-imperial-sweepW-1218, 2026-12-18): The official Imperial profile links http://www.smartsesninglab.com/ (anchor text \"Smart Sensing Lab\"; the href is spelled smartsesninglab.com on the profile); our live fetch was refused (stored robots/status gives no usable permission: 301/403/TLS error), so the page was not read. CDX check 2026-12-18 found no 200 capture of http://www.smartsesninglab.com/ in 2018-2025. An archived copy was sought and none exists in 2018-2025, so the page could not be read at all. Not proof the site has no content.",
    "audited_at": "2026-12-18T13:18:48+00:00",
    "checks": [
     {
@@ -19583,7 +19763,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://profiles.imperial.ac.uk/e.kanjo",
-     "at": "2026-12-18T17:08:47+00:00",
+     "at": "2026-12-18T18:25:29+00:00",
      "result": "reviewed_host_access_blocked",
      "sha256": "5381b616c89623ce0ca967f9c41db57c1fbf7b08a00d34d38104d98000c28316",
      "quote": "Smart Sensing Lab"
@@ -19595,7 +19775,7 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "The official Imperial profile links http://www.smartsesninglab.com/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "rejected_reason": "The official Imperial profile links http://www.smartsesninglab.com/ (anchor text \"Smart Sensing Lab\"; the href is spelled smartsesninglab.com on the profile); our live fetch was refused (stored robots/status gives no usable permission: 301/403/TLS error), so the page was not read. CDX check 2026-12-18 found no 200 capture of http://www.smartsesninglab.com/ in 2018-2025. An archived copy was sought and none exists in 2018-2025, so the page could not be read at all. Not proof the site has no content.",
    "reason_type": "access_blocked",
    "review_sources": [
     {
@@ -19844,8 +20024,8 @@
   {
    "pi": "Wei Dai",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): The official Imperial profile links http://www.ee.imperial.ac.uk/wei.dai/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T14:44:24+00:00",
    "checks": [
     {
@@ -19915,12 +20095,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/wei.dai1",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "10c626e9f282df349b77659bee361560b00978dfc7725ec38e11641f82db7e36",
-     "quote": "my personal webpage"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250609180052id_/http://www.ee.imperial.ac.uk/wei.dai/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "10d3207bfb505c4736f5f7d247bd56de79b31febcbe4bb88cc749b0c6f1d3b3d",
+     "name_quote": "Dr. Wei Dai Senior Lecturer",
+     "tie_quote": "Electrical and Electronic Engineering Imperial College London",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Common name, but page states Imperial EEE room and Senior Lecturer post, and the official Imperial profile (people/wei.dai1) links it as \"my personal webpage\". Archived copy 2025-06-09."
     }
    ],
    "places_checked": [
@@ -19935,18 +20119,38 @@
    "checked_at": "2026-12-18T14:44:24+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official Imperial profile links http://www.ee.imperial.ac.uk/wei.dai/; our fetch was refused (stored robots/status for that host gives no usable permission: 301/403/TLS error), so the page was not read. An archived copy is requested.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20250609180052id_/http://www.ee.imperial.ac.uk/wei.dai/",
+   "kind": "pi_homepage",
+   "sha256": "10d3207bfb505c4736f5f7d247bd56de79b31febcbe4bb88cc749b0c6f1d3b3d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/wei.dai1",
-     "sha256": "10c626e9f282df349b77659bee361560b00978dfc7725ec38e11641f82db7e36",
-     "quote": "my personal webpage"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250609180052id_/http://www.ee.imperial.ac.uk/wei.dai/",
+     "at": "2026-12-18T18:25:29+00:00",
+     "sha256": "10d3207bfb505c4736f5f7d247bd56de79b31febcbe4bb88cc749b0c6f1d3b3d",
+     "name_quote": "Dr. Wei Dai Senior Lecturer",
+     "tie_quote": "Electrical and Electronic Engineering Imperial College London",
+     "reviewer": "claude-imperial-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Common name, but page states Imperial EEE room and Senior Lecturer post, and the official Imperial profile (people/wei.dai1) links it as \"my personal webpage\". Archived copy 2025-06-09."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Common name, but page states Imperial EEE room and Senior Lecturer post, and the official Imperial profile (people/wei.dai1) links it as \"my personal webpage\". Archived copy 2025-06-09.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "dr wei dai imperial college home people research publications teaching dr wei dai senior l"
   },
   {
    "pi": "Panagiotis Angeloudis",
