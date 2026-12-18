@@ -36,3 +36,13 @@ The runner (fetch, extract, gaps, deep) was stopped during `deep` on 2026-12-18 
   - Zixuan Li: 2025 corrected to 2023 (Assistant Professor, ICT, 2023-2025; D-0202(2)).
   - Ernst Moritz Hahn: 2013-2017; the end comes from the same quote ("6/2013 - 10/2017: Research Associate Professor, ... Institute of Software").
 - `gap-year-evidence.json` and `department-gap-years.json`: the gaps step tried the IIE supervisor and research-staff pages for 2019, 2020, 2022 and 2023 and proved nothing. The stored 2022-2023 captures of `xsjy2020/dsjs2020/` are page shells without the supervisor list, though the 2021, 2024 and 2025 captures of the same URL carry it. The 223 IIE holes stay open for a department-first round.
+
+## Source ladder (D-0143, 2026-12-18): IIE department-first round 1 (CAS-S4IIE-1218)
+
+IIE supervisor holes: 223 PIs, 655 gap-years (2019, 2020, 2022, 2023). Closed by dated department-level lists, cited per PI in `gap_year_evidence` (D-0149):
+
+- 2019 and 2020: the IIE 导师介绍 articles under `yjsjy_101173/dsyd/`, which the first-pass `gaps` step never fetched (it read only the dsyd 2017 article and the shell index): "2019年招生导师列表" (`201807/t20180712_5041742.html`, memento 2019-07-16) and "2020年招生导师列表" (`201907/t20190722_5345078.html`, published 2019-07-22, memento 2020-05-22). The dsyd index itself is a 184-byte stub.
+- 2022: the 2022-01-08 capture of `xsjy2020/dsjs2020/` carries the list only as an embedded image (`W020211231429471787077.png`, "2022年信息工程研究所招生导师列表", 187 rows read by eye, no Chinese OCR available). The 2022-06 to 2023-03 captures of the page have no list at all.
+- Result: 486 of 655 gap-years closed, 59 PIs fully closed; gate 4 open items 224 to 165. Quotes in the 2022 items are transcribed from the image.
+- Still open: 2023 for every PI (no 2023 supervisor list found: CDX of dsjs2020, zsxx2020, zxtz2020 and kybm2020/dsyjs2020 checked; the 2023-03 candidate was a retest-line notice), plus 4 PI-years in 2019, 6 in 2020 and 1 in 2022 whose name is not on that year's list.
+- Not tried by this round: 2023 admissions catalogues (split to CAS-S4IIE-SRC-1218) and the 2021 image list (`W020201214543906988049.jpg`, memento 2021-01-02), which could close the 2020 stragglers.
