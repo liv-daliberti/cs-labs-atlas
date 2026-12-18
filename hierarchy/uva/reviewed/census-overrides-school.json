@@ -96,23 +96,39 @@
   ],
   "periods": [
    {
-    "id": "uva-cv-michael-albert-2018-08",
-    "start": "2018-08",
-    "end": "2026-05",
-    "datePrecision": "month",
+    "id": "override_period_gaps_uva_michael_albert",
+    "start": "2024",
+    "end": null,
+    "asof": "2026-12-03",
+    "datePrecision": "year",
     "evidence": [
      {
-      "url": "https://www.michaelalbert.co/CV/Michael Albert - CV.pdf",
-      "sha256": "8c954e07f86ebcbcdf6b75948a4b611c5dccbd1b36ceaf957ac82b275ea55e19",
-      "quote": "University of Virginia Charlottesville, VA Assistant Professor with Appointments in the Darden School of Business, Computer Science, and Engi- neering Systems and Environments August 2018 - May 2026",
-      "observed": "2026-12-08",
-      "source": "Faculty-owned CV; original PDF read and hash replayed",
-      "kind": "faculty_cv"
+      "url": "https://web.archive.org/web/20240306202520id_/https://engineering.virginia.edu/department/computer-science/people",
+      "sha256": "81998362c1a969d3e7cdba737af635615b491cf78a7cd4473907fbfd0000378d",
+      "quote": "Michael J. Albert﻿ Assistant Professor- Darden Business School Assistant Professor- Computer Science (by courtesy)",
+      "observed": "2024-03-06",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20250316182506id_/https://www.darden.virginia.edu/faculty-research/directory/michael-albert",
+      "sha256": "355adda79922781def5906632e0632ec2f2b0c485dc411e6193f629337768c0f",
+      "quote": "Michael Albert Assistant Professor of Business Administration Office FOB 269 Phone ",
+      "observed": "2025-03-16",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://www.michaelalbert.co/",
+      "sha256": "4191f20b4965670368e7767d7e1636d2c3ac0680c5d3e99d044d1ff0e2286108",
+      "quote": "I am the John Tyler Associate Professor of Business Administration at the Darden School of Business at the University of Virginia, where I have also held appointments in Computer Science and Engineering Systems and Environments in the School of Engineering and Applied Science.",
+      "observed": "2026-12-03T18:18:02",
+      "kind": "dept_listing"
      }
     ],
-    "reviewed": "2026-12-08"
+    "note": "Bridged from dated evidence for every year 2024-2026: listings, and for the gap years [2025] dated Wayback captures naming the PI with a professor title (hierarchy/uva/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
    }
-  ]
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Christopher L. Barrett": {
   "home_department": "Computer Science",
@@ -279,7 +295,11 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-08"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Bradford Campbell": {
   "home_department": "Computer Science",
@@ -680,7 +700,84 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-08"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_uva_david_evans",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-02-28",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160402070909id_/http://www.cs.virginia.edu:80/people/faculty/",
+      "sha256": "ed8c9ee0aa8bacba27bc9306c53f8337c32aa7860c5458f93350e77da3a306c0",
+      "quote": "David Evans [...] Professor",
+      "observed": "2016-04-02",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180501200409id_/http://www.cs.virginia.edu:80/~evans/index.html",
+      "sha256": "06de3ff4f1d35239ce5da04b9d21e1688ab89cd74e57f2dddc53a7df8c8768d9",
+      "quote": "David Evans Professor of Computer Science, University of Virginia Contacting Me ",
+      "observed": "2018-05-01",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190817214449id_/https://engineering.virginia.edu/faculty/david-evans",
+      "sha256": "4ddd0d567ae04b762fb0ed10f2f52db2a3353472dfbcee39ff68a79443c9a1b4",
+      "quote": "David Evans Professor",
+      "observed": "2019-08-17",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200925112120id_/https://engineering.virginia.edu/faculty/david-evans",
+      "sha256": "86d033d8e4183161c6dcd02ff85fffac05508b4fa27442f2978d6dc29c8a766c",
+      "quote": "David Evans Professor",
+      "observed": "2020-09-25",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210226105246id_/https://engineering.virginia.edu/faculty/david-evans",
+      "sha256": "761935037df3b655a49690a14160bc72020858f03c66beed22d80da6a0a91a30",
+      "quote": "David Evans Professor of Computer Science Home Find Faculty David Evans Bio For information about me and m",
+      "observed": "2021-02-26",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220519223509id_/https://engineering.virginia.edu/faculty/david-evans",
+      "sha256": "7cd8fdaea67cc4673f875a466f3c01cd00b6d24f009e09dd4f90db7aca89784b",
+      "quote": "David Evans Professor of Computer Science Home Find Faculty David Evans Bio For information about me and m",
+      "observed": "2022-05-19",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230324010201id_/https://engineering.virginia.edu/faculty/david-evans",
+      "sha256": "6942644af8007d17016e55af16e04aea35c6822cfdd380a033ef31af250f39c3",
+      "quote": "David Evans Professor of Computer Science Home Find Faculty David Evans Bio For information about me and m",
+      "observed": "2023-03-24",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240305053539id_/https://engineering.virginia.edu/faculty/david-evans",
+      "sha256": "791e3ed36837512a0ac67dcef1a5c1d409bea0226a3aedc3fb2efa2371c2a26c",
+      "quote": "David Evans Professor of Computer Science Home Find Faculty David Evans Bio For information about me and m",
+      "observed": "2024-03-05",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260228103402id_/https://engineering.virginia.edu/department/computer-science/people",
+      "sha256": "04e980a9d4eca02c32ad36d377a9dd3300e0b1ff85c782383b1a9e652e600a54",
+      "quote": "David Evans [...] Olsen Bicentennial Professor of Engineering [...] Professor of Computer Science",
+      "observed": "2026-02-28",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018, 2019, 2020, 2021, 2022, 2023, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/uva/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Denis Nekipelov": {
   "openalex": [
@@ -731,7 +828,84 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-08"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_uva_farzad_farnoud",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-02-28",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160927164827id_/http://www.ece.virginia.edu:80/faculty/",
+      "sha256": "368ce6a74aaf2b1ff03044442ced025c9187228fc1cb71208be181b9f10ec265",
+      "quote": "Farzad Farnoud [...] Assistant Professor",
+      "observed": "2016-09-27",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180127034125id_/http://www.people.virginia.edu:80/~ffh8x/",
+      "sha256": "6a6846df95e3449a8a216096251efab1f3473cc612c42a615a8206be7db1e977",
+      "quote": "Farzad Farnoud Assistant Professor",
+      "observed": "2018-01-27",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190720073727id_/https://engineering.virginia.edu/faculty/farzad-farnoud",
+      "sha256": "598654ab52758cff690613ac1b2dee932bf5a3f5999aa4bff8e2bdb6b11cdbab",
+      "quote": "Farzad Farnoud Assistant Professor",
+      "observed": "2019-07-20",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200528212322id_/https://engineering.virginia.edu/faculty/farzad-farnoud",
+      "sha256": "b04510f8ebb46549a0313141ce51ea961f185da1ce4418616edde09c53c7ec47",
+      "quote": "Farzad Farnoud Assistant Professor",
+      "observed": "2020-05-28",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210122095534id_/https://engineering.virginia.edu/faculty/farzad-farnoud",
+      "sha256": "d64f826f9be6209ddddafd5f2fee8b07688ca226501364902e188c932ab6d082",
+      "quote": "Farzad Farnoud Assistant Professor",
+      "observed": "2021-01-22",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220214044015id_/https://engineering.virginia.edu/faculty/farzad-farnoud",
+      "sha256": "9493a5ed08532099f6d30823a35be80bf71477100d8fa86dab2fddc94c084f35",
+      "quote": "Farzad Farnoud Assistant Professor",
+      "observed": "2022-02-14",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230318015143id_/https://engineering.virginia.edu/faculty/farzad-farnoud",
+      "sha256": "9ee76ac570092c9e54cb150e1e9a5a294000bf76a1e1907e2111c57c1f6865d4",
+      "quote": "Farzad Farnoud Assistant Professor",
+      "observed": "2023-03-18",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240105100104id_/https://engineering.virginia.edu/faculty/farzad-farnoud",
+      "sha256": "8bc33272f48770d05a9d2d24e5b8d160ee90338fb67d81b72bbac2096ca6f2d4",
+      "quote": "Farzad Farnoud Assistant Professor",
+      "observed": "2024-01-05",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260228103402id_/https://engineering.virginia.edu/department/computer-science/people",
+      "sha256": "04e980a9d4eca02c32ad36d377a9dd3300e0b1ff85c782383b1a9e652e600a54",
+      "quote": "Farzad Farnoud [...] Assistant Professor, Electrical and Computer Engineering [...] Assistant Professor, Computer Science",
+      "observed": "2026-02-28",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018, 2019, 2020, 2021, 2022, 2023, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/uva/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Felix Xiaozhu Lin": {
   "openalex": [
@@ -1129,7 +1303,84 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-08"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_uva_kevin_skadron",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-02-28",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160402070909id_/http://www.cs.virginia.edu:80/people/faculty/",
+      "sha256": "ed8c9ee0aa8bacba27bc9306c53f8337c32aa7860c5458f93350e77da3a306c0",
+      "quote": "Kevin Skadron [...] Harry Douglas Forsyth Professor and Department Chair",
+      "observed": "2016-04-02",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180115160540id_/http://www.cs.virginia.edu:80/~skadron/",
+      "sha256": "fe07dcb4fde114ba78010d86f2283bf361346049046d44df47899db0d46b815e",
+      "quote": "Kevin Skadron Harry Douglas Forsyth Professor",
+      "observed": "2018-01-15",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190823220058id_/https://engineering.virginia.edu/faculty/kevin-skadron",
+      "sha256": "81413c0189711b0e6839f85289a143830c4febbf30382d982b2cab68469dec44",
+      "quote": "Kevin Skadron Harry Douglas Forsyth Professor",
+      "observed": "2019-08-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200813060228id_/https://engineering.virginia.edu/faculty/kevin-skadron",
+      "sha256": "b135d47f43172a383600a2f51d1bf1dc1e5afb1557fbc4d0a584d34a74ddef8c",
+      "quote": "Kevin Skadron Harry Douglas Forsyth Professor",
+      "observed": "2020-08-13",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210117002652id_/https://engineering.virginia.edu/faculty/kevin-skadron",
+      "sha256": "3dcb9e30086b8b8334d7b197cfb6d1d54c3ac75d6f4c9c3b36256034e29c216c",
+      "quote": "Kevin Skadron Harry Douglas Forsyth Professor",
+      "observed": "2021-01-17",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220521085533id_/https://engineering.virginia.edu/faculty/kevin-skadron",
+      "sha256": "4e1128125e7194f8e6eba2ef4b6df5aae9d4002dac9bd8213cede5ecf00ec182",
+      "quote": "Kevin Skadron Harry Douglas Forsyth Professor of Computer Science ACM and IEEE Fellow Home Find Faculty Kevin Skadron Bio B",
+      "observed": "2022-05-21",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230324024330id_/https://engineering.virginia.edu/faculty/kevin-skadron",
+      "sha256": "27ec81f4d8d5f3e48e38c4b03b557dcc9c0da8c20550b19afd34e1c3d6ef8030",
+      "quote": "Kevin Skadron Harry Douglas Forsyth Professor of Computer Science ACM and IEEE Fellow Home Find Faculty Kevin Skadron Bio B",
+      "observed": "2023-03-24",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240105100000id_/https://engineering.virginia.edu/faculty/kevin-skadron",
+      "sha256": "79f85fcf410dd1a0a6b6588aba033b2ae772ae8559f80eedbf012ab27d479988",
+      "quote": "Kevin Skadron Harry Douglas Forsyth Professor of Computer Science Fellow of the ACM and IEEE Home Find Faculty Kevin Skadron Bio B",
+      "observed": "2024-01-05",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260228103402id_/https://engineering.virginia.edu/department/computer-science/people",
+      "sha256": "04e980a9d4eca02c32ad36d377a9dd3300e0b1ff85c782383b1a9e652e600a54",
+      "quote": "Kevin Skadron [...] Harry Douglas Forsyth Professor of Computer Science",
+      "observed": "2026-02-28",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018, 2019, 2020, 2021, 2022, 2023, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/uva/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Kevin Sullivan": {
   "openalex": [
@@ -1146,7 +1397,11 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-08"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Kun Qian": {
   "openalex": [
@@ -1214,7 +1469,84 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-08"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_gaps_uva_lu_feng",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-02-28",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170430225956id_/http://www.cs.virginia.edu:80/people/faculty/",
+      "sha256": "1716dfc205eb1184329616aae844946d37d4b5109af4941e3c60a5e88924b544",
+      "quote": "Lu Feng [...] Assistant Professor, Computer Science and Systems and Information Engineering",
+      "observed": "2017-04-30",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180125093214id_/http://www.cs.virginia.edu:80/~lufeng/",
+      "sha256": "2a6ffed79ce8f21ea5dbec7cd5a133396da26774c5e2c54ea1a6c31d50c80649",
+      "quote": "Lu Feng Home Publications Research Teaching Awards News I am an Assistant Professor",
+      "observed": "2018-01-25",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190823214956id_/https://engineering.virginia.edu/faculty/lu-feng",
+      "sha256": "3393886fa6b017f9ce535354907e99826e66cde075a5f356c1add4763ed1d11d",
+      "quote": "Lu Feng Assistant Professor",
+      "observed": "2019-08-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200815073318id_/https://engineering.virginia.edu/faculty/lu-feng",
+      "sha256": "ed9fe0e35f30e0472ce911341f77958ae48d0388caf782abbb1887639cae2ead",
+      "quote": "Lu Feng Assistant Professor",
+      "observed": "2020-08-15",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210116233355id_/https://engineering.virginia.edu/faculty/lu-feng",
+      "sha256": "55980c5bdee475a46560345c47496a9b48e0dc93e5482e0cbbd7424e3015ac44",
+      "quote": "Lu Feng Assistant Professor",
+      "observed": "2021-01-16",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220124191229id_/https://engineering.virginia.edu/faculty/lu-feng",
+      "sha256": "838090617ec1128ffbadf23e443790d2437c2fc656cdcf0c641c4792d29b948b",
+      "quote": "Lu Feng Assistant Professor",
+      "observed": "2022-01-24",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230131061325id_/https://engineering.virginia.edu/faculty/lu-feng",
+      "sha256": "6705688fa9a6b2e3457d8afa5d1ecc6482e856bfb8a331c8ea6057bcdb5ae17a",
+      "quote": "Lu Feng Assistant Professor",
+      "observed": "2023-01-31",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240105100108id_/https://engineering.virginia.edu/faculty/lu-feng",
+      "sha256": "239b0a00e8cb71f66d71aef4867d67acbc784bced78a9cd4bbade9980b63b2bd",
+      "quote": "Lu Feng Associate Professor",
+      "observed": "2024-01-05",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260228103402id_/https://engineering.virginia.edu/department/computer-science/people",
+      "sha256": "04e980a9d4eca02c32ad36d377a9dd3300e0b1ff85c782383b1a9e652e600a54",
+      "quote": "Lu Feng [...] Associate Professor, Computer Science, Systems & Information Engineering",
+      "observed": "2026-02-28",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2017-2026: listings, and for the gap years [2018, 2019, 2020, 2021, 2022, 2023, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/uva/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Madhav V. Marathe": {
   "openalex": [
@@ -1475,7 +1807,11 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-08"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Mona Sloane": {
   "openalex": [
@@ -1597,7 +1933,11 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-08"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Sandhya Dwarkadas": {
   "openalex": [
@@ -2486,5 +2826,17 @@
     "note": "Original archived source date retained; retrieval in 2026 does not refresh this appointment evidence."
    }
   ]
+ },
+ "Jack W. Davidson": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Brad Campbell": {
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  }
 }

@@ -7,3 +7,10 @@ Reviewed periods (`s4_addperiods_20261218`) for the additions admitted on undate
 - Own dated page (rung 1): John Martinis 2004 ("Professor at UC Santa Barbara since 2004"); Scott T Grafton 2006 (department bio "joined the UCSB faculty in 2006"; research-responsibility basis, listed under emeriti as Distinguished Recall Professor, no end claimed).
 - Earliest dated official capture (rung 2, lower bound): Enoch Yeung 2020 and Jeff Moehlis 2020, Wayback 2020-04-08 College of Engineering directory.
 - Carlos J. Garcia-Cervera 2018 (rung 2, lower bound): earliest dated official capture, Wayback 2018-07-09 of his Department of Mathematics page ("Ladder Faculty"); the page's kit CDX history starts that month.
+
+## Stage 4 first pass, runner output (claude-s4-1217, 2026-12-18, D-0187)
+`periods_school.py` fetch, extract, gaps, extend, truncated and deep ran in worktrees/ucsb-s4b. Gate 4 on main goes from 9 open to 1 (John E. Bowers 2018).
+- Gaps: 17 PIs got bridged periods (start is a lower bound, no end claimed, `asof` the last evidence). Each comes from dated captures that name the PI with a professor title: the ECE faculty-page mementos of 2022-2024, Legrady and Visell from 2019, and others.
+- The coordinator reviewed every extracted period (`faculty-periods.json`). Seven were kept: Hardekopf 2009, Niu 2024, Teel 1997, Hespanha 2002, Peng Li 2019, Xu Yang 2012, and Ceniceros 2000.
+  - Ceniceros: the extract's end of 2018 was removed. It came from "2016-2018, Vice-Chair", an administrative role, and the same page says "2007-present, Professor".
+  - Elizabeth Belding (2009) was dropped. Her quote dates a Vice Chair term, not her appointment.
