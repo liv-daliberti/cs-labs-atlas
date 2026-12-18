@@ -171,6 +171,460 @@
   "Yufeng Liu"
  ],
  "sample_hash": "0a763eadc95cb610",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-1216-reviewer-web-r1",
+ "verdicts": [
+  {
+   "name": "Andrew Kwong",
+   "verdict": "pass",
+   "evidence": "Own search 'Andrew Kwong UNC Chapel Hill computer science homepage' returned only cs.unc.edu news pages (cs.unc.edu/news-article/kwong-welcome: 'joined the department as an assistant professor') and a student's github.io page naming him as adviser; no personal domain or group site he leads. cs.unc.edu is a barred host. Nothing found that the row missed.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Benjamin Berg",
+   "verdict": "pass",
+   "evidence": "https://bsb20.github.io/ read from the store: 'I'm an Assistant Professor in the Computer Science Department at the University of North Carolina at Chapel Hill'. His own personal homepage naming this post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Boyce E. Griffith",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for griffith.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://griffith.web.unc.edu/robots.txt, so the barred-host reason holds for his lab/home site. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Bradley R. Staats",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for bradley-staats.squarespace.com and www.bradleystaats.com: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://bradley-staats.squarespace.com and www.bradleystaats.com/robots.txt, so the barred-host reason holds for his personal site. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Can Chen",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for tarheels.live: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://tarheels.live/robots.txt, so the barred-host reason holds for his site. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Cynthia Sturton",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~csturton/ (allowed host, stored): 'I lead the Hardware Security @ UNC lab' on her own homepage naming UNC Chapel Hill; qualifies as her own site and group she leads.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Danielle Szafir",
+   "verdict": "pass",
+   "evidence": "danielleszafir.com stored copy: 'direct the UNC/CU VisuaLab' and 'Assistant Professor in the Department of Computer Science at the University of North Carolina-Chapel Hill'; own site naming the post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Donita Robinson",
+   "verdict": "pass",
+   "evidence": "Her UNC Bowles Center profile (stored, med.unc.edu) shows 'Lab Website | Behavioral and Pharmacological Neurodynamics Lab' pointing at a www.med.unc.edu path. The blocked table holds a real 'HTTP 403 access refusal' record for www.med.unc.edu (2026-12-12), so the kit refuses the host; the lab page was not read. Note: med.unc.edu robots.txt itself does not name ClaudeBot, so the support is the recorded 403, not robots.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Fei Yu",
+   "verdict": "pass",
+   "evidence": "Own search ('Fei Yu UNC Chapel Hill Rooted faculty lab homepage') returned only research.unc.edu/2025/08/06/rooted-fei-yu/ (a news story) and unrelated Fei Zou pages; no lab or personal site surfaced. SILS is barred host.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Fred Brooks",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~brooks/ stored: 'Kenan Professor Department of Computer Science ... University of North Carolina at Chapel Hill', his own homepage (memorial notice added after his death). Own site naming the post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Gabor Pataki",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for gaborpataki.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://gaborpataki.web.unc.edu/robots.txt, so the barred-host reason holds for his personal site. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "He Huang",
+   "verdict": "pass",
+   "evidence": "Stored robots.txt of nrel.bme.unc.edu (labpage-audit capture) has 'User-agent: ClaudeBot Disallow: /' and 'User-agent: anthropic-ai Disallow: /'; so her lab site is correctly not read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Jack Snoeyink",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~snoeyink/ stored: 'Position: faculty, Computer Science Office: 333 Sitterson Hall' and 'Home page for Compgeom, UNC CS'; his own page, names the school.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Jaime Arguello",
+   "verdict": "fail",
+   "evidence": "Row says no web presence, but his own page exists on an allowed host: https://ils.unc.edu/~jarguell/ (ils.unc.edu robots.txt is 404, not barred; read live through the kit, status 200): 'Jaime Arguello Professor School of Data & Information Sciences ... University of North Carolina at Chapel Hill'. Found by my search 'Jaime Arguello UNC information science homepage'. Correct row: url https://ils.unc.edu/~jarguell/ (sha256 bfc8faf43e1b98fe3048b38ce3a471084aecad8a04a77489e4964538cf6c779e).",
+   "fixed": true,
+   "fix_note": "Fixed: row now selects his own homepage https://ils.unc.edu/~jarguell/ (sha bfc8faf4..., names him and UNC Chapel Hill; ils.unc.edu robots 404), verified in the rebuilt register.",
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "James Stephen Marron",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for marron.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://marron.web.unc.edu/robots.txt, so the barred-host reason holds for his homepage. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Jan F. Prins",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~prins/ stored: 'Professor of Computer Science ... Department of Computer Science University of North Carolina Chapel Hill'. His own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Jasleen Kaur",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~jasleen/ stored: 'Professor Department of Computer Science University of North Carolina at Chapel Hill'; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "John H. Gilmore",
+   "verdict": "pass",
+   "evidence": "Search-found lab pages sit on www.med.unc.edu; stored blocked table has a real 'HTTP 403 access refusal' entry for that host (2026-12-12) so the kit refuses it. No personal domain shown in the results I saw. As with Robinson, the host's robots.txt does not name ClaudeBot; basis is the recorded 403.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Jonathan W. Williams",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for jonwms.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://jonwms.web.unc.edu/robots.txt, so the barred-host reason holds for his homepage. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Junier Oliva",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/cs.unc.edu/joliva/home stored: 'I am the head of the LUPA Lab' and 'assistant professor in the computer science department at UNC Chapel Hill'; own site naming the post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Ketan Mayer-Patel",
+   "verdict": "pass",
+   "evidence": "Store shows https://www.cs.unc.edu/~kmp/ answers 302 (redirect, not his own content) and ketanmayerpatel.web.unc.edu 302; redirect targets are barred cs.unc.edu profile pages. No own site read. Caveat: no Wayback attempt for the old ~kmp page is recorded.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Martin Styner",
+   "verdict": "fail",
+   "evidence": "Cited reason is not real: the row bases 'host_blocked_by_robots' on cs.unc.edu, but the page is on www.cs.unc.edu, a different host whose stored robots.txt is HTTP 404 (nothing disallowed) and which is not in the blocked table. The only real fact is that the single URL https://www.cs.unc.edu/~styner/ returned 403 on 2026-12-17. My Wayback attempts for that address timed out twice (not evidence). Correct reason: an access (403) refusal on one URL with Wayback copy still to be fetched, not a robots block; if a UNC-era archived copy is readable it must be used as his own site.",
+   "fixed": true,
+   "fix_note": "Fixed: row now selects the Wayback copy (2026-05-13) of his own UNC homepage www.cs.unc.edu/~styner/ (sha db9ece3b..., names him, his CS office and UNC); the wrong cs.unc.edu robots reason is gone.",
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Melanie Feinberg",
+   "verdict": "pass",
+   "evidence": "https://ils.unc.edu/~mfeinber/ stored: 'Professor School of Library and Information Science (SILS) University of North Carolina at Chapel Hill'; own personal page on an allowed host (robots 404).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Michael K. Reiter",
+   "verdict": "pass",
+   "evidence": "https://reitermk.github.io/bio.html stored: 'Distinguished Professor of Computer Science at UNC' among previous positions; his own site (now Duke) that names his post here.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Mohammad Hossein Jarrahi",
+   "verdict": "pass",
+   "evidence": "http://jarrahi.com stored: 'I am a Professor at the University of North Carolina at Chapel Hill'; own personal site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Montek Singh",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~montek/ stored: 'Montek Singh Associate Professor of Computer Science ... Computer Science · UNC–Chapel Hill'; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Nicolas Fraiman",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for fraiman.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://fraiman.web.unc.edu/robots.txt, so the barred-host reason holds for his homepage. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Praneeth Chakravarthula",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~cpk/ stored: 'Assistant Professor Dept. of Computer Science ... UNC Chapel Hill'; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Prasun Dewan",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~dewan/ stored: 'Professor, Dept. of Computer Science ... University of North Carolina Chapel Hill'; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Quoc Tran-Dinh",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for quoctd.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://quoctd.web.unc.edu/robots.txt, so the barred-host reason holds for his homepage. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Raghavendra Pothukuchi",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~raghav/ stored: 'Assistant Professor, Dept. of Computer Science ... The University of North Carolina (UNC) at Chapel Hill' and he is co-director of the Acorn NSF project; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Saif Khairat",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for saif.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://saif.web.unc.edu/robots.txt, so the barred-host reason holds for his homepage. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Samarjit Chakraborty",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~samarjit/ stored: 'I am with the Computer Science Department of UNC Chapel Hill'; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Serhan Ziya",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for ziya.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://ziya.web.unc.edu/robots.txt, so the barred-host reason holds for his homepage. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Shahriar Nirjon",
+   "verdict": "pass",
+   "evidence": "https://www.cs.unc.edu/~nirjon/ stored: 'Associate Professor Department of Computer Science University of North Carolina at Chapel Hill'; own homepage (the sha in the row matches the stored capture).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Shankar Bhamidi",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for shankarbhamidi.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://shankarbhamidi.web.unc.edu/robots.txt, so the barred-host reason holds for his homepage. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Shu Lu",
+   "verdict": "pass",
+   "evidence": "My search ('Shu Lu UNC statistics operations research personal website') found only optimization.web.unc.edu/?p=62 (barred web.unc.edu host, stored robots names ClaudeBot) with a 'Personal Website' link for her that I could not read, plus publication indexes. No readable own site found; but a personal-site link exists on a barred host, so reason code no_web_presence_found is weak (better: host_blocked_by_robots once the address is known). Not provable wrong.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Snigdha Chaturvedi",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/site/snigdhac/ stored: 'I am an Associate Professor at UNC-Chapel Hill' and 'UNC-NLP group'; own homepage naming the post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Stan Ahalt",
+   "verdict": "pass",
+   "evidence": "Own search ('Stan Ahalt OR Stanley Ahalt personal website OR lab data science') returned only cs.unc.edu and datascience.unc.edu profiles, expertfile, aminer; no personal site or group he leads beyond the Dean's post. Reason (administrative post) matches the profiles.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Stephen M. Pizer",
+   "verdict": "pass",
+   "evidence": "http://www.cs.unc.edu/~smp/ stored: 'Kenan Professor ... University of North Carolina at Chapel Hill' and 'I lead the UNC Medical Image Display & Analysis Group'; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Tianlong Chen",
+   "verdict": "pass",
+   "evidence": "https://tianlong-chen.github.io stored: 'Assistant Professor CS@UNC at Chapel Hill' with 'UNITES Lab'; own site naming the post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Todd J. Vision",
+   "verdict": "pass",
+   "evidence": "Stored robots body for visionlab.web.unc.edu names ClaudeBot and anthropic-ai; the kit refused it, so his lab site is correctly unread.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Vidyadhar G. Kulkarni",
+   "verdict": "pass",
+   "evidence": "Stored robots body for vkulkarn.web.unc.edu names ClaudeBot and anthropic-ai; kit refused it. (kulkarni.web.unc.edu only 302s.)",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Vinayak Deshpande",
+   "verdict": "pass",
+   "evidence": "Read the stored Kenan-Flagler profile https://www.kenan-flagler.unc.edu/faculty/directory/vinayak-deshpande/ with --links: only news/menu links, no personal page. My search ('Vinayak Deshpande UNC Kenan-Flagler personal website OR homepage') gave only school/institute pages. Kenan-Flagler robots does not bar us.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Vladimir Jojic",
+   "verdict": "pass",
+   "evidence": "My search ('Vladimir Jojic UNC computational biology personal website lab') returned only BCB/UNC program pages that do not mention him; no personal or lab site found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Xiaogang Hu",
+   "verdict": "pass",
+   "evidence": "My search shows his Penn State pages (huck.psu.edu directory; a PSU news item says he worked as a researcher at UNC after graduate school) and no UNC-era own site; PSU engineering directory lists a 'Research Website' I could not open. Not proven wrong; caveat that his current own site may mention UNC.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Xiaoming Liu",
+   "verdict": "pass",
+   "evidence": "My search returned only MSU pages (cse.msu.edu/~liuxm, CV): no UNC post in the CV, so identity with the UNC row is doubtful but nothing proves a UNC-naming own site exists. Not proven wrong.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Yao Li",
+   "verdict": "pass",
+   "evidence": "https://liyao880.github.io/yaoli/ stored: 'I am an associate professor of Statistics at UNC Chapel Hill'; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Yifei Lou",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/site/louyifei/ stored: 'joint position ... in the Department of Mathematics and the School of Data and Information Sciences (SDIS) at the University of North Carolina at Chapel Hill'; own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  },
+  {
+   "name": "Yufeng Liu",
+   "verdict": "pass",
+   "evidence": "Checked stored robots body for yfliu.web.unc.edu: it lists ClaudeBot and anthropic-ai groups; the kit refused a live fetch of https://yfliu.web.unc.edu/robots.txt, so the barred-host reason holds for his homepage. Barred host not read, no workaround.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-reviewer-web-r1",
+   "seed": "b7d96545c7d3",
+   "sample_hash": "0a763eadc95cb610"
+  }
+ ],
+ "reviewed_at": "2026-12-18T01:17:56Z"
 }

@@ -1070,24 +1070,15 @@
   },
   {
    "person": "Martin Styner",
-   "decision": "absence",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "Web search (2026-12-17) shows the UNC-era personal page at https://www.cs.unc.edu/~styner/ (Styner: cs.unc.edu/~styner; Baruah: cs.unc.edu/~baruah, 2012 course page). cs.unc.edu robots.txt names ClaudeBot and anthropic-ai with Disallow: / (D-0141), the kit refused the fetch and the www.cs.unc.edu address returned 403 or is refused, so neither live nor archived copies are read. ",
-   "sources": [
-    {
-     "url": "https://cs.unc.edu/robots.txt",
-     "quote": "User-agent: ClaudeBot Disallow: /"
-    },
-    {
-     "url": "https://web.archive.org/web/20260301063224id_/https://catalog.unc.edu/undergraduate/departments/computer-science/",
-     "sha256": "1bea23a0cdd593119c3a463eae19ccdb17bfd2c001903f1677f0797bd1bfff48",
-     "quote": "Associate Professor Martin Styner. Adjunct Professors J. Steven"
-    }
-   ],
-   "reviewer": "claude-s3-1216-websites",
+   "url": "https://web.archive.org/web/20260513165613id_/https://www.cs.unc.edu/~styner/",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216",
    "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T22:26:35+00:00",
-   "url": "https://cs.unc.edu/robots.txt"
+   "at": "2026-12-18T01:17:36+00:00",
+   "sha256": "db9ece3b4c9a5ecbd458b396efe446415c271487d26ca5d16b6d104977fca375",
+   "name_quote": "Martin Styner",
+   "tie_quote": "University of North Carolina at Chapel Hill",
+   "reason": "His own UNC homepage www.cs.unc.edu/~styner/ (host robots.txt 404, not barred; the live URL answers 403). Read as the Wayback copy of 2026-05-13 through the kit 2026-12-17: it names him, his CS office in Sitterson Hall and UNC Chapel Hill. Replaces the earlier host_blocked_by_robots row, which wrongly cited the separate cs.unc.edu host."
   },
   {
    "person": "Stan Ahalt",
@@ -1439,20 +1430,15 @@
   },
   {
    "person": "Jaime Arguello",
-   "decision": "absence",
-   "reason_code": "no_web_presence_found",
-   "reason": "Searches (WebSearch, 2026-12-17): \"Jaime Arguello\" UNC Chapel Hill homepage; \"Jaime Arguello\" lab OR group OR \"personal website\". Found only the SILS and CS profile cards and publication indexes (AMiner, Scholar mirror); no personal domain or lab site. sils.unc.edu and cs.unc.edu are robots-barred for ClaudeBot (hosts.json, D-0141), so the profiles were not read. Recheck 2026-12-17: direct addresses (www.cs.unc.edu/~<handle>, name.com guesses) and an extra web search found no qualifying own or led-group site.",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20160608110850id_/http://catalog.unc.edu:80/undergraduate/schools-college/information-library-science/",
-     "sha256": "ceee9ff019839d71fd71fce89b4024fd8533f7f28d88dbf30d3b7057c5015a8f",
-     "quote": "Jaime Arguello"
-    }
-   ],
-   "reviewer": "claude-s3-1216-websites",
+   "url": "https://ils.unc.edu/~jarguell/",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216",
    "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T23:30:00+00:00",
-   "url": "https://web.archive.org/web/20160608110850id_/http://catalog.unc.edu:80/undergraduate/schools-college/information-library-science/"
+   "at": "2026-12-18T01:05:35+00:00",
+   "sha256": "bfc8faf43e1b98fe3048b38ce3a471084aecad8a04a77489e4964538cf6c779e",
+   "name_quote": "Jaime Arguello",
+   "tie_quote": "University of North Carolina at Chapel Hill",
+   "reason": "His own school-hosted homepage on ils.unc.edu (robots.txt 404, not barred), read live with the kit 2026-12-17; it names him and UNC Chapel Hill (School of Data & Information Sciences). Found by the websites audit r1 reviewer; replaces the earlier no_web_presence_found row."
   },
   {
    "person": "Di Wu",
