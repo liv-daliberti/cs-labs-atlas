@@ -968,8 +968,8 @@
   {
    "pi": "Fred Chong",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): His site people.cs.uchicago.edu/~ftchong/ (other institution) cannot be read: robots.txt fetch fails TLS certificate verification; not worked around. Wayback copy requested in the report.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T12:45:53+00:00",
    "checks": [
     {
@@ -1021,12 +1021,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://cs.ucsb.edu/people",
-     "at": "2026-12-18T17:11:02+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "68981aae1341abbf67fd8984e510bfc8543e479ce662fa1b122849770c0c1277",
-     "quote": "u 4109 Harold Frank Hall Fred Chong University of Chicago ch"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261013065921id_/https://people.cs.uchicago.edu/~ftchong/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "28cbf3afd2742af3a3dd31e3cdb33b64c7fe56546d20ae8cda29bea42f428333",
+     "name_quote": "Fred Chong is the Seymour Goodman Distinguished Service Professor",
+     "tie_quote": "He was also a Professor of Computer Science, Director of Computer Engineering, and Director of the Greenscale Center for Energy-Efficient Computing at UCSB from 2005-2015",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): His own homepage (now UChicago), archived 2026-10-13; bio names his UCSB professor/director post 2005-2015. UCSB CS people listing 2021 also lists him (chong@cs.ucsb.edu)."
     }
    ],
    "places_checked": [
@@ -1038,18 +1042,38 @@
    "checked_at": "2026-12-18T12:45:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "His site people.cs.uchicago.edu/~ftchong/ (other institution) cannot be read: robots.txt fetch fails TLS certificate verification; not worked around. Wayback copy requested in the report.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20261013065921id_/https://people.cs.uchicago.edu/~ftchong/",
+   "kind": "pi_homepage",
+   "sha256": "28cbf3afd2742af3a3dd31e3cdb33b64c7fe56546d20ae8cda29bea42f428333",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://cs.ucsb.edu/people",
-     "sha256": "68981aae1341abbf67fd8984e510bfc8543e479ce662fa1b122849770c0c1277",
-     "quote": "u 4109 Harold Frank Hall Fred Chong University of Chicago ch"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261013065921id_/https://people.cs.uchicago.edu/~ftchong/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "28cbf3afd2742af3a3dd31e3cdb33b64c7fe56546d20ae8cda29bea42f428333",
+     "name_quote": "Fred Chong is the Seymour Goodman Distinguished Service Professor",
+     "tie_quote": "He was also a Professor of Computer Science, Director of Computer Engineering, and Director of the Greenscale Center for Energy-Efficient Computing at UCSB from 2005-2015",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): His own homepage (now UChicago), archived 2026-10-13; bio names his UCSB professor/director post 2005-2015. UCSB CS people listing 2021 also lists him (chong@cs.ucsb.edu)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): His own homepage (now UChicago), archived 2026-10-13; bio names his UCSB professor/director post 2005-2015. UCSB CS people listing 2021 also lists him (chong@cs.ucsb.edu).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "fred chong fred chong home papers personal cv talks misc quantum computing sits poised at "
   },
   {
    "pi": "Wim van Dam",
@@ -5137,8 +5161,8 @@
   {
    "pi": "Ben Y. Zhao",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): His site people.cs.uchicago.edu/~ravenben/ (other institution) cannot be read: robots.txt fetch on that host fails TLS certificate verification; not worked around. Wayback copy requested in the report.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-ucsb-sweepW-1218, 2026-12-18): His own homepage people.cs.uchicago.edu/~ravenben/ (archived 2026-12-03, sha a6384cda...) names him in full (Ben Y. Zhao, SAND Lab) but never mentions UCSB or Santa Barbara, so no stored page of the site ties it to UCSB; the UCSB CS listing shows him only as 'University of Chicago'.",
    "audited_at": "2026-12-18T13:11:38+00:00",
    "checks": [
     {
@@ -5191,11 +5215,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://cs.ucsb.edu/people",
-     "at": "2026-12-18T17:11:02+00:00",
-     "result": "reviewed_host_access_blocked",
+     "url": "https://web.archive.org/web/20210413093116id_/https://cs.ucsb.edu/people",
+     "at": "2026-12-18T18:16:05+00:00",
+     "result": "reviewed_site_at_other_institution",
      "sha256": "68981aae1341abbf67fd8984e510bfc8543e479ce662fa1b122849770c0c1277",
-     "quote": "u 4109 Harold Frank Hall Ben Y. Zhao University of Chicago ra"
+     "quote": "Ben Y. Zhao University of Chicago"
     }
    ],
    "places_checked": [
@@ -5209,14 +5233,14 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "access_blocked",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "His site people.cs.uchicago.edu/~ravenben/ (other institution) cannot be read: robots.txt fetch on that host fails TLS certificate verification; not worked around. Wayback copy requested in the report.",
+   "rejected_reason": "His own homepage people.cs.uchicago.edu/~ravenben/ (archived 2026-12-03, sha a6384cda...) names him in full (Ben Y. Zhao, SAND Lab) but never mentions UCSB or Santa Barbara, so no stored page of the site ties it to UCSB; the UCSB CS listing shows him only as 'University of Chicago'.",
    "review_sources": [
     {
-     "url": "https://cs.ucsb.edu/people",
+     "url": "https://web.archive.org/web/20210413093116id_/https://cs.ucsb.edu/people",
      "sha256": "68981aae1341abbf67fd8984e510bfc8543e479ce662fa1b122849770c0c1277",
-     "quote": "u 4109 Harold Frank Hall Ben Y. Zhao University of Chicago ra"
+     "quote": "Ben Y. Zhao University of Chicago"
     }
    ]
   },
@@ -8452,8 +8476,8 @@
   {
    "pi": "Jennifer Jacobs",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): Web search 2026-12-18 found jenniferjacobs.mat.ucsb.edu (and ecl.mat.ucsb.edu for the Expressive Computation Lab she directs): the kit refuses the first (robots.txt answers a redirect, no usable permission) and ecl.mat fails TLS certificate verification. Wayback copy requested in the report.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-1216, 2026-12-18): Her own site jenniferjacobs.mat.ucsb.edu and her Expressive Computation Lab site ecl.mat.ucsb.edu are JavaScript-only: the archived copies (Wayback 2022-12-14 and 2025-02-25) hold 0 readable characters and no links. A browser render of the live pages (job 33004701, 2026-12-18) was refused by robots.txt for all three URLs (/, jenniferjacobs /, ecl /people); the refusal is recorded and not worked around. Faculty listing below ties her to UCSB.",
    "audited_at": "2026-12-18T13:13:12+00:00",
    "checks": [
     {
@@ -8499,11 +8523,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://www.cs.ucsb.edu/people/faculty",
-     "at": "2026-12-18T17:11:02+00:00",
-     "result": "reviewed_host_access_blocked",
+     "url": "https://web.archive.org/web/20260401001648id_/https://www.cs.ucsb.edu/people/faculty",
+     "at": "2026-12-18T18:18:52+00:00",
+     "result": "reviewed_host_blocked_by_robots",
      "sha256": "5dde5b09c41f30bcd6abae84c2ce6b74607a8912f43e2a440bd6a5aa3b857014",
-     "quote": "ych.ucsb.edu PBS Profile Jennifer Jacobs Assistant Professor Medi"
+     "quote": "Jennifer Jacobs Assistant Professor Media Arts and Technology"
     }
    ],
    "places_checked": [
@@ -8518,12 +8542,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Web search 2026-12-18 found jenniferjacobs.mat.ucsb.edu (and ecl.mat.ucsb.edu for the Expressive Computation Lab she directs): the kit refuses the first (robots.txt answers a redirect, no usable permission) and ecl.mat fails TLS certificate verification. Wayback copy requested in the report.",
+   "rejected_reason": "Her own site jenniferjacobs.mat.ucsb.edu and her Expressive Computation Lab site ecl.mat.ucsb.edu are JavaScript-only: the archived copies (Wayback 2022-12-14 and 2025-02-25) hold 0 readable characters and no links. A browser render of the live pages (job 33004701, 2026-12-18) was refused by robots.txt for all three URLs (/, jenniferjacobs /, ecl /people); the refusal is recorded and not worked around. Faculty listing below ties her to UCSB.",
    "review_sources": [
     {
-     "url": "https://www.cs.ucsb.edu/people/faculty",
+     "url": "https://web.archive.org/web/20260401001648id_/https://www.cs.ucsb.edu/people/faculty",
      "sha256": "5dde5b09c41f30bcd6abae84c2ce6b74607a8912f43e2a440bd6a5aa3b857014",
-     "quote": "ych.ucsb.edu PBS Profile Jennifer Jacobs Assistant Professor Medi"
+     "quote": "Jennifer Jacobs Assistant Professor Media Arts and Technology"
     }
    ]
   },
@@ -9347,7 +9371,7 @@
    "pi": "Kyle Mahowald",
    "status": "none_found",
    "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): He moved to UT Austin; his site mahowak.github.io (web search 2026-12-18) now carries no UCSB tie (the only UCSB mention is a student PhD). A school-years copy is requested via Wayback in the report.",
+   "reason": "reviewed (claude-ucsb-sweepW-1218, 2026-12-18): Left UCSB for UT Austin. His archived homepage mahowak.github.io (2023-11-27, sha b3643ac7...) names him in full and says only 'assistant professor in linguistics at University of Texas at Austin (formerly at UCSB)': it does not name the UCSB post. The UCSB listing (2022) shows the post.",
    "audited_at": "2026-12-18T13:30:45+00:00",
    "checks": [
     {
@@ -9380,11 +9404,19 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://cs.ucsb.edu/people/faculty",
-     "at": "2026-12-18T17:11:02+00:00",
+     "url": "https://web.archive.org/web/20220326003631id_/https://cs.ucsb.edu/people/faculty",
+     "at": "2026-12-18T18:16:05+00:00",
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "7b27dc64082a92997d04aa951e6d43d99421e366c42c97c55ea05f680f31fdcf",
-     "quote": "gy jmjacobs@mat.ucsb.edu Kyle Mahowald Assistant Professor Depa"
+     "quote": "Kyle Mahowald Assistant Professor"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20231127145723id_/https://mahowak.github.io/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "b3643ac705a8f9067414e08934bcc844dcea001840401d7752e2161af187ea42",
+     "quote": "assistant professor in linguistics at University of Texas at Austin (formerly at UCSB)"
     }
    ],
    "places_checked": [
@@ -9397,12 +9429,17 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "He moved to UT Austin; his site mahowak.github.io (web search 2026-12-18) now carries no UCSB tie (the only UCSB mention is a student PhD). A school-years copy is requested via Wayback in the report.",
+   "rejected_reason": "Left UCSB for UT Austin. His archived homepage mahowak.github.io (2023-11-27, sha b3643ac7...) names him in full and says only 'assistant professor in linguistics at University of Texas at Austin (formerly at UCSB)': it does not name the UCSB post. The UCSB listing (2022) shows the post.",
    "review_sources": [
     {
-     "url": "https://cs.ucsb.edu/people/faculty",
+     "url": "https://web.archive.org/web/20220326003631id_/https://cs.ucsb.edu/people/faculty",
      "sha256": "7b27dc64082a92997d04aa951e6d43d99421e366c42c97c55ea05f680f31fdcf",
-     "quote": "gy jmjacobs@mat.ucsb.edu Kyle Mahowald Assistant Professor Depa"
+     "quote": "Kyle Mahowald Assistant Professor"
+    },
+    {
+     "url": "https://web.archive.org/web/20231127145723id_/https://mahowak.github.io/",
+     "sha256": "b3643ac705a8f9067414e08934bcc844dcea001840401d7752e2161af187ea42",
+     "quote": "assistant professor in linguistics at University of Texas at Austin (formerly at UCSB)"
     }
    ]
   },
@@ -12646,8 +12683,8 @@
   {
    "pi": "Li-C. Wang",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): The ECE profile links Website: Intelligent Engineering Assistant Lab (iea.ece.ucsb.edu); the registered mtv.ece.ucsb.edu/licwang/ is only a forward to it. The kit cannot read either host: robots.txt fetch fails TLS certificate verification (unable to get local issuer certificate) for iea.ece.ucsb.edu and mtv.ece.ucsb.edu; not worked around. Wayback copy requested in the report.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T13:33:15+00:00",
    "checks": [
     {
@@ -12718,12 +12755,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.ece.ucsb.edu/people/faculty",
-     "at": "2026-12-18T17:11:02+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "4770539bbb32b0e764716703e412d68613a4f77aabc1c1feb3b1009dc35ac8a8",
-     "quote": "o tens of microns. Li-C. Wang Professor 5159 Harold Fr"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240812045905id_/https://iea.ece.ucsb.edu/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "047ff8abcd803262adedaa0db42743d3a756815a76a2274f344a661985685dcf",
+     "name_quote": "Dr. Wang gave a keynote speech at International Test Conference in Asia",
+     "tie_quote": "Computer Engineering Electrical & Computer Engineering University of California, Santa Barbara",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): IEA Lab (Intelligent Engineering Assistant Lab) archived 2024-08-12 shows news about 'Dr. Wang' (short form only) and a UCSB ECE footer. The official ECE profile of Li-C. Wang has link anchor 'Intelligent Engineering Assistant Lab' -> https://iea.ece.ucsb.edu/. Lab leadership is shown by the profile listing it as his website; page does not print 'Li-C.' in full."
     }
    ],
    "places_checked": [
@@ -12739,18 +12780,68 @@
    "checked_at": "2026-12-18T13:33:15+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "http://mtv.ece.ucsb.edu/licwang/",
-   "rejected_reason": "The ECE profile links Website: Intelligent Engineering Assistant Lab (iea.ece.ucsb.edu); the registered mtv.ece.ucsb.edu/licwang/ is only a forward to it. The kit cannot read either host: robots.txt fetch fails TLS certificate verification (unable to get local issuer certificate) for iea.ece.ucsb.edu and mtv.ece.ucsb.edu; not worked around. Wayback copy requested in the report.",
-   "reason_type": "access_blocked",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20240812045905id_/https://iea.ece.ucsb.edu/",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://www.ece.ucsb.edu/people/faculty/li-c-wang",
+   "sha256": "047ff8abcd803262adedaa0db42743d3a756815a76a2274f344a661985685dcf",
+   "evidence": {
+    "url": "https://iea.ece.ucsb.edu/",
+    "sha256": "047ff8abcd803262adedaa0db42743d3a756815a76a2274f344a661985685dcf",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.ece.ucsb.edu/people/faculty",
-     "sha256": "4770539bbb32b0e764716703e412d68613a4f77aabc1c1feb3b1009dc35ac8a8",
-     "quote": "o tens of microns. Li-C. Wang Professor 5159 Harold Fr"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240812045905id_/https://iea.ece.ucsb.edu/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "047ff8abcd803262adedaa0db42743d3a756815a76a2274f344a661985685dcf",
+     "name_quote": "Dr. Wang gave a keynote speech at International Test Conference in Asia",
+     "tie_quote": "Computer Engineering Electrical & Computer Engineering University of California, Santa Barbara",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): IEA Lab (Intelligent Engineering Assistant Lab) archived 2024-08-12 shows news about 'Dr. Wang' (short form only) and a UCSB ECE footer. The official ECE profile of Li-C. Wang has link anchor 'Intelligent Engineering Assistant Lab' -> https://iea.ece.ucsb.edu/. Lab leadership is shown by the profile listing it as his website; page does not print 'Li-C.' in full."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "website_note": {
+    "replaced_url": "http://mtv.ece.ucsb.edu/licwang/",
+    "replaced_sha256": "b67f4557427918bb1e382487064bae572aa866050a731ebfc152527becf4ac4c",
+    "replaced_kind": "pi_homepage",
+    "found_via": "dblp_person_url",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": null,
+    "alumni_page": null,
+    "pubs_page": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): IEA Lab (Intelligent Engineering Assistant Lab) archived 2024-08-12 shows news about 'Dr. Wang' (short form only) and a UCSB ECE footer. The official ECE profile of Li-C. Wang has link anchor 'Intelligent Engineering Assistant Lab' -> https://iea.ece.ucsb.edu/. Lab leadership is shown by the profile listing it as his website; page does not print 'Li-C.' in full.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://iea.ece.ucsb.edu/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-ucsb-sweepW-1218",
+    "reviewed_on": "2026-12-18",
+    "why": "Owned page names the PI by a short form ('Dr. Wang gave a keynote speech at International Test Conference in Asia') the full-name verifier cannot match; official source https://www.ece.ucsb.edu/people/faculty/li-c-wang binds it to the registered person ('Website: Intelligent Engineering Assistant Lab'). IEA Lab (Intelligent Engineering Assistant Lab) archived 2024-08-12 shows news about 'Dr. Wang' (short form only) and a UCSB ECE footer. The official ECE profile of Li-C. Wang has link anchor 'Intelligent Engineering Assistant Lab' -> https://iea.ece.ucsb.edu/. Lab leadership is shown by the profile listing it as his website; page does not print 'Li-C.' in full.",
+    "selected_url": "https://web.archive.org/web/20240812045905id_/https://iea.ece.ucsb.edu/",
+    "selected_sha256": "047ff8abcd803262adedaa0db42743d3a756815a76a2274f344a661985685dcf",
+    "name_quote": "Dr. Wang gave a keynote speech at International Test Conference in Asia",
+    "tie_quote": "Computer Engineering Electrical & Computer Engineering University of California, Santa Barbara",
+    "binding_source": {
+     "url": "https://www.ece.ucsb.edu/people/faculty/li-c-wang",
+     "sha256": "e5544db62299c4ae4674e85f8de5d1132e685210f72192a3ac900a72407c0659",
+     "quote": "Website: Intelligent Engineering Assistant Lab"
+    }
+   },
+   "verification_quote": "Dr. Wang gave a keynote speech at International Test Conference in Asia",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Luke Theogarajan",
@@ -12997,8 +13088,8 @@
   {
    "pi": "Peng Li",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): The registered address cesg.tamu.edu/faculty/peng-li/ is a Texas A&M unit faculty card (he left TAMU in 2019), not his page. His own UCSB ECE page web.ece.ucsb.edu/~lip/ (web search 2026-12-18) returns a transport failure (status -1) to the kit; the ECE profile links no site. Wayback copy requested in the report.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T15:49:47+00:00",
    "checks": [
     {
@@ -13075,12 +13166,16 @@
      "sha256": "b4aae0ca5871916a6cb85957b5e52a3d85d997711892dbdac2107adde0c88203"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.ece.ucsb.edu/people/faculty/peng-li",
-     "at": "2026-12-18T17:15:43+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "6c7a5e8f2082ed8d189bced1e3d5a0a3da7192f3865a6c3e591867b6f765c930",
-     "quote": "Peng Li Professor Phone: +1 805-893-6051"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261030091820id_/https://web.ece.ucsb.edu/~lip/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "733dd3a6297e50b90dccf89d6b2f9c8058235258023d1797ec53052856cdd559",
+     "name_quote": "Peng Li @ UCSB",
+     "tie_quote": "I have been a Professor of ECE at UCSB since July 2019",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage (UCSB ECE host), archived 2026-10-30; official profile (sha 6c7a5e8f...) lists 'Website: Smart Systems Lab' -> https://www.ece.ucsb.edu/~lip/. Replaces the wrong TAMU card."
     }
    ],
    "places_checked": [
@@ -13096,19 +13191,48 @@
    "checked_at": "2026-12-18T15:49:47+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "url": "https://web.archive.org/web/20261030091820id_/https://web.ece.ucsb.edu/~lip/",
+   "kind": "pi_homepage",
+   "people_page": "https://cesg.tamu.edu/faculty/peng-li/people/",
+   "alumni_page": null,
+   "pubs_page": "https://cesg.tamu.edu/faculty/peng-li/publications/",
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "733dd3a6297e50b90dccf89d6b2f9c8058235258023d1797ec53052856cdd559",
+   "evidence": {
+    "url": "https://cesg.tamu.edu/faculty/peng-li/",
+    "sha256": "0ad5864e91209f8472fb59c7fac1964ce369499ba1b4dc934e4578fb675a9abd",
+    "quote": "Peng Li Computer Engineering & Systems Group - Texas A&M University",
+    "capture_url": "https://web.archive.org/web/20201208004527id_/https://cesg.tamu.edu/faculty/peng-li/"
+   },
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_url": "https://cesg.tamu.edu/faculty/peng-li/",
-   "rejected_reason": "The registered address cesg.tamu.edu/faculty/peng-li/ is a Texas A&M unit faculty card (he left TAMU in 2019), not his page. His own UCSB ECE page web.ece.ucsb.edu/~lip/ (web search 2026-12-18) returns a transport failure (status -1) to the kit; the ECE profile links no site. Wayback copy requested in the report.",
-   "review_sources": [
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.ece.ucsb.edu/people/faculty/peng-li",
-     "sha256": "6c7a5e8f2082ed8d189bced1e3d5a0a3da7192f3865a6c3e591867b6f765c930",
-     "quote": "Peng Li Professor Phone: +1 805-893-6051"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261030091820id_/https://web.ece.ucsb.edu/~lip/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "733dd3a6297e50b90dccf89d6b2f9c8058235258023d1797ec53052856cdd559",
+     "name_quote": "Peng Li @ UCSB",
+     "tie_quote": "I have been a Professor of ECE at UCSB since July 2019",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage (UCSB ECE host), archived 2026-10-30; official profile (sha 6c7a5e8f...) lists 'Website: Smart Systems Lab' -> https://www.ece.ucsb.edu/~lip/. Replaces the wrong TAMU card."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (UCSB ECE host), archived 2026-10-30; official profile (sha 6c7a5e8f...) lists 'Website: Smart Systems Lab' -> https://www.ece.ucsb.edu/~lip/. Replaces the wrong TAMU card.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_at_other_institution",
+    "url": "https://cesg.tamu.edu/faculty/peng-li/",
+    "rejected_url": null
+   },
+   "verification_quote": "prof peng li at ece ucsb peng li ucsb navigation home people teaching publications research "
   },
   {
    "pi": "Upamanyu Madhow",
@@ -13241,8 +13365,8 @@
   {
    "pi": "Ramtin Pedarsani",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): The ECE profile links web.ece.ucsb.edu/~ramtin/; the kit gets a transport failure (status -1) on live fetches on 2026-12-18 (tried the root and index.html). Wayback copy requested in the report.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T15:50:51+00:00",
    "checks": [
     {
@@ -13295,12 +13419,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.ece.ucsb.edu/people/faculty",
-     "at": "2026-12-18T17:11:02+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "4770539bbb32b0e764716703e412d68613a4f77aabc1c1feb3b1009dc35ac8a8",
-     "quote": "Compound Semiconductors Ramtin Pedarsani Professor 3159 Harold Fr"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260826153817id_/https://web.ece.ucsb.edu/~ramtin/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "6fee1693a4c6408948c94f0b88af3ca3b64a2a1e87af82c6a9f4851b7179fb82",
+     "name_quote": "Ramtin Pedarsani Associate Professor Deparment of Electrical and Computer Engineering University of California, Santa Barbara",
+     "tie_quote": "I am an associate professor at the University of California, Santa Barbara",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on UCSB ECE host, archived 2026-08-26; ECE faculty page links web.ece.ucsb.edu/~ramtin/."
     }
    ],
    "places_checked": [
@@ -13314,18 +13442,38 @@
    "checked_at": "2026-12-18T15:50:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The ECE profile links web.ece.ucsb.edu/~ramtin/; the kit gets a transport failure (status -1) on live fetches on 2026-12-18 (tried the root and index.html). Wayback copy requested in the report.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20260826153817id_/https://web.ece.ucsb.edu/~ramtin/",
+   "kind": "pi_homepage",
+   "sha256": "6fee1693a4c6408948c94f0b88af3ca3b64a2a1e87af82c6a9f4851b7179fb82",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.ece.ucsb.edu/people/faculty",
-     "sha256": "4770539bbb32b0e764716703e412d68613a4f77aabc1c1feb3b1009dc35ac8a8",
-     "quote": "Compound Semiconductors Ramtin Pedarsani Professor 3159 Harold Fr"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260826153817id_/https://web.ece.ucsb.edu/~ramtin/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "6fee1693a4c6408948c94f0b88af3ca3b64a2a1e87af82c6a9f4851b7179fb82",
+     "name_quote": "Ramtin Pedarsani Associate Professor Deparment of Electrical and Computer Engineering University of California, Santa Barbara",
+     "tie_quote": "I am an associate professor at the University of California, Santa Barbara",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on UCSB ECE host, archived 2026-08-26; ECE faculty page links web.ece.ucsb.edu/~ramtin/."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage on UCSB ECE host, archived 2026-08-26; ECE faculty page links web.ece.ucsb.edu/~ramtin/.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "ramtin pedarsani home research publications group ramtin pedarsani ramtin pedarsani associate pr"
   },
   {
    "pi": "Elliot W. Hawkes",
@@ -13488,8 +13636,8 @@
   {
    "pi": "Mahnoosh Alizadeh",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): The ECE profile links web.ece.ucsb.edu/~alizadeh/; the kit gets a transport failure (status -1) on live fetches on 2026-12-18 (tried the root and index.html). Wayback copy requested in the report.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T14:12:20+00:00",
    "checks": [
     {
@@ -13542,12 +13690,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.ece.ucsb.edu/people/faculty",
-     "at": "2026-12-18T17:11:02+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "4770539bbb32b0e764716703e412d68613a4f77aabc1c1feb3b1009dc35ac8a8",
-     "quote": "g Devices Semiconductors Mahnoosh Alizadeh Professor 3151 Harold Fr"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260814032628id_/https://web.ece.ucsb.edu/~alizadeh/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "64557f40ea43a4790063180f9d8562838bc1a2eb6a7151fa56c7720ff42d0250",
+     "name_quote": "Mahnoosh Alizadeh UC Santa Barbara",
+     "tie_quote": "I am currently a Professor in the department of Electrical & Computer Engineering at the University of California Santa Barbara",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on UCSB ECE host, archived 2026-08-14, describes 'My research group'; ECE faculty page links it."
     }
    ],
    "places_checked": [
@@ -13560,18 +13712,38 @@
    "checked_at": "2026-12-18T14:12:20+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The ECE profile links web.ece.ucsb.edu/~alizadeh/; the kit gets a transport failure (status -1) on live fetches on 2026-12-18 (tried the root and index.html). Wayback copy requested in the report.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20260814032628id_/https://web.ece.ucsb.edu/~alizadeh/",
+   "kind": "pi_homepage",
+   "sha256": "64557f40ea43a4790063180f9d8562838bc1a2eb6a7151fa56c7720ff42d0250",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.ece.ucsb.edu/people/faculty",
-     "sha256": "4770539bbb32b0e764716703e412d68613a4f77aabc1c1feb3b1009dc35ac8a8",
-     "quote": "g Devices Semiconductors Mahnoosh Alizadeh Professor 3151 Harold Fr"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260814032628id_/https://web.ece.ucsb.edu/~alizadeh/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "64557f40ea43a4790063180f9d8562838bc1a2eb6a7151fa56c7720ff42d0250",
+     "name_quote": "Mahnoosh Alizadeh UC Santa Barbara",
+     "tie_quote": "I am currently a Professor in the department of Electrical & Computer Engineering at the University of California Santa Barbara",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on UCSB ECE host, archived 2026-08-14, describes 'My research group'; ECE faculty page links it."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage on UCSB ECE host, archived 2026-08-14, describes 'My research group'; ECE faculty page links it.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "mahnoosh alizadeh uc santa barbara mahnoosh alizadeh uc santa barbara electrical computer enginee"
   },
   {
    "pi": "Kenneth Rose",
@@ -13973,8 +14145,8 @@
   {
    "pi": "Loai G. Salem",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): The ECE profile links energy.ece.ucsb.edu (Miniaturized Power Electronics and Microsystems Lab); that host answers 500 to the robots.txt request and the kit refuses it. Wayback copy requested in the report.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T15:51:55+00:00",
    "checks": [
     {
@@ -14045,12 +14217,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.ece.ucsb.edu/people/faculty",
-     "at": "2026-12-18T17:11:02+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "4770539bbb32b0e764716703e412d68613a4f77aabc1c1feb3b1009dc35ac8a8",
-     "quote": "ical Fiber Communication Loai Salem Assistant Professor 2221"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240708090446id_/https://energy.ece.ucsb.edu/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "4d4a71b69c4fd82f07d2848b23fff5f212220efbf6a7d0baaeaff4881e953991",
+     "name_quote": "salem@ucsb.edu",
+     "tie_quote": "PES lab at the University of California, Santa Barbara",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): Archived 2024-07-08 Power Electronics and Microsystems Lab page prints only 'salem@ucsb.edu' (no full name), UCSB address/footer. Official ECE profile of Loai Salem links anchor 'Miniaturized Power Electronics and Microsystems Lab' -> https://energy.ece.ucsb.edu. Retain via official link."
     }
    ],
    "places_checked": [
@@ -14063,18 +14239,53 @@
    "checked_at": "2026-12-18T15:51:55+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The ECE profile links energy.ece.ucsb.edu (Miniaturized Power Electronics and Microsystems Lab); that host answers 500 to the robots.txt request and the kit refuses it. Wayback copy requested in the report.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20240708090446id_/https://energy.ece.ucsb.edu/",
+   "kind": "pi_homepage",
+   "sha256": "4d4a71b69c4fd82f07d2848b23fff5f212220efbf6a7d0baaeaff4881e953991",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.ece.ucsb.edu/people/faculty",
-     "sha256": "4770539bbb32b0e764716703e412d68613a4f77aabc1c1feb3b1009dc35ac8a8",
-     "quote": "ical Fiber Communication Loai Salem Assistant Professor 2221"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240708090446id_/https://energy.ece.ucsb.edu/",
+     "at": "2026-12-18T18:16:05+00:00",
+     "sha256": "4d4a71b69c4fd82f07d2848b23fff5f212220efbf6a7d0baaeaff4881e953991",
+     "name_quote": "salem@ucsb.edu",
+     "tie_quote": "PES lab at the University of California, Santa Barbara",
+     "reviewer": "claude-ucsb-sweepW-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): Archived 2024-07-08 Power Electronics and Microsystems Lab page prints only 'salem@ucsb.edu' (no full name), UCSB address/footer. Official ECE profile of Loai Salem links anchor 'Miniaturized Power Electronics and Microsystems Lab' -> https://energy.ece.ucsb.edu. Retain via official link."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Archived 2024-07-08 Power Electronics and Microsystems Lab page prints only 'salem@ucsb.edu' (no full name), UCSB address/footer. Official ECE profile of Loai Salem links anchor 'Miniaturized Power Electronics and Microsystems Lab' -> https://energy.ece.ucsb.edu. Retain via official link.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-ucsb-sweepW-1218",
+    "reviewed_on": "2026-12-18",
+    "why": "Owned page names the PI by a short form ('salem@ucsb.edu') the full-name verifier cannot match; official source https://www.ece.ucsb.edu/people/faculty/loai-salem binds it to the registered person ('Website: Miniaturized Power Electronics and Microsystems Lab'). Archived 2024-07-08 Power Electronics and Microsystems Lab page prints only 'salem@ucsb.edu' (no full name), UCSB address/footer. Official ECE profile of Loai Salem links anchor 'Miniaturized Power Electronics and Microsystems Lab' -> https://energy.ece.ucsb.edu. Retain via official link.",
+    "selected_url": "https://web.archive.org/web/20240708090446id_/https://energy.ece.ucsb.edu/",
+    "selected_sha256": "4d4a71b69c4fd82f07d2848b23fff5f212220efbf6a7d0baaeaff4881e953991",
+    "name_quote": "salem@ucsb.edu",
+    "tie_quote": "PES lab at the University of California, Santa Barbara",
+    "binding_source": {
+     "url": "https://www.ece.ucsb.edu/people/faculty/loai-salem",
+     "sha256": "1e6807a3d32a6e16ab6881eb07df9075fd4d0651e9397c69f94a2c063243e25b",
+     "quote": "Website: Miniaturized Power Electronics and Microsystems Lab"
+    }
+   },
+   "verification_quote": "salem@ucsb.edu",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Clint L. Schow",
@@ -14855,7 +15066,7 @@
    "pi": "Keith C. Clarke",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): The geography profile links Faculty Homepage = people.geog.ucsb.edu/~kclarke/, a stub page (book list, no name, no school) that cannot show whose site it is; no other site found by web search 2026-12-18. An older copy is requested via Wayback in the report.",
+   "reason": "reviewed (claude-ucsb-sweepW-1218, 2026-12-18): The geography profile links 'Faculty Homepage' (people.geog.ucsb.edu/~kclarke/), a stub with no name or school; CDX check 2026-12-18 found no Wayback capture of people.geog.ucsb.edu/~kclarke/ (2012-2020), so ownership cannot be shown. Emeritus.",
    "audited_at": "2026-12-18T15:52:03+00:00",
    "checks": [
     {
@@ -14888,7 +15099,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.geog.ucsb.edu/people/faculty/keith-clarke",
-     "at": "2026-12-18T17:11:02+00:00",
+     "at": "2026-12-18T18:16:05+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "189a10623e3c31aebf74d026c54af10efbac6a9549208af04085fabb46abfac5",
      "quote": "Website: Faculty Homepage"
@@ -14904,7 +15115,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The geography profile links Faculty Homepage = people.geog.ucsb.edu/~kclarke/, a stub page (book list, no name, no school) that cannot show whose site it is; no other site found by web search 2026-12-18. An older copy is requested via Wayback in the report.",
+   "rejected_reason": "The geography profile links 'Faculty Homepage' (people.geog.ucsb.edu/~kclarke/), a stub with no name or school; CDX check 2026-12-18 found no Wayback capture of people.geog.ucsb.edu/~kclarke/ (2012-2020), so ownership cannot be shown. Emeritus.",
    "review_sources": [
     {
      "url": "https://www.geog.ucsb.edu/people/faculty/keith-clarke",
@@ -15131,7 +15342,7 @@
    "pi": "Alan Murray",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): A web-search lead (legacy.geog.ucsb.edu/~amurray/, listed by the old department pages) is refused by the kit (robots/host block); the current geography profile links no site. Wayback copy requested in the report.",
+   "reason": "reviewed (claude-ucsb-sweepW-1218, 2026-12-18): His legacy page legacy.geog.ucsb.edu/~amurray/ is refused by the kit (host/robots); CDX check 2026-12-18 found no Wayback capture for 2016-2024; the current geography profile links no website.",
    "audited_at": "2026-12-18T14:12:28+00:00",
    "checks": [
     {
@@ -15168,10 +15379,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.geog.ucsb.edu/people/faculty/alan-murray",
-     "at": "2026-12-18T17:11:02+00:00",
+     "at": "2026-12-18T18:16:05+00:00",
      "result": "reviewed_host_access_blocked",
      "sha256": "de8afb1e9c4b1b647d5dae49645195c913ff9dab8e62d13b933045001d622467",
-     "quote": "ices Give People faculty Alan Murray Distinguished Professor"
+     "quote": "Alan Murray Distinguished Professor"
     }
    ],
    "places_checked": [
@@ -15185,12 +15396,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "A web-search lead (legacy.geog.ucsb.edu/~amurray/, listed by the old department pages) is refused by the kit (robots/host block); the current geography profile links no site. Wayback copy requested in the report.",
+   "rejected_reason": "His legacy page legacy.geog.ucsb.edu/~amurray/ is refused by the kit (host/robots); CDX check 2026-12-18 found no Wayback capture for 2016-2024; the current geography profile links no website.",
    "review_sources": [
     {
      "url": "https://www.geog.ucsb.edu/people/faculty/alan-murray",
      "sha256": "de8afb1e9c4b1b647d5dae49645195c913ff9dab8e62d13b933045001d622467",
-     "quote": "ices Give People faculty Alan Murray Distinguished Professor"
+     "quote": "Alan Murray Distinguished Professor"
     }
    ]
   },
@@ -15582,7 +15793,7 @@
    "pi": "Danielle Harlow",
    "status": "none_found",
    "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): The education.ucsb.edu bio page answers a bot challenge (status 999) and mina.education.ucsb.edu/harlow no longer resolves; web search 2026-12-18 found only the school profile. Wayback copy of the old mina page requested in the report.",
+   "reason": "reviewed (claude-ucsb-sweepW-1218, 2026-12-18): Archived mina.education.ucsb.edu/harlow home (2015-09-06, sha c4251fa5...) prints only 'dharlow {at} education {dot} ucsb {dot} edu' and no full name, so the build would reject it; the host no longer resolves and the official education.ucsb.edu bio (linked from the UCSB news profile) answers a bot challenge (999). The UCSB profile does not link the mina address.",
    "audited_at": "2026-12-18T14:01:18+00:00",
    "checks": [
     {
@@ -15678,10 +15889,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://news.ucsb.edu/people/danielle-harlow",
-     "at": "2026-12-18T17:11:02+00:00",
+     "at": "2026-12-18T18:16:05+00:00",
      "result": "reviewed_host_access_blocked",
      "sha256": "0eabee0e4443a92a65b2f2e6ff5d8a0506b087fbfb056e2cfeab222218224599",
-     "quote": "esy Photo Download Image Danielle Harlow Professor Education Webs"
+     "quote": "Danielle Harlow Professor Education Website"
     }
    ],
    "places_checked": [
@@ -15702,12 +15913,12 @@
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The education.ucsb.edu bio page answers a bot challenge (status 999) and mina.education.ucsb.edu/harlow no longer resolves; web search 2026-12-18 found only the school profile. Wayback copy of the old mina page requested in the report.",
+   "rejected_reason": "Archived mina.education.ucsb.edu/harlow home (2015-09-06, sha c4251fa5...) prints only 'dharlow {at} education {dot} ucsb {dot} edu' and no full name, so the build would reject it; the host no longer resolves and the official education.ucsb.edu bio (linked from the UCSB news profile) answers a bot challenge (999). The UCSB profile does not link the mina address.",
    "review_sources": [
     {
      "url": "https://news.ucsb.edu/people/danielle-harlow",
      "sha256": "0eabee0e4443a92a65b2f2e6ff5d8a0506b087fbfb056e2cfeab222218224599",
-     "quote": "esy Photo Download Image Danielle Harlow Professor Education Webs"
+     "quote": "Danielle Harlow Professor Education Website"
     }
    ]
   },
