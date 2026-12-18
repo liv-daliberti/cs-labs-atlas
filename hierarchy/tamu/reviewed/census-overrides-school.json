@@ -7196,8 +7196,24 @@
    "https://openalex.org/A5039604006"
   ],
   "why_not_openalex": "claude-tamu-1218 2026-12-18 identity screen: the id's school works are Janie McClurkin Moore's (biological & agricultural engineering, ecotoxicology): another person",
-  "no_identity": true,
-  "why_no_identity": "claude-tamu-1218 2026-12-18: OpenAlex A5044642013 and DBLP 97/5057 are the PI's (four titles of the OpenAlex id are printed on his official TAMU profile, sha 2d569f0d), but every work under them is 2000-2010 (TAMU graduate work), before the atlas window; no work from 2016 on was found under any id, on his profile or homepage (people.engr.tamu.edu/jmichael, sha 317e43df); the profile is instructional. Nothing in the window is attributable; no papers are attributed"
+  "dblp": [
+   "https://dblp.org/pid/97/5057"
+  ],
+  "dblp_identity_review": {
+   "decision": "owned_person_identifier",
+   "reviewed_by": "claude-tamu-1218",
+   "reviewed_on": "2026-12-18",
+   "why": "DBLP 97/5057 (J. Michael Moore) holds 14 records, 2000-2010, on document triage and spatial hypertext with Frank M. Shipman III (TAMU CSE), the PI's own TAMU doctoral work (PhD Computer Science, Texas A&M 2007 per the official profile); OpenAlex A5044642013 holds the same work (four of its titles are printed on the profile).",
+   "evidence": [
+    {
+     "url": "https://engineering.tamu.edu/cse/profiles/moore-j-michael.html",
+     "sha256": "2d569f0d20d15456267498d07a6be689b507cc2ae27c37f8d9eaf03fa95da47a",
+     "quote": "Ph.D., Computer Science, Texas A&M University – 2007"
+    }
+   ]
+  },
+  "no_papers": true,
+  "why_no_papers": "Reviewed 2026-12-18 (claude-tamu-1218, stage-5 identity audit prep): the identity is known (DBLP 97/5057, OpenAlex A5044642013), but every record under it is from 2000-2010, before the atlas window; no work from 2016 on was found under any id, on the official profile or on the PI's homepage (people.engr.tamu.edu/jmichael, sha 317e43df). Instructional appointment; nothing in the window to attribute."
  },
  "Yu Zhang": {
   "not_openalex": [
@@ -9685,12 +9701,44 @@
   ]
  },
  "Calvin Beideman": {
-  "no_identity": true,
-  "why_no_identity": "claude-tamu-1218 2026-12-18: the TAMU profile (sha 52be3df9) gives a UIUC CS PhD 2023; OpenAlex A5091028458 and DBLP 144/7352 (ORCID 0000-0001-8053-662X) are UIUC graph-algorithm work, and no work under them lists Texas A&M; the profile lists no publications and links no homepage; instructional appointment from 2023. Nothing in the TAMU window is attributable; no papers are attributed"
+  "dblp": [
+   "https://dblp.org/pid/144/7352"
+  ],
+  "dblp_identity_review": {
+   "decision": "owned_person_identifier",
+   "reviewed_by": "claude-tamu-1218",
+   "reviewed_on": "2026-12-18",
+   "why": "DBLP 144/7352 (Calvin Beideman, ORCID 0000-0001-8053-662X) holds 15 records, 2014-2024, on minimum cuts in hypergraphs with Karthekeyan Chandrasekaran (UIUC): the PI's UIUC doctoral work (PhD Computer Science, UIUC 2023 per the official TAMU profile); a distinctive full name.",
+   "evidence": [
+    {
+     "url": "https://engineering.tamu.edu/cse/profiles/beideman-calvin.html",
+     "sha256": "52be3df9df4889ed6d90c911db94db51eff092a0d6baa1e7ffd25b686ebf3e17",
+     "quote": "Ph.D., Computer Science, University of Illinois Urbana-Champaign — 2023"
+    }
+   ]
+  },
+  "no_papers": true,
+  "why_no_papers": "Reviewed 2026-12-18 (claude-tamu-1218, stage-5 identity audit prep): the identity is known (DBLP 144/7352, OpenAlex A5091028458), but its 2023-2024 records are the PI's UIUC hypergraph-cut papers and no work under either id names Texas A&M; the profile lists no publications and links no homepage. Instructional appointment from 2023; nothing in the window to attribute."
  },
  "Suleman Mahmood": {
-  "no_identity": true,
-  "why_no_identity": "claude-tamu-1218 2026-12-18: the TAMU profile (sha e64965d4) gives a UIUC CS PhD 2023 and LUMS MS 2015; OpenAlex A5085140326 / A5037633634 and DBLP 183/4729 are UIUC / LUMS work, and no work under them lists Texas A&M; the profile lists no publications and links no homepage; instructional appointment from 2023. Nothing in the TAMU window is attributable; no papers are attributed"
+  "dblp": [
+   "https://dblp.org/pid/183/4729"
+  ],
+  "dblp_identity_review": {
+   "decision": "owned_person_identifier",
+   "reviewed_by": "claude-tamu-1218",
+   "reviewed_on": "2026-12-18",
+   "why": "DBLP 183/4729 (Suleman Mahmood / Muhammad Suleman Mahmood) holds 7 records, 2016-2021: LUMS work (symbolic execution with Junaid Haroon Siddiqui) and UIUC work (computing-education assessment with Geoffrey L. Herman, mutation testing with Darko Marinov), matching the official profile's MS LUMS 2015 and PhD UIUC 2023.",
+   "evidence": [
+    {
+     "url": "https://engineering.tamu.edu/cse/profiles/mahmood-suleman.html",
+     "sha256": "e64965d49ceb1fbcaf1f8dee3dee87ce3577f8954c07f2e5718d96ff01f68c58",
+     "quote": "Ph.D., Computer Science, University of Illinois at Urbana-Champaign – 2023 M.S., Computer Science, Lahore University of Management Sciences – 2015"
+    }
+   ]
+  },
+  "no_papers": true,
+  "why_no_papers": "Reviewed 2026-12-18 (claude-tamu-1218, stage-5 identity audit prep): the identity is known (DBLP 183/4729, OpenAlex A5085140326 / A5037633634), but its records end in 2021, before the TAMU appointment (instructional, from 2023), and no work under the ids names Texas A&M; the profile lists no publications and links no homepage. Nothing in the window to attribute."
  },
  "Wenhao Luo": {
   "openalex": [
