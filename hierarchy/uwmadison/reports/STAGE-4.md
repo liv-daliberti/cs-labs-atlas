@@ -33,3 +33,7 @@ Edition rule: an academic-year edition counts for the calendar year of its captu
 ## Searched-no-source sweep (claude-uwmadison-sns-1217, 2026-12-17, D-0191)
 
 - Rebecca Willett 2019: MARKED searched_no_source (2 rounds: the ladder round's ISyE guide catalog, then the stored 2019 CS and ECE faculty lists, which omit her; the CS affiliate list has no 2019 capture). Her papers of 2019 are not admitted.
+
+## Merged-years round (D-0187, 2026-12-18, claude-s4-1217)
+
+Commit 3d9f04e3e made the gate union the listing years of merged rows, which reopened 2017-2018 for Laura Albert (merged with 'Laura Albert McLay', owner 2026-12-09) and Dharmaraj ("Raj") Veeramani. Both close from stored UW-Madison Graduate Guide ISyE faculty lists: memento 2017-07-04 ('Professors ... Veeramani ...; Associate Professors ... McLay ...', the only McLay on the faculty) and memento 2018-06-09 ('Raj Veeramani' under PROFESSORS, 'ASSOCIATE PROFESSORS Laura Albert'). Gate 4: 2 open before, 0 after.
