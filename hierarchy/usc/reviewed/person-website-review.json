@@ -2206,24 +2206,6 @@
    ]
   },
   {
-   "person": "Ketan Dungarshi Savla",
-   "role": "pi",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-18T01:25:02+00:00",
-   "decision": "absence",
-   "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Savla&fname=Ketan",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Official USC profile read live 2026-12-17 with its links (Profile links only Google Scholar, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Ketan Savla\" USC lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
-   "sources": [
-    {
-     "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Savla&fname=Ketan",
-     "sha256": "e41e25bc2f38ab7cfbd90251bfb92954c99ad13a502ebcde10ae9025bc29f256",
-     "quote": "Ketan Dungarshi Savla John and Dorothy Shea Early Career in Civil Engineering"
-    }
-   ]
-  },
-  {
    "person": "Johannes Royset",
    "role": "pi",
    "reviewer": "claude-s3-1216-websites",
@@ -3285,6 +3267,29 @@
      "url": "https://web.archive.org/web/20181118164307id_/http://zhoulab.usc.edu/",
      "sha256": "3a6ca4cc04bc2093f612d70ea96c3f9c9a87298c05e17b190aaadad4d802b7ff",
      "quote": "We have moved, and our new lab page is here."
+    }
+   ]
+  },
+  {
+   "person": "Ketan Dungarshi Savla",
+   "role": "pi",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T09:03:42+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20220928115517id_/https://viterbi-web.usc.edu/~ksavla/",
+   "sha256": "797403c28fb0686967a40f1bb9d30a0af582188b7d91f3a69e8694fad96b890c",
+   "name_quote": "Ketan Savla Associate Professor & John and Dorothy Shea Early Career Chair in Civil Engineering",
+   "tie_quote": "University of Southern California KAP 254A",
+   "reason": "Pre-audit sweep 2026-12-18: his own USC homepage (viterbi-web.usc.edu/~ksavla/, with group and publications pages) was recorded as the rejected URL although it prints his name and USC post; the profile_only reason was wrong. Cited from the stored 2026-12-08 copy (Wayback 2022-09-28), not from the 2026-12-18 live fetches.",
+   "superseded_rows": [
+    {
+     "decision": "absence",
+     "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Savla&fname=Ketan",
+     "sha256": null,
+     "reviewer": "claude-s3-1216-websites",
+     "reviewed_on": "2026-12-17",
+     "reason": "Official USC profile read live 2026-12-17 with its links (Profile links only Google Scholar, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Ketan Savla\" USC lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done."
     }
    ]
   }
