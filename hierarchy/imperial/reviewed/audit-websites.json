@@ -236,6 +236,462 @@
   "Yves-Alexandre de Montjoye"
  ],
  "sample_hash": "d5055d7b94661a8f",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-imperial-websites-reviewer-1218b",
+ "verdicts": [
+  {
+   "name": "Adam Spiers",
+   "verdict": "fail",
+   "evidence": "Row says the lab pages carry no full name and the site cannot be bound. Official profile https://profiles.imperial.ac.uk/a.spiers (sha 435924b0c831) QUOTE OK: \"He leads the Manipulation and Touch Lab (MTL)\" and links that lab (www.imperial.ac.uk/manipulation-touch). Lab About page (sha fa5c90fd5a91) QUOTE OK: \"The lab is led by Dr. Ad Spiers\" and \"We are located in the Department of Electrical and Electronic Engineering of Imperial College London\"; People page (4c9d1e6a3939) lists \"Dr. Ad Spiers Associate Professor in Robotics and Machine Learning\". The Imperial-hosted group he leads, bound by the official profile's own link and 'Adam Spiers = Ad Spiers' on the profile bio, is an eligible website; correct row is a lab_site URL (https://www.imperial.ac.uk/manipulation-touch/), not profile_only_no_homepage.",
+   "fixed": true,
+   "fix_note": "fixed: retained Manipulation and Touch Lab About page via official profile (apply-1218-imperial-4)",
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Aldo Faisal",
+   "verdict": "pass",
+   "evidence": "Stored page sha 1bec831c17c6 (Data Science Institute Behavioural Analytics Lab). QUOTE OK: \"Directed by Professor Aldo Faisal\"; QUOTE OK: \"Behavioural Analytics Laboratory - Data Science Institute - Imperial College London\". Group he directs, on imperial.ac.uk.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Ali K. Yetisen",
+   "verdict": "pass",
+   "evidence": "Stored page sha e746737a9770 (imperial.ac.uk/yetisen-group/home/contact/). QUOTE OK: \"Director's Office Dr. Ali K. Yetisen\" and \"Department of Chemical Engineering South Kensington Campus Imperial College London\". Group site he directs; row's own check note says the official profile links this site.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Andrew Duncan",
+   "verdict": "pass",
+   "evidence": "Stored 2021 Wayback copy of wwwf.imperial.ac.uk/~aduncan (sha d6bc19b987ab). QUOTE OK: \"Andrew B. Duncan Lecturer in Statistics and Data Centric Engineering Imperial College London\". Own homepage naming the Imperial post (Research Group tab present).",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Andrew McPherson",
+   "verdict": "pass",
+   "evidence": "Read profile https://profiles.imperial.ac.uk/andrew.mcpherson (sha d946ef39c836) with --links: QUOTE OK \"Chair in Design Engineering and Music Dyson School of Design Engineering\"; the only non-boilerplate link is the Dyson School affiliation, no personal site or lab he leads. Reason profile_only_no_homepage fits; the row's checks list has no stored own-site page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Andrew T. Walden",
+   "verdict": "pass",
+   "evidence": "Profile https://profiles.imperial.ac.uk/a.walden (sha 3dc0a763922d) QUOTE OK: \"Senior Research Investigator Department of Mathematics - Faculty of Natural Sciences\"; links are only unit affiliations (QUOTE OK \"Affiliations – Time Series, Spatial Statistics and Signal Processing\", a research group page, nothing says he leads it). No own site linked; reason fits. Weak: only the profile was searched.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Azalea Raad",
+   "verdict": "pass",
+   "evidence": "Stored page sha b73dc09f79a7 (soundandcomplete.org). QUOTE OK: \"Dr. Azalea Raad Imperial College London\" and QUOTE OK: \"I lead the Veritas Lab\" (Department of Computing, Imperial). Own homepage, listed from the department listing.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Bjoern Schuller",
+   "verdict": "pass",
+   "evidence": "Stored copy of doc.ic.ac.uk/~bschulle/ (sha fcbd56551fba). QUOTE OK: \"Professor Dr Björn W. Schuller, FIEEE Contact: Imperial College London GLAM\". Own page on the Imperial Computing host.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Bruno Clerckx",
+   "verdict": "pass",
+   "evidence": "Stored CSP group page sha 645ffff764a0. QUOTE OK: \"Professor Bruno Clerckx Head of group\" and QUOTE OK: \"based in the Electrical and Electronic Engineering Department at Imperial College London\". Row's school_profile_link check shows https://profiles.imperial.ac.uk/b.clerckx links this page; he is named as head of the group. (His ee.ic.ac.uk own site was robots_unknown, not captured.)",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Chen Qin",
+   "verdict": "pass",
+   "evidence": "Stored cq615.github.io (sha 5f5e6a7a25c5). QUOTE OK: \"Chen Qin Associate Professor in Computer Vision and Machine Learning Follow Imperial College London\"; QUOTE OK: \"Department of Electrical and Electronic Engineering and I-X, Imperial College London\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Ciara Pike-Burke",
+   "verdict": "pass",
+   "evidence": "Stored 2021 Wayback copy of wwwf.imperial.ac.uk/~cpikebur (sha 180b388570080). QUOTE OK: \"Ciara Pike-Burke Lecturer in Statistics Imperial College London\". Own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Colin Bicknell",
+   "verdict": "pass",
+   "evidence": "Profile https://profiles.imperial.ac.uk/colin.bicknell (sha 2455e031c9d0) QUOTE OK: \"Professor of Vascular Surgery Department of Surgery & Cancer - Faculty of Medicine\"; links read are Imperial centre/network affiliations only (QUOTE OK \"Affiliations – Vascular Science Network\"), no personal site or group he leads. Reason fits.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Cristiano Calcagno",
+   "verdict": "fail",
+   "evidence": "Reason_code site_at_other_institution is false: the recorded site http://www.doc.ic.ac.uk/~ccris/ is on doc.ic.ac.uk, the Imperial Department of Computing host (not another institution). The row's own department_listing_link check records the official 2017 listing (sha e31c0a32fe15) anchoring \"Dr Cristiano Calcagno\" (QUOTE OK) to that URL. Raw read of the stored copy (sha ca350e72b456) shows it is a meta-refresh forward: <meta http-equiv=\"refresh\" content=\"0;url= Cristianos_Web_Page/Cristiano_Calcagno.html\"> - the flat text is empty, so the worker never read his real page (stored nowhere; my one live try returned 403). The Imperial-hosted own homepage exists and was listed by the department; the row should be a url row for it (or at least not coded other-institution). I could not read the target page, so the exact tie quote is unconfirmed.",
+   "fixed": true,
+   "fix_note": "fixed: reason host_access_blocked (meta-refresh target 403), not other institution (apply-1218-imperial-4)",
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Dandan Zhang",
+   "verdict": "pass",
+   "evidence": "Stored lab page sha f5002d251793 (imperial.ac.uk/multi-scale-embodied-intelligence/). QUOTE OK: \"Top Links Dandan Zhang Intelligent Robotics Lab Multi-Scale Embodied Intelligence Lab\"; her name links to imperial.ac.uk/people/d.zhang17; QUOTE OK: \"Imperial College London Address Imperial College London South Kensington Campus\". Weak: the page lists her as top link but never says in words that she leads; I found no source contradicting that.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Daniel S. Elson",
+   "verdict": "pass",
+   "evidence": "Stored Hamlyn group page sha 829ee046de00. QUOTE OK: \"The Surgical Imaging and Biophotonics Group (lead Prof Daniel Elson)\" and QUOTE OK: \"Head of Group Professor Daniel S Elson\". Group he leads, on imperial.ac.uk.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Duncan F Gillies",
+   "verdict": "pass",
+   "evidence": "Stored doc.ic.ac.uk/~dfg/ (sha 4773b48b82ec). QUOTE OK: \"Duncan Fyfe Gillies Emeritus Professor Department of Computing Imperial College London\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Fei Teng",
+   "verdict": "pass",
+   "evidence": "Profile https://profiles.imperial.ac.uk/f.teng (sha 213014e085d5) QUOTE OK: \"Reader in Intelligent Energy Systems Department of Electrical and Electronic Engineering - Faculty of Engineering\"; links: Google Scholar, ResearchGate, unit pages (QUOTE OK \"Affiliations – Control and Power Research Group\", a departmental group). No own site or group he leads. Reason fits.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Geoffrey Li",
+   "verdict": "fail",
+   "evidence": "Row says the only site is at another institution (Georgia Tech 2016 Wayback copy, sha baa6c099f355; names no Imperial post). But his official Imperial profile https://profiles.imperial.ac.uk/geoffrey.li (sha fec675e8affa) QUOTE OK links \"Affiliations – Intelligent Transmission and Processing Laboratory\" (imperial.ac.uk/intelligent-transmission-and-processing-laboratory/). I fetched that page live via the kit (sha c6efe8a15f05): QUOTE OK \"Our team is led by Professor Geoffrey Li\" and QUOTE OK \"Professor Geoffrey Ye Li Lab Director\", with the Imperial College London address. A group site he leads at Imperial was missed; correct row is lab_site with that URL.",
+   "fixed": true,
+   "fix_note": "fixed: Imperial ITP Lab page (apply-1218-imperial-4)",
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Jana Giceva",
+   "verdict": "pass",
+   "evidence": "Stored doc.ic.ac.uk/~jgiceva/ (sha 58fa71934d30). QUOTE OK: \"I am a Lecturer (Assistant Professor) in the Department of Computing at Imperial College London\". Own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Jeff Magee",
+   "verdict": "pass",
+   "evidence": "Profile https://profiles.imperial.ac.uk/j.magee (sha e22cc9b36877) QUOTE OK: \"Emeritus Professor of Computing Department of Computing - Faculty of Engineering\", bio says part-time President's Envoy. Only link of note is QUOTE OK \"Affiliations – Distributed Software Engineering\" (wp.doc.ic.ac.uk/dse/); that stored page does not name Magee (grep empty), so no group he leads is shown. emeritus_or_admin_no_lab fits. Weak: the DSE group page is not proven to be not his.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Jiankang Deng",
+   "verdict": "pass",
+   "evidence": "Stored jiankangdeng.github.io (sha 05d9fb57270d). QUOTE OK: \"Jiankang Deng MVP Lab Director & Imperial College London\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "John W. Barrett",
+   "verdict": "pass",
+   "evidence": "Stored 2019 Wayback copy of wwwf.imperial.ac.uk/~jwb (sha ad29a93924014). QUOTE OK: \"Professor John W Barrett Department of Mathematics, Imperial College London\". Own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Jose Escribano Macias",
+   "verdict": "pass",
+   "evidence": "Stored joseescribano.org (sha d5a85e0b4471). QUOTE OK: \"Jose Escribano\" (short form) and QUOTE OK: \"in the Department of Civil and Environmental Engineering at Imperial College London\". Row's check note says the official Imperial profile j.escribano links this URL; site presents as his own group site.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "José A. Carrillo",
+   "verdict": "fail",
+   "evidence": "Reason pi_left_school_site_moved says no Imperial-era own page. The Oxford profile the row cites (sha 5b3bc0d090110, QUOTE OK \"https://carrilloja.org\", \"Prof. José A. Carrillo\") links his own site carrilloja.org. I read it via the kit live (home sha d32657fcf4cf, QUOTE OK \"Jose Antonio Carrillo\"; research page sha 5300af0b4282): QUOTE OK \"You can listen to my Inaugural Lecture at Imperial College\" and QUOTE OK \"3-minute Thesis competition at Imperial College by my PhD student Franca Hoffmann\". Own site at another institution that names Imperial (his years/students there) is eligible under the rule, so the 'no own site' reason is false; correct row is a URL row for https://carrilloja.org/. Caveat: the home page itself names only Oxford; the Imperial mentions are on the research-and-projects sub-page.",
+   "fixed": true,
+   "fix_note": "fixed: own site carrilloja.org research page naming his Imperial years (apply-1218-imperial-4)",
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Julie McCann",
+   "verdict": "pass",
+   "evidence": "Stored 2012 Wayback copy of doc.ic.ac.uk/~jamm/ (sha c49ddaa90bdee). QUOTE OK: \"Julie A McCann Reader in Computer Systems Department of Computing Imperial College London\". Own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Krysia Broda",
+   "verdict": "pass",
+   "evidence": "Stored wp.doc.ic.ac.uk/kb/ (sha 8e1c096271ea). QUOTE OK: \"Dr. Krysia Broda (MBCS, CITP)\" and QUOTE OK: \"Senior Lecturer, Department of Computing, Imperial College\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Marina Evangelou",
+   "verdict": "pass",
+   "evidence": "Profile https://profiles.imperial.ac.uk/m.evangelou (sha 3e9832d9a7ba) QUOTE OK: \"Reader in Statistics Department of Mathematics - Faculty of Natural Sciences\"; links all Imperial networks/units (QUOTE OK \"Affiliations – Statistics\"), none a personal site or group she leads. Reason fits.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Mark van der Wilk",
+   "verdict": "pass",
+   "evidence": "Stored markvdw.github.io (sha 79960b712989) is his own page (now Oxford). QUOTE OK: \"I spent several great years at Imperial College London as a senior lecturer (associate professor)\" and QUOTE OK: \"Mark van der Wilk Home Group Research\". Names the Imperial post, own site at another institution. Weak: Imperial tie is past tense only.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Morris Sloman",
+   "verdict": "pass",
+   "evidence": "Stored wp.doc.ic.ac.uk/mss/ (sha 4887579b4fdf). QUOTE OK: \"Emeritus Professor Morris Sloman FREng, FIEEE Department of Computing, Imperial College London\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Murray Shanahan",
+   "verdict": "pass",
+   "evidence": "Stored doc.ic.ac.uk/~mpsha/ (sha 069ae4bcc526). QUOTE OK: \"Murray Shanahan Emeritus Professor in Artificial Intelligence, Department of Computing, Imperial College London\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Nicolas Wu",
+   "verdict": "pass",
+   "evidence": "Stored fp.doc.ic.ac.uk (sha 6819cfd3fd95). QUOTE OK: \"Functional Programming Group Imperial College London People Nicolas Wu Head of Group\". Group he heads, on the Imperial Computing host.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Oskar Mencer",
+   "verdict": "pass",
+   "evidence": "Stored doc.ic.ac.uk/~oskar/ (sha 2d0d239837f3). QUOTE OK: \"Oskar Mencer Head of Computer Architecture Research Group (inactive) Department of Computing\" with the Imperial College London address on the page. Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Paul Bilokon",
+   "verdict": "pass",
+   "evidence": "Profile https://www.imperial.ac.uk/people/paul.bilokon01 (sha 32d448e5e0a3) QUOTE OK: \"Casual - Visiting Lecturer Department of Mathematics - Faculty of Natural Sciences\"; the only own-looking link is QUOTE OK \"Thalesians Ltd\" (company he runs; stored thalesians.com home sha 880dcb1470f8 has no 'Imperial'). No personal homepage linked. Weak: reason says www.paulbilokon.com is kit-refused; it is not stored, so I could not read it, and the row has status 'found' with url null (inconsistent but not a website claim).",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Payam Barnaghi",
+   "verdict": "pass",
+   "evidence": "Stored tmi-lab.github.io (sha 57d9a83d8f2e). QUOTE OK: \"Translational Machine Intelligence Lab Payam Barnaghi, Department of Brain Sciences\"; QUOTE OK: \"NIHR Imperial Biomedical Research Centre\". Row's checks show the Imperial profile p.barnaghi lists this exact URL as his website field.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Petar Kormushev",
+   "verdict": "pass",
+   "evidence": "Stored kormushev.com (sha f2f703faa2cb). QUOTE OK: \"I am Director of the Robot Intelligence Lab at Imperial College London\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Rebecca Stewart",
+   "verdict": "pass",
+   "evidence": "Stored e-Body lab page sha 8bd9df8b0567. QUOTE OK: \"led by Dr Rebecca Stewart\" and QUOTE OK: \"Located within the Dyson School of Design Engineering\". Group she leads, on imperial.ac.uk.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Roberto Bondesan",
+   "verdict": "pass",
+   "evidence": "Profile https://profiles.imperial.ac.uk/r.bondesan (sha c428ac85aaac) QUOTE OK: \"Associate Professor in Quantum Computing Department of Computing - Faculty of Engineering\"; external links are Imperial X (QUOTE OK \"Imperial X\"), Google Scholar, a postdoc opportunity and scholarships; no own site. Reason fits.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Rolandos Alexandros Potamias",
+   "verdict": "pass",
+   "evidence": "Stored dexlab-research.github.io (sha 7c3d743e8be0). QUOTE OK: \"Rolandos Potamias Principal Investigator\" and QUOTE OK: \"Imperial College London Advancing human and robot dexterity\". Group site he leads (short form 'Rolandos Potamias').",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Ruth Misener",
+   "verdict": "pass",
+   "evidence": "Stored wp.doc.ic.ac.uk/rmisener/ (sha 42cc7a235e6d). QUOTE OK: \"Dr Ruth Misener (she/her) is a Professor in the Computational Optimization Group\" and QUOTE OK: \"Department of Computing South Kensington Campus Imperial College London\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Seth Flaxman",
+   "verdict": "pass",
+   "evidence": "Stored sethrf.com home (sha c3068f55fd4a) is his own page (QUOTE OK \"I am an associate professor at the University of Oxford in the Department of Computer Science\") but names no Imperial post, and the row's recorded tie quote \"Visiting Reader Department of Mathematics...\" is QUOTE NOT FOUND on it (it comes from the Imperial profile). The site's About page, fetched live via the kit (sha 48c78ab9d73f), QUOTE OK: \"I was a senior lecturer in statistical machine learning in the statistics section of the Department of Mathematics at Imperial College London\". So the site passes, but the recorded evidence is mis-cited. Weak.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Shamsuddeen Hassan Muhammad",
+   "verdict": "pass",
+   "evidence": "Stored shmuhammadd.github.io (sha 641218007a9c). QUOTE OK: \"Shamsuddeen Hassan Muhammad , PhD Google DeepMind Academic Fellow\" and QUOTE OK: \"Fellow at Imperial College London\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Sophia Drossopoulou",
+   "verdict": "pass",
+   "evidence": "Stored wp.doc.ic.ac.uk/sd/ (sha b7e19557d1f8). QUOTE OK: \"Sophia Drossopoulou Professor of Programming Languages\" and QUOTE OK: \"Professor Sophia Drossopoulou Department of Computing, Imperial\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Stefan Leutenegger",
+   "verdict": "pass",
+   "evidence": "Stored wp.doc.ic.ac.uk/sleutene/ (sha 6499b82c9ec7). QUOTE OK: \"The Smart Robotics Lab is led by Dr Stefan Leutenegger\" and QUOTE OK: \"Department of Computing Imperial College London South Kensington Campus\". Group he leads.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Stepan Lucyszyn",
+   "verdict": "pass",
+   "evidence": "Profile https://profiles.imperial.ac.uk/s.lucyszyn (sha 737cdb0216f0) QUOTE OK: \"Professor of Millimetre-wave Systems Department of Electrical and Electronic Engineering - Faculty of Engineering\"; links: unit, Wikipedia, LinkedIn, Google Scholar, ResearchGate, and QUOTE OK \"Affiliations – Optical and Semiconductor Devices\" (a departmental group site, www3.imperial.ac.uk/opticalandsemidev, not stored/read). No own site shown. Weak: that group page was not read.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Stephen Muggleton",
+   "verdict": "pass",
+   "evidence": "Stored wp.doc.ic.ac.uk/shm/ (sha ef1589b56926). QUOTE OK: \"Professor Stephen H. Muggleton FREng Professor of Machine Learning Head of Computational Bioinformatics Laboratory\" and QUOTE OK: \"Department of Computing Imperial College London 180 Queen’s Gate\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Thomas Heinis",
+   "verdict": "pass",
+   "evidence": "Stored wp.doc.ic.ac.uk/theinis/ (sha f97b05738c2e). QUOTE OK: \"I am a Professor in Computing at Imperial College where I lead the SCALE Lab\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Thrishantha Nanayakkara",
+   "verdict": "pass",
+   "evidence": "Stored Morph Lab page sha 420c8ab32828. QUOTE OK: \"Thrishantha Nanayakkara\" and QUOTE OK: \"at Dyson School of Design Engineering (DSDE), Imperial College London, where he is also the Director of the\". Group he directs on imperial.ac.uk; row note says the official profile links it.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "William Knottenbelt",
+   "verdict": "pass",
+   "evidence": "Stored doc.ic.ac.uk/~wjk/ (sha 5626b793d34f). QUOTE OK: \"Prof William J. Knottenbelt Professor of Applied Quantitative Analysis\" and QUOTE OK: \"Department of Computing, Imperial College London, South Kensington Campus\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Yingzhen Li",
+   "verdict": "pass",
+   "evidence": "Stored yingzhenli.net/home/en/ (sha 89cbfb9b6240). QUOTE OK: \"Associate Professor positions at: Department of Computing at Imperial College London\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  },
+  {
+   "name": "Yves-Alexandre de Montjoye",
+   "verdict": "pass",
+   "evidence": "Stored demontjoye.com (sha aaa976c4f185). QUOTE OK: \"Professor of Applied Mathematics and Computer Science at Imperial College London where I head the Computational Privacy Group\". Own page.",
+   "fixed": false,
+   "reviewed_by": "claude-imperial-websites-reviewer-1218b",
+   "seed": "claude-s3-1216-imperial-websites-20261218-r2",
+   "sample_hash": "d5055d7b94661a8f"
+  }
+ ],
+ "reviewed_at": "2026-12-18T18:53:27Z"
 }

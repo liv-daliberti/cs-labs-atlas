@@ -1403,23 +1403,6 @@
    "reviewer": "claude-imperial-websites-1218",
    "reviewed_on": "2026-12-18",
    "at": "2026-12-18T17:08:47+00:00",
-   "person": "Adam Spiers",
-   "url": "https://profiles.imperial.ac.uk/a.spiers",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Official Imperial profile (read live 2026-12-18) names him only as \"Ad Spiers\" and links the Manipulation and Touch Lab (imperial.ac.uk/manipulation-touch), whose pages carry no full name; no personal site linked. HOLD: a nickname-only site cannot be bound by name.",
-   "sources": [
-    {
-     "url": "https://profiles.imperial.ac.uk/a.spiers",
-     "sha256": "435924b0c8310dd56aad1b6bb2163df300f68183ab6bcfdc7a139b19a907ea78",
-     "quote": "Ad Spiers"
-    }
-   ]
-  },
-  {
-   "decision": "absence",
-   "reviewer": "claude-imperial-websites-1218",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T17:08:47+00:00",
    "person": "Nick Jennings",
    "url": "https://www.imperial.ac.uk/news/170135/nick-jennings-computer-science-pioneer-appointed/",
    "reason_code": "pi_left_school_site_moved",
@@ -1429,23 +1412,6 @@
      "url": "https://www.imperial.ac.uk/news/170135/nick-jennings-computer-science-pioneer-appointed/",
      "sha256": "483008597b33894a43360036833ead2ffd4f16cfcab4a8a349280b2b65b42eaa",
      "quote": "Nick Jennings"
-    }
-   ]
-  },
-  {
-   "decision": "absence",
-   "reviewer": "claude-imperial-websites-1218",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T17:08:47+00:00",
-   "person": "José A. Carrillo",
-   "url": "https://www.maths.ox.ac.uk/people/jose.carrillo",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "He left Imperial in 2020 for the University of Oxford (Oxford Mathematical Institute profile read 2026-12-18; web search found no Imperial-era own page). The researcherid.com card previously selected is an identity index, not his page.",
-   "sources": [
-    {
-     "url": "https://www.maths.ox.ac.uk/people/jose.carrillo",
-     "sha256": "5b3bc0d090110e52b3750b1e2b5fa9a4c3359979137f1ec0ea884e6385d16bc8",
-     "quote": "Carrillo"
     }
    ]
   },
@@ -1679,6 +1645,59 @@
    "name_quote": "Professor Dr Björn W. Schuller",
    "tie_quote": "Imperial College London GLAM - Group on Language Audio and Music",
    "reason": "Independent ownership review (fix): Own page on the Department of Computing host naming him and his Imperial group GLAM; same doc.ic.ac.uk domain mislabel."
+  },
+  {
+   "person": "Adam Spiers",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:51:35+00:00",
+   "decision": "website_found",
+   "url": "https://www.imperial.ac.uk/manipulation-touch/about/",
+   "sha256": "fa5c90fd5a9153fc9026a13527593d750b20f4c9b1ba61590e4c02d43e05a1d4",
+   "name_quote": "The lab is led by Dr. Ad Spiers",
+   "tie_quote": "Department of Electrical and Electronic Engineering of Imperial College London",
+   "reason": "Independent ownership review (retain): Manipulation and Touch Lab About page names him by his short form 'Ad Spiers' as lab lead; his official Imperial profile names him \"Adam 'Ad' Spiers\", says he leads the lab and links the lab root https://www.imperial.ac.uk/manipulation-touch, under which this page sits (websites r2 fail)."
+  },
+  {
+   "person": "Geoffrey Li",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:51:35+00:00",
+   "decision": "website_found",
+   "url": "https://www.imperial.ac.uk/intelligent-transmission-and-processing-laboratory/",
+   "sha256": "c6efe8a15f05de28e34da957fdf2a980205fcdcac28846d7ed711403dd0d3021",
+   "name_quote": "Professor Geoffrey Ye Li Lab Director",
+   "tie_quote": "Our team is led by Professor Geoffrey Li",
+   "reason": "Independent ownership review (fix): Imperial ITP Lab page names him Lab Director; his Imperial profile links it as \"the lab website\". The Georgia Tech page predates his 2020 move (websites r2 fail)."
+  },
+  {
+   "person": "José A. Carrillo",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:51:35+00:00",
+   "decision": "website_found",
+   "url": "https://carrilloja.org/research-and-projects/",
+   "sha256": "5300af0b4282a0187777da09ed056051ba6e036b6bd20e511c029ad107f619e9",
+   "name_quote": "Jose Antonio Carrillo",
+   "tie_quote": "Inaugural Lecture at Imperial College",
+   "reason": "Independent ownership review (fix): His own site (linked from the Oxford profile the row cites); this page names his Imperial years (inaugural lecture, PhD students at Imperial). Now at Oxford (websites r2 fail)."
+  },
+  {
+   "person": "Cristiano Calcagno",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:51:35+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "The Department of Computing listing links http://www.doc.ic.ac.uk/~ccris/; the stored copy of that address is only a meta-refresh to Cristianos_Web_Page/Cristiano_Calcagno.html, and a kit fetch of that target on 2026-12-18 returned HTTP 403, so the page could not be read. doc.ic.ac.uk is the Imperial Computing host (site_at_other_institution was wrong; websites r2 fail).",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20170405163446id_/http://www.imperial.ac.uk:80/computing/people/photos/academic/",
+     "sha256": "e31c0a32fe151b2f72592bf84d39ac426c94f8ab2ecf2929a2b23297ace4e7d2",
+     "quote": "Dr Cristiano Calcagno"
+    }
+   ]
   }
  ]
 }
