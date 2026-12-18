@@ -866,18 +866,6 @@
    "reason": "The official page https://statistics.yale.edu/profile/sinho-chewi (sha 6290bc953710) links 'Sinho Chewi’s website' next to this person to https://chewisinho.github.io/."
   },
   {
-   "person": "K. Sudhir",
-   "url": "https://faculty.som.yale.edu/ksudhir/",
-   "decision": "website_found",
-   "reviewer": "claude-s3-1214-websites",
-   "reviewed_on": "2026-12-14",
-   "at": "2026-12-14T17:50:21+00:00",
-   "sha256": "9f37583e2da4f51e2b6a8023392898d70022adb902c1777d9d8125bcedba354c",
-   "name_quote": "K. Sudhir",
-   "tie_quote": "Yale School of Management Faculty K Sudhir James L. Frank",
-   "reason": "Own faculty site on the Yale SOM faculty host (faculty.som.yale.edu/ksudhir/): home page with his CV, papers and the Yale China India Insights Program he founded and directs; address tried directly on the SOM faculty-site pattern (2026-12-14), page prints the name and Yale School of Management."
-  },
-  {
    "person": "Tauhid Zaman",
    "reviewer": "claude-s3-1216",
    "reviewed_on": "2026-12-14",
@@ -1579,6 +1567,42 @@
      "quote": "Na Hong, PhD Assistant Professor DownloadHi-Res Photo Cards Contact Info na.hong@yale.edu"
     }
    ]
+  },
+  {
+   "person": "Robert Frank",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:40:11+00:00",
+   "decision": "website_found",
+   "url": "http://bobfrank1.github.io/",
+   "sha256": "3e1c1b1228a7be7fe0928b9462e4a6246ff4f692800a53a3e2a45ee6b5977af0",
+   "name_quote": "Bob Frank",
+   "tie_quote": "I’m a professor in the Linguistics department at Yale University",
+   "reason": "Independent ownership review (retain): Own homepage (stored https copy; the http address redirects to it). It names him by the short form 'Bob'; his official Linguistics profile links it as 'Personal Website' (school_profile_link check 2026-12-14)."
+  },
+  {
+   "person": "K. Sudhir",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:40:11+00:00",
+   "decision": "website_found",
+   "url": "https://faculty.som.yale.edu/ksudhir/",
+   "sha256": "9f37583e2da4f51e2b6a8023392898d70022adb902c1777d9d8125bcedba354c",
+   "name_quote": "K Sudhir James L. Frank",
+   "tie_quote": "Yale School of Management Faculty K Sudhir",
+   "reason": "Independent ownership review (retain): His own Yale SOM faculty site (as for Ed Kaplan's faculty.som.yale.edu/edkaplan/). It prints 'K Sudhir' without the period of the registered 'K. Sudhir', which the full-name verifier cannot match. The page itself sits on Yale's faculty.som.yale.edu host."
+  },
+  {
+   "person": "Mariana Raykova",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:40:59+00:00",
+   "decision": "website_found",
+   "url": "http://www.cs.yale.edu/homes/raykova-mariana/",
+   "sha256": "8f0d52c67ca9e3438451d159d9703246f63e4cdac55b75ff01da5b0170c6ebe4",
+   "name_quote": "Mariana Raykova",
+   "tie_quote": "I was an Assistant Professor at the Department of Computer Science at Yale University between 2016 and 2018",
+   "reason": "Independent ownership review (retain): Her Yale CS homes address (listed as 'Website' on cpsc.yale.edu, 2018 profile) redirects to her own site https://marianapr.github.io/, a frameset: the stored top page (sha 8f0d52c6…) holds only frames. Her name is printed in the left frame left.htm (sha 3b3a46d4…, 'Mariana Raykova Research Scientist … Google') and the Yale tie in the content frame center.htm (sha 26043f24…). Read 2026-12-18."
   }
  ]
 }

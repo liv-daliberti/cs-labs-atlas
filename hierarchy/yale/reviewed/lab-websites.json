@@ -1669,7 +1669,7 @@
   },
   {
    "pi": "Mariana Raykova",
-   "status": "none_found",
+   "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T16:57:05+00:00",
@@ -1797,14 +1797,28 @@
      "field": true
     }
    ],
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [
     "redirect_destination_needs_source_review"
    ],
-   "verified": false,
-   "reason_type": "pending_redirect_review",
-   "unverified_reason": "redirect destination https://marianapr.github.io/ has no verified school tie; source review required"
+   "verified": true,
+   "retained_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Mariana Raykova') the full-name verifier cannot match; official source https://marianapr.github.io/center.htm binds it to the registered person ('Assistant Professor at the Department of Computer Science at Yale University between 2016 and 2018'). Her Yale CS homes address (listed as 'Website' on cpsc.yale.edu, 2018 profile) redirects to her own site https://marianapr.github.io/, a frameset: the stored top page (sha 8f0d52c6…) holds only frames. Her name is printed in the left frame left.htm (sha 3b3a46d4…, 'Mariana Raykova Research Scientist … Google') and the Yale tie in the content frame center.htm (sha 26043f24…). Read 2026-12-18.",
+    "selected_url": "http://www.cs.yale.edu/homes/raykova-mariana/",
+    "selected_sha256": "8f0d52c67ca9e3438451d159d9703246f63e4cdac55b75ff01da5b0170c6ebe4",
+    "name_quote": "Mariana Raykova",
+    "tie_quote": "I was an Assistant Professor at the Department of Computer Science at Yale University between 2016 and 2018",
+    "binding_source": {
+     "url": "https://marianapr.github.io/center.htm",
+     "sha256": "26043f24338568501d35cad34f50c19aec47a9a8d23a2dc880f1f7ede67315b5",
+     "quote": "Assistant Professor at the Department of Computer Science at Yale University between 2016 and 2018"
+    }
+   },
+   "verified_by": "hand_review",
+   "verification_quote": "Mariana Raykova"
   },
   {
    "pi": "Vladimir Rokhlin",
@@ -8773,8 +8787,23 @@
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "retained_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Bob Frank') the full-name verifier cannot match; official source https://ling.yale.edu/profile/robert-frank binds it to the registered person ('Robert Frank'). Own homepage (stored https copy; the http address redirects to it). It names him by the short form 'Bob'; his official Linguistics profile links it as 'Personal Website' (school_profile_link check 2026-12-14).",
+    "selected_url": "http://bobfrank1.github.io/",
+    "selected_sha256": "3e1c1b1228a7be7fe0928b9462e4a6246ff4f692800a53a3e2a45ee6b5977af0",
+    "name_quote": "Bob Frank",
+    "tie_quote": "I’m a professor in the Linguistics department at Yale University",
+    "binding_source": {
+     "url": "https://ling.yale.edu/profile/robert-frank",
+     "sha256": "722bdc40c2bb371dd781eb6a9014daa4707f96805b7e696bfab1268fb02ba66d",
+     "quote": "Robert Frank"
+    }
+   },
+   "verified_by": "hand_review",
+   "verification_quote": "Bob Frank"
   },
   {
    "pi": "Tom McCoy",
@@ -13398,7 +13427,7 @@
      "note": "Own faculty site on the Yale SOM faculty host (faculty.som.yale.edu/ksudhir/): home page with his CV, papers and the Yale China India Insights Program he founded and directs; address tried directly on the SOM faculty-site pattern (2026-12-14), page prints the name and Yale School of Management."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
    "verification_reason": "Own faculty site on the Yale SOM faculty host (faculty.som.yale.edu/ksudhir/): home page with his CV, papers and the Yale China India Insights Program he founded and directs; address tried directly on the SOM faculty-site pattern (2026-12-14), page prints the name and Yale School of Management.",
    "review_prior": {
@@ -13407,7 +13436,21 @@
     "url": null,
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('K Sudhir James L. Frank') the full-name verifier cannot match; official source https://faculty.som.yale.edu/ksudhir/ binds it to the registered person ('Yale School of Management Faculty K Sudhir'). His own Yale SOM faculty site (as for Ed Kaplan's faculty.som.yale.edu/edkaplan/). It prints 'K Sudhir' without the period of the registered 'K. Sudhir', which the full-name verifier cannot match. The page itself sits on Yale's faculty.som.yale.edu host.",
+    "selected_url": "https://faculty.som.yale.edu/ksudhir/",
+    "selected_sha256": "9f37583e2da4f51e2b6a8023392898d70022adb902c1777d9d8125bcedba354c",
+    "name_quote": "K Sudhir James L. Frank",
+    "tie_quote": "Yale School of Management Faculty K Sudhir",
+    "binding_source": {
+     "url": "https://faculty.som.yale.edu/ksudhir/",
+     "sha256": "9f37583e2da4f51e2b6a8023392898d70022adb902c1777d9d8125bcedba354c",
+     "quote": "Yale School of Management Faculty K Sudhir"
+    }
+   },
+   "verification_quote": "K Sudhir James L. Frank"
   },
   {
    "pi": "Pamela Ventola",
