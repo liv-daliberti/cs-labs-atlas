@@ -73,6 +73,32 @@ def test_strong_variant_keeps_qualified_primary_name_even_if_seen_later():
         assert next(iter(result.values()))[0]['name'] == 'Min H. Kim'
 
 
+@pytest.mark.parametrize('qualifier', ['(B)', '[Imaging]'])
+def test_source_reviewed_canonical_qualifier_preserves_namesakes(qualifier):
+    names = ['Sungjoon Choi', 'SungJoon Choi' + qualifier]
+    rows = [faculty(name, name, collection_person_id='person-' + str(i))
+            for i, name in enumerate(names)]
+    for ordered in permutations(rows):
+        result = groups(ordered)
+        assert len(result) == 2
+        assert {tuple(row['name'] for row in group) for group in result.values()} == {(name,) for name in names}
+
+
+@pytest.mark.parametrize('anchor', ['dblp', 'collection_person_id'])
+def test_canonical_qualifier_does_not_override_shared_person_identifiers(anchor):
+    rows = [faculty(name, name) for name in ['Sungjoon Choi', 'SungJoon Choi(B)']]
+    for row in rows:
+        row[anchor] = ['same-pid'] if anchor == 'dblp' else 'same-person'
+    for ordered in permutations(rows):
+        with pytest.raises(ValueError, match='Conflicting source-reviewed census identities'):
+            groups(ordered)
+
+
+def test_unreviewed_parenthetical_unit_labels_keep_existing_grouping():
+    rows = [faculty('Sungjoon Choi'), faculty('Sungjoon Choi (Computing)')]
+    assert len(groups(rows)) == 1
+
+
 def test_explicit_reviewed_merge_keeps_its_canonical_authority():
     rows = [faculty('Jessy Li', 'Jessy Li'), faculty('Junyi Jessy Li', 'Junyi Jessy Li')]
     review = dict(canonical='Junyi Jessy Li', aliases=['Jessy Li'], reviewed_by='independent-reviewer',

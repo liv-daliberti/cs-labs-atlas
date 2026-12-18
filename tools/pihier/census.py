@@ -186,6 +186,13 @@ def merge_census_rows(census, ov, n, reviewed_merges=()):
         if qualified is not None:
             if not isinstance(qualified, str) or not qualified.strip():
                 raise ValueError('Invalid source-reviewed census identity: ' + x['name'])
+            if (not source_cjk_name and qualified == x['name']
+                    and re.search(r'\([^()]+\)|\[[^\[\]]+\]', qualified)):
+                # toks() drops ordinary unit labels, but a source-reviewed
+                # canonical qualifier can distinguish namesakes (Korea's A/B
+                # Sungjoon Choi records). Keep its reviewed person anchor;
+                # the unqualified spelling alone cannot join these people.
+                anchors = [anchor for anchor in anchors if anchor != nk]
             qualified = source_canonical_for.get(qualified, qualified)
             anchors.insert(0, 'source_reviewed_person:' + qualified)
         prepared.append((x, personal, suffix, [q for q in anchors if q], qualified))
