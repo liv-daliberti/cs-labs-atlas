@@ -232,14 +232,19 @@
   {
    "person": "Cecilia Clementi",
    "url": "https://clementigroup.github.io/team.html",
-   "decision": "website_found",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-18T01:14:39+00:00",
-   "sha256": "b534275c37363224bb0dc8bee951d353389c5e89a357dd49f8ce6af453255be3",
-   "name_quote": "Cecilia Clementi",
-   "tie_quote": "a Professor of Chemistry and Physics at Rice University and co-director of the National Science",
-   "reason": "Group site she leads (Clementi Group, now at Freie Universitaet Berlin); the team page names her former post as Professor of Chemistry and Physics at Rice University. Replaces the Freie Universitaet press page previously selected."
+   "decision": "absence",
+   "reason_code": "pi_left_school_site_moved",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T07:30:00+00:00",
+   "reason": "Audit fix (websites r1, 2026-12-18): she left Rice for the Free University of Berlin. Her group site (clementigroup.github.io/team.html, stored live copy) is her current Berlin group and only names Rice as her former post ('She is a Professor of Theoretical and Computational Biophysics at the Free University of Berlin. She was previously a Professor of Chemistry and Physics at Rice University'; contact cecilia.clementi@fu-berlin.de), so it is not a Rice lab site. No Rice-era copy of her group site was read.",
+   "sources": [
+    {
+     "url": "https://clementigroup.github.io/team.html",
+     "sha256": "b534275c37363224bb0dc8bee951d353389c5e89a357dd49f8ce6af453255be3",
+     "quote": "She is a Professor of Theoretical and Computational Biophysics at the Free University of Berlin. She was previously a Professor of Chemistry and Physics at Rice University"
+    }
+   ]
   },
   {
    "person": "Marcia O'Malley",
@@ -549,14 +554,19 @@
   {
    "person": "Vladimir Braverman",
    "url": "https://www.cs.jhu.edu/~vova/",
-   "decision": "website_found",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-18T01:27:29+00:00",
-   "sha256": "b5528953e593ebb1ad9febebac4660376f4117c5562bf1459239a0da6548c034",
-   "name_quote": "Vladimir Braverman Address",
-   "tie_quote": "Adjunct Professor, Department of Computer Science, Rice University",
-   "reason": "His own site (JHU-hosted) lists Adjunct Professor at Rice and past affiliation Victor E. Cameron Professor at Rice, July 2022 - January 2025; official profile https://profiles.rice.edu/faculty/vladimir-braverman read with --links 2026-12-17 links only Google Scholar."
+   "decision": "absence",
+   "reason_code": "pi_left_school_site_moved",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T07:30:00+00:00",
+   "reason": "Audit fix (websites r1, 2026-12-18): his Rice professorship ended in January 2025 and he returned to Johns Hopkins. His own site is the JHU-hosted www.cs.jhu.edu/~vova/ (stored live copy, Baltimore address), which lists Rice only as a past post ('Victor E. Cameron Professor of Computer Science and Electrical and Computer Engineering, Rice University, July 2022- January 2025') plus a current adjunct title; it is not a Rice lab site.",
+   "sources": [
+    {
+     "url": "https://www.cs.jhu.edu/~vova/",
+     "sha256": "b5528953e593ebb1ad9febebac4660376f4117c5562bf1459239a0da6548c034",
+     "quote": "Rice University, July 2022- January 2025"
+    }
+   ]
   },
   {
    "person": "Boris I. Yakobson",

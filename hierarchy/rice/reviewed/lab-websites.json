@@ -6515,8 +6515,8 @@
   {
    "pi": "Vladimir Braverman",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-1216, 2026-12-18): Audit fix (websites r1, 2026-12-18): his Rice professorship ended in January 2025 and he returned to Johns Hopkins. His own site is the JHU-hosted www.cs.jhu.edu/~vova/ (stored live copy, Baltimore address), which lists Rice only as a past post ('Victor E. Cameron Professor of Computer Science and Electrical and Computer Engineering, Rice University, July 2022- January 2025') plus a current adjunct title; it is not a Rice lab site.",
    "audited_at": "2026-12-17T22:21:28+00:00",
    "checks": [
     {
@@ -6594,16 +6594,12 @@
      "sha256": "5d73b76b94515dd174b4c5f515355f691dc11348bf04cd1a79968b066e48dd22"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
      "url": "https://www.cs.jhu.edu/~vova/",
-     "at": "2026-12-18T01:27:29+00:00",
+     "at": "2026-12-18T07:30:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
      "sha256": "b5528953e593ebb1ad9febebac4660376f4117c5562bf1459239a0da6548c034",
-     "name_quote": "Vladimir Braverman Address",
-     "tie_quote": "Adjunct Professor, Department of Computer Science, Rice University",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own site (JHU-hosted) lists Adjunct Professor at Rice and past affiliation Victor E. Cameron Professor at Rice, July 2022 - January 2025; official profile https://profiles.rice.edu/faculty/vladimir-braverman read with --links 2026-12-17 links only Google Scholar."
+     "quote": "Rice University, July 2022- January 2025"
     }
    ],
    "places_checked": [
@@ -6618,47 +6614,19 @@
    "checked_at": "2026-12-17T22:21:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://www.cs.jhu.edu/~vova/",
-   "kind": "pi_homepage",
-   "people_page": "https://www.cs.jhu.edu/~vova/students.html",
-   "alumni_page": null,
-   "pubs_page": "https://www.cs.jhu.edu/~vova/publications.html",
-   "found_via": "web_search_reviewed",
-   "listed_on": null,
-   "sha256": "b5528953e593ebb1ad9febebac4660376f4117c5562bf1459239a0da6548c034",
-   "evidence": {
-    "url": "http://www.cs.jhu.edu/~vova/",
-    "sha256": "b5528953e593ebb1ad9febebac4660376f4117c5562bf1459239a0da6548c034",
-    "quote": "Vladimir (Vova) Braverman Links: [ News ] [ Publications ][ Code ][ Open Positions ]["
-   },
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_url": "http://www.cs.jhu.edu/~vova/",
+   "rejected_reason": "Audit fix (websites r1, 2026-12-18): his Rice professorship ended in January 2025 and he returned to Johns Hopkins. His own site is the JHU-hosted www.cs.jhu.edu/~vova/ (stored live copy, Baltimore address), which lists Rice only as a past post ('Victor E. Cameron Professor of Computer Science and Electrical and Computer Engineering, Rice University, July 2022- January 2025') plus a current adjunct title; it is not a Rice lab site.",
+   "review_sources": [
     {
-     "source": "web_search_reviewed",
      "url": "https://www.cs.jhu.edu/~vova/",
-     "at": "2026-12-18T01:27:29+00:00",
      "sha256": "b5528953e593ebb1ad9febebac4660376f4117c5562bf1459239a0da6548c034",
-     "name_quote": "Vladimir Braverman Address",
-     "tie_quote": "Adjunct Professor, Department of Computer Science, Rice University",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "His own site (JHU-hosted) lists Adjunct Professor at Rice and past affiliation Victor E. Cameron Professor at Rice, July 2022 - January 2025; official profile https://profiles.rice.edu/faculty/vladimir-braverman read with --links 2026-12-17 links only Google Scholar."
+     "quote": "Rice University, July 2022- January 2025"
     }
-   ],
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "His own site (JHU-hosted) lists Adjunct Professor at Rice and past affiliation Victor E. Cameron Professor at Rice, July 2022 - January 2025; official profile https://profiles.rice.edu/faculty/vladimir-braverman read with --links 2026-12-17 links only Google Scholar.",
-   "review_prior": {
-    "coverage": "reason",
-    "reason_code": "site_at_other_institution",
-    "url": "http://www.cs.jhu.edu/~vova/",
-    "rejected_url": null
-   },
-   "verification_quote": "s students teaching funding service short bio collaborators vladimir braverman address malone hall 3400 north charles street baltimore md 21218 phone 713 348 "
+   ]
   },
   {
    "pi": "Nai-Hui Chia",
@@ -8402,8 +8370,8 @@
   {
    "pi": "Cecilia Clementi",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-1216, 2026-12-18): Audit fix (websites r1, 2026-12-18): she left Rice for the Free University of Berlin. Her group site (clementigroup.github.io/team.html, stored live copy) is her current Berlin group and only names Rice as her former post ('She is a Professor of Theoretical and Computational Biophysics at the Free University of Berlin. She was previously a Professor of Chemistry and Physics at Rice University'; contact cecilia.clementi@fu-berlin.de), so it is not a Rice lab site. No Rice-era copy of her group site was read.",
    "audited_at": "2026-12-17T23:37:26+00:00",
    "checks": [
     {
@@ -8439,16 +8407,12 @@
      "result": "never_contact_host"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
      "url": "https://clementigroup.github.io/team.html",
-     "at": "2026-12-18T01:14:39+00:00",
+     "at": "2026-12-18T07:30:00+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
      "sha256": "b534275c37363224bb0dc8bee951d353389c5e89a357dd49f8ce6af453255be3",
-     "name_quote": "Cecilia Clementi",
-     "tie_quote": "a Professor of Chemistry and Physics at Rice University and co-director of the National Science",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "Group site she leads (Clementi Group, now at Freie Universitaet Berlin); the team page names her former post as Professor of Chemistry and Physics at Rice University. Replaces the Freie Universitaet press page previously selected."
+     "quote": "She is a Professor of Theoretical and Computational Biophysics at the Free University of Berlin. She was previously a Professor of Chemistry and Physics at Rice University"
     }
    ],
    "places_checked": [
@@ -8460,46 +8424,18 @@
    "checked_at": "2026-12-17T23:37:26+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://clementigroup.github.io/team.html",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "web_search_reviewed",
-   "listed_on": null,
-   "sha256": "b534275c37363224bb0dc8bee951d353389c5e89a357dd49f8ce6af453255be3",
-   "evidence": {
-    "url": "https://www.fu-berlin.de/en/presse/informationen/fup/2019/fup_19_353-clementi-einstein-profil-professur/index.html",
-    "sha256": "d5b9da950425ad36d0c365aef47d67756ab18d586ec9245ca669c595bd858dd3",
-    "quote": "eie Universität Berlin Appoints Prominent Physicist Cecilia Clementi as Part of the Einstein Strategic Professorships Program •"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://clementigroup.github.io/team.html",
-     "at": "2026-12-18T01:14:39+00:00",
-     "sha256": "b534275c37363224bb0dc8bee951d353389c5e89a357dd49f8ce6af453255be3",
-     "name_quote": "Cecilia Clementi",
-     "tie_quote": "a Professor of Chemistry and Physics at Rice University and co-director of the National Science",
-     "reviewer": "claude-s3-1216-websites",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-17",
-     "note": "Group site she leads (Clementi Group, now at Freie Universitaet Berlin); the team page names her former post as Professor of Chemistry and Physics at Rice University. Replaces the Freie Universitaet press page previously selected."
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "Group site she leads (Clementi Group, now at Freie Universitaet Berlin); the team page names her former post as Professor of Chemistry and Physics at Rice University. Replaces the Freie Universitaet press page previously selected.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://www.fu-berlin.de/en/presse/informationen/fup/2019/fup_19_353-clementi-einstein-profil-professur/index.html",
-    "rejected_url": null
-   },
-   "verification_quote": "tter facebook instagram google scholar github april 25 2017 cecilia clementi cecilia clementi is an italian american scientist who specialises in the simula"
+   "rejected_url": "https://www.fu-berlin.de/en/presse/informationen/fup/2019/fup_19_353-clementi-einstein-profil-professur/index.html",
+   "rejected_reason": "Audit fix (websites r1, 2026-12-18): she left Rice for the Free University of Berlin. Her group site (clementigroup.github.io/team.html, stored live copy) is her current Berlin group and only names Rice as her former post ('She is a Professor of Theoretical and Computational Biophysics at the Free University of Berlin. She was previously a Professor of Chemistry and Physics at Rice University'; contact cecilia.clementi@fu-berlin.de), so it is not a Rice lab site. No Rice-era copy of her group site was read.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://clementigroup.github.io/team.html",
+     "sha256": "b534275c37363224bb0dc8bee951d353389c5e89a357dd49f8ce6af453255be3",
+     "quote": "She is a Professor of Theoretical and Computational Biophysics at the Free University of Berlin. She was previously a Professor of Chemistry and Physics at Rice University"
+    }
+   ]
   },
   {
    "pi": "Fathi H. Ghorbel",
