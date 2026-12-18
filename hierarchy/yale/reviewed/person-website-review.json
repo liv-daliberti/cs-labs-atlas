@@ -528,23 +528,6 @@
    ]
   },
   {
-   "person": "Tauhid Zaman",
-   "url": "https://bulletin.yale.edu/bulletins/som/2024-2025/yale-som-administration-and-faculty",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the official page that lists this person (https://bulletin.yale.edu/bulletins/som/2024-2025/yale-som-administration-and-faculty); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Tauhid Zaman Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
-   "reviewer": "claude-s3-1214-websites",
-   "reviewed_on": "2026-12-14",
-   "at": "2026-12-14T17:52:02+00:00",
-   "sources": [
-    {
-     "url": "https://bulletin.yale.edu/bulletins/som/2024-2025/yale-som-administration-and-faculty",
-     "sha256": "755d4821241dd167b302d83a66653d1c148ea0bd7d06b66b54a0d97059398ab5",
-     "quote": "Tauhid Zaman, Ph.D., Associate Professor of Operations Management"
-    }
-   ]
-  },
-  {
    "person": "Lawrence H. Staib",
    "url": "https://medicine.yale.edu/profile/lawrence-staib/",
    "decision": "absence",
@@ -1464,6 +1447,18 @@
    "name_quote": "K. Sudhir",
    "tie_quote": "Yale School of Management Faculty K Sudhir James L. Frank",
    "reason": "Own faculty site on the Yale SOM faculty host (faculty.som.yale.edu/ksudhir/): home page with his CV, papers and the Yale China India Insights Program he founded and directs; address tried directly on the SOM faculty-site pattern (2026-12-14), page prints the name and Yale School of Management."
+  },
+  {
+   "person": "Tauhid Zaman",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T22:58:34+00:00",
+   "decision": "website_found",
+   "url": "https://zlisto.com/",
+   "sha256": "993ed1fd592ef47995257c75fb796a58ab8f0bf3303442ff41024e661831ec48",
+   "name_quote": "Tauhid Zaman Special Advisor for AI Initiatives at Yale School of Management",
+   "tie_quote": "Hands-on Yale SOM courses on AI foundations and generative AI for social media",
+   "reason": "Independent ownership review (fix): His own site (© Tauhid Zaman 2026), JavaScript-built; read from a Selenium render stored in the yale capture store's js_render table (Slurm 33007218, dom sha256 given; owner JS-page rule 2026-11-10). It states his Yale School of Management post. Supersedes the 2026-12-14 profile-only row."
   }
  ]
 }
