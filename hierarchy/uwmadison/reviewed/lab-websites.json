@@ -18398,8 +18398,8 @@
   {
    "pi": "Po-Ling Loh",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their personal page (homepages.cae.wisc.edu/~loh/) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; its archived copies (2021-2026) do not show the full name with UW-Madison.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T21:43:42+00:00",
    "checks": [
     {
@@ -18437,12 +18437,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20170911181748id_/https://directory.engr.wisc.edu/ece",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "f5d9f63d6ee58cd011bc9ac2aaaf2d6bb54c31ca2919bb4b908fff5408756bb9",
-     "quote": "Po-ling Loh Assistant Professor"
+     "source": "web_search_reviewed",
+     "url": "https://www.dpmms.cam.ac.uk/~pll28/about.html",
+     "at": "2026-12-18T18:44:35+00:00",
+     "sha256": "e5c72d4f217e6cf632b601e34847c19a8ece741e8eb65d880d5959a70244a1b6",
+     "name_quote": "Po-Ling Loh",
+     "tie_quote": "From 2016-2020, I was an assistant and then associate professor in the Department of Electrical and Computer Engineering and the Department of Statistics at the University of Wisconsin-Madison",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Her own site (now Cambridge); the About page, whose <title> is \"Po-Ling Loh\", names her 2016-2020 Madison ECE/Statistics post. Found by the websites r1 reviewer (web search); stored live 2026-12-18. The Madison-era homepages.cae.wisc.edu/~loh stays refused and loh.ece.wisc.edu has no capture 2016-2020."
     }
    ],
    "places_checked": [
@@ -18451,18 +18455,38 @@
    "checked_at": "2026-12-04T21:43:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their personal page (homepages.cae.wisc.edu/~loh/) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; its archived copies (2021-2026) do not show the full name with UW-Madison.",
-   "review_sources": [
+   "url": "https://www.dpmms.cam.ac.uk/~pll28/about.html",
+   "kind": "pi_homepage",
+   "sha256": "e5c72d4f217e6cf632b601e34847c19a8ece741e8eb65d880d5959a70244a1b6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20170911181748id_/https://directory.engr.wisc.edu/ece",
-     "sha256": "f5d9f63d6ee58cd011bc9ac2aaaf2d6bb54c31ca2919bb4b908fff5408756bb9",
-     "quote": "Po-ling Loh Assistant Professor"
+     "source": "web_search_reviewed",
+     "url": "https://www.dpmms.cam.ac.uk/~pll28/about.html",
+     "at": "2026-12-18T18:44:35+00:00",
+     "sha256": "e5c72d4f217e6cf632b601e34847c19a8ece741e8eb65d880d5959a70244a1b6",
+     "name_quote": "Po-Ling Loh",
+     "tie_quote": "From 2016-2020, I was an assistant and then associate professor in the Department of Electrical and Computer Engineering and the Department of Statistics at the University of Wisconsin-Madison",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Her own site (now Cambridge); the About page, whose <title> is \"Po-Ling Loh\", names her 2016-2020 Madison ECE/Statistics post. Found by the websites r1 reviewer (web search); stored live 2026-12-18. The Madison-era homepages.cae.wisc.edu/~loh stays refused and loh.ece.wisc.edu has no capture 2016-2020."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Her own site (now Cambridge); the About page, whose <title> is \"Po-Ling Loh\", names her 2016-2020 Madison ECE/Statistics post. Found by the websites r1 reviewer (web search); stored live 2026-12-18. The Madison-era homepages.cae.wisc.edu/~loh stays refused and loh.ece.wisc.edu has no capture 2016-2020.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "po ling loh home biography publications research group contact about me grew up in madison "
   },
   {
    "pi": "Eric L Severson",

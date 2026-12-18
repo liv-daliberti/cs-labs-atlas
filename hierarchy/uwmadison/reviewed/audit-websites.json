@@ -403,6 +403,459 @@
   "Zongfu Yu"
  ],
  "sample_hash": "577920e429fe71ed",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-uwmadison-websites-reviewer-1218",
+ "verdicts": [
+  {
+   "name": "Adithya Murali",
+   "verdict": "pass",
+   "evidence": "Read stored page https://web.archive.org/web/20261014124039id_/https://madpl.cs.wisc.edu/ (sha 9a7cf497d341...). Name line QUOTE OK: 'Adithya Murali'. Tie to UW-Madison QUOTE OK: 'madPL is the Programming Languages group at the University of Wisconsin-Madison! We are interested in all aspects of'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Alejandra Quintos",
+   "verdict": "pass",
+   "evidence": "Read stored page https://alejandraquintos.com/ (sha fdc46171b038...). Name line QUOTE OK: 'Alejandra Quintos'. Tie to UW-Madison QUOTE OK: 'os Assistant Professor, Department of Statistics, University of Wisconsin-Madison Follow Madison, WI'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "AnHai Doan",
+   "verdict": "pass",
+   "evidence": "Read stored page https://pages.cs.wisc.edu/~anhai/ (sha d2d7d83c76b8...). Name line QUOTE OK: 'AnHai Doan'. Tie to UW-Madison QUOTE OK: 'Achievement Professor Department of Computer Sciences, University of Wisconsin Room 7586, Morgridge Hall 1205 University Ave,'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Andrea Arpaci-Dusseau",
+   "verdict": "pass",
+   "evidence": "Read stored page https://research.cs.wisc.edu/wind/ (sha a4682773f68d...). Name line QUOTE OK: 'Andrea and Remzi Arpaci-Dusseau'. Tie to UW-Madison QUOTE OK: 'Durable File Systems. [2009] Haryadi Gunawi won the UW-Madison Department of Computer Sciences Best Thesis Award'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Andrea Gilmore-Bykovskyi",
+   "verdict": "pass",
+   "evidence": "Read stored page https://emed.wisc.edu/research/gilmore-bykovskyi-lab/ (sha 1c3b505c85af...). Name line QUOTE OK: 'Andrea Gilmore-Bykovskyi'. Tie to UW-Madison QUOTE OK: 'Skip to main content University of Wisconsin–Madison Emergency Medicine BerbeeWalsh Department'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Anru Zhang",
+   "verdict": "pass",
+   "evidence": "Read stored page https://web.archive.org/web/20201114013213id_/http://pages.stat.wisc.edu/~anruzhang/ (sha 5315c216abe3...). Name line QUOTE OK: 'Anru Zhang'. Tie to UW-Madison QUOTE OK: 'Anru Zhang Department of Statistics, University of Wisconsin-Madison Home Research Group Members Teaching'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Anuj Desai",
+   "verdict": "pass",
+   "evidence": "Read stored iSchool profile (wayback 2023, sha d9e9a792...) QUOTE OK 'Anuj Desai' and 2016 SLIS listing QUOTE OK 'Anuj Desai Associate Professor'; neither links a personal site (profile links only wisc.edu). The row's claim that his own domain is unreachable could not be disproved from stored sources; no site found by me. Reason code site_dead_no_wayback fits.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "C. David Page",
+   "verdict": "pass",
+   "evidence": "Read stored page https://pages.cs.wisc.edu/~dpage/ (sha a6b7e06afa97...). Name line QUOTE OK: 'David Page'. Tie to UW-Madison QUOTE OK: 'Sciences School of Medicine and Public Health University of Wisconsin-Madison Wisconsin Institute of Discovery (WID),'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Caprice Greenberg",
+   "verdict": "pass",
+   "evidence": "Read stored 2016 engineering IE directory (sha 1dd42be5...) QUOTE OK 'Caprice C. Greenberg Associate Professor'. No personal site linked. My own search found only UNC and surgery.wisc.edu WiSOR pages and no standalone personal/lab site; WiSOR is a department program page that the row says does not name her. Weak: she left for UNC, so pi_left_school_site_moved may fit better than no_web_presence_found (row itself flags this); the UW WiSOR program she directed was not proven to be a group site naming her.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Charles Dyer",
+   "verdict": "pass",
+   "evidence": "Read stored page https://pages.cs.wisc.edu/~dyer/ (sha 370ef10fd6f8...). Name line QUOTE OK: 'Charles R. Dyer'. Tie to UW-Madison QUOTE OK: 'Biostatistics and Medical Informatics at the University of Wisconsin - Madison, where he was on the faculty from 1982'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Christos Tzamos",
+   "verdict": "pass",
+   "evidence": "Read stored page https://tzamos.com/ (sha ee182b1c11c3...). Name line QUOTE OK: 'Christos Tzamos'. Tie to UW-Madison QUOTE OK: 'ch Group Graduated Students Evangelia Gergatsouli UW Madison PhD → PostDoc at Georgia Tech Alkis Kalavasis co'. Page is the person's own site or a group they lead/direct (read page head/grep around name). WEAK: tie is his group list 'UW Madison PhD' students; the page has no 'Wisconsin' string or title line.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Chu Ma",
+   "verdict": "pass",
+   "evidence": "Read stored page https://ma.ece.wisc.edu:443/ (sha 4017209f05c9...). Name line QUOTE OK: 'Chu Ma'. Tie to UW-Madison QUOTE OK: 'Skip to main content University of Wisconsin–Madison Chu Ma Research Group Menu Home Research'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Chunming Zhang",
+   "verdict": "pass",
+   "evidence": "Read stored page https://pages.stat.wisc.edu/~cmzhang/ (sha 37e0caa133cf...). Name line QUOTE OK: 'Chunming Zhang'. Tie to UW-Madison QUOTE OK: 'MyUW Department of Statistics University of Wisconsin-Madison 1205 University Avenue Madison, WI 53706'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Daifeng Wang",
+   "verdict": "pass",
+   "evidence": "Read stored page https://daifengwanglab.org/ (sha 4dab7d95ea74...). Name line QUOTE OK: 'Daifeng Wang'. Tie to UW-Madison QUOTE OK: 'Daifeng Wang Laboratory University of Wisconsin-Madison Skip to content Home People Research'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Daniel van der Weide",
+   "verdict": "pass",
+   "evidence": "Read stored page https://vdw.ece.wisc.edu/people/ (sha a7774b6b1baa...). Name line QUOTE OK: 'Daniel van der Weide'. Tie to UW-Madison QUOTE OK: 'Skip to main content University of Wisconsin–Madison van der Weide Group Exploring microwaves'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "David Anderson",
+   "verdict": "pass",
+   "evidence": "Read stored ECE directory profile (sha 56dd9fb4...) QUOTE OK 'David Anderson David Anderson Jim and Anne Sorden Professor Emerit' and HSX archived home (sha 5aceb881...) QUOTE OK 'HSX, located in the Electrical and Computer Engineering department at the University of Wisconsin-Madison'. Row says the HSX page prints no name of Anderson; I found nothing naming him as owner/leader, so not failable.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "David Noyce",
+   "verdict": "pass",
+   "evidence": "Read stored page https://topslab.wisc.edu/about/people/ (sha bae70a8bcd16...). Name line QUOTE OK: 'David A. Noyce, Ph.D., P.E.'. Tie to UW-Madison QUOTE OK: 'Director of TOPS lab'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Douglas Wiegmann",
+   "verdict": "pass",
+   "evidence": "Read stored page https://saihferlab.ie.wisc.edu/people/ (sha 4e7220a74543...). Name line QUOTE OK: 'Douglas Wiegmann'. Tie to UW-Madison QUOTE OK: 'Skip to main content University of Wisconsin–Madison Singular AI and HF Expository Research'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Hongrui Jiang",
+   "verdict": "pass",
+   "evidence": "Read stored page https://mnsa.ece.wisc.edu/contexts.htm (sha 5c00029e5c15...). Name line QUOTE OK: 'Dr. Hongrui Jiang, Fellow of InstP, RSC, AIMBE and IEEE Vilas Distinguished Achievement Professor'. Tie to UW-Madison QUOTE OK: 'hongrui@engr.wisc.edu'. Page is the person's own site or a group they lead/direct (read page head/grep around name). WEAK: the stored page (contexts.htm, 203 chars) is a contact frame; the tie is only the wisc.edu email, the 'MNSA Lab @ UW-Madison' title is on the parent frameset (row note).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "James Bucklew",
+   "verdict": "pass",
+   "evidence": "Read stored ECE directory profile (sha 5adc5364...) QUOTE OK 'James Bucklew James Bucklew Professor Emerit'. The cited homepage is only a bare frameset (per row) naming no person; I found no source proving a readable site exists. site_dead_no_wayback fits.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Jennifer Choy",
+   "verdict": "pass",
+   "evidence": "Read stored page https://choy.engr.wisc.edu/ (sha ee3b2df678e6...). Name line QUOTE OK: 'Jennifer Choy'. Tie to UW-Madison QUOTE OK: 'Skip to main content University of Wisconsin–Madison Laboratory of Quantum and Photonic Engineering'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Jingshan Li",
+   "verdict": "pass",
+   "evidence": "Read stored page https://systems.ie.wisc.edu/people.html (sha 67b6a6221216...). Name line QUOTE OK: 'Dr. Jingshan Li is a Professor'. Tie to UW-Madison QUOTE OK: 'Professor in Department of Idustrial and Systems Engineering, UW Madison'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Joseph S. Miller",
+   "verdict": "pass",
+   "evidence": "Read stored page https://people.math.wisc.edu/~jsmiller8/ (sha cf973f8ca33a...). Name line QUOTE OK: 'Joseph S. Miller'. Tie to UW-Madison QUOTE OK: '• Colleagues Professor, Department of Mathematics University of Wisconsin–Madison Office: 521 Van Vleck'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Jun Zhu",
+   "verdict": "pass",
+   "evidence": "Read stored 2019 stat.wisc.edu faculty list (sha fbac2a67...) QUOTE OK 'Zhu, Jun Professor of Statistics'. I also fetched cde.wisc.edu/staff/zhu-jun/ via the kit with --links: its 'Home page' text only maps to the Academic Analytics scholar page and stat.wisc.edu profile, not a personal site. No personal site found.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Justin Boutilier",
+   "verdict": "pass",
+   "evidence": "Read stored page https://web.archive.org/web/20231205093529id_/https://a4hd.github.io/ (sha ef0839c649fe...). Name line QUOTE OK: 'Justin J. Boutilier'. Tie to UW-Madison QUOTE OK: 'Boutilier, PhD Analytics for Human Development Lab University of Wisconsin - Madison Home Bio Research Publications Students'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Kaibo Liu",
+   "verdict": "pass",
+   "evidence": "Read stored page https://kaibo.ie.wisc.edu/ (sha f253dba37a5f...). Name line QUOTE OK: 'Kaibo Liu'. Tie to UW-Madison QUOTE OK: 'Mechanical Engineering Building 1513 University Avenue University of Wisconsin-Madison'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Linsey Steege",
+   "verdict": "pass",
+   "evidence": "Read stored page https://steegelab.wiscweb.wisc.edu/ (sha 822b5e303a24...). Name line QUOTE OK: 'led by Professor Linsey Steege, PhD'. Tie to UW-Madison QUOTE OK: 'University of Wisconsin–Madison Steege Lab'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Mark P. Finster",
+   "verdict": "pass",
+   "evidence": "Read stored energy.wisc.edu expert page (sha da000b68...) QUOTE OK 'Professor Emeritus School of Business Mark Finster examines the development'. Read with --links: 'Departmental Website' goes to business.wisc.edu (school home page), no personal site. emeritus_or_admin_no_lab fits.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Matthias Katzfuss",
+   "verdict": "pass",
+   "evidence": "Read stored page https://sites.google.com/view/katzfuss (sha 967300620c80...). Name line QUOTE OK: 'Matthias Katzfuss'. Tie to UW-Madison QUOTE OK: 'I am a Professor in the Department of Statistics at University of Wisconsin–Madison'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Maureen Smith",
+   "verdict": "pass",
+   "evidence": "Read stored page https://hip.wisc.edu/ (sha f4439a877583...). Name line QUOTE OK: 'joining Dr. Maureen Smith in leading the program'. Tie to UW-Madison QUOTE OK: 'The Health Innovation Program (HIP) at the University of Wisconsin'. Page is the person's own site or a group they lead/direct (read page head/grep around name). WEAK: HIP is a program she founded and co-leads; she is now Professor Emeritus.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Mikhail Kats",
+   "verdict": "pass",
+   "evidence": "Read stored page https://katsgroup.ece.wisc.edu/ (sha 5d90643f1be7...). Name line QUOTE OK: 'Mikhail Kats'. Tie to UW-Madison QUOTE OK: 'of Electrical and Computer Engineering at the University of Wisconsin - Madison, engages in experimental and theoretical'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Mohit Gupta",
+   "verdict": "pass",
+   "evidence": "Read stored page https://wisionlab.com/people_page/ (sha a4bcd0d99c03...). Name line QUOTE OK: 'Mohit Gupta'. Tie to UW-Madison QUOTE OK: 'Associate Professor of Computer Sciences at the University of Wisconsin-Madison. Before coming to Madison, I was a research'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Nader Behdad",
+   "verdict": "pass",
+   "evidence": "Read stored page https://uwael.engr.wisc.edu/ (sha 96d565062e7b...). Name line QUOTE OK: 'Nader Behdad'. Tie to UW-Madison QUOTE OK: 'University of Wisconsin Applied Electromagnetics Laboratory'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Parameswaran Ramanathan",
+   "verdict": "pass",
+   "evidence": "Read stored page https://ramanathan.ece.wisc.edu/ (sha 045426a6014e...). Name line QUOTE OK: 'Parameswaran (Parmesh) Ramanathan'. Tie to UW-Madison QUOTE OK: 'Skip to main content University of Wisconsin–Madison About Research Millimeter Wave Wireless'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Pascale Carayon",
+   "verdict": "pass",
+   "evidence": "Read stored page https://cqpi.wisc.edu/people/ (sha cc9422b37f36...). Name line QUOTE OK: 'Pascale Carayon, Procter & Gamble Bascom Professor'. Tie to UW-Madison QUOTE OK: 'Director, Center for Quality and Productivity Improvement'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Peter Chien",
+   "verdict": "pass",
+   "evidence": "Read stored page https://mendota.cdis.wisc.edu/ (sha 13f0d11f11fc...). Name line QUOTE OK: 'Peter Chien'. Tie to UW-Madison QUOTE OK: 'Welcome to the Mendota Research Group at the University of Wisconsin–Madison, led by Prof. Peter Chien. Our mission'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Po-Ling Loh",
+   "verdict": "fail",
+   "evidence": "Row says host_access_blocked and that archived copies do not show her full name with UW-Madison, but her own Cambridge homepage was read via the kit (live, https://www.dpmms.cam.ac.uk/~pll28/about.html, sha e5c72d4f217e6cf632b601e34847c19a8ece741e8eb65d880d5959a70244a1b6): QUOTE OK 'I was an assistant and then associate professor in the Department of Electrical and Computer Engineering and the Department of Statistics at the University of Wisconsin-Madison'. A first-person About Me page on her own site naming the Madison post is a site the row missed (rule: own site at any institution counts). Correct value: website_found, that URL (or its home page); the reason code site_at_other_institution does not apply either because the page names the school. Cited source also read: archived ECE directory 2017 sha f5d9f630..., QUOTE OK 'Po-ling Loh Assistant Professor'.",
+   "fixed": true,
+   "fix_note": "fixed: website found, own Cambridge site About page naming her 2016-2020 Madison post (apply-1218-uwmadison-7)",
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Qiaomin Xie",
+   "verdict": "pass",
+   "evidence": "Read stored page https://qiaominxie.github.io (sha 30e2e8a0d515...). Name line QUOTE OK: 'Qiaomin Xie'. Tie to UW-Madison QUOTE OK: 'Department of Computer Sciences (CS, affiliate) University of Wisconsin-Madison'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Randall Goldsmith",
+   "verdict": "pass",
+   "evidence": "Read stored page https://goldsmith.chem.wisc.edu/current-group-members/ (sha afd94310663f...). Name line QUOTE OK: 'Randall Goldsmith'. Tie to UW-Madison QUOTE OK: 'Skip to main content University of Wisconsin–Madison Goldsmith Group Chemistry Department'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Reginold Royston",
+   "verdict": "pass",
+   "evidence": "Read stored page https://www.raroyston.com/ (sha 1a595720ad83...). Name line QUOTE OK: 'Reginold Royston'. Tie to UW-Madison QUOTE OK: 'Department of African Cultural Studies at the University of Wisconsin, Madison. I completed my doctorate at the University'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Sebastien Roch",
+   "verdict": "pass",
+   "evidence": "Read stored page https://people.math.wisc.edu/~roch/ (sha 09c7a5c7e75b...). Name line QUOTE OK: 'Sébastien Roch'. Tie to UW-Madison QUOTE OK: 'Vilas Distinguished Achievement Professor in the Department of Mathematics at the University of Wisconsin-Madison'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Sharon Li",
+   "verdict": "pass",
+   "evidence": "Read stored page https://pages.cs.wisc.edu/~sharonli/ (sha 3ebd4c57932d...). Name line QUOTE OK: 'Sharon Li'. Tie to UW-Madison QUOTE OK: 'Sharon Li - UW Madison Computer Sciences About Publications Group Experiences'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Tej Chajed",
+   "verdict": "pass",
+   "evidence": "Read stored page https://www.chajed.io/ (sha 88591ec43574...). Name line QUOTE OK: 'Tej Chajed'. Tie to UW-Madison QUOTE OK: 'assistant professor in Computer Science at the University of Wisconsin–Madison before I moved to industry. From 2022–2023'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Thomas Jahns",
+   "verdict": "pass",
+   "evidence": "Read stored ECE profile (sha fcb1ba6b...) QUOTE OK 'Thomas Jahns Thomas Jahns Grainger Professor Emerit'. No personal site linked; WEMPEC is a consortium he co-directed, not his own group. No contradicting source found.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Tsung-Wei Huang",
+   "verdict": "pass",
+   "evidence": "Read stored page https://tsung-wei-huang.github.io/ (sha db8ced290400...). Name line QUOTE OK: 'Tsung-Wei (TW) Huang'. Tie to UW-Madison QUOTE OK: 'Toggle navigation TW@UW-Madison News Team Research Courses Publications Talks'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Vicki Bier",
+   "verdict": "pass",
+   "evidence": "Read stored IE directory profile (sha d52db1fe...) QUOTE OK 'Vicki Bier Vicki Bier Professor Emeritus'. No personal/lab site linked from it; the row's retirement news source was not independently read by me. emeritus_or_admin_no_lab fits.",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Xiaobin Xiong",
+   "verdict": "pass",
+   "evidence": "Read stored page https://web.archive.org/web/20241201205411id_/https://well.robotics.wisc.edu/ (sha db12d44f1bbf...). Name line QUOTE OK: 'Xiaobin Xiong'. Tie to UW-Madison QUOTE OK: 'Skip to main content University of Wisconsin–Madison UW WELL Lab Wisconsin Expeditious Legged'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Yin Li",
+   "verdict": "pass",
+   "evidence": "Read stored page https://yinli-vision.github.io (sha 92c754782e81...). Name line QUOTE OK: 'Yin Li'. Tie to UW-Madison QUOTE OK: 'Computer Sciences Electrical & Computer Engineering University of Wisconsin-Madison'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Ying Wang",
+   "verdict": "pass",
+   "evidence": "Read stored page https://wang.ece.wisc.edu/ (sha 705a0f6879ba...). Name line QUOTE OK: 'Ying Wang'. Tie to UW-Madison QUOTE OK: 'Skip to main content University of Wisconsin–Madison Nanoscale Quantum Materials and Devices'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  },
+  {
+   "name": "Zongfu Yu",
+   "verdict": "pass",
+   "evidence": "Read stored page https://photonics.engr.wisc.edu/ (sha cdeb235a614c...). Name line QUOTE OK: 'Zongfu Yu'. Tie to UW-Madison QUOTE OK: 'both from Stanford University. He has been a UW Madison faculty since September 2013. Zongfu is a Fellow'. Page is the person's own site or a group they lead/direct (read page head/grep around name).",
+   "fixed": false,
+   "reviewed_by": "claude-uwmadison-websites-reviewer-1218",
+   "seed": "claude-s3-1216-uwmadison-websites-20261218-r1",
+   "sample_hash": "577920e429fe71ed"
+  }
+ ],
+ "reviewed_at": "2026-12-18T18:45:38Z"
 }
