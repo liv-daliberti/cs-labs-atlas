@@ -7794,8 +7794,8 @@
   {
    "pi": "David J. Vanness",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): He left UW-Madison for Penn State's Department of Health Policy and Administration in 2018 (Penn State news); no UW-Madison site of his is current.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Left Madison for Penn State in 2018; the stored Madison ISyE profile lists no personal or lab site (profile links: none). Penn State faculty/CV pages found by search show no personal site or named group. Web searches run 2026-12-18: \"David Vanness\" University of Wisconsin-Madison homepage OR lab | David J. Vanness Penn State health economics personal website CV research group.",
    "audited_at": "2026-12-04T20:29:24+00:00",
    "checks": [
     {
@@ -7825,11 +7825,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://www.psu.edu/news/academics/story/vanness-joins-department-health-policy-and-administration",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "0d76ce5d7f23533939b38bea66318635a6333a983101b89052796c31070a74ad",
-     "quote": "Vanness comes to Penn State from the University of Wisconsin School of Medicine and Public Health"
+     "url": "https://directory.engr.wisc.edu/ie/Faculty/Vanness_David",
+     "at": "2026-12-18T16:47:21+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "6f1989a3aa166d22c57489ebab490b11547a2ca563c7e0dc18edea7caf32bd70",
+     "quote": "David J. Vanness Associate Professor PROFILE LINKS"
     }
    ],
    "places_checked": [
@@ -7840,14 +7840,14 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "He left UW-Madison for Penn State's Department of Health Policy and Administration in 2018 (Penn State news); no UW-Madison site of his is current.",
+   "rejected_reason": "Left Madison for Penn State in 2018; the stored Madison ISyE profile lists no personal or lab site (profile links: none). Penn State faculty/CV pages found by search show no personal site or named group. Web searches run 2026-12-18: \"David Vanness\" University of Wisconsin-Madison homepage OR lab | David J. Vanness Penn State health economics personal website CV research group.",
    "review_sources": [
     {
-     "url": "https://www.psu.edu/news/academics/story/vanness-joins-department-health-policy-and-administration",
-     "sha256": "0d76ce5d7f23533939b38bea66318635a6333a983101b89052796c31070a74ad",
-     "quote": "Vanness comes to Penn State from the University of Wisconsin School of Medicine and Public Health"
+     "url": "https://directory.engr.wisc.edu/ie/Faculty/Vanness_David",
+     "sha256": "6f1989a3aa166d22c57489ebab490b11547a2ca563c7e0dc18edea7caf32bd70",
+     "quote": "David J. Vanness Associate Professor PROFILE LINKS"
     }
    ]
   },
@@ -12608,7 +12608,7 @@
    "pi": "John Booske",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Emeritus. Stored ECE profile links only a CV on drive.google.com (a document, not a site). booske.ece.wisc.edu redirects to prof.ece.wisc.edu/john-booske/ which the kit refuses. Search found only directory/energy-institute pages, a public vita PDF and Wikipedia; no own site or group he leads. Web searches run 2026-12-18: \"John Booske\" University of Wisconsin-Madison homepage OR lab | John Booske ECE Madison microwave plasma research group website.",
    "audited_at": "2026-12-04T18:05:34+00:00",
    "checks": [
     {
@@ -12730,10 +12730,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Booske_John",
-     "at": "2026-12-09T08:03:35+00:00",
+     "at": "2026-12-18T16:47:21+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "cc9b5a3eb4e929a81987bbc13a2c0f5409e0debca1025b43285bc1abae92fd7c",
-     "quote": "John Booske John Booske Keith and Jane Morgan Nosbusch Professor Emerit in Electrical and Computer Engineering"
+     "quote": "John Booske Keith and Jane Morgan Nosbusch Professor Emerit in Electrical and Computer Engineering PROFILE LINKS"
     }
    ],
    "places_checked": [
@@ -12752,12 +12752,12 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none.",
+   "rejected_reason": "Emeritus. Stored ECE profile links only a CV on drive.google.com (a document, not a site). booske.ece.wisc.edu redirects to prof.ece.wisc.edu/john-booske/ which the kit refuses. Search found only directory/energy-institute pages, a public vita PDF and Wikipedia; no own site or group he leads. Web searches run 2026-12-18: \"John Booske\" University of Wisconsin-Madison homepage OR lab | John Booske ECE Madison microwave plasma research group website.",
    "review_sources": [
     {
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Booske_John",
      "sha256": "cc9b5a3eb4e929a81987bbc13a2c0f5409e0debca1025b43285bc1abae92fd7c",
-     "quote": "John Booske John Booske Keith and Jane Morgan Nosbusch Professor Emerit in Electrical and Computer Engineering"
+     "quote": "John Booske Keith and Jane Morgan Nosbusch Professor Emerit in Electrical and Computer Engineering PROFILE LINKS"
     }
    ]
   },
@@ -12948,7 +12948,7 @@
    "pi": "B Barmish",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Emeritus (B. Ross Barmish). Stored ECE profile links no own site; searches found only directory, IEEE, Risk.net, Wikipedia pages and mention a consulting company (Robust Trading Solutions LLC) with no page found. Web searches run 2026-12-18: \"Robert Barmish\" OR \"B. Ross Barmish\" Wisconsin Madison homepage OR lab | Barmish control theory finance personal web page University of Wisconsin professor emeritus.",
    "audited_at": "2026-12-04T19:03:37+00:00",
    "checks": [
     {
@@ -13070,10 +13070,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Barmish_B",
-     "at": "2026-12-09T08:03:35+00:00",
+     "at": "2026-12-18T16:47:21+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "0862069b48556cf1dba91b20ba2ab865170f69d2b72edd0d226850fe51dc53ac",
-     "quote": "joined the University of Wisconsin, Madison, where he is currently Emeritus Professor of Electrical and Computer Engineering"
+     "quote": "B Barmish Professor Emerit PROFILE LINKS"
     }
    ],
    "places_checked": [
@@ -13092,12 +13092,12 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none.",
+   "rejected_reason": "Emeritus (B. Ross Barmish). Stored ECE profile links no own site; searches found only directory, IEEE, Risk.net, Wikipedia pages and mention a consulting company (Robust Trading Solutions LLC) with no page found. Web searches run 2026-12-18: \"Robert Barmish\" OR \"B. Ross Barmish\" Wisconsin Madison homepage OR lab | Barmish control theory finance personal web page University of Wisconsin professor emeritus.",
    "review_sources": [
     {
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Barmish_B",
      "sha256": "0862069b48556cf1dba91b20ba2ab865170f69d2b72edd0d226850fe51dc53ac",
-     "quote": "joined the University of Wisconsin, Madison, where he is currently Emeritus Professor of Electrical and Computer Engineering"
+     "quote": "B Barmish Professor Emerit PROFILE LINKS"
     }
    ]
   },
@@ -13196,7 +13196,7 @@
    "pi": "Dan Botez",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none. UW Engineering news reports the retirement (April 2025; read from its archived copy, as the live host answers with a challenge).",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Emeritus (retired 2025). Stored ECE profile links no own site; searches found the CHIPS staff card, retirement post and Optica biography only (danlab.bact.wisc.edu is an unrelated bacteriology lab). Web searches run 2026-12-18: \"Dan Botez\" Wisconsin-Madison homepage OR lab | Dan Botez semiconductor lasers Reed Professor ECE Madison group website publications.",
    "audited_at": "2026-12-04T21:30:45+00:00",
    "checks": [
     {
@@ -13317,27 +13317,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260814004728id_/https://engineering.wisc.edu/blog/ece-professor-dan-botez-retiring",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_emeritus_or_admin_no_lab",
-     "sha256": "f3f98652768089627d88ecb67e02af3e21cd549e6e628d8fba24a2b67151ba68",
-     "quote": "ECE Professor Dan Botez retiring"
-    },
-    {
-     "source": "reviewed_absence_source",
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Botez_Dan",
-     "at": "2026-12-09T08:03:35+00:00",
+     "at": "2026-12-18T16:47:21+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "4c5a23e2b33bbe56144533371a6d48834eba91360adc3cd28ba9296e0b89f8b3",
-     "quote": "Dan Botez Dan Botez Philip Dunham Reed Professor Emeritus PROFILE LINKS Education Research Interests"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://directory.engr.wisc.edu/ece/Faculty/Botez_Dan",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_emeritus_or_admin_no_lab",
-     "sha256": "4c5a23e2b33bbe56144533371a6d48834eba91360adc3cd28ba9296e0b89f8b3",
-     "quote": "Dan Botez Dan Botez Philip Dunham Reed Professor Emeritus PROFILE LINKS Education Research Interests"
+     "quote": "Dan Botez Philip Dunham Reed Professor Emeritus PROFILE LINKS"
     }
    ],
    "places_checked": [
@@ -13356,22 +13340,12 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none. UW Engineering news reports the retirement (April 2025; read from its archived copy, as the live host answers with a challenge).",
+   "rejected_reason": "Emeritus (retired 2025). Stored ECE profile links no own site; searches found the CHIPS staff card, retirement post and Optica biography only (danlab.bact.wisc.edu is an unrelated bacteriology lab). Web searches run 2026-12-18: \"Dan Botez\" Wisconsin-Madison homepage OR lab | Dan Botez semiconductor lasers Reed Professor ECE Madison group website publications.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20260814004728id_/https://engineering.wisc.edu/blog/ece-professor-dan-botez-retiring",
-     "sha256": "f3f98652768089627d88ecb67e02af3e21cd549e6e628d8fba24a2b67151ba68",
-     "quote": "ECE Professor Dan Botez retiring"
-    },
-    {
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Botez_Dan",
      "sha256": "4c5a23e2b33bbe56144533371a6d48834eba91360adc3cd28ba9296e0b89f8b3",
-     "quote": "Dan Botez Dan Botez Philip Dunham Reed Professor Emeritus PROFILE LINKS Education Research Interests"
-    },
-    {
-     "url": "https://directory.engr.wisc.edu/ece/Faculty/Botez_Dan",
-     "sha256": "4c5a23e2b33bbe56144533371a6d48834eba91360adc3cd28ba9296e0b89f8b3",
-     "quote": "Dan Botez Dan Botez Philip Dunham Reed Professor Emeritus PROFILE LINKS Education Research Interests"
+     "quote": "Dan Botez Philip Dunham Reed Professor Emeritus PROFILE LINKS"
     }
    ]
   },
@@ -13470,7 +13444,7 @@
    "pi": "Christopher DeMarco",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Emeritus. Stored ECE profile links no own site. The WISPO group staff card (wispo.ece.wisc.edu/staff/demarco-chris/, sha a78213b7, quote 'Position title: Professor Emeritus') has a 'Website' link whose href is only his directory profile; WISPO is another faculty member's group. Searches found no own site. Web searches run 2026-12-18: \"Christopher DeMarco\" Wisconsin-Madison power systems homepage OR lab | Chris DeMarco electric power systems Madison emeritus personal website research group.",
    "audited_at": "2026-12-04T18:05:45+00:00",
    "checks": [
     {
@@ -13592,10 +13566,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Demarco_Christopher/",
-     "at": "2026-12-09T08:03:35+00:00",
+     "at": "2026-12-18T16:47:21+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "3007bd07dab7c69156076b28482b90801cc565da25d3430f6113ba72c538fedc",
-     "quote": "Christopher DeMarco Christopher DeMarco Professor Emerit PROFILE LINKS Education Research Interests Publications"
+     "quote": "Christopher DeMarco Professor Emerit PROFILE LINKS"
     }
    ],
    "places_checked": [
@@ -13614,12 +13588,12 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none.",
+   "rejected_reason": "Emeritus. Stored ECE profile links no own site. The WISPO group staff card (wispo.ece.wisc.edu/staff/demarco-chris/, sha a78213b7, quote 'Position title: Professor Emeritus') has a 'Website' link whose href is only his directory profile; WISPO is another faculty member's group. Searches found no own site. Web searches run 2026-12-18: \"Christopher DeMarco\" Wisconsin-Madison power systems homepage OR lab | Chris DeMarco electric power systems Madison emeritus personal website research group.",
    "review_sources": [
     {
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Demarco_Christopher/",
      "sha256": "3007bd07dab7c69156076b28482b90801cc565da25d3430f6113ba72c538fedc",
-     "quote": "Christopher DeMarco Christopher DeMarco Professor Emerit PROFILE LINKS Education Research Interests Publications"
+     "quote": "Christopher DeMarco Professor Emerit PROFILE LINKS"
     }
    ]
   },
@@ -13813,8 +13787,8 @@
   {
    "pi": "Susan Hagness",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): She has left UW-Madison: Case Western Reserve University's directory gives her as Dean of the Case School of Engineering. Her former UW lab site (uwcem.ece.wisc.edu) is no longer current for her.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T19:03:43+00:00",
    "checks": [
     {
@@ -13934,12 +13908,16 @@
      "result": "0 of 0 alumni sub-pages fetched"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://case.edu/engineering/about/faculty-and-staff-directory/susan-hagness",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
-     "sha256": "5d203d1efddc7a1f0e8813a5fe61143873fc3deeb99381e0cef8646e941b1b08",
-     "quote": "Charles H. Phipps Dean, Case School of Engineering"
+     "source": "web_search_reviewed",
+     "url": "https://uwcem.ece.wisc.edu/people.html",
+     "at": "2026-12-18T16:47:21+00:00",
+     "sha256": "1a6f7ec5329af1a9f522312527ad62511753aee37f14279b6e9872e70509f5bc",
+     "name_quote": "People Professor Susan C. Hagness Graduate Students",
+     "tie_quote": "UWCEM University of Wisconsin Cross-Disciplinary Electromagnetics Laboratory",
+     "reviewer": "claude-uwmadison-sweepC-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): UWCEM, her Madison group site (home page https://uwcem.ece.wisc.edu/ sha 5dd87ed4, reads 'My group's research spans computational and experimental applied electromagnetics', Engineering Hall labs), found by search and read live 2026-12-18; the people page names 'Professor Susan C. Hagness' (middle initial only difference) and the site header is the University of Wisconsin Cross-Disciplinary Electromagnetics Laboratory. She now is Dean at Case Western; the site is her Madison-years group. Searches 2026-12-18: \"Susan Hagness\" Wisconsin Madison homepage OR lab | UWCEM Cross-Disciplinary Electromagnetics Laboratory Hagness group computational electromagnetics."
     }
    ],
    "places_checked": [
@@ -13954,24 +13932,44 @@
    "checked_at": "2026-12-04T19:03:43+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "She has left UW-Madison: Case Western Reserve University's directory gives her as Dean of the Case School of Engineering. Her former UW lab site (uwcem.ece.wisc.edu) is no longer current for her.",
-   "review_sources": [
+   "url": "https://uwcem.ece.wisc.edu/people.html",
+   "kind": "lab_site",
+   "sha256": "1a6f7ec5329af1a9f522312527ad62511753aee37f14279b6e9872e70509f5bc",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://case.edu/engineering/about/faculty-and-staff-directory/susan-hagness",
-     "sha256": "5d203d1efddc7a1f0e8813a5fe61143873fc3deeb99381e0cef8646e941b1b08",
-     "quote": "Charles H. Phipps Dean, Case School of Engineering"
+     "source": "web_search_reviewed",
+     "url": "https://uwcem.ece.wisc.edu/people.html",
+     "at": "2026-12-18T16:47:21+00:00",
+     "sha256": "1a6f7ec5329af1a9f522312527ad62511753aee37f14279b6e9872e70509f5bc",
+     "name_quote": "People Professor Susan C. Hagness Graduate Students",
+     "tie_quote": "UWCEM University of Wisconsin Cross-Disciplinary Electromagnetics Laboratory",
+     "reviewer": "claude-uwmadison-sweepC-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): UWCEM, her Madison group site (home page https://uwcem.ece.wisc.edu/ sha 5dd87ed4, reads 'My group's research spans computational and experimental applied electromagnetics', Engineering Hall labs), found by search and read live 2026-12-18; the people page names 'Professor Susan C. Hagness' (middle initial only difference) and the site header is the University of Wisconsin Cross-Disciplinary Electromagnetics Laboratory. She now is Dean at Case Western; the site is her Madison-years group. Searches 2026-12-18: \"Susan Hagness\" Wisconsin Madison homepage OR lab | UWCEM Cross-Disciplinary Electromagnetics Laboratory Hagness group computational electromagnetics."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): UWCEM, her Madison group site (home page https://uwcem.ece.wisc.edu/ sha 5dd87ed4, reads 'My group's research spans computational and experimental applied electromagnetics', Engineering Hall labs), found by search and read live 2026-12-18; the people page names 'Professor Susan C. Hagness' (middle initial only difference) and the site header is the University of Wisconsin Cross-Disciplinary Electromagnetics Laboratory. She now is Dean at Case Western; the site is her Madison-years group. Searches 2026-12-18: \"Susan Hagness\" Wisconsin Madison homepage OR lab | UWCEM Cross-Disciplinary Electromagnetics Laboratory Hagness group computational electromagnetics.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "lications phantom repository people photos people professor susan hagness graduate students in alphabetical order gwynne symons buxton tessa haldes caris"
   },
   {
    "pi": "William Hitchon",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Retired 2022 and died 23 July 2023 (UW engineering memorial and obituaries found by search). Stored ECE profile links no own site; no personal or lab site found. Web searches run 2026-12-18: \"William Hitchon\" Wisconsin Madison plasma homepage OR lab | Nick Hitchon ECE Madison fusion plasma modeling professor obituary research group.",
    "audited_at": "2026-12-04T22:25:23+00:00",
    "checks": [
     {
@@ -14008,11 +14006,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "79c1c352d4af09c65878a6740e6c488aaa7176723e927a478b962603970173dd",
-     "quote": "William Hitchon Professor"
+     "url": "https://directory.engr.wisc.edu/ece/Faculty/Hitchon_William/",
+     "at": "2026-12-18T16:47:21+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "538920655662489d0ddb2e0881a780dd62d6f78cc0bc99e34d79058039d34b42",
+     "quote": "William Hitchon"
     }
    ],
    "places_checked": [
@@ -14025,12 +14023,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "rejected_reason": "Retired 2022 and died 23 July 2023 (UW engineering memorial and obituaries found by search). Stored ECE profile links no own site; no personal or lab site found. Web searches run 2026-12-18: \"William Hitchon\" Wisconsin Madison plasma homepage OR lab | Nick Hitchon ECE Madison fusion plasma modeling professor obituary research group.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
-     "sha256": "79c1c352d4af09c65878a6740e6c488aaa7176723e927a478b962603970173dd",
-     "quote": "William Hitchon Professor"
+     "url": "https://directory.engr.wisc.edu/ece/Faculty/Hitchon_William/",
+     "sha256": "538920655662489d0ddb2e0881a780dd62d6f78cc0bc99e34d79058039d34b42",
+     "quote": "William Hitchon"
     }
    ]
   },
@@ -15181,7 +15179,7 @@
    "pi": "Luke Mawst",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none. UW Engineering news reports the retirement (May 2025; read from its archived copy, as the live host answers with a challenge).",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Emeritus (retired 2025). Stored ECE profile links no own site; searches found only CHIPS/energy-institute cards and the retirement post. Web searches run 2026-12-18: \"Luke Mawst\" Wisconsin-Madison homepage OR lab | Luke Mawst semiconductor lasers ECE Madison Philip Dunham Reed professor emeritus group website.",
    "audited_at": "2026-12-04T21:16:58+00:00",
    "checks": [
     {
@@ -15302,27 +15300,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260807162017id_/https://engineering.wisc.edu/blog/ece-professor-luke-mawst-retires/",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_emeritus_or_admin_no_lab",
-     "sha256": "f17f8d3e31b33f3d8484d483bd39acb06b2ae1ed97d0839b75fc298c4684fdeb",
-     "quote": "ECE Professor Luke Mawst retires"
-    },
-    {
-     "source": "reviewed_absence_source",
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Mawst_Luke",
-     "at": "2026-12-09T08:03:35+00:00",
+     "at": "2026-12-18T16:47:21+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "7639db7c428f02402780b7b9eb61d4d62fde33f79f640730112cb5f08a874f3c",
-     "quote": "Luke Mawst Luke Mawst Grainger STAR Professor Emerit in Engineering PROFILE LINKS Education Research"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://directory.engr.wisc.edu/ece/Faculty/Mawst_Luke",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_emeritus_or_admin_no_lab",
-     "sha256": "7639db7c428f02402780b7b9eb61d4d62fde33f79f640730112cb5f08a874f3c",
-     "quote": "Luke Mawst Luke Mawst Grainger STAR Professor Emerit in Engineering PROFILE LINKS Education Research"
+     "quote": "Luke Mawst Grainger STAR Professor Emerit in Engineering PROFILE LINKS"
     }
    ],
    "places_checked": [
@@ -15341,30 +15323,20 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none. UW Engineering news reports the retirement (May 2025; read from its archived copy, as the live host answers with a challenge).",
+   "rejected_reason": "Emeritus (retired 2025). Stored ECE profile links no own site; searches found only CHIPS/energy-institute cards and the retirement post. Web searches run 2026-12-18: \"Luke Mawst\" Wisconsin-Madison homepage OR lab | Luke Mawst semiconductor lasers ECE Madison Philip Dunham Reed professor emeritus group website.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20260807162017id_/https://engineering.wisc.edu/blog/ece-professor-luke-mawst-retires/",
-     "sha256": "f17f8d3e31b33f3d8484d483bd39acb06b2ae1ed97d0839b75fc298c4684fdeb",
-     "quote": "ECE Professor Luke Mawst retires"
-    },
-    {
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Mawst_Luke",
      "sha256": "7639db7c428f02402780b7b9eb61d4d62fde33f79f640730112cb5f08a874f3c",
-     "quote": "Luke Mawst Luke Mawst Grainger STAR Professor Emerit in Engineering PROFILE LINKS Education Research"
-    },
-    {
-     "url": "https://directory.engr.wisc.edu/ece/Faculty/Mawst_Luke",
-     "sha256": "7639db7c428f02402780b7b9eb61d4d62fde33f79f640730112cb5f08a874f3c",
-     "quote": "Luke Mawst Luke Mawst Grainger STAR Professor Emerit in Engineering PROFILE LINKS Education Research"
+     "quote": "Luke Mawst Grainger STAR Professor Emerit in Engineering PROFILE LINKS"
     }
    ]
   },
   {
    "pi": "Paul H. Milenkovic",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Only school profile cards found (engineering.wisc.edu directory profile, refused by the kit; directory.engr.wisc.edu profile now returns 'No Profiles Found'); the stored 2016 ECE listing gives no site, only email. No personal or lab site in either search. Web searches run 2026-12-18: \"Paul Milenkovic\" Wisconsin Madison homepage OR lab | Milenkovic Madison mechanical engineering ECE associate professor robotics acoustic voice analysis personal web page.",
    "audited_at": "2026-12-04T18:05:49+00:00",
    "checks": [
     {
@@ -15402,10 +15374,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
-     "at": "2026-12-09T08:03:35+00:00",
-     "result": "reviewed_no_web_presence_found",
+     "at": "2026-12-18T16:47:21+00:00",
+     "result": "reviewed_profile_only_no_homepage",
      "sha256": "79c1c352d4af09c65878a6740e6c488aaa7176723e927a478b962603970173dd",
-     "quote": "Paul H. Milenkovic Associate Professor"
+     "quote": "Paul H. Milenkovic Associate Professor Digital signal processing, acoustic analysis of speech"
     }
    ],
    "places_checked": [
@@ -15418,12 +15390,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "rejected_reason": "Only school profile cards found (engineering.wisc.edu directory profile, refused by the kit; directory.engr.wisc.edu profile now returns 'No Profiles Found'); the stored 2016 ECE listing gives no site, only email. No personal or lab site in either search. Web searches run 2026-12-18: \"Paul Milenkovic\" Wisconsin Madison homepage OR lab | Milenkovic Madison mechanical engineering ECE associate professor robotics acoustic voice analysis personal web page.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
      "sha256": "79c1c352d4af09c65878a6740e6c488aaa7176723e927a478b962603970173dd",
-     "quote": "Paul H. Milenkovic Associate Professor"
+     "quote": "Paul H. Milenkovic Associate Professor Digital signal processing, acoustic analysis of speech"
     }
    ]
   },
@@ -16238,7 +16210,7 @@
    "pi": "Giri Venkataramanan",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): No site of his own found. WEMPEC (the consortium where he is listed) is multi-faculty and its pages are challenged/redirected for the kit; official energy-institute card read live and links no site. Searches found only directory, WEMPEC, GHI and IEEE pages. Web searches run 2026-12-18: \"Giri Venkataramanan\" Wisconsin Madison homepage OR lab | Venkataramanan UW-Madison power electronics WEMPEC professor Giri research group.",
    "audited_at": "2026-12-04T22:56:11+00:00",
    "checks": [
     {
@@ -16275,11 +16247,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
-     "at": "2026-12-09T08:03:35+00:00",
+     "url": "https://energy.wisc.edu/about/energy-experts/giri-venkataramanan",
+     "at": "2026-12-18T16:47:21+00:00",
      "result": "reviewed_no_web_presence_found",
-     "sha256": "79c1c352d4af09c65878a6740e6c488aaa7176723e927a478b962603970173dd",
-     "quote": "Giri Venkataramanan Professor"
+     "sha256": "ca705a25dcc66baf4b789da278d3dcd12aef96ad2b1abdfbe456a33ea0e68636",
+     "quote": "Giri Venkataramanan Email giri@engr.wisc.edu Phone (608) 262-4479 Professor of Electrical and Computer Engineering"
     }
    ],
    "places_checked": [
@@ -16292,12 +16264,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "rejected_reason": "No site of his own found. WEMPEC (the consortium where he is listed) is multi-faculty and its pages are challenged/redirected for the kit; official energy-institute card read live and links no site. Searches found only directory, WEMPEC, GHI and IEEE pages. Web searches run 2026-12-18: \"Giri Venkataramanan\" Wisconsin Madison homepage OR lab | Venkataramanan UW-Madison power electronics WEMPEC professor Giri research group.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
-     "sha256": "79c1c352d4af09c65878a6740e6c488aaa7176723e927a478b962603970173dd",
-     "quote": "Giri Venkataramanan Professor"
+     "url": "https://energy.wisc.edu/about/energy-experts/giri-venkataramanan",
+     "sha256": "ca705a25dcc66baf4b789da278d3dcd12aef96ad2b1abdfbe456a33ea0e68636",
+     "quote": "Giri Venkataramanan Email giri@engr.wisc.edu Phone (608) 262-4479 Professor of Electrical and Computer Engineering"
     }
    ]
   },
@@ -16305,7 +16277,7 @@
    "pi": "Amy Wendt",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Emeritus. Stored ECE profile links no own site; the UW experts card (sha 89f5905e) lists 'Home page' text but its link list holds no personal address; the WISELI archive page is a WISELI program page, not her group. Searches found no own site. Web searches run 2026-12-18: \"Amy Wendt\" Wisconsin Madison plasma homepage OR lab | Amy Wendt low temperature plasma laboratory ECE Madison research group website.",
    "audited_at": "2026-12-04T21:17:08+00:00",
    "checks": [
     {
@@ -16427,10 +16399,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Wendt_Amy",
-     "at": "2026-12-09T08:03:35+00:00",
+     "at": "2026-12-18T16:47:21+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "d34011eefe104f2f7ca609999679db42a96d2efa9638fd8ac036ad1688ccc218",
-     "quote": "Amy Wendt Amy Wendt Professor Emerit PROFILE LINKS Education Research Interests Awards, Honors and Societies"
+     "quote": "Amy Wendt Professor Emerit PROFILE LINKS"
     }
    ],
    "places_checked": [
@@ -16449,12 +16421,12 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "rejected_reason": "Their College of Engineering directory profile lists them as professor emeritus and links no site of their own; a web search (2026-12-08) found none.",
+   "rejected_reason": "Emeritus. Stored ECE profile links no own site; the UW experts card (sha 89f5905e) lists 'Home page' text but its link list holds no personal address; the WISELI archive page is a WISELI program page, not her group. Searches found no own site. Web searches run 2026-12-18: \"Amy Wendt\" Wisconsin Madison plasma homepage OR lab | Amy Wendt low temperature plasma laboratory ECE Madison research group website.",
    "review_sources": [
     {
      "url": "https://directory.engr.wisc.edu/ece/Faculty/Wendt_Amy",
      "sha256": "d34011eefe104f2f7ca609999679db42a96d2efa9638fd8ac036ad1688ccc218",
-     "quote": "Amy Wendt Amy Wendt Professor Emerit PROFILE LINKS Education Research Interests Awards, Honors and Societies"
+     "quote": "Amy Wendt Professor Emerit PROFILE LINKS"
     }
    ]
   },
@@ -16873,7 +16845,7 @@
    "pi": "Bulent Sarlioglu",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): No site of his own found. WEMPEC is a multi-faculty consortium (he is Technology & Collaboration Director) and links no site of his; energy-institute card read live links none. Web searches run 2026-12-18: \"Bulent Sarlioglu\" Wisconsin lab OR group OR \"personal website\" (earlier sweep) | Bulent Sarlioglu Wisconsin-Madison electric machines aerospace research group website Reed Professor.",
    "audited_at": "2026-12-04T19:46:21+00:00",
    "checks": [
     {
@@ -16910,11 +16882,11 @@
     },
     {
      "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
-     "at": "2026-12-09T08:03:35+00:00",
+     "url": "https://energy.wisc.edu/about/energy-experts/bulent-sarlioglu",
+     "at": "2026-12-18T16:47:21+00:00",
      "result": "reviewed_no_web_presence_found",
-     "sha256": "79c1c352d4af09c65878a6740e6c488aaa7176723e927a478b962603970173dd",
-     "quote": "Bulent Sarlioglu Assistant Professor"
+     "sha256": "2c8028c1933527669401392e2a68e2e6a1b9e510a93e52cfcf14e86da3b6c81f",
+     "quote": "Bulent Sarlioglu Email sarlioglu@wisc.edu Phone (608) 262-2703 Professor of Electrical and Computer Engineering"
     }
    ],
    "places_checked": [
@@ -16927,12 +16899,12 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "rejected_reason": "No site of his own found. WEMPEC is a multi-faculty consortium (he is Technology & Collaboration Director) and links no site of his; energy-institute card read live links none. Web searches run 2026-12-18: \"Bulent Sarlioglu\" Wisconsin lab OR group OR \"personal website\" (earlier sweep) | Bulent Sarlioglu Wisconsin-Madison electric machines aerospace research group website Reed Professor.",
    "review_sources": [
     {
-     "url": "https://web.archive.org/web/20160406224634id_/http://directory.engr.wisc.edu:80/ece/faculty",
-     "sha256": "79c1c352d4af09c65878a6740e6c488aaa7176723e927a478b962603970173dd",
-     "quote": "Bulent Sarlioglu Assistant Professor"
+     "url": "https://energy.wisc.edu/about/energy-experts/bulent-sarlioglu",
+     "sha256": "2c8028c1933527669401392e2a68e2e6a1b9e510a93e52cfcf14e86da3b6c81f",
+     "quote": "Bulent Sarlioglu Email sarlioglu@wisc.edu Phone (608) 262-2703 Professor of Electrical and Computer Engineering"
     }
    ]
   },
@@ -32839,7 +32811,7 @@
    "pi": "Dan Li",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "reason": "reviewed (claude-uwmadison-sweepC-1218, 2026-12-18): Assistant professor in ISyE since fall 2024 (UW engineering news found by search). Stored ISyE listing names her; her directory profile returns 'No Profiles Found' and the engineering.wisc.edu news/profile pages and her Clemson page dli4.people.clemson.edu are refused by the kit, so no site could be read. Searches show no UW-Madison lab site (a different Dan Li is at UW Seattle). Web searches run 2026-12-18: \"Dan Li\" UW-Madison homepage Wisconsin assistant professor (earlier sweep) | \"Dan Li\" University of Wisconsin-Madison industrial systems engineering assistant professor homepage OR lab | Dan Li ISyE Madison cyber-physical manufacturing security Clemson lab website.",
    "audited_at": "2026-12-04T21:42:31+00:00",
    "checks": [
     {
@@ -32870,7 +32842,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20240917084237id_/https://directory.engr.wisc.edu/ie",
-     "at": "2026-12-09T08:03:35+00:00",
+     "at": "2026-12-18T16:47:21+00:00",
      "result": "reviewed_no_web_presence_found",
      "sha256": "04804dcd60d94f137c331a53754b73cb097d6d7274fb17b6978d7826eaa9814f",
      "quote": "Dan Li Assistant Professor"
@@ -32886,7 +32858,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The listing or profile that named them links no site of their own, and a web search (2026-12-08) found no personal or lab site.",
+   "rejected_reason": "Assistant professor in ISyE since fall 2024 (UW engineering news found by search). Stored ISyE listing names her; her directory profile returns 'No Profiles Found' and the engineering.wisc.edu news/profile pages and her Clemson page dli4.people.clemson.edu are refused by the kit, so no site could be read. Searches show no UW-Madison lab site (a different Dan Li is at UW Seattle). Web searches run 2026-12-18: \"Dan Li\" UW-Madison homepage Wisconsin assistant professor (earlier sweep) | \"Dan Li\" University of Wisconsin-Madison industrial systems engineering assistant professor homepage OR lab | Dan Li ISyE Madison cyber-physical manufacturing security Clemson lab website.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20240917084237id_/https://directory.engr.wisc.edu/ie",
