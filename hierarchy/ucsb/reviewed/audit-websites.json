@@ -177,6 +177,458 @@
   "Ömer Eğecioğlu"
  ],
  "sample_hash": "273991796c7e65a2",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-ucsb-websites-reviewer-1218",
+ "verdicts": [
+  {
+   "name": "Ambuj K. Singh",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [0874f09e485d] \"DYNAMO is a research group at the University of California, Santa Barbara, led by Professor Ambuj Singh\"; [0874f09e485d] \"Distinguished Professor of Computer Science and Biomolecular Science and Engineering\" | Read stored dynamo.cs.ucsb.edu; page is the DYNAMO group he leads. Listed as 'Lab Website' on the CS faculty listing and profile (register checks).",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Andrew R. Teel",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [4770539bbb32] \"re and Algorithms for AI Andrew Teel Distinguished Professor\"; [https://www.ece.ucsb.edu/people/faculty/andrew-teel] \"Andrew Teel Distinguished Professor Phone: +1 805-893-3616 Email: teel@ece.ucsb.edu Office: 5119A Harold Frank Hall Website: Control and Computation Research Lab\" | Reason row profile_only_no_homepage. Read ECE profile: its 'Website: Control and Computation Research Lab' link is a self-link (raw html href=/people/faculty/andrew-teel), so no separate site. My one live try of ece.ucsb.edu/~teel/ gave a 301 to web.ece.ucsb.edu/~teel/ which fails TLS, so I could not read it (weak: a legacy ~teel page may exist; not proven).",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Chandra Krintz",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [3fbd49680ebe] \"UC Santa Barbara · Computer Science Chandra Krintz Professor, Associate Dean of Graduate Division\" | Stored ~ckrintz homepage on cs.ucsb.edu names her and UCSB CS; PI homepage listed by dept listing.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Dahlia Malkhi",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [2df412386d2c] \"Dahlia Malkhi Professor of Computer Science and head of [Fftech Lab], UC Santa Barbara\" | Own homepage malkhi.com, linked 'Personal homepage' from the UCSB CS profile; page names UCSB and her Fftech lab.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Daniel Lokshtanov",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [8ad695f5dd1c] \"Daniel Lokshtanov About Me Students Publications\"; [8ad695f5dd1c] \"I am a professor at the Department of Computer Science at the University of California Santa Barbara\" | Own page on cs.ucsb.edu (~daniello), names him and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Danielle Harlow",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [0eabee0e4443] \"Danielle Harlow Professor Education Website\" | Reason row host_access_blocked. Stored live education.ucsb.edu bio capture has status 999 (bot challenge), matching the claim; the UCSB news profile only offers that bio as its 'Website'. Archived mina copy was not in my store so I could not read it (weak: code fits imperfectly, the real obstacle is that the old page lacks her full name).",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Divyakant Agrawal",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [3e05c42cd784] \"Divyakant Agrawal Professor of Computer Science University of California at Santa Barbara\" | Own page on cs.ucsb.edu (~agrawal), names him and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Dmitri B. Strukov",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [1ea388a9576d] \"Interested candidates should send CVs to Prof. Strukov\"; [1ea388a9576d] \"UCSB's Institute of Energy Efficiency\"; [https://www.ece.ucsb.edu/people/faculty/dmitri-strukov] \"Dmitri Strukov Professor Phone: +1 805-893-2971 Email: strukov@ece.ucsb.edu Office: 5153 Harold Frank Hall Website: Novel Electronic Device & Circuits Lab\" | Group site 'Strukov Research Group'; page names 'Prof. Strukov' (no full name, weak) and UCSB only via facility/sponsor mentions; tie is the ECE profile listing it as his lab site (quote above).",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Elliot W. Hawkes",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [dd48942a7c95] \"July 2016: Accepted position as Assistant Professor of Mechanical Engineering at University of California, Santa Barbara\"; [dd48942a7c95] \"2026 by elliot hawkes\"; [db2ad8625ff5] \"Elliot Hawkes Headshot Professor\" | Hawkes Lab site (hawkeslab.com); ME profile links http://www.hawkes-group.com/ which stored as 301 (redirect), register note says hawkeslab.com is the same site. Weak on the domain hop; page itself names him and the UCSB appointment.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Eric Vigoda",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [9bcdad1bb8a4] \"Eric Vigoda Professor of Computer Science, UC Santa Barbara\" | Own page on sites.cs.ucsb.edu, names him and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Fred Chong",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [28cbf3afd274] \"Fred Chong is the Seymour Goodman Distinguished Service Professor\"; [28cbf3afd274] \"He was also a Professor of Computer Science, Director of Computer Engineering, and Director of the Greenscale Center for Energy-Efficient Computing at UCSB from 2005-2015\" | Archived 2026-10-13 UChicago homepage; names the UCSB post he held 2005-2015, so passes the post-departure rule.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Frederic G. Gibou",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [4e9ba0bc71a7] \"Prof. Frederic Gibou Home Research Teaching Publications CASL Group\"; [4e9ba0bc71a7] \"Department of Computer Science and in the Department of Mathematics at the University of California, Santa Barbara\" | Own page on UCSB engineering host; names him, his ME appointment and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "George Legrady",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [a81eb90c772a] \"The lab is directed by Professor George Legrady\"; [a81eb90c772a] \"at the University of California, Santa Barbara. The lab focuses on creative explorations in the fields of data visualization\" | Vislab (Experimental Visualization Lab) he directs, at UCSB Elings Hall; listed by register via pi_evidence_url and archived self-link.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Huijia (Rachel) Lin",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [13000debafa7] \"Huijia (Rachel) Lin Professor Paul G. Allen Career Development Professor\"; [13000debafa7] \"Dr. Lin was an Assistant Professor at the University of California, Santa Barbara\" | Own UW bio page, archived; names her former UCSB Assistant Professor post, passes post-departure rule.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Igor Mezic",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [12a14b485b5a] \"Mezić Research Group Dynamical Systems and Nonlinear Control Home People Research ARO MURI Publications News Sponsors Contact us Seminar series People Igor Mezić Professor Mezić\"; [12a14b485b5a] \"Mechanical Engineering Department at the University of California, Santa Barbara where he is currently a Professor\" | People page on the Mezic Research Group site (he leads); names him and the UCSB ME post; ME/IEE profiles link the group site root (register checks).",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "James F. Buckwalter",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [e6e40c8a6d98] \"Professor James Buckwalter Receives Honor of IEEE Fellow\"; [e6e40c8a6d98] \"UC Santa Barbara, Santa Barbara, CA 93106\"; [https://www.ece.ucsb.edu/people/faculty/james-buckwalter] \"James Buckwalter Professor Phone: +1 805-893-5639 Email: buckwalter@ucsb.edu Office: 2205C Engineering Science Bldg. Website: Wireless and Optoelectronic Integrated Circuits Lab\" | RFIC lab site he leads; page names 'Professor James Buckwalter' and UCSB; ECE profile links it as his lab website (quoted).",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Jean-Pierre Fouque",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [https://www.pstat.ucsb.edu/people/faculty/jean-pierre-fouque] \"Jean-Pierre Fouque he/him/his Distinguished Professor Email fouque@pstat.ucsb.edu Address South Hall 5504 Phone (805) 893-5637 Website https://fouque.faculty.pstat.ucsb.edu/\"; [c709934a6baa] \"<body> </body>\" | Stored page body is empty (JS site, only '<body> </body>'), so the page itself shows nothing; the tie rests on the official PSTAT profile linking it as his Website (quoted). Weak but not disproved.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Jianwen Su",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [5507873b78c9] \"Jianwen Su (蘇建文) Professor Department of Computer Science U C Santa Barbara\" | Own page on cs.ucsb.edu (~su), names him and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Katie Byl",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [a2adc296c802] \"Katie Byl [KAY-tee BILL] katiebyl@ece.ucsb.edu\"; [a2adc296c802] \"University of California Santa Barbara, CA 93106, USA Dept. of Electrical and Computer Engineering, and Dept. of Mechanical Engineering\" | Own page on ece.ucsb.edu (~katiebyl), names her and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Kyle Mahowald",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [b3643ac705a8] \"assistant professor in linguistics at University of Texas at Austin (formerly at UCSB)\"; [7b27dc64082a] \"Kyle Mahowald Assistant Professor\" | Reason row pi_left_school_site_moved. Archived homepage says only 'formerly at UCSB', not the post; the 2022 UCSB listing shows the post. Consistent with the stated rule. Weak: under WEBSITES-BRIEF item 5 ('names this school') this page might count, so the coordinator should decide.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Linda Petzold",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [e9971b0f6972] \"Computational Science and Engineering Research Group led by Professor Linda Petzold\"; [e9971b0f6972] \"Professor Linda Petzold Dept. of Computer Science Dept. of Mechanical Engineering BioEngineering Bldg. Room 3106 University of California, Santa Barbara\" | CSE group site 'led by Professor Linda Petzold', contact block names UC Santa Barbara.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Mahnoosh Alizadeh",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [64557f40ea43] \"Mahnoosh Alizadeh UC Santa Barbara · Electrical & Computer Engineering\"; [64557f40ea43] \"I am currently a Professor in the department of Electrical & Computer Engineering at the University of California S\" | Own homepage on UCSB ECE host, archived 2026-08-14; names her and UCSB; ECE profile links it.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Matthew B. Jones",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [027bff9a2da0] \"Matthew (Matt) Jones\" | Reason row profile_only_no_homepage. Read the RCD profile: no external site link (no non-UCSB links beyond nav); my live probe of nceas.ucsb.edu/~jones returned 404. I did not repeat the web search; the profile is the only UCSB page and lists only his NCEAS unit and email.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Mengyang Gu",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [da69fcd6f2dd] \"Mengyang Gu Home Members Research Teaching PSTAT 237: Uncertainty Quantification\"; [https://www.pstat.ucsb.edu/people/faculty/mengyang-gu] \"Mengyang Gu he/him/his Associate Professor Email mengyang@pstat.ucsb.edu Address South Hall 5511 Website https://sites.google.com/site/michaelmengyanggu\" | Google Sites page names him; no UCSB text on page itself (weak); the PSTAT profile lists it as his Website (quoted) and the page carries PSTAT 237, a UCSB course code.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Michael Beyeler",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [cb4289fc966e] \"Bionic Vision Lab, 3201 Bioengineering, Santa Barbara, CA 93106-5100\"; [7b27dc64082a] \"Michael Beyeler He/Him/His Assistant Professor 805-893-4321 3201 BioEngineering mbeyeler@ucsb.edu Lab Website\" | Bionic Vision Lab site at UCSB BioEngineering; page names him in papers but does not say he leads it (weak); CS faculty listing (2022 copy) shows 'Lab Website' by his entry.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Michael Ludkovski",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [584e35ae3e9a] \"Mike Ludkovski • Department of Statistics and Applied Probability • UC Santa Barbara\"; [https://www.pstat.ucsb.edu/people/faculty/michael-ludkovski] \"Michael Ludkovski he/him/his Professor Email ludkovski@pstat.ucsb.edu Address South Hall 5520 Phone (805) 893-5634 Website http://ludkovski.pstat.ucsb.edu/\" | Own site on pstat.ucsb.edu, names 'Mike Ludkovski' and UC Santa Barbara; PSTAT profile lists it as his Website.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Miriam Metzger",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [fefc37c56a86] \"rs Home People - Faculty Miriam Metzger Miriam Metzger Professor\" | Reason row profile_only_no_homepage. Comm profile's external links are only Google Scholar, MIT Press book pages and a LinkedIn group (listed from stored links); no homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Murphy Niu",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [39a00af80651] \"We are the Quantum CoDesign Lab at UCSB!\"; [8d7becc0e4ab] \"murphy niu principal investigator assistant professor stansbury chair in computer science\" | Quantum CoDesign Lab at UCSB; home page does not name him (weak), but the CS profile links it as 'Lab Website' and the people page lists him as principal investigator (quoted).",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Nina Miolane",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [a1c58e713bad] \"Nina Miolane, PI of the Geometric Intelligence Lab\"; [a1c58e713bad] \"The Geometric Intelligence Lab @ UC Santa Barbara\" | Geometric Intelligence Lab page at UCSB names 'Nina Miolane, PI of the Geometric Intelligence Lab'.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Paul Atzberger",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [d66660feae23] \"Paul J. Atzberger Assistant Professor Department of Mathematics Department of Mechanical Engineering\" | Own page on math.ucsb.edu names him and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Peng Li",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [733dd3a6297e] \"Peng Li @ UCSB\"; [733dd3a6297e] \"I have been a Professor of ECE at UCSB since July 2019\" | Own homepage archived 2026-10-30 on UCSB ECE host; names him and UCSB since 2019.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Prabhanjan Ananth",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [534e7a457c6c] \"Prabhanjan Ananth Associate Professor Department of Computer Science University of California, Santa Barbara\" | Own Google Sites page naming him and UCSB CS.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Pradeep Sen",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [6117d5ec1885] \"Pradeep Sen Professor UCSB MIRAGE Lab Dept. of Electrical & Computer Engineering University of California, Santa Barbara\" | Own page on ece.ucsb.edu, names him and UCSB MIRAGE Lab.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Qian Yu",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [df62d2ace5fc] \"About Qian Yu Qian received his Ph.D.\"; [df62d2ace5fc] \"Before joining UCSB, Qian was a postdoctoral researcher at Princeton University\"; [https://www.ece.ucsb.edu/people/faculty/qian-yu] \"Qian Yu Assistant Professor Phone: +1 805-893-3977 Email: qianyu02@ece.ucsb.edu Office: 3123 Harold Frank Hall Website: Science of Information Lab\" | Science of Information Lab site; About page names him and UCSB. Weak: the stored ECE profile links the site under a dev-mirror host (pantheonsite) rather than sil.ece.ucsb.edu; ECE profile lists 'Website: Science of Information Lab'.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Ramtin Pedarsani",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [6fee1693a4c6] \"Ramtin Pedarsani Associate Professor Deparment of Electrical and Computer Engineering University of California, Santa Barbara\" | Own homepage on UCSB ECE host, archived 2026-08-26; names him and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Rich Wolski",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [56d5c5366863] \"Rich Wolski Computer Science Department University of California, Santa Barbara\" | Own page on sites.cs.ucsb.edu, names him and UCSB CS.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Ruimeng Hu",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [15ac8448cb0a] \"Ruimeng Hu Department of Mathematics Department of Statistics and Applied Probability University of California, Santa Barbara\" | Own Google Sites page naming him and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Scott T Grafton",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [73330e7bfb16] \"The Action Lab is directed by Scott Grafton MD\"; [73330e7bfb16] \"Psychology East, Room 0810 UCSB, Santa Barbara CA 93106-9660\" | Action Lab page: 'directed by Scott Grafton MD', at UCSB Psychology East; UCSB psych emeriti profile links it.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Sharon Tettegah",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [8e732afb5a10] \"ece.ucsb.edu ECE Profile Sharon Tettegah Professor\" | Reason row profile_only_no_homepage. Cited source is the CS faculty listing; stored CBSR profile has no external site link in its links; CRML page ml.ucsb.edu not retained for her name (grep not found), so I rely on the CBSR/listing reading. Weak: web search claim not reproducible.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Tao Yang",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [a8b1ad93b007] \"Tao Yang Professor of Computer Science Harold Frank Hall, Room 5113 Department of Computer Science University of California Santa Barbara\" | Own page on sites.cs.ucsb.edu, names him and UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Theodore Kim",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [cc52bc83aae9] \"From 2011-2015, I was a faculty member at UCSB in the Media Arts and Technology Program and the Department of Computer Science\"; [cc52bc83aae9] \"Theodore Kim Professor of Computer Science Affiliate, American Studies and Ethnicity, Race & Migration Yale University\" | Own page (now Yale), on mat.ucsb.edu host; names his 2011-2015 UCSB faculty post, passes post-departure rule.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "William Wang",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [a1dbdcaa8122] \"Mellichamp Professor of Artificial Intelligence, UC Santa Barbara, 2019-present\"; [a1dbdcaa8122] \"William Wang Bio highlights\" | Own page on cs.ucsb.edu, names Mellichamp Professor post at UCSB.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Xifeng Yan",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [b9aee57e875b] \"XIFENG YAN home | publications\"; [b9aee57e875b] \"Computer Science Department University of California at Santa Barbara\" | Own page on cs.ucsb.edu, names him and UCSB CS.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Xin (Eric) Wang",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [d1c78813dbf1] \"Xin (Eric) Wang Assistant Professor, UCSB Computer Science\" | Own page; names him as UCSB CS Assistant Professor.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Xu Yang",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [e784d815b3ab] \"Xu Yang Professor Department of Mathematics University of California, Santa Barbara\" | Own Google Sites page naming him and UCSB Math.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Yao Qin",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [b3280b453c77] \"Yao Qin Associate Professor @ UC Santa Barbara\" | Own page naming her UCSB Associate Professor post.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Yon Visell",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [e2f4c389b77e] \"The lab is directed by Professor Yon Visell\"; [e2f4c389b77e] \"several other UCSB research centers\" | RE Touch Lab site he directs; names UCSB centers; ECE profile links it ('Visell's RE Touch Lab').",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Yu Feng",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [f630683782c1] \"Associate Professor of Computer Science, UC Santa Barbara\"; [f630683782c1] \"I am an associate professor in the computer science department at UC Santa Barbara\" | Own page naming him UCSB CS Associate Professor.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Yuan-Fang Wang",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [https://cs.ucsb.edu/people/faculty/yuan-fang-wang] \"Yuan-Fang Wang Professor Emeritus yfwang@cs.ucsb.edu (805)893-3866 Personal Website\"; [1f74f7f3860c] \"The page you try to access contains frames\" | Stored page is a frameset stub (no name in body, weak); the official CS profile and listing link this exact URL as his 'Personal Website' (quoted), and the page is on his cs.ucsb.edu ~yfwang path.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  },
+  {
+   "name": "Ömer Eğecioğlu",
+   "verdict": "pass",
+   "evidence": "QUOTE OK: [4d66a19ce8d6] \"ÖMER EĞECİOĞLU Professor emeritus Department of Computer Science Santa Barbara, CA 93106-5110\" | Own page on cs.ucsb.edu, names him, emeritus, UCSB CS.",
+   "fixed": false,
+   "reviewed_by": "claude-ucsb-websites-reviewer-1218",
+   "seed": "claude-s3-1216-ucsb-websites-20261218-r1",
+   "sample_hash": "273991796c7e65a2"
+  }
+ ],
+ "reviewed_at": "2026-12-18T18:32:45Z"
 }
