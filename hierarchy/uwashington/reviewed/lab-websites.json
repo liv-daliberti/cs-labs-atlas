@@ -240,9 +240,9 @@
   {
    "pi": "Tom Anderson",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:29:27+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-uwashington-rework-1218, 2026-12-14): Official Allen School profile lists no personal webpage (COMING SOON); syslab.cs.washington.edu lists him only as a faculty member and does not say he directs it; homes.cs.washington.edu/~tom/ redirects (301) with no readable page.",
+   "audited_at": "2026-11-22T22:40:54+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -327,6 +327,14 @@
      "result": "ok",
      "on": "https://syslab.cs.washington.edu/",
      "sha256": "b750e5737ad51cffe42f6f02f3452dedf73c7966e99f2dc29d2dda3034af4c53"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.washington.edu/people/faculty/tom-anderson/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6bc99dacc33e0d2925c476f984c179c7958ee3962dee4fb58a7a51dfb8c0ffcc",
+     "quote": "Faculty Webpage (COMING SOON!)"
     }
    ],
    "places_checked": [
@@ -343,40 +351,18 @@
    "checked_at": "2026-11-22T22:40:54+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://syslab.cs.washington.edu/",
-   "kind": "lab_site",
-   "people_page": "https://syslab.cs.washington.edu/people/",
-   "alumni_page": null,
-   "pubs_page": "https://syslab.cs.washington.edu/publications/",
-   "found_via": "earlier_homepage_find",
-   "listed_on": null,
-   "sha256": "7db56b3b063194cc89a52b32dea038e5b4942cc35de9958c4452a438ea006d95",
-   "evidence": {
-    "url": "https://syslab.cs.washington.edu/",
-    "sha256": "7db56b3b063194cc89a52b32dea038e5b4942cc35de9958c4452a438ea006d95",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://syslab.cs.washington.edu/",
-     "at": "2026-11-22T22:40:52+00:00",
-     "result": "listed",
-     "anchor": "Computer Systems Lab",
-     "on": "https://www.cs.washington.edu/people/faculty/tom-anderson/"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": true,
-   "verified_via": {
-    "source": "people_link",
-    "url": "https://syslab.cs.washington.edu/people/",
-    "sha256": "ee805007fa698cdcf1c8a7c20bb925da86a210598feb895b3dbde7fe7a445822"
-   },
-   "verification_quote": " jialin li niel lebeck yuchen jin helgi sigurbjarnarson tom anderson pedro fonseca bottom row from left to right irene zhang hank levy kaiyu"
+   "rejected_url": "https://syslab.cs.washington.edu/",
+   "rejected_reason": "Official Allen School profile lists no personal webpage (COMING SOON); syslab.cs.washington.edu lists him only as a faculty member and does not say he directs it; homes.cs.washington.edu/~tom/ redirects (301) with no readable page.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://www.cs.washington.edu/people/faculty/tom-anderson/",
+     "sha256": "6bc99dacc33e0d2925c476f984c179c7958ee3962dee4fb58a7a51dfb8c0ffcc",
+     "quote": "Faculty Webpage (COMING SOON!)"
+    }
+   ]
   },
   {
    "pi": "Magdalena Balazinska",
@@ -542,7 +528,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:29:35+00:00",
+   "audited_at": "2026-11-22T22:40:54+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -628,6 +614,18 @@
      "result": "ok",
      "on": "https://theory.cs.washington.edu/index.html",
      "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~beame/site/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "9342825409d0acff3d1df97fd7c74783375509d6e54ed0039994728bba29495a",
+     "name_quote": "Contact Paul Beame",
+     "tie_quote": "Paul G. Allen School of Computer Science",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -643,14 +641,14 @@
    "checked_at": "2026-11-22T22:40:53+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://theory.cs.washington.edu/index.html",
+   "url": "https://homes.cs.washington.edu/~beame/site/",
    "kind": "pi_homepage",
    "people_page": "https://theory.cs.washington.edu/index.html",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
+   "sha256": "9342825409d0acff3d1df97fd7c74783375509d6e54ed0039994728bba29495a",
    "evidence": {
     "url": "https://theory.cs.washington.edu/index.html",
     "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
@@ -659,19 +657,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://theory.cs.washington.edu/index.html",
-     "at": "2026-11-22T22:40:51+00:00",
-     "result": "listed",
-     "anchor": "Theory of Computation Group",
-     "on": "https://www.cs.washington.edu/people/faculty/paul-beame/"
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~beame/site/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "9342825409d0acff3d1df97fd7c74783375509d6e54ed0039994728bba29495a",
+     "name_quote": "Contact Paul Beame",
+     "tie_quote": "Paul G. Allen School of Computer Science",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "complexity theory algorithms hardness of approximation paul beame paul beame computational complexity proof complexity and satisfiability an"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://homes.cs.washington.edu/~beame/site/",
+    "rejected_url": null
+   },
+   "verification_quote": "paul beame skip to main content about us contact us paul beame contact biography professio"
   },
   {
    "pi": "Maya Cakmak",
@@ -2153,7 +2162,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:30:06+00:00",
+   "audited_at": "2026-11-22T22:41:04+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -2246,6 +2255,18 @@
      "result": "ok",
      "on": "https://theory.cs.washington.edu/",
      "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~karlin/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "3c8989e8e10b27caaf5359624e266d6e8aabc30d029ed6b4407bb017cd17e0e8",
+     "name_quote": "Anna R. Karlin",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -2262,14 +2283,14 @@
    "checked_at": "2026-11-22T22:41:03+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://theory.cs.washington.edu/",
+   "url": "https://homes.cs.washington.edu/~karlin/",
    "kind": "pi_homepage",
    "people_page": "https://theory.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": "https://theory.cs.washington.edu/papers.html",
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
+   "sha256": "3c8989e8e10b27caaf5359624e266d6e8aabc30d029ed6b4407bb017cd17e0e8",
    "evidence": {
     "url": "https://theory.cs.washington.edu/",
     "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
@@ -2278,26 +2299,37 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://theory.cs.washington.edu/",
-     "at": "2026-11-22T22:41:01+00:00",
-     "result": "listed",
-     "anchor": "Theory of Computation Group",
-     "on": "https://www.cs.washington.edu/people/faculty/anna-karlin/"
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~karlin/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "3c8989e8e10b27caaf5359624e266d6e8aabc30d029ed6b4407bb017cd17e0e8",
+     "name_quote": "Anna R. Karlin",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ndrea coladangelo quantum computation and cryptography anna karlin anna karlin algorithms and algorithmic game theory jerry li jerry li mach"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://homes.cs.washington.edu/~karlin/",
+    "rejected_url": null
+   },
+   "verification_quote": "anna karlin anna karlin bill and melinda gates chair in computer science engineering allen "
   },
   {
    "pi": "Ira Kemelmacher-Shlizerman",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:30:09+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:41:16+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -2391,6 +2423,18 @@
      "result": "ok",
      "on": "https://grail.cs.washington.edu/",
      "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.irakemelmacher.com/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "9dc73bf72acd066a0e6ec0add7e4423f0da1dc74afc33e9ea4829758482909ab",
+     "name_quote": "Ira Kemelmacher-Shlizerman",
+     "tie_quote": "Professor of Computer Science, UW",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -2406,14 +2450,14 @@
    "checked_at": "2026-11-22T22:41:16+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://grail.cs.washington.edu/",
-   "kind": "lab_site",
+   "url": "https://www.irakemelmacher.com/",
+   "kind": "pi_homepage",
    "people_page": "https://grail.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf",
+   "sha256": "9dc73bf72acd066a0e6ec0add7e4423f0da1dc74afc33e9ea4829758482909ab",
    "evidence": {
     "url": "https://grail.cs.washington.edu/",
     "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf",
@@ -2422,26 +2466,37 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://grail.cs.washington.edu/",
-     "at": "2026-11-22T22:41:14+00:00",
-     "result": "listed",
-     "anchor": "Graphics and Imaging Laboratory (GRAIL)",
-     "on": "https://www.cs.washington.edu/people/faculty/ira-kemelmacher-shlizerman/"
+     "source": "web_search_reviewed",
+     "url": "https://www.irakemelmacher.com/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "9dc73bf72acd066a0e6ec0add7e4423f0da1dc74afc33e9ea4829758482909ab",
+     "name_quote": "Ira Kemelmacher-Shlizerman",
+     "tie_quote": "Professor of Computer Science, UW",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "gilbert bernstein brian curless ali farhadi ira kemelmacher shlizerman ranjay krishna barbara mones zoran popovic adriana schulz steve seitz"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.irakemelmacher.com/",
+    "rejected_url": null
+   },
+   "verification_quote": " more home bio research teaching team popular press contact ira kemelmacher shlizerman professor of computer science uw distinguished scientist google bio research po"
   },
   {
    "pi": "Arvind Krishnamurthy",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:30:13+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:41:03+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -2549,6 +2604,18 @@
      "result": "ok",
      "on": "https://syslab.cs.washington.edu/",
      "sha256": "b750e5737ad51cffe42f6f02f3452dedf73c7966e99f2dc29d2dda3034af4c53"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/cs.washington.edu/arvind",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "1e835fb8f9e5b38405092e1ea44bba79e7f0e0ad07601940ad314bf9e9442459",
+     "name_quote": "Arvind Krishnamurthy",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -2565,14 +2632,14 @@
    "checked_at": "2026-11-22T22:41:03+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://syslab.cs.washington.edu/",
-   "kind": "lab_site",
+   "url": "https://sites.google.com/cs.washington.edu/arvind",
+   "kind": "pi_homepage",
    "people_page": "https://syslab.cs.washington.edu/people/",
    "alumni_page": null,
    "pubs_page": "https://syslab.cs.washington.edu/publications/",
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "7db56b3b063194cc89a52b32dea038e5b4942cc35de9958c4452a438ea006d95",
+   "sha256": "1e835fb8f9e5b38405092e1ea44bba79e7f0e0ad07601940ad314bf9e9442459",
    "evidence": {
     "url": "https://syslab.cs.washington.edu/",
     "sha256": "7db56b3b063194cc89a52b32dea038e5b4942cc35de9958c4452a438ea006d95",
@@ -2581,24 +2648,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://syslab.cs.washington.edu/",
-     "at": "2026-11-22T22:41:01+00:00",
-     "result": "listed",
-     "anchor": "Computer Systems Lab",
-     "on": "https://www.cs.washington.edu/people/faculty/arvind-krishnamurthy/"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/cs.washington.edu/arvind",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "1e835fb8f9e5b38405092e1ea44bba79e7f0e0ad07601940ad314bf9e9442459",
+     "name_quote": "Arvind Krishnamurthy",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verified_via": {
-    "source": "people_link",
-    "url": "https://syslab.cs.washington.edu/people/",
-    "sha256": "ee805007fa698cdcf1c8a7c20bb925da86a210598feb895b3dbde7fe7a445822"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/cs.washington.edu/arvind",
+    "rejected_url": null
    },
-   "verification_quote": "son ellis michael faculty tom anderson baris kasikci arvind krishnamurthy ratul mahajan simon peter stephanie wang affiliate faculty henry m"
+   "verification_quote": "arvind krishnamurthy search this site embedded files skip to main content skip to navigation arvind "
   },
   {
    "pi": "Ed Lazowska",
@@ -3126,7 +3199,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:30:28+00:00",
+   "audited_at": "2026-11-22T22:41:09+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -3221,6 +3294,18 @@
      "result": "ok",
      "on": "https://theory.cs.washington.edu/",
      "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~shayan/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "7340e83a333ce72a7698ec316a0bd18802dac9fd927447789030b70d8abd6b43",
+     "name_quote": "Shayan Oveis Gharan",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -3237,14 +3322,14 @@
    "checked_at": "2026-11-22T22:41:08+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://theory.cs.washington.edu/",
+   "url": "https://homes.cs.washington.edu/~shayan/",
    "kind": "pi_homepage",
    "people_page": "https://theory.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": "https://theory.cs.washington.edu/papers.html",
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
+   "sha256": "7340e83a333ce72a7698ec316a0bd18802dac9fd927447789030b70d8abd6b43",
    "evidence": {
     "url": "https://theory.cs.washington.edu/",
     "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
@@ -3253,19 +3338,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://theory.cs.washington.edu/",
-     "at": "2026-11-22T22:41:06+00:00",
-     "result": "listed",
-     "anchor": "Theory of Computation Group",
-     "on": "https://www.cs.washington.edu/people/faculty/shayan-oveis-gharan/"
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~shayan/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "7340e83a333ce72a7698ec316a0bd18802dac9fd927447789030b70d8abd6b43",
+     "name_quote": "Shayan Oveis Gharan",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ntum information and hardness of approximation shayan oveis gharan shayan oveis gharan algorithms spectral graph theory applied probability "
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://homes.cs.washington.edu/~shayan/",
+    "rejected_url": null
+   },
+   "verification_quote": "shayan oveis gharan homepage in the name of god about this life and the next shayan oveis gharan la"
   },
   {
    "pi": "Shwetak N. Patel",
@@ -3415,9 +3511,9 @@
   {
    "pi": "Zoran Popović",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:30:37+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:41:19+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -3508,6 +3604,18 @@
      "result": "ok",
      "on": "https://grail.cs.washington.edu/",
      "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~zoran/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "775503b768a7ab95f8a678991d256b14bf57b1230bb9662dc63301fcc7da8463",
+     "name_quote": "Zoran Popović",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -3523,14 +3631,14 @@
    "checked_at": "2026-11-22T22:41:19+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://grail.cs.washington.edu/",
-   "kind": "lab_site",
+   "url": "https://homes.cs.washington.edu/~zoran/",
+   "kind": "pi_homepage",
    "people_page": "https://grail.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf",
+   "sha256": "775503b768a7ab95f8a678991d256b14bf57b1230bb9662dc63301fcc7da8463",
    "evidence": {
     "url": "https://grail.cs.washington.edu/",
     "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf",
@@ -3539,26 +3647,37 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://grail.cs.washington.edu/",
-     "at": "2026-11-22T22:41:18+00:00",
-     "result": "listed",
-     "anchor": "Graphics & Imaging Laboratory (GRAIL)",
-     "on": "https://www.cs.washington.edu/people/faculty/zoran-popovic/"
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~zoran/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "775503b768a7ab95f8a678991d256b14bf57b1230bb9662dc63301fcc7da8463",
+     "name_quote": "Zoran Popović",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "a kemelmacher shlizerman ranjay krishna barbara mones zoran popovic adriana schulz steve seitz linda shapiro nicholas sharp adjunct and affi"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://homes.cs.washington.edu/~zoran/",
+    "rejected_url": null
+   },
+   "verification_quote": "zoran popovic papers projects students zoran popovic professor director center for game scien"
   },
   {
    "pi": "Anup Rao",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:30:43+00:00",
+   "audited_at": "2026-11-22T22:41:24+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -3653,6 +3772,18 @@
      "result": "ok",
      "on": "https://theory.cs.washington.edu/",
      "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~anuprao/index.html",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "45108e3b5e3ad4285243312319986adc27d249af5a9e361871aad3a3f3c83660",
+     "name_quote": "Anup Rao",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -3669,14 +3800,14 @@
    "checked_at": "2026-11-22T22:41:24+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://theory.cs.washington.edu/",
+   "url": "https://homes.cs.washington.edu/~anuprao/index.html",
    "kind": "pi_homepage",
    "people_page": "https://theory.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": "https://theory.cs.washington.edu/papers.html",
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
+   "sha256": "45108e3b5e3ad4285243312319986adc27d249af5a9e361871aad3a3f3c83660",
    "evidence": {
     "url": "https://theory.cs.washington.edu/",
     "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
@@ -3685,19 +3816,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://theory.cs.washington.edu/",
-     "at": "2026-11-22T22:41:22+00:00",
-     "result": "listed",
-     "anchor": "Theory of Computation Group",
-     "on": "https://www.cs.washington.edu/people/faculty/anup-rao/"
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~anuprao/index.html",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "45108e3b5e3ad4285243312319986adc27d249af5a9e361871aad3a3f3c83660",
+     "name_quote": "Anup Rao",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "n algorithms spectral graph theory applied probability anup rao anup rao complexity theory communication complexity information theory thoma"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://homes.cs.washington.edu/~anuprao/index.html",
+    "rejected_url": null
+   },
+   "verification_quote": "anup rao university of washington anup rao university of washington home publications vi"
   },
   {
    "pi": "Rajesh P.N. Rao",
@@ -4239,7 +4381,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:30:56+00:00",
+   "audited_at": "2026-11-22T22:41:26+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -4334,6 +4476,18 @@
      "result": "ok",
      "on": "https://theory.cs.washington.edu/",
      "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.math.washington.edu/~rothvoss/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "0c0bb83cbd6e21fb32fad12731d721a8546f0e8bf0780b5a04a2746c2713fa92",
+     "name_quote": "Thomas Rothvoss",
+     "tie_quote": "University of Washington, Seattle",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -4350,14 +4504,14 @@
    "checked_at": "2026-11-22T22:41:26+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://theory.cs.washington.edu/",
+   "url": "https://sites.math.washington.edu/~rothvoss/",
    "kind": "pi_homepage",
    "people_page": "https://theory.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": "https://theory.cs.washington.edu/papers.html",
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
+   "sha256": "0c0bb83cbd6e21fb32fad12731d721a8546f0e8bf0780b5a04a2746c2713fa92",
    "evidence": {
     "url": "https://theory.cs.washington.edu/",
     "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
@@ -4366,19 +4520,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://theory.cs.washington.edu/",
-     "at": "2026-11-22T22:41:23+00:00",
-     "result": "listed",
-     "anchor": "Theory of Computation Group",
-     "on": "https://www.cs.washington.edu/people/faculty/thomas-rothvoss/"
+     "source": "web_search_reviewed",
+     "url": "https://sites.math.washington.edu/~rothvoss/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "0c0bb83cbd6e21fb32fad12731d721a8546f0e8bf0780b5a04a2746c2713fa92",
+     "name_quote": "Thomas Rothvoss",
+     "tie_quote": "University of Washington, Seattle",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "y theory communication complexity information theory thomas rothvoss thomas rothvoss discrete optimization and linear integer programming st"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.math.washington.edu/~rothvoss/",
+    "rejected_url": null
+   },
+   "verification_quote": "personal webpage of thomas rothvoss skip to main content thomas rothvoss craig mckibben and sarah merner professor "
   },
   {
    "pi": "Georg Seelig",
@@ -4990,9 +5155,9 @@
   {
    "pi": "Noah A. Smith",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:31:06+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:41:36+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -5079,6 +5244,18 @@
      "result": "ok",
      "on": "https://nlp.washington.edu/",
      "sha256": "ea3e247ea2e52e0d6865aac695acf3d9c60f4aecf79d953d727ef5dda890ec44"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nasmith.github.io/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "830d2daf427b2f68086deaa3172275f2b175e6917b2d326f1001bfc43b117aeb",
+     "name_quote": "Noah A. Smith",
+     "tie_quote": "Professor in the Paul G. Allen School of Computer Science & Engineering at the University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -5094,14 +5271,14 @@
    "checked_at": "2026-11-22T22:41:35+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://nlp.washington.edu/",
-   "kind": "lab_site",
+   "url": "https://nasmith.github.io/",
+   "kind": "pi_homepage",
    "people_page": "https://nlp.washington.edu/people/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "cba97ddc6021a3c6d630396b1f05c50d5ec6ebb8c405e843a10699cf080a9dd9",
+   "sha256": "830d2daf427b2f68086deaa3172275f2b175e6917b2d326f1001bfc43b117aeb",
    "evidence": {
     "url": "https://nlp.washington.edu/",
     "sha256": "cba97ddc6021a3c6d630396b1f05c50d5ec6ebb8c405e843a10699cf080a9dd9",
@@ -5110,24 +5287,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://nlp.washington.edu/",
-     "at": "2026-11-22T22:41:34+00:00",
-     "result": "listed",
-     "anchor": "UW NLP Group",
-     "on": "https://www.cs.washington.edu/people/faculty/noah-smith/"
+     "source": "web_search_reviewed",
+     "url": "https://nasmith.github.io/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "830d2daf427b2f68086deaa3172275f2b175e6917b2d326f1001bfc43b117aeb",
+     "name_quote": "Noah A. Smith",
+     "tie_quote": "Professor in the Paul G. Allen School of Computer Science & Engineering at the University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verified_via": {
-    "source": "people_link",
-    "url": "https://nlp.washington.edu/people/",
-    "sha256": "ea3e247ea2e52e0d6865aac695acf3d9c60f4aecf79d953d727ef5dda890ec44"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://nasmith.github.io/",
+    "rejected_url": null
    },
-   "verification_quote": "al computer engineering chirag shah information school noah smith computer science engineering shane steinert threlkeld linguistics yulia ts"
+   "verification_quote": "noah smith you are using an outdated browser please upgrade your browser to improve your e"
   },
   {
    "pi": "Dan Suciu",
@@ -10237,7 +10420,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:32:03+00:00",
+   "audited_at": "2026-11-22T22:44:05+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -10318,6 +10501,18 @@
      "result": "ok",
      "on": "https://theory.cs.washington.edu/",
      "sha256": "05fb85c48b06a733271f9e02ada1148c319fcab26372e57e8de7e55e9e8b75fb"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yintat.com/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "5714e558d0c2490c815334ed724073280304f50d83afc641105d2c54fb0a8ab0",
+     "name_quote": "Yin Tat Lee",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -10331,14 +10526,14 @@
    "checked_at": "2026-11-22T22:44:03+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://theory.cs.washington.edu/",
+   "url": "https://yintat.com/",
    "kind": "pi_homepage",
    "people_page": "https://theory.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": "https://theory.cs.washington.edu/papers.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.cs.washington.edu/people/faculty/yin-tat-lee/",
-   "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
+   "sha256": "5714e558d0c2490c815334ed724073280304f50d83afc641105d2c54fb0a8ab0",
    "evidence": {
     "url": "https://theory.cs.washington.edu/",
     "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
@@ -10347,19 +10542,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://theory.cs.washington.edu/",
-     "at": "2026-11-22T22:43:46+00:00",
-     "result": "listed",
-     "anchor": "Theory of Computation Group",
-     "on": "https://www.cs.washington.edu/people/faculty/yin-tat-lee/"
+     "source": "web_search_reviewed",
+     "url": "https://yintat.com/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "5714e558d0c2490c815334ed724073280304f50d83afc641105d2c54fb0a8ab0",
+     "name_quote": "Yin Tat Lee",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "anardhan kulkarni janardhan kulkarni msr algorithms james r lee james r lee openai algorithms complexity optimization probability yin tat le"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://yintat.com/",
+    "rejected_url": null
+   },
+   "verification_quote": "yin tat lee you are using an outdated browser please upgrade your browser to improve your e"
   },
   {
    "pi": "J. Mankoff",
@@ -19612,9 +19818,9 @@
   {
    "pi": "Baris Kasikci",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:34:17+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:44:37+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -19720,6 +19926,18 @@
      "result": "ok",
      "on": "https://sampl.cs.washington.edu/",
      "sha256": "92974f3b71c136230096b80d6adbff2cbdb90fec574fa370893b7d257e4e66eb"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~baris/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "2a364832fdec2a7ac726a9dc5d6effac73702ff9a5551415282cfb8e37fc1a81",
+     "name_quote": "Baris Kasikci",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -19736,14 +19954,14 @@
    "checked_at": "2026-11-22T22:44:36+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://sampl.cs.washington.edu/",
-   "kind": "lab_site",
+   "url": "https://homes.cs.washington.edu/~baris/",
+   "kind": "pi_homepage",
    "people_page": "https://homes.cs.washington.edu/~baris/team/",
    "alumni_page": null,
    "pubs_page": "https://sampl.cs.washington.edu/publications.html",
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "53a29a57720bf6110a5f5a6c52e40e460226298bd57f1c50e040401c9b8e1934",
+   "sha256": "2a364832fdec2a7ac726a9dc5d6effac73702ff9a5551415282cfb8e37fc1a81",
    "evidence": {
     "url": "https://sampl.cs.washington.edu/",
     "sha256": "53a29a57720bf6110a5f5a6c52e40e460226298bd57f1c50e040401c9b8e1934",
@@ -19752,19 +19970,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://sampl.cs.washington.edu/",
-     "at": "2026-11-22T22:44:35+00:00",
-     "result": "listed",
-     "anchor": "SAMPL Group",
-     "on": "https://www.cs.washington.edu/people/faculty/baris-kasikci/"
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~baris/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "2a364832fdec2a7ac726a9dc5d6effac73702ff9a5551415282cfb8e37fc1a81",
+     "name_quote": "Baris Kasikci",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ssistant professor cmu arvind krishnamurthy professor baris kasikci associate professor stephanie wang assistant professor michael taylor pr"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://homes.cs.washington.edu/~baris/",
+    "rejected_url": null
+   },
+   "verification_quote": "baris kasikci home page baris kasikci buh reesh buh rish how to pronounce my name am interest"
   },
   {
    "pi": "Akshay Gadre",
@@ -20136,9 +20365,9 @@
   {
    "pi": "Pang Wei Koh",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:34:24+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:44:43+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -20225,6 +20454,18 @@
      "result": "ok",
      "on": "https://nlp.washington.edu/",
      "sha256": "ea3e247ea2e52e0d6865aac695acf3d9c60f4aecf79d953d727ef5dda890ec44"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://koh.pw/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "b994af4001ed10cd0a46f28af8f2783fc454edb23749b676118db69d5c2c41ec",
+     "name_quote": "Pang Wei Koh",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -20240,14 +20481,14 @@
    "checked_at": "2026-11-22T22:44:43+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://nlp.washington.edu/",
-   "kind": "lab_site",
+   "url": "https://koh.pw/",
+   "kind": "pi_homepage",
    "people_page": "https://nlp.washington.edu/people/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "cba97ddc6021a3c6d630396b1f05c50d5ec6ebb8c405e843a10699cf080a9dd9",
+   "sha256": "b994af4001ed10cd0a46f28af8f2783fc454edb23749b676118db69d5c2c41ec",
    "evidence": {
     "url": "https://nlp.washington.edu/",
     "sha256": "cba97ddc6021a3c6d630396b1f05c50d5ec6ebb8c405e843a10699cf080a9dd9",
@@ -20256,24 +20497,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://nlp.washington.edu/",
-     "at": "2026-11-22T22:44:42+00:00",
-     "result": "listed",
-     "anchor": "UW NLP Group",
-     "on": "https://www.cs.washington.edu/people/faculty/pang-wei-koh/"
+     "source": "web_search_reviewed",
+     "url": "https://koh.pw/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "b994af4001ed10cd0a46f28af8f2783fc454edb23749b676118db69d5c2c41ec",
+     "name_quote": "Pang Wei Koh",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verified_via": {
-    "source": "people_link",
-    "url": "https://nlp.washington.edu/people/",
-    "sha256": "ea3e247ea2e52e0d6865aac695acf3d9c60f4aecf79d953d727ef5dda890ec44"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://koh.pw/",
+    "rejected_url": null
    },
-   "verification_quote": "g katrin kirchhoff electrical computer engineering pang wei koh computer science engineering ranjay krishna computer science engineering gin"
+   "verification_quote": "pang wei koh pang wei koh pangwei cs washington edu my first name is pang wei assistant prof"
   },
   {
    "pi": "Ang Li",
@@ -20552,9 +20799,9 @@
   {
    "pi": "Chinmay Nirkhe",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:34:27+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:54:36+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -20644,6 +20891,18 @@
      "result": "ok",
      "on": "https://quantum.cs.washington.edu/",
      "sha256": "65da23af459464631a50e465e338d34abf9e7df7906de4b9b219cb14640a6dd8"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~nirkhe/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "e87f0b19a0d297ab291aa4290951dae098895b21e63a13dd094fdc208924888c",
+     "name_quote": "Chinmay Nirkhe",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -20659,14 +20918,14 @@
    "checked_at": "2026-11-22T22:54:35+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://quantum.cs.washington.edu/",
-   "kind": "lab_site",
+   "url": "https://homes.cs.washington.edu/~nirkhe/",
+   "kind": "pi_homepage",
    "people_page": "https://quantum.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "65da23af459464631a50e465e338d34abf9e7df7906de4b9b219cb14640a6dd8",
+   "sha256": "e87f0b19a0d297ab291aa4290951dae098895b21e63a13dd094fdc208924888c",
    "evidence": {
     "url": "https://quantum.cs.washington.edu/",
     "sha256": "65da23af459464631a50e465e338d34abf9e7df7906de4b9b219cb14640a6dd8",
@@ -20675,19 +20934,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://quantum.cs.washington.edu/",
-     "at": "2026-11-22T22:54:35+00:00",
-     "result": "listed",
-     "anchor": "Quantum Group",
-     "on": "https://www.cs.washington.edu/people/faculty/chinmay-nirkhe/"
+     "source": "web_search_reviewed",
+     "url": "https://homes.cs.washington.edu/~nirkhe/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "e87f0b19a0d297ab291aa4290951dae098895b21e63a13dd094fdc208924888c",
+     "name_quote": "Chinmay Nirkhe",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "al researchers joe slote faculty andrea coladangelo chinmay nirkhe jerry li paul beame alumni lukshya ganjoo bs 25 now a phd student at uc s"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://homes.cs.washington.edu/~nirkhe/",
+    "rejected_url": null
+   },
+   "verification_quote": "chinmay nirkhe skip to content chinmay nirkhe about publications teaching resources biography "
   },
   {
    "pi": "Nirvan Tyagi",
@@ -21245,7 +21515,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:34:41+00:00",
+   "audited_at": "2026-11-22T22:47:21+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -21333,6 +21603,18 @@
      "result": "ok",
      "on": "https://theory.cs.washington.edu/",
      "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitalibafna.github.io/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "91b5f23c85e267fc67c18bbcc3e370906f95e343a46fbd2e9d18834f1d258315",
+     "name_quote": "Mitali Bafna",
+     "tie_quote": "Assistant Professor in the Allen School of Computer Science & Engineering at the University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -21348,14 +21630,14 @@
    "checked_at": "2026-11-22T22:47:20+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://theory.cs.washington.edu/",
+   "url": "https://mitalibafna.github.io/",
    "kind": "pi_homepage",
    "people_page": "https://theory.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": "https://theory.cs.washington.edu/papers.html",
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
+   "sha256": "91b5f23c85e267fc67c18bbcc3e370906f95e343a46fbd2e9d18834f1d258315",
    "evidence": {
     "url": "https://theory.cs.washington.edu/",
     "sha256": "928a5a4eb88a73e167541a4b37b28c59af4ca8d95999dc1fa57b0926ad8919b4",
@@ -21364,26 +21646,37 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://theory.cs.washington.edu/",
-     "at": "2026-11-22T22:47:19+00:00",
-     "result": "listed",
-     "anchor": "Theory of Computation Group",
-     "on": "https://www.cs.washington.edu/people/faculty/bafna-mitali/"
+     "source": "web_search_reviewed",
+     "url": "https://mitalibafna.github.io/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "91b5f23c85e267fc67c18bbcc3e370906f95e343a46fbd2e9d18834f1d258315",
+     "name_quote": "Mitali Bafna",
+     "tie_quote": "Assistant Professor in the Allen School of Computer Science & Engineering at the University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "r google calendar seminar recordings faculty faculty mitali bafna mitali bafna complexity theory algorithms hardness of approximation paul b"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://mitalibafna.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "mitali bafna skip to content mitali bafna about publications teaching service email mitalib "
   },
   {
    "pi": "Jerry Li",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-24T02:34:42+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-22T22:44:49+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -21458,6 +21751,18 @@
      "result": "ok",
      "on": "https://quantum.cs.washington.edu/",
      "sha256": "65da23af459464631a50e465e338d34abf9e7df7906de4b9b219cb14640a6dd8"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jerryzli.github.io/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "b22a4da0d7ec4be6d5e78055a20d15ab2448d723c0036ea25632a9bb43443797",
+     "name_quote": "Jerry Li",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "places_checked": [
@@ -21473,14 +21778,14 @@
    "checked_at": "2026-11-22T22:44:48+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://quantum.cs.washington.edu/",
-   "kind": "lab_site",
+   "url": "https://jerryzli.github.io/",
+   "kind": "pi_homepage",
    "people_page": "https://quantum.cs.washington.edu/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "65da23af459464631a50e465e338d34abf9e7df7906de4b9b219cb14640a6dd8",
+   "sha256": "b22a4da0d7ec4be6d5e78055a20d15ab2448d723c0036ea25632a9bb43443797",
    "evidence": {
     "url": "https://quantum.cs.washington.edu/",
     "sha256": "65da23af459464631a50e465e338d34abf9e7df7906de4b9b219cb14640a6dd8",
@@ -21489,19 +21794,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://quantum.cs.washington.edu/",
-     "at": "2026-11-22T22:44:47+00:00",
-     "result": "listed",
-     "anchor": "Quantum Group",
-     "on": "https://www.cs.washington.edu/people/faculty/li-jerry/"
+     "source": "web_search_reviewed",
+     "url": "https://jerryzli.github.io/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "b22a4da0d7ec4be6d5e78055a20d15ab2448d723c0036ea25632a9bb43443797",
+     "name_quote": "Jerry Li",
+     "tie_quote": "University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "antum community at uw we lead the reu program quantum uw applications for summer 2026 are now closed our courses our mailing list research w"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (linked as 'Faculty Webpage' / 'Personal Webpage' from the official UW profile); replaces the generic group/area/profile page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jerryzli.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "jerry li toggle navigation jerry li home about service papers misc jerry li office gates"
   },
   {
    "pi": "R. Benjamin Shapiro",
@@ -23815,7 +24131,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:34:57+00:00",
+   "audited_at": "2026-11-22T22:56:36+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -23908,6 +24224,18 @@
      "result": "ok",
      "on": "https://www.aa.washington.edu/facultyfinder/uri-shumlak",
      "sha256": "d91a474b50f4722e9536005e263ec578bd000ab3ed55ad7b66e0ba5d0779e8a5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.uw.edu/zpinchlab/people/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "4c5d8a0a32135fee7be537d765b528876d6eaeee6e5e1bac590ed1ab7d855f50",
+     "name_quote": "Uri Shumlak Principal Investigator",
+     "tie_quote": "Flow Z-Pinch Lab at the University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Flow Z-Pinch Lab site (linked from his A&A faculty profile); People page lists him as Principal Investigator."
     }
    ],
    "places_checked": [
@@ -23923,35 +24251,46 @@
    "checked_at": "2026-11-22T22:56:35+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.aa.washington.edu/facultyfinder/uri-shumlak",
+   "url": "https://sites.uw.edu/zpinchlab/people/",
    "kind": "pi_homepage",
    "people_page": "https://www.aa.washington.edu/facultyfinder/uri-shumlak",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
+   "found_via": "web_search_reviewed",
    "listed_on": null,
-   "sha256": "d91a474b50f4722e9536005e263ec578bd000ab3ed55ad7b66e0ba5d0779e8a5",
+   "sha256": "4c5d8a0a32135fee7be537d765b528876d6eaeee6e5e1bac590ed1ab7d855f50",
    "evidence": {
     "url": "https://www.aa.washington.edu/facultyfinder/uri-shumlak",
-    "sha256": "d91a474b50f4722e9536005e263ec578bd000ab3ed55ad7b66e0ba5d0779e8a5",
+    "sha256": "0f58eeb5997be235cdf6a03ce446bb2e4718747a400a7251c6c51d5fe4ee8171",
     "quote": "Uri Shumlak | UW William E. Boeing Department of Aeronautics & Astronau"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.aa.washington.edu/facultyfinder/uri-shumlak",
-     "at": "2026-11-22T22:56:34+00:00",
-     "result": "listed",
-     "anchor": "Faculty Website",
-     "on": "https://www.aa.washington.edu/facultyfinder/uri-shumlak"
+     "source": "web_search_reviewed",
+     "url": "https://sites.uw.edu/zpinchlab/people/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "4c5d8a0a32135fee7be537d765b528876d6eaeee6e5e1bac590ed1ab7d855f50",
+     "name_quote": "Uri Shumlak Principal Investigator",
+     "tie_quote": "Flow Z-Pinch Lab at the University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Flow Z-Pinch Lab site (linked from his A&A faculty profile); People page lists him as Principal Investigator."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "uri shumlak uw william e boeing department of aeronautics astronautics skip to main "
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Flow Z-Pinch Lab site (linked from his A&A faculty profile); People page lists him as Principal Investigator.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.uw.edu/zpinchlab/people/",
+    "rejected_url": null
+   },
+   "verification_quote": " attributes diagnostics publications news search for people uri shumlak principal investigator shumlak uw edu uw faculty profile professor shumlak enjo"
   },
   {
    "pi": "Xu Chen",
@@ -24896,9 +25235,9 @@
   {
    "pi": "Trevor Cohen",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-24T02:35:02+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-uwashington-rework-1218, 2026-12-14): BIME profile links only papers, Google Scholar and My-NCBI; brite.uw.edu/trevor-cohen is a center profile card; one web search found no personal or lab site.",
+   "audited_at": "2026-11-22T22:47:39+00:00",
    "checks": [
     {
      "source": "lab_websites_register",
@@ -25058,6 +25397,22 @@
      "skipped": [
       "school_profile_link"
      ]
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://bime.uw.edu/faculty/trevor-cohen/",
+     "at": "2026-12-18T23:07:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "7708fd0a9331638a64ca92d363c3546b3810668dbfa70961dfe5a65112df2304",
+     "quote": "Trevor Cohen, MBChB, PhD, FACMI Professor"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.brite.uw.edu/trevor-cohen",
+     "at": "2026-12-18T23:07:44+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3a74c48dcacb365c477d953ea3b0baeab51a57da3ef33c2cdbf8aeac19134955",
+     "quote": "Professor, Department of Biomedical Informatics and Medical Education"
     }
    ],
    "places_checked": [
@@ -25071,35 +25426,23 @@
    "checked_at": "2026-11-22T22:47:39+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://aclanthology.org/K18-1045/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "earlier_homepage_find",
-   "listed_on": null,
-   "sha256": "f9657e3db321742e654587a31b0af673fdf369e7021bdc0baf150c3b2511a46c",
-   "evidence": {
-    "url": "https://aclanthology.org/K18-1045/",
-    "sha256": "f9657e3db321742e654587a31b0af673fdf369e7021bdc0baf150c3b2511a46c",
-    "quote": "Embeddings Augmented by Random Permutations ( EARP ) Trevor Cohen , Dominic Widdows Correct Metadata for Use this form to cre"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "https://aclanthology.org/K18-1045/",
-     "at": "2026-11-22T22:47:38+00:00",
-     "result": "listed",
-     "anchor": "https://aclanthology.org/K18-1045/",
-     "on": "https://bime.uw.edu/faculty/trevor-cohen/"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "ith embeddings augmented by random permutations earp trevor cohen dominic widdows correct metadata for use this form to create a github issu"
+   "rejected_url": "https://aclanthology.org/K18-1045/",
+   "rejected_reason": "BIME profile links only papers, Google Scholar and My-NCBI; brite.uw.edu/trevor-cohen is a center profile card; one web search found no personal or lab site.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://bime.uw.edu/faculty/trevor-cohen/",
+     "sha256": "7708fd0a9331638a64ca92d363c3546b3810668dbfa70961dfe5a65112df2304",
+     "quote": "Trevor Cohen, MBChB, PhD, FACMI Professor"
+    },
+    {
+     "url": "https://www.brite.uw.edu/trevor-cohen",
+     "sha256": "3a74c48dcacb365c477d953ea3b0baeab51a57da3ef33c2cdbf8aeac19134955",
+     "quote": "Professor, Department of Biomedical Informatics and Medical Education"
+    }
+   ]
   },
   {
    "pi": "Herbert M. Sauro",
@@ -26757,8 +27100,8 @@
   {
    "pi": "Amin Sayedi",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-uwashington-sweep-1218, 2026-12-14): Official profile links http://www.sayedi.net/ (profile link anchor \"Website\"); the kit refused the live fetch (robots.txt unreadable, host not reached), recorded and not worked around. No other own site found: UW host patterns tried per rules. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-22T22:49:02+00:00",
    "checks": [
     {
@@ -26809,12 +27152,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://foster.uw.edu/faculty-research/directory/amin-sayedi/",
-     "at": "2026-12-18T22:46:28+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "c2c03906bbf2227c98cdca8e4bf7c88301b748d10421c4581cba67b4e92e4ea6",
-     "quote": "Amin Sayedi"
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/aminsa/index.html",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "5bb61abb645f6160a483dd434cc550401c3df64c92886283457515da9f5a4c34",
+     "name_quote": "Amin Sayedi",
+     "tie_quote": "Professor of Marketing Foster School of Business, University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own faculty homepage under faculty.washington.edu; his Foster profile links sayedi.net, which robots/opt-out blocks in the kit, so this page is used instead."
     }
    ],
    "places_checked": [
@@ -26826,18 +27173,38 @@
    "checked_at": "2026-11-22T22:49:02+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official profile links http://www.sayedi.net/ (profile link anchor \"Website\"); the kit refused the live fetch (robots.txt unreadable, host not reached), recorded and not worked around. No other own site found: UW host patterns tried per rules. Robots.txt for the host is stored as unreachable (no rule names us), so this is an access outcome; a Wayback CDX lookup on 2026-12-18 did not answer within 300 s.",
-   "review_sources": [
+   "url": "https://faculty.washington.edu/aminsa/index.html",
+   "kind": "pi_homepage",
+   "sha256": "5bb61abb645f6160a483dd434cc550401c3df64c92886283457515da9f5a4c34",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://foster.uw.edu/faculty-research/directory/amin-sayedi/",
-     "sha256": "c2c03906bbf2227c98cdca8e4bf7c88301b748d10421c4581cba67b4e92e4ea6",
-     "quote": "Amin Sayedi"
+     "source": "web_search_reviewed",
+     "url": "https://faculty.washington.edu/aminsa/index.html",
+     "at": "2026-12-18T23:07:44+00:00",
+     "sha256": "5bb61abb645f6160a483dd434cc550401c3df64c92886283457515da9f5a4c34",
+     "name_quote": "Amin Sayedi",
+     "tie_quote": "Professor of Marketing Foster School of Business, University of Washington",
+     "reviewer": "claude-uwashington-rework-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own faculty homepage under faculty.washington.edu; his Foster profile links sayedi.net, which robots/opt-out blocks in the kit, so this page is used instead."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own faculty homepage under faculty.washington.edu; his Foster profile links sayedi.net, which robots/opt-out blocks in the kit, so this page is used instead.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://faculty.washington.edu/aminsa/index.html",
+    "rejected_url": null
+   },
+   "verification_quote": "amin sayedi home education publication personal contact info amin sayedi foster school of b"
   },
   {
    "pi": "Joseph L. Garbini",
