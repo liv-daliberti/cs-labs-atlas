@@ -1331,23 +1331,6 @@
    ]
   },
   {
-   "person": "Ovidiu Șerban",
-   "url": "https://profiles.imperial.ac.uk/o.serban",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
-   "reviewer": "claude-imperial-websites-1218",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T17:08:47+00:00",
-   "sources": [
-    {
-     "url": "https://profiles.imperial.ac.uk/o.serban",
-     "sha256": "2a77bc29fb31110297b3020444217927d4f382a8b6fb673f53fe8fb2ce32070e",
-     "quote": "Ovidiu Serban"
-    }
-   ]
-  },
-  {
    "person": "Richard Vinter",
    "url": "https://profiles.imperial.ac.uk/r.vinter",
    "decision": "absence",
@@ -1580,23 +1563,6 @@
    ]
   },
   {
-   "person": "Niall M. Adams",
-   "reviewer": "claude-imperial-sweepW-1218",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T18:25:29+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "The official Imperial profile links http://stats.ma.ic.ac.uk/~nadams; our live fetch was refused (stored robots/status gives no usable permission: 301/403/TLS error), so the page was not read. CDX check 2026-12-18 found no 200 capture of http://stats.ma.ic.ac.uk/~nadams in 2018-2025. An archived copy was sought and none exists in 2018-2025, so the page could not be read at all. Not proof the site has no content.",
-   "sources": [
-    {
-     "url": "https://profiles.imperial.ac.uk/n.adams",
-     "sha256": "d8f73f188244c0f1f4a9df06d4215cfba3d8729a649cb2607bd9bafcbd4428ef",
-     "quote": "http://stats.ma.ic.ac.uk/~nadams"
-    }
-   ]
-  },
-  {
    "person": "Eiman Kanjo",
    "reviewer": "claude-imperial-sweepW-1218",
    "reviewed_on": "2026-12-18",
@@ -1629,6 +1595,90 @@
      "quote": "Paul Bilokon Casual - Visiting Lecturer Department of Mathematics"
     }
    ]
+  },
+  {
+   "person": "Lluis Vilanova",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:40:24+00:00",
+   "decision": "website_found",
+   "url": "https://www.doc.ic.ac.uk/~lvilanov/",
+   "sha256": "aa66d4a328b2c692abba20feffb2affa70e1fcc7ae027f64cab1f45c713be240",
+   "name_quote": "Lluís Vilanova Publications Opportunities",
+   "tie_quote": "Follow Imperial College London",
+   "reason": "Independent ownership review (fix): Own page on the Department of Computing host; websites r1 reviewer quoted \"is an Associate Professor in the Department of Computing at Imperial College London\". Was labelled site_at_other_institution only because doc.ic.ac.uk is not in [web].domains."
+  },
+  {
+   "person": "Ovidiu Șerban",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:40:24+00:00",
+   "decision": "website_found",
+   "url": "https://ovidiu.roboslang.org/",
+   "sha256": "682c1ca176b3d7f8db698e084d5c9944f3cec2ced434afe930b0f659b5fce771",
+   "name_quote": "Ovidiu Șerban Research Fellow Data Science Institute Imperial College London",
+   "tie_quote": "Ovidiu Șerban Research Fellow Data Science Institute Imperial College London",
+   "reason": "Independent ownership review (fix): Own site (stored live 2026-12-18) names him and his DSI post; it was in the row checks as ok but the row stayed profile_only (websites r1 fail)."
+  },
+  {
+   "person": "Niall M. Adams",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:40:24+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20210425225623id_/http://wwwf.imperial.ac.uk/~nadams/",
+   "sha256": "f1f62bb8b31ddb0cf0a6f7ae66ed03b5577945112e6b8efe5a3f15d8518e0dfa",
+   "name_quote": "Niall Adams",
+   "tie_quote": "I am Professor of Statistics in the statistics section of the Mathematics department at Imperial College",
+   "reason": "Independent ownership review (fix): Archived own page on wwwf.imperial.ac.uk (2019-2021 captures, same bytes); the profile-linked stats.ma.ic.ac.uk/~nadams has no capture in 2018-2025 (websites r1 fail)."
+  },
+  {
+   "person": "Lucia Specia",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:40:24+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20190705065726id_/http://staffwww.dcs.shef.ac.uk/people/L.Specia/index.html",
+   "sha256": "7856c2c3aaac3e9d7d9a0fe8bf2de92f3a1856eb272b913b03e5c98fe631d8c8",
+   "name_quote": "Lucia Specia",
+   "tie_quote": "I am also Professor of Natural Language Processing at Imperial College London",
+   "reason": "Independent ownership review (fix): Her own page (Sheffield staff host, 2019 archive) names her Imperial post; an own page at another institution that names the post here counts (Tessaro/Chong precedent). Websites r1 fail."
+  },
+  {
+   "person": "Peter McBrien",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:40:24+00:00",
+   "decision": "website_found",
+   "url": "https://www.doc.ic.ac.uk/~pjm/",
+   "sha256": "231ee4a564162e884d6fd28100437ba928a40b09957fd17a022c58efc3c50379",
+   "name_quote": "Peter McBrien's Home Page",
+   "tie_quote": "Dr Peter McBrien Associate Professor in Computing Science",
+   "reason": "Independent ownership review (retain): Own page on the Department of Computing host; the page names him but not Imperial, and the official Computing academic-staff listing links it. site_at_other_institution was wrong (doc.ic.ac.uk not in [web].domains); found by websites r1 reviewer."
+  },
+  {
+   "person": "Natasa Przulj",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:42:45+00:00",
+   "decision": "website_found",
+   "url": "http://www.doc.ic.ac.uk/~natasha/",
+   "sha256": "461e0b0c42ec717fa24e94a2ee752f3606b1f6cc1bea2a425e57b3e1c33a3f47",
+   "name_quote": "Nataša Pržulj Reader in Computational Network Biology",
+   "tie_quote": "Department of Computing Imperial College London",
+   "reason": "Independent ownership review (fix): Own page on the Department of Computing host naming her Imperial post; site_at_other_institution came from doc.ic.ac.uk missing in [web].domains (same bug as Vilanova/McBrien, websites r1)."
+  },
+  {
+   "person": "Bjoern Schuller",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T18:42:45+00:00",
+   "decision": "website_found",
+   "url": "https://www.doc.ic.ac.uk/~bschulle/",
+   "sha256": "fcbd56551fbafd75185add8deff45f49a4555a17fda5bd1b2d805a805d2a7d93",
+   "name_quote": "Professor Dr Björn W. Schuller",
+   "tie_quote": "Imperial College London GLAM - Group on Language Audio and Music",
+   "reason": "Independent ownership review (fix): Own page on the Department of Computing host naming him and his Imperial group GLAM; same doc.ic.ac.uk domain mislabel."
   }
  ]
 }
