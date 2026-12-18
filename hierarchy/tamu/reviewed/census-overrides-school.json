@@ -406,6 +406,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123084349 of the unit's own faculty listing http://engineering.tamu.edu/industrial/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Banerjee, Amarnath P, Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 802,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 802 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -431,6 +446,23 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Goulart, Ana E, Associate Professor Eng Tech & Ind Distribution",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 795,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 795 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Eng Tech & Ind Distribution'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Bo Yang": {
@@ -442,7 +474,31 @@
     "quote": "Bo Yang [...] Associate Professor [...] comm-journalism/contact/profiles/bo-yang.html"
    }
   ],
-  "why_home_department": "The College of Arts and Sciences profile feed is where the person was found, not a department; the department comes from the cited source. Basis: department tag and profile link (record 20261211). claude-tamu-1218, 2026-12-18."
+  "why_home_department": "The College of Arts and Sciences profile feed is where the person was found, not a department; the department comes from the cited source. Basis: department tag and profile link (record 20261211). claude-tamu-1218, 2026-12-18.",
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "cs_related_evidence_was_a_namesake",
+  "why": "Admitted in stage 2 as CS-related on DBLP 46/999-35 ('Bo Yang 0035', ORCID 0000-0002-6275-8904): that DBLP person is a computer scientist at Northwestern Polytechnical University, SUTD and Prairie View A&M (Texas A&M University, Prairie View, ECE), not the TAMU listing's Bo Yang. The TAMU Bo Yang (byang@tamu.edu) is an Associate Professor of Communication and Journalism whose official profile describes research in health communication, persuasion and social influence (PhD in Communication, University of Maryland): no computing work, so not CS-related under the scope rule.",
+  "evidence": [
+   {
+    "url": "https://artsci.tamu.edu/comm-journalism/contact/profiles/bo-yang.html",
+    "sha256": "0a08a94270a838cec28fae977efa5e6ce0ea37f31d94d5e75b734267b36a2941",
+    "quote": "Dr. Yang’s research lies at the intersection of health communication, persuasion, and social influence."
+   },
+   {
+    "url": "dblp dump dblp-2026-09-01.xml.gz homepages/46/999-35",
+    "sha256": "22f960525255e4c12b537e0d55b2d62bd6e1ec20087dec05f7688cf0c9daa3b7",
+    "quote": "Texas A&amp;M University, Prairie View, Department of Electrical and Computer Engineering, TX, USA"
+   }
+  ],
+  "review_note": "claude-tamu-1218 2026-12-18: found by the independent websites audit (the recorded site was the DBLP namesake's); stage-3 review.",
+  "dblp_drop": [
+   "https://dblp.org/pid/46/999-35"
+  ],
+  "orcid_drop": [
+   "0000-0002-6275-8904"
+  ],
+  "why_dblp_drop": "the DBLP person is Bo Yang 0035 (NWPU / SUTD / Prairie View A&M), a namesake of the TAMU Communication and Journalism faculty member"
  },
  "Chao Tian": {
   "home_department": "Electrical and Computer Engineering",
@@ -465,6 +521,23 @@
     "quote": "Tian, Chao | Department of Electrical and Computer Engineering , Texas A&M University , College Station , US",
     "observed": "2026-05-26",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Tian, Chao, Associate Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -519,6 +592,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Delbert A. Whitaker Endowed Chair Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Georghiades, Costas N, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -568,7 +656,38 @@
     "observed": "2024-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Dougherty Jr, Edward R, University Distinguished Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "university distinguished professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'University Distinguished Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
+  ],
+  "searched_no_source": {
+   "years": [
+    2023
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "claude-tamu-1218 2026-12-18: no dated source names the PI with a professor title in 2023: the college profile feed (round 1) and TAMU's own catalog editions (round 2) were read; no paper of these years is admitted."
+  },
+  "gap_ladder": {
+   "2023": [
+    "round 1 (gap1218 + feed_years): the College of Engineering profile feed capture of 2023 (20230623, the only 2023 capture stored) has no record for the PI; the ECE faculty page is built from that feed, and no other dated 2023 ECE roster capture exists",
+    "round 2 (catalog_editions.py): TAMU's own 2023-2024 Graduate and Professional Catalog (catalog.tamu.edu/archives/2023-2024-graduate.pdf, sha 6da7bd20) lists no Dougherty among the graduate faculty; the 2022-2023 edition lists 'Dougherty Jr, Edward R, University Distinguished Professor'"
+   ]
+  }
  },
  "Erchin Serpedin": {
   "home_department": "Electrical and Computer Engineering",
@@ -621,6 +740,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Serpedin, Erchin, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -723,6 +857,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Raytheon Endowed Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Toliyat, Hamid A, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -777,6 +926,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Assistant Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Hou, I-Hong, Associate Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -879,6 +1043,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Butler-Purry, Karen L, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -904,6 +1083,23 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Davis, Katherine M, Assistant Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Khalid A. Qaraqe": {
@@ -928,6 +1124,23 @@
     "observed": "2025-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Qaraqe, Khalid A, Professor Texas A&M University at Qatar",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1432,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1432 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Texas A&M University at Qatar'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Kumbakonam R. Rajagopal": {
@@ -951,6 +1164,23 @@
     "quote": "Kumbakonam R. Rajagopal | Department of Bioengineering, University of Pittsburgh, Pittsburgh, PA, USA",
     "observed": "2026-07-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Rajagopal, Kumbakonam, Distinguished Professor Mechanical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "distinguished professor",
+    "page": 839,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 839 (pdftotext), lists the PI among the graduate faculty as 'Distinguished Professor', unit 'Mechanical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1005,6 +1235,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Kish, Laszlo B, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1059,6 +1304,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Xie, Le, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1143,6 +1403,23 @@
     "observed": "2026-02-06",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Hasan, M M Faruque, Associate Professor Chemical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 721,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 721 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Chemical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Mark A. Lawley": {
@@ -1166,6 +1443,23 @@
     "quote": "Mark Lawley | Department of Industrial and Systems Engineering, Texas A&M University, College Station, Texas, USA",
     "observed": "2025-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Lawley, Mark A, Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1191,6 +1485,23 @@
     "observed": "2026-04-28",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "McShane II, Michael J, Professor Biomedical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 709,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 709 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Biomedical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Na Zou": {
@@ -1214,6 +1525,23 @@
     "quote": "Na Zou | Department of Industrial Engineering, University of Houston, Houston, TX, USA",
     "observed": "2024-01-25",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Zou, Na, Assistant Professor Eng Tech & Ind Distribution",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 796,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 796 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Eng Tech & Ind Distribution'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1346,6 +1674,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'TI Professor III in Analog Engineering'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Enjeti, Prasad N, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1370,6 +1713,110 @@
     "quote": "Raymond J. Carroll | Department of Statistics, Texas A&M University, College Station, TX, United States",
     "observed": "2026-04-20",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170106035803id_/http://www.stat.tamu.edu/people/",
+    "sha256": "830240d5f710da54c1d6481442300f46a80f1fe2b296334616fae75db27cfc20",
+    "quote": "Carroll, Raymond Title : Distinguished Professor",
+    "observed": "2017-01-06",
+    "proves_years": [
+     2017
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "distinguished professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20170106035803 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Distinguished Professor'. It proves calendar 2017 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20180124120456id_/http://www.stat.tamu.edu:80/people/",
+    "sha256": "accc597be3a60cde028b8485b3b5c040ada2c564748fd0e33a248f8ff0c42f44",
+    "quote": "Carroll, Raymond Title : Distinguished Professor",
+    "observed": "2018-01-24",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "distinguished professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20180124120456 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Distinguished Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Carroll, Raymond Title : Distinguished Professor",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "distinguished professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Distinguished Professor'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Carroll, Raymond J, Distinguished Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "distinguished professor",
+    "page": 1304,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1304 (pdftotext), lists the PI among the graduate faculty as 'Distinguished Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2023-2024-graduate.pdf",
+    "sha256": "6da7bd20bd475bfe3abef94ea9c6e84ffb8c3507b9ee45f5c20f1a6dd7ad7598",
+    "quote": "Carroll, Raymond J, Distinguished Professor Statistics",
+    "observed": "2023",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "distinguished professor",
+    "page": 719,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2023-2024 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 719 (pdftotext), lists the PI among the graduate faculty as 'Distinguished Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2023 term; it proves calendar 2023 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2024-2025-graduate.pdf",
+    "sha256": "ef31b226a4a680f67fd11e0f98f77fd5d58c5076c41018f0ebb00562ea4f4c9e",
+    "quote": "Carroll, Raymond J, Distinguished Professor Statistics",
+    "observed": "2024",
+    "proves_years": [
+     2024
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "distinguished professor",
+    "page": 722,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2024-2025 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 722 (pdftotext), lists the PI among the graduate faculty as 'Distinguished Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2024 term; it proves calendar 2024 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2025-2026-graduate.pdf",
+    "sha256": "3b02434e13d6bd6f781446b5f9fcf95e92a81e90c51437ac3a7118390bc1e864",
+    "quote": "Carroll, Raymond J, Distinguished Professor Statistics",
+    "observed": "2025",
+    "proves_years": [
+     2025
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "distinguished professor",
+    "page": 802,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2025-2026 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 802 (pdftotext), lists the PI among the graduate faculty as 'Distinguished Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2025 term; it proves calendar 2025 only (the edition's start year)."
    }
   ]
  },
@@ -1418,6 +1865,23 @@
     "quote": "Rui Tuo | Department of Industrial and Systems Engineering, Texas A&M University",
     "observed": "2026-03-05",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Tuo, Rui, Assistant Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1483,6 +1947,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Robert M. Kennedy '26 Professor II'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Bhattacharyya, S P, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1537,6 +2016,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Liu, Tie, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1591,6 +2085,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Braga Neto, Ulisses, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1669,6 +2178,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Shi, Weiping, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1723,6 +2247,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Zhang, Xi, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1771,6 +2310,128 @@
     "quote": "Yalchin Efendiev | Department of Mathematics Texas A&amp;M University  College Station TX USA",
     "observed": "2026-05-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/TAMU_2018-2019-Graduate_Catalog_SECURED.pdf",
+    "sha256": "fcc49bfe6f1e6e5944700778e76750dfe942f466c722abeee6aa2eb88b233803",
+    "quote": "Efendiev, Yalchin R, Professor Mathematics",
+    "observed": "2018",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1246,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2018-2019 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1246 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mathematics'. The edition was issued for and in force from the fall 2018 term; it proves calendar 2018 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2019-2020_TAMU_Graduate_Catalog_SECURED_7-2020.pdf",
+    "sha256": "ee86a6783c2f9998a8eda96246b0e30f419a28b82d1a311fc4068048695d75c3",
+    "quote": "Efendiev, Yalchin R, Professor Mathematics",
+    "observed": "2019",
+    "proves_years": [
+     2019
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1271,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2019-2020 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1271 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mathematics'. The edition was issued for and in force from the fall 2019 term; it proves calendar 2019 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2020-2021-graduate.pdf",
+    "sha256": "b540b3b63bcc8dced741bde188e1eb65f98e5f56d8fae435adbd5971980bdd2e",
+    "quote": "Efendiev, Yalchin R, Professor Mathematics",
+    "observed": "2020",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1255,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2020-2021 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1255 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mathematics'. The edition was issued for and in force from the fall 2020 term; it proves calendar 2020 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Efendiev, Yalchin R, Professor Mathematics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1265,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1265 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mathematics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2022-2023-graduate.pdf",
+    "sha256": "908d80c3c346f8cd8c1437fa935318c86e5b4068953a4204aedce5ec0077c8d6",
+    "quote": "Efendiev, Yalchin R, Professor Mathematics",
+    "observed": "2022",
+    "proves_years": [
+     2022
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 629,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2022-2023 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 629 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mathematics'. The edition was issued for and in force from the fall 2022 term; it proves calendar 2022 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2023-2024-graduate.pdf",
+    "sha256": "6da7bd20bd475bfe3abef94ea9c6e84ffb8c3507b9ee45f5c20f1a6dd7ad7598",
+    "quote": "Efendiev, Yalchin R, Professor Mathematics",
+    "observed": "2023",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 629,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2023-2024 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 629 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mathematics'. The edition was issued for and in force from the fall 2023 term; it proves calendar 2023 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2024-2025-graduate.pdf",
+    "sha256": "ef31b226a4a680f67fd11e0f98f77fd5d58c5076c41018f0ebb00562ea4f4c9e",
+    "quote": "Efendiev, Yalchin R, Professor Mathematics",
+    "observed": "2024",
+    "proves_years": [
+     2024
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 632,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2024-2025 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 632 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mathematics'. The edition was issued for and in force from the fall 2024 term; it proves calendar 2024 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2025-2026-graduate.pdf",
+    "sha256": "3b02434e13d6bd6f781446b5f9fcf95e92a81e90c51437ac3a7118390bc1e864",
+    "quote": "Efendiev, Yalchin R, Professor Mathematics",
+    "observed": "2025",
+    "proves_years": [
+     2025
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 701,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2025-2026 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 701 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mathematics'. The edition was issued for and in force from the fall 2025 term; it proves calendar 2025 only (the edition's start year)."
    }
   ]
  },
@@ -1868,6 +2529,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123084349 of the unit's own faculty listing http://engineering.tamu.edu/industrial/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Mike and Sugar Barnes Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Ding, Yu, Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 802,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 802 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -1950,6 +2626,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Xiong, Zixiang, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2004,6 +2695,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Sprintson, Alexander, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2028,6 +2734,23 @@
     "quote": "Efstratios N. Pistikopoulos | Artie McFerrin Department of Chemical Engineering Texas A&amp;M University  College Station Texas USA",
     "observed": "2026-01-07",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Pistikopoulos, Efstratios, Professor Chemical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 722,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 722 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Chemical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2082,6 +2805,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Palermo, Samuel M, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2106,6 +2844,23 @@
     "quote": "Reza Langari | Department of Mechanical Engineering, Texas A&M University, College Station, TX, 77840, United States",
     "observed": "2026-01-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Langari, Gholamreza, Professor Aerospace Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 696,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 696 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Aerospace Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2154,6 +2909,23 @@
     "quote": "Prabhakar R. Pagilla | Mechanical Engineering Department, Texas A&M University, College Station, TX, USA",
     "observed": "2026-02-26",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Pagilla, Prabhakar R, Professor Mechanical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 838,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 838 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mechanical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2208,6 +2980,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Yoon, Byung-Jun, Associate Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2233,6 +3020,23 @@
     "observed": "2026-02-06",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Kwon, Joseph, Associate Professor Chemical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 721,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 721 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Chemical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Srikanth Saripalli": {
@@ -2256,6 +3060,23 @@
     "quote": "Srikanth Saripalli | Texas A&M University",
     "observed": "2026-06-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Saripalli, Srikanth, Professor Mechanical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 839,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 839 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mechanical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2310,6 +3131,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Chamberland-Tremblay, Jean-Francois, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2334,6 +3170,23 @@
     "quote": "Swaroop Darbha | Texas A&M University",
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Darbha, Swaroop V, Professor Mechanical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 837,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 837 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mechanical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2412,6 +3265,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Khatri, Sunil P, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2436,6 +3304,23 @@
     "quote": "Chakravorty, Suman | Professor, Department of Aerospace Engineering , Texas A&M University , 710 Ross St. , College Station , TX 77843 ",
     "observed": "2026-06-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Chakravorty, Suman, Professor Aerospace Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 696,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 696 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Aerospace Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2490,6 +3375,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Hoyos, Sebastian, Associate Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2514,6 +3414,23 @@
     "quote": "Haitham Abu-Rub | Hamad Bin Khalifa University (HBKU)",
     "observed": "2026-06-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Abu-Rub, Haithem A, Professor Texas A&M University at Qatar",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1359,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1359 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Texas A&M University at Qatar'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2568,6 +3485,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Eugene E. Webb Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Kezunovic, Mladen, Regents Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "regents professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Regents Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2593,6 +3525,23 @@
     "observed": "2026-02-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Datta, Aniruddha, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Ceyhun Eksin": {
@@ -2616,6 +3565,23 @@
     "quote": "Ceyhun Eksin | Texas A&#x0026;M University,Department of Industrial and Systems Engineering,College Station,TX,USA",
     "observed": "2025-12-09",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Eksin, Ceyhun, Assistant Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 802,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 802 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2670,6 +3636,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123084349 of the unit's own faculty listing http://engineering.tamu.edu/industrial/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Butenko, Sergiy I, Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 802,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 802 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2695,6 +3676,23 @@
     "observed": "2024-03-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Mehta, Ranjana K, Associate Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Ali Ghrayeb": {
@@ -2718,6 +3716,23 @@
     "quote": "Ali Ghrayeb | Hamad Bin Khalifa University",
     "observed": "2026-06-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Ghrayeb, Ali, Professor Texas A&M University at Qatar",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1389,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1389 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Texas A&M University at Qatar'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2743,6 +3758,23 @@
     "observed": "2026-01-27",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Song, Xingyong, Associate Professor Eng Tech & Ind Distribution",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 795,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 795 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Eng Tech & Ind Distribution'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Raktim Bhattacharya": {
@@ -2766,6 +3798,23 @@
     "quote": "Bhattacharya, Raktim | Department of Aerospace Engineering Texas A&M University College Station , TX , USA",
     "observed": "2026-05-11",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Bhattacharya, Raktim, Professor Aerospace Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 696,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 696 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Aerospace Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2815,6 +3864,23 @@
     "observed": "2026-06-09",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Park, Hangue, Assistant Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Manoranjan Majji": {
@@ -2838,6 +3904,23 @@
     "quote": "Manoranjan Majji | Texas A&M University",
     "observed": "2026-04-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Majji, Manoranjan, Associate Professor Aerospace Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 696,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 696 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Aerospace Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2892,6 +3975,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Entesari, Kamran, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2916,6 +4014,23 @@
     "quote": "Garth V. Crosby | Department of Engineering Technology & Industrial Distribution, Texas A&M University, College Station, TX, 77843, USA",
     "observed": "2026-05-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Crosby, Garth, Associate Professor Eng Tech & Ind Distribution",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 795,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 795 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Eng Tech & Ind Distribution'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2970,6 +4085,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Righetti, Raffaella, Associate Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -2995,6 +4125,23 @@
     "observed": "2026-05-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Witherden, Freddie, Assistant Professor Ocean Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 879,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 879 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Ocean Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Maryam Zahabi": {
@@ -3018,6 +4165,23 @@
     "quote": "Maryam Zahabi | Wm Michael Barnes ’64 Department of Industrial and Systems Engineering, Texas A&M University, College Station, TX, USA",
     "observed": "2026-08-07",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Zahabi, Maryam, Assistant Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 804,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 804 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3096,6 +4260,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Lu, Mi, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3121,6 +4300,23 @@
     "observed": "2024-01-27",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Nounou, Mohamed N, Professor Texas A&M University at Qatar",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1424,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1424 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Texas A&M University at Qatar'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "R. Stanley Williams": {
@@ -3145,6 +4341,23 @@
     "observed": "2026-07-10",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Williams, Richard, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Bani K. Mallick": {
@@ -3168,6 +4381,110 @@
     "quote": "Mallick, Bani K. | Department of Statistics Texas A&M University College Station , TX 77843 , USA",
     "observed": "2026-02-16",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170106035803id_/http://www.stat.tamu.edu/people/",
+    "sha256": "830240d5f710da54c1d6481442300f46a80f1fe2b296334616fae75db27cfc20",
+    "quote": "Mallick, Bani Title : Distinguished Professor",
+    "observed": "2017-01-06",
+    "proves_years": [
+     2017
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "distinguished professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20170106035803 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Distinguished Professor'. It proves calendar 2017 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20180124120456id_/http://www.stat.tamu.edu:80/people/",
+    "sha256": "accc597be3a60cde028b8485b3b5c040ada2c564748fd0e33a248f8ff0c42f44",
+    "quote": "Mallick, Bani Title : Distinguished Professor",
+    "observed": "2018-01-24",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "distinguished professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20180124120456 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Distinguished Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Mallick, Bani Title : Distinguished Professor",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "distinguished professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Distinguished Professor'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Mallick, Bani K, University Distinguished Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "university distinguished professor",
+    "page": 1304,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1304 (pdftotext), lists the PI among the graduate faculty as 'University Distinguished Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2023-2024-graduate.pdf",
+    "sha256": "6da7bd20bd475bfe3abef94ea9c6e84ffb8c3507b9ee45f5c20f1a6dd7ad7598",
+    "quote": "Mallick, Bani K, University Distinguished Professor Statistics",
+    "observed": "2023",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "university distinguished professor",
+    "page": 720,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2023-2024 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 720 (pdftotext), lists the PI among the graduate faculty as 'University Distinguished Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2023 term; it proves calendar 2023 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2024-2025-graduate.pdf",
+    "sha256": "ef31b226a4a680f67fd11e0f98f77fd5d58c5076c41018f0ebb00562ea4f4c9e",
+    "quote": "Mallick, Bani K, University Distinguished Professor Statistics",
+    "observed": "2024",
+    "proves_years": [
+     2024
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "university distinguished professor",
+    "page": 722,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2024-2025 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 722 (pdftotext), lists the PI among the graduate faculty as 'University Distinguished Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2024 term; it proves calendar 2024 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2025-2026-graduate.pdf",
+    "sha256": "3b02434e13d6bd6f781446b5f9fcf95e92a81e90c51437ac3a7118390bc1e864",
+    "quote": "Mallick, Bani K, Distinguished Professor Statistics",
+    "observed": "2025",
+    "proves_years": [
+     2025
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "distinguished professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2025-2026 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Distinguished Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2025 term; it proves calendar 2025 only (the edition's start year)."
    }
   ]
  },
@@ -3222,6 +4539,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Karsilayan, Aydin I, Associate Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3247,6 +4579,23 @@
     "observed": "2026-01-30",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Kravaris, Costas, Professor Chemical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 721,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 721 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Chemical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Debdeep Pati": {
@@ -3270,6 +4619,67 @@
     "quote": "Debdeep Pati | Debdeep Pati is a Professor, Department of Statistics, University of Wisconson-Madison, Madison, Wisconsin 53706, USA",
     "observed": "2026-04-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Pati, Debdeep Title : Associate Professor",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "associate professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Associate Professor'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Pati, Debdeep, Associate Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 1304,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1304 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2023-2024-graduate.pdf",
+    "sha256": "6da7bd20bd475bfe3abef94ea9c6e84ffb8c3507b9ee45f5c20f1a6dd7ad7598",
+    "quote": "Pati, Debdeep, Professor Statistics",
+    "observed": "2023",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 720,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2023-2024 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 720 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2023 term; it proves calendar 2023 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2024-2025-graduate.pdf",
+    "sha256": "ef31b226a4a680f67fd11e0f98f77fd5d58c5076c41018f0ebb00562ea4f4c9e",
+    "quote": "Pati, Debdeep, Professor Statistics",
+    "observed": "2024",
+    "proves_years": [
+     2024
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 723,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2024-2025 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 723 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2024 term; it proves calendar 2024 only (the edition's start year)."
    }
   ]
  },
@@ -3319,6 +4729,23 @@
     "observed": "2026-06-18",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Wright, Steven M, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Daniele Mortari": {
@@ -3343,6 +4770,23 @@
     "observed": "2026-02-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Mortari, Daniele, Professor Aerospace Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 697,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 697 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Aerospace Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Swaminathan Gopalswamy": {
@@ -3366,6 +4810,23 @@
     "quote": "Swaminathan Gopalswamy | Department of Mechanical Engineering, Connected Autonomous Safe Technologies Laboratory, Texas A&#x0026;M University, College Station, TX, USA",
     "observed": "2024-06-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Gopalswamy, Swaminathan, Professor of the Practice Mechanical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor of the practice",
+    "page": 837,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 837 (pdftotext), lists the PI among the graduate faculty as 'Professor of the Practice', unit 'Mechanical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3414,6 +4875,23 @@
     "quote": "Daniel Selva | Texas A&M University",
     "observed": "2026-01-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Selva Valero, Daniel, Assistant Professor Aerospace Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 697,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 697 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Aerospace Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3471,6 +4949,110 @@
     "observed": "2026-04-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170106035803id_/http://www.stat.tamu.edu/people/",
+    "sha256": "830240d5f710da54c1d6481442300f46a80f1fe2b296334616fae75db27cfc20",
+    "quote": "Bhattacharya, Anirban Title : Assistant Professor",
+    "observed": "2017-01-06",
+    "proves_years": [
+     2017
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "assistant professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20170106035803 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Assistant Professor'. It proves calendar 2017 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20180124120456id_/http://www.stat.tamu.edu:80/people/",
+    "sha256": "accc597be3a60cde028b8485b3b5c040ada2c564748fd0e33a248f8ff0c42f44",
+    "quote": "Bhattacharya, Anirban Title : Assistant Professor",
+    "observed": "2018-01-24",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "assistant professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20180124120456 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Assistant Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Bhattacharya, Anirban Title : Associate Professor",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "associate professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Associate Professor'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Bhattacharya, Anirban, Associate Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 1304,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1304 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2023-2024-graduate.pdf",
+    "sha256": "6da7bd20bd475bfe3abef94ea9c6e84ffb8c3507b9ee45f5c20f1a6dd7ad7598",
+    "quote": "Bhattacharya, Anirban, Professor Statistics",
+    "observed": "2023",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 719,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2023-2024 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 719 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2023 term; it proves calendar 2023 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2024-2025-graduate.pdf",
+    "sha256": "ef31b226a4a680f67fd11e0f98f77fd5d58c5076c41018f0ebb00562ea4f4c9e",
+    "quote": "Bhattacharya, Anirban, Professor Statistics",
+    "observed": "2024",
+    "proves_years": [
+     2024
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 722,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2024-2025 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 722 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2024 term; it proves calendar 2024 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2025-2026-graduate.pdf",
+    "sha256": "3b02434e13d6bd6f781446b5f9fcf95e92a81e90c51437ac3a7118390bc1e864",
+    "quote": "Bhattacharya, Anirban, Professor Statistics",
+    "observed": "2025",
+    "proves_years": [
+     2025
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 802,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2025-2026 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 802 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2025 term; it proves calendar 2025 only (the edition's start year)."
+   }
   ]
  },
  "Stephanie German Paal": {
@@ -3494,6 +5076,23 @@
     "quote": "Stephanie German Paal, A.M.ASCE | Texas A&M Univ",
     "observed": "2026-03-21",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Paal, Stephanie G, Assistant Professor Civil Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 735,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 735 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Civil Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3644,6 +5243,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123084349 of the unit's own faculty listing http://engineering.tamu.edu/industrial/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Ntaimo, Lewis, Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3672,6 +5286,23 @@
     "quote": "Kiju Lee | Department of Engineering Technology and Industrial Distribution, Texas A&M University, College Station, TX 77843, United States of America",
     "observed": "2026-06-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Lee, Kiju, Associate Professor Eng Tech & Ind Distribution",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 795,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 795 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Eng Tech & Ind Distribution'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3777,6 +5408,23 @@
     "observed": "2026-02-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Iakovou, Eleftherios, Professor Eng Tech & Ind Distribution",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 795,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 795 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Eng Tech & Ind Distribution'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Miroslav M. Begovic": {
@@ -3830,6 +5478,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Carolyn S. & Tommie E. Lohman ‘59 Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Begovic, Miroslav M, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3884,6 +5547,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123084349 of the unit's own faculty listing http://engineering.tamu.edu/industrial/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Moreno Centeno, Erick, Associate Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3908,6 +5586,23 @@
     "quote": "Mary P. McDougall | Department of Biomedical Engineering Texas A&amp;M University  College Station Texas USA",
     "observed": "2026-04-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "McDougall, Mary P, Associate Professor Biomedical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 709,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 709 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Biomedical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -3957,6 +5652,23 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Hipwell, M Cynthia, Professor Materials Science & Engr",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 822,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 822 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Materials Science & Engr'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Luciana R. Barroso": {
@@ -3980,6 +5692,23 @@
     "quote": "Luciana Barroso | Texas A&M University",
     "observed": "2026-04-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Barroso, Luciana R, Associate Professor Civil Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 733,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 733 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Civil Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -4082,6 +5811,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123084349 of the unit's own faculty listing http://engineering.tamu.edu/industrial/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Ferris, Thomas K, Associate Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -4136,6 +5880,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Regents Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Watson, Karan L, Senior Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "senior professor",
+    "page": 772,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 772 (pdftotext), lists the PI among the graduate faculty as 'Senior Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -4160,6 +5919,23 @@
     "quote": "Petar Momcilovic | Wm. Michael Barnes'64 Department of Industrial and Systems Engineering Texas A&amp;M University  College Station Texas USA",
     "observed": "2025-06-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Momcilovic, Petar, Associate Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -4209,6 +5985,110 @@
     "observed": "2025-01-22",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170106035803id_/http://www.stat.tamu.edu/people/",
+    "sha256": "830240d5f710da54c1d6481442300f46a80f1fe2b296334616fae75db27cfc20",
+    "quote": "Cline, Daren B.H. Title : Professor",
+    "observed": "2017-01-06",
+    "proves_years": [
+     2017
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20170106035803 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Professor'. It proves calendar 2017 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20180124120456id_/http://www.stat.tamu.edu:80/people/",
+    "sha256": "accc597be3a60cde028b8485b3b5c040ada2c564748fd0e33a248f8ff0c42f44",
+    "quote": "Cline, Daren B.H. Title : Professor",
+    "observed": "2018-01-24",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20180124120456 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Cline, Daren B.H. Title : Interim Department Head",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "interim department head",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Interim Department Head'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Cline, Daren B, Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1304,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1304 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2023-2024-graduate.pdf",
+    "sha256": "6da7bd20bd475bfe3abef94ea9c6e84ffb8c3507b9ee45f5c20f1a6dd7ad7598",
+    "quote": "Cline, Daren B, Professor Statistics",
+    "observed": "2023",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 720,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2023-2024 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 720 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2023 term; it proves calendar 2023 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2024-2025-graduate.pdf",
+    "sha256": "ef31b226a4a680f67fd11e0f98f77fd5d58c5076c41018f0ebb00562ea4f4c9e",
+    "quote": "Cline, Daren B, Professor Statistics",
+    "observed": "2024",
+    "proves_years": [
+     2024
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 722,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2024-2025 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 722 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2024 term; it proves calendar 2024 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2025-2026-graduate.pdf",
+    "sha256": "3b02434e13d6bd6f781446b5f9fcf95e92a81e90c51437ac3a7118390bc1e864",
+    "quote": "Cline, Daren B.H., Professor Statistics",
+    "observed": "2025",
+    "proves_years": [
+     2025
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 802,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2025-2026 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 802 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2025 term; it proves calendar 2025 only (the edition's start year)."
+   }
   ]
  },
  "Jim E. Morel": {
@@ -4232,6 +6112,23 @@
     "quote": "Jim E. Morel | Department of Nuclear Engineering, Texas A&M University, 423 Spence Street, College Station, 77843, TX, USA",
     "observed": "2026-02-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Morel, Jim E, Professor Nuclear Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 866,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 866 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Nuclear Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -4257,6 +6154,23 @@
     "observed": "2025-01-20",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "DeMars, Kyle, Associate Professor Aerospace Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 696,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 696 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Aerospace Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Brani Vidakovic": {
@@ -4280,6 +6194,53 @@
     "quote": "Brani Vidakovic | Statistics Department, Texas A&M University, College Station, TX 77843, USA",
     "observed": "2026-02-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2023-2024-graduate.pdf",
+    "sha256": "6da7bd20bd475bfe3abef94ea9c6e84ffb8c3507b9ee45f5c20f1a6dd7ad7598",
+    "quote": "Vidakovic, Branislav, Professor Statistics",
+    "observed": "2023",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 720,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2023-2024 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 720 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2023 term; it proves calendar 2023 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2024-2025-graduate.pdf",
+    "sha256": "ef31b226a4a680f67fd11e0f98f77fd5d58c5076c41018f0ebb00562ea4f4c9e",
+    "quote": "Vidakovic, Branislav, Professor Statistics",
+    "observed": "2024",
+    "proves_years": [
+     2024
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 723,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2024-2025 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 723 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2024 term; it proves calendar 2024 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2025-2026-graduate.pdf",
+    "sha256": "3b02434e13d6bd6f781446b5f9fcf95e92a81e90c51437ac3a7118390bc1e864",
+    "quote": "Vidakovic, Brani, Professor Statistics",
+    "observed": "2025",
+    "proves_years": [
+     2025
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2025-2026 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2025 term; it proves calendar 2025 only (the edition's start year)."
    }
   ]
  },
@@ -4361,6 +6322,23 @@
     "observed": "2025-08-21",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Rasmussen, Bryan P, Professor Mechanical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 839,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 839 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mechanical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Raymond K. W. Wong": {
@@ -4384,6 +6362,82 @@
     "quote": "Wong, Raymond K. W. | Department of Statistics , Texas A&M University",
     "observed": "2026-01-15",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Wong, Raymond Ka Wai Title : Assistant Professor",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "assistant professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Assistant Professor'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Wong, Ka Wai, Associate Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 1305,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1305 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2023-2024-graduate.pdf",
+    "sha256": "6da7bd20bd475bfe3abef94ea9c6e84ffb8c3507b9ee45f5c20f1a6dd7ad7598",
+    "quote": "Wong, Ka Wai, Associate Professor Statistics",
+    "observed": "2023",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 720,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2023-2024 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 720 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2023 term; it proves calendar 2023 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2024-2025-graduate.pdf",
+    "sha256": "ef31b226a4a680f67fd11e0f98f77fd5d58c5076c41018f0ebb00562ea4f4c9e",
+    "quote": "Wong, Ka Wai, Associate Professor Statistics",
+    "observed": "2024",
+    "proves_years": [
+     2024
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 723,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2024-2025 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 723 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2024 term; it proves calendar 2024 only (the edition's start year)."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2025-2026-graduate.pdf",
+    "sha256": "3b02434e13d6bd6f781446b5f9fcf95e92a81e90c51437ac3a7118390bc1e864",
+    "quote": "Wong, Raymond, Professor Statistics",
+    "observed": "2025",
+    "proves_years": [
+     2025
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2025-2026 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2025 term; it proves calendar 2025 only (the edition's start year)."
    }
   ]
  },
@@ -4409,6 +6463,23 @@
     "observed": "2026-06-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Aprahamian, Hrayer, Assistant Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 802,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 802 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Mark J. Balas": {
@@ -4432,6 +6503,23 @@
     "quote": "Mark J. Balas | Department of Mechanical Engineering , Texas A&M University , College Station , Texas 77843 USA;",
     "observed": "2025-01-28",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Balas, Mark, Professor Mechanical Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 837,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 837 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mechanical Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -4481,7 +6569,71 @@
     "observed": "2024-02-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Banks, Margaret K, University Distinguished Professor Civil Engineering",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "university distinguished professor",
+    "page": 733,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 733 (pdftotext), lists the PI among the graduate faculty as 'University Distinguished Professor', unit 'Civil Engineering'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   },
+   {
+    "url": "https://web.archive.org/web/20220404102244id_/https://engineering.tamu.edu/profile-data.json",
+    "sha256": "7abdbfa8c292974869815eb159c2fcb1b22b329925939eabfca7c36576b55325",
+    "quote": "M. Katherine Banks President, Texas A&M University Vice Chancellor of National Laboratories and National Security Strategic Initiatives, The Texas A&M University System University Distinguished Professor",
+    "observed": "2022-04-04",
+    "proves_years": [
+     2022
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "university distinguished professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20220404102244 of the unit's own faculty listing https://engineering.tamu.edu/profile-data.json, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'University Distinguished Professor'. It proves calendar 2022 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20230623164135id_/https://engineering.tamu.edu/profile-data.json",
+    "sha256": "83b72e7d5920c2ae53413552eb05a4586e3a9ccd44fae1ceb47d4a55e7604d35",
+    "quote": "M. Katherine Banks President, Texas A&M University Vice Chancellor of National Laboratories and National Security Strategic Initiatives, The Texas A&M University System University Distinguished Professor",
+    "observed": "2023-06-23",
+    "proves_years": [
+     2023
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "university distinguished professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20230623164135 of the unit's own faculty listing https://engineering.tamu.edu/profile-data.json, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'University Distinguished Professor'. It proves calendar 2023 only."
+   }
+  ],
+  "searched_no_source": {
+   "years": [
+    2024,
+    2025
+   ],
+   "rounds": 2,
+   "decision": "D-0191",
+   "note": "claude-tamu-1218 2026-12-18: no dated source names the PI with a professor title in 2024, 2025: the college profile feed (round 1) and TAMU's own catalog editions (round 2) were read; no paper of these years is admitted."
+  },
+  "gap_ladder": {
+   "2024": [
+    "round 1: the College of Engineering profile feed captures of 2024 (20240225, 20241006) have no record for the PI (her last feed record is 2023: President, Texas A&M University; University Distinguished Professor)",
+    "round 2: the 2024-2025 Graduate and Professional Catalog (catalog.tamu.edu/archives/2024-2025-graduate.pdf, sha ef31b226) lists no Banks, Margaret K; the 2023-2024 edition lists 'Banks, Margaret K, University Distinguished Professor'"
+   ],
+   "2025": [
+    "round 1: the feed captures of 2025 (20250509, 20250923) have no record for the PI",
+    "round 2: the 2025-2026 Graduate and Professional Catalog (catalog.tamu.edu/archives/2025-2026-graduate.pdf, sha 3b02434e) lists no Banks, Margaret K"
+   ]
+  }
  },
  "Natarajan Gautam": {
   "home_department": "Industrial and Systems Engineering",
@@ -4613,6 +6765,23 @@
     "observed": "2024-01-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Alnuweiri, Hussein, Professor Texas A&M University at Qatar",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1360,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1360 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Texas A&M University at Qatar'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Kiavash Kianfar": {
@@ -4719,6 +6888,23 @@
     "observed": "2023-10-21",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Kim, Jeonghee, Assistant Professor Eng Tech & Ind Distribution",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 795,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 795 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Eng Tech & Ind Distribution'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Xudong Zhang": {
@@ -4743,6 +6929,23 @@
     "observed": "2026-10-09",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Zhang, Xudong, Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 804,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 804 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Kevin Nowka": {
@@ -4766,6 +6969,23 @@
     "quote": "Kevin Nowka | Texas A&M University, 400 Bizzell St, College Station TX, 77843 United States",
     "observed": "2026-03-05",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Nowka, Kevin J., Professor Of The Practice Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor of the practice",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Professor Of The Practice', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -4890,6 +7110,23 @@
     "observed": "2026-07-31",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Kumar, Panganamala R, University Distinguished Professor and Regents Professor",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "university distinguished professor and regents",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'University Distinguished Professor and Regents', unit 'Professor'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "J. Michael Moore": {
@@ -4987,6 +7224,21 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Wayback capture 20180123031457 of the unit's own faculty listing http://engineering.tamu.edu/electrical/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'J.W. Runyon, Jr. '35 Professor I'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Annapareddy, Narasimha, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year). The catalog uses the PI's full surname: the DBLP person record homepages/r/ALNarasimhaReddy (local dump dblp-2026-09-01, sha 22f96052) lists the alias 'Narasimha Reddy Annapareddy' with affiliation Texas A&M University, College Station."
    }
   ]
  },
@@ -5032,6 +7284,23 @@
     "quote": "Alfredo Garcia | Texas A & M University, TX, USA",
     "observed": "2025-02-18",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Garcia, Alfredo A, Professor Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -5614,6 +7883,23 @@
     "observed": "2023-05-12",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Choi, Seong G, Associate Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year). The catalog uses the PI's full surname: the DBLP person record homepages/c/GwanChoi (local dump dblp-2026-09-01, sha 22f96052; Texas A&M University, College Station) lists 'Gwan Seong Choi'; the catalog prints the two given names in the other order ('Choi, Seong G'), with the same unit (Electrical & Computer Eng) and rank (Associate Professor) as the college feed's 'Gwan Choi' in every edition 2016-2026, and no other ECE Choi."
+   }
   ]
  },
  "Han Tran": {
@@ -5658,6 +7944,65 @@
     "quote": "Irina Gaynanova | Department of Statistics, Texas A&M University, College Station, TX, USA",
     "observed": "2024-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170106035803id_/http://www.stat.tamu.edu/people/",
+    "sha256": "830240d5f710da54c1d6481442300f46a80f1fe2b296334616fae75db27cfc20",
+    "quote": "Gaynanova, Irina Title : Assistant Professor",
+    "observed": "2017-01-06",
+    "proves_years": [
+     2017
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "assistant professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20170106035803 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Assistant Professor'. It proves calendar 2017 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20180124120456id_/http://www.stat.tamu.edu:80/people/",
+    "sha256": "accc597be3a60cde028b8485b3b5c040ada2c564748fd0e33a248f8ff0c42f44",
+    "quote": "Gaynanova, Irina Title : Assistant Professor",
+    "observed": "2018-01-24",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "assistant professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20180124120456 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Assistant Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Gaynanova, Irina Title : Assistant Professor",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "assistant professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Assistant Professor'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Gaynanova, Irina, Associate Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 1304,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1304 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -5749,6 +8094,36 @@
     "observed": "2023-01-11",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170106035803id_/http://www.stat.tamu.edu/people/",
+    "sha256": "830240d5f710da54c1d6481442300f46a80f1fe2b296334616fae75db27cfc20",
+    "quote": "Hart, Jeffrey Title : Professor",
+    "observed": "2017-01-06",
+    "proves_years": [
+     2017
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20170106035803 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Professor'. It proves calendar 2017 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20180124120456id_/http://www.stat.tamu.edu:80/people/",
+    "sha256": "accc597be3a60cde028b8485b3b5c040ada2c564748fd0e33a248f8ff0c42f44",
+    "quote": "Hart, Jeffrey Title : Professor",
+    "observed": "2018-01-24",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20180124120456 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Professor'. It proves calendar 2018 only."
+   }
   ]
  },
  "Jennifer Welch": {
@@ -5794,6 +8169,23 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Rajendran, Jeyavijayan, Assistant Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 771,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 771 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Jianer Chen": {
@@ -5838,6 +8230,23 @@
     "quote": "Jim Xiuquan Ji | Texas A&#x0026;M University,Department of Electrical and Computer Engineering,College Station,TX,USA,77801",
     "observed": "2025-05-05",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Ji, Jim X, Professor Electrical & Computer Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 770,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 770 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Electrical & Computer Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -6004,6 +8413,51 @@
     "observed": "2026-04-14",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170122100454id_/http://engineering.tamu.edu:80/industrial/people/faculty",
+    "sha256": "db1a9b0d65ef8ca2b16e92bc72dd251bc53027988f5988846d7e30bdf89a0ea1",
+    "quote": "Madhav Erraguntla Associate Professor of Engineering Practice",
+    "observed": "2017-01-22",
+    "proves_years": [
+     2017
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "associate professor of engineering practice",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20170122100454 of the unit's own faculty listing http://engineering.tamu.edu/industrial/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor of Engineering Practice'. It proves calendar 2017 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20180123084349id_/http://engineering.tamu.edu:80/industrial/people/faculty",
+    "sha256": "1a7dafe12d5b22751c80bfb9263e35654155d45c28298b6cfdf4ee56ea0346e4",
+    "quote": "Madhav Erraguntla Associate Professor of Practice",
+    "observed": "2018-01-23",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "associate professor of practice",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20180123084349 of the unit's own faculty listing http://engineering.tamu.edu/industrial/people/faculty, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with the rank 'Associate Professor of Practice'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Erraguntla, Madhav, Associate Professor of the Practice Industrial & Systems Eng",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor of the practice",
+    "page": 803,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 803 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor of the Practice', unit 'Industrial & Systems Eng'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Marcus Botacin": {
@@ -6034,6 +8488,65 @@
     "observed": "2025-06-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
    }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170106035803id_/http://www.stat.tamu.edu/people/",
+    "sha256": "830240d5f710da54c1d6481442300f46a80f1fe2b296334616fae75db27cfc20",
+    "quote": "Katzfuss, Matthias Title : Assistant Professor",
+    "observed": "2017-01-06",
+    "proves_years": [
+     2017
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "assistant professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20170106035803 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Assistant Professor'. It proves calendar 2017 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20180124120456id_/http://www.stat.tamu.edu:80/people/",
+    "sha256": "accc597be3a60cde028b8485b3b5c040ada2c564748fd0e33a248f8ff0c42f44",
+    "quote": "Katzfuss, Matthias Title : Assistant Professor",
+    "observed": "2018-01-24",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "assistant professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20180124120456 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Assistant Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Katzfuss, Matthias Title : Associate Professor",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "associate professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Associate Professor'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Katzfuss, Matthias S, Associate Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "associate professor",
+    "page": 1304,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1304 (pdftotext), lists the PI among the graduate faculty as 'Associate Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
+   }
   ]
  },
  "Meng Xia": {
@@ -6063,6 +8576,65 @@
     "quote": "Mohsen Pourahmadi | Texas A&M University",
     "observed": "2026-06-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170106035803id_/http://www.stat.tamu.edu/people/",
+    "sha256": "830240d5f710da54c1d6481442300f46a80f1fe2b296334616fae75db27cfc20",
+    "quote": "Pourahmadi, Mohsen Title : Professor",
+    "observed": "2017-01-06",
+    "proves_years": [
+     2017
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20170106035803 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Professor'. It proves calendar 2017 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20180124120456id_/http://www.stat.tamu.edu:80/people/",
+    "sha256": "accc597be3a60cde028b8485b3b5c040ada2c564748fd0e33a248f8ff0c42f44",
+    "quote": "Pourahmadi, Mohsen Title : Professor",
+    "observed": "2018-01-24",
+    "proves_years": [
+     2018
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20180124120456 of the unit's own people directory http://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Professor'. It proves calendar 2018 only."
+   },
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Pourahmadi, Mohsen Title : Professor",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Professor'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Pourahmadi, Mohsen, Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "professor",
+    "page": 1304,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1304 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
@@ -6648,6 +9220,37 @@
     "quote": "Yang Ni | Texas A&M University",
     "observed": "2026-01-23",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/tamu/openalex-sweep.sqlite)"
+   }
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200611063646id_/https://www.stat.tamu.edu/people/",
+    "sha256": "92c0319c2c58147ac146b26cdf40b8292fa14fc46799b0341a4ae1cce94c82e1",
+    "quote": "Ni, Yang Title : Assistant Professor",
+    "observed": "2020-06-11",
+    "proves_years": [
+     2020
+    ],
+    "kind": "dated_archived_unit_listing",
+    "rank": "assistant professor",
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Wayback capture 20200611063646 of the unit's own people directory https://www.stat.tamu.edu/people/, stored in schools/tamu/raw/school-captures.sqlite; it lists the PI with 'Title : Assistant Professor'. It proves calendar 2020 only."
+   },
+   {
+    "url": "https://catalog.tamu.edu/archives/2021-2022-graduate.pdf",
+    "sha256": "1cd1135aab9e566233177483eb96bc6f7e9ba8fbd6f035330c3276b51a78632e",
+    "quote": "Ni, Yang, Assistant Professor Statistics",
+    "observed": "2021",
+    "proves_years": [
+     2021
+    ],
+    "kind": "dated_official_catalog_edition",
+    "rank": "assistant professor",
+    "page": 1304,
+    "reviewed_by": "claude-tamu-1218",
+    "reviewed_on": "2026-12-18",
+    "qualification": "Texas A&M's own 2021-2022 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 1304 (pdftotext), lists the PI among the graduate faculty as 'Assistant Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2021 term; it proves calendar 2021 only (the edition's start year)."
    }
   ]
  },
