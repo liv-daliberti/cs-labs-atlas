@@ -1107,23 +1107,6 @@
    ]
   },
   {
-   "person": "Fritz Roth",
-   "reviewer": "claude-toronto-sweep-1218",
-   "reviewed_on": "2026-12-14",
-   "at": "2026-12-18T23:11:30+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Lunenfeld-Tanenbaum profile (stored, read with --links) links only institutional pages; the Donnelly Centre card is not an own site. One web search 2026-12-18 found only profile cards and a Pittsburgh lab of the same name (other site).",
-   "sources": [
-    {
-     "url": "https://www.lunenfeld.ca/?page=791",
-     "sha256": "d4e9f762e240b35bc0187735fd232bf2231a964b76b884a029ed14b90535d3ac",
-     "quote": "roth-frederick Lunenfeld-Tanenbaum Research Institute Mount Sina"
-    }
-   ]
-  },
-  {
    "person": "Greg A. Jamieson",
    "reviewer": "claude-toronto-sweep-1218",
    "reviewed_on": "2026-12-14",
@@ -1205,23 +1188,6 @@
      "url": "https://www.ece.utoronto.ca/people/kundur-d/",
      "sha256": "13b73a2886081d0d450f8f850746be96d94cc489d8c1d673f1f1f68979e78b9d",
      "quote": "Website: http://www.comm.utoronto.ca/~dkundur/ Biography Deepa Kun"
-    }
-   ]
-  },
-  {
-   "person": "Luca Scardovi",
-   "reviewer": "claude-toronto-sweep-1218",
-   "reviewed_on": "2026-12-14",
-   "at": "2026-12-18T23:11:30+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "Official ECE profile lists \"Website: http://scg.utoronto.ca/~scardovi/\"; scg.utoronto.ca timed out on robots.txt, so the kit refused it. Not worked around (no Wayback copy was obtained: the shared Wayback queue did not return in time). Wayback did not answer on 2026-12-18, so no archived copy was read.",
-   "sources": [
-    {
-     "url": "https://www.ece.utoronto.ca/people/scardovi-l/",
-     "sha256": "a36227f9b4d35027d8fbdc1c3e1892c33adb1ff2fad653f76a988f285c014bbb",
-     "quote": "Website: http://scg.utoronto.ca/~scardovi/ Biography Luca Scar"
     }
    ]
   },
@@ -1528,6 +1494,35 @@
      "url": "https://web.cs.toronto.edu/people/faculty-directory",
      "sha256": "ab4fff5fca74192a963b7a39ee58ac698b8e46d7a1179317d230f8163a8b5337",
      "quote": "Quaid Morris Professor, Status-Only Department of Molecular Genetics"
+    }
+   ]
+  },
+  {
+   "person": "Luca Scardovi",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:17:24+00:00",
+   "decision": "website_found",
+   "url": "https://www.control.utoronto.ca/~scardovi/",
+   "sha256": "7e5afbffcea08e091a492ff40b005267bbcb227195cd08bc07fba3665f672bb4",
+   "name_quote": "Luca Scardovi Department of Electrical and Computer Engineering University of Toronto",
+   "tie_quote": "I am an Associate Professor at the University of Toronto",
+   "reason": "Independent ownership review (fix): His own homepage on the control group host (found by websites audit r2, 2026-12-18); the earlier refusal concerned a different host (scg.utoronto.ca)."
+  },
+  {
+   "person": "Fritz Roth",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:17:24+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "His Lunenfeld-Tanenbaum profile (Dr. Frederick (Fritz) Roth) links '► Lab Website' http://llama.mshri.on.ca/ ; the kit refused that host on 2026-12-18 (it serves a script challenge), recorded and not worked around. Wayback did not answer on 2026-12-18, so no archived copy was read.",
+   "sources": [
+    {
+     "url": "https://www.lunenfeld.ca/?page=791",
+     "sha256": "d4e9f762e240b35bc0187735fd232bf2231a964b76b884a029ed14b90535d3ac",
+     "quote": "Dr. Frederick (Fritz) Roth"
     }
    ]
   }
