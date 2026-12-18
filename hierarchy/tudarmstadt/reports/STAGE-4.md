@@ -1,0 +1,6 @@
+
+## Stage 4 first pass (claude-s4-1217, 2026-12-18, D-0187)
+Gate 4 before: 55 open. After: 53, all "no period, listing years []" (census additions on undated or 2026 sources). Those are left to the add-periods round (D-0189, D-0195 to D-0200).
+- `periods_school.py` fetch, extract, gaps, extend, truncated and deep ran. Two PIs were closed for their 2018 gap year by dated Wayback captures that name them with a professor title: Dieter Fellner (his own GRIS page, 2018-02-06) and Michael Pradel (his own homepage, 2018-01-29). Each became a bridged period (lower-bound start, no end claimed, `asof` the last evidence). Alejandro Buchmann's 2018 is closed by his extracted period, because his own page says he has been Professor "since 1991".
+- The coordinator reviewed every extracted period (`faculty-periods.json`). Five were kept: Buchmann 1991, Gerhard Neumann 2014 ("Assistant Professor at the TU Darmstadt since September 2014"), Thomas Wallis 2021, Michael Schneider 2013-2016 and David Hausheer 2011-2017. One was dropped: Martin Schmitz. The extract had read "Lecture 'Hands-On HCI' at TU Darmstadt (as supervisor of student groups) 2018 - 2021", which is not an appointment. He was admitted on a research basis, so his period goes to the add-periods round (D-0198).
+- Note for stage 1/2: Fellner's 2026 listing year comes from the department's "Emeriti" section.

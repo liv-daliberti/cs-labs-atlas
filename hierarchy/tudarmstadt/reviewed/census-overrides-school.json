@@ -1247,7 +1247,42 @@
      "why": "Exact named row belongs to the literal source section 'Emeriti'; title alone is not used."
     }
    ]
-  }
+  },
+  "periods": [
+   {
+    "id": "override_period_gaps_tudarmstadt_dieter_fellner",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-08-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160409001658id_/https://www.informatik.tu-darmstadt.de/de/fachbereich/personen/",
+      "sha256": "07405291b4a21b32f08ab76ebe5433d064aa148517db9f029b8f121df2ec53c0",
+      "quote": "Fellner, Dieter (Prof. Dr. techn.)",
+      "observed": "2016-04-09",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180206050628id_/http://www.gris.tu-darmstadt.de:80/home/members/fellner/index.en.htm",
+      "sha256": "a23aecd239ebad36c5e8eca122d3e4fb368effd60511fc26775f2dd89d1ff176",
+      "quote": "Dieter W. Fellner Contact Professor",
+      "observed": "2018-02-06",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20260815035129id_/https://www.informatik.tu-darmstadt.de/fb20/professuren_und_gruppenleitungen/index.de.jsp",
+      "sha256": "e143007054606fca84d71b57cb85e911919678f9b0eb6fdeacbec41dc049ae93",
+      "quote": "Dieter Fellner [...] Prof. Dr. Dr. eh. [...] Emeriti",
+      "observed": "2026-08-15",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/tudarmstadt/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Marc Fischlin": {
   "source_role_corrections": {
@@ -4196,13 +4231,17 @@
     {
      "url": "https://www.etit.tu-darmstadt.de/fachbereich/professuren_etit/index.de.jsp",
      "sha256": "4b4a518d3da7255ebd29fac9c5a2fb451a0f99dc2ae53cb12fb54808de12a0e9",
-     "quote": "S Prof. Dr.-Ing. Ralf Steinmetz Multimedia Kommunikation Ralf.Steinmetz@kom.tu-... +49 6151 16 -29101 S3|20 120",
+     "quote": "S Prof. Dr.-Ing. Ralf Steinmetz Multimedia Kommunikation",
      "observed": "2026-12-09T21:20:27",
      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-next-five-20261214/tudarmstadt-author/canonical-baseline/school-captures.sqlite",
      "source_table": "live",
      "source_qualification_heading": "Ehemalige Professor:innen",
      "own_source_card_html": "<tr id=\"contact_34965\" itemscope=\"\" itemtype=\"https://schema.org/Person\"><td class=\"pl-1 pr-4\"><a class=\"link link-outer hover-group\" href=\"etit_prof_details_34965.de.jsp\" itemprop=\"url\" title=\"Details\">\n<div class=\"contact-img w-100 bg-gr2 group-hover-bg-key position-relative pb-100\">\n<div class=\"d-flex position-absolute h-100 w-100\">\n<span class=\"text-white sans-h1 m-auto strong\" style=\"font-size:5vmin\">\nS\n</span>\n</div>\n</div>\n</a></td><td><a class=\"link contact text-gr0 hover-text-key\" href=\"etit_prof_details_34965.de.jsp\" title=\"Details\"><div class=\"d-block d-md-none float-right sans-h1\"><span class=\"icon fass fa-angle-right\"></span></div><strong><span itemprop=\"honorificPrefix\">\nProf. Dr.-Ing.\n</span><span itemprop=\"name\">Ralf Steinmetz</span></strong><span class=\"d-none d-md-inline icon fass fa-angle-right ml\"></span></a><div class=\"jobtitle d-none d-md-block\" itemprop=\"jobTitle\">Multimedia Kommunikation</div></td><td class=\"communication-details text-nowrap d-none d-md-table-cell\"><div><span class=\"email\" itemprop=\"email\" title=\"Ersetzen Sie «tu-...» durch «tu-darmstadt.de»\">Ralf.Steinmetz@kom.tu-...</span><div><div><span class=\"tel\" itemprop=\"telephone\" title=\"+49 6151 16-29101\"><span class=\"d-none\">+49 6151 16</span>-29101</span><div><div><span class=\"icon fasl fa-building mr\"></span>S3|20 120</div></div></div></div></div></td></tr>",
-     "interpretation_limit": "Separate current former-professor qualification; historical2022 ordinary point retained, no employment-end date inferred."
+     "interpretation_limit": "Separate current former-professor qualification; historical2022 ordinary point retained, no employment-end date inferred.",
+     "quotes": [
+      "S Prof. Dr.-Ing. Ralf Steinmetz Multimedia Kommunikation",
+      "... +49 6151 16 -29101 S3|20 120"
+     ]
     }
    ]
   },
@@ -5987,7 +6026,42 @@
      "why": "Exact named row belongs to the literal source section 'Assistenz- und Juniorprofessuren'; title alone is not used."
     }
    ]
-  }
+  },
+  "periods": [
+   {
+    "id": "override_period_gaps_tudarmstadt_michael_pradel",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-05-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160411000404id_/https://www.informatik.tu-darmstadt.de/de/fachbereich/professuren-und-gruppenleitungen/",
+      "sha256": "e09be17bd18c1379bc396ea68f4a7cae1e7365f7c5f58833c6b7b9532df529f4",
+      "quote": "Pradel, Dr. sc. Michael [...] Unabhängige Nachwuchsgruppenleitungen",
+      "observed": "2016-04-11",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180129140632id_/http://mp.binaervarianz.de:80/",
+      "sha256": "123a36e57a543ff80c9a62627519392d0093914f9ff0deeeec9abefdb1aa4421",
+      "quote": "Michael Pradel Assistant Professor of Computer Science Email",
+      "observed": "2018-01-29",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190518045118id_/https://www.informatik.tu-darmstadt.de/fb20/organisation_fb20/professuren_und_gruppenleitungen/index.de.jsp",
+      "sha256": "687ca018a8bbab244d13b29545aff0f0f9f1960a79c78804337c2aef43d1e4b1",
+      "quote": "Michael Pradel [...] Prof. Dr. sc. [...] Assistenz- und Juniorprofessuren",
+      "observed": "2019-05-18",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2019: listings, and for the gap years [2018] dated Wayback captures naming the PI with a professor title (hierarchy/tudarmstadt/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Thomas Schneider": {
   "source_role_corrections": {
