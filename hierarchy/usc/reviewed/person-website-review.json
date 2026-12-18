@@ -238,40 +238,6 @@
    ]
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T20:44:52+00:00",
-   "person": "Richard S. John",
-   "decision": "absence",
-   "reason_code": "no_web_presence_found",
-   "reason": "Their official profile is on viterbi.usc.edu, whose robots.txt bars AI crawlers, so it is not read; the USC listing that named them is cited instead. A web search (2026-12-08) found no personal or lab site.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20240522035321id_/https://viterbi.usc.edu/directory/faculty/",
-     "sha256": "bdffe5b2456a2aec93e7a8b4985e2e9ba0b901a180f5116675cff40f01ade477",
-     "quote": "Richard John Professor of Psychology"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T20:44:52+00:00",
-   "person": "Roger G. Ghanem",
-   "decision": "absence",
-   "reason_code": "no_web_presence_found",
-   "reason": "Their official profile is on viterbi.usc.edu, whose robots.txt bars AI crawlers, so it is not read; the USC listing that named them is cited instead. A web search (2026-12-08) found no personal or lab site.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20200522020751id_/https://viterbi.usc.edu/directory/faculty/",
-     "sha256": "0dcf275683fc488e5faceccfa59438789dad8fc74244f6e85be31dfcb047e15d",
-     "quote": "Roger Georges Ghanem Gordon S. Marshall Professor of Engineering Technology and Professor of Civil and Environmental Engineering and Aerospace and Mechanical Engineering"
-    }
-   ]
-  },
-  {
    "person": "Yasemin Copur-Gencturk",
    "url": "https://www.scienceofteachingmath.com/contact",
    "decision": "website_found",
@@ -3201,6 +3167,57 @@
      "reviewer": "claude-s3-1216-websites",
      "reviewed_on": "2026-12-18",
      "reason": "Left USC; his CLVR lab site clvrai.com (Wayback 2026-08-16) now says the lab is at KAIST, Seoul. No USC-era site found by search. Same person as the other Joseph Lim row."
+    }
+   ]
+  },
+  {
+   "person": "Richard S. John",
+   "role": "pi",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T08:20:21+00:00",
+   "decision": "absence",
+   "url": "https://create.usc.edu/create_teams/richardjohn/",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Re-sourced 2026-12-18 (the earlier source was an archived viterbi.usc.edu directory page, a host whose robots names ClaudeBot, so it is not used). His CREATE profile (create.usc.edu/create_teams/richardjohn/, stored live copy) describes him as a professor of Psychology at USC Dornsife and a Senior Research Fellow at CREATE (not its leader); it links no personal or lab site, and earlier searches (claude-s3-1216 websites rounds 1217d/1218g) found none.",
+   "sources": [
+    {
+     "url": "https://create.usc.edu/create_teams/richardjohn/",
+     "sha256": "41dee3f30f8876fb854d0d112688d1e54024a348b62810738f19b82602364810",
+     "quote": "Dr. Richard John is a professor in the Department of Psychology in the Dornsife College of Letters, Arts & Sciences at USC"
+    }
+   ],
+   "superseded_rows": [
+    {
+     "decision": "absence",
+     "url": "",
+     "sha256": null,
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-08",
+     "reason": "Their official profile is on viterbi.usc.edu, whose robots.txt bars AI crawlers, so it is not read; the USC listing that named them is cited instead. A web search (2026-12-08) found no personal or lab site."
+    }
+   ]
+  },
+  {
+   "person": "Roger G. Ghanem",
+   "role": "pi",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T08:20:21+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20251214035234id_/http://venus.usc.edu/",
+   "sha256": "ae5f5ccf8662b0d6cf64df071852a0a5513877b78338989b093f002161089583",
+   "name_quote": "Roger Ghanem",
+   "tie_quote": "USC Group for Computational and Stochastic Mechanics",
+   "reason": "The group he leads, USC Group for Computational and Stochastic Mechanics (venus.usc.edu; also cadmus.usc.edu, Wayback 2018-01-18 sha 3ed8d597). Both hosts are dead now (DNS failure / connection refused on robots.txt 2026-12-18, so no robots rule bars us); read from the Wayback copy of 2025-12-14, which names the group and him. Found by web search 'Roger Ghanem USC professor civil engineering stochastic mechanics'. Replaces a reason row that cited an archived viterbi.usc.edu directory (a host whose robots names ClaudeBot).",
+   "superseded_rows": [
+    {
+     "decision": "absence",
+     "url": "",
+     "sha256": null,
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-08",
+     "reason": "Their official profile is on viterbi.usc.edu, whose robots.txt bars AI crawlers, so it is not read; the USC listing that named them is cited instead. A web search (2026-12-08) found no personal or lab site."
     }
    ]
   }
