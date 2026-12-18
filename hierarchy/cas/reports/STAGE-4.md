@@ -1,0 +1,8 @@
+
+## 2026-12-17 periods for census additions with no listing year (D-0189, D-0195, D-0198) - chunk 1
+
+Reviewed periods (`s4_addperiods_20261218`), every start from a stored copy; orcid.org was not contacted.
+
+- Own stored ORCID employment rows (D-0195): 36 PIs, start years 2000-2024, with the row's own end year where the PI left CAS (Bo Gao 2017, Jiaming Xu 2022, Rui Han 2018, Shigang Li 2018, Yong Liu 2021, Yuqing Zhu 2020, Junliang Xing 2022, Zheng Lian 2025, Alexis Pengfei Zhao 2024). English "Assistant/Associate Professor" row titles are taken as the grades the census admitted.
+- Own stored ORCID biographies: Gang Xiong 2009, Jie Tian 1997 (his employment row says 1987; the explicit professor statement is used), Ning Yang 2020 (research assistant professor, research basis).
+- Own homepage career spans (D-0151): Shijie Jia 2017, Wei Gao 2008, Jian Liang 2021, Zhen Lei 2013, Zidong Du 2016, Xiangyu Zhu 2017 (research basis), Libo Huang 2026 (research basis, derived from the end of the previous post), 张铁林 2022 (PI group leader, research basis).
