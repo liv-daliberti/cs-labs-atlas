@@ -47,3 +47,15 @@ period (start 2026, `earliest_dated_official_profile`) is closed.
 Left open:
 - Jae-Bok Song: listed by the School of Mechanical Engineering under Emeritus Faculty; his census page is an academy-membership list (the year is
   the membership year); no employment rows on his ORCID record.
+
+## Last item: Jae-Bok Song (2026-12-18, D-0187, task KOREA-S4LAST-1218)
+
+Gate 4: 1 open before, 0 after. Period 2017-2020 (reviewed `s4_last_20261218`), no `why_no_period`.
+
+- Department-first, Wayback through the kit's shared slot (CDX of me.korea.ac.kr by prefix, then fetches). The School of Mechanical Engineering ran
+  three URL eras: Jiniworks `/me/professor/fulltime.do` and `/emeritus.do` (captures 2017-03 to 2020-10), a gap with no archived faculty list
+  (2021-2025), and the 2026 site `/faculty/fulltime.html`, `/faculty/emeritus.html` (first captures 2026-03-12). The English site (`/eng/faculty`) has no archived copies.
+- Full-time list names him (송재복 교수, 지능로봇연구실) on 2017-03-28 (earliest copy), 2018-08-15 and 2020-10-24; the Emeritus lists of 2017-06-02 and
+  2020-10-24 do not. The 2026-03-12 Emeritus (명예/퇴임교수) list names him. Start 2017 is a lower bound; end 2020 is the last dated full-time capture, so 2021-2025 is
+  unobserved and the retirement year is undated (owner may prefer a later end or a stage-3 basis ruling).
+- Not fetched: other copies of the same lists (2017-2018, 2020-02), his lab page and the KU faculty-portal profile (no CDX run for them; the department lists already settled start and end).
