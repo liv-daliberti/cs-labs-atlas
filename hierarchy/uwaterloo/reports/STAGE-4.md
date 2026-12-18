@@ -74,3 +74,15 @@ Gate 4 on this worktree: 30 open after round 2, 13 after round 3 (period 121 -> 
 Three ladder rounds (1-3 above) searched every open year; each PI's `gap_ladder` logs rosters (CDX exact and prefix), calendars, JSON feeds, own pages, the Ontario salary files of 2017-2020 (D-0188/D-0190) and the Waterloo salary disclosures of 2021-2023.
 Marked searched_no_source (rounds 3), 13 PIs / 21 PI-years: Fieguth 2023; Ben-David 2018; Scott 2017, 2018, 2023; Burns 2023; Day 2018; El-Saadany 2018-2022; Golab 2018; Ponnambalam 2017; Tizhoosh 2017, 2018, 2022; Brown 2018; Clarke 2018; Coleman 2022, 2023; Gorbunov 2018. Their papers of those years are not admitted.
 Not run: dated Daily Bulletin / news items (D-0151) were not searched in any round; they are the one untried kind for the 2022-2023 years (Burns, Fieguth, Scott, Coleman, Tizhoosh). Ambiguous salary-file name matches (Brown, Clarke, Ben-David "Shai") are an owner ruling candidate.
+
+## Merged-years round (D-0187, 2026-12-18)
+
+Commit 3d9f04e3e made the gate union the listing years of every row the build merges into one person, which reopened this PI. Worked by claude (merged-years worker) on the worktree s4-mergegaps; gate 4 before: 1 open, after: 0.
+
+- **Oussama Damen** (merged with Mohamed Oussama Damen, ECE; listing years 2016, 2017, 2023-2026; holes 2018-2022). All five years closed by sources:
+  - 2019: ECE "Full-time faculty" group page (about/people/group/28), memento 2019-08-21: "Mohamed Oussama Damen Professor".
+  - 2020: ECE people page (about/people), memento 2020-08-14: "Oussama Damen Professor".
+  - 2021: group/28, memento 2021-01-17: "Oussama Damen Professor".
+  - 2022: group/28, memento 2022-06-25: "Oussama Damen Professor".
+  - 2018: Ontario Public Sector Salary Disclosure 2018 (stored CSV, sha256 5c281478...): the only Waterloo row with family name Damen, given name "Mohamed O.", title Professor (D-0188, D-0197 (2)); ECE listings of 2017 and 2019 are the same department. No ECE people list memento exists for 2018 (CDX of people-profiles, about/people, group/*, profile/mdamen, ~modamen).
+- Gate 4: pass (154 contiguous_listings, 138 period, 13 searched_no_source).

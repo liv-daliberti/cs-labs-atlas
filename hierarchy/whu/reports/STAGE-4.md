@@ -150,3 +150,12 @@ teacher.aspx tables (教授, 副教授, 讲师, 助教, 计算机科学系) do n
 387); fetching them through the kit showed id 307 is 郑鹏, archived 2020-06-09 00:49:31 GMT, stating 副教授. Closed: 2020 now carries
 `gap_year_evidence` (profile_capture, sha256 in schools/whu/raw/school-captures.sqlite), dropped from `unproven_years`.
 Ids 320, 379, 380, 387 were not read (not needed). Not read: 2020 news_show captures (about 2,400 incl. enmain) and 151 upload attachments.
+
+## Merged-years round (D-0187, 2026-12-18)
+
+Commit 3d9f04e3e made the gate union the listing years of every row the build merges into one person, which reopened this PI. Worked by claude (merged-years worker) on the worktree s4-mergegaps; gate 4 before: 1 open, after: 0.
+
+- **安杨** (merged with 安扬, reviewed native merge; listing years 2016-2018, 2020, 2022-2025; holes 2019, 2021).
+  - 2019 closed: the 计算机科学系 department table (cs.whu.edu.cn teacher.aspx?showtype=department), memento 2019-12-11, row "安扬 女 副教授 计算机应用,数据库" (the capture already stored for the 2026-12-11 round; the census had read only the professor tables for 2019).
+  - 2021 open after two rounds: no 2021 memento lists associate professors (副教授 table: 2020-06 and 2022-03 only; department table: 2019-12 to 2020-08; own page teacherinfo.aspx?id=278: 2018, 2020, 2022-03; info/1019/2449.htm from 2022-11); the own page carries a rank without a dated span, so D-0151 does not apply. Marked searched_no_source for 2021 (D-0191, D-0197 (3)); the 安扬 entry's older unproven_years [2019, 2021] stay as history.
+- Gate 4: pass (125 contiguous_listings, 59 period, 49 searched_no_source).

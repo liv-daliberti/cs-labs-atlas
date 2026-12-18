@@ -22,3 +22,10 @@ Reviewed periods (`s4_addperiods_20261218`) for the four additions admitted on n
 - Rohitash Chandra 2017-2019: his UNSW profile and own stored ORCID row date his Chancellor's Research Fellowship at the University of Sydney; end is the dated move to UNSW.
 - Chentao Yue 2025 (ARC DECRA, own page); Adam Poulsen 2026 (ARC DECRA grant date on his official profile, lower bound).
 - Andrew John Hill 2026 (D-0199 rung 3): official profile states the current post; the page's Wayback history holds one capture (2026-05-13), so our capture is the earliest dated source.
+
+## Merged-years round (D-0187, 2026-12-18)
+
+Commit 3d9f04e3e made the gate union the listing years of every row the build merges into one person, which reopened this PI. Worked by claude (merged-years worker) on the worktree s4-mergegaps; gate 4 before: 1 open, after: 0.
+
+- **Xiuying Wang** (merged with the row Xiu Wang; listing years 2016-2022 and 2026; holes 2023, 2024, 2025). Two ladder rounds ran: round 1 department level (the CS staff list is script-rendered from 2020; research-group and centre pages of 2022-2025 do not name her), round 2 per PI (own staff-profile mementos 2023-2025 exist but are script shells with no name or rank; the profile JSON services have no memento; live REST answers 503).
+- Marked searched_no_source (rounds 2, D-0191) for 2023, 2024, 2025; her papers of those years are not admitted. Gate 4: pass (25 searched_no_source). Owner may reverse the mark (remove `searched_no_source` from the entry) if a source is found later.
