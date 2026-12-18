@@ -65456,8 +65456,8 @@
   {
    "pi": "Osman Yağan",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "The named ECE profile links the old personal root; its saved meta redirect explicitly names https://users.ece.cmu.edu/~oyagan/. Native policy refused this known destination with previous-host-refusal-no-retry; no request was retried or bypassed. This is documented access uncertainty, not proof no personal/lab website or archive exists.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-02T17:26:47+00:00",
    "checks": [
     {
@@ -65555,6 +65555,18 @@
      "at": "2026-12-16T05:59:25.850425+00:00",
      "result": "reviewed_host_access_blocked",
      "note": "The named ECE profile links the old personal root; its saved meta redirect explicitly names https://users.ece.cmu.edu/~oyagan/. Native policy refused this known destination with previous-host-refusal-no-retry; no request was retried or bypassed. This is documented access uncertainty, not proof no personal/lab website or archive exists."
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.ece.cmu.edu/~oyagan/",
+     "at": "2026-12-18T20:37:32+00:00",
+     "result": "ok",
+     "sha256": "86b1a2f28010cf7799e496fcc70be8b8ef9d139e521eab8a2db70a61b891f9fe",
+     "name_quote": "Osman Yağan Research Professor Department of Electrical and Computer Engineering",
+     "tie_quote": "Carnegie Mellon University",
+     "reviewer": "claude-s3-1216",
+     "reviewed_on": "2026-12-18",
+     "note": "own ECE homepage; the ECE profile links http://www.andrew.cmu.edu/user/oyagan/, whose saved meta redirect names this URL; fetched by the audit kit (robots allows), websites audit r1 fix"
     }
    ],
    "places_checked": [
@@ -65563,21 +65575,14 @@
     "department_listing:ok",
     "orcid_researcher_urls:no_urls",
     "school_profile:ok",
-    "school_profile_link:listed"
+    "school_profile_link:listed",
+    "web_search_reviewed:ok"
    ],
-   "checked_at": "2026-12-16T05:59:25.850425+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "previous_selected_source": {
-    "url": "http://www.andrew.cmu.edu/user/oyagan/",
-    "sha256": "a19ad59466bc3d46440f787828e82f72d8bb6fd0ee5feddb2e37de7875c911ae",
-    "kind": "pi_homepage",
-    "reason": "Captured PI homepage used as the lab-page fallback.",
-    "found_via": "school_profile_link",
-    "coverage": "website"
-   },
+   "checked_at": "2026-12-18T20:37:32+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
+   "upstream_audit_reason": "websites audit r1 (2026-12-18) found the PI homepage this reason row missed",
    "upstream_section_audit_provenance": {
     "people_page": null,
     "alumni_page": null,
@@ -65585,8 +65590,6 @@
     "students_page_status": "no_people_section",
     "papers_page_status": "no_pubs_page"
    },
-   "reason_type": "access_blocked",
-   "reason_scope": "Recorded examined-source or access-policy outcome only. Known URLs and source-time roles are retained; no universal website absence, archive absence, appointment end or scientific exclusion is asserted.",
    "known_site_urls": [
     "http://www.andrew.cmu.edu/user/oyagan/",
     "https://users.ece.cmu.edu/~oyagan/"
@@ -65659,7 +65662,33 @@
     "reviewer": "codex-stage2-resume-20261215",
     "reviewed_on": "2026-12-16",
     "why": "The named ECE profile links the old personal root; its saved meta redirect explicitly names https://users.ece.cmu.edu/~oyagan/. Native policy refused this known destination with previous-host-refusal-no-retry; no request was retried or bypassed. This is documented access uncertainty, not proof no personal/lab website or archive exists."
-   }
+   },
+   "url": "https://users.ece.cmu.edu/~oyagan/",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "sha256": "86b1a2f28010cf7799e496fcc70be8b8ef9d139e521eab8a2db70a61b891f9fe",
+   "evidence": {
+    "url": "https://users.ece.cmu.edu/~oyagan/",
+    "sha256": "86b1a2f28010cf7799e496fcc70be8b8ef9d139e521eab8a2db70a61b891f9fe",
+    "quote": "Osman Yağan Research Professor Department of Electrical and Computer Engineering"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.ece.cmu.edu/~oyagan/",
+     "at": "2026-12-18T20:37:32+00:00",
+     "result": "ok",
+     "sha256": "86b1a2f28010cf7799e496fcc70be8b8ef9d139e521eab8a2db70a61b891f9fe",
+     "name_quote": "Osman Yağan Research Professor Department of Electrical and Computer Engineering",
+     "tie_quote": "Carnegie Mellon University",
+     "reviewer": "claude-s3-1216",
+     "reviewed_on": "2026-12-18",
+     "note": "own ECE homepage; the ECE profile links http://www.andrew.cmu.edu/user/oyagan/, whose saved meta redirect names this URL; fetched by the audit kit (robots allows), websites audit r1 fix"
+    }
+   ],
+   "verified": true,
+   "verification_quote": "osman yağan research professor department of electrical and computer engineering carnegie mellon university"
   },
   {
    "pi": "Aswin C. Sankaranarayanan",
@@ -67318,8 +67347,8 @@
   {
    "pi": "Xin Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "XinLi is not other Li/QingLi/Giulia names in the shared directory. Retained named ORCIDc57582 has no researcher URLs. Do not bind surname substrings to another PI; bounded source outcome only.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-02T17:26:59+00:00",
    "checks": [
     {
@@ -67362,19 +67391,30 @@
        "value_sha256": "18d934f2381d69ff32427cece26eaef111dd9c0aa8f83bd40cc1248cdabf1493"
       }
      }
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.ece.cmu.edu/~xinli/",
+     "at": "2026-12-18T20:37:32+00:00",
+     "result": "ok",
+     "sha256": "ece102b7b853e86082470078c1767cd4cb02a2b0e5c5eab0acdfea4216e85a78",
+     "name_quote": "Xin Li, Ph.D Associate Professor Center for Silicon System Implementation Department of Electrical and Computer Engineering",
+     "tie_quote": "Carnegie Mellon University",
+     "reviewer": "claude-s3-1216",
+     "reviewed_on": "2026-12-18",
+     "note": "own ECE homepage of the census ECE Associate Professor; fetched by the audit kit, websites audit r1 fix"
     }
    ],
    "places_checked": [
     "department_listing:ok",
-    "orcid_researcher_urls:no_urls"
+    "orcid_researcher_urls:no_urls",
+    "web_search_reviewed:ok"
    ],
-   "checked_at": "2026-12-16T08:09:25.367189+00:00",
-   "students_page_status": "no_lab_page",
-   "papers_page_status": "no_lab_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "The dated, specifically examined source and access outcomes below do not assert universal website or archive absence, an appointment end, or a scientific exclusion. Existing dated checks remain historical observations; the complete source-purpose review is the current decision.",
+   "checked_at": "2026-12-18T20:37:32+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
+   "upstream_audit_reason": "websites audit r1 (2026-12-18) found the PI homepage this reason row missed",
    "upstream_section_audit_provenance": {
     "url": null,
     "sha256": null,
@@ -67404,7 +67444,33 @@
     "reviewer": "codex-stage3-cmu-reasons-author-1216",
     "reviewed_on": "2026-12-16",
     "why": "XinLi is not other Li/QingLi/Giulia names in the shared directory. Retained named ORCIDc57582 has no researcher URLs. Do not bind surname substrings to another PI; bounded source outcome only."
-   }
+   },
+   "url": "https://users.ece.cmu.edu/~xinli/",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "sha256": "ece102b7b853e86082470078c1767cd4cb02a2b0e5c5eab0acdfea4216e85a78",
+   "evidence": {
+    "url": "https://users.ece.cmu.edu/~xinli/",
+    "sha256": "ece102b7b853e86082470078c1767cd4cb02a2b0e5c5eab0acdfea4216e85a78",
+    "quote": "Xin Li, Ph.D Associate Professor Center for Silicon System Implementation Department of Electrical and Computer Engineering"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://users.ece.cmu.edu/~xinli/",
+     "at": "2026-12-18T20:37:32+00:00",
+     "result": "ok",
+     "sha256": "ece102b7b853e86082470078c1767cd4cb02a2b0e5c5eab0acdfea4216e85a78",
+     "name_quote": "Xin Li, Ph.D Associate Professor Center for Silicon System Implementation Department of Electrical and Computer Engineering",
+     "tie_quote": "Carnegie Mellon University",
+     "reviewer": "claude-s3-1216",
+     "reviewed_on": "2026-12-18",
+     "note": "own ECE homepage of the census ECE Associate Professor; fetched by the audit kit, websites audit r1 fix"
+    }
+   ],
+   "verified": true,
+   "verification_quote": "xin li, ph.d associate professor center for silicon system implementation department of electrical and computer engineering carnegie mellon university"
   },
   {
    "pi": "Patrick Tague",
