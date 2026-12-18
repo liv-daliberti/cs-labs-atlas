@@ -13447,9 +13447,9 @@
   {
    "pi": "Thomas Magnanti",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:11:19+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): The CSAIL profile card (the register URL) is a profile, not an own site; no personal or group site is linked from it.",
+   "audited_at": "2026-11-11T04:16:05+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -13575,6 +13575,14 @@
      "at": "2026-10-31T04:18:42+00:00",
      "result": "ok_wayback",
      "sha256": "b11ef470d2b2a47d6d6a85035d3817f605bc0874b9f5df529308783b73abcca6"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.csail.mit.edu/person/thomas-magnanti",
+     "at": "2026-12-18T22:06:42+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "99df3388e7d3b7740b04224b7a3fceea9ef59fa66c1a7f62fc0d5def922695c1",
+     "quote": "Thomas Magnanti Institute Professor"
     }
    ],
    "places_checked": [
@@ -13591,41 +13599,18 @@
    "checked_at": "2026-10-31T04:18:42+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/eecs/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "http://www.csail.mit.edu/user/1327",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.eecs.mit.edu/people/thomas-magnanti/",
-   "sha256": "90cefc41ece2e6a4dc97dc399f3010cb2d5a02f079276711ba91c21ca351e0c3",
-   "evidence": {
-    "url": "http://www.csail.mit.edu/user/1327",
-    "sha256": "90cefc41ece2e6a4dc97dc399f3010cb2d5a02f079276711ba91c21ca351e0c3",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_url": "https://mitcommlab.mit.edu/eecs/",
+   "rejected_reason": "The CSAIL profile card (the register URL) is a profile, not an own site; no personal or group site is linked from it.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.csail.mit.edu/user/1327",
-     "at": "2026-10-31T04:18:42+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/thomas-magnanti/"
+     "url": "https://www.csail.mit.edu/person/thomas-magnanti",
+     "sha256": "99df3388e7d3b7740b04224b7a3fceea9ef59fa66c1a7f62fc0d5def922695c1",
+     "quote": "Thomas Magnanti Institute Professor"
     }
-   ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   ]
   },
   {
    "pi": "Wojciech Matusik",
@@ -22712,9 +22697,9 @@
   {
    "pi": "Ashia Wilson",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:12:34+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-18): The register site coley.mit.edu is Connor Coley's group, not hers. Her EECS profile links no personal or group site; web search found only profile cards (stat.mit.edu, engineering.mit.edu, Rising Stars).",
+   "audited_at": "2026-11-11T04:17:28+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -22866,6 +22851,14 @@
      "at": "2026-10-31T04:20:49+00:00",
      "result": "0 captures",
      "frm": 2021
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.eecs.mit.edu/people/ashia-wilson/",
+     "at": "2026-12-18T22:06:42+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "132596bd185bbccd43d9081eb96717b895809a1257754458bb9f1e2174d66379",
+     "quote": "Ashia Wilson"
     }
    ],
    "places_checked": [
@@ -22884,41 +22877,28 @@
    "checked_at": "2026-10-31T04:20:49+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/eecs/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
+    "replaced_url": "https://www.ashiawilson.com/",
+    "replaced_sha256": "28f857b3d946c7b47006c6c10d46f17747babba77b0245354942670715868bcd",
+    "replaced_kind": "lab_site",
+    "found_via": "dblp_person_url",
     "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
+    "people_page": "https://www.ashiawilson.com/group.html",
     "alumni_page": null,
-    "pubs_page": null
+    "pubs_page": "https://www.ashiawilson.com/publications.html"
    },
-   "url": "https://coley.mit.edu/",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.eecs.mit.edu/people/connor-wilson-coley/",
-   "sha256": "35425e851a7a3fe2352845cb5bee656522aeb9d7c18a3626aef402ec2010e5e8",
-   "evidence": {
-    "url": "https://coley.mit.edu/",
-    "sha256": "35425e851a7a3fe2352845cb5bee656522aeb9d7c18a3626aef402ec2010e5e8",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_url": "https://mitcommlab.mit.edu/eecs/",
+   "rejected_reason": "The register site coley.mit.edu is Connor Coley's group, not hers. Her EECS profile links no personal or group site; web search found only profile cards (stat.mit.edu, engineering.mit.edu, Rising Stars).",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
     {
-     "source": "school_profile_link",
-     "url": "https://coley.mit.edu/",
-     "at": "2026-10-31T04:20:42+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/connor-wilson-coley/"
+     "url": "https://www.eecs.mit.edu/people/ashia-wilson/",
+     "sha256": "132596bd185bbccd43d9081eb96717b895809a1257754458bb9f1e2174d66379",
+     "quote": "Ashia Wilson"
     }
-   ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   ]
   },
   {
    "pi": "Gregory Wornell",
@@ -25222,7 +25202,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:12:45+00:00",
+   "audited_at": "2026-11-11T04:17:40+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -25350,6 +25330,18 @@
      "via": "school_profile_link",
      "sha256": "75ceed1737c7eb1787c423c3d47dadca265eb92a8e9d659a14613d4a2c830b37",
      "final_url": "https://www.csail.mit.edu/person/chris-terman"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.csail.mit.edu/cjt/",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "52ac8e40e26326e16d70bc6d7f21242d4e3946708523dc2ae12df00851c98d60",
+     "name_quote": "Christopher J. Terman",
+     "tie_quote": "MIT Dept. of EECS",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "His own people.csail.mit.edu homepage; CSAIL profile (the register URL) carries only Chris Terman."
     }
    ],
    "places_checked": [
@@ -25367,41 +25359,53 @@
    "checked_at": "2026-10-30T19:28:50+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/eecs/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "http://www.csail.mit.edu/user/660",
+   "url": "https://people.csail.mit.edu/cjt/",
    "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.eecs.mit.edu/people/christopher-terman/",
-   "sha256": "75ceed1737c7eb1787c423c3d47dadca265eb92a8e9d659a14613d4a2c830b37",
+   "sha256": "52ac8e40e26326e16d70bc6d7f21242d4e3946708523dc2ae12df00851c98d60",
    "evidence": {
-    "url": "http://www.csail.mit.edu/user/660",
-    "sha256": "75ceed1737c7eb1787c423c3d47dadca265eb92a8e9d659a14613d4a2c830b37",
+    "url": "https://mitcommlab.mit.edu/eecs/",
+    "sha256": "14e8e92d2c159b3f5c84710aa93a81017a143c1454f34e6b179e9993196b17dc",
     "quote": null
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.csail.mit.edu/user/660",
-     "at": "2026-10-30T19:28:50+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/christopher-terman/"
+     "source": "web_search_reviewed",
+     "url": "https://people.csail.mit.edu/cjt/",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "52ac8e40e26326e16d70bc6d7f21242d4e3946708523dc2ae12df00851c98d60",
+     "name_quote": "Christopher J. Terman",
+     "tie_quote": "MIT Dept. of EECS",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "His own people.csail.mit.edu homepage; CSAIL profile (the register URL) carries only Chris Terman."
     }
    ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "website_note": {
+    "replaced_url": "https://people.csail.mit.edu/cjt/",
+    "replaced_sha256": "e04950f3aa6951695494f57682c7265e69e40c8d0a1af7d5da7d72bb84f741d0",
+    "replaced_kind": "pi_homepage",
+    "found_via": "prior_labpage_pass_2026-10-22",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": null,
+    "alumni_page": null,
+    "pubs_page": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own people.csail.mit.edu homepage; CSAIL profile (the register URL) carries only Chris Terman.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.csail.mit.edu/cjt/",
+    "rejected_url": null
+   },
+   "verification_quote": "chris terman christopher terman senior lecturer emeritus mit dept of eecs cjt mit edu teaching introduction to "
   },
   {
    "pi": "Victor Zue",
@@ -28634,7 +28638,7 @@
    "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:13:56+00:00",
+   "audited_at": "2026-11-11T04:18:56+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -28835,6 +28839,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "a53071e4786febe744145a0e297ac557282bfdb9e8505e979cbc072072c8b70c"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://robustrobotics.github.io/contact.html",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "6f94949a29f1ccf9290b54d98c4856c701c47b8207c177c1d2935e13ca7fde85",
+     "name_quote": "Professor Nicholas Roy",
+     "tie_quote": "Massachusetts Institute of Technology",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Contact page of the Robust Robotics Group site he leads; groups.csail.mit.edu/rrg/ forwards (meta refresh) to rrg.csail.mit.edu, which redirects to robustrobotics.github.io."
     }
    ],
    "places_checked": [
@@ -28854,41 +28870,53 @@
    "checked_at": "2026-10-30T19:32:26+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/aeroastro/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "http://groups.csail.mit.edu/rrg/",
+   "url": "https://robustrobotics.github.io/contact.html",
    "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://aeroastro.mit.edu/people/nicholas-roy/",
-   "sha256": "af1520ebf93effcb63f1cdda5c701efbfe4558ee2ed2f536274f1ee1d71b7c72",
+   "sha256": "6f94949a29f1ccf9290b54d98c4856c701c47b8207c177c1d2935e13ca7fde85",
    "evidence": {
-    "url": "http://groups.csail.mit.edu/rrg/",
-    "sha256": "af1520ebf93effcb63f1cdda5c701efbfe4558ee2ed2f536274f1ee1d71b7c72",
+    "url": "https://mitcommlab.mit.edu/aeroastro/",
+    "sha256": "432c35e78d32d40a10733aed02f284f944b52d77466292af1c715d57e3f86b71",
     "quote": null
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://groups.csail.mit.edu/rrg/",
-     "at": "2026-10-30T19:32:21+00:00",
-     "result": "listed",
-     "anchor": "Director, Robust Robotics Group",
-     "on": "https://aeroastro.mit.edu/people/nicholas-roy/"
+     "source": "web_search_reviewed",
+     "url": "https://robustrobotics.github.io/contact.html",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "6f94949a29f1ccf9290b54d98c4856c701c47b8207c177c1d2935e13ca7fde85",
+     "name_quote": "Professor Nicholas Roy",
+     "tie_quote": "Massachusetts Institute of Technology",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Contact page of the Robust Robotics Group site he leads; groups.csail.mit.edu/rrg/ forwards (meta refresh) to rrg.csail.mit.edu, which redirects to robustrobotics.github.io."
     }
    ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "website_note": {
+    "replaced_url": "https://robustrobotics.github.io/",
+    "replaced_sha256": "f9ae0560e86e2bd30d13430f33270c0dd632f3db71fcb451369a5ad628a5c272",
+    "replaced_kind": "lab_site",
+    "found_via": "prior_labpage_pass_2026-10-22",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": "https://robustrobotics.github.io/people.html",
+    "alumni_page": null,
+    "pubs_page": "https://robustrobotics.github.io/publications.html"
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Contact page of the Robust Robotics Group site he leads; groups.csail.mit.edu/rrg/ forwards (meta refresh) to rrg.csail.mit.edu, which redirects to robustrobotics.github.io.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://robustrobotics.github.io/contact.html",
+    "rejected_url": null
+   },
+   "verification_quote": "bust robotics group please write to us to contact professor nicholas roy please write to him professor nicholas roy massachusetts institute of technolog"
   },
   {
    "pi": "Julie Shah",
@@ -32995,9 +33023,9 @@
   {
    "pi": "William D. Oliver",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:14:35+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-11T04:19:38+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -33183,6 +33211,18 @@
      "result": "ok",
      "sha256": "4e3c194cd15995601c9f1627d5738b8f0c08b82516832073587af5658a4fa18e",
      "capture_url": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://equs.mit.edu/faculty-administration/",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "d2a37c90d3d7e4bd39c2de45548bfd663f29573c6cecb5314bf1b6237738594d",
+     "name_quote": "William D. Oliver, Ph.D.",
+     "tie_quote": "Professor EECS and Physics",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Faculty page of the EQuS group site he leads (equs.mit.edu, the register site)."
     }
    ],
    "places_checked": [
@@ -33201,41 +33241,46 @@
    "checked_at": "2026-10-30T19:40:51+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/eecs/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "http://equs.mit.edu",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.eecs.mit.edu/people/william-d-oliver/",
-   "sha256": "88d00b41775588f07a84df462880f9a9e7d62f95f0f513288c463337e6953656",
+   "url": "https://equs.mit.edu/faculty-administration/",
+   "kind": "lab_site",
+   "people_page": "https://equs.mit.edu/graduate-students/",
+   "alumni_page": "https://equs.mit.edu/alumni/",
+   "pubs_page": "https://equs.mit.edu/publications/",
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "d2a37c90d3d7e4bd39c2de45548bfd663f29573c6cecb5314bf1b6237738594d",
    "evidence": {
-    "url": "http://equs.mit.edu",
+    "url": "https://equs.mit.edu/",
     "sha256": "88d00b41775588f07a84df462880f9a9e7d62f95f0f513288c463337e6953656",
-    "quote": null
+    "quote": "Monfardini, F. Mounier, B. M. Niedzielski, V. Novati, W. D. Oliver, E. Olivieri, H. D. Pinckney, D. V. Poda, D. Ponomarev, J."
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://equs.mit.edu",
-     "at": "2026-10-30T19:39:12+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/william-d-oliver/"
+     "source": "web_search_reviewed",
+     "url": "https://equs.mit.edu/faculty-administration/",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "d2a37c90d3d7e4bd39c2de45548bfd663f29573c6cecb5314bf1b6237738594d",
+     "name_quote": "William D. Oliver, Ph.D.",
+     "tie_quote": "Professor EECS and Physics",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Faculty page of the EQuS group site he leads (equs.mit.edu, the register site)."
     }
    ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Faculty page of the EQuS group site he leads (equs.mit.edu, the register site).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://equs.mit.edu/faculty-administration/",
+    "rejected_url": null
+   },
+   "verification_quote": "inks select page principal investigators and administration william oliver ph henry ellis warren 1894 professor eecs and physics room 13 3050 william oliv"
   },
   {
    "pi": "Rajeev Ram",
@@ -37944,9 +37989,9 @@
   {
    "pi": "Youssef Marzouk",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:15:16+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-11T04:20:21+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -38108,6 +38153,18 @@
      "at": "2026-10-31T04:19:41+00:00",
      "result": "0 captures",
      "frm": 2016
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://uqgroup.mit.edu/",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "fe95f0b9416c35e5597832bb060abae79e117b4589242ba65eeebade6630ecbd",
+     "name_quote": "Youssef Marzouk",
+     "tie_quote": "Department of Aeronautics and Astronautics at MIT",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Own group site (Uncertainty Quantification Group); the register URL uqgroup.mit.edu/home redirects here."
     }
    ],
    "places_checked": [
@@ -38125,41 +38182,53 @@
    "checked_at": "2026-10-31T04:19:41+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/aeroastro/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "https://uqgroup.mit.edu/home",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "url": "https://uqgroup.mit.edu/",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://aeroastro.mit.edu/people/youssef-m-marzouk/",
-   "sha256": "8d9f9246eefffe9d49b37f08f25dcf902ffd0c20bb03c97d11ef54bbce00fe78",
+   "sha256": "fe95f0b9416c35e5597832bb060abae79e117b4589242ba65eeebade6630ecbd",
    "evidence": {
-    "url": "https://uqgroup.mit.edu/home",
-    "sha256": "8d9f9246eefffe9d49b37f08f25dcf902ffd0c20bb03c97d11ef54bbce00fe78",
+    "url": "https://mitcommlab.mit.edu/aeroastro/",
+    "sha256": "432c35e78d32d40a10733aed02f284f944b52d77466292af1c715d57e3f86b71",
     "quote": null
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://uqgroup.mit.edu/home",
-     "at": "2026-10-31T04:19:41+00:00",
-     "result": "listed",
-     "anchor": "Director, Uncertainty Quantification Group",
-     "on": "https://aeroastro.mit.edu/people/youssef-m-marzouk/"
+     "source": "web_search_reviewed",
+     "url": "https://uqgroup.mit.edu/",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "fe95f0b9416c35e5597832bb060abae79e117b4589242ba65eeebade6630ecbd",
+     "name_quote": "Youssef Marzouk",
+     "tie_quote": "Department of Aeronautics and Astronautics at MIT",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Own group site (Uncertainty Quantification Group); the register URL uqgroup.mit.edu/home redirects here."
     }
    ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "website_note": {
+    "replaced_url": "https://uqgroup.mit.edu",
+    "replaced_sha256": "fe95f0b9416c35e5597832bb060abae79e117b4589242ba65eeebade6630ecbd",
+    "replaced_kind": "lab_site",
+    "found_via": "orcid_researcher_url",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": "https://uqgroup.mit.edu/people",
+    "alumni_page": null,
+    "pubs_page": "https://uqgroup.mit.edu/publications"
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own group site (Uncertainty Quantification Group); the register URL uqgroup.mit.edu/home redirects here.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://uqgroup.mit.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "rtant links lab wiki reading group wiki contact information youssef marzouk professor of aeronautics and astronautics ymarz at mit edu 617 253 1337 77 mass"
   },
   {
    "pi": "Dor Minzer",
@@ -42401,7 +42470,7 @@
    "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-11T02:15:32+00:00",
+   "audited_at": "2026-11-11T04:20:39+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -42506,6 +42575,18 @@
      "at": "2026-10-31T04:20:41+00:00",
      "result": "0 captures",
      "frm": 2019
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://radiuslab.mit.edu/team.html",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "863184930d7d8188f2b3a924e40e9a8b0ef73ed2eec17e1f4d4931d4b75e11fb",
+     "name_quote": "Principal Investigator Negar Reiskarimian",
+     "tie_quote": "Copyright © Massachusetts Institute of Technology",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Team page of her Radius Lab site (radiuslab.mit.edu, the register site)."
     }
    ],
    "places_checked": [
@@ -42523,14 +42604,14 @@
    "checked_at": "2026-10-31T04:20:41+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://radiuslab.mit.edu/",
+   "url": "https://radiuslab.mit.edu/team.html",
    "kind": "lab_site",
    "people_page": "https://radiuslab.mit.edu/team.html",
    "alumni_page": null,
    "pubs_page": "https://radiuslab.mit.edu/publication.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.eecs.mit.edu/people/negar-reiskarimian/",
-   "sha256": "4594e25a5df148e788c890f95bb84c84376b6e1ffb450666b04be2d5ce7d5f6f",
+   "sha256": "863184930d7d8188f2b3a924e40e9a8b0ef73ed2eec17e1f4d4931d4b75e11fb",
    "evidence": {
     "url": "http://radiuslab.mit.edu/",
     "sha256": "4594e25a5df148e788c890f95bb84c84376b6e1ffb450666b04be2d5ce7d5f6f",
@@ -42539,19 +42620,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://radiuslab.mit.edu/",
-     "at": "2026-10-31T04:20:41+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/negar-reiskarimian/"
+     "source": "web_search_reviewed",
+     "url": "https://radiuslab.mit.edu/team.html",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "863184930d7d8188f2b3a924e40e9a8b0ef73ed2eec17e1f4d4931d4b75e11fb",
+     "name_quote": "Principal Investigator Negar Reiskarimian",
+     "tie_quote": "Copyright © Massachusetts Institute of Technology",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Team page of her Radius Lab site (radiuslab.mit.edu, the register site)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Team page of her Radius Lab site (radiuslab.mit.edu, the register site).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://radiuslab.mit.edu/team.html",
+    "rejected_url": null
+   },
+   "verification_quote": "h publications news teaching contact principal investigator negar reiskarimian negar reiskarimian received the and degrees in electrical engineering from shar"
   },
   {
    "pi": "Laurent Demanet",
@@ -46663,6 +46755,56 @@
     }
    ],
    "verified": true
+  },
+  {
+   "pi": "Stephen Bates",
+   "status": "unaudited",
+   "coverage": "website",
+   "url": "https://stephenbates19.github.io/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "f0271e5284ddddfca3a07cb504cb8500fcad7cc57dabaf849cb650ee3575edb6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://stephenbates19.github.io/",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "f0271e5284ddddfca3a07cb504cb8500fcad7cc57dabaf849cb650ee3575edb6",
+     "name_quote": "Stephen Bates",
+     "tie_quote": "Assistant Professor of AI and Decision-making in the MIT EECS department",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Own homepage found by web search; names the MIT EECS post."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own homepage found by web search; names the MIT EECS post.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://stephenbates19.github.io/",
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://stephenbates19.github.io/",
+     "at": "2026-12-18T22:06:42+00:00",
+     "sha256": "f0271e5284ddddfca3a07cb504cb8500fcad7cc57dabaf849cb650ee3575edb6",
+     "name_quote": "Stephen Bates",
+     "tie_quote": "Assistant Professor of AI and Decision-making in the MIT EECS department",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Own homepage found by web search; names the MIT EECS post."
+    }
+   ],
+   "verification_quote": "stephen bates research videos teaching reading list group contact about me an assistant profe"
   }
  ],
  "pi_keys": [
@@ -46909,6 +47051,7 @@
   "Sara Beery",
   "Saurabh Amin",
   "Scott Aaronson",
+  "Sendhil Mullainathan",
   "Sertac Karaman",
   "Seth Lloyd",
   "Shafrira Goldwasser",
@@ -46918,6 +47061,7 @@
   "Srini Devadas",
   "Stefanie Jegelka",
   "Stefanie Mueller",
+  "Stephen Bates",
   "Stephen C. Graves",
   "Steven Leeb",
   "Suvrit Sra",
