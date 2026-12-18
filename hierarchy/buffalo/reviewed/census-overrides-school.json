@@ -3998,5 +3998,24 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/buffalo/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Kevin R. Keane": {
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "research_title_not_ladder",
+  "evidence": [
+   {
+    "url": "https://web.archive.org/web/20180414215744id_/http://engineering.buffalo.edu:80/computer-science-engineering/people/faculty-directory.html",
+    "sha256": "b6fd7dc87a16d7f1c8f3af59a63f7c68d179a3ac6daa64496a05f79ca6767dbc",
+    "quote": "Kevin R. Keane [...] Research Assistant Professor"
+   },
+   {
+    "url": "https://web.archive.org/web/20240919172056id_/https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.adjunct.html",
+    "sha256": "346f5a79c2c9f13cb356ec963bed835401531489b01cb406e066c3ad33d1497b",
+    "quote": "Kevin R. Keane [...] Assistant Professor of Research"
+   }
+  ],
+  "why": "'Research Assistant Professor' / 'Assistant Professor of Research' on every CSE listing row; SCHOOL-PROCESS stage 3: research faculty count as PIs only with reviewed group or advisee evidence, and none is recorded (a web search found his institute program-director role, no own group or advisees). Not a PI. Reversible.",
+  "review_note": "D-0209 extension by best judgement (owner 2026-12-18 'best judgement', claude-buffalo-1218): the documented stage-3 rule covers research faculty as well as teaching faculty. Reversible if a dated group or advisee source appears."
  }
 }
