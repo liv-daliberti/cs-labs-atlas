@@ -44,3 +44,7 @@ Task IMPERIAL-S4ADD4-1217, branch agent/imperial-s4add4 (built from main 190fc0d
 | Fabrizio Russo | 2026- | own CV (linked from his homepage), 'Research Fellow (AI), Imperial Policy Forum, Full-time: Sep 2026-present'; his earlier Research Associate years are not the fellowship post |
 
 Left open: Ovidiu Șerban (ORCID Imperial row has no role or year; homepage undated; `why_no_period` updated). Cosmin Badea not touched.
+
+## Last item: Ovidiu Serban period (2026-12-17, D-0187, D-0198)
+
+Wayback history through the kit (shared slot): his Imperial profile (imperial.ac.uk/people/o.serban) has captures from 2019-02-03; that first one says "Research Associate" at the Institute for Security Science and Technology (not the admitted post), the 2019-11-08 capture says "Research Fellow in Intelligent Data Processing and Curation" (Faculty of Engineering, Department of Computing; summary: Research Fellow at the Data Science Institute), and 2020-11-01 and 2022-01-26 repeat it. His homepage history (ovidiu.roboslang.org, captures 2016-2026) was read at 2016 (Cambridge postdoc) and has no dated Imperial post. Period written over the admitted research post: start 2019 (kind earliest_dated_official_profile, lower bound; captures 2019-03 to 2019-10 not read, so the start may be earlier in 2019 but not before 2019-02), end open. The D-0199 rung 3 was not needed.
