@@ -44059,8 +44059,8 @@
   {
    "pi": "Hector M. Budman",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-uwaterloo-websites-1218, 2026-12-18): Audit r2 fix (12-18): the only address his official Chemical Engineering profile links, http://www.eng.uwaterloo.ca/~hbudman/ (stored sha 7782182e...), is a list of course and talk files ('Hector's homepage Lecture Notes Lecture 1 ... ChE524 Double Pipe Heat Exchanger Lab Manual') that names no school or post, so it is not a homepage or lab site that counts. No other own site is linked from the profile or listing.",
    "audited_at": "2026-12-04T22:21:23+00:00",
    "checks": [
     {
@@ -44142,6 +44142,14 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "7782182e57cca631e84a2e50bf9ca61e922ee85018a87c0cd061b610dca7f8fe"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://uwaterloo.ca/chemical-engineering/profile/hbudman",
+     "at": "2026-12-18T16:22:47+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2e78801bb9aae35dc1adb0f284dcad20f078932a54f5402c640c6a42266ca00e",
+     "quote": "Hector Budman is a Professor in the Department of Chemical Engineering at the University of Waterloo"
     }
    ],
    "places_checked": [
@@ -44155,35 +44163,18 @@
    "checked_at": "2026-12-04T22:21:23+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.eng.uwaterloo.ca/~hbudman/",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://uwaterloo.ca/chemical-engineering/profile/hbudman",
-   "sha256": "7782182e57cca631e84a2e50bf9ca61e922ee85018a87c0cd061b610dca7f8fe",
-   "evidence": {
-    "url": "http://www.eng.uwaterloo.ca/~hbudman/",
-    "sha256": "7782182e57cca631e84a2e50bf9ca61e922ee85018a87c0cd061b610dca7f8fe",
-    "quote": "Hector Budman's page Hector's homepage Lecture Notes Lecture 1 Lecture 2"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "school_profile_link",
-     "url": "http://www.eng.uwaterloo.ca/~hbudman/",
-     "at": "2026-12-04T22:21:22+00:00",
-     "result": "listed",
-     "anchor": "Hector Budman",
-     "on": "https://uwaterloo.ca/chemical-engineering/profile/hbudman"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "hector budman page hbudman hbudman 2005 12 05t14 06 00z 2010 03 08t22 21 00z 69 887 universit"
+   "rejected_url": "http://www.eng.uwaterloo.ca/~hbudman/",
+   "rejected_reason": "Audit r2 fix (12-18): the only address his official Chemical Engineering profile links, http://www.eng.uwaterloo.ca/~hbudman/ (stored sha 7782182e...), is a list of course and talk files ('Hector's homepage Lecture Notes Lecture 1 ... ChE524 Double Pipe Heat Exchanger Lab Manual') that names no school or post, so it is not a homepage or lab site that counts. No other own site is linked from the profile or listing.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://uwaterloo.ca/chemical-engineering/profile/hbudman",
+     "sha256": "2e78801bb9aae35dc1adb0f284dcad20f078932a54f5402c640c6a42266ca00e",
+     "quote": "Hector Budman is a Professor in the Department of Chemical Engineering at the University of Waterloo"
+    }
+   ]
   },
   {
    "pi": "Jack P. Callaghan",
