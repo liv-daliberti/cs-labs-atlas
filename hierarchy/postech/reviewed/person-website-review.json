@@ -1058,7 +1058,7 @@
    "url": "https://web.archive.org/web/20230922215511id_/http://imlab.postech.ac.kr/",
    "decision": "absence",
    "reason_code": "host_access_blocked",
-   "reason": "Lab site http://imlab.postech.ac.kr/ (Intelligent Media Lab): kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18) returned a 2023-09-22 capture whose text never prints his name (no 'Kim', no 'Daijin'), so it cannot verify him and is not used. Web search \"Daijin Kim POSTECH computer science Intelligent Media Lab professor\" (2026-12-18) listed him as head of the IM Lab on ecse.postech.ac.kr/?p=97, a host the kit also refused.",
+   "reason": "Lab site http://imlab.postech.ac.kr/ (Intelligent Media Lab): the kit's live fetch failed on 2026-12-18 and its robots.txt read the same day timed out (imlab.postech.ac.kr connect timeout), so the host does not answer; no robots rule bars us. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18) returned a 2023-09-22 capture whose text never prints his name (no 'Kim', no 'Daijin'), so it cannot verify him and is not used. Web search \"Daijin Kim POSTECH computer science Intelligent Media Lab professor\" (2026-12-18) listed him as head of the IM Lab on ecse.postech.ac.kr/?p=97, a host that no longer resolves (DNS error on its robots.txt, 2026-12-18).",
    "sources": [
     {
      "url": "https://web.archive.org/web/20230922215511id_/http://imlab.postech.ac.kr/",
@@ -1074,8 +1074,8 @@
    "person": "Kweon, Jae Ryong",
    "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
    "decision": "absence",
-   "reason_code": "host_access_blocked",
-   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://mathhome.postech.ac.kr/~kweon/ . kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around for that address. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18): no 200 capture of ~kweon/CV/CV.pdf or ~kweon/Students_01.html. He is not in the 2025 directory. No other web search made.",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://mathhome.postech.ac.kr/~kweon/ . The host is gone: the kit's live fetch failed on 2026-12-18, and its robots.txt read the same day failed with a DNS error (mathhome.postech.ac.kr: Name or service not known), so no robots rule bars us. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18): no 200 capture of ~kweon/CV/CV.pdf or ~kweon/Students_01.html. He is not in the 2025 directory. No other web search made.",
    "sources": [
     {
      "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
@@ -1092,12 +1092,17 @@
    "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
    "decision": "absence",
    "reason_code": "host_access_blocked",
-   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://analog.postech.ac.kr/ . kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around for that address. Earlier note: his analogiclab Google Site has no POSTECH mention. He is not in the 2025 directory.",
+   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://analog.postech.ac.kr/ . The host does not answer: the kit's live fetch failed on 2026-12-18, and its robots.txt read the same day timed out (analog.postech.ac.kr connect timeout), so no robots rule bars us; the site could not be read live. Earlier note: his analogiclab Google Site has no POSTECH mention. He is not in the 2025 directory. The kit's Wayback lookup (2008-2026, run 2026-12-18) found one capture, 2023-12-05 (sha 95f625b9), a 74-character Korean news-board fragment ('<<연구실 동정>> 13.04.18 POSTECH Style 12.12.26 Sigma Spice_Netlist 공개') that names nobody, so it cannot verify him.",
    "sources": [
     {
      "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
      "sha256": "dff941fb190066658e662edbc32ba99df427b8576a5a747f3ce26e7593ff7f43",
      "quote": "E-mail hjpark@postech.ac.kr Homepage http://analog.postech.ac.kr/"
+    },
+    {
+     "url": "https://web.archive.org/web/20231205082117id_/http://analog.postech.ac.kr/",
+     "sha256": "95f625b9d4c05bfa9cee5f01f559738ec8418d047fd0b218c255bf139f98e2f8",
+     "quote": "POSTECH Style"
     }
    ],
    "reviewer": "claude-s3-1216",
@@ -1108,8 +1113,8 @@
    "person": "Hong, Ki Sang",
    "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
    "decision": "absence",
-   "reason_code": "host_access_blocked",
-   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://iip.postech.ac.kr/ . kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around for that address. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18): no 200 capture of iip.postech.ac.kr/people_contents.html. He is not in the 2025 directory.",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://iip.postech.ac.kr/ . The host is gone: the kit's live fetch failed on 2026-12-18, and its robots.txt read the same day failed with a DNS error (iip.postech.ac.kr: Name or service not known), so no robots rule bars us. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18): no 200 capture of iip.postech.ac.kr/people_contents.html. He is not in the 2025 directory.",
    "sources": [
     {
      "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
@@ -1126,7 +1131,7 @@
    "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
    "decision": "absence",
    "reason_code": "host_access_blocked",
-   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://cspl.postech.ac.kr/ . kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around for that address. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18) captured the frameset http://cspl.postech.ac.kr/home/home_frame_set.htm (2018-05-19) but its body is empty ('<body> </body>'), so it names nobody. He is not in the 2025 directory.",
+   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://cspl.postech.ac.kr/ . The host does not answer: the kit's live fetch failed on 2026-12-18, and its robots.txt read the same day timed out (cspl.postech.ac.kr connect timeout), so no robots rule bars us; the site could not be read live. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18) captured the frameset http://cspl.postech.ac.kr/home/home_frame_set.htm (2018-05-19) but its body is empty ('<body> </body>'), so it names nobody. He is not in the 2025 directory.",
    "sources": [
     {
      "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
