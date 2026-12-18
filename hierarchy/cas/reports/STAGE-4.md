@@ -11,3 +11,7 @@ Reviewed periods (`s4_addperiods_20261218`), every start from a stored copy; orc
 
 - Shimin Chen 2013 (own page, Wayback 2022-06-30: "In 2013, I joined ICT CAS"), Cheng-Lin Liu 2005 (own page, Wayback 2016-03-09: "From 2005, he has been a Professor at the NLPR"), Dong-Ming Yan 2013 (own page working-experience line).
 - 33 PIs stay open with `why_no_period`: 9 whose stored ORCID record names the post but no rank with a start year (D-0195; ORCID has no Wayback history), and 24 own pages that state the current post without a year. Wayback CDX for 5 of the pages was read (Di Yao, Fei Sun inconclusive); the rest were queued behind the shared slot (about 7 minutes per request) and not read.
+
+## 2026-12-18 round 6: no-listing-year PIs (D-0189, D-0199, D-0202)
+
+- D-0199 rung 3 from the PI's own stored ORCID biography (D-0202(1); fetched 2026-12-15, orcid.org not contacted; the ORCID record is not archived by the kit, so no earlier dated copy exists): Cheng Liu, Heng Wu, Xiaolong Jin, Xiaolong Zheng, Yujun Zhang, Zhongzhi Shi, Wenji Mao, Chunjie Luo, each start 2026 (lower bound: earliest dated source is our capture). Where an ORCID employment row for the institute carries a start date but no role title (Cheng Liu 2018, Heng Wu 2014, Xiaolong Jin 2010) it states no rank and is not used.

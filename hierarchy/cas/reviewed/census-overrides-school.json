@@ -2889,10 +2889,50 @@
   "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page https://nlpr.ia.ac.cn/iva/liujing/ (stored 2026 capture) states the current post with no start year and no dated career line; no other dated official capture is stored. Wayback history of the page: queued with the shared slot (~7 min per request), not read before this commit; D-0199 rung 3 not yet usable. Left open."
  },
  "Cheng Liu": {
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. The stored ORCID record (the census pi_basis source) names the post (bio or employment row) but gives no rank together with a start year, so D-0195 does not count it; ORCID is not archived by the kit and orcid.org is never contacted; no dated page for the PI is stored. Left open: owner ruling needed on D-0199 rung 3 for ORCID rows with no Wayback history."
+  "periods": [
+   {
+    "id": "override_period_cheng_liu_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-5542-7306/public-record.json",
+      "sha256": "1951369f3e143d891221718608b713fb315e6fc3a7b0be04d587606da3da1c96",
+      "quote": "Dr. Liu is an Associate Professor at the State Key Laboratory of Processors (SKLP), Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS).",
+      "observed": "2026-12-15",
+      "kind": "observed_current_statement",
+      "json_pointer": "/biography/biography/value"
+     }
+    ],
+    "note": "D-0199 rung 3, D-0202(1) (2026-12-17): the PI's own ORCID biography, read from the copy stored in schools/cas/raw/school-captures.sqlite (fetched 2026-12-15; orcid.org not contacted) states a current post: Associate Professor at the State Key Laboratory of Processors, Institute of Computing Technology (ICT), CAS. It is the census pi_basis source. The ORCID record is not archived by the kit, so no earlier dated copy exists, and no dated page of the PI is stored. The ORCID employment row for ICT carries a start date but no role title, so it states no rank and is not used (D-0195). Start is the capture year, lower bound: earliest dated source is our capture (D-0199, D-0202(1)); no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "Heng Wu": {
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. The stored ORCID record (the census pi_basis source) names the post (bio or employment row) but gives no rank together with a start year, so D-0195 does not count it; ORCID is not archived by the kit and orcid.org is never contacted; no dated page for the PI is stored. Left open: owner ruling needed on D-0199 rung 3 for ORCID rows with no Wayback history."
+  "periods": [
+   {
+    "id": "override_period_heng_wu_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7903-5879/public-record.json",
+      "sha256": "f6d4304beea78eda8afd09711c14d29a70713f8fee1c2725a3f39916ceb22abd",
+      "quote": "I am now an associate professor in the Institute of Software, Chinese Academy of Sciences.",
+      "observed": "2026-12-15",
+      "kind": "observed_current_statement",
+      "json_pointer": "/biography/biography/value"
+     }
+    ],
+    "note": "D-0199 rung 3, D-0202(1) (2026-12-17): the PI's own ORCID biography, read from the copy stored in schools/cas/raw/school-captures.sqlite (fetched 2026-12-15; orcid.org not contacted) states a current post: associate professor at the Institute of Software (ISCAS), CAS. It is the census pi_basis source. The ORCID record is not archived by the kit, so no earlier dated copy exists, and no dated page of the PI is stored. The ORCID employment row for ISCAS carries a start date but no role title, so it states no rank and is not used (D-0195). Start is the capture year, lower bound: earliest dated source is our capture (D-0199, D-0202(1)); no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "Libo Zhang": {
   "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page https://people.ucas.ac.cn/~zhanglibo (stored 2026 capture) states the current post with no start year and no dated career line; no other dated official capture is stored. Wayback history of the page: queued with the shared slot (~7 min per request), not read before this commit; D-0199 rung 3 not yet usable. Left open."
@@ -2904,16 +2944,76 @@
   "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page https://joshuaas.github.io/ (stored 2026 capture) states the current post with no start year and no dated career line; no other dated official capture is stored. Wayback history of the page: queued with the shared slot (~7 min per request), not read before this commit; D-0199 rung 3 not yet usable. Left open."
  },
  "Xiaolong Jin": {
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. The stored ORCID record (the census pi_basis source) names the post (bio or employment row) but gives no rank together with a start year, so D-0195 does not count it; ORCID is not archived by the kit and orcid.org is never contacted; no dated page for the PI is stored. Left open: owner ruling needed on D-0199 rung 3 for ORCID rows with no Wayback history."
+  "periods": [
+   {
+    "id": "override_period_xiaolong_jin_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-3244-3941/public-record.json",
+      "sha256": "b1f667f944431a430efba6106261eef62d4af5d40f14dd318edf62d6cf4a10d2",
+      "quote": "Xiaolong Jin is currently a professor and a PhD advisor of the Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS).",
+      "observed": "2026-12-15",
+      "kind": "observed_current_statement",
+      "json_pointer": "/biography/biography/value"
+     }
+    ],
+    "note": "D-0199 rung 3, D-0202(1) (2026-12-17): the PI's own ORCID biography, read from the copy stored in schools/cas/raw/school-captures.sqlite (fetched 2026-12-15; orcid.org not contacted) states a current post: professor at the Institute of Computing Technology, CAS. It is the census pi_basis source. The ORCID record is not archived by the kit, so no earlier dated copy exists, and no dated page of the PI is stored. The ORCID employment row for ICT carries a start date but no role title, so it states no rank and is not used (D-0195). Start is the capture year, lower bound: earliest dated source is our capture (D-0199, D-0202(1)); no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "Xiaolong Zheng": {
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. The stored ORCID record (the census pi_basis source) names the post (bio or employment row) but gives no rank together with a start year, so D-0195 does not count it; ORCID is not archived by the kit and orcid.org is never contacted; no dated page for the PI is stored. Left open: owner ruling needed on D-0199 rung 3 for ORCID rows with no Wayback history."
+  "periods": [
+   {
+    "id": "override_period_xiaolong_zheng_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-0405-5458/public-record.json",
+      "sha256": "1d3e0e430ec8d939989bdce65f76362244e5be5af4b64d30b8b5c6e9e3f5406f",
+      "quote": "I am a professor at the State Key Laboratory of Management and Control for Complex Systems, Institute of Automation, Chinese Academy of Sciences.",
+      "observed": "2026-12-15",
+      "kind": "observed_current_statement",
+      "json_pointer": "/biography/biography/value"
+     }
+    ],
+    "note": "D-0199 rung 3, D-0202(1) (2026-12-17): the PI's own ORCID biography, read from the copy stored in schools/cas/raw/school-captures.sqlite (fetched 2026-12-15; orcid.org not contacted) states a current post: professor at the State Key Laboratory of Management and Control for Complex Systems, Institute of Automation, CAS. It is the census pi_basis source. The ORCID record is not archived by the kit, so no earlier dated copy exists, and no dated page of the PI is stored. The stored ORCID copy has no employment rows. Start is the capture year, lower bound: earliest dated source is our capture (D-0199, D-0202(1)); no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "Xianyang Li": {
   "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page https://lixyresearch.github.io/ (stored 2026 capture) states the current post with no start year and no dated career line; no other dated official capture is stored. Wayback history of the page: queued with the shared slot (~7 min per request), not read before this commit; D-0199 rung 3 not yet usable. Left open."
  },
  "Yujun Zhang": {
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. The stored ORCID record (the census pi_basis source) names the post (bio or employment row) but gives no rank together with a start year, so D-0195 does not count it; ORCID is not archived by the kit and orcid.org is never contacted; no dated page for the PI is stored. Left open: owner ruling needed on D-0199 rung 3 for ORCID rows with no Wayback history."
+  "periods": [
+   {
+    "id": "override_period_yujun_zhang_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-6151-7519/public-record.json",
+      "sha256": "68b7e06407b5e4b1e4705bc7ec477a3200c3b3b99edee63a3f3a988f08c47534",
+      "quote": "Professor with Institute of Computing Technology, Chinese Academy of Sciences",
+      "observed": "2026-12-15",
+      "kind": "observed_current_statement",
+      "json_pointer": "/biography/biography/value"
+     }
+    ],
+    "note": "D-0199 rung 3, D-0202(1) (2026-12-17): the PI's own ORCID biography, read from the copy stored in schools/cas/raw/school-captures.sqlite (fetched 2026-12-15; orcid.org not contacted) states a current post: Professor at the Institute of Computing Technology, CAS. It is the census pi_basis source. The ORCID record is not archived by the kit, so no earlier dated copy exists, and no dated page of the PI is stored. The ORCID employment row for ICT has no dates and no role title. Start is the capture year, lower bound: earliest dated source is our capture (D-0199, D-0202(1)); no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "Yaojie Lu": {
   "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page https://yaojie.lu (stored 2026 capture) states the current post with no start year and no dated career line; no other dated official capture is stored. Wayback history of the page: queued with the shared slot (~7 min per request), not read before this commit; D-0199 rung 3 not yet usable. Left open."
@@ -2925,10 +3025,50 @@
   "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page https://rpwang.net/ (stored 2026 capture) states the current post with no start year and no dated career line; no other dated official capture is stored. Wayback history of the page: queued with the shared slot (~7 min per request), not read before this commit; D-0199 rung 3 not yet usable. Left open."
  },
  "Zhongzhi Shi": {
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. The stored ORCID record (the census pi_basis source) names the post (bio or employment row) but gives no rank together with a start year, so D-0195 does not count it; ORCID is not archived by the kit and orcid.org is never contacted; no dated page for the PI is stored. Left open: owner ruling needed on D-0199 rung 3 for ORCID rows with no Wayback history."
+  "periods": [
+   {
+    "id": "override_period_zhongzhi_shi_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-3280-1676/public-record.json",
+      "sha256": "f13724b6491bd4e0aa0a0dbffc4f740be17afd269d0444a05fe908ac32584221",
+      "quote": "Zhongzhi Shi, Professor at the Institute of Computing Technology, Chinese Academy of Sciences.",
+      "observed": "2026-12-15",
+      "kind": "observed_current_statement",
+      "json_pointer": "/biography/biography/value"
+     }
+    ],
+    "note": "D-0199 rung 3, D-0202(1) (2026-12-17): the PI's own ORCID biography, read from the copy stored in schools/cas/raw/school-captures.sqlite (fetched 2026-12-15; orcid.org not contacted) states a current post: Professor at the Institute of Computing Technology, CAS. It is the census pi_basis source. The ORCID record is not archived by the kit, so no earlier dated copy exists, and no dated page of the PI is stored. The stored ORCID copy has no employment rows. Start is the capture year, lower bound: earliest dated source is our capture (D-0199, D-0202(1)); no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "Wenji Mao": {
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. The stored ORCID record (the census pi_basis source) names the post (bio or employment row) but gives no rank together with a start year, so D-0195 does not count it; ORCID is not archived by the kit and orcid.org is never contacted; no dated page for the PI is stored. Left open: owner ruling needed on D-0199 rung 3 for ORCID rows with no Wayback history."
+  "periods": [
+   {
+    "id": "override_period_wenji_mao_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0003-2323-5091/public-record.json",
+      "sha256": "749933a70503160fe6fd74a1a0dc0ae93d977a0c11b39c37287a29d716c07cc3",
+      "quote": "I am currently Professor in the Institute of Automation at the Chinese Academy of Sciences",
+      "observed": "2026-12-15",
+      "kind": "observed_current_statement",
+      "json_pointer": "/biography/biography/value"
+     }
+    ],
+    "note": "D-0199 rung 3, D-0202(1) (2026-12-17): the PI's own ORCID biography, read from the copy stored in schools/cas/raw/school-captures.sqlite (fetched 2026-12-15; orcid.org not contacted) states a current post: Professor at the Institute of Automation, CAS. It is the census pi_basis source. The ORCID record is not archived by the kit, so no earlier dated copy exists, and no dated page of the PI is stored. The stored ORCID copy has no employment rows. Start is the capture year, lower bound: earliest dated source is our capture (D-0199, D-0202(1)); no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "Yunji Chen": {
   "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. The stored ORCID record (the census pi_basis source) names the post (bio or employment row) but gives no rank together with a start year, so D-0195 does not count it; ORCID is not archived by the kit and orcid.org is never contacted; no dated page for the PI is stored. Left open: owner ruling needed on D-0199 rung 3 for ORCID rows with no Wayback history."
@@ -2943,7 +3083,27 @@
   "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page http://www.jliip.org/ (stored 2026 capture) states the current post with no start year and no dated career line; no other dated official capture is stored. Wayback history of the page: queued with the shared slot (~7 min per request), not read before this commit; D-0199 rung 3 not yet usable. Left open."
  },
  "Chunjie Luo": {
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. The stored ORCID record (the census pi_basis source) names the post (bio or employment row) but gives no rank together with a start year, so D-0195 does not count it; ORCID is not archived by the kit and orcid.org is never contacted; no dated page for the PI is stored. Left open: owner ruling needed on D-0199 rung 3 for ORCID rows with no Wayback history."
+  "periods": [
+   {
+    "id": "override_period_chunjie_luo_2026_open",
+    "start": "2026",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-6977-929X/public-record.json",
+      "sha256": "4be295452a4a2e90a1960aef648014bd66a2a492f90a23ea91126bd3f1f0f851",
+      "quote": "Chunjie Luo is an associate professor at the Institute of Computing Technology, Chinese Academy of Sciences.",
+      "observed": "2026-12-15",
+      "kind": "observed_current_statement",
+      "json_pointer": "/biography/biography/value"
+     }
+    ],
+    "note": "D-0199 rung 3, D-0202(1) (2026-12-17): the PI's own ORCID biography, read from the copy stored in schools/cas/raw/school-captures.sqlite (fetched 2026-12-15; orcid.org not contacted) states a current post: associate professor at the Institute of Computing Technology, CAS. It is the census pi_basis source. The ORCID record is not archived by the kit, so no earlier dated copy exists, and no dated page of the PI is stored. The ORCID employment row for ICT has no dates and no role title. Start is the capture year, lower bound: earliest dated source is our capture (D-0199, D-0202(1)); no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "George Barmpalias": {
   "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page http://barmpalias.net (stored 2026 capture) states the current post with no start year and no dated career line; no other dated official capture is stored. Wayback history of the page: queued with the shared slot (~7 min per request), not read before this commit; D-0199 rung 3 not yet usable. Left open."
