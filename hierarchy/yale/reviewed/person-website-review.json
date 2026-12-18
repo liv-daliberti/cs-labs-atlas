@@ -317,6 +317,30 @@
    "reason": "WebSearch \"Ian Abraham Yale mechanical engineering Lab robotics exploration website\" (2026-12-14) returned the CoCuRo Lab site, which names him as its leader. The page text does not print \"Yale\", but the site is served from ialab.yale.edu and links mailto:ian.abraham@yale.edu (tie by host and mailto, not by words)."
   },
   {
+   "person": "Logan Wright",
+   "url": "https://www.lgwrightlab.com/",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T21:52:34+00:00",
+   "sha256": "e76b7aad0162a68707f8befcf52511fd20e16005988a7267abae6e6bf26ebbc6",
+   "name_quote": "Logan Wright Applied Physics Laboratory",
+   "tie_quote": "Logan Wright Applied Physics Laboratory Yale University",
+   "reason": "The Yale Engineering faculty-directory profile (engineering.yale.edu/research-and-faculty/faculty-directory/logan-wright) shows 'Website: Wright Lab' linking https://www.lgwrightlab.com/ (read with page.py --links 2026-12-18); replaces the earlier absence row, which missed that link."
+  },
+  {
+   "person": "Jessi Cisewski-Kehe",
+   "url": "https://www.jjckehe.com/home",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T21:56:24+00:00",
+   "sha256": "6d6fce3c26bcb4c7aad584532c3f743b6fe4194e7ae1fc88f96f7dce9b4a83fd",
+   "name_quote": "Jessi Cisewski Kehe Google Scholar",
+   "tie_quote": "followed by the Department of Statistics and Data Science at Yale University",
+   "reason": "Own site; the earlier selected address jessicisewskikehe.github.io is a stub that redirects (meta refresh) to it. The page names her and her time in Yale Statistics and Data Science (now at Wisconsin)."
+  },
+  {
    "person": "John Lafferty",
    "url": "https://web.archive.org/web/20181006024008id_/http://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
    "decision": "absence",
@@ -674,21 +698,16 @@
    ]
   },
   {
-   "person": "Logan Wright",
-   "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/logan-wright",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Read the official page that lists this person (https://engineering.yale.edu/research-and-faculty/faculty-directory/logan-wright); it links no personal or group website, and the linked-site sweep of the official profile pages (department, School of Medicine / SOM / Statistics profiles) on 2026-12-14 found none. WebSearch \"Logan Wright Yale website/lab\" (2026-12-14) returned only Yale profile pages and no site of the person or of a group they lead.",
-   "reviewer": "claude-s3-1214-websites",
+   "person": "James Aspnes",
+   "url": "http://www.cs.yale.edu/homes/aspnes/",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1212",
    "reviewed_on": "2026-12-14",
-   "at": "2026-12-14T17:52:02+00:00",
-   "sources": [
-    {
-     "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/logan-wright",
-     "sha256": "0987f7ed1ee2655e30bd80247353f6e92d7b4f2844e7c01cf21fd14a122eb206",
-     "quote": "Logan Wright Assistant Professor of Applied Physics"
-    }
-   ]
+   "at": "2026-12-14T17:53:05+00:00",
+   "sha256": "35df0b43211c2d80d1803f9c3eb1dfa4387b6052d1d5291150c43082a459e109",
+   "name_quote": "James Aspnes",
+   "tie_quote": "Harold W. Cheel Professor of Computer Science Yale University Department of Computer Science 51",
+   "reason": "The official page https://web.archive.org/web/20160404130647id_/http://cpsc.yale.edu:80/people/faculty (sha 500a487d2a91) links 'Website' beside this person to http://www.cs.yale.edu/homes/aspnes/. The live address no longer answers (host TLS chain broken, robots unreadable: live not fetched); read from the archived copy https://web.archive.org/web/20260910161431id_/http://www.cs.yale.edu/homes/aspnes/."
   },
   {
    "person": "Edieal Pinker",
