@@ -46,3 +46,10 @@ IIE supervisor holes: 223 PIs, 655 gap-years (2019, 2020, 2022, 2023). Closed by
 - Result: 486 of 655 gap-years closed, 59 PIs fully closed; gate 4 open items 224 to 165. Quotes in the 2022 items are transcribed from the image.
 - Still open: 2023 for every PI (no 2023 supervisor list found: CDX of dsjs2020, zsxx2020, zxtz2020 and kybm2020/dsyjs2020 checked; the 2023-03 candidate was a retest-line notice), plus 4 PI-years in 2019, 6 in 2020 and 1 in 2022 whose name is not on that year's list.
 - Not tried by this round: 2023 admissions catalogues (split to CAS-S4IIE-SRC-1218) and the 2021 image list (`W020201214543906988049.jpg`, memento 2021-01-02), which could close the 2020 stragglers.
+
+### Coordinator review of the IIE round (2026-12-18, D-0205)
+
+- 2019 and 2020 closures cite the IIE 导师介绍 articles "2019年招生导师列表" and "2020年招生导师列表" (Wayback mementos 2019-07-16 and 2020-05-22); every quote is verbatim in the stored text.
+- 2022 closures cite the 2022 supervisor list, published only as an image. The coordinator read 90 of the 187 rows against the worker's transcription: the 79 non-guest rows matched, and one misreading was corrected (张棪, first read as 张岩, now closed for 2022).
+- Guest supervisors (D-0205(2)): 33 PIs on the IIE roster carry 客座博导 or 客座硕导 rows; their gap years are closed like-for-like from the same lists. Whether a guest supervisor (several hold posts at other universities) is a CAS PI is a stage-3 basis question for the owner: 严寒冰 云晓春 刘吉强 包秀国 吴震 周渊 孙波 崔翔 张鸿 徐小琳 方滨兴 李瑞轩 林鹏 樊邦奎 汪立东 王丽宏 王勇 白硕 秦志光 程旭 舒敏 贺龙涛 贾焰 郭涛 金海 陈左宁 陈恭亮 陈训逊 韩臻 颜永红 高随祥 黄庆明 黄河燕.
+- Still open: 2023 for every IIE PI (no list found yet; the admissions-catalogue search CAS-S4IIE-SRC-1218 is running), plus a few 2019, 2020 and 2022 stragglers. The 2021 image list (published 2020-12) has not been read yet.
