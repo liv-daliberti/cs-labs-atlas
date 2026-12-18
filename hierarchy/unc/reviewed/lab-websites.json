@@ -7506,16 +7506,58 @@
   {
    "pi": "Daniel Szafir",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://danszafir.com/",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "sha256": "b094bfde3060505247b7cbb4f43e4381f0184e9f93b2d745f44be9060451a52e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://danszafir.com/",
+     "at": "2026-12-17T23:59:00+00:00",
+     "sha256": "b094bfde3060505247b7cbb4f43e4381f0184e9f93b2d745f44be9060451a52e",
+     "name_quote": "Daniel Szafir Associate Professor Department of C",
+     "tie_quote": "I direct the Interactive Robotics and Novel Technologies Laboratory (IRON Lab)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (heading 'Daniel J. Szafir'; contact block prints 'Daniel Szafir Associate Professor Department of Computer Science University of North Carolina at Chapel Hill', says 'I am an Associate Professor of Computer Science at the University of North Carolina at Chapel Hill' and that he directs the IRON Lab). Found by web search, fetched and stored with the kit 2026-12-17."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage (heading 'Daniel J. Szafir'; contact block prints 'Daniel Szafir Associate Professor Department of Computer Science University of North Carolina at Chapel Hill', says 'I am an Associate Professor of Computer Science at the University of North Carolina at Chapel Hill' and that he directs the IRON Lab). Found by web search, fetched and stored with the kit 2026-12-17.",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "rejected_url": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://danszafir.com/",
+     "at": "2026-12-17T23:59:00+00:00",
+     "sha256": "b094bfde3060505247b7cbb4f43e4381f0184e9f93b2d745f44be9060451a52e",
+     "name_quote": "Daniel Szafir Associate Professor Department of C",
+     "tie_quote": "I direct the Interactive Robotics and Novel Technologies Laboratory (IRON Lab)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage (heading 'Daniel J. Szafir'; contact block prints 'Daniel Szafir Associate Professor Department of Computer Science University of North Carolina at Chapel Hill', says 'I am an Associate Professor of Computer Science at the University of North Carolina at Chapel Hill' and that he directs the IRON Lab). Found by web search, fetched and stored with the kit 2026-12-17."
+    }
+   ],
+   "verification_quote": "daniel szafir daniel szafir about cv publications teaching contact am an associate professor "
   },
   {
    "pi": "Danielle Szafir",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (pending_archive): department_listing https://catalog.unc.edu/undergraduate/departments/computer-science/: ok_wayback; department_listing https://catalog.unc.edu/graduate/schools-departments/computer-science/: ok_wayback; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcatalog.unc.edu%2Fgraduate%2Fschools-departments%2Fstatistics-operations-research%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred; wayback_pending https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcatalog.unc.edu%2Fundergraduate%2Fdepartments%2Fstatistics-operations-research%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest: wayback_deferred.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T09:45:57+00:00",
    "checks": [
     {
@@ -7567,6 +7609,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcatalog.unc.edu%2Fundergraduate%2Fdepartments%2Fstatistics-operations-research%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-12-13T09:45:57+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://danielleszafir.com/",
+     "at": "2026-12-17T23:59:00+00:00",
+     "sha256": "634bcb851f6e05fe61f2c8ff670751c756ba83a4a9aa0292625ba8898dea670a",
+     "name_quote": "Danielle Albers Szafir VisuaLab @ UNC-Chapel Hill danielle.szafir {at} cs.unc.edu",
+     "tie_quote": "I am an Assistant Professor in the Department of Computer Science at the University of North Carolina-Chapel Hill and direct the UNC/CU VisuaLab",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own homepage; prints the form 'Danielle Albers Szafir' (registered as an alias in census-overrides-school.json with evidence) and her UNC CS post and lab."
     }
    ],
    "places_checked": [
@@ -7576,11 +7630,38 @@
    "checked_at": "2026-12-13T09:45:57+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "pending_archive",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://danielleszafir.com/",
+   "kind": "pi_homepage",
+   "sha256": "634bcb851f6e05fe61f2c8ff670751c756ba83a4a9aa0292625ba8898dea670a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://danielleszafir.com/",
+     "at": "2026-12-17T23:59:00+00:00",
+     "sha256": "634bcb851f6e05fe61f2c8ff670751c756ba83a4a9aa0292625ba8898dea670a",
+     "name_quote": "Danielle Albers Szafir VisuaLab @ UNC-Chapel Hill danielle.szafir {at} cs.unc.edu",
+     "tie_quote": "I am an Assistant Professor in the Department of Computer Science at the University of North Carolina-Chapel Hill and direct the UNC/CU VisuaLab",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own homepage; prints the form 'Danielle Albers Szafir' (registered as an alias in census-overrides-school.json with evidence) and her UNC CS post and lab."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own homepage; prints the form 'Danielle Albers Szafir' (registered as an alias in census-overrides-school.json with evidence) and her UNC CS post and lab.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "danielle szafir danielle albers szafir visualab unc chapel hill danielle szafir at cs unc edu h"
   },
   {
    "pi": "Praneeth Chakravarthula",
@@ -9142,7 +9223,7 @@
      "note": "His personal page found by web search, read with the kit."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
    "verification_reason": "His personal page found by web search, read with the kit.",
    "review_prior": {
@@ -9151,7 +9232,7 @@
     "url": null,
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verification_quote": "eaching mentoring service industry rest of life links notes raghavendra pradyumna pothukuchi william kenan jr fellow assistant professor dept of computer science adjunct as"
   },
   {
    "pi": "Xiaoming Liu",
