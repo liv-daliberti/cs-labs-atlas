@@ -11,7 +11,16 @@
     "quote": "Kuan-Hao Huang"
    }
   ],
-  "review_note": "claude-tamu-1218 2026-12-18: stage-3 homes review (TAMU-G3-1218); the census-additions extractor matched a name inside a longer name."
+  "review_note": "claude-tamu-1218 2026-12-18: stage-3 homes review (TAMU-G3-1218); the census-additions extractor matched a name inside a longer name.",
+  "home_department_unresolved": true,
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20250606092628id_/https://engineering.tamu.edu/profile-data.json",
+    "sha256": "0db1763e1714eda507caefe8b2a4fe0f917e566d438849c563b18a6a55c77941",
+    "quote": "Kuan-Hao Huang"
+   }
+  ],
+  "why_home_department": "Not a TAMU faculty member: excluded in census-overrides (the stage-2 listing match was inside the record 'Kuan-Hao Huang'), so no home department is asserted. claude-tamu-1218, 2026-12-18."
  },
  "Ergun Akleman": {
   "home_department": "Performance, Visualization & Fine Arts",
@@ -1753,5 +1762,42 @@
     "qualification": "The College of Engineering profile feed capture lists the PI's own record, tagged regular faculty, with this professor title (the CSE listing reads the feed's CSE-tagged records only). feed_years.py."
    }
   ]
+ },
+ "Xia Ben Hu": {
+  "home_department": "Computer Science and Engineering",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20190324233756id_/https://engineering.tamu.edu/profile-data.json",
+    "sha256": "bbf7275b36c79cde4b18f5cef4303dd519baaa8d66dd177268c371b954ecd0c4",
+    "quote": "Xia (Ben) Hu [...] /cse/profiles/hu-xia.html"
+   }
+  ],
+  "why_home_department": "The census addition 'Xia Ben Hu' is the CSE faculty member Xia Hu (reviewed native merge in census-name-aliases.json); the feed record files the person under /cse/profiles/. The row exists only because the homes tool gives a merged addition alias its own row. claude-tamu-1218, 2026-12-18."
+ },
+ "Ali Mostafavi": {
+  "home_department": "Civil and Environmental Engineering",
+  "home_department_evidence": [
+   {
+    "url": "https://engineering.tamu.edu/profile-data.json",
+    "sha256": "4d950083cf232955937832b5edfe066ccd568ffa6a36a0acffc607cbf72b33c9",
+    "quote": "Ali Mostafavi [...] Professor, Civil & Environmental Engineering"
+   }
+  ],
+  "why_home_department": "The person's own title in the College of Engineering feed is 'Professor, Civil & Environmental Engineering'; the CSE listing includes the record through its CSE tag only, and no title names a CSE professorship (R-HOME-01). Basis: title tier 1. claude-tamu-1218, 2026-12-18."
+ },
+ "P. R. Kumar": {
+  "home_department": "Electrical and Computer Engineering",
+  "also_home_departments": [
+   "Industrial and Systems Engineering"
+  ],
+  "primary_stated": true,
+  "home_department_evidence": [
+   {
+    "url": "https://engineering.tamu.edu/profile-data.json",
+    "sha256": "4d950083cf232955937832b5edfe066ccd568ffa6a36a0acffc607cbf72b33c9",
+    "quote": "P.R. Kumar [...] [\"Faculty\", \"electrical\"], [\"Affiliated Faculty\", \"industrial\"] [...] Professor, Electrical & Computer Engineering and Industrial & Systems Engineering"
+   }
+  ],
+  "why_home_department": "The title names both units ('Professor, Electrical & Computer Engineering and Industrial & Systems Engineering'); the same feed record states which is primary: it files the person as Faculty of 'electrical' and as Affiliated Faculty of 'industrial'. Home ECE, ISEN kept as a secondary appointment (R-HOME-01). claude-tamu-1218, 2026-12-18."
  }
 }
