@@ -499,23 +499,6 @@
    ]
   },
   {
-   "person": "Mark Grechanik",
-   "url": "https://cs.uic.edu/faculty-staff/faculty/",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Sweep 2026-12-18 by claude-uic-websites-1218: the official profile/listing was read for links; web search not run (budget); The profile's personal link www.cs.uic.edu/~drmark/ forwards (301) to https://drmark.tech, whose start page returns no readable text (JavaScript only): needs a browser render.",
-   "reviewer": "claude-uic-websites-1218",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T17:07:56+00:00",
-   "sources": [
-    {
-     "url": "https://cs.uic.edu/faculty-staff/faculty/",
-     "sha256": "01308d175959261e3d98bfddc085221ea3147ab1ef771e4173a216deceac0dac",
-     "quote": "Grechanik"
-    }
-   ]
-  },
-  {
    "person": "Leilah Lyons",
    "url": "https://cs.uic.edu/faculty-staff/faculty/",
    "decision": "absence",
@@ -580,23 +563,6 @@
      "url": "https://cs.uic.edu/faculty-staff/faculty/",
      "sha256": "01308d175959261e3d98bfddc085221ea3147ab1ef771e4173a216deceac0dac",
      "quote": "Yan"
-    }
-   ]
-  },
-  {
-   "person": "Michael J Curry",
-   "url": "https://cs.uic.edu/faculty-staff/faculty/",
-   "decision": "absence",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "Sweep 2026-12-18 by claude-uic-websites-1218: the official profile/listing was read for links; personal-page address tried: cs.uic.edu/~mjc/ (no usable page); web search 'Michael J Curry UIC homepage' run, no personal or lab site returned.",
-   "reviewer": "claude-uic-websites-1218",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T17:07:56+00:00",
-   "sources": [
-    {
-     "url": "https://cs.uic.edu/faculty-staff/faculty/",
-     "sha256": "01308d175959261e3d98bfddc085221ea3147ab1ef771e4173a216deceac0dac",
-     "quote": "Curry"
     }
    ]
   },
@@ -1559,6 +1525,47 @@
    "name_quote": "Negar Soheili Azad",
    "tie_quote": "Information and Decision Sciences department in the College of Business Administration, University of Illinois at Chicago",
    "reason": "Independent ownership review (fix): Coordinator 12-18 (Wayback uic2): the \"Personal Page\" her UIC profile links (nazad.people.uic.edu; live fetch timed out), archived 2022-04."
+  },
+  {
+   "person": "Michael J Curry",
+   "reviewer": "claude-s3-1216-uic-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T17:55:25+00:00",
+   "decision": "website_found",
+   "url": "https://currymj.github.io/",
+   "sha256": "f2956e05648042a0ce20951696248814a7668e2a4a66ca8b8917814b0bc6e837",
+   "name_quote": "Michael J. Curry",
+   "tie_quote": "I am an assistant professor of computer science at the University of Illinois Chicago",
+   "reason": "Independent ownership review (fix): Websites audit r1 fix (12-18): his own homepage (title \"Michael J. Curry Academic Web Page\") states his UIC CS assistant professorship; the sweep missed it."
+  },
+  {
+   "person": "Yue Yin",
+   "reviewer": "claude-s3-1216-uic-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T17:55:25+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Coordinator 12-18: her official College of Education profile links only a Google Docs CV (docs.google.com/document/d/111jlWst.../edit), a document, not a homepage or lab site; no other own site found.",
+   "sources": [
+    {
+     "url": "https://education.uic.edu/profiles/yue-yin/",
+     "sha256": "c9e76bc813a5194916f1ba942493e40e2c5e8cd16013e35a5cb0abe50eba11ea",
+     "quote": "Yue Yin is a professor in the Department of Educational Psych"
+    }
+   ]
+  },
+  {
+   "person": "Mark Grechanik",
+   "reviewer": "claude-s3-1216-uic-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T17:55:25+00:00",
+   "decision": "website_found",
+   "url": "https://drmark.tech/",
+   "sha256": "32a574b08626f25f49fa2a526adb8220d620eaa07da8e71ef9c24f277ab0a231",
+   "name_quote": "Dr. Mark Grechanik Associate Professor of Computer Science",
+   "tie_quote": "This dedication to student success was recognized with a prestigious academic UIC award",
+   "reason": "Independent ownership review (fix): Websites audit r1 fix (12-18): his official CS profile links https://www.cs.uic.edu/~drmark/, which answers 301 to https://drmark.tech (JavaScript-only); JS-rendered DOM (js_render 12-18) names him as Associate Professor of CS and director of LARISSSA, and cites his UIC teaching award."
   }
  ]
 }

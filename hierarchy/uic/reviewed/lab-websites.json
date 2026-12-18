@@ -1141,8 +1141,8 @@
   {
    "pi": "Mark Grechanik",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-uic-websites-1218, 2026-12-18): Sweep 2026-12-18 by claude-uic-websites-1218: the official profile/listing was read for links; web search not run (budget); The profile's personal link www.cs.uic.edu/~drmark/ forwards (301) to https://drmark.tech, whose start page returns no readable text (JavaScript only): needs a browser render.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T12:41:59+00:00",
    "checks": [
     {
@@ -1198,12 +1198,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://cs.uic.edu/faculty-staff/faculty/",
-     "at": "2026-12-18T17:07:56+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "01308d175959261e3d98bfddc085221ea3147ab1ef771e4173a216deceac0dac",
-     "quote": "Grechanik"
+     "source": "web_search_reviewed",
+     "url": "https://drmark.tech/",
+     "at": "2026-12-18T17:55:25+00:00",
+     "sha256": "32a574b08626f25f49fa2a526adb8220d620eaa07da8e71ef9c24f277ab0a231",
+     "name_quote": "Dr. Mark Grechanik Associate Professor of Computer Science",
+     "tie_quote": "This dedication to student success was recognized with a prestigious academic UIC award",
+     "reviewer": "claude-s3-1216-uic-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Websites audit r1 fix (12-18): his official CS profile links https://www.cs.uic.edu/~drmark/, which answers 301 to https://drmark.tech (JavaScript-only); JS-rendered DOM (js_render 12-18) names him as Associate Professor of CS and director of LARISSSA, and cites his UIC teaching award."
     }
    ],
    "places_checked": [
@@ -1213,18 +1217,38 @@
    "checked_at": "2026-12-18T12:41:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Sweep 2026-12-18 by claude-uic-websites-1218: the official profile/listing was read for links; web search not run (budget); The profile's personal link www.cs.uic.edu/~drmark/ forwards (301) to https://drmark.tech, whose start page returns no readable text (JavaScript only): needs a browser render.",
-   "review_sources": [
+   "url": "https://drmark.tech/",
+   "kind": "pi_homepage",
+   "sha256": "32a574b08626f25f49fa2a526adb8220d620eaa07da8e71ef9c24f277ab0a231",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://cs.uic.edu/faculty-staff/faculty/",
-     "sha256": "01308d175959261e3d98bfddc085221ea3147ab1ef771e4173a216deceac0dac",
-     "quote": "Grechanik"
+     "source": "web_search_reviewed",
+     "url": "https://drmark.tech/",
+     "at": "2026-12-18T17:55:25+00:00",
+     "sha256": "32a574b08626f25f49fa2a526adb8220d620eaa07da8e71ef9c24f277ab0a231",
+     "name_quote": "Dr. Mark Grechanik Associate Professor of Computer Science",
+     "tie_quote": "This dedication to student success was recognized with a prestigious academic UIC award",
+     "reviewer": "claude-s3-1216-uic-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Websites audit r1 fix (12-18): his official CS profile links https://www.cs.uic.edu/~drmark/, which answers 301 to https://drmark.tech (JavaScript-only); JS-rendered DOM (js_render 12-18) names him as Associate Professor of CS and director of LARISSSA, and cites his UIC teaching award."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Websites audit r1 fix (12-18): his official CS profile links https://www.cs.uic.edu/~drmark/, which answers 301 to https://drmark.tech (JavaScript-only); JS-rendered DOM (js_render 12-18) names him as Associate Professor of CS and director of LARISSSA, and cites his UIC teaching award.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "dr mark grechanik associate professor of computer science home about research publications fundin"
   },
   {
    "pi": "Andrew Johnson",
@@ -7717,8 +7741,8 @@
   {
    "pi": "Michael J Curry",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "reviewed (claude-uic-websites-1218, 2026-12-18): Sweep 2026-12-18 by claude-uic-websites-1218: the official profile/listing was read for links; personal-page address tried: cs.uic.edu/~mjc/ (no usable page); web search 'Michael J Curry UIC homepage' run, no personal or lab site returned.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T15:02:22+00:00",
    "checks": [
     {
@@ -7757,12 +7781,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://cs.uic.edu/faculty-staff/faculty/",
-     "at": "2026-12-18T17:07:56+00:00",
-     "result": "reviewed_new_arrival_no_site_yet",
-     "sha256": "01308d175959261e3d98bfddc085221ea3147ab1ef771e4173a216deceac0dac",
-     "quote": "Curry"
+     "source": "web_search_reviewed",
+     "url": "https://currymj.github.io/",
+     "at": "2026-12-18T17:55:25+00:00",
+     "sha256": "f2956e05648042a0ce20951696248814a7668e2a4a66ca8b8917814b0bc6e837",
+     "name_quote": "Michael J. Curry",
+     "tie_quote": "I am an assistant professor of computer science at the University of Illinois Chicago",
+     "reviewer": "claude-s3-1216-uic-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Websites audit r1 fix (12-18): his own homepage (title \"Michael J. Curry Academic Web Page\") states his UIC CS assistant professorship; the sweep missed it."
     }
    ],
    "places_checked": [
@@ -7772,18 +7800,38 @@
    "checked_at": "2026-12-18T15:02:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Sweep 2026-12-18 by claude-uic-websites-1218: the official profile/listing was read for links; personal-page address tried: cs.uic.edu/~mjc/ (no usable page); web search 'Michael J Curry UIC homepage' run, no personal or lab site returned.",
-   "review_sources": [
+   "url": "https://currymj.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "f2956e05648042a0ce20951696248814a7668e2a4a66ca8b8917814b0bc6e837",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://cs.uic.edu/faculty-staff/faculty/",
-     "sha256": "01308d175959261e3d98bfddc085221ea3147ab1ef771e4173a216deceac0dac",
-     "quote": "Curry"
+     "source": "web_search_reviewed",
+     "url": "https://currymj.github.io/",
+     "at": "2026-12-18T17:55:25+00:00",
+     "sha256": "f2956e05648042a0ce20951696248814a7668e2a4a66ca8b8917814b0bc6e837",
+     "name_quote": "Michael J. Curry",
+     "tie_quote": "I am an assistant professor of computer science at the University of Illinois Chicago",
+     "reviewer": "claude-s3-1216-uic-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Websites audit r1 fix (12-18): his own homepage (title \"Michael J. Curry Academic Web Page\") states his UIC CS assistant professorship; the sweep missed it."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Websites audit r1 fix (12-18): his own homepage (title \"Michael J. Curry Academic Web Page\") states his UIC CS assistant professorship; the sweep missed it.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "michael curry academic web page am an assistant professor of computer science at the universi"
   },
   {
    "pi": "Wenhao Luo",
@@ -17787,8 +17835,8 @@
   {
    "pi": "Yue Yin",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216-uic-websites, 2026-12-18): Coordinator 12-18: her official College of Education profile links only a Google Docs CV (docs.google.com/document/d/111jlWst.../edit), a document, not a homepage or lab site; no other own site found.",
    "audited_at": "2026-12-18T14:44:50+00:00",
    "checks": [
     {
@@ -17854,6 +17902,14 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "736a27df44894e357ab8c44bd403a469f13f4232e8d942d7440e2c21e511effd"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://education.uic.edu/profiles/yue-yin/",
+     "at": "2026-12-18T17:55:25+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c9e76bc813a5194916f1ba942493e40e2c5e8cd16013e35a5cb0abe50eba11ea",
+     "quote": "Yue Yin is a professor in the Department of Educational Psych"
     }
    ],
    "places_checked": [
@@ -17866,36 +17922,18 @@
    "checked_at": "2026-12-18T14:44:50+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://docs.google.com/document/d/111jlWstjLBmpGmGYqALwaSTFVvm4rf6L/edit",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://education.uic.edu/profiles/yue-yin/",
-   "sha256": "736a27df44894e357ab8c44bd403a469f13f4232e8d942d7440e2c21e511effd",
-   "evidence": {
-    "url": "https://docs.google.com/document/d/111jlWstjLBmpGmGYqALwaSTFVvm4rf6L/edit",
-    "sha256": "736a27df44894e357ab8c44bd403a469f13f4232e8d942d7440e2c21e511effd",
-    "quote": "Yue Yin CV 2025.docx - Google Docs This browser version is no longe"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "department_listing_link",
-     "url": "https://docs.google.com/document/d/111jlWstjLBmpGmGYqALwaSTFVvm4rf6L/edit",
-     "at": "2026-12-18T14:44:44+00:00",
-     "result": "listed",
-     "anchor": "Yue Yin, PhD",
-     "on": "https://education.uic.edu/profiles/yue-yin/",
-     "sha256": "c9e76bc813a5194916f1ba942493e40e2c5e8cd16013e35a5cb0abe50eba11ea"
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "yue yin cv 2025 docx google docs javascript isn enabled in your browser so this file ca"
+   "rejected_url": "https://docs.google.com/document/d/111jlWstjLBmpGmGYqALwaSTFVvm4rf6L/edit",
+   "rejected_reason": "Coordinator 12-18: her official College of Education profile links only a Google Docs CV (docs.google.com/document/d/111jlWst.../edit), a document, not a homepage or lab site; no other own site found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://education.uic.edu/profiles/yue-yin/",
+     "sha256": "c9e76bc813a5194916f1ba942493e40e2c5e8cd16013e35a5cb0abe50eba11ea",
+     "quote": "Yue Yin is a professor in the Department of Educational Psych"
+    }
+   ]
   },
   {
    "pi": "J. Christopher Westland",
