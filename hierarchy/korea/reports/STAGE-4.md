@@ -4,7 +4,7 @@
 
 Session claude-s4-1217 (task KOREA-S4-1217), branch agent/korea-s4b. Gate 4 had 77 open items, all "no period, listing years []"
 (census additions admitted on undated or 2026 sources). Each now has a reviewed period in `census-overrides-school.json`
-(`<name>.periods`, reviewed `s4_addperiods_20261217`), except two that stay open with `why_no_period`.
+(`<name>.periods`, reviewed `s4_addperiods_20261217`), except one that stays open with `why_no_period`.
 
 | rung / kind | PIs | start years |
 |---|---|---|
@@ -12,9 +12,9 @@ Session claude-s4-1217 (task KOREA-S4-1217), branch agent/korea-s4b. Gate 4 had 
 | own page or portal career span / appointment statement (D-0151), `profile_career_span`, `explicit_appointment_statement` | 20 | 1993-2025 |
 | earliest dated official capture, Wayback (D-0189 rung 2), `earliest_dated_official_profile` | 13 | 2017-2025 |
 | observed current statement (D-0199), `observed_current_statement` | 5 | 2026 |
-| left open | 2 | |
+| left open | 1 | |
 
-Gate 4: 77 open before, 2 after (the two carry `why_no_period`).
+Gate 4: 77 open before, 1 after (Jae-Bok Song, which carries `why_no_period`).
 
 Notes on the choices:
 - ORCID rows were read only from the copies stored in `schools/korea/raw/school-captures.sqlite` (orcid.org never contacted). Each period quotes
@@ -37,7 +37,13 @@ Notes on the choices:
 - Flagged for review: Nakju Doh's start 2006 pairs two parallel lists (dates and posts) by row order; Hyunwoo J. Kim's ORCID shows a KAIST row from
   2025-02 but no endDate on the Korea University rows, so no end is claimed; Yong Sin Kim's page says "In 2014, he joined the faculty" without a rank.
 
+Emeritus review (coordinator, D-0197(4)): the security portal lists Jong In Lim and Jin Young Choi as 명예교수 with no dated retirement.
+Lim now ends 2019 (last dated independent source: the 2019 CyCon proceedings; the 2017-2024 faculty-portal copies repeat one unchanged profile).
+Choi ends 2023 (his own People page footer 'Copyright © 2023'; no Wayback copy of the page). Both are lower-confidence ends, flagged. A stored-text
+search of the other 73 PIs for 명예교수, 정년, Emeritus, retired and 前 found no other emeritus or retired tag (Dong Hoon Lee already ends 2024).
+HeeSeok Kim: the 2026-08-10 Korea University Sejong Campus page naming him professor in the Department of AI Cyber Security is official, so his
+period (start 2026, `earliest_dated_official_profile`) is closed.
+
 Left open:
-- HeeSeok Kim: no rank on his ORCID row; the only page naming him a professor is a 2026 KU ROTC bulletin (not his own page or an official profile).
 - Jae-Bok Song: listed by the School of Mechanical Engineering under Emeritus Faculty; his census page is an academy-membership list (the year is
   the membership year); no employment rows on his ORCID record.
