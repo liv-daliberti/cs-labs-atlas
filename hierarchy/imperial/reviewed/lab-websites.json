@@ -1174,7 +1174,7 @@
    "pi": "Yi-Ke Guo",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "reason": "reviewed (claude-imperial-sweepR-1218, 2026-12-18): His Imperial profile address (profiles.imperial.ac.uk/y.guo) answers 404 on 2026-12-18, so no current profile could be read; the archived staff listing names him Director, Data Science Institute and links the Discovery Science Group address dsg.doc.ic.ac.uk, which now redirects to the Data Science Institute home page that does not name him. dblp-listed doc.ic.ac.uk/~yg/ is only a forward to the Imperial profile address. No personal webpage or group site that he leads was found.",
    "audited_at": "2026-12-18T13:33:37+00:00",
    "checks": [
     {
@@ -1263,10 +1263,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20230329080313id_/https://www.imperial.ac.uk/computing/people/academic-staff/",
-     "at": "2026-12-18T17:08:47+00:00",
+     "at": "2026-12-18T19:04:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "e2a4acaa9b85bfad8f7a7cf9c9a4fb11e3962597b4d020a0f1defdacf02207d0",
-     "quote": "Yi-Ke Guo"
+     "quote": "Director, Data Science Institute"
     }
    ],
    "places_checked": [
@@ -1286,12 +1286,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "rejected_reason": "His Imperial profile address (profiles.imperial.ac.uk/y.guo) answers 404 on 2026-12-18, so no current profile could be read; the archived staff listing names him Director, Data Science Institute and links the Discovery Science Group address dsg.doc.ic.ac.uk, which now redirects to the Data Science Institute home page that does not name him. dblp-listed doc.ic.ac.uk/~yg/ is only a forward to the Imperial profile address. No personal webpage or group site that he leads was found.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20230329080313id_/https://www.imperial.ac.uk/computing/people/academic-staff/",
      "sha256": "e2a4acaa9b85bfad8f7a7cf9c9a4fb11e3962597b4d020a0f1defdacf02207d0",
-     "quote": "Yi-Ke Guo"
+     "quote": "Director, Data Science Institute"
     }
    ]
   },
@@ -1570,8 +1570,8 @@
   {
    "pi": "Ian Hodkinson",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://www.imperial.ac.uk/computing/people/academic-staff/: ok_wayback; department_listing_link https://www.doc.ic.ac.uk/~imh/: listed; department_listing https://www.imperial.ac.uk/computing/people/photos/academic/: ok_wayback; department_listing_link http://www.doc.ic.ac.uk/~imh/: listed; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T12:39:14+00:00",
    "checks": [
     {
@@ -1650,6 +1650,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "eff3ba09e5a7cf61e38771cceadd4c2e008f7da58823050dceb0d4ce7301fbdb"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.doc.ic.ac.uk/~imh/frames_website/home.html",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "aa21962e98157e87eac52a28dbbe474eb7f2fac9595f4929cb5b761b2708eb6e",
+     "name_quote": "Ian Hodkinson",
+     "tie_quote": "Ian Hodkinson Emeritus professor of logic and computation, Department of Computing, Imperial College",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on doc.ic.ac.uk, which is the Imperial Department of Computing host, not another institution (site_at_other_institution was wrong). The frameset root https://www.doc.ic.ac.uk/~imh/ (sha eff3ba09e5a7cf61e38771cceadd4c2e008f7da58823050dceb0d4ce7301fbdb) has the title Ian Hodkinson but no text, so its content frame home.html is given. The Imperial Computing staff listing links ~imh under the anchor Prof. Ian Hodkinson. Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -1661,24 +1673,47 @@
    "checked_at": "2026-12-18T12:39:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://www.doc.ic.ac.uk/~imh/",
-   "kind": "other_institution_site",
+   "url": "https://www.doc.ic.ac.uk/~imh/frames_website/home.html",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.imperial.ac.uk/computing/people/academic-staff/",
-   "sha256": "eff3ba09e5a7cf61e38771cceadd4c2e008f7da58823050dceb0d4ce7301fbdb",
+   "sha256": "aa21962e98157e87eac52a28dbbe474eb7f2fac9595f4929cb5b761b2708eb6e",
    "evidence": {
     "url": "https://www.doc.ic.ac.uk/~imh/",
     "sha256": "eff3ba09e5a7cf61e38771cceadd4c2e008f7da58823050dceb0d4ce7301fbdb",
     "quote": "Ian Hodkinson <P>Viewing this page requires a browser capable of displayi"
    },
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.doc.ic.ac.uk/~imh/frames_website/home.html",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "aa21962e98157e87eac52a28dbbe474eb7f2fac9595f4929cb5b761b2708eb6e",
+     "name_quote": "Ian Hodkinson",
+     "tie_quote": "Ian Hodkinson Emeritus professor of logic and computation, Department of Computing, Imperial College",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage on doc.ic.ac.uk, which is the Imperial Department of Computing host, not another institution (site_at_other_institution was wrong). The frameset root https://www.doc.ic.ac.uk/~imh/ (sha eff3ba09e5a7cf61e38771cceadd4c2e008f7da58823050dceb0d4ce7301fbdb) has the title Ian Hodkinson but no text, so its content frame home.html is given. The Imperial Computing staff listing links ~imh under the anchor Prof. Ian Hodkinson. Read live 2026-12-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage on doc.ic.ac.uk, which is the Imperial Department of Computing host, not another institution (site_at_other_institution was wrong). The frameset root https://www.doc.ic.ac.uk/~imh/ (sha eff3ba09e5a7cf61e38771cceadd4c2e008f7da58823050dceb0d4ce7301fbdb) has the title Ian Hodkinson but no text, so its content frame home.html is given. The Imperial Computing staff listing links ~imh under the anchor Prof. Ian Hodkinson. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_at_other_institution",
+    "url": "https://www.doc.ic.ac.uk/~imh/",
+    "rejected_url": null
+   },
+   "verification_quote": "ian hodkinson location ian hodkinson emeritus professor of logic and computation department o"
   },
   {
    "pi": "Michael Huth",
@@ -2795,7 +2830,7 @@
    "pi": "Jeff Magee",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.imperial.ac.uk/computing/people/academic-staff/: ok_wayback; department_listing https://www.imperial.ac.uk/computing/people/photos/academic/: ok_wayback; school_profile http://www.imperial.ac.uk/people/j.magee: ok; school_profile_link https://profiles.imperial.ac.uk/j.magee#profile-tab-menu: listed; 3 further dated checks retained.",
+   "reason": "reviewed (claude-imperial-sweepR-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk/j.magee) lists him as Emeritus Professor of Computing and links only ORCID and the Distributed Software Engineering group page. That page (wp.doc.ic.ac.uk/dse/, read live 2026-12-18) names Prof. Morris Sloman as Head of Section and does not mention Magee, so it is not a group he leads. His old doc.ic.ac.uk/~jnm/ address is a meta refresh to his Imperial profile.",
    "audited_at": "2026-12-18T12:39:36+00:00",
    "checks": [
     {
@@ -2870,6 +2905,22 @@
      "via": "dblp_person_url",
      "final_url": "https://profiles.imperial.ac.uk/j.magee",
      "sha256": "e22cc9b368778c33f12ae4257b39089aa27a94e224b11e2a5a4a1c8ab258d3aa"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.imperial.ac.uk/j.magee",
+     "at": "2026-12-18T19:04:21+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "e22cc9b368778c33f12ae4257b39089aa27a94e224b11e2a5a4a1c8ab258d3aa",
+     "quote": "Emeritus Professor of Computing"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://wp.doc.ic.ac.uk/dse/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "5aed31c5bd2e09d043d2ebe99bb68b6ce4c48c376e01e4de2e520eba89ec9d40",
+     "quote": "Prof. Morris Sloman (Head of Section)"
     }
    ],
    "places_checked": [
@@ -2887,7 +2938,19 @@
    "upstream_audit_reason": "emeritus appointment, no lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk/j.magee) lists him as Emeritus Professor of Computing and links only ORCID and the Distributed Software Engineering group page. That page (wp.doc.ic.ac.uk/dse/, read live 2026-12-18) names Prof. Morris Sloman as Head of Section and does not mention Magee, so it is not a group he leads. His old doc.ic.ac.uk/~jnm/ address is a meta refresh to his Imperial profile.",
+   "review_sources": [
+    {
+     "url": "https://profiles.imperial.ac.uk/j.magee",
+     "sha256": "e22cc9b368778c33f12ae4257b39089aa27a94e224b11e2a5a4a1c8ab258d3aa",
+     "quote": "Emeritus Professor of Computing"
+    },
+    {
+     "url": "http://wp.doc.ic.ac.uk/dse/",
+     "sha256": "5aed31c5bd2e09d043d2ebe99bb68b6ce4c48c376e01e4de2e520eba89ec9d40",
+     "quote": "Prof. Morris Sloman (Head of Section)"
+    }
+   ]
   },
   {
    "pi": "Julie McCann",
@@ -4350,7 +4413,7 @@
    "pi": "Guang-Zhong Yang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "reason": "reviewed (claude-imperial-sweepR-1218, 2026-12-18): His Imperial profile address (profiles.imperial.ac.uk/g.z.yang) answers 404 on 2026-12-18, so no current profile could be read; the archived staff listing names him Director, The Hamlyn Centre and links ~gzy on doc.ic.ac.uk without a readable own page being stored. No personal webpage or group site that he leads was read.",
    "audited_at": "2026-12-18T14:18:49+00:00",
    "checks": [
     {
@@ -4442,10 +4505,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://web.archive.org/web/20190204160731id_/http://www.imperial.ac.uk:80/computing/people/academic-staff/",
-     "at": "2026-12-18T17:08:47+00:00",
+     "at": "2026-12-18T19:04:21+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "67ae77899a335224fce2f8c7b4476d1ebe611d888a5b80b4b0049642d10e4547",
-     "quote": "Guang-Zhong Yang"
+     "quote": "Director, The Hamlyn Centre"
     }
    ],
    "places_checked": [
@@ -4465,12 +4528,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "rejected_reason": "His Imperial profile address (profiles.imperial.ac.uk/g.z.yang) answers 404 on 2026-12-18, so no current profile could be read; the archived staff listing names him Director, The Hamlyn Centre and links ~gzy on doc.ic.ac.uk without a readable own page being stored. No personal webpage or group site that he leads was read.",
    "review_sources": [
     {
      "url": "https://web.archive.org/web/20190204160731id_/http://www.imperial.ac.uk:80/computing/people/academic-staff/",
      "sha256": "67ae77899a335224fce2f8c7b4476d1ebe611d888a5b80b4b0049642d10e4547",
-     "quote": "Guang-Zhong Yang"
+     "quote": "Director, The Hamlyn Centre"
     }
    ]
   },
@@ -8427,8 +8490,8 @@
   {
    "pi": "Antonio Filieri",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://www.imperial.ac.uk/computing/people/academic-staff/: ok_wayback; department_listing_link http://www.antonio.filieri.name/: listed; department_listing https://www.imperial.ac.uk/computing/people/photos/academic/: ok_wayback; department_listing_link http://www.doc.ic.ac.uk/~afilieri: listed; 4 further dated checks retained.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-imperial-sweepR-1218, 2026-12-18): The Imperial Computing staff listing links his own site http://www.antonio.filieri.name/ (anchor Dr Antonio Filieri), and his old doc.ic.ac.uk/~afilieri page only forwards to it (\"Go to antonio.filieri.name\"). The kit refused a live read of antonio.filieri.name on 2026-12-18 (robots unknown), so the page could not be read; Wayback not used. doc.ic.ac.uk is the Imperial host, so site_at_other_institution was wrong. Not proof the site has no content.",
    "audited_at": "2026-12-18T13:06:45+00:00",
    "checks": [
     {
@@ -8507,6 +8570,22 @@
      "url": "https://orcid.org/0000-0001-9646-646X/person.json",
      "at": "2026-12-18T13:06:45+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20230329080313id_/https://www.imperial.ac.uk/computing/people/academic-staff/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "e2a4acaa9b85bfad8f7a7cf9c9a4fb11e3962597b4d020a0f1defdacf02207d0",
+     "quote": "Dr Antonio Filieri"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://www.doc.ic.ac.uk/~afilieri/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "0dda5d5370c8e1f8fad58b1940106ff29d430170891809dfd88b9d4b615b78ec",
+     "quote": "Go to antonio.filieri.name"
     }
    ],
    "places_checked": [
@@ -8520,24 +8599,24 @@
    "checked_at": "2026-12-18T13:06:45+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "http://www.doc.ic.ac.uk/~afilieri",
-   "kind": "other_institution_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://www.imperial.ac.uk/computing/people/photos/academic/",
-   "sha256": "0dda5d5370c8e1f8fad58b1940106ff29d430170891809dfd88b9d4b615b78ec",
-   "evidence": {
-    "url": "http://www.doc.ic.ac.uk/~afilieri",
-    "sha256": "0dda5d5370c8e1f8fad58b1940106ff29d430170891809dfd88b9d4b615b78ec",
-    "quote": "Antonio Filieri Go to antonio.filieri.name ."
-   },
    "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_url": "http://www.doc.ic.ac.uk/~afilieri",
+   "rejected_reason": "The Imperial Computing staff listing links his own site http://www.antonio.filieri.name/ (anchor Dr Antonio Filieri), and his old doc.ic.ac.uk/~afilieri page only forwards to it (\"Go to antonio.filieri.name\"). The kit refused a live read of antonio.filieri.name on 2026-12-18 (robots unknown), so the page could not be read; Wayback not used. doc.ic.ac.uk is the Imperial host, so site_at_other_institution was wrong. Not proof the site has no content.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20230329080313id_/https://www.imperial.ac.uk/computing/people/academic-staff/",
+     "sha256": "e2a4acaa9b85bfad8f7a7cf9c9a4fb11e3962597b4d020a0f1defdacf02207d0",
+     "quote": "Dr Antonio Filieri"
+    },
+    {
+     "url": "http://www.doc.ic.ac.uk/~afilieri/",
+     "sha256": "0dda5d5370c8e1f8fad58b1940106ff29d430170891809dfd88b9d4b615b78ec",
+     "quote": "Go to antonio.filieri.name"
+    }
+   ]
   },
   {
    "pi": "Abhijeet Ghosh",
@@ -10611,8 +10690,8 @@
   {
    "pi": "Michael Bronstein",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://www.imperial.ac.uk/computing/people/academic-staff/: ok_wayback; department_listing_link http://www.cs.technion.ac.il/~mbron/: listed; dblp_person_url https://dblp.org/pid/07/2668: listed; candidate_site https://www.cs.ox.ac.uk/people/michael.bronstein/: ok; 2 further dated checks retained.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-imperial-sweepR-1218, 2026-12-18): The archived Imperial Computing staff listing links http://www.cs.technion.ac.il/~mbron/ (anchor Prof. Michael Bronstein); the kit could not read it (robots unknown, 2026-12-18) and Wayback was not used. The only readable candidate, cs.ox.ac.uk/people/michael.bronstein/, is his Oxford profile card (DeepMind Professor of Artificial Intelligence), not an own site and it names no Imperial post.",
    "audited_at": "2026-12-18T14:02:25+00:00",
    "checks": [
     {
@@ -10672,6 +10751,14 @@
      "url": "https://orcid.org/0000-0002-1262-7252/person.json",
      "at": "2026-12-18T14:02:25+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220308193429id_/http://www.imperial.ac.uk/computing/people/academic-staff/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "72d977284d683fe3e77052948e87cb38dd6161cd5e175073da102ab020420aeb",
+     "quote": "Prof. Michael Bronstein"
     }
    ],
    "places_checked": [
@@ -10685,24 +10772,19 @@
    "checked_at": "2026-12-18T14:02:25+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "https://www.cs.ox.ac.uk/people/michael.bronstein/",
-   "kind": "other_institution_site",
-   "people_page": "https://www.cs.ox.ac.uk/people/michael.bronstein/",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "01120b7706189be5be403b4dc0714b1458ffcbed3a8a7d33be4e7765d5646532",
-   "evidence": {
-    "url": "https://www.cs.ox.ac.uk/people/michael.bronstein/",
-    "sha256": "01120b7706189be5be403b4dc0714b1458ffcbed3a8a7d33be4e7765d5646532",
-    "quote": "Michael Bronstein | Department of Computer Science Skip to main content Unive"
-   },
    "coverage": "reason",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_url": "https://www.cs.ox.ac.uk/people/michael.bronstein/",
+   "rejected_reason": "The archived Imperial Computing staff listing links http://www.cs.technion.ac.il/~mbron/ (anchor Prof. Michael Bronstein); the kit could not read it (robots unknown, 2026-12-18) and Wayback was not used. The only readable candidate, cs.ox.ac.uk/people/michael.bronstein/, is his Oxford profile card (DeepMind Professor of Artificial Intelligence), not an own site and it names no Imperial post.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220308193429id_/http://www.imperial.ac.uk/computing/people/academic-staff/",
+     "sha256": "72d977284d683fe3e77052948e87cb38dd6161cd5e175073da102ab020420aeb",
+     "quote": "Prof. Michael Bronstein"
+    }
+   ]
   },
   {
    "pi": "Arthur H C Gervais",
@@ -11995,8 +12077,8 @@
   {
    "pi": "Marek Rei",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T13:33:21+00:00",
    "checks": [
     {
@@ -12051,12 +12133,16 @@
      "sha256": "d840261c59cea224d8683bca3237c767ab432f690125930647e2575a1cb3a350"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/marek.rei",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "f5e86166865773528dd5b56ea83fc3ff15e55a8464afef1249650e0ee5badd27",
-     "quote": "Marek Rei"
+     "source": "web_search_reviewed",
+     "url": "https://www.marekrei.com/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "e9ac03fc778521b145995f981ce5e7128334d2ac11cf2b8256b0cd6c481d9e0a",
+     "name_quote": "Marek Rei",
+     "tie_quote": "I am an Associate Professor of Machine Learning at Imperial College London",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage (marekrei.com); full name and Imperial post on the page. Official profile does not link it; found by trying the obvious personal domain after a search surfaced only group member pages (lama.doc.ic.ac.uk is the lab of another PI, not his). Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -12069,18 +12155,38 @@
    "checked_at": "2026-12-18T13:33:21+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
-   "review_sources": [
+   "url": "https://www.marekrei.com/",
+   "kind": "pi_homepage",
+   "sha256": "e9ac03fc778521b145995f981ce5e7128334d2ac11cf2b8256b0cd6c481d9e0a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/marek.rei",
-     "sha256": "f5e86166865773528dd5b56ea83fc3ff15e55a8464afef1249650e0ee5badd27",
-     "quote": "Marek Rei"
+     "source": "web_search_reviewed",
+     "url": "https://www.marekrei.com/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "e9ac03fc778521b145995f981ce5e7128334d2ac11cf2b8256b0cd6c481d9e0a",
+     "name_quote": "Marek Rei",
+     "tie_quote": "I am an Associate Professor of Machine Learning at Imperial College London",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage (marekrei.com); full name and Imperial post on the page. Official profile does not link it; found by trying the obvious personal domain after a search surfaced only group member pages (lama.doc.ic.ac.uk is the lab of another PI, not his). Read live 2026-12-18."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage (marekrei.com); full name and Imperial post on the page. Official profile does not link it; found by trying the obvious personal domain after a search surfaced only group member pages (lama.doc.ic.ac.uk is the lab of another PI, not his). Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "marek rei marek rei about publications teaching projects blog am researcher in machine le"
   },
   {
    "pi": "Dario Paccagnan",
@@ -13307,8 +13413,8 @@
   {
    "pi": "Roberto Bondesan",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T14:09:27+00:00",
    "checks": [
     {
@@ -13363,12 +13469,16 @@
      "sha256": "d840261c59cea224d8683bca3237c767ab432f690125930647e2575a1cb3a350"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/r.bondesan",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "c428ac85aaacfc2179aee2296addac731c8ffd1969dfcde55c759e92a82c1dfe",
-     "quote": "Roberto Bondesan"
+     "source": "web_search_reviewed",
+     "url": "https://rbondesan.github.io/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "4e59737fff77825aed7090935185309f7eee12e3c38cc6c13539785c93643531",
+     "name_quote": "Roberto Bondesan",
+     "tie_quote": "I am a Senior Lecturer at the Department of Computing of Imperial College London",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage; the official profile prints its address as plain text (not a hyperlink) in the bio, so the sweep missed it. Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -13380,18 +13490,38 @@
    "checked_at": "2026-12-18T14:09:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
-   "review_sources": [
+   "url": "https://rbondesan.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "4e59737fff77825aed7090935185309f7eee12e3c38cc6c13539785c93643531",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/r.bondesan",
-     "sha256": "c428ac85aaacfc2179aee2296addac731c8ffd1969dfcde55c759e92a82c1dfe",
-     "quote": "Roberto Bondesan"
+     "source": "web_search_reviewed",
+     "url": "https://rbondesan.github.io/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "4e59737fff77825aed7090935185309f7eee12e3c38cc6c13539785c93643531",
+     "name_quote": "Roberto Bondesan",
+     "tie_quote": "I am a Senior Lecturer at the Department of Computing of Imperial College London",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own homepage; the official profile prints its address as plain text (not a hyperlink) in the bio, so the sweep missed it. Read live 2026-12-18."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage; the official profile prints its address as plain text (not a hyperlink) in the bio, so the sweep missed it. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "roberto bondesan toggle navigation about current blog publications projects repositories cv medi"
   },
   {
    "pi": "Hamed Haddadi",
@@ -16658,8 +16788,8 @@
   {
    "pi": "Alexander James Thompson",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"Alexander James Thompson Imperial College London homepage\" returned no own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T14:42:20+00:00",
    "checks": [
     {
@@ -16681,12 +16811,16 @@
      "result": "never_contact_host"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/alex.thompson08",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "499fbd08a7f5c0cd307ed6fff0aa3e38beb40584762ff5a556ae847f0009fe56",
-     "quote": "Alexander Thompson"
+     "source": "web_search_reviewed",
+     "url": "https://www.imperial.ac.uk/hamlyn-centre/research/research-groups/clinical-photonics/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "556fe3cf8b1bacadca0748ddd3fd02cf9f0d7d5247494e8b88cb7f3e781c1912",
+     "name_quote": "Dr Alexander J Thompson",
+     "tie_quote": "Head of Group Dr Alex Thompson",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): Clinical Photonics Lab group page on the Imperial Hamlyn Centre site names him as Head of Group (as Alex) and lists Dr Alexander J Thompson in the team; official profile says he leads the Clinical Photonics Lab. Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -16696,18 +16830,53 @@
    "checked_at": "2026-12-18T14:42:20+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"Alexander James Thompson Imperial College London homepage\" returned no own site.",
-   "review_sources": [
+   "url": "https://www.imperial.ac.uk/hamlyn-centre/research/research-groups/clinical-photonics/",
+   "kind": "pi_homepage",
+   "sha256": "556fe3cf8b1bacadca0748ddd3fd02cf9f0d7d5247494e8b88cb7f3e781c1912",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://www.imperial.ac.uk/hamlyn-centre/research/research-groups/clinical-photonics/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "556fe3cf8b1bacadca0748ddd3fd02cf9f0d7d5247494e8b88cb7f3e781c1912",
+     "name_quote": "Dr Alexander J Thompson",
+     "tie_quote": "Head of Group Dr Alex Thompson",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): Clinical Photonics Lab group page on the Imperial Hamlyn Centre site names him as Head of Group (as Alex) and lists Dr Alexander J Thompson in the team; official profile says he leads the Clinical Photonics Lab. Read live 2026-12-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Clinical Photonics Lab group page on the Imperial Hamlyn Centre site names him as Head of Group (as Alex) and lists Dr Alexander J Thompson in the team; official profile says he leads the Clinical Photonics Lab. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-imperial-sweepR-1218",
+    "reviewed_on": "2026-12-18",
+    "why": "Owned page names the PI by a short form ('Dr Alexander J Thompson') the full-name verifier cannot match; official source https://profiles.imperial.ac.uk/alex.thompson08 binds it to the registered person ('he leads the Clinical Photonics Lab'). Clinical Photonics Lab group page on the Imperial Hamlyn Centre site names him as Head of Group (as Alex) and lists Dr Alexander J Thompson in the team; official profile says he leads the Clinical Photonics Lab. Read live 2026-12-18.",
+    "selected_url": "https://www.imperial.ac.uk/hamlyn-centre/research/research-groups/clinical-photonics/",
+    "selected_sha256": "556fe3cf8b1bacadca0748ddd3fd02cf9f0d7d5247494e8b88cb7f3e781c1912",
+    "name_quote": "Dr Alexander J Thompson",
+    "tie_quote": "Head of Group Dr Alex Thompson",
+    "binding_source": {
      "url": "https://profiles.imperial.ac.uk/alex.thompson08",
      "sha256": "499fbd08a7f5c0cd307ed6fff0aa3e38beb40584762ff5a556ae847f0009fe56",
-     "quote": "Alexander Thompson"
+     "quote": "he leads the Clinical Photonics Lab"
     }
-   ]
+   },
+   "verification_quote": "Dr Alexander J Thompson",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Ali K. Yetisen",
@@ -16931,14 +17100,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://www.imperial.ac.uk/multi-scale-embodied-intelligence/",
-     "at": "2026-12-18T17:06:40+00:00",
+     "at": "2026-12-18T19:04:21+00:00",
      "sha256": "f5002d2517939da023d430237b53f20162f1683f14126e098914a20db4f954f8",
      "name_quote": "Dandan Zhang",
-     "tie_quote": "Centres Research groups Search all staff Partners Imperial College Academic Health Science Centre Imperial College",
-     "reviewer": "claude-s3-1212",
+     "tie_quote": "Dandan Zhang Intelligent Robotics Lab Multi-Scale Embodied Intelligence Lab",
+     "reviewer": "claude-imperial-sweepR-1218",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-18",
-     "note": "Web search returned the Multi-Scale Embodied Intelligence Lab she directs."
+     "note": "Independent ownership review (retain): Lab site on Imperial host. The lab page lists her only as a link, so the leadership proof is the official profile (live 2026-12-18): she is the Director of the Multi-Scale Embodied Intelligence Laboratory. Kind corrected to lab_site."
     }
    ],
    "places_checked": [
@@ -16960,26 +17129,41 @@
     {
      "source": "web_search_reviewed",
      "url": "https://www.imperial.ac.uk/multi-scale-embodied-intelligence/",
-     "at": "2026-12-18T17:06:40+00:00",
+     "at": "2026-12-18T19:04:21+00:00",
      "sha256": "f5002d2517939da023d430237b53f20162f1683f14126e098914a20db4f954f8",
      "name_quote": "Dandan Zhang",
-     "tie_quote": "Centres Research groups Search all staff Partners Imperial College Academic Health Science Centre Imperial College",
-     "reviewer": "claude-s3-1212",
+     "tie_quote": "Dandan Zhang Intelligent Robotics Lab Multi-Scale Embodied Intelligence Lab",
+     "reviewer": "claude-imperial-sweepR-1218",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-18",
-     "note": "Web search returned the Multi-Scale Embodied Intelligence Lab she directs."
+     "note": "Independent ownership review (retain): Lab site on Imperial host. The lab page lists her only as a link, so the leadership proof is the official profile (live 2026-12-18): she is the Director of the Multi-Scale Embodied Intelligence Laboratory. Kind corrected to lab_site."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Web search returned the Multi-Scale Embodied Intelligence Lab she directs.",
+   "verification_reason": "Independent ownership review (retain): Lab site on Imperial host. The lab page lists her only as a link, so the leadership proof is the official profile (live 2026-12-18): she is the Director of the Multi-Scale Embodied Intelligence Laboratory. Kind corrected to lab_site.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
    },
-   "verification_quote": "stems primarily targeting healthcare applications top links dandan zhang intelligent robotics lab multi scale embodied intelligence lab key contact http"
+   "verification_quote": "Dandan Zhang",
+   "retained_review": {
+    "reviewer": "claude-imperial-sweepR-1218",
+    "reviewed_on": "2026-12-18",
+    "why": "Owned page names the PI by a short form ('Dandan Zhang') the full-name verifier cannot match; official source https://profiles.imperial.ac.uk/d.zhang17 binds it to the registered person ('She is the Director of the Multi-Scale Embodied Intelligence Laboratory.'). Lab site on Imperial host. The lab page lists her only as a link, so the leadership proof is the official profile (live 2026-12-18): she is the Director of the Multi-Scale Embodied Intelligence Laboratory. Kind corrected to lab_site.",
+    "selected_url": "https://www.imperial.ac.uk/multi-scale-embodied-intelligence/",
+    "selected_sha256": "f5002d2517939da023d430237b53f20162f1683f14126e098914a20db4f954f8",
+    "name_quote": "Dandan Zhang",
+    "tie_quote": "Dandan Zhang Intelligent Robotics Lab Multi-Scale Embodied Intelligence Lab",
+    "binding_source": {
+     "url": "https://profiles.imperial.ac.uk/d.zhang17",
+     "sha256": "35cb861f04372b1ab3a084e9c0934f5b29c62891824baf83296587dc3db18bb3",
+     "quote": "She is the Director of the Multi-Scale Embodied Intelligence Laboratory."
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Daniel S. Elson",
@@ -17480,8 +17664,8 @@
   {
    "pi": "Nan Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/84/3795-38: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-9298-3731/person.json: never_contact_host.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-imperial-sweepR-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk/n.li09, read live 2026-12-18) names Dr Nan Li, Reader in Lightweight Design and Manufacturing, Dyson School of Design Engineering; its links are the school, affiliations, PhD-scholarship adverts and ORCID, with no personal webpage or group site. One web search (name, Imperial, lightweight design group) found only Imperial studentship pages and a staff card in the Advanced Manufacturing group, no own site.",
    "audited_at": "2026-12-18T16:27:39+00:00",
    "checks": [
     {
@@ -17501,6 +17685,14 @@
      "url": "https://orcid.org/0000-0002-9298-3731/person.json",
      "at": "2026-12-18T16:27:39+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.imperial.ac.uk/n.li09",
+     "at": "2026-12-18T19:04:21+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "567d06a3002a8bf7aa0f66d022bc77064c51ec3ecf371247dff87bf9188cec6b",
+     "quote": "Reader in Lightweight Design and Manufacturing"
     }
    ],
    "places_checked": [
@@ -17514,7 +17706,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk/n.li09, read live 2026-12-18) names Dr Nan Li, Reader in Lightweight Design and Manufacturing, Dyson School of Design Engineering; its links are the school, affiliations, PhD-scholarship adverts and ORCID, with no personal webpage or group site. One web search (name, Imperial, lightweight design group) found only Imperial studentship pages and a staff card in the Advanced Manufacturing group, no own site.",
+   "review_sources": [
+    {
+     "url": "https://profiles.imperial.ac.uk/n.li09",
+     "sha256": "567d06a3002a8bf7aa0f66d022bc77064c51ec3ecf371247dff87bf9188cec6b",
+     "quote": "Reader in Lightweight Design and Manufacturing"
+    }
+   ]
   },
   {
    "pi": "Payam Barnaghi",
@@ -17817,14 +18016,14 @@
     {
      "source": "web_search_reviewed",
      "url": "http://sethrf.com/",
-     "at": "2026-12-18T17:01:39+00:00",
+     "at": "2026-12-18T19:04:21+00:00",
      "sha256": "c3068f55fd4ac11f01618ee0a7d0ecbeaa714e8338a484633bb89c7248ee2f48",
      "name_quote": "Seth Flaxman",
-     "tie_quote": "Visiting Reader Department of Mathematics - Faculty of Natural Sciences",
-     "reviewer": "claude-imperial-websites-1218",
+     "tie_quote": "I run the Machine Learning & Global Health Network",
+     "reviewer": "claude-imperial-sweepR-1218",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-18",
-     "note": "The official Imperial profile (profiles.imperial.ac.uk/s.flaxman) links \"My website\" to this address."
+     "note": "Independent ownership review (retain): His own homepage names only Oxford, no Imperial text; ownership rests on the official Imperial profile (profiles.imperial.ac.uk/s.flaxman, Visiting Reader, Mathematics), which links \"My website\" to http://sethrf.com/ and lists the same Machine Learning & Global Health Network that the site says he runs."
     }
    ],
    "places_checked": [
@@ -17854,28 +18053,43 @@
     {
      "source": "web_search_reviewed",
      "url": "http://sethrf.com/",
-     "at": "2026-12-18T17:01:39+00:00",
+     "at": "2026-12-18T19:04:21+00:00",
      "sha256": "c3068f55fd4ac11f01618ee0a7d0ecbeaa714e8338a484633bb89c7248ee2f48",
      "name_quote": "Seth Flaxman",
-     "tie_quote": "Visiting Reader Department of Mathematics - Faculty of Natural Sciences",
-     "reviewer": "claude-imperial-websites-1218",
+     "tie_quote": "I run the Machine Learning & Global Health Network",
+     "reviewer": "claude-imperial-sweepR-1218",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-18",
-     "note": "The official Imperial profile (profiles.imperial.ac.uk/s.flaxman) links \"My website\" to this address."
+     "note": "Independent ownership review (retain): His own homepage names only Oxford, no Imperial text; ownership rests on the official Imperial profile (profiles.imperial.ac.uk/s.flaxman, Visiting Reader, Mathematics), which links \"My website\" to http://sethrf.com/ and lists the same Machine Learning & Global Health Network that the site says he runs."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official Imperial profile (profiles.imperial.ac.uk/s.flaxman) links \"My website\" to this address.",
+   "verification_reason": "Independent ownership review (retain): His own homepage names only Oxford, no Imperial text; ownership rests on the official Imperial profile (profiles.imperial.ac.uk/s.flaxman, Visiting Reader, Mathematics), which links \"My website\" to http://sethrf.com/ and lists the same Machine Learning & Global Health Network that the site says he runs.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "http://sethrf.com/",
     "rejected_url": null
    },
-   "verification_quote": "seth flaxman associate professor department of computer science university of oxford home pa"
+   "verification_quote": "Seth Flaxman",
+   "retained_review": {
+    "reviewer": "claude-imperial-sweepR-1218",
+    "reviewed_on": "2026-12-18",
+    "why": "Owned page names the PI by a short form ('Seth Flaxman') the full-name verifier cannot match; official source https://profiles.imperial.ac.uk/s.flaxman binds it to the registered person ('My website'). His own homepage names only Oxford, no Imperial text; ownership rests on the official Imperial profile (profiles.imperial.ac.uk/s.flaxman, Visiting Reader, Mathematics), which links \"My website\" to http://sethrf.com/ and lists the same Machine Learning & Global Health Network that the site says he runs.",
+    "selected_url": "http://sethrf.com/",
+    "selected_sha256": "c3068f55fd4ac11f01618ee0a7d0ecbeaa714e8338a484633bb89c7248ee2f48",
+    "name_quote": "Seth Flaxman",
+    "tie_quote": "I run the Machine Learning & Global Health Network",
+    "binding_source": {
+     "url": "https://profiles.imperial.ac.uk/s.flaxman",
+     "sha256": "d97327d6d296631e015b7cf565c646c3223787fee1fe7e1ae4c5e7f8f284a533",
+     "quote": "My website"
+    }
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Thulasi Mylvaganam",
@@ -19032,8 +19246,8 @@
   {
    "pi": "Arnab Majumdar",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T13:18:45+00:00",
    "checks": [
     {
@@ -19055,29 +19269,53 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/a.majumdar",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "cf0ba5e2cb75c53da344e7340b10f11d31881b70affc941b14a6139e537c3324",
-     "quote": "Arnab Majumdar"
+     "source": "web_search_reviewed",
+     "url": "https://www.imperial.ac.uk/transport-engineering/transport-risk-management/about-us/contacts-and-directions/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "347203f5321f4ce41080fe877028b99bdb832cfe35d83e5fb2af5cb41a7cf375",
+     "name_quote": "Dr Arnab Majumdar",
+     "tie_quote": "Dr Arnab Majumdar Director / Senior Lecturer",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Lloyd's Register Foundation Transport Risk Management Centre (TRMC) at Imperial: its contact page names him as Director; his profile says he is Director of the TRMC. The centre home page (sha 2f5f64900c22ab1f91e24b3e6498b5d5b468ca08da3e5da817399b26fce81203) does not name him, so the contact page is the stored page that shows the lead. Read live 2026-12-18."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://www.imperial.ac.uk/transport-engineering/transport-risk-management/about-us/contacts-and-directions/",
+   "kind": "pi_homepage",
+   "sha256": "347203f5321f4ce41080fe877028b99bdb832cfe35d83e5fb2af5cb41a7cf375",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/a.majumdar",
-     "sha256": "cf0ba5e2cb75c53da344e7340b10f11d31881b70affc941b14a6139e537c3324",
-     "quote": "Arnab Majumdar"
+     "source": "web_search_reviewed",
+     "url": "https://www.imperial.ac.uk/transport-engineering/transport-risk-management/about-us/contacts-and-directions/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "347203f5321f4ce41080fe877028b99bdb832cfe35d83e5fb2af5cb41a7cf375",
+     "name_quote": "Dr Arnab Majumdar",
+     "tie_quote": "Dr Arnab Majumdar Director / Senior Lecturer",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Lloyd's Register Foundation Transport Risk Management Centre (TRMC) at Imperial: its contact page names him as Director; his profile says he is Director of the TRMC. The centre home page (sha 2f5f64900c22ab1f91e24b3e6498b5d5b468ca08da3e5da817399b26fce81203) does not name him, so the contact page is the stored page that shows the lead. Read live 2026-12-18."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Lloyd's Register Foundation Transport Risk Management Centre (TRMC) at Imperial: its contact page names him as Director; his profile says he is Director of the TRMC. The centre home page (sha 2f5f64900c22ab1f91e24b3e6498b5d5b468ca08da3e5da817399b26fce81203) does not name him, so the contact page is the stored page that shows the lead. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "7 2az uk travel information and campus maps get in touch dr arnab majumdar director senior lecturer tel 44 20 7594 6037 email majumdar imperial ac uk cent"
   },
   {
    "pi": "Rolandos Alexandros Potamias",
@@ -19495,8 +19733,8 @@
   {
    "pi": "Andrew McPherson",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T14:42:34+00:00",
    "checks": [
     {
@@ -19539,12 +19777,16 @@
      "result": "listed"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/andrew.mcpherson",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "d946ef39c83666eccc9272147a5c54a40316431b99f06199594b0763b8113d22",
-     "quote": "Andrew McPherson"
+     "source": "web_search_reviewed",
+     "url": "https://instrumentslab.org/people/andrew-mcpherson",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "1a1d2b32dc61d3515c9c9706c3223af1216f000734fbdffbc0a9a6c5d1f76aa1",
+     "name_quote": "Andrew McPherson",
+     "tie_quote": "Imperial College London, where he leads the Augmented Instruments Laboratory",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Augmented Instruments Laboratory site (instrumentslab.org); his people page states he leads it at Imperial (Dyson School) and lists his imperial.ac.uk email. Home page sha 5cd49ad3e6de3e63be13b2820a458f76a877fae3692f536b8e905b70a6384043 shows Dyson School / Imperial. Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -19555,18 +19797,38 @@
    "checked_at": "2026-12-18T14:42:34+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
-   "review_sources": [
+   "url": "https://instrumentslab.org/people/andrew-mcpherson",
+   "kind": "pi_homepage",
+   "sha256": "1a1d2b32dc61d3515c9c9706c3223af1216f000734fbdffbc0a9a6c5d1f76aa1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/andrew.mcpherson",
-     "sha256": "d946ef39c83666eccc9272147a5c54a40316431b99f06199594b0763b8113d22",
-     "quote": "Andrew McPherson"
+     "source": "web_search_reviewed",
+     "url": "https://instrumentslab.org/people/andrew-mcpherson",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "1a1d2b32dc61d3515c9c9706c3223af1216f000734fbdffbc0a9a6c5d1f76aa1",
+     "name_quote": "Andrew McPherson",
+     "tie_quote": "Imperial College London, where he leads the Augmented Instruments Laboratory",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Augmented Instruments Laboratory site (instrumentslab.org); his people page states he leads it at Imperial (Dyson School) and lists his imperial.ac.uk email. Home page sha 5cd49ad3e6de3e63be13b2820a458f76a877fae3692f536b8e905b70a6384043 shows Dyson School / Imperial. Read live 2026-12-18."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Augmented Instruments Laboratory site (instrumentslab.org); his people page states he leads it at Imperial (Dyson School) and lists his imperial.ac.uk email. Home page sha 5cd49ad3e6de3e63be13b2820a458f76a877fae3692f536b8e905b70a6384043 shows Dyson School / Imperial. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "andrew mcpherson augmented instruments laboratory research publications projects grants practice"
   },
   {
    "pi": "Marina Evangelou",
@@ -20765,8 +21027,8 @@
   {
    "pi": "Pierre Pinson",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-imperial-websites-1218, 2026-12-18): Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-18T14:45:07+00:00",
    "checks": [
     {
@@ -20818,12 +21080,16 @@
      "result": "listed"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://profiles.imperial.ac.uk/p.pinson",
-     "at": "2026-12-18T17:08:47+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "f0f1a52b5a494092eb071b9c6e0baeca1858c791d2018b30b282560b661003da",
-     "quote": "Pierre Pinson"
+     "source": "web_search_reviewed",
+     "url": "https://pierrepinson.com/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "797b63e3c9f650f97099d46d3d218fb0f9a1ce54996e6b6c0112f6ac5e75818a",
+     "name_quote": "Pierre Pinson",
+     "tie_quote": "Professor at Imperial College London, Dyson School of Design Engineering",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own personal domain found by web search; page prints his full name and his Imperial chair. Profile does not link it. Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -20835,18 +21101,38 @@
    "checked_at": "2026-12-18T14:45:07+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Official Imperial profile (profiles.imperial.ac.uk, read live 2026-12-18) names the person and links no personal webpage or group site that they lead; department listings read; one web search \"<name> Imperial College London homepage\" returned no own site.",
-   "review_sources": [
+   "url": "https://pierrepinson.com/",
+   "kind": "pi_homepage",
+   "sha256": "797b63e3c9f650f97099d46d3d218fb0f9a1ce54996e6b6c0112f6ac5e75818a",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://profiles.imperial.ac.uk/p.pinson",
-     "sha256": "f0f1a52b5a494092eb071b9c6e0baeca1858c791d2018b30b282560b661003da",
-     "quote": "Pierre Pinson"
+     "source": "web_search_reviewed",
+     "url": "https://pierrepinson.com/",
+     "at": "2026-12-18T19:04:21+00:00",
+     "sha256": "797b63e3c9f650f97099d46d3d218fb0f9a1ce54996e6b6c0112f6ac5e75818a",
+     "name_quote": "Pierre Pinson",
+     "tie_quote": "Professor at Imperial College London, Dyson School of Design Engineering",
+     "reviewer": "claude-imperial-sweepR-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Own personal domain found by web search; page prints his full name and his Imperial chair. Profile does not link it. Read live 2026-12-18."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own personal domain found by web search; page prints his full name and his Imperial chair. Profile does not link it. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "pierre pinson forecasting analytics and decision sciences pierre pinson pierre pinson about r"
   },
   {
    "pi": "Stepan Lucyszyn",
@@ -20944,7 +21230,7 @@
    "pi": "Shu Yuen Ron Hui",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): school_profile http://www.imperial.ac.uk/people/r.hui: ok_wayback; pi_evidence_url http://www.imperial.ac.uk/people/r.hui: listed.",
+   "reason": "reviewed (claude-imperial-sweepR-1218, 2026-12-18): His Imperial profile (archived 2024-02-28 copy) names him Chair in Power Electronics, Electrical and Electronic Engineering, and has Home, Research, Publications and Honours tabs but links no personal webpage or group site; the live profile address answers 404 on 2026-12-18.",
    "audited_at": "2026-12-18T15:56:47+00:00",
    "checks": [
     {
@@ -20978,6 +21264,14 @@
      "url": "http://www.imperial.ac.uk/people/r.hui",
      "at": "2026-12-18T15:56:47+00:00",
      "result": "listed"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240228192805id_/https://www.imperial.ac.uk/people/r.hui",
+     "at": "2026-12-18T19:04:21+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "8056f9d1e236dc0dbfea3b024422e3bfc77ea6997a238dc26932e1b059c08365",
+     "quote": "Chair in Power Electronics"
     }
    ],
    "places_checked": [
@@ -20991,7 +21285,14 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "His Imperial profile (archived 2024-02-28 copy) names him Chair in Power Electronics, Electrical and Electronic Engineering, and has Home, Research, Publications and Honours tabs but links no personal webpage or group site; the live profile address answers 404 on 2026-12-18.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240228192805id_/https://www.imperial.ac.uk/people/r.hui",
+     "sha256": "8056f9d1e236dc0dbfea3b024422e3bfc77ea6997a238dc26932e1b059c08365",
+     "quote": "Chair in Power Electronics"
+    }
+   ]
   },
   {
    "pi": "José A. Carrillo",
