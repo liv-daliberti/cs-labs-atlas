@@ -2,10 +2,10 @@
  "school": "zju",
  "cls": "websites",
  "stage": "3",
- "drawn_at": "2026-12-02T15:04:28Z",
+ "drawn_at": "2026-12-18T04:16:33Z",
  "seed": "zju-websites-s3-20261201",
  "n": 50,
- "worker": "claude-s3-zju-1201",
+ "worker": "claude-zju-s2-1217",
  "population": {
   "周昆": "e19c0794722d85f6",
   "陈为": "8c1ab01486821217",
@@ -211,7 +211,7 @@
   "余官定": "967cd211c37f00f9",
   "马皓": "b07b7b9a2e3b3b57",
   "吴浩": "fdb3f4194b6982f9",
-  "张宏纲": "529159bce4dc53b3",
+  "张宏纲": "33d9b63eed9e903d",
   "杨欢": "6b2c06f3b1075ae9",
   "吴建华": "ddb36b3fc674260e",
   "黄凯": "0b5dd51159aa9d62",
@@ -274,7 +274,7 @@
   "金文光": "771933767e18460c",
   "张培勇": "60ad118880338a25",
   "王匡": "120533746c35e801",
-  "彭群生": "9d1861173bd777b9",
+  "彭群生": "8f592a6d8f94a729",
   "于慧敏": "b32f44178f401995",
   "赵博": "ccf83fb7944a3497",
   "李军伟": "3779584c7f2574cb",
@@ -341,7 +341,7 @@
   "邓宁": "3f6336172c550d0b",
   "李基拓": "0c7b2b021ff33b8d",
   "周鸣川": "22a3a09bc6372d3b",
-  "王智": "5b407b6cc1811921",
+  "王智": "2598e2e468858583",
   "朱江": "d5e3178e81cf156e",
   "罗浩": "49c46160cff23e24",
   "孙奇": "191a3810be2a0cdd",
@@ -349,12 +349,12 @@
   "蒋卓人": "2f6ea54c273c2745",
   "王爱丽": "d5b6876c74d1e3f0",
   "甘春标": "9af36404bb3fbfa2",
-  "吴均峰": "9431c64867971da0",
+  "吴均峰": "9b1a531ee1756e7d",
   "高志鹏": "91fc539d49b635c1",
   "魏宝刚": "af4bfdce2fc84a46",
   "卓成": "5db510ea85d229d8",
   "陈纯": "fe9dc5808f4a4593",
-  "邓达臻": "2b1c7108a39c9e44",
+  "邓达臻": "175519755eb590f0",
   "王东辉": "b821fabc467c8a86",
   "许端清": "80c3d005d65dbb3e",
   "范鹤鹤": "c3e3521546b20a97",
@@ -362,7 +362,7 @@
   "谭思危": "f2175b55cbf6b6c4",
   "王文冠": "70b1d9ecfe0267fc",
   "张文祺": "703cdbf7070cc526",
-  "刘勇": "6f254a6e77997f21",
+  "刘勇": "462307317f59c43c",
   "潘云鹤": "1e71d33c4745800f",
   "吴朝晖": "9c8b81f2280fca7b",
   "赵子鸣": "1d7f36d7221e2c94"
@@ -419,459 +419,459 @@
   "魏燕定",
   "黄劲"
  ],
- "sample_hash": "79ddb02c5e3b439e",
- "reviewer": "zju-websites-reviewer-s3-1202",
+ "sample_hash": "432c1486f3b95639",
+ "reviewer": "claude-zju-websites-auditor-1218",
  "verdicts": [
   {
    "name": "伊国栋",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU homepage found; results only person.zju.edu.cn cards of others. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "何水兵",
    "verdict": "pass",
-   "evidence": "https://shuibing9420.github.io/ (sha f4a79ed8 in labpage store): \"Shuibing He Tenured Full Professor | Doctoral supervisor heshuibing [at] zju.edu.cn ... College of Computer Science and Technology at Zhejiang University\" - own site, names PI.",
+   "evidence": "https://shuibing9420.github.io/ (stored capture f4a79ed8...): \"Shuibing He Tenured Full Professor ... in the College of Computer Science and Technology at Zhejiang University (ZJU), where he leads the Intelligent Storage and Computing Systems (ISCS) Laboratory\"; email heshuibing [at] zju.edu.cn.",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "叶学松",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): only zucc.zju.edu.cn institute pages (zucc.zju.edu.cn/2022/0321/c73234a2509208/page.htm: 'yexuesong@zju.edu.cn'), no personal/lab site of his own. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "叶德信",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): only csauthors.net/dexin-ye bibliography entry (Orcid 0000-0002-1680-8149, Zhejiang University); no homepage. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "吴健",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): only official card person.zju.edu.cn/en/wujian ('Wu Jian ... Professor, School of Medicine'); no own site found. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "吴维敏",
    "verdict": "pass",
-   "evidence": "Cited Wayback capture is in no store I could read (Wayback fetches timed out). Pass of recorded evidence only; no source proves a linked own site.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU homepage found (only LinkedIn weimin-wu-34351a70). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "吴鸿智",
    "verdict": "pass",
-   "evidence": "https://svbrdf.github.io/ (sha 018c5903, stored live capture): page titled \"Hongzhi Wu\"; own personal page.",
+   "evidence": "https://svbrdf.github.io/ (stored capture 018c5903...): \"Hongzhi (Rick) Wu ... I am a professor (教授/博导) in the State Key Lab of CAD&CG, Zhejiang University\"; Email hwu at acm dot org.",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "周昆",
    "verdict": "pass",
-   "evidence": "http://kunzhou.net/ (sha 995dd77b, frozen store): \"Kun Zhou Cheung Kong Professor Director, State Key Lab of CAD&CG Zhejiang University\" - own page.",
+   "evidence": "https://web.archive.org/web/20261028164741id_/http://kunzhou.net/ (Wayback read): \"Kun Zhou Cheung Kong Professor Director, State Key Lab of CAD&CG Zhejiang University\"; live fetch refused by robots.",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "孔德兴",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU homepage (x-mol.com/university/faculty/298752: '求是特聘教授' profile only). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "孙守迁",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no homepage (ifdesign.com jury profile 'Shouqian Sun, Zhe Jiang University' only). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "宋明黎",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): only card person.zju.edu.cn/en/msong; search also showed mingli-ai.github.io, which is NOT shown to be his (not read), so unproven. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "巫英才",
    "verdict": "pass",
-   "evidence": "http://www.ycwu.org (sha 14383fcb, frozen store): \"Yingcai Wu Head, IDG@ZJU ... Professor, State Key Lab of CAD&CG, Zhejiang University\" - own page.",
+   "evidence": "https://web.archive.org/web/20261203014803id_/http://www.ycwu.org/ (Wayback, stored copy 'captures'): page meta text \"Yingcai Wu is a Qiushi Distinguished Professor at Zhejiang University.\"",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "巴钟杰",
    "verdict": "pass",
-   "evidence": "Official card (frozen-https store, sha in lab-websites.json) read: static shell \"浙江大学个人主页\", no external href; body tabs script-loaded. No own-site link found; reason not disproved.",
+   "evidence": "web search 2026-12-18 (one query): only card person.zju.edu.cn/en/0020067; no own site found. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "常瑞",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): only icsr.zju.edu.cn faculty listing 'Rui Chang Professor, Doctoral supervisor Embedded System Security'; no homepage. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "应晶",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): no page names the person; results were other people. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "张东亮",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU page; only Shandong University faculty pages (faculty.sdu.edu.cn/zhangdongliang), a different person. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "张仲非",
    "verdict": "pass",
-   "evidence": "Cited Wayback capture is in no store I could read (Wayback fetches timed out). Pass of recorded evidence only; no source proves a linked own site.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU homepage; only academictree entry (Binghamton), consistent with the row's note. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "张宏纲",
    "verdict": "pass",
-   "evidence": "https://sites.google.com/site/honggangzhanglabs/ (live fetch via helper, sha c19fdc40; recorded sha a498193b is in no store, same URL): \"Honggang ZHANG ... Cognitive Radio Oriented Wireless Networks Laboratory (CROWN Lab) - ZHEJIANG UNIVERSITY\" - PI own lab site.",
+   "evidence": "https://sites.google.com/site/honggangzhanglabs/ (stored capture 18ac372b...): \"Honggang ZHANG ... Professor, IEEE Fellow ... College of Information Science & Electronic Engineering Zhejiang University ... Email: honggangzhang@zju.edu.cn\"; page title CROWN Lab - ZHEJIANG UNIVERSITY.",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "张岭",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no confirmed homepage (aminer Ling Zhang, unconfirmed). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "张秉晟",
    "verdict": "pass",
-   "evidence": "Official card (frozen-https store, sha in lab-websites.json) read: static shell \"浙江大学个人主页\", no external href; body tabs script-loaded. No own-site link found; reason not disproved.",
+   "evidence": "web search 2026-12-18 (one query): no homepage found; results were other people. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "杨倩倩",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU homepage found; x-mol 杨倩倩 is China Jiliang University, a different person. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "杨勋年",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no own page named; x-mol.com/university/faculty/298767 publication list only (the mathweb page the row names was not fetched). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "杨欢",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no homepage found; aminer profile only. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "林峰",
    "verdict": "pass",
-   "evidence": "Official card (frozen-https store, sha in lab-websites.json) read: static shell \"浙江大学个人主页\", no external href; body tabs script-loaded. No own-site link found; reason not disproved.",
+   "evidence": "web search 2026-12-18 (one query): no own site found; alphaxiv/Scholar profiles only (Feng Lin, ZJU). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "林芃",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): only card person.zju.edu.cn/en/linpeng; no own site found. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "柳晴",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): no page names the person (lqts.github.io is Qingtao Liu, a PhD student, a different person). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "潘翔",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU homepage found (x-mol.com/university/faculty/70656 listing only). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "王宣银",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no page names the person. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "田翔",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU homepage; aminer profile only (cn.aminer.org/profile/xiang-tian/53f325dbdabfae9a84470d30). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "罗浩",
    "verdict": "pass",
-   "evidence": "Cited Wayback capture is in no store I could read (Wayback fetches timed out). Pass of recorded evidence only; no source proves a linked own site.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU own site found; leads (luohao.site, DBLP Hao Luo 0004) are for an Alibaba-affiliated different/earlier person, not shown to be this ZJU PI. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "胡浩基",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): only card person.zju.edu.cn/en/huhaoji; no own site found. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "胡贤良",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no homepage found; x-mol 298733 publications only. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "虞小鹏",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no page names the person. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "许威威",
    "verdict": "pass",
-   "evidence": "http://www.cad.zju.edu.cn/home/weiweixu/ (sha f8eb7dce, stored): \"许威威 ... Weiwei Xu\" - own homepage on lab host.",
+   "evidence": "https://web.archive.org/web/20261102020044id_/http://www.cad.zju.edu.cn/home/weiweixu/ (Wayback read): \"许威威 ... 浙江大学计算机学院CAD&CG国家重点实验室 ... 邮件: xww@ cad.zju.edu.cn ... 现任浙江大学CAD&CG国家重点实验室长聘教授\".",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "谢磊",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU homepage; aminer profile only. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "赵博",
    "verdict": "pass",
-   "evidence": "Cited Wayback capture is in no store I could read (Wayback fetches timed out). Pass of recorded evidence only; no source proves a linked own site.",
+   "evidence": "web search 2026-12-18 (one query): no personal homepage found (ieee-cas.org/contact/bo-zhao profile lists none). Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "赵均",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no homepage found; DBLP entries only. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "赵彬彬",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU faculty page names the person. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "赵志峰",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no page names the person. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "金韬",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): only card person.zju.edu.cn/en/0096016; no own site found. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "陈岭",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): no own site found; Scholar/DBLP profiles only. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "陈杭",
    "verdict": "pass",
-   "evidence": "Cited Wayback capture is in no store I could read (Wayback fetches timed out). Pass of recorded evidence only; no source proves a linked own site.",
+   "evidence": "web search 2026-12-18 (one query): no own site found; aminer profile only. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "陈璐",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): no own site found; Scholar/DBLP and a mirrored team page only. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "陈铭",
    "verdict": "pass",
-   "evidence": "http://www.cls.zju.edu.cn/binfo/members/ming_chen.htm: recorded Wayback 2019-10-18 capture (sha 1d920a4f) is in no store I could read; live URL is 404 (helper capture). Pass of recorded evidence only: quote \"Group Leader: Dr. rer. nat. Ming Chen Professor Department of Bioinformatics College of Life Sciences Zhejiang University\".",
+   "evidence": "https://web.archive.org/web/20191018200403id_/http://www.cls.zju.edu.cn/binfo/members/ming_chen.htm (Wayback, sha 1d920a4f matches the recorded sha): \"Group Leader: Dr. rer. nat. Ming Chen Professor Department of Bioinformatics College of Life Sciences Zhejiang University ... e-mail: mchen(at)zju.edu.cn\". Note: the live cls.zju.edu.cn URL now 404s (stored copy 80c3fe2a: 'Not Found'); the page moved to https://bis.zju.edu.cn/binfo/members/ming_chen.htm (200, same person: 'Zhejiang University, College of Life Sciences, Director of Bioinformatics Department').",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "雷嘉晖",
    "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
+   "evidence": "web search 2026-12-18 (one query): no ZJU homepage found; the cis.upenn.edu/~leijh page is a UPenn PhD student's, not shown to be the PI. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "韩劲松",
    "verdict": "pass",
-   "evidence": "Official card (frozen-https store, sha in lab-websites.json) read: static shell \"浙江大学个人主页\", no external href; body tabs script-loaded. No own-site link found; reason not disproved.",
+   "evidence": "web search 2026-12-18 (one query): only card person.zju.edu.cn/en/hanjinsong; no own site found. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "韩雁",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no homepage found; x-mol publication list only. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "高艺",
-   "verdict": "pass",
-   "evidence": "No stored capture for this PI (person.zju.edu.cn is wayback-only; challenge recorded 2026-11-10; my Wayback attempts timed out). Pass of recorded evidence only; no source read proves the reason false.",
-   "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "verdict": "fail",
+   "evidence": "Reason false: row says the only personal page is the profile card and access was blocked, but a real homepage exists: https://yi-gao.github.io/ (live read 200): \"Dr. Yi Gao's Homepage Professor (教授) Ph.D. Advisor (博导) ... College of Computer Science and Technology (计算机科学与技术学院) Zhejiang University ... Email: gaoyi AT zju.edu.cn\". Correct site: https://yi-gao.github.io/ (homepage).",
+   "fixed": true,
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "魏燕定",
    "verdict": "pass",
-   "evidence": "Row cites no stored capture (search/listing checks on closed or off_limits hosts, none fetched). Pass of recorded evidence only; no source read proves an own site exists.",
+   "evidence": "web search 2026-12-18 (one query): no page names the person. Stated reason not contradicted; no homepage or lab site of this person found. Recorded reason relies on stored checks (profile card not fetched by me, person.zju.edu.cn is off limits).",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   },
   {
    "name": "黄劲",
    "verdict": "pass",
-   "evidence": "http://www.cad.zju.edu.cn/home/hj/ (sha fe7be839; body is the index.xml stub, sha ca7e5262): \"Jin Huang Home Page ... I am a Professor in State Key Lab of CAD&CG, College of Computer Science at Zhejiang University\" - own page.",
+   "evidence": "https://web.archive.org/web/20260831085112id_/http://www.cad.zju.edu.cn/home/hj/index.xml (Wayback; /home/hj/ is a meta-refresh to index.xml): \"Jin Huang ... I am a Professor in State Key Lab of CAD&CG, College of Computer Science at Zhejiang University ... hj AT cad.zju.edu.cn\".",
    "fixed": false,
-   "reviewed_by": "zju-websites-reviewer-s3-1202",
+   "reviewed_by": "claude-zju-websites-auditor-1218",
    "seed": "zju-websites-s3-20261201",
-   "sample_hash": "79ddb02c5e3b439e"
+   "sample_hash": "432c1486f3b95639"
   }
  ],
- "reviewed_at": "2026-12-02T16:01:54Z"
+ "reviewed_at": "2026-12-18T05:16:12Z"
 }

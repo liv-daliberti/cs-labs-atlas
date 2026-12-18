@@ -1691,11 +1691,11 @@
     {
       "pi": "高艺",
       "status": "access_blocked",
-      "coverage": "pending_access",
-      "reason_code": "host_challenge_no_wayback",
-      "reason": "The only personal page linked for this PI is the official profile card https://person.zju.edu.cn/gaoyi on person.zju.edu.cn. On 2026-11-10 the host's robots.txt allowed the path, but the first card request (https://person.zju.edu.cn/renzhong) returned a human-verification page (请验证以继续访问) instead of a card, so the project stopped (owner rule: never solve or bypass a challenge) and made no further request to the host; no Wayback copy and no web search was used. This records the access barrier only, not a claim that no website exists. The verification page was observed on the card of another PI (https://person.zju.edu.cn/renzhong), the capture is host-level and shared, and NO request was made for this PI's own card.",
+      "coverage": "website",
+      "reason_code": "pi_homepage_only_no_lab_site",
+      "reason": "Captured PI homepage used as the lab-page fallback.",
       "audited_at": "2026-11-10T14:34:18",
-      "url": null,
+      "url": "https://yi-gao.github.io/",
       "checks": [
         {
           "source": "school_profile_link",
@@ -1704,13 +1704,63 @@
           "result": "challenge_human_verification",
           "sha256": "41e2aa838df29885d11ea29a73929abccdd033bcaa52d58d91f0bb0c86d49f6b",
           "note": "host-level challenge capture of https://person.zju.edu.cn/renzhong"
+        },
+        {
+          "source": "web_search_reviewed",
+          "url": "https://yi-gao.github.io/",
+          "at": "2026-12-18T05:16:03+00:00",
+          "sha256": "bf68367f18fb97e99f2b0c5dc755740ad3c89c0cfe847be5f39fb58ace88b8bb",
+          "name_quote": "Dr. Yi Gao (高艺) Professor",
+          "tie_quote": "College of Computer Science and Technology (计算机科学与技术学院) Zhejiang University (浙江大学)",
+          "reviewer": "claude-zju-s2-1217",
+          "result": "primary_page_names_pi_and_uw",
+          "reviewed_on": "2026-12-18",
+          "note": "Websites audit r1 (2026-12-18, independent reviewer) found his own homepage; the stored live copy names Yi Gao (高艺), professor at ZJU's College of Computer Science and Technology. The previous access row (only the off-limits person.zju.edu.cn card) is superseded."
         }
       ],
-      "evidence": {
-        "url": "https://person.zju.edu.cn/renzhong",
-        "sha256": "41e2aa838df29885d11ea29a73929abccdd033bcaa52d58d91f0bb0c86d49f6b",
-        "quote": "温馨提示：请验证以继续访问。",
-        "observed": "2026-11-10T14:34:18"
+      "sha256": "bf68367f18fb97e99f2b0c5dc755740ad3c89c0cfe847be5f39fb58ace88b8bb",
+      "kind": "pi_homepage",
+      "found_via": "web_search_reviewed",
+      "official_link_status": "recorded",
+      "official_link_evidence": [
+        {
+          "source": "web_search_reviewed",
+          "url": "https://yi-gao.github.io/",
+          "at": "2026-12-18T05:16:03+00:00",
+          "sha256": "bf68367f18fb97e99f2b0c5dc755740ad3c89c0cfe847be5f39fb58ace88b8bb",
+          "name_quote": "Dr. Yi Gao (高艺) Professor",
+          "tie_quote": "College of Computer Science and Technology (计算机科学与技术学院) Zhejiang University (浙江大学)",
+          "reviewer": "claude-zju-s2-1217",
+          "result": "primary_page_names_pi_and_uw",
+          "reviewed_on": "2026-12-18",
+          "note": "Websites audit r1 (2026-12-18, independent reviewer) found his own homepage; the stored live copy names Yi Gao (高艺), professor at ZJU's College of Computer Science and Technology. The previous access row (only the off-limits person.zju.edu.cn card) is superseded."
+        }
+      ],
+      "review_prior": {
+        "coverage": "pending_access",
+        "reason_code": "host_challenge_no_wayback",
+        "url": null,
+        "sha256": null,
+        "verified": null,
+        "unverified_reason": null
+      },
+      "verified": true,
+      "verified_by": "hand_review",
+      "verification_reason": "Websites audit r1 (2026-12-18, independent reviewer) found his own homepage; the stored live copy names Yi Gao (高艺), professor at ZJU's College of Computer Science and Technology. The previous access row (only the off-limits person.zju.edu.cn card) is superseded.",
+      "ownership_review": {
+        "reviewer": "claude-zju-s2-1217",
+        "reviewed_on": "2026-12-18",
+        "source_url": "https://yi-gao.github.io/",
+        "sha256": "bf68367f18fb97e99f2b0c5dc755740ad3c89c0cfe847be5f39fb58ace88b8bb",
+        "name_quote": "Dr. Yi Gao (高艺) Professor",
+        "tie_quote": "College of Computer Science and Technology (计算机科学与技术学院) Zhejiang University (浙江大学)"
+      },
+      "retained_review": {
+        "reviewer": "claude-zju-s2-1217",
+        "reviewed_on": "2026-12-18",
+        "why": "Websites audit r1 (2026-12-18, independent reviewer) found his own homepage; the stored live copy names Yi Gao (高艺), professor at ZJU's College of Computer Science and Technology. The previous access row (only the off-limits person.zju.edu.cn card) is superseded.",
+        "selected_url": "https://yi-gao.github.io/",
+        "selected_sha256": "bf68367f18fb97e99f2b0c5dc755740ad3c89c0cfe847be5f39fb58ace88b8bb"
       }
     },
     {
