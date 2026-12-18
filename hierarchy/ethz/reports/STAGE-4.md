@@ -59,3 +59,20 @@ INFK 2017: Alonso, T. Gross, Hofmann, Maurer, Mueller, Norrie, Pollefeys, Puesch
 Course pages named by web search (people.ee.ethz.ch/~rs/, old.control.ee.ethz.ch/lectures.html) answer 404 or are not fetchable through the kit.
 Wayback of vvz lecturer pages: one exact CDX query (dozent.view, dozide 10034378, 2018S) returned 0 rows; see report for the prefix query result.
 Not reachable: vvz.ethz.ch live (robots 403), research-collection (D-0141 block).
+
+## Source ladder round 4: own and official career spans (D-0151, D-0189 rung 1, 2026-12-17)
+
+Gate 4 open: 20 before (11 D-ITET 2018, 9 D-INFK 2017), 0 after: 15 closed by a source, 5 closed as SEARCHED_NO_SOURCE (D-0191).
+
+Sources read this round (stored in schools/ethz/raw/school-captures.sqlite; none from vvz.ethz.ch, orcid or dblp):
+- D-ITET and D-INFK person-detail "Curriculum Vitae" sections: Wayback mementos (captures) of 2022-2023, and the live pages rendered with Selenium (js_render, 2026-12-17; the live HTML is a shell without the biography).
+- ETH Board press releases (ethrat.ch) on retirements: "currently Full Professor ..., will retire ...; joined/was appointed to his present post in YYYY" (a dated span with rank and an end).
+- ETH INFK emeriti page, own group pages (Roscoe, Hofmann, Mueller).
+
+Closed, kind `profile_career_span`, in `gap_year_evidence` (the existing override period is unchanged; `unproven_years` and `why_unproven` removed):
+- 2018: Van Gool ("Full Professor at ETH Zurich since the fall of 1998", memento 2023-09-06); Luisier ("Since 2016 ... Associate Professor", memento 2022-10-17); Lapidoth ("full Professor ... since June 1999", live render); Prüssmann ("full Professor for Bioimaging ... since August 2008", live render); Hahnloser ("Since March 1st 2007 ... Full Professor", memento 2022-10-17; joint UZH/ETH chair); Stampanoni ("Associate Professor (2013-2017) and since 2017 Full Professor", memento 2022-10-17); Wittneben (ETH Board 2022-05-19: full professor 2002, retires January 2023); Loeliger (ETH Board 2025-12-04: "appointed to a full professorship in the year 2000", currently Full Professor at D-ITET, retires July 2026).
+- 2017: Roscoe ("Full Professor ... at ETH Zurich since 2007", own page); Hofmann ("2014-today Professor, Department of Computer Science, ETH Zürich", own group page); Pollefeys ("Full Professor ... at ETH Zurich since August 2007", memento 2022-07-10); Alonso ("since October 2001 he has been Full Professor", memento 2022-07-09); Norrie (ETH Board 2018-03-08: appointed to her present post in 2002, retires 1 August 2018); Gross (ETH Board 2019-03-08: present post since 1998, retires July 2019); Maurer (ETH Board 2025-03-06: joined as assistant professor in 1992, currently Full Professor, retires July 2025, plus the INFK emeriti page "promoted to Full Professor in 2000"); P. Mueller (own group page headed "Prof. Dr. Peter Müller": head of the group at ETH Zurich since August 2008 and head of the institute 2017 to 2020; weaker, no rank word in the span sentence).
+
+Marked searched_no_source (rounds 4, `gap_ladder` logs each source kind): Doerfler 2018 (profile CV says "is an Associate Professor" without a start year; the ETH Board item of 2019-07-11 is a promotion), Goeksel 2018 (profile page gone, no memento from 2018 on), Pueschel 2017 (official profile has no biography; own site acl.inf.ethz.ch is robots-barred for the kit), Kamgarpour 2018 (only ETH statements are 2021, with a UBC post in parallel; person-detail not found).
+
+Notes: the Wayback prefix CDX for the Goeksel faculty/professors URL form answered 503 repeatedly; the exact-URL query returned no mementos. The computer-vision host cvg.ethz.ch answers 403 to the kit: not worked around. Two rendered URLs (the D-ITET person-detail token of Doerfler and control.ee.ethz.ch/people/profile.florian-doerfler.html) answered 302 on the raw fetch, and the browser followed the same-host redirect; their content gave no evidence and none is cited.
