@@ -156,18 +156,6 @@
    "reason": "Her own homepage (stored Wayback copy; the live host answers 403 to the kit). Listed as her site by DBLP; the page itself says she was faculty at CS UCSB 2005-2017 and is now at UChicago."
   },
   {
-   "person": "B.S. Manjunath",
-   "url": "http://vision.ece.ucsb.edu/manjunath/",
-   "decision": "website_found",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T17:10:42+00:00",
-   "sha256": "887bebab2ea96258a423c799ddb36d446d3d3d80ddb353edf275a2a85a98f55a",
-   "name_quote": "B.S. Manjunath",
-   "tie_quote": "Department of Electrical and Computer Engineering University of California Santa Barbara",
-   "reason": "His own page on the Vision Research Lab site he directs (stored Wayback copy; live 404). DBLP lists this address; the ECE profile links vision.ece.ucsb.edu/people/bs-manjunath (live 404)."
-  },
-  {
    "person": "Behrooz Parhami",
    "url": "http://www.ece.ucsb.edu/~parhami/",
    "decision": "website_found",
@@ -530,6 +518,64 @@
      "url": "https://www.ece.ucsb.edu/people/faculty/peng-li",
      "sha256": "6c7a5e8f2082ed8d189bced1e3d5a0a3da7192f3865a6c3e591867b6f765c930",
      "quote": "Peng Li Professor Phone: +1 805-893-6051"
+    }
+   ]
+  },
+  {
+   "person": "B.S. Manjunath",
+   "reviewer": "claude-s3-1216-ucsb-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T17:20:55+00:00",
+   "decision": "website_found",
+   "url": "https://vrl.ece.ucsb.edu/people",
+   "sha256": "f4e462921b16d60d634f5b90e2b3a3d54d57cceb0c181c5dfa622cb57c86a5c9",
+   "name_quote": "Principal Investigator B.S. Manjunath Professor",
+   "tie_quote": "Principal Investigator B.S. Manjunath Professor",
+   "reason": "Independent ownership review (retain): Coordinator 12-18: the People page of the Vision Research Lab (vrl.ece.ucsb.edu, UCSB ECE host) lists him as 'Principal Investigator'; his official ECE profile links the lab ('Vision Research Lab | https://vrl.ece.ucsb.edu/'). The registered name is initials-only, which the full-name verifier cannot match (needs two name tokens), hence a retain."
+  },
+  {
+   "person": "Stefano Tessaro",
+   "reviewer": "claude-s3-1216-ucsb-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T17:24:05+00:00",
+   "decision": "website_found",
+   "url": "https://homes.cs.washington.edu/~tessaro/",
+   "sha256": "714ad0b0375afc8135c5896c6bac4a96b797a6c92d8a2fbe6136a95807dd7637",
+   "name_quote": "Stefano Tessaro",
+   "tie_quote": "I joined UW in Winter 2019, after five lovely years as an assistant professor at UC",
+   "reason": "Independent ownership review (fix): Coordinator 12-18: his own homepage (now at UW), linked from the archived UCSB CS listing; its short bio states his five years as assistant professor at UC Santa Barbara before joining UW in 2019."
+  },
+  {
+   "person": "Lingqi Yan",
+   "reviewer": "claude-s3-1216-ucsb-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T17:24:05+00:00",
+   "decision": "website_found",
+   "url": "https://lingqiyan.github.io/",
+   "sha256": "84afe1112c6287d22f701cd950f5925614628bf5eb3e00f7c174e89aacdf2062",
+   "name_quote": "Lingqi Yan",
+   "tie_quote": "I have joined UC Santa Barbara as an Assistant Professor",
+   "reason": "Independent ownership review (fix): Coordinator 12-18: the UCSB CS listing links https://sites.cs.ucsb.edu/~lingqi/, which now reads 'Website moved ... Please visit my new website: lingqiyan.github.io'; that is his own site (now at MBZUAI) and its news records '[Jul 2018] I have joined UC Santa Barbara as an Assistant Professor!'."
+  },
+  {
+   "person": "Yu-Xiang Wang",
+   "reviewer": "claude-s3-1216-ucsb-websites",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T17:24:05+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "Coordinator 12-18: his UCSB-era site address https://sites.cs.ucsb.edu/~yuxiangw/ now reads 'I have moved to UCSD' and forwards to cseweb.ucsd.edu/~yuxiangw/, which the kit refuses (recorded, not worked around); the 'Personal Website' his archived UCSB profile links (http://www.cs.cmu.edu/~yuxiangw) now answers 301. No readable own page from his UCSB years.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20240422183959id_/https://www.cs.ucsb.edu/people/faculty/yu-xiang-wang",
+     "sha256": "cd7955927576f30d25c59705c9374605e03fd7f2f00c4d67de305de5f16fc657",
+     "quote": "Yu-Xiang Wang Associate Professor He/Him/His yuxiangw@cs.ucsb.edu"
+    },
+    {
+     "url": "https://sites.cs.ucsb.edu/~yuxiangw/",
+     "sha256": "d0ddd41b1b8427908967423ca0fe9ef7e285d4bd71744884a87f64ab5153b944",
+     "quote": "I have moved to UCSD"
     }
    ]
   }
