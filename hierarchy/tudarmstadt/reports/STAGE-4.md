@@ -15,3 +15,8 @@ Reviewed periods (`s4_addperiods_20261218`), every start from a stored copy; orc
 - Earliest dated official source (rung 2, lower bound): Fortschrittsbericht 2018 for Jäkel, Ulbrich, Wiemeyer, Winner, Schäfer, Stock-Homburg, Stab, Daxenberger (2018); the 2022-01-21 ETIT professorships capture for Boine-Frankenheim and Zoubir (2022); a 2021 Wayback staff page for Wickert; Krahmer 2026 (profile line without rank word).
 - Wayback additions: Ralf Elbert 2024 (earliest capture of his department staff page, rung 2), Martin Otto 2016 (earliest capture of his own page, rung 2), Meike Hatzel 2026 (rung 3: her page's Wayback captures of 2023 and 2025 still say PostDoc, so the 2026 statement is the earliest dated one, D-0199).
 - More Wayback additions: Seyfarth 2022 and Schweitzer 2021 (earliest captures, rung 2); Meuser, Tatarenko and Seleznova 2026 (research-basis group leaders, rung 3: the exact profile URLs have no Wayback capture, so our capture of the official page is the earliest dated source, D-0199).
+
+## 2026-12-18 round 6: no-listing-year PIs (D-0189, D-0198)
+
+- Bastian Bloessl 2019: his own resume page, read live through the kit (the page was not stored before): "2019 - now Junior Research Group Leader, Secure Mobile Networking Lab, TU Darmstadt" (research-basis group leader, D-0198).
+- Martin Schmitz 2019-2022: own page, Working Experience line "Postdoctoral Researcher & Head of HCI group at TU Darmstadt Jan. 2019 - Apr. 2022" (research basis, D-0198; the earlier note that the page gave no year was wrong). He is now at the University of Koblenz, so the period ends 2022 (D-0148).

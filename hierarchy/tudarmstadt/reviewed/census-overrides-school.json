@@ -13197,7 +13197,30 @@
    }
   ],
   "why_home_department": "Own page: research group leader at SEEMOO, which the Fachbereich Informatik professors page lists (Hollick, Sichere Mobile Netze (SEEMOO)). Chain via the group; non-ladder.",
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page https://www.bastibl.net (stored 2026 capture) states 'research group leader at the Secure Mobile Networking Lab (SEEMOO) of TU Darmstadt' with no start year; his stored ORCID copy is only the public record (no employment rows). Wayback history of the page was queued with the shared slot and not read before this commit. Left open."
+  "periods": [
+   {
+    "id": "override_period_bastian_bloessl_2019_open",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.bastibl.net/resume/",
+      "sha256": "b24eda44e2cbdeeec9e72da5047d4e916d57447d047cfabecdaeddee05639443",
+      "quote": "2019 - now Junior Research Group Leader",
+      "observed": "2026-12-17",
+      "kind": "profile_career_span",
+      "quotes": [
+       "2019 - now Junior Research Group Leader",
+       "Secure Mobile Networking Lab, TU Darmstadt, Germany."
+      ]
+     }
+    ],
+    "note": "D-0198, D-0151 (2026-12-17): admitted on a research basis (research group leader, SEEMOO). His own resume page (kit capture 2026-12-17) lists '2019 - now Junior Research Group Leader, Secure Mobile Networking Lab, TU Darmstadt, Germany'; the period covers that admitted post. The 2023 Paderborn substitute professorship is a visit and is not used. Start is the stated year; no end claimed.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "An Thai Le": {
   "home_department": "Computer Science",
@@ -13485,7 +13508,26 @@
    }
   ],
   "why_home_department": "Not ladder faculty (stage-2 PI basis: group work). Worked in the Telekooperation (TK, Mühlhäuser) group of TU Darmstadt; the second/last item is the Fachbereich Informatik professors page that lists this group, so the group belongs to the Department of Computer Science.",
-  "why_no_period": "2026-12-17 (s4_addperiods): searched, no qualifying source. Own page https://mschmitz.org (stored 2026 capture) states 'Postdoctoral Researcher & Head of HCI group at TU Darmstadt' with no start year; no ORCID employment rows are stored. Wayback history queued, not read. Left open."
+  "periods": [
+   {
+    "id": "override_period_martin_schmitz_2019_2022",
+    "start": "2019",
+    "end": "2022",
+    "asof": "2026-12-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://mschmitz.org",
+      "sha256": "92fe2d6b554e7a224e51df934dcf95d34569f98a310d060331c438c5094b3768",
+      "quote": "Postdoctoral Researcher & Head of HCI group at TU Darmstadt Jan. 2019 - Apr. 2022",
+      "observed": "2026-12-14",
+      "kind": "profile_career_span"
+     }
+    ],
+    "note": "D-0198, D-0148 (2026-12-17): admitted on a research basis (postdoctoral researcher and head of the HCI group, Telecooperation Lab). His own page (kit capture 2026-12-14), Working Experience: 'Postdoctoral Researcher & Head of HCI group at TU Darmstadt Jan. 2019 - Apr. 2022'. The period covers that post, 2019 to 2022 (the stated departure year; he is now at the University of Koblenz). The lecture-supervision line (2021-2022) is not an appointment and is not used.",
+    "reviewed": "s4_addperiods_20261218"
+   }
+  ]
  },
  "Tolga Arul": {
   "home_department": "Computer Science",
