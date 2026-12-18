@@ -157,8 +157,14 @@ def read_local(db, cache, school, wid):
     if not asset:
         return None, None, 'copy quality: '+str(quality.get('reason'))
     path = (P.store(school) / asset['path']).resolve()
-    if not path.is_relative_to(P.store(school).resolve()) or not path.is_file():
+    if not path.is_relative_to(P.store(school).resolve()):
         return None, None, 'missing file or path outside paper store'
+    if not path.is_file():
+        import paper_objects as PO  # offloaded to Hugging Face (owner 2026-12-18): read a fetched node-local copy
+        try:
+            path = PO.resolve(path)
+        except OSError:
+            return None, None, 'missing file or path outside paper store'
     st = path.stat()
     signature = C.digest([str(path), st.st_size, st.st_mtime_ns, asset['sha256']])
     saved = cache.execute('select text_zlib from extractions where signature=?', (signature,)).fetchone()

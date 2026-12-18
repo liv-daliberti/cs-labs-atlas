@@ -295,6 +295,18 @@ def split_xml(raw):
 
 # ---------------------------------------------------------------- driver
 
+def _offloaded(path):
+    """A node-local copy of a store object offloaded to Hugging Face (tools/paper_objects.py), or None."""
+    tools = str(Path(__file__).resolve().parents[1] / 'tools')
+    if tools not in sys.path:
+        sys.path.append(tools)
+    try:
+        import paper_objects as PO
+        return PO.resolve(path)
+    except (ImportError, OSError):
+        return None
+
+
 def read_pdf(path, max_pages=MAX_PAGES):
     r = subprocess.run(['pdftotext', '-q', '-l', str(max_pages), '-enc', 'UTF-8', str(path), '-'], capture_output=True, timeout=PDF_TIMEOUT)
     t = r.stdout.decode('utf-8', 'ignore')
@@ -305,7 +317,9 @@ def split_file(path, kind=None, max_pages=MAX_PAGES):
     """dict(main, references, appendix, flags) or dict(error=...). Never raises on a bad file."""
     path = Path(path)
     if not path.exists():
-        return dict(error='missing')
+        path = _offloaded(path)
+        if path is None:
+            return dict(error='missing')
     kind = kind or ('xml' if path.suffix.lower() in ('.xml', '.tei', '.nxml') else 'pdf')
     try:
         if kind == 'pdf':

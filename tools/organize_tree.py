@@ -76,7 +76,8 @@ def link(src, dst):
     try:
         s = src.stat()
     except OSError:
-        return 'stored_file_missing'
+        import paper_objects as PO  # offloaded to Hugging Face (owner 2026-12-18): no local file to link, not missing
+        return 'stored_file_offloaded' if PO.lookup(PO.sha_of(src)) else 'stored_file_missing'
     try:
         d = dst.stat()
         if d.st_ino == s.st_ino and d.st_dev == s.st_dev:

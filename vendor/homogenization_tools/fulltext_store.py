@@ -93,6 +93,10 @@ def extract(job):
     path, kind, title = job
     p = FT / path
     try:
+        if not p.exists():  # offloaded to Hugging Face (tools/paper_objects.py, owner 2026-12-18): read a fetched copy
+            import paper_objects as PO
+            if PO.lookup(PO.sha_of(p)):
+                p = PO.resolve(p)
         if kind == 'pdf':
             r = subprocess.run(['pdftotext', '-q', '-l', '60', '-enc', 'UTF-8', str(p), '-'], capture_output=True, timeout=120)
             t = r.stdout.decode('utf-8', 'ignore')

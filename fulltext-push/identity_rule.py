@@ -37,9 +37,20 @@ def fam(name):
     return re.sub(r'[^a-z]', '', toks[-1]) if toks else ''
 
 
+def _readable(path):
+    """The path, or a fetched copy when the store object was offloaded to Hugging Face (tools/paper_objects.py)."""
+    if Path(path).exists():
+        return path
+    try:
+        import paper_objects as PO
+        return PO.resolve(path) if PO.lookup(PO.sha_of(path)) else path
+    except (ImportError, OSError):
+        return path
+
+
 def page_text(path, first=1, last=1):
     try:
-        return subprocess.run(['pdftotext', '-f', str(first), '-l', str(last), str(path), '-'], capture_output=True, text=True, timeout=60).stdout
+        return subprocess.run(['pdftotext', '-f', str(first), '-l', str(last), str(_readable(path)), '-'], capture_output=True, text=True, timeout=60).stdout
     except Exception:
         return ''
 
@@ -47,7 +58,7 @@ def page_text(path, first=1, last=1):
 def pdf_meta_title(path):
     """The PDF's own /Title metadata (pdfinfo), '' when absent."""
     try:
-        out = subprocess.run(['pdfinfo', str(path)], capture_output=True, text=True, timeout=60).stdout
+        out = subprocess.run(['pdfinfo', str(_readable(path))], capture_output=True, text=True, timeout=60).stdout
     except Exception:
         return ''
     m = re.search(r'^Title:\s*(.*)$', out, re.M)

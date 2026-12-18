@@ -143,7 +143,7 @@ def file_quality(path, kind, store=None):
         key = (str(path.resolve()), st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, kind,
                PDF_RULES_VERSION if kind == 'pdf' else 0)
     except OSError:
-        return dict(ok=False, reason='asset_missing')
+        return _offloaded_quality(path, kind) or dict(ok=False, reason='asset_missing')
     if key in _CACHE:
         return _CACHE[key]
     pkey = _persist_key(path.resolve(), st, kind) if store or os.environ.get('COPY_QUALITY_CACHE_DIR') else None
@@ -181,6 +181,24 @@ def file_quality(path, kind, store=None):
     if pkey:
         _persist_put(store, pkey, result)
     return result
+
+
+def _offloaded_quality(path, kind):
+    """A copy offloaded to Hugging Face (tools/paper_objects.py, owner 2026-12-18) is still a copy: its verdict recorded when
+    the local file was removed (same rules), else checked again on a fetched node-local copy. None when not offloaded."""
+    try:
+        import paper_objects as PO
+    except ImportError:
+        return None
+    r = PO.lookup(PO.sha_of(path))
+    if r is None:
+        return None
+    if r['quality'] and r['rules'] == f'{kind}:{PDF_RULES_VERSION if kind == "pdf" else 0}':
+        return dict(json.loads(r['quality']), actual_sha256=r['sha256'], actual_bytes=r['bytes'])
+    try:
+        return file_quality(PO.resolve(path), kind)
+    except OSError:
+        return dict(ok=False, reason='asset_offloaded_unreachable')
 
 
 def catalog_copy(store, work, assets):

@@ -415,6 +415,20 @@ whitelist lines; sets `DATA_LAYOUT_DEFAULT = 'split'`; regenerates `paths.sh`; a
 Every action is appended to `archive/migrations/relocate-data-<date>.jsonl`; `--verify` reads it. Nothing is copied or deleted; there are no compat links.
 Not moved: tracked code that lives in hierarchy/ (`rebuild.sh`, `labpage-tools-*`, `gap-tools-*`) and the files the table does not name.
 
+## Paper files on Hugging Face (owner 2026-12-18)
+The store objects (`<store>/objects/<sha256>.<ext>`) of the 2026-12-17 upload plan are kept privately on Hugging Face
+(`hamlab-princeton/papers-fulltext`) and most local copies are deleted to free the share. `<STORES>/OFFLOADED-papers.sqlite`
+maps each sha256 to its byte range in a tar shard and records `copy_quality`'s verdict from the moment the local file went.
+- Read a store object through `tools/paper_objects.py` (`exists`, `resolve`, `read_bytes`, `size`): a missing object that is
+  offloaded is fetched (one range request, sha256-checked) into a node-local cache, never back into the store.
+- Already routed: `copy_quality.file_quality` (so counts, gate 8/9, the reader export and `recover_missing` see the copy),
+  `fulltext_sections.split_file`, `fulltext_store.extract`, `identity_rule.page_text`/`pdf_meta_title`,
+  `paper_code_collect`, and `organize_tree.link` (reports `stored_file_offloaded`, no lab-tree link).
+- Kept local: openly licensed copies (the site reader hosts them), files added after the plan, and files that still have
+  hard links outside the stores and lab trees (old site preview builds), because deleting those frees nothing.
+- A new direct `open()` / `pdftotext` on an object path should go through `paper_objects.resolve`.
+- Delete step: `tools/paper_objects.py offload --work <node-local dir> [--apply]` (dry run without `--apply`).
+
 ## Embeddings (2026-11-04)
 Slot `EMBEDDINGS` (`CS_ATLAS_EMBEDDINGS`, default `<CODE>/ai-writing/data/embeddings`, git-ignored, derived: rebuilt by `ai-writing/embeddings/`): `universe.sqlite`, `oa_fields.sqlite`,
 `texts.sqlite`, `parts/<model>/<kind>/`, `<model>/<school>/<kind>.npz` with `<kind>.index.sqlite`, `results/*.parquet`. One container per model x home school x text kind (no per-paper files).
