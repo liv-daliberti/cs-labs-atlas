@@ -15,3 +15,13 @@ Reviewed periods (`s4_addperiods_20261218`), every start from a stored copy; orc
 ## 2026-12-18 round 6: no-listing-year PIs (D-0189, D-0199, D-0202)
 
 - D-0199 rung 3 from the PI's own stored ORCID biography (D-0202(1); fetched 2026-12-15, orcid.org not contacted; the ORCID record is not archived by the kit, so no earlier dated copy exists): Cheng Liu, Heng Wu, Xiaolong Jin, Xiaolong Zheng, Yujun Zhang, Zhongzhi Shi, Wenji Mao, Chunjie Luo, each start 2026 (lower bound: earliest dated source is our capture). Where an ORCID employment row for the institute carries a start date but no role title (Cheng Liu 2018, Heng Wu 2014, Xiaolong Jin 2010) it states no rank and is not used.
+
+### Round 6 results (2026-12-18)
+
+All 33 no-listing-year PIs worked; 32 now have periods, 1 stays open.
+
+- D-0199 rung 3 from the stored own ORCID biography (D-0202(1)): Cheng Liu, Heng Wu, Xiaolong Jin, Xiaolong Zheng, Yujun Zhang, Zhongzhi Shi, Wenji Mao, Chunjie Luo (start 2026, lower bound).
+- Yunji Chen 2007 (own homepage, Wayback 2011-08-24, career span). Libo Zhang 2017 (UCAS profile, Wayback 2022-01-16, 助理研究员 span, D-0202(2)). Ruiping Wang 2012 (own page, Wayback 2022-08-15, dated Assistant Professor span).
+- Rung 2, earliest Wayback capture of the PI's own page naming a qualifying post (lower bound): Yan Cai 2014, Jing Liu 2017, Xueqi Li 2021, Yixuan Cao 2021, Changde Du 2022, Liang Pang 2023, Fu Song 2023, Ji Qi 2024, Qi Cao 2024, Di Yao 2024, Xiang Ling 2024, Zhiyong Yang 2024, Jiwei Yan 2024, Fei Sun 2024, Yang Liu 2025, Jie An 2025, Yaojie Lu 2025, Jiahao Li 2026, George Barmpalias 2021, Huiguang He 2015 (NICA group leader, non-ladder basis, D-0198/D-0200).
+- Rung 3, no Wayback capture exists: Xianyang Li 2026.
+- Open: 丁世飞 (his stated CAS post is a guest researcher, 客座). Unread captures that could only move a start year earlier are noted in each period's note (Fei Sun 2023-01, Barmpalias 2019-2020, Ji Qi/Yang Liu 2022).
