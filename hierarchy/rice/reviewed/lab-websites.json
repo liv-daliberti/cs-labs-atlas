@@ -2445,7 +2445,7 @@
    "pi": "Michael Byrne",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ga.rice.edu/programs-study/departments-programs/engineering/computer-science/: ok_wayback; department_listing https://profiles.rice.edu/jsonapi/node/profile?fields%5Bnode-%C3%A2%E2%82%AC%E2%80%9Dprofile%5D=title%2Cfield_email%2Cfield_first_name%2Cfield_last_name%2Cfield_phone%2Cfield_title%2Cfield_summary%2Cpath%2Cfield_image%2Cfield_tags&include=field_image%2Cfield_tags&fields%5Bfile--file%5D=uri&fields%5Btaxonomy_term--people%5D=name&sort=field_last_name&filter%5Bgrp1%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag1%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag1%5D%5Bcondition%5D%5Bvalue%5D=CS+-+Joint&filter%5Btag1%5D%5Bcondition%5D%5BmemberOf%5D=grp1: ok_wayback; dblp_person_url https://dblp.org/pid/16/1723: no_homepage_url.",
+   "reason": "reviewed (claude-s3-1216, 2026-12-18): The only own page found is his index page in the Computer-Human Interaction Lab, chil.rice.edu/byrne/ (Wayback 2024-10-13 copy, last modified 2019-01-09). It ties him to Rice ('Professor Departments of Psychological Sciences and Computer Science Rice University'), but it prints his name only as 'Mike Byrne' and 'Professor Byrne', never 'Michael Byrne', which the registry requires. No alias may be added, so the site cannot be verified as his; this is held for an owner ruling on nickname-only pages (as with Brown's Liz Chen and Bobby Pakzad-Hurson, 12-13). chil.rice.edu/byrne/cv.html has no Wayback capture (checked 2026-12-18). Recorded checks: Rice CS department listing (ga.rice.edu, Wayback 2026-04-10), the profiles.rice.edu CS-Joint listing (Wayback 2022-03-14), and two web searches on 2026-12-17 by the rice website worker that found no other page naming him with Rice.",
    "audited_at": "2026-12-17T23:12:19+00:00",
    "checks": [
     {
@@ -2485,6 +2485,14 @@
      "url": "https://openalex.org/A5052030178",
      "at": "2026-12-17T23:12:19+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20241013123750id_/http://chil.rice.edu/byrne/",
+     "at": "2026-12-18T06:30:00+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "de0d18dd0583cb891e2ae852ec7006128859358b03d30c496779a2c4d5b78129",
+     "quote": "Mike Byrne chil home > people > Professor Departments of Psychological Sciences and Computer Science Rice University"
     }
    ],
    "places_checked": [
@@ -2498,7 +2506,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The only own page found is his index page in the Computer-Human Interaction Lab, chil.rice.edu/byrne/ (Wayback 2024-10-13 copy, last modified 2019-01-09). It ties him to Rice ('Professor Departments of Psychological Sciences and Computer Science Rice University'), but it prints his name only as 'Mike Byrne' and 'Professor Byrne', never 'Michael Byrne', which the registry requires. No alias may be added, so the site cannot be verified as his; this is held for an owner ruling on nickname-only pages (as with Brown's Liz Chen and Bobby Pakzad-Hurson, 12-13). chil.rice.edu/byrne/cv.html has no Wayback capture (checked 2026-12-18). Recorded checks: Rice CS department listing (ga.rice.edu, Wayback 2026-04-10), the profiles.rice.edu CS-Joint listing (Wayback 2022-03-14), and two web searches on 2026-12-17 by the rice website worker that found no other page naming him with Rice.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20241013123750id_/http://chil.rice.edu/byrne/",
+     "sha256": "de0d18dd0583cb891e2ae852ec7006128859358b03d30c496779a2c4d5b78129",
+     "quote": "Mike Byrne chil home > people > Professor Departments of Psychological Sciences and Computer Science Rice University"
+    }
+   ]
   },
   {
    "pi": "Joseph R. Cavallaro",
