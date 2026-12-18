@@ -164,6 +164,460 @@
   "Yuke Wang"
  ],
  "sample_hash": "88db355a921f5067",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-1216-rice-websites-reviewer-r1",
+ "verdicts": [
+  {
+   "name": "Alireza Fallah",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://afallah.com read: 'Skip to content Alireza Fallah Publications Teaching Contact I am an Assistant Professor of Computer Science a'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Amina A. Qutub",
+   "verdict": "pass",
+   "evidence": "Recorded: left Rice for UTSA; no Rice-era copy readable (qutublab.rice.edu empty captures); current UTSA page correctly not used. Not contradicted by anything read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Andrew J. Schaefer",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://web.archive.org/web/20250624164141id_/https://andrewschaefer.rice.edu/ read: 'Home Publications Google Scholar Select Page Andrew J. Schaefer Noah Harding Chair and Professor of Computatio'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Athanasios C. Antoulas",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://antoulas.rice.edu/ read: 'Athanasios Antoulas Professor, Rice University Electrical and Computer Engineering Search Main menu Skip to pr'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Beatrice Riviere",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://rtg-nasc.rice.edu read: 'Search this site Embedded Files Skip to main content Skip to navigation RTG in NASC Home People Research News'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Boris I. Yakobson",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://biygroup.blogs.rice.edu/members read: 'Yakobson Research Group Department of Materials Science & NanoEngineering Search Main menu Skip to primary con'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Cecilia Clementi",
+   "verdict": "fail",
+   "evidence": "https://clementigroup.github.io/team.html (stored live copy): 'She is a Professor of Theoretical and Computational Biophysics at the Free University of Berlin. She was previously a Professor of Chemistry and Physics at Rice University' and 'cecilia.clementi@fu-berlin.de'. Current page at another school, recorded as pi_homepage_only_no_lab_site not other_institution; no Rice-era copy.",
+   "fixed": true,
+   "fix_note": "Row changed to absence pi_left_school_site_moved (url null): her group site is her current Free University of Berlin group and names Rice only as a former post; quote stored and checked (sha b534275c).",
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Christopher M. Jermaine",
+   "verdict": "pass",
+   "evidence": "Stored capture of http://www.cs.rice.edu/~cmj4/ is empty (0 chars) and live fetch returned 301 with 0 chars; nothing read proves it wrong; cs.rice.edu/~user is a Rice personal-page pattern, recorded evidence stands.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Christopher Tunnell",
+   "verdict": "pass",
+   "evidence": "https://riceastroparticlelab.github.io/ stored: 'Prof. Christopher Tunnell, Associate Professor of Physics, Astronom...' on the Rice astroparticle lab team page; his own lab site at Rice.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "César A. Uribe",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://cauribe.rice.edu/ read: 'Skip to content César A. Uribe Assistant Professor, Rice ECE Menu Home About Me Group Members Join the Group R'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Eric C. Chi",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://web.archive.org/web/20231129053753id_/http://www.ericchi.com/ read: 'Eric C. Chi About CV Publications People News Contact Outreach Eric C. Chi Associate Professor Department of S'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "G. Anthony Gorry",
+   "verdict": "pass",
+   "evidence": "Recorded host refusal: business.rice.edu robots names ClaudeBot Disallow /; I did not fetch it; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Guha Balakrishnan",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://www.guhabalakrishnan.com/ read: 'Toggle navigation about (current) publications teaching people ctrl k Guha Balakrishnan Assistant Professor, E'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Guodong Pang",
+   "verdict": "pass",
+   "evidence": "Own search 'Guodong Pang Rice University industrial systems engineering personal website' found only Penn State, CoFES news pages, no own site; the ORCID host is never contacted by design. Nothing found that the row missed.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "James Tour",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://jmtour.com/ read: 'Skip to content Questions about the Bible? Visit jesusandscience.org Home About Biography Resume Photos Public'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Jamie E. Padgett",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://padgett.rice.edu/about read: 'Skip to main content Body Rice University Padgett Research Group Menu Search Form Main Nav < back About Full C'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Jiarong Xing",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://jxing.me/ read: 'Jiarong Xing About Research News Publications Group Awards Teaching Service Jiarong Xing Assistant Professor C'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Jing Chen",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://sites.google.com/site/jingchen416/ read: 'Search this site Embedded Files Skip to main content Skip to navigation Jing Chen, PhD Home HAC Lab HAC Lab Ov'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Joseph R. Cavallaro",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://cavallaro.rice.edu/ read: 'Joseph R. Cavallaro Electrical & Computer Engineering, Rice University Search Main menu Skip to primary conten'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "José N. Onuchic",
+   "verdict": "pass",
+   "evidence": "Own search 'Jose Onuchic Rice University lab website' returned only NAS, NSF, news.rice.edu, alphaxiv, UCSD profile pages; no own site. Recorded evidence (profile links only Google Scholar) not contradicted.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Kaiyu Hang",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://hangkaiyu.github.io/ read: 'Kaiyu Hang Assistant Professor Department of Computer Science Rice University Duncan Hall, MS 132 Rice Univers'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Kaiyuan Yang",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://ricesims.netlify.app read: 'Search Home Research Publications People Awards Talks Resources Media MagNI a first-of-its-kind magnetoelectri'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Keith D. Cooper",
+   "verdict": "pass",
+   "evidence": "Stored copy of http://keith.rice.edu read: 'Keith D. Cooper Department of Computer Science Skip to content Home Publications Books and Book Chapters Journ'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Leonardo Dueñas-Osorio",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://duenas-osorio.rice.edu read: 'Skip to main content Body Rice University Dr. Duenas-Osorio Research Group Menu Search Form Main Nav < back Ab'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Lin Zhong",
+   "verdict": "pass",
+   "evidence": "Stored 2020 Wayback copy of ece.rice.edu/lzhong.aspx: 'Lin Zhong Professor, Electrical and Computer Engineering ... lzhong@rice.edu ... At Rice, he leads the Efficient Computing Group'. Rice own profile page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Luay Nakhleh",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://nakhleh.rice.edu/ read: 'About Research The Bioinformatics Group Historial Linguistics Publications Group members Teaching Software Sel'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Lydia E. Kavraki",
+   "verdict": "pass",
+   "evidence": "Stored copy of http://www.cs.rice.edu/~kavraki/ read: 'Lydia E. Kavraki Noah Harding Professor of Computer Science Professor of Bioengineering Professor of Electrica'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Mallesh M. Pai",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://sites.google.com/view/malleshpai/ read: 'Search this site Embedded Files Skip to main content Skip to navigation Mallesh M Pai's Personal Page Home Tea'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Maryam Aliakbarpour",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://maryamaliakbarpour.com read: 'Maryam Aliakbarpour About Publications Teaching Maryam Aliakbarpour Michael B. Yuen and Sandra A. Tsai Assista'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Meng Li",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://meng.rice.edu/ read: 'Skip to content Meng Li Enter keywords to search: Home News Support Research Teaching Students Group Meeting A'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Moshe Y. Vardi",
+   "verdict": "pass",
+   "evidence": "Stored copy of http://www.cs.rice.edu/~vardi/ read: 'It's been a long road ... Play Explanation Mottos: Truth, Justice, and the Jewish Way! Theorems are forever! T'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Nai-Hui Chia",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://sites.google.com/view/naihuichia read: 'Search this site Embedded Files Skip to main content Skip to navigation Nai-Hui Chia Home Research Talks Blog'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Patricia DeLucia",
+   "verdict": "pass",
+   "evidence": "Stored copy of http://patriciadelucia.rice.edu/ read: 'Skip to content Home Bio Publications Projects Students CV Search Toggle search interface Menu Toggle extended'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Peter J. Varman",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://varman.rice.edu/ read: 'Peter J. Varman Rice University Electrical and Computer Engineering Search Main menu Skip to primary content S'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Philip A. Ernst",
+   "verdict": "pass",
+   "evidence": "Recorded: Imperial page 403 to kit, not worked around; nothing I read contradicts the absence.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Philip Kortum",
+   "verdict": "pass",
+   "evidence": "Stored copy of http://www.ruf.rice.edu/~pkortum/ read: 'Welcome! I am a Professor at Rice University in the Department of Psychological Sciences, after having spent o'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Robert \"Corky\" Cartwright",
+   "verdict": "pass",
+   "evidence": "Stored copy of http://www.cs.rice.edu/~cork/ read: 'Robert (Corky) Cartwright For over 40 years, my principal research interest has been developing higher-level p'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Ronald N. Goldman",
+   "verdict": "pass",
+   "evidence": "Recorded absence on purpose: pages print only 'Ron Goldman' (nickname), cannot verify full-name ownership; not a fail per rule.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Scott Cutler",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://web.archive.org/web/20241209012408id_/https://cutler.rice.edu/ read: 'Skip to content Scott Cutler Rice University Menu and widgets Introduction University Service Advising Teachin'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Simon Fischer-Baum",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://neuroplasticitylab.rice.edu/fischerbaum/ read: 'Skip to content T.L.L. Temple Foundation Neuroplasticity Laboratory Funded Projects Honors and Awards Lab Wiki'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "T. S. Eugene Ng",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://www.cs.rice.edu/~eugeneng/ read: 'T. S. Eugene Ng Professor of Computer Science and Electrical & Computer Engineering Rice University 2095 Dunca'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Tayfun Tezduyar",
+   "verdict": "pass",
+   "evidence": "Stored 2019 Wayback of mech.rice.edu/users/tezduyar: 'Tayfun E. Tezduyar James F. Barbour Professor of Mechanical Engineering ... tezduyar@rice.edu Website(s): Homepage Team for Advanced Flow Simulation and Modeling'. Rice profile.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Todd Treangen",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://www.treangenlab.com read: 'Toggle navigation home (current) about people projects code papers news blog PI join ctrl k Rice University ·'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Tony Geng",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://www.tonytgeng.com/ read: 'top of page About PI & Lab Publications Projects Team News Join Us More Use tab to navigate through the menu i'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Vicky Yao",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://ylab.rice.edu/team/ read: 'ylaboratory RESEARCH PUBLICATIONS TEAM CONTACT Vicky Yao Principal Investigator vy at rice.edu curriculum vita'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Vivek Sarkar",
+   "verdict": "pass",
+   "evidence": "Stored copy of http://vsarkar.rice.edu/ read: 'x Search for: Main menu Skip to content Home Bio Research Current Projects Publications X10 Parallel Language'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Vladimir Braverman",
+   "verdict": "fail",
+   "evidence": "https://www.cs.jhu.edu/~vova/ (stored live copy): 'Address: Malone Hall, 3400 North Charles Street Baltimore' and 'Past Affiliations: Victor E. Cameron Professor ... Rice University, July 2022- January 2025'. Current JHU page, left Rice, recorded as pi_homepage_only_no_lab_site not other_institution.",
+   "fixed": true,
+   "fix_note": "Row changed to absence pi_left_school_site_moved (url null): his JHU-hosted homepage lists the Rice professorship as past (July 2022 - January 2025); quote stored and checked (sha b5528953).",
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Xaq Pitkow",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://web.archive.org/web/20220328084804id_/https://xaqlab.com/ read: 'LAB: Lab for the Algorithmic Brain computational neuroscience Search Main menu Skip to primary content People'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Yingyan Lin",
+   "verdict": "pass",
+   "evidence": "Stored 2020 Wayback copy of eceweb.rice.edu/yingyan-lin: 'Rice / ECE / Yingyan Lin' profile from her Rice years (archived copy is right for a departed PI).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  },
+  {
+   "name": "Yuke Wang",
+   "verdict": "pass",
+   "evidence": "Stored copy of https://www.wang-yuke.com/ read: 'Search this site Embedded Files Skip to main content Skip to navigation Yuke Wang About Me Publication Lab Tea'; prints the PI's name and Rice affiliation/host; no source contradicts it.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1216-rice-websites-reviewer-r1",
+   "seed": "f989d53878a6",
+   "sample_hash": "88db355a921f5067"
+  }
+ ],
+ "reviewed_at": "2026-12-18T05:30:22Z"
 }
