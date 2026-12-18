@@ -41,18 +41,6 @@
    "reviewer": "claude-cohort-stage3-1204",
    "reviewed_on": "2026-12-08",
    "at": "2026-12-08T20:44:52+00:00",
-   "person": "Shahram Ghandeharizadeh",
-   "decision": "website_found",
-   "url": "https://www.flslab.org",
-   "sha256": "0f907c7cd00006f88478b4382b23f0da0bcb4e6369419cf2d0176f69302d555c",
-   "name_quote": "Lab Director + Shahram Ghandeharizadeh",
-   "tie_quote": "Since then, he has been on the faculty at the University of Southern California",
-   "reason": "The FLS Lab site; its personnel page names him as lab director. The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T20:44:52+00:00",
    "person": "Daniella Meeker",
    "decision": "absence",
    "reason_code": "pi_left_school_site_moved",
@@ -3089,6 +3077,29 @@
      "reviewer": "claude-cohort-stage3-1204",
      "reviewed_on": "2026-12-08",
      "reason": "The lab site a web search found (clvrai.com) cannot be read: the host's robots.txt cannot be read (time-out), so the crawler rules refuse the host; its newest archived copy does not show the full name with USC."
+    }
+   ]
+  },
+  {
+   "person": "Shahram Ghandeharizadeh",
+   "role": "pi",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T05:38:40+00:00",
+   "decision": "website_found",
+   "url": "https://www.flslab.org/personnel",
+   "sha256": "61c32324dc4ce152d2f261c4bf399bff848aef78902cccbc5f1cde0a501817c9",
+   "name_quote": "Lab Director + Shahram Ghandeharizadeh",
+   "tie_quote": "Since then, he has been on the faculty at the University of Southern California",
+   "reason": "FLS Lab personnel page, linked from his official USC CS profile as 'Personal Website' (flslab.org as 'Research Website'). JS site: read from the browser-rendered capture of 2026-12-18 (Slurm 32993349, js_render store), which names him Lab Director and ties him to the USC faculty.",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://www.flslab.org",
+     "sha256": "0f907c7cd00006f88478b4382b23f0da0bcb4e6369419cf2d0176f69302d555c",
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-08",
+     "reason": "The FLS Lab site; its personnel page names him as lab director. The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
     }
    ]
   }

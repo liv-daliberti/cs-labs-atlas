@@ -2048,8 +2048,8 @@
   {
    "pi": "Shahram Ghandeharizadeh",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T19:21:26+00:00",
    "checks": [
     {
@@ -2119,15 +2119,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://www.flslab.org",
-     "at": "2026-12-08T20:44:52+00:00",
-     "sha256": "0f907c7cd00006f88478b4382b23f0da0bcb4e6369419cf2d0176f69302d555c",
+     "url": "https://www.flslab.org/personnel",
+     "at": "2026-12-18T05:38:40+00:00",
+     "sha256": "61c32324dc4ce152d2f261c4bf399bff848aef78902cccbc5f1cde0a501817c9",
      "name_quote": "Lab Director + Shahram Ghandeharizadeh",
      "tie_quote": "Since then, he has been on the faculty at the University of Southern California",
-     "reviewer": "claude-cohort-stage3-1204",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "The FLS Lab site; its personnel page names him as lab director. The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
+     "reviewed_on": "2026-12-18",
+     "note": "FLS Lab personnel page, linked from his official USC CS profile as 'Personal Website' (flslab.org as 'Research Website'). JS site: read from the browser-rendered capture of 2026-12-18 (Slurm 32993349, js_render store), which names him Lab Director and ties him to the USC faculty."
     }
    ],
    "places_checked": [
@@ -2142,35 +2142,51 @@
    "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://www.flslab.org",
-   "kind": "pi_homepage",
-   "sha256": "0f907c7cd00006f88478b4382b23f0da0bcb4e6369419cf2d0176f69302d555c",
+   "url": "https://www.flslab.org/personnel",
+   "kind": "lab_site",
+   "sha256": "61c32324dc4ce152d2f261c4bf399bff848aef78902cccbc5f1cde0a501817c9",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://www.flslab.org",
-     "at": "2026-12-08T20:44:52+00:00",
-     "sha256": "0f907c7cd00006f88478b4382b23f0da0bcb4e6369419cf2d0176f69302d555c",
+     "url": "https://www.flslab.org/personnel",
+     "at": "2026-12-18T05:38:40+00:00",
+     "sha256": "61c32324dc4ce152d2f261c4bf399bff848aef78902cccbc5f1cde0a501817c9",
      "name_quote": "Lab Director + Shahram Ghandeharizadeh",
      "tie_quote": "Since then, he has been on the faculty at the University of Southern California",
-     "reviewer": "claude-cohort-stage3-1204",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "The FLS Lab site; its personnel page names him as lab director. The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256)."
+     "reviewed_on": "2026-12-18",
+     "note": "FLS Lab personnel page, linked from his official USC CS profile as 'Personal Website' (flslab.org as 'Research Website'). JS site: read from the browser-rendered capture of 2026-12-18 (Slurm 32993349, js_render store), which names him Lab Director and ties him to the USC faculty."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The FLS Lab site; its personnel page names him as lab director. The plain page gives no readable text, so it was read from a browser-rendered capture (stored with its sha256).",
+   "verification_reason": "FLS Lab personnel page, linked from his official USC CS profile as 'Personal Website' (flslab.org as 'Research Website'). JS site: read from the browser-rendered capture of 2026-12-18 (Slurm 32993349, js_render store), which names him Lab Director and ties him to the USC faculty.",
    "review_prior": {
-    "coverage": "reason",
-    "reason_code": "profile_only_no_homepage",
-    "url": null,
-    "rejected_url": null
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.flslab.org",
+    "sha256": "0f907c7cd00006f88478b4382b23f0da0bcb4e6369419cf2d0176f69302d555c",
+    "verified": false,
+    "unverified_reason": "no stored capture with matching original bytes to check against"
    },
-   "unverified_reason": "no stored capture with matching original bytes to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-18",
+    "source_url": "https://www.flslab.org/personnel",
+    "sha256": "61c32324dc4ce152d2f261c4bf399bff848aef78902cccbc5f1cde0a501817c9",
+    "name_quote": "Lab Director + Shahram Ghandeharizadeh",
+    "tie_quote": "Since then, he has been on the faculty at the University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-18",
+    "why": "FLS Lab personnel page, linked from his official USC CS profile as 'Personal Website' (flslab.org as 'Research Website'). JS site: read from the browser-rendered capture of 2026-12-18 (Slurm 32993349, js_render store), which names him Lab Director and ties him to the USC faculty.",
+    "selected_url": "https://www.flslab.org/personnel",
+    "selected_sha256": "61c32324dc4ce152d2f261c4bf399bff848aef78902cccbc5f1cde0a501817c9"
+   }
   },
   {
    "pi": "Leana Golubchik",
