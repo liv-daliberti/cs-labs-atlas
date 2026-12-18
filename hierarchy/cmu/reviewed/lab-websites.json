@@ -85150,6 +85150,127 @@
    ],
    "verified": true,
    "verification_quote": "yang p. liu yang p. liu home (current) research repository teaching abo"
+  },
+  {
+   "pi": "Fernando Diaz",
+   "status": "none_found",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-12-18T20:14:20+00:00",
+   "checked_at": "2026-12-18T20:14:20+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage, linked as \"Personal Website\" from his LTI faculty profile, is the lab page",
+   "url": "https://841.io/",
+   "kind": "pi_homepage",
+   "found_via": "school_profile_link",
+   "listed_on": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+   "sha256": "fb4ec9d652780aef7b6611f4b8cb80518acef8fdc4dbcf7e3d3d27d7296510a6",
+   "evidence": {
+    "url": "https://841.io/",
+    "sha256": "fb4ec9d652780aef7b6611f4b8cb80518acef8fdc4dbcf7e3d3d27d7296510a6",
+    "quote": "Fernando Diaz Associate Professor Language Technologies Institute, Carnegie Mellon University"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://841.io/",
+     "at": "2026-11-18T00:00:00+00:00",
+     "result": "listed",
+     "anchor": "Personal Website",
+     "on": "https://lti.cmu.edu/people/faculty/diaz-fernando.html"
+    }
+   ],
+   "verified": true,
+   "verification_quote": "fernando diaz associate professor language technologies institute, carnegie mellon university",
+   "checks": [
+    {
+     "source": "school_profile",
+     "url": "https://lti.cmu.edu/people/faculty/diaz-fernando.html",
+     "at": "2026-11-18T00:00:00+00:00",
+     "result": "ok",
+     "sha256": "55bb6905e3ef3d2147b6cabd959a55992bbd2b027fd4d847a491a628345b294a"
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://841.io/",
+     "at": "2026-11-18T00:00:00+00:00",
+     "result": "listed",
+     "anchor": "Personal Website",
+     "on": "https://lti.cmu.edu/people/faculty/diaz-fernando.html"
+    },
+    {
+     "source": "candidate_site",
+     "url": "https://841.io/",
+     "at": "2026-12-18T20:14:20+00:00",
+     "result": "ok",
+     "via": "school_profile_link",
+     "sha256": "fb4ec9d652780aef7b6611f4b8cb80518acef8fdc4dbcf7e3d3d27d7296510a6"
+    }
+   ],
+   "places_checked": [
+    "candidate_site:ok",
+    "school_profile:ok",
+    "school_profile_link:listed"
+   ]
+  },
+  {
+   "pi": "Irene Kaplow",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-12-18T20:14:20+00:00",
+   "checked_at": "2026-12-18T20:14:20+00:00",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "coverage": "website",
+   "upstream_audit_reason": "the Kaplow Lab site (labs.bio.cmu.edu/kaplow) names her as Principal Investigator; its team page lists a Ph.D. student and postdocs",
+   "url": "https://labs.bio.cmu.edu/kaplow/people",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "25a5d2f8ceebbac8e291725163a949ef6c86531a21f5feb0de665f05c1ab1973",
+   "evidence": {
+    "url": "https://labs.bio.cmu.edu/kaplow/people",
+    "sha256": "25a5d2f8ceebbac8e291725163a949ef6c86531a21f5feb0de665f05c1ab1973",
+    "quote": "Irene Kaplow Principal Investigator Assistant Professor, Carnegie Mellon University"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://labs.bio.cmu.edu/kaplow/people",
+     "at": "2026-11-18T00:00:00+00:00",
+     "result": "ok",
+     "sha256": "25a5d2f8ceebbac8e291725163a949ef6c86531a21f5feb0de665f05c1ab1973",
+     "name_quote": "Irene Kaplow Principal Investigator",
+     "tie_quote": "Assistant Professor, Carnegie Mellon University",
+     "reviewer": "claude-s3-1216",
+     "reviewed_on": "2026-12-18",
+     "note": "the Kaplow Lab team page (CMU Biological Sciences labs host) that is the reviewed PI basis in census-overrides; bytes in raw/source-evidence"
+    }
+   ],
+   "verified": true,
+   "verification_quote": "irene kaplow principal investigator assistant professor, carnegie mellon university",
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://labs.bio.cmu.edu/kaplow/people",
+     "at": "2026-11-18T00:00:00+00:00",
+     "result": "ok",
+     "sha256": "25a5d2f8ceebbac8e291725163a949ef6c86531a21f5feb0de665f05c1ab1973",
+     "name_quote": "Irene Kaplow Principal Investigator",
+     "tie_quote": "Assistant Professor, Carnegie Mellon University",
+     "reviewer": "claude-s3-1216",
+     "reviewed_on": "2026-12-18",
+     "note": "the Kaplow Lab team page (CMU Biological Sciences labs host) that is the reviewed PI basis in census-overrides; bytes in raw/source-evidence"
+    }
+   ],
+   "places_checked": [
+    "web_search_reviewed:ok"
+   ]
   }
  ],
  "pi_keys": [

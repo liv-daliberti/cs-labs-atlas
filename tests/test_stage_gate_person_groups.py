@@ -63,3 +63,21 @@ def test_a_merged_person_has_every_spelling_listing_years(monkeypatch):
     (x,) = G.pis_of('t')
     assert x['years_listed'] == [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]
     assert G.pi_years(x) == list(range(2016, 2024)) and G.span_gaps(x) == []
+
+
+def test_a_reviewed_basis_replaces_a_census_placeholder(monkeypatch):
+    rb = dict(kind='advises_phd', url='u', sha256='a' * 64, quote='Advisor(s): A One')
+    row = census_row('A One', collection_person_id='a')
+    row['pi_basis'] = {'kind': 'none'}
+    setup(monkeypatch, [row])
+    monkeypatch.setattr(G.CO, 'section', lambda *a, **k: {'A One': dict(is_pi=True, pi_basis=rb)})
+    assert G.pis_of('t')[0]['pi_basis'] == rb
+
+
+def test_a_reviewed_basis_without_evidence_keeps_the_census_one(monkeypatch):
+    cb = dict(kind='own_group', url='c', sha256='b' * 64, quote='A One Principal Investigator')
+    row = census_row('A One', collection_person_id='a')
+    row['pi_basis'] = cb
+    setup(monkeypatch, [row])
+    monkeypatch.setattr(G.CO, 'section', lambda *a, **k: {'A One': dict(pi_basis={'kind': 'advises_phd'})})
+    assert G.pis_of('t')[0]['pi_basis'] == cb

@@ -120,6 +120,11 @@ def pis_of(key):
         if any((ov.get(m['name']) or {}).get('exclude') for m in group):
             continue
         x = dict(group[0])
+        # a reviewed basis (census-overrides.json) wins in the build (pihier.census.pi_records); a census placeholder such as
+        # {'kind': 'none'} must not hide it (CMU 2026-12-18: 8 overrides with url/sha256/quote read as 'PI basis without url')
+        _rb = (ov.get(x['name']) or {}).get('pi_basis') or {}
+        if _rb.get('url') and _rb.get('sha256') and _rb.get('quote'):
+            x['pi_basis'] = _rb
         shown = (ov.get(x['name']) or {}).get('display_name')   # the build's pis.json `pi` (pihier.census.pi_records): a reviewed display_name replaces the census key (SEU 2026-12-02: 祁磊 [main])
         if shown and shown != x['name']:
             x['aliases'] = list(x.get('aliases') or []) + [x['name']]
