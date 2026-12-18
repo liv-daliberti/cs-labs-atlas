@@ -87,7 +87,7 @@ legacy_sweep = ""
 [census]
 computing_departments = ["IT", "ECSE"]
 center_units = []
-home_units = { "Faculty of Information Technology" = 'information\s+technolog|data\s+science|human[-\s]centred\s+computing|software\s+systems|computer\s+science|cybersecurity', "Electrical and Computer Systems Engineering" = 'electrical\s+(?:and|&)\s+computer\s+systems|\becse\b' }
+home_units = { "Faculty of Information Technology" = 'information\s+technolog|data\s+science|human[-\s]centred\s+computing|software\s+systems|computer\s+science|cybersecurity', "Electrical and Computer Systems Engineering" = 'electrical\s+(?:and|&)\s+computer\s+systems|\becse\b', "Mechanical and Aerospace Engineering" = '^(?:department\s+of\s+)?mechanical\s+(?:and|&)\s+aerospace\s+engineering', "Econometrics and Business Statistics" = '^(?:department\s+of\s+)?econometrics\s+(?:and|&)\s+business\s+statistics', "Department of Management" = '^(?:department\s+of\s+)?management$', "Civil and Environmental Engineering" = '^(?:department\s+of\s+)?civil(?:\s+(?:and|&)\s+environmental)?\s+engineering' }
 rank_words = { teaching = '\bteaching[-\s]focused\b|\bteaching\s+associate\b', emeritus = '\bemerit(?:us|a)\b', adjunct = '\b(?:adjunct|honorary)\b', research = '\bresearch\s+(?:fellow|associate)\b|\bprofessor\s*\(\s*research\s*\)', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research\s+fellow|research\s+associate|adjunct|honorary|visiting|teaching\s+associate|teaching[-\s]focused)\b|\bprofessor\s*\(\s*research\s*\)', ladder = '\b(?:professor|associate\s+professor|senior\s+lecturer|lecturer)\b' }
 
 [sweep_check]
