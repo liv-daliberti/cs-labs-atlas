@@ -37,6 +37,11 @@ domains = ["asu.edu"]
 email_domains = ["asu.edu"]
 wayback_only_suffixes = []
 excluded_hosts = ["arizona.edu", "nau.edu", "azregents.edu", "opentopography.org", "asufoundation.org"]
+# profile_pages (2026-12-17, ASU websites audit seed 315394b7bf75: 8 of 50 rows had a department directory card selected as the website):
+# CIDSE person cards (cidse.engineering.asu.edu/<name>/, /directory/<name>/, /<id>-2/), ECEE dated person posts (ecee.engineering.asu.edu/2018/09/<name>/),
+# SCAI rank-list cards (scai.engineering.asu.edu/faculty/..., /tenured-and-tenure-track/...) and ASU news items (asunow, news, fullcircle) name a person
+# but are not the person's or the lab's own website.
+profile_pages = ['^cidse\.engineering\.asu\.edu/(?:directory/)?[a-z0-9-]+/?$', '^ecee\.engineering\.asu\.edu/20\d\d/\d\d/[a-z0-9-]+/?$', '^scai\.engineering\.asu\.edu/(?:faculty|tenured-and-tenure-track|teaching-faculty|research-faculty|instructional-faculty)/', '^(?:asunow|news|fullcircle)\.asu\.edu/']
 
 [affiliation]
 regex = '\barizona\s+state\s+(?:university\b|univ\.|univ\b(?!\.))(?!\s+(?:foundation|museum)\b)(?![\s,–-]+(?:california\s+center|los\s+angeles|dubai)\b)|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*asu\.edu(?![a-z0-9-])(?!\.[a-z])'

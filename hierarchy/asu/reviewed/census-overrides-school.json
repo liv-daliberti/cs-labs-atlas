@@ -1623,7 +1623,11 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "aliases": [
+   "Fabio Augusto Milner"
+  ],
+  "why_aliases": "claude-asu-papers-1216 2026-12-17 (gate 3 websites): the PI's own lab or personal site https://math.la.asu.edu/~milner/ prints the name as 'Fabio Augusto Milner' (page text as read by the name check, lowercased: 'fabio augusto milner fabio augusto milner professor and director of mathematics for stem e'); the listed name 'Fabio Milner' never occurs there as one phrase, so website verification could not match it."
  },
  "Farhad Ameri": {
   "openalex": [
@@ -1872,7 +1876,11 @@
     "observed": "2025-05-19",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "aliases": [
+   "Hamidreza Marvi"
+  ],
+  "why_aliases": "claude-asu-papers-1216 2026-12-17 (gate 3 websites): the PI's own lab or personal site https://labs.engineering.asu.edu/birth/people-old prints the name as 'Hamidreza Marvi' (page text as read by the name check, lowercased: 'lab members principal investigator hamidreza marvi associate prof'); the listed name 'Hamid Marvi' never occurs there as one phrase, so website verification could not match it."
  },
  "Hanghang Tong": {
   "openalex": [
@@ -2366,7 +2374,11 @@
     "observed": "2026-01-03",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "aliases": [
+   "Jim Bell"
+  ],
+  "why_aliases": "claude-asu-papers-1216 2026-12-17 (gate 3 websites): the PI's own lab or personal site https://jimbell.sese.asu.edu/ prints the name as 'Jim Bell' (page text as read by the name check, lowercased: 'home jim bell skip to main content jim bell jim bell asu edu professor arizona state unive'); the listed name 'James F. Bell' never occurs there as one phrase, so website verification could not match it."
  },
  "Jaron Mink": {
   "openalex": [
@@ -4581,7 +4593,11 @@
     "reviewed_on": "2026-12-17",
     "qualification": "The ASU Academic Catalog 'Instructional Faculty List' (catalog.asu.edu/faculty_list) edition 2023-2024 prints this row (name, title, department); stored in the school's live table (robots: catalog.asu.edu has one User-agent: * group, Drupal defaults, no rule for /sites; no group naming our crawler). Recorded for the edition's first calendar year, as the census-addition listing rows of the other editions are."
    }
-  ]
+  ],
+  "aliases": [
+   "Stephen S. Yau"
+  ],
+  "why_aliases": "claude-asu-papers-1216 2026-12-17 (gate 3 websites): the PI's ASU profile https://search.asu.edu/profile/94570 is titled 'Stephen Yau' and links http://dpse.asu.edu/yau/ as the personal website; that page (Wayback copy 2015-10-05) prints 'Stephen S. Yau Professor of Computer Science and Engineering Director, Information Assurance Center'. The listed name 'Sik-Sang Yau' never occurs there, so website verification could not match it."
  },
  "Soe W. Myint": {
   "openalex": [
@@ -5414,7 +5430,11 @@
     "observed": "2026-03-31",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "aliases": [
+   "Sha Xin Wei"
+  ],
+  "why_aliases": "claude-asu-papers-1216 2026-12-17 (gate 3 websites): the PI's own lab or personal site https://synthesiscenter.net/affiliates/ prints the name as 'Sha Xin Wei' (page text as read by the name check, lowercased: 'affiliates news publications calendar director sha xin wei director staff'); the listed name 'Xin Wei Sha' never occurs there as one phrase, so website verification could not match it."
  },
  "Xusheng Xiao": {
   "openalex": [
@@ -6841,7 +6861,11 @@
     "observed": "2026-06-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/asu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "aliases": [
+   "Heni Ben Amor"
+  ],
+  "why_aliases": "claude-asu-papers-1216 2026-12-17 (gate 3 websites): the PI's own lab or personal site https://interactive-robotics.engineering.asu.edu/ prints the name as 'Heni Ben Amor' (page text as read by the name check, lowercased: 'the lab director of the interactive robotics lab dr heni ben amor received the'); the listed name 'Hani Ben Amor' never occurs there as one phrase, so website verification could not match it."
  },
  "Stephen Yau": {
   "periods": [
@@ -6929,10 +6953,7 @@
    "0000-0003-3792-9510"
   ],
   "why_dblp_drop": "claude-asu-papers-1216 2026-12-17: the only listing is the 2023-24 ASU catalog faculty archive line 'Zhang, Jun Assistant Professor Sch of Elect, Computer & Energy Engr' (sha256 4a22d76d...). dblp_ids bound DBLP pid/45/8759 ('Jun Jason Zhang', 'Jun Zhang 0040') on its affiliation note 'Arizona State University, Tempe, AZ, USA', but the same local-dump record (dblp-2026-09-01) lists Wuhan University (School of Electrical Engineering and Automation), CAS Institute of Automation and University of Denver ECE, homepage mysite.du.edu/~jzhan107; its 108 titles give 0 ASU-affiliated works in 2016-2026 (funnel school_affiliated 6 name hits, identity 0). That person is not shown to be the 2023 ASU ECEE assistant professor 'Zhang, Jun'; the pid and its two ORCIDs are dropped for this PI.",
-  "no_identity": true,
-  "why_no_identity": "claude-asu-papers-1216 2026-12-17: one 2023 catalog line 'Zhang, Jun' (ECEE Assistant Professor) is the only source; 'Jun Zhang' is too common to bind by name (220 DBLP candidates), the one affiliation-bound DBLP person is a Wuhan/Denver researcher (see why_dblp_drop), and no OpenAlex author under the name carries an ASU ECEE affiliation tied to a 2023 appointment. Searched DBLP dump, OpenAlex school sweep and the worker review (scratch/asu-papers-1216/logs/identity-asu.md). Name 'Jun Jason Zhang' came from that DBLP binding, not from an ASU source.",
-  "no_papers": true,
-  "why_no_papers": "claude-asu-papers-1216 2026-12-17: no identifier can be sourced for the 2023-only listing 'Zhang, Jun' (see why_no_identity); no papers are attributed."
+  "why_merged": "claude-asu-papers-1216 2026-12-17 (gate 3): this row is Jeff Zhang (native_pi_merges in census-name-aliases.json); its earlier no_identity/no_papers holds were dropped because the merged PI's identity is Jeff Zhang's. The DBLP/ORCID drops stay: they name a different researcher."
  },
  "Mojdeh Hedman": {
   "is_pi": true,
