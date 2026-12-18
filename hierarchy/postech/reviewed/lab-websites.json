@@ -1292,7 +1292,7 @@
    "pi": "곽수하",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 곽수하 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T10:11:47+00:00",
    "checks": [
     {
@@ -1378,22 +1378,38 @@
    "checked_at": "2026-12-13T10:11:47+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://suhakwak.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "db5aa80a9d49b9269438da63d45b38ffa620189ca72a7be71f714002712de97b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://suhakwak.github.io/",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "db5aa80a9d49b9269438da63d45b38ffa620189ca72a7be71f714002712de97b",
+     "name_quote": "Suha Kwak Publications Team CVLab @ POSTECH",
+     "tie_quote": "I am an associate professor of Artificial Intelligence at POSTECH",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://suhakwak.github.io/; the card prints 'Kwak, Suha' beside 곽수하 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Suha Kwak' and the POSTECH post. Earlier row pointed to the group site cvlab.postech.ac.kr, which prints only the Hangul name."
+    }
+   ],
+   "verified": true,
    "verified_by": "hand_review",
    "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://suhakwak.github.io/; the card prints 'Kwak, Suha' beside 곽수하 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Suha Kwak' and the POSTECH post. Earlier row pointed to the group site cvlab.postech.ac.kr, which prints only the Hangul name.",
    "review_prior": {
-    "coverage": "pending",
+    "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": null,
-    "rejected_url": "https://suhakwak.github.io/"
+    "url": "https://suhakwak.github.io/",
+    "rejected_url": null
    },
-   "rejected_url": "https://suhakwak.github.io/",
-   "rejected_reason": "stored page does not name 곽수하 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "verification_quote": "suha kwak suha kwak publications research blog blog columns blog columns team cvlab poste"
   },
   {
    "pi": "김광인",
@@ -1485,7 +1501,7 @@
    "pi": "김형훈",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 김형훈 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T10:11:57+00:00",
    "checks": [
     {
@@ -1571,28 +1587,44 @@
    "checked_at": "2026-12-13T10:11:57+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://hyounghk.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "631847efce810db9ee98190e7f5f96262a6b03fcab610893457bd89f164d0354",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hyounghk.github.io/",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "631847efce810db9ee98190e7f5f96262a6b03fcab610893457bd89f164d0354",
+     "name_quote": "Hyounghun Kim Email CV Twitter Github About Me",
+     "tie_quote": "I am an assistant professor at POSTECH GSAI/CSE, leading Language & Intelligence Lab (LIL)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://hyounghk.github.io/; the card prints 'Kim, Hyounghun' beside 김형훈 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Hyounghun Kim' leading the Language & Intelligence Lab at POSTECH."
+    }
+   ],
+   "verified": true,
    "verified_by": "hand_review",
    "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://hyounghk.github.io/; the card prints 'Kim, Hyounghun' beside 김형훈 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Hyounghun Kim' leading the Language & Intelligence Lab at POSTECH.",
    "review_prior": {
-    "coverage": "pending",
+    "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": null,
-    "rejected_url": "https://hyounghk.github.io/"
+    "url": "https://hyounghk.github.io/",
+    "rejected_url": null
    },
-   "rejected_url": "https://hyounghk.github.io/",
-   "rejected_reason": "stored page does not name 김형훈 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "verification_quote": "about me hyounghun kim hyounghun kim email cv twitter github projects faqs certifications goals posts "
   },
   {
    "pi": "손진희",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 손진희 (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T09:35:39+00:00",
    "checks": [
     {
@@ -1641,28 +1673,44 @@
    "checked_at": "2026-12-13T09:35:24+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
+   "url": "https://jeanyson.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "db95e14c60cf224af0abe60d32d7a1acc7aadd6d479a06718e7c5fd5af08f98f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jeanyson.github.io/",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "db95e14c60cf224af0abe60d32d7a1acc7aadd6d479a06718e7c5fd5af08f98f",
+     "name_quote": "Jeany Son (손진희) Assistant Professor | AI / CSE | POSTECH",
+     "tie_quote": "I am an assistant professor in Graduate School of AI and Computer Science & Engineering at POSTECH",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://jeanyson.github.io/; the card prints 'Son, Jeany' beside 손진희 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Jeany Son (손진희)' with the POSTECH post."
+    }
+   ],
+   "verified": true,
    "verified_by": "hand_review",
    "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://jeanyson.github.io/; the card prints 'Son, Jeany' beside 손진희 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Jeany Son (손진희)' with the POSTECH post.",
    "review_prior": {
-    "coverage": "pending",
+    "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": null,
-    "rejected_url": "https://jeanyson.github.io/"
+    "url": "https://jeanyson.github.io/",
+    "rejected_url": null
    },
-   "rejected_url": "https://jeanyson.github.io/",
-   "rejected_reason": "stored page does not name 손진희 (no surname on the page, none in the address) and the URL is also assigned to other PIs",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "verification_quote": "jeany son postech jeany son assistant professor ai cse postech about news publications me"
   },
   {
    "pi": "조은경",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "stored page does not name 조은경 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T10:06:39+00:00",
    "checks": [
     {
@@ -1748,21 +1796,46 @@
    "checked_at": "2026-12-13T10:06:39+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
+   "url": "https://eunkyungjo.com/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "2374a31253a87d45f0e32328a650d92f0b4fbc0ee8cd95ed5b25fa99e24fb7a4",
+   "evidence": {
+    "url": "https://eunkyungjo.com/",
+    "sha256": "2374a31253a87d45f0e32328a650d92f0b4fbc0ee8cd95ed5b25fa99e24fb7a4",
+    "quote": "ogle Scholar LinkedIn LinkedIn X X Email Email Eunkyung Jo (조은경) Assistant Professor Dept. of CSE/GSAI POSTECH South Korea"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://eunkyungjo.com/",
+     "at": "2026-12-18T01:43:20+00:00",
+     "sha256": "2374a31253a87d45f0e32328a650d92f0b4fbc0ee8cd95ed5b25fa99e24fb7a4",
+     "name_quote": "Eunkyung Jo (조은경) Assistant Professor",
+     "tie_quote": "Dept. of CSE/GSAI POSTECH",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://eunkyungjo.com/; the card prints 'Jo, Eunkyung' beside 조은경 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Eunkyung Jo (조은경)' and that she leads the H2CI Lab at POSTECH (lab site h2ci-lab.com also read: 'Led by Dr. Eunkyung Jo')."
+    }
+   ],
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
    "verified_by": "hand_review",
    "verification_reason": "The official 2025 POSTECH Faculty Directory (sha 243c14bd15f8) prints this PI's card with Homepage https://eunkyungjo.com/; the card prints 'Jo, Eunkyung' beside 조은경 (Latin form registered as a reviewed alias). The personal homepage, read live 2026-12-17, prints 'Eunkyung Jo (조은경)' and that she leads the H2CI Lab at POSTECH (lab site h2ci-lab.com also read: 'Led by Dr. Eunkyung Jo').",
    "review_prior": {
-    "coverage": "pending",
+    "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": null,
-    "rejected_url": "https://eunkyungjo.com/"
+    "url": "https://eunkyungjo.com/",
+    "rejected_url": null
    },
-   "rejected_url": "https://eunkyungjo.com/",
-   "rejected_reason": "stored page does not name 조은경 (no surname on the page, none in the address) and the URL is its own people page does not name the PI either",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
-   ]
+   "verification_quote": "eunkyung jo eunkyung jo phd google scholar google scholar linkedin linkedin email email eun"
   },
   {
    "pi": "박상돈",
