@@ -230,18 +230,6 @@
    "reason": "The official 2025 POSTECH Faculty Directory and Research Profiles (sha 243c14bd15f8, https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf) lists this site as the professor's Homepage; this page of the site prints the full name and POSTECH (start page of the site)."
   },
   {
-   "person": "JU HONG PARK",
-   "url": "https://www.postechms.com/",
-   "decision": "website_found",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-17",
-   "at": "2026-12-17T22:51:46+00:00",
-   "sha256": "a1d11a13d3a7d2405f7d97340619cb1a2e738c14e0828bedff6aac0126982711",
-   "name_quote": "박 주 홍",
-   "tie_quote": "MACHINE SHOP 더보기 Use tab to navigate through the menu items. POSTECH META MAKERSPACE META MAKER SPACE 는 META DATA - 데이터를 위한 데이터,",
-   "reason": "Found through the lab/department listings recorded in the register checks; this page of the site prints the full name and POSTECH (start page of the site)."
-  },
-  {
    "person": "Soohee Han",
    "url": "https://cocel.postech.ac.kr/pages/people/professor.php",
    "decision": "website_found",
@@ -1020,6 +1008,140 @@
    "name_quote": "Professor Kwang-Jae Kim Industrial and Management Engineering, Pohang University of Science and Technology",
    "tie_quote": "2005. 03. - present Professor, Department of Industrial and Management Engineering, POSTECH.",
    "reason": "The official 2025 POSTECH directory prints him as 'Kim, Kwang Jae' with Homepage quality.postech.ac.kr, whose Korean pages print only 김광재 (all 14 same-site pages read live 2026-12-17: no Latin name). Web search \"Kwang-Jae Kim\" POSTECH industrial management engineering quality systems laboratory found the English version of the same lab site, quality2.postech.ac.kr/english (live status -1 on 2026-12-17); its Professor page, read through Wayback (capture 2026-08-09, kit wayback), prints 'Professor Kwang-Jae Kim ... Pohang University of Science and Technology' for the Quality Systems Laboratory he leads (email kjk@postech.ac.kr as in the directory)."
+  },
+  {
+   "person": "Young Hwan Kim",
+   "url": "https://web.archive.org/web/20200629142416id_/http://wensy.postech.ac.kr/",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T05:40:00+00:00",
+   "sha256": "6a8af288995d15f4ffc506b28c808685ab1d09738b13ebdfa674db9132ba34cf",
+   "name_quote": "Prof. Young Hwan Kim",
+   "tie_quote": "Kim, Young Hwan 김영환",
+   "tie_source": {
+    "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+    "sha256": "dff941fb190066658e662edbc32ba99df427b8576a5a747f3ce26e7593ff7f43",
+    "links_to": "http://wensy.postech.ac.kr/"
+   },
+   "reason": "POSTECH's Research Human Resources Guide 2017 prints his Electrical Engineering card ('Kim, Young Hwan', youngk@postech.ac.kr) with Homepage http://wensy.postech.ac.kr/. Wayback capture 2020-06-29 of that page (job 32992610) reads 'The CAD & SoC Design Laboratory is a merged laboratory ... Prof. Young Hwan Kim's Lab & Prof. Seokhyeong Kang's Lab'. Live fetch of the host not attempted (not needed). He is absent from the 2025 directory."
+  },
+  {
+   "person": "JU HONG PARK",
+   "url": "https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf",
+   "decision": "absence",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "The 2025 POSTECH directory prints 'Prof. PARK, JU HONG' (IT Convergence Eng.) with Homepage http://www.postechms.com; that site is the POSTECH Meta Makerspace (read live earlier, 2026-12-13) and prints only the Hangul name 박 주 홍 as director, so it cannot verify the full name and is not recorded as his lab site. Web search \"Ju Hong Park\" POSTECH Design Intelligence Lab (2026-12-18) found only a conference speaker bio at sites.google.com/iu.edu/archmatech/park (AMT Commons 2025, not his own site) which states he is at POSTECH Future IT Innovation Laboratory. No own homepage found.",
+   "sources": [
+    {
+     "url": "https://www.postech.ac.kr/_res/postech/kor/etc/2025%20Faculty%20Directory%20and%20Research%20Profiles.pdf",
+     "sha256": "243c14bdd15f8d8fe6aad59bc05707da078721337358875ccb8a9eddbb20fda0",
+     "quote": "Prof. PARK, JU HONG"
+    },
+    {
+     "url": "https://sites.google.com/iu.edu/archmatech/park",
+     "sha256": "e1762b1879727962bb70f49f5762bae2b908b61580e20ce6216bbf937062e7a3",
+     "quote": "He is currently based in the Department of Convergence IT Engineering at POSTECH Future IT Innovation Laboratory"
+    },
+    {
+     "url": "https://www.postechms.com/",
+     "sha256": "a1d11a13d3a7d2405f7d97340619cb1a2e738c14e0828bedff6aac0126982711",
+     "quote": "Director Design Intelligence Lab."
+    }
+   ],
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T05:40:00+00:00"
+  },
+  {
+   "person": "Daijin Kim",
+   "url": "https://web.archive.org/web/20230922215511id_/http://imlab.postech.ac.kr/",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason": "Lab site http://imlab.postech.ac.kr/ (Intelligent Media Lab): kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18) returned a 2023-09-22 capture whose text never prints his name (no 'Kim', no 'Daijin'), so it cannot verify him and is not used. Web search \"Daijin Kim POSTECH computer science Intelligent Media Lab professor\" (2026-12-18) listed him as head of the IM Lab on ecse.postech.ac.kr/?p=97, a host the kit also refused.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20230922215511id_/http://imlab.postech.ac.kr/",
+     "sha256": "49ed522b96012011077ac5dc76be822d084aa79325feba755deaab7b5c6f0f60",
+     "quote": "The goal of Intelligent Media Lab. is to study and develop a variety of intelligent systems"
+    }
+   ],
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T05:40:00+00:00"
+  },
+  {
+   "person": "Kweon, Jae Ryong",
+   "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://mathhome.postech.ac.kr/~kweon/ . kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around for that address. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18): no 200 capture of ~kweon/CV/CV.pdf or ~kweon/Students_01.html. He is not in the 2025 directory. No other web search made.",
+   "sources": [
+    {
+     "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+     "sha256": "dff941fb190066658e662edbc32ba99df427b8576a5a747f3ce26e7593ff7f43",
+     "quote": "E-mail kweon@postech.ac.kr Homepage http://mathhome.postech.ac.kr/ ~kweon/"
+    }
+   ],
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T05:40:00+00:00"
+  },
+  {
+   "person": "Park, Hong June",
+   "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://analog.postech.ac.kr/ . kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around for that address. Earlier note: his analogiclab Google Site has no POSTECH mention. He is not in the 2025 directory.",
+   "sources": [
+    {
+     "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+     "sha256": "dff941fb190066658e662edbc32ba99df427b8576a5a747f3ce26e7593ff7f43",
+     "quote": "E-mail hjpark@postech.ac.kr Homepage http://analog.postech.ac.kr/"
+    }
+   ],
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T05:40:00+00:00"
+  },
+  {
+   "person": "Hong, Ki Sang",
+   "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://iip.postech.ac.kr/ . kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around for that address. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18): no 200 capture of iip.postech.ac.kr/people_contents.html. He is not in the 2025 directory.",
+   "sources": [
+    {
+     "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+     "sha256": "dff941fb190066658e662edbc32ba99df427b8576a5a747f3ce26e7593ff7f43",
+     "quote": "Prof. Hong, Ki Sang 홍기상"
+    }
+   ],
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T05:40:00+00:00"
+  },
+  {
+   "person": "Song, Woo Jin",
+   "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason": "POSTECH Research Human Resources Guide 2017 lists Homepage http://cspl.postech.ac.kr/ . kit live fetch 2026-12-18 refused ('not fetched: robots disallows it, an AI-agent opt-out applies, or the host is blocked'), recorded and not worked around for that address. Wayback CDX/capture sweep by Slurm job 32992610 (kit wayback, 2010-2026, run 2026-12-18) captured the frameset http://cspl.postech.ac.kr/home/home_frame_set.htm (2018-05-19) but its body is empty ('<body> </body>'), so it names nobody. He is not in the 2025 directory.",
+   "sources": [
+    {
+     "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+     "sha256": "dff941fb190066658e662edbc32ba99df427b8576a5a747f3ce26e7593ff7f43",
+     "quote": "E-mail wjsong@postech.ac.kr Homepage http://cspl.postech.ac.kr/"
+    },
+    {
+     "url": "https://web.archive.org/web/20180519155753id_/http://cspl.postech.ac.kr/home/home_frame_set.htm",
+     "sha256": "a0796e0b2ee221b85f873008b753b4abed9715b97b0af55046765c56d67b4e22",
+     "quote": "<body> </body>"
+    }
+   ],
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T05:40:00+00:00"
   }
  ]
 }
