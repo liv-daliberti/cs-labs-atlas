@@ -88,3 +88,16 @@ def test_copy_quality_counts_an_offloaded_copy_from_its_recorded_verdict(PO, tmp
 def test_missing_and_not_offloaded_is_still_missing(PO, tmp_path):
     import copy_quality as CQ
     assert CQ.file_quality(tmp_path / ('c' * 64 + '.pdf'), 'pdf') == dict(ok=False, reason='asset_missing')
+
+
+def test_vendored_extract_reads_a_fetched_copy_and_keeps_the_key(PO, tmp_path, monkeypatch):
+    import types
+    t = PO._test
+    seen = []
+    fs = types.SimpleNamespace(FT=tmp_path / 'ft', extract=lambda job: (seen.append(job[0]) or (job[0], job[1], {'body': 'x'}, {})))
+    monkeypatch.setitem(__import__('sys').modules, 'fulltext_store', fs)
+    rel = f'berkeley/objects/{t["sha"]}.pdf'
+    path, kind, sec, flags = PO.vendored_extract((rel, 'pdf', 'T'))
+    assert path == rel and sec == {'body': 'x'} and seen[0].startswith(str(tmp_path / 'cache'))
+    (fs.FT / 'x').mkdir(parents=True); (fs.FT / 'x' / 'a.pdf').write_bytes(b'local')
+    assert PO.vendored_extract(('x/a.pdf', 'pdf', 'T'))[0] == 'x/a.pdf' and seen[-1] == 'x/a.pdf'

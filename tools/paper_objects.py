@@ -25,12 +25,10 @@ CLI:  paper_objects.py status
 import argparse, gzip, hashlib, json, os, random, re, sqlite3, sys, tempfile, time
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
-import atlas_paths as P  # noqa: E402
+import atlas_paths as P  # noqa: E402  (tools/ is on sys.path: the script's own directory, or the caller's)
 
 REPO = 'hamlab-princeton/papers-fulltext'
-REGISTRY = Path(os.environ.get('PAPER_OBJECTS_REGISTRY') or Path(P.STORES) / 'OFFLOADED-papers.sqlite')
+REGISTRY = Path(os.environ.get('PAPER_OBJECTS_REGISTRY') or Path(P.STORES) / 'OFFLOADED-papers.sqlite')  # route-ok: one project-wide registry at the stores root, not a per-school path
 SHA_RX = re.compile(r'^[0-9a-f]{64}$')
 OPEN_LICENSE_RX = re.compile(r'^(cc|public[- ]?domain|pd\b)', re.I)
 SCHEMA = """
@@ -169,6 +167,22 @@ def resolve(path):
 
 def read_bytes(path):
     return resolve(path).read_bytes()
+
+
+def vendored_extract(job):
+    """vendor/homogenization_tools/fulltext_store.extract (vendored: never edited) for a job whose object was offloaded:
+    it runs on a fetched node-local copy and returns the original relative path, so callers key their rows as before.
+    Top-level, so a ProcessPoolExecutor can map it."""
+    import fulltext_store as fs
+    path, kind, title = job
+    p = fs.FT / path
+    if not p.exists() and lookup(sha_of(p)):
+        try:
+            local = resolve(p)
+        except OSError as e:
+            return path, kind, None, dict(error=type(e).__name__)
+        return (path,) + tuple(fs.extract((str(local), kind, title))[1:])
+    return fs.extract(job)
 
 
 # ---------------------------------------------------------------------------------------------- offload (writer)

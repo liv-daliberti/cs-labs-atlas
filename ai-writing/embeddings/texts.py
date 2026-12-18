@@ -119,7 +119,8 @@ def _old_bodies():
 
 
 def build_fulltext(workers):
-    import fulltext_store as fs
+    import fulltext_store as fs  # noqa: F401  (loaded before the pool forks; PO.vendored_extract uses it)
+    import paper_objects as PO  # offloaded paper files (tools/paper_objects.py) are read from a fetched copy
     want = match_copies(C.SCHOOLS)
     db = connect()
     have = {p: pa for p, pa in db.execute('select paper_id, path from fulltext')}
@@ -153,7 +154,7 @@ def build_fulltext(workers):
     C.log(reused=reused, to_extract=len(jobs))
     t0 = time.time()
     with ProcessPoolExecutor(workers) as ex:
-        for n, ((pid, s, path, kind, title), res) in enumerate(zip(jobs, ex.map(fs.extract, [(j[2], j[3], j[4]) for j in jobs], chunksize=8))):
+        for n, ((pid, s, path, kind, title), res) in enumerate(zip(jobs, ex.map(PO.vendored_extract, [(j[2], j[3], j[4]) for j in jobs], chunksize=8))):
             _, _, sec, flags = res
             if sec:
                 _put(db, pid, s, path, kind, sec.get('body') or '', flags)

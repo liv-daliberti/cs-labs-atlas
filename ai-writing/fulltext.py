@@ -20,6 +20,7 @@ import atlas_paths as P  # noqa: E402  (every path in one place)
 HOM = P.HOMOGENIZATION_STUDY  # the homogenization study's corpus (data)
 sys.path.insert(0, str(P.vendor('homogenization_tools')))  # its code, vendored
 import fulltext_store as fs  # noqa: E402
+import paper_objects as PO  # noqa: E402  (offloaded paper files are read from a fetched copy)
 
 WORDISH = re.compile(r'^[A-Za-z][A-Za-z\-\']*[.,;:]?$')
 
@@ -68,7 +69,7 @@ def main(j):
     out.commit()
     print(json.dumps(dict(lab_papers=len(papers), with_copy=len(want), reused=reused, to_extract=len(todo))), flush=True)
     with ProcessPoolExecutor(j) as ex:
-        for n, ((k, school, path, kind, title), res) in enumerate(zip(todo, ex.map(fs.extract, [(t[2], t[3], t[4]) for t in todo], chunksize=8))):
+        for n, ((k, school, path, kind, title), res) in enumerate(zip(todo, ex.map(PO.vendored_extract, [(t[2], t[3], t[4]) for t in todo], chunksize=8))):
             _, _, s, flags = res
             if s:
                 body = s.get('body') or ''
