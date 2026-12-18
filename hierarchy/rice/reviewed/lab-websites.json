@@ -704,8 +704,8 @@
   {
    "pi": "Ronald N. Goldman",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1216, 2026-12-17): Official profile (profiles.rice.edu/faculty/ronald-n-goldman, read with --links 2026-12-17) links one Research Site, rongoldman.rice.edu, now HTTP 410 'This site has been archived or suspended'. His own old homepage www.cs.rice.edu/~rng (Wayback 2016-12-10, 2019-09-15 and 2024-12-17 copies; the 2019/2024 ones only redirect to rongoldman.rice.edu) and the Wayback copy of rongoldman.rice.edu (2024-12-09) and ~rng/biography.html (2016-12-10) print him only as 'Ron Goldman' ('Ron Goldman Information Work address Department of Computer Science'); no copy prints 'Ronald N. Goldman' or 'Ronald Goldman', which the registry requires, and no alias may be added, so the site cannot be verified as his. Searches 2026-12-17: '\"Ronald Goldman\" Rice University computer science homepage' (Wikipedia, DBLP, CSAuthors, book listings; no other personal site) and '\"Ronald N. Goldman\" lab OR group OR \"personal website\" Rice' (nothing naming him).",
    "audited_at": "2026-12-17T22:38:14+00:00",
    "checks": [
     {
@@ -784,6 +784,22 @@
      "on": "https://rongoldman.rice.edu",
      "capture_url": "https://web.archive.org/web/20240415201101id_/https://rongoldman.rice.edu/publications/",
      "sha256": "6198ea82dfd4a694a4142052bdb0a1fec6b7b611d5d0642bfb9b71b7a7d5d2f0"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://profiles.rice.edu/faculty/ronald-n-goldman",
+     "at": "2026-12-18T05:55:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "d4bbf812136e4a8bb002b4785e6cf9b9ef5edfa03d5f9d791f98bd6a0c52d2bd",
+     "quote": "Ronald N. Goldman Professor of Computer Science"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20161210065659id_/http://www.cs.rice.edu/~rng/",
+     "at": "2026-12-18T05:55:00+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "33263b9c30f2fbf77a9ff5417760b65542a4b2f89e35f5b8e3851e8d53b6d4d4",
+     "quote": "Ron Goldman Information Work address Department of Computer Science"
     }
    ],
    "places_checked": [
@@ -797,27 +813,23 @@
    "checked_at": "2026-12-17T22:38:14+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "https://rongoldman.rice.edu",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": "https://rongoldman.rice.edu/recent-publications/",
-   "found_via": "dblp_person_url",
-   "listed_on": null,
-   "sha256": "f9c31ece3e5c3b786c4096e062d41043d296e42e6dcb691e0a644e889ed37248",
-   "evidence": {
-    "url": "https://rongoldman.rice.edu/",
-    "sha256": "f9c31ece3e5c3b786c4096e062d41043d296e42e6dcb691e0a644e889ed37248",
-    "quote": "Ron Goldman – Professor of Computer Science Skip to content Recent Publ",
-    "capture_url": "https://web.archive.org/web/20241223063539id_/https://rongoldman.rice.edu/"
-   },
-   "official_link_status": "not_recorded",
-   "official_link_evidence": [],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "rejected_url": "https://rongoldman.rice.edu",
+   "rejected_reason": "Official profile (profiles.rice.edu/faculty/ronald-n-goldman, read with --links 2026-12-17) links one Research Site, rongoldman.rice.edu, now HTTP 410 'This site has been archived or suspended'. His own old homepage www.cs.rice.edu/~rng (Wayback 2016-12-10, 2019-09-15 and 2024-12-17 copies; the 2019/2024 ones only redirect to rongoldman.rice.edu) and the Wayback copy of rongoldman.rice.edu (2024-12-09) and ~rng/biography.html (2016-12-10) print him only as 'Ron Goldman' ('Ron Goldman Information Work address Department of Computer Science'); no copy prints 'Ronald N. Goldman' or 'Ronald Goldman', which the registry requires, and no alias may be added, so the site cannot be verified as his. Searches 2026-12-17: '\"Ronald Goldman\" Rice University computer science homepage' (Wikipedia, DBLP, CSAuthors, book listings; no other personal site) and '\"Ronald N. Goldman\" lab OR group OR \"personal website\" Rice' (nothing naming him).",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": "https://profiles.rice.edu/faculty/ronald-n-goldman",
+     "sha256": "d4bbf812136e4a8bb002b4785e6cf9b9ef5edfa03d5f9d791f98bd6a0c52d2bd",
+     "quote": "Ronald N. Goldman Professor of Computer Science"
+    },
+    {
+     "url": "https://web.archive.org/web/20161210065659id_/http://www.cs.rice.edu/~rng/",
+     "sha256": "33263b9c30f2fbf77a9ff5417760b65542a4b2f89e35f5b8e3851e8d53b6d4d4",
+     "quote": "Ron Goldman Information Work address Department of Computer Science"
+    }
+   ]
   },
   {
    "pi": "Christopher M. Jermaine",
@@ -1943,8 +1955,8 @@
   {
    "pi": "Devika Subramanian",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ga.rice.edu/programs-study/departments-programs/engineering/computer-science/: ok_wayback; department_listing https://profiles.rice.edu/jsonapi/node/profile?fields%5Bnode-%C3%A2%E2%82%AC%E2%80%9Dprofile%5D=title%2Cfield_email%2Cfield_first_name%2Cfield_last_name%2Cfield_phone%2Cfield_title%2Cfield_summary%2Cpath%2Cfield_image%2Cfield_tags&include=field_image%2Cfield_tags&fields%5Bfile--file%5D=uri&fields%5Btaxonomy_term--people%5D=name&sort=field_last_name&filter%5Bgrp1%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag1%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag1%5D%5Bcondition%5D%5Bvalue%5D=Faculty&filter%5Btag1%5D%5Bcondition%5D%5BmemberOf%5D=grp1&filter%5Bgrp2%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag2%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag2%5D%5Bcondition%5D%5Bvalue%5D=Computer+Science&filter%5Btag2%5D%5Bcondition%5D%5BmemberOf%5D=grp2: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T22:01:40+00:00",
    "checks": [
     {
@@ -1984,6 +1996,18 @@
      "url": "https://openalex.org/A5114374034",
      "at": "2026-12-17T22:01:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170428230908id_/https://www.cs.rice.edu/~devika/devika.htm",
+     "at": "2026-12-18T04:58:00+00:00",
+     "sha256": "ff23930894121b628293eb52b5411a63584bd547572487c65bf60196527f43f0",
+     "name_quote": "Devika Subramanian devika@rice.edu",
+     "tie_quote": "and at Rice (Julia Miles Chance Prize)",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own Rice homepage www.cs.rice.edu/~devika/ (a frameset whose main frame is devika.htm; the live frameset is empty). Wayback copy of the main frame of 2017-04-28, fetched through the kit; it names her, her Rice e-mail and her Rice teaching work. Her Rice profile (profiles.rice.edu/faculty/devika-subramanian) lists a Research Site only."
     }
    ],
    "places_checked": [
@@ -1992,11 +2016,38 @@
    "checked_at": "2026-12-17T22:01:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20170428230908id_/https://www.cs.rice.edu/~devika/devika.htm",
+   "kind": "pi_homepage",
+   "sha256": "ff23930894121b628293eb52b5411a63584bd547572487c65bf60196527f43f0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20170428230908id_/https://www.cs.rice.edu/~devika/devika.htm",
+     "at": "2026-12-18T04:58:00+00:00",
+     "sha256": "ff23930894121b628293eb52b5411a63584bd547572487c65bf60196527f43f0",
+     "name_quote": "Devika Subramanian devika@rice.edu",
+     "tie_quote": "and at Rice (Julia Miles Chance Prize)",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own Rice homepage www.cs.rice.edu/~devika/ (a frameset whose main frame is devika.htm; the live frameset is empty). Wayback copy of the main frame of 2017-04-28, fetched through the kit; it names her, her Rice e-mail and her Rice teaching work. Her Rice profile (profiles.rice.edu/faculty/devika-subramanian) lists a Research Site only."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own Rice homepage www.cs.rice.edu/~devika/ (a frameset whose main frame is devika.htm; the live frameset is empty). Wayback copy of the main frame of 2017-04-28, fetched through the kit; it names her, her Rice e-mail and her Rice teaching work. Her Rice profile (profiles.rice.edu/faculty/devika-subramanian) lists a Research Site only.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "devika subramanian my research interests are in artificial intelligence and machine learning and t"
   },
   {
    "pi": "Moshe Y. Vardi",
@@ -7992,8 +8043,8 @@
   {
    "pi": "Aydin Babakhani",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/09/8133: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-8123-9061/person.json: never_contact_host.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-17T23:37:53+00:00",
    "checks": [
     {
@@ -8013,6 +8064,18 @@
      "url": "https://orcid.org/0000-0001-8123-9061/person.json",
      "at": "2026-12-17T23:37:53+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://research.seas.ucla.edu/isl/people/",
+     "at": "2026-12-18T04:58:00+00:00",
+     "sha256": "ba481482c9ee7daed8127ebaded777fc7cac59051d945fc564c25bfc36efbdea",
+     "name_quote": "Aydin Babakhani Principal Investigator, Lab Director",
+     "tie_quote": "Associate Professor in the Electrical and Computer Engineering Department at Rice University",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Site of the group he leads (UCLA Integrated Sensors Laboratory, he is Principal Investigator and Lab Director); the page names his Rice post (Associate Professor of ECE, director of the Rice Integrated Systems and Circuits Laboratory, 2011-2017). Found by web search (queries: \"Aydin Babakhani\" Rice University homepage; \"Aydin Babakhani\" lab OR group OR \"personal website\") 2026-12-17 and read with the kit. risc.rice.edu has no Wayback capture of the exact URL and answered no live reply (status -1); profiles.rice.edu/faculty/aydin-babakhani 404; ece.rice.edu/people/aydin-babakhani no reply (-1, not used as evidence)."
     }
    ],
    "places_checked": [
@@ -8022,11 +8085,38 @@
    "checked_at": "2026-12-17T23:37:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://research.seas.ucla.edu/isl/people/",
+   "kind": "pi_homepage",
+   "sha256": "ba481482c9ee7daed8127ebaded777fc7cac59051d945fc564c25bfc36efbdea",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://research.seas.ucla.edu/isl/people/",
+     "at": "2026-12-18T04:58:00+00:00",
+     "sha256": "ba481482c9ee7daed8127ebaded777fc7cac59051d945fc564c25bfc36efbdea",
+     "name_quote": "Aydin Babakhani Principal Investigator, Lab Director",
+     "tie_quote": "Associate Professor in the Electrical and Computer Engineering Department at Rice University",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Site of the group he leads (UCLA Integrated Sensors Laboratory, he is Principal Investigator and Lab Director); the page names his Rice post (Associate Professor of ECE, director of the Rice Integrated Systems and Circuits Laboratory, 2011-2017). Found by web search (queries: \"Aydin Babakhani\" Rice University homepage; \"Aydin Babakhani\" lab OR group OR \"personal website\") 2026-12-17 and read with the kit. risc.rice.edu has no Wayback capture of the exact URL and answered no live reply (status -1); profiles.rice.edu/faculty/aydin-babakhani 404; ece.rice.edu/people/aydin-babakhani no reply (-1, not used as evidence)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Site of the group he leads (UCLA Integrated Sensors Laboratory, he is Principal Investigator and Lab Director); the page names his Rice post (Associate Professor of ECE, director of the Rice Integrated Systems and Circuits Laboratory, 2011-2017). Found by web search (queries: \"Aydin Babakhani\" Rice University homepage; \"Aydin Babakhani\" lab OR group OR \"personal website\") 2026-12-17 and read with the kit. risc.rice.edu has no Wayback capture of the exact URL and answered no live reply (status -1); profiles.rice.edu/faculty/aydin-babakhani 404; ece.rice.edu/people/aydin-babakhani no reply (-1, not used as evidence).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "ch publications chip gallery people surp select page people aydin babakhani principal investigator lab director dr babakhani is professor in the electrical"
   },
   {
    "pi": "Beatrice Riviere",
@@ -10721,8 +10811,8 @@
   {
    "pi": "Philip A. Ernst",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): orcid_researcher_urls https://orcid.org/0000-0002-7178-8478/person.json: never_contact_host.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-1216, 2026-12-17): His own page www.ma.imperial.ac.uk/~pernst/ (Imperial College; a search snippet says it lists his Rice Statistics posts 2014-2023) answered HTTP 403 to the kit on 2026-12-17 (recorded in the blocked table: 'HTTP 403 access refusal'); not worked around, so its content could not be verified. No Rice-era site found: profiles.rice.edu/faculty/philip-ernst answers 307, philip-a-ernst 404, statistics.rice.edu/people/philip-ernst 404, stat.rice.edu/people/philip-ernst no reply (not evidence); Wayback attempts on those profile URLs timed out (no evidence either way). Searches 2026-12-17: 'Philip Ernst Rice University statistics homepage' (Imperial page, NYU, Rice news, grad catalog) and 'Philip Ernst lab OR group OR personal website statistics' (no personal/lab site).",
    "audited_at": "2026-12-17T22:51:15+00:00",
    "checks": [
     {
@@ -10742,6 +10832,22 @@
      "url": "https://orcid.org/0000-0002-7178-8478/person.json",
      "at": "2026-12-17T22:51:15+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.ma.imperial.ac.uk/~pernst/",
+     "at": "2026-12-18T04:58:00+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "e4d4d30b9daa6bd67be4c388edc1879c99f605f189d76a14ba39cc3822241f30",
+     "quote": null
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://statistics.rice.edu/news/ernst-receives-2022-george-r-brown-award-excellence-teaching",
+     "at": "2026-12-18T04:58:00+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "2cd359ebfbaec2a2aaa3b962d2e77b2699aa37ec3158ce8bc6dd72d120dd43d7",
+     "quote": null
     }
    ],
    "places_checked": [
@@ -10752,9 +10858,19 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "His own page www.ma.imperial.ac.uk/~pernst/ (Imperial College; a search snippet says it lists his Rice Statistics posts 2014-2023) answered HTTP 403 to the kit on 2026-12-17 (recorded in the blocked table: 'HTTP 403 access refusal'); not worked around, so its content could not be verified. No Rice-era site found: profiles.rice.edu/faculty/philip-ernst answers 307, philip-a-ernst 404, statistics.rice.edu/people/philip-ernst 404, stat.rice.edu/people/philip-ernst no reply (not evidence); Wayback attempts on those profile URLs timed out (no evidence either way). Searches 2026-12-17: 'Philip Ernst Rice University statistics homepage' (Imperial page, NYU, Rice news, grad catalog) and 'Philip Ernst lab OR group OR personal website statistics' (no personal/lab site).",
+   "review_sources": [
+    {
+     "url": "https://www.ma.imperial.ac.uk/~pernst/",
+     "sha256": "e4d4d30b9daa6bd67be4c388edc1879c99f605f189d76a14ba39cc3822241f30"
+    },
+    {
+     "url": "https://statistics.rice.edu/news/ernst-receives-2022-george-r-brown-award-excellence-teaching",
+     "sha256": "2cd359ebfbaec2a2aaa3b962d2e77b2699aa37ec3158ce8bc6dd72d120dd43d7"
+    }
+   ]
   },
   {
    "pi": "Caleb Kemere",
@@ -10915,8 +11031,8 @@
   {
    "pi": "Reinhard Heckel",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/81/9668: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-2874-2984/person.json: never_contact_host.",
+   "reason_code": "host_blocked_by_robots",
+   "reason": "reviewed (claude-s3-1216, 2026-12-17): His own site reinhardheckel.com (named as his web address in a CV found by search) is refused by the kit: its robots.txt (read 2026-12-17 and stored for both reinhardheckel.com and www.reinhardheckel.com) carries a Cloudflare 'Training crawlers' list with 'User-agent: ClaudeBot Disallow: /' and 'User-agent: anthropic-ai Disallow: /'; page.py live answers 'not fetched: robots disallows it'. Not worked around. Rice-era page elsewhere: profiles.rice.edu/faculty/reinhard-heckel answers 404 (2026-12-17); ece.rice.edu/people/reinhard-heckel and ece.rice.edu/people/faculty gave no reply (-1, not used as evidence). Searches 2026-12-17: 'Reinhard Heckel Rice University homepage' (only TUM/IAS profiles, a CV listing www.reinhardheckel.com, Google Scholar; no Rice-era page) and 'Reinhard Heckel lab OR group OR personal website' (no hit). He was a Rice assistant professor 2017-2019, then TUM.",
    "audited_at": "2026-12-17T22:51:16+00:00",
    "checks": [
     {
@@ -10936,6 +11052,22 @@
      "url": "https://orcid.org/0000-0002-2874-2984/person.json",
      "at": "2026-12-17T22:51:16+00:00",
      "result": "never_contact_host"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://reinhardheckel.com/robots.txt",
+     "at": "2026-12-18T04:58:00+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ethz.ch/content/dam/ethz/special-interest/chab/chab-dept/research/documents/ICB/Flyer%20Heckel.pdf",
+     "at": "2026-12-18T04:58:00+00:00",
+     "result": "reviewed_host_blocked_by_robots",
+     "sha256": "18fb5c9046f02ed64de68f3d9bb8be355d34dc6fe112e3956ba29f6bf164fa29",
+     "quote": "an adjunct assistant professor at Rice University, where he was an assistant professor from 2017-2019"
     }
    ],
    "places_checked": [
@@ -10947,9 +11079,21 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "His own site reinhardheckel.com (named as his web address in a CV found by search) is refused by the kit: its robots.txt (read 2026-12-17 and stored for both reinhardheckel.com and www.reinhardheckel.com) carries a Cloudflare 'Training crawlers' list with 'User-agent: ClaudeBot Disallow: /' and 'User-agent: anthropic-ai Disallow: /'; page.py live answers 'not fetched: robots disallows it'. Not worked around. Rice-era page elsewhere: profiles.rice.edu/faculty/reinhard-heckel answers 404 (2026-12-17); ece.rice.edu/people/reinhard-heckel and ece.rice.edu/people/faculty gave no reply (-1, not used as evidence). Searches 2026-12-17: 'Reinhard Heckel Rice University homepage' (only TUM/IAS profiles, a CV listing www.reinhardheckel.com, Google Scholar; no Rice-era page) and 'Reinhard Heckel lab OR group OR personal website' (no hit). He was a Rice assistant professor 2017-2019, then TUM.",
+   "review_sources": [
+    {
+     "url": "https://reinhardheckel.com/robots.txt",
+     "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+     "quote": "User-agent: ClaudeBot Disallow: /"
+    },
+    {
+     "url": "https://ethz.ch/content/dam/ethz/special-interest/chab/chab-dept/research/documents/ICB/Flyer%20Heckel.pdf",
+     "sha256": "18fb5c9046f02ed64de68f3d9bb8be355d34dc6fe112e3956ba29f6bf164fa29",
+     "quote": "an adjunct assistant professor at Rice University, where he was an assistant professor from 2017-2019"
+    }
+   ]
   },
   {
    "pi": "Tayfun Tezduyar",
