@@ -3229,8 +3229,8 @@
   {
    "pi": "Hao Li",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): They have left USC: their own site now gives a post at Pinscreen and MBZUAI. The USC listing that named them is older; no USC site of theirs is current.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T18:44:14+00:00",
    "checks": [
     {
@@ -3265,6 +3265,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "d670572caf890a04efa293c8da93249839fb8284df1ceed8e60f087480800087",
      "quote": "CEO & Co-Founder, Pinscreen Professor, MBZUAI"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://vgl.ict.usc.edu/Bio/Hao/index.php",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "b26ad1f3488186d57a5f5e802f36c9fc948ebd72d82a8ea3beb0bd4ccef76847",
+     "name_quote": "Hao Li Director of the Vision & Graphics Lab at the USC Institute for Creative Technologies",
+     "tie_quote": "Associate Professor of Computer Science, University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Bio page of the Vision & Graphics Lab (vgl.ict.usc.edu) which he directs at USC ICT; page prints his USC post. Found by search \"Hao Li USC ICT homepage\"; read live 2026-12-17. His own hao-li.com answered 200 with empty text (not usable) and links back to this page as About."
     }
    ],
    "places_checked": [
@@ -3274,18 +3286,61 @@
    "checked_at": "2026-12-04T18:44:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left USC: their own site now gives a post at Pinscreen and MBZUAI. The USC listing that named them is older; no USC site of theirs is current.",
    "review_sources": [
     {
      "url": "https://www.hao-li.com/Hao_Li/Hao_Li_-_about_me.html",
      "sha256": "d670572caf890a04efa293c8da93249839fb8284df1ceed8e60f087480800087",
      "quote": "CEO & Co-Founder, Pinscreen Professor, MBZUAI"
     }
-   ]
+   ],
+   "url": "https://vgl.ict.usc.edu/Bio/Hao/index.php",
+   "sha256": "b26ad1f3488186d57a5f5e802f36c9fc948ebd72d82a8ea3beb0bd4ccef76847",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://vgl.ict.usc.edu/Bio/Hao/index.php",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "b26ad1f3488186d57a5f5e802f36c9fc948ebd72d82a8ea3beb0bd4ccef76847",
+     "name_quote": "Hao Li Director of the Vision & Graphics Lab at the USC Institute for Creative Technologies",
+     "tie_quote": "Associate Professor of Computer Science, University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Bio page of the Vision & Graphics Lab (vgl.ict.usc.edu) which he directs at USC ICT; page prints his USC post. Found by search \"Hao Li USC ICT homepage\"; read live 2026-12-17. His own hao-li.com answered 200 with empty text (not usable) and links back to this page as About."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Bio page of the Vision & Graphics Lab (vgl.ict.usc.edu) which he directs at USC ICT; page prints his USC post. Found by search \"Hao Li USC ICT homepage\"; read live 2026-12-17. His own hao-li.com answered 200 with empty text (not usable) and links back to this page as About.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://vgl.ict.usc.edu/Bio/Hao/index.php",
+    "sha256": "b26ad1f3488186d57a5f5e802f36c9fc948ebd72d82a8ea3beb0bd4ccef76847",
+    "name_quote": "Hao Li Director of the Vision & Graphics Lab at the USC Institute for Creative Technologies",
+    "tie_quote": "Associate Professor of Computer Science, University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "why": "Bio page of the Vision & Graphics Lab (vgl.ict.usc.edu) which he directs at USC ICT; page prints his USC post. Found by search \"Hao Li USC ICT homepage\"; read live 2026-12-17. His own hao-li.com answered 200 with empty text (not usable) and links back to this page as About.",
+    "selected_url": "https://vgl.ict.usc.edu/Bio/Hao/index.php",
+    "selected_sha256": "b26ad1f3488186d57a5f5e802f36c9fc948ebd72d82a8ea3beb0bd4ccef76847"
+   }
   },
   {
    "pi": "Joseph Lim",
@@ -3464,7 +3519,7 @@
    "pi": "Stephen Chih-Yang Lu",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official USC profile read live 2026-12-17 with its links (Profile links no external site). Two web searches 2026-12-17: (1) name + USC + homepage terms; (2) \"Stephen C. Lu\" OR \"Stephen Lu\" USC Packard Chair manufacturing industrial systems engineering lab website. Neither found a personal or lab site (a Notre Dame bio says he founded the IMPACT Research Laboratory, URL not found). LIMIT: no Wayback sweep; IMPACT lab address is an open lead.",
    "audited_at": "2026-12-04T19:39:09+00:00",
    "checks": [
     {
@@ -3502,10 +3557,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Lu&fname=Stephen",
-     "at": "2026-12-08T20:44:52+00:00",
+     "at": "2026-12-18T01:25:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "252713fb352fee147f454476c22e342e18662891b41197b7680da7e08dbb50e1",
-     "quote": "Stephen Chih-Yang Lu David Packard Chair in Manufacturing and Professor of Industrial and Systems Engineering,"
+     "quote": "Stephen Chih-Yang Lu David Packard Chair in Manufacturing"
     }
    ],
    "places_checked": [
@@ -3519,14 +3574,22 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "rejected_reason": "Official USC profile read live 2026-12-17 with its links (Profile links no external site). Two web searches 2026-12-17: (1) name + USC + homepage terms; (2) \"Stephen C. Lu\" OR \"Stephen Lu\" USC Packard Chair manufacturing industrial systems engineering lab website. Neither found a personal or lab site (a Notre Dame bio says he founded the IMPACT Research Laboratory, URL not found). LIMIT: no Wayback sweep; IMPACT lab address is an open lead.",
    "review_sources": [
     {
      "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Lu&fname=Stephen",
      "sha256": "252713fb352fee147f454476c22e342e18662891b41197b7680da7e08dbb50e1",
-     "quote": "Stephen Chih-Yang Lu David Packard Chair in Manufacturing and Professor of Industrial and Systems Engineering,"
+     "quote": "Stephen Chih-Yang Lu David Packard Chair in Manufacturing"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Haipeng Luo",
@@ -3840,10 +3903,73 @@
   {
    "pi": "Gerard Guy Medioni",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://sites.usc.edu/iris-cvlab/people/",
+   "sha256": "3db46a9c6e2b8fb4c909f7f99101f654985fad3456f0017d101f5fe9ec5fee8c",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/iris-cvlab/people/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "3db46a9c6e2b8fb4c909f7f99101f654985fad3456f0017d101f5fe9ec5fee8c",
+     "name_quote": "Gerard Medioni Professor Emeritus",
+     "tie_quote": "USC Iris Computer Vision Lab",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His official USC CS profile links \"Personal Website\" http://iris.usc.edu/people/medioni/, which now forwards to the USC Iris Computer Vision Lab site (sites.usc.edu/iris-cvlab/); its People page lists \"Gerard Medioni Professor Emeritus\" (also Ram Nevatia). Page does not state a director line, so leadership rests on the school link only; coordinator may prefer HOLD. Read live 2026-12-17."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/iris-cvlab/people/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "3db46a9c6e2b8fb4c909f7f99101f654985fad3456f0017d101f5fe9ec5fee8c",
+     "name_quote": "Gerard Medioni Professor Emeritus",
+     "tie_quote": "USC Iris Computer Vision Lab",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His official USC CS profile links \"Personal Website\" http://iris.usc.edu/people/medioni/, which now forwards to the USC Iris Computer Vision Lab site (sites.usc.edu/iris-cvlab/); its People page lists \"Gerard Medioni Professor Emeritus\" (also Ram Nevatia). Page does not state a director line, so leadership rests on the school link only; coordinator may prefer HOLD. Read live 2026-12-17."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His official USC CS profile links \"Personal Website\" http://iris.usc.edu/people/medioni/, which now forwards to the USC Iris Computer Vision Lab site (sites.usc.edu/iris-cvlab/); its People page lists \"Gerard Medioni Professor Emeritus\" (also Ram Nevatia). Page does not state a director line, so leadership rests on the school link only; coordinator may prefer HOLD. Read live 2026-12-17.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://sites.usc.edu/iris-cvlab/people/",
+    "sha256": "3db46a9c6e2b8fb4c909f7f99101f654985fad3456f0017d101f5fe9ec5fee8c",
+    "name_quote": "Gerard Medioni Professor Emeritus",
+    "tie_quote": "USC Iris Computer Vision Lab",
+    "binding_source": {
+     "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Medioni&fname=Gerard",
+     "sha256": "8b7f10c246202432db3b8b438fa01f935362be5313ff247099f36f4073ef6d61",
+     "quote": "Personal Website"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "why": "His official USC CS profile links \"Personal Website\" http://iris.usc.edu/people/medioni/, which now forwards to the USC Iris Computer Vision Lab site (sites.usc.edu/iris-cvlab/); its People page lists \"Gerard Medioni Professor Emeritus\" (also Ram Nevatia). Page does not state a director line, so leadership rests on the school link only; coordinator may prefer HOLD. Read live 2026-12-17.",
+    "selected_url": "https://sites.usc.edu/iris-cvlab/people/",
+    "selected_sha256": "3db46a9c6e2b8fb4c909f7f99101f654985fad3456f0017d101f5fe9ec5fee8c"
+   }
   },
   {
    "pi": "Nenad Medvidovic",
@@ -5208,16 +5334,74 @@
   {
    "pi": "Stefan Kai Schaal",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://www-clmc.net/pmwiki.php/Main/StefanSchaal",
+   "sha256": "2b191aed275f7ef2502e021a54a0b9dc20d339f3d64f77f9e386ceb0beecff01",
+   "kind": "lab_site",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www-clmc.net/pmwiki.php/Main/StefanSchaal",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "2b191aed275f7ef2502e021a54a0b9dc20d339f3d64f77f9e386ceb0beecff01",
+     "name_quote": "Stefan Schaal is a computer scientist in robotics and AI. In 1997 he became a Professor of Computer Science, Neuroscience, and Biomedical Engineering at the University of Southern California",
+     "tie_quote": "In 1997 he became a Professor of Computer Science, Neuroscience, and Biomedical Engineering at the University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own page on the CLMC (Computational Learning and Motor Control) lab site www-clmc.net, the lab he founded at USC (affiliations bar lists USC Viterbi, Computer Science). Found by search \"Stefan Schaal USC CLMC lab homepage\"; read live 2026-12-17, HTTP 200. Registered forms include Stefan Schaal."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www-clmc.net/pmwiki.php/Main/StefanSchaal",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "2b191aed275f7ef2502e021a54a0b9dc20d339f3d64f77f9e386ceb0beecff01",
+     "name_quote": "Stefan Schaal is a computer scientist in robotics and AI. In 1997 he became a Professor of Computer Science, Neuroscience, and Biomedical Engineering at the University of Southern California",
+     "tie_quote": "In 1997 he became a Professor of Computer Science, Neuroscience, and Biomedical Engineering at the University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Own page on the CLMC (Computational Learning and Motor Control) lab site www-clmc.net, the lab he founded at USC (affiliations bar lists USC Viterbi, Computer Science). Found by search \"Stefan Schaal USC CLMC lab homepage\"; read live 2026-12-17, HTTP 200. Registered forms include Stefan Schaal."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Own page on the CLMC (Computational Learning and Motor Control) lab site www-clmc.net, the lab he founded at USC (affiliations bar lists USC Viterbi, Computer Science). Found by search \"Stefan Schaal USC CLMC lab homepage\"; read live 2026-12-17, HTTP 200. Registered forms include Stefan Schaal.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www-clmc.net/pmwiki.php/Main/StefanSchaal",
+    "sha256": "2b191aed275f7ef2502e021a54a0b9dc20d339f3d64f77f9e386ceb0beecff01",
+    "name_quote": "Stefan Schaal is a computer scientist in robotics and AI. In 1997 he became a Professor of Computer Science, Neuroscience, and Biomedical Engineering at the University of Southern California",
+    "tie_quote": "In 1997 he became a Professor of Computer Science, Neuroscience, and Biomedical Engineering at the University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "why": "Own page on the CLMC (Computational Learning and Motor Control) lab site www-clmc.net, the lab he founded at USC (affiliations bar lists USC Viterbi, Computer Science). Found by search \"Stefan Schaal USC CLMC lab homepage\"; read live 2026-12-17, HTTP 200. Registered forms include Stefan Schaal.",
+    "selected_url": "https://www-clmc.net/pmwiki.php/Main/StefanSchaal",
+    "selected_sha256": "2b191aed275f7ef2502e021a54a0b9dc20d339f3d64f77f9e386ceb0beecff01"
+   }
   },
   {
    "pi": "Nicolas Schweighofer",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T22:38:30+00:00",
    "checks": [
     {
@@ -5259,6 +5443,18 @@
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "360e79f108ee124797ae45df1a4d8343e18977a193fcac9f4d1bae28d598b9ba",
      "quote": "Nicolas Schweighofer Associate Professor of Biokinesiology and Physical Therapy, Computer Science, and Biomedical"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/cnrl/people/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "5000e2d9745a9ef636bd0e212508f77416fe78681c9d9137a5966cb92e40f870",
+     "name_quote": "Director Nicolas Schweighofer",
+     "tie_quote": "University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Computational Neuro-Rehabilitation Laboratory (sites.usc.edu/cnrl), which he directs (People page: \"Director Nicolas Schweighofer, PhD\", sha 5000e2d9745a9ef636bd0e212508f77416fe78681c9d9137a5966cb92e40f870). Found by second search (\"Nicolas Schweighofer USC lab ... motor learning\") after the CS profile showed no external link; supersedes the earlier profile_only_no_homepage row. Read live 2026-12-17. Coordinator 2026-12-17: selected the lab People page (the contact page is a contact form); quotes checked with page.py."
     }
    ],
    "places_checked": [
@@ -5268,18 +5464,61 @@
    "checked_at": "2026-12-04T22:38:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
    "review_sources": [
     {
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Schweighofer&fname=Nicolas",
      "sha256": "360e79f108ee124797ae45df1a4d8343e18977a193fcac9f4d1bae28d598b9ba",
      "quote": "Nicolas Schweighofer Associate Professor of Biokinesiology and Physical Therapy, Computer Science, and Biomedical"
     }
-   ]
+   ],
+   "url": "https://sites.usc.edu/cnrl/people/",
+   "sha256": "5000e2d9745a9ef636bd0e212508f77416fe78681c9d9137a5966cb92e40f870",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.usc.edu/cnrl/people/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "5000e2d9745a9ef636bd0e212508f77416fe78681c9d9137a5966cb92e40f870",
+     "name_quote": "Director Nicolas Schweighofer",
+     "tie_quote": "University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Computational Neuro-Rehabilitation Laboratory (sites.usc.edu/cnrl), which he directs (People page: \"Director Nicolas Schweighofer, PhD\", sha 5000e2d9745a9ef636bd0e212508f77416fe78681c9d9137a5966cb92e40f870). Found by second search (\"Nicolas Schweighofer USC lab ... motor learning\") after the CS profile showed no external link; supersedes the earlier profile_only_no_homepage row. Read live 2026-12-17. Coordinator 2026-12-17: selected the lab People page (the contact page is a contact form); quotes checked with page.py."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Computational Neuro-Rehabilitation Laboratory (sites.usc.edu/cnrl), which he directs (People page: \"Director Nicolas Schweighofer, PhD\", sha 5000e2d9745a9ef636bd0e212508f77416fe78681c9d9137a5966cb92e40f870). Found by second search (\"Nicolas Schweighofer USC lab ... motor learning\") after the CS profile showed no external link; supersedes the earlier profile_only_no_homepage row. Read live 2026-12-17. Coordinator 2026-12-17: selected the lab People page (the contact page is a contact form); quotes checked with page.py.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://sites.usc.edu/cnrl/people/",
+    "sha256": "5000e2d9745a9ef636bd0e212508f77416fe78681c9d9137a5966cb92e40f870",
+    "name_quote": "Director Nicolas Schweighofer",
+    "tie_quote": "University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "why": "Computational Neuro-Rehabilitation Laboratory (sites.usc.edu/cnrl), which he directs (People page: \"Director Nicolas Schweighofer, PhD\", sha 5000e2d9745a9ef636bd0e212508f77416fe78681c9d9137a5966cb92e40f870). Found by second search (\"Nicolas Schweighofer USC lab ... motor learning\") after the CS profile showed no external link; supersedes the earlier profile_only_no_homepage row. Read live 2026-12-17. Coordinator 2026-12-17: selected the lab People page (the contact page is a contact form); quotes checked with page.py.",
+    "selected_url": "https://sites.usc.edu/cnrl/people/",
+    "selected_sha256": "5000e2d9745a9ef636bd0e212508f77416fe78681c9d9137a5966cb92e40f870"
+   }
   },
   {
    "pi": "Fei Sha",
@@ -5997,8 +6236,8 @@
   {
    "pi": "Priya Darshan Vashishta",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The site of the Collaboratory for Advanced Computing and Simulations he directs (sites.usc.edu/cacs/) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T20:12:14+00:00",
    "checks": [
     {
@@ -6057,6 +6296,18 @@
      "result": "reviewed_host_access_blocked",
      "sha256": "c262266d6131c2dd8972fc00e5c7b4025e4ea9d195a11e69a0a33d7cd5bc0779",
      "quote": "Priya Darshan Vashishta Fluor Chair in Engineering and Professor in Chemical Engineering and Materials Science, Biomedical"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://magics.usc.edu/about/investigators/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "03d6f109daf19f7205fa1d13c742b091c63d919b9267b4b18a703a3d8c53aa2a",
+     "name_quote": "Director Priya Vashishta University of Southern California",
+     "tie_quote": "Director Priya Vashishta University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "MAGICS (Materials Genome Innovation for Computational Software, a DOE center at USC; magics.usc.edu, also the research project listed on his CACS pages) Investigators page prints \"Director Priya Vashishta University of Southern California\". Read live 2026-12-17. CACS Faculty page (cacs.usc.edu, linked from his CS profile) also lists him \"Director, Materials Genome Innovation for Computational Software\". Leadership line is the Director title."
     }
    ],
    "places_checked": [
@@ -6068,18 +6319,61 @@
    "checked_at": "2026-12-04T20:12:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The site of the Collaboratory for Advanced Computing and Simulations he directs (sites.usc.edu/cacs/) cannot be read: the host's robots.txt answers with a redirect, so the crawler rules refuse the host; its newest archived copy does not show the full name with USC.",
    "review_sources": [
     {
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Vashishta&fname=Priya",
      "sha256": "c262266d6131c2dd8972fc00e5c7b4025e4ea9d195a11e69a0a33d7cd5bc0779",
      "quote": "Priya Darshan Vashishta Fluor Chair in Engineering and Professor in Chemical Engineering and Materials Science, Biomedical"
     }
-   ]
+   ],
+   "url": "https://magics.usc.edu/about/investigators/",
+   "sha256": "03d6f109daf19f7205fa1d13c742b091c63d919b9267b4b18a703a3d8c53aa2a",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://magics.usc.edu/about/investigators/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "03d6f109daf19f7205fa1d13c742b091c63d919b9267b4b18a703a3d8c53aa2a",
+     "name_quote": "Director Priya Vashishta University of Southern California",
+     "tie_quote": "Director Priya Vashishta University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "MAGICS (Materials Genome Innovation for Computational Software, a DOE center at USC; magics.usc.edu, also the research project listed on his CACS pages) Investigators page prints \"Director Priya Vashishta University of Southern California\". Read live 2026-12-17. CACS Faculty page (cacs.usc.edu, linked from his CS profile) also lists him \"Director, Materials Genome Innovation for Computational Software\". Leadership line is the Director title."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "MAGICS (Materials Genome Innovation for Computational Software, a DOE center at USC; magics.usc.edu, also the research project listed on his CACS pages) Investigators page prints \"Director Priya Vashishta University of Southern California\". Read live 2026-12-17. CACS Faculty page (cacs.usc.edu, linked from his CS profile) also lists him \"Director, Materials Genome Innovation for Computational Software\". Leadership line is the Director title.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://magics.usc.edu/about/investigators/",
+    "sha256": "03d6f109daf19f7205fa1d13c742b091c63d919b9267b4b18a703a3d8c53aa2a",
+    "name_quote": "Director Priya Vashishta University of Southern California",
+    "tie_quote": "Director Priya Vashishta University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "why": "MAGICS (Materials Genome Innovation for Computational Software, a DOE center at USC; magics.usc.edu, also the research project listed on his CACS pages) Investigators page prints \"Director Priya Vashishta University of Southern California\". Read live 2026-12-17. CACS Faculty page (cacs.usc.edu, linked from his CS profile) also lists him \"Director, Materials Genome Innovation for Computational Software\". Leadership line is the Director title.",
+    "selected_url": "https://magics.usc.edu/about/investigators/",
+    "selected_sha256": "03d6f109daf19f7205fa1d13c742b091c63d919b9267b4b18a703a3d8c53aa2a"
+   }
   },
   {
    "pi": "Chao Wang",
@@ -6895,10 +7189,73 @@
   {
    "pi": "Jason Lee",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
-   ]
+   "coverage": "website",
+   "url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+   "sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b",
+   "kind": "pi_homepage",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b",
+     "name_quote": "Jason D. Lee Home CV (PDF)",
+     "tie_quote": "Previously, I was a member of the IAS and an assistant professor at USC for three years",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Same person and same verdict as \"Jason D. Lee\" (coordinator instruction). Page prints \"Jason D. Lee\", not the registered string \"Jason Lee\"; no official USC page stored here binds the two forms, so the coordinator should keep this row only if the identity link is accepted (binding_source is the archived page itself, not an official school page)."
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b",
+     "name_quote": "Jason D. Lee Home CV (PDF)",
+     "tie_quote": "Previously, I was a member of the IAS and an assistant professor at USC for three years",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Same person and same verdict as \"Jason D. Lee\" (coordinator instruction). Page prints \"Jason D. Lee\", not the registered string \"Jason Lee\"; no official USC page stored here binds the two forms, so the coordinator should keep this row only if the identity link is accepted (binding_source is the archived page itself, not an official school page)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Same person and same verdict as \"Jason D. Lee\" (coordinator instruction). Page prints \"Jason D. Lee\", not the registered string \"Jason Lee\"; no official USC page stored here binds the two forms, so the coordinator should keep this row only if the identity link is accepted (binding_source is the archived page itself, not an official school page).",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+    "sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b",
+    "name_quote": "Jason D. Lee Home CV (PDF)",
+    "tie_quote": "Previously, I was a member of the IAS and an assistant professor at USC for three years",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+     "sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b",
+     "quote": "Previously, I was a member of the IAS and an assistant professor at USC for three years"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "why": "Same person and same verdict as \"Jason D. Lee\" (coordinator instruction). Page prints \"Jason D. Lee\", not the registered string \"Jason Lee\"; no official USC page stored here binds the two forms, so the coordinator should keep this row only if the identity link is accepted (binding_source is the archived page itself, not an official school page).",
+    "selected_url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+    "selected_sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b"
+   }
   },
   {
    "pi": "Xiang Ren",
@@ -7469,7 +7826,7 @@
    "pi": "Mark William Redekopp",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official USC profile read live 2026-12-17 with its links (Profile links no external site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Mark Redekopp\" USC lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "audited_at": "2026-12-04T20:41:03+00:00",
    "checks": [
     {
@@ -7507,10 +7864,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Redekopp&fname=Mark",
-     "at": "2026-12-08T20:44:52+00:00",
+     "at": "2026-12-18T01:25:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "cfaecc8c63067cd31635c40d6be077e36b736ca2834461648427a02fafdf954b",
-     "quote": "Mark William Redekopp Professor of Electrical and Computer Engineering and Computer Science Practice Education Master's"
+     "quote": "Mark William Redekopp Professor of Electrical and Computer Engineering and Computer Science Practice"
     }
    ],
    "places_checked": [
@@ -7524,14 +7881,22 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "rejected_reason": "Official USC profile read live 2026-12-17 with its links (Profile links no external site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Mark Redekopp\" USC lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "review_sources": [
     {
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Redekopp&fname=Mark",
      "sha256": "cfaecc8c63067cd31635c40d6be077e36b736ca2834461648427a02fafdf954b",
-     "quote": "Mark William Redekopp Professor of Electrical and Computer Engineering and Computer Science Practice Education Master's"
+     "quote": "Mark William Redekopp Professor of Electrical and Computer Engineering and Computer Science Practice"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Bistra Dilkina",
@@ -8747,7 +9112,7 @@
    "pi": "Jiapeng Zhang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official USC profile read live 2026-12-17 with its links (Profile links only a CV PDF, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Jiapeng Zhang\" USC theory computer science personal website. Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "audited_at": "2026-12-04T21:18:20+00:00",
    "checks": [
     {
@@ -8785,10 +9150,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Zhang&fname=Jiapeng",
-     "at": "2026-12-08T20:44:52+00:00",
+     "at": "2026-12-18T01:25:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "0aba5f3d1bf6fc52b8f2a9de8277149e0cf3fcd982f61e4765eb5a9f58410079",
-     "quote": "Jiapeng Zhang Assistant Professor of Computer Science Education Doctoral Degree, University of California"
+     "quote": "Jiapeng Zhang Assistant Professor of Computer Science"
     }
    ],
    "places_checked": [
@@ -8802,20 +9167,28 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "rejected_reason": "Official USC profile read live 2026-12-17 with its links (Profile links only a CV PDF, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Jiapeng Zhang\" USC theory computer science personal website. Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "review_sources": [
     {
      "url": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Zhang&fname=Jiapeng",
      "sha256": "0aba5f3d1bf6fc52b8f2a9de8277149e0cf3fcd982f61e4765eb5a9f58410079",
-     "quote": "Jiapeng Zhang Assistant Professor of Computer Science Education Doctoral Degree, University of California"
+     "quote": "Jiapeng Zhang Assistant Professor of Computer Science"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Ali Abbas",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links only his ISE directory profile, and a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official USC profile read live 2026-12-17 with its links (Profile links only a LinkedIn account, a start-up project site (ahoona.com), news and media articles, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Ali E. Abbas\" USC decision analysis lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "audited_at": "2026-12-04T22:38:39+00:00",
    "checks": [
     {
@@ -8861,10 +9234,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Abbas&fname=Ali",
-     "at": "2026-12-08T20:44:52+00:00",
+     "at": "2026-12-18T01:25:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "ccdb7d19516959c041937023e99d7047ba1b19f6ae81f9db1abad8a759467580",
-     "quote": "Ali Abbas Professor of Industrial and Systems Engineering Education 2004, Doctoral Degree, Management"
+     "quote": "Ali Abbas Professor of Industrial and Systems Engineering"
     }
    ],
    "places_checked": [
@@ -8879,14 +9252,22 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links only his ISE directory profile, and a web search (2026-12-08) found none.",
+   "rejected_reason": "Official USC profile read live 2026-12-17 with its links (Profile links only a LinkedIn account, a start-up project site (ahoona.com), news and media articles, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Ali E. Abbas\" USC decision analysis lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "review_sources": [
     {
      "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Abbas&fname=Ali",
      "sha256": "ccdb7d19516959c041937023e99d7047ba1b19f6ae81f9db1abad8a759467580",
-     "quote": "Ali Abbas Professor of Industrial and Systems Engineering Education 2004, Doctoral Degree, Management"
+     "quote": "Ali Abbas Professor of Industrial and Systems Engineering"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "John Gunnar Carlsson",
@@ -9401,7 +9782,7 @@
    "pi": "Jong-Shi Pang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official USC profile read live 2026-12-17 with its links (Profile links only Google Scholar, a conference site (ICCOPT 2025) and a news release, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Jong-Shi Pang\" USC lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "audited_at": "2026-12-04T20:06:08+00:00",
    "checks": [
     {
@@ -9439,10 +9820,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Pang&fname=Jong-Shi",
-     "at": "2026-12-08T20:44:52+00:00",
+     "at": "2026-12-18T01:25:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "626dfac7db3a884fcf6b9395b761534c8c3894a73869feb9d4a7af414b24dae3",
-     "quote": "Jong-Shi Pang Epstein Family Chair and Distinguished Professor of Industrial and Systems Engineering Education"
+     "quote": "Jong-Shi Pang Epstein Family Chair and Distinguished Professor of Industrial and Systems Engineering"
     }
    ],
    "places_checked": [
@@ -9456,21 +9837,55 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "rejected_reason": "Official USC profile read live 2026-12-17 with its links (Profile links only Google Scholar, a conference site (ICCOPT 2025) and a news release, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Jong-Shi Pang\" USC lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "review_sources": [
     {
      "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Pang&fname=Jong-Shi",
      "sha256": "626dfac7db3a884fcf6b9395b761534c8c3894a73869feb9d4a7af414b24dae3",
-     "quote": "Jong-Shi Pang Epstein Family Chair and Distinguished Professor of Industrial and Systems Engineering Education"
+     "quote": "Jong-Shi Pang Epstein Family Chair and Distinguished Professor of Industrial and Systems Engineering"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Ketan Dungarshi Savla",
    "status": "unaudited",
-   "coverage": "pending",
-   "evidence_gaps": [
-    "audit_record_missing"
+   "coverage": "reason",
+   "reason_code": "profile_only_no_homepage",
+   "rejected_reason": "Official USC profile read live 2026-12-17 with its links (Profile links only Google Scholar, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Ketan Savla\" USC lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
+   "reason_type": "search_no_eligible_site",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official USC profile read live 2026-12-17 with its links (Profile links only Google Scholar, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Ketan Savla\" USC lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
+   "review_sources": [
+    {
+     "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Savla&fname=Ketan",
+     "sha256": "e41e25bc2f38ab7cfbd90251bfb92954c99ad13a502ebcde10ae9025bc29f256",
+     "quote": "Ketan Dungarshi Savla John and Dorothy Shea Early Career in Civil Engineering"
+    }
+   ],
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": null,
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "checks": [
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Savla&fname=Ketan",
+     "at": "2026-12-18T01:25:02+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "e41e25bc2f38ab7cfbd90251bfb92954c99ad13a502ebcde10ae9025bc29f256",
+     "quote": "Ketan Dungarshi Savla John and Dorothy Shea Early Career in Civil Engineering"
+    }
    ]
   },
   {
@@ -9667,8 +10082,8 @@
   {
    "pi": "Renyuan Xu",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): They have left USC: their own site now gives a post at Stanford University. The USC listing that named them is older; no USC site of theirs is current.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T22:13:52+00:00",
    "checks": [
     {
@@ -9710,6 +10125,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "5e0022125c5dcb33ef8b3c2ac652c0682d2716da0a63a334da0d6a8a151f1a6e",
      "quote": "Renyuan Xu Adjunct Assistant Professor of Industrial and Systems Engineering Education Appointments Daniel"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://renyuanxu.github.io/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "685fef485fcdb77f25734fbb65168e69c975402c2e5a49931a4cfe305d0f0c85",
+     "name_quote": "I am an assistant professor in the Department of Management Science and Engineering at Stanford University",
+     "tie_quote": "I held positions at New York University and the University of Southern California (2021–2025)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own homepage (found by search \"Renyuan Xu homepage USC Epstein NYU\"), read live 2026-12-17, HTTP 200; names her USC post (2021-2025). Current employer is Stanford; under the 1217B rule a site that names the USC post counts."
     }
    ],
    "places_checked": [
@@ -9718,11 +10145,9 @@
    "checked_at": "2026-12-04T22:13:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left USC: their own site now gives a post at Stanford University. The USC listing that named them is older; no USC site of theirs is current.",
    "review_sources": [
     {
      "url": "https://renyuanxu.github.io/",
@@ -9734,7 +10159,52 @@
      "sha256": "5e0022125c5dcb33ef8b3c2ac652c0682d2716da0a63a334da0d6a8a151f1a6e",
      "quote": "Renyuan Xu Adjunct Assistant Professor of Industrial and Systems Engineering Education Appointments Daniel"
     }
-   ]
+   ],
+   "url": "https://renyuanxu.github.io/",
+   "sha256": "685fef485fcdb77f25734fbb65168e69c975402c2e5a49931a4cfe305d0f0c85",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://renyuanxu.github.io/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "685fef485fcdb77f25734fbb65168e69c975402c2e5a49931a4cfe305d0f0c85",
+     "name_quote": "I am an assistant professor in the Department of Management Science and Engineering at Stanford University",
+     "tie_quote": "I held positions at New York University and the University of Southern California (2021–2025)",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "Her own homepage (found by search \"Renyuan Xu homepage USC Epstein NYU\"), read live 2026-12-17, HTTP 200; names her USC post (2021-2025). Current employer is Stanford; under the 1217B rule a site that names the USC post counts."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own homepage (found by search \"Renyuan Xu homepage USC Epstein NYU\"), read live 2026-12-17, HTTP 200; names her USC post (2021-2025). Current employer is Stanford; under the 1217B rule a site that names the USC post counts.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://renyuanxu.github.io/",
+    "sha256": "685fef485fcdb77f25734fbb65168e69c975402c2e5a49931a4cfe305d0f0c85",
+    "name_quote": "I am an assistant professor in the Department of Management Science and Engineering at Stanford University",
+    "tie_quote": "I held positions at New York University and the University of Southern California (2021–2025)"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "why": "Her own homepage (found by search \"Renyuan Xu homepage USC Epstein NYU\"), read live 2026-12-17, HTTP 200; names her USC post (2021-2025). Current employer is Stanford; under the 1217B rule a site that names the USC post counts.",
+    "selected_url": "https://renyuanxu.github.io/",
+    "selected_sha256": "685fef485fcdb77f25734fbb65168e69c975402c2e5a49931a4cfe305d0f0c85"
+   }
   },
   {
    "pi": "Filip Ilievski",
@@ -13448,7 +13918,7 @@
    "pi": "Johannes Royset",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official USC profile read live 2026-12-17 with its links (Profile links only LinkedIn, Google Scholar and his Springer books, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Johannes Royset\" USC lab OR group OR \"personal website\" optimization. Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "audited_at": "2026-12-04T22:38:42+00:00",
    "checks": [
     {
@@ -13486,10 +13956,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Royset&fname=Johannes",
-     "at": "2026-12-08T20:44:52+00:00",
+     "at": "2026-12-18T01:25:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "603cfe1c05d8c01a0e39e3c9a8028fb6d3dd59cd4967ebc81bc3cd770455e12a",
-     "quote": "Johannes Ovrelid Royset Professor of Industrial and Systems Engineering Education Doctoral Degree, University of California"
+     "quote": "Johannes Ovrelid Royset Professor of Industrial and Systems Engineering"
     }
    ],
    "places_checked": [
@@ -13503,14 +13973,22 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links no personal or lab site, and a web search (2026-12-08) found none.",
+   "rejected_reason": "Official USC profile read live 2026-12-17 with its links (Profile links only LinkedIn, Google Scholar and his Springer books, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Johannes Royset\" USC lab OR group OR \"personal website\" optimization. Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "review_sources": [
     {
      "url": "https://ise.usc.edu/directory/faculty/profile/?lname=Royset&fname=Johannes",
      "sha256": "603cfe1c05d8c01a0e39e3c9a8028fb6d3dd59cd4967ebc81bc3cd770455e12a",
-     "quote": "Johannes Ovrelid Royset Professor of Industrial and Systems Engineering Education Doctoral Degree, University of California"
+     "quote": "Johannes Ovrelid Royset Professor of Industrial and Systems Engineering"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Sai Praneeth Karimireddy",
@@ -17049,7 +17527,7 @@
    "pi": "Sandeep Gupta",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile is their only page of their own: it links only social-media accounts and school pages, and a web search (2026-12-08) found none.",
+   "reason": "reviewed (claude-s3-1216-websites, 2026-12-17): Official USC profile read live 2026-12-17 with its links (Profile links only the Capital One Center page, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Sandeep K. Gupta\" USC electrical engineering lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "audited_at": "2026-12-04T20:06:15+00:00",
    "checks": [
     {
@@ -17079,10 +17557,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://minghsiehece.usc.edu/directory/faculty/profile/?lname=Gupta&fname=Sandeep",
-     "at": "2026-12-08T20:44:52+00:00",
+     "at": "2026-12-18T01:25:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "ec6f8b4467056376d9c085313bc31e9f9c04f8cb306f38d9a193be5ff1bf255e",
-     "quote": "Sandeep Gupta Professor of Electrical and Computer Engineering Education Doctoral Degree, Electrical Engineering,"
+     "quote": "Sandeep Gupta Professor of Electrical and Computer Engineering"
     }
    ],
    "places_checked": [
@@ -17096,20 +17574,28 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official USC profile is their only page of their own: it links only social-media accounts and school pages, and a web search (2026-12-08) found none.",
+   "rejected_reason": "Official USC profile read live 2026-12-17 with its links (Profile links only the Capital One Center page, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Sandeep K. Gupta\" USC electrical engineering lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done.",
    "review_sources": [
     {
      "url": "https://minghsiehece.usc.edu/directory/faculty/profile/?lname=Gupta&fname=Sandeep",
      "sha256": "ec6f8b4467056376d9c085313bc31e9f9c04f8cb306f38d9a193be5ff1bf255e",
-     "quote": "Sandeep Gupta Professor of Electrical and Computer Engineering Education Doctoral Degree, Electrical Engineering,"
+     "quote": "Sandeep Gupta Professor of Electrical and Computer Engineering"
     }
-   ]
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   }
   },
   {
    "pi": "Terry Benzel",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): Her ISI staff page is her only page of her own: it is an institutional profile, not a personal or lab site, and two web searches (2026-12-08) found none.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T21:18:37+00:00",
    "checks": [
     {
@@ -17184,6 +17670,18 @@
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "481fd2f0eface1daaeb3dfa16dc62ba57e617fd1dcc664d1547c01ca766826b8",
      "quote": "Information Sciences Institute Terry Benzel"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.isi.edu/people-tbenzel/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "481fd2f0eface1daaeb3dfa16dc62ba57e617fd1dcc664d1547c01ca766826b8",
+     "name_quote": "Ms. Terry Benzel is the Managing Director of the Information Sciences Institute (ISI) at the University of Southern California",
+     "tie_quote": "Ms. Terry Benzel is the Managing Director of the Information Sciences Institute (ISI) at the University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "ISI-hosted personal multi-page subsite (people-tbenzel: About, Professional Activities, Publications, Research Description, own CV uploads), found by search \"Terry Benzel USC ISI homepage\"; read live 2026-12-17. Analogous to the Yale faculty.som personal multi-page sites ruling; coordinator may judge it a profile card and downgrade."
     }
    ],
    "places_checked": [
@@ -17196,18 +17694,60 @@
    "checked_at": "2026-12-04T21:18:37+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://www.isi.edu/people-tbenzel/research-description/",
-   "rejected_reason": "Her ISI staff page is her only page of her own: it is an institutional profile, not a personal or lab site, and two web searches (2026-12-08) found none.",
-   "reason_type": "search_no_eligible_site",
    "review_sources": [
     {
      "url": "https://www.isi.edu/people-tbenzel/",
      "sha256": "481fd2f0eface1daaeb3dfa16dc62ba57e617fd1dcc664d1547c01ca766826b8",
      "quote": "Information Sciences Institute Terry Benzel"
     }
-   ]
+   ],
+   "url": "https://www.isi.edu/people-tbenzel/",
+   "sha256": "481fd2f0eface1daaeb3dfa16dc62ba57e617fd1dcc664d1547c01ca766826b8",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.isi.edu/people-tbenzel/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "481fd2f0eface1daaeb3dfa16dc62ba57e617fd1dcc664d1547c01ca766826b8",
+     "name_quote": "Ms. Terry Benzel is the Managing Director of the Information Sciences Institute (ISI) at the University of Southern California",
+     "tie_quote": "Ms. Terry Benzel is the Managing Director of the Information Sciences Institute (ISI) at the University of Southern California",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "ISI-hosted personal multi-page subsite (people-tbenzel: About, Professional Activities, Publications, Research Description, own CV uploads), found by search \"Terry Benzel USC ISI homepage\"; read live 2026-12-17. Analogous to the Yale faculty.som personal multi-page sites ruling; coordinator may judge it a profile card and downgrade."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "ISI-hosted personal multi-page subsite (people-tbenzel: About, Professional Activities, Publications, Research Description, own CV uploads), found by search \"Terry Benzel USC ISI homepage\"; read live 2026-12-17. Analogous to the Yale faculty.som personal multi-page sites ruling; coordinator may judge it a profile card and downgrade.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://www.isi.edu/people-tbenzel/",
+    "sha256": "481fd2f0eface1daaeb3dfa16dc62ba57e617fd1dcc664d1547c01ca766826b8",
+    "name_quote": "Ms. Terry Benzel is the Managing Director of the Information Sciences Institute (ISI) at the University of Southern California",
+    "tie_quote": "Ms. Terry Benzel is the Managing Director of the Information Sciences Institute (ISI) at the University of Southern California"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "why": "ISI-hosted personal multi-page subsite (people-tbenzel: About, Professional Activities, Publications, Research Description, own CV uploads), found by search \"Terry Benzel USC ISI homepage\"; read live 2026-12-17. Analogous to the Yale faculty.som personal multi-page sites ruling; coordinator may judge it a profile card and downgrade.",
+    "selected_url": "https://www.isi.edu/people-tbenzel/",
+    "selected_sha256": "481fd2f0eface1daaeb3dfa16dc62ba57e617fd1dcc664d1547c01ca766826b8"
+   }
   },
   {
    "pi": "Timothy M. Pinkston",
@@ -18496,8 +19036,8 @@
   {
    "pi": "Jason D. Lee",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): They have left USC: their own site now gives a post at UC Berkeley. The USC listing that named them is older; no USC site of theirs is current.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T20:38:38+00:00",
    "checks": [
     {
@@ -18531,6 +19071,18 @@
      "result": "reviewed_pi_left_school_site_moved",
      "sha256": "33c154aefbc272f5fdb4c97f6796c889c218a70eedb1ece570bd6a8d3879e324",
      "quote": "I am an associate professor of EECS and Statistics at UC Berkeley"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b",
+     "name_quote": "Jason D. Lee Home CV (PDF)",
+     "tie_quote": "Previously, I was a member of the IAS and an assistant professor at USC for three years",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage jasondlee88.github.io, archived copy 2021-12-05 (Wayback CDX window 2016-2021, newest 200 capture; nothing earlier in 2017-2019 window). Page says he was assistant professor at USC for three years (Princeton by then). Current live site (Berkeley) does not name USC. Same site covers the \"Jason Lee\" row."
     }
    ],
    "places_checked": [
@@ -18539,18 +19091,61 @@
    "checked_at": "2026-12-04T20:38:38+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left USC: their own site now gives a post at UC Berkeley. The USC listing that named them is older; no USC site of theirs is current.",
    "review_sources": [
     {
      "url": "https://jasondlee88.github.io",
      "sha256": "33c154aefbc272f5fdb4c97f6796c889c218a70eedb1ece570bd6a8d3879e324",
      "quote": "I am an associate professor of EECS and Statistics at UC Berkeley"
     }
-   ]
+   ],
+   "url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+   "sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b",
+   "kind": "pi_homepage",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+     "at": "2026-12-18T01:25:02+00:00",
+     "sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b",
+     "name_quote": "Jason D. Lee Home CV (PDF)",
+     "tie_quote": "Previously, I was a member of the IAS and an assistant professor at USC for three years",
+     "reviewer": "claude-s3-1216-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-17",
+     "note": "His own homepage jasondlee88.github.io, archived copy 2021-12-05 (Wayback CDX window 2016-2021, newest 200 capture; nothing earlier in 2017-2019 window). Page says he was assistant professor at USC for three years (Princeton by then). Current live site (Berkeley) does not name USC. Same site covers the \"Jason Lee\" row."
+    }
+   ],
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "pi_left_school_site_moved",
+    "url": null,
+    "sha256": null,
+    "verified": null,
+    "unverified_reason": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own homepage jasondlee88.github.io, archived copy 2021-12-05 (Wayback CDX window 2016-2021, newest 200 capture; nothing earlier in 2017-2019 window). Page says he was assistant professor at USC for three years (Princeton by then). Current live site (Berkeley) does not name USC. Same site covers the \"Jason Lee\" row.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "source_url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+    "sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b",
+    "name_quote": "Jason D. Lee Home CV (PDF)",
+    "tie_quote": "Previously, I was a member of the IAS and an assistant professor at USC for three years"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1216-websites",
+    "reviewed_on": "2026-12-17",
+    "why": "His own homepage jasondlee88.github.io, archived copy 2021-12-05 (Wayback CDX window 2016-2021, newest 200 capture; nothing earlier in 2017-2019 window). Page says he was assistant professor at USC for three years (Princeton by then). Current live site (Berkeley) does not name USC. Same site covers the \"Jason Lee\" row.",
+    "selected_url": "https://web.archive.org/web/20211205120326id_/https://jasondlee88.github.io/",
+    "selected_sha256": "6fb5f7ad2eb91e8b8ce6c2f1758933fbaa80f5de498124db69ea82a82d39154b"
+   }
   },
   {
    "pi": "Joseph J. Lim",
