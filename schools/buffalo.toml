@@ -94,7 +94,8 @@ computing_departments = ["CSE"]
 center_units = []
 profile_id_pattern = ''
 home_units = { "Computer Science and Engineering" = 'computer science', "Electrical Engineering" = 'electrical engineering' }
-rank_words = {}
+# D-0209 (owner 2026-12-18): 'Affiliated Professor' is a non-ladder affiliate title (SCHOOL-PROCESS stage 3); teaching titles are in the shared RANKS
+rank_words = { adjunct = '\baffiliated\s+professor' }
 
 [site]
 depts = { CSE = "Computer Science and Engineering", EE = "Electrical Engineering" }
