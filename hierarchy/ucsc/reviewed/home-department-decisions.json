@@ -66,9 +66,9 @@
   "why_superseded_home_department": "The prior home was inferred from the discovery/listing slot or research-field label, whereas the exact bound source states this academic unit. Preserve the prior inference and evidence; no absence of an historical association is asserted."
  },
  "Marilyn A Walker": {
-  "home_department": "Computational Media",
+  "home_department": "Computer Science and Engineering",
   "also_home_departments": [
-   "Computer Science and Engineering"
+   "Computational Media"
   ],
   "home_department_evidence": [
    {
@@ -176,7 +176,8 @@
     "source_context": "Exact already-bound individual card/paragraph; original source title and date retained"
    }
   ],
-  "why_home_department": "The official individual Department field is Computational Media and the other-campus field explicitly names CSE. Preserve Recall Professor Emeritus rank and secondary affiliation; no active2026 regular-professor role is invented."
+  "why_home_department": "The official individual Department field is Computational Media and the other-campus field explicitly names CSE. Preserve Recall Professor Emeritus rank and secondary affiliation; no active2026 regular-professor role is invented.",
+  "note": "Homes audit r4 rework (claude-s3-1216, 2026-12-18): emerita Professor of Computer Science and Engineering (CSE people page 'Professor Emerita'); her Computational Media post is a recall Research Professor appointment after retirement, so the department she retired from is her home."
  },
  "Patrick Mantey": {
   "home_department": "Electrical and Computer Engineering",
@@ -607,9 +608,9 @@
   ]
  },
  "Colleen Josephson": {
-  "home_department": "Computer Science and Engineering",
+  "home_department": "Electrical and Computer Engineering",
   "also_home_departments": [
-   "Electrical and Computer Engineering"
+   "Computer Science and Engineering"
   ],
   "home_department_evidence": [
    {
@@ -665,7 +666,8 @@
   "primary_unresolved": [
    "Computer Science and Engineering",
    "Electrical and Computer Engineering"
-  ]
+  ],
+  "note": "Homes audit r4 rework (claude-s3-1216, 2026-12-18): campus directory lists Electrical and Computer Engineering first; her bio: 'an Assistant Professor at UC Santa Cruz in the Electrical and Computer Engineering Department ... also affiliated with the Computer Science Engineering department'."
  },
  "Dustin Alexander Richmond": {
   "home_department": "Computer Science and Engineering",
@@ -1028,11 +1030,19 @@
   ]
  },
  "Daniel Friedman": {
-  "home_department": "Technology Management",
+  "home_department": "Economics",
   "also_home_departments": [
-   "Economics (2017 professorial observation)"
+   "Technology Management"
   ],
   "home_department_evidence": [
+   {
+    "url": "https://campusdirectory.ucsc.edu/cd_detail?uid=dan",
+    "sha256": "efc6a40776b376a4640d9fc05f3b0a9e1258b538e1d2c78d38105892556a50f0",
+    "quote": "Division Social Sciences Division Department/ College/ Unit Economics Department Title Distinguished Professor Emeritus",
+    "subject_native_name": "Daniel Friedman",
+    "source_field": "Department/ College/ Unit",
+    "source_date": "2026-12-18"
+   },
    {
     "url": "https://web.archive.org/web/20200813004649id_/https://www.soe.ucsc.edu/people/faculty",
     "sha256": "ff96df58b2a9e488a60ab495ea297773386835b57dbdbcd80b7344623720dc00",
@@ -1182,7 +1192,8 @@
   "primary_unresolved": [
    "Technology Management",
    "Economics"
-  ]
+  ],
+  "note": "Homes audit r4 rework (claude-s3-1216, 2026-12-18): primary appointment is Economics (Distinguished Professor Emeritus, Social Sciences Division); Technology Management (Baskin) was his joint listing."
  },
  "Marcella Gomez": {
   "home_department": "Applied Mathematics",
@@ -2288,23 +2299,6 @@
     "quote": "Neoklis Polyzotis Professor, Computer Science",
     "subject_native_name": "Neoklis Polyzotis",
     "source_date": "20161212224037",
-    "source_context": "Exact already-bound individual card/paragraph; original source title and date retained"
-   }
-  ],
-  "why_home_department": "The latest retained original professorial source for this native key is dated2017 or2017–2018 and explicitly states Computer Science, before the charter first observes CSE inlate2018. Preserve the literal historical CS unit and all role qualifications (including Neoklis Visiting Professor); no backdated merger, current2026 appointment, eligibility change or identity merge is inferred.",
-  "superseded_home_department": "Computer Science and Engineering",
-  "why_superseded_home_department": "The prior home was inferred from the discovery/listing slot or research-field label, whereas the exact bound source states this academic unit. Preserve the prior inference and evidence; no absence of an historical association is asserted."
- },
- "Swaminathan Vishwanathan": {
-  "home_department": "Computer Science",
-  "also_home_departments": [],
-  "home_department_evidence": [
-   {
-    "url": "https://web.archive.org/web/20181213000120id_/https://registrar.ucsc.edu/catalog/archive/17-18/teaching-adm/index.html",
-    "sha256": "f2d8a05ea92a414af649f78689002d7ee6b17bd468b89c41b7671a4e80bf897c",
-    "quote": "Swaminathan Vishwanathan (2014) Professor, Computer Science Ph.D., Indian Institute of Science, Bangalore, India. Former affiliation: Purdue University.",
-    "subject_native_name": "Swaminathan Vishwanathan",
-    "source_date": 2018,
     "source_context": "Exact already-bound individual card/paragraph; original source title and date retained"
    }
   ],
