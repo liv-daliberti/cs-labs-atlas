@@ -625,8 +625,8 @@
   {
    "pi": "Hao Chen",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~hchen/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Hao Chen UC Davis homepage OR lab\", 2026-12-18) It also found the shared Computer Security Lab site https://seclab.cs.ucdavis.edu/ (Hao Chen is one of four co-directors); that is a department lab page, not his own group site, so it is not proposed. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:21:29+00:00",
    "checks": [
     {
@@ -730,6 +730,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251211014633id_/https://cs.ucdavis.edu/directory/hao-chen",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "7532e6943e9fec9dcc43096a0ffd466a725d89f688a22ca0a62a4a8e8a3c4535",
+     "quote": "Hao Chen"
     }
    ],
    "places_checked": [
@@ -747,15 +755,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~hchen/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Hao Chen UC Davis homepage OR lab\", 2026-12-18) It also found the shared Computer Security Lab site https://seclab.cs.ucdavis.edu/ (Hao Chen is one of four co-directors); that is a department lab page, not his own group site, so it is not proposed. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251211014633id_/https://cs.ucdavis.edu/directory/hao-chen",
+     "sha256": "7532e6943e9fec9dcc43096a0ffd466a725d89f688a22ca0a62a4a8e8a3c4535",
+     "quote": "Hao Chen"
+    }
+   ]
   },
   {
    "pi": "Ian Davidson",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~davidson/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Ian Davidson UC Davis homepage OR lab\", 2026-12-18) Also found faculty.engineering.ucdavis.edu/davidson/, a College of Engineering profile stub (not his site). Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:30:20+00:00",
    "checks": [
     {
@@ -859,6 +874,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260128195900id_/https://cs.ucdavis.edu/directory/ian-davidson",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "4ea69923a5e7e4dd1f3deba15dcbfd6672e574ee1acfa75cef527b5921d4143a",
+     "quote": "Ian Davidson"
     }
    ],
    "places_checked": [
@@ -876,15 +899,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~davidson/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Ian Davidson UC Davis homepage OR lab\", 2026-12-18) Also found faculty.engineering.ucdavis.edu/davidson/, a College of Engineering profile stub (not his site). Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260128195900id_/https://cs.ucdavis.edu/directory/ian-davidson",
+     "sha256": "4ea69923a5e7e4dd1f3deba15dcbfd6672e574ee1acfa75cef527b5921d4143a",
+     "quote": "Ian Davidson"
+    }
+   ]
   },
   {
    "pi": "Prem Devanbu",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~devanbu/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Prem Devanbu UC Davis homepage OR lab\", 2026-12-18) faculty.engineering.ucdavis.edu/devanbu/ says \"This page is not maintained. Here is my real page\" and points to the blocked page. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:29:20+00:00",
    "checks": [
     {
@@ -988,6 +1018,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251121121619id_/https://cs.ucdavis.edu/directory/prem-devanbu",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "978b66b190a8776d796aa07529f91130eef20a6ea131b96dffa8f471abc7d499",
+     "quote": "Prem Devanbu"
     }
    ],
    "places_checked": [
@@ -1005,15 +1043,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~devanbu/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Prem Devanbu UC Davis homepage OR lab\", 2026-12-18) faculty.engineering.ucdavis.edu/devanbu/ says \"This page is not maintained. Here is my real page\" and points to the blocked page. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251121121619id_/https://cs.ucdavis.edu/directory/prem-devanbu",
+     "sha256": "978b66b190a8776d796aa07529f91130eef20a6ea131b96dffa8f471abc7d499",
+     "quote": "Prem Devanbu"
+    }
+   ]
   },
   {
    "pi": "David Doty",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~doty/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"David Doty UC Davis homepage OR lab\", 2026-12-18) Search found only directory/news pages. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:21:59+00:00",
    "checks": [
     {
@@ -1117,6 +1162,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251205235839id_/https://cs.ucdavis.edu/directory/david-doty",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "6151b092486a464a9fc5bf20bd39809bbef86b4c1d3572d7c0e93772d5ab58c3",
+     "quote": "David Doty"
     }
    ],
    "places_checked": [
@@ -1134,15 +1187,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~doty/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"David Doty UC Davis homepage OR lab\", 2026-12-18) Search found only directory/news pages. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251205235839id_/https://cs.ucdavis.edu/directory/david-doty",
+     "sha256": "6151b092486a464a9fc5bf20bd39809bbef86b4c1d3572d7c0e93772d5ab58c3",
+     "quote": "David Doty"
+    }
+   ]
   },
   {
    "pi": "Raissa M. D'Souza",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site http://mae.engr.ucdavis.edu/dsouza/, but the kit refuses to read it (its robots.txt disallows automated reads); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Raissa M. D'Souza UC Davis homepage OR lab\", 2026-12-18) Her addresses http://mae.engr.ucdavis.edu/dsouza/ and https://web.cs.ucdavis.edu/~raissa/ (printed on csc.ucdavis.edu/DSouza.html) are both barred; csc.ucdavis.edu/DSouza.html is a center profile card. (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:31:05+00:00",
    "checks": [
     {
@@ -1246,6 +1306,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250905191230id_/https://cs.ucdavis.edu/directory/raissa-d-souza",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "37b160a0cb29775c9e99bd01588844ad4d5b9e96ab9ec759d546d612c200bc6c",
+     "quote": "Raissa M. D'Souza"
     }
    ],
    "places_checked": [
@@ -1263,9 +1331,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site http://mae.engr.ucdavis.edu/dsouza/, but the kit refuses to read it (its robots.txt disallows automated reads); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Raissa M. D'Souza UC Davis homepage OR lab\", 2026-12-18) Her addresses http://mae.engr.ucdavis.edu/dsouza/ and https://web.cs.ucdavis.edu/~raissa/ (printed on csc.ucdavis.edu/DSouza.html) are both barred; csc.ucdavis.edu/DSouza.html is a center profile card. (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250905191230id_/https://cs.ucdavis.edu/directory/raissa-d-souza",
+     "sha256": "37b160a0cb29775c9e99bd01588844ad4d5b9e96ab9ec759d546d612c200bc6c",
+     "quote": "Raissa M. D'Souza"
+    }
+   ]
   },
   {
    "pi": "Matthew Farrens",
@@ -1650,8 +1725,8 @@
   {
    "pi": "Matt Franklin",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~franklin/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Matt Franklin UC Davis homepage OR lab\", 2026-12-18) Search confirms the same web.cs / www.cs address as his homepage. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:42:42+00:00",
    "checks": [
     {
@@ -1755,6 +1830,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251214163647id_/https://cs.ucdavis.edu/directory/matt-franklin",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "f033b0c0643b17c628cc20588ac6720c92eae64f452b3d52c38825bb1e717d8a",
+     "quote": "Matt Franklin"
     }
    ],
    "places_checked": [
@@ -1772,9 +1855,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~franklin/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Matt Franklin UC Davis homepage OR lab\", 2026-12-18) Search confirms the same web.cs / www.cs address as his homepage. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251214163647id_/https://cs.ucdavis.edu/directory/matt-franklin",
+     "sha256": "f033b0c0643b17c628cc20588ac6720c92eae64f452b3d52c38825bb1e717d8a",
+     "quote": "Matt Franklin"
+    }
+   ]
   },
   {
    "pi": "Dipak Ghosal",
@@ -1973,8 +2063,8 @@
   {
    "pi": "Dan Gusfield",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T16:22:44+00:00",
    "checks": [
     {
@@ -2078,6 +2168,18 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://csiflabs.cs.ucdavis.edu/~gusfield/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "858d753a20c820b3c449b40ce22cff07c65fb7745ec3b52fbff27a6370104bd8",
+     "name_quote": "Dan Gusfield Distinguished Professor, Emeritus",
+     "tie_quote": "E-mail: gusfield@cs.ucdavis.edu",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the CS department host csiflabs.cs.ucdavis.edu (the web.cs.ucdavis.edu/~gusfield/ address on the profile is blocked). The official College of Engineering faculty page links it as 'Professor Gusfield's personal web page' (href http://csiflabs.cs.ucdavis.edu/~gusfield). Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -2093,11 +2195,38 @@
    "checked_at": "2026-12-14T16:22:44+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "no_eligible_website",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "url": "https://csiflabs.cs.ucdavis.edu/~gusfield/",
+   "kind": "pi_homepage",
+   "sha256": "858d753a20c820b3c449b40ce22cff07c65fb7745ec3b52fbff27a6370104bd8",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://csiflabs.cs.ucdavis.edu/~gusfield/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "858d753a20c820b3c449b40ce22cff07c65fb7745ec3b52fbff27a6370104bd8",
+     "name_quote": "Dan Gusfield Distinguished Professor, Emeritus",
+     "tie_quote": "E-mail: gusfield@cs.ucdavis.edu",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the CS department host csiflabs.cs.ucdavis.edu (the web.cs.ucdavis.edu/~gusfield/ address on the profile is blocked). The official College of Engineering faculty page links it as 'Professor Gusfield's personal web page' (href http://csiflabs.cs.ucdavis.edu/~gusfield). Read live 2026-12-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own page on the CS department host csiflabs.cs.ucdavis.edu (the web.cs.ucdavis.edu/~gusfield/ address on the profile is blocked). The official College of Engineering faculty page links it as 'Professor Gusfield's personal web page' (href http://csiflabs.cs.ucdavis.edu/~gusfield). Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "dan gusfield dan gusfield distinguished professor emeritus ph uc berkeley 1980 ph advisor ri"
   },
   {
    "pi": "Francois Gygi",
@@ -2217,6 +2346,18 @@
      "skipped": [
       "department_listing_link"
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://eslab.ucdavis.edu/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "75e2b84f285574e3d60ee829b9f35e857c50e9d6f7cd2760acc4a6b7fc9adb35",
+     "name_quote": "Gygi Research Group at UC Davis",
+     "tie_quote": "Welcome to the Electronic Structure Laboratory at the University of California Davis.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Selected url is his group site (Electronic Structure Laboratory, 'Gygi Research Group at UC Davis'); the page prints 'F. Gygi', not the full registered name, so the official CS profile link anchored 'Research Group' (href http://eslab.ucdavis.edu) is the binding source."
     }
    ],
    "places_checked": [
@@ -2237,7 +2378,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://faculty.engineering.ucdavis.edu/gygi/",
    "sha256": "75e2b84f285574e3d60ee829b9f35e857c50e9d6f7cd2760acc4a6b7fc9adb35",
    "evidence": {
@@ -2248,41 +2389,50 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://eslab.ucdavis.edu",
-     "at": "2026-12-14T15:45:38+00:00",
-     "result": "listed",
-     "anchor": "Research Group",
-     "on": "https://cs.ucdavis.edu/directory"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://eslab.ucdavis.edu",
-     "at": "2026-12-14T16:04:35+00:00",
-     "result": "listed",
-     "anchor": "Research Group",
-     "on": "https://cs.ucdavis.edu/directory/francois-gygi"
-    },
-    {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://eslab.ucdavis.edu/",
-     "at": "2026-12-14T16:04:39+00:00",
-     "result": "listed",
-     "anchor": "Research Group Web Page",
-     "on": "https://faculty.engineering.ucdavis.edu/gygi/"
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "75e2b84f285574e3d60ee829b9f35e857c50e9d6f7cd2760acc4a6b7fc9adb35",
+     "name_quote": "Gygi Research Group at UC Davis",
+     "tie_quote": "Welcome to the Electronic Structure Laboratory at the University of California Davis.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Selected url is his group site (Electronic Structure Laboratory, 'Gygi Research Group at UC Davis'); the page prints 'F. Gygi', not the full registered name, so the official CS profile link anchored 'Research Group' (href http://eslab.ucdavis.edu) is the binding source."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "armon kendra letchworth weaver alex gaiduk federico giberti francois gygi maria chan paul fenter and giulia galli validating first principles molecular d"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Selected url is his group site (Electronic Structure Laboratory, 'Gygi Research Group at UC Davis'); the page prints 'F. Gygi', not the full registered name, so the official CS profile link anchored 'Research Group' (href http://eslab.ucdavis.edu) is the binding source.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://eslab.ucdavis.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "Gygi Research Group at UC Davis",
+   "retained_review": {
+    "reviewer": "claude-ucdavis-sweep-1218",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Gygi Research Group at UC Davis') the full-name verifier cannot match; official source https://cs.ucdavis.edu/directory/francois-gygi binds it to the registered person ('Research Group'). Selected url is his group site (Electronic Structure Laboratory, 'Gygi Research Group at UC Davis'); the page prints 'F. Gygi', not the full registered name, so the official CS profile link anchored 'Research Group' (href http://eslab.ucdavis.edu) is the binding source.",
+    "selected_url": "http://eslab.ucdavis.edu/",
+    "selected_sha256": "75e2b84f285574e3d60ee829b9f35e857c50e9d6f7cd2760acc4a6b7fc9adb35",
+    "name_quote": "Gygi Research Group at UC Davis",
+    "tie_quote": "Welcome to the Electronic Structure Laboratory at the University of California Davis.",
+    "binding_source": {
+     "url": "https://cs.ucdavis.edu/directory/francois-gygi",
+     "sha256": "2795f906d02b39f76b197d307c4d0d0de32d9b673d9dbeca7ce90359830bb0d9",
+     "quote": "Research Group"
+    }
+   }
   },
   {
    "pi": "Bernd Hamann",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~hamann/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Bernd Hamann UC Davis homepage OR lab\", 2026-12-18) Search found only directory and institute profiles. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:21:44+00:00",
    "checks": [
     {
@@ -2394,6 +2544,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251124183324id_/https://cs.ucdavis.edu/directory/bernd-hamann",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "9f0269948a24f38d6f9ed5faee59f773063ff75aec6fff836750323f68eb395f",
+     "quote": "Bernd Hamann"
     }
    ],
    "places_checked": [
@@ -2411,15 +2569,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~hamann/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Bernd Hamann UC Davis homepage OR lab\", 2026-12-18) Search found only directory and institute profiles. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251124183324id_/https://cs.ucdavis.edu/directory/bernd-hamann",
+     "sha256": "9f0269948a24f38d6f9ed5faee59f773063ff75aec6fff836750323f68eb395f",
+     "quote": "Bernd Hamann"
+    }
+   ]
   },
   {
    "pi": "Cho-Jui Hsieh",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.cs.ucdavis.edu/people/faculty/: ok_wayback; school_profile http://www.stat.ucdavis.edu/~chohsieh/rf/: robots_disallowed.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T16:30:51+00:00",
    "checks": [
     {
@@ -2455,6 +2620,18 @@
      "url": null,
      "at": "2026-12-14T16:30:51+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.cs.ucla.edu/~chohsieh/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "c171db41f9b8283690e9b9a595ee86c4fa1862b2214f5b1975e371148372b9af",
+     "name_quote": "Cho-Jui Hsieh",
+     "tie_quote": "Before joining UCLA, I have worked as an Assistant Professor at UC Davis Computer Science and Statistics for three years",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage at UCLA (PI left Davis); page states the UC Davis CS/Statistics appointment. Found by web search; the Davis-years page stat.ucdavis.edu/~chohsieh/rf/ is robots-blocked. Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -2464,17 +2641,44 @@
    "checked_at": "2026-12-14T16:30:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.cs.ucla.edu/~chohsieh/",
+   "kind": "pi_homepage",
+   "sha256": "c171db41f9b8283690e9b9a595ee86c4fa1862b2214f5b1975e371148372b9af",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.cs.ucla.edu/~chohsieh/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "c171db41f9b8283690e9b9a595ee86c4fa1862b2214f5b1975e371148372b9af",
+     "name_quote": "Cho-Jui Hsieh",
+     "tie_quote": "Before joining UCLA, I have worked as an Assistant Professor at UC Davis Computer Science and Statistics for three years",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage at UCLA (PI left Davis); page states the UC Davis CS/Statistics appointment. Found by web search; the Davis-years page stat.ucdavis.edu/~chohsieh/rf/ is robots-blocked. Read live 2026-12-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage at UCLA (PI left Davis); page states the UC Davis CS/Statistics appointment. Found by web search; the Davis-years page stat.ucdavis.edu/~chohsieh/rf/ is robots-blocked. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "cho jui hsieh toggle navigation cho jui hsieh about publications research teaching software c"
   },
   {
    "pi": "Patrice Koehl",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site http://www.cs.ucdavis.edu/~koehl, but the kit refuses to read it (its robots.txt disallows automated reads); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Patrice Koehl UC Davis homepage OR lab\", 2026-12-18) Search shows www.cs.ucdavis.edu/~koehl/ as his page (robots-barred too); faculty.engineering.ucdavis.edu/koehl/ is a profile stub. (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:53:31+00:00",
    "checks": [
     {
@@ -2578,6 +2782,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260107194115id_/https://cs.ucdavis.edu/directory/patrice-koehl",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "5edfb24caf0ccedd62f855ee028c42ffa0abc7fc2725354e0f5f141d8be25f3e",
+     "quote": "Patrice Koehl"
     }
    ],
    "places_checked": [
@@ -2595,15 +2807,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site http://www.cs.ucdavis.edu/~koehl, but the kit refuses to read it (its robots.txt disallows automated reads); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Patrice Koehl UC Davis homepage OR lab\", 2026-12-18) Search shows www.cs.ucdavis.edu/~koehl/ as his page (robots-barred too); faculty.engineering.ucdavis.edu/koehl/ is a profile stub. (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260107194115id_/https://cs.ucdavis.edu/directory/patrice-koehl",
+     "sha256": "5edfb24caf0ccedd62f855ee028c42ffa0abc7fc2725354e0f5f141d8be25f3e",
+     "quote": "Patrice Koehl"
+    }
+   ]
   },
   {
    "pi": "Yong Jae Lee",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T16:41:29+00:00",
    "checks": [
     {
@@ -2707,6 +2926,18 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://pages.cs.wisc.edu/~yongjaelee/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "062647735a9e1adf60c5a671ff7db14b32487f5d7b71b4a347f3efea771a730e",
+     "name_quote": "Yong Jae Lee",
+     "tie_quote": "6 wonderful years as an Assistant and then Associate Professor at UC Davis",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage at UW-Madison (PI left Davis); page states the UC Davis appointment. The Davis-years page web.cs.ucdavis.edu/~yjlee/ is blocked. Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -2721,11 +2952,38 @@
    "checked_at": "2026-12-14T16:41:28+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "url": "https://pages.cs.wisc.edu/~yongjaelee/",
+   "kind": "pi_homepage",
+   "sha256": "062647735a9e1adf60c5a671ff7db14b32487f5d7b71b4a347f3efea771a730e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://pages.cs.wisc.edu/~yongjaelee/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "062647735a9e1adf60c5a671ff7db14b32487f5d7b71b4a347f3efea771a730e",
+     "name_quote": "Yong Jae Lee",
+     "tie_quote": "6 wonderful years as an Assistant and then Associate Professor at UC Davis",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage at UW-Madison (PI left Davis); page states the UC Davis appointment. The Davis-years page web.cs.ucdavis.edu/~yjlee/ is blocked. Read live 2026-12-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage at UW-Madison (PI left Davis); page states the UC Davis appointment. The Davis-years page web.cs.ucdavis.edu/~yjlee/ is blocked. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "yong jae lee uw madison yong jae lee note yong jae is my full first name though sometimes mi"
   },
   {
    "pi": "Karl Levitt",
@@ -3046,6 +3304,18 @@
      "url": "https://xinliu.engineering.ucdavis.edu/students-alumni",
      "at": "2026-12-14T17:41:34+00:00",
      "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xinliu.engineering.ucdavis.edu",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "ef64f7f5a252e30123160544edc7f46b793cc14616389703c9b39ac563e18667",
+     "name_quote": "Professor Xin Liu",
+     "tie_quote": "Computer Science Department Univ. of California, Davis",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Selected url is his own site; live fetch returns a challenge (999), so the verified copy is the Wayback capture https://web.archive.org/web/20260811111941id_/https://xinliu.engineering.ucdavis.edu/ (sha is that capture's). The official CS profile lists it as 'Faculty Website'."
     }
    ],
    "places_checked": [
@@ -3068,7 +3338,7 @@
    "people_page": "https://xinliu.engineering.ucdavis.edu",
    "alumni_page": "https://xinliu.engineering.ucdavis.edu/students-alumni",
    "pubs_page": "https://xinliu.engineering.ucdavis.edu/publication",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.ucdavis.edu/directory",
    "sha256": "ef64f7f5a252e30123160544edc7f46b793cc14616389703c9b39ac563e18667",
    "evidence": {
@@ -3080,26 +3350,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://xinliu.engineering.ucdavis.edu",
-     "at": "2026-12-14T16:53:32+00:00",
-     "result": "listed",
-     "anchor": "Faculty Website",
-     "on": "https://cs.ucdavis.edu/directory"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://xinliu.engineering.ucdavis.edu",
-     "at": "2026-12-14T17:03:49+00:00",
-     "result": "listed",
-     "anchor": "Faculty Website",
-     "on": "https://cs.ucdavis.edu/directory/xin-liu"
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "ef64f7f5a252e30123160544edc7f46b793cc14616389703c9b39ac563e18667",
+     "name_quote": "Professor Xin Liu",
+     "tie_quote": "Computer Science Department Univ. of California, Davis",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Selected url is his own site; live fetch returns a challenge (999), so the verified copy is the Wayback capture https://web.archive.org/web/20260811111941id_/https://xinliu.engineering.ucdavis.edu/ (sha is that capture's). The official CS profile lists it as 'Faculty Website'."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Selected url is his own site; live fetch returns a challenge (999), so the verified copy is the Wayback capture https://web.archive.org/web/20260811111941id_/https://xinliu.engineering.ucdavis.edu/ (sha is that capture's). The official CS profile lists it as 'Faculty Website'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://xinliu.engineering.ucdavis.edu",
+    "rejected_url": null
+   },
    "verification_quote": "professor xin liu skip to main content menu professor xin liu professor xin liu open search searc"
   },
   {
@@ -3998,8 +4271,8 @@
   {
    "pi": "Michael Neff",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~neff/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Michael Neff UC Davis homepage OR lab\", 2026-12-18) Search confirms www.cs.ucdavis.edu/~neff/ as his page; no separate Motion Lab host was read. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:29:36+00:00",
    "checks": [
     {
@@ -4103,6 +4376,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220921202318id_/https://cs.ucdavis.edu/directory/michael-neff",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "ed479ab236b40857df0b79cbcd92eeed7cb7984b15fa8dd582385c245fd0abd7",
+     "quote": "Michael Neff"
     }
    ],
    "places_checked": [
@@ -4120,15 +4401,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~neff/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Michael Neff UC Davis homepage OR lab\", 2026-12-18) Search confirms www.cs.ucdavis.edu/~neff/ as his page; no separate Motion Lab host was read. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220921202318id_/https://cs.ucdavis.edu/directory/michael-neff",
+     "sha256": "ed479ab236b40857df0b79cbcd92eeed7cb7984b15fa8dd582385c245fd0abd7",
+     "quote": "Michael Neff"
+    }
+   ]
   },
   {
    "pi": "Ron Olsson",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~olsson/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Ron Olsson UC Davis homepage OR lab\", 2026-12-18) He is emeritus; faculty.engineering.ucdavis.edu/olsson/ is a profile stub linking the blocked page. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:42:10+00:00",
    "checks": [
     {
@@ -4232,6 +4520,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251130120151id_/https://cs.ucdavis.edu/directory/ron-olsson",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "d70ce54fd3177d77c4dbaf4e836d75e8cdf6d93fe54bc04207b182bdc6ad5562",
+     "quote": "Ron Olsson"
     }
    ],
    "places_checked": [
@@ -4249,15 +4545,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~olsson/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Ron Olsson UC Davis homepage OR lab\", 2026-12-18) He is emeritus; faculty.engineering.ucdavis.edu/olsson/ is a profile stub linking the blocked page. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251130120151id_/https://cs.ucdavis.edu/directory/ron-olsson",
+     "sha256": "d70ce54fd3177d77c4dbaf4e836d75e8cdf6d93fe54bc04207b182bdc6ad5562",
+     "quote": "Ron Olsson"
+    }
+   ]
   },
   {
    "pi": "Phillip Rogaway",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~rogaway/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Phillip Rogaway UC Davis homepage OR lab\", 2026-12-18) He is emeritus since 2024-07-01 per search results; the site is his own. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T17:00:06+00:00",
    "checks": [
     {
@@ -4361,6 +4664,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260306075546id_/https://cs.ucdavis.edu/directory/phillip-rogaway",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "1fbc79748a63399f73135888950277c3dd3536725fe83385eb0c0638d28bf4da",
+     "quote": "Phillip Rogaway"
     }
    ],
    "places_checked": [
@@ -4378,15 +4689,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~rogaway/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Phillip Rogaway UC Davis homepage OR lab\", 2026-12-18) He is emeritus since 2024-07-01 per search results; the site is his own. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260306075546id_/https://cs.ucdavis.edu/directory/phillip-rogaway",
+     "sha256": "1fbc79748a63399f73135888950277c3dd3536725fe83385eb0c0638d28bf4da",
+     "quote": "Phillip Rogaway"
+    }
+   ]
   },
   {
    "pi": "Cindy Rubio González",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~rubio/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Cindy Rubio González UC Davis homepage OR lab\", 2026-12-18) faculty.engineering.ucdavis.edu/rubio/ is a profile stub. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:40:27+00:00",
    "checks": [
     {
@@ -4490,6 +4808,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251126210445id_/https://cs.ucdavis.edu/directory/cindy-rubio-gonzalez",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "e052b85f81320266fd0c21838e747d50389b98c4bb648ad618f5fab97cc5e39c",
+     "quote": "Cindy Rubio González"
     }
    ],
    "places_checked": [
@@ -4507,15 +4833,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~rubio/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Cindy Rubio González UC Davis homepage OR lab\", 2026-12-18) faculty.engineering.ucdavis.edu/rubio/ is a profile stub. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251126210445id_/https://cs.ucdavis.edu/directory/cindy-rubio-gonzalez",
+     "sha256": "e052b85f81320266fd0c21838e747d50389b98c4bb648ad618f5fab97cc5e39c",
+     "quote": "Cindy Rubio González"
+    }
+   ]
   },
   {
    "pi": "Zhendong Su",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.cs.ucdavis.edu/people/faculty/: ok_wayback; school_profile http://web.cs.ucdavis.edu/~su/: robots_disallowed.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T17:41:35+00:00",
    "checks": [
     {
@@ -4551,6 +4884,18 @@
      "url": null,
      "at": "2026-12-14T17:41:35+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.inf.ethz.ch/suz/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "23597efe0968516161ba67129329879a281c670e668cfd7c755860a50ce37088",
+     "name_quote": "Prof. Zhendong Su",
+     "tie_quote": "He had been a full professor in Computer Science and a Chancellor's Fellow at UC Davis until June 2019.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage at ETH Zurich (site moved with the PI); the page itself states the UC Davis appointment (to June 2019). Found by one web search; the Davis-years page web.cs.ucdavis.edu/~su/ is robots-blocked. Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -4560,11 +4905,38 @@
    "checked_at": "2026-12-14T17:41:35+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://people.inf.ethz.ch/suz/",
+   "kind": "pi_homepage",
+   "sha256": "23597efe0968516161ba67129329879a281c670e668cfd7c755860a50ce37088",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.inf.ethz.ch/suz/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "23597efe0968516161ba67129329879a281c670e668cfd7c755860a50ce37088",
+     "name_quote": "Prof. Zhendong Su",
+     "tie_quote": "He had been a full professor in Computer Science and a Chancellor's Fellow at UC Davis until June 2019.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage at ETH Zurich (site moved with the PI); the page itself states the UC Davis appointment (to June 2019). Found by one web search; the Davis-years page web.cs.ucdavis.edu/~su/ is robots-blocked. Read live 2026-12-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage at ETH Zurich (site moved with the PI); the page itself states the UC Davis appointment (to June 2019). Found by one web search; the Davis-years page web.cs.ucdavis.edu/~su/ is robots-blocked. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "professor zhendong su homepage prof zhendong su department of computer science eth zurich cnb 102 uni"
   },
   {
    "pi": "Ilias Tagkopoulos",
@@ -4770,8 +5142,8 @@
   {
    "pi": "S. Felix Wu",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~wu/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"S. Felix Wu UC Davis homepage OR lab\", 2026-12-18) It also found the shared Computer Security Lab site https://seclab.cs.ucdavis.edu/ (one of four co-directors); a department lab page, not proposed. faculty.engineering.ucdavis.edu/wu/ is a profile stub. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:49:08+00:00",
    "checks": [
     {
@@ -4875,6 +5247,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20220921201908id_/https://cs.ucdavis.edu/directory/s-felix-wu",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "ce86211d5fbc960f5aa511305594cad85b1cd43f3923623e8780449eb724af68",
+     "quote": "S. Felix Wu"
     }
    ],
    "places_checked": [
@@ -4892,9 +5272,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~wu/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"S. Felix Wu UC Davis homepage OR lab\", 2026-12-18) It also found the shared Computer Security Lab site https://seclab.cs.ucdavis.edu/ (one of four co-directors); a department lab page, not proposed. faculty.engineering.ucdavis.edu/wu/ is a profile stub. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20220921201908id_/https://cs.ucdavis.edu/directory/s-felix-wu",
+     "sha256": "ce86211d5fbc960f5aa511305594cad85b1cd43f3923623e8780449eb724af68",
+     "quote": "S. Felix Wu"
+    }
+   ]
   },
   {
    "pi": "Greg Kuperberg",
@@ -5027,6 +5414,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "80168e6448ad2c9dd3950b023cc84df75f06c705bae5fe7df3c243005a8137b4"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.math.ucdavis.edu/~greg/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "80168e6448ad2c9dd3950b023cc84df75f06c705bae5fe7df3c243005a8137b4",
+     "name_quote": "Greg Kuperberg",
+     "tie_quote": "I am a Professor in the Mathematics Department at UC Davis.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Selected url is his own homepage on the math department host (not a card or publication list); the official CS profile lists it as 'Personal Site'."
     }
    ],
    "places_checked": [
@@ -5047,7 +5446,7 @@
    "people_page": "https://www.math.ucdavis.edu/~greg/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.ucdavis.edu/directory",
    "sha256": "80168e6448ad2c9dd3950b023cc84df75f06c705bae5fe7df3c243005a8137b4",
    "evidence": {
@@ -5058,26 +5457,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://www.math.ucdavis.edu/~greg/",
-     "at": "2026-12-14T17:11:08+00:00",
-     "result": "listed",
-     "anchor": "Personal Site",
-     "on": "https://cs.ucdavis.edu/directory"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://www.math.ucdavis.edu/~greg/",
-     "at": "2026-12-14T17:26:20+00:00",
-     "result": "listed",
-     "anchor": "Personal Site",
-     "on": "https://cs.ucdavis.edu/directory/greg-kuperberg"
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "80168e6448ad2c9dd3950b023cc84df75f06c705bae5fe7df3c243005a8137b4",
+     "name_quote": "Greg Kuperberg",
+     "tie_quote": "I am a Professor in the Mathematics Department at UC Davis.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Selected url is his own homepage on the math department host (not a card or publication list); the official CS profile lists it as 'Personal Site'."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Selected url is his own homepage on the math department host (not a card or publication list); the official CS profile lists it as 'Personal Site'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.math.ucdavis.edu/~greg/",
+    "rejected_url": null
+   },
    "verification_quote": "greg kuperberg greg kuperberg am professor in the mathematics department at uc davis mail prof"
   },
   {
@@ -5670,6 +6072,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "00ae9eedeaa76208bac50a2da1c98df5f17b87b252a961d9d455cab6a744460f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://JoshMcCoy.com/",
+     "at": "2026-12-18T22:57:28+00:00",
+     "sha256": "6851e275a37375e05138ae4407ef035bb9299dce461ed260dc0032df4d1d0f2e",
+     "name_quote": "I am Joshua McCoy, a games scholar",
+     "tie_quote": "a games scholar who specializes in technical research including interactive storytelling, virtual characters",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own homepage, linked as http://JoshMcCoy.com from his official UC Davis CS profile and from faculty.engineering.ucdavis.edu/mccoy/ (2026-12-18 sweep). The page is JavaScript-built (Aurelia); read from a Selenium render stored in the capture store's js_render table (Slurm 33007218, dom sha256 given; owner JS-page rule 2026-11-10). The earlier selection arts.ucdavis.edu/faculty-profile/joshua-mccoy is a profile card."
     }
    ],
    "places_checked": [
@@ -5683,14 +6097,14 @@
    "checked_at": "2026-12-14T17:47:04+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://arts.ucdavis.edu/faculty-profile/joshua-mccoy",
+   "url": "http://JoshMcCoy.com/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.ucdavis.edu/directory/joshua-mccoy",
-   "sha256": "5b72e49777f2f162a6e31b2421f7e0612f5a366c1758816360609d9a51afd304",
+   "sha256": "6851e275a37375e05138ae4407ef035bb9299dce461ed260dc0032df4d1d0f2e",
    "evidence": {
     "url": "https://arts.ucdavis.edu/faculty-profile/joshua-mccoy",
     "sha256": "5b72e49777f2f162a6e31b2421f7e0612f5a366c1758816360609d9a51afd304",
@@ -5700,19 +6114,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://arts.ucdavis.edu/faculty-profile/joshua-mccoy",
-     "at": "2026-12-14T17:37:49+00:00",
-     "result": "listed",
-     "anchor": "https://arts.ucdavis.edu/faculty-profile/joshua-mccoy",
-     "on": "https://cs.ucdavis.edu/directory/joshua-mccoy"
+     "source": "web_search_reviewed",
+     "url": "http://JoshMcCoy.com/",
+     "at": "2026-12-18T22:57:28+00:00",
+     "sha256": "6851e275a37375e05138ae4407ef035bb9299dce461ed260dc0032df4d1d0f2e",
+     "name_quote": "I am Joshua McCoy, a games scholar",
+     "tie_quote": "a games scholar who specializes in technical research including interactive storytelling, virtual characters",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own homepage, linked as http://JoshMcCoy.com from his official UC Davis CS profile and from faculty.engineering.ucdavis.edu/mccoy/ (2026-12-18 sweep). The page is JavaScript-built (Aurelia); read from a Selenium render stored in the capture store's js_render table (Slurm 33007218, dom sha256 given; owner JS-page rule 2026-11-10). The earlier selection arts.ucdavis.edu/faculty-profile/joshua-mccoy is a profile card."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "joshua mccoy uc davis arts uc davis arts uc davis arts header link arts homepage june 28 201"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): His own homepage, linked as http://JoshMcCoy.com from his official UC Davis CS profile and from faculty.engineering.ucdavis.edu/mccoy/ (2026-12-18 sweep). The page is JavaScript-built (Aurelia); read from a Selenium render stored in the capture store's js_render table (Slurm 33007218, dom sha256 given; owner JS-page rule 2026-11-10). The earlier selection arts.ucdavis.edu/faculty-profile/joshua-mccoy is a profile card.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://arts.ucdavis.edu/faculty-profile/joshua-mccoy",
+    "rejected_url": null
+   },
+   "verification_quote": "josh mccoy welcome joshua mccoy welcome research publications welcome am joshua mccoy games scholar who special"
   },
   {
    "pi": "Mohammad Sadoghi",
@@ -6124,8 +6549,8 @@
   {
    "pi": "Zhou Yu",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://cs.ucdavis.edu/directory: ok_wayback; department_listing https://www.cs.ucdavis.edu/people/faculty/: ok_wayback; school_profile https://cs.ucdavis.edu/directory/zhou-yu: ok_wayback; school_profile_link http://ssg.cs.ucdavis.edu/: listed; 13 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T17:39:35+00:00",
    "checks": [
     {
@@ -6286,6 +6711,18 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.columbia.edu/~zhouyu/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "e9cfefd667c88db0d1c51dd3e8c29b49aa46b1a40dd6edfa14b4cea9fdfb9111",
+     "name_quote": "Zhou Yu 俞舟",
+     "tie_quote": "Before that I was an Assistant Professor at UC Davis.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): FIX of the selected url (http://www.ttic.edu/nchrc/ is a 2017 AAAI symposium page, not her site). Her own homepage moved to Columbia; it states the UC Davis post. The Davis-years site zhouyu.cs.ucdavis.edu is robots-blocked. Found by web search; read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -6302,24 +6739,47 @@
    "checked_at": "2026-12-14T17:39:35+00:00",
    "students_page_status": "pending_review",
    "papers_page_status": "pending_review",
-   "url": "http://www.ttic.edu/nchrc/",
-   "kind": "other_institution_site",
+   "url": "https://www.cs.columbia.edu/~zhouyu/",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "http://www.cs.cmu.edu/~zhouyu/",
-   "sha256": "3d972cec2b2ad289eabac5f66f9d289c7da4a5739b6a90119462f716d4a0092b",
+   "sha256": "e9cfefd667c88db0d1c51dd3e8c29b49aa46b1a40dd6edfa14b4cea9fdfb9111",
    "evidence": {
     "url": "http://www.ttic.edu/nchrc/",
     "sha256": "3d972cec2b2ad289eabac5f66f9d289c7da4a5739b6a90119462f716d4a0092b",
     "quote": "hew Walter , Toyota Technological Institute at Chicago Zhou Yu , University of California, Davis Program Committee Jacob A"
    },
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.columbia.edu/~zhouyu/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "e9cfefd667c88db0d1c51dd3e8c29b49aa46b1a40dd6edfa14b4cea9fdfb9111",
+     "name_quote": "Zhou Yu 俞舟",
+     "tie_quote": "Before that I was an Assistant Professor at UC Davis.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): FIX of the selected url (http://www.ttic.edu/nchrc/ is a 2017 AAAI symposium page, not her site). Her own homepage moved to Columbia; it states the UC Davis post. The Davis-years site zhouyu.cs.ucdavis.edu is robots-blocked. Found by web search; read live 2026-12-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): FIX of the selected url (http://www.ttic.edu/nchrc/ is a 2017 AAAI symposium page, not her site). Her own homepage moved to Columbia; it states the UC Davis post. The Davis-years site zhouyu.cs.ucdavis.edu is robots-blocked. Found by web search; read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_at_other_institution",
+    "url": "http://www.ttic.edu/nchrc/",
+    "rejected_url": null
+   },
+   "verification_quote": "zhou yu zhou pronunced similar to jo associate professor computer science department co"
   },
   {
    "pi": "Hao-Chuan Wang",
@@ -6970,8 +7430,8 @@
   {
    "pi": "Zubair Shafiq",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~zubair/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Zubair Shafiq UC Davis homepage OR lab\", 2026-12-18) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T16:41:10+00:00",
    "checks": [
     {
@@ -7059,6 +7519,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251126133745id_/https://cs.ucdavis.edu/directory/zubair-shafiq",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "40256793f25f741d4ada9002b0c1df959391a9c92dd5ed3c6be438c1d5768bad",
+     "quote": "Zubair Shafiq"
     }
    ],
    "places_checked": [
@@ -7075,9 +7543,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~zubair/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Zubair Shafiq UC Davis homepage OR lab\", 2026-12-18) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251126133745id_/https://cs.ucdavis.edu/directory/zubair-shafiq",
+     "sha256": "40256793f25f741d4ada9002b0c1df959391a9c92dd5ed3c6be438c1d5768bad",
+     "quote": "Zubair Shafiq"
+    }
+   ]
   },
   {
    "pi": "Venkatesh Akella",
@@ -8849,7 +9324,7 @@
    "pi": "Isaac Kim",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official CS profile (cs.ucdavis.edu/directory/isaac-kim, Wayback copy 2026-01-10) has no personal-site link, only the generic Systems Support Group address; plain-text addresses: an obfuscated email only. No personal-host slug is published for him by the school, so no host address was tried (the CS personal host web.cs.ucdavis.edu is blocked anyway). One web search (\"Isaac Kim UC Davis homepage OR lab\", 2026-12-18) found only physics.ucdavis.edu directory cards, Simons and Sloan pages; no homepage or lab site.",
    "audited_at": "2026-12-14T18:13:20+00:00",
    "checks": [
     {
@@ -8914,6 +9389,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260110144201id_/https://cs.ucdavis.edu/directory/isaac-kim",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "eef77452ff886fe8677e0833b04ebba8d66ae8c8459fa23f878060f7c2e847bb",
+     "quote": "Isaac Kim"
     }
    ],
    "places_checked": [
@@ -8929,15 +9412,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official CS profile (cs.ucdavis.edu/directory/isaac-kim, Wayback copy 2026-01-10) has no personal-site link, only the generic Systems Support Group address; plain-text addresses: an obfuscated email only. No personal-host slug is published for him by the school, so no host address was tried (the CS personal host web.cs.ucdavis.edu is blocked anyway). One web search (\"Isaac Kim UC Davis homepage OR lab\", 2026-12-18) found only physics.ucdavis.edu directory cards, Simons and Sloan pages; no homepage or lab site.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260110144201id_/https://cs.ucdavis.edu/directory/isaac-kim",
+     "sha256": "eef77452ff886fe8677e0833b04ebba8d66ae8c8459fa23f878060f7c2e847bb",
+     "quote": "Isaac Kim"
+    }
+   ]
   },
   {
    "pi": "Slobodan Mitrovic",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~mitrovic/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Slobodan Mitrovic UC Davis homepage OR lab\", 2026-12-18) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T17:11:35+00:00",
    "checks": [
     {
@@ -9025,6 +9515,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260310174750id_/https://cs.ucdavis.edu/directory/slobodan-mitrovic",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "d3a5ba0d11a7c85efc6800ee8545f3fa0fe7a371aa5bfbcf148dee21986f01de",
+     "quote": "Slobodan Mitrovic"
     }
    ],
    "places_checked": [
@@ -9041,15 +9539,22 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~mitrovic/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Slobodan Mitrovic UC Davis homepage OR lab\", 2026-12-18) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260310174750id_/https://cs.ucdavis.edu/directory/slobodan-mitrovic",
+     "sha256": "d3a5ba0d11a7c85efc6800ee8545f3fa0fe7a371aa5bfbcf148dee21986f01de",
+     "quote": "Slobodan Mitrovic"
+    }
+   ]
   },
   {
    "pi": "Hamed Pirsiavash",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~hpirsiav/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Hamed Pirsiavash UC Davis homepage OR lab\", 2026-12-18) Search mentions a UCDVision lab but found no lab site of its own. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T18:07:21+00:00",
    "checks": [
     {
@@ -9137,6 +9642,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251127200635id_/https://cs.ucdavis.edu/directory/hamed-pirsiavash",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "d929975d88b99a9ec9ec8f518d1c1bcb422a75c0f67c35e8facbde603a28574c",
+     "quote": "Hamed Pirsiavash"
     }
    ],
    "places_checked": [
@@ -9153,9 +9666,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~hpirsiav/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Hamed Pirsiavash UC Davis homepage OR lab\", 2026-12-18) Search mentions a UCDVision lab but found no lab site of its own. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251127200635id_/https://cs.ucdavis.edu/directory/hamed-pirsiavash",
+     "sha256": "d929975d88b99a9ec9ec8f518d1c1bcb422a75c0f67c35e8facbde603a28574c",
+     "quote": "Hamed Pirsiavash"
+    }
+   ]
   },
   {
    "pi": "Jiawei Zhang",
@@ -10047,8 +10567,8 @@
   {
    "pi": "Caleb Stanford",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~cdstanford/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Caleb Stanford UC Davis homepage OR lab\", 2026-12-18) Search found a GitHub organisation (DavisPL) for the group, not a lab website; not proposed. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T17:25:36+00:00",
    "checks": [
     {
@@ -10136,6 +10656,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251204153130id_/https://cs.ucdavis.edu/directory/caleb-stanford",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "7052bfaafa69811d8ab64af0e45d47ff2eb7315aba47ade05ffb1d8723d17cf2",
+     "quote": "Caleb Stanford"
     }
    ],
    "places_checked": [
@@ -10152,9 +10680,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~cdstanford/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Caleb Stanford UC Davis homepage OR lab\", 2026-12-18) Search found a GitHub organisation (DavisPL) for the group, not a lab website; not proposed. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251204153130id_/https://cs.ucdavis.edu/directory/caleb-stanford",
+     "sha256": "7052bfaafa69811d8ab64af0e45d47ff2eb7315aba47ade05ffb1d8723d17cf2",
+     "quote": "Caleb Stanford"
+    }
+   ]
   },
   {
    "pi": "Muhao Chen",
@@ -11313,8 +11848,8 @@
   {
    "pi": "Amanda Raybuck",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The only candidates the discovery found were institutional pages (a university front page or the research portal), which are never a person's or lab's website; no eligible homepage was established from the recorded checks.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~araybuck/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Amanda Raybuck UC Davis homepage OR lab\", 2026-12-18) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T17:01:21+00:00",
    "checks": [
     {
@@ -11402,6 +11937,14 @@
      "on": "http://ssg.cs.ucdavis.edu/",
      "capture_url": "https://web.archive.org/web/20250812155739id_/https://ssg.cs.ucdavis.edu/people",
      "sha256": "07c95c34efa7c44ad1df19a6eba469eec688306ab70e53f7460d1d8856e7b6fc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20251130184026id_/https://cs.ucdavis.edu/people/amanda-raybuck",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "bf140ef8cde9b17019b24b2b38ceceae12cd2f9b14486ca2becf03f0915cb6c6",
+     "quote": "Amanda Raybuck"
     }
    ],
    "places_checked": [
@@ -11418,9 +11961,16 @@
    "papers_page_status": "pending_review",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "no_eligible_website",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search outcome; not proof no website exists.",
-   "evidence_gaps": []
+   "rejected_reason": "The official UC Davis profile lists the person's own site https://web.cs.ucdavis.edu/~araybuck/, but the kit refuses to read it (its robots.txt answers 403 to automated clients, so the host is blocked); live fetch via the kit returned \"not fetched\"; a Wayback request for it did not return (the shared stream stalled; a first try timed out at 5 min and a second waited 10+ min before I stopped it), so no copy is stored . One web search (\"Amanda Raybuck UC Davis homepage OR lab\", 2026-12-18) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20251130184026id_/https://cs.ucdavis.edu/people/amanda-raybuck",
+     "sha256": "bf140ef8cde9b17019b24b2b38ceceae12cd2f9b14486ca2becf03f0915cb6c6",
+     "quote": "Amanda Raybuck"
+    }
+   ]
   },
   {
    "pi": "Zhe Zhao",
@@ -12231,7 +12781,7 @@
    "pi": "David L. Woodruff",
    "status": "none_found",
    "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): The official GSM profile (read live 2026-12-14, links all checked) lists him as Distinguished Professor Emeritus and links no personal or group site; a web search for a personal site found only the GSM profile and the Pyomo project site (not his own site/group).",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official GSM profile reads 'Distinguished Professor Emeritus' and links no personal site. One web search (\"David L. Woodruff UC Davis homepage OR lab\", 2026-12-18) found only profile/directory pages, an interview and CMU namesake pages; no own homepage or lab site.",
    "audited_at": "2026-12-14T18:28:01+00:00",
    "checks": [
     {
@@ -12272,10 +12822,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://gsm.ucdavis.edu/faculty/david-woodruff",
-     "at": "2026-12-14T17:41:56+00:00",
+     "at": "2026-12-18T22:55:02+00:00",
      "result": "reviewed_emeritus_or_admin_no_lab",
      "sha256": "15f66c91930b85d4e0474fbfaedccad0a6f51c4128904f5848ca4d47e7cf62a2",
-     "quote": "David Woodruff Distinguished Professor Emeritus"
+     "quote": "David Woodruff"
     }
    ],
    "places_checked": [
@@ -12290,12 +12840,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official GSM profile (read live 2026-12-14, links all checked) lists him as Distinguished Professor Emeritus and links no personal or group site; a web search for a personal site found only the GSM profile and the Pyomo project site (not his own site/group).",
+   "rejected_reason": "The official GSM profile reads 'Distinguished Professor Emeritus' and links no personal site. One web search (\"David L. Woodruff UC Davis homepage OR lab\", 2026-12-18) found only profile/directory pages, an interview and CMU namesake pages; no own homepage or lab site.",
    "review_sources": [
     {
      "url": "https://gsm.ucdavis.edu/faculty/david-woodruff",
      "sha256": "15f66c91930b85d4e0474fbfaedccad0a6f51c4128904f5848ca4d47e7cf62a2",
-     "quote": "David Woodruff Distinguished Professor Emeritus"
+     "quote": "David Woodruff"
     }
    ]
   },
@@ -12435,7 +12985,7 @@
    "pi": "Yinghui Yang",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): The official GSM profile (read live 2026-12-14) links only a CV PDF, no personal site; web search found no homepage.",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official GSM profile (listed as Catherine Yang) links only a CV pdf, no personal site; no plain-text address. One web search (\"Catherine Yinghui Yang UC Davis homepage OR lab\", 2026-12-18) found only GSM/online-MBA profile cards and her CV pdf.",
    "audited_at": "2026-12-14T18:08:15+00:00",
    "checks": [
     {
@@ -12497,10 +13047,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://gsm.ucdavis.edu/faculty/catherine-yang",
-     "at": "2026-12-14T17:41:56+00:00",
+     "at": "2026-12-18T22:55:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "9e78112367b5a58fd9a7110449688758b7e2976003c266367c435db2a74e976d",
-     "quote": "Catherine Yang Professor Ph.D. Operations and Information Management"
+     "quote": "Catherine Yang"
     }
    ],
    "places_checked": [
@@ -12517,12 +13067,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official GSM profile (read live 2026-12-14) links only a CV PDF, no personal site; web search found no homepage.",
+   "rejected_reason": "The official GSM profile (listed as Catherine Yang) links only a CV pdf, no personal site; no plain-text address. One web search (\"Catherine Yinghui Yang UC Davis homepage OR lab\", 2026-12-18) found only GSM/online-MBA profile cards and her CV pdf.",
    "review_sources": [
     {
      "url": "https://gsm.ucdavis.edu/faculty/catherine-yang",
      "sha256": "9e78112367b5a58fd9a7110449688758b7e2976003c266367c435db2a74e976d",
-     "quote": "Catherine Yang Professor Ph.D. Operations and Information Management"
+     "quote": "Catherine Yang"
     }
    ]
   },
@@ -12592,6 +13142,18 @@
      "via": "school_profile_link",
      "sha256": "ab0eeb79586912fee3f31e5124154397a344d94510e4c7de4e00365a2f07ec12",
      "final_url": "https://www.ece.ucdavis.edu/~ghaffar/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.ece.ucdavis.edu/~ghaffar/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "ab0eeb79586912fee3f31e5124154397a344d94510e4c7de4e00365a2f07ec12",
+     "name_quote": "Khaled A. S. Abdel-Ghaffar Professor Electrical and Computer Engineering University of California, Davis",
+     "tie_quote": "In 1988, Dr. Abdel-Ghaffar joined the University of California, Davis, where he is now a Professor of Electrical and Computer Engineering.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Selected url is his own homepage on the ECE host; the official College of Engineering faculty page prints it as 'Website: http://www.ece.ucdavis.edu/~ghaffar/'."
     }
    ],
    "places_checked": [
@@ -12608,7 +13170,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "http://faculty.engineering.ucdavis.edu/ghaffar/",
    "sha256": "ab0eeb79586912fee3f31e5124154397a344d94510e4c7de4e00365a2f07ec12",
    "evidence": {
@@ -12619,26 +13181,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://www.ece.ucdavis.edu/~ghaffar/",
-     "at": "2026-12-14T17:01:26+00:00",
-     "result": "listed",
-     "anchor": "http://www.ece.ucdavis.edu/~ghaffar/",
-     "on": "http://faculty.engineering.ucdavis.edu/ghaffar/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www.ece.ucdavis.edu/~ghaffar/",
-     "at": "2026-12-14T17:01:26+00:00",
-     "result": "listed",
-     "anchor": "Homepage (printed URL)",
-     "on": "http://faculty.engineering.ucdavis.edu/ghaffar/"
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "ab0eeb79586912fee3f31e5124154397a344d94510e4c7de4e00365a2f07ec12",
+     "name_quote": "Khaled A. S. Abdel-Ghaffar Professor Electrical and Computer Engineering University of California, Davis",
+     "tie_quote": "In 1988, Dr. Abdel-Ghaffar joined the University of California, Davis, where he is now a Professor of Electrical and Computer Engineering.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Selected url is his own homepage on the ECE host; the official College of Engineering faculty page prints it as 'Website: http://www.ece.ucdavis.edu/~ghaffar/'."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Selected url is his own homepage on the ECE host; the official College of Engineering faculty page prints it as 'Website: http://www.ece.ucdavis.edu/~ghaffar/'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.ece.ucdavis.edu/~ghaffar/",
+    "rejected_url": null
+   },
    "verification_quote": "gundes khaled abdel ghaffar khaled abdel ghaffar professor electrical and computer engineering university o"
   },
   {
@@ -13074,8 +13639,8 @@
   {
    "pi": "Robert Marquez",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): The official GSM profile (read live 2026-12-14; every link on it checked) links no personal site; web search found no homepage.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-14T17:33:22+00:00",
    "checks": [
     {
@@ -13129,12 +13694,16 @@
      "sha256": "3b3bac6588adf52d362ae9edb90c020aaf097d85048a0424b4bf3b2a76b528c1"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://gsm.ucdavis.edu/faculty/robert-marquez",
-     "at": "2026-12-14T17:41:56+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "6c9e266da95b48c561d3984c9ddaccc8e7491d3d943176a174e1ced4aca73c5e",
-     "quote": "Robert Marquez Professor Ph.D., Massachusetts Institute of Technology"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/robsmarquez/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "3b3bac6588adf52d362ae9edb90c020aaf097d85048a0424b4bf3b2a76b528c1",
+     "name_quote": "Robert Marquez Professor of FinanceGraduate School of Management University of California, Davis",
+     "tie_quote": "Professor of FinanceGraduate School of Management University of California, Davis",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page, linked as 'Website' from the official GSM profile (https://gsm.ucdavis.edu/faculty/robert-marquez); it was stored as a candidate but the row stayed 'profile only'."
     }
    ],
    "places_checked": [
@@ -13146,24 +13715,52 @@
    "checked_at": "2026-12-14T17:33:22+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://sites.google.com/site/robsmarquez/",
-   "rejected_reason": "The official GSM profile (read live 2026-12-14; every link on it checked) links no personal site; web search found no homepage.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://sites.google.com/site/robsmarquez/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://gsm.ucdavis.edu/faculty/robert-marquez",
+   "sha256": "3b3bac6588adf52d362ae9edb90c020aaf097d85048a0424b4bf3b2a76b528c1",
+   "evidence": {
+    "url": "https://sites.google.com/site/robsmarquez/",
+    "sha256": "3b3bac6588adf52d362ae9edb90c020aaf097d85048a0424b4bf3b2a76b528c1",
+    "quote": "robsmarquez Search this site Embedded Files Skip to main content Skip t"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://gsm.ucdavis.edu/faculty/robert-marquez",
-     "sha256": "6c9e266da95b48c561d3984c9ddaccc8e7491d3d943176a174e1ced4aca73c5e",
-     "quote": "Robert Marquez Professor Ph.D., Massachusetts Institute of Technology"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/robsmarquez/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "3b3bac6588adf52d362ae9edb90c020aaf097d85048a0424b4bf3b2a76b528c1",
+     "name_quote": "Robert Marquez Professor of FinanceGraduate School of Management University of California, Davis",
+     "tie_quote": "Professor of FinanceGraduate School of Management University of California, Davis",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page, linked as 'Website' from the official GSM profile (https://gsm.ucdavis.edu/faculty/robert-marquez); it was stored as a candidate but the row stayed 'profile only'."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own page, linked as 'Website' from the official GSM profile (https://gsm.ucdavis.edu/faculty/robert-marquez); it was stored as a candidate but the row stayed 'profile only'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/site/robsmarquez/",
+    "rejected_url": null
+   },
+   "verification_quote": "d files skip to main content skip to navigation robsmarquez robert marquez professor of finance graduate school of management university of california dav"
   },
   {
    "pi": "Rachel Chen",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1214-websites, 2026-12-14): The official GSM profile (read live 2026-12-14; only outside link is tongji.edu.cn, her alma mater) links no personal site; web search found no homepage.",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official GSM profile links only tongji.edu.cn (her alma mater, an institution front page) and school pages; no personal site or plain-text address. One web search (\"Rachel Chen UC Davis homepage OR lab\", 2026-12-18) found only GSM/MBA faculty profiles and her CV pdf on bamba.ucdavis.edu.",
    "audited_at": "2026-12-14T17:01:32+00:00",
    "checks": [
     {
@@ -13203,10 +13800,10 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://gsm.ucdavis.edu/faculty/rachel-chen",
-     "at": "2026-12-14T17:41:56+00:00",
+     "at": "2026-12-18T22:55:02+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "bced764ae04b1f0282fcecc7cf5fd4450d24a8c62bf99a8ecb4f45cae8bdd684",
-     "quote": "Rachel Chen Professor Ph.D., Cornell University, 2003"
+     "quote": "Rachel Chen"
     }
    ],
    "places_checked": [
@@ -13220,12 +13817,12 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The official GSM profile (read live 2026-12-14; only outside link is tongji.edu.cn, her alma mater) links no personal site; web search found no homepage.",
+   "rejected_reason": "The official GSM profile links only tongji.edu.cn (her alma mater, an institution front page) and school pages; no personal site or plain-text address. One web search (\"Rachel Chen UC Davis homepage OR lab\", 2026-12-18) found only GSM/MBA faculty profiles and her CV pdf on bamba.ucdavis.edu.",
    "review_sources": [
     {
      "url": "https://gsm.ucdavis.edu/faculty/rachel-chen",
      "sha256": "bced764ae04b1f0282fcecc7cf5fd4450d24a8c62bf99a8ecb4f45cae8bdd684",
-     "quote": "Rachel Chen Professor Ph.D., Cornell University, 2003"
+     "quote": "Rachel Chen"
     }
    ]
   },
@@ -13932,7 +14529,7 @@
    "pi": "Angela Sanguinetti",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://energy.ucdavis.edu/people/angela-sanguinetti-3/: ok; school_profile https://energy.ucdavis.edu/people/angela-sanguinetti-3/: ok; school_profile https://energy.ucdavis.edu/people/angela-sanguinetti-3/#content: ok; pi_evidence_url https://energy.ucdavis.edu/people/angela-sanguinetti-3/: listed.",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official Energy Institute profile links only cenergi.ucdavis.edu (a center, not her lab) and a mailto; no personal site. One web search (\"Angela Sanguinetti UC Davis homepage OR lab\", 2026-12-18) found only UC Davis news pages and no own site.",
    "audited_at": "2026-12-14T18:19:41+00:00",
    "checks": [
     {
@@ -13982,6 +14579,14 @@
      "url": "https://energy.ucdavis.edu/people/angela-sanguinetti-3/",
      "at": "2026-12-14T18:19:41+00:00",
      "result": "listed"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://energy.ucdavis.edu/people/angela-sanguinetti-3/",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "9f246483b2dc349963ca828b9ed6e06c92129df00602cf11bbdfc8f2559d659b",
+     "quote": "Angela Sanguinetti"
     }
    ],
    "places_checked": [
@@ -13996,13 +14601,20 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The official Energy Institute profile links only cenergi.ucdavis.edu (a center, not her lab) and a mailto; no personal site. One web search (\"Angela Sanguinetti UC Davis homepage OR lab\", 2026-12-18) found only UC Davis news pages and no own site.",
+   "review_sources": [
+    {
+     "url": "https://energy.ucdavis.edu/people/angela-sanguinetti-3/",
+     "sha256": "9f246483b2dc349963ca828b9ed6e06c92129df00602cf11bbdfc8f2559d659b",
+     "quote": "Angela Sanguinetti"
+    }
+   ]
   },
   {
    "pi": "Thomas C. M. Lee",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://lettersandscience.ucdavis.edu/sites/g/files/dgvnsk10716/files/files/page/Thomas-Lee-CV.pdf: ok.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): Web search finds his own page https://anson.ucdavis.edu/~tcmlee (a UC Davis statistics personal host) with about/research/teaching pages, but the kit refuses it (robots.txt on anson.ucdavis.edu is not readable: it redirects to statistics.ucdavis.edu). Tried anson.ucdavis.edu/~tcmlee live: not fetched. One web search (\"Thomas C. M. Lee UC Davis homepage OR lab\", 2026-12-18) ; also surfaced the old www.stat.ucdavis.edu/~tcmlee/about.html, not tried. (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T17:01:34+00:00",
    "checks": [
     {
@@ -14031,6 +14643,14 @@
      "url": null,
      "at": "2026-12-14T17:01:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://lettersandscience.ucdavis.edu/sites/g/files/dgvnsk10716/files/files/page/Thomas-Lee-CV.pdf",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "aa6f42bb246fdb8f7e50135954093984fd4535148760ea3d1379bcd0828d5188",
+     "quote": "Thomas C. M. Lee"
     }
    ],
    "places_checked": [
@@ -14041,9 +14661,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Web search finds his own page https://anson.ucdavis.edu/~tcmlee (a UC Davis statistics personal host) with about/research/teaching pages, but the kit refuses it (robots.txt on anson.ucdavis.edu is not readable: it redirects to statistics.ucdavis.edu). Tried anson.ucdavis.edu/~tcmlee live: not fetched. One web search (\"Thomas C. M. Lee UC Davis homepage OR lab\", 2026-12-18) ; also surfaced the old www.stat.ucdavis.edu/~tcmlee/about.html, not tried. (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://lettersandscience.ucdavis.edu/sites/g/files/dgvnsk10716/files/files/page/Thomas-Lee-CV.pdf",
+     "sha256": "aa6f42bb246fdb8f7e50135954093984fd4535148760ea3d1379bcd0828d5188",
+     "quote": "Thomas C. M. Lee"
+    }
+   ]
   },
   {
    "pi": "A. Nazli Gündes",
@@ -14253,8 +14880,8 @@
   {
    "pi": "Jingwen Zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://chatrlab.ucdavis.edu/sites/g/files/dgvnsk11846/files/media/documents/Dr_Jingwen%20Zhang_CV_Sep2023.docx.pdf: ok_wayback.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): Web search shows she directs the CHATR Lab, https://chatrlab.ucdavis.edu/ (also her profile at chatrlab.ucdavis.edu/people/jingwen-zhang); live fetch of the root returns status 999 (challenge) and /people is robots-barred; a Wayback copy was not requested because the shared Wayback stream was occupied by earlier queued requests of this run. One web search (\"Jingwen Zhang UC Davis homepage OR lab\", 2026-12-18) found the CHATR lab host and the communication.ucdavis.edu profile card. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T18:28:06+00:00",
    "checks": [
     {
@@ -14284,6 +14911,14 @@
      "url": null,
      "at": "2026-12-14T18:28:06+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20240926190856id_/https://chatrlab.ucdavis.edu/sites/g/files/dgvnsk11846/files/media/documents/Dr_Jingwen%20Zhang_CV_Sep2023.docx.pdf",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "acb2b681bd6cb2e0049916878e014c8f2af860566d1ee431e82b821ee977e1ac",
+     "quote": "Jingwen Zhang"
     }
    ],
    "places_checked": [
@@ -14294,9 +14929,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Web search shows she directs the CHATR Lab, https://chatrlab.ucdavis.edu/ (also her profile at chatrlab.ucdavis.edu/people/jingwen-zhang); live fetch of the root returns status 999 (challenge) and /people is robots-barred; a Wayback copy was not requested because the shared Wayback stream was occupied by earlier queued requests of this run. One web search (\"Jingwen Zhang UC Davis homepage OR lab\", 2026-12-18) found the CHATR lab host and the communication.ucdavis.edu profile card. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20240926190856id_/https://chatrlab.ucdavis.edu/sites/g/files/dgvnsk11846/files/media/documents/Dr_Jingwen%20Zhang_CV_Sep2023.docx.pdf",
+     "sha256": "acb2b681bd6cb2e0049916878e014c8f2af860566d1ee431e82b821ee977e1ac",
+     "quote": "Jingwen Zhang"
+    }
+   ]
   },
   {
    "pi": "Matthew J. Ellis",
@@ -14605,8 +15247,8 @@
   {
    "pi": "Jie Peng",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://statistics.ucdavis.edu/people/jie-peng: ok_wayback; school_profile https://statistics.ucdavis.edu/people/jie-peng: ok_wayback; school_profile_link https://anson.ucdavis.edu/~jie/: listed; school_profile https://statistics.ucdavis.edu/people/jie-peng#main-content: ok_wayback; 3 further dated checks retained.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official statistics profile links https://anson.ucdavis.edu/~jie/ as 'Website'; the kit refuses it (anson robots), live fetch returned 'not fetched'. One web search (\"Jie Peng UC Davis homepage OR lab\", 2026-12-18) not run beyond the profile link (already proves the site) (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T17:44:21+00:00",
    "checks": [
     {
@@ -14682,6 +15324,14 @@
      "at": "2026-12-14T17:44:21+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20250809001013id_/https://statistics.ucdavis.edu/people/jie-peng",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "dfb6da20b0e85a51f039e5959d7c033495a649f4975978c80affc4d208703fba",
+     "quote": "Jie Peng"
     }
    ],
    "places_checked": [
@@ -14698,7 +15348,14 @@
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
    "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The official statistics profile links https://anson.ucdavis.edu/~jie/ as 'Website'; the kit refuses it (anson robots), live fetch returned 'not fetched'. One web search (\"Jie Peng UC Davis homepage OR lab\", 2026-12-18) not run beyond the profile link (already proves the site) (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20250809001013id_/https://statistics.ucdavis.edu/people/jie-peng",
+     "sha256": "dfb6da20b0e85a51f039e5959d7c033495a649f4975978c80affc4d208703fba",
+     "quote": "Jie Peng"
+    }
+   ]
   },
   {
    "pi": "Rida T. Farouki",
@@ -15456,8 +16113,8 @@
   {
    "pi": "Xinfan Lin",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://linlab.ucdavis.edu/publications: ok; school_profile https://linlab.ucdavis.edu/home: ok; pi_evidence_url https://linlab.ucdavis.edu/publications: listed.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-14T17:44:27+00:00",
    "checks": [
     {
@@ -15499,6 +16156,18 @@
      "url": "https://linlab.ucdavis.edu/publications",
      "at": "2026-12-14T17:44:27+00:00",
      "result": "listed"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://linlab.ucdavis.edu/home",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "e26e1b8363d74033781632ddf9935a82f21204f8999fbe93e19a545045fc77f3",
+     "name_quote": "Xinfan Lin, PhD Associate Professor Mechanical and Aerospace Engineering University of California, Davis",
+     "tie_quote": "Dr. Xinfan Lin is an Assistant Professor with the Department of Mechanical and Aerospace Engineering at the University of California, Davis.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Lin Lab group site (linlab.ucdavis.edu) on the school's own host, named for the PI; it was stored in the register checks as a publications/home page but never selected. Read live 2026-12-18."
     }
    ],
    "places_checked": [
@@ -15509,17 +16178,44 @@
    "checked_at": "2026-12-14T17:44:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://linlab.ucdavis.edu/home",
+   "kind": "lab_site",
+   "sha256": "e26e1b8363d74033781632ddf9935a82f21204f8999fbe93e19a545045fc77f3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://linlab.ucdavis.edu/home",
+     "at": "2026-12-18T22:55:02+00:00",
+     "sha256": "e26e1b8363d74033781632ddf9935a82f21204f8999fbe93e19a545045fc77f3",
+     "name_quote": "Xinfan Lin, PhD Associate Professor Mechanical and Aerospace Engineering University of California, Davis",
+     "tie_quote": "Dr. Xinfan Lin is an Assistant Professor with the Department of Mechanical and Aerospace Engineering at the University of California, Davis.",
+     "reviewer": "claude-ucdavis-sweep-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Lin Lab group site (linlab.ucdavis.edu) on the school's own host, named for the PI; it was stored in the register checks as a publications/home page but never selected. Read live 2026-12-18."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Lin Lab group site (linlab.ucdavis.edu) on the school's own host, named for the PI; it was stored in the register checks as a publications/home page but never selected. Read live 2026-12-18.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "home mysite top of page xinfan lin phd associate professor mechanical and aerospace engineering university of cali"
   },
   {
    "pi": "Mason Earles",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://bae.ucdavis.edu/people/mason-earles: ok_wayback; school_profile https://bae.ucdavis.edu/people/mason-earles: ok_wayback; school_profile https://bae.ucdavis.edu/people/mason-earles#main-content: ok_wayback; school_profile https://bae.ucdavis.edu/news/mason-earles-algorithms-and-agriculture: ok_wayback; 1 further dated checks retained.",
+   "reason_code": "host_challenge_no_wayback",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): The official BAE profile names his 'Plant AI and Biophysics Lab' without a link. Web search found lab people pages at https://pabgap.ucdavis.edu/people/mason-earles; live fetch returns status 999 (challenge); a Wayback copy was not requested because the shared Wayback stream was occupied by earlier queued requests of this run. One web search (\"Mason Earles UC Davis homepage OR lab\", 2026-12-18) found only department/institute profiles plus the pabgap lab host. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T18:06:20+00:00",
    "checks": [
     {
@@ -15580,6 +16276,14 @@
      "url": "https://bae.ucdavis.edu/people/mason-earles",
      "at": "2026-12-14T18:06:20+00:00",
      "result": "listed"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://bae.ucdavis.edu/people/mason-earles",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_challenge_no_wayback",
+     "sha256": "a415e6228e2151f750022b32bea9973f51d87d79858a29643c94a68ce803ad24",
+     "quote": "Mason Earles"
     }
    ],
    "places_checked": [
@@ -15592,15 +16296,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The official BAE profile names his 'Plant AI and Biophysics Lab' without a link. Web search found lab people pages at https://pabgap.ucdavis.edu/people/mason-earles; live fetch returns status 999 (challenge); a Wayback copy was not requested because the shared Wayback stream was occupied by earlier queued requests of this run. One web search (\"Mason Earles UC Davis homepage OR lab\", 2026-12-18) found only department/institute profiles plus the pabgap lab host. Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://bae.ucdavis.edu/people/mason-earles",
+     "sha256": "a415e6228e2151f750022b32bea9973f51d87d79858a29643c94a68ce803ad24",
+     "quote": "Mason Earles"
+    }
+   ]
   },
   {
    "pi": "Gozde Goncu-Berk",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://health.ucdavis.edu/wellness/innovation-award: ok.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): Web search finds her lab site https://wearlab.ucdavis.edu/ (principal_investigator page names her; she leads the WearLab) but the kit refuses it (robots.txt disallows). One web search (\"Gozde Goncu-Berk UC Davis homepage OR lab\", 2026-12-18) found the WearLab host only. (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
    "audited_at": "2026-12-14T18:07:35+00:00",
    "checks": [
     {
@@ -15629,6 +16340,14 @@
      "url": null,
      "at": "2026-12-14T18:07:35+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://health.ucdavis.edu/wellness/innovation-award",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "17a1ae9ceaa94d0da642d7df940f6152a75755b2fa81251c9823d82c54e06670",
+     "quote": "Gozde Goncu-Berk"
     }
    ],
    "places_checked": [
@@ -15639,15 +16358,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Web search finds her lab site https://wearlab.ucdavis.edu/ (principal_investigator page names her; she leads the WearLab) but the kit refuses it (robots.txt disallows). One web search (\"Gozde Goncu-Berk UC Davis homepage OR lab\", 2026-12-18) found the WearLab host only. (Code check 2026-12-18: the host's stored robots.txt is unreadable (403 or a redirect) or the host is blocked in the capture store; no robots rule names our crawler or Claude, so this is an access outcome, not a robots bar.) Wayback CDX did not answer on 2026-12-18 (lookups timed out at 300 s), so no archived copy was read.",
+   "review_sources": [
+    {
+     "url": "https://health.ucdavis.edu/wellness/innovation-award",
+     "sha256": "17a1ae9ceaa94d0da642d7df940f6152a75755b2fa81251c9823d82c54e06670",
+     "quote": "Gozde Goncu-Berk"
+    }
+   ]
   },
   {
    "pi": "Roschelle Fritz",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://health.ucdavis.edu/wellness/innovation-award: ok.",
+   "reason": "reviewed (claude-ucdavis-sweep-1218, 2026-12-14): Only the UC Davis Health bio (health.ucdavis.edu/nursing/ourteam/faculty/roschelle-fritz-bio.html) and news features were found; her SAGE lab (Smart Aging and Gero Environments) has no site of its own in two searches. One web search (\"Roschelle Fritz UC Davis homepage OR lab\", 2026-12-18) and \"SAGE Smart Aging and Gero Environments lab Fritz UC Davis website\" found only news features and the bio.",
    "audited_at": "2026-12-14T18:06:22+00:00",
    "checks": [
     {
@@ -15676,6 +16402,14 @@
      "url": null,
      "at": "2026-12-14T18:06:22+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://health.ucdavis.edu/wellness/innovation-award",
+     "at": "2026-12-18T22:55:02+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "17a1ae9ceaa94d0da642d7df940f6152a75755b2fa81251c9823d82c54e06670",
+     "quote": "Roschelle Fritz"
     }
    ],
    "places_checked": [
@@ -15688,7 +16422,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Only the UC Davis Health bio (health.ucdavis.edu/nursing/ourteam/faculty/roschelle-fritz-bio.html) and news features were found; her SAGE lab (Smart Aging and Gero Environments) has no site of its own in two searches. One web search (\"Roschelle Fritz UC Davis homepage OR lab\", 2026-12-18) and \"SAGE Smart Aging and Gero Environments lab Fritz UC Davis website\" found only news features and the bio.",
+   "review_sources": [
+    {
+     "url": "https://health.ucdavis.edu/wellness/innovation-award",
+     "sha256": "17a1ae9ceaa94d0da642d7df940f6152a75755b2fa81251c9823d82c54e06670",
+     "quote": "Roschelle Fritz"
+    }
+   ]
   },
   {
    "pi": "Alexander Forrest",
