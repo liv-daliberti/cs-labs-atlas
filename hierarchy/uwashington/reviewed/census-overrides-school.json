@@ -366,19 +366,32 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwashington/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): steps 1-4 worked, nothing found for [2018]. Second look 2026-11-04: 11 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "gap_ladder": {
-   "2018": [
-    "step 1: no other copy of the roster for this year found in the capture store or by CDX",
-    "step 2: other department pages for the year are bot-challenge stubs or not archived",
-    "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON",
-    "round 2: HCDE news/awards/history/media pages and profiles give no dated rank for 2018 (see STAGE-4.md); own CV not found"
-   ]
-  }
+   "2018": "closed (profile_career_span): Own CV page (davidribes.com/resume-cv), fetched live through the kit 2026-12-18: University of Washington, Human Centered Design and Engineering, Associate Professor (2015-2023), a dated career span with rank (D-0151) that covers 2018. Neighbouring years are covered by dated HCDE listings."
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwashington_david_ribes",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.davidribes.com/resume-cv",
+      "sha256": "b4d08d1d205a4d9758e858fa5703a4ba680d8c5e51680a19d554f1eb1de1dbc7",
+      "quote": "University of Washington Department of Human Centered Design and Engineering ( HCDE ) Full Professor (2024-) Associate Professor (2015-2023)",
+      "observed": "2026-12-18",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Own CV page (davidribes.com/resume-cv), fetched live through the kit 2026-12-18: University of Washington, Human Centered Design and Engineering, Associate Professor (2015-2023), a dated career span with rank (D-0151) that covers 2018. Neighbouring years are covered by dated HCDE listings.",
+    "reviewed": "s4_ladder_20261218"
+   }
+  ]
  },
  "Hala Annabi": {
   "openalex": [
@@ -1602,7 +1615,8 @@
     "step 1: no other 200 capture of the unit roster for this year in the store; CDX for the roster URL and its neighbours answers 0 captures (see STAGE-4.md)",
     "step 2: other department pages of the year not archived or only bot-challenge stubs",
     "step 3: UW General Catalog editions 2018-20 to 2024-26 print course lists only, no faculty rows (only 2016-18 has faculty)",
-    "step 4: no archived JSON found"
+    "step 4: no archived JSON found",
+    "round 3 (2026-12-18): own-page ladder: live ME profile (facultyfinder/joseph-garbini) is undated; no own page or CV found; ME roster 2018 has no capture (CDX shows 2017 and 2019 on)"
    ],
    "2019": "closed (department_page_same_year): Mechanical Engineering faculty finder, captured 2019-03-05: the row of Garbini, Joseph names the James B. Morrison Endowed Chair (rank field blank); the 2017 census row names the same chair as \"James Morrison Endowed Professor\"",
    "2020": "closed (department_page_same_year): Mechanical Engineering faculty finder, captured 2020-04-16: row of Garbini, Joseph, same chair",
@@ -1661,7 +1675,15 @@
      2023
     ]
    }
-  ]
+  ],
+  "searched_no_source": {
+   "years": [
+    2018
+   ],
+   "rounds": 3,
+   "decision": "D-0191",
+   "note": "Three ladder rounds: ME faculty finder has no 2018 capture, profile pages undated, no CV; the endowed-chair rows of 2019-2023 were closed in round 1."
+  }
  },
  "Ming Fan": {
   "openalex": [
@@ -1874,29 +1896,44 @@
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
     "step 4: no archived JSON",
-    "round 2: ME profile undated; no CV found"
+    "round 2: ME profile undated; no CV found",
+    "round 3 (2026-12-18): own-page ladder: live ME profile (facultyfinder/duane-storti) and the old research/faculty/storti URL are undated (the old URL redirects to the profile); depts.washington.edu/mstlab faculty page is another professor's lab; no own CV found; ME facultyfinder ?page=1 has no capture in 2018-2020 and the 2023 captures omit him"
    ],
    "2019": [
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
     "step 4: no archived JSON",
-    "round 2: ME profile undated; no CV found"
+    "round 2: ME profile undated; no CV found",
+    "round 3 (2026-12-18): own-page ladder: live ME profile (facultyfinder/duane-storti) and the old research/faculty/storti URL are undated (the old URL redirects to the profile); depts.washington.edu/mstlab faculty page is another professor's lab; no own CV found; ME facultyfinder ?page=1 has no capture in 2018-2020 and the 2023 captures omit him"
    ],
    "2020": [
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
     "step 4: no archived JSON",
-    "round 2: ME profile undated; no CV found"
+    "round 2: ME profile undated; no CV found",
+    "round 3 (2026-12-18): own-page ladder: live ME profile (facultyfinder/duane-storti) and the old research/faculty/storti URL are undated (the old URL redirects to the profile); depts.washington.edu/mstlab faculty page is another professor's lab; no own CV found; ME facultyfinder ?page=1 has no capture in 2018-2020 and the 2023 captures omit him"
    ],
    "2023": [
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
     "step 4: no archived JSON",
-    "round 2: ME profile undated; no CV found"
+    "round 2: ME profile undated; no CV found",
+    "round 3 (2026-12-18): own-page ladder: live ME profile (facultyfinder/duane-storti) and the old research/faculty/storti URL are undated (the old URL redirects to the profile); depts.washington.edu/mstlab faculty page is another professor's lab; no own CV found; ME facultyfinder ?page=1 has no capture in 2018-2020 and the 2023 captures omit him"
    ]
+  },
+  "searched_no_source": {
+   "years": [
+    2018,
+    2019,
+    2020,
+    2023
+   ],
+   "rounds": 3,
+   "decision": "D-0191",
+   "note": "Three ladder rounds: his ME roster slot (facultyfinder ?page=1/2) has no capture in 2018-2020, 2023 captures omit him, profile pages undated, no CV."
   }
  },
  "James R. Lee": {
@@ -2329,19 +2366,32 @@
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Beth Kolko": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): steps 1-4 worked, nothing found for [2018]. Second look 2026-11-04: 12 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "gap_ladder": {
-   "2018": [
-    "step 1: no other copy of the roster for this year found in the capture store or by CDX",
-    "step 2: other department pages for the year are bot-challenge stubs or not archived",
-    "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON",
-    "round 2: HCDE news/awards/history/media pages and profiles give no dated rank for 2018 (see STAGE-4.md); own CV not found"
-   ]
-  }
+   "2018": "closed (profile_capture): Own homepage (bethkolko.com), Wayback capture 2018-08-04 (also 2018-01-30, 03-07, 04-24): states she holds the position of Professor of Human Centered Design & Engineering at the University of Washington (own-page rule D-0148). Bridges 2018; neighbouring years are covered by dated HCDE listings."
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwashington_beth_kolko",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-08-04",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180804145432id_/http://bethkolko.com/",
+      "sha256": "6997b70d1e7765e7381bd583f7d21e39076e576651b7d0a5b7211c6b3ec21ff7",
+      "quote": "I hold a position as Professor of Human Centered Design & Engineering at the University of Washington",
+      "observed": "2018-08-04",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Own homepage (bethkolko.com), Wayback capture 2018-08-04 (also 2018-01-30, 03-07, 04-24): states she holds the position of Professor of Human Centered Design & Engineering at the University of Washington (own-page rule D-0148). Bridges 2018; neighbouring years are covered by dated HCDE listings.",
+    "reviewed": "s4_ladder_20261218"
+   }
+  ]
  },
  "David W. McDonald": {
   "periods": [
@@ -2372,19 +2422,32 @@
   }
  },
  "Daniela Rosner": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): steps 1-4 worked, nothing found for [2018]. Second look 2026-11-04: 13 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "gap_ladder": {
-   "2018": [
-    "step 1: no other copy of the roster for this year found in the capture store or by CDX",
-    "step 2: other department pages for the year are bot-challenge stubs or not archived",
-    "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON",
-    "round 2: HCDE news/awards/history/media pages and profiles give no dated rank for 2018 (see STAGE-4.md); own CV not found"
-   ]
-  }
+   "2018": "closed (profile_career_span): Own CV (PDF file named rosner_cv_2018 on faculty.washington.edu/dkrosner, linked from her page there), fetched live through the kit 2026-12-18; the CV lists CHI'18 and the 2018 MIT Press book, so 'present' is 2018 or later. Career span with rank: '2013 - present Assistant Professor, Department of Human Centered Design and Engineering' (D-0151), covers 2018."
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwashington_daniela_rosner",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://faculty.washington.edu/dkrosner/files/rosner_cv_2018.pdf",
+      "sha256": "92a7289e21d49e228ee013541bde8dae3d686896aab2b17e265a3cc21499ab1f",
+      "quote": "2013 - present [...] Assistant Professor, Department of Human Centered Design and Engineering, Unviersity of Washington.",
+      "observed": "2026-12-18",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Own CV (PDF file named rosner_cv_2018 on faculty.washington.edu/dkrosner, linked from her page there), fetched live through the kit 2026-12-18; the CV lists CHI'18 and the 2018 MIT Press book, so 'present' is 2018 or later. Career span with rank: '2013 - present Assistant Professor, Department of Human Centered Design and Engineering' (D-0151), covers 2018.",
+    "reviewed": "s4_ladder_20261218"
+   }
+  ]
  },
  "Mark Zachry": {
   "unproven_years": [
@@ -2397,8 +2460,17 @@
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
     "step 4: no archived JSON",
-    "round 2: HCDE news/awards/history/media pages and profiles give no dated rank for 2018 (see STAGE-4.md); own CV not found"
+    "round 2: HCDE news/awards/history/media pages and profiles give no dated rank for 2018 (see STAGE-4.md); own CV not found",
+    "round 3 (2026-12-18): own-page ladder: faculty.washington.edu/zachry/ is a 2008 page (last modified 1/21/2008, 'associate professor'), not a 2018 statement; /zachry/cv.pdf and /cv.html 404; HCDE profile and tat-lab page have no career span; Technical Communication 2018 article is paywalled; HCDE faculty roster, person pages, news and email newsletters have no 2018 capture (rounds 1-3)"
    ]
+  },
+  "searched_no_source": {
+   "years": [
+    2018
+   ],
+   "rounds": 3,
+   "decision": "D-0191",
+   "note": "Three ladder rounds (2026-12-11 x2, 2026-12-18): HCDE roster 2018 has no capture (every URL era), no own CV or dated 2018 page found for Zachry, HCDE news/newsletters/profile pages searched; his HCDE colleagues Kolko, Ribes, Rosner closed on own pages, Zachry has none dated."
   }
  },
  "David R. Haynor": {
@@ -3236,19 +3308,32 @@
   ]
  },
  "Rekha R. Thomas": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): steps 1-4 worked, nothing found for [2018]. Reviewed the retained owned Math biography (8a780dad4122a9c4a13f96433f4b0198adba9c36936d25c455456d5be9d84370), official 2017 ICM invitation news (598cab23fa54d52563a221b6712d293f9e9f6513d418d0e12c643b3b5688117f), and official 2019 faculty-fellowship explanation (71bc647878f31dcdeff05e96dfc802bbfddcaab2e3bd35a3d0bd10966ddfbe10). They support the already reviewed 2017 point and explain the fellowship, but do not independently date a 2018 ladder-rank observation. Keep 2018 unproven; the planned 2018 ICM talk and fellowship interval do not invent a continuous appointment.",
   "gap_ladder": {
-   "2018": [
-    "step 1: no other copy of the roster for this year found in the capture store or by CDX",
-    "step 2: other department pages for the year are bot-challenge stubs or not archived",
-    "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON",
-    "round 2: Math honors page and news archive checked; own page gives a fellowship span 2017-2020 without a rank (owner decision)"
-   ]
-  }
+   "2018": "closed (profile_capture): Own homepage (sites.math.washington.edu/~thomas), Wayback capture 2018-05-24 (further 2018 captures 2018-06-22, 07-26, 08-31, 10-05 listed by CDX): titled Professor of Mathematics and Undergraduate Program Director, Department of Mathematics, University of Washington (own-page rule D-0148). Bridges 2018; neighbouring years are covered by dated Math listings."
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwashington_rekha_r_thomas",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-05-24",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180524043924id_/https://sites.math.washington.edu/~thomas/",
+      "sha256": "3145845672da7fd0b7a8f8cf5c04b500681bda533c4ecaf8a051e3876e096adb",
+      "quote": "Professor of Mathematics & Undergraduate Program Director Robert B. Warfield Jr. Fellow in Mathematics Department of Mathematics, University of Washington",
+      "observed": "2018-05-24",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Own homepage (sites.math.washington.edu/~thomas), Wayback capture 2018-05-24 (further 2018 captures 2018-06-22, 07-26, 08-31, 10-05 listed by CDX): titled Professor of Mathematics and Undergraduate Program Director, Department of Mathematics, University of Washington (own-page rule D-0148). Bridges 2018; neighbouring years are covered by dated Math listings.",
+    "reviewed": "s4_ladder_20261218"
+   }
+  ]
  },
  "Neal Koblitz": {
   "periods": [

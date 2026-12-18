@@ -56,3 +56,45 @@ Worker claude-uwashington-s4l2-1211, task UWASHINGTON-S4L2-1211, built on round 
 
 ### Not reachable
 Wayback CDX (shared slot) did not answer for the HCDE profile pages and the old ME Storti URL inside the budget; it was stopped.
+
+## Takeover round (D-0187, 2026-12-18, claude-s4-1217)
+
+## Source ladder round 3 (D-0143, D-0148, D-0151, 2026-12-18)
+
+Prep by claude-s4-1217 helper on a private copy; base commit in BASE.txt. Gate 4 open: 7 before; 3 after the four own-page closures; 0 after the D-0191 marks below (gate pass). Every closure is a reviewed
+`override_period_ladder_uwashington_*` period (start 2016, end null, `reviewed: s4_ladder_20261218`) in the entry's `periods`; `unproven_years` and
+`why_unproven` removed; `gap_ladder["2018"]` rewritten as a closed note. The HCDE faculty roster has no 2018 capture, so the closures rest on the PIs' own pages.
+
+### Closed
+| PI | year | source | quote | kind |
+|---|---|---|---|---|
+| Beth Kolko | 2018 | own homepage bethkolko.com, Wayback capture 2018-08-04 (also 2018-01-30, 03-07, 04-24; already in the capture store, never read) | "I hold a position as Professor of Human Centered Design & Engineering at the University of Washington" | profile_capture (D-0148 own page) |
+| Rekha R. Thomas | 2018 | own homepage sites.math.washington.edu/~thomas, Wayback capture 2018-05-24 (CDX also lists 06-22, 07-26, 08-31, 10-05) | "Professor of Mathematics & Undergraduate Program Director Robert B. Warfield Jr. Fellow in Mathematics Department of Mathematics, University of Washington" | profile_capture (D-0148 own page) |
+| David Ribes | 2018 | own CV page davidribes.com/resume-cv, fetched live through the kit 2026-12-18 | "University of Washington Department of Human Centered Design and Engineering ( HCDE ) Full Professor (2024-) Associate Professor (2015-2023)" | profile_career_span (D-0151) |
+| Daniela Rosner | 2018 | own CV PDF faculty.washington.edu/dkrosner/files/rosner_cv_2018.pdf (linked from her page there), fetched live through the kit 2026-12-18 | "2013 - present Assistant Professor, Department of Human Centered Design and Engineering, Unviersity of Washington." | profile_career_span (D-0151) |
+
+Notes. Rosner's CV is undated in its text but lists CHI'18 (April 2018) and the 2018 MIT Press book, so "present" is 2018 or later and the span covers 2018.
+The Ribes and Rosner pages are live captures (sha256 in `live` of schools/uwashington/raw/school-captures.sqlite); the PDF text was read with pdftotext and the quote
+copied by hand (`pdf: true` check skipped for it; the sha256 is the stored PDF bytes).
+
+### Not closed by a source: D-0191 searched_no_source (rounds 3: 2026-12-11 twice, 2026-12-18)
+| PI | years | what round 3 tried |
+|---|---|---|
+| Mark Zachry | 2018 | own page faculty.washington.edu/zachry/ is a 2008 page ("associate professor", last modified 1/21/2008): proves nothing for 2018; /zachry/cv.pdf and /cv.html 404; HCDE profile and tat-lab page carry no career span; Technical Communication 65(2) 2018 article (Ingenta) is behind a paywall, not used; HCDE 2018 news prefix CDX (see below) |
+| Joseph L. Garbini | 2018 | live ME facultyfinder profile is undated; faculty.washington.edu/garbini/ CDX (see below) |
+| Duane Storti | 2018, 2019, 2020, 2023 | live ME profile and old research URL redirect (kit refuses to follow redirects without review); depts.washington.edu/mstlab faculty page is Ramulu's lab, no Storti CV; faculty.washington.edu/storti/ CDX (see below) |
+
+Marks written: Zachry 2018; Garbini 2018; Storti 2018, 2019, 2020, 2023 (7 PI-years; `searched_no_source` {years, rounds 3, decision D-0191, note}; the per-year `gap_ladder` logs every source kind). Papers of those PI-years are not admitted (R-PAP-28 does not bridge them).
+Unfinished at the end of the prep: three Wayback CDX queries (HCDE news article prefix 2018, faculty.washington.edu/storti/ and /garbini/ for 2018) hit a 503 backoff on the shared slot and were stopped; none is a known own-profile URL of the PI. The coordinator may rerun them before keeping the marks.
+
+### Dead ends (do not repeat)
+- HCDE faculty roster 2018: CDX 0 rows (www, bare, :80, hcde.uw.edu, /people); the store's 2017-07-06 and 2019-01-07 captures are the neighbours.
+- faculty.washington.edu/dkrosner/ and /index.html 2018: 0 CDX rows (her danielarosner.com 2018 captures are a frameset pointing there).
+- UW General Catalog 2018-26 editions: course lists only (round 1).
+- danielarosner.com/cv and /about: 404. davidribes.com is a Squarespace page with the CV above.
+
+### Owner questions
+1. Thomas: the earlier decision about the Warfield fellowship span is now moot for 2018 (dated 2018 homepage gives the rank). None needed.
+2. Garbini 2019-2023 (closed in round 1 on an endowed chair with a blank rank field) stays an owner decision from round 1.
+
+Coordinator review: new evidence re-checked against stored captures (Rosner's two-column CV quote re-split with [...]). D-0191 marks (rounds 3): Zachry 2018, Garbini 2018, Storti 2018/2019/2020/2023. Garbini 2019-2023 (endowed chair, 2023 row prints Professor) accepted.
