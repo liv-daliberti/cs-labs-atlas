@@ -8,20 +8,6 @@
    "reviewed_on": "2026-12-01",
    "reviewer": "claude-s3-northeastern-1201",
    "at": "2026-12-01T23:50:00+00:00",
-   "person": "Seyede Fatemeh Ghoreishi",
-   "url": "https://ghoreishi.sites.northeastern.edu/",
-   "decision": "website_found",
-   "sha256": "a84db61434ae7d1db5b540208048f0df1bfedcb3ace7abb2118c88ec7d13499d",
-   "name_quote": "Fatemeh Ghoreishi Assistant Professor College of Engineering & Khoury College of Computer Sciences Northeastern University",
-   "tie_quote": "I am an assistant professor in the Department of Civil and Environmental Engineering and the Khoury College of Computer Sciences at Northeastern University",
-   "reason": "Her Khoury profile (https://www.khoury.northeastern.edu/people/fatemeh-ghoreishi/) and her COE profile both link this site (\"Faculty Website\"); the page names her and her Northeastern appointment. Its copy at ghoreishi.lab.northeastern.edu is the same page; the official-linked address is recorded."
-  },
-  {
-   "role": "pi",
-   "kind": "pi_home",
-   "reviewed_on": "2026-12-01",
-   "reviewer": "claude-s3-northeastern-1201",
-   "at": "2026-12-01T23:50:00+00:00",
    "person": "Dima Krioukov",
    "url": "https://www.northeastern.edu/dima/",
    "decision": "website_found",
@@ -106,20 +92,6 @@
    "reason": "His Khoury profile links http://www.ccs.neu.edu/home/rplatt/, which redirects (meta refresh) to the Helping Hands Lab site; its Lab page names him as Lab Director and ties the lab to Khoury at Northeastern. The automatic check rejected the redirect stub."
   },
   {
-   "role": "pi",
-   "kind": "pi_home",
-   "reviewed_on": "2026-12-01",
-   "reviewer": "claude-s3-northeastern-1201",
-   "at": "2026-12-02T00:00:00+00:00",
-   "person": "Michael B. Kane",
-   "url": "http://www.thisismikekane.com/",
-   "decision": "website_found",
-   "sha256": "e431ed4c4b0d8ec844b662d7d9141caa0969a8c7b7f14dbc8e97235d67429376",
-   "name_quote": "This site presents the activities and insights of Mike Kane and his ABLE Lab",
-   "tie_quote": "Topics include academic research, teaching, open source project contributions",
-   "reason": "His COE profile (https://coe.northeastern.edu/people/kane-michael/) and department listing link this site. The stored page is a JavaScript shell whose meta description names Mike Kane and his ABLE Lab; the rendered body was not captured (no browser run), so the page is recorded by the shell text and the official link."
-  },
-  {
    "person": "Jan-Willem van de Meent",
    "role": "pi",
    "kind": "pi_home",
@@ -156,27 +128,6 @@
    ]
   },
   {
-   "person": "Lino Coria Mendoza",
-   "role": "pi",
-   "kind": "pi_home",
-   "url": "https://linocoria.com",
-   "decision": "website_found",
-   "sha256": "2227a083c9956cd4a030dc8a15f682883104c0581541ce743513d1e3e73eb69d",
-   "name_quote": "I'm Lino Coria, a Teaching Professor at Northeastern University.",
-   "tie_quote": "I'm Lino Coria, a Teaching Professor at Northeastern University.",
-   "reason": "websites audit 2026-12-02 fix (claude-stage3-1201): the recorded URL was a Vancouver campus news story; his Khoury profile (khoury.northeastern.edu/people/lino-coria-mendoza/) links https://linocoria.com, whose page names him as a Teaching Professor at Northeastern.",
-   "reviewer": "claude-stage3-1201",
-   "reviewed_on": "2026-12-02",
-   "at": "2026-12-02T00:00:00+00:00",
-   "sources": [
-    {
-     "url": "https://linocoria.com",
-     "sha256": "2227a083c9956cd4a030dc8a15f682883104c0581541ce743513d1e3e73eb69d",
-     "quote": "I'm Lino Coria, a Teaching Professor at Northeastern University."
-    }
-   ]
-  },
-  {
    "person": "Paolo Ciuccarelli",
    "role": "pi",
    "kind": "pi_home",
@@ -194,6 +145,162 @@
      "quote": "Paolo Ciuccarelli is Professor of Design at Northeastern after twenty years at Politecnico di Milano"
     }
    ]
+  },
+  {
+   "person": "Albert-László Barabási",
+   "role": "pi",
+   "reviewer": "claude-s3-ownership-reviewer-1215b",
+   "reviewed_on": "2026-12-15",
+   "at": "2026-12-15T20:37:09+00:00",
+   "decision": "website_found",
+   "url": "http://barabasi.com/",
+   "sha256": "f8a587f6d0881243ea21e6245ab51fe44f11fc8780ec9b216eadf7fee9555c1a",
+   "name_quote": "What differentiates Barabasi Lab from other science labs",
+   "tie_quote": "Contact +1 617 373 4071",
+   "reason": "Stored selected http://barabasi.com/ is a 301; https://barabasi.com/ serves the Barabasi Lab 'Science Art' page. Page gives only the surname ('Barabasi Lab', a Boston 617 phone), so retain. Khoury profile 'Website' anchor text and href are http://barabasi.com/ (profile email a.barabasi@northeastern.edu). barabasilab.com could not be fetched (robots). Coordinator: the site's front page stays the selected address (http://barabasi.com/); the reviewer's readable page of the same site is kept as the supporting source.",
+   "binding_source": {
+    "url": "https://www.khoury.northeastern.edu/people/albert-laszlo-barabasi/",
+    "sha256": "aba7800812f676ffb009e7017566a1c73179a0517d8f5f329ddc00058d622332",
+    "quote": "Tenured/Tenure-Track Faculty Campus Boston Website http://barabasi.com/"
+   }
+  },
+  {
+   "person": "Stacy C. Marsella",
+   "role": "pi",
+   "reviewer": "claude-s3-ownership-reviewer-1215b",
+   "reviewed_on": "2026-12-15",
+   "at": "2026-12-15T20:37:09+00:00",
+   "decision": "website_found",
+   "url": "https://stacymarsella.org/",
+   "sha256": "772b9ba0b7c3d6f4e250a0d6104eeedeeafe9d504f06188ea31d76eac3c25c38",
+   "name_quote": "Stacy Marsella Professor / Computer Science / Psychology CESAR Lab",
+   "tie_quote": "Professor / Computer Science / Psychology CESAR Lab",
+   "reason": "Selected address kept. The raw page is a JavaScript shell; the browser-rendered page (sha e6337e79…) reads 'Stacy Marsella Professor / Computer Science / Psychology CESAR Lab'. The official Khoury profile links https://stacymarsella.org/ and the CESAR Lab.",
+   "binding_source": {
+    "url": "https://www.khoury.northeastern.edu/people/stacy-c-marsella/",
+    "sha256": "3f456d4b3e8d21c87ea3955967a235ce10e0b4fb2e6cd695bcea273f6c18040d",
+    "quote": "https://stacymarsella.org/"
+   }
+  },
+  {
+   "person": "Seyede Fatemeh Ghoreishi",
+   "role": "pi",
+   "reviewer": "claude-s3-ownership-reviewer-1215b",
+   "reviewed_on": "2026-12-15",
+   "at": "2026-12-15T20:37:09+00:00",
+   "decision": "website_found",
+   "url": "https://ghoreishi.sites.northeastern.edu/",
+   "sha256": "a84db61434ae7d1db5b540208048f0df1bfedcb3ace7abb2118c88ec7d13499d",
+   "name_quote": "Fatemeh Ghoreishi Assistant Professor College of Engineering & Khoury College of Computer Sciences Northeastern University",
+   "tie_quote": "Email: f.ghoreishi@northeastern.edu",
+   "reason": "Page says 'Fatemeh Ghoreishi' (no 'Seyede'). Northeastern COE profile (Wayback 2023 capture, 'ghoreishi-seyede-fatemeh') anchor 'Faculty Website' has href https://ghoreishi.sites.northeastern.edu/, same email. The current Khoury profile links https://ghoreishi.lab.northeastern.edu/ (stored live, same page text, sha 16ce6841...), so that is the current address of the same site.",
+   "binding_source": {
+    "url": "https://web.archive.org/web/20230320190008id_/https://coe.northeastern.edu/people/ghoreishi-seyede-fatemeh/",
+    "sha256": "81ec6cf4cb814a1ec7fd2068a7bae8fc495a95de9c264ff024af65ab3737fca9",
+    "quote": "Contact f.ghoreishi@northeastern.edu 400 Snell Engineering 360 Huntington Avenue Boston, Massachusetts 02115 Social Media Office 419 SN 617.373.4908 Related Links Faculty Website"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://ghoreishi.sites.northeastern.edu/",
+     "sha256": "a84db61434ae7d1db5b540208048f0df1bfedcb3ace7abb2118c88ec7d13499d",
+     "reviewer": "claude-s3-northeastern-1201",
+     "reviewed_on": "2026-12-01",
+     "reason": "Her Khoury profile (https://www.khoury.northeastern.edu/people/fatemeh-ghoreishi/) and her COE profile both link this site (\"Faculty Website\"); the page names her and her Northeastern appointment. Its copy at ghoreishi.lab.northeastern.edu is the same page; the official-linked address is recorded."
+    }
+   ]
+  },
+  {
+   "person": "Lino Coria Mendoza",
+   "role": "pi",
+   "reviewer": "claude-s3-ownership-reviewer-1215b",
+   "reviewed_on": "2026-12-15",
+   "at": "2026-12-15T20:37:09+00:00",
+   "decision": "website_found",
+   "url": "https://linocoria.com",
+   "sha256": "2227a083c9956cd4a030dc8a15f682883104c0581541ce743513d1e3e73eb69d",
+   "name_quote": "I'm Lino Coria, a Teaching Professor at Northeastern University.",
+   "tie_quote": "Teaching Professor at Northeastern University's Khoury College of Computer Sciences (Vancouver campus)",
+   "reason": "Site says 'Lino Coria' (registered 'Lino Coria Mendoza'). Khoury profile Website anchor and href are https://linocoria.com, campus Vancouver, matching the site's bio.",
+   "binding_source": {
+    "url": "https://www.khoury.northeastern.edu/people/lino-coria-mendoza/",
+    "sha256": "9c83f7345edc5358e59db3cf9d3ef65937b04d76dc5ada18374592c672c2489e",
+    "quote": "Teaching Faculty Campus Vancouver Website https://linocoria.com"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://linocoria.com",
+     "sha256": "2227a083c9956cd4a030dc8a15f682883104c0581541ce743513d1e3e73eb69d",
+     "reviewer": "claude-stage3-1201",
+     "reviewed_on": "2026-12-02",
+     "reason": "websites audit 2026-12-02 fix (claude-stage3-1201): the recorded URL was a Vancouver campus news story; his Khoury profile (khoury.northeastern.edu/people/lino-coria-mendoza/) links https://linocoria.com, whose page names him as a Teaching Professor at Northeastern."
+    }
+   ]
+  },
+  {
+   "person": "Michael B. Kane",
+   "role": "pi",
+   "reviewer": "claude-s3-ownership-reviewer-1215b",
+   "reviewed_on": "2026-12-15",
+   "at": "2026-12-15T20:37:09+00:00",
+   "decision": "website_found",
+   "url": "http://www.thisismikekane.com/",
+   "sha256": "e431ed4c4b0d8ec844b662d7d9141caa0969a8c7b7f14dbc8e97235d67429376",
+   "name_quote": "Michael B. Kane Michael Kane is an Assistant Professor of Civil and Environmental Engineering at Northeastern University",
+   "tie_quote": "The Automation in the Built and Living Environment (ABLE) Lab at Northeastern University",
+   "reason": "Selected address kept. The raw page is a JavaScript shell; the browser-rendered page names Michael B. Kane, Northeastern University and his ABLE Lab. The official COE profile's 'Faculty Website' links http://www.thisismikekane.com/.",
+   "binding_source": {
+    "url": "https://coe.northeastern.edu/people/kane-michael/",
+    "sha256": "3d7dd01cb3c250c389cc98595d590783ba2af6604033e69fb1e90ff806edfa52",
+    "quote": "Related Links Faculty Website University Research Profile"
+   },
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "http://www.thisismikekane.com/",
+     "sha256": "e431ed4c4b0d8ec844b662d7d9141caa0969a8c7b7f14dbc8e97235d67429376",
+     "reviewer": "claude-s3-northeastern-1201",
+     "reviewed_on": "2026-12-01",
+     "reason": "His COE profile (https://coe.northeastern.edu/people/kane-michael/) and department listing link this site. The stored page is a JavaScript shell whose meta description names Mike Kane and his ABLE Lab; the rendered body was not captured (no browser run), so the page is recorded by the shell text and the official link."
+    }
+   ]
+  },
+  {
+   "person": "Sara Ann Wylie",
+   "role": "pi",
+   "reviewer": "claude-s3-ownership-reviewer-1215b",
+   "reviewed_on": "2026-12-15",
+   "at": "2026-12-15T20:37:09+00:00",
+   "decision": "absence",
+   "url": "https://sarawylie.com",
+   "reason_code": "no_web_presence_found",
+   "reason": "Selected sarawylie.com is not her site: its stored text is Spanish online-casino spam (hijacked or unrelated domain) and never names her. Her official Bouve profile lists no personal or lab website, only CV and external links (Public Lab, EDGI, publications). Searched: Bouve profile links, search for a lab site, the SSEHRI institute home page (names no Wylie, is a multi-PI institute, not her own site), Public Lab pages (organisation site, robots-blocked or not hers). No own homepage or lab site found.",
+   "sources": [
+    {
+     "url": "https://bouve.northeastern.edu/directory/sara-wylie/",
+     "sha256": "399c656ce2781025ce4c5f4025a4ca466645cb05b324d290a605db53c6cc2676",
+     "quote": "Sara Wylie PhD Associate Professor Public Health and Health Sciences"
+    },
+    {
+     "url": "https://sarawylie.com",
+     "sha256": "fb8ae44776dd1b00f80104ed8d273d2e7d828b7ec82389c2a2467014f987ffa6",
+     "quote": "Retiro de dinero en casinos online"
+    }
+   ]
+  },
+  {
+   "person": "Eugene Tunik",
+   "role": "pi",
+   "reviewer": "claude-s3-ownership-reviewer-1215b",
+   "reviewed_on": "2026-12-15",
+   "at": "2026-12-15T20:37:09+00:00",
+   "decision": "website_found",
+   "url": "https://movementneurosciencelab.sites.northeastern.edu/",
+   "sha256": "62c1fe13a6daf8774beb8f810634be9d6c858e6ae8a41cc3aaaa2359da5ba374",
+   "name_quote": "Principal investigators Eugene Tunik, PhD, PT Professor | Director, AI + Health & Human Performance, Institute for Experiential AI",
+   "tie_quote": "Director, AI + Health & Human Performance, Institute for Experiential AI",
+   "reason": "CHANGED URL. Selected northeastern.edu/tuniklab/ is a 'We've Moved' stub (sha 2b2aa98e...) pointing to this new Movement Neuroscience Lab site (hosted on sites.northeastern.edu). Bouve profile for Eugene Tunik (sha 18f9e5d2...) has anchor 'Website Movement Neuroscience Lab' with href https://movementneurosciencelab.sites.northeastern.edu/ and says 'He is co-director of the Movement Neuroscience Laboratory'. Lab page names him as PI."
   }
  ]
 }

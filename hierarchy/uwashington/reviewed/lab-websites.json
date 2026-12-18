@@ -4453,8 +4453,8 @@
   {
    "pi": "Steven Seitz",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-24T02:31:02+00:00",
    "checks": [
     {
@@ -4555,6 +4555,18 @@
      "result": "ok",
      "on": "https://grail.cs.washington.edu/",
      "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.smseitz.com/",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "17df3660047d225fe2d9eeb30429ec5cee1d27b573ef639ab84bc01d7f02a121",
+     "name_quote": "Steve Seitz Allen School of Computer Science and Engineering University of Washington seitz@cs.washington.edu",
+     "tie_quote": "Steve Seitz Allen School of Computer Science and Engineering University of Washington seitz@cs.washington.edu",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from grail.cs.washington.edu (a multi-faculty lab page, only \"Steve Seitz\" in a list). The official Allen School profile link anchored \"Faculty Webpage\" (href https://www.smseitz.com/) is his own homepage, which names \"Steve Seitz\" (and \"Steven M. Seitz\" in papers) and carries the same email as the profile. GRAIL is a shared lab and is also linked from the profile."
     }
    ],
    "places_checked": [
@@ -4571,35 +4583,60 @@
    "checked_at": "2026-11-22T22:41:25+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://grail.cs.washington.edu/",
-   "kind": "lab_site",
-   "people_page": "https://grail.cs.washington.edu/",
+   "url": "https://www.smseitz.com/",
+   "kind": "pi_homepage",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
-   "listed_on": null,
-   "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf",
-   "evidence": {
-    "url": "https://grail.cs.washington.edu/",
-    "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf",
-    "quote": "ay Krishna Barbara Mones Zoran Popović Adriana Schulz Steve Seitz Linda Shapiro Nicholas Sharp Adjunct and Affiliate Faculty"
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "17df3660047d225fe2d9eeb30429ec5cee1d27b573ef639ab84bc01d7f02a121",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://grail.cs.washington.edu/",
-     "at": "2026-11-22T22:41:24+00:00",
-     "result": "listed",
-     "anchor": "Graphics & Imaging Laboratory (GRAIL)",
-     "on": "https://www.cs.washington.edu/people/faculty/steven-seitz/"
+     "source": "web_search_reviewed",
+     "url": "https://www.smseitz.com/",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "17df3660047d225fe2d9eeb30429ec5cee1d27b573ef639ab84bc01d7f02a121",
+     "name_quote": "Steve Seitz Allen School of Computer Science and Engineering University of Washington seitz@cs.washington.edu",
+     "tie_quote": "Steve Seitz Allen School of Computer Science and Engineering University of Washington seitz@cs.washington.edu",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from grail.cs.washington.edu (a multi-faculty lab page, only \"Steve Seitz\" in a list). The official Allen School profile link anchored \"Faculty Webpage\" (href https://www.smseitz.com/) is his own homepage, which names \"Steve Seitz\" (and \"Steven M. Seitz\" in papers) and carries the same email as the profile. GRAIL is a shared lab and is also linked from the profile."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://grail.cs.washington.edu/",
+    "sha256": "4355d81f20bca7e5d87926c369f98228a10a7dff98047b97755912b576d98ebf",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED from grail.cs.washington.edu (a multi-faculty lab page, only \"Steve Seitz\" in a list). The official Allen School profile link anchored \"Faculty Webpage\" (href https://www.smseitz.com/) is his own homepage, which names \"Steve Seitz\" (and \"Steven M. Seitz\" in papers) and carries the same email as the profile. GRAIL is a shared lab and is also linked from the profile.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.smseitz.com/",
+    "sha256": "17df3660047d225fe2d9eeb30429ec5cee1d27b573ef639ab84bc01d7f02a121",
+    "name_quote": "Steve Seitz Allen School of Computer Science and Engineering University of Washington seitz@cs.washington.edu",
+    "tie_quote": "Steve Seitz Allen School of Computer Science and Engineering University of Washington seitz@cs.washington.edu",
+    "binding_source": {
+     "url": "https://www.cs.washington.edu/people/faculty/steven-seitz/",
+     "sha256": "8968b57cfaca3c6fe6059daa36667a6110692b47d35e4b09dfa6061007754d15",
+     "quote": "Email: seitz@cs.washington.edu Office: CSE2 342 Faculty Webpage"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from grail.cs.washington.edu (a multi-faculty lab page, only \"Steve Seitz\" in a list). The official Allen School profile link anchored \"Faculty Webpage\" (href https://www.smseitz.com/) is his own homepage, which names \"Steve Seitz\" (and \"Steven M. Seitz\" in papers) and carries the same email as the profile. GRAIL is a shared lab and is also linked from the profile.",
+    "selected_url": "https://www.smseitz.com/",
+    "selected_sha256": "17df3660047d225fe2d9eeb30429ec5cee1d27b573ef639ab84bc01d7f02a121"
+   }
   },
   {
    "pi": "Linda G. Shapiro",
@@ -7130,8 +7167,8 @@
   {
    "pi": "C. J. Richard Shi",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T02:31:32+00:00",
    "checks": [
     {
@@ -7285,6 +7322,18 @@
      "at": "2026-11-23T00:29:10+00:00",
      "result": "no_urls",
      "sha256": "5e6a2a5b928323aaae58175e2b993cd1ca51e1bd4a2ced1adc809293d9c59bc4"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www2.ee.washington.edu/research/ssrl/ssrl_website/Home.html",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "159d2fd92074d0010893600e0900996e0ebe308cfd0dae72493ee55159afe33c",
+     "name_quote": "Silicon Systems Research Lab Professor C.-J. Richard Shi",
+     "tie_quote": "Silicon Systems Research Lab Professor C.-J. Richard Shi",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the ECE entrepreneurship/Innovation page (a generic department page). The official ECE profile has \"Research Web Page: Silicon Systems Research Lab\" with href http://labs.ece.uw.edu/ssrl/, which meta-refreshes to this stored SSRL site; its home page names Professor C.-J. Richard Shi (registered form C. J. Richard Shi). Site last updated 2018 but is his lab site."
     }
    ],
    "places_checked": [
@@ -7300,30 +7349,27 @@
    "checked_at": "2026-11-23T00:29:10+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.ece.uw.edu/entrepreneurship/",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
-   "listed_on": "https://people.ece.uw.edu/shi/",
-   "sha256": "bfa3547af81941a91a564342e90996fde84b8d429b220e3eb59588dea220f7c4",
-   "evidence": {
-    "url": "https://www.ece.uw.edu/entrepreneurship/",
-    "sha256": "bfa3547af81941a91a564342e90996fde84b8d429b220e3eb59588dea220f7c4",
-    "quote": null
-   },
+   "url": "https://www2.ee.washington.edu/research/ssrl/ssrl_website/Home.html",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
+   "sha256": "159d2fd92074d0010893600e0900996e0ebe308cfd0dae72493ee55159afe33c",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.ece.uw.edu/entrepreneurship/",
-     "at": "2026-11-23T00:29:06+00:00",
-     "result": "listed",
-     "anchor": "Innovation",
-     "on": "https://people.ece.uw.edu/shi/"
+     "source": "web_search_reviewed",
+     "url": "https://www2.ee.washington.edu/research/ssrl/ssrl_website/Home.html",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "159d2fd92074d0010893600e0900996e0ebe308cfd0dae72493ee55159afe33c",
+     "name_quote": "Silicon Systems Research Lab Professor C.-J. Richard Shi",
+     "tie_quote": "Silicon Systems Research Lab Professor C.-J. Richard Shi",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the ECE entrepreneurship/Innovation page (a generic department page). The official ECE profile has \"Research Web Page: Silicon Systems Research Lab\" with href http://labs.ece.uw.edu/ssrl/, which meta-refreshes to this stored SSRL site; its home page names Professor C.-J. Richard Shi (registered form C. J. Richard Shi). Site last updated 2018 but is his lab site."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "website_note": {
     "replaced_url": "https://www2.ee.washington.edu/research/ssrl/ssrl_website/Home.html",
     "replaced_sha256": "159d2fd92074d0010893600e0900996e0ebe308cfd0dae72493ee55159afe33c",
@@ -7334,8 +7380,37 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.ece.uw.edu/entrepreneurship/",
+    "sha256": "bfa3547af81941a91a564342e90996fde84b8d429b220e3eb59588dea220f7c4",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED from the ECE entrepreneurship/Innovation page (a generic department page). The official ECE profile has \"Research Web Page: Silicon Systems Research Lab\" with href http://labs.ece.uw.edu/ssrl/, which meta-refreshes to this stored SSRL site; its home page names Professor C.-J. Richard Shi (registered form C. J. Richard Shi). Site last updated 2018 but is his lab site.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www2.ee.washington.edu/research/ssrl/ssrl_website/Home.html",
+    "sha256": "159d2fd92074d0010893600e0900996e0ebe308cfd0dae72493ee55159afe33c",
+    "name_quote": "Silicon Systems Research Lab Professor C.-J. Richard Shi",
+    "tie_quote": "Silicon Systems Research Lab Professor C.-J. Richard Shi",
+    "binding_source": {
+     "url": "https://people.ece.uw.edu/shi/",
+     "sha256": "eb0859ce14b1651a9092986f7746301639e9cbc078461d0aeb6f03e30d76e626",
+     "quote": "Research Web Page: Silicon Systems Research Lab"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from the ECE entrepreneurship/Innovation page (a generic department page). The official ECE profile has \"Research Web Page: Silicon Systems Research Lab\" with href http://labs.ece.uw.edu/ssrl/, which meta-refreshes to this stored SSRL site; its home page names Professor C.-J. Richard Shi (registered form C. J. Richard Shi). Site last updated 2018 but is his lab site.",
+    "selected_url": "https://www2.ee.washington.edu/research/ssrl/ssrl_website/Home.html",
+    "selected_sha256": "159d2fd92074d0010893600e0900996e0ebe308cfd0dae72493ee55159afe33c"
+   }
   },
   {
    "pi": "Eli Shlizerman",
@@ -7463,9 +7538,29 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Retained. Stored page is a very short NeuroAI group stub (134 chars) that does not name him; the official ECE profile lists Research Web Page http://faculty.washington.edu/shlizee/ (his own faculty directory, shlizee = his UW id), which meta-refreshes to this page. Weak content but the right site.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "http://faculty.washington.edu/shlizee/NW/index.html",
+    "sha256": "77f35eb8e92a500c374d8046f8d8848e71e90249a60fccadfb205b791352f916",
+    "name_quote": "NeuroAI Lab UW NeuroAI Research Group",
+    "tie_quote": "NeuroAI Lab UW NeuroAI Research Group",
+    "binding_source": {
+     "url": "https://people.ece.uw.edu/shlizerman_eli/",
+     "sha256": "4fa2b54fde05876df22e546f3e04a93155c096fb4c8c899f82feabfe4b7b8bc8",
+     "quote": "Research Web Page: http://faculty.washington.edu/shlizee/"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Retained. Stored page is a very short NeuroAI group stub (134 chars) that does not name him; the official ECE profile lists Research Web Page http://faculty.washington.edu/shlizee/ (his own faculty directory, shlizee = his UW id), which meta-refreshes to this page. Weak content but the right site.",
+    "selected_url": "http://faculty.washington.edu/shlizee/NW/index.html",
+    "selected_sha256": "77f35eb8e92a500c374d8046f8d8848e71e90249a60fccadfb205b791352f916"
+   }
   },
   {
    "pi": "Denise M. Wilson",
@@ -8105,8 +8200,8 @@
   {
    "pi": "Charlotte P. Lee",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-24T02:31:41+00:00",
    "checks": [
     {
@@ -8201,6 +8296,18 @@
      "skipped": [
       "school_profile_link"
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://depts.washington.edu/csclab/",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "0bd8e1a23e38b7ba0a6cdef1ec8365842e9c64f97846f648b5a6a54a16b84073",
+     "name_quote": "Charlotte P. Lee (PI)",
+     "tie_quote": "The Principal Investigator of CSC Lab, Prof. Charlotte Lee",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from faculty.washington.edu/cplee/, which is an empty meta-refresh to the HCDE profile card (a school profile). The HCDE profile links \"Computer Supported Collaboration (CSC) Laboratory\" (http://depts.washington.edu/csclab, 301 to https). That lab site names her as PI. Fetched live this session."
     }
    ],
    "places_checked": [
@@ -8214,43 +8321,56 @@
    "checked_at": "2026-11-22T22:42:15+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://faculty.washington.edu/cplee/",
-   "kind": "pi_homepage",
+   "url": "https://depts.washington.edu/csclab/",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
-   "listed_on": null,
-   "sha256": "326924b34a326033e173f980325568ea6d789738e547311faa374f432729abdf",
-   "evidence": {
-    "url": "http://faculty.washington.edu/cplee/",
-    "sha256": "326924b34a326033e173f980325568ea6d789738e547311faa374f432729abdf",
-    "quote": "v=\"refresh\" content=\"0; URL='http://www.hcde.washington.edu/lee'\" />"
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "0bd8e1a23e38b7ba0a6cdef1ec8365842e9c64f97846f648b5a6a54a16b84073",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://faculty.washington.edu/cplee/",
-     "at": "2026-11-22T22:42:02+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ischool.uw.edu/people/faculty/profile/cplee"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://faculty.washington.edu/cplee",
-     "at": "2026-11-22T22:42:14+00:00",
-     "result": "listed",
-     "anchor": "Faculty Website",
-     "on": "https://www.hcde.washington.edu/lee"
+     "source": "web_search_reviewed",
+     "url": "https://depts.washington.edu/csclab/",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "0bd8e1a23e38b7ba0a6cdef1ec8365842e9c64f97846f648b5a6a54a16b84073",
+     "name_quote": "Charlotte P. Lee (PI)",
+     "tie_quote": "The Principal Investigator of CSC Lab, Prof. Charlotte Lee",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from faculty.washington.edu/cplee/, which is an empty meta-refresh to the HCDE profile card (a school profile). The HCDE profile links \"Computer Supported Collaboration (CSC) Laboratory\" (http://depts.washington.edu/csclab, 301 to https). That lab site names her as PI. Fetched live this session."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://faculty.washington.edu/cplee/",
+    "sha256": "326924b34a326033e173f980325568ea6d789738e547311faa374f432729abdf",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED from faculty.washington.edu/cplee/, which is an empty meta-refresh to the HCDE profile card (a school profile). The HCDE profile links \"Computer Supported Collaboration (CSC) Laboratory\" (http://depts.washington.edu/csclab, 301 to https). That lab site names her as PI. Fetched live this session.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://depts.washington.edu/csclab/",
+    "sha256": "0bd8e1a23e38b7ba0a6cdef1ec8365842e9c64f97846f648b5a6a54a16b84073",
+    "name_quote": "Charlotte P. Lee (PI)",
+    "tie_quote": "The Principal Investigator of CSC Lab, Prof. Charlotte Lee"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from faculty.washington.edu/cplee/, which is an empty meta-refresh to the HCDE profile card (a school profile). The HCDE profile links \"Computer Supported Collaboration (CSC) Laboratory\" (http://depts.washington.edu/csclab, 301 to https). That lab site names her as PI. Fetched live this session.",
+    "selected_url": "https://depts.washington.edu/csclab/",
+    "selected_sha256": "0bd8e1a23e38b7ba0a6cdef1ec8365842e9c64f97846f648b5a6a54a16b84073"
+   }
   },
   {
    "pi": "David W. McDonald",
@@ -14106,14 +14226,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://marikacifor.com/",
-     "at": "2026-11-23T21:46:24",
-     "sha256": "9d37e73d9940e9dd3352f697ff2e62d6b3da65e3c72e08aae6443dba54c60977",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "0bd19e6bec252bfa31fb2076af8f24ca6cadfaac1aeafa4f567011750e86b6e2",
      "name_quote": "Marika Cifor Archival studies, digital studies, HIV/AIDS, and feminist STS | University of Washington Information School",
-     "tie_quote": "I am an Associate Professor in the Information School",
-     "reviewer": "claude-labhunt-1121",
+     "tie_quote": "I am an Associate Professor in the Information School at the University of Washington",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-11-23",
-     "note": "her iSchool profile names the site as text (\"More at marikacifor.com\", no link), which discovery does not follow (independent websites audit 2026-11-23)"
+     "reviewed_on": "2026-12-15",
+     "note": "Fetched live this session (robots permitted); it also links back to the iSchool faculty page and gives mcifor@uw.edu."
     }
    ],
    "places_checked": [
@@ -14128,33 +14248,49 @@
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://marikacifor.com/",
    "kind": "pi_homepage",
-   "sha256": "9d37e73d9940e9dd3352f697ff2e62d6b3da65e3c72e08aae6443dba54c60977",
+   "sha256": "0bd19e6bec252bfa31fb2076af8f24ca6cadfaac1aeafa4f567011750e86b6e2",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
      "url": "https://marikacifor.com/",
-     "at": "2026-11-23T21:46:24",
-     "sha256": "9d37e73d9940e9dd3352f697ff2e62d6b3da65e3c72e08aae6443dba54c60977",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "0bd19e6bec252bfa31fb2076af8f24ca6cadfaac1aeafa4f567011750e86b6e2",
      "name_quote": "Marika Cifor Archival studies, digital studies, HIV/AIDS, and feminist STS | University of Washington Information School",
-     "tie_quote": "I am an Associate Professor in the Information School",
-     "reviewer": "claude-labhunt-1121",
+     "tie_quote": "I am an Associate Professor in the Information School at the University of Washington",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-11-23",
-     "note": "her iSchool profile names the site as text (\"More at marikacifor.com\", no link), which discovery does not follow (independent websites audit 2026-11-23)"
+     "reviewed_on": "2026-12-15",
+     "note": "Fetched live this session (robots permitted); it also links back to the iSchool faculty page and gives mcifor@uw.edu."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "her iSchool profile names the site as text (\"More at marikacifor.com\", no link), which discovery does not follow (independent websites audit 2026-11-23)",
+   "verification_reason": "Fetched live this session (robots permitted); it also links back to the iSchool faculty page and gives mcifor@uw.edu.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://marikacifor.com/",
-    "rejected_url": null
+    "sha256": "9d37e73d9940e9dd3352f697ff2e62d6b3da65e3c72e08aae6443dba54c60977",
+    "verified": false,
+    "unverified_reason": "no stored capture of the page to check against"
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://marikacifor.com/",
+    "sha256": "0bd19e6bec252bfa31fb2076af8f24ca6cadfaac1aeafa4f567011750e86b6e2",
+    "name_quote": "Marika Cifor Archival studies, digital studies, HIV/AIDS, and feminist STS | University of Washington Information School",
+    "tie_quote": "I am an Associate Professor in the Information School at the University of Washington"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Fetched live this session (robots permitted); it also links back to the iSchool faculty page and gives mcifor@uw.edu.",
+    "selected_url": "https://marikacifor.com/",
+    "selected_sha256": "0bd19e6bec252bfa31fb2076af8f24ca6cadfaac1aeafa4f567011750e86b6e2"
+   }
   },
   {
    "pi": "Amy J. Ko",
@@ -24920,16 +25056,30 @@
      "note": "his ISE profile (ise.washington.edu/people/faculty/banerjee) lists \"Faculty website: http://faculty.washington.edu/ashisb/\" (independent websites audit 2026-11-23); discovery never read a profile of this unit-listed PI"
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "his ISE profile (ise.washington.edu/people/faculty/banerjee) lists \"Faculty website: http://faculty.washington.edu/ashisb/\" (independent websites audit 2026-11-23); discovery never read a profile of this unit-listed PI",
+   "verification_reason": "Fetched live this session; UW-hosted homepage of the SMARTS Lab director.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://faculty.washington.edu/ashisb/",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://faculty.washington.edu/ashisb/",
+    "sha256": "bb750eda715a3d31ebdb84df26ccbf79508320b7fd729f9774d937db221bf10a",
+    "name_quote": "Ashis G. Banerjee Associate Professor of Industrial & Systems Engineering and Mechanical Engineering University of Washington",
+    "tie_quote": "I direct the Scale-independent Multimodal Automated Real Time Systems (SMARTS) Lab"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Fetched live this session; UW-hosted homepage of the SMARTS Lab director.",
+    "selected_url": "https://faculty.washington.edu/ashisb/",
+    "selected_sha256": "bb750eda715a3d31ebdb84df26ccbf79508320b7fd729f9774d937db221bf10a"
+   }
   },
   {
    "pi": "Shane Steinert-Threlkeld",
@@ -28780,6 +28930,18 @@
      "source_sha256": "44a8b6dabf65a9cc89b24d1a93554b0c0a55cd39794328a223727c9ad346f279",
      "source_capture_url": "https://web.archive.org/web/20160809010342id_/https://www.cs.washington.edu/people/faculty",
      "provenance": "recovered_from_archived_department_listing"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://homes.cs.washington.edu/~svlevine/",
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "b89b1d68a4bbf15fa06279b0cb422cc9b069aebc9a54a296d13bb38381449fe2",
+     "name_quote": "Sergey Levine Assistant Professor, University of Washington CSE",
+     "tie_quote": "Sergey Levine Assistant Professor, University of Washington CSE",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Address kept; the evidence is now the archived 2016 copy (https://web.archive.org/web/20160601204207id_/http://homes.cs.washington.edu/~svlevine/). The stored live page is an empty Apache directory index (no content); he has since left UW. This Wayback copy of his UW homepage names him as UW CSE Assistant Professor, and the archived 2016 Allen School faculty listing links the anchor \"Sergey Levine\" to homes.cs.washington.edu/~svlevine/. Name appears as \"Sergey Levine\" which is the full registered name; kept retain because the binding is the archived listing. Wayback fetch made once."
     }
    ],
    "places_checked": [
@@ -28798,35 +28960,56 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "earlier_homepage_find",
-   "listed_on": "https://www.cs.washington.edu/people/faculty",
-   "sha256": "6c2c6211bba5bee067d06e9f38e7ab9c232f7e28ce6c76a0020cee59203b78fb",
-   "evidence": {
-    "url": "http://homes.cs.washington.edu/~svlevine/",
-    "sha256": "6c2c6211bba5bee067d06e9f38e7ab9c232f7e28ce6c76a0020cee59203b78fb",
-    "quote": "Index of /~svlevine Index of /~svlevine Name Last modified Size Description Par"
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "b89b1d68a4bbf15fa06279b0cb422cc9b069aebc9a54a296d13bb38381449fe2",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://homes.cs.washington.edu/~svlevine/",
-     "on": "https://www.cs.washington.edu/people/faculty",
-     "at": "20160809010342",
-     "result": "listed",
-     "anchor": "Sergey Levine",
-     "linked_url": "http://homes.cs.washington.edu/~svlevine/",
-     "source_quote": "Sergey Levine",
-     "source_sha256": "44a8b6dabf65a9cc89b24d1a93554b0c0a55cd39794328a223727c9ad346f279",
-     "source_capture_url": "https://web.archive.org/web/20160809010342id_/https://www.cs.washington.edu/people/faculty",
-     "provenance": "recovered_from_archived_department_listing"
+     "at": "2026-12-15T20:37:10+00:00",
+     "sha256": "b89b1d68a4bbf15fa06279b0cb422cc9b069aebc9a54a296d13bb38381449fe2",
+     "name_quote": "Sergey Levine Assistant Professor, University of Washington CSE",
+     "tie_quote": "Sergey Levine Assistant Professor, University of Washington CSE",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Address kept; the evidence is now the archived 2016 copy (https://web.archive.org/web/20160601204207id_/http://homes.cs.washington.edu/~svlevine/). The stored live page is an empty Apache directory index (no content); he has since left UW. This Wayback copy of his UW homepage names him as UW CSE Assistant Professor, and the archived 2016 Allen School faculty listing links the anchor \"Sergey Levine\" to homes.cs.washington.edu/~svlevine/. Name appears as \"Sergey Levine\" which is the full registered name; kept retain because the binding is the archived listing. Wayback fetch made once."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://homes.cs.washington.edu/~svlevine/",
+    "sha256": "6c2c6211bba5bee067d06e9f38e7ab9c232f7e28ce6c76a0020cee59203b78fb",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "Address kept; the evidence is now the archived 2016 copy (https://web.archive.org/web/20160601204207id_/http://homes.cs.washington.edu/~svlevine/). The stored live page is an empty Apache directory index (no content); he has since left UW. This Wayback copy of his UW homepage names him as UW CSE Assistant Professor, and the archived 2016 Allen School faculty listing links the anchor \"Sergey Levine\" to homes.cs.washington.edu/~svlevine/. Name appears as \"Sergey Levine\" which is the full registered name; kept retain because the binding is the archived listing. Wayback fetch made once.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "http://homes.cs.washington.edu/~svlevine/",
+    "sha256": "b89b1d68a4bbf15fa06279b0cb422cc9b069aebc9a54a296d13bb38381449fe2",
+    "name_quote": "Sergey Levine Assistant Professor, University of Washington CSE",
+    "tie_quote": "Sergey Levine Assistant Professor, University of Washington CSE",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20160809010342id_/https://www.cs.washington.edu/people/faculty",
+     "sha256": "44a8b6dabf65a9cc89b24d1a93554b0c0a55cd39794328a223727c9ad346f279",
+     "quote": "Sergey Levine"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Address kept; the evidence is now the archived 2016 copy (https://web.archive.org/web/20160601204207id_/http://homes.cs.washington.edu/~svlevine/). The stored live page is an empty Apache directory index (no content); he has since left UW. This Wayback copy of his UW homepage names him as UW CSE Assistant Professor, and the archived 2016 Allen School faculty listing links the anchor \"Sergey Levine\" to homes.cs.washington.edu/~svlevine/. Name appears as \"Sergey Levine\" which is the full registered name; kept retain because the binding is the archived listing. Wayback fetch made once.",
+    "selected_url": "http://homes.cs.washington.edu/~svlevine/",
+    "selected_sha256": "b89b1d68a4bbf15fa06279b0cb422cc9b069aebc9a54a296d13bb38381449fe2"
+   }
   },
   {
    "pi": "Larry Ruzzo",
@@ -29468,9 +29651,29 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Retained. Archival Movement Control Laboratory page (he is \"Emo\" Todorov, now at Roboti LLC) stating the lab was at UW CSE from 2009; the archived 2017 Allen School faculty listing links anchor \"Emanuel Todorov\" to this address (href http://homes.cs.washington.edu/~todorov/).",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "http://homes.cs.washington.edu/~todorov/",
+    "sha256": "7cbb9cd6cd19557eb86d7aa8b02299a9fd6fb8fd0f4a34aaa770cba869449ae5",
+    "name_quote": "Emo Todorov also \"graduated\"",
+    "tie_quote": "relocated to the Department of Computer Science and Engineering, University of Washington in 2009",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20170911041029id_/https://www.cs.washington.edu/people/faculty",
+     "sha256": "e07132716f53634389fe65c5210943ec73bff108eaead7a3939ebcbfa7db070b",
+     "quote": "Emanuel Todorov"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Retained. Archival Movement Control Laboratory page (he is \"Emo\" Todorov, now at Roboti LLC) stating the lab was at UW CSE from 2009; the archived 2017 Allen School faculty listing links anchor \"Emanuel Todorov\" to this address (href http://homes.cs.washington.edu/~todorov/).",
+    "selected_url": "http://homes.cs.washington.edu/~todorov/",
+    "selected_sha256": "7cbb9cd6cd19557eb86d7aa8b02299a9fd6fb8fd0f4a34aaa770cba869449ae5"
+   }
   }
  ]
 }

@@ -772,9 +772,34 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Stored selected http://barabasi.com/ is a 301; https://barabasi.com/ serves the Barabasi Lab 'Science Art' page. Page gives only the surname ('Barabasi Lab', a Boston 617 phone), so retain. Khoury profile 'Website' anchor text and href are http://barabasi.com/ (profile email a.barabasi@northeastern.edu). barabasilab.com could not be fetched (robots). Coordinator: the site's front page stays the selected address (http://barabasi.com/); the reviewer's readable page of the same site is kept as the supporting source.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "source_url": "http://barabasi.com/",
+    "sha256": "f8a587f6d0881243ea21e6245ab51fe44f11fc8780ec9b216eadf7fee9555c1a",
+    "name_quote": "What differentiates Barabasi Lab from other science labs",
+    "tie_quote": "Contact +1 617 373 4071",
+    "binding_source": {
+     "url": "https://www.khoury.northeastern.edu/people/albert-laszlo-barabasi/",
+     "sha256": "aba7800812f676ffb009e7017566a1c73179a0517d8f5f329ddc00058d622332",
+     "quote": "Tenured/Tenure-Track Faculty Campus Boston Website http://barabasi.com/"
+    },
+    "supporting_source": {
+     "url": "https://barabasi.com/",
+     "sha256": "207bf9e7c4a66c268fdc562f89684118558c016112028e228baf8e5dbdf15a77",
+     "quote": "What differentiates Barabasi Lab from other science labs"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "why": "Stored selected http://barabasi.com/ is a 301; https://barabasi.com/ serves the Barabasi Lab 'Science Art' page. Page gives only the surname ('Barabasi Lab', a Boston 617 phone), so retain. Khoury profile 'Website' anchor text and href are http://barabasi.com/ (profile email a.barabasi@northeastern.edu). barabasilab.com could not be fetched (robots). Coordinator: the site's front page stays the selected address (http://barabasi.com/); the reviewer's readable page of the same site is kept as the supporting source.",
+    "selected_url": "http://barabasi.com/",
+    "selected_sha256": "f8a587f6d0881243ea21e6245ab51fe44f11fc8780ec9b216eadf7fee9555c1a"
+   }
   },
   {
    "pi": "Timothy W. Bickmore",
@@ -3193,9 +3218,35 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Selected address kept. The raw page is a JavaScript shell; the browser-rendered page (sha e6337e79…) reads 'Stacy Marsella Professor / Computer Science / Psychology CESAR Lab'. The official Khoury profile links https://stacymarsella.org/ and the CESAR Lab.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://stacymarsella.org/",
+    "sha256": "772b9ba0b7c3d6f4e250a0d6104eeedeeafe9d504f06188ea31d76eac3c25c38",
+    "name_quote": "Stacy Marsella Professor / Computer Science / Psychology CESAR Lab",
+    "tie_quote": "Professor / Computer Science / Psychology CESAR Lab",
+    "binding_source": {
+     "url": "https://www.khoury.northeastern.edu/people/stacy-c-marsella/",
+     "sha256": "3f456d4b3e8d21c87ea3955967a235ce10e0b4fb2e6cd695bcea273f6c18040d",
+     "quote": "https://stacymarsella.org/"
+    },
+    "supporting_source": {
+     "url": "https://stacymarsella.org/",
+     "sha256": "e6337e7932fc7777a08f586768a092daf82b5176cb0c6f84799b102c2c74d0d3",
+     "quote": "Stacy Marsella Professor / Computer Science / Psychology CESAR Lab",
+     "note": "browser-rendered DOM, js_render_capture/1, 2026-12-15"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "why": "Selected address kept. The raw page is a JavaScript shell; the browser-rendered page (sha e6337e79…) reads 'Stacy Marsella Professor / Computer Science / Psychology CESAR Lab'. The official Khoury profile links https://stacymarsella.org/ and the CESAR Lab.",
+    "selected_url": "https://stacymarsella.org/",
+    "selected_sha256": "772b9ba0b7c3d6f4e250a0d6104eeedeeafe9d504f06188ea31d76eac3c25c38"
+   }
   },
   {
    "pi": "Alan Mislove",
@@ -15032,16 +15083,35 @@
     "alumni_page": null,
     "pubs_page": null
    },
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Her Khoury profile (https://www.khoury.northeastern.edu/people/fatemeh-ghoreishi/) and her COE profile both link this site (\"Faculty Website\"); the page names her and her Northeastern appointment. Its copy at ghoreishi.lab.northeastern.edu is the same page; the official-linked address is recorded.",
+   "verification_reason": "Page says 'Fatemeh Ghoreishi' (no 'Seyede'). Northeastern COE profile (Wayback 2023 capture, 'ghoreishi-seyede-fatemeh') anchor 'Faculty Website' has href https://ghoreishi.sites.northeastern.edu/, same email. The current Khoury profile links https://ghoreishi.lab.northeastern.edu/ (stored live, same page text, sha 16ce6841...), so that is the current address of the same site.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "https://ghoreishi.sites.northeastern.edu/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://ghoreishi.sites.northeastern.edu/",
+    "sha256": "a84db61434ae7d1db5b540208048f0df1bfedcb3ace7abb2118c88ec7d13499d",
+    "name_quote": "Fatemeh Ghoreishi Assistant Professor College of Engineering & Khoury College of Computer Sciences Northeastern University",
+    "tie_quote": "Email: f.ghoreishi@northeastern.edu",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20230320190008id_/https://coe.northeastern.edu/people/ghoreishi-seyede-fatemeh/",
+     "sha256": "81ec6cf4cb814a1ec7fd2068a7bae8fc495a95de9c264ff024af65ab3737fca9",
+     "quote": "Contact f.ghoreishi@northeastern.edu 400 Snell Engineering 360 Huntington Avenue Boston, Massachusetts 02115 Social Media Office 419 SN 617.373.4908 Related Links Faculty Website"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "why": "Page says 'Fatemeh Ghoreishi' (no 'Seyede'). Northeastern COE profile (Wayback 2023 capture, 'ghoreishi-seyede-fatemeh') anchor 'Faculty Website' has href https://ghoreishi.sites.northeastern.edu/, same email. The current Khoury profile links https://ghoreishi.lab.northeastern.edu/ (stored live, same page text, sha 16ce6841...), so that is the current address of the same site.",
+    "selected_url": "https://ghoreishi.sites.northeastern.edu/",
+    "selected_sha256": "a84db61434ae7d1db5b540208048f0df1bfedcb3ace7abb2118c88ec7d13499d"
+   }
   },
   {
    "pi": "Steve Holtzen",
@@ -16716,16 +16786,35 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "websites audit 2026-12-02 fix (claude-stage3-1201): the recorded URL was a Vancouver campus news story; his Khoury profile (khoury.northeastern.edu/people/lino-coria-mendoza/) links https://linocoria.com, whose page names him as a Teaching Professor at Northeastern.",
+   "verification_reason": "Site says 'Lino Coria' (registered 'Lino Coria Mendoza'). Khoury profile Website anchor and href are https://linocoria.com, campus Vancouver, matching the site's bio.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://linocoria.com",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://linocoria.com",
+    "sha256": "2227a083c9956cd4a030dc8a15f682883104c0581541ce743513d1e3e73eb69d",
+    "name_quote": "I'm Lino Coria, a Teaching Professor at Northeastern University.",
+    "tie_quote": "Teaching Professor at Northeastern University's Khoury College of Computer Sciences (Vancouver campus)",
+    "binding_source": {
+     "url": "https://www.khoury.northeastern.edu/people/lino-coria-mendoza/",
+     "sha256": "9c83f7345edc5358e59db3cf9d3ef65937b04d76dc5ada18374592c672c2489e",
+     "quote": "Teaching Faculty Campus Vancouver Website https://linocoria.com"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "why": "Site says 'Lino Coria' (registered 'Lino Coria Mendoza'). Khoury profile Website anchor and href are https://linocoria.com, campus Vancouver, matching the site's bio.",
+    "selected_url": "https://linocoria.com",
+    "selected_sha256": "2227a083c9956cd4a030dc8a15f682883104c0581541ce743513d1e3e73eb69d"
+   }
   },
   {
    "pi": "Xuan “Silvia” Zhang",
@@ -22400,16 +22489,41 @@
      "note": "His COE profile (https://coe.northeastern.edu/people/kane-michael/) and department listing link this site. The stored page is a JavaScript shell whose meta description names Mike Kane and his ABLE Lab; the rendered body was not captured (no browser run), so the page is recorded by the shell text and the official link."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "His COE profile (https://coe.northeastern.edu/people/kane-michael/) and department listing link this site. The stored page is a JavaScript shell whose meta description names Mike Kane and his ABLE Lab; the rendered body was not captured (no browser run), so the page is recorded by the shell text and the official link.",
+   "verification_reason": "Selected address kept. The raw page is a JavaScript shell; the browser-rendered page names Michael B. Kane, Northeastern University and his ABLE Lab. The official COE profile's 'Faculty Website' links http://www.thisismikekane.com/.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "http://www.thisismikekane.com/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "source_url": "http://www.thisismikekane.com/",
+    "sha256": "e431ed4c4b0d8ec844b662d7d9141caa0969a8c7b7f14dbc8e97235d67429376",
+    "name_quote": "Michael B. Kane Michael Kane is an Assistant Professor of Civil and Environmental Engineering at Northeastern University",
+    "tie_quote": "The Automation in the Built and Living Environment (ABLE) Lab at Northeastern University",
+    "binding_source": {
+     "url": "https://coe.northeastern.edu/people/kane-michael/",
+     "sha256": "3d7dd01cb3c250c389cc98595d590783ba2af6604033e69fb1e90ff806edfa52",
+     "quote": "Related Links Faculty Website University Research Profile"
+    },
+    "supporting_source": {
+     "url": "http://www.thisismikekane.com/",
+     "sha256": "74541d548dedc62b9ead29d20476d372fa388e6bc1a564c72fcbdebfc35c793b",
+     "quote": "Michael B. Kane Michael Kane is an Assistant Professor of Civil and Environmental Engineering at Northeastern University",
+     "note": "browser-rendered DOM, js_render_capture/1, 2026-12-15"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "why": "Selected address kept. The raw page is a JavaScript shell; the browser-rendered page names Michael B. Kane, Northeastern University and his ABLE Lab. The official COE profile's 'Faculty Website' links http://www.thisismikekane.com/.",
+    "selected_url": "http://www.thisismikekane.com/",
+    "selected_sha256": "e431ed4c4b0d8ec844b662d7d9141caa0969a8c7b7f14dbc8e97235d67429376"
+   }
   },
   {
    "pi": "Miriam Leeser",
@@ -22939,8 +23053,8 @@
   {
    "pi": "Sara Ann Wylie",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-ownership-reviewer-1215b, 2026-12-15): Selected sarawylie.com is not her site: its stored text is Spanish online-casino spam (hijacked or unrelated domain) and never names her. Her official Bouve profile lists no personal or lab website, only CV and external links (Public Lab, EDGI, publications). Searched: Bouve profile links, search for a lab site, the SSEHRI institute home page (names no Wylie, is a multi-PI institute, not her own site), Public Lab pages (organisation site, robots-blocked or not hers). No own homepage or lab site found.",
    "audited_at": "2026-12-02T04:23:26+00:00",
    "checks": [
     {
@@ -23056,6 +23170,22 @@
      "via": "school_profile_link",
      "sha256": "fb8ae44776dd1b00f80104ed8d273d2e7d828b7ec82389c2a2467014f987ffa6",
      "final_url": "https://sarawylie.com/"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://bouve.northeastern.edu/directory/sara-wylie/",
+     "at": "2026-12-15T20:37:09+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "399c656ce2781025ce4c5f4025a4ca466645cb05b324d290a605db53c6cc2676",
+     "quote": "Sara Wylie PhD Associate Professor Public Health and Health Sciences"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://sarawylie.com",
+     "at": "2026-12-15T20:37:09+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "fb8ae44776dd1b00f80104ed8d273d2e7d828b7ec82389c2a2467014f987ffa6",
+     "quote": "Retiro de dinero en casinos online"
     }
    ],
    "places_checked": [
@@ -23070,35 +23200,31 @@
    "checked_at": "2026-11-30T04:28:17+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://sarawylie.com",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://bouve.northeastern.edu/directory/sara-wylie/",
-   "sha256": "fb8ae44776dd1b00f80104ed8d273d2e7d828b7ec82389c2a2467014f987ffa6",
-   "evidence": {
-    "url": "https://sarawylie.com",
-    "sha256": "fb8ae44776dd1b00f80104ed8d273d2e7d828b7ec82389c2a2467014f987ffa6",
-    "quote": "Consejos para ganar en el casino - sarawylie.com Skip to content Menu Página El autor principal Nuestra"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://sarawylie.com",
+   "rejected_reason": "Selected sarawylie.com is not her site: its stored text is Spanish online-casino spam (hijacked or unrelated domain) and never names her. Her official Bouve profile lists no personal or lab website, only CV and external links (Public Lab, EDGI, publications). Searched: Bouve profile links, search for a lab site, the SSEHRI institute home page (names no Wylie, is a multi-PI institute, not her own site), Public Lab pages (organisation site, robots-blocked or not hers). No own homepage or lab site found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
     {
-     "source": "school_profile_link",
+     "url": "https://bouve.northeastern.edu/directory/sara-wylie/",
+     "sha256": "399c656ce2781025ce4c5f4025a4ca466645cb05b324d290a605db53c6cc2676",
+     "quote": "Sara Wylie PhD Associate Professor Public Health and Health Sciences"
+    },
+    {
      "url": "https://sarawylie.com",
-     "at": "2026-11-30T04:25:32+00:00",
-     "result": "listed",
-     "anchor": "https://sarawylie.com",
-     "on": "https://bouve.northeastern.edu/directory/sara-wylie/"
+     "sha256": "fb8ae44776dd1b00f80104ed8d273d2e7d828b7ec82389c2a2467014f987ffa6",
+     "quote": "Retiro de dinero en casinos online"
     }
    ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sarawylie.com",
+    "sha256": "fb8ae44776dd1b00f80104ed8d273d2e7d828b7ec82389c2a2467014f987ffa6",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   }
   },
   {
    "pi": "Susan L. Whitfield-Gabrieli",
@@ -28275,6 +28401,18 @@
      "skipped": [
       "school_profile_link"
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://movementneurosciencelab.sites.northeastern.edu/",
+     "at": "2026-12-15T20:37:09+00:00",
+     "sha256": "62c1fe13a6daf8774beb8f810634be9d6c858e6ae8a41cc3aaaa2359da5ba374",
+     "name_quote": "Principal investigators Eugene Tunik, PhD, PT Professor | Director, AI + Health & Human Performance, Institute for Experiential AI",
+     "tie_quote": "Director, AI + Health & Human Performance, Institute for Experiential AI",
+     "reviewer": "claude-s3-ownership-reviewer-1215b",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED URL. Selected northeastern.edu/tuniklab/ is a 'We've Moved' stub (sha 2b2aa98e...) pointing to this new Movement Neuroscience Lab site (hosted on sites.northeastern.edu). Bouve profile for Eugene Tunik (sha 18f9e5d2...) has anchor 'Website Movement Neuroscience Lab' with href https://movementneurosciencelab.sites.northeastern.edu/ and says 'He is co-director of the Movement Neuroscience Laboratory'. Lab page names him as PI."
     }
    ],
    "places_checked": [
@@ -28287,35 +28425,56 @@
    "checked_at": "2026-11-30T05:41:02+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://www.northeastern.edu/tuniklab/",
+   "url": "https://movementneurosciencelab.sites.northeastern.edu/",
    "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://bouve.northeastern.edu/directory/eugene-tunik/",
-   "sha256": "2b2aa98e97b5d9e78da6b630a996c6b171373a72f1546b6bde21ef100261b55a",
-   "evidence": {
-    "url": "https://www.northeastern.edu/tuniklab/",
-    "sha256": "2b2aa98e97b5d9e78da6b630a996c6b171373a72f1546b6bde21ef100261b55a",
-    "quote": "Tunik Lab - MNL | Sites at Northeastern Tunik Lab - MNL Home Home"
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "62c1fe13a6daf8774beb8f810634be9d6c858e6ae8a41cc3aaaa2359da5ba374",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.northeastern.edu/tuniklab/",
-     "at": "2026-11-30T05:41:01+00:00",
-     "result": "listed",
-     "anchor": "Tunik Lab",
-     "on": "https://bouve.northeastern.edu/directory/eugene-tunik/"
+     "source": "web_search_reviewed",
+     "url": "https://movementneurosciencelab.sites.northeastern.edu/",
+     "at": "2026-12-15T20:37:09+00:00",
+     "sha256": "62c1fe13a6daf8774beb8f810634be9d6c858e6ae8a41cc3aaaa2359da5ba374",
+     "name_quote": "Principal investigators Eugene Tunik, PhD, PT Professor | Director, AI + Health & Human Performance, Institute for Experiential AI",
+     "tie_quote": "Director, AI + Health & Human Performance, Institute for Experiential AI",
+     "reviewer": "claude-s3-ownership-reviewer-1215b",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED URL. Selected northeastern.edu/tuniklab/ is a 'We've Moved' stub (sha 2b2aa98e...) pointing to this new Movement Neuroscience Lab site (hosted on sites.northeastern.edu). Bouve profile for Eugene Tunik (sha 18f9e5d2...) has anchor 'Website Movement Neuroscience Lab' with href https://movementneurosciencelab.sites.northeastern.edu/ and says 'He is co-director of the Movement Neuroscience Laboratory'. Lab page names him as PI."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://www.northeastern.edu/tuniklab/",
+    "sha256": "2b2aa98e97b5d9e78da6b630a996c6b171373a72f1546b6bde21ef100261b55a",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED URL. Selected northeastern.edu/tuniklab/ is a 'We've Moved' stub (sha 2b2aa98e...) pointing to this new Movement Neuroscience Lab site (hosted on sites.northeastern.edu). Bouve profile for Eugene Tunik (sha 18f9e5d2...) has anchor 'Website Movement Neuroscience Lab' with href https://movementneurosciencelab.sites.northeastern.edu/ and says 'He is co-director of the Movement Neuroscience Laboratory'. Lab page names him as PI.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://movementneurosciencelab.sites.northeastern.edu/",
+    "sha256": "62c1fe13a6daf8774beb8f810634be9d6c858e6ae8a41cc3aaaa2359da5ba374",
+    "name_quote": "Principal investigators Eugene Tunik, PhD, PT Professor | Director, AI + Health & Human Performance, Institute for Experiential AI",
+    "tie_quote": "Director, AI + Health & Human Performance, Institute for Experiential AI"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215b",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED URL. Selected northeastern.edu/tuniklab/ is a 'We've Moved' stub (sha 2b2aa98e...) pointing to this new Movement Neuroscience Lab site (hosted on sites.northeastern.edu). Bouve profile for Eugene Tunik (sha 18f9e5d2...) has anchor 'Website Movement Neuroscience Lab' with href https://movementneurosciencelab.sites.northeastern.edu/ and says 'He is co-director of the Movement Neuroscience Laboratory'. Lab page names him as PI.",
+    "selected_url": "https://movementneurosciencelab.sites.northeastern.edu/",
+    "selected_sha256": "62c1fe13a6daf8774beb8f810634be9d6c858e6ae8a41cc3aaaa2359da5ba374"
+   }
   },
   {
    "pi": "Mohsen Moghaddam",

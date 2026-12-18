@@ -2035,11 +2035,31 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "Content reviewed: PI-authored homepage or research-group page; retains actual official directory link and captured body hash.",
-   "evidence_gaps": [],
    "classification_review": "Visible homepage/research content manually inspected 2026-11-07. This establishes website identity, not campus eligibility or student relations.",
    "preserved_review_on_refresh": true,
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Page says \"Mike Molloy\"; the official CS faculty directory entry \"Michael Molloy\" links the anchor to https://www.cs.toronto.edu/~molloy/ and lists molloy@cs.toronto.edu (page shows \"molloy at cs period toronto\").",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.cs.toronto.edu/~molloy/",
+    "sha256": "9c7b19131be0697c8cfc8a784b0963d9c903e66449a9de893d3660dd7eead14f",
+    "name_quote": "Mike Molloy Department of Computer and Mathematical Sciences University of Toronto at Scarborough",
+    "tie_quote": "Mike Molloy Department of Computer and Mathematical Sciences University of Toronto at Scarborough",
+    "binding_source": {
+     "url": "https://web.cs.toronto.edu/people/faculty-directory",
+     "sha256": "ab4fff5fca74192a963b7a39ee58ac698b8e46d7a1179317d230f8163a8b5337",
+     "quote": "Michael Molloy Professor molloy@cs.toronto.edu"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Page says \"Mike Molloy\"; the official CS faculty directory entry \"Michael Molloy\" links the anchor to https://www.cs.toronto.edu/~molloy/ and lists molloy@cs.toronto.edu (page shows \"molloy at cs period toronto\").",
+    "selected_url": "https://www.cs.toronto.edu/~molloy/",
+    "selected_sha256": "9c7b19131be0697c8cfc8a784b0963d9c903e66449a9de893d3660dd7eead14f"
+   }
   },
   {
    "pi": "Aleksandar Nikolov",
@@ -4758,6 +4778,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fischool.utoronto.ca%2Fprofile%2Fperiklis-andritsos%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-11-13T22:15:54+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.toronto.edu/~periklis/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "f50d695100ea7be70a33acaac92d66631ee09248c25f0ed9d3a26e39d85200c5",
+     "name_quote": "Periklis Andritsos {Home} Research Publications Service Teaching",
+     "tie_quote": "Assistant Professor at the Faculty of Information (iSchool) at the University of Toronto",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the discover.research.utoronto.ca card (stored bytes are a generic \"Browser Not Supported\" shell, sha 422ef210..., shared by six rows). The official iSchool profile (sha 6b734dca6b2f3d4f6b860141abf3af8c30bc1aa12f38b7a35e4faacc8224bf4f) has anchor \"Website\" with href http://www.cs.toronto.edu/~periklis, which 301s to this address; fetched live this session. Page is dated (says Assistant Professor)."
     }
    ],
    "places_checked": [
@@ -4774,35 +4806,56 @@
    "checked_at": "2026-11-13T22:15:54+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://discover.research.utoronto.ca/15345-periklis-andritsos",
+   "url": "https://www.cs.toronto.edu/~periklis/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://ischool.utoronto.ca/faculty-profile/periklis-andritsos/",
-   "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-   "evidence": {
-    "url": "https://discover.research.utoronto.ca/15345-periklis-andritsos",
-    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-    "quote": null
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "f50d695100ea7be70a33acaac92d66631ee09248c25f0ed9d3a26e39d85200c5",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://discover.research.utoronto.ca/15345-periklis-andritsos",
-     "at": "2026-11-13T22:15:48+00:00",
-     "result": "listed",
-     "anchor": "View DiscoverResearch Profile",
-     "on": "https://ischool.utoronto.ca/faculty-profile/periklis-andritsos/"
+     "source": "web_search_reviewed",
+     "url": "https://www.cs.toronto.edu/~periklis/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "f50d695100ea7be70a33acaac92d66631ee09248c25f0ed9d3a26e39d85200c5",
+     "name_quote": "Periklis Andritsos {Home} Research Publications Service Teaching",
+     "tie_quote": "Assistant Professor at the Faculty of Information (iSchool) at the University of Toronto",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the discover.research.utoronto.ca card (stored bytes are a generic \"Browser Not Supported\" shell, sha 422ef210..., shared by six rows). The official iSchool profile (sha 6b734dca6b2f3d4f6b860141abf3af8c30bc1aa12f38b7a35e4faacc8224bf4f) has anchor \"Website\" with href http://www.cs.toronto.edu/~periklis, which 301s to this address; fetched live this session. Page is dated (says Assistant Professor)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://discover.research.utoronto.ca/15345-periklis-andritsos",
+    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED from the discover.research.utoronto.ca card (stored bytes are a generic \"Browser Not Supported\" shell, sha 422ef210..., shared by six rows). The official iSchool profile (sha 6b734dca6b2f3d4f6b860141abf3af8c30bc1aa12f38b7a35e4faacc8224bf4f) has anchor \"Website\" with href http://www.cs.toronto.edu/~periklis, which 301s to this address; fetched live this session. Page is dated (says Assistant Professor).",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.cs.toronto.edu/~periklis/",
+    "sha256": "f50d695100ea7be70a33acaac92d66631ee09248c25f0ed9d3a26e39d85200c5",
+    "name_quote": "Periklis Andritsos {Home} Research Publications Service Teaching",
+    "tie_quote": "Assistant Professor at the Faculty of Information (iSchool) at the University of Toronto"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from the discover.research.utoronto.ca card (stored bytes are a generic \"Browser Not Supported\" shell, sha 422ef210..., shared by six rows). The official iSchool profile (sha 6b734dca6b2f3d4f6b860141abf3af8c30bc1aa12f38b7a35e4faacc8224bf4f) has anchor \"Website\" with href http://www.cs.toronto.edu/~periklis, which 301s to this address; fetched live this session. Page is dated (says Assistant Professor).",
+    "selected_url": "https://www.cs.toronto.edu/~periklis/",
+    "selected_sha256": "f50d695100ea7be70a33acaac92d66631ee09248c25f0ed9d3a26e39d85200c5"
+   }
   },
   {
    "pi": "Fanny Chevalier",
@@ -9146,11 +9199,26 @@
    ],
    "coverage": "website",
    "upstream_audit_reason": "Content reviewed: PI-authored homepage or research-group page; retains actual official directory link and captured body hash.",
-   "evidence_gaps": [],
    "classification_review": "Visible homepage/research content manually inspected 2026-11-07. This establishes website identity, not campus eligibility or student relations.",
    "preserved_review_on_refresh": true,
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Directory (sha ab4fff5f...) also lists her and links this address.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.math.toronto.edu/ssaraf/",
+    "sha256": "9b08c06cf61762c67a6ed35f9a619ef6f887fb0d42944b20790b2c30098dc438",
+    "name_quote": "Shubhangi Saraf Department of Mathematics and Department of Computer Science University of Toronto",
+    "tie_quote": "I am a Professor in the departments of Computer Science and Mathematics at the University of Toronto"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "Directory (sha ab4fff5f...) also lists her and links this address.",
+    "selected_url": "https://www.math.toronto.edu/ssaraf/",
+    "selected_sha256": "9b08c06cf61762c67a6ed35f9a619ef6f887fb0d42944b20790b2c30098dc438"
+   }
   },
   {
    "pi": "Niv Dayan",
@@ -11494,6 +11562,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.ifs.tuwien.ac.at%2F~becker%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-11-13T22:23:52+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.christoph-becker.info/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "94e06048e905826895a14f543a3222f65bedf006d3b51b49100c3d26f051157a",
+     "name_quote": "Christoph Becker Just Sustainability Design Menu",
+     "tie_quote": "I am Full Professor at the Faculty of Information and the School of the Environment at the University of Toronto",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the Discover Research card (generic shell). iSchool profile links this homepage (anchor \"ebsite\") and the JSD lab site; homepage chosen, lab site justsustainabilitydesign.org also valid."
     }
    ],
    "places_checked": [
@@ -11509,35 +11589,56 @@
    "checked_at": "2026-11-13T22:23:52+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://discover.research.utoronto.ca/21004-christoph-becker",
+   "url": "https://www.christoph-becker.info/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://ischool.utoronto.ca/faculty-profile/christoph-becker/",
-   "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-   "evidence": {
-    "url": "https://discover.research.utoronto.ca/21004-christoph-becker",
-    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-    "quote": null
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "94e06048e905826895a14f543a3222f65bedf006d3b51b49100c3d26f051157a",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://discover.research.utoronto.ca/21004-christoph-becker",
-     "at": "2026-11-13T22:23:38+00:00",
-     "result": "listed",
-     "anchor": "View DiscoverResearch Profile",
-     "on": "https://ischool.utoronto.ca/faculty-profile/christoph-becker/"
+     "source": "web_search_reviewed",
+     "url": "https://www.christoph-becker.info/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "94e06048e905826895a14f543a3222f65bedf006d3b51b49100c3d26f051157a",
+     "name_quote": "Christoph Becker Just Sustainability Design Menu",
+     "tie_quote": "I am Full Professor at the Faculty of Information and the School of the Environment at the University of Toronto",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the Discover Research card (generic shell). iSchool profile links this homepage (anchor \"ebsite\") and the JSD lab site; homepage chosen, lab site justsustainabilitydesign.org also valid."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://discover.research.utoronto.ca/21004-christoph-becker",
+    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED from the Discover Research card (generic shell). iSchool profile links this homepage (anchor \"ebsite\") and the JSD lab site; homepage chosen, lab site justsustainabilitydesign.org also valid.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.christoph-becker.info/",
+    "sha256": "94e06048e905826895a14f543a3222f65bedf006d3b51b49100c3d26f051157a",
+    "name_quote": "Christoph Becker Just Sustainability Design Menu",
+    "tie_quote": "I am Full Professor at the Faculty of Information and the School of the Environment at the University of Toronto"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from the Discover Research card (generic shell). iSchool profile links this homepage (anchor \"ebsite\") and the JSD lab site; homepage chosen, lab site justsustainabilitydesign.org also valid.",
+    "selected_url": "https://www.christoph-becker.info/",
+    "selected_sha256": "94e06048e905826895a14f543a3222f65bedf006d3b51b49100c3d26f051157a"
+   }
   },
   {
    "pi": "Dimitrios Hatzinakos",
@@ -14033,6 +14134,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "aa85175fe67275e1a00cdefe613ccaf1018ea262c2852d5b37336bfe80411bfd"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.priyankc.com/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "aa85175fe67275e1a00cdefe613ccaf1018ea262c2852d5b37336bfe80411bfd",
+     "name_quote": "Priyank Chandra Assistant Professor Links About Me I am an Assistant professor at the Faculty of Information, University of Toronto",
+     "tie_quote": "Director of the STREET Lab",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the Discover Research card (generic shell). iSchool profile anchor \"Website\" links this homepage."
     }
    ],
    "places_checked": [
@@ -14046,35 +14159,56 @@
    "checked_at": "2026-11-13T22:26:00+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://discover.research.utoronto.ca/16706-priyank-chandra",
+   "url": "https://www.priyankc.com/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://ischool.utoronto.ca/faculty-profile/priyank-chandra/",
-   "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-   "evidence": {
-    "url": "https://discover.research.utoronto.ca/16706-priyank-chandra",
-    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-    "quote": null
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "aa85175fe67275e1a00cdefe613ccaf1018ea262c2852d5b37336bfe80411bfd",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://discover.research.utoronto.ca/16706-priyank-chandra",
-     "at": "2026-11-13T22:25:57+00:00",
-     "result": "listed",
-     "anchor": "View DiscoverResearch Profile",
-     "on": "https://ischool.utoronto.ca/faculty-profile/priyank-chandra/"
+     "source": "web_search_reviewed",
+     "url": "https://www.priyankc.com/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "aa85175fe67275e1a00cdefe613ccaf1018ea262c2852d5b37336bfe80411bfd",
+     "name_quote": "Priyank Chandra Assistant Professor Links About Me I am an Assistant professor at the Faculty of Information, University of Toronto",
+     "tie_quote": "Director of the STREET Lab",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the Discover Research card (generic shell). iSchool profile anchor \"Website\" links this homepage."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://discover.research.utoronto.ca/16706-priyank-chandra",
+    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED from the Discover Research card (generic shell). iSchool profile anchor \"Website\" links this homepage.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.priyankc.com/",
+    "sha256": "aa85175fe67275e1a00cdefe613ccaf1018ea262c2852d5b37336bfe80411bfd",
+    "name_quote": "Priyank Chandra Assistant Professor Links About Me I am an Assistant professor at the Faculty of Information, University of Toronto",
+    "tie_quote": "Director of the STREET Lab"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from the Discover Research card (generic shell). iSchool profile anchor \"Website\" links this homepage.",
+    "selected_url": "https://www.priyankc.com/",
+    "selected_sha256": "aa85175fe67275e1a00cdefe613ccaf1018ea262c2852d5b37336bfe80411bfd"
+   }
   },
   {
    "pi": "Lacra Pavel",
@@ -15148,6 +15282,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "778a3e4f6ab0d047b833e96a5edeee5ab60832df04e113bb17d74ff6455afb1a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://safwathassan.com/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "778a3e4f6ab0d047b833e96a5edeee5ab60832df04e113bb17d74ff6455afb1a",
+     "name_quote": "I'm Safwat Hassan, an Assistant Professor Currently, I am working as an assistant professor at the University of Toronto",
+     "tie_quote": "Currently, I am working as an assistant professor at the University of Toronto",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the Discover Research card (generic shell). iSchool profile anchor \"Website\" links this homepage."
     }
    ],
    "places_checked": [
@@ -15161,35 +15307,56 @@
    "checked_at": "2026-11-13T22:26:16+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://discover.research.utoronto.ca/43075-safwat-mohamed-ibrahim-hassan",
+   "url": "https://safwathassan.com/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://ischool.utoronto.ca/faculty-profile/safwat-hassan/",
-   "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-   "evidence": {
-    "url": "https://discover.research.utoronto.ca/43075-safwat-mohamed-ibrahim-hassan",
-    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-    "quote": null
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "778a3e4f6ab0d047b833e96a5edeee5ab60832df04e113bb17d74ff6455afb1a",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://discover.research.utoronto.ca/43075-safwat-mohamed-ibrahim-hassan",
-     "at": "2026-11-13T22:26:12+00:00",
-     "result": "listed",
-     "anchor": "View DiscoverResearch Profile",
-     "on": "https://ischool.utoronto.ca/faculty-profile/safwat-hassan/"
+     "source": "web_search_reviewed",
+     "url": "https://safwathassan.com/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "778a3e4f6ab0d047b833e96a5edeee5ab60832df04e113bb17d74ff6455afb1a",
+     "name_quote": "I'm Safwat Hassan, an Assistant Professor Currently, I am working as an assistant professor at the University of Toronto",
+     "tie_quote": "Currently, I am working as an assistant professor at the University of Toronto",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from the Discover Research card (generic shell). iSchool profile anchor \"Website\" links this homepage."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://discover.research.utoronto.ca/43075-safwat-mohamed-ibrahim-hassan",
+    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED from the Discover Research card (generic shell). iSchool profile anchor \"Website\" links this homepage.",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://safwathassan.com/",
+    "sha256": "778a3e4f6ab0d047b833e96a5edeee5ab60832df04e113bb17d74ff6455afb1a",
+    "name_quote": "I'm Safwat Hassan, an Assistant Professor Currently, I am working as an assistant professor at the University of Toronto",
+    "tie_quote": "Currently, I am working as an assistant professor at the University of Toronto"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from the Discover Research card (generic shell). iSchool profile anchor \"Website\" links this homepage.",
+    "selected_url": "https://safwathassan.com/",
+    "selected_sha256": "778a3e4f6ab0d047b833e96a5edeee5ab60832df04e113bb17d74ff6455afb1a"
+   }
   },
   {
    "pi": "Luca Scardovi",
@@ -15402,8 +15569,8 @@
   {
    "pi": "Matt Ratto",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-11-13T22:27:59+00:00",
    "checks": [
     {
@@ -15453,6 +15620,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191221132453id_/https://criticalmaking.com/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "b150f83bc8394d941b53f8d323cb9d548a466db01932fc0d9d89a76a3ced59d6",
+     "name_quote": "About the Lab Space People Matt Ratto Lab Members",
+     "tie_quote": "The Critical Making lab is located in the Faculty of Information at the University of Toronto.",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Critical Making Lab site, read in its 2019-12-21 archived copy, whose menu lists 'People Matt Ratto' and which places the lab in the Faculty of Information, University of Toronto; he is professor there (iSchool profile). The live domain criticalmaking.com now serves a gambling page (archived copy 2025-07-18), so the archived address is selected and the live one must not be linked. This replaces the reviewer's profile_only_no_homepage, which had not read this site."
     }
    ],
    "places_checked": [
@@ -15465,35 +15644,61 @@
    "checked_at": "2026-11-13T22:27:59+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://discover.research.utoronto.ca/21536-matt-ratto",
-   "kind": "pi_homepage",
+   "url": "https://web.archive.org/web/20191221132453id_/https://criticalmaking.com/",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://ischool.utoronto.ca/faculty-profile/matt-ratto/",
-   "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-   "evidence": {
-    "url": "https://discover.research.utoronto.ca/21536-matt-ratto",
-    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-    "quote": null
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "b150f83bc8394d941b53f8d323cb9d548a466db01932fc0d9d89a76a3ced59d6",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://discover.research.utoronto.ca/21536-matt-ratto",
-     "at": "2026-11-13T22:27:59+00:00",
-     "result": "listed",
-     "anchor": "View DiscoverResearch Profile",
-     "on": "https://ischool.utoronto.ca/faculty-profile/matt-ratto/"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20191221132453id_/https://criticalmaking.com/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "b150f83bc8394d941b53f8d323cb9d548a466db01932fc0d9d89a76a3ced59d6",
+     "name_quote": "About the Lab Space People Matt Ratto Lab Members",
+     "tie_quote": "The Critical Making lab is located in the Faculty of Information at the University of Toronto.",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "Critical Making Lab site, read in its 2019-12-21 archived copy, whose menu lists 'People Matt Ratto' and which places the lab in the Faculty of Information, University of Toronto; he is professor there (iSchool profile). The live domain criticalmaking.com now serves a gambling page (archived copy 2025-07-18), so the archived address is selected and the live one must not be linked. This replaces the reviewer's profile_only_no_homepage, which had not read this site."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://discover.research.utoronto.ca/21536-matt-ratto",
+    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "Critical Making Lab site, read in its 2019-12-21 archived copy, whose menu lists 'People Matt Ratto' and which places the lab in the Faculty of Information, University of Toronto; he is professor there (iSchool profile). The live domain criticalmaking.com now serves a gambling page (archived copy 2025-07-18), so the archived address is selected and the live one must not be linked. This replaces the reviewer's profile_only_no_homepage, which had not read this site.",
+   "ownership_review": {
+    "reviewer": "claude-s3-1212",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://web.archive.org/web/20191221132453id_/https://criticalmaking.com/",
+    "sha256": "b150f83bc8394d941b53f8d323cb9d548a466db01932fc0d9d89a76a3ced59d6",
+    "name_quote": "About the Lab Space People Matt Ratto Lab Members",
+    "tie_quote": "The Critical Making lab is located in the Faculty of Information at the University of Toronto.",
+    "binding_source": {
+     "url": "https://ischool.utoronto.ca/faculty-profile/matt-ratto/",
+     "sha256": "f3ffd0c28e741d709c801f8050e43ec7ce98e98f11dd65a58f1600b052d945e3",
+     "quote": "Matt Ratto Professor Associate Dean, Research"
+    }
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-1212",
+    "reviewed_on": "2026-12-15",
+    "why": "Critical Making Lab site, read in its 2019-12-21 archived copy, whose menu lists 'People Matt Ratto' and which places the lab in the Faculty of Information, University of Toronto; he is professor there (iSchool profile). The live domain criticalmaking.com now serves a gambling page (archived copy 2025-07-18), so the archived address is selected and the live one must not be linked. This replaces the reviewer's profile_only_no_homepage, which had not read this site.",
+    "selected_url": "https://web.archive.org/web/20191221132453id_/https://criticalmaking.com/",
+    "selected_sha256": "b150f83bc8394d941b53f8d323cb9d548a466db01932fc0d9d89a76a3ced59d6"
+   }
   },
   {
    "pi": "Aviv Shachak",
@@ -16420,6 +16625,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "0d1695f8a40f62957ad1edff239fd05cac553c50e32535ada6805d478a1b36e0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.chunwei.info/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "f41b703333211a69c7a251ffdc8518e79a7c5b66988d15a4403ce36a0e811a4f",
+     "name_quote": "Chun Wei Choo @ work Home CV & Contact",
+     "tie_quote": "Professor Emeritus of the Faculty of Information (iSchool) at the University of Toronto",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from support.ischool.utoronto.ca (iSchool tech support, not his). iSchool profile anchor \"Website\" links https://www.chunwei.info/. The page heading prints his name as \"Chun Wei CHOO\"."
     }
    ],
    "places_checked": [
@@ -16435,35 +16652,56 @@
    "checked_at": "2026-11-13T22:28:54+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://support.ischool.utoronto.ca/",
+   "url": "https://www.chunwei.info/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://ischool.utoronto.ca/faculty-profile/chun-wei-choo/",
-   "sha256": "79bb70e0b4cb3358386de81d3895e23e7cacaa133b83cb4daa6021a5a5302d11",
-   "evidence": {
-    "url": "https://support.ischool.utoronto.ca/",
-    "sha256": "79bb70e0b4cb3358386de81d3895e23e7cacaa133b83cb4daa6021a5a5302d11",
-    "quote": "iSchool Support – iSchool Support site Skip to content No results"
-   },
+   "found_via": "web_search_reviewed",
+   "sha256": "f41b703333211a69c7a251ffdc8518e79a7c5b66988d15a4403ce36a0e811a4f",
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://support.ischool.utoronto.ca/",
-     "at": "2026-11-13T22:28:34+00:00",
-     "result": "listed",
-     "anchor": "Tech Support",
-     "on": "https://ischool.utoronto.ca/faculty-profile/chun-wei-choo/"
+     "source": "web_search_reviewed",
+     "url": "https://www.chunwei.info/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "sha256": "f41b703333211a69c7a251ffdc8518e79a7c5b66988d15a4403ce36a0e811a4f",
+     "name_quote": "Chun Wei Choo @ work Home CV & Contact",
+     "tie_quote": "Professor Emeritus of the Faculty of Information (iSchool) at the University of Toronto",
+     "reviewer": "claude-s3-ownership-reviewer-1215c",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-15",
+     "note": "CHANGED from support.ischool.utoronto.ca (iSchool tech support, not his). iSchool profile anchor \"Website\" links https://www.chunwei.info/. The page heading prints his name as \"Chun Wei CHOO\"."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://support.ischool.utoronto.ca/",
+    "sha256": "79bb70e0b4cb3358386de81d3895e23e7cacaa133b83cb4daa6021a5a5302d11",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   },
+   "verified_by": "hand_review",
+   "verification_reason": "CHANGED from support.ischool.utoronto.ca (iSchool tech support, not his). iSchool profile anchor \"Website\" links https://www.chunwei.info/. The page heading prints his name as \"Chun Wei CHOO\".",
+   "ownership_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "source_url": "https://www.chunwei.info/",
+    "sha256": "f41b703333211a69c7a251ffdc8518e79a7c5b66988d15a4403ce36a0e811a4f",
+    "name_quote": "Chun Wei Choo @ work Home CV & Contact",
+    "tie_quote": "Professor Emeritus of the Faculty of Information (iSchool) at the University of Toronto"
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1215c",
+    "reviewed_on": "2026-12-15",
+    "why": "CHANGED from support.ischool.utoronto.ca (iSchool tech support, not his). iSchool profile anchor \"Website\" links https://www.chunwei.info/. The page heading prints his name as \"Chun Wei CHOO\".",
+    "selected_url": "https://www.chunwei.info/",
+    "selected_sha256": "f41b703333211a69c7a251ffdc8518e79a7c5b66988d15a4403ce36a0e811a4f"
+   }
   },
   {
    "pi": "Jamie Stafford",
@@ -16625,8 +16863,8 @@
   {
    "pi": "Javed Mostafa",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-ownership-reviewer-1215c, 2026-12-15): Official iSchool profile has LinkedIn/X/Facebook and DiscoverResearch links only; the informaticslab.org candidate could not be read (robots disallow) and is not linked from the profile; no other site found.",
    "audited_at": "2026-11-13T22:29:56+00:00",
    "checks": [
     {
@@ -16694,6 +16932,14 @@
      "at": "2026-11-13T22:29:56+00:00",
      "result": "robots_unknown",
      "via": "dblp_person_url"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://ischool.utoronto.ca/faculty-profile/javed-mostafa/",
+     "at": "2026-12-15T20:42:27+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "6db687c3a1bb6d55d5ba7c646b5050e977221befea65b406e30bf2968b20e1b4",
+     "quote": "Javed Mostafa Professor Dean, Faculty of Information"
     }
    ],
    "places_checked": [
@@ -16707,43 +16953,26 @@
    "checked_at": "2026-11-13T22:29:56+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://discover.research.utoronto.ca/54363-javed-mostafa",
-   "kind": "pi_homepage",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "https://ischool.utoronto.ca/faculty-profile/javed-mostafa/",
-   "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-   "evidence": {
-    "url": "https://discover.research.utoronto.ca/54363-javed-mostafa",
-    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "https://discover.research.utoronto.ca/54363-javed-mostafa",
+   "rejected_reason": "Official iSchool profile has LinkedIn/X/Facebook and DiscoverResearch links only; the informaticslab.org candidate could not be read (robots disallow) and is not linked from the profile; no other site found.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
     {
-     "source": "school_profile_link",
-     "url": "https://discover.research.utoronto.ca/54363-javed-mostafa",
-     "at": "2026-11-13T22:28:55+00:00",
-     "result": "listed",
-     "anchor": "View DiscoverResearch Profile",
-     "on": "https://ischool.utoronto.ca/faculty-profile/javed-mostafa/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://discover.research.utoronto.ca/54363-javed-mostafa",
-     "at": "2026-11-13T22:28:55+00:00",
-     "result": "listed",
-     "anchor": "Professor Mostafa’s Discover Research profile",
-     "on": "https://ischool.utoronto.ca/faculty-profile/javed-mostafa/"
+     "url": "https://ischool.utoronto.ca/faculty-profile/javed-mostafa/",
+     "sha256": "6db687c3a1bb6d55d5ba7c646b5050e977221befea65b406e30bf2968b20e1b4",
+     "quote": "Javed Mostafa Professor Dean, Faculty of Information"
     }
    ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://discover.research.utoronto.ca/54363-javed-mostafa",
+    "sha256": "422ef21006dd38817db60c2cc1c0e2836843a60876d39ec9378cfde642aeb017",
+    "verified": false,
+    "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   }
   }
  ],
  "pi_keys": [
