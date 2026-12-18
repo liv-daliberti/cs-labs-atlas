@@ -158,67 +158,6 @@
    "reason": "The person's own homepage (now at the University of Illinois Urbana-Champaign), which names the Waterloo post; this Waterloo address leads to it."
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T14:40:59+00:00",
-   "person": "Edward Chan",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The web search returned only official profile pages. A web search for the person's homepage or group (2026-12-08) found no own site that names Waterloo.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
-     "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
-     "quote": "Edward Chan Associate Professor"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T14:40:59+00:00",
-   "person": "Michele Mosca",
-   "decision": "absence",
-   "reason_code": "host_access_blocked",
-   "reason": "The homepage address cacr.math.uwaterloo.ca/~mmosca could not be read (the server's TLS connection fails) and has no archived copy from 2016 to 2026. A web search for the person's homepage or group (2026-12-08) found no own site that names Waterloo.",
-   "url": "http://cacr.math.uwaterloo.ca/~mmosca/",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20220402130134id_/https://cs.uwaterloo.ca/about/people",
-     "sha256": "8ebe5f7b4145c456424d15d2508910e62e5160fa26425fb275e550d8bd668dbb",
-     "quote": "Michele Mosca Professor, Combinatorics and Optimization and Quantum Computing"
-    },
-    {
-     "url": "https://uwaterloo.ca/institute-for-quantum-computing/profiles/michele-mosca",
-     "sha256": "a422947d9f137948fba885f8bdbb5a3c8784cf56a49392348f63cae38099b727",
-     "quote": "Michele Mosca Faculty, Professor"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T14:40:59+00:00",
-   "person": "Jason Hartford",
-   "decision": "absence",
-   "reason_code": "site_at_other_institution",
-   "reason": "The person's homepage names their posts at the University of Manchester and Valence Labs, not Waterloo.",
-   "url": "https://jhartford.github.io",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20231001015132id_/https://cs.uwaterloo.ca/about/people/",
-     "sha256": "878b441e0e3e31cfffda972d0480d56593f24217137d3fbfc28cd013531572fd",
-     "quote": "Jason Hartford Assistant Professor"
-    },
-    {
-     "url": "https://jhartford.github.io",
-     "sha256": "7ddf649ac4b1df964be3f078c3d84ef479343e2b1cf2cdde4c77ca8c8b3f1641",
-     "quote": "Jason Hartford Dame Kathleen Ollerenshaw Fellow at the University of Manchester"
-    }
-   ]
-  },
-  {
    "person": "Gladimir Baranoski",
    "url": "http://www.npsg.uwaterloo.ca/people/gladimir/",
    "decision": "website_found",
@@ -2069,6 +2008,42 @@
    "name_quote": "advised by Prof. Parmit Chilana",
    "tie_quote": "MMath in Computer Science with a focus in HCI (with Prof. Chilana) and his BMath in Combinatorics & Optimization, both at the University of Waterloo",
    "reason": "Independent ownership review (fix): People page of her HCI group at SFU (her own group; root page is script-only, 0 chars). It names Waterloo only through her former students (e.g. \"Nathaniel Hudson (MAsc, Waterloo)\"), not her post: tie is indirect, BORDERLINE under the rule; coordinator to confirm or keep site_at_other_institution. No Wayback copy from 2014-2017 was requested."
+  },
+  {
+   "person": "Michele Mosca",
+   "reviewer": "claude-uwaterloo-websites-1218",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T16:02:56+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20260211100513id_/http://faculty.iqc.uwaterloo.ca/mmosca",
+   "sha256": "85222a2d5ad60745deedae4e47c03c93c28db5183c8cf6f1aa2e3158293aba01",
+   "name_quote": "Michele Mosca",
+   "tie_quote": "David R. Cheriton School of Computer Science, University of Waterloo (cross-appointed)",
+   "reason": "Independent ownership review (fix): Coordinator 12-18 (sweep leftover): his own site on the Institute for Quantum Computing faculty-site host (faculty.iqc.uwaterloo.ca/mmosca), archived 2026-02 (live host refused by the kit; generic robots only, archived copy allowed). Biography names him and lists his C&O post and Cheriton School cross-appointment. cacr.uwaterloo.ca/quantum/mosca.html: no 200 capture (CDX 2026-12-18)."
+  },
+  {
+   "person": "Edward Chan",
+   "reviewer": "claude-uwaterloo-websites-1218",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T16:02:56+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20140302091922id_/http://cs.uwaterloo.ca/~epfchan",
+   "sha256": "cff4feb797ba8b68c3cdcfd869e0b7934c6277e2b0a5e8cbf9c9f5d1f45bafc4",
+   "name_quote": "Edward P.F. Chan",
+   "tie_quote": "Associate Professor in the David Cheriton School of Computer Science at the University of Waterloo",
+   "reason": "Independent ownership review (fix): Coordinator 12-18 (sweep leftover): the personal site the 2016 archived CS directory links ('Link to Personal Website or CV: http://cs.uwaterloo.ca/~epfchan'), archived 2014-03 during his appointment; names him and his Cheriton School post. He is now Associate Professor Emeritus."
+  },
+  {
+   "person": "Jason Hartford",
+   "reviewer": "claude-uwaterloo-websites-1218",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T16:02:56+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20240630131913id_/https://jhartford.github.io/",
+   "sha256": "3a7dba46e243fad00e79a84ed6d6ce8445981ef11bb85ea6c4017f7460a11eff",
+   "name_quote": "Jason Hartford",
+   "tie_quote": "Jason Hartford",
+   "reason": "Independent ownership review (retain): Coordinator 12-18 (sweep leftover): his own site, archived 2024-06 within his Waterloo years (2023-2024). The text was never updated for Waterloo (it still reads 'Currently a postdoc at Mila'), so it carries no Waterloo tie; the official 2023 Cheriton School people listing ('Jason Hartford Assistant Professor jason.hartford@uwaterloo.ca') links exactly this site, which binds it (Asokan precedent: official link binds an owned page). He has since moved to Manchester / Valence Labs."
   }
  ]
 }

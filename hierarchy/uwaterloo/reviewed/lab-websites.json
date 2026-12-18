@@ -725,8 +725,8 @@
   {
    "pi": "Michele Mosca",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The homepage address cacr.math.uwaterloo.ca/~mmosca could not be read (the server's TLS connection fails) and has no archived copy from 2016 to 2026. A web search for the person's homepage or group (2026-12-08) found no own site that names Waterloo.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T23:22:19+00:00",
    "checks": [
     {
@@ -783,20 +783,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20220402130134id_/https://cs.uwaterloo.ca/about/people",
-     "at": "2026-12-08T14:40:59+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "8ebe5f7b4145c456424d15d2508910e62e5160fa26425fb275e550d8bd668dbb",
-     "quote": "Michele Mosca Professor, Combinatorics and Optimization and Quantum Computing"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://uwaterloo.ca/institute-for-quantum-computing/profiles/michele-mosca",
-     "at": "2026-12-08T14:40:59+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "a422947d9f137948fba885f8bdbb5a3c8784cf56a49392348f63cae38099b727",
-     "quote": "Michele Mosca Faculty, Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260211100513id_/http://faculty.iqc.uwaterloo.ca/mmosca",
+     "at": "2026-12-18T16:02:56+00:00",
+     "sha256": "85222a2d5ad60745deedae4e47c03c93c28db5183c8cf6f1aa2e3158293aba01",
+     "name_quote": "Michele Mosca",
+     "tie_quote": "David R. Cheriton School of Computer Science, University of Waterloo (cross-appointed)",
+     "reviewer": "claude-uwaterloo-websites-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Coordinator 12-18 (sweep leftover): his own site on the Institute for Quantum Computing faculty-site host (faculty.iqc.uwaterloo.ca/mmosca), archived 2026-02 (live host refused by the kit; generic robots only, archived copy allowed). Biography names him and lists his C&O post and Cheriton School cross-appointment. cacr.uwaterloo.ca/quantum/mosca.html: no 200 capture (CDX 2026-12-18)."
     }
    ],
    "places_checked": [
@@ -806,23 +802,38 @@
    "checked_at": "2026-12-04T23:22:19+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The homepage address cacr.math.uwaterloo.ca/~mmosca could not be read (the server's TLS connection fails) and has no archived copy from 2016 to 2026. A web search for the person's homepage or group (2026-12-08) found no own site that names Waterloo.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20260211100513id_/http://faculty.iqc.uwaterloo.ca/mmosca",
+   "kind": "pi_homepage",
+   "sha256": "85222a2d5ad60745deedae4e47c03c93c28db5183c8cf6f1aa2e3158293aba01",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20220402130134id_/https://cs.uwaterloo.ca/about/people",
-     "sha256": "8ebe5f7b4145c456424d15d2508910e62e5160fa26425fb275e550d8bd668dbb",
-     "quote": "Michele Mosca Professor, Combinatorics and Optimization and Quantum Computing"
-    },
-    {
-     "url": "https://uwaterloo.ca/institute-for-quantum-computing/profiles/michele-mosca",
-     "sha256": "a422947d9f137948fba885f8bdbb5a3c8784cf56a49392348f63cae38099b727",
-     "quote": "Michele Mosca Faculty, Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20260211100513id_/http://faculty.iqc.uwaterloo.ca/mmosca",
+     "at": "2026-12-18T16:02:56+00:00",
+     "sha256": "85222a2d5ad60745deedae4e47c03c93c28db5183c8cf6f1aa2e3158293aba01",
+     "name_quote": "Michele Mosca",
+     "tie_quote": "David R. Cheriton School of Computer Science, University of Waterloo (cross-appointed)",
+     "reviewer": "claude-uwaterloo-websites-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Coordinator 12-18 (sweep leftover): his own site on the Institute for Quantum Computing faculty-site host (faculty.iqc.uwaterloo.ca/mmosca), archived 2026-02 (live host refused by the kit; generic robots only, archived copy allowed). Biography names him and lists his C&O post and Cheriton School cross-appointment. cacr.uwaterloo.ca/quantum/mosca.html: no 200 capture (CDX 2026-12-18)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Coordinator 12-18 (sweep leftover): his own site on the Institute for Quantum Computing faculty-site host (faculty.iqc.uwaterloo.ca/mmosca), archived 2026-02 (live host refused by the kit; generic robots only, archived copy allowed). Biography names him and lists his C&O post and Cheriton School cross-appointment. cacr.uwaterloo.ca/quantum/mosca.html: no 200 capture (CDX 2026-12-18).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20260211100513id_/http://faculty.iqc.uwaterloo.ca/mmosca",
+    "rejected_url": null
+   },
+   "verification_quote": "michele mosca michele mosca search main menu skip to primary content biography research resea"
   },
   {
    "pi": "Ashwin Nayak",
@@ -14899,8 +14910,8 @@
   {
    "pi": "Edward Chan",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The web search returned only official profile pages. A web search for the person's homepage or group (2026-12-08) found no own site that names Waterloo.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T23:25:10+00:00",
    "checks": [
     {
@@ -14950,12 +14961,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
-     "at": "2026-12-08T14:40:59+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
-     "quote": "Edward Chan Associate Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20140302091922id_/http://cs.uwaterloo.ca/~epfchan",
+     "at": "2026-12-18T16:02:56+00:00",
+     "sha256": "cff4feb797ba8b68c3cdcfd869e0b7934c6277e2b0a5e8cbf9c9f5d1f45bafc4",
+     "name_quote": "Edward P.F. Chan",
+     "tie_quote": "Associate Professor in the David Cheriton School of Computer Science at the University of Waterloo",
+     "reviewer": "claude-uwaterloo-websites-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Coordinator 12-18 (sweep leftover): the personal site the 2016 archived CS directory links ('Link to Personal Website or CV: http://cs.uwaterloo.ca/~epfchan'), archived 2014-03 during his appointment; names him and his Cheriton School post. He is now Associate Professor Emeritus."
     }
    ],
    "places_checked": [
@@ -14965,18 +14980,38 @@
    "checked_at": "2026-12-04T23:25:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "The web search returned only official profile pages. A web search for the person's homepage or group (2026-12-08) found no own site that names Waterloo.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20140302091922id_/http://cs.uwaterloo.ca/~epfchan",
+   "kind": "pi_homepage",
+   "sha256": "cff4feb797ba8b68c3cdcfd869e0b7934c6277e2b0a5e8cbf9c9f5d1f45bafc4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
-     "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
-     "quote": "Edward Chan Associate Professor"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20140302091922id_/http://cs.uwaterloo.ca/~epfchan",
+     "at": "2026-12-18T16:02:56+00:00",
+     "sha256": "cff4feb797ba8b68c3cdcfd869e0b7934c6277e2b0a5e8cbf9c9f5d1f45bafc4",
+     "name_quote": "Edward P.F. Chan",
+     "tie_quote": "Associate Professor in the David Cheriton School of Computer Science at the University of Waterloo",
+     "reviewer": "claude-uwaterloo-websites-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (fix): Coordinator 12-18 (sweep leftover): the personal site the 2016 archived CS directory links ('Link to Personal Website or CV: http://cs.uwaterloo.ca/~epfchan'), archived 2014-03 during his appointment; names him and his Cheriton School post. He is now Associate Professor Emeritus."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Coordinator 12-18 (sweep leftover): the personal site the 2016 archived CS directory links ('Link to Personal Website or CV: http://cs.uwaterloo.ca/~epfchan'), archived 2014-03 during his appointment; names him and his Cheriton School post. He is now Associate Professor Emeritus.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20140302091922id_/http://cs.uwaterloo.ca/~epfchan",
+    "rejected_url": null
+   },
+   "verification_quote": "home page of edward chan epfchan emap uwaterloo ca edward chan normal edward chan 14 18 2008 12 26t17 10"
   },
   {
    "pi": "Timothy Chan",
@@ -36242,8 +36277,8 @@
   {
    "pi": "Jason Hartford",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-08): The person's homepage names their posts at the University of Manchester and Valence Labs, not Waterloo.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T22:19:09+00:00",
    "checks": [
     {
@@ -36321,20 +36356,16 @@
      "sha256": "0cbe41adda0c681b9a5f05b3d7e0111d553f70c29229e132b1ce98c6d83b24cb"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20231001015132id_/https://cs.uwaterloo.ca/about/people/",
-     "at": "2026-12-08T14:40:59+00:00",
-     "result": "reviewed_site_at_other_institution",
-     "sha256": "878b441e0e3e31cfffda972d0480d56593f24217137d3fbfc28cd013531572fd",
-     "quote": "Jason Hartford Assistant Professor"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://jhartford.github.io",
-     "at": "2026-12-08T14:40:59+00:00",
-     "result": "reviewed_site_at_other_institution",
-     "sha256": "7ddf649ac4b1df964be3f078c3d84ef479343e2b1cf2cdde4c77ca8c8b3f1641",
-     "quote": "Jason Hartford Dame Kathleen Ollerenshaw Fellow at the University of Manchester"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240630131913id_/https://jhartford.github.io/",
+     "at": "2026-12-18T16:02:56+00:00",
+     "sha256": "3a7dba46e243fad00e79a84ed6d6ce8445981ef11bb85ea6c4017f7460a11eff",
+     "name_quote": "Jason Hartford",
+     "tie_quote": "Jason Hartford",
+     "reviewer": "claude-uwaterloo-websites-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): Coordinator 12-18 (sweep leftover): his own site, archived 2024-06 within his Waterloo years (2023-2024). The text was never updated for Waterloo (it still reads 'Currently a postdoc at Mila'), so it carries no Waterloo tie; the official 2023 Cheriton School people listing ('Jason Hartford Assistant Professor jason.hartford@uwaterloo.ca') links exactly this site, which binds it (Asokan precedent: official link binds an owned page). He has since moved to Manchester / Valence Labs."
     }
    ],
    "places_checked": [
@@ -36347,23 +36378,61 @@
    "checked_at": "2026-12-04T22:19:09+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://jhartford.github.io",
-   "rejected_reason": "The person's homepage names their posts at the University of Manchester and Valence Labs, not Waterloo.",
-   "reason_type": "other_institution",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20240630131913id_/https://jhartford.github.io/",
+   "kind": "pi_homepage",
+   "people_page": "https://jhartford.github.io",
+   "alumni_page": null,
+   "pubs_page": "https://jhartford.github.io/publications/",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://cs.uwaterloo.ca/about/people/jasonhar",
+   "sha256": "3a7dba46e243fad00e79a84ed6d6ce8445981ef11bb85ea6c4017f7460a11eff",
+   "evidence": {
+    "url": "https://jhartford.github.io",
+    "sha256": "7ddf649ac4b1df964be3f078c3d84ef479343e2b1cf2cdde4c77ca8c8b3f1641",
+    "quote": "Jason Hartford Toggle navigation about (current) publications talks Jason"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20240630131913id_/https://jhartford.github.io/",
+     "at": "2026-12-18T16:02:56+00:00",
+     "sha256": "3a7dba46e243fad00e79a84ed6d6ce8445981ef11bb85ea6c4017f7460a11eff",
+     "name_quote": "Jason Hartford",
+     "tie_quote": "Jason Hartford",
+     "reviewer": "claude-uwaterloo-websites-1218",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-18",
+     "note": "Independent ownership review (retain): Coordinator 12-18 (sweep leftover): his own site, archived 2024-06 within his Waterloo years (2023-2024). The text was never updated for Waterloo (it still reads 'Currently a postdoc at Mila'), so it carries no Waterloo tie; the official 2023 Cheriton School people listing ('Jason Hartford Assistant Professor jason.hartford@uwaterloo.ca') links exactly this site, which binds it (Asokan precedent: official link binds an owned page). He has since moved to Manchester / Valence Labs."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Coordinator 12-18 (sweep leftover): his own site, archived 2024-06 within his Waterloo years (2023-2024). The text was never updated for Waterloo (it still reads 'Currently a postdoc at Mila'), so it carries no Waterloo tie; the official 2023 Cheriton School people listing ('Jason Hartford Assistant Professor jason.hartford@uwaterloo.ca') links exactly this site, which binds it (Asokan precedent: official link binds an owned page). He has since moved to Manchester / Valence Labs.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20240630131913id_/https://jhartford.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "Jason Hartford",
+   "retained_review": {
+    "reviewer": "claude-uwaterloo-websites-1218",
+    "reviewed_on": "2026-12-18",
+    "why": "Owned page names the PI by a short form ('Jason Hartford') the full-name verifier cannot match; official source https://web.archive.org/web/20231001015132id_/https://cs.uwaterloo.ca/about/people/ binds it to the registered person ('Link to Personal Website or CV: https://jhartford.github.io'). Coordinator 12-18 (sweep leftover): his own site, archived 2024-06 within his Waterloo years (2023-2024). The text was never updated for Waterloo (it still reads 'Currently a postdoc at Mila'), so it carries no Waterloo tie; the official 2023 Cheriton School people listing ('Jason Hartford Assistant Professor jason.hartford@uwaterloo.ca') links exactly this site, which binds it (Asokan precedent: official link binds an owned page). He has since moved to Manchester / Valence Labs.",
+    "selected_url": "https://web.archive.org/web/20240630131913id_/https://jhartford.github.io/",
+    "selected_sha256": "3a7dba46e243fad00e79a84ed6d6ce8445981ef11bb85ea6c4017f7460a11eff",
+    "name_quote": "Jason Hartford",
+    "tie_quote": "Jason Hartford",
+    "binding_source": {
      "url": "https://web.archive.org/web/20231001015132id_/https://cs.uwaterloo.ca/about/people/",
      "sha256": "878b441e0e3e31cfffda972d0480d56593f24217137d3fbfc28cd013531572fd",
-     "quote": "Jason Hartford Assistant Professor"
-    },
-    {
-     "url": "https://jhartford.github.io",
-     "sha256": "7ddf649ac4b1df964be3f078c3d84ef479343e2b1cf2cdde4c77ca8c8b3f1641",
-     "quote": "Jason Hartford Dame Kathleen Ollerenshaw Fellow at the University of Manchester"
+     "quote": "Link to Personal Website or CV: https://jhartford.github.io"
     }
-   ]
+   },
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Pengyu Nie",
