@@ -1902,19 +1902,119 @@
   ]
  },
  "Woonghee Tim Huh": {
-  "why_no_period": "Round 3 (D-0195/D-0189): stored ORCID public-record copy holds only a biography line (current title, no employment rows or years). The school capture store holds no dated UBC roster or profile for this PI; no other stored copy gives rank plus year. Not fetched further (ORCID hosts are off limits)."
+  "periods": [
+   {
+    "id": "override_period_s4res_ubc_woonghee_tim_huh",
+    "start": "2009",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-7429-8477/affiliationGroups.json",
+      "sha256": "a802a46d75ee28f5664832f1e0e54a577e8ba8ba28a10c1d668f8703cc905741",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"University of British Columbia\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"BC\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"BC\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T05:37:27",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "kind": "explicit_appointment_statement",
+      "role": "Professor",
+      "school": "University of British Columbia",
+      "start_date_as_entered": "2009-07",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"University of British Columbia\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"BC\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"BC\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"01\",\"year\":\"2009\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ]
+     }
+    ],
+    "note": "D-0195/D-0189 rung 1: the PI's own ORCID employment row (University of British Columbia, Sauder School of Business, role Professor, start 2009-07, no end), read from the affiliationGroups copy stored in schools/ubc/raw/school-captures.sqlite (fetched 2026-12-14T05:37:27; orcid.org not contacted). Round 3 had looked only at the bio copy (public-record.json), which has no rows. Start is the self-entered start year, a lower bound; no end claimed (D-0148).",
+    "reviewed": "s4res_periods_20261217"
+   }
+  ]
  },
  "Christoph Hauert": {
-  "why_no_period": "Round 3 (D-0195/D-0189): stored ORCID public-record copy holds only a biography with the current title, no employment rows or years. The school capture store holds no dated UBC roster or profile for this PI; no other stored copy gives rank plus year. Not fetched further (ORCID hosts are off limits)."
+  "periods": [
+   {
+    "id": "override_period_s4res_ubc_christoph_hauert",
+    "start": "2008",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0002-1239-281X/affiliationGroups.json",
+      "sha256": "59c1ceebd5f384f74739dcbdc6c48d3baa698a2036ae7af6a8cab2781e4da1c1",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"The University of British Columbia\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Vancouver\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"BC\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T05:23:19",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "kind": "explicit_appointment_statement",
+      "role": "Professor",
+      "school": "The University of British Columbia",
+      "start_date_as_entered": "2008-07",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"The University of British Columbia\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Vancouver\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"BC\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"07\",\"day\":\"01\",\"year\":\"2008\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ]
+     }
+    ],
+    "note": "D-0195/D-0189 rung 1: the PI's own ORCID employment row (The University of British Columbia, Mathematics, role Professor, start 2008-07, no end), read from the affiliationGroups copy stored in schools/ubc/raw/school-captures.sqlite (fetched 2026-12-14T05:23:19; orcid.org not contacted). Round 3 had looked only at the bio copy (public-record.json), which has no rows. Start is the self-entered start year, a lower bound; no end claimed (D-0148).",
+    "reviewed": "s4res_periods_20261217"
+   }
+  ]
  },
  "H.F. Machiel Van der Loos": {
   "why_no_period": "Round 3 (D-0195/D-0189): stored page is a retirement notice (Associate Professor Emeritus) with no appointment year; an emeritus year is not an appointment year (D-0197). The school capture store holds no dated UBC roster or profile for this PI; no other stored copy gives rank plus year. Not fetched further (ORCID hosts are off limits)."
  },
  "Roger Tam": {
-  "why_no_period": "Round 3 (D-0195/D-0189): stored own blog gives the current rank without an appointment year (only a 2004 PhD year). The school capture store holds no dated UBC roster or profile for this PI; no other stored copy gives rank plus year. Not fetched further (ORCID hosts are off limits)."
+  "periods": [
+   {
+    "id": "override_period_s4res_ubc_roger_tam",
+    "start": "2021",
+    "end": null,
+    "asof": "2021-01-16",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20210116050529id_/https://blogs.ubc.ca/rogertam/",
+      "sha256": "44bb4c91fd4b24eca79c530c6a216b46a86e66274359046f2ba7a02fedb32842",
+      "quote": "I am an Associate Professor in the UBC Department of Radiology and School of Biomedical Engineering",
+      "observed": "2021-01-16T05:05:29",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "D-0189 rung 2, lower bound: the earliest archived copy of the PI's own UBC-hosted blog (memento 2021-01-16; CDX history of the page tried, nothing earlier) says he is an Associate Professor in the UBC Department of Radiology and School of Biomedical Engineering. No end (D-0148).",
+    "reviewed": "s4res_periods_20261217"
+   }
+  ]
  },
  "J Mark Ansermino": {
-  "why_no_period": "Round 3 (D-0195/D-0189): stored ORCID public-record copy holds only a biography, no employment rows or years. The school capture store holds no dated UBC roster or profile for this PI; no other stored copy gives rank plus year. Not fetched further (ORCID hosts are off limits)."
+  "periods": [
+   {
+    "id": "override_period_s4res_ubc_j_mark_ansermino",
+    "start": "2001",
+    "end": null,
+    "asof": "2026-12-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://orcid.org/0000-0001-8427-2035/affiliationGroups.json",
+      "sha256": "af401829e655004209d37d24237b98a17d13e5be5d5c8b8e9927a0c12a66bc21",
+      "quote": "\"affiliationName\":{\"errors\":[],\"value\":\"University of British Columbia\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Vancouver\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"BC\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+      "observed": "2026-12-14T05:23:55",
+      "json_pointer": "/affiliationGroups/EMPLOYMENT/0/defaultAffiliation",
+      "kind": "explicit_appointment_statement",
+      "role": "Professor",
+      "school": "University of British Columbia",
+      "start_date_as_entered": "2001-08",
+      "quotes": [
+       "\"affiliationName\":{\"errors\":[],\"value\":\"University of British Columbia\",\"required\":true,\"getRequiredMessage\":null},\"city\":{\"errors\":[],\"value\":\"Vancouver\",\"required\":true,\"getRequiredMessage\":null},\"region\":{\"errors\":[],\"value\":\"BC\",\"required\":true,\"getRequiredMessage\":null},\"country\":{\"errors\":[],\"value\":\"CA\",\"required\":true,\"getRequiredMessage\":null},\"roleTitle\":{\"errors\":[],\"value\":\"Professor\",\"required\":true,\"getRequiredMessage\":null}",
+       "\"startDate\":{\"errors\":[],\"month\":\"08\",\"day\":\"23\",\"year\":\"2001\",\"timestamp\":null,\"required\":true,\"getRequiredMessage\":null}"
+      ]
+     }
+    ],
+    "note": "D-0195/D-0189 rung 1: the PI's own ORCID employment row (University of British Columbia, Anesthesiology, Pharmacology & Theraputics, role Professor, start 2001-08, no end), read from the affiliationGroups copy stored in schools/ubc/raw/school-captures.sqlite (fetched 2026-12-14T05:23:55; orcid.org not contacted). Round 3 had looked only at the bio copy (public-record.json), which has no rows. Start is the self-entered start year, a lower bound; no end claimed (D-0148).",
+    "reviewed": "s4res_periods_20261217"
+   }
+  ]
  },
  "Liwei Wang": {
   "periods": [
@@ -1939,9 +2039,51 @@
   ]
  },
  "Peter Black": {
-  "why_no_period": "Round 3 (D-0195/D-0189): stored clinic page gives the current title only. The school capture store holds no dated UBC roster or profile for this PI; no other stored copy gives rank plus year. Not fetched further (ORCID hosts are off limits)."
+  "periods": [
+   {
+    "id": "override_period_s4res_ubc_peter_black",
+    "start": "2016",
+    "end": null,
+    "asof": "2016-07-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160703084532id_/http://www.prostatecentre.com:80/about-us/people/dr-peter-black",
+      "sha256": "13518e6344a39bc976d9ff0e2fd19eee68e19a77f6df25e16f9e97c7d453e6e3",
+      "quote": "Associate Professor, Department of Urologic Sciences, University of British Columbia",
+      "observed": "2016-07-03T08:45:32",
+      "kind": "earliest_dated_official_profile"
+     }
+    ],
+    "note": "D-0189 rung 2, lower bound: the earliest archived copy of the PI's Vancouver Prostate Centre profile page (memento 2016-07-03; CDX history of the page tried, nothing earlier) lists 'Associate Professor, Department of Urologic Sciences, University of British Columbia'; the 2018-02-04 copy lists 'Professor' in the same department. No end (D-0148).",
+    "reviewed": "s4res_periods_20261217"
+   }
+  ]
  },
  "Michael Jeffrey Ward": {
-  "why_no_period": "Round 3 (D-0195/D-0189): stored own page (observed 2024-08) states the position without any appointment year. The school capture store holds no dated UBC roster or profile for this PI; no other stored copy gives rank plus year. Not fetched further (ORCID hosts are off limits)."
+  "periods": [
+   {
+    "id": "override_period_s4res_ubc_michael_jeffrey_ward",
+    "start": "2002",
+    "end": null,
+    "asof": "2002-09-30",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20020930192242id_/http://www.math.ubc.ca:80/~ward/",
+      "sha256": "91f20c066bc3e5a097a847be2c6461177dd79ddfdff04d30ad1317b24a009fc3",
+      "quote": "Michael Jeffrey Ward Position: Professor Member: Institute for Applied Mathematics Office Location: Mathematics Building, 218",
+      "observed": "2002-09-30T19:22:42",
+      "kind": "earliest_dated_official_profile",
+      "quotes": [
+       "Michael Jeffrey Ward Position: Professor Member: Institute for Applied Mathematics Office Location: Mathematics Building, 218",
+       "last modified September 20, 2002"
+      ]
+     }
+    ],
+    "note": "D-0189 rung 2, lower bound: the earliest archived copy of the PI's own page on the UBC Mathematics host (www.math.ubc.ca/~ward/, memento 2002-09-30; CDX history from 1996 tried, nothing earlier; the later personal.math.ubc.ca copies start 2022) gives 'Position: Professor' and 'last modified September 20, 2002'. The page does not spell out the university name; the host is the UBC Department of Mathematics and the same page is the census basis at its later address. No end (D-0148).",
+    "reviewed": "s4res_periods_20261217"
+   }
+  ]
  }
 }
