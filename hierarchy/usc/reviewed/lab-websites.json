@@ -1776,8 +1776,8 @@
   {
    "pi": "Emilio Ferrara",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T18:45:32+00:00",
    "checks": [
     {
@@ -1885,15 +1885,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://emilioferrara.ai/",
-     "at": "2026-12-08T17:30:48+00:00",
-     "sha256": "0993212bbf195a48b8f7eccaee1a5f82f949dc72e30ef8869790c82e83502d32",
-     "name_quote": "Emilio Ferrara",
-     "tie_quote": "Advantage Academic Advantage Led by an active USC faculty, combining deep personal testifying experience",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "http://www.emilio.ferrara.name/",
+     "at": "2026-12-18T09:10:43+00:00",
+     "sha256": "f43c2b178aab4c19cf42282d0cde2fda5a66270b4a3182985178bada553c1988",
+     "name_quote": "A research group of the Machine Intelligence & Data Science (MINDS) initiative · directed by Emilio Ferrara",
+     "tie_quote": "A USC group studying bots, AI safety & human-machine societies.",
+     "reviewer": "claude-s3-1216",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "The official page https://www.cs.usc.edu/directory/faculty/profile/?lname=Ferrara&fname=Emilio (sha c9b34b4a46c9) links 'Personal Website' next to this person to https://emilioferrara.ai/."
+     "reviewed_on": "2026-12-18",
+     "note": "Websites audit r3 fix (2026-12-18): emilioferrara.ai is REGULARITY AI, an expert-witness consulting business, not an academic site. His HUMANS Lab site (www.emilio.ferrara.name, linked from his USC CS profile) is the USC group he directs."
     }
    ],
    "places_checked": [
@@ -1909,46 +1909,36 @@
    "checked_at": "2026-12-04T18:45:32+00:00",
    "students_page_status": "audited",
    "papers_page_status": "page_unparseable",
-   "url": "https://emilioferrara.ai/",
-   "kind": "pi_homepage",
+   "url": "http://www.emilio.ferrara.name/",
+   "kind": "lab_site",
    "people_page": "https://www.emilio.ferrara.name/#people",
    "alumni_page": "https://www.emilio.ferrara.name/alumni/",
    "pubs_page": "https://www.emilio.ferrara.name/publications/",
    "found_via": "web_search_reviewed",
-   "listed_on": "https://www.cs.usc.edu/directory/faculty/profile/?lname=Ferrara&fname=Emilio",
-   "sha256": "0993212bbf195a48b8f7eccaee1a5f82f949dc72e30ef8869790c82e83502d32",
-   "evidence": {
-    "url": "http://www.emilio.ferrara.name/",
-    "sha256": "f43c2b178aab4c19cf42282d0cde2fda5a66270b4a3182985178bada553c1988",
-    "quote": "HUMANS LAB – Emilio Ferrara (Professor of Computer Science at USC) & (HUmans | MAchines"
-   },
+   "sha256": "f43c2b178aab4c19cf42282d0cde2fda5a66270b4a3182985178bada553c1988",
    "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://emilioferrara.ai/",
-     "at": "2026-12-08T17:30:48+00:00",
-     "sha256": "0993212bbf195a48b8f7eccaee1a5f82f949dc72e30ef8869790c82e83502d32",
-     "name_quote": "Emilio Ferrara",
-     "tie_quote": "Advantage Academic Advantage Led by an active USC faculty, combining deep personal testifying experience",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-08",
-     "note": "The official page https://www.cs.usc.edu/directory/faculty/profile/?lname=Ferrara&fname=Emilio (sha c9b34b4a46c9) links 'Personal Website' next to this person to https://emilioferrara.ai/."
-    }
-   ],
+   "official_link_evidence": [],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://www.cs.usc.edu/directory/faculty/profile/?lname=Ferrara&fname=Emilio (sha c9b34b4a46c9) links 'Personal Website' next to this person to https://emilioferrara.ai/.",
+   "verification_reason": "Websites audit r3 fix (2026-12-18): emilioferrara.ai is REGULARITY AI, an expert-witness consulting business, not an academic site. His HUMANS Lab site (www.emilio.ferrara.name, linked from his USC CS profile) is the USC group he directs.",
    "review_prior": {
     "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "http://www.emilio.ferrara.name/",
-    "rejected_url": null
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://emilioferrara.ai/",
+    "sha256": "0993212bbf195a48b8f7eccaee1a5f82f949dc72e30ef8869790c82e83502d32",
+    "verified": true,
+    "unverified_reason": null
    },
-   "verification_quote": "regularity ai emilio ferrara ai expert witness regulatory consulting regularity ai contact dr ferrara decodi"
+   "ownership_review": {
+    "reviewer": "claude-s3-1216",
+    "reviewed_on": "2026-12-18",
+    "source_url": "http://www.emilio.ferrara.name/",
+    "sha256": "f43c2b178aab4c19cf42282d0cde2fda5a66270b4a3182985178bada553c1988",
+    "name_quote": "A research group of the Machine Intelligence & Data Science (MINDS) initiative · directed by Emilio Ferrara",
+    "tie_quote": "A USC group studying bots, AI safety & human-machine societies."
+   }
   },
   {
    "pi": "Panayiotis Georgiou",

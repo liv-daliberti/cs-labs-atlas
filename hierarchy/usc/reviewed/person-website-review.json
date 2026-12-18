@@ -394,18 +394,6 @@
    "reason": "The official page https://www.cs.usc.edu/directory/faculty/profile/?lname=Avestimehr&fname=Salman (sha daeb17eba7d5) links 'USC-Amazon Center for Secure and Trusted Machine Learning (T' next to this person to https://trustedai.usc.edu."
   },
   {
-   "person": "Emilio Ferrara",
-   "url": "https://emilioferrara.ai/",
-   "decision": "website_found",
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T17:30:48+00:00",
-   "sha256": "0993212bbf195a48b8f7eccaee1a5f82f949dc72e30ef8869790c82e83502d32",
-   "name_quote": "Emilio Ferrara",
-   "tie_quote": "Advantage Academic Advantage Led by an active USC faculty, combining deep personal testifying experience",
-   "reason": "The official page https://www.cs.usc.edu/directory/faculty/profile/?lname=Ferrara&fname=Emilio (sha c9b34b4a46c9) links 'Personal Website' next to this person to https://emilioferrara.ai/."
-  },
-  {
    "person": "Satyandra K. Gupta",
    "url": "https://sites.usc.edu/skgupta/",
    "decision": "website_found",
@@ -3290,6 +3278,29 @@
      "reviewer": "claude-s3-1216-websites",
      "reviewed_on": "2026-12-17",
      "reason": "Official USC profile read live 2026-12-17 with its links (Profile links only Google Scholar, no personal or lab site). Two web searches 2026-12-17: (1) person name + USC + homepage/personal website/lab terms; (2) \"Ketan Savla\" USC lab OR group OR \"personal website\". Both returned only USC profile/department pages, CREATE/center pages and third-party aggregators (scholarlink, dblp, academictree); no personal domain, github.io, sites.usc.edu or lab site for this person was found. LIMIT: no Wayback sweep of an old school-hosted homepage was done."
+    }
+   ]
+  },
+  {
+   "person": "Emilio Ferrara",
+   "role": "pi",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-18",
+   "at": "2026-12-18T09:10:43+00:00",
+   "decision": "website_found",
+   "url": "http://www.emilio.ferrara.name/",
+   "sha256": "f43c2b178aab4c19cf42282d0cde2fda5a66270b4a3182985178bada553c1988",
+   "name_quote": "A research group of the Machine Intelligence & Data Science (MINDS) initiative · directed by Emilio Ferrara",
+   "tie_quote": "A USC group studying bots, AI safety & human-machine societies.",
+   "reason": "Websites audit r3 fix (2026-12-18): emilioferrara.ai is REGULARITY AI, an expert-witness consulting business, not an academic site. His HUMANS Lab site (www.emilio.ferrara.name, linked from his USC CS profile) is the USC group he directs.",
+   "superseded_rows": [
+    {
+     "decision": "website_found",
+     "url": "https://emilioferrara.ai/",
+     "sha256": "0993212bbf195a48b8f7eccaee1a5f82f949dc72e30ef8869790c82e83502d32",
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-08",
+     "reason": "The official page https://www.cs.usc.edu/directory/faculty/profile/?lname=Ferrara&fname=Emilio (sha c9b34b4a46c9) links 'Personal Website' next to this person to https://emilioferrara.ai/."
     }
    ]
   }
