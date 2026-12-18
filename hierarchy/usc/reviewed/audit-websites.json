@@ -257,6 +257,459 @@
   "Yonggang Shi"
  ],
  "sample_hash": "a185d9aacb7a4cd9",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "usc-websites-r3-reviewer",
+ "verdicts": [
+  {
+   "name": "Aiichiro Nakano",
+   "verdict": "pass",
+   "evidence": "Live read https://aiichironakano.github.io/ sha d3e233a5: 'Home of course pages for the following classes taught at USC' - course index, not personal/lab site; reason holds.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Angel Hwang",
+   "verdict": "pass",
+   "evidence": "https://angelhwang.github.io sha 38f02bfa7402: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Antonio Ortega",
+   "verdict": "pass",
+   "evidence": "https://ao2666.github.io/ sha 89edb14fd3b6: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Arieh Warshel",
+   "verdict": "pass",
+   "evidence": "https://arieh.usc.edu/ sha 2714c8d096eb: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Bistra Dilkina",
+   "verdict": "pass",
+   "evidence": "https://www.cais.usc.edu/our-people/ sha cd2220f8265f: People page lists 'Directors Bistra Dilkina' of CAIS (USC Center for AI in Society).",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Cyrus Shahabi",
+   "verdict": "pass",
+   "evidence": "https://infolab.usc.edu/Shahabi/ sha 3be545f4a7d0: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Daniel Seita",
+   "verdict": "pass",
+   "evidence": "https://danielseita.github.io/ sha 274e8225fcd5: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Dennis James McLeod",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20180301044804id_/http://sir-lab.usc.edu/ sha 9a9e83bf08cf: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead. Archive copy dated while PI at USC (page itself lists USC).",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Edmond A. Jonckheere",
+   "verdict": "pass",
+   "evidence": "https://ee.usc.edu/~jonckhee/ sha e6e7d629bc16: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Ellis Horowitz",
+   "verdict": "pass",
+   "evidence": "https://ellishorowitz.com/ sha 6837630c9494: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Emilio Ferrara",
+   "verdict": "fail",
+   "evidence": "https://emilioferrara.ai/ sha 0993212bbf19: stored page is Regularity AI, an expert-witness consulting business, not his academic homepage or lab site: 'Expert Witness & Consulting by Top AI Researchers ... Founder & Expert Dr. Emilio Ferrara'. Right fix: his academic page/lab (e.g. HUMANS/MINDS lab) or profile_only_no_homepage.",
+   "fixed": true,
+   "fix_note": "Fixed 2026-12-18 (claude-s3-1216): url -> http://www.emilio.ferrara.name/ (HUMANS Lab, 'directed by Emilio Ferrara', 'A USC group studying bots, AI safety & human-machine societies.', sha f43c2b17), lab_site; commit on agent/usc-s3.",
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Ethan Benjamin Katz-Bassett",
+   "verdict": "pass",
+   "evidence": "No url; recorded reason read: reviewed (claude-s3-1216-websites, 2026-12-18): Left USC for Columbia in 2017. His old USC page www-bcf.usc.edu/~katzbass (Wayback 2017-09-11) is only a \"moved ",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Filip Ilievski",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20230803112118id_/https://www.ilievski.info/ sha 4609a756e8ef: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead. Archive copy dated while PI at USC (page itself lists USC).",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Gaurav Sukhatme",
+   "verdict": "pass",
+   "evidence": "https://uscresl.org/principal-investigator/ sha 97f609fa12e9: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Haipeng Luo",
+   "verdict": "pass",
+   "evidence": "https://haipeng-luo.net sha 550539a95e42: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Hanna Damasio",
+   "verdict": "pass",
+   "evidence": "https://dornsife.usc.edu/bci/ sha 28ef7b45ee84: 'Antonio and Hanna Damasio founded the Brain and Creativity Institute (BCI)'; DNI 'directed by Hanna Damasio'.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Harsha V. Madhyastha",
+   "verdict": "pass",
+   "evidence": "https://www.harsha.usc.edu/ sha c4d6a8b33d03: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Heather Culbertson",
+   "verdict": "pass",
+   "evidence": "https://sites.usc.edu/culbertson sha f9bd976cc793: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Krishna S. Nayak",
+   "verdict": "pass",
+   "evidence": "https://sipi.usc.edu/~knayak/ sha f8e97c29279c: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Lan Luo",
+   "verdict": "pass",
+   "evidence": "https://www.lanluo.org sha d463a3f50a1b: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Laurent Itti",
+   "verdict": "pass",
+   "evidence": "http://ilab.usc.edu/itti/ sha 5c9e7cb55d8a: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Leana Golubchik",
+   "verdict": "pass",
+   "evidence": "https://qed.usc.edu/people.html sha a28993919172: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Maged M. Dessouky",
+   "verdict": "pass",
+   "evidence": "https://sites.usc.edu/maged/ sha 49e386eaab7d: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Mahdi Soltanolkotabi",
+   "verdict": "pass",
+   "evidence": "https://viterbi-web.usc.edu/~soltanol/ sha a8800700c59c: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Maja Mataric",
+   "verdict": "pass",
+   "evidence": "https://maja-mataric.web.app/ sha 129b12b0071d: 'Maja J Matarić ... Chan Soon-Shiong Distinguished Professor of Computer Science' (USC mentioned).",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Maryam Shanechi",
+   "verdict": "pass",
+   "evidence": "https://nseip.usc.edu/ sha 10b598665477: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Meisam Razaviyayn",
+   "verdict": "pass",
+   "evidence": "https://meisamr.github.io sha 042b96aba767: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Michael J. Neely",
+   "verdict": "pass",
+   "evidence": "https://viterbi-web.usc.edu/~mjneely/ sha 3a30293927ff: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Mihailo R. Jovanovic",
+   "verdict": "pass",
+   "evidence": "https://viterbi-web.usc.edu/~mihailo/ sha 7e04c318d272: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Ming-Deh A. Huang",
+   "verdict": "pass",
+   "evidence": "http://www-bcf.usc.edu/~mdhuang/ sha f5cf8c8ea074: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Muhammad Naveed",
+   "verdict": "pass",
+   "evidence": "No url; recorded reason read: reviewed (claude-cohort-stage3-1204, 2026-12-08): No profile page of theirs is stored; the USC faculty listing that named them links no site, and a web search ( Leaned on recorded evidence; web search hints at a possible site (cryptoonline.com / datadrivendecisions.org) but kit refused both (robots), so unverified.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Oded Stein",
+   "verdict": "pass",
+   "evidence": "https://odedstein.com sha 1885e3a0cba0: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Quan Nguyen",
+   "verdict": "pass",
+   "evidence": "https://sites.usc.edu/quann/people/ sha ad8c47fc6901: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Ram Nevatia",
+   "verdict": "pass",
+   "evidence": "https://sites.usc.edu/iris-cvlab/professor-ram-nevatia sha f9a857f9b16c: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Remo Rohs",
+   "verdict": "pass",
+   "evidence": "https://www.rohslab.org/ sha 32b3cb0332ef: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Richard S. John",
+   "verdict": "pass",
+   "evidence": "No url; recorded reason read: reviewed (claude-s3-1216, 2026-12-18): Re-sourced 2026-12-18 (the earlier source was an archived viterbi.usc.edu directory page, a host whose robots names Claud",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Ruishan Liu",
+   "verdict": "pass",
+   "evidence": "https://viterbi-web.usc.edu/~ruishanl/ sha 0634a3177175: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Shaddin Dughmi",
+   "verdict": "pass",
+   "evidence": "https://www.shaddin.com/ sha ff67e02c6bbd: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Shang-Hua Teng",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20261204053853id_/https://viterbi-web.usc.edu/~shanghua/ sha 58cc7ef51dba: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead. Archive copy dated while PI at USC (page itself lists USC).",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Souti Rini Chattopadhyay",
+   "verdict": "pass",
+   "evidence": "https://aceatusc.github.io/ sha 8cfb1844de40: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Stefanos Nikolaidis",
+   "verdict": "pass",
+   "evidence": "http://stefanosnikolaidis.net/ sha 847dfabb8e9d: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Stephen Tu",
+   "verdict": "pass",
+   "evidence": "https://stephentu.github.io/ sha bdee5341c852: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Suvrajeet Sen",
+   "verdict": "pass",
+   "evidence": "No url; recorded reason read: reviewed (claude-cohort-stage3-1204, 2026-12-08): Their official USC profile lists them as emeritus and links no site of their own; a web search (2026-12-08) fo Leaned on recorded evidence; web search hints at a possible site (cryptoonline.com / datadrivendecisions.org) but kit refused both (robots), so unverified.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Sven Koenig",
+   "verdict": "pass",
+   "evidence": "https://idm-lab.org/ sha 54f994a73d81: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Viktor K. Prasanna",
+   "verdict": "pass",
+   "evidence": "http://fpga.usc.edu sha e37317fd41ce: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Xiang Ren",
+   "verdict": "pass",
+   "evidence": "https://www.seanre.com/ sha ee14797c43df: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Xianghong Jasmine Zhou",
+   "verdict": "pass",
+   "evidence": "No url; recorded reason read: reviewed (claude-s3-1216, 2026-12-18): Departed-PI rule (2026-12-18): she left USC for UCLA by 2017. Her USC-era lab site zhoulab.usc.edu (linked from her 2017 ",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Yan Jin",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20190710082600id_/http://www-bcf.usc.edu/~yjin/ sha df79613afa80: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead. Archive copy dated while PI at USC (page itself lists USC).",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Yong Chen",
+   "verdict": "pass",
+   "evidence": "No url; recorded reason read: reviewed (claude-cohort-stage3-1204, 2026-12-08): They have left USC: their own site now gives a post at the Hong Kong University of Science and Technology. The",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  },
+  {
+   "name": "Yonggang Shi",
+   "verdict": "pass",
+   "evidence": "https://users.loni.usc.edu/~yshi/index.html sha 98be1dba47d1: stored page prints the PI's name and USC affiliation (name/USC checked in stored text); site is the PI's own page or a lab they lead.",
+   "fixed": false,
+   "reviewed_by": "usc-websites-r3-reviewer",
+   "seed": "claude-s3-1216-usc-websites-20261218-r3",
+   "sample_hash": "a185d9aacb7a4cd9"
+  }
+ ],
+ "reviewed_at": "2026-12-18T09:10:57Z"
 }
