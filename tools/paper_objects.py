@@ -224,7 +224,7 @@ def _offload(a):
     con = sqlite3.connect(REGISTRY, timeout=120)
     con.executescript(SCHEMA)
     done = {r[0] for r in con.execute('select distinct file from offloaded')}
-    todo = [s for s in shards if f'data/{s}.tar' not in done and (not a.school or s.split('/')[0] in a.school)]
+    todo = [s for s in shards if (a.redo_registered or f'data/{s}.tar' not in done) and (not a.school or s.split('/')[0] in a.school)]
     if a.max_shards:
         todo = todo[:a.max_shards]
     log(f'{len(shards)} shards in the repo, {len(done)} already registered, {len(todo)} to do')
@@ -308,7 +308,9 @@ def _offload(a):
                 f'({sum(x[3] for x in plan_rm) / 2**30:.1f} GiB); totals {T} (dry run)')
             T['freed'] += sum(x[3] for x in plan_rm)
             continue
-        con.executemany('insert or replace into offloaded values (?,?,?,?,?,?,?,?,?,?)', reg)
+        # a row with a verdict replaces; one without never overwrites a recorded verdict (its local copy may be gone)
+        con.executemany('insert or replace into offloaded values (?,?,?,?,?,?,?,?,?,?)', [r for r in reg if r[8]])
+        con.executemany('insert or ignore into offloaded values (?,?,?,?,?,?,?,?,?,?)', [r for r in reg if not r[8]])
         con.commit()                                  # registered (with the quality verdict) BEFORE any local file goes
         T['registered'] += len(reg)
         removed = []
@@ -339,6 +341,8 @@ def main():
     o.add_argument('--max-shards', type=int, default=0)
     o.add_argument('--test-per-batch', type=int, default=10)
     o.add_argument('--school', action='append', help='only these schools (repeatable)')
+    o.add_argument('--redo-registered', action='store_true',
+                   help='also re-check registered shards: copies kept because other links held them can go once those links are gone')
     o.add_argument('--no-keep-licensed', dest='keep_licensed', action='store_false')
     a = ap.parse_args()
     if a.cmd == 'status':
