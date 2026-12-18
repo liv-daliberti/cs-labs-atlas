@@ -32,3 +32,17 @@ Gap years 2020-2022 (gap_year_evidence, D-0151 career spans and dated header cap
 - Not marked searched_no_source: the 48 cse.hust.edu.cn/info news pages were never read, so two full rounds are not met.
 
 Not yet worked (Wayback slot too slow; no mementos found for the exact profile URL): 赵贻竹, 朱建新, 邹德清, 王同洋, 杨天若, 赵峰, 朱虹, 周可, 甘早斌, 李瑞轩, 凌贺飞, 冯君, 付铨, 路松峰.
+
+## 2026-12-18 residue round 2 (HUST-S4RES2-1218, D-0187)
+
+Gate 4 open items 19 -> 0 (13 PI-years marked searched_no_source under D-0191, the rest closed).
+
+Department level (Cyber school, 2020-2022):
+- The Cyber school has no faculty list copy dated 2021 or 2022: cse.hust.edu.cn szdw/js.htm, fjs.htm, js1.htm exist only for 2019-11-19, 2020-08-24 (list body empty) and 2023-03-08; prefix CDX of /szdw, /yjsjy, /rcyj (2020-2023) shows nothing else.
+- One dated list closes 2020 for five PIs: yjsjy/zsjsxx1.htm (招生教师信息, copy 2020-08-24) names 邹德清, 付才, 甘早斌, 赵贻竹, 路松峰, 朱建新. It gives no rank; each PI's rank comes from the own-page and neighbouring-year evidence (owner decision 1).
+- All 48 cse.hust.edu.cn/info news items listed for 2020-2022 were read live through the kit: none names a target PI with a title (鲁宏伟 appears on 2021-01-28 as vote counter, no title).
+- 2025 Cyber list cse.hust.edu.cn/szdw/jcxkpt/fjs_fyjy.htm (copy 2025-03-25) lists 付铨 as 副教授/副研究员, closing the 2025 gap of the CYBER 付铨 row.
+
+Own faculty.hust.edu.cn pages (prefix CDX per slug, year-collapsed; one memento per year closes that year):
+- Closed: 邹德清 2020-2022 (list 2020, own pages 2021-09-18 and 2022-03-17), 王同洋 2021 (2021-01-16), 杨天若 2021 (2021-10-18, Professor, School of Computer Science), 朱虹 2021 (2021-01-16), 周可 2021 (2021-01-16, Professor, 武汉光电国家研究中心), 甘早斌 2020 (list), 路松峰 2020-2021 (list; 2021-09-02 page), 付才 2020 (list), 赵贻竹 2020, 朱建新 2020, 冯君 2025 (own page 2025-12-01, Associate professor, School of Cyber Science and Engineering).
+- Marked searched_no_source (D-0191), with gap_ladder per year: 赵贻竹 2021-22, 朱建新 2021-22, 路松峰 2022, 王同洋 2022, 杨天若 2022, 赵峰 2021, 李瑞轩 2020, 凌贺飞 2022, 付才 2022, 谢雨来 2022, 羌卫中 2022, 汤学明 2021-22, 鲁宏伟 2021-22. No memento of the PI's own page exists for those years and no department source of the year names them.
