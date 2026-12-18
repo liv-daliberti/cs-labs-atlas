@@ -2469,6 +2469,18 @@
     "reviewed_on": "2026-12-18",
     "qualification": "Texas A&M's own 2025-2026 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 701 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Mathematics'. The edition was issued for and in force from the fall 2025 term; it proves calendar 2025 only (the edition's start year)."
    }
+  ],
+  "year_proofs": [
+   {
+    "url": "https://web.archive.org/web/20170421062439id_/http://catalog.tamu.edu:80/graduate/colleges-schools-interdisciplinary/science/mathematics/",
+    "sha256": "13d3a572a3226073cc60da27e8f1f34fd05ef0e7b025e867edc5ab4f6a571b62",
+    "quote": "Efendiev, Yalchin, Professor Mathematics",
+    "observed": "2017-04-21",
+    "supported_appointment_year": 2017,
+    "kind": "reviewed_gap_year:dated_archived_catalog_page",
+    "reviewed_by": "claude-tamu-1218",
+    "basis": "stage-4 targeted fetch 2026-12-18: the graduate catalog's Mathematics faculty list as captured on 2017-04-21 (a same-year listing proves the appointment year); the department's own 2017 faculty pages have no capture"
+   }
   ]
  },
  "Yan Li": {
@@ -4718,6 +4730,47 @@
     "reviewed_by": "claude-tamu-1218",
     "reviewed_on": "2026-12-18",
     "qualification": "Texas A&M's own 2024-2025 Graduate and Professional Catalog (PDF from catalog.tamu.edu/archives/, stored in schools/tamu/raw/school-captures.sqlite `live`), page 723 (pdftotext), lists the PI among the graduate faculty as 'Professor', unit 'Statistics'. The edition was issued for and in force from the fall 2024 term; it proves calendar 2024 only (the edition's start year)."
+   }
+  ],
+  "periods": [
+   {
+    "id": "override_period_tamu_debdeep_pati_2017_2024_move",
+    "start": "2017",
+    "end": "2024",
+    "datePrecision": "year",
+    "asof": "2026-12-18",
+    "evidence": [
+     {
+      "url": "https://pages.stat.wisc.edu/~dpati2/Bio%20%E2%80%93%20Debdeep%20Pati.html",
+      "sha256": "6980cabe2cbe7dc1ff835fe8525986e5ca2b449ef6204b0adf7a870acbe42475",
+      "quote": "prior to being on the faculty at Florida State from 2012-2017, at Texas A&M from 2017-2024 and at UW-Madison from 2024 onwards",
+      "observed": "2026-12-18",
+      "kind": "faculty_start"
+     },
+     {
+      "url": "https://catalog.tamu.edu/archives/2024-2025-graduate.pdf",
+      "sha256": "ef31b226a4a680f67fd11e0f98f77fd5d58c5076c41018f0ebb00562ea4f4c9e",
+      "quote": "Pati, Debdeep, Professor Statistics",
+      "observed": "2024",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://pages.stat.wisc.edu/~dpati2/Bio%20%E2%80%93%20Debdeep%20Pati.html",
+      "sha256": "6980cabe2cbe7dc1ff835fe8525986e5ca2b449ef6204b0adf7a870acbe42475",
+      "quote": "prior to being on the faculty at Florida State from 2012-2017, at Texas A&M from 2017-2024 and at UW-Madison from 2024 onwards",
+      "observed": "2026-12-18",
+      "kind": "faculty_end_moved"
+     },
+     {
+      "url": "https://stat.wisc.edu/2024/09/23/department-of-statistics-bolsters-teaching-and-research-prowess-with-7-new-hires-for-fall-2024/",
+      "sha256": "6f66c6657fcf9357c5b3fe5c585a4e029437021efd6449e5555ab04a7323b89d",
+      "quote": "Before coming to Madison, Professor Depdeep Pati served on the faculty of the Department of Statistics at Texas A&M University for seven years.",
+      "observed": "2026-12-18",
+      "kind": "supporting_announcement"
+     }
+    ],
+    "reviewed": "claude-tamu-1218 2026-12-18",
+    "note": "His own UW-Madison biography dates the TAMU appointment 2017-2024 and the UW-Madison one from 2024; UW-Madison Statistics announced him among its Fall 2024 hires. The TAMU graduate catalog lists him through edition 2024-2025 and not in 2025-2026 (the listing drop, R-PAP-03). The 2026 Arts & Sciences profile feed still carries him: a listing after an evidenced move is a stale page (listingsAfterMove)."
    }
   ]
  },
