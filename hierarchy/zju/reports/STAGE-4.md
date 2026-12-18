@@ -20,3 +20,9 @@ Gate 4 before: 金韬 [2020-2023], 罗浩 [2019-2025]. After: 金韬 [2020, 2021
 - The years the first pass had proven only in `gap_ladder` text are now `gap_year_evidence` items (D-0149): 金韬 2022 and 2023 (ISEE 师资介绍 list captures 2022-08-14 and 2023-04-01, "金韬 教授"); 罗浩 2021, 2023, 2024, 2025 (own card captures, "副教授 ... 航空航天学院").
 - New searches: CDX prefix person.zju.edu.cn/luohao 2019-2022 (only 2021-12-07; the other hits are a different person, luohaoze); mypage.zju.edu.cn/0096016 2019-2022 and person.zju.edu.cn/0096016 2019-2021: 0 captures. The stored cards carry no dated career span with rank (D-0151).
 - Still open: 金韬 2020-2021 (no ISEE list or card capture before 2022); 罗浩 2019, 2020, 2022 (no card capture; no AERO roster stored). A dated 2019-2022 AERO or ISEE roster, or a career-span profile, would close them.
+
+## Searched-no-source sweep (D-0191, 2026-12-17)
+Gate 4 before: 金韬 [2020, 2021], 罗浩 [2019, 2020, 2022]. After: pass (2 PIs marked `searched_no_source`, 3 rounds each).
+- Round 3 for 金韬: ISEE 师资介绍 list (21034 era). The 2020 captures are page shells without names; the 2021 captures (2021-09-18, 10-23, 11-30) hold page 1 of 20 only (names, no ranks) and he is not on it; CDX shows pages 2-20 were not archived in 2020-2021. The 21037 and 21080-21085 unit pages are the login page.
+- Round 3 for 罗浩: the AERO college site is saa.zju.edu.cn; its roster pages are first archived 2023-03 (CDX 2018-2023), so no college roster exists for 2019, 2020 or 2022. His own card is captured only 2021-12-07 and 2023-01-28 in that span.
+- Marked, not closed: 金韬 2020, 2021; 罗浩 2019, 2020, 2022.
