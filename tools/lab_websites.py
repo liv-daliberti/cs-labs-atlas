@@ -697,6 +697,27 @@ def capture_stores(school):
     return [p for p in paths if p.exists()]
 
 
+def js_render_views(school, shas):
+    """[(url, dom_sha256, rendered DOM bytes)] for the asked SHAs from the school capture store's js_render table (tools/js_render_capture.py): the
+    rendered DOM is read only when its bytes hash to the stored dom_sha256, as verified_capture_view does for plain captures."""
+    path = P.data('school-captures.sqlite', school)
+    out = []
+    if not shas or not Path(path).exists():
+        return out
+    with closing(sqlite3.connect(f'file:{path}?mode=ro', uri=True)) as con:
+        if not con.execute("select 1 from sqlite_master where type='table' and name='js_render'").fetchone():
+            return out
+        for sha in sorted(s for s in shas if s):
+            for url, blob in con.execute("select url, dom_zlib from js_render where dom_sha256=? and status in ('ok','not_settled')", (sha,)):
+                try:
+                    dom = zlib.decompress(blob)
+                except (zlib.error, TypeError):
+                    continue
+                if hashlib.sha256(dom).hexdigest() == sha:
+                    out.append((url, sha, dom))
+    return out
+
+
 def wayback_captures(school):
     """{url: (sha256, fetched_at, bytes)} for 200 captures the Wayback slow lane stored for the website queue
     (scratch/own-pages/wayback-captures-<school>-websites.sqlite, tools queue_fetch.py: table cap(url, status, final, body, sha256, fetched))."""
@@ -1130,6 +1151,9 @@ def verify_websites(school, doc, near=None):
                     if view is not None:
                         text[sha] = view
                         bound_urls.setdefault(sha, set()).update(link for u in row[:-1] if u for link in (normalized_link(u), capture_document_link(u)))
+    for url, sha, dom in js_render_views(school, shas):   # a JavaScript-built page rendered with Selenium (owner rule 2026-11-10; ASU 2026-12-17: gsl.lab.asu.edu/people/)
+        text.setdefault(sha, capture_body_view(dom))
+        bound_urls.setdefault(sha, set()).update((normalized_link(url), capture_document_link(url)))
     for url, (sha, _at, body) in wayback_captures(school).items():
         view = verified_capture_view(body, sha)
         if view is not None:
