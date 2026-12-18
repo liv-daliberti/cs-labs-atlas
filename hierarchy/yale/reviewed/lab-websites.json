@@ -2903,8 +2903,8 @@
   {
    "pi": "Minlan Yu",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (claude-s3-1216, 2026-12-14): Her Yale CS homes address (listed as 'Website' on her 2018 cpsc.yale.edu profile) now holds only a redirect notice ('you may want to go to new homepage manually', stored sha 7479aa1e…) pointing to her Harvard site minlanyu.seas.harvard.edu; her site moved with her to Harvard. No Yale-era archived copy was read: Wayback did not answer on 2026-12-18. (Websites audit r1 fail fixed.)",
    "audited_at": "2026-12-14T16:09:20+00:00",
    "checks": [
     {
@@ -2973,6 +2973,22 @@
      "url": "http://www.cs.yale.edu/homes/yu-minlan/",
      "at": "2026-12-14T16:09:20+00:00",
      "result": "site_proven_by_department_listing_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180110154426id_/http://cpsc.yale.edu:80/people/minlan-yu",
+     "at": "2026-12-18T23:46:06+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "c6034f498197a9020d8fe264f64269247e6c7f7469016af9a4d6873840856703",
+     "quote": "Home » People » Minlan Yu Minlan Yu"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://www.cs.yale.edu/homes/yu-minlan/",
+     "at": "2026-12-18T23:46:06+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "7479aa1e8f115c4e7b4c4266d6dc3d507c73f56e7831c857fb3e79a03533eb64",
+     "quote": "you may want to go to new homepage manually"
     }
    ],
    "places_checked": [
@@ -2986,44 +3002,23 @@
    "checked_at": "2026-12-14T16:09:20+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://www.cs.yale.edu/homes/yu-minlan/",
-   "kind": "lab_site",
-   "people_page": null,
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "department_listing_link",
-   "listed_on": "https://cpsc.yale.edu/people/faculty",
-   "sha256": "7479aa1e8f115c4e7b4c4266d6dc3d507c73f56e7831c857fb3e79a03533eb64",
-   "evidence": {
-    "url": "http://www.cs.yale.edu/homes/yu-minlan/",
-    "sha256": "7479aa1e8f115c4e7b4c4266d6dc3d507c73f56e7831c857fb3e79a03533eb64",
-    "quote": "Minlan Yu If your browser doesn't automatically go there within a few"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "coverage": "reason",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "rejected_url": "http://www.cs.yale.edu/homes/yu-minlan/",
+   "rejected_reason": "Her Yale CS homes address (listed as 'Website' on her 2018 cpsc.yale.edu profile) now holds only a redirect notice ('you may want to go to new homepage manually', stored sha 7479aa1e…) pointing to her Harvard site minlanyu.seas.harvard.edu; her site moved with her to Harvard. No Yale-era archived copy was read: Wayback did not answer on 2026-12-18. (Websites audit r1 fail fixed.)",
+   "reason_type": "other_institution",
+   "review_sources": [
     {
-     "source": "department_listing_link",
-     "url": "http://www.cs.yale.edu/homes/yu-minlan/",
-     "at": "2026-12-14T15:46:54+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://cpsc.yale.edu/people/faculty"
+     "url": "https://web.archive.org/web/20180110154426id_/http://cpsc.yale.edu:80/people/minlan-yu",
+     "sha256": "c6034f498197a9020d8fe264f64269247e6c7f7469016af9a4d6873840856703",
+     "quote": "Home » People » Minlan Yu Minlan Yu"
     },
     {
-     "source": "school_profile_link",
      "url": "http://www.cs.yale.edu/homes/yu-minlan/",
-     "at": "2026-12-14T16:09:20+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "http://cpsc.yale.edu/people/minlan-yu",
-     "field": true
+     "sha256": "7479aa1e8f115c4e7b4c4266d6dc3d507c73f56e7831c857fb3e79a03533eb64",
+     "quote": "you may want to go to new homepage manually"
     }
-   ],
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "minlan yu if your browser doesn automatically go there within few seconds you may want to"
+   ]
   },
   {
    "pi": "Dragomir Radev",
