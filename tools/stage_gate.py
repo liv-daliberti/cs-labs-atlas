@@ -130,6 +130,17 @@ def pis_of(key):
             ids = list(dict.fromkeys(v for m in group for v in ([] if not m.get(field) else m[field] if isinstance(m[field], list) else [m[field]])))
             if ids:
                 x[field] = ids
+        if len(group) > 1:
+            # one person's listing years are every merged spelling's years, as the build unions their sources (TAMU 2026-12-18: the graduate
+            # catalog prints legal names, 'Shaoming Huang' 2018/2021/2023 = 'Jeff Huang' of the feed, whose 2021 then read as a gap)
+            x['years_listed'] = sorted({y for m in group for y in m.get('years_listed') or []})
+            rk = {}
+            for m in group:
+                for y, r in (m.get('ranks_by_year') or {}).items():
+                    rk.setdefault(str(y), [])
+                    rk[str(y)] += [v for v in (r if isinstance(r, list) else [r]) if v not in rk[str(y)]]
+            if rk:
+                x['ranks_by_year'] = dict(sorted(rk.items()))
         out.append(x)
     return out
 

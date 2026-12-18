@@ -48,3 +48,18 @@ def test_reviewed_is_pi_row_joins_its_reviewed_merge(monkeypatch):
     monkeypatch.setattr(G.CO, 'section', lambda *a, **k: {'Mojdeh Hedman': dict(is_pi=True, pi_basis=basis)})
     out = {x['name']: x for x in G.pis_of('t')}
     assert sorted(out) == ['Mojdeh Khorsand', 'Wei Chen'] and out['Mojdeh Khorsand']['aliases'] == ['Mojdeh Hedman']
+
+
+def test_a_merged_person_has_every_spelling_listing_years(monkeypatch):
+    # TAMU 2026-12-18: the graduate catalog prints the legal name ('Shaoming Huang' 2018, 2021, 2023) of the feed's 'Jeff Huang'; after the
+    # reviewed merge the person's 2021 is listed, so span_gaps must not report it
+    ev = [dict(url='u', sha256='a' * 64, quote='q')]
+    rows = [census_row('Jeff Huang', collection_person_id='a', years_listed=[2016, 2017, 2018, 2019, 2020, 2022],
+                       ranks_by_year={'2016': ['ladder'], '2022': ['ladder']}),
+            census_row('Shaoming Huang', collection_person_id='b', years_listed=[2018, 2021, 2023], ranks_by_year={'2021': ['ladder'], '2023': ['ladder']})]
+    setup(monkeypatch, rows, [dict(canonical='Jeff Huang', aliases=['Shaoming Huang'], reviewed_by='r', why='w', evidence=ev)])
+    import pihier.names
+    monkeypatch.setattr(pihier.names, '_nick_pairs', lambda: set())   # no nickname table in the test (same-surname rows consult it)
+    (x,) = G.pis_of('t')
+    assert x['years_listed'] == [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]
+    assert G.pi_years(x) == list(range(2016, 2024)) and G.span_gaps(x) == []
