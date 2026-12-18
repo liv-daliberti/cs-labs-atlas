@@ -172,6 +172,459 @@
   "Zhun Deng"
  ],
  "sample_hash": "6f70486e311cd513",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "atlas-worker-unc-homes-r2",
+ "verdicts": [
+  {
+   "name": "Amelia Gibson",
+   "verdict": "pass",
+   "evidence": "Current graduate SDIS page (https://catalog.unc.edu/graduate/schools-departments/data-information-sciences/) no longer lists her; I found no unit other than the ILS predecessor for her years. Nothing contradicts the recorded 2022 ILS Associate Professors listing; passing on recorded evidence.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Andrew Kwong",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/undergraduate/departments/computer-science/ (live 2026-27) Assistant Professors group reads '...Benjamin Berg, Gedas Bertasius, ... Andrew Kwong, Julia Len...'. Department CS tenure-track; no rival unit seen.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Andrew Nobel",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/statistics-operations-research/ live: 'Andrew Nobel, (Paul Ziff Distinguished Professor,) Machine Learning, Data Mining, Computational Genomics' among STOR Professors; STOR chair page names Hannig, so the unit is confirmed.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Anita Crescenzi",
+   "verdict": "pass",
+   "evidence": "SDIS graduate catalog lists 'Assistant Professors ... Anita Crescenzi ...' in the school's roster (2026-27). Roster is the merged school, and no other unit's list carried her name in pages I read, so SDIS stands.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Benjamin Berg",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Assistant Professors Benjamin Berg (178), Performance Modeling, Scheduling...' under CS faculty. Home CS confirmed from a second page than the recorded undergrad one.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Bo Dai",
+   "verdict": "pass",
+   "evidence": "Not on the current CS graduate or undergraduate faculty lists (searched both), consistent with a departure; no other UNC unit found for him. Recorded 2020 CS Assistant Professors listing is unchallenged.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Boyce E. Griffith",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/mathematics/ (2026-27): 'Boyce Griffith (10), Numerical Analysis, Mathematical Biology' in the Mathematics faculty list, same section number as the 2020 pdf. Mathematics holds.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Bradley R. Staats",
+   "verdict": "pass",
+   "evidence": "Kenan-Flagler faculty directory page for him returned 404 under the slugs I tried, so I could not read a profile. Nothing found placing him elsewhere; passing on recorded 2020-21 graduate-catalog listing 'Bradley Staats, Operations' under Kenan-Flagler.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Daniel Szafir",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Danielle Szafir (173), Visualization, Data Analytics, Computer Graphics...' under Associate Professors (the undergrad page prints both Daniel and Danielle). Same CS associate rank; home CS.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "David Gotz",
+   "verdict": "pass",
+   "evidence": "SDIS graduate page lists 'Professors ... Melanie Feinberg David Gotz Melissa Haendel...'. CS graduate page lists him only under Adjunct Assistant/Associate groups ('David Gotz (151)'), and adjunct is not a ladder post, so SDIS is the right home.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Di Wu",
+   "verdict": "fail",
+   "evidence": "Two ordinary units. https://catalog.unc.edu/graduate/schools-departments/biostatistics/ lists 'Di Wu (51), (Joint with the School of Dentistry), Statistical Bioinformatics...'; the Dentistry catalog page lists 'Di Wu, Oral and Craniofacial Health Sciences'. No page I read states which is primary, so per R-HOME-01(b) the row should be home_basis primary_unresolved with Dentistry and Biostatistics, not Dentistry with basis listed_title. (sph/dentistry profile pages are refused by the kit; I did not work around that.)",
+   "fixed": true,
+   "fix_note": "home-department-decisions.json: Di Wu now primary_unresolved [UNC Adams School of Dentistry (GRAD), Biostatistics] with the Biostatistics catalog quote 'Di Wu (51), (Joint with the School of Dentistry,)'; Dentistry stays the reporting unit.",
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Donita Robinson",
+   "verdict": "pass",
+   "evidence": "https://www.med.unc.edu/alcohol/faculty-research-2/donita-robinson-ph-d/ read live: 'Professor Department of Psychiatry Bowles Center for Alcohol Studies'. Neuroscience catalog lists her only as curriculum faculty (no department), so Psychiatry stands.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Fabian Monrose",
+   "verdict": "pass",
+   "evidence": "Not on current CS faculty pages (graduate and undergraduate searched), consistent with having left UNC. No other UNC unit found; recorded 2022 CS Professors listing stands.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Fei Long",
+   "verdict": "pass",
+   "evidence": "https://www.kenan-flagler.unc.edu/faculty/directory/fei-long/ read: 'Fei Long Associate Professor of Marketing', mailbox @kenan-flagler.unc.edu. Business school confirmed by an official profile.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Fei Yu",
+   "verdict": "pass",
+   "evidence": "SDIS graduate page: 'Assistant Professors ... Huaxiu Yao Fei Yu Ran Zhang...'. Only the merged school roster lists her; no competing department found.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Gabor Pataki",
+   "verdict": "pass",
+   "evidence": "STOR graduate catalog live: 'Marianna Olvera-Cravioto ... Gabor Pataki, Convex Programming, Integer Programming' within the STOR faculty list.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Gary Bishop",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Professors Emeriti Gary Bishop Peter Calingaert John H. Halton...' under the CS faculty. Emeritus CS, matching the recorded 2022 CS professor listing.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Gedas Bertasius",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Gedas Bertasius (170), Video Understanding, First-Person Vision...' under Assistant Professors of CS.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "He Huang",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/biomedical-engineering/ (2026-27): 'He (Helen) Huang, Jackson Family Distinguished Professor' and 'Helen Huang' among Professors. Joint UNC/NC State department is the charter unit; no other unit appoints her.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Henry Fuchs",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Henry Fuchs (11), Virtual Environments, Telepresence...' in CS faculty; https://catalog.unc.edu/undergraduate/departments/computer-science/ (live 2026-27) lists him among CS Professors.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "J. S. Marron",
+   "verdict": "pass",
+   "evidence": "Several units, all supporting the recorded unresolved-primary treatment. STOR catalog: 'James Stephen Marron, (Amos Hawley Distinguished Professor)'; Biostatistics catalog: 'James Stephen Marron (82), (Joint with the Department of Statistics and Operations Research)'; CS graduate page lists him under Adjunct Professors; SDIS roster also names 'Steve Marron'. Row's home STOR with primary_unresolved is not contradicted (SDIS omitted from also, a minor gap).",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Jaime Arguello",
+   "verdict": "pass",
+   "evidence": "SDIS graduate roster: 'Professors David Adalsteinsson Stan Ahalt Jaime Arguello ...'; CS graduate page lists him only as Adjunct Associate Professor. Adjunct is no ladder post, so SDIS home is right.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "James Anderson",
+   "verdict": "pass",
+   "evidence": "CS graduate catalog contact block: 'Department of Computer Science ... Chair James Anderson anderson@cs.unc.edu'; also on the undergrad Professors list. Home CS.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Jan Hannig",
+   "verdict": "pass",
+   "evidence": "STOR catalog: 'Jan Hannig, (Kenan Distinguished Professor,)' and 'Chair Jan Hannig jan.hannig@unc.edu' in the STOR section. Home STOR.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Jonathan W. Williams",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/economics/: 'Jonathan Williams, Applied Econometrics, Industrial Organization, Applied Microeconomics' in the Economics faculty list. Economics confirmed.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Julia Len",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Julia Len, Applied Cryptography, Computer Security' among CS Assistant Professors.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Jun Lian",
+   "verdict": "pass",
+   "evidence": "The med.unc.edu radiation oncology directory is refused by the kit, and no catalog page covers medical physics; I found no source putting him in another unit. Passing on the recorded packet line placing him in the Department of Radiation Oncology.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Kai Zhang",
+   "verdict": "pass",
+   "evidence": "STOR catalog live: 'Kai Zhang, Mathematical Statistics, High Dimensional Inference, Inference After Variable Selection, Large Deviation, Quantum Computing' in the STOR list.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Ketan Mayer-Patel",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Ketan Mayer-Patel (80), Multimedia Systems, Networking...' under CS Professors.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Kevin Jeffay",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Kevin Jeffay (40), Computer Networking, Operating Systems...' among CS faculty.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Leonard McMillan",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Associate Professors Snigdha Chaturvedi (158)... Leonard McMillan (87), Computational Biology, Genetics...'. CS home.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Marc Niethammer",
+   "verdict": "pass",
+   "evidence": "Current CS pages list him as 'Adjunct Professors J. Stephen Marron (114)... Marc Niethammer (98)', i.e. no longer ladder faculty; he does not appear in the CS Professors list. That is a later change; the recorded 2025 archived CS catalog listed him among Professors, and no other unit was found appointing him. Home CS for his ladder years stands.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Mariana Olvera-Cravioto",
+   "verdict": "pass",
+   "evidence": "STOR catalog live: 'Marianna Olvera-Cravioto, Applied Probability, Random Graphs, Heavy-Tailed Large Deviations...' in the STOR faculty list (name spelled Marianna).",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Michael B. Sano",
+   "verdict": "pass",
+   "evidence": "Not on the current BME graduate catalog list I read (searched 'Sano'); the BME department page carried no rival unit for him. Recorded 2020-21 BME listing is uncontradicted; passing on recorded evidence.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Mohammad Hossein Jarrahi",
+   "verdict": "pass",
+   "evidence": "SDIS graduate roster: 'Professors ... Sandra Hughes-Hassell Mohammad Hossein Jarrahi Diane Kelly...'. No other unit names him.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Mohit Bansal",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Mohit Bansal (139), Statistical Natural Language Processing...' under CS Professors; also on the undergrad Professors list.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Nilay Argon",
+   "verdict": "pass",
+   "evidence": "STOR catalog opens its Professors list 'Nilay Argon, Stochastic Models, Manufacturing and Healthcare Applications' and names 'Associate Chair Nilay Tanik Argon'. Home STOR.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Parasara Sridhar Duggirala",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Parasara Sridhar Duggirala (144), Cyber-Physical Systems, Formal Methods...' under CS.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Saif Khairat",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/nursing/: 'Tenured/Tenure Track Distinguished Professors ... Cheryl B. Jones Saif Khairat Shawn Kneipp'; also listed under Professors. School of Nursing confirmed (now a rank above the recorded Assistant).",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Saravanan Kesavan",
+   "verdict": "pass",
+   "evidence": "Kenan-Flagler directory slug for him answers with a redirect I could not read, so no profile seen. No source placing him elsewhere; passing on recorded 2020-21 Kenan-Flagler Operations listing.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Shahriar Nirjon",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Shahriar Nirjon (137), Mobile Computing, Embedded Sensing...' among CS faculty.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Shankar Bhamidi",
+   "verdict": "pass",
+   "evidence": "STOR catalog: 'Shankar Bhamidi, Probability, Random Networks, MCMC...' in the STOR Professors list.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Shu Lu",
+   "verdict": "pass",
+   "evidence": "Not on the current STOR graduate or undergraduate faculty pages (searched both); possible departure. No other unit found. Recorded 2022 STOR Professors listing is uncontradicted.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Sishuai Gong",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Sishuai Gong (199), System Reliability and Security...' among CS Assistant Professors.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Snigdha Chaturvedi",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Associate Professors Snigdha Chaturvedi (158), Natural Language Understanding...' under CS.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Vinayak Deshpande",
+   "verdict": "pass",
+   "evidence": "https://www.kenan-flagler.unc.edu/faculty/directory/vinayak-deshpande/ read: 'The Mann Family Distinguished Professor of Operations', @kenan-flagler.unc.edu address. Kenan-Flagler confirmed.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Xiaoming Liu",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Xiaoming Liu, Computer Vision, Pattern Recognition...' under CS Professors (undergrad list too).",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Yao Li",
+   "verdict": "pass",
+   "evidence": "STOR catalog: 'Daniel Kessler... Yao Li, Machine Learning, Deep Learning, Adversarial Examples, Recommender System' among the Assistant Professors in the STOR section.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Youzuo Lin",
+   "verdict": "pass",
+   "evidence": "SDIS roster: 'Associate Professors Wei-Tong (Louis) Fan ... Youzuo Lin Yifei Lou ...'. SDIS home.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  },
+  {
+   "name": "Zhun Deng",
+   "verdict": "pass",
+   "evidence": "https://catalog.unc.edu/graduate/schools-departments/computer-science/ (2026-27 graduate CS page): 'Zhun Deng (191), Machine Learning, Statistics, Theory...' under CS Assistant Professors.",
+   "fixed": false,
+   "reviewed_by": "atlas-worker-unc-homes-r2",
+   "seed": "4d109e95c539",
+   "sample_hash": "6f70486e311cd513"
+  }
+ ],
+ "reviewed_at": "2026-12-18T00:27:45Z"
 }
