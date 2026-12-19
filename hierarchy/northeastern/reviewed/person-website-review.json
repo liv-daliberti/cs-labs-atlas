@@ -1354,23 +1354,6 @@
    ]
   },
   {
-   "person": "Xubo Yue",
-   "reviewer": "claude-northeastern-rework-1218",
-   "reviewed_on": "2026-12-14",
-   "at": "2026-12-19T00:02:07+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Checked 2026-12-18: the stored official profile's outbound links and plain-text addresses (none is the PI's own site); addresses tried: https://www.ece.neu.edu/faculty/yue/ -> REFUSED/BLOCKED; https://www.northeastern.edu/yue/ -> 404; https://www.ccs.neu.edu/home/yue/ -> 302; https://yue.sites.northeastern.edu/ -> REFUSED/BLOCKED. Rework 2026-12-18: One web search 'Xubo Yue Northeastern University homepage OR lab' found only the COE directory and scholar mirrors.",
-   "sources": [
-    {
-     "url": "https://coe.northeastern.edu/people/yue-xubo/",
-     "sha256": "1f1e3decf2313f1750ea9f8d0ce51e9809e605d4c223405a1fb150a5c4edfb78",
-     "quote": "gazines / Xubo Yue Xubo Yue Assistant Professor, Mechanical and Industrial Eng"
-    }
-   ]
-  },
-  {
    "person": "Nasser Fard",
    "reviewer": "claude-northeastern-rework-1218",
    "reviewed_on": "2026-12-14",
@@ -1519,6 +1502,180 @@
    "name_quote": "William Robertson William Robertson Home Research",
    "tie_quote": "I am a Professor of Computer Science at Northeastern University in Boston, MA.",
    "reason": "Independent ownership review (fix): His own homepage on the Khoury home host (found by the 2026-12-18 rework). The page is JavaScript-built; read from a Selenium render in northeastern's js_render table (Slurm 33007600; owner JS-page rule 2026-11-10)."
+  },
+  {
+   "person": "Tina Eliassi-Rad",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "website_found",
+   "url": "https://eliassi.org",
+   "sha256": "85cc64a8bcbe1d2314b4d5203ca5224a076dc196a7c16a39fc498a0591351bc5",
+   "name_quote": "Tina Eliassi-Rad",
+   "tie_quote": "Inaugural Joseph E. Aoun Professor Khoury College of Computer Sciences Northeastern University",
+   "reason": "Independent ownership review (fix): Her own homepage (RADLAB link on it). The Khoury profile https://www.khoury.northeastern.edu/people/tina-eliassi-rad/ (sha bac9f3e8a510cf181b18ca5327d785bd5929cd2a23bdd61d888fef9b2c49cbd7) lists http://eliassi.org as her link. The selected rad-lab URL redirects to the generic NSI labs index. Also stored: https://eliassi.org/radlab.html (sha 374acc65e7443110355a53ef019e26b8be63f5502a82b4cba4632d6f6571f42d)."
+  },
+  {
+   "person": "Xubo Yue",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "website_found",
+   "url": "https://xuboyueneu.github.io/",
+   "sha256": "a50e993bc2031d1d5a6ef11081c555183e3299ce0cca8578bcd19ef053dec455",
+   "name_quote": "Xubo Yue, PhD",
+   "tie_quote": "Assistant Professor · Mechanical & Industrial Engineering · Northeastern University",
+   "reason": "Independent ownership review (fix): Causalytics Lab site, live 2026-12-18; the page links \"NEU Profile\". The existing reason row (profile_only_no_homepage) is wrong. The official COE profile https://coe.northeastern.edu/people/yue-xubo/ (sha 1f1e3decf2313f1750ea9f8d0ce51e9809e605d4c223405a1fb150a5c4edfb78) lists x.yue@northeastern.edu but does not link the site."
+  },
+  {
+   "person": "Yunsi Fei",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "website_found",
+   "url": "https://chest.coe.neu.edu",
+   "sha256": "a4c8dc90a2409e67b6a888abc3abf257ab18bf457cebe372cb4e6169e7b05a1b",
+   "name_quote": "Prof. Yunsi Fei, together with Saion K. Roy and Davis Ranney",
+   "tie_quote": "Northeastern University is now one site of a national consortium",
+   "reason": "Independent ownership review (fix): NU CHEST group site (her NSF IUCRC site, with her students); linked from her COE profile https://coe.northeastern.edu/people/fei-yunsi/ (sha 1c4556d99fed53c3f90a19caf29a666292cb69a79947fd36d129b7c27ce074fc) as \"NU CHEST https://chest.coe.neu.edu\". Her older NUEESS lab site (http://nueess.coe.neu.edu/nueess/index.php/Main_Page, also linked there) did not answer on 2026-12-18 (live fetch timed out). The selected COE news article is not a site."
+  },
+  {
+   "person": "Babak Heydari",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "website_found",
+   "url": "https://magicslab.org/",
+   "sha256": "a6d8d38e19d8ebf6202f0b59322efeb14c21b57f5b9265d74e94220f12aa8657",
+   "name_quote": "Babak Heydari has joined Northeastern's Network Science Institute as Core Faculty",
+   "tie_quote": "Northeastern University Design & Governance of Intelligent Complex Systems",
+   "reason": "Independent ownership review (fix): MAGICS Lab site (he is the director); his COE profile https://coe.northeastern.edu/people/heydari-babak/ links \"Research Lab (MAGICS Lab)\" to sites.google.com/view/magicslab/home (older copy, sha 0f7cf988ececd99adf196fc6a05f0b3260ab9b0a18d1771a0841dce7ae206d26); magicslab.org is the current domain. Selected NSI card is a directory entry."
+  },
+  {
+   "person": "Esteban Moro",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "website_found",
+   "url": "https://www.socialurban.net/",
+   "sha256": "b72a2e4aac2073f2d9f166ece0212c04ef82782388d263e1a228748605cfc23b",
+   "name_quote": "Esteban Moro Director",
+   "tie_quote": "Network Science Institute · Northeastern University",
+   "reason": "Independent ownership review (fix): SUNLab (Social Urban Networks Lab) site, Moro listed as Director; the site was a stored candidate from his NSI profile checks. Selected NSI card is a directory entry."
+  },
+  {
+   "person": "Iacopo Iacopini",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "website_found",
+   "url": "https://iaciac.github.io/",
+   "sha256": "bbb9a6d69abc179618cd6459da5f4bc64184d10d6075d8c82e3790052e3a0dcb",
+   "name_quote": "Search Iacopo Iacopini Iacopo Iacopini Home",
+   "tie_quote": "We are part of the Network Science Institute at Northeastern University London",
+   "reason": "Independent ownership review (fix): Own group site, listed as a link on his NSI profile (https://www.networkscienceinstitute.org/people/iacopo-iacopini, sha 717357b5...). Tie is to NSI at Northeastern University London (a Northeastern campus). Selected NSI card is a directory entry."
+  },
+  {
+   "person": "Alina Lungeanu",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "website_found",
+   "url": "https://www.networkscienceinstitute.org/netlab/team",
+   "sha256": "de90f4f315dcf73516351e694ae9dc3572f84850e244593554f5da0e3384b4a1",
+   "name_quote": "Lab Director Alina Lungeanu Assistant Professor",
+   "tie_quote": "Assistant Professor of Communication Studies in the College of Arts, Media and Design at Northeastern University",
+   "reason": "Independent ownership review (fix): NetLab team page on the NSI site (her own lab, she is Lab Director); lab home is https://www.networkscienceinstitute.org/netlab (sha a401f259916d5ded4cf4c9f58c944c8a87abac184fef1e464ecf3d08faa04eac, does not name her, hence the team page). Hosted on the NSI domain, so owner may judge it a lab page inside an institute site; no separate site found. Selected NSI /people card is a directory entry."
+  },
+  {
+   "person": "Auroop R. Ganguly",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No own or SDS Lab site found. The selected PNNL page is an employer staff card. Checked 2026-12-18: the Khoury, AI and COE profile outbound links (PNNL, Wikipedia, LinkedIn only) and two web searches (full name + SDS Lab Northeastern) which returned only Northeastern profiles, a CV pdf and Wikipedia.",
+   "sources": [
+    {
+     "url": "https://www.khoury.northeastern.edu/people/auroop-ganguly/",
+     "sha256": "9608c983e41df5cb33e507af72bb0723ebea427b0b02316d9d57d9dd4cc8a323",
+     "quote": "Auroop Ganguly Distinguished Professor of Civil and Environmental Engineering, Khoury College Courtesy Appointment"
+    }
+   ]
+  },
+  {
+   "person": "Don Fallis",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No own site. Selected philpeople.org page is a third-party profile card. His old www.ccs.neu.edu/home/fallis/ answers 200 but holds only \"Under Construction\" (stored 2026-12-18, sha 5b61af5839389071550f09631ca7b56b10e46f08b4902317826c3161cbd2b0f7); the Khoury profile links only philpeople. One web search found the CSSH profile and a CV pdf at khoury.northeastern.edu/home/fallis/fallis_vita.pdf (a document, not a site).",
+   "sources": [
+    {
+     "url": "https://www.khoury.northeastern.edu/people/don-fallis/",
+     "sha256": "d43134913655ebc9053e2501faa59a90ab317d4142c57eaab491e11739b4d531",
+     "quote": "Don Fallis (he/him/his) Professor, Jointly Appointed with College of Social Sciences and Humanities"
+    },
+    {
+     "url": "https://www.ccs.neu.edu/home/fallis/",
+     "sha256": "5b61af5839389071550f09631ca7b56b10e46f08b4902317826c3161cbd2b0f7",
+     "quote": "Under Construction"
+    }
+   ]
+  },
+  {
+   "person": "Nick Beauchamp",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No own site found. Selected NSI page is a directory card (its \"Lab website\"/\"Personal website\" anchors point back to the card itself). One web search found only CSSH/NSI/news profiles.",
+   "sources": [
+    {
+     "url": "https://www.networkscienceinstitute.org/people/nick-beauchamp",
+     "sha256": "0e146235c66323054823ec2600b18306602b29a96c1bee3973c2d32819cddaf7",
+     "quote": "Nick Beauchamp is an Associate Professor in the Department of Political Science."
+    }
+   ]
+  },
+  {
+   "person": "Ozlem Ergun",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No site. Stored url is a 2017 archived Georgia Tech ISyE faculty directory entry (other employer, not own site, no pointer to a Northeastern site). Official COE profile has no own-site link; one web search found only Northeastern/Georgia Tech profile pages.",
+   "sources": [
+    {
+     "url": "https://coe.northeastern.edu/people/ergun-ozlem/",
+     "sha256": "7a507c96b0ad5a73f6367155cb22f7f440ec2cdc1fd9f62f19d59ace2a7f27bf",
+     "quote": "Ozlem Ergun COE Distinguished Professor and Associate Chair for Graduate Affairs, Mechanical and Industrial Engineering"
+    }
+   ]
+  },
+  {
+   "person": "Miso Kim",
+   "reviewer": "atlas-worker-afeef8de",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:17:21+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "No own site found. Stored url is a CAMD news article. Official CAMD profile has no own-site link; one web search found only Northeastern profiles.",
+   "sources": [
+    {
+     "url": "https://camd.northeastern.edu/people/miso-kim/",
+     "sha256": "1e78099c04499f6076a6240251e8b14110a1526bfb7529c6f1165524897e29b0",
+     "quote": "is an assistant professor of Experience Design in the Department of Arts + Design at Northeastern University"
+    }
+   ]
   }
  ]
 }
