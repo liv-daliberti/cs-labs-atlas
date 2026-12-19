@@ -74,7 +74,10 @@ APACHE_PERMISSION_403 = re.compile(rb"(?is)<title>\s*403 Forbidden\s*</title>.{0
 APACHE_PERMISSION_MINIMAL = re.compile(
     rb'''(?is)\s*<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2\.0//EN">\s*<html><head>\s*'''
     rb'''<title>403 Forbidden</title>\s*</head><body>\s*<h1>Forbidden</h1>\s*'''
-    rb'''<p>You (?:don't|do not) have permission to access /\S*\s+on this server\.</p>\s*</body></html>\s*''')
+    rb'''<p>You (?:don't|do not) have permission to access (?:/\S*\s+on this server\.|this resource\.)'''
+    # Apache 2.4's default page; MIT's people.csail.mit.edu adds the htaccess note (MIT 2026-12-19: one 403 on a missing ~user path
+    # had closed www.mit.edu, web.mit.edu and people.csail.mit.edu for the whole school)
+    rb'''(?:Server unable to read htaccess file, denying access to be safe)?</p>\s*</body></html>\s*''')
 
 
 CMS_PATH_403_TITLE = re.compile(rb'(?is)<title>[^<]{0,80}(?:access denied|403|forbidden|permissions? issue)[^<]{0,160}</title>')
