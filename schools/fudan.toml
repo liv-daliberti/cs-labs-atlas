@@ -54,7 +54,7 @@ unit_wayback_years = [2016, 2019, 2022]   # D-0147 (applies D-0066): affiliated 
 computing_departments = ["CS"]
 center_units = []
 home_units = {}
-rank_words = {}
+rank_words = {ladder = '教授|(?<!助理)研究员', lecturer = '讲师|助教', emeritus = '退休|荣休', adjunct = '兼职|客座', visiting = '访问'}   # Chinese-only titles of the 2026 rendered CS roster; Fudan's own bilingual list (2016-2019) prints 研究员/Professor, 副研究员/Associate Professor, 青年副研究员/Pre-tenure Associate Professor, 助理研究员/Assistant Researcher
 
 [sweep_check]
 exceptions = []

@@ -11496,10 +11496,32 @@
       "profile": "http://ai.fudan.edu.cn/zk/list.htm",
       "first_observed": "20261210040737",
       "last_observed": "20261210040737"
+     },
+     {
+      "profile": "http://ai.fudan.edu.cn/zk1/list.htm",
+      "first_observed": "20261210040737",
+      "last_observed": "20261210040737"
      }
     ],
     "split": false,
-    "note": "Listing-name continuity only: not a DBLP, OpenAlex, ORCID or paper identity, and not an appointment interval."
+    "note": "Listing-name continuity only: not a DBLP, OpenAlex, ORCID or paper identity, and not an appointment interval.",
+    "second_card": {
+     "why": "The 2026 staff page shows 张凯 twice, with profile pages zk and zk1. Both pages print the title 副教授, 博导 and the same e-mail, so they are one person (was held as an unresolved source profile until 2026-12-19).",
+     "reviewed_by": "claude-easy3-papers-1219",
+     "reviewed_on": "2026-12-19",
+     "evidence": [
+      {
+       "url": "https://ai.fudan.edu.cn/zk/list.htm",
+       "sha256": "9125a7bfb63cdee50f58df1d031b78ba81582d23668ade0d9928a70d47092b82",
+       "quote": "邮件： zhangk@fudan.edu.cn"
+      },
+      {
+       "url": "https://ai.fudan.edu.cn/zk1/list.htm",
+       "sha256": "f72c9b8b31792ad748bb28b36c96545d532a865877481ae9dd6a3905da00b2cc",
+       "quote": "邮件： zhangk@fudan.edu.cn"
+      }
+     ]
+    }
    },
    "evidence": [
     {
@@ -11620,6 +11642,15 @@
      "format": "fudan_cs_rendered_ranked",
      "name_listed": "张凯",
      "profile": "http://ai.fudan.edu.cn/zk/list.htm",
+     "quote": "张凯 [...] 副教授",
+     "receipt_kind": "live_listing"
+    },
+    {
+     "url": "https://cs.fudan.edu.cn/zzjs_39692/list.htm",
+     "sha256": "4473ea12cd8597e6faba67de6d97f35d1a3d4cec641f7091fad4a500220998ed",
+     "format": "fudan_cs_rendered_ranked",
+     "name_listed": "张凯",
+     "profile": "http://ai.fudan.edu.cn/zk1/list.htm",
      "quote": "张凯 [...] 副教授",
      "receipt_kind": "live_listing"
     }
@@ -40108,21 +40139,188 @@
      "receipt_kind": "live_listing"
     }
    ]
-  },
+  }
+ ],
+ "native_pi_merges": [
   {
-   "canonical_name": "张凯 [unresolved source profile zk1]",
-   "identity_status": "source_record_only",
-   "worker": "codex-stage23-all-20261215",
-   "scope": "Only exact retained source observation. Same written name with distinct source profile remains separately unresolved; no physical-person continuation or PI/bibliography identity.",
+   "canonical": "徐扬",
+   "aliases": [
+    "Yang Xu"
+   ],
+   "person_ids": [
+    "fudan_fac_name-71da27cc3083ec07089ae126",
+    "fudan_source_role_a83431b54ea23bc17a"
+   ],
+   "reviewed_by": "claude-easy3-papers-1219",
+   "reviewed_on": "2026-12-19",
+   "gate_counts_once": true,
+   "why": "The Fudan profile page of 徐扬 links https://yangxu.info/, the homepage the census admits Yang Xu from.",
    "evidence": [
     {
-     "url": "https://cs.fudan.edu.cn/zzjs_39692/list.htm",
-     "sha256": "4473ea12cd8597e6faba67de6d97f35d1a3d4cec641f7091fad4a500220998ed",
-     "format": "fudan_cs_rendered_ranked",
-     "name_listed": "张凯",
-     "profile": "http://ai.fudan.edu.cn/zk1/list.htm",
-     "quote": "张凯 [...] 副教授",
-     "receipt_kind": "live_listing"
+     "url": "https://ai.fudan.edu.cn/xy/list.htm",
+     "sha256": "f6fd3817dc6311738aad791e42aed8c34b8b32efd41a9f45395d811ac132521c",
+     "quote": "https://yangxu.info/"
+    },
+    {
+     "url": "https://yangxu.info/",
+     "sha256": "8df7df8ec17ef55646041155c3605645c63fbeb2a07b3e876d5f25ce7c12b492",
+     "quote": "I am the Yaoshihua Chair Professor with the School of Computer Science at Fudan University."
+    }
+   ]
+  },
+  {
+   "canonical": "张源",
+   "aliases": [
+    "Yuan Zhang"
+   ],
+   "person_ids": [
+    "fudan_fac_name-335ddc7943a46f7d5855f631",
+    "fudan_source_role_2c141dd85eac8f1c54"
+   ],
+   "reviewed_by": "claude-easy3-papers-1219",
+   "reviewed_on": "2026-12-19",
+   "gate_counts_once": true,
+   "why": "The Fudan profile page of 张源 links https://yuanxzhang.github.io/, the homepage the census admits Yuan Zhang from.",
+   "evidence": [
+    {
+     "url": "https://ai.fudan.edu.cn/zy_37542/list.htm",
+     "sha256": "cdd296364b25fb13bc0a5c738a20416cee2c2500b04ed7108ffd07ed9533ccf5",
+     "quote": "https://yuanxzhang.github.io/"
+    },
+    {
+     "url": "https://yuanxzhang.github.io/",
+     "sha256": "d49e84d8a3bfefd413d23798534301502532fbdf938e198ee3904467a93beced",
+     "quote": "2022.12~now, Fudan University, School of Computer Science, Professor"
+    }
+   ]
+  },
+  {
+   "canonical": "杨广亮",
+   "aliases": [
+    "Guangliang Yang"
+   ],
+   "person_ids": [
+    "fudan_fac_name-a5ac3858aba18bad69e8a50e",
+    "fudan_source_role_94731076c922f7d5aa"
+   ],
+   "reviewed_by": "claude-easy3-papers-1219",
+   "reviewed_on": "2026-12-19",
+   "gate_counts_once": true,
+   "why": "The Fudan profile page of 杨广亮 links https://yian-lang.net/guangliang, the homepage the census admits Guangliang Yang from.",
+   "evidence": [
+    {
+     "url": "https://ai.fudan.edu.cn/ygl/list.htm",
+     "sha256": "47e8907d5d56c5c423176f89992b7888f2ae9110b74b722668548e71a0b54976",
+     "quote": "https://yian-lang.net/guangliang"
+    },
+    {
+     "url": "https://yian-lang.net/guangliang/",
+     "sha256": "09f08a80c2796edd68720a51e7cca38eba58a37649f93c41c50243dd140f47f3",
+     "quote": "I am an assistant professor in the School of Computer Science at Fudan University"
+    }
+   ]
+  },
+  {
+   "canonical": "张奇",
+   "aliases": [
+    "Qi Zhang"
+   ],
+   "person_ids": [
+    "fudan_fac_name-3ee6a63c5aa242978eee750e",
+    "fudan_source_role_2119aca6f6271967f4"
+   ],
+   "reviewed_by": "claude-easy3-papers-1219",
+   "reviewed_on": "2026-12-19",
+   "gate_counts_once": true,
+   "why": "Fudan's bilingual computer-science staff list writes 张奇/Qi Zhang, professor; Qi Zhang's homepage (qizhang.info) says Professor, Fudan University. One DBLP person: 52/323-1, Fudan University School of Computer Science.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160405030617id_/http://www.cs.fudan.edu.cn/?page_id=351",
+     "sha256": "b6412e78b076a985779cbe6a5ce6b9836ea64e8f9e0329d61031c6307b7021d6",
+     "quote": "张奇/Qi Zhang [...] 副教授/Associate Professor"
+    },
+    {
+     "url": "http://qizhang.info",
+     "sha256": "2ff1679a96cba6c1934ea59f0b568913ec90911d6f635d5ecbade42a5b9ba5e9",
+     "quote": "Qi Zhang Professor Fudan University"
+    }
+   ]
+  },
+  {
+   "canonical": "金城",
+   "aliases": [
+    "Cheng Jin"
+   ],
+   "person_ids": [
+    "fudan_fac_name-288e82a7038fd7aaa42e5538",
+    "fudan_fac_cheng-jin"
+   ],
+   "reviewed_by": "claude-easy3-papers-1219",
+   "reviewed_on": "2026-12-19",
+   "gate_counts_once": true,
+   "why": "The Fudan profile page of 金城 links https://cjinfdu.github.io/, the homepage the census admits Cheng Jin from.",
+   "evidence": [
+    {
+     "url": "https://ai.fudan.edu.cn/jc/list.htm",
+     "sha256": "a163963cb4d827ca640c6dbd55d418f670761ff6eb715eb14d2ae5566a7b26eb",
+     "quote": "https://cjinfdu.github.io/"
+    },
+    {
+     "url": "https://cjinfdu.github.io/en.html",
+     "sha256": "41feb336a095374af8c6bc6d5fd5f2343039baf9945bf893e891ed432f0eed60",
+     "quote": "Cheng JIN Professor"
+    }
+   ]
+  },
+  {
+   "canonical": "张凯",
+   "aliases": [
+    "Kai Zhang"
+   ],
+   "person_ids": [
+    "fudan_fac_name-c50c33e0f05b1d73ad9b72b9",
+    "fudan_fac_kai-zhang"
+   ],
+   "reviewed_by": "claude-easy3-papers-1219",
+   "reviewed_on": "2026-12-19",
+   "gate_counts_once": true,
+   "why": "The School of Data Science page the census admits Kai Zhang from is headed 张凯 and prints zhangk@fudan.edu.cn, the e-mail of the computer-science profile page of 张凯; both name database systems, parallel computing and networked systems. One DBLP person: 55/957-6.",
+   "evidence": [
+    {
+     "url": "https://ai.fudan.edu.cn/zk/list.htm",
+     "sha256": "9125a7bfb63cdee50f58df1d031b78ba81582d23668ade0d9928a70d47092b82",
+     "quote": "zhangk@fudan.edu.cn"
+    },
+    {
+     "url": "https://datascience.fudan.edu.cn/b4/e9/c13398a439529/page.htm",
+     "sha256": "05f86df603966f5504b40b06cf6cd8aca58478cba07e96fc14e1747df4f39ba6",
+     "quote": "Kai Zhang is a Pre-tenure Associate Professor"
+    }
+   ]
+  },
+  {
+   "canonical": "熊赟",
+   "aliases": [
+    "熊贇"
+   ],
+   "person_ids": [
+    "fudan_fac_name-321f94be152891d941b38148",
+    "fudan_fac_name-96eb8fb8671674c5877a2776"
+   ],
+   "reviewed_by": "claude-easy3-papers-1219",
+   "reviewed_on": "2026-12-19",
+   "gate_counts_once": true,
+   "why": "赟 and 贇 are the simplified and the traditional form of one character. The staff lists print 熊赟 until the 2025 site and 熊贇 since; one DBLP person, Yun Xiong 67/4330, Fudan data science.",
+   "evidence": [
+    {
+     "url": "https://ai.fudan.edu.cn/xy_37635/list.htm",
+     "sha256": "af73a05e50386e3f479a5d9463a8dce0dd556d7ed52efc972764fa1a48d4aee8",
+     "quote": "yunx@fudan.edu.cn"
+    },
+    {
+     "url": "https://web.archive.org/web/20250326185055id_/https://cs.fudan.edu.cn/24826/list.htm",
+     "sha256": "888628ec4d052d805fc3a94b10a4a502275eea91e8e90f9eae9e6d47cd7384aa",
+     "quote": "熊赟"
     }
    ]
   }
