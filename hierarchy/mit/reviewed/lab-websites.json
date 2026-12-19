@@ -2156,9 +2156,9 @@
   {
    "pi": "Adam Belay",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:08:37+00:00",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): CSAIL profile person/adam-belay now redirects to ...adam-belay-removed-2026-09-25 (HTTP 410); his people.csail.mit.edu/abelay/ is an empty directory index (stored 71 chars). Search found abelay.me, but that host cannot be read (TLS hostname mismatch / connection reset) and no official page read links it. Wayback did not answer on 2026-12-18. FLAGGED: profile removed 2026-09, he may have left MIT.",
+   "audited_at": "2026-10-30T19:16:16+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -2266,6 +2266,14 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "14e8e92d2c159b3f5c84710aa93a81017a143c1454f34e6b179e9993196b17dc"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.eecs.mit.edu/role/faculty/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "7e1f4a0a894325d36ad667c88024a5f521104ea9f07056a9dd6ccef36f2f409d",
+     "quote": "Adam Belay Associate Professor, [CS] abelay@csail.mit.edu (6"
     }
    ],
    "places_checked": [
@@ -2281,41 +2289,28 @@
    "checked_at": "2026-10-30T19:16:16+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/eecs/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
+    "replaced_url": "https://people.csail.mit.edu/abelay/",
+    "replaced_sha256": "8f2869bcc68e117ba61f9afc547fba03217f61d9b3d4613224c20563cc37d89d",
+    "replaced_kind": "pi_homepage",
+    "found_via": "prior_labpage_pass_2026-10-22",
     "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
     "people_page": null,
     "alumni_page": null,
     "pubs_page": null
    },
-   "url": "https://www.csail.mit.edu/person/adam-belay",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
-   "listed_on": "https://www.eecs.mit.edu/people/adam-belay/",
-   "sha256": "f92c29181f5880c9759d2785c50e15b9a2bbf2bcc5b56c9296a340f6e2021d74",
-   "evidence": {
-    "url": "https://www.csail.mit.edu/person/adam-belay",
-    "sha256": "f92c29181f5880c9759d2785c50e15b9a2bbf2bcc5b56c9296a340f6e2021d74",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
+   "rejected_url": "https://mitcommlab.mit.edu/eecs/",
+   "rejected_reason": "CSAIL profile person/adam-belay now redirects to ...adam-belay-removed-2026-09-25 (HTTP 410); his people.csail.mit.edu/abelay/ is an empty directory index (stored 71 chars). Search found abelay.me, but that host cannot be read (TLS hostname mismatch / connection reset) and no official page read links it. Wayback did not answer on 2026-12-18. FLAGGED: profile removed 2026-09, he may have left MIT.",
+   "reason_type": "access_blocked",
+   "review_sources": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.csail.mit.edu/person/adam-belay",
-     "at": "2026-10-30T19:16:16+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/adam-belay/"
+     "url": "https://www.eecs.mit.edu/role/faculty/",
+     "sha256": "7e1f4a0a894325d36ad667c88024a5f521104ea9f07056a9dd6ccef36f2f409d",
+     "quote": "Adam Belay Associate Professor, [CS] abelay@csail.mit.edu (6"
     }
-   ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   ]
   },
   {
    "pi": "Robert Berwick",
@@ -5277,7 +5272,7 @@
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:09:05+00:00",
+   "audited_at": "2026-10-30T19:18:19+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -5524,6 +5519,18 @@
      "result": "ok_wayback",
      "sha256": "8c1478a29e5188675a797b15edc70bf44a4e845886afa21eb2eb4623e13ccc02",
      "capture_url": "https://web.archive.org/web/20050525162128id_/http://people.csail.mit.edu:80/fredo/Book/people.html"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.csail.mit.edu/fredo/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "a980e9b31503471e0486f9a56d473c99b0f59d4c87b794acb34c934b2b549775",
+     "name_quote": "Frédo Durand E-mail: fredo@mit.edu",
+     "tie_quote": "rédo Durand E-mail: fredo@mit.edu Amar Bose Professor of Computing Computer Grap",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page (\"Frédo Durand\", Amar Bose Professor, MIT). Nickname Fredo/Frédo, so the registered full name is not printed. The CSAIL profile (person/fredo-durand) links it as \"Website\". Anchor \"Website\" on the official page has href http://people.csail.mit.edu/fredo/."
     }
    ],
    "places_checked": [
@@ -5544,41 +5551,67 @@
    "checked_at": "2026-10-30T19:18:39+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/eecs/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "http://www.csail.mit.edu/user/1091",
+   "url": "https://people.csail.mit.edu/fredo/",
    "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.eecs.mit.edu/people/fredo-durand/",
-   "sha256": "e48461a1751a91208385caf938fe28ad2641d2b43a870961d3085d14542fa63b",
+   "sha256": "a980e9b31503471e0486f9a56d473c99b0f59d4c87b794acb34c934b2b549775",
    "evidence": {
-    "url": "http://www.csail.mit.edu/user/1091",
-    "sha256": "e48461a1751a91208385caf938fe28ad2641d2b43a870961d3085d14542fa63b",
+    "url": "https://mitcommlab.mit.edu/eecs/",
+    "sha256": "14e8e92d2c159b3f5c84710aa93a81017a143c1454f34e6b179e9993196b17dc",
     "quote": null
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.csail.mit.edu/user/1091",
-     "at": "2026-10-30T19:18:16+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/fredo-durand/"
+     "source": "web_search_reviewed",
+     "url": "https://people.csail.mit.edu/fredo/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "a980e9b31503471e0486f9a56d473c99b0f59d4c87b794acb34c934b2b549775",
+     "name_quote": "Frédo Durand E-mail: fredo@mit.edu",
+     "tie_quote": "rédo Durand E-mail: fredo@mit.edu Amar Bose Professor of Computing Computer Grap",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page (\"Frédo Durand\", Amar Bose Professor, MIT). Nickname Fredo/Frédo, so the registered full name is not printed. The CSAIL profile (person/fredo-durand) links it as \"Website\". Anchor \"Website\" on the official page has href http://people.csail.mit.edu/fredo/."
     }
    ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "website_note": {
+    "replaced_url": "https://people.csail.mit.edu/fredo/",
+    "replaced_sha256": "a980e9b31503471e0486f9a56d473c99b0f59d4c87b794acb34c934b2b549775",
+    "replaced_kind": "pi_homepage",
+    "found_via": "prior_labpage_pass_2026-10-22",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": "https://people.csail.mit.edu/fredo/student.html",
+    "alumni_page": null,
+    "pubs_page": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Own page (\"Frédo Durand\", Amar Bose Professor, MIT). Nickname Fredo/Frédo, so the registered full name is not printed. The CSAIL profile (person/fredo-durand) links it as \"Website\". Anchor \"Website\" on the official page has href http://people.csail.mit.edu/fredo/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.csail.mit.edu/fredo/",
+    "rejected_url": null
+   },
+   "verification_quote": "Frédo Durand E-mail: fredo@mit.edu",
+   "retained_review": {
+    "reviewer": "atlas-worker-ac5d3b45",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Frédo Durand E-mail: fredo@mit.edu') the full-name verifier cannot match; official source https://www.csail.mit.edu/person/fredo-durand binds it to the registered person ('Website'). Own page (\"Frédo Durand\", Amar Bose Professor, MIT). Nickname Fredo/Frédo, so the registered full name is not printed. The CSAIL profile (person/fredo-durand) links it as \"Website\". Anchor \"Website\" on the official page has href http://people.csail.mit.edu/fredo/.",
+    "selected_url": "https://people.csail.mit.edu/fredo/",
+    "selected_sha256": "a980e9b31503471e0486f9a56d473c99b0f59d4c87b794acb34c934b2b549775",
+    "name_quote": "Frédo Durand E-mail: fredo@mit.edu",
+    "tie_quote": "rédo Durand E-mail: fredo@mit.edu Amar Bose Professor of Computing Computer Grap",
+    "binding_source": {
+     "url": "https://www.csail.mit.edu/person/fredo-durand",
+     "sha256": "ac67b08fd8b91747e01e990bda2511db92f995abb9729d8db5342b07d15e463c",
+     "quote": "Website"
+    }
+   }
   },
   {
    "pi": "William Freeman",
@@ -6497,9 +6530,9 @@
   {
    "pi": "Shafrira Goldwasser",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://www.eecs.mit.edu/role/faculty/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:09:13+00:00",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Own page at Berkeley (www2.eecs.berkeley.edu/Faculty/Homepages/goldwasser.html, stored 200, prints \"Shafi Goldwasser\", no MIT text; nickname Shafi). MIT-years site theory.lcs.mit.edu/~shafi/ : connection refused today; people.csail.mit.edu/shafi/ : HTTP 403 (kit then blocked that host); the CSAIL profile fetch errored. Wayback did not answer on 2026-12-18. FLAGGED: nickname plus no stored official MIT page linking the Berkeley page; owner decision.",
+   "audited_at": "2026-10-31T04:18:40+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -6613,6 +6646,14 @@
      "at": "2026-10-31T04:18:40+00:00",
      "result": "0 captures",
      "frm": 2016
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/goldwasser.html",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "0c6928a186ad10d249a72dd076bbfbfb92d4d400bde3230792a92cad2118e32f",
+     "quote": "Faculty /Shafi Goldwasser Shafi Goldwasser: Faculty Home Page Shafi Goldwasser Profes"
     }
    ],
    "places_checked": [
@@ -6631,18 +6672,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "website_note": {
-    "replaced_url": "http://theory.lcs.mit.edu/~shafi/",
-    "replaced_sha256": "e18cdf2ec8311fc69035b181a5a1af195722ede8fcbf0825c6abed180f422337",
-    "replaced_kind": "pi_homepage",
-    "found_via": "dblp_person_url",
-    "people_page": "http://theory.lcs.mit.edu/~shafi/students.html",
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "rejected_url": "http://theory.lcs.mit.edu/~shafi/",
+   "rejected_reason": "Own page at Berkeley (www2.eecs.berkeley.edu/Faculty/Homepages/goldwasser.html, stored 200, prints \"Shafi Goldwasser\", no MIT text; nickname Shafi). MIT-years site theory.lcs.mit.edu/~shafi/ : connection refused today; people.csail.mit.edu/shafi/ : HTTP 403 (kit then blocked that host); the CSAIL profile fetch errored. Wayback did not answer on 2026-12-18. FLAGGED: nickname plus no stored official MIT page linking the Berkeley page; owner decision.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/goldwasser.html",
+     "sha256": "0c6928a186ad10d249a72dd076bbfbfb92d4d400bde3230792a92cad2118e32f",
+     "quote": "Faculty /Shafi Goldwasser Shafi Goldwasser: Faculty Home Page Shafi Goldwasser Profes"
+    }
+   ]
   },
   {
    "pi": "Polina Golland",
@@ -14680,7 +14719,7 @@
    "status": "found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:11:36+00:00",
+   "audited_at": "2026-10-30T19:23:07+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -14872,6 +14911,18 @@
      "result": "ok",
      "sha256": "a4aded3b8638a8a75adf1190e249fd94ce7c4671eb03037286dfb9bb55873359",
      "capture_url": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.csail.mit.edu/rcm/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "83726e7de6ce4ad3b7d41efd005dcad8ee974ac74d41c2e89f07b120584fcd93",
+     "name_quote": "Rob Miller [high-res version] I work on programming and HCI",
+     "tie_quote": "of Computer Science MIT EECS, MIT CSAIL 45-541H MIT CSAIL 32 Vassar St Cambridge",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page (\"Rob Miller\"); nickname Rob. The CSAIL profile (person/rob-miller) links \"Website\" http://www.mit.edu/~rcm, which answered 302 to people.csail.mit.edu/~rcm (the kit does not follow redirects; the stored people.csail.mit.edu/rcm/ is the page the search shows for it). Group site up.csail.mit.edu (Usable Programming) also stored and names him. Anchor \"Website\" on the official page has href http://www.mit.edu/~rcm."
     }
    ],
    "places_checked": [
@@ -14893,41 +14944,67 @@
    "checked_at": "2026-10-30T19:23:11+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/eecs/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "http://www.csail.mit.edu/user/698",
+   "url": "https://people.csail.mit.edu/rcm/",
    "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.eecs.mit.edu/people/rob-miller/",
-   "sha256": "3904fb5e36867e29f0983ec002f2bb6bd8b7462ea705869baf2a6a5453992d75",
+   "sha256": "83726e7de6ce4ad3b7d41efd005dcad8ee974ac74d41c2e89f07b120584fcd93",
    "evidence": {
-    "url": "http://www.csail.mit.edu/user/698",
-    "sha256": "3904fb5e36867e29f0983ec002f2bb6bd8b7462ea705869baf2a6a5453992d75",
+    "url": "https://mitcommlab.mit.edu/eecs/",
+    "sha256": "14e8e92d2c159b3f5c84710aa93a81017a143c1454f34e6b179e9993196b17dc",
     "quote": null
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.csail.mit.edu/user/698",
-     "at": "2026-10-30T19:23:05+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/rob-miller/"
+     "source": "web_search_reviewed",
+     "url": "https://people.csail.mit.edu/rcm/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "83726e7de6ce4ad3b7d41efd005dcad8ee974ac74d41c2e89f07b120584fcd93",
+     "name_quote": "Rob Miller [high-res version] I work on programming and HCI",
+     "tie_quote": "of Computer Science MIT EECS, MIT CSAIL 45-541H MIT CSAIL 32 Vassar St Cambridge",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page (\"Rob Miller\"); nickname Rob. The CSAIL profile (person/rob-miller) links \"Website\" http://www.mit.edu/~rcm, which answered 302 to people.csail.mit.edu/~rcm (the kit does not follow redirects; the stored people.csail.mit.edu/rcm/ is the page the search shows for it). Group site up.csail.mit.edu (Usable Programming) also stored and names him. Anchor \"Website\" on the official page has href http://www.mit.edu/~rcm."
     }
    ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "website_note": {
+    "replaced_url": "https://up.csail.mit.edu/",
+    "replaced_sha256": "a4aded3b8638a8a75adf1190e249fd94ce7c4671eb03037286dfb9bb55873359",
+    "replaced_kind": "lab_site",
+    "found_via": "prior_labpage_pass_2026-10-22",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": "https://up.csail.mit.edu/",
+    "alumni_page": null,
+    "pubs_page": "https://up.csail.mit.edu/#papers"
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Own page (\"Rob Miller\"); nickname Rob. The CSAIL profile (person/rob-miller) links \"Website\" http://www.mit.edu/~rcm, which answered 302 to people.csail.mit.edu/~rcm (the kit does not follow redirects; the stored people.csail.mit.edu/rcm/ is the page the search shows for it). Group site up.csail.mit.edu (Usable Programming) also stored and names him. Anchor \"Website\" on the official page has href http://www.mit.edu/~rcm.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.csail.mit.edu/rcm/",
+    "rejected_url": null
+   },
+   "verification_quote": "Rob Miller [high-res version] I work on programming and HCI",
+   "retained_review": {
+    "reviewer": "atlas-worker-ac5d3b45",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Rob Miller [high-res version] I work on programming and HCI') the full-name verifier cannot match; official source https://www.csail.mit.edu/person/rob-miller binds it to the registered person ('Website'). Own page (\"Rob Miller\"); nickname Rob. The CSAIL profile (person/rob-miller) links \"Website\" http://www.mit.edu/~rcm, which answered 302 to people.csail.mit.edu/~rcm (the kit does not follow redirects; the stored people.csail.mit.edu/rcm/ is the page the search shows for it). Group site up.csail.mit.edu (Usable Programming) also stored and names him. Anchor \"Website\" on the official page has href http://www.mit.edu/~rcm.",
+    "selected_url": "https://people.csail.mit.edu/rcm/",
+    "selected_sha256": "83726e7de6ce4ad3b7d41efd005dcad8ee974ac74d41c2e89f07b120584fcd93",
+    "name_quote": "Rob Miller [high-res version] I work on programming and HCI",
+    "tie_quote": "of Computer Science MIT EECS, MIT CSAIL 45-541H MIT CSAIL 32 Vassar St Cambridge",
+    "binding_source": {
+     "url": "https://www.csail.mit.edu/person/rob-miller",
+     "sha256": "4e96c842ed4aeb8eb3a20a3c1c8fe28e0540c97d19453dfc41d9daf30ba91500",
+     "quote": "Website"
+    }
+   }
   },
   {
    "pi": "Ankur Moitra",
@@ -31034,9 +31111,9 @@
   {
    "pi": "Erik Hemberg",
    "status": "found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://www.csail.mit.edu/api-proxy/angular-solr?_api_proxy_uri=people&q=%2A%3A%2A&rows=216&start=0&fq%5B%5D=ss_name%3A%22Researchers%22, read 2026-11-07) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:14:12+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-07T21:31:51+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -31115,6 +31192,18 @@
      "result": "ok",
      "sha256": "d15012f787a699ea29625b3ed9d4ff0a327ea4d2c6f156cb1cd1a2e8ccbd2609",
      "capture_url": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://alfagroup.csail.mit.edu/erik",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "f13ea03e182531bdffcdb3ce242654369559ef38e2d1d9b193b7a734ce745fee",
+     "name_quote": "Erik Hemberg, PhD Over 15 years of award-winning expertise i",
+     "tie_quote": "vigation ALFA Lab @ MIT CSAIL Home People Publications Research Join Erik Hember",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): FLAGGED staff/research-scientist: his own page \"Erik Hemberg, PhD\" inside the ALFA Lab (Una-May O'Reilly's group) site, linked as \"Erik Hemberg\" from alfagroup.csail.mit.edu/people (stored). Owner decision whether a group-site page of a research scientist counts."
     }
    ],
    "places_checked": [
@@ -31129,27 +31218,53 @@
    "checked_at": "2026-11-07T21:31:51+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "coverage": "reason",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://alfagroup.csail.mit.edu/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://alfagroup.csail.mit.edu/erik",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "https://alfagroup.csail.mit.edu/publications",
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "f13ea03e182531bdffcdb3ce242654369559ef38e2d1d9b193b7a734ce745fee",
+   "evidence": {
+    "url": "https://alfagroup.csail.mit.edu/",
+    "sha256": "c14704ade497b53dbf8f3aa93454262fd991745aea05919cad751b896454fb40",
+    "quote": null
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://alfagroup.csail.mit.edu/erik",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "f13ea03e182531bdffcdb3ce242654369559ef38e2d1d9b193b7a734ce745fee",
+     "name_quote": "Erik Hemberg, PhD Over 15 years of award-winning expertise i",
+     "tie_quote": "vigation ALFA Lab @ MIT CSAIL Home People Publications Research Join Erik Hember",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): FLAGGED staff/research-scientist: his own page \"Erik Hemberg, PhD\" inside the ALFA Lab (Una-May O'Reilly's group) site, linked as \"Erik Hemberg\" from alfagroup.csail.mit.edu/people (stored). Owner decision whether a group-site page of a research scientist counts."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): FLAGGED staff/research-scientist: his own page \"Erik Hemberg, PhD\" inside the ALFA Lab (Una-May O'Reilly's group) site, linked as \"Erik Hemberg\" from alfagroup.csail.mit.edu/people (stored). Owner decision whether a group-site page of a research scientist counts.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://alfagroup.csail.mit.edu/erik",
+    "rejected_url": null
+   },
+   "verification_quote": "erik hemberg toggle navigation alfa lab mit csail home people publications research join eri"
   },
   {
    "pi": "Karen Sollins",
    "status": "found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://www.csail.mit.edu/api-proxy/angular-solr?_api_proxy_uri=people&q=%2A%3A%2A&rows=216&start=0&fq%5B%5D=ss_name%3A%22Researchers%22, read 2026-11-07) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:14:12+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-07T21:31:52+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -31266,6 +31381,18 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fgroups.csail.mit.edu%2Fana%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-11-07T21:31:52+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://groups.csail.mit.edu/ana/People/Sollins.html",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "cdefe121fd4320becd4c10f14998b334ca0e5584c3b1bffc173a9a5922e01fc8",
+     "name_quote": "Karen Sollins Dr. Karen Sollins received a Bachelor's degree",
+     "tie_quote": "etwork Architecture MIT Computer Science and Artificial Intelligence Lab Home Pe",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): FLAGGED research-affiliate/staff: her page in the Advanced Network Architecture group site (Clark's group, groups.csail.mit.edu/ana/People/Sollins.html, kit fetch 2026-12-18 HTTP 200). The CSAIL profile (research affiliate) links the ANA group page only as a community. Owner decision."
     }
    ],
    "places_checked": [
@@ -31279,20 +31406,42 @@
    "checked_at": "2026-11-07T21:31:52+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "url": "https://groups.csail.mit.edu/ana/People/Sollins.html",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "cdefe121fd4320becd4c10f14998b334ca0e5584c3b1bffc173a9a5922e01fc8",
+   "evidence": {},
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://groups.csail.mit.edu/ana/People/Sollins.html",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "cdefe121fd4320becd4c10f14998b334ca0e5584c3b1bffc173a9a5922e01fc8",
+     "name_quote": "Karen Sollins Dr. Karen Sollins received a Bachelor's degree",
+     "tie_quote": "etwork Architecture MIT Computer Science and Artificial Intelligence Lab Home Pe",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): FLAGGED research-affiliate/staff: her page in the Advanced Network Architecture group site (Clark's group, groups.csail.mit.edu/ana/People/Sollins.html, kit fetch 2026-12-18 HTTP 200). The CSAIL profile (research affiliate) links the ANA group page only as a community. Owner decision."
+    }
+   ],
+   "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://groups.csail.mit.edu/ana/",
-    "replaced_sha256": null,
-    "replaced_kind": "lab_site",
-    "found_via": "prior_labpage_pass_2026-10-22",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): FLAGGED research-affiliate/staff: her page in the Advanced Network Architecture group site (Clark's group, groups.csail.mit.edu/ana/People/Sollins.html, kit fetch 2026-12-18 HTTP 200). The CSAIL profile (research affiliate) links the ANA group page only as a community. Owner decision.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://groups.csail.mit.edu/ana/People/Sollins.html",
+    "rejected_url": null
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "verification_quote": "karen sollins dvanced etwork rchitecture mit computer science and artificial intelligence lab"
   },
   {
    "pi": "Neil Thompson",
@@ -32554,9 +32703,9 @@
   {
    "pi": "Ruth Rosenholtz",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://www.csail.mit.edu/api-proxy/angular-solr?_api_proxy_uri=people&q=*%3A*&rows=216&start=0&fq%5B%5D=ss_name%3A%22Principal%20Investigators%22%20OR%20ss_name%3A%22Core%2FDual%22%20OR%20ss_name%3A%22Associates%22%20OR%20ss_name%3A%22Emeritus%22, read 2026-11-07) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:14:26+00:00",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Her group site persci.mit.edu (Perceptual Science Group; search result persci.mit.edu/people/rosenholtz/) cannot be read: the host's TLS certificate has expired (robots.txt fetch fails with CERTIFICATE_VERIFY_FAILED, so the policy is unreadable). Her CSAIL profile now redirects to ...ruth-rosenholtz-removed-2024-09-05. Wayback did not answer on 2026-12-18. FLAGGED: principal research scientist (staff).",
+   "audited_at": "2026-11-07T21:36:08+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -32625,6 +32774,14 @@
      "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fpersci.mit.edu%2F&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cdigest&collapse=digest",
      "at": "2026-11-07T21:36:08+00:00",
      "result": "wayback_deferred"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.csail.mit.edu/person/ruth-rosenholtz",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "53da381a17dba3d2c52f1c62a813187ccca600a5902f01552a90c5b09299532f",
+     "quote": "ruth-rosenholtz-removed-2024-09-05"
     }
    ],
    "places_checked": [
@@ -32643,18 +32800,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "website_note": {
-    "replaced_url": "http://persci.mit.edu/",
-    "replaced_sha256": null,
-    "replaced_kind": "pi_homepage",
-    "found_via": "prior_labpage_pass_2026-10-22",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "rejected_url": "http://persci.mit.edu/",
+   "rejected_reason": "Her group site persci.mit.edu (Perceptual Science Group; search result persci.mit.edu/people/rosenholtz/) cannot be read: the host's TLS certificate has expired (robots.txt fetch fails with CERTIFICATE_VERIFY_FAILED, so the policy is unreadable). Her CSAIL profile now redirects to ...ruth-rosenholtz-removed-2024-09-05. Wayback did not answer on 2026-12-18. FLAGGED: principal research scientist (staff).",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://www.csail.mit.edu/person/ruth-rosenholtz",
+     "sha256": "53da381a17dba3d2c52f1c62a813187ccca600a5902f01552a90c5b09299532f",
+     "quote": "ruth-rosenholtz-removed-2024-09-05"
+    }
+   ]
   },
   {
    "pi": "Ron Weiss",
@@ -33486,9 +33641,9 @@
   {
    "pi": "Dana Moshkovitz",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): prior_labpage_pass_2026-10-22 https://www.eecs.mit.edu/people/dana-moshkovitz/: http_404; department_listing https://www.csail.mit.edu/csaildirectoryoutput/pi: http_404; department_listing https://www.eecs.mit.edu/people/faculty-advisors: ok; dblp_person_url https://dblp.org/pid/82/3753: no_homepage_url; 1 further dated checks retained.",
-   "audited_at": "2026-11-11T02:14:29+00:00",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Left MIT (CSAIL profile redirects to dana-moshkovitz-removed-2019-12-05). Her own page at UT Austin https://www.cs.utexas.edu/~danama/ (200, names her in full) and its bio page (stored, mentions MIT) are hers; MIT-years site people.csail.mit.edu/dmoshkov/ is not readable (host blocked by the kit after a 403 on people.csail.mit.edu earlier today). Wayback did not answer on 2026-12-18. The UT page is not the MIT-years site; owner decision whether the UT page counts with the bio-page MIT mention (https://www.cs.utexas.edu/~danama/bio.htm sha 7cd2dcd55a52...).",
+   "audited_at": "2026-10-31T04:19:11+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -33530,6 +33685,14 @@
      "url": null,
      "at": "2026-10-31T04:19:11+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.cs.utexas.edu/~danama/bio.htm",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_site_at_other_institution",
+     "sha256": "7cd2dcd55a52a4313ac67044feebe7bd2f80186ac85c6cf3c0046aa6f7b48f16",
+     "quote": "Dana Moshkovitz is a professor of Computer Science at the Un"
     }
    ],
    "places_checked": [
@@ -33544,9 +33707,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked (2026-10-22 pass: At UT Austin since 2017; No lab members page found on the PI's site(s) (EECS/CSAIL profile and personal pages checked).)",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Left MIT (CSAIL profile redirects to dana-moshkovitz-removed-2019-12-05). Her own page at UT Austin https://www.cs.utexas.edu/~danama/ (200, names her in full) and its bio page (stored, mentions MIT) are hers; MIT-years site people.csail.mit.edu/dmoshkov/ is not readable (host blocked by the kit after a 403 on people.csail.mit.edu earlier today). Wayback did not answer on 2026-12-18. The UT page is not the MIT-years site; owner decision whether the UT page counts with the bio-page MIT mention (https://www.cs.utexas.edu/~danama/bio.htm sha 7cd2dcd55a52...).",
+   "review_sources": [
+    {
+     "url": "https://www.cs.utexas.edu/~danama/bio.htm",
+     "sha256": "7cd2dcd55a52a4313ac67044feebe7bd2f80186ac85c6cf3c0046aa6f7b48f16",
+     "quote": "Dana Moshkovitz is a professor of Computer Science at the Un"
+    }
+   ]
   },
   {
    "pi": "Dirk Englund",
@@ -33945,9 +34115,9 @@
   {
    "pi": "YuFeng (Kevin) Chen",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:14:34+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-30T19:39:11+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -34095,6 +34265,18 @@
      "result": "ok",
      "sha256": "54990014645ca0b8db518de30bbb7b3717600b68062d15470c1a2f9d755c1894",
      "capture_url": null
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://smrl.mit.edu/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "eb46724d5bf70b3764a44b4bdeb6e4ce8605e8e07e39bc77eecd5b55d219d0c6",
+     "name_quote": "Research Group of Professor Kevin Chen",
+     "tie_quote": "Skip to content Soft and Micro Robotics Laboratory Research Group of Professor K",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Soft and Micro Robotics Laboratory, \"Research Group of Professor Kevin Chen\"; nickname Kevin, so the full registered name is not printed. The RLE profile (people/yufeng-chen) links the lab; http://www.rle.mit.edu/smrl/ answers 301 to https://smrl.mit.edu/. Anchor \"Soft and Micro Robotics Laboratory\" on the official page has href http://www.rle.mit.edu/smrl/."
     }
    ],
    "places_checked": [
@@ -34114,41 +34296,67 @@
    "checked_at": "2026-10-30T19:39:11+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/eecs/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "https://www.rle.mit.edu/smrl/",
-   "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "url": "https://smrl.mit.edu/",
+   "kind": "lab_site",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.eecs.mit.edu/people/yufeng-kevin-chen/",
-   "sha256": "ad223849c67cb4303e204bb30445087290e86aa4881d6c246685e41644060956",
+   "sha256": "eb46724d5bf70b3764a44b4bdeb6e4ce8605e8e07e39bc77eecd5b55d219d0c6",
    "evidence": {
-    "url": "https://www.rle.mit.edu/smrl/",
-    "sha256": "ad223849c67cb4303e204bb30445087290e86aa4881d6c246685e41644060956",
+    "url": "https://mitcommlab.mit.edu/eecs/",
+    "sha256": "14e8e92d2c159b3f5c84710aa93a81017a143c1454f34e6b179e9993196b17dc",
     "quote": null
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.rle.mit.edu/smrl/",
-     "at": "2026-10-30T19:37:32+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/yufeng-kevin-chen/"
+     "source": "web_search_reviewed",
+     "url": "https://smrl.mit.edu/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "eb46724d5bf70b3764a44b4bdeb6e4ce8605e8e07e39bc77eecd5b55d219d0c6",
+     "name_quote": "Research Group of Professor Kevin Chen",
+     "tie_quote": "Skip to content Soft and Micro Robotics Laboratory Research Group of Professor K",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Soft and Micro Robotics Laboratory, \"Research Group of Professor Kevin Chen\"; nickname Kevin, so the full registered name is not printed. The RLE profile (people/yufeng-chen) links the lab; http://www.rle.mit.edu/smrl/ answers 301 to https://smrl.mit.edu/. Anchor \"Soft and Micro Robotics Laboratory\" on the official page has href http://www.rle.mit.edu/smrl/."
     }
    ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "website_note": {
+    "replaced_url": "https://smrl.mit.edu/",
+    "replaced_sha256": "eb46724d5bf70b3764a44b4bdeb6e4ce8605e8e07e39bc77eecd5b55d219d0c6",
+    "replaced_kind": "lab_site",
+    "found_via": "prior_labpage_pass_2026-10-22",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": "https://smrl.mit.edu/people/",
+    "alumni_page": null,
+    "pubs_page": "https://smrl.mit.edu/publications/"
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Soft and Micro Robotics Laboratory, \"Research Group of Professor Kevin Chen\"; nickname Kevin, so the full registered name is not printed. The RLE profile (people/yufeng-chen) links the lab; http://www.rle.mit.edu/smrl/ answers 301 to https://smrl.mit.edu/. Anchor \"Soft and Micro Robotics Laboratory\" on the official page has href http://www.rle.mit.edu/smrl/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://smrl.mit.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "Research Group of Professor Kevin Chen",
+   "retained_review": {
+    "reviewer": "atlas-worker-ac5d3b45",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Research Group of Professor Kevin Chen') the full-name verifier cannot match; official source https://www.rle.mit.edu/people/yufeng-chen/ binds it to the registered person ('Soft and Micro Robotics Laboratory'). Soft and Micro Robotics Laboratory, \"Research Group of Professor Kevin Chen\"; nickname Kevin, so the full registered name is not printed. The RLE profile (people/yufeng-chen) links the lab; http://www.rle.mit.edu/smrl/ answers 301 to https://smrl.mit.edu/. Anchor \"Soft and Micro Robotics Laboratory\" on the official page has href http://www.rle.mit.edu/smrl/.",
+    "selected_url": "https://smrl.mit.edu/",
+    "selected_sha256": "eb46724d5bf70b3764a44b4bdeb6e4ce8605e8e07e39bc77eecd5b55d219d0c6",
+    "name_quote": "Research Group of Professor Kevin Chen",
+    "tie_quote": "Skip to content Soft and Micro Robotics Laboratory Research Group of Professor K",
+    "binding_source": {
+     "url": "https://www.rle.mit.edu/people/yufeng-chen/",
+     "sha256": "252fa59f43e4a91dd142f3963277929378cbaab4c364c29be3e59fa6e96705b3",
+     "quote": "Soft and Micro Robotics Laboratory"
+    }
+   }
   },
   {
    "pi": "William D. Oliver",
@@ -36025,10 +36233,10 @@
   },
   {
    "pi": "Alexandre Megretski",
-   "status": "found",
+   "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-11-11T02:14:43+00:00",
+   "audited_at": "2026-10-31T04:19:12+00:00",
    "checks": [
     {
      "source": "prior_labpage_pass_2026-10-22",
@@ -36214,6 +36422,18 @@
      "at": "2026-10-31T04:19:12+00:00",
      "result": "ok_wayback",
      "sha256": "b11ef470d2b2a47d6d6a85035d3817f605bc0874b9f5df529308783b73abcca6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.mit.edu/~ameg/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "41ab0e13fa7369aa10dfa502b9b7702eb5480ada613d7bf20051419d40b1a8f1",
+     "name_quote": "Alexandre MEGRETSKI",
+     "tie_quote": "Information Email: ameg@mit.edu Office: Massachusetts Institute of Technology 7",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page, printed \"Alexandre MEGRETSKI\" (upper-case surname). The IDSS profile links it as \"Website >\". The LIDS card (lids.mit.edu/people/faculty/megretski-alex.html) now redirects to the people index and is not used. Anchor \"Website >\" on the official page has href http://www.mit.edu/~ameg/."
     }
    ],
    "places_checked": [
@@ -36229,43 +36449,69 @@
     "wayback_cdx:58 captures"
    ],
    "checked_at": "2026-10-31T04:19:12+00:00",
-   "students_page_status": "no_people_section",
-   "papers_page_status": "no_pubs_page",
-   "coverage": "website",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "website_note": {
-    "replaced_url": "https://mitcommlab.mit.edu/eecs/",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "http://lids.mit.edu/people/faculty/megretski-alex.html",
+   "students_page_status": "pending_review",
+   "papers_page_status": "pending_review",
+   "url": "https://www.mit.edu/~ameg/",
    "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.eecs.mit.edu/people/alexandre-megretski/",
-   "sha256": "b4c989c22a29d5620fdc587a362a63fed91f9b1de09250e6f53d2d3c1b0b94b9",
+   "sha256": "41ab0e13fa7369aa10dfa502b9b7702eb5480ada613d7bf20051419d40b1a8f1",
    "evidence": {
-    "url": "http://lids.mit.edu/people/faculty/megretski-alex.html",
-    "sha256": "b4c989c22a29d5620fdc587a362a63fed91f9b1de09250e6f53d2d3c1b0b94b9",
+    "url": "https://mitcommlab.mit.edu/eecs/",
+    "sha256": "14e8e92d2c159b3f5c84710aa93a81017a143c1454f34e6b179e9993196b17dc",
     "quote": null
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://lids.mit.edu/people/faculty/megretski-alex.html",
-     "at": "2026-10-31T04:19:12+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/alexandre-megretski/"
+     "source": "web_search_reviewed",
+     "url": "https://www.mit.edu/~ameg/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "41ab0e13fa7369aa10dfa502b9b7702eb5480ada613d7bf20051419d40b1a8f1",
+     "name_quote": "Alexandre MEGRETSKI",
+     "tie_quote": "Information Email: ameg@mit.edu Office: Massachusetts Institute of Technology 7",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page, printed \"Alexandre MEGRETSKI\" (upper-case surname). The IDSS profile links it as \"Website >\". The LIDS card (lids.mit.edu/people/faculty/megretski-alex.html) now redirects to the people index and is not used. Anchor \"Website >\" on the official page has href http://www.mit.edu/~ameg/."
     }
    ],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "website_note": {
+    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28megretski+AND+%28alexandre+OR+alexander%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.issued%2CASC",
+    "replaced_sha256": "a331319f07a6c5b0a5e0025462abf3a077dbd828f3d824764c6ece5f6944be21",
+    "replaced_kind": "pi_homepage",
+    "found_via": "pi_evidence_url",
+    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
+    "people_page": null,
+    "alumni_page": null,
+    "pubs_page": null
+   },
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Own page, printed \"Alexandre MEGRETSKI\" (upper-case surname). The IDSS profile links it as \"Website >\". The LIDS card (lids.mit.edu/people/faculty/megretski-alex.html) now redirects to the people index and is not used. Anchor \"Website >\" on the official page has href http://www.mit.edu/~ameg/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.mit.edu/~ameg/",
+    "rejected_url": null
+   },
+   "verification_quote": "Alexandre MEGRETSKI",
+   "retained_review": {
+    "reviewer": "atlas-worker-ac5d3b45",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Alexandre MEGRETSKI') the full-name verifier cannot match; official source https://idss.mit.edu/staff/alexandre-megretski/ binds it to the registered person ('Website >'). Own page, printed \"Alexandre MEGRETSKI\" (upper-case surname). The IDSS profile links it as \"Website >\". The LIDS card (lids.mit.edu/people/faculty/megretski-alex.html) now redirects to the people index and is not used. Anchor \"Website >\" on the official page has href http://www.mit.edu/~ameg/.",
+    "selected_url": "https://www.mit.edu/~ameg/",
+    "selected_sha256": "41ab0e13fa7369aa10dfa502b9b7702eb5480ada613d7bf20051419d40b1a8f1",
+    "name_quote": "Alexandre MEGRETSKI",
+    "tie_quote": "Information Email: ameg@mit.edu Office: Massachusetts Institute of Technology 7",
+    "binding_source": {
+     "url": "https://idss.mit.edu/staff/alexandre-megretski/",
+     "sha256": "5ae78f2fee423f1001117f708a923acb838c4bca560b3668af6e563c70b9c951",
+     "quote": "Website >"
+    }
+   }
   },
   {
    "pi": "Priya Donti",
@@ -36795,8 +37041,8 @@
    "pi": "Pattie Maes",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:14:52+00:00",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Official Media Lab profile (media.mit.edu/people/pattie/overview/) links no personal site, only the Fluid Interfaces group overview page (a Media Lab directory page). Guessed group host fluid.media.mit.edu: robots.txt answers 302 (unreadable), not read. Search \"Pattie Maes MIT homepage\" (2026-12-18) gave only MIT directory pages.",
+   "audited_at": "2026-10-31T04:19:15+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -36847,6 +37093,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "6a73cd01ab97543df8ec188b74689f4a40a461de38bd1f2bc7d6f3a57ed7f427"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.media.mit.edu/people/pattie/overview/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "70600702a7fb7e0b151f615703b18bb863f487fe1bf1d41d2dd0930f70d6eac2",
+     "quote": "Pattie Maes Professor of Media Technology; Germeshausen Prof"
     }
    ],
    "places_checked": [
@@ -36861,19 +37115,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "pe null query dc contributor advisor paradiso and joseph or maes and pattie or patricia or ratti and carlo or larson and kent or liang and p",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Paradiso+AND+%28Joseph%29%29+OR+%28Maes+AND+%28Pattie+OR+Patricia%29%29+OR+%28Ratti+AND+%28Carlo%29%29+OR+%28Larson+AND+%28Kent%29%29+OR+%28Liang+AND+%28Paul%29%29+OR+%28Karahalios+AND+%28Karrie%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "6a73cd01ab97543df8ec188b74689f4a40a461de38bd1f2bc7d6f3a57ed7f427",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Paradiso+AND+%28Joseph%29%29+OR+%28Maes+AND+%28Pattie+OR+Patricia%29%29+OR+%28Ratti+AND+%28Carlo%29%29+OR+%28Larson+AND+%28Kent%29%29+OR+%28Liang+AND+%28Paul%29%29+OR+%28Karahalios+AND+%28Karrie%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "Official Media Lab profile (media.mit.edu/people/pattie/overview/) links no personal site, only the Fluid Interfaces group overview page (a Media Lab directory page). Guessed group host fluid.media.mit.edu: robots.txt answers 302 (unreadable), not read. Search \"Pattie Maes MIT homepage\" (2026-12-18) gave only MIT directory pages.",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "review_sources": [
+    {
+     "url": "https://www.media.mit.edu/people/pattie/overview/",
+     "sha256": "70600702a7fb7e0b151f615703b18bb863f487fe1bf1d41d2dd0930f70d6eac2",
+     "quote": "Pattie Maes Professor of Media Technology; Germeshausen Prof"
+    }
+   ]
   },
   {
    "pi": "Jonathan P. How",
@@ -40694,9 +40945,9 @@
   {
    "pi": "Neville Hogan",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/engineering/mechanical-engineering/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:20+00:00",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): His lab site newmanlab.mit.edu (Newman Laboratory; search result newmanlab.mit.edu/lab-member/neville-hogan) was not read: its robots.txt answers 302 (unreadable). The MechE profile (stored) links no site. Wayback did not answer on 2026-12-18.",
+   "audited_at": "2026-10-31T04:19:45+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -40737,6 +40988,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://meche.mit.edu/people/faculty/neville-hogan",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "28cbfa91a7df4f3453e4941f291403c32d3aafc5d6284df5b256dd010a24dd3e",
+     "quote": "Neville Hogan menu Meet the People of MIT MechE Explore Peop"
     }
    ],
    "places_checked": [
@@ -40751,19 +41010,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "ope null query dc contributor advisor entekhabi and dara or hogan and neville or vielma and juan or turitsyn and konstantin or barton and pa",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Entekhabi+AND+%28Dara%29%29+OR+%28Hogan+AND+%28Neville%29%29+OR+%28Vielma+AND+%28Juan%29%29+OR+%28Turitsyn+AND+%28Konstantin%29%29+OR+%28Barton+AND+%28Paul%29%29+OR+%28Willcox+AND+%28Karen%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Entekhabi+AND+%28Dara%29%29+OR+%28Hogan+AND+%28Neville%29%29+OR+%28Vielma+AND+%28Juan%29%29+OR+%28Turitsyn+AND+%28Konstantin%29%29+OR+%28Barton+AND+%28Paul%29%29+OR+%28Willcox+AND+%28Karen%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "His lab site newmanlab.mit.edu (Newman Laboratory; search result newmanlab.mit.edu/lab-member/neville-hogan) was not read: its robots.txt answers 302 (unreadable). The MechE profile (stored) links no site. Wayback did not answer on 2026-12-18.",
+   "reason_type": "access_blocked",
+   "review_sources": [
+    {
+     "url": "https://meche.mit.edu/people/faculty/neville-hogan",
+     "sha256": "28cbfa91a7df4f3453e4941f291403c32d3aafc5d6284df5b256dd010a24dd3e",
+     "quote": "Neville Hogan menu Meet the People of MIT MechE Explore Peop"
+    }
+   ]
   },
   {
    "pi": "Emery N. Brown",
@@ -41085,8 +41341,8 @@
    "pi": "Philip Harris",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/science/physics/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:22+00:00",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Search \"Philip Harris MIT physics professor homepage\" (2026-12-18) found only the MIT Physics faculty profile (physics.mit.edu/faculty/philip-harris/), no personal site; a guessed web.mit.edu/~pcharris/www/ answered HTTP 403 (kit blocked web.mit.edu afterwards). The physics.mit.edu profile itself served a bot challenge to the kit (host blocked, recorded), so the profile was not read; the source below is the MIT thesis-advisor record.",
+   "audited_at": "2026-10-31T04:19:47+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -41127,6 +41383,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "08e1f82a407329540e1c108b6323d4af41d5484b2eb2527e910007a3add98538"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://catalog.mit.edu/schools/science/physics/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "0d8b7e68ebbe8874facc2562962b62f7625ba16e6a86b668a692561ea01782bd",
+     "quote": "Philip Harris, PhD Associate Professor of Physics Or Hen, Ph"
     }
    ],
    "places_checked": [
@@ -41141,19 +41405,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "scope null query dc contributor advisor sur and mriganka or harris and philip or phil or cusumano and michael or madnick and stuart or orlin",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Sur+AND+%28Mriganka%29%29+OR+%28Harris+AND+%28Philip+OR+Phil%29%29+OR+%28Cusumano+AND+%28Michael%29%29+OR+%28Madnick+AND+%28Stuart%29%29+OR+%28Orlin+AND+%28James%29%29+OR+%28Liu+AND+%28Kuikui%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "08e1f82a407329540e1c108b6323d4af41d5484b2eb2527e910007a3add98538",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Sur+AND+%28Mriganka%29%29+OR+%28Harris+AND+%28Philip+OR+Phil%29%29+OR+%28Cusumano+AND+%28Michael%29%29+OR+%28Madnick+AND+%28Stuart%29%29+OR+%28Orlin+AND+%28James%29%29+OR+%28Liu+AND+%28Kuikui%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "Search \"Philip Harris MIT physics professor homepage\" (2026-12-18) found only the MIT Physics faculty profile (physics.mit.edu/faculty/philip-harris/), no personal site; a guessed web.mit.edu/~pcharris/www/ answered HTTP 403 (kit blocked web.mit.edu afterwards). The physics.mit.edu profile itself served a bot challenge to the kit (host blocked, recorded), so the profile was not read; the source below is the MIT thesis-advisor record.",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "review_sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/science/physics/",
+     "sha256": "0d8b7e68ebbe8874facc2562962b62f7625ba16e6a86b668a692561ea01782bd",
+     "quote": "Philip Harris, PhD Associate Professor of Physics Or Hen, Ph"
+    }
+   ]
   },
   {
    "pi": "Paul Liang",
@@ -41296,9 +41557,9 @@
   {
    "pi": "Max Tegmark",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/science/physics/: ok; school_profile https://www.space.mit.edu/people/max-tegmark/: ok; dblp_person_url https://dblp.org/pid/25/6578: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-7670-7190/person.json: no_urls; 2 further dated checks retained.",
-   "audited_at": "2026-11-11T02:15:23+00:00",
+   "reason_code": "site_dead_no_wayback",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): His MIT-era personal site space.mit.edu/home/tegmark/ (and sec_home.html, listed by the MIT Physics and CBMM profiles per search) answers 404 on the kit today. Wayback did not answer on 2026-12-18. The MIT Physics profile (physics.mit.edu) served a bot challenge (host blocked). Official MKI profile read as source.",
+   "audited_at": "2026-10-31T04:19:48+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -41344,6 +41605,14 @@
      "url": "https://www.space.mit.edu/people/max-tegmark/",
      "at": "2026-10-31T04:19:48+00:00",
      "result": "listed"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.space.mit.edu/people/max-tegmark/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "fb893bd51b364961cf39706bfc86b10d10fcc1c0d3c5ab91afbe2632da57e5c6",
+     "quote": "Max Tegmark Professor of Physics, Principal Investigator 617"
     }
    ],
    "places_checked": [
@@ -41358,16 +41627,23 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "site_unavailable",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "His MIT-era personal site space.mit.edu/home/tegmark/ (and sec_home.html, listed by the MIT Physics and CBMM profiles per search) answers 404 on the kit today. Wayback did not answer on 2026-12-18. The MIT Physics profile (physics.mit.edu) served a bot challenge (host blocked). Official MKI profile read as source.",
+   "review_sources": [
+    {
+     "url": "https://www.space.mit.edu/people/max-tegmark/",
+     "sha256": "fb893bd51b364961cf39706bfc86b10d10fcc1c0d3c5ab91afbe2632da57e5c6",
+     "quote": "Max Tegmark Professor of Physics, Principal Investigator 617"
+    }
+   ]
   },
   {
    "pi": "Georgia Perakis",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/sloan-management/management/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:23+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:19:49+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -41408,6 +41684,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "29266e9a2971c7fabdc5e01c7b1ad6c6c942885c2c6e4ebf370839c270783e66"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/gperakis/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "f6f751dad575870c00b8d88d4fb4d8648b73a6fcdbd7c68d0de392b1af95e588",
+     "name_quote": "Georgia Perakis Welcome to my website. Thank you for visitin",
+     "tie_quote": "s Management at the MIT Sloan School of Management and Associate Dean of MIT Sch",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/gperakis/\" as her site (stored, kit fetch 200)."
     }
    ],
    "places_checked": [
@@ -41420,28 +41708,53 @@
    "checked_at": "2026-10-31T04:19:49+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "am or balakrishnan and hamsa or jacquillat and alexandre or perakis and georgia or hidalgo and cesar or cesar and not dc relation orgunit el",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "29266e9a2971c7fabdc5e01c7b1ad6c6c942885c2c6e4ebf370839c270783e66",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://mitmgmtfaculty.mit.edu/gperakis/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "f6f751dad575870c00b8d88d4fb4d8648b73a6fcdbd7c68d0de392b1af95e588",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "29266e9a2971c7fabdc5e01c7b1ad6c6c942885c2c6e4ebf370839c270783e66",
+    "quote": "lakrishnan AND (Hamsa)) OR (Jacquillat AND (Alexandre)) OR (Perakis AND (Georgia)) OR (Hidalgo AND (Cesar OR César))) AND NOT d"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/gperakis/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "f6f751dad575870c00b8d88d4fb4d8648b73a6fcdbd7c68d0de392b1af95e588",
+     "name_quote": "Georgia Perakis Welcome to my website. Thank you for visitin",
+     "tie_quote": "s Management at the MIT Sloan School of Management and Associate Dean of MIT Sch",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/gperakis/\" as her site (stored, kit fetch 200)."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/gperakis/\" as her site (stored, kit fetch 200).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/gperakis/",
+    "rejected_url": null
+   },
+   "verification_quote": "georgia perakis mit personal faculty skip to main content toggle navigation home publications p"
   },
   {
    "pi": "Juan Pablo Vielma",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/sloan-management/management/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:23+00:00",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Own site https://juan-pablo-vielma.github.io/ (200, prints \"Juan Pablo Vielma\", no MIT text on the home page; CV/publication subpages 404). He left MIT; the MIT-era page www.mit.edu/~jvielma/ now answers 404 and the Sloan directory page 404. No stored page ties the github.io site to MIT. Wayback did not answer on 2026-12-18.",
+   "audited_at": "2026-10-31T04:19:50+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -41482,6 +41795,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://mitsloan.mit.edu/press/mit-sloan-associate-professor-to-visit-chile-to-encourage-entrepreneurship-new-optimization-language-jump",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "a0fc525b57d0ea1667a406ca475f2c9294e9d26b672f4eb8b16b7a46976d9e5f",
+     "quote": "Juan Pablo Vielma, Associate Professor of Operations Researc"
     }
    ],
    "places_checked": [
@@ -41496,19 +41817,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "tributor advisor entekhabi and dara or hogan and neville or vielma and juan or turitsyn and konstantin or barton and paul or willcox and kar",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Entekhabi+AND+%28Dara%29%29+OR+%28Hogan+AND+%28Neville%29%29+OR+%28Vielma+AND+%28Juan%29%29+OR+%28Turitsyn+AND+%28Konstantin%29%29+OR+%28Barton+AND+%28Paul%29%29+OR+%28Willcox+AND+%28Karen%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Entekhabi+AND+%28Dara%29%29+OR+%28Hogan+AND+%28Neville%29%29+OR+%28Vielma+AND+%28Juan%29%29+OR+%28Turitsyn+AND+%28Konstantin%29%29+OR+%28Barton+AND+%28Paul%29%29+OR+%28Willcox+AND+%28Karen%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "Own site https://juan-pablo-vielma.github.io/ (200, prints \"Juan Pablo Vielma\", no MIT text on the home page; CV/publication subpages 404). He left MIT; the MIT-era page www.mit.edu/~jvielma/ now answers 404 and the Sloan directory page 404. No stored page ties the github.io site to MIT. Wayback did not answer on 2026-12-18.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://mitsloan.mit.edu/press/mit-sloan-associate-professor-to-visit-chile-to-encourage-entrepreneurship-new-optimization-language-jump",
+     "sha256": "a0fc525b57d0ea1667a406ca475f2c9294e9d26b672f4eb8b16b7a46976d9e5f",
+     "quote": "Juan Pablo Vielma, Associate Professor of Operations Researc"
+    }
+   ]
   },
   {
    "pi": "Aram W. Harrow",
@@ -41714,9 +42032,9 @@
   {
    "pi": "Konstantin Turitsyn",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/engineering/mechanical-engineering/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:23+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-10-31T04:19:52+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -41757,6 +42075,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.mit.edu/~turitsyn/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "8ef889104b723ff521ba4a6a1057ae3cd3ffa6284187b066f937302cbd9c823c",
+     "name_quote": "Konstantin \"Kostya\" Turitsyn I work in industry since late 2",
+     "tie_quote": "Cavanagh MS, 2018, MIT e-mail Hung Dinh Nguyen PhD, 2017, MIT e-mail homepage A",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT-space page, \"Konstantin \"Kostya\" Turitsyn\", states he works in industry since late 2018 (left MIT); this is the site from his MIT years (kit fetch 200)."
     }
    ],
    "places_checked": [
@@ -41769,21 +42099,60 @@
    "checked_at": "2026-10-31T04:19:52+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "tekhabi and dara or hogan and neville or vielma and juan or turitsyn and konstantin or barton and paul or willcox and karen and not dc relat",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Entekhabi+AND+%28Dara%29%29+OR+%28Hogan+AND+%28Neville%29%29+OR+%28Vielma+AND+%28Juan%29%29+OR+%28Turitsyn+AND+%28Konstantin%29%29+OR+%28Barton+AND+%28Paul%29%29+OR+%28Willcox+AND+%28Karen%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://www.mit.edu/~turitsyn/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "8ef889104b723ff521ba4a6a1057ae3cd3ffa6284187b066f937302cbd9c823c",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Entekhabi+AND+%28Dara%29%29+OR+%28Hogan+AND+%28Neville%29%29+OR+%28Vielma+AND+%28Juan%29%29+OR+%28Turitsyn+AND+%28Konstantin%29%29+OR+%28Barton+AND+%28Paul%29%29+OR+%28Willcox+AND+%28Karen%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2",
+    "quote": "(Dara)) OR (Hogan AND (Neville)) OR (Vielma AND (Juan)) OR (Turitsyn AND (Konstantin)) OR (Barton AND (Paul)) OR (Willcox AND (K"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.mit.edu/~turitsyn/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "8ef889104b723ff521ba4a6a1057ae3cd3ffa6284187b066f937302cbd9c823c",
+     "name_quote": "Konstantin \"Kostya\" Turitsyn I work in industry since late 2",
+     "tie_quote": "Cavanagh MS, 2018, MIT e-mail Hung Dinh Nguyen PhD, 2017, MIT e-mail homepage A",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT-space page, \"Konstantin \"Kostya\" Turitsyn\", states he works in industry since late 2018 (left MIT); this is the site from his MIT years (kit fetch 200)."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own MIT-space page, \"Konstantin \"Kostya\" Turitsyn\", states he works in industry since late 2018 (left MIT); this is the site from his MIT years (kit fetch 200).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.mit.edu/~turitsyn/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "atlas-worker-ac5d3b45",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Konstantin \"Kostya\" Turitsyn I work in industry since late 2') the full-name verifier cannot match; official source https://www.mit.edu/~turitsyn/ binds it to the registered person ('MIT web space (www.mit.edu/~turitsyn); the page lists his MIT students with \"MIT e-mail\" links'). Own MIT-space page, \"Konstantin \"Kostya\" Turitsyn\", states he works in industry since late 2018 (left MIT); this is the site from his MIT years (kit fetch 200). Retained: the page prints \"Konstantin \\\"Kostya\\\" Turitsyn\", so the quoted nickname breaks the contiguous full name; the page is in MIT's own personal web space and lists his MIT students.",
+    "selected_url": "https://www.mit.edu/~turitsyn/",
+    "selected_sha256": "8ef889104b723ff521ba4a6a1057ae3cd3ffa6284187b066f937302cbd9c823c",
+    "name_quote": "Konstantin \"Kostya\" Turitsyn I work in industry since late 2",
+    "tie_quote": "Cavanagh MS, 2018, MIT e-mail Hung Dinh Nguyen PhD, 2017, MIT e-mail homepage A",
+    "binding_source": {
+     "url": "https://www.mit.edu/~turitsyn/",
+     "sha256": "8ef889104b723ff521ba4a6a1057ae3cd3ffa6284187b066f937302cbd9c823c",
+     "quote": "MIT web space (www.mit.edu/~turitsyn); the page lists his MIT students with \"MIT e-mail\" links"
+    }
+   },
+   "verification_quote": "Konstantin \"Kostya\" Turitsyn I work in industry since late 2"
   },
   {
    "pi": "Iyad Rahwan",
@@ -41921,9 +42290,9 @@
   {
    "pi": "Roy E. Welsch",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/sloan-management/management/: ok; dblp_person_url https://dblp.org/pid/339/1236: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-9038-1622/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:23+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:19:53+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -41950,6 +42319,18 @@
      "url": "https://openalex.org/A5081284390",
      "at": "2026-10-31T04:19:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/rwelsch/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "2e70515316b061938c711b12ccb4c034cd78aa4bcdc059c96befc581f8aecd3b",
+     "name_quote": "Roy Welsch Roy E. Welsch is the Eastman Kodak Leaders for Gl",
+     "tie_quote": "Data Science at the MIT Sloan School of Management and the MIT Center for Statis",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/rwelsch/\" as his site (stored, kit fetch 200)."
     }
    ],
    "places_checked": [
@@ -41960,18 +42341,45 @@
    "checked_at": "2026-10-31T04:19:53+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mitmgmtfaculty.mit.edu/rwelsch/",
+   "kind": "lab_site",
+   "sha256": "2e70515316b061938c711b12ccb4c034cd78aa4bcdc059c96befc581f8aecd3b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/rwelsch/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "2e70515316b061938c711b12ccb4c034cd78aa4bcdc059c96befc581f8aecd3b",
+     "name_quote": "Roy Welsch Roy E. Welsch is the Eastman Kodak Leaders for Gl",
+     "tie_quote": "Data Science at the MIT Sloan School of Management and the MIT Center for Statis",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/rwelsch/\" as his site (stored, kit fetch 200)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/rwelsch/\" as his site (stored, kit fetch 200).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/rwelsch/",
+    "rejected_url": null
+   },
+   "verification_quote": "roy welsch mit personal faculty skip to main content toggle navigation home about publicat"
   },
   {
    "pi": "Hugh Herr",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:23+00:00",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Official Media Lab profile (media.mit.edu/people/hherr/overview/) links only the Biomechatronics group overview (Media Lab directory page) and the Yang Center for Bionics. Guessed group host biomech.media.mit.edu: robots.txt answers 301 (unreadable), not read. Search not run separately; no own site found in the profile.",
+   "audited_at": "2026-10-31T04:19:54+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -42012,6 +42420,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "1da2da4b51723db6ab57487b3e4793ff4fe4910338c45348296296e39abd5f39"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.media.mit.edu/people/hherr/overview/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "63936ced247aea4cba11f4bbd685dd111c01412bb435e2208199894a7df41fb7",
+     "quote": "Hugh Herr Professor of Media Arts and Sciences; Thomas D and"
     }
    ],
    "places_checked": [
@@ -42026,19 +42442,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": " and michiel or ishii and hiroshi or resnick and mitchel or herr and hugh and not dc relation orgunit electrical engineering and computer sc",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Bates+AND+%28Stephen%29%29+OR+%28Farina+AND+%28Gabriele%29%29+OR+%28Bakker+AND+%28Michiel%29%29+OR+%28Ishii+AND+%28Hiroshi%29%29+OR+%28Resnick+AND+%28Mitchel%29%29+OR+%28Herr+AND+%28Hugh%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "1da2da4b51723db6ab57487b3e4793ff4fe4910338c45348296296e39abd5f39",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Bates+AND+%28Stephen%29%29+OR+%28Farina+AND+%28Gabriele%29%29+OR+%28Bakker+AND+%28Michiel%29%29+OR+%28Ishii+AND+%28Hiroshi%29%29+OR+%28Resnick+AND+%28Mitchel%29%29+OR+%28Herr+AND+%28Hugh%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "Official Media Lab profile (media.mit.edu/people/hherr/overview/) links only the Biomechatronics group overview (Media Lab directory page) and the Yang Center for Bionics. Guessed group host biomech.media.mit.edu: robots.txt answers 301 (unreadable), not read. Search not run separately; no own site found in the profile.",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "review_sources": [
+    {
+     "url": "https://www.media.mit.edu/people/hherr/overview/",
+     "sha256": "63936ced247aea4cba11f4bbd685dd111c01412bb435e2208199894a7df41fb7",
+     "quote": "Hugh Herr Professor of Media Arts and Sciences; Thomas D and"
+    }
+   ]
   },
   {
    "pi": "Vivek F. Farias",
@@ -42363,7 +42776,7 @@
   },
   {
    "pi": "Alexander Rakhlin",
-   "status": "found",
+   "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
    "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-10-31T04:19:57+00:00",
@@ -42441,15 +42854,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://www.mit.edu/~rakhlin/publications.html",
-     "at": "2026-12-18T23:57:04+00:00",
-     "sha256": "0cf80a45a57c6a9970b8aab527c408c3848ee4c9e75b0f4a6d7ae4c3ffe1fbd9",
-     "name_quote": "Sasha Rakhlin Professor @ MIT Home Publications Lab Notes CV Courses Contact Foundati",
-     "tie_quote": "Rakhlin Professor @ MIT Home Publications Lab Notes CV Courses Contact Foundatio",
-     "reviewer": "claude-mit-sweep-1218",
+     "url": "https://www.mit.edu/~rakhlin/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "a41d593bf53c0f92c6ae3f077cb2bd684de9f8b04e6a02e4d62c3d27b822a296",
+     "name_quote": "Sasha Rakhlin Professor @ MIT",
+     "tie_quote": "Rakhlin Professor @ MIT Director of the Statistics and Data Science Center, IDSS",
+     "reviewer": "atlas-worker-ac5d3b45",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-14",
-     "note": "Independent ownership review (fix): Own page (home page says \"Sasha Rakhlin\"; this publications page of the same site names the full name), stored page from the earlier lab-page pass (kit store). Nickname Sasha on home page."
+     "note": "Independent ownership review (retain): Own page, title \"Alexander (Sasha) Rakhlin\"; nickname Sasha breaks the contiguous name. Two official MIT pages link it: the SDSC profile stat.mit.edu/people/alexander-sasha-rakhlin/ (\"Website\" -> http://www.mit.edu/~rakhlin/) and the BCS directory page bcs.mit.edu/directory/alexander-rakhlin (\"Lab website\" -> same). The first is the binding source; the BCS anchor \"Lab website\" is also on its stored page. Anchor \"Website\" on the official page has href http://www.mit.edu/~rakhlin/."
     }
    ],
    "places_checked": [
@@ -42465,7 +42878,7 @@
    "checked_at": "2026-10-31T04:19:57+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://www.mit.edu/~rakhlin/",
+   "url": "https://www.mit.edu/~rakhlin/",
    "kind": "pi_homepage",
    "people_page": "https://www.mit.edu/~rakhlin/lab.html",
    "alumni_page": null,
@@ -42476,49 +42889,49 @@
    "evidence": {
     "url": "http://www.mit.edu/~rakhlin/",
     "sha256": "a41d593bf53c0f92c6ae3f077cb2bd684de9f8b04e6a02e4d62c3d27b822a296",
-    "quote": "Alexander (Sasha) Rakhlin"
+    "quote": "Alexander (Sasha) Rakhlin Sasha Rakhlin Home Publications Lab Notes CV Courses Contac"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "http://www.mit.edu/~rakhlin/",
-     "at": "2026-12-18T23:57:04+00:00",
+     "url": "https://www.mit.edu/~rakhlin/",
+     "at": "2026-12-19T00:34:23+00:00",
      "sha256": "a41d593bf53c0f92c6ae3f077cb2bd684de9f8b04e6a02e4d62c3d27b822a296",
-     "name_quote": "<title>Alexander (Sasha) Rakhlin</title>",
-     "tie_quote": "Sasha Rakhlin Professor @ MIT",
-     "reviewer": "claude-mit-sweep-1218",
+     "name_quote": "Sasha Rakhlin Professor @ MIT",
+     "tie_quote": "Rakhlin Professor @ MIT Director of the Statistics and Data Science Center, IDSS",
+     "reviewer": "atlas-worker-ac5d3b45",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-14",
-     "note": "Independent ownership review (fix): Own page (home page says \"Sasha Rakhlin\"; this publications page of the same site names the full name), stored page from the earlier lab-page pass (kit store). Nickname Sasha on home page."
+     "note": "Independent ownership review (retain): Own page, title \"Alexander (Sasha) Rakhlin\"; nickname Sasha breaks the contiguous name. Two official MIT pages link it: the SDSC profile stat.mit.edu/people/alexander-sasha-rakhlin/ (\"Website\" -> http://www.mit.edu/~rakhlin/) and the BCS directory page bcs.mit.edu/directory/alexander-rakhlin (\"Lab website\" -> same). The first is the binding source; the BCS anchor \"Lab website\" is also on its stored page. Anchor \"Website\" on the official page has href http://www.mit.edu/~rakhlin/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): Own page (home page says \"Sasha Rakhlin\"; this publications page of the same site names the full name), stored page from the earlier lab-page pass (kit store). Nickname Sasha on home page.",
+   "verification_reason": "Independent ownership review (retain): Own page, title \"Alexander (Sasha) Rakhlin\"; nickname Sasha breaks the contiguous name. Two official MIT pages link it: the SDSC profile stat.mit.edu/people/alexander-sasha-rakhlin/ (\"Website\" -> http://www.mit.edu/~rakhlin/) and the BCS directory page bcs.mit.edu/directory/alexander-rakhlin (\"Lab website\" -> same). The first is the binding source; the BCS anchor \"Lab website\" is also on its stored page. Anchor \"Website\" on the official page has href http://www.mit.edu/~rakhlin/.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://www.mit.edu/~rakhlin/publications.html",
+    "url": "https://www.mit.edu/~rakhlin/",
     "rejected_url": null
    },
+   "verification_quote": "Sasha Rakhlin Professor @ MIT",
    "retained_review": {
-    "reviewer": "claude-mit-sweep-1218",
+    "reviewer": "atlas-worker-ac5d3b45",
     "reviewed_on": "2026-12-14",
-    "why": "Owned page names the PI by a short form ('<title>Alexander (Sasha) Rakhlin</title>') the full-name verifier cannot match; official source https://dblp.org/pid/59/407 binds it to the registered person ('dblp person URLs (recorded 2026-10-31): http://www.mit.edu/~rakhlin/'). His own home page in MIT web space (www.mit.edu/~rakhlin); the title is \"Alexander (Sasha) Rakhlin\" and the heading \"Sasha Rakhlin, Professor @ MIT\". The parenthesised nickname breaks the contiguous full name. Replaces the earlier publications-page URL with the home page itself.",
-    "selected_url": "http://www.mit.edu/~rakhlin/",
+    "why": "Owned page names the PI by a short form ('Sasha Rakhlin Professor @ MIT') the full-name verifier cannot match; official source https://stat.mit.edu/people/alexander-sasha-rakhlin/ binds it to the registered person ('Website'). Own page, title \"Alexander (Sasha) Rakhlin\"; nickname Sasha breaks the contiguous name. Two official MIT pages link it: the SDSC profile stat.mit.edu/people/alexander-sasha-rakhlin/ (\"Website\" -> http://www.mit.edu/~rakhlin/) and the BCS directory page bcs.mit.edu/directory/alexander-rakhlin (\"Lab website\" -> same). The first is the binding source; the BCS anchor \"Lab website\" is also on its stored page. Anchor \"Website\" on the official page has href http://www.mit.edu/~rakhlin/.",
+    "selected_url": "https://www.mit.edu/~rakhlin/",
     "selected_sha256": "a41d593bf53c0f92c6ae3f077cb2bd684de9f8b04e6a02e4d62c3d27b822a296",
-    "name_quote": "<title>Alexander (Sasha) Rakhlin</title>",
-    "tie_quote": "Sasha Rakhlin Professor @ MIT",
+    "name_quote": "Sasha Rakhlin Professor @ MIT",
+    "tie_quote": "Rakhlin Professor @ MIT Director of the Statistics and Data Science Center, IDSS",
     "binding_source": {
-     "url": "https://dblp.org/pid/59/407",
-     "sha256": null,
-     "quote": "dblp person URLs (recorded 2026-10-31): http://www.mit.edu/~rakhlin/"
+     "url": "https://stat.mit.edu/people/alexander-sasha-rakhlin/",
+     "sha256": "b9507044b19df1015581d9be03897035c838a32961d349fe091af52b7911927c",
+     "quote": "Website"
     }
-   },
-   "verification_quote": "<title>Alexander (Sasha) Rakhlin</title>"
+   }
   },
   {
    "pi": "Gioele Zardini",
@@ -42673,9 +43086,9 @@
   {
    "pi": "Emilio Frazzoli",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/engineering/aeronautics-astronautics/: ok; dblp_person_url https://dblp.org/pid/78/2284: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-0505-1400/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:28+00:00",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Left MIT for ETH Zurich (LIDS professorship 2006-2017 per LIDS magazine). The search \"Emilio Frazzoli MIT LIDS homepage web.mit.edu/frazzoli\" found no personal site; MIT-years guess web.mit.edu/frazzoli/www/ was refused (host blocked after a 403 earlier today). No site tied to him at MIT was read. Wayback did not answer on 2026-12-18.",
+   "audited_at": "2026-10-31T04:19:58+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -42702,6 +43115,14 @@
      "url": "https://openalex.org/A5029069358",
      "at": "2026-10-31T04:19:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://lidsmag.lids.mit.edu/2018/rules_of_the_road.html",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "1f36e326d402ea8409be83f0e98fd8dc47c8edb6c0edf81174f19e9cb141c39f",
+     "quote": "Emilio Frazzoli is fascinated by the unwritten rules of the"
     }
    ],
    "places_checked": [
@@ -42714,9 +43135,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "Left MIT for ETH Zurich (LIDS professorship 2006-2017 per LIDS magazine). The search \"Emilio Frazzoli MIT LIDS homepage web.mit.edu/frazzoli\" found no personal site; MIT-years guess web.mit.edu/frazzoli/www/ was refused (host blocked after a 403 earlier today). No site tied to him at MIT was read. Wayback did not answer on 2026-12-18.",
+   "review_sources": [
+    {
+     "url": "https://lidsmag.lids.mit.edu/2018/rules_of_the_road.html",
+     "sha256": "1f36e326d402ea8409be83f0e98fd8dc47c8edb6c0edf81174f19e9cb141c39f",
+     "quote": "Emilio Frazzoli is fascinated by the unwritten rules of the"
+    }
+   ]
   },
   {
    "pi": "Philippe Rigollet",
@@ -42808,9 +43236,9 @@
   {
    "pi": "Alexandre Jacquillat",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/sloan-management/management/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:28+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:19:59+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -42851,6 +43279,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "29266e9a2971c7fabdc5e01c7b1ad6c6c942885c2c6e4ebf370839c270783e66"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/ajacquillat/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "e9bc4be6fa1829d21ec687a6482178e28b0074a95b7703313b985b7c33479543",
+     "name_quote": "Alexandre Jacquillat Alexandre Jacquillat Download CV Biogra",
+     "tie_quote": "d Statistics at the MIT Sloan School of Management. His research focuses on data",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/ajacquillat/\" as his site (stored, kit fetch 200)."
     }
    ],
    "places_checked": [
@@ -42863,28 +43303,53 @@
    "checked_at": "2026-10-31T04:19:59+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "and tauhid or jones and graham or balakrishnan and hamsa or jacquillat and alexandre or perakis and georgia or hidalgo and cesar or cesar an",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "29266e9a2971c7fabdc5e01c7b1ad6c6c942885c2c6e4ebf370839c270783e66",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://mitmgmtfaculty.mit.edu/ajacquillat/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "e9bc4be6fa1829d21ec687a6482178e28b0074a95b7703313b985b7c33479543",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "29266e9a2971c7fabdc5e01c7b1ad6c6c942885c2c6e4ebf370839c270783e66",
+    "quote": ") OR (Jones AND (Graham)) OR (Balakrishnan AND (Hamsa)) OR (Jacquillat AND (Alexandre)) OR (Perakis AND (Georgia)) OR (Hidalgo AND"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/ajacquillat/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "e9bc4be6fa1829d21ec687a6482178e28b0074a95b7703313b985b7c33479543",
+     "name_quote": "Alexandre Jacquillat Alexandre Jacquillat Download CV Biogra",
+     "tie_quote": "d Statistics at the MIT Sloan School of Management. His research focuses on data",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/ajacquillat/\" as his site (stored, kit fetch 200)."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/ajacquillat/\" as his site (stored, kit fetch 200).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/ajacquillat/",
+    "rejected_url": null
+   },
+   "verification_quote": "alexandre jacquillat mit personal faculty skip to main content toggle navigation home research teach"
   },
   {
    "pi": "Edward Gibson",
-   "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/science/brain-cognitive-sciences/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:28+00:00",
+   "status": "found",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:20:00+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -42925,6 +43390,28 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "916ccbcde1c503727b15b546d7daa590a7dade56c2c3fc0aee60fa6ff834858f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://tedlab.mit.edu/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "e0cbea21d86bd79deb3f3f40d008787e285561b4670a1061fcce0b51345a2d84",
+     "name_quote": "The Language Lab at",
+     "tie_quote": "dia Hiking @LanguageMIT HSP2026 The Language Lab at MIT Views from Tedlab (photo",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): TedLab (Language Lab) home page; prints \"Ted\" not the registered \"Edward\"; the BCS directory page links it as \"Lab website\" (http://tedlab.mit.edu/, redirected to https). Anchor \"Lab website\" on the official page has href http://tedlab.mit.edu/."
+    },
+    {
+     "source": "school_profile_link",
+     "url": "https://tedlab.mit.edu/",
+     "on": "https://bcs.mit.edu/directory/edward-gibson",
+     "at": "2026-12-19T00:39:01+00:00",
+     "result": "listed",
+     "anchor": "Lab website",
+     "sha256": "57f28f2385de945bab5852b3ea7f34cf98701c66cbd92c1454042b6fe42de7d3",
+     "reviewer": "claude-s3-1216"
     }
    ],
    "places_checked": [
@@ -42937,28 +43424,62 @@
    "checked_at": "2026-10-31T04:19:59+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "zouk and youssef or wilson and ashia or coley and connor or gibson and edward or ted or zhao and jinhua and not dc relation orgunit electric",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Triantafyllou+AND+%28Michael%29%29+OR+%28Marzouk+AND+%28Youssef%29%29+OR+%28Wilson+AND+%28Ashia%29%29+OR+%28Coley+AND+%28Connor%29%29+OR+%28Gibson+AND+%28Edward+OR+Ted%29%29+OR+%28Zhao+AND+%28Jinhua%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "916ccbcde1c503727b15b546d7daa590a7dade56c2c3fc0aee60fa6ff834858f",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): TedLab (Language Lab) home page; prints \"Ted\" not the registered \"Edward\"; the BCS directory page links it as \"Lab website\" (http://tedlab.mit.edu/, redirected to https). Anchor \"Lab website\" on the official page has href http://tedlab.mit.edu/.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "lab_site",
+    "url": null,
+    "rejected_url": "https://tedlab.mit.edu/"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "evidence_gaps": [],
+   "url": "https://tedlab.mit.edu/",
+   "sha256": "e0cbea21d86bd79deb3f3f40d008787e285561b4670a1061fcce0b51345a2d84",
+   "kind": "lab_site",
+   "found_via": "school_profile_link",
+   "official_link_status": "recorded",
+   "evidence": {
+    "url": "https://tedlab.mit.edu/",
+    "sha256": "e0cbea21d86bd79deb3f3f40d008787e285561b4670a1061fcce0b51345a2d84",
+    "quote": "dia Hiking @LanguageMIT HSP2026 The Language Lab at MIT Views from Tedlab (photo"
+   },
+   "official_link_evidence": [
+    {
+     "source": "school_profile_link",
+     "url": "https://tedlab.mit.edu/",
+     "on": "https://bcs.mit.edu/directory/edward-gibson",
+     "sha256": "57f28f2385de945bab5852b3ea7f34cf98701c66cbd92c1454042b6fe42de7d3",
+     "anchor": "Lab website",
+     "at": "2026-12-19T00:39:01+00:00",
+     "reviewer": "claude-s3-1216",
+     "result": "listed"
+    }
+   ],
+   "retained_review": {
+    "reviewer": "atlas-worker-ac5d3b45",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('The Language Lab at') the full-name verifier cannot match; official source https://bcs.mit.edu/directory/edward-gibson binds it to the registered person ('Lab website'). TedLab (Language Lab) home page; prints \"Ted\" not the registered \"Edward\"; the BCS directory page links it as \"Lab website\" (http://tedlab.mit.edu/, redirected to https). Anchor \"Lab website\" on the official page has href http://tedlab.mit.edu/.",
+    "selected_url": "https://tedlab.mit.edu/",
+    "selected_sha256": "e0cbea21d86bd79deb3f3f40d008787e285561b4670a1061fcce0b51345a2d84",
+    "name_quote": "The Language Lab at",
+    "tie_quote": "dia Hiking @LanguageMIT HSP2026 The Language Lab at MIT Views from Tedlab (photo",
+    "binding_source": {
+     "url": "https://bcs.mit.edu/directory/edward-gibson",
+     "sha256": "57f28f2385de945bab5852b3ea7f34cf98701c66cbd92c1454042b6fe42de7d3",
+     "quote": "Lab website"
+    }
+   },
+   "verified": true,
+   "verification_quote": "The Language Lab at"
   },
   {
    "pi": "Paul I. Barton",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/engineering/chemical-engineering/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:28+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:20:00+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -42999,6 +43520,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yoric.mit.edu/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "1647f8f61448299e02acfd17cd35bdba64ca09a483e0221346ccc819d1e00e73",
+     "name_quote": "Paul I. Barton, Richard D. Braatz and George Stephanopoulos.",
+     "tie_quote": "ing Laboratory PSEL@MIT Welcome to the Process Systems Engineering Laboratory Th",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Process Systems Engineering Laboratory site he heads (kit fetch 200, names him)."
     }
    ],
    "places_checked": [
@@ -43010,21 +43543,46 @@
    "checked_at": "2026-10-31T04:20:00+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "nd neville or vielma and juan or turitsyn and konstantin or barton and paul or willcox and karen and not dc relation orgunit electrical engi",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Entekhabi+AND+%28Dara%29%29+OR+%28Hogan+AND+%28Neville%29%29+OR+%28Vielma+AND+%28Juan%29%29+OR+%28Turitsyn+AND+%28Konstantin%29%29+OR+%28Barton+AND+%28Paul%29%29+OR+%28Willcox+AND+%28Karen%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://yoric.mit.edu/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "1647f8f61448299e02acfd17cd35bdba64ca09a483e0221346ccc819d1e00e73",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Entekhabi+AND+%28Dara%29%29+OR+%28Hogan+AND+%28Neville%29%29+OR+%28Vielma+AND+%28Juan%29%29+OR+%28Turitsyn+AND+%28Konstantin%29%29+OR+%28Barton+AND+%28Paul%29%29+OR+%28Willcox+AND+%28Karen%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "c7d4f8f00bdc448f5858568648523286bdd20fe8c8235e0703e2d9fa9ef604b2",
+    "quote": ") OR (Vielma AND (Juan)) OR (Turitsyn AND (Konstantin)) OR (Barton AND (Paul)) OR (Willcox AND (Karen))) AND NOT dc.relation.o"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yoric.mit.edu/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "1647f8f61448299e02acfd17cd35bdba64ca09a483e0221346ccc819d1e00e73",
+     "name_quote": "Paul I. Barton, Richard D. Braatz and George Stephanopoulos.",
+     "tie_quote": "ing Laboratory PSEL@MIT Welcome to the Process Systems Engineering Laboratory Th",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Process Systems Engineering Laboratory site he heads (kit fetch 200, names him)."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Process Systems Engineering Laboratory site he heads (kit fetch 200, names him).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://yoric.mit.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "complete supply chains the three research groups are led by paul barton richard braatz and george stephanopoulos recent news free access to new article"
   },
   {
    "pi": "Yufei Zhao",
@@ -43103,9 +43661,9 @@
   {
    "pi": "Nikolaos Trichakis",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/sloan-management/management/: ok; dblp_person_url https://dblp.org/pid/91/9370: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-8324-9148/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:28+00:00",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): The Sloan profile (mitsloan.mit.edu/faculty/directory/nikos-trichakis) prints his site \"http://web.mit.edu/nitric/www/\", but the kit would not fetch web.mit.edu (host blocked after an HTTP 403 refusal on 2026-12-18); a mitmgmtfaculty.mit.edu/ntrichakis/ guess is 404. Wayback did not answer on 2026-12-18.",
+   "audited_at": "2026-10-31T04:20:01+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -43132,6 +43690,14 @@
      "url": "https://openalex.org/A5086387125",
      "at": "2026-10-31T04:20:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "a085ef340ff25853d2aab2c3a5c2ea5cc71479e30828325ac2fc1e5599379f1c",
+     "quote": "Nikolaos (Nikos) Trichakis is the Associate Dean, Social and"
     }
    ],
    "places_checked": [
@@ -43144,9 +43710,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
+   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The Sloan profile (mitsloan.mit.edu/faculty/directory/nikos-trichakis) prints his site \"http://web.mit.edu/nitric/www/\", but the kit would not fetch web.mit.edu (host blocked after an HTTP 403 refusal on 2026-12-18); a mitmgmtfaculty.mit.edu/ntrichakis/ guess is 404. Wayback did not answer on 2026-12-18.",
+   "review_sources": [
+    {
+     "url": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis",
+     "sha256": "a085ef340ff25853d2aab2c3a5c2ea5cc71479e30828325ac2fc1e5599379f1c",
+     "quote": "Nikolaos (Nikos) Trichakis is the Associate Dean, Social and"
+    }
+   ]
   },
   {
    "pi": "Karen E. Willcox",
@@ -43286,9 +43859,9 @@
   {
    "pi": "Retsef Levi",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/sloan-management/management/: ok; dblp_person_url https://dblp.org/pid/43/5851: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-1994-4875/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:28+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:20:23+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -43315,6 +43888,18 @@
      "url": "https://openalex.org/A5032712683",
      "at": "2026-10-31T04:20:23+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/retsef/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "88c6e7aae93c884386cd83fca1f49abb712902de366f2a7b8a1db48018b8d19d",
+     "name_quote": "Retsef Levi Retsef Levi is the J. Spencer Standish (1945) Pr",
+     "tie_quote": "s Management at the MIT Sloan School of Management. Levi is affiliated with the",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/retsef/\" as his site (stored, kit fetch 200)."
     }
    ],
    "places_checked": [
@@ -43325,11 +43910,38 @@
    "checked_at": "2026-10-31T04:20:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mitmgmtfaculty.mit.edu/retsef/",
+   "kind": "lab_site",
+   "sha256": "88c6e7aae93c884386cd83fca1f49abb712902de366f2a7b8a1db48018b8d19d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/retsef/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "88c6e7aae93c884386cd83fca1f49abb712902de366f2a7b8a1db48018b8d19d",
+     "name_quote": "Retsef Levi Retsef Levi is the J. Spencer Standish (1945) Pr",
+     "tie_quote": "s Management at the MIT Sloan School of Management. Levi is affiliated with the",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/retsef/\" as his site (stored, kit fetch 200)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own MIT Sloan faculty-hosted page; the Sloan profile prints \"http://mitmgmtfaculty.mit.edu/retsef/\" as his site (stored, kit fetch 200).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/retsef/",
+    "rejected_url": null
+   },
+   "verification_quote": "retsef levi mit personal faculty skip to main content toggle navigation home research publi"
   },
   {
    "pi": "John J. Horton",
@@ -43444,9 +44056,9 @@
   {
    "pi": "David E. Pritchard",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/science/physics/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:28+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:20:25+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -43486,6 +44098,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "65cd9ffe2ef736d386af77844c8a161217829f35118039f90ad4a64f55649fe1"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://relate.mit.edu/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "6888a0d010cccf85fcb7b39cbf5755e1123e5d64a162d245878189e39cb385e8",
+     "name_quote": "David Pritchard. Comments Relate Proudly powered by WordPres",
+     "tie_quote": "udent scores on the MIT final exam by a standard deviation, and improves their s",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): RELATE group site (Research in Learning, Assessing, and Tutoring Effectively) he founded; names him in full (kit fetch 200). Also relate.mit.edu/david-pritchard/ and the CUA Pritchard group page."
     }
    ],
    "places_checked": [
@@ -43496,21 +44120,46 @@
    "checked_at": "2026-10-31T04:20:25+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "r jacques or ignazio and catherine or sun and andy or xu or pritchard and david or freund and daniel or freund and robert and not dc relatio",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Slotine+AND+%28Jean+OR+Jacques%29%29+OR+%28Ignazio+AND+%28Catherine%29%29+OR+%28Sun+AND+%28Andy+OR+Xu%29%29+OR+%28Pritchard+AND+%28David%29%29+OR+%28Freund+AND+%28Daniel%29%29+OR+%28Freund+AND+%28Robert%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "65cd9ffe2ef736d386af77844c8a161217829f35118039f90ad4a64f55649fe1",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://relate.mit.edu/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "6888a0d010cccf85fcb7b39cbf5755e1123e5d64a162d245878189e39cb385e8",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Slotine+AND+%28Jean+OR+Jacques%29%29+OR+%28Ignazio+AND+%28Catherine%29%29+OR+%28Sun+AND+%28Andy+OR+Xu%29%29+OR+%28Pritchard+AND+%28David%29%29+OR+%28Freund+AND+%28Daniel%29%29+OR+%28Freund+AND+%28Robert%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "65cd9ffe2ef736d386af77844c8a161217829f35118039f90ad4a64f55649fe1",
+    "quote": "OR (Ignazio AND (Catherine)) OR (Sun AND (Andy OR Xu)) OR (Pritchard AND (David)) OR (Freund AND (Daniel)) OR (Freund AND (Rober"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://relate.mit.edu/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "6888a0d010cccf85fcb7b39cbf5755e1123e5d64a162d245878189e39cb385e8",
+     "name_quote": "David Pritchard. Comments Relate Proudly powered by WordPres",
+     "tie_quote": "udent scores on the MIT final exam by a standard deviation, and improves their s",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): RELATE group site (Research in Learning, Assessing, and Tutoring Effectively) he founded; names him in full (kit fetch 200). Also relate.mit.edu/david-pritchard/ and the CUA Pritchard group page."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): RELATE group site (Research in Learning, Assessing, and Tutoring Effectively) he founded; names him in full (kit fetch 200). Also relate.mit.edu/david-pritchard/ and the CUA Pritchard group page.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://relate.mit.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "ontinue if interested in supporting us please write to prof david pritchard comments relate proudly powered by wordpress accessibility"
   },
   {
    "pi": "Hae-Seung Lee",
@@ -44253,8 +44902,8 @@
    "pi": "Eric Klopfer",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/humanities-arts-social-sciences/comparative-media-studies-writing/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:29+00:00",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): The STEP/education.mit.edu profile card (stored) lists LinkedIn, Twitter and a Dropbox CV, no own site; RAISE card (raise.mit.edu/people/eric-klopfer/) is a directory page; STEP home education.mit.edu is a program site that does not print his name. Search \"Eric Klopfer MIT Scheller Teacher Education Program website\" (2026-12-18) found only MIT cards.",
+   "audited_at": "2026-10-31T04:20:33+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -44302,6 +44951,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "f197c286641aa85b0536cc6e7a674f79d114633c01910480baf8576e35f1c769"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://education.mit.edu/person/eric_klopfer/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "c93d55c0ed16aad5842a9a0ce9c7ada0c6126270c777b568a429f7e7984ad389",
+     "quote": "Eric Klopfer Professor and Director Eric Klopfer is Professo"
     }
    ],
    "places_checked": [
@@ -44316,26 +44973,23 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "id null scope null query dc contributor advisor klopfer and eric or becker and kaitlyn or raghavan and manish or azizan and navi",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Klopfer+AND+%28Eric%29%29+OR+%28Becker+AND+%28Kaitlyn%29%29+OR+%28Raghavan+AND+%28Manish%29%29+OR+%28Azizan+AND+%28Navid%29%29+OR+%28Farias+AND+%28Vivek%29%29+OR+%28Reich+AND+%28Justin%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "f197c286641aa85b0536cc6e7a674f79d114633c01910480baf8576e35f1c769",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Klopfer+AND+%28Eric%29%29+OR+%28Becker+AND+%28Kaitlyn%29%29+OR+%28Raghavan+AND+%28Manish%29%29+OR+%28Azizan+AND+%28Navid%29%29+OR+%28Farias+AND+%28Vivek%29%29+OR+%28Reich+AND+%28Justin%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "The STEP/education.mit.edu profile card (stored) lists LinkedIn, Twitter and a Dropbox CV, no own site; RAISE card (raise.mit.edu/people/eric-klopfer/) is a directory page; STEP home education.mit.edu is a program site that does not print his name. Search \"Eric Klopfer MIT Scheller Teacher Education Program website\" (2026-12-18) found only MIT cards.",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "review_sources": [
+    {
+     "url": "https://education.mit.edu/person/eric_klopfer/",
+     "sha256": "c93d55c0ed16aad5842a9a0ce9c7ada0c6126270c777b568a429f7e7984ad389",
+     "quote": "Eric Klopfer Professor and Director Eric Klopfer is Professo"
+    }
+   ]
   },
   {
    "pi": "César A. Hidalgo",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:29+00:00",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Left MIT. Own site cesarhidalgo.com (also chidalgo.com, 301 to it) is his, names him, but its text has no MIT mention and is his current site, not a stored MIT-years copy; MIT-era macro.media.mit.edu refused (robots unreadable). Wayback did not answer on 2026-12-18. Earlier fix verdict withdrawn pending an owner decision on other-institution sites.",
+   "audited_at": "2026-10-31T04:20:34+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -44419,6 +45073,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "e8902959ef0d52ca24debfc3835071be1bf5d5c0f344bd22b8cd7f238b248a5d"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.media.mit.edu/people/hidalgo/overview/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "252457fa3b8ebf88f08adb98839eeeec0b18a71da457a860fa0e932e5c5eedb8",
+     "quote": "César A. Hidalgo leads the Collective Learning group (former"
     }
    ],
    "places_checked": [
@@ -44434,19 +45096,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "hamsa or jacquillat and alexandre or perakis and georgia or hidalgo and cesar or cesar and not dc relation orgunit electrical engineering an",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "e8902959ef0d52ca24debfc3835071be1bf5d5c0f344bd22b8cd7f238b248a5d",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "Left MIT. Own site cesarhidalgo.com (also chidalgo.com, 301 to it) is his, names him, but its text has no MIT mention and is his current site, not a stored MIT-years copy; MIT-era macro.media.mit.edu refused (robots unreadable). Wayback did not answer on 2026-12-18. Earlier fix verdict withdrawn pending an owner decision on other-institution sites.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://www.media.mit.edu/people/hidalgo/overview/",
+     "sha256": "252457fa3b8ebf88f08adb98839eeeec0b18a71da457a860fa0e932e5c5eedb8",
+     "quote": "César A. Hidalgo leads the Collective Learning group (former"
+    }
+   ]
   },
   {
    "pi": "Thomas W. Malone",
@@ -44567,9 +45226,9 @@
   {
    "pi": "Cynthia Barnhart",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/engineering/civil-environmental-engineering/: ok; dblp_person_url https://dblp.org/pid/03/1302: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-2725-2227/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:29+00:00",
+   "reason_code": "emeritus_or_admin_no_lab",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): She is MIT Chancellor; the Sloan profile (stored) links no personal or lab site, and mitmgmtfaculty.mit.edu/cbarnhart/ is 404. chancellor.mit.edu is the office site, not her own.",
+   "audited_at": "2026-10-31T04:20:35+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -44596,6 +45255,14 @@
      "url": "https://openalex.org/A5010084304",
      "at": "2026-10-31T04:20:35+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://mitsloan.mit.edu/faculty/directory/cynthia-barnhart",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_emeritus_or_admin_no_lab",
+     "sha256": "ac5f2a6effa21e3210525ce4ebe267def23323ed60818795ddc38a869920e13e",
+     "quote": "Cynthia Barnhart Support Staff Support Staff Frances Neville"
     }
    ],
    "places_checked": [
@@ -44610,7 +45277,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "She is MIT Chancellor; the Sloan profile (stored) links no personal or lab site, and mitmgmtfaculty.mit.edu/cbarnhart/ is 404. chancellor.mit.edu is the office site, not her own.",
+   "review_sources": [
+    {
+     "url": "https://mitsloan.mit.edu/faculty/directory/cynthia-barnhart",
+     "sha256": "ac5f2a6effa21e3210525ce4ebe267def23323ed60818795ddc38a869920e13e",
+     "quote": "Cynthia Barnhart Support Staff Support Staff Frances Neville"
+    }
+   ]
   },
   {
    "pi": "Navid Azizan",
@@ -45626,7 +46300,7 @@
    "status": "found",
    "reason_code": "lab_site",
    "reason": "Captured lab/group website.",
-   "audited_at": "2026-11-11T02:15:32+00:00",
+   "audited_at": "2026-10-31T04:20:58+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -45744,6 +46418,18 @@
      "at": "2026-10-31T04:20:58+00:00",
      "result": "0 captures",
      "frm": 2016
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www-mtl.mit.edu/researchgroups/sodini/",
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "74608a698113348ba7519afee693be947f003019cb0d6b0a01297af313f04040",
+     "name_quote": "Medical Electronic Device Realization Center (MEDRC)",
+     "tie_quote": "professionals, and MIT. Working together, we innovate and improve the cost and",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): FLAGGED: the official EECS profile links \"Website\" to this address, but the stored page (labpage-audit capture) is the home page of the Medical Electronic Device Realization Center (MEDRC), a center Sodini co-directs, not a page that prints his name; his own medrc.mit.edu people page prints \"Charlie Sodini\" (nickname) with Principal Investigators. The live host www-mtl.mit.edu answers 301 on robots.txt (unreadable) so it was not re-fetched; medrc.mit.edu/people/charlie-sodoni/ links http://www-mtl.mit.edu/wpmu/sodini/ as \"Read More\". Owner decision whether a center site counts as his lab site. Anchor \"Website\" on the official page has href http://www-mtl.mit.edu/researchgroups/sodini/."
     }
    ],
    "places_checked": [
@@ -45766,7 +46452,7 @@
    "people_page": "https://medrc.mit.edu/role/principal-investigators/",
    "alumni_page": null,
    "pubs_page": "https://medrc.mit.edu/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.eecs.mit.edu/people/charles-sodini/",
    "sha256": "74608a698113348ba7519afee693be947f003019cb0d6b0a01297af313f04040",
    "evidence": {
@@ -45777,19 +46463,49 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://www-mtl.mit.edu/researchgroups/sodini/",
-     "at": "2026-10-31T04:20:51+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://www.eecs.mit.edu/people/charles-sodini/"
+     "at": "2026-12-19T00:34:23+00:00",
+     "sha256": "74608a698113348ba7519afee693be947f003019cb0d6b0a01297af313f04040",
+     "name_quote": "Medical Electronic Device Realization Center (MEDRC)",
+     "tie_quote": "professionals, and MIT. Working together, we innovate and improve the cost and",
+     "reviewer": "atlas-worker-ac5d3b45",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): FLAGGED: the official EECS profile links \"Website\" to this address, but the stored page (labpage-audit capture) is the home page of the Medical Electronic Device Realization Center (MEDRC), a center Sodini co-directs, not a page that prints his name; his own medrc.mit.edu people page prints \"Charlie Sodini\" (nickname) with Principal Investigators. The live host www-mtl.mit.edu answers 301 on robots.txt (unreadable) so it was not re-fetched; medrc.mit.edu/people/charlie-sodoni/ links http://www-mtl.mit.edu/wpmu/sodini/ as \"Read More\". Owner decision whether a center site counts as his lab site. Anchor \"Website\" on the official page has href http://www-mtl.mit.edu/researchgroups/sodini/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): FLAGGED: the official EECS profile links \"Website\" to this address, but the stored page (labpage-audit capture) is the home page of the Medical Electronic Device Realization Center (MEDRC), a center Sodini co-directs, not a page that prints his name; his own medrc.mit.edu people page prints \"Charlie Sodini\" (nickname) with Principal Investigators. The live host www-mtl.mit.edu answers 301 on robots.txt (unreadable) so it was not re-fetched; medrc.mit.edu/people/charlie-sodoni/ links http://www-mtl.mit.edu/wpmu/sodini/ as \"Read More\". Owner decision whether a center site counts as his lab site. Anchor \"Website\" on the official page has href http://www-mtl.mit.edu/researchgroups/sodini/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://www-mtl.mit.edu/researchgroups/sodini/",
+    "rejected_url": null
+   },
+   "verified_via": {
+    "source": "people_link",
+    "url": "https://medrc.mit.edu/role/principal-investigators/",
+    "sha256": "85e7515b586f05a0bafc51d79b84c592082ab2f8343a97e597f6483c94e429e8"
+   },
+   "verification_quote": "Medical Electronic Device Realization Center (MEDRC)",
+   "retained_review": {
+    "reviewer": "atlas-worker-ac5d3b45",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Medical Electronic Device Realization Center (MEDRC)') the full-name verifier cannot match; official source https://www.eecs.mit.edu/people/charles-sodini/ binds it to the registered person ('Website'). FLAGGED: the official EECS profile links \"Website\" to this address, but the stored page (labpage-audit capture) is the home page of the Medical Electronic Device Realization Center (MEDRC), a center Sodini co-directs, not a page that prints his name; his own medrc.mit.edu people page prints \"Charlie Sodini\" (nickname) with Principal Investigators. The live host www-mtl.mit.edu answers 301 on robots.txt (unreadable) so it was not re-fetched; medrc.mit.edu/people/charlie-sodoni/ links http://www-mtl.mit.edu/wpmu/sodini/ as \"Read More\". Owner decision whether a center site counts as his lab site. Anchor \"Website\" on the official page has href http://www-mtl.mit.edu/researchgroups/sodini/.",
+    "selected_url": "http://www-mtl.mit.edu/researchgroups/sodini/",
+    "selected_sha256": "74608a698113348ba7519afee693be947f003019cb0d6b0a01297af313f04040",
+    "name_quote": "Medical Electronic Device Realization Center (MEDRC)",
+    "tie_quote": "professionals, and MIT. Working together, we innovate and improve the cost and",
+    "binding_source": {
+     "url": "https://www.eecs.mit.edu/people/charles-sodini/",
+     "sha256": "c0a010b51afc046e06694f5aa054e5767d0927166b3a6e06dca6a877360823e1",
+     "quote": "Website"
+    }
+   }
   },
   {
    "pi": "Bart Van Parys",
@@ -47670,9 +48386,9 @@
   {
    "pi": "Tauhid Zaman",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/sloan-management/management/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:35+00:00",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (atlas-worker-ac5d3b45, 2026-12-14): Own site zlisto.com (also the address stored for him from the DBLP/ORCID-derived earlier pass; kit fetches 2026-12-18 return 200 with no readable text today, the stored 2019-design copy reads \"Associate Professor of Operations Management at the Yale School of Management\" and has no MIT text). He has moved to Yale; no stored page of the site ties it to MIT and the page is not the MIT-years one, so no tie_quote can be given. MIT-years copy would need Wayback, which did not answer on 2026-12-18. Earlier fix verdict withdrawn.",
+   "audited_at": "2026-10-31T04:21:32+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -47737,6 +48453,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "e8902959ef0d52ca24debfc3835071be1bf5d5c0f344bd22b8cd7f238b248a5d"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://som.yale.edu/faculty-research/faculty-directory/tauhid-zaman",
+     "at": "2026-12-19T00:34:23+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "8756495f377b5fb1514ea4f0183a83f0eabc9bc9d1b72ce8756ab518a7343902",
+     "quote": "Tauhid Zaman Lecturer in Management and Special Advisor for"
     }
    ],
    "places_checked": [
@@ -47751,19 +48475,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "id null scope null query dc contributor advisor zaman and tauhid or jones and graham or balakrishnan and hamsa or jacquillat and",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "e8902959ef0d52ca24debfc3835071be1bf5d5c0f344bd22b8cd7f238b248a5d",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "Own site zlisto.com (also the address stored for him from the DBLP/ORCID-derived earlier pass; kit fetches 2026-12-18 return 200 with no readable text today, the stored 2019-design copy reads \"Associate Professor of Operations Management at the Yale School of Management\" and has no MIT text). He has moved to Yale; no stored page of the site ties it to MIT and the page is not the MIT-years one, so no tie_quote can be given. MIT-years copy would need Wayback, which did not answer on 2026-12-18. Earlier fix verdict withdrawn.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://som.yale.edu/faculty-research/faculty-directory/tauhid-zaman",
+     "sha256": "8756495f377b5fb1514ea4f0183a83f0eabc9bc9d1b72ce8756ab518a7343902",
+     "quote": "Tauhid Zaman Lecturer in Management and Special Advisor for"
+    }
+   ]
   },
   {
    "pi": "Graham M. Jones",
