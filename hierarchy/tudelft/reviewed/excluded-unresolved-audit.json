@@ -320,6 +320,308 @@
   "Zhe Li",
   "Ziyou Li"
  ],
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-tudelft-audit3-1218",
+ "verdicts": [
+  {
+   "name": "Aadjan van der Helm",
+   "verdict": "pass",
+   "evidence": "Wayback 20190921173610 IDE profile (sha ace445f9...): 'Ing. Helm, A.J.C. van der / Lecturer/Researcher'; one WebSearch also says lecturer. No UD/UHD rank.",
+   "fixed": false
+  },
+  {
+   "name": "André Teixeira",
+   "verdict": "fail",
+   "evidence": "https://elliit.se/andre-teixeira/ fetched live via school_web 2026-12-18, sha256 173c4403fa2e0c575eb6b78d3461876ff2becaf0815e41e080389331c16dc32c: 'From October 2015 to August 2017, André was an Assistant Professor in Cybersecurity of Critical Infrastructures at the Faculty of Technology, Policy and Management, Delft University of Technology' (overlaps 2016-2017). Area: cybersecurity/secure control of critical infrastructure. Caveat: self-bio on ELLIIT (Uppsala/KTH profile text), not a Delft page; rule-wise a stated assistant-professor post, 'Assistant Professor' not tenure-ambiguous.",
+   "fixed": true
+  },
+  {
+   "name": "Andy Hooper",
+   "verdict": "pass",
+   "evidence": "No Delft page in stored captures/sweep11; DBLP affiliation only (Leeds + Delft); Hooper is a Leeds professor, Delft link is a past postdoc. Nothing proving 2016-2026 Delft ladder post.",
+   "fixed": false
+  },
+  {
+   "name": "Anton V. Proskurnikov",
+   "verdict": "pass",
+   "evidence": "Wayback 20211203134346 staff page (sha 2f13d8eb...) has no rank; WebSearch: IEEE CSS profile says postdoc at Delft 2016-2018 (Polito page dates Delft 2016-09-01..2019-02-28, no rank). Postdoc is excluded.",
+   "fixed": false
+  },
+  {
+   "name": "Arno H. A. Stienen",
+   "verdict": "fail",
+   "evidence": "Wayback capture https://web.archive.org/web/20230325200206id_/https://www.tudelft.nl/en/3me/about/departments/biomechanical-engineering/people/biomechatronics-human-machine-control/ , timestamp 20230325200206, sha256 d02cecf17ee9be69fbe497be6559ae5b18cefa5dba6681d742a41da980dc2ae2: 'Associate professors Stienen, dr.ir. A.H.A. (Arno) Biomechatronics & Human-machine Control' (separate heading from 'Professors'; no part-time marker). Area: biomechatronics / rehabilitation robotics.",
+   "fixed": true
+  },
+  {
+   "name": "Bibeg Limbu",
+   "verdict": "pass",
+   "evidence": "WIS people capture 20210731212340 lists him '@ CEL' with no rank; staff page capture 20230130173135 title 'B.H. (Bibeg) Limbu PhD'. No ladder rank.",
+   "fixed": false
+  },
+  {
+   "name": "Carsten W. Scherer",
+   "verdict": "pass",
+   "evidence": "DCSC personalcard capture 20160717173052 lists 'prof.dr. C.W. Scherer ... Category: Visiting scientists'; DCSC People index 20160413234340 same. Visiting, not ladder.",
+   "fixed": false
+  },
+  {
+   "name": "Chao Chen [https://dblp.org/pid/66/3019-23]",
+   "verdict": "pass",
+   "evidence": "Only TPM VTI PhD-candidate page 'phd-candidates/c-chao-chen' (sweep11, 2020) found; no faculty page for this DBLP id.",
+   "fixed": false
+  },
+  {
+   "name": "Chao Zhang",
+   "verdict": "pass",
+   "evidence": "No stored page names this person; DBLP aff Quantum & Computer Engineering only; no rank evidence.",
+   "fixed": false
+  },
+  {
+   "name": "Daco Harkes",
+   "verdict": "pass",
+   "evidence": "sweep11 shows PL portraits/'doctor-daco' news (PhD defence 2019); WebSearch: PhD then Google engineer. No faculty post found.",
+   "fixed": false
+  },
+  {
+   "name": "Daniel Kraak",
+   "verdict": "pass",
+   "evidence": "CE staff capture 20210127013805: 'PhD student at the Computer Engineering Group'.",
+   "fixed": false
+  },
+  {
+   "name": "David Maxwell",
+   "verdict": "pass",
+   "evidence": "WIS people capture 20210731212340 'David Maxwell Postdoctoral Researcher'; staff page 20200810122838 'Postdoc'.",
+   "fixed": false
+  },
+  {
+   "name": "David de Laat",
+   "verdict": "pass",
+   "evidence": "Stored DIAM lists (2022 'Scientific Staff', 2024 'Scientific Faculty') name 'Dr. D. (David) de Laat' with no rank; Wayback 20221006181004 profile (sha a81848e3...) has no rank; one WebSearch found no rank page. FLAG: probably an assistant professor in reality, unproven.",
+   "fixed": false
+  },
+  {
+   "name": "Elena Ilina",
+   "verdict": "pass",
+   "evidence": "No Delft page found anywhere in stored data or sweep11.",
+   "fixed": false
+  },
+  {
+   "name": "Freek van Leijen",
+   "verdict": "pass",
+   "evidence": "Wayback 20191019165340 (sha 3bdb1e3e...) under Staff/Researchers: 'I am a researcher at the department of Geoscience and Remote Sensing'. Later (2022, 2026) listed under 'Faculty Staff' with only 'Dr. ir.' and no rank. FLAG: possible later lecturer/UD, unproven.",
+   "fixed": false
+  },
+  {
+   "name": "Gaurav Singh",
+   "verdict": "pass",
+   "evidence": "No Delft page; DBLP imec + microelectronics affiliation only.",
+   "fixed": false
+  },
+  {
+   "name": "George Christodoulou",
+   "verdict": "pass",
+   "evidence": "WebSearch: postdoctoral researcher at TU Delft (dis-delft group page).",
+   "fixed": false
+  },
+  {
+   "name": "George Pantazis",
+   "verdict": "pass",
+   "evidence": "No page naming him; DBLP affiliation only; DCSC staff lists 2016/2019/2022 do not contain him.",
+   "fixed": false
+  },
+  {
+   "name": "Georgios Siachamis",
+   "verdict": "pass",
+   "evidence": "WIS people captures 2021-2025: 'George (Georgios) Siachamis PhD Candidate'.",
+   "fixed": false
+  },
+  {
+   "name": "Giuseppe Greco",
+   "verdict": "pass",
+   "evidence": "No Delft page found (sweep11 and stored); WebSearch nothing.",
+   "fixed": false
+  },
+  {
+   "name": "Hai Zhu",
+   "verdict": "pass",
+   "evidence": "Only sweep11 staff slug h.zhu (not fetched, no rank); WebSearch found nothing; no proof.",
+   "fixed": false
+  },
+  {
+   "name": "Hao Sun",
+   "verdict": "pass",
+   "evidence": "sweep11: VTI 'phd-candidates/h-hao-sun' (2022).",
+   "fixed": false
+  },
+  {
+   "name": "Harald Homulle",
+   "verdict": "pass",
+   "evidence": "Only a MSc-student photo on microelectronics CAS site; no faculty page.",
+   "fixed": false
+  },
+  {
+   "name": "Jannik Schestag",
+   "verdict": "pass",
+   "evidence": "sweep11: DIAM people page slug 'jt-theo-schestag-msc' (2025), an MSc title, i.e. PhD level.",
+   "fixed": false
+  },
+  {
+   "name": "Jesus Lago",
+   "verdict": "pass",
+   "evidence": "WebSearch: SYSCOP profile 'PhD fellow at VITO and TU Delft'; not on DCSC staff lists 2016/2019/2022.",
+   "fixed": false
+  },
+  {
+   "name": "Jie Xue",
+   "verdict": "pass",
+   "evidence": "sweep11: VTI 'phd-candidates/j-jie-xue' (2021); WebSearch found no title.",
+   "fixed": false
+  },
+  {
+   "name": "Jihong Zhu",
+   "verdict": "pass",
+   "evidence": "Stored CoR people capture 20220126204925 lists 'J. (Jihong) Zhu' among scientific staff; WebSearch: postdoc at Cognitive Robotics, now Lecturer at York, TU Delft visiting by courtesy.",
+   "fixed": false
+  },
+  {
+   "name": "Jingyue Liu",
+   "verdict": "pass",
+   "evidence": "No Delft page found.",
+   "fixed": false
+  },
+  {
+   "name": "Jonas Teuwen",
+   "verdict": "pass",
+   "evidence": "sweep11 staff slug j.j.e.teuwen fetched 20210902063229: 404; WebSearch: that slug is Julie Teuwen (aerospace); Jonas Teuwen is NKI/Radboud. No Delft proof.",
+   "fixed": false
+  },
+  {
+   "name": "Li Mo",
+   "verdict": "pass",
+   "evidence": "No Delft page found; DBLP lists Beijing Inst. of Technology aircraft design.",
+   "fixed": false
+  },
+  {
+   "name": "M. Adriaan Rol",
+   "verdict": "pass",
+   "evidence": "No faculty page; DBLP QuTech; QuTech engineer/PhD.",
+   "fixed": false
+  },
+  {
+   "name": "Maaike Harbers",
+   "verdict": "pass",
+   "evidence": "Only ii 'former group members' listing (2019, 2021); WebSearch nothing. No rank evidence.",
+   "fixed": false
+  },
+  {
+   "name": "Majid Mohammadi",
+   "verdict": "pass",
+   "evidence": "sweep11: TPM ESS 'phd-candidates/m-majid-mohammadi' (2019); no later rank page.",
+   "fixed": false
+  },
+  {
+   "name": "Meng Li",
+   "verdict": "pass",
+   "evidence": "No identifying Delft page found.",
+   "fixed": false
+  },
+  {
+   "name": "Mijael R. Bueno Pérez",
+   "verdict": "pass",
+   "evidence": "Graphics group people page (sweep11 2019/2022, not fetched); no rank evidence.",
+   "fixed": false
+  },
+  {
+   "name": "Pavlo Bazilinskyy",
+   "verdict": "pass",
+   "evidence": "sweep11 tudelft staff p.bazilinskyy (2017); PhD/postdoc at 3mE then TU/e; no Delft ladder proof.",
+   "fixed": false
+  },
+  {
+   "name": "Rogier C. van Dalen",
+   "verdict": "pass",
+   "evidence": "DBLP: Samsung/Cambridge + Delft EEMCS; no Delft page naming him in window.",
+   "fixed": false
+  },
+  {
+   "name": "Shijie Li",
+   "verdict": "pass",
+   "evidence": "No Delft page found.",
+   "fixed": false
+  },
+  {
+   "name": "Shu Lin",
+   "verdict": "pass",
+   "evidence": "No Delft page found; not in DCSC staff lists.",
+   "fixed": false
+  },
+  {
+   "name": "Stefan van der Spek",
+   "verdict": "pass",
+   "evidence": "Wayback 20190821095041 staff page (sha c23cf505...) 'Dr.ir. S.C. van der Spek', Urbanism, no rank. FLAG: loop.frontiersin.org/people/1923447/bio (live 2026-12-18, sha 01f75727...) says 'Associate Professor Department of Urbanism, Faculty of Architecture, Delft University of Technology' but it is a self-maintained publisher profile (aggregator-like), not accepted as sole proof. Likely a true fail if an official page is found.",
+   "fixed": false
+  },
+  {
+   "name": "Vineet Kumar",
+   "verdict": "pass",
+   "evidence": "sweep11: Water Resources postdoc page 'postdoc/dr-vineet-kumar' (2020).",
+   "fixed": false
+  },
+  {
+   "name": "Weizheng Wang",
+   "verdict": "pass",
+   "evidence": "No identifying Delft page found.",
+   "fixed": false
+  },
+  {
+   "name": "Wenjun Zhang",
+   "verdict": "pass",
+   "evidence": "No Delft page found; Saskatchewan/Shanghai affiliations.",
+   "fixed": false
+  },
+  {
+   "name": "Xiangrong Wang",
+   "verdict": "pass",
+   "evidence": "Github page 2024: tenure-track assistant professor at Shenzhen University; Delft part was NAS presentation (postdoc); no Delft ladder proof.",
+   "fixed": false
+  },
+  {
+   "name": "Xiaojing Zhang",
+   "verdict": "pass",
+   "evidence": "No Delft page found; WebSearch nothing.",
+   "fixed": false
+  },
+  {
+   "name": "Xutong Liu",
+   "verdict": "pass",
+   "evidence": "SE people capture 20250328033759: listed under 'Postdocs'.",
+   "fixed": false
+  },
+  {
+   "name": "Yi Zhang [https://dblp.org/pid/64/6544-120]",
+   "verdict": "pass",
+   "evidence": "No identifying Delft page found.",
+   "fixed": false
+  },
+  {
+   "name": "Yuan Yang",
+   "verdict": "pass",
+   "evidence": "No identifying Delft page (biomechanical engineering aff only).",
+   "fixed": false
+  },
+  {
+   "name": "Zhe Li",
+   "verdict": "pass",
+   "evidence": "sweep11 MMC people slug zhe-li (2019) not fetched; no rank evidence.",
+   "fixed": false
+  },
+  {
+   "name": "Ziyou Li",
+   "verdict": "pass",
+   "evidence": "SE people page 'ziyou' news 2024-12-01 'newPhD'.",
+   "fixed": false
+  }
+ ],
+ "reviewed_at": "2026-12-19T02:34:42Z"
 }
