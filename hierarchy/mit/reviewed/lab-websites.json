@@ -45067,9 +45067,9 @@
   {
    "pi": "Henrik Schmidt",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/engineering/mechanical-engineering/: ok; orcid_researcher_urls https://orcid.org/0000-0003-3422-8700/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:31+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:20:40+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -45096,6 +45096,18 @@
      "url": "https://openalex.org/A5110070143",
      "at": "2026-10-31T04:20:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://acoustics.mit.edu/faculty/henrik/henrik.html",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "4e472007a481c584f95219001d85bf6551b7c428bfe0a8e819c83ac18136ae1d",
+     "name_quote": "Henrik Schmidt Professor of Mechanical and Ocean Engineering",
+     "tie_quote": "Director of the Laboratory for Autonomous Marine Sensing Systems",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Center for Ocean Engineering acoustics host; names him in full and his MIT department. Found by following the official acoustics.mit.edu group page (lists \"Prof. Henrik Schmidt\") to /faculty/henrik/. His lab LAMSS is at https://oceanai.mit.edu/lamss/pmwiki/pmwiki.php?n=People.Schmidt (robots allow; same ownership)."
     }
    ],
    "places_checked": [
@@ -45105,11 +45117,38 @@
    "checked_at": "2026-10-31T04:20:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://acoustics.mit.edu/faculty/henrik/henrik.html",
+   "kind": "lab_site",
+   "sha256": "4e472007a481c584f95219001d85bf6551b7c428bfe0a8e819c83ac18136ae1d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://acoustics.mit.edu/faculty/henrik/henrik.html",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "4e472007a481c584f95219001d85bf6551b7c428bfe0a8e819c83ac18136ae1d",
+     "name_quote": "Henrik Schmidt Professor of Mechanical and Ocean Engineering",
+     "tie_quote": "Director of the Laboratory for Autonomous Marine Sensing Systems",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Center for Ocean Engineering acoustics host; names him in full and his MIT department. Found by following the official acoustics.mit.edu group page (lists \"Prof. Henrik Schmidt\") to /faculty/henrik/. His lab LAMSS is at https://oceanai.mit.edu/lamss/pmwiki/pmwiki.php?n=People.Schmidt (robots allow; same ownership)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own page on the MIT Center for Ocean Engineering acoustics host; names him in full and his MIT department. Found by following the official acoustics.mit.edu group page (lists \"Prof. Henrik Schmidt\") to /faculty/henrik/. His lab LAMSS is at https://oceanai.mit.edu/lamss/pmwiki/pmwiki.php?n=People.Schmidt (robots allow; same ownership).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://acoustics.mit.edu/faculty/henrik/henrik.html",
+    "rejected_url": null
+   },
+   "verification_quote": "home page of prof henrik schmidt mit center for ocean engineering in the department of mechanical engineering ac"
   },
   {
    "pi": "Negar Reiskarimian",
@@ -45409,8 +45448,8 @@
    "pi": "Drew Fudenberg",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/humanities-arts-social-sciences/economics/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:32+00:00",
+   "reason": "reviewed (atlas-worker-a4eea7bd, 2026-12-14): No personal or group site found. The MIT Economics profile is the only page; his CVs (search result) give that profile as his homepage. Checked: economics.mit.edu profile, authors.repec.org/pro/pfu49 (an aggregator, not his site), one web search \"Drew Fudenberg personal homepage economics MIT\" (only the profile and CV PDFs).",
+   "audited_at": "2026-10-31T04:20:50+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -45462,6 +45501,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "4c0175f48fa4bcbf6f616cf3811361b1877e48028e627864dca1438f0089dc25"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://economics.mit.edu/people/faculty/drew-fudenberg",
+     "at": "2026-12-19T00:28:14+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "5eca64c9432b291c6d48f880d234d75c59b05deb44e590fe2ac18e77072861f9",
+     "quote": "Drew Fudenberg Drew Fudenberg Paul A. Samuelson Professor of Economics"
     }
    ],
    "places_checked": [
@@ -45476,26 +45523,23 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "c contributor advisor peraire and jaime or wang and qiqi or fudenberg and drew or stirling and leia or makris and nicholas or rahwan and iya",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Peraire+AND+%28Jaime%29%29+OR+%28Wang+AND+%28Qiqi%29%29+OR+%28Fudenberg+AND+%28Drew%29%29+OR+%28Stirling+AND+%28Leia%29%29+OR+%28Makris+AND+%28Nicholas%29%29+OR+%28Rahwan+AND+%28Iyad%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "4c0175f48fa4bcbf6f616cf3811361b1877e48028e627864dca1438f0089dc25",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Peraire+AND+%28Jaime%29%29+OR+%28Wang+AND+%28Qiqi%29%29+OR+%28Fudenberg+AND+%28Drew%29%29+OR+%28Stirling+AND+%28Leia%29%29+OR+%28Makris+AND+%28Nicholas%29%29+OR+%28Rahwan+AND+%28Iyad%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "No personal or group site found. The MIT Economics profile is the only page; his CVs (search result) give that profile as his homepage. Checked: economics.mit.edu profile, authors.repec.org/pro/pfu49 (an aggregator, not his site), one web search \"Drew Fudenberg personal homepage economics MIT\" (only the profile and CV PDFs).",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "review_sources": [
+    {
+     "url": "https://economics.mit.edu/people/faculty/drew-fudenberg",
+     "sha256": "5eca64c9432b291c6d48f880d234d75c59b05deb44e590fe2ac18e77072861f9",
+     "quote": "Drew Fudenberg Drew Fudenberg Paul A. Samuelson Professor of Economics"
+    }
+   ]
   },
   {
    "pi": "Stephen C. Graves",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/sloan-management/management/: ok; dblp_person_url https://dblp.org/pid/62/2690: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0001-5966-6032/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:32+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:20:50+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -45522,6 +45566,18 @@
      "url": "https://openalex.org/A5017016232",
      "at": "2026-10-31T04:20:50+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/sgraves/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "fb2ce3aa4d5222d53b7595c6bb6fb14b415e5c4ab8ab14776a833ead96c7799e",
+     "name_quote": "Stephen C. Graves",
+     "tie_quote": "Professor Post Tenure in the Operations Management group at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href http://mitmgmtfaculty.mit.edu/sgraves/)."
     }
    ],
    "places_checked": [
@@ -45532,11 +45588,38 @@
    "checked_at": "2026-10-31T04:20:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mitmgmtfaculty.mit.edu/sgraves/",
+   "kind": "lab_site",
+   "sha256": "fb2ce3aa4d5222d53b7595c6bb6fb14b415e5c4ab8ab14776a833ead96c7799e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/sgraves/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "fb2ce3aa4d5222d53b7595c6bb6fb14b415e5c4ab8ab14776a833ead96c7799e",
+     "name_quote": "Stephen C. Graves",
+     "tie_quote": "Professor Post Tenure in the Operations Management group at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href http://mitmgmtfaculty.mit.edu/sgraves/)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href http://mitmgmtfaculty.mit.edu/sgraves/).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/sgraves/",
+    "rejected_url": null
+   },
+   "verification_quote": "stephen graves mit personal faculty skip to main content toggle navigation home about research"
   },
   {
    "pi": "Charles G. Sodini",
@@ -45711,9 +45794,9 @@
   {
    "pi": "Bart Van Parys",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/sloan-management/management/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:33+00:00",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (atlas-worker-a4eea7bd, 2026-12-14): Own site www.vanparys.xyz exists but now reads as a CWI Amsterdam senior researcher and never mentions MIT; the MIT Sloan profile slug bart-p-g-van-parys now answers 404 and no stored MIT page links the site. Tie to MIT rests only on the ORCID-listed URL already in the register (not re-contacted). Wayback did not answer on 2026-12-18.",
+   "audited_at": "2026-10-31T04:20:59+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -45776,6 +45859,14 @@
      "at": "2026-10-31T04:20:59+00:00",
      "result": "0 captures",
      "frm": 2019
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.vanparys.xyz",
+     "at": "2026-12-19T00:28:14+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "f0006227bcc7b29e0c7d09423610985bce7138280c75754f95113770588ab8f0",
+     "quote": "I am a senior researcher in the stochastics group"
     }
    ],
    "places_checked": [
@@ -45792,26 +45883,23 @@
    "papers_page_status": "audited",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "bart van parys van parys van parys research publications teaching students contact bart v",
-   "website_note": {
-    "replaced_url": "https://www.vanparys.xyz",
-    "replaced_sha256": "aa12281a26b6280b336ffd80b14324653927bec5301335d8fcfe7b3406faf9b0",
-    "replaced_kind": "pi_homepage",
-    "found_via": "orcid_researcher_url",
-    "people_page": "https://www.vanparys.xyz/students/",
-    "alumni_page": null,
-    "pubs_page": "https://www.vanparys.xyz/publications/",
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "rejected_url": "https://www.vanparys.xyz",
+   "rejected_reason": "Own site www.vanparys.xyz exists but now reads as a CWI Amsterdam senior researcher and never mentions MIT; the MIT Sloan profile slug bart-p-g-van-parys now answers 404 and no stored MIT page links the site. Tie to MIT rests only on the ORCID-listed URL already in the register (not re-contacted). Wayback did not answer on 2026-12-18.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://www.vanparys.xyz",
+     "sha256": "f0006227bcc7b29e0c7d09423610985bce7138280c75754f95113770588ab8f0",
+     "quote": "I am a senior researcher in the stochastics group"
+    }
+   ]
   },
   {
    "pi": "Sinan Aral",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/sloan-management/management/: ok; dblp_person_url https://dblp.org/pid/70/9474: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-2762-058X/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:33+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-10-31T04:21:00+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -45838,6 +45926,18 @@
      "url": "https://openalex.org/A5017393131",
      "at": "2026-10-31T04:21:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.sinanaral.io/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "fcfd365920635b7902d06c753c560d69639761420f5d358f495f6e1927626d4d",
+     "name_quote": "Sinan Aral",
+     "tie_quote": "David Austin Professor of Management at MIT",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Personal site (sinanaral.io); the MIT Sloan profile links its publication list at www.sinanaral.io/research/publications (anchor \"SSRN\"). The previously tried www.sinanaral.net does not resolve in DNS."
     }
    ],
    "places_checked": [
@@ -45848,11 +45948,38 @@
    "checked_at": "2026-10-31T04:21:00+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.sinanaral.io/",
+   "kind": "pi_homepage",
+   "sha256": "fcfd365920635b7902d06c753c560d69639761420f5d358f495f6e1927626d4d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.sinanaral.io/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "fcfd365920635b7902d06c753c560d69639761420f5d358f495f6e1927626d4d",
+     "name_quote": "Sinan Aral",
+     "tie_quote": "David Austin Professor of Management at MIT",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Personal site (sinanaral.io); the MIT Sloan profile links its publication list at www.sinanaral.io/research/publications (anchor \"SSRN\"). The previously tried www.sinanaral.net does not resolve in DNS."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Personal site (sinanaral.io); the MIT Sloan profile links its publication list at www.sinanaral.io/research/publications (anchor \"SSRN\"). The previously tried www.sinanaral.net does not resolve in DNS.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.sinanaral.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "sinan aral skip to content sinan aral about books video research research interests initia"
   },
   {
    "pi": "Nike Sun",
@@ -45942,9 +46069,9 @@
   {
    "pi": "Max M. Shulaker",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.eecs.mit.edu/people/faculty-advisors: ok; dblp_person_url https://dblp.org/pid/29/10661: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0003-2237-193X/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:33+00:00",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (atlas-worker-a4eea7bd, 2026-12-14): No own site found. Checked: RLE profile https://www.rle.mit.edu/people/max-m-shulaker/ (a profile card with no outbound link; describes his group NOVELS), guessed shulaker.mit.edu and novels.mit.edu (no DNS answer / refused by the kit), www.eecs.mit.edu/people/max-shulaker/ (kit refused), one web search \"Max Shulaker MIT group website Shulaker Lab\" (no group domain).",
+   "audited_at": "2026-10-31T04:21:00+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -45971,6 +46098,14 @@
      "url": "https://openalex.org/A5061843047",
      "at": "2026-10-31T04:21:00+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.rle.mit.edu/people/max-m-shulaker/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "2ee45e864f8f22bfa22af4da170a8b95973875616483a2198c1b16f46ddc0dce",
+     "quote": "he leads the Novels (Novel Electronic Systems Group) at MIT"
     }
    ],
    "places_checked": [
@@ -45985,7 +46120,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "No own site found. Checked: RLE profile https://www.rle.mit.edu/people/max-m-shulaker/ (a profile card with no outbound link; describes his group NOVELS), guessed shulaker.mit.edu and novels.mit.edu (no DNS answer / refused by the kit), www.eecs.mit.edu/people/max-shulaker/ (kit refused), one web search \"Max Shulaker MIT group website Shulaker Lab\" (no group domain).",
+   "review_sources": [
+    {
+     "url": "https://www.rle.mit.edu/people/max-m-shulaker/",
+     "sha256": "2ee45e864f8f22bfa22af4da170a8b95973875616483a2198c1b16f46ddc0dce",
+     "quote": "he leads the Novels (Novel Electronic Systems Group) at MIT"
+    }
+   ]
   },
   {
    "pi": "Robert M. Freund",
@@ -46115,9 +46257,9 @@
   {
    "pi": "Leia Stirling",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/engineering/aeronautics-astronautics/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:33+00:00",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (atlas-worker-a4eea7bd, 2026-12-14): She left MIT for the University of Michigan (web search: Michigan robotics profile; Michigan 2020 article says formerly MIT AeroAstro). The MIT Human Systems Laboratory site hsl.mit.edu lists her only as a paper author (biblio-author/stirling-leia) and has no page for her or about her role; not accepted as her site. AeroAstro profile slugs leia-stirling and leia-a-stirling return 404. Michigan site not taken (other institution, no MIT-years tie).",
+   "audited_at": "2026-10-31T04:21:02+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -46158,6 +46300,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "4c0175f48fa4bcbf6f616cf3811361b1877e48028e627864dca1438f0089dc25"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://hsl.mit.edu/biblio-author/stirling-leia/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "4fe140e2b07ad98d104798bf8566f5cf7dc9a95f87bfa3218068733c4985fc17",
+     "quote": "Stirling, Leia Cullinane, Conor"
     }
    ],
    "places_checked": [
@@ -46172,26 +46322,23 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "peraire and jaime or wang and qiqi or fudenberg and drew or stirling and leia or makris and nicholas or rahwan and iyad and not dc relation ",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Peraire+AND+%28Jaime%29%29+OR+%28Wang+AND+%28Qiqi%29%29+OR+%28Fudenberg+AND+%28Drew%29%29+OR+%28Stirling+AND+%28Leia%29%29+OR+%28Makris+AND+%28Nicholas%29%29+OR+%28Rahwan+AND+%28Iyad%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "4c0175f48fa4bcbf6f616cf3811361b1877e48028e627864dca1438f0089dc25",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Peraire+AND+%28Jaime%29%29+OR+%28Wang+AND+%28Qiqi%29%29+OR+%28Fudenberg+AND+%28Drew%29%29+OR+%28Stirling+AND+%28Leia%29%29+OR+%28Makris+AND+%28Nicholas%29%29+OR+%28Rahwan+AND+%28Iyad%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "She left MIT for the University of Michigan (web search: Michigan robotics profile; Michigan 2020 article says formerly MIT AeroAstro). The MIT Human Systems Laboratory site hsl.mit.edu lists her only as a paper author (biblio-author/stirling-leia) and has no page for her or about her role; not accepted as her site. AeroAstro profile slugs leia-stirling and leia-a-stirling return 404. Michigan site not taken (other institution, no MIT-years tie).",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://hsl.mit.edu/biblio-author/stirling-leia/",
+     "sha256": "4fe140e2b07ad98d104798bf8566f5cf7dc9a95f87bfa3218068733c4985fc17",
+     "quote": "Stirling, Leia Cullinane, Conor"
+    }
+   ]
   },
   {
    "pi": "Marta C. González",
    "status": "none_found",
    "reason_code": "pi_left_school_site_moved",
-   "reason": "No eligible website established for this school from the recorded checks (other_institution): department_listing https://catalog.mit.edu/schools/engineering/civil-environmental-engineering/: ok; orcid_researcher_urls https://orcid.org/0000-0002-8482-0318/person.json: listed; candidate_site http://humnetlab.berkeley.edu/: ok; people_link http://humnetlab.berkeley.edu/index.php/people/: ok; 2 further dated checks retained.",
-   "audited_at": "2026-11-11T02:15:33+00:00",
+   "reason": "reviewed (atlas-worker-a4eea7bd, 2026-12-14): Lab site humnetlab.berkeley.edu (HuMNet Lab) is her Berkeley site and never mentions MIT; no stored MIT-era capture. cee.mit.edu profile guess returned 404. Wayback did not answer on 2026-12-18.",
+   "audited_at": "2026-10-31T04:21:02+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -46253,6 +46400,14 @@
      "at": "2026-10-31T04:21:02+00:00",
      "result": "0 captures",
      "frm": 2016
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://humnetlab.berkeley.edu/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "e80b1ce2b559dc678809ddf4fbac02a0a8fee15e6bcc7a7e2b58be6a646eef6c",
+     "quote": "Marta C. González, Director City and Regional Planning"
     }
    ],
    "places_checked": [
@@ -46266,24 +46421,19 @@
    "checked_at": "2026-10-31T04:21:02+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "url": "http://humnetlab.berkeley.edu/",
-   "kind": "other_institution_site",
-   "people_page": "http://humnetlab.berkeley.edu/index.php/people/",
-   "alumni_page": null,
-   "pubs_page": "http://humnetlab.berkeley.edu/index.php/publications/",
-   "found_via": "orcid_researcher_url",
-   "listed_on": null,
-   "sha256": "d72ba814e5a10dd3283f07574e0fb3766900e559e22475d2504fa8dd9362d7e0",
-   "evidence": {
-    "url": "http://humnetlab.berkeley.edu/",
-    "sha256": "d72ba814e5a10dd3283f07574e0fb3766900e559e22475d2504fa8dd9362d7e0",
-    "quote": "y distribution in cities View More Projects People Marta C. González, Director City and Regional Planning, Civil and Environment"
-   },
    "coverage": "reason",
    "upstream_audit_reason": "the PI left the school; the only site found is at the new institution, not this school's lab page",
    "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_url": "http://humnetlab.berkeley.edu/",
+   "rejected_reason": "Lab site humnetlab.berkeley.edu (HuMNet Lab) is her Berkeley site and never mentions MIT; no stored MIT-era capture. cee.mit.edu profile guess returned 404. Wayback did not answer on 2026-12-18.",
+   "review_sources": [
+    {
+     "url": "http://humnetlab.berkeley.edu/",
+     "sha256": "e80b1ce2b559dc678809ddf4fbac02a0a8fee15e6bcc7a7e2b58be6a646eef6c",
+     "quote": "Marta C. González, Director City and Regional Planning"
+    }
+   ]
   },
   {
    "pi": "Nancy G. Leveson",
@@ -46378,9 +46528,9 @@
   {
    "pi": "Nicholas C. Makris",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/engineering/mechanical-engineering/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:34+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:21:24+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -46421,6 +46571,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "4c0175f48fa4bcbf6f616cf3811361b1877e48028e627864dca1438f0089dc25"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://acoustics.mit.edu/faculty/makris/makris.html",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "252679cd165d098896d509133c45a46a0310873767bcba2f41ad3f3db9882df3",
+     "name_quote": "Professor Nicholas Makris Massachusetts Institute of Technology",
+     "tie_quote": "Director of the Laboratory for Acoustics, Sensing, and Undersea Remote Sensing",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page (also his lab page Laboratory_for_Undersea_Remote_Sensing.html in the same folder, \"Director: Prof. Nicholas Makris\"). Page says \"Nicholas Makris\" without the middle initial; the MIT acoustics group page lists \"Prof. Nicholas C. Makris\" and hosts this folder."
     }
    ],
    "places_checked": [
@@ -46433,21 +46595,60 @@
    "checked_at": "2026-10-31T04:21:24+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "wang and qiqi or fudenberg and drew or stirling and leia or makris and nicholas or rahwan and iyad and not dc relation orgunit electrical en",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Peraire+AND+%28Jaime%29%29+OR+%28Wang+AND+%28Qiqi%29%29+OR+%28Fudenberg+AND+%28Drew%29%29+OR+%28Stirling+AND+%28Leia%29%29+OR+%28Makris+AND+%28Nicholas%29%29+OR+%28Rahwan+AND+%28Iyad%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "4c0175f48fa4bcbf6f616cf3811361b1877e48028e627864dca1438f0089dc25",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://acoustics.mit.edu/faculty/makris/makris.html",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "252679cd165d098896d509133c45a46a0310873767bcba2f41ad3f3db9882df3",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Peraire+AND+%28Jaime%29%29+OR+%28Wang+AND+%28Qiqi%29%29+OR+%28Fudenberg+AND+%28Drew%29%29+OR+%28Stirling+AND+%28Leia%29%29+OR+%28Makris+AND+%28Nicholas%29%29+OR+%28Rahwan+AND+%28Iyad%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "4c0175f48fa4bcbf6f616cf3811361b1877e48028e627864dca1438f0089dc25",
+    "quote": "qi)) OR (Fudenberg AND (Drew)) OR (Stirling AND (Leia)) OR (Makris AND (Nicholas)) OR (Rahwan AND (Iyad))) AND NOT dc.relation"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://acoustics.mit.edu/faculty/makris/makris.html",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "252679cd165d098896d509133c45a46a0310873767bcba2f41ad3f3db9882df3",
+     "name_quote": "Professor Nicholas Makris Massachusetts Institute of Technology",
+     "tie_quote": "Director of the Laboratory for Acoustics, Sensing, and Undersea Remote Sensing",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page (also his lab page Laboratory_for_Undersea_Remote_Sensing.html in the same folder, \"Director: Prof. Nicholas Makris\"). Page says \"Nicholas Makris\" without the middle initial; the MIT acoustics group page lists \"Prof. Nicholas C. Makris\" and hosts this folder."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Own page (also his lab page Laboratory_for_Undersea_Remote_Sensing.html in the same folder, \"Director: Prof. Nicholas Makris\"). Page says \"Nicholas Makris\" without the middle initial; the MIT acoustics group page lists \"Prof. Nicholas C. Makris\" and hosts this folder.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://acoustics.mit.edu/faculty/makris/makris.html",
+    "rejected_url": null
+   },
+   "verification_quote": "Professor Nicholas Makris Massachusetts Institute of Technology",
+   "retained_review": {
+    "reviewer": "atlas-worker-a4eea7bd",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Professor Nicholas Makris Massachusetts Institute of Technology') the full-name verifier cannot match; official source https://acoustics.mit.edu/ binds it to the registered person ('Prof. Nicholas C. Makris'). Own page (also his lab page Laboratory_for_Undersea_Remote_Sensing.html in the same folder, \"Director: Prof. Nicholas Makris\"). Page says \"Nicholas Makris\" without the middle initial; the MIT acoustics group page lists \"Prof. Nicholas C. Makris\" and hosts this folder.",
+    "selected_url": "https://acoustics.mit.edu/faculty/makris/makris.html",
+    "selected_sha256": "252679cd165d098896d509133c45a46a0310873767bcba2f41ad3f3db9882df3",
+    "name_quote": "Professor Nicholas Makris Massachusetts Institute of Technology",
+    "tie_quote": "Director of the Laboratory for Acoustics, Sensing, and Undersea Remote Sensing",
+    "binding_source": {
+     "url": "https://acoustics.mit.edu/",
+     "sha256": "7a3c8e531e7509796d192d82c1ed51e34ddd791228e550ade9bb0fdd5f9e3a97",
+     "quote": "Prof. Nicholas C. Makris"
+    }
+   }
   },
   {
    "pi": "Mitchel Resnick",
@@ -46540,9 +46741,9 @@
   {
    "pi": "Duncan Simester",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/sloan-management/management/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:34+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:21:26+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -46583,6 +46784,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "c3262bda100149b6fa5f16e3694b1a668a90c34022da528da3b8799cb3e9bbcd"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/dsimester/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "ad03fc9cba6f82f39d27cda3fc9feffdc2bc36c95c9db6130f89e7536ea9b92e",
+     "name_quote": "Duncan Simester",
+     "tie_quote": "professor at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href https://mitmgmtfaculty.mit.edu/dsimester/)."
     }
    ],
    "places_checked": [
@@ -46595,28 +46808,53 @@
    "checked_at": "2026-10-31T04:21:26+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "id null scope null query dc contributor advisor simester and duncan or zheng and yanchong or catalini and christian or farboodi ",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "c3262bda100149b6fa5f16e3694b1a668a90c34022da528da3b8799cb3e9bbcd",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://mitmgmtfaculty.mit.edu/dsimester/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "ad03fc9cba6f82f39d27cda3fc9feffdc2bc36c95c9db6130f89e7536ea9b92e",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=1&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "c3262bda100149b6fa5f16e3694b1a668a90c34022da528da3b8799cb3e9bbcd",
+    "quote": ": null, \"scope\" : null, \"query\" : \"dc.contributor.advisor:((Simester AND (Duncan)) OR (Zheng AND (Yanchong)) OR (Catalini AND (C"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/dsimester/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "ad03fc9cba6f82f39d27cda3fc9feffdc2bc36c95c9db6130f89e7536ea9b92e",
+     "name_quote": "Duncan Simester",
+     "tie_quote": "professor at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href https://mitmgmtfaculty.mit.edu/dsimester/)."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href https://mitmgmtfaculty.mit.edu/dsimester/).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/dsimester/",
+    "rejected_url": null
+   },
+   "verification_quote": "duncan simester skip to main content toggle navigation home about research publications duncan "
   },
   {
    "pi": "Yanchong Zheng",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/sloan-management/management/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:34+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:21:27+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -46664,6 +46902,18 @@
      "at": "2026-10-31T04:21:27+00:00",
      "result": "0 captures",
      "frm": 2016
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "ff62e06eaf78da3f245e51f27d66de0ff70b69a0d985a3745051f6a9b072a762",
+     "name_quote": "Yanchong (Karen) Zheng",
+     "tie_quote": "Email yanchong@mit.edu",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page on the MIT Sloan faculty-site host; the page uses \"Yanchong (Karen) Zheng\". The Sloan profile (slug y-karen-zheng) lists the address http://mitmgmtfaculty.mit.edu/yanchong/ and the same email yanchong@mit.edu."
     }
    ],
    "places_checked": [
@@ -46677,28 +46927,67 @@
    "checked_at": "2026-10-31T04:21:27+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "pe null query dc contributor advisor simester and duncan or zheng and yanchong or catalini and christian or farboodi and maryam or zhang and",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "12cb47ce3b37270459287122146a77469cf861d26c934a0d73441c968dff4d3e",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+   "kind": "lab_site",
+   "people_page": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "ff62e06eaf78da3f245e51f27d66de0ff70b69a0d985a3745051f6a9b072a762",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "12cb47ce3b37270459287122146a77469cf861d26c934a0d73441c968dff4d3e",
+    "quote": "ery\" : \"dc.contributor.advisor:((Simester AND (Duncan)) OR (Zheng AND (Yanchong)) OR (Catalini AND (Christian)) OR (Farboodi"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "ff62e06eaf78da3f245e51f27d66de0ff70b69a0d985a3745051f6a9b072a762",
+     "name_quote": "Yanchong (Karen) Zheng",
+     "tie_quote": "Email yanchong@mit.edu",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own page on the MIT Sloan faculty-site host; the page uses \"Yanchong (Karen) Zheng\". The Sloan profile (slug y-karen-zheng) lists the address http://mitmgmtfaculty.mit.edu/yanchong/ and the same email yanchong@mit.edu."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Own page on the MIT Sloan faculty-site host; the page uses \"Yanchong (Karen) Zheng\". The Sloan profile (slug y-karen-zheng) lists the address http://mitmgmtfaculty.mit.edu/yanchong/ and the same email yanchong@mit.edu.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+    "rejected_url": null
+   },
+   "verification_quote": "Yanchong (Karen) Zheng",
+   "retained_review": {
+    "reviewer": "atlas-worker-a4eea7bd",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Yanchong (Karen) Zheng') the full-name verifier cannot match; official source https://mitsloan.mit.edu/faculty/directory/y-karen-zheng binds it to the registered person ('yanchong@mit.edu (617) 253-4512 (617) 258-7579 http://mitmgmtfaculty.mit.edu/yanchong/'). Own page on the MIT Sloan faculty-site host; the page uses \"Yanchong (Karen) Zheng\". The Sloan profile (slug y-karen-zheng) lists the address http://mitmgmtfaculty.mit.edu/yanchong/ and the same email yanchong@mit.edu.",
+    "selected_url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+    "selected_sha256": "ff62e06eaf78da3f245e51f27d66de0ff70b69a0d985a3745051f6a9b072a762",
+    "name_quote": "Yanchong (Karen) Zheng",
+    "tie_quote": "Email yanchong@mit.edu",
+    "binding_source": {
+     "url": "https://mitsloan.mit.edu/faculty/directory/y-karen-zheng",
+     "sha256": "bb1f080fe7a5f85c195677997906053b2500b2f82c14109b36cf97598734f523",
+     "quote": "yanchong@mit.edu (617) 253-4512 (617) 258-7579 http://mitmgmtfaculty.mit.edu/yanchong/"
+    }
+   }
   },
   {
    "pi": "Alessandro Bonatti",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/sloan-management/management/: ok; dblp_person_url https://dblp.org/pid/199/7282: no_homepage_url; orcid_researcher_urls https://orcid.org/0000-0002-9150-2334/person.json: no_urls.",
-   "audited_at": "2026-11-11T02:15:34+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:21:27+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -46725,6 +47014,18 @@
      "url": "https://openalex.org/A5040536317",
      "at": "2026-10-31T04:21:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/abonatti/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "5177f39c33bc1d438eff963813c22fbad20a1e285b551860c802386cb28f2690",
+     "name_quote": "Alessandro Bonatti Welcome to my webpage!",
+     "tie_quote": "Professor of Applied Economics at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage on the MIT Sloan faculty-site host; the Sloan profile links it (href https://mitmgmtfaculty.mit.edu/abonatti/)."
     }
    ],
    "places_checked": [
@@ -46735,18 +47036,45 @@
    "checked_at": "2026-10-31T04:21:27+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://mitmgmtfaculty.mit.edu/abonatti/",
+   "kind": "lab_site",
+   "sha256": "5177f39c33bc1d438eff963813c22fbad20a1e285b551860c802386cb28f2690",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/abonatti/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "5177f39c33bc1d438eff963813c22fbad20a1e285b551860c802386cb28f2690",
+     "name_quote": "Alessandro Bonatti Welcome to my webpage!",
+     "tie_quote": "Professor of Applied Economics at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own homepage on the MIT Sloan faculty-site host; the Sloan profile links it (href https://mitmgmtfaculty.mit.edu/abonatti/)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own homepage on the MIT Sloan faculty-site host; the Sloan profile links it (href https://mitmgmtfaculty.mit.edu/abonatti/).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/abonatti/",
+    "rejected_url": null
+   },
+   "verification_quote": "alessandro bonatti mit sloan faculty personal website skip to main content toggle navigation homep"
   },
   {
    "pi": "Juanjuan Zhang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/sloan-management/management/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:34+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-10-31T04:21:28+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -46794,6 +47122,18 @@
      "at": "2026-10-31T04:21:28+00:00",
      "result": "0 captures",
      "frm": 2016
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/jjzhang/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "f0e880fecf0d09393c23b5ec599b2a1e3e5cd0329fab8da8debb5710eade06dc",
+     "name_quote": "Juanjuan Zhang",
+     "tie_quote": "John D. C. Little Professor of Marketing at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href http://mitmgmtfaculty.mit.edu/jjzhang/)."
     }
    ],
    "places_checked": [
@@ -46807,28 +47147,53 @@
    "checked_at": "2026-10-31T04:21:28+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "anchong or catalini and christian or farboodi and maryam or zhang and juanjuan or nagakura and takehiko and not dc relation orgunit electric",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "12cb47ce3b37270459287122146a77469cf861d26c934a0d73441c968dff4d3e",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://mitmgmtfaculty.mit.edu/jjzhang/",
+   "kind": "lab_site",
+   "people_page": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "f0e880fecf0d09393c23b5ec599b2a1e3e5cd0329fab8da8debb5710eade06dc",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "12cb47ce3b37270459287122146a77469cf861d26c934a0d73441c968dff4d3e",
+    "quote": "R (Catalini AND (Christian)) OR (Farboodi AND (Maryam)) OR (Zhang AND (Juanjuan)) OR (Nagakura AND (Takehiko))) AND NOT dc.re"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/jjzhang/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "f0e880fecf0d09393c23b5ec599b2a1e3e5cd0329fab8da8debb5710eade06dc",
+     "name_quote": "Juanjuan Zhang",
+     "tie_quote": "John D. C. Little Professor of Marketing at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href http://mitmgmtfaculty.mit.edu/jjzhang/)."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href http://mitmgmtfaculty.mit.edu/jjzhang/).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/jjzhang/",
+    "rejected_url": null
+   },
+   "verification_quote": "juanjuan zhang mit personal faculty skip to main content toggle navigation home research teach"
   },
   {
    "pi": "Takehiko Nagakura",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/architecture-planning/architecture/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:34+00:00",
+   "reason": "reviewed (atlas-worker-a4eea7bd, 2026-12-14): No own site found. The profile links project pages on cat2.mit.edu (UNBUILT, Multirama AR, Gushikawa Orchid Center); cat2.mit.edu home is a shortcut list that does not name him, /unbuilt/ answers 401 (login), /tprc/ was refused by the kit. Not accepted as his site. Browser render not needed; a person with access to cat2.mit.edu could confirm.",
+   "audited_at": "2026-10-31T04:21:29+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -46876,6 +47241,14 @@
      "at": "2026-10-31T04:21:29+00:00",
      "result": "0 captures",
      "frm": 2016
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://architecture.mit.edu/people/takehiko-nagakura",
+     "at": "2026-12-19T00:28:14+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "f09a39e08c01396c2b63ac11114af91373600eb78f30aa8745601cc5fa25173f",
+     "quote": "Takehiko Nagakura Associate Professor Takehiko Nagakura is an architect from Tokyo"
     }
    ],
    "places_checked": [
@@ -46891,19 +47264,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "d christian or farboodi and maryam or zhang and juanjuan or nagakura and takehiko and not dc relation orgunit electrical engineering and com",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "12cb47ce3b37270459287122146a77469cf861d26c934a0d73441c968dff4d3e",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Simester+AND+%28Duncan%29%29+OR+%28Zheng+AND+%28Yanchong%29%29+OR+%28Catalini+AND+%28Christian%29%29+OR+%28Farboodi+AND+%28Maryam%29%29+OR+%28Zhang+AND+%28Juanjuan%29%29+OR+%28Nagakura+AND+%28Takehiko%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "No own site found. The profile links project pages on cat2.mit.edu (UNBUILT, Multirama AR, Gushikawa Orchid Center); cat2.mit.edu home is a shortcut list that does not name him, /unbuilt/ answers 401 (login), /tprc/ was refused by the kit. Not accepted as his site. Browser render not needed; a person with access to cat2.mit.edu could confirm.",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "review_sources": [
+    {
+     "url": "https://architecture.mit.edu/people/takehiko-nagakura",
+     "sha256": "f09a39e08c01396c2b63ac11114af91373600eb78f30aa8745601cc5fa25173f",
+     "quote": "Takehiko Nagakura Associate Professor Takehiko Nagakura is an architect from Tokyo"
+    }
+   ]
   },
   {
    "pi": "Tess Smidt",
@@ -47175,9 +47545,9 @@
   {
    "pi": "Ethan Zuckerman",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:35+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-10-31T04:21:31+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -47218,6 +47588,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "3a039568e3fcae3d78508dca3f0bd9408bb4b77f10e9dbecf8e6ac69cacbd39e"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ethanzuckerman.com/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "48d3d204d2a3bd10ca1c354b46f0668f3a6e0b603cf7ecb4033bae1b7c972429",
+     "name_quote": "Ethan Zuckerman Hi. I’m Ethan Zuckerman.",
+     "tie_quote": "I’m a professor at the University of Massachusetts at Amherst",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): His personal domain, now at UMass Amherst. The MIT Media Lab profile of his MIT years ties the same domain to him (\"Zuckerman blogs at ethanzuckerman.com/blog\", link anchor ethanzuckerman.com/blog)."
     }
    ],
    "places_checked": [
@@ -47230,21 +47612,60 @@
    "checked_at": "2026-10-31T04:21:31+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "urschel and john or pataranutaporn and pat or pattarawat or zuckerman and ethan or casalegno and federico and not dc relation orgunit electr",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Urschel+AND+%28John%29%29+OR+%28Pataranutaporn+AND+%28Pat+OR+Pattarawat%29%29+OR+%28Zuckerman+AND+%28Ethan%29%29+OR+%28Casalegno+AND+%28Federico%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "3a039568e3fcae3d78508dca3f0bd9408bb4b77f10e9dbecf8e6ac69cacbd39e",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://ethanzuckerman.com/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "48d3d204d2a3bd10ca1c354b46f0668f3a6e0b603cf7ecb4033bae1b7c972429",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Urschel+AND+%28John%29%29+OR+%28Pataranutaporn+AND+%28Pat+OR+Pattarawat%29%29+OR+%28Zuckerman+AND+%28Ethan%29%29+OR+%28Casalegno+AND+%28Federico%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "3a039568e3fcae3d78508dca3f0bd9408bb4b77f10e9dbecf8e6ac69cacbd39e",
+    "quote": "AND (John)) OR (Pataranutaporn AND (Pat OR Pattarawat)) OR (Zuckerman AND (Ethan)) OR (Casalegno AND (Federico))) AND NOT dc.rela"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ethanzuckerman.com/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "48d3d204d2a3bd10ca1c354b46f0668f3a6e0b603cf7ecb4033bae1b7c972429",
+     "name_quote": "Ethan Zuckerman Hi. I’m Ethan Zuckerman.",
+     "tie_quote": "I’m a professor at the University of Massachusetts at Amherst",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): His personal domain, now at UMass Amherst. The MIT Media Lab profile of his MIT years ties the same domain to him (\"Zuckerman blogs at ethanzuckerman.com/blog\", link anchor ethanzuckerman.com/blog)."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): His personal domain, now at UMass Amherst. The MIT Media Lab profile of his MIT years ties the same domain to him (\"Zuckerman blogs at ethanzuckerman.com/blog\", link anchor ethanzuckerman.com/blog).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ethanzuckerman.com/",
+    "rejected_url": null
+   },
+   "verification_quote": "Ethan Zuckerman Hi. I’m Ethan Zuckerman.",
+   "retained_review": {
+    "reviewer": "atlas-worker-a4eea7bd",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Ethan Zuckerman Hi. I’m Ethan Zuckerman.') the full-name verifier cannot match; official source https://www.media.mit.edu/people/ethanz/overview/ binds it to the registered person ('Zuckerman blogs at ethanzuckerman.com/blog'). His personal domain, now at UMass Amherst. The MIT Media Lab profile of his MIT years ties the same domain to him (\"Zuckerman blogs at ethanzuckerman.com/blog\", link anchor ethanzuckerman.com/blog).",
+    "selected_url": "https://ethanzuckerman.com/",
+    "selected_sha256": "48d3d204d2a3bd10ca1c354b46f0668f3a6e0b603cf7ecb4033bae1b7c972429",
+    "name_quote": "Ethan Zuckerman Hi. I’m Ethan Zuckerman.",
+    "tie_quote": "I’m a professor at the University of Massachusetts at Amherst",
+    "binding_source": {
+     "url": "https://www.media.mit.edu/people/ethanz/overview/",
+     "sha256": "e8ea12fbb0d1f8be6378cecc6de6fe5d0dcb7f0698e58e92d7782bda92616186",
+     "quote": "Zuckerman blogs at ethanzuckerman.com/blog"
+    }
+   }
   },
   {
    "pi": "Tauhid Zaman",
@@ -47348,8 +47769,8 @@
    "pi": "Graham M. Jones",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/humanities-arts-social-sciences/anthropology/, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:35+00:00",
+   "reason": "reviewed (atlas-worker-a4eea7bd, 2026-12-14): No own site found. The anthropology.mit.edu profile links only course, book and paper pages and the HASTS programme site (hasts.mit.edu, a department programme, not his); one web search \"Graham M. Jones MIT anthropology personal website\" returned only MIT profile cards (act.mit.edu, ilp.mit.edu), news and his CV PDF.",
+   "audited_at": "2026-10-31T04:21:33+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -47390,6 +47811,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "e8902959ef0d52ca24debfc3835071be1bf5d5c0f344bd22b8cd7f238b248a5d"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://anthropology.mit.edu/people/faculty/graham-jones",
+     "at": "2026-12-19T00:28:14+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "3f47afd9a0abdf396801bc42b73470ef315c7bfdef5cda3bd8bd2e7803338e67",
+     "quote": "MIT Anthropology Graham M. Jones Professor of Anthropology"
     }
    ],
    "places_checked": [
@@ -47404,26 +47833,23 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "scope null query dc contributor advisor zaman and tauhid or jones and graham or balakrishnan and hamsa or jacquillat and alexandre or peraki",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "e8902959ef0d52ca24debfc3835071be1bf5d5c0f344bd22b8cd7f238b248a5d",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Zaman+AND+%28Tauhid%29%29+OR+%28Jones+AND+%28Graham%29%29+OR+%28Balakrishnan+AND+%28Hamsa%29%29+OR+%28Jacquillat+AND+%28Alexandre%29%29+OR+%28Perakis+AND+%28Georgia%29%29+OR+%28Hidalgo+AND+%28Cesar+OR+C%C3%A9sar%29%29%29+AND+NOT+dc.relation.orgunit%3A%22Electrical+Engineering+and+Computer+Science%22&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "No own site found. The anthropology.mit.edu profile links only course, book and paper pages and the HASTS programme site (hasts.mit.edu, a department programme, not his); one web search \"Graham M. Jones MIT anthropology personal website\" returned only MIT profile cards (act.mit.edu, ilp.mit.edu), news and his CV PDF.",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "review_sources": [
+    {
+     "url": "https://anthropology.mit.edu/people/faculty/graham-jones",
+     "sha256": "3f47afd9a0abdf396801bc42b73470ef315c7bfdef5cda3bd8bd2e7803338e67",
+     "quote": "MIT Anthropology Graham M. Jones Professor of Anthropology"
+    }
+   ]
   },
   {
    "pi": "Cynthia Rudin",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://api.openalex.org/authors?search=Cynthia Rudin&per-page=8&select=id,display_name,works_count,last_known_institutions,topics,affiliations&filter=affiliations.institution.id:I63966007, read 2026-10-31) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:35+00:00",
+   "reason_code": "pi_left_school_site_moved",
+   "reason": "reviewed (atlas-worker-a4eea7bd, 2026-12-14): Own site users.cs.duke.edu/~cynthia/ is her Duke page and never mentions MIT; no stored MIT-era page ties it to MIT. The MIT-era address web.mit.edu/rudin/www/ was not obtained. Wayback did not answer on 2026-12-18. csail.mit.edu/person/cynthia-rudin answered no status.",
+   "audited_at": "2026-10-31T04:21:36+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -47471,6 +47897,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "e871054dc04963b4a01ea97cce1268e782ddaafe0d2426553d6ce0f1d3d67b1d"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://users.cs.duke.edu/~cynthia/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "result": "reviewed_pi_left_school_site_moved",
+     "sha256": "0d25dfd1ca6cc7b1ab923f6680412536cba7d2dc02c6e372e457586729dbe310",
+     "quote": "Interpretable Machine Learning Lab Duke University"
     }
    ],
    "places_checked": [
@@ -47486,19 +47920,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "id null scope null query dc contributor advisor rudin and cynthia appliedfilters filter dateissued operator equals value 2016 to",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28rudin+AND+%28cynthia%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.issued%2CASC",
-    "replaced_sha256": "e871054dc04963b4a01ea97cce1268e782ddaafe0d2426553d6ce0f1d3d67b1d",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28rudin+AND+%28cynthia%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.issued%2CASC",
+   "rejected_reason": "Own site users.cs.duke.edu/~cynthia/ is her Duke page and never mentions MIT; no stored MIT-era page ties it to MIT. The MIT-era address web.mit.edu/rudin/www/ was not obtained. Wayback did not answer on 2026-12-18. csail.mit.edu/person/cynthia-rudin answered no status.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://users.cs.duke.edu/~cynthia/",
+     "sha256": "0d25dfd1ca6cc7b1ab923f6680412536cba7d2dc02c6e372e457586729dbe310",
+     "quote": "Interpretable Machine Learning Lab Duke University"
+    }
+   ]
   },
   {
    "pi": "Kevin P. O’Brien",
@@ -47657,9 +48088,9 @@
   {
    "pi": "Thodoris Lykouris",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/sloan-management/management/, read 2026-11-11) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:37+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-11T04:20:45+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -47699,6 +48130,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "5af28bb6b1877330086c04a7dcc9a08e19c4b30486d7ac566210e41dc749b7a5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/tlykouris/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "c38813ede16fc96e201427a98da8a2417ea8bf9ad50dfb4469fea4337b511520",
+     "name_quote": "Thodoris Lykouris",
+     "tie_quote": "I am an Assistant Professor at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href https://mitmgmtfaculty.mit.edu/tlykouris/)."
     }
    ],
    "places_checked": [
@@ -47709,21 +48152,46 @@
    "checked_at": "2026-11-11T02:05:01+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "ntributor advisor lermusiaux and pierre or fiete and ila or lykouris and thodoris or orlin and james or sinha and pawan or dicarlo and james",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Lermusiaux+AND+%28Pierre%29%29+OR+%28Fiete+AND+%28Ila%29%29+OR+%28Lykouris+AND+%28Thodoris%29%29+OR+%28Orlin+AND+%28James%29%29+OR+%28Sinha+AND+%28Pawan%29%29+OR+%28DiCarlo+AND+%28James%29%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "5af28bb6b1877330086c04a7dcc9a08e19c4b30486d7ac566210e41dc749b7a5",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://mitmgmtfaculty.mit.edu/tlykouris/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "c38813ede16fc96e201427a98da8a2417ea8bf9ad50dfb4469fea4337b511520",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Lermusiaux+AND+%28Pierre%29%29+OR+%28Fiete+AND+%28Ila%29%29+OR+%28Lykouris+AND+%28Thodoris%29%29+OR+%28Orlin+AND+%28James%29%29+OR+%28Sinha+AND+%28Pawan%29%29+OR+%28DiCarlo+AND+%28James%29%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "5af28bb6b1877330086c04a7dcc9a08e19c4b30486d7ac566210e41dc749b7a5",
+    "quote": "advisor:((Lermusiaux AND (Pierre)) OR (Fiete AND (Ila)) OR (Lykouris AND (Thodoris)) OR (Orlin AND (James)) OR (Sinha AND (Pawan"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mitmgmtfaculty.mit.edu/tlykouris/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "c38813ede16fc96e201427a98da8a2417ea8bf9ad50dfb4469fea4337b511520",
+     "name_quote": "Thodoris Lykouris",
+     "tie_quote": "I am an Assistant Professor at the MIT Sloan School of Management",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href https://mitmgmtfaculty.mit.edu/tlykouris/)."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Own page on the MIT Sloan faculty-site host; the Sloan profile links it (href https://mitmgmtfaculty.mit.edu/tlykouris/).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mitmgmtfaculty.mit.edu/tlykouris/",
+    "rejected_url": null
+   },
+   "verification_quote": "thodoris lykouris mit personal faculty skip to main content toggle navigation home research stude"
   },
   {
    "pi": "James B. Orlin",
@@ -47804,9 +48272,9 @@
   {
    "pi": "Jinhua Zhao",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/architecture-planning/urban-studies-planning/, read 2026-11-11) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:37+00:00",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "audited_at": "2026-11-11T04:20:45+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -47846,6 +48314,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "1b6870b4473105468792329bbe0509bc8db664ebdb9a14a3fea538a7d02d2905"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.zhaojinhua.com/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "7ecbeb53f1e011c7a07255df87a192d1d3b13eee5f0a138a04b076896595a90f",
+     "name_quote": "Jinhua Zhao Memos Mobility Forum",
+     "tie_quote": "Professor, Massachusetts Institute of Technology",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Personal site; the JTL Urban Mobility Lab site https://mobility.mit.edu/ (stored, names \"Prof. Jinhua Zhao\") links it as \"Jinhua Zhao\"; the DUSP profile links the lab. zhaojinhua.com redirects to www.zhaojinhua.com."
     }
    ],
    "places_checked": [
@@ -47857,21 +48337,46 @@
    "checked_at": "2026-11-11T02:06:41+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "hard or gomez bombarelli and rafael or kulik and heather or zhao and jinhua or sapsis and themistoklis appliedfilters filter dateissued oper",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Ahmed+AND+%28Faez%29%29+OR+%28Linares+AND+%28Richard%29%29+OR+%28G%C3%B3mez-Bombarelli+AND+%28Rafael%29%29+OR+%28Kulik+AND+%28Heather%29%29+OR+%28Zhao+AND+%28Jinhua%29%29+OR+%28Sapsis+AND+%28Themistoklis%29%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "1b6870b4473105468792329bbe0509bc8db664ebdb9a14a3fea538a7d02d2905",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://www.zhaojinhua.com/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "7ecbeb53f1e011c7a07255df87a192d1d3b13eee5f0a138a04b076896595a90f",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Ahmed+AND+%28Faez%29%29+OR+%28Linares+AND+%28Richard%29%29+OR+%28G%C3%B3mez-Bombarelli+AND+%28Rafael%29%29+OR+%28Kulik+AND+%28Heather%29%29+OR+%28Zhao+AND+%28Jinhua%29%29+OR+%28Sapsis+AND+%28Themistoklis%29%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "1b6870b4473105468792329bbe0509bc8db664ebdb9a14a3fea538a7d02d2905",
+    "quote": "Gómez-Bombarelli AND (Rafael)) OR (Kulik AND (Heather)) OR (Zhao AND (Jinhua)) OR (Sapsis AND (Themistoklis)))\", \"appliedFil"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.zhaojinhua.com/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "7ecbeb53f1e011c7a07255df87a192d1d3b13eee5f0a138a04b076896595a90f",
+     "name_quote": "Jinhua Zhao Memos Mobility Forum",
+     "tie_quote": "Professor, Massachusetts Institute of Technology",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Personal site; the JTL Urban Mobility Lab site https://mobility.mit.edu/ (stored, names \"Prof. Jinhua Zhao\") links it as \"Jinhua Zhao\"; the DUSP profile links the lab. zhaojinhua.com redirects to www.zhaojinhua.com."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Personal site; the JTL Urban Mobility Lab site https://mobility.mit.edu/ (stored, names \"Prof. Jinhua Zhao\") links it as \"Jinhua Zhao\"; the DUSP profile links the lab. zhaojinhua.com redirects to www.zhaojinhua.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.zhaojinhua.com/",
+    "rejected_url": null
+   },
+   "verification_quote": "jinhua zhao jinhua zhao memos mobility forum research jtl urban mobility lab transit lab me"
   },
   {
    "pi": "James J. DiCarlo",
@@ -48466,9 +48971,9 @@
   {
    "pi": "Richard Linares",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.mit.edu/schools/engineering/aeronautics-astronautics/: ok; dblp_person_url https://dblp.org/pid/70/9187: person_not_in_dump_extract.",
-   "audited_at": "2026-11-11T02:15:43+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-11T04:20:51+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -48494,6 +48999,18 @@
      "url": "https://openalex.org/A5087614402",
      "at": "2026-11-10T19:20:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://aeroastro.mit.edu/arclab/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "ccfc36fa55fdc27f0c5a6155caf74590ebbe8d3a76fd2303523c30a322cf04b0",
+     "name_quote": "ARCLab is led by Prof. Richard Linares",
+     "tie_quote": "The MIT Astrodynamics, Space Robotics, and Controls Lab (ARCLab)",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Lab site hosted by MIT AeroAstro; arclab.mit.edu redirects to it. The AeroAstro profile names him Director of ARCLab."
     }
    ],
    "places_checked": [
@@ -48503,18 +49020,45 @@
    "checked_at": "2026-11-10T19:20:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://aeroastro.mit.edu/arclab/",
+   "kind": "lab_site",
+   "sha256": "ccfc36fa55fdc27f0c5a6155caf74590ebbe8d3a76fd2303523c30a322cf04b0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://aeroastro.mit.edu/arclab/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "ccfc36fa55fdc27f0c5a6155caf74590ebbe8d3a76fd2303523c30a322cf04b0",
+     "name_quote": "ARCLab is led by Prof. Richard Linares",
+     "tie_quote": "The MIT Astrodynamics, Space Robotics, and Controls Lab (ARCLab)",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): Lab site hosted by MIT AeroAstro; arclab.mit.edu redirects to it. The AeroAstro profile names him Director of ARCLab."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): Lab site hosted by MIT AeroAstro; arclab.mit.edu redirects to it. The AeroAstro profile names him Director of ARCLab.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://aeroastro.mit.edu/arclab/",
+    "rejected_url": null
+   },
+   "verification_quote": "space exploration about arclab people arclab is led by prof richard linares visit our members page to learn more about the group graduate students post doc"
   },
   {
    "pi": "Rafael Gomez-Bombarelli",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The department profile (https://dmse.mit.edu/people/faculty/rafael-gomez-bombarelli/, read 2026-11-11) and the department listing link no personal or lab website for this PI; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:43+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": "2026-11-11T04:20:51+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -48588,6 +49132,18 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "1b6870b4473105468792329bbe0509bc8db664ebdb9a14a3fea538a7d02d2905"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gomezbombarelli.mit.edu/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "aa62f2dbdccd50e7ca48d0b4eddce39d22c7bffe1bd149cad49409344720822b",
+     "name_quote": "should contact Rafa",
+     "tie_quote": "We are a computational research group",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Learning Matter Lab site. robots.txt (status 200) has only a generic rule for /wp-admin/ and Crawl-delay 30; no rule names ClaudeBot or anthropic, so it is readable (the earlier robots_disallowed record is stale). The register profile link http://gomezbombarelli.mit.edu/ (anchor \"Learning Matter Lab\") redirects 301 to https. Page text says \"Rafa\", not the full name."
     }
    ],
    "places_checked": [
@@ -48602,28 +49158,67 @@
    "checked_at": "2026-11-11T02:06:43+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "utor advisor ahmed and faez or linares and richard or gomez bombarelli and rafael or kulik and heather or zhao and jinhua or sapsis and them",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Ahmed+AND+%28Faez%29%29+OR+%28Linares+AND+%28Richard%29%29+OR+%28G%C3%B3mez-Bombarelli+AND+%28Rafael%29%29+OR+%28Kulik+AND+%28Heather%29%29+OR+%28Zhao+AND+%28Jinhua%29%29+OR+%28Sapsis+AND+%28Themistoklis%29%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "1b6870b4473105468792329bbe0509bc8db664ebdb9a14a3fea538a7d02d2905",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
+   "url": "https://gomezbombarelli.mit.edu/",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "aa62f2dbdccd50e7ca48d0b4eddce39d22c7bffe1bd149cad49409344720822b",
+   "evidence": {
+    "url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Ahmed+AND+%28Faez%29%29+OR+%28Linares+AND+%28Richard%29%29+OR+%28G%C3%B3mez-Bombarelli+AND+%28Rafael%29%29+OR+%28Kulik+AND+%28Heather%29%29+OR+%28Zhao+AND+%28Jinhua%29%29+OR+%28Sapsis+AND+%28Themistoklis%29%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+    "sha256": "1b6870b4473105468792329bbe0509bc8db664ebdb9a14a3fea538a7d02d2905",
+    "quote": ".advisor:((Ahmed AND (Faez)) OR (Linares AND (Richard)) OR (Gómez-Bombarelli AND (Rafael)) OR (Kulik AND (Heather)) OR (Zhao AND (Jinhua"
    },
-   "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://gomezbombarelli.mit.edu/",
+     "at": "2026-12-19T00:28:14+00:00",
+     "sha256": "aa62f2dbdccd50e7ca48d0b4eddce39d22c7bffe1bd149cad49409344720822b",
+     "name_quote": "should contact Rafa",
+     "tie_quote": "We are a computational research group",
+     "reviewer": "atlas-worker-a4eea7bd",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Learning Matter Lab site. robots.txt (status 200) has only a generic rule for /wp-admin/ and Crawl-delay 30; no rule names ClaudeBot or anthropic, so it is readable (the earlier robots_disallowed record is stale). The register profile link http://gomezbombarelli.mit.edu/ (anchor \"Learning Matter Lab\") redirects 301 to https. Page text says \"Rafa\", not the full name."
+    }
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Learning Matter Lab site. robots.txt (status 200) has only a generic rule for /wp-admin/ and Crawl-delay 30; no rule names ClaudeBot or anthropic, so it is readable (the earlier robots_disallowed record is stale). The register profile link http://gomezbombarelli.mit.edu/ (anchor \"Learning Matter Lab\") redirects 301 to https. Page text says \"Rafa\", not the full name.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://gomezbombarelli.mit.edu/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "atlas-worker-a4eea7bd",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('should contact Rafa') the full-name verifier cannot match; official source https://dmse.mit.edu/people/faculty/rafael-gomez-bombarelli/ binds it to the registered person ('Website/Lab: Learning Matter Lab'). Learning Matter Lab site. robots.txt (status 200) has only a generic rule for /wp-admin/ and Crawl-delay 30; no rule names ClaudeBot or anthropic, so it is readable (the earlier robots_disallowed record is stale). The register profile link http://gomezbombarelli.mit.edu/ (anchor \"Learning Matter Lab\") redirects 301 to https. Page text says \"Rafa\", not the full name.",
+    "selected_url": "https://gomezbombarelli.mit.edu/",
+    "selected_sha256": "aa62f2dbdccd50e7ca48d0b4eddce39d22c7bffe1bd149cad49409344720822b",
+    "name_quote": "should contact Rafa",
+    "tie_quote": "We are a computational research group",
+    "binding_source": {
+     "url": "https://dmse.mit.edu/people/faculty/rafael-gomez-bombarelli/",
+     "sha256": "0d0c3b651914434757c1be5ace6a65b3ace2c847c82b34e594556e7d199c26bb",
+     "quote": "Website/Lab: Learning Matter Lab"
+    }
+   },
+   "verification_quote": "should contact Rafa"
   },
   {
    "pi": "Seth Lloyd",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "The department listing (https://catalog.mit.edu/schools/engineering/mechanical-engineering/, read 2026-11-11) links no personal or lab website for this PI and no profile page was read; the site a search found is kept in website_note and is not reached from any official page.",
-   "audited_at": "2026-11-11T02:15:43+00:00",
+   "reason": "reviewed (atlas-worker-a4eea7bd, 2026-12-14): No own site found. Checked: MechE profile (no website field), web.mit.edu/slloyd/www/ (404), www.mit.edu/~slloyd (kit refused), web.mit.edu/pccs/people/lloyd.html (kit refused; an older PCCS card), cqe.mit.edu/seth-lloyd/ (centre card), one web search (only profile cards, Edge, Wikipedia).",
+   "audited_at": "2026-11-11T04:20:51+00:00",
    "checks": [
     {
      "source": "department_listing",
@@ -48663,6 +49258,14 @@
      "result": "ok",
      "via": "pi_evidence_url",
      "sha256": "e7667da3512ed63d2a758f7e7f98e151ebc205a37d7b09927b97c1f68fffb150"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://meche.mit.edu/people/faculty/slloyd@mit.edu",
+     "at": "2026-12-19T00:28:14+00:00",
+     "result": "reviewed_profile_only_no_homepage",
+     "sha256": "744d1ddf4b6c7f4e657e5589c4cc2d76951a8b37dca25fbf09af6b8afd8aec39",
+     "quote": "Professor Seth Lloyd Professor of Mechanical Engineering"
     }
    ],
    "places_checked": [
@@ -48676,19 +49279,16 @@
    "papers_page_status": "no_pubs_page",
    "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verification_quote": "id null scope null query dc contributor advisor lloyd and seth or saxe and rebecca or fedorenko and evelina or mueller and caitl",
-   "website_note": {
-    "replaced_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Lloyd+AND+%28Seth%29%29+OR+%28Saxe+AND+%28Rebecca%29%29+OR+%28Fedorenko+AND+%28Evelina%29%29+OR+%28Mueller+AND+%28Caitlin%29%29+OR+%28Hosoi+AND+%28Anette%29%29+OR+%28Miller+AND+%28Earl%29%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
-    "replaced_sha256": "e7667da3512ed63d2a758f7e7f98e151ebc205a37d7b09927b97c1f68fffb150",
-    "replaced_kind": "pi_homepage",
-    "found_via": "pi_evidence_url",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null,
-    "why": "no stored or live official page links this site (reviewed policy, reversible)"
-   },
+   "rejected_url": "https://dspace.mit.edu/server/api/discover/search/objects?query=dc.contributor.advisor%3A%28%28Lloyd+AND+%28Seth%29%29+OR+%28Saxe+AND+%28Rebecca%29%29+OR+%28Fedorenko+AND+%28Evelina%29%29+OR+%28Mueller+AND+%28Caitlin%29%29+OR+%28Hosoi+AND+%28Anette%29%29+OR+%28Miller+AND+%28Earl%29%29%29&dsoType=ITEM&size=100&page=0&f.dateIssued=%5B2016+TO+2026%5D%2Cequals&sort=dc.date.accessioned%2CASC",
+   "rejected_reason": "No own site found. Checked: MechE profile (no website field), web.mit.edu/slloyd/www/ (404), www.mit.edu/~slloyd (kit refused), web.mit.edu/pccs/people/lloyd.html (kit refused; an older PCCS card), cqe.mit.edu/seth-lloyd/ (centre card), one web search (only profile cards, Edge, Wikipedia).",
    "reason_type": "search_no_eligible_site",
-   "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture."
+   "review_sources": [
+    {
+     "url": "https://meche.mit.edu/people/faculty/slloyd@mit.edu",
+     "sha256": "744d1ddf4b6c7f4e657e5589c4cc2d76951a8b37dca25fbf09af6b8afd8aec39",
+     "quote": "Professor Seth Lloyd Professor of Mechanical Engineering"
+    }
+   ]
   },
   {
    "pi": "Daniel Freund",
