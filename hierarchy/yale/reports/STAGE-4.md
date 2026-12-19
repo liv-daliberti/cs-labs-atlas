@@ -72,3 +72,42 @@ None. No PI-year has two logged rounds; the open years below got one round and s
 - All 77 evidence items re-verified against the yale stores.
 - Stage-4 keys (gap_year_evidence, gap_ladder, unproven_years, why_unproven) were unioned per PI onto main's file. claude-s3-1216's home-department fields are unchanged; there was no key overlap in the 14 shared PIs.
 - Gate 4 after this round: 4 open (Kaplan, Chi Liu, Van Vu, Barron), round 2 running.
+
+## Round 2 (2026-12-19, prep, coordinator-reviewed)
+
+## Source ladder, prep round 2 (D-0143, claude-s4-1217 prep, 2026-12-18)
+
+Gate 4 on the copy: before round 2 (round 1 applied) 4 open; after `{"school": "yale", "gate": "pass", "open": 0, "counts": {"contiguous_listings": 146}}`. Edits are only in the entries of Edward H. Kaplan, Chi Liu, Van H. Vu and Andrew R. Barron (gap_year_evidence appended, gap_ladder lists appended, unproven_years and why_unproven removed because every gap year is now proven). Pre-edit copy: r1.json. No D-0191 marks were needed.
+
+### Sources used (each cited sha256 is in schools/yale/raw/school-captures.sqlite, tables captures or live)
+
+| capture / edition | page | kind | PI and years proven |
+|---|---|---|---|
+| 20170323124329 | applied.math.yale.edu/people/faculty | department_roster_other_copy | Van H. Vu: 2017 |
+| 20170501215838 | statistics.yale.edu/people/faculty | department_roster_other_copy | Andrew R. Barron: 2017 |
+| 20170910195513 | seas.yale.edu/faculty-research/faculty-directory?page=1 | department_roster_other_copy | Edward H. Kaplan: 2017; Chi Liu: 2017 |
+| 20180408071643 | catalog.yale.edu YCPS Mathematics (edition 2017-2018) | official_catalog | Van H. Vu: 2018 |
+| 20180409032640 | catalog.yale.edu YCPS Statistics (edition 2017-2018) | official_catalog | Andrew R. Barron: 2018 |
+| 20180408071638, 20190428123056, 20200427142021, 20211209062638, 20250326135750 | catalog.yale.edu YCPS Biomedical Engineering | official_catalog | Chi Liu: 2018, 2019, 2020, 2021, 2025 (one each, in that order) |
+| 20200809205545, 20210119094014 | applied.math.yale.edu/people/faculty | department_roster_other_copy | Van H. Vu: 2020, 2021 |
+| 20230921223349, 20240225053835 | seas.yale.edu faculty directory ?page=1 | department_roster_other_copy | Chi Liu: 2023 (Associate Professor), 2024 (Professor) |
+| editions 2018-2019, 2019-2020, 2020-2021, 2021-2022 (live pages read 2026-12-18) | bulletin.yale.edu/bulletins/som/<edition>/yale-som-administration-and-faculty | official_catalog | Edward H. Kaplan: 2018, 2019, 2020, 2021 (the printed edition's title block names the year range; each edition is counted for the calendar year it starts) |
+
+Quotes are verbatim from the stored page text (whitespace-collapsed), checked by the apply script. Kaplan's bulletin line reads "William N. and Marie A. Beach Professor of Operations Research; Professor of Engineering; Professor of Public Health".
+
+### Per PI
+- Edward H. Kaplan: 2017-2021 all closed (page=1 SEAS 2017 plus four SOM bulletin editions).
+- Chi Liu: 2017-2021 and 2023-2025 all closed. The SEAS page=1 capture 20250212110836 is truncated before the L entries (46 names, last "Chenxiang Lin"), so 2025 rests on the YCPS Biomedical Engineering capture of 2025-03-26.
+- Van H. Vu: 2017, 2018, 2020, 2021 closed. 2018 has no applied.math capture in CDX; the YCPS Mathematics 2017-2018 edition lists him under Professors.
+- Andrew R. Barron: 2017, 2018 closed.
+
+### D-0191 marks
+None.
+
+### Notes and owner questions
+- The 2018-2021 page=1 SEAS captures are absent from CDX, as round 1 said; the YCPS (Biomedical Engineering) and the SOM bulletin were the sources that worked. bulletin.yale.edu was read live (robots allows /bulletins/; no Claude-named group).
+- Kaplan's years rest on the School of Management bulletin, where his appointment is in SOM with a courtesy "Professor of Engineering"; the census department is Chemical & Environmental Engineering (SEAS directory 2017, 2022-on). Owner may want to confirm that a SOM bulletin line with a courtesy Engineering professorship counts for the SEAS department (recommend yes: same rule as the other courtesy listings, D-0151(4) style dated official publication).
+- Wayback requests took 3-15 min each (shared slot, several workers).
+- Helpers: scratch/s4-1217/prep/yale/helpers/r2*.py (fetch lists, apply script). The apply script round-trips the file byte-identically (the file ends with a newline, unlike the brief's note).
+
+Coordinator review: all 19 new items were re-verified against the yale stores. The SOM Bulletin line for Kaplan is accepted under D-0213(1). Editions count only for their starting calendar year, D-0213(2). The four PIs' stage-4 keys were replaced on top of claude-s3-1216's home-department fields, which are unchanged; only unproven_years/why_unproven were removed. Gate 4 passes (contiguous 146).

@@ -1139,43 +1139,122 @@
   "primary_stated": true,
   "superseded_home_department": "Biomedical Informatics and Data Science",
   "why_superseded_home_department": "The BIDS people page lists him but his profile has no BIDS appointment; the home inferred from that page was wrong.",
-  "unproven_years": [
-   2017,
-   2018,
-   2019,
-   2020,
-   2021,
-   2023,
-   2024,
-   2025
-  ],
-  "why_unproven": "Stage-4 prep ladder 2026-12-18 (claude-s4-1217 prep): department lists, secondary-appointment lists and unit directories worked; no dated source names the PI in [2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025] yet.",
   "gap_ladder": {
    "2017": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: SEAS faculty directory page 1 capture 20170910195513 (Chi Liu, Assistant Professor, Biomedical Engineering)"
    ],
    "2018": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: YCPS Biomedical Engineering edition 2017-2018, capture 20180408071638 (Assistant Professors list)"
    ],
    "2019": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: YCPS Biomedical Engineering capture 20190428123056 (Associate Professors list)"
    ],
    "2020": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: YCPS Biomedical Engineering capture 20200427142021 (Associate Professors list)"
    ],
    "2021": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: YCPS Biomedical Engineering capture 20211209062638 (Associate Professors list)"
    ],
    "2023": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: SEAS faculty directory page 1 capture 20230921223349 (Associate Professor, Biomedical Engineering)"
    ],
    "2024": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: SEAS faculty directory page 1 capture 20240225053835 (Professor, Biomedical Engineering)"
    ],
    "2025": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: YCPS Biomedical Engineering capture 20250326135750 (Associate Professors list; the SEAS page=1 capture 20250212110836 is truncated before the L entries)"
    ]
-  }
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170910195513id_/http://seas.yale.edu:80/faculty-research/faculty-directory?page=1",
+    "sha256": "53e09fe130ababf26f5316c8eb04ec4cd7cf9b408a27883cfcef63424a40dd7b",
+    "quote": "Chi Liu Assistant Professor Departments: Biomedical Engineering",
+    "observed": "20170910195513",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2017
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20180408071638id_/http://catalog.yale.edu:80/ycps/subjects-of-instruction/biomedical-engineering/",
+    "sha256": "22d4c30500be4011b433c2e6173c48fae9873648daa1da17b32037686530e6f6",
+    "quote": "Assistant Professors †Joerg Bewersdorf, Stuart Campbell, †Michael Choma, Rong Fan, Anjelica Gonzalez, †Chi Liu",
+    "observed": "20180408071638",
+    "kind": "official_catalog",
+    "proves_years": [
+     2018
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20190428123056id_/http://catalog.yale.edu:80/ycps/subjects-of-instruction/biomedical-engineering/",
+    "sha256": "23ad4223311ac4cc39ef4eecf600efaf1c2eb41ece063c45ac12bd9704fc6b62",
+    "quote": "Associate Professors Tarek Fahmy, †Corey Wilson, †Joerg Bewersdorf, Stuart Campbell, †Michael Choma, Rong Fan, Anjelica Gonzalez, †Chi Liu",
+    "observed": "20190428123056",
+    "kind": "official_catalog",
+    "proves_years": [
+     2019
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20200427142021id_/http://catalog.yale.edu:80/ycps/subjects-of-instruction/biomedical-engineering/",
+    "sha256": "db44e5a6526a80339be347bbf08644925dfded04a6e3bd0a70b39a079627368b",
+    "quote": "Associate Professors †Joerg Bewersdorf, Stuart Campbell, Tarek Famy, Rong Fan, Anjelica Gonzalez, †Chi Liu",
+    "observed": "20200427142021",
+    "kind": "official_catalog",
+    "proves_years": [
+     2020
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20211209062638id_/http://catalog.yale.edu:80/ycps/subjects-of-instruction/biomedical-engineering/",
+    "sha256": "1d44ba509a455d718aa6a1f0bcf52dab600a0161abfc710f75cd10ebd5a267f7",
+    "quote": "Associate Professors †Joerg Bewersdorf, Stuart Campbell, †Daniel Coman, Tarek Famy, Rong Fan, †Gigi Galiana, Anjelica Gonzalez, †Michelle Hampson, †Henry Hsia, Farren Isaacs, †Chi Liu",
+    "observed": "20211209062638",
+    "kind": "official_catalog",
+    "proves_years": [
+     2021
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230921223349id_/https://seas.yale.edu/faculty-research/faculty-directory?page=1",
+    "sha256": "185d51d529f82c1f023fe25bb55daef8ae1429285c01d062d2fb4d6a42bdb397",
+    "quote": "Chi Liu Associate Professor Departments: Biomedical Engineering",
+    "observed": "20230921223349",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240225053835id_/https://seas.yale.edu/faculty-research/faculty-directory?page=1",
+    "sha256": "e5e3a34031f4767d87c896513e34bed402bfc17b33b046ea25647118554abde3",
+    "quote": "Chi Liu Professor Departments: Biomedical Engineering",
+    "observed": "20240225053835",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250326135750id_/https://catalog.yale.edu/ycps/subjects-of-instruction/biomedical-engineering/",
+    "sha256": "61e8f17476350e363e11f0e2e2bd0f2f8d056043d3cfe1324c775e3918ea6d1b",
+    "quote": "Associate Professors Stuart Campbell, Tarek Famy, †Gigi Galiana, Anjelica Gonzalez, †Michelle Hampson, Farren Isaacs, †Chi Liu",
+    "observed": "20250326135750",
+    "kind": "official_catalog",
+    "proves_years": [
+     2025
+    ]
+   }
+  ]
  },
  "Edward H. Kaplan": {
   "home_department": "Yale School of Management",
@@ -1210,31 +1289,80 @@
     ]
    }
   ],
-  "unproven_years": [
-   2017,
-   2018,
-   2019,
-   2020,
-   2021
-  ],
-  "why_unproven": "Stage-4 prep ladder 2026-12-18 (claude-s4-1217 prep): department lists, secondary-appointment lists and unit directories worked; no dated source names the PI in [2017, 2018, 2019, 2020, 2021] yet.",
   "gap_ladder": {
    "2017": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: SEAS faculty directory page 1 capture 20170910195513 (Edward H. Kaplan, Professor, Chemical & Environmental Engineering)"
    ],
    "2018": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: Bulletin of Yale University, School of Management 2018-2019 edition, Administration and Faculty (professor titles incl. Professor of Engineering); counted for the calendar year the edition starts"
    ],
    "2019": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: Bulletin of Yale University, School of Management 2019-2020 edition, Administration and Faculty (professor titles incl. Professor of Engineering); counted for the calendar year the edition starts"
    ],
    "2020": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: Bulletin of Yale University, School of Management 2020-2021 edition, Administration and Faculty (professor titles incl. Professor of Engineering); counted for the calendar year the edition starts"
    ],
    "2021": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: Bulletin of Yale University, School of Management 2021-2022 edition, Administration and Faculty (professor titles incl. Professor of Engineering); counted for the calendar year the edition starts"
    ]
-  }
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170910195513id_/http://seas.yale.edu:80/faculty-research/faculty-directory?page=1",
+    "sha256": "53e09fe130ababf26f5316c8eb04ec4cd7cf9b408a27883cfcef63424a40dd7b",
+    "quote": "Edward H. Kaplan Professor Departments: Chemical & Environmental Engineering",
+    "observed": "20170910195513",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2017
+    ]
+   },
+   {
+    "url": "https://bulletin.yale.edu/bulletins/som/2018-2019/yale-som-administration-and-faculty",
+    "sha256": "2f91bdee9352f66a14c8abd3d4b64f33b9c220fa65491d994bbb5e43d750be68",
+    "quote": "Edward H. Kaplan, Ph.D., William N. and Marie A. Beach Professor of Operations Research; Professor of Engineering; Professor of Public Health",
+    "observed": "2018-2019 edition (page fetched 2026-12-18)",
+    "kind": "official_catalog",
+    "proves_years": [
+     2018
+    ]
+   },
+   {
+    "url": "https://bulletin.yale.edu/bulletins/som/2019-2020/yale-som-administration-and-faculty",
+    "sha256": "994e084b9fa3bf132930d1805847ce57b2bcfd4768bc9c721e3c9ea03e65e6df",
+    "quote": "Edward H. Kaplan, Ph.D., William N. and Marie A. Beach Professor of Operations Research; Professor of Engineering; Professor of Public Health",
+    "observed": "2019-2020 edition (page fetched 2026-12-18)",
+    "kind": "official_catalog",
+    "proves_years": [
+     2019
+    ]
+   },
+   {
+    "url": "https://bulletin.yale.edu/bulletins/som/2020-2021/yale-som-administration-and-faculty",
+    "sha256": "e2bc4ce7aa5f284a080d74d31528777d6eb95eebb34e59e1d3a7b794a1a9a6a0",
+    "quote": "Edward H. Kaplan, Ph.D., William N. and Marie A. Beach Professor of Operations Research; Professor of Engineering; Professor of Public Health",
+    "observed": "2020-2021 edition (page fetched 2026-12-18)",
+    "kind": "official_catalog",
+    "proves_years": [
+     2020
+    ]
+   },
+   {
+    "url": "https://bulletin.yale.edu/bulletins/som/2021-2022/yale-som-administration-and-faculty",
+    "sha256": "60a33a0705e52236f3eca95bb35fe422567d2d9e84e0adc2db0956210696c3f2",
+    "quote": "Edward H. Kaplan, Ph.D., William N. and Marie A. Beach Professor of Operations Research; Professor of Engineering; Professor of Public Health",
+    "observed": "2021-2022 edition (page fetched 2026-12-18)",
+    "kind": "official_catalog",
+    "proves_years": [
+     2021
+    ]
+   }
+  ]
  },
  "Amy Justice": {
   "home_department": "Internal Medicine",
@@ -1600,27 +1728,66 @@
   "why_home_department": "His title is Professor of Mathematics; the 2016 Applied Mathematics program page only lists him as a member.",
   "superseded_home_department": "Applied and Computational Mathematics (formerly the Applied Mathematics Program; numerical analysis, signal processing and data-analysis faculty)",
   "why_superseded_home_department": "The Applied Mathematics program page is a membership listing; his appointment is the Department of Mathematics (title Percey F. Smith Professor of Mathematics).",
-  "unproven_years": [
-   2017,
-   2018,
-   2020,
-   2021
-  ],
-  "why_unproven": "Stage-4 prep ladder 2026-12-18 (claude-s4-1217 prep): department lists, secondary-appointment lists and unit directories worked; no dated source names the PI in [2017, 2018, 2020, 2021] yet.",
   "gap_ladder": {
    "2017": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: applied.math.yale.edu/people/faculty capture 20170323124329 (Van Vu, Percey F Smith Professor of Mathematics)"
    ],
    "2018": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: YCPS Mathematics edition 2017-2018, capture 20180408071643 (Professors list names Van Vu); applied.math has no 2018 capture in CDX"
    ],
    "2020": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: applied.math.yale.edu/people/faculty capture 20200809205545"
    ],
    "2021": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: applied.math.yale.edu/people/faculty capture 20210119094014"
    ]
-  }
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20170323124329id_/http://applied.math.yale.edu:80/people/faculty",
+    "sha256": "c192a5d52e8d6affaf89545c016c780147091cf18c01b76b398cc98ca84f184c",
+    "quote": "Van Vu Percey F Smith Professor of Mathematics",
+    "observed": "20170323124329",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2017
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20180408071643id_/http://catalog.yale.edu:80/ycps/subjects-of-instruction/mathematics/",
+    "sha256": "f77b0b286d111e6c3e4184728ccdfe6f32a0c6ced68952d53d2a4978d2efc880",
+    "quote": "FACULTY OF THE DEPARTMENT OF MATHEMATICS Professors Andrew Casson, Ronald Coifman, Igor Frenkel, Alexander Goncharov, Peter Jones, Gregory Margulis, Yair Minsky, Vincent Moncrief, Hee Oh, Sam Payne, *Nicholas Read, Vladimir Rokhlin, *Daniel Spielman, Van Vu",
+    "observed": "20180408071643",
+    "kind": "official_catalog",
+    "proves_years": [
+     2018
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20200809205545id_/https://applied.math.yale.edu/people/faculty",
+    "sha256": "b63ba5496e547ebdcd57d19db69ac3b9a2a4ae1c9f393ae1416cf695b57d98e3",
+    "quote": "Van Vu Percey F. Smith Professor of Mathematics and Professor of Statistics & Data Science",
+    "observed": "20200809205545",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2020
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20210119094014id_/https://applied.math.yale.edu/people/faculty",
+    "sha256": "19d589e0dd228a8bcd07e4e6f88a7f4cf395105b265c1c43a3ba6807d9f6e4a7",
+    "quote": "Van Vu Percey F. Smith Professor of Mathematics and Professor of Statistics & Data Science",
+    "observed": "20210119094014",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2021
+    ]
+   }
+  ]
  },
  "Robert Schoelkopf": {
   "home_department": "Applied Physics",
@@ -2031,13 +2198,28 @@
     "proves_years": [
      2025
     ]
+   },
+   {
+    "url": "https://web.archive.org/web/20170501215838id_/http://statistics.yale.edu:80/people/faculty",
+    "sha256": "a4438a93ab5f102b7f24b8eb5b426513fe98a7992882e7a17fef979d5a51c359",
+    "quote": "Andrew Barron Professor of Statistics",
+    "observed": "20170501215838",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2017
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20180409032640id_/http://catalog.yale.edu:80/ycps/subjects-of-instruction/statistics/",
+    "sha256": "029ab721bdd33e36673f4807724f57e3d0bccc1e3839503d7e68e8045d85f3b4",
+    "quote": "FACULTY OF THE DEPARTMENT OF STATISTICS and Data Science Professors †Donald Andrews, Andrew Barron",
+    "observed": "20180409032640",
+    "kind": "official_catalog",
+    "proves_years": [
+     2018
+    ]
    }
   ],
-  "unproven_years": [
-   2017,
-   2018
-  ],
-  "why_unproven": "Stage-4 prep ladder 2026-12-18 (claude-s4-1217 prep): department lists, secondary-appointment lists and unit directories worked; no dated source names the PI in [2017, 2018] yet.",
   "gap_ladder": {
    "2020": "closed: 20200927043310 https://statistics.yale.edu/people/faculty",
    "2021": "closed: 20210303062001 https://statistics.yale.edu/people/faculty",
@@ -2045,10 +2227,12 @@
    "2024": "closed: 20240414210557 https://statistics.yale.edu/people/faculty",
    "2025": "closed: 20250121061027 https://statistics.yale.edu/people/faculty",
    "2017": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: statistics.yale.edu/people/faculty capture 20170501215838 (Andrew Barron, Professor of Statistics)"
    ],
    "2018": [
-    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI"
+    "prep round 1 (2026-12-18): same-year captures in the school stores (YCPS catalog editions, CS secondary-appointment list, SEAS/SDS/AMTH directories) name no professor title for this PI",
+    "round 2 (2026-12-18): closed: YCPS Statistics edition 2017-2018, capture 20180409032640 (Professors list names Andrew Barron)"
    ]
   }
  }
