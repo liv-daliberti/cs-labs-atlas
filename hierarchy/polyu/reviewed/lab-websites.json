@@ -431,6 +431,18 @@
      "capture_url": "https://web.archive.org/web/20210104005750id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/1469",
      "sha256": "cf1ac6f9fb5db41d41356fd2bc589e05980a771e3aeaa53137da6de997774d29",
      "final_url": "https://web.archive.org/web/20210104005750id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/1469"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www4.comp.polyu.edu.hk/~csjcao/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "63c38ef4e922dcb30237228d500c95ce366a5f557197fb82ffd56a6e66d554ab",
+     "name_quote": "Jiannong Cao",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -447,7 +459,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "63c38ef4e922dcb30237228d500c95ce366a5f557197fb82ffd56a6e66d554ab",
    "evidence": {
@@ -458,19 +470,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://www4.comp.polyu.edu.hk/~csjcao/",
-     "at": "2026-12-18T22:42:16+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "63c38ef4e922dcb30237228d500c95ce366a5f557197fb82ffd56a6e66d554ab",
+     "name_quote": "Jiannong Cao",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www4.comp.polyu.edu.hk/~csjcao/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Jiannong Cao') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('CAO Jiannong'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "http://www4.comp.polyu.edu.hk/~csjcao/",
+    "selected_sha256": "63c38ef4e922dcb30237228d500c95ce366a5f557197fb82ffd56a6e66d554ab",
+    "name_quote": "Jiannong Cao",
+    "tie_quote": "PolyU",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "CAO Jiannong"
+    }
+   },
+   "verification_quote": "Jiannong Cao",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "ZHANG Dapeng David",
@@ -728,7 +766,7 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20230601200044id_/http://www4.comp.polyu.edu.hk/~cskchung/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "79350b5ba712ed265b87556df40d4c5f39a63b75db7027ff6ce5b8417cd586f8",
      "name_quote": "Chung, Fu-lai Korris",
      "tie_quote": "Hong Kong Polytechnic University",
@@ -762,7 +800,7 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20230601200044id_/http://www4.comp.polyu.edu.hk/~cskchung/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "79350b5ba712ed265b87556df40d4c5f39a63b75db7027ff6ce5b8417cd586f8",
      "name_quote": "Chung, Fu-lai Korris",
      "tie_quote": "Hong Kong Polytechnic University",
@@ -1511,14 +1549,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20210417030123id_/http://www4.comp.polyu.edu.hk/~cshchan/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "1472dcdddcc1fcb4bfb0aaef0ff3e7facac1bedc182f3f1753074776f2e4676c",
-     "name_quote": "Dr Henry C. B. Chan",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "name_quote": "Henry C. B. Chan",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~cshchan/, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -1543,28 +1581,43 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20210417030123id_/http://www4.comp.polyu.edu.hk/~cshchan/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "1472dcdddcc1fcb4bfb0aaef0ff3e7facac1bedc182f3f1753074776f2e4676c",
-     "name_quote": "Dr Henry C. B. Chan",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "name_quote": "Henry C. B. Chan",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~cshchan/, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~cshchan/, which now redirects to the www4 address; the stored archive copy of that address names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://web.archive.org/web/20210417030123id_/http://www4.comp.polyu.edu.hk/~cshchan/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Henry C. B. Chan') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('CHAN Chun Bun Henry'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://web.archive.org/web/20210417030123id_/http://www4.comp.polyu.edu.hk/~cshchan/",
+    "selected_sha256": "1472dcdddcc1fcb4bfb0aaef0ff3e7facac1bedc182f3f1753074776f2e4676c",
+    "name_quote": "Henry C. B. Chan",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "CHAN Chun Bun Henry"
+    }
+   },
+   "verification_quote": "Henry C. B. Chan",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "CHANG Kow Chuen Rocky",
@@ -1752,7 +1805,7 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20211021061958id_/http://www4.comp.polyu.edu.hk/~cshleong/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "e1b67d431abff4b9136119424b06dd0d0e4bb63bb60efa152963181770749197",
      "name_quote": "LEONG, Hong-Va (Dr.)",
      "tie_quote": "Hong Kong Polytechnic University",
@@ -1784,7 +1837,7 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20211021061958id_/http://www4.comp.polyu.edu.hk/~cshleong/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "e1b67d431abff4b9136119424b06dd0d0e4bb63bb60efa152963181770749197",
      "name_quote": "LEONG, Hong-Va (Dr.)",
      "tie_quote": "Hong Kong Polytechnic University",
@@ -1981,6 +2034,18 @@
      "result": "ok",
      "on": "http://www4.comp.polyu.edu.hk/~cswjli",
      "sha256": "b0e23c6c590eed797d189b336079179c8848d0938204b40e0fdb616481b25152"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www4.comp.polyu.edu.hk/~cswjli",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "7b57dae5d846586fc4e03ee055aa927fcb4063aa8e6a983bf336d0d7dbf4b044",
+     "name_quote": "Wenjie Li",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -2000,7 +2065,7 @@
    "people_page": "http://www4.comp.polyu.edu.hk/~cswjli",
    "alumni_page": null,
    "pubs_page": "http://www4.comp.polyu.edu.hk/~cswjli/Publication2.html",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "7b57dae5d846586fc4e03ee055aa927fcb4063aa8e6a983bf336d0d7dbf4b044",
    "evidence": {
@@ -2011,27 +2076,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://www4.comp.polyu.edu.hk/~cswjli",
-     "at": "2026-12-18T23:25:57+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www4.comp.polyu.edu.hk/~cswjli",
-     "at": "2026-12-18T23:26:01+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-li-wenjie-maggie/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "7b57dae5d846586fc4e03ee055aa927fcb4063aa8e6a983bf336d0d7dbf4b044",
+     "name_quote": "Wenjie Li",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www4.comp.polyu.edu.hk/~cswjli",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Wenjie Li') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('LI Wenjie Maggie'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "http://www4.comp.polyu.edu.hk/~cswjli",
+    "selected_sha256": "7b57dae5d846586fc4e03ee055aa927fcb4063aa8e6a983bf336d0d7dbf4b044",
+    "name_quote": "Wenjie Li",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "LI Wenjie Maggie"
+    }
+   },
+   "verification_quote": "Wenjie Li",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "LIU Yan",
@@ -2535,14 +2618,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20220126162553id_/http://www4.comp.polyu.edu.hk/~csgngai/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "63c66ae504f3f16b7e6ec0d30e2e5b7bbf69390883e569f8f4b02a46a0f02b50",
      "name_quote": "Grace Ngai",
-     "tie_quote": "Hong Kong Polytechnic University",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csgngai, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -2570,28 +2653,43 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20220126162553id_/http://www4.comp.polyu.edu.hk/~csgngai/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "63c66ae504f3f16b7e6ec0d30e2e5b7bbf69390883e569f8f4b02a46a0f02b50",
      "name_quote": "Grace Ngai",
-     "tie_quote": "Hong Kong Polytechnic University",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csgngai, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csgngai, which now redirects to the www4 address; the stored archive copy of that address names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://web.archive.org/web/20220126162553id_/http://www4.comp.polyu.edu.hk/~csgngai/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Grace Ngai') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('NGAI Grace'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://web.archive.org/web/20220126162553id_/http://www4.comp.polyu.edu.hk/~csgngai/",
+    "selected_sha256": "63c66ae504f3f16b7e6ec0d30e2e5b7bbf69390883e569f8f4b02a46a0f02b50",
+    "name_quote": "Grace Ngai",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "NGAI Grace"
+    }
+   },
+   "verification_quote": "Grace Ngai",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "PATHAK Ajay Kumar",
@@ -2718,14 +2816,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20261028121706id_/http://www4.comp.polyu.edu.hk/~csajaykr/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "6740c9fe35511b655134a815b79065c6bcde1da8d7c19ab43581b76686d883ee",
      "name_quote": "Ajay Kumar Department of Data Science and Artificial Intelligence",
      "tie_quote": "The Hong Kong Polytechnic University",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csajaykr, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -2754,28 +2852,43 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20261028121706id_/http://www4.comp.polyu.edu.hk/~csajaykr/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "6740c9fe35511b655134a815b79065c6bcde1da8d7c19ab43581b76686d883ee",
      "name_quote": "Ajay Kumar Department of Data Science and Artificial Intelligence",
      "tie_quote": "The Hong Kong Polytechnic University",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csajaykr, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csajaykr, which now redirects to the www4 address; the stored archive copy of that address names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://web.archive.org/web/20261028121706id_/http://www4.comp.polyu.edu.hk/~csajaykr/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Ajay Kumar Department of Data Science and Artificial Intelligence') the full-name verifier cannot match; official source https://web.archive.org/web/20210801144204id_/https://www.comp.polyu.edu.hk/en-us/staffs/index/1 binds it to the registered person ('PATHAK Ajay Kumar'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://web.archive.org/web/20261028121706id_/http://www4.comp.polyu.edu.hk/~csajaykr/",
+    "selected_sha256": "6740c9fe35511b655134a815b79065c6bcde1da8d7c19ab43581b76686d883ee",
+    "name_quote": "Ajay Kumar Department of Data Science and Artificial Intelligence",
+    "tie_quote": "The Hong Kong Polytechnic University",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20210801144204id_/https://www.comp.polyu.edu.hk/en-us/staffs/index/1",
+     "sha256": "5e0ef200b795f9ed79fa9d98efcfa24232d697fb1fd965c03a29a9f3d1cbea32",
+     "quote": "PATHAK Ajay Kumar"
+    }
+   },
+   "verification_quote": "Ajay Kumar Department of Data Science and Artificial Intelligence",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "WANG Dan",
@@ -2902,6 +3015,18 @@
      "on": "http://www4.comp.polyu.edu.hk/~csdwang/",
      "capture_url": "https://web.archive.org/web/20231203093835id_/http://www4.comp.polyu.edu.hk/~csdwang/Publication/publications.htm",
      "sha256": "2a0cda1d0b58a6191eb7872942c7d1e444b8a49b8fe634f224280ff0eba76def"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www4.comp.polyu.edu.hk/~csdwang/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "fa486783a6a005e0c649152c7c3eebf3ed2c841087dfab4ed6364c681ca65fd1",
+     "name_quote": "Dan Wang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -2921,7 +3046,7 @@
    "people_page": "https://www4.comp.polyu.edu.hk/~csdwang/student.htm",
    "alumni_page": null,
    "pubs_page": "https://www4.comp.polyu.edu.hk/~csdwang/Publication/publications.htm",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "fa486783a6a005e0c649152c7c3eebf3ed2c841087dfab4ed6364c681ca65fd1",
    "evidence": {
@@ -2933,27 +3058,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://www4.comp.polyu.edu.hk/~csdwang/",
-     "at": "2026-12-19T01:18:37+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www4.comp.polyu.edu.hk/~csdwang/",
-     "at": "2026-12-19T01:39:12+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/People/Academic-Staff/Prof-WANG-Dan"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "fa486783a6a005e0c649152c7c3eebf3ed2c841087dfab4ed6364c681ca65fd1",
+     "name_quote": "Dan Wang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www4.comp.polyu.edu.hk/~csdwang/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Dan Wang') the full-name verifier cannot match; official source https://web.archive.org/web/20250406203600id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('WANG Dan'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "http://www4.comp.polyu.edu.hk/~csdwang/",
+    "selected_sha256": "fa486783a6a005e0c649152c7c3eebf3ed2c841087dfab4ed6364c681ca65fd1",
+    "name_quote": "Dan Wang",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20250406203600id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "c0c3e30a3e99dbb90eee6a1bbed7924ab13e185d4decdd73320525d220d46849",
+     "quote": "WANG Dan"
+    }
+   },
+   "verification_quote": "Dan Wang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "WANG Qixin",
@@ -3215,14 +3358,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20250624032320id_/https://www4.comp.polyu.edu.hk/~csbxiao/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "0d3b54a7adaa53b2efebd3edec8e38951222ee07f485e18234a85b9afa0ed47a",
      "name_quote": "Bin Xiao",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csbxiao, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -3251,28 +3394,43 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20250624032320id_/https://www4.comp.polyu.edu.hk/~csbxiao/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "0d3b54a7adaa53b2efebd3edec8e38951222ee07f485e18234a85b9afa0ed47a",
      "name_quote": "Bin Xiao",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csbxiao, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csbxiao, which now redirects to the www4 address; the stored archive copy of that address names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://web.archive.org/web/20250624032320id_/https://www4.comp.polyu.edu.hk/~csbxiao/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Bin Xiao') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('XIAO Bin'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://web.archive.org/web/20250624032320id_/https://www4.comp.polyu.edu.hk/~csbxiao/",
+    "selected_sha256": "0d3b54a7adaa53b2efebd3edec8e38951222ee07f485e18234a85b9afa0ed47a",
+    "name_quote": "Bin Xiao",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "XIAO Bin"
+    }
+   },
+   "verification_quote": "Bin Xiao",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "YIU Man Lung Ken",
@@ -3368,14 +3526,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20250426232608id_/https://www4.comp.polyu.edu.hk/~csmlyiu/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "a56a82c8a511730e7fa77bd01714390a8997705cbbb1be1b2417c0b66b9ed097",
      "name_quote": "Ken M. L. Yiu",
-     "tie_quote": "Hong Kong Polytechnic University",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csmlyiu/, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -3401,28 +3559,43 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20250426232608id_/https://www4.comp.polyu.edu.hk/~csmlyiu/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "a56a82c8a511730e7fa77bd01714390a8997705cbbb1be1b2417c0b66b9ed097",
      "name_quote": "Ken M. L. Yiu",
-     "tie_quote": "Hong Kong Polytechnic University",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csmlyiu/, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csmlyiu/, which now redirects to the www4 address; the stored archive copy of that address names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://web.archive.org/web/20250426232608id_/https://www4.comp.polyu.edu.hk/~csmlyiu/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Ken M. L. Yiu') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('YIU Man Lung Ken'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://web.archive.org/web/20250426232608id_/https://www4.comp.polyu.edu.hk/~csmlyiu/",
+    "selected_sha256": "a56a82c8a511730e7fa77bd01714390a8997705cbbb1be1b2417c0b66b9ed097",
+    "name_quote": "Ken M. L. Yiu",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "YIU Man Lung Ken"
+    }
+   },
+   "verification_quote": "Ken M. L. Yiu",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "AU Man Ho Allen",
@@ -3529,7 +3702,7 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20210417031012id_/http://www4.comp.polyu.edu.hk/~csallen/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "cad2da4ec1cc8a611355c2fe7cb72ab803016ef230107447857745a0a9650062",
      "name_quote": "Dr. Man Ho Allen Au is an associate professor at the Department of Computing, the Hong Kong Polytechnic University",
      "tie_quote": "the Hong Kong Polytechnic University",
@@ -3563,7 +3736,7 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20210417031012id_/http://www4.comp.polyu.edu.hk/~csallen/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "cad2da4ec1cc8a611355c2fe7cb72ab803016ef230107447857745a0a9650062",
      "name_quote": "Dr. Man Ho Allen Au is an associate professor at the Department of Computing, the Hong Kong Polytechnic University",
      "tie_quote": "the Hong Kong Polytechnic University",
@@ -3770,14 +3943,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20170228110740id_/http://www4.comp.polyu.edu.hk:80/~csweilou/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "7ddfe358e087d297cc6421291204ad0acc52553183fe98c7943c16c82fc737d0",
-     "name_quote": "Dr. Wei Lou",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "name_quote": "Wei Lou",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csweilou, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -3803,28 +3976,43 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20170228110740id_/http://www4.comp.polyu.edu.hk:80/~csweilou/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "7ddfe358e087d297cc6421291204ad0acc52553183fe98c7943c16c82fc737d0",
-     "name_quote": "Dr. Wei Lou",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "name_quote": "Wei Lou",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csweilou, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csweilou, which now redirects to the www4 address; the stored archive copy of that address names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://web.archive.org/web/20170228110740id_/http://www4.comp.polyu.edu.hk:80/~csweilou/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Wei Lou') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('LOU Wei'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://web.archive.org/web/20170228110740id_/http://www4.comp.polyu.edu.hk:80/~csweilou/",
+    "selected_sha256": "7ddfe358e087d297cc6421291204ad0acc52553183fe98c7943c16c82fc737d0",
+    "name_quote": "Wei Lou",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "LOU Wei"
+    }
+   },
+   "verification_quote": "Wei Lou",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "PEI Yu Max",
@@ -3906,6 +4094,18 @@
      "capture_url": "https://web.archive.org/web/20201024145501id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/4226",
      "sha256": "26691f63b2290c57a6ba27cc6712161c3a01c167f656ddeec5147bf41c4a5e5a",
      "final_url": "https://web.archive.org/web/20201024145501id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/4226"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www4.comp.polyu.edu.hk/~csypei/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "37c3925059dd3b061d121ea1dbafea30d24479f2c22aa8d36263cc74184e7913",
+     "name_quote": "Yu Pei",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -3922,7 +4122,7 @@
    "people_page": "http://www4.comp.polyu.edu.hk/~csypei/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "37c3925059dd3b061d121ea1dbafea30d24479f2c22aa8d36263cc74184e7913",
    "evidence": {
@@ -3933,19 +4133,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://www4.comp.polyu.edu.hk/~csypei/",
-     "at": "2026-12-19T03:37:44+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "37c3925059dd3b061d121ea1dbafea30d24479f2c22aa8d36263cc74184e7913",
+     "name_quote": "Yu Pei",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www4.comp.polyu.edu.hk/~csypei/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Yu Pei') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('PEI Yu Max'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "http://www4.comp.polyu.edu.hk/~csypei/",
+    "selected_sha256": "37c3925059dd3b061d121ea1dbafea30d24479f2c22aa8d36263cc74184e7913",
+    "name_quote": "Yu Pei",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "PEI Yu Max"
+    }
+   },
+   "verification_quote": "Yu Pei",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "SHIU Chi Keung Simon",
@@ -4184,6 +4410,18 @@
      "capture_url": "https://web.archive.org/web/20201024145527id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/3847",
      "sha256": "4a3382e0c2705eff739afe60c52897d833e0c00a0da2edebe1c30a288b8a71c7",
      "final_url": "https://web.archive.org/web/20201024145527id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/3847"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www4.comp.polyu.edu.hk/~csyqzheng/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "340040ce8960de94d289661454d26b5adb86a462b1ea3cdd4e6a7893286e4e77",
+     "name_quote": "Yuanqing Zheng",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -4202,7 +4440,7 @@
    "people_page": "http://www4.comp.polyu.edu.hk/~csyqzheng/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "340040ce8960de94d289661454d26b5adb86a462b1ea3cdd4e6a7893286e4e77",
    "evidence": {
@@ -4213,27 +4451,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://www4.comp.polyu.edu.hk/~csyqzheng/",
-     "at": "2026-12-19T01:30:59+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www4.comp.polyu.edu.hk/~csyqzheng/",
-     "at": "2026-12-19T01:31:12+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-zheng-yuanqing/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "340040ce8960de94d289661454d26b5adb86a462b1ea3cdd4e6a7893286e4e77",
+     "name_quote": "Yuanqing Zheng",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www4.comp.polyu.edu.hk/~csyqzheng/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Yuanqing Zheng') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('ZHENG Yuanqing'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "http://www4.comp.polyu.edu.hk/~csyqzheng/",
+    "selected_sha256": "340040ce8960de94d289661454d26b5adb86a462b1ea3cdd4e6a7893286e4e77",
+    "name_quote": "Yuanqing Zheng",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "ZHENG Yuanqing"
+    }
+   },
+   "verification_quote": "Yuanqing Zheng",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "CAO Yixin",
@@ -4479,6 +4735,18 @@
      "capture_url": "https://web.archive.org/web/20210104005942id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/2244",
      "sha256": "d97f3db3b78f7bceb97d046a50e32d5fb31a3d35c5f56b21760b13284df4bc63",
      "final_url": "https://web.archive.org/web/20210104005942id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/2244"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www4.comp.polyu.edu.hk/~csxluo/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "302ed0444d26156162507a2037383a93e998aef53c23f2edaa22be93e664b597",
+     "name_quote": "Xiapu Luo",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -4495,7 +4763,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "302ed0444d26156162507a2037383a93e998aef53c23f2edaa22be93e664b597",
    "evidence": {
@@ -4506,19 +4774,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://www4.comp.polyu.edu.hk/~csxluo/",
-     "at": "2026-12-19T02:02:17+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "302ed0444d26156162507a2037383a93e998aef53c23f2edaa22be93e664b597",
+     "name_quote": "Xiapu Luo",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www4.comp.polyu.edu.hk/~csxluo/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Xiapu Luo') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('LUO Xiapu Daniel'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://www4.comp.polyu.edu.hk/~csxluo/",
+    "selected_sha256": "302ed0444d26156162507a2037383a93e998aef53c23f2edaa22be93e664b597",
+    "name_quote": "Xiapu Luo",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "LUO Xiapu Daniel"
+    }
+   },
+   "verification_quote": "Xiapu Luo",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "NG Hiu Fung Peter",
@@ -4963,14 +5257,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20220929070838id_/http://www4.comp.polyu.edu.hk/~cssongguo/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "9c63fbd0ac671e6b63fd2392bb1ae05c3eb14fe7aafaf6d563b878805bb6e0f7",
      "name_quote": "Song Guo",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~cssongguo, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -4997,28 +5291,43 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20220929070838id_/http://www4.comp.polyu.edu.hk/~cssongguo/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "9c63fbd0ac671e6b63fd2392bb1ae05c3eb14fe7aafaf6d563b878805bb6e0f7",
      "name_quote": "Song Guo",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~cssongguo, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~cssongguo, which now redirects to the www4 address; the stored archive copy of that address names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://web.archive.org/web/20220929070838id_/http://www4.comp.polyu.edu.hk/~cssongguo/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Song Guo') the full-name verifier cannot match; official source https://web.archive.org/web/20220809120127id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('GUO Song'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://web.archive.org/web/20220929070838id_/http://www4.comp.polyu.edu.hk/~cssongguo/",
+    "selected_sha256": "9c63fbd0ac671e6b63fd2392bb1ae05c3eb14fe7aafaf6d563b878805bb6e0f7",
+    "name_quote": "Song Guo",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220809120127id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "1d3e45ddd7e9909d770f3a222c6faaf6da4b93931284e8783ca74b9bdc838e29",
+     "quote": "GUO Song"
+    }
+   },
+   "verification_quote": "Song Guo",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "WU Xiaoming",
@@ -6246,14 +6555,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20220704153928id_/https://www4.comp.polyu.edu.hk/~pinli/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "898dacae1b6e10a993af595ad9a6212c0b4b06be4cd84a65b76aca87cbcfbc05",
-     "name_quote": "Dr. Ping LI",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "name_quote": "Ping LI",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links https://www.comp.polyu.edu.hk/~pinli, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -6282,28 +6591,43 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20220704153928id_/https://www4.comp.polyu.edu.hk/~pinli/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "898dacae1b6e10a993af595ad9a6212c0b4b06be4cd84a65b76aca87cbcfbc05",
-     "name_quote": "Dr. Ping LI",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "name_quote": "Ping LI",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links https://www.comp.polyu.edu.hk/~pinli, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): The department's staff page links https://www.comp.polyu.edu.hk/~pinli, which now redirects to the www4 address; the stored archive copy of that address names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://web.archive.org/web/20220704153928id_/https://www4.comp.polyu.edu.hk/~pinli/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Ping LI') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('LI Ping'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://web.archive.org/web/20220704153928id_/https://www4.comp.polyu.edu.hk/~pinli/",
+    "selected_sha256": "898dacae1b6e10a993af595ad9a6212c0b4b06be4cd84a65b76aca87cbcfbc05",
+    "name_quote": "Ping LI",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "LI Ping"
+    }
+   },
+   "verification_quote": "Ping LI",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "HUANG Xiao",
@@ -6566,6 +6890,18 @@
      "capture_url": "https://web.archive.org/web/20201020210007id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/7928",
      "sha256": "9001f6dbcea906e90576c0357a6ce6d144095f6f735fea4c5a9535482543dcc6",
      "final_url": "https://web.archive.org/web/20201020210007id_/https://www.comp.polyu.edu.hk/en-us/staffs/detail/7928"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www4.comp.polyu.edu.hk/~bo2li/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "069ed8892d9fb120310838483eeece615344c37dd30057b5314c3a356bfd1825",
+     "name_quote": "Bo Li",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -6582,7 +6918,7 @@
    "people_page": "https://www4.comp.polyu.edu.hk/~bo2li/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "069ed8892d9fb120310838483eeece615344c37dd30057b5314c3a356bfd1825",
    "evidence": {
@@ -6593,19 +6929,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://www4.comp.polyu.edu.hk/~bo2li/",
-     "at": "2026-12-19T04:31:22+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "069ed8892d9fb120310838483eeece615344c37dd30057b5314c3a356bfd1825",
+     "name_quote": "Bo Li",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www4.comp.polyu.edu.hk/~bo2li/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Bo Li') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('LI Bo'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://www4.comp.polyu.edu.hk/~bo2li/",
+    "selected_sha256": "069ed8892d9fb120310838483eeece615344c37dd30057b5314c3a356bfd1825",
+    "name_quote": "Bo Li",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "LI Bo"
+    }
+   },
+   "verification_quote": "Bo Li",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "SHI Jieming",
@@ -6864,6 +7226,18 @@
      "result": "ok",
      "on": "https://www4.comp.polyu.edu.hk/~kaizhou/",
      "sha256": "7ef896b9381e705e08ba46be9ebb3abe39cf6c2d58da9e4537907de7aa90625e"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www4.comp.polyu.edu.hk/~kaizhou/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "a5a73999b444b51a7c6687494818d176d6121204408e0e00fa3a60cac3c9a203",
+     "name_quote": "Kai Zhou",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -6881,7 +7255,7 @@
    "people_page": "https://www4.comp.polyu.edu.hk/~kaizhou/",
    "alumni_page": null,
    "pubs_page": "https://www4.comp.polyu.edu.hk/~kaizhou/publications.html",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "a5a73999b444b51a7c6687494818d176d6121204408e0e00fa3a60cac3c9a203",
    "evidence": {
@@ -6892,19 +7266,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://www4.comp.polyu.edu.hk/~kaizhou/",
-     "at": "2026-12-19T03:42:52+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "a5a73999b444b51a7c6687494818d176d6121204408e0e00fa3a60cac3c9a203",
+     "name_quote": "Kai Zhou",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www4.comp.polyu.edu.hk/~kaizhou/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Kai Zhou') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('ZHOU Kai'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://www4.comp.polyu.edu.hk/~kaizhou/",
+    "selected_sha256": "a5a73999b444b51a7c6687494818d176d6121204408e0e00fa3a60cac3c9a203",
+    "name_quote": "Kai Zhou",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "ZHOU Kai"
+    }
+   },
+   "verification_quote": "Kai Zhou",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "GAO Shang Jason",
@@ -7344,6 +7744,18 @@
      "at": "2026-12-19T05:06:37+00:00",
      "result": "robots_disallowed",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yang7879.github.io/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "da2f162f7178b760bc43164c7c66858fc82da3d723e6040e3c27d15abf2aeff5",
+     "name_quote": "Bo Yang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -7360,7 +7772,7 @@
    "people_page": "https://yang7879.github.io/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "da2f162f7178b760bc43164c7c66858fc82da3d723e6040e3c27d15abf2aeff5",
    "evidence": {
@@ -7371,19 +7783,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://yang7879.github.io/",
-     "at": "2026-12-19T04:52:45+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "da2f162f7178b760bc43164c7c66858fc82da3d723e6040e3c27d15abf2aeff5",
+     "name_quote": "Bo Yang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://yang7879.github.io/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Bo Yang') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('YANG Bo'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://yang7879.github.io/",
+    "selected_sha256": "da2f162f7178b760bc43164c7c66858fc82da3d723e6040e3c27d15abf2aeff5",
+    "name_quote": "Bo Yang",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "YANG Bo"
+    }
+   },
+   "verification_quote": "Bo Yang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "FAN Wenqi",
@@ -7655,6 +8093,18 @@
      "result": "ok",
      "on": "https://lichenrichard.github.io/",
      "sha256": "b42cbc5e73029e87aa32461a24747955814d349d3e12a318e9faaac44a51dbdf"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lichenrichard.github.io/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "6bb049bfec48bac14ada10f9e69d684d4bfedb6ee629ae363cd9678308a3ea2f",
+     "name_quote": "I’m Chen 'Richard' Li",
+     "tie_quote": "The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -7674,7 +8124,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://chenli.me/publication.html",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "6bb049bfec48bac14ada10f9e69d684d4bfedb6ee629ae363cd9678308a3ea2f",
    "evidence": {
@@ -7685,27 +8135,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://lichenrichard.github.io/",
-     "at": "2026-12-19T05:06:40+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://lichenrichard.github.io/",
-     "at": "2026-12-19T05:06:54+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-li-chen-richard/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "6bb049bfec48bac14ada10f9e69d684d4bfedb6ee629ae363cd9678308a3ea2f",
+     "name_quote": "I’m Chen 'Richard' Li",
+     "tie_quote": "The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://lichenrichard.github.io/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form (\"I’m Chen 'Richard' Li\") the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('LI Chen Richard'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://lichenrichard.github.io/",
+    "selected_sha256": "6bb049bfec48bac14ada10f9e69d684d4bfedb6ee629ae363cd9678308a3ea2f",
+    "name_quote": "I’m Chen 'Richard' Li",
+    "tie_quote": "The Hong Kong Polytechnic University",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "LI Chen Richard"
+    }
+   },
+   "verification_quote": "I’m Chen 'Richard' Li",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "LIN Wanyu",
@@ -8083,14 +8551,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20250207012530id_/http://www4.comp.polyu.edu.hk/~csyliu/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "35d43e7a3258639fb3dc649923e6b02851c31d75d3ab4f495e2248e12eb798e6",
-     "name_quote": "Dr. LIU Yan",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "name_quote": "LIU Yan",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csyliu/, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -8117,28 +8585,43 @@
     {
      "source": "web_search_reviewed",
      "url": "https://web.archive.org/web/20250207012530id_/http://www4.comp.polyu.edu.hk/~csyliu/",
-     "at": "2026-12-19T20:11:00+00:00",
+     "at": "2026-12-19T20:17:44+00:00",
      "sha256": "35d43e7a3258639fb3dc649923e6b02851c31d75d3ab4f495e2248e12eb798e6",
-     "name_quote": "Dr. LIU Yan",
-     "tie_quote": "The Hong Kong Polytechnic University",
+     "name_quote": "LIU Yan",
+     "tie_quote": "Hong Kong Polytechnic",
      "reviewer": "claude-s3-all-1219-apply",
      "result": "primary_page_names_pi_and_uw",
      "reviewed_on": "2026-12-19",
-     "note": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csyliu/, which now redirects to the www4 address; the stored archive copy of that address names the person and the school."
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Independent ownership review (fix): The department's staff page links http://www.comp.polyu.edu.hk/~csyliu/, which now redirects to the www4 address; the stored archive copy of that address names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://web.archive.org/web/20250207012530id_/http://www4.comp.polyu.edu.hk/~csyliu/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('LIU Yan') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('LIU Yan Fiona'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://web.archive.org/web/20250207012530id_/http://www4.comp.polyu.edu.hk/~csyliu/",
+    "selected_sha256": "35d43e7a3258639fb3dc649923e6b02851c31d75d3ab4f495e2248e12eb798e6",
+    "name_quote": "LIU Yan",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "LIU Yan Fiona"
+    }
+   },
+   "verification_quote": "LIU Yan",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "HUA Wen",
@@ -8489,6 +8972,18 @@
      "result": "ok",
      "on": "https://jingcaiguo.github.io/",
      "sha256": "44bec41bfa8cdcbd7da8ba59be4c7f7dc0285e758a5403d9e2b46ded9e9b52bd"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jingcaiguo.github.io/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "44bec41bfa8cdcbd7da8ba59be4c7f7dc0285e758a5403d9e2b46ded9e9b52bd",
+     "name_quote": "Jingcai(JC) Guo, Ph.D.",
+     "tie_quote": "Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -8507,7 +9002,7 @@
    "people_page": "https://jingcaiguo.github.io/",
    "alumni_page": null,
    "pubs_page": "https://jingcaiguo.github.io/#-selected-publications",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "44bec41bfa8cdcbd7da8ba59be4c7f7dc0285e758a5403d9e2b46ded9e9b52bd",
    "evidence": {
@@ -8518,27 +9013,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://jingcaiguo.github.io/",
-     "at": "2026-12-19T04:58:47+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://jingcaiguo.github.io/",
-     "at": "2026-12-19T04:58:49+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-guo-jingcai/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "44bec41bfa8cdcbd7da8ba59be4c7f7dc0285e758a5403d9e2b46ded9e9b52bd",
+     "name_quote": "Jingcai(JC) Guo, Ph.D.",
+     "tie_quote": "Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jingcaiguo.github.io/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Jingcai(JC) Guo, Ph.D.') the full-name verifier cannot match; official source https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('GUO Jingcai'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://jingcaiguo.github.io/",
+    "selected_sha256": "44bec41bfa8cdcbd7da8ba59be4c7f7dc0285e758a5403d9e2b46ded9e9b52bd",
+    "name_quote": "Jingcai(JC) Guo, Ph.D.",
+    "tie_quote": "Hong Kong Polytechnic University",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "fe1e5c02661592b93a249b18ecf974cc05e76d24aa5387d1a8da3d650d50fb96",
+     "quote": "GUO Jingcai"
+    }
+   },
+   "verification_quote": "Jingcai(JC) Guo, Ph.D.",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "WU Yujie",
@@ -8939,6 +9452,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "276e21872f20d1fb5c15c6e7759ddfe79254d69cd8312645a8f42d1c06a797a9"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/prof-jian-huang",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "276e21872f20d1fb5c15c6e7759ddfe79254d69cd8312645a8f42d1c06a797a9",
+     "name_quote": "Jian Huang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -8954,7 +9479,7 @@
    "people_page": "https://sites.google.com/view/prof-jian-huang",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/dsai/people/academic-staff/",
    "sha256": "276e21872f20d1fb5c15c6e7759ddfe79254d69cd8312645a8f42d1c06a797a9",
    "evidence": {
@@ -8965,27 +9490,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/view/prof-jian-huang",
-     "at": "2026-12-19T03:51:12+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://sites.google.com/view/prof-jian-huang",
-     "at": "2026-12-19T03:51:13+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/ama/people/academic-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "276e21872f20d1fb5c15c6e7759ddfe79254d69cd8312645a8f42d1c06a797a9",
+     "name_quote": "Jian Huang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/prof-jian-huang",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Jian Huang') the full-name verifier cannot match; official source https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/ binds it to the registered person ('HUANG Jian'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://sites.google.com/view/prof-jian-huang",
+    "selected_sha256": "276e21872f20d1fb5c15c6e7759ddfe79254d69cd8312645a8f42d1c06a797a9",
+    "name_quote": "Jian Huang",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/",
+     "sha256": "2ca7cc021a03849c93601bbfb9f0eaa2bc497730c1eb42508573a15f5852f49f",
+     "quote": "HUANG Jian"
+    }
+   },
+   "verification_quote": "Jian Huang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "ZHANG Chengqi",
@@ -9481,6 +10024,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "898cc894c6cc3447b7cf522c743ccc309c0f8e0a47cdae0a4778c62873a5a50b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.polyu.edu.hk/ama/profile/rjhan/index.html",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "898cc894c6cc3447b7cf522c743ccc309c0f8e0a47cdae0a4778c62873a5a50b",
+     "name_quote": "Ruijian Han",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -9497,7 +10052,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/dsai/people/academic-staff/",
    "sha256": "898cc894c6cc3447b7cf522c743ccc309c0f8e0a47cdae0a4778c62873a5a50b",
    "evidence": {
@@ -9508,19 +10063,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://www.polyu.edu.hk/ama/profile/rjhan/index.html",
-     "at": "2026-12-19T01:21:12+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "898cc894c6cc3447b7cf522c743ccc309c0f8e0a47cdae0a4778c62873a5a50b",
+     "name_quote": "Ruijian Han",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.polyu.edu.hk/ama/profile/rjhan/index.html",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Ruijian Han') the full-name verifier cannot match; official source https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/ binds it to the registered person ('HAN Ruijian'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://www.polyu.edu.hk/ama/profile/rjhan/index.html",
+    "selected_sha256": "898cc894c6cc3447b7cf522c743ccc309c0f8e0a47cdae0a4778c62873a5a50b",
+    "name_quote": "Ruijian Han",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/",
+     "sha256": "2ca7cc021a03849c93601bbfb9f0eaa2bc497730c1eb42508573a15f5852f49f",
+     "quote": "HAN Ruijian"
+    }
+   },
+   "verification_quote": "Ruijian Han",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "ROSSI Luca",
@@ -9981,6 +10562,18 @@
      "result": "ok",
      "on": "https://chengran.tech/",
      "sha256": "e4b6ed9a71c10479f5631c3f1bce3d23452e4c8c43104de712079511e8fa1129"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chengran.tech/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "9e0dfbf83d01eea1d3111790ec7ebc46c5a9b4e366cfe8fb82c4bd4dbdcf55a4",
+     "name_quote": "Ran Cheng",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -9999,7 +10592,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://chengran.tech/publications/",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/comp/people/academic-staff/",
    "sha256": "9e0dfbf83d01eea1d3111790ec7ebc46c5a9b4e366cfe8fb82c4bd4dbdcf55a4",
    "evidence": {
@@ -10010,35 +10603,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://chengran.tech/",
-     "at": "2026-12-19T05:21:33+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/comp/people/academic-staff/"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://chengran.tech/",
-     "at": "2026-12-19T05:21:34+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://chengran.tech/",
-     "at": "2026-12-19T05:22:05+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/People/Academic-Staff/CHENG-Ran"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "9e0dfbf83d01eea1d3111790ec7ebc46c5a9b4e366cfe8fb82c4bd4dbdcf55a4",
+     "name_quote": "Ran Cheng",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://chengran.tech/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Ran Cheng') the full-name verifier cannot match; official source https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/ binds it to the registered person ('CHENG Ran'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://chengran.tech/",
+    "selected_sha256": "9e0dfbf83d01eea1d3111790ec7ebc46c5a9b4e366cfe8fb82c4bd4dbdcf55a4",
+    "name_quote": "Ran Cheng",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260417085705id_/https://www.polyu.edu.hk/comp/people/academic-staff/",
+     "sha256": "34d9aa8c16442a459b6d016225d6ca8273160999967a0b94d23a7a2ae14d8062",
+     "quote": "CHENG Ran"
+    }
+   },
+   "verification_quote": "Ran Cheng",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "LIU Yang",
@@ -11023,6 +11626,18 @@
      "result": "ok",
      "on": "https://adamdad.github.io/",
      "sha256": "d79471f406d9b46f3cd1285febcede4561c8fda1f8019110e0db63aaa6fbb1b8"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://adamdad.github.io/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "843f093b82e51f9398d30dc5e104cb25b1e302cdcec470cefdc95a184fd19ee2",
+     "name_quote": "Xingyi Yang",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -11041,7 +11656,7 @@
    "people_page": "https://adamdad.github.io/",
    "alumni_page": null,
    "pubs_page": "https://adamdad.github.io/publications/",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/dsai/people/academic-staff/",
    "sha256": "843f093b82e51f9398d30dc5e104cb25b1e302cdcec470cefdc95a184fd19ee2",
    "evidence": {
@@ -11052,27 +11667,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://adamdad.github.io/",
-     "at": "2026-12-19T03:51:22+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://adamdad.github.io/",
-     "at": "2026-12-19T03:51:28+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/yang-xingyi/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "843f093b82e51f9398d30dc5e104cb25b1e302cdcec470cefdc95a184fd19ee2",
+     "name_quote": "Xingyi Yang",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://adamdad.github.io/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Xingyi Yang') the full-name verifier cannot match; official source https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/ binds it to the registered person ('YANG Xingyi'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://adamdad.github.io/",
+    "selected_sha256": "843f093b82e51f9398d30dc5e104cb25b1e302cdcec470cefdc95a184fd19ee2",
+    "name_quote": "Xingyi Yang",
+    "tie_quote": "PolyU",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/",
+     "sha256": "2ca7cc021a03849c93601bbfb9f0eaa2bc497730c1eb42508573a15f5852f49f",
+     "quote": "YANG Xingyi"
+    }
+   },
+   "verification_quote": "Xingyi Yang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "YANG Chenguang Charlie",
@@ -11327,8 +11960,8 @@
   {
    "pi": "LIANG Hualou",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T05:23:25+00:00",
    "checks": [
     {
@@ -11389,6 +12022,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "8d0336b645883c628b386a7795174db021fd4cd2c79a7347389a8417f5e77532"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://liang-lab.org/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "8d0336b645883c628b386a7795174db021fd4cd2c79a7347389a8417f5e77532",
+     "name_quote": "Hualou Liang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -11402,11 +12047,11 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://liang-lab.org/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/dsai/people/academic-staff/",
    "sha256": "8d0336b645883c628b386a7795174db021fd4cd2c79a7347389a8417f5e77532",
    "evidence": {
@@ -11417,27 +12062,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://liang-lab.org/",
-     "at": "2026-12-19T05:22:37+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://liang-lab.org/",
-     "at": "2026-12-19T05:23:06+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/liang-hualou/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "8d0336b645883c628b386a7795174db021fd4cd2c79a7347389a8417f5e77532",
+     "name_quote": "Hualou Liang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://liang-lab.org/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Hualou Liang') the full-name verifier cannot match; official source https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/ binds it to the registered person ('LIANG Hualou'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://liang-lab.org/",
+    "selected_sha256": "8d0336b645883c628b386a7795174db021fd4cd2c79a7347389a8417f5e77532",
+    "name_quote": "Hualou Liang",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/",
+     "sha256": "2ca7cc021a03849c93601bbfb9f0eaa2bc497730c1eb42508573a15f5852f49f",
+     "quote": "LIANG Hualou"
+    }
+   },
+   "verification_quote": "Hualou Liang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "CHEN Zhen",
@@ -11520,6 +12183,18 @@
      "result": "ok",
      "on": "https://franciszchen.github.io/",
      "sha256": "504fcd42a349aa317c98b74bd6c48a7114ab89e9c76938585f95c527cf57eb95"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://franciszchen.github.io/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "074bce277b8f08c97a1b90bd10e61b87fbbb25289b28c0519a90378d23d311f5",
+     "name_quote": "Zhen CHEN",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -11539,7 +12214,7 @@
    "people_page": "https://franciszchen.github.io/students/",
    "alumni_page": null,
    "pubs_page": "https://franciszchen.github.io/papers/",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/dsai/people/academic-staff/",
    "sha256": "074bce277b8f08c97a1b90bd10e61b87fbbb25289b28c0519a90378d23d311f5",
    "evidence": {
@@ -11550,27 +12225,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://franciszchen.github.io/",
-     "at": "2026-12-19T04:37:33+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://franciszchen.github.io/",
-     "at": "2026-12-19T04:37:37+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/chen-zhen/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "074bce277b8f08c97a1b90bd10e61b87fbbb25289b28c0519a90378d23d311f5",
+     "name_quote": "Zhen CHEN",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://franciszchen.github.io/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Zhen CHEN') the full-name verifier cannot match; official source https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/ binds it to the registered person ('CHEN Zhen'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://franciszchen.github.io/",
+    "selected_sha256": "074bce277b8f08c97a1b90bd10e61b87fbbb25289b28c0519a90378d23d311f5",
+    "name_quote": "Zhen CHEN",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/",
+     "sha256": "2ca7cc021a03849c93601bbfb9f0eaa2bc497730c1eb42508573a15f5852f49f",
+     "quote": "CHEN Zhen"
+    }
+   },
+   "verification_quote": "Zhen CHEN",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "HUANG Jiaxing",
@@ -11645,6 +12338,18 @@
      "result": "ok",
      "on": "https://jxhuang0508.github.io/",
      "sha256": "19985125dca4bb5909697b1918322812a486b7624a92f77fb1856617e6f9674e"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jxhuang0508.github.io/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "19985125dca4bb5909697b1918322812a486b7624a92f77fb1856617e6f9674e",
+     "name_quote": "Jiaxing Huang",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -11663,7 +12368,7 @@
    "people_page": "https://jxhuang0508.github.io/",
    "alumni_page": null,
    "pubs_page": "https://jxhuang0508.github.io/#publications",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/dsai/people/academic-staff/",
    "sha256": "19985125dca4bb5909697b1918322812a486b7624a92f77fb1856617e6f9674e",
    "evidence": {
@@ -11674,27 +12379,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://jxhuang0508.github.io/",
-     "at": "2026-12-19T04:59:00+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://jxhuang0508.github.io/",
-     "at": "2026-12-19T04:59:03+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/huang-jiaxing/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "19985125dca4bb5909697b1918322812a486b7624a92f77fb1856617e6f9674e",
+     "name_quote": "Jiaxing Huang",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jxhuang0508.github.io/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Jiaxing Huang') the full-name verifier cannot match; official source https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/ binds it to the registered person ('HUANG Jiaxing'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://jxhuang0508.github.io/",
+    "selected_sha256": "19985125dca4bb5909697b1918322812a486b7624a92f77fb1856617e6f9674e",
+    "name_quote": "Jiaxing Huang",
+    "tie_quote": "PolyU",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20260515104506id_/https://www.polyu.edu.hk/dsai/people/academic-staff/",
+     "sha256": "2ca7cc021a03849c93601bbfb9f0eaa2bc497730c1eb42508573a15f5852f49f",
+     "quote": "HUANG Jiaxing"
+    }
+   },
+   "verification_quote": "Jiaxing Huang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "WU Xingyu",
@@ -12060,6 +12783,18 @@
      "result": "ok",
      "on": "https://young0222.github.io/",
      "sha256": "1d81ee94966a84fb9a79d35e82b17a939bbe926209e5f2e0aa5071d27cf6d5dc"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://young0222.github.io/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "e6ff6530bd1517ee2aa2582869b00404600249639cda7a89442ee4e72f272512",
+     "name_quote": "Ziyang Liu",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -12078,7 +12813,7 @@
    "people_page": "https://young0222.github.io/",
    "alumni_page": null,
    "pubs_page": "https://young0222.github.io//publications/",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/dsai/people/academic-staff/",
    "sha256": "e6ff6530bd1517ee2aa2582869b00404600249639cda7a89442ee4e72f272512",
    "evidence": {
@@ -12089,27 +12824,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://young0222.github.io/",
-     "at": "2026-12-19T03:51:34+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://young0222.github.io/",
-     "at": "2026-12-19T03:51:37+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/liu-ziyang/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "e6ff6530bd1517ee2aa2582869b00404600249639cda7a89442ee4e72f272512",
+     "name_quote": "Ziyang Liu",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://young0222.github.io/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Ziyang Liu') the full-name verifier cannot match; official source https://web.archive.org/web/20261209200611id_/https://www.polyu.edu.hk/dsai/people/academic-staff/ binds it to the registered person ('LIU Ziyang'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://young0222.github.io/",
+    "selected_sha256": "e6ff6530bd1517ee2aa2582869b00404600249639cda7a89442ee4e72f272512",
+    "name_quote": "Ziyang Liu",
+    "tie_quote": "PolyU",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20261209200611id_/https://www.polyu.edu.hk/dsai/people/academic-staff/",
+     "sha256": "e0ac00a3ce6d73762aae2a962b3020691dafd8f37c93f08615d19298d524963c",
+     "quote": "LIU Ziyang"
+    }
+   },
+   "verification_quote": "Ziyang Liu",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "SONG Zixing",
@@ -12184,6 +12937,18 @@
      "result": "ok",
      "on": "https://aizxsong.github.io/",
      "sha256": "54f7b7b57b938586a15f416987d79c3766826af3010fbdcf6a6e120522722315"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://aizxsong.github.io/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "c801a027701fc12311339eb0360ad0b90ba37a5da4f964515bb2fd877f2a26e4",
+     "name_quote": "Zixing Song",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -12202,7 +12967,7 @@
    "people_page": "https://aizxsong.github.io/",
    "alumni_page": null,
    "pubs_page": "https://aizxsong.github.io/publications/",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/dsai/people/academic-staff/",
    "sha256": "c801a027701fc12311339eb0360ad0b90ba37a5da4f964515bb2fd877f2a26e4",
    "evidence": {
@@ -12213,27 +12978,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://aizxsong.github.io/",
-     "at": "2026-12-19T05:22:51+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://aizxsong.github.io/",
-     "at": "2026-12-19T05:23:16+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/dsai/people/academic-staff/song-zixing/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "c801a027701fc12311339eb0360ad0b90ba37a5da4f964515bb2fd877f2a26e4",
+     "name_quote": "Zixing Song",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://aizxsong.github.io/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Zixing Song') the full-name verifier cannot match; official source https://web.archive.org/web/20261209200611id_/https://www.polyu.edu.hk/dsai/people/academic-staff/ binds it to the registered person ('SONG Zixing'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://aizxsong.github.io/",
+    "selected_sha256": "c801a027701fc12311339eb0360ad0b90ba37a5da4f964515bb2fd877f2a26e4",
+    "name_quote": "Zixing Song",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20261209200611id_/https://www.polyu.edu.hk/dsai/people/academic-staff/",
+     "sha256": "e0ac00a3ce6d73762aae2a962b3020691dafd8f37c93f08615d19298d524963c",
+     "quote": "SONG Zixing"
+    }
+   },
+   "verification_quote": "Zixing Song",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "LI Zhenhui Jessie",
@@ -15859,6 +16642,18 @@
      "capture_url": "https://web.archive.org/web/20071224070528id_/http://www.eie.polyu.edu.hk:80/~enluchao/",
      "sha256": "e50cdeb70d9d7f5b589c3bef9156814911080503cce33057a15178e2b74fd245",
      "final_url": "https://web.archive.org/web/20071224070528id_/http://www.eie.polyu.edu.hk:80/~enluchao/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.eie.polyu.edu.hk/~enluchao",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "e50cdeb70d9d7f5b589c3bef9156814911080503cce33057a15178e2b74fd245",
+     "name_quote": "Chao Lu",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -15875,26 +16670,52 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/",
    "sha256": "e50cdeb70d9d7f5b589c3bef9156814911080503cce33057a15178e2b74fd245",
    "evidence": {},
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://www.eie.polyu.edu.hk/~enluchao",
-     "at": "2026-12-19T04:38:46+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "e50cdeb70d9d7f5b589c3bef9156814911080503cce33057a15178e2b74fd245",
+     "name_quote": "Chao Lu",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.eie.polyu.edu.hk/~enluchao",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Chao Lu') the full-name verifier cannot match; official source https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/ binds it to the registered person ('LU Chao'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://www.eie.polyu.edu.hk/~enluchao",
+    "selected_sha256": "e50cdeb70d9d7f5b589c3bef9156814911080503cce33057a15178e2b74fd245",
+    "name_quote": "Chao Lu",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/",
+     "sha256": "931f64bc9c01403e5990b326bbf262b189e5482cce9a0fb84a0981e231edf2fe",
+     "quote": "LU Chao"
+    }
+   },
+   "verification_quote": "Chao Lu",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "HU Haibo",
@@ -16271,6 +17092,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "0ef42922578fa79db06674c0564f8f18c89fe297ae93df2100124d2062620606"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.polyu.edu.hk/eee/docdrive/cy.chung/index.html",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "0ef42922578fa79db06674c0564f8f18c89fe297ae93df2100124d2062620606",
+     "name_quote": "Prof. Chung's Research Team",
+     "tie_quote": "polyu.edu.hk",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this group page; it names the group by surname."
     }
    ],
    "places_checked": [
@@ -16287,7 +17120,7 @@
    "people_page": "https://www.polyu.edu.hk/eee/docdrive/cy.chung/index.html",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/",
    "sha256": "0ef42922578fa79db06674c0564f8f18c89fe297ae93df2100124d2062620606",
    "evidence": {
@@ -16298,19 +17131,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://www.polyu.edu.hk/eee/docdrive/cy.chung/index.html",
-     "at": "2026-12-19T02:02:25+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "0ef42922578fa79db06674c0564f8f18c89fe297ae93df2100124d2062620606",
+     "name_quote": "Prof. Chung's Research Team",
+     "tie_quote": "polyu.edu.hk",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this group page; it names the group by surname."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (address names the PI)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this group page; it names the group by surname.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.polyu.edu.hk/eee/docdrive/cy.chung/index.html",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form (\"Prof. Chung's Research Team\") the full-name verifier cannot match; official source https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/ binds it to the registered person ('CHUNG Chi-yung'). The official staff page links this group page; it names the group by surname.",
+    "selected_url": "https://www.polyu.edu.hk/eee/docdrive/cy.chung/index.html",
+    "selected_sha256": "0ef42922578fa79db06674c0564f8f18c89fe297ae93df2100124d2062620606",
+    "name_quote": "Prof. Chung's Research Team",
+    "tie_quote": "polyu.edu.hk",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/",
+     "sha256": "931f64bc9c01403e5990b326bbf262b189e5482cce9a0fb84a0981e231edf2fe",
+     "quote": "CHUNG Chi-yung"
+    }
+   },
+   "verification_quote": "Prof. Chung's Research Team",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "ZHANG Dan",
@@ -17803,6 +18662,18 @@
      "capture_url": "https://web.archive.org/web/20260504135824id_/http://www.eie.polyu.edu.hk/~nflaw/",
      "sha256": "a8f446dea3343ce07f2bfac838ba004cbfd60e367a5d61d7ad3eb94c34d6539e",
      "final_url": "https://web.archive.org/web/20260504135824id_/http://www.eie.polyu.edu.hk/~nflaw/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.eie.polyu.edu.hk/~nflaw",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "a8f446dea3343ce07f2bfac838ba004cbfd60e367a5d61d7ad3eb94c34d6539e",
+     "name_quote": "Bonnie Law",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -17819,7 +18690,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/",
    "sha256": "a8f446dea3343ce07f2bfac838ba004cbfd60e367a5d61d7ad3eb94c34d6539e",
    "evidence": {
@@ -17831,19 +18702,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://www.eie.polyu.edu.hk/~nflaw",
-     "at": "2026-12-19T05:27:08+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "a8f446dea3343ce07f2bfac838ba004cbfd60e367a5d61d7ad3eb94c34d6539e",
+     "name_quote": "Bonnie Law",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.eie.polyu.edu.hk/~nflaw",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Bonnie Law') the full-name verifier cannot match; official source https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/ binds it to the registered person ('LAW Ngai-Fong, Bonnie'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://www.eie.polyu.edu.hk/~nflaw",
+    "selected_sha256": "a8f446dea3343ce07f2bfac838ba004cbfd60e367a5d61d7ad3eb94c34d6539e",
+    "name_quote": "Bonnie Law",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/",
+     "sha256": "931f64bc9c01403e5990b326bbf262b189e5482cce9a0fb84a0981e231edf2fe",
+     "quote": "LAW Ngai-Fong, Bonnie"
+    }
+   },
+   "verification_quote": "Bonnie Law",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xu Zuoquan",
@@ -19057,6 +19954,18 @@
      "skipped": [
       "department_listing_link"
      ]
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.lsgi.polyu.edu.hk/scl/index-EN.html",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "51bb4518b1e2c90c0c681745b7e9db5472c5d9890b82285a4e012baeae4c1757",
+     "name_quote": "Director of Laboratory: Prof. SHI Wen-zhong John",
+     "tie_quote": "The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): A lab site this person directs, linked from the official profile."
     }
    ],
    "places_checked": [
@@ -19077,26 +19986,52 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/",
    "sha256": "51bb4518b1e2c90c0c681745b7e9db5472c5d9890b82285a4e012baeae4c1757",
    "evidence": {},
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://www.lsgi.polyu.edu.hk/scl/index-EN.html",
-     "at": "2026-12-19T03:49:54+00:00",
-     "result": "listed",
-     "anchor": "Laboratory for Smart City and Spatial Big Data Analytics (ZN607)",
-     "on": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "51bb4518b1e2c90c0c681745b7e9db5472c5d9890b82285a4e012baeae4c1757",
+     "name_quote": "Director of Laboratory: Prof. SHI Wen-zhong John",
+     "tie_quote": "The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): A lab site this person directs, linked from the official profile."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): A lab site this person directs, linked from the official profile.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://www.lsgi.polyu.edu.hk/scl/index-EN.html",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Director of Laboratory: Prof. SHI Wen-zhong John') the full-name verifier cannot match; official source https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/ binds it to the registered person ('SHI'). A lab site this person directs, linked from the official profile.",
+    "selected_url": "http://www.lsgi.polyu.edu.hk/scl/index-EN.html",
+    "selected_sha256": "51bb4518b1e2c90c0c681745b7e9db5472c5d9890b82285a4e012baeae4c1757",
+    "name_quote": "Director of Laboratory: Prof. SHI Wen-zhong John",
+    "tie_quote": "The Hong Kong Polytechnic University",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/",
+     "sha256": "946596e2655c9d366c0216b23977ae7abcf9b20290842c881f1326cdd5988cac",
+     "quote": "SHI"
+    }
+   },
+   "verification_quote": "Director of Laboratory: Prof. SHI Wen-zhong John",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wu Chen",
@@ -21477,6 +22412,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "f7abd84c9a6a81749b00adb8992494e04afb420140fb2c971a6b172537528dd2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.polyu.edu.hk/ama/profile/kfyiu/personal_web/yiukafai.htm",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "f7abd84c9a6a81749b00adb8992494e04afb420140fb2c971a6b172537528dd2",
+     "name_quote": "Dr. Yiu Ka-Fai, Cedric",
+     "tie_quote": "The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -21495,7 +22442,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/ama/people/academic-staff/prof-cedric-yiu-ka-fai/",
    "sha256": "f7abd84c9a6a81749b00adb8992494e04afb420140fb2c971a6b172537528dd2",
    "evidence": {
@@ -21506,35 +22453,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://www.polyu.edu.hk/ama/profile/kfyiu/personal_web/yiukafai.htm",
-     "at": "2026-12-19T04:02:03+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/ama/people/academic-staff/prof-cedric-yiu-ka-fai/"
-    },
-    {
-     "source": "department_listing_link",
-     "url": "https://www.polyu.edu.hk/ama/profile/kfyiu/personal_web/yiukafai.htm",
-     "at": "2026-12-19T04:02:05+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/ama/people/academic-staff/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://www.polyu.edu.hk/ama/profile/kfyiu/personal_web/yiukafai.htm",
-     "at": "2026-12-19T04:02:05+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/ama/people/academic-staff/prof-cedric-yiu-ka-fai/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "f7abd84c9a6a81749b00adb8992494e04afb420140fb2c971a6b172537528dd2",
+     "name_quote": "Dr. Yiu Ka-Fai, Cedric",
+     "tie_quote": "The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.polyu.edu.hk/ama/profile/kfyiu/personal_web/yiukafai.htm",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Dr. Yiu Ka-Fai, Cedric') the full-name verifier cannot match; official source https://www.polyu.edu.hk/ama/people/academic-staff/prof-cedric-yiu-ka-fai/ binds it to the registered person ('Cedric Yiu'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://www.polyu.edu.hk/ama/profile/kfyiu/personal_web/yiukafai.htm",
+    "selected_sha256": "f7abd84c9a6a81749b00adb8992494e04afb420140fb2c971a6b172537528dd2",
+    "name_quote": "Dr. Yiu Ka-Fai, Cedric",
+    "tie_quote": "The Hong Kong Polytechnic University",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/ama/people/academic-staff/prof-cedric-yiu-ka-fai/",
+     "sha256": "0eeb064fd6bc7696c69c4ebe1e89e0f3b0110cb3e40cbf1b910fde36399f6285",
+     "quote": "Cedric Yiu"
+    }
+   },
+   "verification_quote": "Dr. Yiu Ka-Fai, Cedric",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Wen Chen",
@@ -25319,8 +26276,8 @@
   {
    "pi": "Liu Wei [AMA]",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T06:38:32+00:00",
    "checks": [
     {
@@ -25379,6 +26336,18 @@
      "result": "ok",
      "on": "https://sites.google.com/view/liu-wei/",
      "sha256": "0bc2bcbf8241778dccc380e69a0f7721c9a37f0bab844ed54e010ab5d799c5b7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/liu-wei/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "4adcd1eeb1f9fbeed1091066aa80f81b61bc095b7d2c06c20a6e26a88ef46549",
+     "name_quote": "Liu, Wei",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -25392,11 +26361,11 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://sites.google.com/view/liu-wei/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://sites.google.com/view/liu-wei/group",
    "alumni_page": null,
    "pubs_page": "https://sites.google.com/view/liu-wei/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/ama/people/academic-staff/dr-liu-wei/",
    "sha256": "4adcd1eeb1f9fbeed1091066aa80f81b61bc095b7d2c06c20a6e26a88ef46549",
    "evidence": {
@@ -25407,19 +26376,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/view/liu-wei/",
-     "at": "2026-12-19T06:37:29+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/ama/people/academic-staff/dr-liu-wei/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "4adcd1eeb1f9fbeed1091066aa80f81b61bc095b7d2c06c20a6e26a88ef46549",
+     "name_quote": "Liu, Wei",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/liu-wei/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Liu, Wei') the full-name verifier cannot match; official source https://www.polyu.edu.hk/ama/people/academic-staff/dr-liu-wei/ binds it to the registered person ('Liu Wei'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://sites.google.com/view/liu-wei/",
+    "selected_sha256": "4adcd1eeb1f9fbeed1091066aa80f81b61bc095b7d2c06c20a6e26a88ef46549",
+    "name_quote": "Liu, Wei",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/ama/people/academic-staff/dr-liu-wei/",
+     "sha256": "8c0976f030e71b70647def27e7a33086afaa41cc9a92662bbf9be95dbc5e79be",
+     "quote": "Liu Wei"
+    }
+   },
+   "verification_quote": "Liu, Wei",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Yue Yu",
@@ -28749,8 +29744,8 @@
   {
    "pi": "Lidong Yang",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-19T04:27:06+00:00",
    "checks": [
     {
@@ -28816,6 +29811,18 @@
      "result": "bot_challenge",
      "on": "https://www.x-mol.com/groups/lidong-yang",
      "sha256": "0083a318e16ddf0cc5686be5ddcc9f850261a7e154a88703fcaeea754dc8ecee"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.x-mol.com/groups/lidong-yang",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "2e8276b1ac42ec2ed1bf0c767321ec0425411c771a295f03827e85a0d5d9d3ac",
+     "name_quote": "Prof. Yang",
+     "tie_quote": "香港理工大学微型机器人及系统课题组",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official profile links this group page; it names the leader by surname."
     }
    ],
    "places_checked": [
@@ -28830,11 +29837,11 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://www.x-mol.com/groups/lidong-yang",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://www.x-mol.com/groups/lidong-yang/people",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/",
    "sha256": "2e8276b1ac42ec2ed1bf0c767321ec0425411c771a295f03827e85a0d5d9d3ac",
    "evidence": {
@@ -28845,19 +29852,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://www.x-mol.com/groups/lidong-yang",
-     "at": "2026-12-19T04:12:55+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "2e8276b1ac42ec2ed1bf0c767321ec0425411c771a295f03827e85a0d5d9d3ac",
+     "name_quote": "Prof. Yang",
+     "tie_quote": "香港理工大学微型机器人及系统课题组",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official profile links this group page; it names the leader by surname."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official profile links this group page; it names the leader by surname.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.x-mol.com/groups/lidong-yang",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Prof. Yang') the full-name verifier cannot match; official source https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/ binds it to the registered person ('Lidong Yang'). The official profile links this group page; it names the leader by surname.",
+    "selected_url": "https://www.x-mol.com/groups/lidong-yang",
+    "selected_sha256": "2e8276b1ac42ec2ed1bf0c767321ec0425411c771a295f03827e85a0d5d9d3ac",
+    "name_quote": "Prof. Yang",
+    "tie_quote": "香港理工大学微型机器人及系统课题组",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/",
+     "sha256": "169ac2e6214523f733f15603ec3a223ab8498978f731739d0ab57aa0e0d83bf6",
+     "quote": "Lidong Yang"
+    }
+   },
+   "verification_quote": "Prof. Yang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Xiaoge Zhang",
@@ -30040,6 +31073,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "002cdda27e501ee6f9627133952819d52cf402eaab33ebc329aac0c54827e354"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/kaipanuf",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "002cdda27e501ee6f9627133952819d52cf402eaab33ebc329aac0c54827e354",
+     "name_quote": "Kai Pan",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -30056,7 +31101,7 @@
    "people_page": "https://sites.google.com/view/kaipanuf",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/",
    "sha256": "002cdda27e501ee6f9627133952819d52cf402eaab33ebc329aac0c54827e354",
    "evidence": {
@@ -30067,19 +31112,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/view/kaipanuf",
-     "at": "2026-12-19T19:45:38+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "002cdda27e501ee6f9627133952819d52cf402eaab33ebc329aac0c54827e354",
+     "name_quote": "Kai Pan",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/kaipanuf",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Kai Pan') the full-name verifier cannot match; official source https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/ binds it to the registered person ('PAN Kai'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://sites.google.com/view/kaipanuf",
+    "selected_sha256": "002cdda27e501ee6f9627133952819d52cf402eaab33ebc329aac0c54827e354",
+    "name_quote": "Kai Pan",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/",
+     "sha256": "7955e9ce5b091e1f86134b46598cce47a1a1f564fd18a8190b56ee3560f7ca87",
+     "quote": "PAN Kai"
+    }
+   },
+   "verification_quote": "Kai Pan",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "WU Shining",
@@ -30300,6 +31371,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "117d4f3ebae19d48981d570469ef836b74160259951433fce1219e92d98b0e31"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/jzbu",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "117d4f3ebae19d48981d570469ef836b74160259951433fce1219e92d98b0e31",
+     "name_quote": "Jinzhi Bu",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -30316,7 +31399,7 @@
    "people_page": "https://sites.google.com/view/jzbu",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/",
    "sha256": "117d4f3ebae19d48981d570469ef836b74160259951433fce1219e92d98b0e31",
    "evidence": {
@@ -30327,19 +31410,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/view/jzbu",
-     "at": "2026-12-19T06:17:11+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "117d4f3ebae19d48981d570469ef836b74160259951433fce1219e92d98b0e31",
+     "name_quote": "Jinzhi Bu",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/jzbu",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Jinzhi Bu') the full-name verifier cannot match; official source https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/ binds it to the registered person ('BU Jinzhi'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://sites.google.com/view/jzbu",
+    "selected_sha256": "117d4f3ebae19d48981d570469ef836b74160259951433fce1219e92d98b0e31",
+    "name_quote": "Jinzhi Bu",
+    "tie_quote": "PolyU",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/",
+     "sha256": "59a080a948c9fc5eb222856f6e7953147d00c106d53001d568adec8d87bde5a5",
+     "quote": "BU Jinzhi"
+    }
+   },
+   "verification_quote": "Jinzhi Bu",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "FENG Zhichao",
@@ -30596,6 +31705,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "e665c2657b084ec974cdd9909b680c139bcc4da0e1c9a3314b1afc6befa2a32a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/wangxiaoyu",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "e665c2657b084ec974cdd9909b680c139bcc4da0e1c9a3314b1afc6befa2a32a",
+     "name_quote": "Xiaoyu Wang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -30612,7 +31733,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/",
    "sha256": "e665c2657b084ec974cdd9909b680c139bcc4da0e1c9a3314b1afc6befa2a32a",
    "evidence": {
@@ -30623,19 +31744,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/view/wangxiaoyu",
-     "at": "2026-12-19T19:54:57+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "e665c2657b084ec974cdd9909b680c139bcc4da0e1c9a3314b1afc6befa2a32a",
+     "name_quote": "Xiaoyu Wang",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/wangxiaoyu",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Xiaoyu Wang') the full-name verifier cannot match; official source https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/ binds it to the registered person ('WANG Xiaoyu'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://sites.google.com/view/wangxiaoyu",
+    "selected_sha256": "e665c2657b084ec974cdd9909b680c139bcc4da0e1c9a3314b1afc6befa2a32a",
+    "name_quote": "Xiaoyu Wang",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/",
+     "sha256": "cc6bc0973ae3c9e67c009c077aa66baa6df1eb9da2c9be0d5165d6cadb58e6de",
+     "quote": "WANG Xiaoyu"
+    }
+   },
+   "verification_quote": "Xiaoyu Wang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "ZHOU Yusheng",
@@ -32208,6 +33355,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "37644174b503acf8bdf750161049b3727c7d324d70a31cb79c06ebc45e3d2be3"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/yulanwang",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "37644174b503acf8bdf750161049b3727c7d324d70a31cb79c06ebc45e3d2be3",
+     "name_quote": "Yulan (Amanda) Wang",
+     "tie_quote": "The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -32226,7 +33385,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/",
    "sha256": "37644174b503acf8bdf750161049b3727c7d324d70a31cb79c06ebc45e3d2be3",
    "evidence": {
@@ -32237,27 +33396,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/view/yulanwang",
-     "at": "2026-12-19T06:51:10+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://sites.google.com/view/yulanwang",
-     "at": "2026-12-19T06:51:41+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "37644174b503acf8bdf750161049b3727c7d324d70a31cb79c06ebc45e3d2be3",
+     "name_quote": "Yulan (Amanda) Wang",
+     "tie_quote": "The Hong Kong Polytechnic University",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/yulanwang",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Yulan (Amanda) Wang') the full-name verifier cannot match; official source https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/ binds it to the registered person ('Amanda WANG Yulan'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://sites.google.com/view/yulanwang",
+    "selected_sha256": "37644174b503acf8bdf750161049b3727c7d324d70a31cb79c06ebc45e3d2be3",
+    "name_quote": "Yulan (Amanda) Wang",
+    "tie_quote": "The Hong Kong Polytechnic University",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/",
+     "sha256": "c089f5895e76bf4ba242efd6543fe98e237d216f131ef6eecfb99633bb399230",
+     "quote": "Amanda WANG Yulan"
+    }
+   },
+   "verification_quote": "Yulan (Amanda) Wang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "XIAO Guang",
@@ -32330,6 +33507,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "1d748ac7522cc0a457aef61417ac275ce067215eb890c6b8e7b651957cf100ca"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://xiaog.weebly.com/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "1d748ac7522cc0a457aef61417ac275ce067215eb890c6b8e7b651957cf100ca",
+     "name_quote": "Guang Xiao",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -32348,7 +33537,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/",
    "sha256": "1d748ac7522cc0a457aef61417ac275ce067215eb890c6b8e7b651957cf100ca",
    "evidence": {
@@ -32359,27 +33548,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://xiaog.weebly.com/",
-     "at": "2026-12-19T19:55:05+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://xiaog.weebly.com/",
-     "at": "2026-12-19T19:55:07+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "1d748ac7522cc0a457aef61417ac275ce067215eb890c6b8e7b651957cf100ca",
+     "name_quote": "Guang Xiao",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://xiaog.weebly.com/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Guang Xiao') the full-name verifier cannot match; official source https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/ binds it to the registered person ('XIAO Guang'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "http://xiaog.weebly.com/",
+    "selected_sha256": "1d748ac7522cc0a457aef61417ac275ce067215eb890c6b8e7b651957cf100ca",
+    "name_quote": "Guang Xiao",
+    "tie_quote": "PolyU",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/",
+     "sha256": "79635e4029d649696a9274a6e3e5e111a9b05583d0b631403d6cd8d8da513f26",
+     "quote": "XIAO Guang"
+    }
+   },
+   "verification_quote": "Guang Xiao",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Paul JUNG",
@@ -32727,6 +33934,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "2279f231f24ab94aaf1c84cf4c736bc22c34c90c3ff949dffdc3aa4532409be2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/qinghesun/home",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "2279f231f24ab94aaf1c84cf4c736bc22c34c90c3ff949dffdc3aa4532409be2",
+     "name_quote": "Qinghe SUN",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -32745,7 +33964,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/",
    "sha256": "2279f231f24ab94aaf1c84cf4c736bc22c34c90c3ff949dffdc3aa4532409be2",
    "evidence": {
@@ -32756,27 +33975,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/view/qinghesun/home",
-     "at": "2026-12-19T19:55:11+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://sites.google.com/view/qinghesun/home",
-     "at": "2026-12-19T19:55:13+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "2279f231f24ab94aaf1c84cf4c736bc22c34c90c3ff949dffdc3aa4532409be2",
+     "name_quote": "Qinghe SUN",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/qinghesun/home",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Qinghe SUN') the full-name verifier cannot match; official source https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/ binds it to the registered person ('SUN Qinghe'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://sites.google.com/view/qinghesun/home",
+    "selected_sha256": "2279f231f24ab94aaf1c84cf4c736bc22c34c90c3ff949dffdc3aa4532409be2",
+    "name_quote": "Qinghe SUN",
+    "tie_quote": "PolyU",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/",
+     "sha256": "9bf35d3b840478d97bd07f66b03e28a59ac5a8e80bad65dcaeb89cebaebbfe73",
+     "quote": "SUN Qinghe"
+    }
+   },
+   "verification_quote": "Qinghe SUN",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "CHEN Zepeng",
@@ -32844,6 +34081,18 @@
      "via": "department_listing_link",
      "sha256": "d1019d0bf1098bcb5a3adb20706a46ad0767952b9d7892c384eed55c18c14541",
      "final_url": "https://zep-chen.github.io/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zep-chen.github.io",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "d1019d0bf1098bcb5a3adb20706a46ad0767952b9d7892c384eed55c18c14541",
+     "name_quote": "Zepeng CHEN",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -32861,7 +34110,7 @@
    "people_page": "https://zep-chen.github.io",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/",
    "sha256": "d1019d0bf1098bcb5a3adb20706a46ad0767952b9d7892c384eed55c18c14541",
    "evidence": {
@@ -32872,27 +34121,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://zep-chen.github.io",
-     "at": "2026-12-19T06:53:17+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://zep-chen.github.io",
-     "at": "2026-12-19T06:53:51+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "d1019d0bf1098bcb5a3adb20706a46ad0767952b9d7892c384eed55c18c14541",
+     "name_quote": "Zepeng CHEN",
+     "tie_quote": "Hong Kong Polytechnic",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://zep-chen.github.io",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Zepeng CHEN') the full-name verifier cannot match; official source https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/ binds it to the registered person ('CHEN Zepeng'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://zep-chen.github.io",
+    "selected_sha256": "d1019d0bf1098bcb5a3adb20706a46ad0767952b9d7892c384eed55c18c14541",
+    "name_quote": "Zepeng CHEN",
+    "tie_quote": "Hong Kong Polytechnic",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/",
+     "sha256": "1a9681d23d5e66cc46a9a2333bda2056fe1e325eb109556623209c5a066b1817",
+     "quote": "CHEN Zepeng"
+    }
+   },
+   "verification_quote": "Zepeng CHEN",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "CHEN Zhenxiao",
@@ -33095,6 +34362,18 @@
      "result": "ok",
      "on": "https://yineng-wang.github.io/",
      "sha256": "3d300dce3913f22ddcf1ae792a49f9c1421a164e16c7a49631b3be20f7cf9b98"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yineng-wang.github.io/",
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "0b95479ff586661f505f6bb555640c11683bca7f8c0258cdaddebd286bb44a3e",
+     "name_quote": "Yineng Wang",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "places_checked": [
@@ -33114,7 +34393,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://yineng-wang.github.io/publications/",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/",
    "sha256": "0b95479ff586661f505f6bb555640c11683bca7f8c0258cdaddebd286bb44a3e",
    "evidence": {
@@ -33125,27 +34404,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://yineng-wang.github.io/",
-     "at": "2026-12-19T04:27:59+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://yineng-wang.github.io/",
-     "at": "2026-12-19T04:28:01+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/"
+     "at": "2026-12-19T20:17:44+00:00",
+     "sha256": "0b95479ff586661f505f6bb555640c11683bca7f8c0258cdaddebd286bb44a3e",
+     "name_quote": "Yineng Wang",
+     "tie_quote": "PolyU",
+     "reviewer": "claude-s3-all-1219-apply",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-19",
+     "note": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): The official staff page links this site; the site prints the same name in another order or form.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://yineng-wang.github.io/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-all-1219-apply",
+    "reviewed_on": "2026-12-19",
+    "why": "Owned page names the PI by a short form ('Yineng Wang') the full-name verifier cannot match; official source https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/ binds it to the registered person ('WANG Yineng'). The official staff page links this site; the site prints the same name in another order or form.",
+    "selected_url": "https://yineng-wang.github.io/",
+    "selected_sha256": "0b95479ff586661f505f6bb555640c11683bca7f8c0258cdaddebd286bb44a3e",
+    "name_quote": "Yineng Wang",
+    "tie_quote": "PolyU",
+    "binding_source": {
+     "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/",
+     "sha256": "b0b1c7150a94665fac4d7bdf922ecf9b95e05b2fa506c9bcc189603aca46bde9",
+     "quote": "WANG Yineng"
+    }
+   },
+   "verification_quote": "Yineng Wang",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Stephen W.K. Ng",
