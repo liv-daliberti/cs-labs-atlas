@@ -9784,8 +9784,8 @@
   {
    "pi": "Yanzhi Wang",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-northeastern-rework-1218, 2026-12-14): Checked 2026-12-18: the stored official profile's outbound links and plain-text addresses (none is the PI's own site); earlier listed candidates https://coe.northeastern.edu/people/wang-yanzhi/ (see stored checks); addresses tried: https://www.ccs.neu.edu/home/wang/ -> 302; https://www.ccs.neu.edu/home/ywang/ -> 302; https://www.ccs.neu.edu/home/yanzhi/ -> 302; https://www.ccs.neu.edu/home/yanzhiwang/ -> 302. Rework 2026-12-18: One web search 'Yanzhi Wang Northeastern University homepage OR lab' found an old Syracuse page saying to see https://web.northeastern.edu/yanzhiwang/; that host is refused by the kit (robots.txt not readable), so recorded, not worked around. Wayback did not answer on 2026-12-18.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T13:08:20+00:00",
    "checks": [
     {
@@ -9844,12 +9844,16 @@
      "result": "listed"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.khoury.northeastern.edu/people/yanzhi-wang/",
-     "at": "2026-12-19T00:02:07+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "d449296cdb6371acbfc9509b54c5fee36c7e584c21974a58edccb388cb6ee6d3",
-     "quote": "People Yanzhi Wang Associate Professor, Khoury College Affiliate Appointment R"
+     "source": "web_search_reviewed",
+     "url": "https://www.yanzhiwang.com/",
+     "at": "2026-12-19T00:29:55+00:00",
+     "sha256": "a8e70b3d8f76e842d1867c7eee465d74d291cf9f23f99ed41679a259b513e907",
+     "name_quote": "Yanzhi Wang is a Professor in the College of Engineering at Northeastern University",
+     "tie_quote": "holding a courtesy appointment in the Khoury College of Computer Sciences",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own homepage (found by the r4 independent audit): it names him as a Northeastern professor with a northeastern.edu address. The earlier reason covered only guessed web.northeastern.edu addresses."
     }
    ],
    "places_checked": [
@@ -9862,18 +9866,38 @@
    "checked_at": "2026-11-25T13:08:20+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Checked 2026-12-18: the stored official profile's outbound links and plain-text addresses (none is the PI's own site); earlier listed candidates https://coe.northeastern.edu/people/wang-yanzhi/ (see stored checks); addresses tried: https://www.ccs.neu.edu/home/wang/ -> 302; https://www.ccs.neu.edu/home/ywang/ -> 302; https://www.ccs.neu.edu/home/yanzhi/ -> 302; https://www.ccs.neu.edu/home/yanzhiwang/ -> 302. Rework 2026-12-18: One web search 'Yanzhi Wang Northeastern University homepage OR lab' found an old Syracuse page saying to see https://web.northeastern.edu/yanzhiwang/; that host is refused by the kit (robots.txt not readable), so recorded, not worked around. Wayback did not answer on 2026-12-18.",
-   "review_sources": [
+   "url": "https://www.yanzhiwang.com/",
+   "kind": "pi_homepage",
+   "sha256": "a8e70b3d8f76e842d1867c7eee465d74d291cf9f23f99ed41679a259b513e907",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.khoury.northeastern.edu/people/yanzhi-wang/",
-     "sha256": "d449296cdb6371acbfc9509b54c5fee36c7e584c21974a58edccb388cb6ee6d3",
-     "quote": "People Yanzhi Wang Associate Professor, Khoury College Affiliate Appointment R"
+     "source": "web_search_reviewed",
+     "url": "https://www.yanzhiwang.com/",
+     "at": "2026-12-19T00:29:55+00:00",
+     "sha256": "a8e70b3d8f76e842d1867c7eee465d74d291cf9f23f99ed41679a259b513e907",
+     "name_quote": "Yanzhi Wang is a Professor in the College of Engineering at Northeastern University",
+     "tie_quote": "holding a courtesy appointment in the Khoury College of Computer Sciences",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own homepage (found by the r4 independent audit): it names him as a Northeastern professor with a northeastern.edu address. The earlier reason covered only guessed web.northeastern.edu addresses."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): His own homepage (found by the r4 independent audit): it names him as a Northeastern professor with a northeastern.edu address. The earlier reason covered only guessed web.northeastern.edu addresses.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.yanzhiwang.com/",
+    "rejected_url": null
+   },
+   "verification_quote": "yanzhi wang professor at northeastern university professor of northeastern university yanzh"
   },
   {
    "pi": "Deniz Erdogmus",
@@ -12603,8 +12627,8 @@
   {
    "pi": "Chris Le Dantec",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-northeastern-sweep-1218, 2026-12-14): Checked 2026-12-18: the stored official profile's outbound links and plain-text addresses (none is the PI's own site); addresses tried: https://www.ccs.neu.edu/home/dantec/ -> 302; https://www.ccs.neu.edu/home/cdantec/ -> 302; https://www.ccs.neu.edu/home/chris/ -> 302; https://www.ccs.neu.edu/home/chrisdantec/ -> 302. Web search \"Chris Le Dantec Northeastern homepage OR lab\" run: no own homepage or lab site found. ",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-11-25T17:23:52+00:00",
    "checks": [
     {
@@ -12648,12 +12672,16 @@
      "result": "listed"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.khoury.northeastern.edu/people/chris-le-dantec/",
-     "at": "2026-12-18T23:04:24+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "f3ebbb5bc0750cb0f4e62cbccb3542d89edb632781a5e17b9631835014f2f938",
-     "quote": "eople Chris Le Dantec Professor, Interdisciplinary with the College of Arts, Medi"
+     "source": "web_search_reviewed",
+     "url": "https://ledantec.net/",
+     "at": "2026-12-19T00:29:55+00:00",
+     "sha256": "08ec6191c8b82a567848a42f3addea14126ac72ea827c0838c7a6ecfaaec9d7b",
+     "name_quote": "Chris Le Dantec is Professor and Director of Digital Civics Initiatives",
+     "tie_quote": "Khoury College of Computer Sciences at Northeastern University",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own homepage (found by the r4 independent audit): it names him, his joint CAMD/Khoury appointment, and a northeastern.edu address. The earlier profile-only reason was false."
     }
    ],
    "places_checked": [
@@ -12664,18 +12692,38 @@
    "checked_at": "2026-11-25T17:23:52+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Checked 2026-12-18: the stored official profile's outbound links and plain-text addresses (none is the PI's own site); addresses tried: https://www.ccs.neu.edu/home/dantec/ -> 302; https://www.ccs.neu.edu/home/cdantec/ -> 302; https://www.ccs.neu.edu/home/chris/ -> 302; https://www.ccs.neu.edu/home/chrisdantec/ -> 302. Web search \"Chris Le Dantec Northeastern homepage OR lab\" run: no own homepage or lab site found. ",
-   "review_sources": [
+   "url": "https://ledantec.net/",
+   "kind": "pi_homepage",
+   "sha256": "08ec6191c8b82a567848a42f3addea14126ac72ea827c0838c7a6ecfaaec9d7b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.khoury.northeastern.edu/people/chris-le-dantec/",
-     "sha256": "f3ebbb5bc0750cb0f4e62cbccb3542d89edb632781a5e17b9631835014f2f938",
-     "quote": "eople Chris Le Dantec Professor, Interdisciplinary with the College of Arts, Medi"
+     "source": "web_search_reviewed",
+     "url": "https://ledantec.net/",
+     "at": "2026-12-19T00:29:55+00:00",
+     "sha256": "08ec6191c8b82a567848a42f3addea14126ac72ea827c0838c7a6ecfaaec9d7b",
+     "name_quote": "Chris Le Dantec is Professor and Director of Digital Civics Initiatives",
+     "tie_quote": "Khoury College of Computer Sciences at Northeastern University",
+     "reviewer": "claude-s3-1216",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (fix): His own homepage (found by the r4 independent audit): it names him, his joint CAMD/Khoury appointment, and a northeastern.edu address. The earlier profile-only reason was false."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (fix): His own homepage (found by the r4 independent audit): it names him, his joint CAMD/Khoury appointment, and a northeastern.edu address. The earlier profile-only reason was false.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ledantec.net/",
+    "rejected_url": null
+   },
+   "verification_quote": "ign media wednesdays 35 55pm in huntington 271 rm 252 about chris le dantec is professor and director of digital civics initiatives jointly appointed in th"
   },
   {
    "pi": "Chenyan Jia",

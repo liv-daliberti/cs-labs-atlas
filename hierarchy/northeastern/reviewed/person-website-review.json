@@ -286,23 +286,6 @@
    ]
   },
   {
-   "person": "Chris Le Dantec",
-   "reviewer": "claude-northeastern-sweep-1218",
-   "reviewed_on": "2026-12-14",
-   "at": "2026-12-18T23:04:24+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Checked 2026-12-18: the stored official profile's outbound links and plain-text addresses (none is the PI's own site); addresses tried: https://www.ccs.neu.edu/home/dantec/ -> 302; https://www.ccs.neu.edu/home/cdantec/ -> 302; https://www.ccs.neu.edu/home/chris/ -> 302; https://www.ccs.neu.edu/home/chrisdantec/ -> 302. Web search \"Chris Le Dantec Northeastern homepage OR lab\" run: no own homepage or lab site found. ",
-   "sources": [
-    {
-     "url": "https://www.khoury.northeastern.edu/people/chris-le-dantec/",
-     "sha256": "f3ebbb5bc0750cb0f4e62cbccb3542d89edb632781a5e17b9631835014f2f938",
-     "quote": "eople Chris Le Dantec Professor, Interdisciplinary with the College of Arts, Medi"
-    }
-   ]
-  },
-  {
    "person": "Christoffer Holmgård",
    "reviewer": "claude-northeastern-sweep-1218",
    "reviewed_on": "2026-12-14",
@@ -729,23 +712,6 @@
      "url": "https://www.khoury.northeastern.edu/people/renee-miller/",
      "sha256": "204ae95efd2d4b96ce7b88687cbf3dbc7e202ac326ebc5141099e8d4af9ba156",
      "quote": "l People Renée Miller Visiting Professor, Khoury College of Computer Sciences, Co"
-    }
-   ]
-  },
-  {
-   "person": "Yanzhi Wang",
-   "reviewer": "claude-northeastern-rework-1218",
-   "reviewed_on": "2026-12-14",
-   "at": "2026-12-19T00:02:07+00:00",
-   "decision": "absence",
-   "url": null,
-   "reason_code": "host_access_blocked",
-   "reason": "Checked 2026-12-18: the stored official profile's outbound links and plain-text addresses (none is the PI's own site); earlier listed candidates https://coe.northeastern.edu/people/wang-yanzhi/ (see stored checks); addresses tried: https://www.ccs.neu.edu/home/wang/ -> 302; https://www.ccs.neu.edu/home/ywang/ -> 302; https://www.ccs.neu.edu/home/yanzhi/ -> 302; https://www.ccs.neu.edu/home/yanzhiwang/ -> 302. Rework 2026-12-18: One web search 'Yanzhi Wang Northeastern University homepage OR lab' found an old Syracuse page saying to see https://web.northeastern.edu/yanzhiwang/; that host is refused by the kit (robots.txt not readable), so recorded, not worked around. Wayback did not answer on 2026-12-18.",
-   "sources": [
-    {
-     "url": "https://www.khoury.northeastern.edu/people/yanzhi-wang/",
-     "sha256": "d449296cdb6371acbfc9509b54c5fee36c7e584c21974a58edccb388cb6ee6d3",
-     "quote": "People Yanzhi Wang Associate Professor, Khoury College Affiliate Appointment R"
     }
    ]
   },
@@ -1676,6 +1642,30 @@
      "quote": "is an assistant professor of Experience Design in the Department of Arts + Design at Northeastern University"
     }
    ]
+  },
+  {
+   "person": "Chris Le Dantec",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:29:55+00:00",
+   "decision": "website_found",
+   "url": "https://ledantec.net/",
+   "sha256": "08ec6191c8b82a567848a42f3addea14126ac72ea827c0838c7a6ecfaaec9d7b",
+   "name_quote": "Chris Le Dantec is Professor and Director of Digital Civics Initiatives",
+   "tie_quote": "Khoury College of Computer Sciences at Northeastern University",
+   "reason": "Independent ownership review (fix): His own homepage (found by the r4 independent audit): it names him, his joint CAMD/Khoury appointment, and a northeastern.edu address. The earlier profile-only reason was false."
+  },
+  {
+   "person": "Yanzhi Wang",
+   "reviewer": "claude-s3-1216",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:29:55+00:00",
+   "decision": "website_found",
+   "url": "https://www.yanzhiwang.com/",
+   "sha256": "a8e70b3d8f76e842d1867c7eee465d74d291cf9f23f99ed41679a259b513e907",
+   "name_quote": "Yanzhi Wang is a Professor in the College of Engineering at Northeastern University",
+   "tie_quote": "holding a courtesy appointment in the Khoury College of Computer Sciences",
+   "reason": "Independent ownership review (fix): His own homepage (found by the r4 independent audit): it names him as a Northeastern professor with a northeastern.edu address. The earlier reason covered only guessed web.northeastern.edu addresses."
   }
  ]
 }
