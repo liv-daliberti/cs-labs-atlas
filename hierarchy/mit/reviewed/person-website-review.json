@@ -74,38 +74,1250 @@
    "reason": "Own homepage found by web search; names the MIT EECS post."
   },
   {
-   "person": "Ashia Wilson",
-   "url": "https://www.eecs.mit.edu/people/ashia-wilson/",
+   "person": "Hari Balakrishnan",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://web.archive.org/web/20260105113310id_/http://nms.csail.mit.edu/~hari/",
+   "sha256": "4a4fef093c72c97d2b54511d1a36d365653877ac58ad9d2f2613478a7cf54dc6",
+   "name_quote": "Hari Balakrishnan Address: 32-G942, MIT CSAIL The Stata Cent",
+   "tie_quote": "n Address: 32-G942, MIT CSAIL The Stata Center 32 Vassar Street Cambridge, MA 02",
+   "reason": "Independent ownership review (fix): Own page linked as \"Website\" from the official EECS profile; live host nms.csail.mit.edu times out today, so this is the archived copy stored 2026-12 by the earlier pass (older copy of the real site). Wayback not used today."
+  },
+  {
+   "person": "Isaac Chuang",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
    "decision": "absence",
+   "url": null,
    "reason_code": "profile_only_no_homepage",
-   "reason": "The register site coley.mit.edu is Connor Coley's group, not hers. Her EECS profile links no personal or group site; web search found only profile cards (stat.mit.edu, engineering.mit.edu, Rising Stars).",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T22:06:42+00:00",
+   "reason": "Official EECS profile \"Website\" link goes to http://www.rle.mit.edu/chuang, which redirects to the RLE people card (not an own site). Earlier-pass candidate feynman.mit.edu/ike/homepage is not linked by any official page and its robots.txt is unreadable today (timeout). Not searched this round.",
    "sources": [
     {
-     "url": "https://www.eecs.mit.edu/people/ashia-wilson/",
-     "sha256": "132596bd185bbccd43d9081eb96717b895809a1257754458bb9f1e2174d66379",
-     "quote": "Ashia Wilson"
+     "url": "https://www.eecs.mit.edu/role/faculty/",
+     "sha256": "d0e60a8832e43dc59bed41bf550ccd4e452be865cc28a697970c893513b33752",
+     "quote": "Isaac Chuang Julius A. Stratton Professor in Electrical Engi"
     }
    ]
   },
   {
-   "person": "Thomas Magnanti",
-   "url": "https://www.csail.mit.edu/person/thomas-magnanti",
+   "person": "Connor Wilson Coley",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://coley.mit.edu/",
+   "sha256": "b27058fc586052a355bdfb2331a15b6243501d746254aabd3be8ee4df9275eeb",
+   "name_quote": "gle navigation Coley Research Group Home People Research Publications Positions Softw",
+   "tie_quote": "p Website! Based in MIT’s Department of Chemical Engineering, Department of Elec",
+   "reason": "Independent ownership review (retain): Coley Research Group site; the page prints \"Coley\" but not the registered full name. Official EECS profile has a \"Website\" link to https://coley.mit.edu/. Binding link href: https://coley.mit.edu/."
+  },
+  {
+   "person": "Marzyeh Ghassemi",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://www.marzyehghassemi.com",
+   "sha256": "393a684fcbd19d32358917ee43edc7ecc1bb9fde86290fafad8bf39b13aaa7af",
+   "name_quote": "Marzyeh Ghassemi Research Papers People Teaching ML+Health S",
+   "tie_quote": "ealthy ML” group at MIT, led by Dr. Marzyeh Ghassemi, focuses on creating and ap",
+   "reason": "Independent ownership review (fix): Own site (title Healthy ML), stored page from the earlier lab-page pass (kit store); live re-fetch refused/unreadable today."
+  },
+  {
+   "person": "David Gifford",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://gifford-lab.github.io/team/",
+   "sha256": "b72105ad56a35feca2d5dad7df8f878251b8cdf563d7819890928e6724d65df8",
+   "name_quote": "David Gifford | gifford@mit.edu Professor | Think Therapeuti",
+   "tie_quote": "ifford Laboratory @ MIT Navigation Contact Home Research Team Publications Softw",
+   "reason": "Independent ownership review (fix): Gifford lab site team page (github.io), stored page from the earlier lab-page pass (kit store); linked as \"Gifford Laboratory\"/Website from the official profile."
+  },
+  {
+   "person": "John Guttag",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://people.csail.mit.edu/guttag/",
+   "sha256": "49faf8a892d95facb7f3947d2102efb8923467fc2d14f7aceea5fc1af8a2bfe3",
+   "name_quote": "John Guttag Dugald C. Jackson Professor MIT Department of El",
+   "tie_quote": ". Jackson Professor MIT Department of Electrical Engineering and Computer Scienc",
+   "reason": "Independent ownership review (fix): Own people.csail.mit.edu page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Cheng Zhi (Anna) Huang",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
    "decision": "absence",
+   "url": null,
    "reason_code": "profile_only_no_homepage",
-   "reason": "The CSAIL profile card (the register URL) is a profile, not an own site; no personal or group site is linked from it.",
-   "reviewer": "claude-s3-1216-websites",
-   "reviewed_on": "2026-12-18",
-   "at": "2026-12-18T22:06:42+00:00",
+   "reason": "Searched 2026-12-18 (web search 'Cheng Zhi Anna Huang MIT homepage' 2026-12-18): results were only MIT directory/profile/news pages (EECS, MTA, CSAIL profiles); no own homepage or lab site found. CSAIL person page has no outbound site link.",
+   "sources": [
+    {
+     "url": "https://www.eecs.mit.edu/role/faculty/",
+     "sha256": "d0e60a8832e43dc59bed41bf550ccd4e452be865cc28a697970c893513b33752",
+     "quote": "Cheng Zhi (Anna) Huang Robert N. Noyce Career Development Pr"
+    }
+   ]
+  },
+  {
+   "person": "Andrew Lo",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://alo.mit.edu/",
+   "sha256": "6367795562357e9e98741cfe3517fd7231c2fb53668be2ac1b726f76dad3d953",
+   "name_quote": "Andrew W. Lo Bio Publications Books News & Media Students Teaching Contact Charles E.",
+   "tie_quote": ". Harris Professor, MIT Sloan School of Management; Director, MIT Laboratory for",
+   "reason": "Independent ownership review (fix): Own site alo.mit.edu, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Thomas Magnanti",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Searched 2026-12-18 (web search 'Thomas Magnanti MIT homepage' 2026-12-18): results were only MIT directory/profile/news pages (Sloan directory, MMI, ILP, old web.mit.edu bios); no own homepage or lab site found. CSAIL \"Website\" link (csail.mit.edu/user/1327) is a login page.",
    "sources": [
     {
      "url": "https://www.csail.mit.edu/person/thomas-magnanti",
      "sha256": "99df3388e7d3b7740b04224b7a3fceea9ef59fa66c1a7f62fc0d5def922695c1",
-     "quote": "Thomas Magnanti Institute Professor"
+     "quote": "Thomas Magnanti Institute Professor Email magnanti@mit.edu P"
+    },
+    {
+     "url": "https://www.eecs.mit.edu/role/faculty/",
+     "sha256": "d0e60a8832e43dc59bed41bf550ccd4e452be865cc28a697970c893513b33752",
+     "quote": "Thomas Magnanti Institute Professor, [AI&D] magnanti@mit.edu"
     }
    ]
+  },
+  {
+   "person": "Sendhil Mullainathan",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Searched 2026-12-18 (web search 'Sendhil Mullainathan MIT homepage' 2026-12-18): results were only MIT directory/profile/news pages (Economics, EECS, ILP, NBER, Wikipedia); no own homepage or lab site found.",
+   "sources": [
+    {
+     "url": "https://www.eecs.mit.edu/role/faculty/",
+     "sha256": "d0e60a8832e43dc59bed41bf550ccd4e452be865cc28a697970c893513b33752",
+     "quote": "Sendhil Mullainathan Peter de Florez Professor, Professor of"
+    }
+   ]
+  },
+  {
+   "person": "Ashia Wilson",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://www.ashiawilson.com/",
+   "sha256": "c7f3412b682f6f86e4bdfedb684c11dccff9bb96dc5d4bdf45e089a3a6908a17",
+   "name_quote": "Ashia C. Wilson Home Bio Group Topics Publications Talks Pro",
+   "tie_quote": "ssociate Professor, MIT MIT EECS LIDS AI for Society SDSC ashia07@mit.edu · Goog",
+   "reason": "Independent ownership review (fix): Own domain, stored page from the earlier lab-page pass (kit store); page title \"Ashia C. Wilson - MIT Professor\"."
+  },
+  {
+   "person": "Omar Khattab",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://omarkhattab.com/",
+   "sha256": "5ddb14e33c2e0b8a07738b4fdb19d2d4ed0f40e5eb84505962a86bd69dad59b5",
+   "name_quote": "Omar Khattab Assistant Professor MIT EECS & CSAIL Research T",
+   "tie_quote": "Assistant Professor MIT EECS & CSAIL Research Teaching Research Group Selected W",
+   "reason": "Independent ownership review (fix): Own domain, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Ted Adelson",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "CSAIL profile \"Website\" link goes to http://web.mit.edu/persci/people/adelson/index.html, which redirects to persci.mit.edu/people/adelson; persci.mit.edu TLS certificate is expired and robots.txt unreadable today (SSL error). Recorded as host_access_blocked (unreadable robots/host), nothing worked around. Wayback did not answer on 2026-12-18.",
+   "sources": [
+    {
+     "url": "https://www.csail.mit.edu/person/ted-adelson",
+     "sha256": "5c454fcfc92a2f0ea392cf2ea82075c1055dbb37df27715222c8e8d9ad9af1f6",
+     "quote": "Ted Adelson Professor Email adelson@csail.mit.edu Phone 253-"
+    }
+   ]
+  },
+  {
+   "person": "David Clark",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://groups.csail.mit.edu/ana/People/Clark.html",
+   "sha256": "48e3f2acbc17cea21598b73af34cd36a99ea356815524e1fa786fc496d6239e2",
+   "name_quote": "David Clark David Clark is a Senior Research Scientist at th",
+   "tie_quote": "etwork Architecture MIT Computer Science and Artificial Intelligence Lab Home Pe",
+   "reason": "Independent ownership review (fix): CSAIL profile links this as \"Personal web site\"; page is his page in the ANA group site, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Alan Edelman",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://math.mit.edu/~edelman/",
+   "sha256": "3bc16f36378cc7f50fcae45f945cc0465e279ab29e7711ebe6070adea05abc46",
+   "name_quote": "Alan Edelman Professor of Applied Mathematics Computer Scien",
+   "tie_quote": "assachusetts Avenue Massachusetts Institute of Technology Cambridge, MA 02139 Em",
+   "reason": "Independent ownership review (fix): Own math.mit.edu/~edelman page, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Jim Glass",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://people.csail.mit.edu/jrg/",
+   "sha256": "490fb6e42f9596f206b219e4cee3fbcca9c09139b7e5474e7bc15497bb51de9d",
+   "name_quote": "Jim Glass James Glass is a Senior Research Scientist at the",
+   "tie_quote": "ch Scientist at the Massachusetts Institute of Technology where he leads the Spo",
+   "reason": "Independent ownership review (fix): Own people.csail.mit.edu page (\"Jim Glass' Home Page\"), stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Lalana Kagal",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://people.csail.mit.edu/lkagal/",
+   "sha256": "6a4554dc6dd5b024bfa9c6536f4ffc2974cff70c67bf0e8df6381c7e8e8e9fbd",
+   "name_quote": "Lalana Kagal ABOUT RESEARCH NEWS PAPERS RESUME CONTACT Lalan",
+   "tie_quote": "search Scientist at MIT CSAIL and leads the Decentralized Information Group (DIG",
+   "reason": "Independent ownership review (fix): Own people.csail.mit.edu page, fetched live by the kit 2026-12-18 (HTTP 200); found by the one search."
+  },
+  {
+   "person": "Boris Katz",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://people.csail.mit.edu/boris/boris.html",
+   "sha256": "1ab0d757a957bbad643b09611330aa47c7baaa5ec1b4224c7a37e4fe5a079951",
+   "name_quote": "Boris Katz Boris Katz is a Principal Research Scientist at t",
+   "tie_quote": "ch Scientist at the MIT Computer Science and Artificial Intelligence Laboratory",
+   "reason": "Independent ownership review (fix): Own page, linked as \"Website\" from the CSAIL profile, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "John Leonard",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://marinerobotics.mit.edu/",
+   "sha256": "486989fe56ed99994184b493f2227ed4f92d93416f5ad2ad1c05e27d1b15adab",
+   "name_quote": "John J. Leonard is part of CSAIL at MIT. Our research is cen",
+   "tie_quote": "rine Robotics Group MIT Computer Science and Artificial Intelligence Lab Home Re",
+   "reason": "Independent ownership review (fix): Marine Robotics Group site, fetched live by the kit 2026-12-18 (HTTP 200); search result."
+  },
+  {
+   "person": "Una-May O'Reilly",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://alfagroup.csail.mit.edu/unamay",
+   "sha256": "094dc60b25cb46199e5c92fb6f5de46b2038d53b77c80f81a0f18c097078aa92",
+   "name_quote": "Una-May O’Reilly Co-leader, Founder, Principal Investigator",
+   "tie_quote": "vigation ALFA Lab @ MIT CSAIL Home People Publications Research Join Una-May O’R",
+   "reason": "Independent ownership review (fix): Her page on the ALFA group site (she is founder and PI); linked as \"Website\" from the CSAIL profile, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Aude Oliva",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "Earlier pass candidate http://cvcl.mit.edu/ does not answer (75 s timeouts today, robots unreadable); not searched this round. Recorded as host_access_blocked (unreadable robots/host), nothing worked around. Wayback did not answer on 2026-12-18.",
+   "sources": [
+    {
+     "url": "https://www.csail.mit.edu/person/aude-oliva",
+     "sha256": "41c464e64607be05a8d5ddd7b61d9aedb8b9ffd60b8a5d8f3d0092095c6037f1",
+     "quote": "Aude Oliva Senior Research Scientist Email oliva@mit.edu Pho"
+    }
+   ]
+  },
+  {
+   "person": "Julie Shah",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://interactive.mit.edu/",
+   "sha256": "ad73f3eede14a8073d38addd8c328548ddeed8241e68019236d12f2baa8ea4c6",
+   "name_quote": "Julie Shah in the Department of Aeronautics and Astronautics",
+   "tie_quote": "affiliated with the Computer Science and Artificial Intelligence Laboratory. Rec",
+   "reason": "Independent ownership review (fix): Interactive Robotics Group site, fetched live by the kit 2026-12-18 (HTTP 200); search result."
+  },
+  {
+   "person": "Peter Shor",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://math.mit.edu/~shor/",
+   "sha256": "243feb665ffcf5b5d84db9c83d4430f0872c523469ce1f84408648038b8db1ac",
+   "name_quote": "Peter Shor Contact information Current Course My Fall 2023 c",
+   "tie_quote": "nagement system and MIT's Stellar course management system. My older courses are",
+   "reason": "Independent ownership review (fix): Own page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Howard Shrobe",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://people.csail.mit.edu/hes/index.html",
+   "sha256": "52531cb3b22d241c62a660fdf66cab4db333f8ebea9eacb7a3ee08b6a8683392",
+   "name_quote": "Howard E. Shrobe Howard E. Shrobe, (hes@csail.mit.edu) Compu",
+   "tie_quote": "Howard E. Shrobe, (hes@csail.mit.edu) Computer Science and Artificial Intellige",
+   "reason": "Independent ownership review (fix): Own page, linked as \"Website\" from the CSAIL profile, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Daniel Weitzner",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "CSAIL profile \"Website\" link is https://internetpolicy.mit.edu/daniel-weitzner/; the host answered HTTP 403 in the earlier pass and the kit keeps it blocked. Recorded as host_access_blocked (unreadable robots/host), nothing worked around. Wayback did not answer on 2026-12-18.",
+   "sources": [
+    {
+     "url": "https://www.csail.mit.edu/person/daniel-weitzner",
+     "sha256": "24db3cd37d4828a0f80e447ca7aeb9d306f9d2bae78a8a3cd9b6deeb6bb46e6f",
+     "quote": "Daniel Weitzner Senior Research Scientist Email djweitzner@c"
+    }
+   ]
+  },
+  {
+   "person": "Joshua Tenenbaum",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://cocosci.mit.edu/josh-tenenbaum/",
+   "sha256": "3d0135109b5cd489447e59702dc3ea50c792028c4fc3056ccb671d788023b30c",
+   "name_quote": "o content Josh Tenenbaum Resources Contact Us Computational Cognitive Science Lab Hom",
+   "tie_quote": "Cognitive Sciences Massachusetts Institute of Technology Email: jbt@mit.edu Pho",
+   "reason": "Independent ownership review (retain): Own page; text uses \"Josh\" only (nickname). The CSAIL profile \"Website\" link points to it (href with trailing period in the profile). Binding link href: https://cocosci.mit.edu/josh-tenenbaum/.."
+  },
+  {
+   "person": "Suvrit Sra",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://optml.mit.edu/",
+   "sha256": "4c66d0fb7752ebe734c69ba9d05f9dc953aaa36762510d240ce8d14081111c2c",
+   "name_quote": "Suvrit Sra Photo credit: Misha Sra Esther and Harold E. Edge",
+   "tie_quote": "& Decision Systems (LIDS), Massachusetts Institute of Technology (MIT). I'm a me",
+   "reason": "Independent ownership review (fix): OptML group site, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Jack Dennis",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Only csg.csail.mit.edu/Users/dennis/ was found: a bare directory listing (\"Index of /Users/dennis\") with no page text. Not searched this round.",
+   "sources": [
+    {
+     "url": "https://www.csail.mit.edu/api-proxy/angular-solr?_api_proxy_uri=people&q=*%3A*&rows=216&start=0&fq%5B%5D=ss_name%3A%22Principal%20Investigators%22%20OR%20ss_name%3A%22Core%2FDual%22%20OR%20ss_name%3A%22Associates%22%20OR%20ss_name%3A%22Emeritus%22",
+     "sha256": "43d0bf47177178089cf64240b0dc935b9ece1edde0dbc17563c0d7fa3fb73e2f",
+     "quote": "Jack Dennis Professor Emeritus (Emeritus) Srini Devadas Prof"
+    }
+   ]
+  },
+  {
+   "person": "John Fisher",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://sli.csail.mit.edu/people/johnfisher/",
+   "sha256": "4130225ebfb174f6a4cb2d4bfc784ab8726df3e89786a62841749b28875bf0c2",
+   "name_quote": "John W. Fisher III (fisher@csail.mit.edu) I am a Senior Rese",
+   "tie_quote": "John W. Fisher III (fisher@csail.mit.edu) I am a Senior Research Scientist at th",
+   "reason": "Independent ownership review (fix): Sensing, Learning & Inference group site (his group), his page; fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Michael Goemans",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://math.mit.edu/~goemans/",
+   "sha256": "29bc3b2cd0c5a7d5540f2901f912cdecc05f6b0e0831c9f0247c871896a47848",
+   "name_quote": "Michel Goemans Home Bio Publications Teaching Students RSA Professor of Mathematics C",
+   "tie_quote": "matics Contact info MIT, Room 2-474 Department of Mathematics Cambridge, MA 0213",
+   "reason": "Independent ownership review (retain): Own page titled \"Michel Goemans\" (spelling variant; same MIT math person). CSAIL profile \"Website\" link goes to www-math.mit.edu/~goemans, same stored bytes. Binding link href: http://www-math.mit.edu/~goemans."
+  },
+  {
+   "person": "Roger Mark",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://lcp.mit.edu/about",
+   "sha256": "a8bac4a58ef865259b86a9cf8a4bf38b16da69c7af042186d1a5e08ee333c094",
+   "name_quote": "Roger Mark MIT extension 3-7818 For collaborations: Please c",
+   "tie_quote": "MIT Laboratory for Computational Physiology Home About People News Publications",
+   "reason": "Independent ownership review (fix): Laboratory for Computational Physiology site he directs, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Li-Shiuan Peh",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://www.comp.nus.edu.sg/~peh/",
+   "sha256": "4f281f61083289deec6a964d4b28c6f980fa705da1cf0387bb4b8fdeb6289fed",
+   "name_quote": "Li-Shiuan Peh, \"Automatic Place-and-Route of emerging LED-dr",
+   "tie_quote": "Outreach, Singapore-MIT Alliance of Research and Technology. 2013-2016 Professor",
+   "reason": "Independent ownership review (fix): Own NUS page (she moved from MIT to NUS), stored 200 page; MIT tie in her appointment list."
+  },
+  {
+   "person": "Scott Aaronson",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://www.scottaaronson.com/",
+   "sha256": "d0e2bf67e5db29695ec08b39429ef9db745b74e70afdcd4e38dc61750974adbb",
+   "name_quote": "Scott Aaronson I'm Schlumberger Centennial Chair of Computer",
+   "tie_quote": "ty, and Complexity (MIT, Spring 2016) 6.S899 Seminar on Computation and Physics",
+   "reason": "Independent ownership review (fix): Own blog/site, stored page from the earlier lab-page pass (kit store); site is his own at another institution now."
+  },
+  {
+   "person": "Rajeev Ram",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Official EECS profile \"Website\" link http://www.rle.mit.edu/ram redirects to the RLE people card (not an own site); poe lab URL from the earlier pass returns 404. Not searched this round.",
+   "sources": [
+    {
+     "url": "https://www.eecs.mit.edu/role/faculty/",
+     "sha256": "d0e60a8832e43dc59bed41bf550ccd4e452be865cc28a697970c893513b33752",
+     "quote": "Rajeev Ram Clarence J. LeBel Professor in Electrical Enginee"
+    }
+   ]
+  },
+  {
+   "person": "Munther Dahleh",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "Earlier pass listed https://dahleh.mit.edu/ and the EECS profile \"Website\" link is a lids.mit.edu people card; dahleh.mit.edu robots.txt unreadable today (timeout). Recorded as host_access_blocked (unreadable robots/host), nothing worked around. Wayback did not answer on 2026-12-18.",
+   "sources": [
+    {
+     "url": "https://www.eecs.mit.edu/role/faculty/",
+     "sha256": "d0e60a8832e43dc59bed41bf550ccd4e452be865cc28a697970c893513b33752",
+     "quote": "Munther Dahleh William A. Coolidge Professor, [AI+D and EE]"
+    }
+   ]
+  },
+  {
+   "person": "Vincent Chan",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://netwrks.mit.edu/",
+   "sha256": "e9c561da9ba31cf6c5c0c29d8c87be4f1187e46c3f41ebe7419d3e800cfa4863",
+   "name_quote": "Vincent W. S. Chan, the Joan and Irwin Jacobs Chair Professo",
+   "tie_quote": "llege of Computing, MIT, received his BS(71)/MS(71)/EE(72)/Ph.D.(74) degrees fro",
+   "reason": "Independent ownership review (fix): Group site reached from the official profile link \"Personal Website\" (http://www.rle.mit.edu/networks/, a redirect chain), fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Jonathan P. How",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://www.mit.edu/~JHOW/",
+   "sha256": "fbd4abb9c03adf146be61e66c68d9dd6d2158552e0a672f189a60e158b73a9ce",
+   "name_quote": "JONATHAN P. HOW Ford Professor of Engineering Department of",
+   "tie_quote": "Controls Laboratory Massachusetts Institute of Technology Email: jhow@mit.edu Of",
+   "reason": "Independent ownership review (fix): Own page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Cynthia Breazeal",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://cynthiabreazeal.media.mit.edu/",
+   "sha256": "bb7909dac80916fe90b45b53d73232d69825441c4d3e807a327c6d25f504da26",
+   "name_quote": "Cynthia Breazeal search Menu Home Bio Publications News Outr",
+   "tie_quote": "Click Here. Jibo - Media Lab Spinout Learn more about Jibo L’Oreal USA’s Next G",
+   "reason": "Independent ownership review (fix): Own site cynthiabreazeal.media.mit.edu (robots readable, allowed), fetched live by the kit 2026-12-18 (HTTP 200); page has no MIT word, tie is the official catalog listing."
+  },
+  {
+   "person": "Eytan Modiano",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://modiano.mit.edu/",
+   "sha256": "a002c7cfb685ce1ff9ecea24067420010f1cb17153c0d50558cd533b67f6fab0",
+   "name_quote": "Eytan Modiano Bio Publications Research Teaching Contact Sea",
+   "tie_quote": "and a member of the Laboratory for Information and Decision Systems, and the Ope",
+   "reason": "Independent ownership review (fix): Own site, fetched live by the kit 2026-12-18 (HTTP 200); search result."
+  },
+  {
+   "person": "Sertac Karaman",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://karaman.mit.edu",
+   "sha256": "74a3a7856fdfbdef1f68a3088469844fcb1ccbbe7dbb0a9ce1729c0009bdd625",
+   "name_quote": "Sertac Karaman ‍Professor of Aeronautics and Astronautics Di",
+   "tie_quote": "ics Director of the Laboratory for Information and Decision Systems (LIDS) Massa",
+   "reason": "Independent ownership review (fix): Own lab site, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Dara Entekhabi",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Searched 2026-12-18 (web search 'Dara Entekhabi MIT homepage' 2026-12-18): results were only MIT directory/profile/news pages (CEE, EAPS profile pages); no own homepage or lab site found.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/engineering/civil-environmental-engineering/",
+     "sha256": "88215223f121f8b88c51835662d095b13af20e738658612a5870fb08a9fff9fe",
+     "quote": "Dara Entekhabi, PhD Bacardi and Stockholm Water Foundation P"
+    }
+   ]
+  },
+  {
+   "person": "Alex Pentland",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Search/Edge bio point to http://web.media.mit.edu/~sandy/. web.media.mit.edu/robots.txt is readable (HTTP 200) and has \"User-agent: ... ClaudeBot ... Disallow: /\"; the kit refuses the host.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+     "sha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
+     "quote": "Alex Pentland, PhD Professor Post-Tenure of Media Arts and S"
+    }
+   ]
+  },
+  {
+   "person": "Dimitris Bertsimas",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://dbertsim.mit.edu/",
+   "sha256": "63496c2092602c8c495216c0ac2baf2f7f5171e592bce7771c6e938d0fb6ac00",
+   "name_quote": "Dimitris Bertsimas MIT Sloan School Of Management I am the c",
+   "tie_quote": "Dimitris Bertsimas MIT Sloan School Of Management I am the current Vice Provost",
+   "reason": "Independent ownership review (fix): Own site; the stored www.mit.edu/~dbertsim page says \"The Site has moved ... http://dbertsim.mit.edu\"; fetched fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Rosalind Picard",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Her own pages are under http://web.media.mit.edu/~picard/. web.media.mit.edu/robots.txt is readable (HTTP 200) and has \"User-agent: ... ClaudeBot ... Disallow: /\"; the kit refuses the host.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+     "sha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
+     "quote": "Rosalind W. Picard, ScD Professor of Media Arts and Sciences"
+    }
+   ]
+  },
+  {
+   "person": "Luca Carlone",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://lucacarlone.mit.edu/",
+   "sha256": "917bbf35a70c684ec385f4c3f1639a6e193c3ee4887bb8d40d1d4f41ed19de25",
+   "name_quote": "Luca Carlone Associate Professor, Department of Aeronautics",
+   "tie_quote": "s and Astronautics, MIT Home Publications Research Media Resources Datasets Note",
+   "reason": "Independent ownership review (fix): Own site, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Ali Jadbabaie",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://jadbabaie.mit.edu/",
+   "sha256": "3327efdb08e9536bc9586ab408c43ed32a61637b5a9764571220247e9133a923",
+   "name_quote": "Ali Jadbabaie Ali Jadbabaie Professor Ali Jadbabaie Research",
+   "tie_quote": "cipal Investigator, Laboratory for Information and Decision Systems My research",
+   "reason": "Independent ownership review (fix): Own site, fetched live by the kit 2026-12-18 (HTTP 200); search result. Older copy at web.mit.edu/~jadbabai/www."
+  },
+  {
+   "person": "David Simchi-Levi",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://slevi1.mit.edu/",
+   "sha256": "2c8149cd6352f6d5f65b505e75acbee5d8af841c407954e8fd602324db5cfea5",
+   "name_quote": "David Simchi-Levi Search Home Vita Students Books Publicatio",
+   "tie_quote": "and Strategy. more MIT Data Science Lab Visit the Data Science Lab news, resear",
+   "reason": "Independent ownership review (fix): Own site (search result), fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Richard D. Braatz",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://web.mit.edu/braatzgroup/",
+   "sha256": "acc6958d5869015df7a013593fe10f7e563a4090f2b9b545c5b91c17fd96ec42",
+   "name_quote": "Richard Braatz receives the 2019 AIChE Separations Division",
+   "tie_quote": "Massachusetts Institute of Technology Advanced Manufacturing Systems Home Member",
+   "reason": "Independent ownership review (fix): Braatz group site, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Alberto Rodriguez",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://mcube.mit.edu/",
+   "sha256": "624a83bff77f114dbb6b0ca167c08c11d81228e09597dac51928c3604dd28d11",
+   "name_quote": "Alberto Rodriguez has stepped down from MIT and transitioned",
+   "tie_quote": "s stepped down from MIT and transitioned full time to a new adventure at Boston",
+   "reason": "Independent ownership review (fix): MCube lab site; the page now says he moved to Boston Dynamics and the lab will close. fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Ramesh Raskar",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Search says his own site is http://web.media.mit.edu/~raskar/ (the group host cameraculture.media.mit.edu robots.txt is unreadable). web.media.mit.edu/robots.txt is readable (HTTP 200) and has \"User-agent: ... ClaudeBot ... Disallow: /\"; the kit refuses the host.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+     "sha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
+     "quote": "Ramesh Raskar, PhD Associate Professor of Media Arts and Sci"
+    }
+   ]
+  },
+  {
+   "person": "H. Harry Asada",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://darbelofflab.mit.edu/people2/",
+   "sha256": "cf17b60c3ff323c79c99570108df1099319b40b26692666251fe97db235698bc",
+   "name_quote": "Harry Asada Ford Professor of Engineering Administrative Con",
+   "tie_quote": "ve Assistant Email: rzammuto@mit.edu Research Staff Graduate Students Roberto Bo",
+   "reason": "Independent ownership review (fix): d'Arbeloff Lab site (his lab), fetched live by the kit 2026-12-18 (HTTP 200) (redirect from /people)."
+  },
+  {
+   "person": "Hiroshi Ishii",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://tangible.media.mit.edu/person/hiroshi-ishii/",
+   "sha256": "4541af54a0c7d24f1083d41e3ea85620980b64fb8dd851582f79f857efbf8c47",
+   "name_quote": "Hiroshi IshiiProfessor Jerome B. Wiesner Professor of Media",
+   "tie_quote": "MIT Media Lab Tangible Media Group vision people projects papers events press &",
+   "reason": "Independent ownership review (fix): Tangible Media Group site (his group), his page there; fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Joseph A. Paradiso",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://paradiso.media.mit.edu/",
+   "sha256": "aee0ebd3a331fc4d5f3a86bea27af4baa3129d641295045ee75a8ac65101aa79",
+   "name_quote": "Joseph A. Paradiso Alexander W. Dreyfoos (1954) Professor in",
+   "tie_quote": "of interest Email: joep@media.mit.edu Other coordinates Back to Media Lab Home",
+   "reason": "Independent ownership review (fix): Own site paradiso.media.mit.edu, fetched live by the kit 2026-12-18 (HTTP 200); tie is his media.mit.edu email on the page."
+  },
+  {
+   "person": "Deb Roy",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Stored dkroy.media.mit.edu page is the Media Lab profile card (\"Overview - Deb Roy - MIT Media Lab\"), not an own site. Not searched this round.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+     "sha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
+     "quote": "Deb K. Roy, PhD Professor of Media Arts and Sciences Member,"
+    }
+   ]
+  },
+  {
+   "person": "Roger Levy",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://www.mit.edu/~rplevy/",
+   "sha256": "9fc0d9cdab0631d89551943f351a02c598ba66b98d9e593bdda3579a3ee36889",
+   "name_quote": "Roger Levy Papers Teaching Other Roger Levy Prospective PhD",
+   "tie_quote": "ive Sciences at the Massachusetts Institute of Technology, where I direct MIT's",
+   "reason": "Independent ownership review (fix): Own page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Jean-Jacques Slotine",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://web.mit.edu/nsl/www/",
+   "sha256": "2298bf9c93f0d8716bd987b97d4236c723e7b54a89da7e96a0002da13fb3aee6",
+   "name_quote": "Jean-Jacques Slotine. Members and affiliates are Nick Boffi",
+   "tie_quote": "d.edu) Brett Lopez (btlopez@mit.edu) Gabriel Bousquet (g_b@mit.edu) Soon-Jo Chun",
+   "reason": "Independent ownership review (fix): Nonlinear Systems Laboratory site he heads, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Elchanan Mossel",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://math.mit.edu/~elmos/",
+   "sha256": "6e1fab940eae0bbb998bd3d97c35c615b4e9efb7d7bfba1edaa6ba1c555b577f",
+   "name_quote": "Elchanan Mossel Professor of Mathematics, MIT I work in prob",
+   "tie_quote": "sor of Mathematics, MIT I work in probability theory, combinatorics, and statist",
+   "reason": "Independent ownership review (fix): Own page (search result), fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Chuchu Fan",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://chuchu.mit.edu/",
+   "sha256": "c712f04719a7e12deaf6f472b38ea0fd7f8a72fa60b7e191abcd314276a32bb5",
+   "name_quote": "Chuchu Fan Associate Professor of Aeronautics and Astronauti",
+   "tie_quote": "Astronautics PI of Laboratory for Information and Decision Systems School of En",
+   "reason": "Independent ownership review (fix): Own lab site, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Domitilla Del Vecchio",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://www.mit.edu/~ddv/",
+   "sha256": "0477675e47b184b414dfea932db437b6717308f7fa984621fc22f85e7e998868",
+   "name_quote": "Domitilla Del Vecchio Associate Professor Department of Mech",
+   "tie_quote": "hanical Engineering MIT Synthetic Biology Center MIT Contact Information: 77 Mas",
+   "reason": "Independent ownership review (fix): Own page, fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Sangbae Kim",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Searched 2026-12-18 (web search 'Sangbae Kim MIT homepage' 2026-12-18): results were only MIT directory/profile/news pages (MechE, ILP, news); no own homepage or lab site found.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/engineering/mechanical-engineering/",
+     "sha256": "6632d880ab9371af7799be91b51b37d983b863e76a91703da2e9816345588731",
+     "quote": "Sangbae Kim, PhD Jerry McAfee (1940) Professor in Engineerin"
+    }
+   ]
+  },
+  {
+   "person": "Pat Pataranutaporn",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "Earlier-pass candidate https://pat.design/ did not answer (unreachable); not searched this round. Recorded as host_access_blocked (unreadable robots/host), nothing worked around. Wayback did not answer on 2026-12-18.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+     "sha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
+     "quote": "Pat Pataranutaporn, PhD Asahi Broadcasting Corporation Caree"
+    }
+   ]
+  },
+  {
+   "person": "Sanjay E. Sarma",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Searched 2026-12-18 (web search 'Sanjay Sarma MIT homepage' 2026-12-18): results were only MIT directory/profile/news pages (MechE, MMI, Auto-ID pages); a Wikipedia-cited personal site was not fetched; no own homepage or lab site found.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/engineering/mechanical-engineering/",
+     "sha256": "6632d880ab9371af7799be91b51b37d983b863e76a91703da2e9816345588731",
+     "quote": "Sanjay E. Sarma, PhD Fred Fort Flowers (1941) and Daniel For"
+    }
+   ]
+  },
+  {
+   "person": "Saurabh Amin",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Selected url is the CEE people card (cee.mit.edu/people_individual/saurabh-amin/); its outbound links are only publications, social and Scholar. Not searched this round.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/engineering/civil-environmental-engineering/",
+     "sha256": "88215223f121f8b88c51835662d095b13af20e738658612a5870fb08a9fff9fe",
+     "quote": "Saurabh Amin, PhD Edmund K. Turner Professor Professor of Ci"
+    }
+   ]
+  },
+  {
+   "person": "Rahul Mazumder",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://www.mit.edu/~rahulmaz/",
+   "sha256": "1afda941da8478805532727ec2df99665a7ee91e352d9a2cbf046ff0c02b6e02",
+   "name_quote": "Rahul Mazumder Home Publications Research Group Awards & Hon",
+   "tie_quote": "nd Statistics group MIT Sloan School of Management Operations Research Center LI",
+   "reason": "Independent ownership review (fix): Own page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Dor Minzer",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://sites.google.com/view/dorminzer/home",
+   "sha256": "fad18fe04eaac9ee94a2659a9f7313f13db00b91913a0c907ca87d9339be7fca",
+   "name_quote": "dor@gmail.com Dor Minzer Hi! I am an associate professor at",
+   "tie_quote": "ociate professor at MIT. Previously, I spent two years as a member in the School",
+   "reason": "Independent ownership review (fix): Own Google Sites page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Justin Reich",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://tsl.mit.edu/justin-reich/",
+   "sha256": "50f11ae23d73cdc4fa41c2bf2a2eeb428d3b5ef630f7a78f218e49c4a6e63d6a",
+   "name_quote": "Justin Reich Books Books – Iterate Books – Failure to Disrup",
+   "tie_quote": "iting department at MIT and the director of the Teaching Systems Lab. He is the",
+   "reason": "Independent ownership review (fix): Teaching Systems Lab site he directs, his page; fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Kent Larson",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Searched 2026-12-18 (web search 'Kent Larson MIT homepage' 2026-12-18): results were only MIT directory/profile/news pages (Media Lab people page and City Science group pages; the cityscience.mit.edu center site was not fetched); no own homepage or lab site found.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+     "sha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
+     "quote": "Kent Larson, BArch Professor of the Practice of Media Arts a"
+    }
+   ]
+  },
+  {
+   "person": "Emery N. Brown",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Searched 2026-12-18 (web search 'Emery N. Brown MIT homepage' 2026-12-18): results were only MIT directory/profile/news pages (BCS, Picower, IMES, HST profile pages); no own homepage or lab site found. neurostat.mit.edu (guessed) does not resolve in DNS.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/science/brain-cognitive-sciences/",
+     "sha256": "291e7e9a40eb23f4989bac2315537376a4322008329ce1b1655a13978d141e6d",
+     "quote": "Emery N. Brown, MD, PhD Edward Hood Taplin Professor of Medi"
+    }
+   ]
+  },
+  {
+   "person": "David Gamarnik",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://www.mit.edu/~gamarnik/home.html",
+   "sha256": "7eb88191c63975e854afb22e4b8b7bc6340efe0d49950b144cbe16679cc12acf",
+   "name_quote": "David Gamarnik Professor of Operations Research MIT Sloan Sc",
+   "tie_quote": "Operations Research MIT Sloan School of Management Research Interests Discrete p",
+   "reason": "Independent ownership review (fix): Own page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Cathy Wu",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://www.wucathy.com/",
+   "sha256": "ba9ef0be94d165aed17e9f32da5320e5be2f6ff2967927ccbc0db7cd7db0a378",
+   "name_quote": "Cathy Wu Home Publications Talks Group Prospective Members Blog About Research News S",
+   "tie_quote": "velopment Professor Massachusetts Institute of Technology (MIT) I am interested",
+   "reason": "Independent ownership review (fix): Own domain, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Aram W. Harrow",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://www.mit.edu/~aram/",
+   "sha256": "0fe465ae1ad5f8dbc192cde64e9904da2719bcbb86309f0eeb4ed34adea7b1a9",
+   "name_quote": "Aram Harrow Professor of Physics Center for Theoretical Phys",
+   "tie_quote": "r CS undergrads and MIT physics alumni. research: papers (RSS) talks teaching: 6",
+   "reason": "Independent ownership review (fix): Own page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Catherine D'Ignazio",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "profile_only_no_homepage",
+   "reason": "Searched 2026-12-18 (web search 'Catherine D'Ignazio MIT homepage' 2026-12-18): results were only MIT directory/profile/news pages (MIT cards, news, Wikipedia); no own homepage or lab site found.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/architecture-planning/urban-studies-planning/",
+     "sha256": "5dd46e4f00e63c80417d1f1620184a326901273f7a9b06f24d35d84d03b0400e",
+     "quote": "Catherine D'Ignazio, PhD Associate Professor of Urban Studie"
+    }
+   ]
+  },
+  {
+   "person": "Iyad Rahwan",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://rahwan.me/",
+   "sha256": "7b43956d56a0151998735d912722936a91ef7b059a06350f203d01e3a8c8a3ee",
+   "name_quote": "Iyad Rahwan HOME SCIENCE ART ADVISORY PRESS CONTACT Open Men",
+   "tie_quote": "s & Sciences at the Massachusetts Institute of Technology (MIT). A native of Ale",
+   "reason": "Independent ownership review (fix): Own domain, stored page from the earlier lab-page pass (kit store); he is now at another institution, MIT tie quoted from the page."
+  },
+  {
+   "person": "Vivek F. Farias",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://www.mit.edu/~vivekf/",
+   "sha256": "0d9615bb12b9ae5079f49f4ceaa4a9d1b816d2036b898a236c223d7d51cca04d",
+   "name_quote": "Vivek F. Farias I am the Patrick J. McGovern (1959) Professo",
+   "tie_quote": "9) Professor at the MIT Sloan School, affiliated with the Operations Management",
+   "reason": "Independent ownership review (fix): Own page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Gioele Zardini",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://zardini.mit.edu/",
+   "sha256": "5b630bbc9638ad896c5383f8656643c95e4f89d6f843ece1829d02f164f4e0be",
+   "name_quote": "gle navigation Zardini Lab Research People Publications Activities Join News ACT 2027",
+   "tie_quote": "the Zardini Lab at MIT is to develop efficient computational tools and algorith",
+   "reason": "Independent ownership review (fix): Zardini Lab site, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Philippe Rigollet",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://math.mit.edu/~rigollet/",
+   "sha256": "d2e45283f36014105d2f2a1378e5eea604e66982b4165b91598a6c253c4efa88",
+   "name_quote": "Philippe Rigollet Professor MIT Mathematics About Work Group",
+   "tie_quote": "Rigollet Professor MIT Mathematics About Work Group Openings Funding Contact Ph",
+   "reason": "Independent ownership review (fix): Own page, guessed from the school math.mit.edu/~user pattern (1 address), fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Karen E. Willcox",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://kiwi.oden.utexas.edu",
+   "sha256": "276c940e2483f88cc8cfdefc24679700a19bddc485d3e7674f4ad1ddc3c5fd39",
+   "name_quote": "Karen E. Willcox, PhD, NAE, MNZM Director, Oden Institute fo",
+   "tie_quote": "a professor at the Massachusetts Institute of Technology, where she served as P",
+   "reason": "Independent ownership review (fix): Her group site at UT Austin (her own), stored page from the earlier lab-page pass (kit store); MIT tie quoted from the page."
+  },
+  {
+   "person": "John J. Horton",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://john-joseph-horton.com/",
+   "sha256": "b5a318ad4622498728b74a06cd3c5d54a5647ab9a55f5324b4695eee1546c15f",
+   "name_quote": "John J. Horton Bio Employment Research Awards & grants Talks",
+   "tie_quote": "f Management at the MIT Sloan School of Management, jointly appointed to the Tec",
+   "reason": "Independent ownership review (fix): Own domain (taken from his name, 1 address), fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Neil Gershenfeld",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://ng.cba.mit.edu",
+   "sha256": "b9aefb1de6dec73fbe413dc990cf25c747e38fdead9546352697d5d229d30dca",
+   "name_quote": "Neil Gershenfeld Director, The Center for Bits and Atoms MIT",
+   "tie_quote": "for Bits and Atoms MIT Room E15-411 20 Ames Street Cambridge, MA 02139 gersh at",
+   "reason": "Independent ownership review (fix): Own page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Jaime Peraire",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://acdl.mit.edu/PERAIRE.bio.html",
+   "sha256": "28a8d3cab5740c259aa470dbaef505daa90479e4678a58748e1b94bb478da4ce",
+   "name_quote": "Seminars Jaume Peraire Professor and Head, Department of Aeronautics & Astronautics P",
+   "tie_quote": "ineering, Singapore MIT Alliance Department of Aeronautics & Astronautics Massac",
+   "reason": "Independent ownership review (retain): His bio page on the Aerospace Computational Design Lab site, spelled \"Jaume Peraire\". The AeroAstro profile links the lab as \"Aerospace Computational Science & Engineering Laboratory\" (acdl-web.mit.edu); the bio page is on the lab's older host acdl.mit.edu. Weak binding: owner may prefer reason. Binding link href: https://acdl-web.mit.edu/."
+  },
+  {
+   "person": "Thomas W. Malone",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://ccs.mit.edu/malone/",
+   "sha256": "3cb8d70bdb1bada3978ab6d5fe36400116afbeafa517b146c98f53d04374d884",
+   "name_quote": "Thomas W. Malone Thomas W. Malone is the Patrick J. McGovern",
+   "tie_quote": "f Management at the MIT Sloan School of Management and the founding director of",
+   "reason": "Independent ownership review (fix): Own page, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Dean Eckles",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "http://deaneckles.com",
+   "sha256": "f1f6a7c4ab9a39d119a9f0d7b965f3327159e53f29e3c6a7d51b97c742b20b84",
+   "name_quote": "Dean Eckles Home Bio Contact Papers Press Software Advisees",
+   "tie_quote": "am a member of the MIT Sloan School of Management faculty, in the Marketing gro",
+   "reason": "Independent ownership review (fix): Own domain, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Laurent Demanet",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://math.mit.edu/icg/people/laurent.html",
+   "sha256": "cb38935deaec12d37a05e44bd3e2cd82f19741d61c8d465bf6809cb075a168ba",
+   "name_quote": "Laurent Demanet Imaging and Computing Group Laurent Demanet",
+   "tie_quote": "t of Mathematics at MIT. He holds a joint appointment with the Department of Ear",
+   "reason": "Independent ownership review (fix): His page in the ICG group site, reached by redirect from math.mit.edu/~laurent/ (school pattern); fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Nike Sun",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://math.mit.edu/~nsun/",
+   "sha256": "9c363b096f3d1473e122bec951fe2685157a75aad42cc19feb4148155dce82ef",
+   "name_quote": "Nike Sun (nsun at mit dot edu) Professor, MIT Mathematics De",
+   "tie_quote": "dot edu) Professor, MIT Mathematics Department. 2-432, 77 Massachusetts Avenue,",
+   "reason": "Independent ownership review (fix): Own page, found as a search-result link on a MIT stat page; fetched live by the kit 2026-12-18 (HTTP 200)."
+  },
+  {
+   "person": "Robert M. Freund",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://mitmgmtfaculty.mit.edu/rfreund/",
+   "sha256": "9df69eba0e655e10d598328b93f3f06b3f745c472e2b59f0e0667fb441980df1",
+   "name_quote": "Robert M. Freund I support and stand with people who are not",
+   "tie_quote": "ment Science at the MIT Sloan School of Management. He conducts research in larg",
+   "reason": "Independent ownership review (fix): Own faculty-hosted personal page (\"MIT Personal Faculty\"), stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "Nancy G. Leveson",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "Earlier-pass candidate http://sunnyday.mit.edu/ is unreachable (timeouts); not searched this round. Recorded as host_access_blocked (unreadable robots/host), nothing worked around. Wayback did not answer on 2026-12-18.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/engineering/aeronautics-astronautics/",
+     "sha256": "2a897a3cd7ec1e759ea369c8061a32f71d782a3782a3c6955fc3e56a829f126a",
+     "quote": "Nancy G. Leveson, PhD Jerome C. Hunsaker Professor in Aerona"
+    }
+   ]
+  },
+  {
+   "person": "Mitchel Resnick",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_blocked_by_robots",
+   "reason": "Earlier pass candidate http://web.media.mit.edu/~mres/. web.media.mit.edu/robots.txt is readable (HTTP 200) and has \"User-agent: ... ClaudeBot ... Disallow: /\"; the kit refuses the host.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/",
+     "sha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
+     "quote": "Mitchel Resnick, PhD LEGO Professor of Learning Research Deb"
+    }
+   ]
+  },
+  {
+   "person": "Chara Podimata",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://www.charapodimata.com/",
+   "sha256": "933d83cc6c224e207ecc466d4f44f2d7cd21003fc761e96d6f7be7de1cfd8af6",
+   "name_quote": "Chara Podimata Home Research Students Teaching & Tutorials R",
+   "tie_quote": "rch and Statistics, MIT Affiliate PI at MIT EECS LIDS Lead Researcher at Archime",
+   "reason": "Independent ownership review (fix): Own domain, stored page from the earlier lab-page pass (kit store)."
+  },
+  {
+   "person": "James B. Orlin",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "absence",
+   "url": null,
+   "reason_code": "host_access_blocked",
+   "reason": "web.mit.edu/jorlin/www redirects to jorlin.scripts.mit.edu whose robots.txt answered a redirect (301), i.e. unreadable; not searched this round. Recorded as host_access_blocked (unreadable robots/host), nothing worked around. Wayback did not answer on 2026-12-18.",
+   "sources": [
+    {
+     "url": "https://catalog.mit.edu/schools/sloan-management/management/",
+     "sha256": "957a3e6f7f080e7080742b66fcc429a1bc173b04000223b5a0048b7182418998",
+     "quote": "James B. Orlin, PhD E. Pennell Brooks (1917) Professor in Ma"
+    }
+   ]
+  },
+  {
+   "person": "James J. DiCarlo",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-18T23:57:04+00:00",
+   "decision": "website_found",
+   "url": "https://dicarlolab.mit.edu/dicarlo-lab-community/",
+   "sha256": "bf4f6bfa8f6a9f50207db8bf6398c22a3075493ef60640939c962d6a8c93f42f",
+   "name_quote": "James DiCarlo, MD, PhD Dr. DiCarlo was named Investigator at",
+   "tie_quote": "The DiCarlo Lab at MIT Search People Research Publications News Courses Meeting",
+   "reason": "Independent ownership review (fix): DiCarlo Lab site (his lab, linked as \"Lab Website\" from the BCS profile), fetched live by the kit 2026-12-18 (HTTP 200). Earlier \"robots_disallowed\" no longer reproduces: the readable robots.txt only bars /wp-admin and other bots."
+  },
+  {
+   "person": "Arvind",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:07:40+00:00",
+   "decision": "website_found",
+   "url": "https://csg.csail.mit.edu/Users/arvind/",
+   "sha256": "196c94f4b028c08282d873eef818b9d7c2e779d50cf3d38e21df127f26127bb6",
+   "name_quote": "Arvind Computer Science and Artificial Intelligence Laboratory 32-866, The Stata Cent",
+   "tie_quote": "Arvind Computer Science and Artificial Intelligence Laboratory 32-866, The Stata",
+   "reason": "Independent ownership review (retain): Arvind is a mononym, so no two-word full name can appear. His own page on the CSAIL Computation Structures Group site, with his Stata Center office. The CSG people page on the CSAIL host links \"Arvind\" (arvind@csail.mit.edu, Professor) to this page."
+  },
+  {
+   "person": "Patrick Winston",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:07:40+00:00",
+   "decision": "website_found",
+   "url": "http://people.csail.mit.edu/phw/index.html",
+   "sha256": "9f37049c82416c9e3b9ee7683cd11326700fa204a08a9d5420deea86b9a56ac8",
+   "name_quote": "Patrick Henry Winston This site was updated on 25 March 2019",
+   "tie_quote": "is Group is part of MIT's Computer Science and Artificial Intelligence Laborator",
+   "reason": "Independent ownership review (retain): His own CSAIL home page; it prints \"Patrick Henry Winston\" (middle name), so the registered two-word form is not contiguous. The MIT News obituary's related links name \"Patrick Winston\" and link people.csail.mit.edu/phw/. Deceased 2019."
+  },
+  {
+   "person": "Alexander Rakhlin",
+   "reviewer": "claude-mit-sweep-1218",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-19T00:07:40+00:00",
+   "decision": "website_found",
+   "url": "http://www.mit.edu/~rakhlin/",
+   "sha256": "a41d593bf53c0f92c6ae3f077cb2bd684de9f8b04e6a02e4d62c3d27b822a296",
+   "name_quote": "<title>Alexander (Sasha) Rakhlin</title>",
+   "tie_quote": "Sasha Rakhlin Professor @ MIT",
+   "reason": "Independent ownership review (retain): His own home page in MIT web space (www.mit.edu/~rakhlin); the title is \"Alexander (Sasha) Rakhlin\" and the heading \"Sasha Rakhlin, Professor @ MIT\". The parenthesised nickname breaks the contiguous full name. Replaces the earlier publications-page URL with the home page itself."
   }
  ]
 }
