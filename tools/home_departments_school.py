@@ -253,6 +253,7 @@ def apply_reviewed_homes(rows, overrides, normalize):
         if unresolved:
             if len(unresolved) < 2 or home not in unresolved:
                 raise SystemExit(f"{row['name']}: primary_unresolved needs two or more units including home_department")
+            row.pop('home_selection_basis', None)
             row.update(home_basis='primary_unresolved', primary_unresolved=unresolved,
                        also=[a for a in dict.fromkeys(unresolved + also) if a != home])
         else:

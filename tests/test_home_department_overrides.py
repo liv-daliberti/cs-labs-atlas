@@ -77,6 +77,27 @@ def test_R_HOME_01_primary_unresolved_needs_two_units_with_the_home_among_them()
         apply_reviewed_homes(rows, ov, lambda h: h)
 
 
+def test_reviewed_joint_uncertainty_replaces_prior_order_selection_without_losing_affiliations():
+    from home_department_registry import review
+
+    original = [dict(name='A Person', home_department='Computer Science',
+                     also=['Electrical Engineering', 'Research Lab'], status='accepted',
+                     home_basis='first_listed_site', home_selection_basis='first_listed_site')]
+    decision = dict(home_department='Electrical Engineering',
+                    primary_unresolved=['Electrical Engineering', 'Computer Science'],
+                    home_selection_basis=None,
+                    home_department_evidence=_ev('Professor of Electrical Engineering and Computer Science'))
+    rows = apply_reviewed_homes(copy.deepcopy(original), {'A Person': decision}, lambda h: h)
+    row = rows[0]
+    assert row['home_basis'] == 'primary_unresolved'
+    assert 'home_selection_basis' not in row
+    assert not review(row)['primary_resolved']
+    assert row['primary_unresolved'] == ['Electrical Engineering', 'Computer Science']
+    assert row['also'] == ['Computer Science', 'Research Lab']
+    assert row['reviewed_home_evidence'] == decision['home_department_evidence']
+    assert apply_reviewed_homes(copy.deepcopy(rows), {'A Person': decision}, lambda h: h) == rows
+
+
 def test_R_HOME_01_stated_primary_is_marked_and_secondary_units_kept():
     rows = [dict(name='A Person', home_department='profile', also=[], status='accepted')]
     ov = {'A Person': dict(home_department='Applied Mathematics', primary_stated=True, also_home_departments=['Electrical Engineering'],
