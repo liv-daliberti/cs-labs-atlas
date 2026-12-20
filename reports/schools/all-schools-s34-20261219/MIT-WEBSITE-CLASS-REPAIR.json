@@ -1,7 +1,7 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T13:21:23.706080+00:00",
+  "writtenAt": "2026-12-20T13:33:20.545804+00:00",
   "wholeClass": 292,
   "sourceContextsActuallyRead": 292,
   "unreadRows": 0,
@@ -384,7 +384,12 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "098b3634326abea5",
       "sourceSha256": "196c94f4b028c08282d873eef818b9d7c2e779d50cf3d38e21df127f26127bb6",
-      "sourceUrl": "https://csg.csail.mit.edu/Users/arvind/"
+      "sourceUrl": "https://csg.csail.mit.edu/Users/arvind/",
+      "proposedNameFormReview": {
+        "form": "Arvind",
+        "why": "Arvind is the literal complete canonical mononym in the existing PI registry and on the MIT/CSAIL personal homepage, not a given name substituted for a multiword person. The source also states the MIT professorship. Explicit source-bound mononym support is required; no identity rename, second invented name or owner-name waiver."
+      },
+      "nativePreviewFollowup": "Readiness33028236 exposed a native name-form issue; literal source form now explicitly recorded. Full candidate native validation and fresh independent review remain required."
     },
     {
       "name": "Arvind Satyanarayan",
@@ -823,14 +828,16 @@
     },
     {
       "name": "Connor Wilson Coley",
-      "outcome": "private_proposal",
+      "outcome": "followup_pending",
       "selectedKind": "lab_site",
       "quote": "Welcome to the Coley Group Website!",
-      "notes": "Actual Coley Research Group heading and MIT ChemE/EECS/Schwarzman institutional context support lab-site classification. This does not independently certify roster/paper completeness or change the already source-reviewed home department.",
+      "notes": "The actual Coley Research Group root supports group identity/MIT ChemE/EECS context but contains no Connor given name anywhere in its extracted body. Readiness33028236 correctly refused a full-name ownership verdict after old unbound retained review was removed privately. Actual People href is https://coley.mit.edu/people. Need original named group-owned people source or equivalent source-backed ownership binding before final acceptance; do not use surname-only root or old retained marker as a name waiver.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "626bdfb757377906",
       "sourceSha256": "b27058fc586052a355bdfb2331a15b6243501d746254aabd3be8ee4df9275eeb",
-      "sourceUrl": "https://coley.mit.edu/"
+      "sourceUrl": "https://coley.mit.edu/",
+      "earlierPrivateProposalNotes": "Actual Coley Research Group heading and MIT ChemE/EECS/Schwarzman institutional context support lab-site classification. This does not independently certify roster/paper completeness or change the already source-reviewed home department.",
+      "remainingSourceFollowup": "The actual Coley Research Group root supports group identity/MIT ChemE/EECS context but contains no Connor given name anywhere in its extracted body. Readiness33028236 correctly refused a full-name ownership verdict after old unbound retained review was removed privately. Actual People href is https://coley.mit.edu/people. Need original named group-owned people source or equivalent source-backed ownership binding before final acceptance; do not use surname-only root or old retained marker as a name waiver."
     },
     {
       "name": "Constantinos Daskalakis",
@@ -1159,11 +1166,24 @@
       "outcome": "private_proposal",
       "selectedKind": "pi_homepage",
       "quote": "Daniel Sanchez Professor, MIT EECS",
-      "notes": "Actual named source is Daniel Sanchez and the EECS profile lead uses daniel-sanchez-martin; this supports the website name variant without a name waiver. Preserve both existing register keys pending separate identity review; no automatic merge or duplicated student admission.",
+      "notes": "Actual personal page names Daniel Sanchez/MIT EECS/CSAIL. The current native PI registry already uses Daniel Sanchez as canonical and explicitly lists Daniel Sanchez Martin as a name alias; the website register has both rows with the identical selected source. Final native candidate must reconcile this obsolete website key to existing canonical Daniel Sanchez and retain the old row/history, not invent a surname waiver, new identity merge, duplicate lab or duplicate student admissions.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "948f5263d384a156",
       "sourceSha256": "17aaf6094a6710654601cec8f6ca799e706183a3332c52505185e767603ec7d3",
-      "sourceUrl": "https://people.csail.mit.edu/sanchez/"
+      "sourceUrl": "https://people.csail.mit.edu/sanchez/",
+      "earlierPrivateProposalNotes": "Actual named source is Daniel Sanchez and the EECS profile lead uses daniel-sanchez-martin; this supports the website name variant without a name waiver. Preserve both existing register keys pending separate identity review; no automatic merge or duplicated student admission.",
+      "proposedCanonicalPi": "Daniel Sanchez",
+      "canonicalPiKeyEvidence": {
+        "registryPath": "/n/fs/resemble/homogenizing-science/schools/mit/derived/pis.json",
+        "registrySha256": "6831bbfe181ae583de25572790b40ebab38485619a4864f450e83019b77d3a14",
+        "canonicalPi": "Daniel Sanchez",
+        "registeredNames": [
+          "Daniel Sanchez",
+          "Daniel Sanchez Martin"
+        ],
+        "websiteRegisterSha256": "6828458afa431de7fde77c5f369ea56c49c74f15fc8cfa0fc33fe39b9993d6bf",
+        "newIdentityDecision": false
+      }
     },
     {
       "name": "Daniel Weitzner",
@@ -2034,13 +2054,44 @@
     {
       "name": "Hae-Seung Lee",
       "outcome": "private_proposal",
-      "selectedKind": "pi_homepage",
+      "selectedKind": "lab_site",
       "quote": "Hae-Seung Lee – Professor",
-      "notes": "Actual custom named selected researchgroups/hslee request redirects to hslee.mit.edu and names the MIT EECS professor. Retain the selected homepage classification with explicit recorded redirect; source contains own biography, not an actual own roster. A center-director role is not a new academic department or sole-PI group claim.",
+      "notes": "Actual observed www-mtl/researchgroups/hslee response redirects to hslee.mit.edu and names the MIT EECS professor. Select observed final dedicated MIT host; native dedicated-school-host rule gives lab_site. This classification does not invent an own lab heading, actual member roster or sole Center leadership, and no new department/period is inferred.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "85d95fcc5598646d",
       "sourceSha256": "fcfb7038be51d7248243d89bccd6975b14303cec062c6faadcfa605e266e54f9",
-      "sourceUrl": "http://www-mtl.mit.edu/researchgroups/hslee/"
+      "sourceUrl": "http://www-mtl.mit.edu/researchgroups/hslee/",
+      "earlierPrivateProposalNotes": "Actual custom named selected researchgroups/hslee request redirects to hslee.mit.edu and names the MIT EECS professor. Retain the selected homepage classification with explicit recorded redirect; source contains own biography, not an actual own roster. A center-director role is not a new academic department or sole-PI group claim.",
+      "proposedWebsite": {
+        "url": "https://hslee.mit.edu",
+        "sha256": "fcfb7038be51d7248243d89bccd6975b14303cec062c6faadcfa605e266e54f9",
+        "kind": "lab_site",
+        "quote": "Hae-Seung Lee",
+        "originalCacheSources": [
+          {
+            "sha256": "fcfb7038be51d7248243d89bccd6975b14303cec062c6faadcfa605e266e54f9",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/fcfb7038be51d7248243d89bccd6975b14303cec062c6faadcfa605e266e54f9.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://www-mtl.mit.edu/researchgroups/hslee/",
+              "final_url": "https://hslee.mit.edu"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T20:14:06+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://www-mtl.mit.edu/researchgroups/hslee/"
+            ],
+            "persons": [
+              "Hae-Seung Lee"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ]
+      }
     },
     {
       "name": "Hal Abelson",
@@ -2779,7 +2830,12 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "e6ff172021953892",
       "sourceSha256": "8ef889104b723ff521ba4a6a1057ae3cd3ffa6284187b066f937302cbd9c823c",
-      "sourceUrl": "https://www.mit.edu/~turitsyn/"
+      "sourceUrl": "https://www.mit.edu/~turitsyn/",
+      "proposedNameFormReview": {
+        "form": "Konstantin \"Kostya\" Turitsyn",
+        "why": "Actual custom /~turitsyn page prints the canonical given name/surname with quoted nickname Kostya. It explicitly states industry since late2018 and former group/alumni context. Source-bound name form does not alter periods or certify current recruitment."
+      },
+      "nativePreviewFollowup": "Readiness33028236 exposed a native name-form issue; literal source form now explicitly recorded. Full candidate native validation and fresh independent review remain required."
     },
     {
       "name": "Lalana Kagal",
@@ -3784,7 +3840,12 @@
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "182818ae4a4b94a0",
       "sourceSha256": "9f37049c82416c9e3b9ee7683cd11326700fa204a08a9d5420deea86b9a56ac8",
-      "sourceUrl": "http://people.csail.mit.edu/phw/index.html"
+      "sourceUrl": "http://people.csail.mit.edu/phw/index.html",
+      "proposedNameFormReview": {
+        "form": "Patrick Henry Winston",
+        "why": "Actual custom personal homepage prints Patrick Henry Winston, canonical given name/surname plus written middle name. Source states historical MIT CSAIL/Genesis ties and visibly last updated March25,2019; no current active/living employment or continuous interval inference."
+      },
+      "nativePreviewFollowup": "Readiness33028236 exposed a native name-form issue; literal source form now explicitly recorded. Full candidate native validation and fresh independent review remain required."
     },
     {
       "name": "Pattie Maes",
@@ -5511,10 +5572,10 @@
     },
     {
       "name": "Tomaso Poggio",
-      "outcome": "followup_pending",
-      "selectedKind": null,
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
       "quote": "Tomaso Poggio Co-Director, Research Module Co-Leader",
-      "notes": "Actual selected CBMM center root is not a PI homepage. Read the stored person-specific CBMM profile: Poggio is co-director/module co-leader and MIT BCS professor with CSAIL/McGovern affiliations. Need actual own homepage/CBCL-group link and eligible named original before replacement. Center/co-leader role is not a solely owned lab or primary department.",
+      "notes": "Actual original archived Oct6,2025 custom CBCL /people/poggio/poggio-new.htm page names Tomaso A. Poggio and MIT BCS/McGovern/CSAIL academic context. Personal-path priority applies over lab descriptions. Current read McGovern institutional source says Emeritus Investigator/Professor Emeritus; preserve that source-version distinction rather than treating older active-professor wording as current or sole CBMM leadership. No current live-access claim, appointment interval or member admission.",
       "sourceContextActuallyRead": true,
       "sourceRegisterFingerprint": "f5783a82a63f0e29",
       "sourceSha256": "2a4f7949c5ed3fb81cd927d5b50911955d8e6069e0af26c4a99daf9625da4cc4",
@@ -5523,6 +5584,72 @@
         "sha256": "c55f363b953ac141ee081cb5eec325ba6d220a89d7a6ee08e53e26ebf4394987",
         "url": "https://mcgovern.mit.edu/profile/tomaso-poggio/",
         "notes": "Actual named McGovern original says Emeritus Investigator/Eugene McDermott Professor Emeritus, and links lab website to CBMM. Older CBMM biography uses different active-role wording. Preserve source-version qualifications, investigate final own/group linkage, and record any appointment/home followup separately without silently upgrading or changing current scientific fields."
+      },
+      "initialSourceFollowupNotes": "Actual selected CBMM center root is not a PI homepage. Read the stored person-specific CBMM profile: Poggio is co-director/module co-leader and MIT BCS professor with CSAIL/McGovern affiliations. Need actual own homepage/CBCL-group link and eligible named original before replacement. Center/co-leader role is not a solely owned lab or primary department.",
+      "cachedFollowupContextRead": true,
+      "proposedWebsite": {
+        "url": "http://cbcl.mit.edu/people/poggio/poggio-new.htm",
+        "sha256": "4f40dd9b57c95c388a115c13af95cb4cfe703c3731192e29069848b5c5efa8f4",
+        "kind": "pi_homepage",
+        "quote": "Tomaso A. Poggio",
+        "originalCacheSources": [
+          {
+            "sha256": "4f40dd9b57c95c388a115c13af95cb4cfe703c3731192e29069848b5c5efa8f4",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-candidate-supplement/sources/4f40dd9b57c95c388a115c13af95cb4cfe703c3731192e29069848b5c5efa8f4.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://cbcl.mit.edu/people/poggio/poggio-new.htm",
+              "capture_url": "https://web.archive.org/web/20251006161947id_/http://cbcl.mit.edu/people/poggio/poggio-new.htm",
+              "final_url": "https://web.archive.org/web/20251006161947id_/http://cbcl.mit.edu/people/poggio/poggio-new.htm"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:31:56+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://cbcl.mit.edu/people/poggio/poggio-new.htm"
+            ],
+            "persons": [
+              "Tomaso Poggio"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          },
+          {
+            "sha256": "4f40dd9b57c95c388a115c13af95cb4cfe703c3731192e29069848b5c5efa8f4",
+            "sourceFile": "/n/fs/resemble/homogenizing-science/scratch/all-schools-s34-20261219/mit-website-class-1220/cached-followup-supplement/sources/4f40dd9b57c95c388a115c13af95cb4cfe703c3731192e29069848b5c5efa8f4.txt",
+            "database": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+            "table": "captures",
+            "urls": {
+              "url": "http://cbcl.mit.edu/people/poggio/poggio-new.htm",
+              "capture_url": "https://web.archive.org/web/20251006161947id_/http://cbcl.mit.edu/people/poggio/poggio-new.htm",
+              "final_url": "https://web.archive.org/web/20251006161947id_/http://cbcl.mit.edu/people/poggio/poggio-new.htm"
+            },
+            "status": 200,
+            "fetched_at": "2026-10-30T19:31:56+00:00",
+            "verifiedOriginalBytes": true,
+            "targetBound": true,
+            "boundTargets": [
+              "http://cbcl.mit.edu/people/poggio/poggio-new.htm"
+            ],
+            "persons": [
+              "Tomaso Poggio"
+            ],
+            "ownershipVerdicts": 0,
+            "sourceClassDecisions": 0
+          }
+        ],
+        "archivedObservation": {
+          "captureUrl": "https://web.archive.org/web/20251006161947id_/http://cbcl.mit.edu/people/poggio/poggio-new.htm",
+          "captureYear": 2025,
+          "currentLiveAccessClaim": false,
+          "fetchedAt": "2026-10-30T19:31:56+00:00"
+        }
+      },
+      "proposedNameFormReview": {
+        "form": "Tomaso A. Poggio",
+        "why": "Literal owned custom academic page prints canonical given name and surname with middle initial A. and explicit MIT roles. Newer named McGovern emeritus card concerns the same person; no canonical identity rename or owner-name waiver."
       }
     },
     {
@@ -5919,5 +6046,15 @@
   "wholeClassReworkComplete": false,
   "nativeSourceValidationPassed": false,
   "freshIndependentReviewRequired": true,
-  "schoolComplete": false
+  "schoolComplete": false,
+  "canonicalPiCount": 291,
+  "sourceRegisterRows": 292,
+  "canonicalAliasReconciliationRequired": true,
+  "canonicalAliasReconciliation": {
+    "obsoleteWebsiteKey": "Daniel Sanchez Martin",
+    "existingCanonicalKey": "Daniel Sanchez",
+    "sourceRowsStillReviewed": 292,
+    "candidateExpectedPiRows": 291,
+    "newIdentityMerge": false
+  }
 }

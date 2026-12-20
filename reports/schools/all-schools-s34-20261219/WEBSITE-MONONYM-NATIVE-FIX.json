@@ -6,7 +6,7 @@
   "change": "Only an exact alphabetic single-word registered canonical name may use its exact single-word reviewed page form. Multiword canonical names still need a multiword form carrying their registered surname. Explanation and contiguous literal source text remain required; caller still requires source author, website_found source quotes, exact original SHA and document URL.",
   "validation": {
     "before": "New six-case native verifier regression: canonical-mononym case failed, five guard cases passed.",
-    "after": "Entire tests/test_lab_websites.py passed, exit0, using private /dev/shm pytest temp. Targeted ruff and git diff checks pass.",
+    "after": "Entire tests/test_lab_websites.py passed, exit0, with private /dev/shm pytest temp. Native bin/atlas lint passed, all105 charters passed, and git diff checks passed. Python module invocation for ruff was unavailable; the native lint CLI uses the installed ruff executable.",
     "guardCases": [
       "wrong document URL",
       "changed original response bytes",
