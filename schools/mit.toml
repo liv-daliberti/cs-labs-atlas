@@ -18,6 +18,9 @@ ids_note = "OpenAlex /institutions?filter=openalex_id 2026-10-29: display name a
 
 [web]
 domains = ["mit.edu"]
+# Source-read CSAIL person cards include legacy numeric /user/ aliases.
+# Its /research/ group pages and people.csail personal sites remain eligible.
+profile_pages = ['^(?:www\.)?csail\.mit\.edu/(?:user/\d+|person/[^/]+)(?:/|$)']
 
 [affiliation]
 regex = 'massachusetts\s+institute\s+of\s+technology|\bmit\b|mit\.edu|csail'

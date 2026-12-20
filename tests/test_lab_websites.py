@@ -629,6 +629,26 @@ def test_individual_university_user_directory_has_personal_path_precedence():
                        domains=['mit.edu'], lists_members=True) == 'lab_site'
 
 
+def test_mit_charter_distinguishes_csail_cards_from_owned_sites(monkeypatch):
+    from pathlib import Path
+    import tomllib
+    import labpage_audit as LA
+    import school_config as SC
+    with (Path(__file__).resolve().parents[1] / 'schools' / 'mit.toml').open('rb') as stream:
+        charter = tomllib.load(stream)
+    monkeypatch.setattr(SC, '_cache', {'mit': charter})
+    monkeypatch.setattr(LA, 'PROFILE_PAGES', [])
+    LA.set_profile_pages('mit')
+    for url in ['http://www.csail.mit.edu/user/801',
+                'https://csail.mit.edu/user/1792',
+                'https://www.csail.mit.edu/person/daniel-jackson']:
+        assert 'selected_url_is_profile_card' in W.selection_gaps(url)
+    for url in ['https://www.csail.mit.edu/research/model-based-embedded-and-robotics-systems-group',
+                'https://people.csail.mit.edu/asolar/',
+                'https://csg.csail.mit.edu/Users/arvind/']:
+        assert 'selected_url_is_profile_card' not in W.selection_gaps(url)
+
+
 def test_faculty_cms_individual_research_output_is_not_a_homepage():
     import lab_websites as W
     assert 'selected_url_is_research_output' in W.selection_gaps('https://shi.buaa.edu.cn/wangzulin/en/lwcg/188339/content/22553.htm')
