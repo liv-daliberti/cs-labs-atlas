@@ -116,6 +116,22 @@ def apache_path_denial(status, body):
     return status == 403 and bool(APACHE_PERMISSION_403.search(body or b'') or APACHE_PERMISSION_MINIMAL.fullmatch(body or b''))
 
 
+IIS_PATH_403_HOSTS = {'personal.ntu.edu.sg'}   # owner 2026-12-20: one member folder's refusal must not close the whole staff-page host
+IIS_PATH_403 = re.compile(rb'(?s)<title>403 - Forbidden: Access is denied\.</title>.*You do not have permission to view this directory or page using the credentials that you supplied\.')
+IIS_PATH_403_BURST = 3
+
+
+def iis_path_denial(c, url, status, body):
+    """The stock IIS directory-permission 403 on a host the owner named: that folder is denied (recorded, never retried), the host stays open.
+    Three such folders count as a burst and close the host (owner exception 2026-11-14: "a 403/429 burst stops the host")."""
+    host = urllib.parse.urlsplit(url).netloc
+    if status != 403 or host not in IIS_PATH_403_HOSTS or not IIS_PATH_403.search(body or b''):
+        return False
+    n = c.execute('select count(*) from live where status=403 and url<>? and (url like ? or url like ?)',
+                  (url, f'https://{host}/%', f'http://{host}/%')).fetchone()[0]
+    return n + 1 < IIS_PATH_403_BURST
+
+
 def db_path(key):
     return P.data('school-captures.sqlite', key)
 
@@ -157,7 +173,7 @@ def _stored_path_denial(c, url, st, raw):
         st = t[0] if t else st
         if wayback_replay_challenge(url, st):
             return True
-    return path_denial(st, body)
+    return path_denial(st, body) or iis_path_denial(c, url, st, body)
 
 
 def cdx_rows(c, url, exact=True, frm='2016', to='2026', collapse='timestamp:6', status_200=True):
@@ -515,7 +531,7 @@ def live(c, url, refresh=False, same_origin=False, min_delay=0):
             body, st, ct = repr(e).encode(), -1, None
         transport_status = st
         _last[host] = time.time()
-        if st in (401, 403, 429) and not path_denial(st, body):
+        if st in (401, 403, 429) and not path_denial(st, body) and not iis_path_denial(c, url, st, body):
             block(c, host, f'HTTP {st} access refusal at {url}')
         if st in (200, 403, 429, 503) and CHALLENGE.search(body[:20000].decode('utf-8', 'replace')):
             if not wayback_replay_challenge(url, st):

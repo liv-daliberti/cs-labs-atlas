@@ -98,7 +98,13 @@
    "ruling": "Owner ruling 2026-11-14 (AskUserQuestion, relayed by the coordinator): finite exception for NTU's own people/research hosts limited to faculty and lab MEMBER pages. After the robots.txt answers below, owner: 'Rule the error responses as \"no rules\" ... Its no rules'.",
    "conditions": "one fetcher, 3 s spacing per host, only pages of PIs in the NTU census (pis.json), student names/roles/dates only: no profile/ORCID/email/phone fields stored or used, emails stripped, shared-FS I/O light, no bot-challenge or WAF bypass, no proxies, periods kinds 1-3 only",
    "tool": "tools/labpage_audit.py",
-   "code": "tools/school_web.robots_ruled_hosts / robots_ruled_no_rules; lpcap.NO_RULES_BY_RULING. Only a robots.override entry in this file relaxes anything, only for its host, and only for a 405 or a short 200 HTML page with no robots line; a real robots.txt, 403/429/5xx or a challenge is never overridden."
+   "code": "tools/school_web.robots_ruled_hosts / robots_ruled_no_rules; lpcap.NO_RULES_BY_RULING. Only a robots.override entry in this file relaxes anything, only for its host, and only for a 405 or a short 200 HTML page with no robots line; a real robots.txt, 403/429/5xx or a challenge is never overridden.",
+   "path_403_ruling": {
+    "date": "2026-12-20",
+    "by": "owner",
+    "ruling": "lift the host block that one member folder's 403 caused: the stock IIS directory-permission page denies that folder only (recorded, never retried); three such folders close the host",
+    "code": "tools/school_web.py iis_path_denial"
+   }
   },
   {
    "host": "dr.ntu.edu.sg",
