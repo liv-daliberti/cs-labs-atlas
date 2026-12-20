@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T12:25:54.512287+00:00",
+  "writtenAt": "2026-12-20T12:27:40.343214+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 220,
-  "unreadRows": 72,
-  "privateProposals": 154,
-  "readRowsWithSourceFollowups": 66,
+  "sourceContextsActuallyRead": 230,
+  "unreadRows": 62,
+  "privateProposals": 161,
+  "readRowsWithSourceFollowups": 69,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -3075,7 +3075,121 @@
           }
         ]
       }
+    },
+    {
+      "name": "Richard Linares",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "ARCLab is led by Prof. Richard Linares.",
+      "notes": "Actual department-hosted ARCLab root names MIT Astrodynamics/Space Robotics/Controls Lab and Linares as leader. Explicit own-group heading/owner supports lab_site despite department hosting; visiting/student People links are not automatically audited membership.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "3e96f9a8682fd1cc",
+      "sourceSha256": "ccfc36fa55fdc27f0c5a6155caf74590ebbe8d3a76fd2303523c30a322cf04b0",
+      "sourceUrl": "https://aeroastro.mit.edu/arclab/"
+    },
+    {
+      "name": "Robert Berwick",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Robert C. Berwick Professor of Computational Linguistics",
+      "notes": "Actual dedicated berwick.mit.edu custom school host names Berwick/MIT and research group context. Native dedicated-host rule supports lab_site rather than homepage, independently of whether an actual member roster is present. Selected Student Theses is not itself an actual current roster or new admission.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "ce1e9f7abeb94ae4",
+      "sourceSha256": "391ef9127418766a017dda1db3376b3c4222050e78fd572dc51b0485f5338d31",
+      "sourceUrl": "https://berwick.mit.edu/"
+    },
+    {
+      "name": "Robert M. Freund",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Robert Freund is the Theresa Seley Professor in Management Science",
+      "notes": "Actual shared Sloan personal faculty root names Robert M. Freund/MIT and personal biography/teaching navigation, not an owned group/member list. Shared-host rule corrects lab_site to homepage. Source explicitly distinguishes Daniel Freund as a different colleague; do not merge them by surname.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "966e64d254a3f46c",
+      "sourceSha256": "9df69eba0e655e10d598328b93f3f06b3f745c472e2b59f0e0667fb441980df1",
+      "sourceUrl": "https://mitmgmtfaculty.mit.edu/rfreund/"
+    },
+    {
+      "name": "Robert Miller",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Rob Miller holds the title Distinguished Professor of Computer Science at MIT",
+      "notes": "Actual people.csail.mit.edu/rcm personal source uses Rob Miller and MIT EECS/CSAIL context, with older administrative roles historical. Personal-path homepage supported with actual two-word source name form Rob Miller; no identity rename/merge or current administrative term inferred.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "35d9b726c0a429a0",
+      "sourceSha256": "83726e7de6ce4ad3b7d41efd005dcad8ee974ac74d41c2e89f07b120584fcd93",
+      "sourceUrl": "https://people.csail.mit.edu/rcm/",
+      "proposedNameFormReview": {
+        "form": "Rob Miller",
+        "why": "Actual named personal people.csail/rcm page consistently uses Rob Miller and states MIT EECS/CSAIL professorship; existing official EECS /people/rob-miller/ lead binds this form. Website name matching only, no identity rename/merge."
+      }
+    },
+    {
+      "name": "Robert Morris",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Robert Morris Professor",
+      "notes": "Actual numeric CSAIL/user972 institution card names Morris/MIT and Related Links Website. Need actual href and original named owned source before replacing card, retaining PDOS/shared project context without sole-lab or group-member completeness claims.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "85c6bb37ecafb621",
+      "sourceSha256": "f52ba0a75f0dfe60ed936f45d8ba8a6b485eb89bf7fad3980bd8d6cd00bcf94b",
+      "sourceUrl": "http://www.csail.mit.edu/user/972"
+    },
+    {
+      "name": "Roger Levy",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "I am Professor in the Department of Brain and Cognitive Sciences",
+      "notes": "Actual /~rplevy personal source identifies MIT BCS professor/Computational Psycholinguistics Lab director and separate Faculty Chair2025–2027 role. Personal-path homepage precedence applies; preserve dated leadership scope/prior UCSD role without changing academic home or admission.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "8e4a26b989c4d336",
+      "sourceSha256": "9fc0d9cdab0631d89551943f351a02c598ba66b98d9e593bdda3579a3ee36889",
+      "sourceUrl": "https://www.mit.edu/~rplevy/"
+    },
+    {
+      "name": "Roger Mark",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Director: Prof. Roger Mark",
+      "notes": "Read complete short LCP About original through contact footer, which explicitly names Prof. Roger Mark as director and MIT. Own laboratory heading/dedicated host support lab_site; source-dated leadership preserved without inferring all listed projects/students currently active or admission.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "e50b18c9c5eb9530",
+      "sourceSha256": "a8bac4a58ef865259b86a9cf8a4bf38b16da69c7af042186d1a5e08ee333c094",
+      "sourceUrl": "https://lcp.mit.edu/about"
+    },
+    {
+      "name": "Ron Weiss",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "The Boss Prof. Ron Weiss Principal Investigator",
+      "notes": "Read beyond long Weiss Lab project opening to named PI block identifying Ron Weiss and MIT BE/EECS with Synthetic Biology Center director role. Own lab title/PI support lab_site rather than homepage; graduate origin at MIT and later faculty return remain distinct, no period/primary-home updates.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "d191a7810dc961e1",
+      "sourceSha256": "1645fe61f14051705b3fc01cfc5c14067cbbec0bb805b63ff59223c2a60a212e",
+      "sourceUrl": "https://weiss-lab.mit.edu/"
+    },
+    {
+      "name": "Ronald Rivest",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Ronald L. Rivest Institute Professor",
+      "notes": "Actual numeric CSAIL/user1294 is an institution PI card rather than owned homepage. Need exact Website/own-site anchor and named cached original. Review limited to name, Institute Professor/EECS/CSAIL appointment and site hosting; no cryptographic algorithms, cryptanalysis, research papers or mathematical security investigated.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "1b4fb9242d531550",
+      "sourceSha256": "836748a78d5cb061465ae503238deccc18ffcfba0e63ca0019fcbc0f28142371",
+      "sourceUrl": "http://www.csail.mit.edu/user/1294"
+    },
+    {
+      "name": "Ronitt Rubinfeld",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "PI Core/Dual Ronitt Rubinfeld Professor",
+      "notes": "Actual numeric CSAIL/user896 institution card identifies Rubinfeld/MIT EECS/CSAIL. Need actual Website/own-group href and named cached owned original before homepage replacement; historical Cornell/NEC/prior academic roles remain dated, with no mathematical/algorithm/hardness investigation.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "a968d1f44dbfe981",
+      "sourceSha256": "8866f24f2906ec0b6026ee8adeebe5de77e859adcd9608b7d68885a4acd366e1",
+      "sourceUrl": "http://www.csail.mit.edu/user/896"
     }
   ],
-  "limitation": "Partial private source-reading notes only: 220 of292 contexts read,72 unread,154 private proposals and66 source/final-authoring followups. Proposals still need final native source-ladder/classification validation. No canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
+  "limitation": "Partial private source-reading notes only: 230 of292 contexts read,62 unread,161 private proposals and69 source/final-authoring followups. Proposals still need final native source-ladder/classification validation. No canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
 }
