@@ -982,6 +982,11 @@ def archived_official_links(school, doc):
     return doc
 
 
+def archived_original(url):
+    """The address an archived copy was taken from; any other URL unchanged."""
+    return re.sub(r'^https?://web\.archive\.org/web/\d+(?:[a-z]{2}_)?/', '', url or '')
+
+
 def official_homepage_fallback(school, doc):
     """Owner-delegated choice (coordinator, 2026-11-10, HKUST; reversible): a website whose URL no official link reaches is replaced by the official personal page the
     department profile itself links ('Personal Webpage', a school_profile_link check) when a stored 200 capture of that exact page exists. The earlier selection (a lab
@@ -1005,6 +1010,8 @@ def official_homepage_fallback(school, doc):
                 continue
             if chk['url'].rstrip('/') == r_url.rstrip('/'):
                 continue   # the rejected or already-selected site itself
+            if not rejected and r_url.startswith('https://web.archive.org/web/') and normalized_link(archived_original(r_url)) == normalized_link(chk['url']):
+                continue   # the selection is an archived copy of the very address the profile links (UBC Servati: the live page is a browser check)
             if selection_gaps(chk['url']):
                 continue   # a profile card the profile links ('Faculty Webpage' -> people.ece.uw.edu/ostendorf/, UW 2026-11-23) is never the fallback
             if any(c.get('source') == 'meta_refresh_target' and c.get('result') == 'ok' and normalized_link(c.get('on')) == normalized_link(chk['url'])

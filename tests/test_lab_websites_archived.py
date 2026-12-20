@@ -25,3 +25,16 @@ def test_missing_archive_url_is_skipped_without_creating_a_link(tmp_path, monkey
     out = W.archived_official_links('u', {'labs': [row]})['labs'][0]
     assert out['official_link_status'] == 'recorded'
     assert out['official_link_evidence'][0]['source_sha256'] == 'c' * 64
+
+
+def test_an_archived_copy_of_the_linked_address_is_not_replaced_by_the_live_page(monkeypatch):
+    live = 'http://feel.ece.school.edu/'
+    link = dict(source='school_profile_link', url=live, on='http://ece.school.edu/ada', result='listed', at='2026-12-19')
+    monkeypatch.setattr(W, 'stored_captures', lambda school, urls: {live: dict(sha256='d' * 64)})
+
+    def run(url):
+        row = dict(pi='Ada Example', coverage='website', url=url, sha256='a' * 64, checks=[link])
+        return W.official_homepage_fallback('u', {'labs': [row]})['labs'][0]['url']
+    archived = 'https://web.archive.org/web/20241219043752id_/https://feel.ece.school.edu/'
+    assert run(archived) == archived
+    assert run('https://web.archive.org/web/20241219043752id_/https://other.school.edu/') == live   # another site is still replaced
