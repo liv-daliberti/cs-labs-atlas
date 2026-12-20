@@ -6306,6 +6306,64 @@
   "case_id": "Mark Pauly|epfl_person_d4d222854f53f92feeea|ext:epfl:minh-dang|thesis-metadata-identity"
  },
  {
+  "school": "epfl",
+  "scope": "within_lab",
+  "pi": "Martin Jaggi",
+  "a": [
+   "epfl_person_ae1e3006a00e0c50f78d",
+   "Mario Paulo Drumond Lages De Oliveira"
+  ],
+  "b": [
+   "ext:epfl:mario-drumond",
+   "Mario Drumond"
+  ],
+  "verdict": "same_person",
+  "canonical_name": "Mario Paulo Drumond Lages De Oliveira",
+  "reason": "Own MLO MarioDrumond link points to exact formal record280118. Its original MARC035280118/DOI10265 gives full authorDrumondLagesDeOliveira,MarioPaulo/SCIPER243976, EPFL2020 and Jaggi/Falsafi directors; owned PI full-name2020 alumni anchor links the same DOI. Merge only these two within-Jaggi records. No name-only/global identity or degree-conferral inference.",
+  "evidence": [
+   {
+    "url": "https://www.epfl.ch/labs/mlo/team/",
+    "sha256": "b45cf8ff8172f7f1462e853a3a67fd0b25af1a4a5103bf2acc7f1dfa22ec19ad",
+    "quote": "Mario Drumond"
+   },
+   {
+    "url": "https://people.epfl.ch/martin.jaggi?lang=en",
+    "sha256": "1c9a9a580764fdbc98a9ba4c62d4725cd11799642f12842bb3f9c6783c73951b",
+    "quote": "Mario Paulo Drumond Lages De Oliveira (2020)"
+   },
+   {
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+    "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+    "quote": "<datafield tag=\"024\" ind1=\"7\" ind2=\" \">\n        <subfield code=\"2\">doi</subfield>\n        <subfield code=\"a\">10.5075/epfl-thesis-10265</subfield>\n    </datafield>"
+   },
+   {
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+    "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+    "quote": "<datafield tag=\"035\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">280118</subfield>\n    </datafield>"
+   },
+   {
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+    "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+    "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2020</subfield>\n    </datafield>"
+   },
+   {
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+    "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+    "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Drumond Lages De Oliveira, Mario Paulo</subfield>\n        <subfield code=\"g\">243976</subfield>\n    </datafield>"
+   },
+   {
+    "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/160300",
+    "sha256": "577b14532fd91ed0f6a671a5ce118610b057dfed73f115b42ed4036906b413c5",
+    "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Jaggi, Martin</subfield>\n        <subfield code=\"g\">276449</subfield>\n    </datafield>"
+   }
+  ],
+  "proposal_sha256": "eb9f5ee09e675de103a3b2a45b2e4bf2ccca9019bb8c9fdad2047e86d6536295",
+  "independent_review_sha256": "bd3824259f632e40dc448b43e15265c555c0eceb23284c867608a343e9219f72",
+  "reviewed_by": "codex-epfl-v2-recall-review-20261220",
+  "reviewed_on": "2026-12-20T17:26:02.196028+00:00",
+  "case_id": "Martin Jaggi|epfl_person_ae1e3006a00e0c50f78d|ext:epfl:mario-drumond|R9-formal-thesis-identity"
+ },
+ {
   "school": "oxford",
   "pi": "Yarin Gal",
   "a": [
