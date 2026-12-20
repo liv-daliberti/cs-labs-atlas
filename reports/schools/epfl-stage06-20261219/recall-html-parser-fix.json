@@ -1,0 +1,18 @@
+{
+  "school": "epfl",
+  "source_url": "https://people.epfl.ch/andreas.burg",
+  "source_sha256": "e40c4349636c7706839e345f1c04c1b59bddc299fbf29cc176a9928cf77538ce",
+  "cause": "The hidden-script regex treated an empty self-closing SVG script as an opening HTML script, discarding the following Teaching and PhD roster until a footer end tag.",
+  "change": "Normalize only empty script elements inside SVG before removing real hidden blocks in both recall text readers.",
+  "verification": {
+    "affected_source_profile_quotes_recovered": true,
+    "all_frozen_patch_source_quotes_checked": 113,
+    "issues": 0,
+    "pytest_files": [
+      "tests/test_student_recall.py",
+      "tests/test_student_recall_name_match.py"
+    ],
+    "pytest_passed": 152
+  },
+  "qualification": "No threshold, seed-selection, source hash, name-match or independent-review requirement changed."
+}
