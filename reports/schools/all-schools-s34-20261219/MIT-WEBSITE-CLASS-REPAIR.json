@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T10:28:30.321429+00:00",
+  "writtenAt": "2026-12-20T10:33:00.934235+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 5,
-  "unreadRows": 287,
-  "privateProposals": 3,
-  "readRowsWithSourceFollowups": 2,
+  "sourceContextsActuallyRead": 10,
+  "unreadRows": 282,
+  "privateProposals": 7,
+  "readRowsWithSourceFollowups": 3,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -65,7 +65,64 @@
       "sourceRegisterFingerprint": "ac0dc162fef06bd3",
       "sourceSha256": "624a83bff77f114dbb6b0ca167c08c11d81228e09597dac51928c3604dd28d11",
       "sourceUrl": "https://mcube.mit.edu/"
+    },
+    {
+      "name": "Aleksander Mądry",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "quote": "Homepage: Aleksander Mądry",
+      "notes": "Verified original50edc309 text contains only the named homepage title. Actual HTML metadata redirects to https://madry.mit.edu; this target is not present in bounded MIT capture caches. Do not certify wrapper/redirect title as a readable full website or infer a group from it; target requires ordinary native permission/source collection. No requests or access bypass performed.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "b9d736591886fabd",
+      "sourceSha256": "50edc3091213fe79091abc6c8cbf3f7d46cbfa7043537ac0c9a124677dbf7f3a",
+      "sourceUrl": "http://people.csail.mit.edu/madry/"
+    },
+    {
+      "name": "Alessandro Bonatti",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Alessandro Bonatti Welcome to my webpage!",
+      "notes": "Actual source title is MIT Sloan faculty personal website and named biography says Professor of Applied Economics at MIT Sloan. Correct shared-host-only lab inference using native classifier fix2a05283a6; own-page evidence does not assert that no separate group site could exist.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "ce7568c3efa47611",
+      "sourceSha256": "5177f39c33bc1d438eff963813c22fbad20a1e285b551860c802386cb28f2690",
+      "sourceUrl": "https://mitmgmtfaculty.mit.edu/abonatti/"
+    },
+    {
+      "name": "Alex Pentland",
+      "outcome": "private_proposal",
+      "selectedKind": null,
+      "proposedReasonCode": "host_blocked_by_robots",
+      "quote": "Alex Pentland, PhD Professor Post-Tenure of Media Arts and Sciences",
+      "notes": "Actual catalog names the post-tenure appointment. Separately read native school-captures.sqlite robots row: web.media.mit.edu HTTP200 expressly names OAI/ChatGPT/Claude agents and Disallow: /. Preserve exact-host access restriction with source/date; this is not global absence of an academic homepage, not a retirement/departure endpoint and not permission to fetch an alternate route.",
+      "nativePolicySupplement": "pentland-native-policy-supplement.json",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "9aa2338473d0744b",
+      "sourceSha256": "4142158d88249aa9918d9d9a2f72c385b3eaf2a7f667cfb16b4924bd76488de7",
+      "sourceUrl": "https://catalog.mit.edu/schools/architecture-planning/media-arts-sciences/"
+    },
+    {
+      "name": "Alexander Rakhlin",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Sasha Rakhlin Professor @ MIT",
+      "notes": "Actual named owned MIT/~rakhlin homepage gives MIT professor, IDSS/BCS/LIDS context and own research-group description. Personal-path precedence remains PI homepage even with Lab navigation/group content. No new primary appointment or advising/output completeness is inferred.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "290ebe3c6911bc1b",
+      "sourceSha256": "a41d593bf53c0f92c6ae3f077cb2bd684de9f8b04e6a02e4d62c3d27b822a296",
+      "sourceUrl": "https://www.mit.edu/~rakhlin/"
+    },
+    {
+      "name": "Alexandre Jacquillat",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Alexandre Jacquillat - MIT Personal Faculty",
+      "notes": "Actual MIT Personal Faculty title and named MIT Sloan professor biography establish personal academic homepage on the shared Sloan host. Correct lab-site classification from shared-host heuristic. Faculty-director and prior-CMU text remains qualified; no new rank, institution or period decision.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "0ab04f07e5efd2eb",
+      "sourceSha256": "e9bc4be6fa1829d21ec687a6482178e28b0074a95b7703313b985b7c33479543",
+      "sourceUrl": "https://mitmgmtfaculty.mit.edu/ajacquillat/"
     }
   ],
-  "limitation": "Initial private source-reading notes only. All remaining287 rows are unread; two read rows need more source work. Whole class and fresh independent audit remain open."
+  "limitation": "Initial private source-reading notes only. All remaining282 rows are unread; three read rows need more source work. Seven proposals have no canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
 }
