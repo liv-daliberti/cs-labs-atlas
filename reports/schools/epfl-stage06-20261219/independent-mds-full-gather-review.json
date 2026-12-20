@@ -1,0 +1,365 @@
+{
+  "school": "epfl",
+  "proposal": {
+    "file": "proposed-mds-consolidated-scientific-repairs.v1.json",
+    "sha256": "15f3ba445f4a3a5e50b4015aeb65695d166c379e9313c612060224ca0b46b10a"
+  },
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "reviewed_on": "2026-12-20T19:52:54.079159+00:00",
+  "independently_executed": true,
+  "method": "Reviewer-owned wrapper invokes actual census initialization and students.gather against frozen R11native/virtual new corrections;checks all1590guards,all7completepostimages including exact role/year/type/source objects and core provenance,all4905unaffected FULLcurrentR11rows,and stops before native output/source recapture.",
+  "scientific_inputs_changed": false,
+  "native_written": false,
+  "issues": [],
+  "preimage_checks": [
+    {
+      "case_id": "Emmanuel Abbé|epfl_person_33c88fa08df08b115bd9|R12-consolidated-correction",
+      "matched": true,
+      "expected": "36448f78577fa73bd6c43f1bbfd1c8a77bcf5b54fb3303932754d96bb42062dc",
+      "actual": "36448f78577fa73bd6c43f1bbfd1c8a77bcf5b54fb3303932754d96bb42062dc"
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:dorina-thanou|R12-consolidated-correction",
+      "matched": true,
+      "expected": "ed31388cdb553045b60545ce7e76a40943409853f52ade49470be7c681af4bbd",
+      "actual": "ed31388cdb553045b60545ce7e76a40943409853f52ade49470be7c681af4bbd"
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:elena-grigorescu|R12-consolidated-correction",
+      "matched": true,
+      "expected": "62ae7b753ca669c707888a885dc2140d470d87914d0900b0899ea3feb0bc3de4",
+      "actual": "62ae7b753ca669c707888a885dc2140d470d87914d0900b0899ea3feb0bc3de4"
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:enric-boix|R12-consolidated-correction",
+      "matched": true,
+      "expected": "0e6796e49ccd88abff90901be5c2c916d4b5983cd93ade13bf1d0b7f68e33ca9",
+      "actual": "0e6796e49ccd88abff90901be5c2c916d4b5983cd93ade13bf1d0b7f68e33ca9"
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:jan-hazla|R12-consolidated-correction",
+      "matched": true,
+      "expected": "62aacda25514fcd5f0b76151389f53b936cd266ef97983e0ed621fe9c93e2de1",
+      "actual": "62aacda25514fcd5f0b76151389f53b936cd266ef97983e0ed621fe9c93e2de1"
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:nathan-srebro|R12-consolidated-correction",
+      "matched": true,
+      "expected": "d317f93c7974733a6ab3e467c7a827447d2c20668a6334cd47d859d37dbc9d07",
+      "actual": "d317f93c7974733a6ab3e467c7a827447d2c20668a6334cd47d859d37dbc9d07"
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:rapha-l-jean-berthier|R12-consolidated-correction",
+      "matched": true,
+      "expected": "0e3cb3467b5f01ae55b5655151c946473eceae2fdd148b2c2bdc80fc5a0f0d94",
+      "actual": "0e3cb3467b5f01ae55b5655151c946473eceae2fdd148b2c2bdc80fc5a0f0d94"
+    }
+  ],
+  "all_exact_postimages_verified": true,
+  "all_new_memberships_verified": true,
+  "exact_new_relation_role_year_source_assertions": true,
+  "execution": {
+    "snapshot_commit": "ad2118a7cc0020a400296539e3e844a48e7f856e",
+    "slurm_job": "33033090",
+    "review_script_sha256": "55d51cd265821c6c472a3a493e1800f059331683fb81db2c3645297ff4233a28",
+    "resources": {
+      "cpus": 2,
+      "memory": "8G",
+      "time_limit": "00:45:00",
+      "sbatch_test_only_passed": true,
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:51",
+      "peak_RSS": "4936412K"
+    },
+    "scheduler_proof_binding": {
+      "file": "independent-mds-actual-gather-scheduler-proof.txt",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-mds-actual-gather-scheduler-proof.txt",
+      "sha256": "1b200895bd35476ff0772117a35456cf75436ff85940041c525bfb828c57356a"
+    },
+    "log_binding": {
+      "file": "independent-mds-actual-gather-33033090.log",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-mds-actual-gather-33033090.log",
+      "sha256": "d6532783d27c59f21d4beec577865d168190f071bf96408a8aab253fffd943b8"
+    },
+    "reviewer_script_binding": {
+      "file": "independent-mds-actual-gather-check.py",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-mds-actual-gather-check.py",
+      "sha256": "55d51cd265821c6c472a3a493e1800f059331683fb81db2c3645297ff4233a28"
+    },
+    "slurm_script_binding": {
+      "file": "independent-mds-actual-gather.slurm",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-mds-actual-gather.slurm",
+      "sha256": "e1a501fe72cd9447b9fe884aa6d5c75ce8592a5564abe358a4b1c2da07af0073"
+    }
+  },
+  "actual_pre_correction_member_count": 4942,
+  "retained_and_new_preimage_guards_verified": 1590,
+  "complete_postimage_checks": [
+    {
+      "case_id": "Emmanuel Abbé|epfl_person_33c88fa08df08b115bd9|R12-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "53b2103f93e5054a4744f902977e8022b0e57f4ef7b6eed9ad56e1273eaaef63",
+      "roles": [
+        "visitor"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "visitor",
+          "years": [],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/mds/members/",
+              "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+              "quote": "Min Ye"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:dorina-thanou|R12-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "3a97136f6f8c019bc6e767d5cda4808197d9638d4d91789c315f61d8cda6cf11",
+      "roles": [
+        "postdoc",
+        "member"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "postdoc",
+          "years": [
+            2021,
+            2024
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/mds/members/",
+              "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+              "quote": "Dorina Thanou, Postdoc 04.2021 – 03.2024, now at EPFL"
+            },
+            {
+              "url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+              "sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+              "quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91"
+            }
+          ]
+        },
+        {
+          "type": "researched_membership",
+          "role": "member",
+          "years": [
+            2025
+          ],
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20250108134259id_/https://www.epfl.ch/labs/mds/members/",
+              "sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+              "quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91"
+            }
+          ],
+          "student_period_unproven": true
+        }
+      ]
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:elena-grigorescu|R12-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "e1a1f997ffbeeda0d075d1995414605c21a985bc18d0e12f6fb6d811e8497c37",
+      "roles": [
+        "visitor"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "visitor",
+          "years": [
+            2019,
+            2020
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/mds/members/",
+              "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+              "quote": "Elena Grigorescu, 08.2019 – 02.2020"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:enric-boix|R12-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "ad393cd3457f3a593a1dded4800b6dd364e62a9ccf318c2f84cc49a148ddfd3e",
+      "roles": [
+        "visitor"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "visitor",
+          "years": [
+            2022
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/mds/members/",
+              "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+              "quote": "Enric Boix, 01 – 02. 2022 , 06 – 07.2023"
+            }
+          ]
+        },
+        {
+          "type": "researched_membership",
+          "role": "visitor",
+          "years": [
+            2023
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/mds/members/",
+              "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+              "quote": "Enric Boix, 01 – 02. 2022 , 06 – 07.2023"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:jan-hazla|R12-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "0d88d88f7608b5b9e9c21ba99c5f84778200e51f8022678a339b9961d24fdce7",
+      "roles": [
+        "postdoc"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "postdoc",
+          "years": [
+            2019,
+            2022
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/mds/members/",
+              "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+              "quote": "Jan Hazla, Postdoc 10.2019 – 03.2022, now at AIMS Rwanda, Kigali"
+            },
+            {
+              "url": "https://web.archive.org/web/20210301192912id_/https://www.epfl.ch/labs/mds/members/",
+              "sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+              "quote": "Jan Hazla Position Scientist Office MA C2 543 [email protected] +41 21 693 58 36"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:nathan-srebro|R12-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "e086959c0731d6a90da369396d40777c1084506e5932664c573fd449b47b405b",
+      "roles": [
+        "visitor"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "visitor",
+          "years": [
+            2020,
+            2021
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/mds/members/",
+              "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+              "quote": "Nathan Srebro, 09.2020 – 01.2021"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:rapha-l-jean-berthier|R12-consolidated-correction",
+      "exact_complete_postimage": true,
+      "postimage_sha256": "119fa075c038e11f342fac2f6631765bc4132a9141e55b91dbe39f4ae5788496",
+      "roles": [
+        "postdoc"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "role": "postdoc",
+          "years": [
+            2021,
+            2024
+          ],
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/mds/members/",
+              "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+              "quote": "Raphaël Jean Berthier, Postdoc 10.2021 – 01.2024, now Tenure-track researcher at Inria Sorbonne"
+            },
+            {
+              "url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+              "sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+              "quote": "Raphaël Jean Berthier Position Scientist Office MA C2 553 [email protected] +41 21 693 58 36"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "raw_preimages": 4942,
+    "baseline_members": 4912,
+    "guarded_corrections": 7,
+    "within_lab_merges": 0,
+    "scope_drops": 0,
+    "new_people": 0,
+    "eligible_new_students": 0,
+    "post_correction_members": 4912,
+    "unaffected_members_verified_byte_equivalent": 4905
+  },
+  "bound_scientific_and_native_inputs_unchanged_after": true,
+  "author": "codex-epfl-stage06-20261219",
+  "raw_execution_description_qualification": "Raw wrapper inherited an R10text label in method only;actual data and all checks are hash-bound currentR11students7c73702f...,as verified before/afterexecution.",
+  "decision": "approve_independent_read_only_actual_full_gather_replay",
+  "independent_approval": true,
+  "independent_raw_execution_receipt_binding": {
+    "file": "independent-mds-actual-gather-execution.json",
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-mds-actual-gather-execution.json",
+    "sha256": "6175b7e7086693469b6dd89146e45f7adeb50ce0cb168fcbf9276695423be942"
+  },
+  "root_receipt_binding": {
+    "file": "mds-seven-case-actual-full-gather.json",
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/mds-seven-case-actual-full-gather.json",
+    "sha256": "93080a65cc5688b4641006dac73e1f209431a21408530457584e925a977ff912"
+  },
+  "focused_tests": {
+    "passed": 64,
+    "failed": 0,
+    "snapshot": "ad2118a7cc0020a400296539e3e844a48e7f856e",
+    "files": [
+      "tests/test_conditional_student_corrections.py",
+      "tests/test_student_link_role_dates.py"
+    ],
+    "scope": "Actual corrected identity-preserving unknown-timevisitor,no student-paper link,currentPhD false;7negative role/type/guard/source/hash/quote cases;existing role/date/source safeguards.",
+    "log_binding": {
+      "file": "independent-mds-actual-gather-33033090.log",
+      "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-mds-actual-gather-33033090.log",
+      "sha256": "d6532783d27c59f21d4beec577865d168190f071bf96408a8aab253fffd943b8"
+    }
+  },
+  "exact_assertions": [
+    "All1590retained/new whole-member guards pass in real gather order.",
+    "Every7target full row equals oldR11row plus exact approvedscientific fields and standard correction provenance append.",
+    "Every relation object compared without truncating type,role,years,sourceURL/SHA/quote or student_period_unproven.",
+    "All4905outside-target fullnative rows and complete memberkeysets are unchanged;4912total.",
+    "No scientific/native/audit output written;all bound inputhashes unchanged."
+  ],
+  "qualification": "Independent replay/functionalverification only;source approval is separate and no finalprecision/recallverdict is carried."
+}

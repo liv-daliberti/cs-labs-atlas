@@ -1,0 +1,689 @@
+{
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "reviewer_session": "codex-epfl-v2-recall-review-20261220",
+  "reviewed_on": "2026-12-20T19:51:06.074187+00:00",
+  "proposal": {
+    "file": "proposed-mds-consolidated-scientific-repairs.v1.json",
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/proposed-mds-consolidated-scientific-repairs.v1.json",
+    "sha256": "15f3ba445f4a3a5e50b4015aeb65695d166c379e9313c612060224ca0b46b10a"
+  },
+  "draw_binding": {
+    "file": "mds-seven-case.fresh-check.draw.json",
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/mds-seven-case.fresh-check.draw.json",
+    "sha256": "c8fe93f093a12ffbfd3b66e3b0b6e6bbe787ab4866b2808d7ec17051beb9869a"
+  },
+  "draw_method": "Independently recomputed complete sorted correction population,defaultSHA-derived seed and everysample object. Population7means all7cases,not a fictitious20.",
+  "seed": 18401992226784677691,
+  "population": "ff61026ead000f3ba1295aaf6225daedb5a981193d86bd376a863e83033fa391",
+  "population_size": 7,
+  "population_sha256": "ff61026ead000f3ba1295aaf6225daedb5a981193d86bd376a863e83033fa391",
+  "sample_size": 7,
+  "sample_hash": "4b032a321647113960efbedd86f126f248e767d12daa8e91978cebd4af348ecb",
+  "sample_case_ids": [
+    "Emmanuel Abbé|ext:epfl:nathan-srebro|R12-consolidated-correction",
+    "Emmanuel Abbé|epfl_person_33c88fa08df08b115bd9|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:jan-hazla|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:rapha-l-jean-berthier|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:dorina-thanou|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:enric-boix|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:elena-grigorescu|R12-consolidated-correction"
+  ],
+  "case_verdicts": [
+    {
+      "sample_index": 0,
+      "case_id": "Emmanuel Abbé|ext:epfl:nathan-srebro|R12-consolidated-correction",
+      "pi": "Emmanuel Abbé",
+      "name": "Nathan Srebro",
+      "verdict": "pass",
+      "membership_error": 0,
+      "role_year_error": 0,
+      "doubtful_membership": false,
+      "doubtful_role_year": false,
+      "finding": "Own09.2020–01.2021visit supports the missing2021endpoint. Existing2020was not false.",
+      "own_source_handchecks": [
+        {
+          "name": "Nathan Srebro",
+          "quote": "Nathan Srebro, 09.2020 – 01.2021",
+          "section": "Visitors",
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+        }
+      ],
+      "owner_context": {
+        "name": "Emmanuel Abbé",
+        "literal_role": "Full Professor",
+        "section": "Head of Laboratory",
+        "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+      },
+      "exact_correction": {
+        "school": "epfl",
+        "pi": "Emmanuel Abbé",
+        "student": "ext:epfl:nathan-srebro",
+        "action": "replace_relations",
+        "expected_member_sha256": "d317f93c7974733a6ab3e467c7a827447d2c20668a6334cd47d859d37dbc9d07",
+        "reason": "Native2020is a supported subset,not a source-proven false membership. Own09.2020–01.2021period additionally supports2021.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/mds/members/",
+            "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+            "quote": "Nathan Srebro, 09.2020 – 01.2021"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visitor",
+            "years": [
+              2020,
+              2021
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Nathan Srebro, 09.2020 – 01.2021"
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "visitor"
+        ],
+        "source_holds": [
+          {
+            "source_facts": {
+              "file": "independent-r11-mds-visitor-date-source-facts.json",
+              "sha256": "bbdc70775101816e9811559f87ae5ee10fa96a121b5f4d6702268098753091eb"
+            },
+            "name": "Nathan Srebro",
+            "classification": "source_positive_missing_endpoint_not_false_existing_2020",
+            "qualification": "Native2020is a supported subset,not a source-proven false membership. Own09.2020–01.2021period additionally supports2021.",
+            "episode_qualifications": [
+              "Explicit own visit period September2020–January2021;2021is a supported missing endpoint,not a capture year."
+            ]
+          }
+        ]
+      },
+      "before_guard_verified": true,
+      "existing_same_lab_identity_preserved": true,
+      "source_currentness_and_date_qualification": "Person-local printed period or actual scoped current card supplies time;plain historical list capture doesnot. No destination/employer year borrowed."
+    },
+    {
+      "sample_index": 1,
+      "case_id": "Emmanuel Abbé|epfl_person_33c88fa08df08b115bd9|R12-consolidated-correction",
+      "pi": "Emmanuel Abbé",
+      "name": "Min Ye",
+      "verdict": "pass",
+      "membership_error": 0,
+      "role_year_error": 0,
+      "doubtful_membership": false,
+      "doubtful_role_year": false,
+      "finding": "Positive historical visitor association retained with years[];neither capture years nor absence is asserted. Undated canonical visitor is not a student/PhD or advising episode.",
+      "own_source_handchecks": [
+        {
+          "name": "Min Ye",
+          "quote": "Min Ye",
+          "section": "Visitors",
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+        }
+      ],
+      "owner_context": {
+        "name": "Emmanuel Abbé",
+        "literal_role": "Full Professor",
+        "section": "Head of Laboratory",
+        "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+      },
+      "exact_correction": {
+        "school": "epfl",
+        "pi": "Emmanuel Abbé",
+        "student": "epfl_person_33c88fa08df08b115bd9",
+        "action": "replace_relations",
+        "expected_member_sha256": "36448f78577fa73bd6c43f1bbfd1c8a77bcf5b54fb3303932754d96bb42062dc",
+        "reason": "All four date versions only provide an undated plain-name historical Visitors association for MinYe. Native2021–2026range has no independently printed person-local dates or current role card in those sources. Preserve the positive same-lab historical visitor association and existing identity with years[]/time withheld,not a drop,absence claim or guessed single year. No assertion that a later visit did not occur.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/mds/members/",
+            "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+            "quote": "Min Ye"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visitor",
+            "years": [],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Min Ye"
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "visitor"
+        ],
+        "source_holds": [
+          {
+            "source_facts": {
+              "file": "independent-r11-mds-visitor-date-source-facts.json",
+              "sha256": "bbdc70775101816e9811559f87ae5ee10fa96a121b5f4d6702268098753091eb"
+            },
+            "name": "Min Ye",
+            "classification": "positive_historical_association_without_proven_membership_time",
+            "qualification": "All four date versions only provide an undated plain-name historical Visitors association for MinYe. Native2021–2026range has no independently printed person-local dates or current role card in those sources. Preserve the positive same-lab historical visitor association and existing identity with years[]/time withheld,not a drop,absence claim or guessed single year. No assertion that a later visit did not occur.",
+            "episode_qualifications": [
+              "Explicit historical Visitors association, date unknown. Capture/archiveyears2021/2023/2025/2026are provenance only,not membership time."
+            ]
+          }
+        ]
+      },
+      "before_guard_verified": true,
+      "existing_same_lab_identity_preserved": true,
+      "source_currentness_and_date_qualification": "Person-local printed period or actual scoped current card supplies time;plain historical list capture doesnot. No destination/employer year borrowed."
+    },
+    {
+      "sample_index": 2,
+      "case_id": "Emmanuel Abbé|ext:epfl:jan-hazla|R12-consolidated-correction",
+      "pi": "Emmanuel Abbé",
+      "name": "Jan Hazla",
+      "verdict": "pass",
+      "membership_error": 0,
+      "role_year_error": 0,
+      "doubtful_membership": false,
+      "doubtful_role_year": false,
+      "finding": "Own PostdocOct2019–Mar2022 plus actual2021Scientistcard preserves full positive period.2022is an omitted endpoint,not proof old2019–2021was false;AIMSdestination not used as MDSdate.",
+      "own_source_handchecks": [
+        {
+          "name": "Jan Hazla",
+          "quote": "Jan Hazla, Postdoc 10.2019 – 03.2022, now at AIMS Rwanda, Kigali",
+          "section": "Previous members",
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+        },
+        {
+          "name": "Jan Hazla",
+          "href": "https://people.epfl.ch/jan.hazla",
+          "literal_role": "Scientist",
+          "section": "Post-docs & Research staff",
+          "quote": "Jan Hazla Position Scientist Office MA C2 543 [email protected] +41 21 693 58 36",
+          "source_sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b"
+        }
+      ],
+      "owner_context": {
+        "name": "Emmanuel Abbé",
+        "literal_role": "Full Professor",
+        "section": "Head of Laboratory",
+        "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+      },
+      "exact_correction": {
+        "school": "epfl",
+        "pi": "Emmanuel Abbé",
+        "student": "ext:epfl:jan-hazla",
+        "action": "replace_relations",
+        "expected_member_sha256": "62aacda25514fcd5f0b76151389f53b936cd266ef97983e0ed621fe9c93e2de1",
+        "reason": "Native2019–2021is compatible but incomplete; own Postdoc10.2019–03.2022period positively adds2022. Own2021current Scientist card under mixed Post-docs&Researchstaff lies within printed postdoc period and is preserved as corroboration;2025Previousmembers listing is undated historical,not another2025postdoc.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/mds/members/",
+            "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+            "quote": "Jan Hazla, Postdoc 10.2019 – 03.2022, now at AIMS Rwanda, Kigali"
+          },
+          {
+            "url": "https://web.archive.org/web/20210301192912id_/https://www.epfl.ch/labs/mds/members/",
+            "sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+            "quote": "Jan Hazla Position Scientist Office MA C2 543 [email protected] +41 21 693 58 36"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "postdoc",
+            "years": [
+              2019,
+              2022
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Jan Hazla, Postdoc 10.2019 – 03.2022, now at AIMS Rwanda, Kigali"
+              },
+              {
+                "url": "https://web.archive.org/web/20210301192912id_/https://www.epfl.ch/labs/mds/members/",
+                "sha256": "79e7a78cd509846091e46f3ee81ddc2ff7ead7f9001880109f059af1968a454b",
+                "quote": "Jan Hazla Position Scientist Office MA C2 543 [email protected] +41 21 693 58 36"
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "postdoc"
+        ],
+        "source_holds": [
+          {
+            "source_facts": {
+              "file": "independent-r11-mds-visitor-date-source-facts.json",
+              "sha256": "bbdc70775101816e9811559f87ae5ee10fa96a121b5f4d6702268098753091eb"
+            },
+            "name": "Jan Hazla",
+            "classification": "source_positive_missing_endpoint_not_false_existing_2019_2021",
+            "qualification": "Native2019–2021is compatible but incomplete; own Postdoc10.2019–03.2022period positively adds2022. Own2021current Scientist card under mixed Post-docs&Researchstaff lies within printed postdoc period and is preserved as corroboration;2025Previousmembers listing is undated historical,not another2025postdoc.",
+            "episode_qualifications": [
+              "Own explicit postdoc October2019–March2022,not destination employment dates."
+            ]
+          }
+        ]
+      },
+      "before_guard_verified": true,
+      "existing_same_lab_identity_preserved": true,
+      "source_currentness_and_date_qualification": "Person-local printed period or actual scoped current card supplies time;plain historical list capture doesnot. No destination/employer year borrowed."
+    },
+    {
+      "sample_index": 3,
+      "case_id": "Emmanuel Abbé|ext:epfl:rapha-l-jean-berthier|R12-consolidated-correction",
+      "pi": "Emmanuel Abbé",
+      "name": "Raphaël Jean Berthier",
+      "verdict": "pass",
+      "membership_error": 0,
+      "role_year_error": 0,
+      "doubtful_membership": false,
+      "doubtful_role_year": false,
+      "finding": "Own PostdocOct2021–Jan2024plus actual2023Scientistcard preserves full period;2024is omitted positive endpoint. Inriadestination not used as MDSdate.",
+      "own_source_handchecks": [
+        {
+          "name": "Raphaël Jean Berthier",
+          "quote": "Raphaël Jean Berthier, Postdoc 10.2021 – 01.2024, now Tenure-track researcher at Inria Sorbonne",
+          "section": "Previous members",
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+        },
+        {
+          "name": "Raphaël Jean Berthier",
+          "href": "https://people.epfl.ch/raphael.berthier?lang=en",
+          "literal_role": "Scientist",
+          "section": "Post-docs & Research staff",
+          "quote": "Raphaël Jean Berthier Position Scientist Office MA C2 553 [email protected] +41 21 693 58 36",
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903"
+        }
+      ],
+      "owner_context": {
+        "name": "Emmanuel Abbé",
+        "literal_role": "Full Professor",
+        "section": "Head of Laboratory",
+        "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+      },
+      "exact_correction": {
+        "school": "epfl",
+        "pi": "Emmanuel Abbé",
+        "student": "ext:epfl:rapha-l-jean-berthier",
+        "action": "replace_relations",
+        "expected_member_sha256": "0e3cb3467b5f01ae55b5655151c946473eceae2fdd148b2c2bdc80fc5a0f0d94",
+        "reason": "Native2021–2023is compatible but incomplete; own Postdoc10.2021–01.2024period positively adds2024. Actual2023currentScientist card is preserved within that postdoc period;2025Previousmembers plain name is not a new2025postdoc. Inria destination role does not date the MDSepisode.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/mds/members/",
+            "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+            "quote": "Raphaël Jean Berthier, Postdoc 10.2021 – 01.2024, now Tenure-track researcher at Inria Sorbonne"
+          },
+          {
+            "url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+            "sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+            "quote": "Raphaël Jean Berthier Position Scientist Office MA C2 553 [email protected] +41 21 693 58 36"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "postdoc",
+            "years": [
+              2021,
+              2024
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Raphaël Jean Berthier, Postdoc 10.2021 – 01.2024, now Tenure-track researcher at Inria Sorbonne"
+              },
+              {
+                "url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+                "sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+                "quote": "Raphaël Jean Berthier Position Scientist Office MA C2 553 [email protected] +41 21 693 58 36"
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "postdoc"
+        ],
+        "source_holds": [
+          {
+            "source_facts": {
+              "file": "independent-r11-mds-visitor-date-source-facts.json",
+              "sha256": "bbdc70775101816e9811559f87ae5ee10fa96a121b5f4d6702268098753091eb"
+            },
+            "name": "Raphaël Jean Berthier",
+            "classification": "source_positive_missing_endpoint_not_false_existing_2021_2023",
+            "qualification": "Native2021–2023is compatible but incomplete; own Postdoc10.2021–01.2024period positively adds2024. Actual2023currentScientist card is preserved within that postdoc period;2025Previousmembers plain name is not a new2025postdoc. Inria destination role does not date the MDSepisode.",
+            "episode_qualifications": [
+              "Own explicit postdoc October2021–January2024;no date/role borrowed from subsequent Inria appointment."
+            ]
+          }
+        ]
+      },
+      "before_guard_verified": true,
+      "existing_same_lab_identity_preserved": true,
+      "source_currentness_and_date_qualification": "Person-local printed period or actual scoped current card supplies time;plain historical list capture doesnot. No destination/employer year borrowed."
+    },
+    {
+      "sample_index": 4,
+      "case_id": "Emmanuel Abbé|ext:epfl:dorina-thanou|R12-consolidated-correction",
+      "pi": "Emmanuel Abbé",
+      "name": "Dorina Thanou",
+      "verdict": "pass",
+      "membership_error": 0,
+      "role_year_error": 0,
+      "doubtful_membership": false,
+      "doubtful_role_year": false,
+      "finding": "Own PostdocApr2021–Mar2024preserved with2023Scientistcorroboration;actual current2025Scientistunder mixedheading retained separately as genericmember with student_period_unproven=True. No continued-postdoc or student-window borrowing.",
+      "own_source_handchecks": [
+        {
+          "name": "Dorina Thanou",
+          "quote": "Dorina Thanou, Postdoc 04.2021 – 03.2024, now at EPFL",
+          "section": "Previous members",
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+        },
+        {
+          "name": "Dorina Thanou",
+          "href": "https://people.epfl.ch/dorina.thanou?lang=en",
+          "literal_role": "Scientist",
+          "section": "Post-docs & Research staff",
+          "quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91",
+          "source_sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903"
+        },
+        {
+          "name": "Dorina Thanou",
+          "href": "https://people.epfl.ch/dorina.thanou?lang=en",
+          "literal_role": "Scientist",
+          "section": "Post-docs & Research staff",
+          "quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91",
+          "source_sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d"
+        }
+      ],
+      "owner_context": {
+        "name": "Emmanuel Abbé",
+        "literal_role": "Full Professor",
+        "section": "Head of Laboratory",
+        "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+      },
+      "exact_correction": {
+        "school": "epfl",
+        "pi": "Emmanuel Abbé",
+        "student": "ext:epfl:dorina-thanou",
+        "action": "replace_relations",
+        "expected_member_sha256": "ed31388cdb553045b60545ce7e76a40943409853f52ade49470be7c681af4bbd",
+        "reason": "Own latest Former entry explicitly dates Postdoc04.2021–03.2024. NativePostdoc2021–2025overextends that typed episode. Actual2025current own Scientist card under mixed Post-docs&Researchstaff is a separately supported group/staff observation and must survive. That mixed heading/Scientist title does not select a continued postdoc subtype. Preserve2023currentScientist observation inside typed postdoc period. Do not infer own-group2026membership from nowatEPFLdestination wording alone.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/mds/members/",
+            "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+            "quote": "Dorina Thanou, Postdoc 04.2021 – 03.2024, now at EPFL"
+          },
+          {
+            "url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+            "sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+            "quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91"
+          },
+          {
+            "url": "https://web.archive.org/web/20250108134259id_/https://www.epfl.ch/labs/mds/members/",
+            "sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+            "quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "postdoc",
+            "years": [
+              2021,
+              2024
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Dorina Thanou, Postdoc 04.2021 – 03.2024, now at EPFL"
+              },
+              {
+                "url": "https://web.archive.org/web/20230322054649id_/https://www.epfl.ch/labs/mds/members/",
+                "sha256": "31e976b5b446de46b908183c560464f4ccddb4998a169287c722fbcdfa699903",
+                "quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "role": "member",
+            "years": [
+              2025
+            ],
+            "sources": [
+              {
+                "url": "https://web.archive.org/web/20250108134259id_/https://www.epfl.ch/labs/mds/members/",
+                "sha256": "9e9921b3ee13092ad50f05c3e7a4ad49d9ace4f507a88434a05e042a95d6fa6d",
+                "quote": "Dorina Thanou Position Scientist Office MA C2 543 [email protected] +41 21 693 75 91"
+              }
+            ],
+            "student_period_unproven": true
+          }
+        ],
+        "roles": [
+          "postdoc",
+          "member"
+        ],
+        "source_holds": [
+          {
+            "source_facts": {
+              "file": "independent-r11-mds-visitor-date-source-facts.json",
+              "sha256": "bbdc70775101816e9811559f87ae5ee10fa96a121b5f4d6702268098753091eb"
+            },
+            "name": "Dorina Thanou",
+            "classification": "separate_postdoc_period_and_positive_later_staff_observation",
+            "qualification": "Own latest Former entry explicitly dates Postdoc04.2021–03.2024. NativePostdoc2021–2025overextends that typed episode. Actual2025current own Scientist card under mixed Post-docs&Researchstaff is a separately supported group/staff observation and must survive. That mixed heading/Scientist title does not select a continued postdoc subtype. Preserve2023currentScientist observation inside typed postdoc period. Do not infer own-group2026membership from nowatEPFLdestination wording alone.",
+            "episode_qualifications": [
+              "Exact own postdoc April2021–March2024;nowatEPFLis destination/institution context,not an independently dated later MDSrole.",
+              "Own current2025Scientist in mixed Post-docs&Researchstaff. Generic staff/member observation only;narrow postdoc/student subtype withheld. Prevent this generic later point from borrowing student-paper timing from earlier role."
+            ]
+          }
+        ]
+      },
+      "before_guard_verified": true,
+      "existing_same_lab_identity_preserved": true,
+      "source_currentness_and_date_qualification": "Person-local printed period or actual scoped current card supplies time;plain historical list capture doesnot. No destination/employer year borrowed."
+    },
+    {
+      "sample_index": 5,
+      "case_id": "Emmanuel Abbé|ext:epfl:enric-boix|R12-consolidated-correction",
+      "pi": "Emmanuel Abbé",
+      "name": "Enric Boix",
+      "verdict": "pass",
+      "membership_error": 0,
+      "role_year_error": 0,
+      "doubtful_membership": false,
+      "doubtful_role_year": false,
+      "finding": "Own Jan–Feb2022andJun–Jul2023visits retained as two episodes;no continuous2021–2025or2022–2023visit inferred.",
+      "own_source_handchecks": [
+        {
+          "name": "Enric Boix",
+          "quote": "Enric Boix, 01 – 02. 2022 , 06 – 07.2023",
+          "section": "Visitors",
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+        }
+      ],
+      "owner_context": {
+        "name": "Emmanuel Abbé",
+        "literal_role": "Full Professor",
+        "section": "Head of Laboratory",
+        "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+      },
+      "exact_correction": {
+        "school": "epfl",
+        "pi": "Emmanuel Abbé",
+        "student": "ext:epfl:enric-boix",
+        "action": "replace_relations",
+        "expected_member_sha256": "0e6796e49ccd88abff90901be5c2c916d4b5983cd93ade13bf1d0b7f68e33ca9",
+        "reason": "Own row prints two actual visits:01–02.2022 and06–07.2023. Native2021–25span cannot use repeated undated Visitors lists to date new visits. Preserve the two actual episodes separately,not a continuous2022–23programme/visit.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/mds/members/",
+            "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+            "quote": "Enric Boix, 01 – 02. 2022 , 06 – 07.2023"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visitor",
+            "years": [
+              2022
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Enric Boix, 01 – 02. 2022 , 06 – 07.2023"
+              }
+            ]
+          },
+          {
+            "type": "researched_membership",
+            "role": "visitor",
+            "years": [
+              2023
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Enric Boix, 01 – 02. 2022 , 06 – 07.2023"
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "visitor"
+        ],
+        "source_holds": [
+          {
+            "source_facts": {
+              "file": "independent-r11-mds-visitor-date-source-facts.json",
+              "sha256": "bbdc70775101816e9811559f87ae5ee10fa96a121b5f4d6702268098753091eb"
+            },
+            "name": "Enric Boix",
+            "classification": "source_proven_capture_period_borrowing_with_separate_dated_visits",
+            "qualification": "Own row prints two actual visits:01–02.2022 and06–07.2023. Native2021–25span cannot use repeated undated Visitors lists to date new visits. Preserve the two actual episodes separately,not a continuous2022–23programme/visit.",
+            "episode_qualifications": [
+              "First printed episode January–February2022;same own row also prints a distinct2023episode.",
+              "Second printed episode June–July2023;no continuous visit between episodes asserted."
+            ]
+          }
+        ]
+      },
+      "before_guard_verified": true,
+      "existing_same_lab_identity_preserved": true,
+      "source_currentness_and_date_qualification": "Person-local printed period or actual scoped current card supplies time;plain historical list capture doesnot. No destination/employer year borrowed."
+    },
+    {
+      "sample_index": 6,
+      "case_id": "Emmanuel Abbé|ext:epfl:elena-grigorescu|R12-consolidated-correction",
+      "pi": "Emmanuel Abbé",
+      "name": "Elena Grigorescu",
+      "verdict": "pass",
+      "membership_error": 0,
+      "role_year_error": 0,
+      "doubtful_membership": false,
+      "doubtful_role_year": false,
+      "finding": "Own printed visit08.2019–02.2020 replaces unsupported2019–2025extension. Repeated undated archive names do not establish new visits;no universal absence.",
+      "own_source_handchecks": [
+        {
+          "name": "Elena Grigorescu",
+          "quote": "Elena Grigorescu, 08.2019 – 02.2020",
+          "section": "Visitors",
+          "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+        }
+      ],
+      "owner_context": {
+        "name": "Emmanuel Abbé",
+        "literal_role": "Full Professor",
+        "section": "Head of Laboratory",
+        "source_sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628"
+      },
+      "exact_correction": {
+        "school": "epfl",
+        "pi": "Emmanuel Abbé",
+        "student": "ext:epfl:elena-grigorescu",
+        "action": "replace_relations",
+        "expected_member_sha256": "62ae7b753ca669c707888a885dc2140d470d87914d0900b0899ea3feb0bc3de4",
+        "reason": "Own latest visitor entry prints08.2019–02.2020. Native2019–2025span extends this episode with archive/capture observations, not another independently dated visit. 2021/2023/2025plain-name Visitors repeats are historical undated associations, not explicit current-role/appointment cards. No universal later-absence claim.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/mds/members/",
+            "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+            "quote": "Elena Grigorescu, 08.2019 – 02.2020"
+          }
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "role": "visitor",
+            "years": [
+              2019,
+              2020
+            ],
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/mds/members/",
+                "sha256": "5290b2eed2cffbf94c16ff64766602c7511687ca7c0b45f951db37e5473b8628",
+                "quote": "Elena Grigorescu, 08.2019 – 02.2020"
+              }
+            ]
+          }
+        ],
+        "roles": [
+          "visitor"
+        ],
+        "source_holds": [
+          {
+            "source_facts": {
+              "file": "independent-r11-mds-visitor-date-source-facts.json",
+              "sha256": "bbdc70775101816e9811559f87ae5ee10fa96a121b5f4d6702268098753091eb"
+            },
+            "name": "Elena Grigorescu",
+            "classification": "source_proven_overextended_visitor_period",
+            "qualification": "Own latest visitor entry prints08.2019–02.2020. Native2019–2025span extends this episode with archive/capture observations, not another independently dated visit. 2021/2023/2025plain-name Visitors repeats are historical undated associations, not explicit current-role/appointment cards. No universal later-absence claim.",
+            "episode_qualifications": [
+              "Explicit own visit period August2019–February2020;preserve literal dates,no inference of any later absence."
+            ]
+          }
+        ]
+      },
+      "before_guard_verified": true,
+      "existing_same_lab_identity_preserved": true,
+      "source_currentness_and_date_qualification": "Person-local printed period or actual scoped current card supplies time;plain historical list capture doesnot. No destination/employer year borrowed."
+    }
+  ],
+  "counts": {
+    "pass": 7,
+    "fail": 0,
+    "membership_errors": 0,
+    "role_year_errors": 0,
+    "doubtful_membership": 0,
+    "doubtful_role_year": 0
+  },
+  "protocol_bars": {
+    "membership_errors_max": 1,
+    "role_year_errors_max": 2,
+    "doubtful_weight": 0.5
+  },
+  "sample_result": "pass",
+  "qualification": "Fresh exact sourcecase handchecks only;no scientific/native/audit writes or finalStage6signoff. Wholeapproval still requires independent actualgather and mechanism checks."
+}

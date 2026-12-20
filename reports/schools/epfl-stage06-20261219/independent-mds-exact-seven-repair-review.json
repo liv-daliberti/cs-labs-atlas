@@ -1,0 +1,210 @@
+{
+  "school": "epfl",
+  "native_round": "R11",
+  "target_round": "R12",
+  "reviewer": "codex-epfl-v2-recall-review-20261220",
+  "reviewer_session": "codex-epfl-v2-recall-review-20261220",
+  "reviewer_agent": "/root/epfl_batch_review",
+  "reviewer_independent_of_author": true,
+  "author": "codex-epfl-stage06-20261219",
+  "reviewed_on": "2026-12-20T19:52:54.079159+00:00",
+  "decision": "approve_exact_consolidated_scientific_repairs",
+  "proposal": {
+    "file": "proposed-mds-consolidated-scientific-repairs.v1.json",
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/proposed-mds-consolidated-scientific-repairs.v1.json",
+    "sha256": "15f3ba445f4a3a5e50b4015aeb65695d166c379e9313c612060224ca0b46b10a"
+  },
+  "proposal_sha256": "15f3ba445f4a3a5e50b4015aeb65695d166c379e9313c612060224ca0b46b10a",
+  "approved_case_ids": [
+    "Emmanuel Abbé|epfl_person_33c88fa08df08b115bd9|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:dorina-thanou|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:elena-grigorescu|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:enric-boix|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:jan-hazla|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:nathan-srebro|R12-consolidated-correction",
+    "Emmanuel Abbé|ext:epfl:rapha-l-jean-berthier|R12-consolidated-correction"
+  ],
+  "held_case_ids": [],
+  "rejected_case_ids": [],
+  "required_changes": [],
+  "case_verdicts": [
+    {
+      "case_id": "Emmanuel Abbé|epfl_person_33c88fa08df08b115bd9|R12-consolidated-correction",
+      "name": "Min Ye",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "complete_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Positive historical visitor association retained with years[];neither capture years nor absence is asserted. Undated canonical visitor is not a student/PhD or advising episode."
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:dorina-thanou|R12-consolidated-correction",
+      "name": "Dorina Thanou",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "complete_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Own PostdocApr2021–Mar2024preserved with2023Scientistcorroboration;actual current2025Scientistunder mixedheading retained separately as genericmember with student_period_unproven=True. No continued-postdoc or student-window borrowing."
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:elena-grigorescu|R12-consolidated-correction",
+      "name": "Elena Grigorescu",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "complete_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Own printed visit08.2019–02.2020 replaces unsupported2019–2025extension. Repeated undated archive names do not establish new visits;no universal absence."
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:enric-boix|R12-consolidated-correction",
+      "name": "Enric Boix",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "complete_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Own Jan–Feb2022andJun–Jul2023visits retained as two episodes;no continuous2021–2025or2022–2023visit inferred."
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:jan-hazla|R12-consolidated-correction",
+      "name": "Jan Hazla",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "complete_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Own PostdocOct2019–Mar2022 plus actual2021Scientistcard preserves full positive period.2022is an omitted endpoint,not proof old2019–2021was false;AIMSdestination not used as MDSdate."
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:nathan-srebro|R12-consolidated-correction",
+      "name": "Nathan Srebro",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "complete_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Own09.2020–01.2021visit supports the missing2021endpoint. Existing2020was not false."
+    },
+    {
+      "case_id": "Emmanuel Abbé|ext:epfl:rapha-l-jean-berthier|R12-consolidated-correction",
+      "name": "Raphaël Jean Berthier",
+      "verdict": "approve_exact",
+      "exact_before_guard_verified": true,
+      "complete_postimage_verified_in_actual_gather": true,
+      "source_handcheck_verdict": "pass",
+      "source_finding": "Own PostdocOct2021–Jan2024plus actual2023Scientistcard preserves full period;2024is omitted positive endpoint. Inriadestination not used as MDSdate."
+    }
+  ],
+  "counts": {
+    "approved_cases": 7,
+    "held_cases": 0,
+    "rejected_cases": 0,
+    "guarded_member_corrections": 7,
+    "new_people": 0,
+    "identity_decisions": 0,
+    "scope_drops": 0,
+    "store_group_operations": 0,
+    "fresh_source_handchecks": 7,
+    "unique_original_source_hashes": 4,
+    "normalized_original_quote_checks": 23,
+    "quote_failures": 0
+  },
+  "actual_gather_counts": {
+    "raw_preimages": 4942,
+    "baseline_members": 4912,
+    "guarded_corrections": 7,
+    "within_lab_merges": 0,
+    "scope_drops": 0,
+    "new_people": 0,
+    "eligible_new_students": 0,
+    "post_correction_members": 4912,
+    "unaffected_members_verified_byte_equivalent": 4905
+  },
+  "fresh20_review_binding": {
+    "file": "independent-mds-seven-case-fresh-review.json",
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/independent-mds-seven-case-fresh-review.json",
+    "sha256": "c31e685efa772f5d9629be7ee81631630848ee1b27a19b8eaa9210d009defda0"
+  },
+  "full_gather_replay_binding": {
+    "file": "mds-seven-case-actual-full-gather.json",
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/mds-seven-case-actual-full-gather.json",
+    "sha256": "93080a65cc5688b4641006dac73e1f209431a21408530457584e925a977ff912"
+  },
+  "independent_full_gather_replay_binding": {
+    "file": "independent-mds-full-gather-review.json",
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/epfl-stage06-1219/reports/schools/epfl-stage06-20261219/independent-mds-full-gather-review.json",
+    "sha256": "eca67ce4cd74e69144b8cdb99dd00c4d4b811cc06e3d742e9eacc7f50dd29ff2"
+  },
+  "checks": {
+    "exhaustive_case_ID_set_and_default_fresh_all7_draw_recomputed": true,
+    "all_input_plan_component_source_fact_hashes_verified": true,
+    "all7schemas_and_exact_target_preimages_pass": true,
+    "no_prior_active_target_correction_to_supersede": true,
+    "all1590guards_and7fullpostimages_pass_actual_gather": true,
+    "all4905unaffected_fullnative_rows_preserved": true,
+    "identity_name_and_group_membership_count_preserved": true,
+    "all_person_local_literal_periods_and_roles_originals_verified": true,
+    "independent_current_staff_observation_retained_for_Dorina": true,
+    "no_capture_years_added_to_MinYe_historical_visitor": true,
+    "Enric_two_source_stated_visits_stay_separate": true,
+    "Nathan_Jan_Raphael_positive_missing_endpoints_not_misreported_false": true,
+    "no_personal_adviser_campus_degree_or_absence_inferred": true,
+    "canonical_relation_fields_only_except_existing_supported_student_period_unproven": true,
+    "actual_apply_helper_approval_draw_and_replay_schema_inspected": true
+  },
+  "mechanism_review": {
+    "commit": "335b4ace08aad9a7fc7a442a8f2a5c8280c3a1a5",
+    "decision": "approve_bounded_unknown_time_nonstudent_membership_representation",
+    "assessment": "Schema and runtime allow emptyyears only on researched visitor membership or genericmember with student_period_unproven=True;degree/advising/unmarkedmember emptyyears stay rejected. Nonempty relation/source lists and whole-member/hash/quote/integer guards remain enforced. No new nativefields or guessedyears.",
+    "independent_functional_tests": {
+      "passed": 64,
+      "failed": 0,
+      "snapshot": "ad2118a7cc0020a400296539e3e844a48e7f856e",
+      "files": [
+        "tests/test_conditional_student_corrections.py",
+        "tests/test_student_link_role_dates.py"
+      ],
+      "scope": "Actual corrected identity-preserving unknown-timevisitor,no student-paper link,currentPhD false;7negative role/type/guard/source/hash/quote cases;existing role/date/source safeguards.",
+      "log_binding": {
+        "file": "independent-mds-actual-gather-33033090.log",
+        "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-mds-actual-gather-33033090.log",
+        "sha256": "d6532783d27c59f21d4beec577865d168190f071bf96408a8aab253fffd943b8"
+      }
+    },
+    "exact_case_safety": "MinYeis canonicalvisitor with years[] and no studentcue,passes student_role_ok/currentPhD negative checks. Dorina2025member is explicitly student_period_unproven,so cannot borrow earlierstudent-paper timing."
+  },
+  "source_proof_binding": {
+    "file": "independent-mds-exact-source-proof-checks.json",
+    "path": "/n/fs/resemble/homogenizing-science/scratch/epfl-stage06-20261219/independent-mds-exact-source-proof-checks.json",
+    "sha256": "00270e16a024dfb7adbf7de61f58992818f979ded310ded79f7e6b068022c6eb"
+  },
+  "source_facts_reuse": [
+    {
+      "file": "independent-r11-mds-visitor-date-source-facts.json",
+      "sha256": "bbdc70775101816e9811559f87ae5ee10fa96a121b5f4d6702268098753091eb"
+    }
+  ],
+  "source_facts_reuse_qualification": "Only unchanged sourcefacts reused;all7frozen scientific postimages and all7original source handchecks judged freshly. No prior mutationapproval or precision/recallverdict carried. All16otherMDScases and all INLfacts remain unchanged.",
+  "component_binding_checks": [
+    {
+      "file": "proposed-mds-role-date-episode-repairs.v1.json",
+      "sha256": "244336f9ddc207aea60cdec345d6f452d14b44f5817bb37cb903a05911044349"
+    }
+  ],
+  "plan_binding": {
+    "path": "reports/schools/epfl-stage06-20261219/mds-consolidated-source-repair-plan.v1.json",
+    "sha256": "77744f3c74228cd339e2fb776035fb36bfbe27fa7e5e839bad520b4e567d2b23"
+  },
+  "application_scope": "Exactly7new guardedstudent-corrections throughauthoritativeAPI,with documented independent-review metadata only. No admission,identitymerge,drop,groupoperation,optionalrosterexpansion or otherinput mutation approved.",
+  "explicit_nonapprovals": [
+    "No finalStage6precision/recallpass;R11fixed50 remains failed and preserved atprivateaudit16.",
+    "No alteration of originalsourcecaptures,priorfailedreports,old draw populations or seedchoices.",
+    "Unknown-timepositivevisitor association doesnot assertcurrentstudentstatus or universalabsence;no crosslab/globalidentityclaim."
+  ],
+  "method_limitations": [
+    "Institutional role/name/URI/unit/date metadata only;no scientific methods/fullthesis/PDFcontents,protectedcontactdecoding or image matching.",
+    "Exact correction approval still requires one verified finalcandidate and fresh independent precision/recallreviews under the existing seededprotocol;not a releasewaiver."
+  ],
+  "scientific_source_mutations": false,
+  "native_mutations": false,
+  "audit_mutations": false,
+  "recall_mutations": false,
+  "final_stage6_signoff": false
+}
