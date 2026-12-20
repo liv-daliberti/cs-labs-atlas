@@ -1,12 +1,12 @@
 {
   "school": "mit",
   "sourceAuthor": "codex-all-schools-s34-1219",
-  "writtenAt": "2026-12-20T10:42:20.896119+00:00",
+  "writtenAt": "2026-12-20T10:53:34.521567+00:00",
   "wholeClass": 292,
-  "sourceContextsActuallyRead": 20,
-  "unreadRows": 272,
-  "privateProposals": 16,
-  "readRowsWithSourceFollowups": 4,
+  "sourceContextsActuallyRead": 25,
+  "unreadRows": 267,
+  "privateProposals": 20,
+  "readRowsWithSourceFollowups": 5,
   "canonicalWrites": 0,
   "independentVerdicts": 0,
   "oldFailedAuditSha256": "8836d4891f68753d184d883ce6015ebebe17f079cf1f35bfa24a4d4edf1ca6b2",
@@ -236,7 +236,65 @@
       "sourceRegisterFingerprint": "8cf6980cda2ac0b4",
       "sourceSha256": "2d50783e0abb814893deecd94fbe4633d044c4eea6c1f4cb1d9fd7437e477d5b",
       "sourceUrl": "http://www.csail.mit.edu/user/1792"
+    },
+    {
+      "name": "Arvind",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Arvind is the Johnson Professor of Computer Science and Engineering at the Massachusetts Institute of Technology",
+      "notes": "Actual named personal csg/Users/arvind page establishes the mononym and MIT/CSAIL context, distinct from Arvind Satyanarayan. Native personal-user-directory precedence fix3bbc2a0f0 preserves homepage classification despite parent CSG host/group text. Preserve dated source context; stale recruiting language is not proof of a currently active appointment, new member or period.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "098b3634326abea5",
+      "sourceSha256": "196c94f4b028c08282d873eef818b9d7c2e779d50cf3d38e21df127f26127bb6",
+      "sourceUrl": "https://csg.csail.mit.edu/Users/arvind/"
+    },
+    {
+      "name": "Arvind Satyanarayan",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "I'm an Associate Professor of Computer Science at MIT , where I lead the Visualization Group at MIT CSAIL .",
+      "notes": "Actual external owned named homepage explicitly states MIT and group leadership, then directs readers to a separate research-group website. Keep homepage fallback and separate Visualization Group lead; do not merge with mononym Arvind or turn a biography/group link into current-member completeness.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "d7f8648971f89a6f",
+      "sourceSha256": "4fa04c03f1708a47509dc61847dd4e044370471e392adb6778f3e259819dad3c",
+      "sourceUrl": "http://arvindsatya.com/"
+    },
+    {
+      "name": "Ashia Wilson",
+      "outcome": "private_proposal",
+      "selectedKind": "pi_homepage",
+      "quote": "Dr. Ashia Wilson runs the Optimization, Safety, and Evaluation (OSE) Lab .",
+      "notes": "Actual owner-titled academic homepage names Ashia C. Wilson, MIT professorship/EECS/LIDS and her OSE Lab, with Group navigation. Retain selected personal academic homepage with the stated group lead preserved; no global absence of a separate lab site, new member, publication audit or appointment period is inferred.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "5eb35a645d760c29",
+      "sourceSha256": "c7f3412b682f6f86e4bdfedb684c11dccff9bb96dc5d4bdf45e089a3a6908a17",
+      "sourceUrl": "https://www.ashiawilson.com/"
+    },
+    {
+      "name": "Asu Ozdaglar",
+      "outcome": "private_proposal",
+      "selectedKind": "lab_site",
+      "quote": "Asu Ozdaglar MathWorks Professor of Electrical Engineering and Computer Science",
+      "notes": "Actual named owned dedicated asu.mit.edu site has Research Group navigation and her group description. Native dedicated-school-host rule supports the selected site kind. Preserve LIDS branding as institutional affiliation, not a claim that the whole shared laboratory is her sole-PI group; chair/deputy-dean roles are separate.",
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "d4f27f0146677aff",
+      "sourceSha256": "41f7bdae0ad574d995319b41e4cea691385f53ef2cf03801b047bf073f983467",
+      "sourceUrl": "https://asu.mit.edu/"
+    },
+    {
+      "name": "Aude Oliva",
+      "outcome": "followup_pending",
+      "selectedKind": null,
+      "notes": "Current leading source is a JS-empty CSAIL people index and cannot substantiate person-specific absence or ownership. Actual prior checks retain Nov7 CVCL connection timeouts and named CSAIL profile leads a3063293/41c464e6; these need original-source resolution. Unreadable robots/transport timeouts are unknown access, not a proved Disallow or global no-website finding. No alternate-host bypass or departure inference.",
+      "additionalSourceHashes": [
+        "a3063293a9996e039f2cfd2909c6272926efc1b2528fc55f4a4b7ec007b63a7c",
+        "41c464e64607be05a8d5ddd7b61d9aedb8b9ffd60b8a5d8f3d0092095c6037f1"
+      ],
+      "sourceContextActuallyRead": true,
+      "sourceRegisterFingerprint": "2db3df15ee360d0e",
+      "sourceSha256": "e818c16bcacde1b37157a9850abd637248a0769dd429808b8fddcab48d0302ef",
+      "sourceUrl": "https://www.csail.mit.edu/people?person%5B0%5D=role%3A299"
     }
   ],
-  "limitation": "Initial private source-reading notes only. Remaining272 rows are unread; four read rows need more source work. Sixteen proposals have no canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
+  "limitation": "Partial private source-reading notes only. Remaining267 rows are unread; five read rows need more source work. Twenty proposals have no canonical source writes or independent verdicts. Whole class and fresh independent audit remain open."
 }
