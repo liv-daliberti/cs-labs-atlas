@@ -1,0 +1,1744 @@
+{
+  "reviewer": "codex-mit-kind-shard1-1220",
+  "task": "MIT-WEB-KIND-SHARD1-1220",
+  "written_at": "2026-12-20T17:40:47.705908+00:00",
+  "accepted_source_commit": "5d293629eafc6d50284af057281adb6643042cdd",
+  "packet_sha256": "42855e9ccfd89d536359b093c13f7ef03df77e903ee9a1757eda90c76a7cf52d",
+  "selected_originals_read": 30,
+  "selected_originals_verified": 30,
+  "recommendations": {
+    "lab_site": 16,
+    "pi_homepage": 8,
+    "unresolved": 6
+  },
+  "actual_classification_errors": 16,
+  "canonical_writes": 0,
+  "native_audit_writes": 0,
+  "network_requests": 0,
+  "results": [
+    {
+      "name": "Pulkit Agrawal",
+      "source_url": "https://people.csail.mit.edu/pulkitag/",
+      "sha256": "9d7a9b7d948dfd29b7db59edee1a80f68cd05eb5c060d97a25cbfac4db77acb3",
+      "actual_name": "Pulkit Agrawal",
+      "literal_path": "/pulkitag/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1314,
+          "requested_url": "https://people.csail.mit.edu/pulkitag/",
+          "final_url": "https://people.csail.mit.edu/pulkitag/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T21:55:35+00:00",
+          "status": 200,
+          "sha256": "9d7a9b7d948dfd29b7db59edee1a80f68cd05eb5c060d97a25cbfac4db77acb3"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 964,
+          "requested_url": "https://people.csail.mit.edu/pulkitag/",
+          "final_url": "https://people.csail.mit.edu/pulkitag/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T21:55:35+00:00",
+          "status": 200,
+          "sha256": "9d7a9b7d948dfd29b7db59edee1a80f68cd05eb5c060d97a25cbfac4db77acb3"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Graduate Students",
+        "Antonia Bronars",
+        "Ryan Bahlous-Boldi",
+        "Masters of Engineering (MEng. Students) and Undergraduate Researchers (UROPs)"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The selected /pulkitag/ source contains actual own graduate and MEng/UROP rosters. people.csail is a hostname, not /people/person. Member evidence makes this LAB; do not convert recruitment or publication coauthors into roster proof.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Regina Barzilay",
+      "source_url": "http://people.csail.mit.edu/regina/",
+      "sha256": "4a8a769f86a3b9c9105b5fa58cb14d8e84bd47ebce1ff6d81e9d3d91f0825dfc",
+      "actual_name": "Regina Barzilay",
+      "literal_path": "/regina/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1321,
+          "requested_url": "http://people.csail.mit.edu/regina/",
+          "final_url": "https://www.regina.csail.mit.edu/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:13+00:00",
+          "status": 200,
+          "sha256": "4a8a769f86a3b9c9105b5fa58cb14d8e84bd47ebce1ff6d81e9d3d91f0825dfc"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 48,
+          "requested_url": "http://people.csail.mit.edu/regina/",
+          "final_url": "https://www.regina.csail.mit.edu/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:13+00:00",
+          "status": 200,
+          "sha256": "4a8a769f86a3b9c9105b5fa58cb14d8e84bd47ebce1ff6d81e9d3d91f0825dfc"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 88,
+          "requested_url": "https://www.regina.csail.mit.edu",
+          "final_url": "https://www.regina.csail.mit.edu/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:26+00:00",
+          "status": 200,
+          "sha256": "4a8a769f86a3b9c9105b5fa58cb14d8e84bd47ebce1ff6d81e9d3d91f0825dfc"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Home | Regina Barzilay",
+        "Group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://www.rbg.mit.edu/",
+        "https://www.rbg.mit.edu/people"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Regina Barzilay",
+          "link": "https://www.rbg.mit.edu/people",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 31,
+          "url": "https://www.rbg.mit.edu/people#page",
+          "final_url": "https://www.rbg.mit.edu/people#page",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:16:03+00:00",
+          "status": 200,
+          "sha256": "5a59d587424b2bba926ba17e7ece50c9e396b5d34806329ff61a4370de5f4678"
+        },
+        {
+          "name": "Regina Barzilay",
+          "link": "https://www.rbg.mit.edu/",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 86,
+          "url": "https://www.rbg.mit.edu/",
+          "final_url": "https://www.rbg.mit.edu/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:26+00:00",
+          "status": 200,
+          "sha256": "96df9cb6cd507c0f3812cb601a449e82f51f7bf127abd661f0ddb13e920286a6"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The selected source explicitly points to rbg.mit.edu; the linked own People original says Principal Investigator: Regina Barzilay, Post Docs, Weian Mao, PhD Students and Aziz Ayed. The separate verified own member page supports LAB, not the generic Group navigation alone.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Adam Chlipala",
+      "source_url": "http://adam.chlipala.net/",
+      "sha256": "73dabb468f5796268286a02c7ad158e61f0e956fc6061e8541fa3f3d869b47bc",
+      "actual_name": "Adam Chlipala",
+      "literal_path": "/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1147,
+          "requested_url": "http://adam.chlipala.net/",
+          "final_url": "https://adam.chlipala.net/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:21+00:00",
+          "status": 200,
+          "sha256": "73dabb468f5796268286a02c7ad158e61f0e956fc6061e8541fa3f3d869b47bc"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 64,
+          "requested_url": "http://adam.chlipala.net/robots.txt",
+          "final_url": "https://adam.chlipala.net/robots.txt",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:20+00:00",
+          "status": 200,
+          "sha256": "73dabb468f5796268286a02c7ad158e61f0e956fc6061e8541fa3f3d869b47bc"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 67,
+          "requested_url": "http://adam.chlipala.net/",
+          "final_url": "https://adam.chlipala.net/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:21+00:00",
+          "status": 200,
+          "sha256": "73dabb468f5796268286a02c7ad158e61f0e956fc6061e8541fa3f3d869b47bc"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 79,
+          "requested_url": "https://adam.chlipala.net/robots.txt",
+          "final_url": "https://adam.chlipala.net/robots.txt",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:24+00:00",
+          "status": 200,
+          "sha256": "73dabb468f5796268286a02c7ad158e61f0e956fc6061e8541fa3f3d869b47bc"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Research Students",
+        "PhD",
+        "Jiazheng Liu",
+        "Paul Mure",
+        "Master's",
+        "Owen Conoly"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The selected external-root source itself lists own PhD, masters and undergraduate research students, with since dates and coadvising qualifications. There is no personal-path precedence at /. Recommend LAB; the old lists-members False is incorrect.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Christina Delimitrou",
+      "source_url": "https://people.csail.mit.edu/delimitrou/",
+      "sha256": "652a164c3d6de23e1175c471f176ec80be8a9aee0aac243e40b184458456b090",
+      "actual_name": "Christina Delimitrou",
+      "literal_path": "/delimitrou/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1177,
+          "requested_url": "https://people.csail.mit.edu/delimitrou/",
+          "final_url": "https://people.csail.mit.edu/delimitrou/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:35+00:00",
+          "status": 200,
+          "sha256": "652a164c3d6de23e1175c471f176ec80be8a9aee0aac243e40b184458456b090"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 116,
+          "requested_url": "https://people.csail.mit.edu/delimitrou/",
+          "final_url": "https://people.csail.mit.edu/delimitrou/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:35+00:00",
+          "status": 200,
+          "sha256": "652a164c3d6de23e1175c471f176ec80be8a9aee0aac243e40b184458456b090"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Christina Delimitrou",
+        "Students"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://people.csail.mit.edu/delimitrou/Students.html"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Christina Delimitrou",
+          "link": "https://people.csail.mit.edu/delimitrou/Students.html",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1315,
+          "url": "https://people.csail.mit.edu/delimitrou/Students.html",
+          "final_url": "https://web.archive.org/web/20250621171625id_/https://people.csail.mit.edu/delimitrou/Students.html",
+          "capture_url": "https://web.archive.org/web/20250621171625id_/https://people.csail.mit.edu/delimitrou/Students.html",
+          "fetched_at": "2026-10-22T22:16:54+00:00",
+          "status": 200,
+          "sha256": "753b157ad2cd4e99a77f514371ef2b4743a636437da136152b04a0a648eb54eb"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The literal Students.html link has a retained June2025 original headed Students/Graduated Students with Varun Gohil (EECS, Ph.D.), Qihang Chen (EECS, Ph.D.) and Ansa Schmulbach co-advised with Daniel Sanchez. This is own member evidence; /delimitrou/ is not a personal-precedence path. Preserve historical Cornell SAIL target qualifications.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Manya Ghobadi",
+      "source_url": "http://people.csail.mit.edu/ghobadi/",
+      "sha256": "70631f38f5f6be1f4509ee86c43d9dc95e19593aa8fec37513e6d19d6276a561",
+      "actual_name": "Manya Ghobadi",
+      "literal_path": "/ghobadi/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1271,
+          "requested_url": "http://people.csail.mit.edu/ghobadi/",
+          "final_url": "https://people.csail.mit.edu/ghobadi/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:48+00:00",
+          "status": 200,
+          "sha256": "70631f38f5f6be1f4509ee86c43d9dc95e19593aa8fec37513e6d19d6276a561"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1272,
+          "requested_url": "https://people.csail.mit.edu/ghobadi/",
+          "final_url": "https://web.archive.org/web/20260811113848id_/https://people.csail.mit.edu/ghobadi/",
+          "capture_url": "https://web.archive.org/web/20260811113848id_/https://people.csail.mit.edu/ghobadi/",
+          "fetched_at": "2026-10-22T22:17:52+00:00",
+          "status": 200,
+          "sha256": "70631f38f5f6be1f4509ee86c43d9dc95e19593aa8fec37513e6d19d6276a561"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 157,
+          "requested_url": "http://people.csail.mit.edu/ghobadi/",
+          "final_url": "https://people.csail.mit.edu/ghobadi/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:41:48+00:00",
+          "status": 200,
+          "sha256": "70631f38f5f6be1f4509ee86c43d9dc95e19593aa8fec37513e6d19d6276a561"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1626,
+          "requested_url": "https://people.csail.mit.edu/ghobadi/",
+          "final_url": "https://web.archive.org/web/20260811113848id_/https://people.csail.mit.edu/ghobadi/",
+          "capture_url": "https://web.archive.org/web/20260811113848id_/https://people.csail.mit.edu/ghobadi/",
+          "fetched_at": "2026-10-22T22:17:52+00:00",
+          "status": 200,
+          "sha256": "70631f38f5f6be1f4509ee86c43d9dc95e19593aa8fec37513e6d19d6276a561"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Home Page of M. Ghobadi",
+        "Postdocs",
+        "Current Students",
+        "Alumni",
+        "Dr. Ankit Bhardwaj",
+        "Mingran Yang (Ph.D. candidate)"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The selected original contains Postdocs, Current Students and Alumni tables, not just publication coauthors. Ankit Bhardwaj and Mingran Yang are in their respective role sections. /ghobadi/ has no personal-path precedence; recommend LAB.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Dylan Hadfield-Menell",
+      "source_url": "http://people.csail.mit.edu/dhm",
+      "sha256": "8c8f7c669735ec86f0394a8190e9c231c0b45f3550cc3bc51d57ea8368e53997",
+      "actual_name": "Dylan Hadfield-Menell",
+      "literal_path": "/dhm",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1208,
+          "requested_url": "http://people.csail.mit.edu/dhm",
+          "final_url": "https://people.csail.mit.edu/dhm/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:42:09+00:00",
+          "status": 200,
+          "sha256": "8c8f7c669735ec86f0394a8190e9c231c0b45f3550cc3bc51d57ea8368e53997"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1209,
+          "requested_url": "https://people.csail.mit.edu/dhm/",
+          "final_url": "https://people.csail.mit.edu/dhm/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:42:18+00:00",
+          "status": 200,
+          "sha256": "8c8f7c669735ec86f0394a8190e9c231c0b45f3550cc3bc51d57ea8368e53997"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 224,
+          "requested_url": "http://people.csail.mit.edu/dhm",
+          "final_url": "https://people.csail.mit.edu/dhm/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:42:09+00:00",
+          "status": 200,
+          "sha256": "8c8f7c669735ec86f0394a8190e9c231c0b45f3550cc3bc51d57ea8368e53997"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 253,
+          "requested_url": "https://people.csail.mit.edu/dhm/",
+          "final_url": "https://people.csail.mit.edu/dhm/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:42:18+00:00",
+          "status": 200,
+          "sha256": "8c8f7c669735ec86f0394a8190e9c231c0b45f3550cc3bc51d57ea8368e53997"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Dylan Hadfield-Menell",
+        "Algorithmic Alignment Group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://algorithmicalignment.csail.mit.edu",
+        "https://algorithmicalignment.csail.mit.edu/team/"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Dylan Hadfield-Menell",
+          "link": "https://algorithmicalignment.csail.mit.edu/team/",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1630,
+          "url": "https://algorithmicalignment.csail.mit.edu/team/",
+          "final_url": "https://web.archive.org/web/20261011204144id_/https://algorithmicalignment.csail.mit.edu/team/",
+          "capture_url": "https://web.archive.org/web/20261011204144id_/https://algorithmicalignment.csail.mit.edu/team/",
+          "fetched_at": "2026-10-22T22:19:02+00:00",
+          "status": 200,
+          "sha256": "8f8fedea33cb3e7d3b399d3eeca14cdd64d089103d0c02eede3c92f7b08d748f"
+        },
+        {
+          "name": "Dylan Hadfield-Menell",
+          "link": "https://algorithmicalignment.csail.mit.edu",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 231,
+          "url": "https://algorithmicalignment.csail.mit.edu",
+          "final_url": "https://algorithmicalignment.csail.mit.edu/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:42:11+00:00",
+          "status": 200,
+          "sha256": "95a1ad76a6328e39d66222dcd35d7d4f16f0d4597321cbf559dd895cd3c8b81a"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The owned group link resolves in cached originals to a Team page with Principal Investigator Dylan Hadfield-Menell, Postdoctoral Researchers Jakob Stenseke, and Ph.D Students including Aruna Sankaranarayanan. This separates real members from prospective-student text and supports LAB.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Daniel Huttenlocher",
+      "source_url": "https://web.mit.edu/hutt/www/",
+      "sha256": "7885021ff73034be1877851ded7f7fb9af9560f2302f1246caed7f8b9c8a1980",
+      "actual_name": "Dan Huttenlocher",
+      "literal_path": "/hutt/www/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 138,
+          "requested_url": "https://web.mit.edu/hutt/www/",
+          "final_url": "https://web.mit.edu/hutt/www/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T03:55:29+00:00",
+          "status": 200,
+          "sha256": "7885021ff73034be1877851ded7f7fb9af9560f2302f1246caed7f8b9c8a1980"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1187,
+          "requested_url": "https://web.mit.edu/hutt/www/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-11-24T02:15:03",
+          "status": 200,
+          "sha256": "7885021ff73034be1877851ded7f7fb9af9560f2302f1246caed7f8b9c8a1980"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Dan Huttenlocher"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "pi_homepage",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected custom /hutt/www/ source has a named academic/administrative homepage. No own member roster or own group title/heading was established in the inspected metadata. Retain homepage on source evidence, without asserting no lab exists elsewhere.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Daniel Jackson",
+      "source_url": "http://people.csail.mit.edu/dnj",
+      "sha256": "9fd376ef78759e31003e6c392ecee43f3b8cb8d99661e3119b09c1f897da22c6",
+      "actual_name": "Daniel Jackson",
+      "literal_path": "/dnj",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 154,
+          "requested_url": "https://people.csail.mit.edu/dnj",
+          "final_url": "https://people.csail.mit.edu/dnj/",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:21:12+00:00",
+          "status": 200,
+          "sha256": "9fd376ef78759e31003e6c392ecee43f3b8cb8d99661e3119b09c1f897da22c6"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1188,
+          "requested_url": "http://people.csail.mit.edu/dnj",
+          "final_url": "https://people.csail.mit.edu/dnj/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:42:32+00:00",
+          "status": 200,
+          "sha256": "9fd376ef78759e31003e6c392ecee43f3b8cb8d99661e3119b09c1f897da22c6"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 284,
+          "requested_url": "http://people.csail.mit.edu/dnj",
+          "final_url": "https://people.csail.mit.edu/dnj/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:42:32+00:00",
+          "status": 200,
+          "sha256": "9fd376ef78759e31003e6c392ecee43f3b8cb8d99661e3119b09c1f897da22c6"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Daniel Jackson",
+        "people"
+      ],
+      "literal_owned_group_or_member_links": [
+        "http://sdg.lcs.mit.edu/people.html"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Daniel Jackson",
+          "link": "http://sdg.lcs.mit.edu/people.html",
+          "cached": false
+        }
+      ],
+      "recommended_site_kind": "unresolved",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected /dnj source links an SDG people page, but no exact cached original of that linked members URL was found in the two ordinary native capture stores. Do not grant personal-path precedence from the people.csail hostname; do not promote navigation to actual member proof. Final class needs retained own member evidence or a source-specific homepage rationale.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Leslie Kaelbling",
+      "source_url": "http://people.csail.mit.edu/lpk/",
+      "sha256": "06cded16d7c875fa6f0c86079507a027d2658e7a9e771d427ce588e0628f6433",
+      "actual_name": "Leslie Pack Kaelbling",
+      "literal_path": "/lpk/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 169,
+          "requested_url": "http://people.csail.mit.edu/lpk/",
+          "final_url": "https://people.csail.mit.edu/lpk/",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:21:35+00:00",
+          "status": 200,
+          "sha256": "06cded16d7c875fa6f0c86079507a027d2658e7a9e771d427ce588e0628f6433"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Leslie Pack Kaelbling's Home Page",
+        "Learning in Intelligent Systems (LIS) Group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "http://lis.csail.mit.edu",
+        "https://lis.csail.mit.edu/people/"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Leslie Kaelbling",
+          "link": "https://lis.csail.mit.edu/people/",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1644,
+          "url": "https://lis.csail.mit.edu/people/",
+          "final_url": "https://web.archive.org/web/20260612050517id_/https://lis.csail.mit.edu/people/",
+          "capture_url": "https://web.archive.org/web/20260612050517id_/https://lis.csail.mit.edu/people/",
+          "fetched_at": "2026-10-22T22:23:10+00:00",
+          "status": 200,
+          "sha256": "7c64c22543d58b52ddb2af49bfad575eee876bd119c94acb76b0c295eaafca6e"
+        },
+        {
+          "name": "Leslie Kaelbling",
+          "link": "http://lis.csail.mit.edu",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 413,
+          "url": "http://lis.csail.mit.edu/",
+          "final_url": "https://lis.csail.mit.edu/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:13+00:00",
+          "status": 200,
+          "sha256": "c5414916981acae39419de51fb633644fad4e6c0220da6808e80d762a1b0ea8c"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The selected source links LIS; the retained own People page names Leslie Pack Kaelbling and Tomas Lozano-Perez and explicitly labels Postdoctoral Associates, PhD/MEng/UROP Students and Postdoctoral Alumni (including Chris Amato). This supports LAB website-kind while retaining the shared/co-leader qualification, not sole leadership or admissions.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Mina Konakovic Lukovic",
+      "source_url": "http://people.csail.mit.edu/mina/",
+      "sha256": "01682c5f0c3d88351701f4c49ff4ba2abddfef200ab3e8e6966e3ad1ae40e077",
+      "actual_name": "Mina Konaković Luković",
+      "literal_path": "/mina/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1285,
+          "requested_url": "http://people.csail.mit.edu/mina/",
+          "final_url": "https://people.csail.mit.edu/mina/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:42:55+00:00",
+          "status": 200,
+          "sha256": "01682c5f0c3d88351701f4c49ff4ba2abddfef200ab3e8e6966e3ad1ae40e077"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 352,
+          "requested_url": "http://people.csail.mit.edu/mina/",
+          "final_url": "https://people.csail.mit.edu/mina/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:42:55+00:00",
+          "status": 200,
+          "sha256": "01682c5f0c3d88351701f4c49ff4ba2abddfef200ab3e8e6966e3ad1ae40e077"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Mina Konaković Luković",
+        "Current Advisees",
+        "Jialiang Zhang",
+        "Jamison Meindl"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The selected /mina/ source itself lists actual Current Advisees, including Jamison Meindl co-advised with Wojciech Matusik and Anh Truong co-advised with Justin Solomon. No /people/person path applies. Recommend LAB and retain the coadvising facts.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Wojciech Matusik",
+      "source_url": "http://people.csail.mit.edu/wojciech/",
+      "sha256": "6daef60d0ffcfb9430f8cdc53026460815265f460051a03660aec5d207d0fd5c",
+      "actual_name": "Wojciech Matusik",
+      "literal_path": "/wojciech/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 211,
+          "requested_url": "https://people.csail.mit.edu/wojciech/#publications",
+          "final_url": "https://people.csail.mit.edu/wojciech/#publications",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:22:54+00:00",
+          "status": 200,
+          "sha256": "6daef60d0ffcfb9430f8cdc53026460815265f460051a03660aec5d207d0fd5c"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 212,
+          "requested_url": "https://people.csail.mit.edu/wojciech/#alumni",
+          "final_url": "https://people.csail.mit.edu/wojciech/#alumni",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:22:57+00:00",
+          "status": 200,
+          "sha256": "6daef60d0ffcfb9430f8cdc53026460815265f460051a03660aec5d207d0fd5c"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1382,
+          "requested_url": "http://people.csail.mit.edu/wojciech/",
+          "final_url": "https://people.csail.mit.edu/wojciech/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:28+00:00",
+          "status": 200,
+          "sha256": "6daef60d0ffcfb9430f8cdc53026460815265f460051a03660aec5d207d0fd5c"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1383,
+          "requested_url": "https://people.csail.mit.edu/wojciech/",
+          "final_url": "https://people.csail.mit.edu/wojciech/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:40+00:00",
+          "status": 200,
+          "sha256": "6daef60d0ffcfb9430f8cdc53026460815265f460051a03660aec5d207d0fd5c"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1384,
+          "requested_url": "https://people.csail.mit.edu/wojciech/",
+          "final_url": "https://web.archive.org/web/20260901212354id_/https://people.csail.mit.edu/wojciech/",
+          "capture_url": "https://web.archive.org/web/20260901212354id_/https://people.csail.mit.edu/wojciech/",
+          "fetched_at": "2026-10-22T22:26:24+00:00",
+          "status": 200,
+          "sha256": "6daef60d0ffcfb9430f8cdc53026460815265f460051a03660aec5d207d0fd5c"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 461,
+          "requested_url": "http://people.csail.mit.edu/wojciech/",
+          "final_url": "https://people.csail.mit.edu/wojciech/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:28+00:00",
+          "status": 200,
+          "sha256": "6daef60d0ffcfb9430f8cdc53026460815265f460051a03660aec5d207d0fd5c"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 487,
+          "requested_url": "https://people.csail.mit.edu/wojciech/",
+          "final_url": "https://people.csail.mit.edu/wojciech/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:40+00:00",
+          "status": 200,
+          "sha256": "6daef60d0ffcfb9430f8cdc53026460815265f460051a03660aec5d207d0fd5c"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1664,
+          "requested_url": "https://people.csail.mit.edu/wojciech/",
+          "final_url": "https://web.archive.org/web/20260901212354id_/https://people.csail.mit.edu/wojciech/",
+          "capture_url": "https://web.archive.org/web/20260901212354id_/https://people.csail.mit.edu/wojciech/",
+          "fetched_at": "2026-10-22T22:26:24+00:00",
+          "status": 200,
+          "sha256": "6daef60d0ffcfb9430f8cdc53026460815265f460051a03660aec5d207d0fd5c"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Wojciech Matusik",
+        "Alumni",
+        "group roster"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://cdfg.mit.edu/people/"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Wojciech Matusik",
+          "link": "https://cdfg.mit.edu/people/",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 383,
+          "url": "https://cdfg.mit.edu/people/",
+          "final_url": "https://cdfg.mit.edu/people/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:05+00:00",
+          "status": 200,
+          "sha256": "d12f462b94f7aaf5f12c4b73c311bf9798b4f6cab77675b87ad3df23c358307f"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The selected source has own alumni context and a literal own group-roster link. Its cached People original explicitly lists Current Faculty Wojciech Matusik, Current Postdocs Ben Jones/Liane Makatura and Current PhD students. Actual own members support LAB; retain current/former roles separately.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Ankur Moitra",
+      "source_url": "http://people.csail.mit.edu/moitra/",
+      "sha256": "e6a28fe8b4c479b52cfde0b896774ec8c637b97519208436a82deaf96927b27b",
+      "actual_name": "Ankur Moitra",
+      "literal_path": "/moitra/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1161,
+          "requested_url": "https://people.csail.mit.edu/moitra/",
+          "final_url": "https://people.csail.mit.edu/moitra/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:37+00:00",
+          "status": 200,
+          "sha256": "e6a28fe8b4c479b52cfde0b896774ec8c637b97519208436a82deaf96927b27b"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1162,
+          "requested_url": "https://people.csail.mit.edu/moitra/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-11-10T21:21:16",
+          "status": 200,
+          "sha256": "e6a28fe8b4c479b52cfde0b896774ec8c637b97519208436a82deaf96927b27b"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 485,
+          "requested_url": "https://people.csail.mit.edu/moitra/",
+          "final_url": "https://people.csail.mit.edu/moitra/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:37+00:00",
+          "status": 200,
+          "sha256": "e6a28fe8b4c479b52cfde0b896774ec8c637b97519208436a82deaf96927b27b"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Ankur Moitra's Homepage",
+        "group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "http://people.csail.mit.edu/moitra/group.html"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Ankur Moitra",
+          "link": "http://people.csail.mit.edu/moitra/group.html",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1668,
+          "url": "https://people.csail.mit.edu/moitra/group.html",
+          "final_url": "https://web.archive.org/web/20250917084315id_/https://people.csail.mit.edu/moitra/group.html",
+          "capture_url": "https://web.archive.org/web/20250917084315id_/https://people.csail.mit.edu/moitra/group.html",
+          "fetched_at": "2026-10-22T22:26:48+00:00",
+          "status": 200,
+          "sha256": "3059c36e0ed8cc6065a07ae505611afccc388fc6791f421c5eb2d1f4f60cf832"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The literal group.html link has a retained September2025 original headed Graduate Students and Postdocs, naming Mahbod Majid, Dhruv Rohatgi and Abhishek Shetty with coadvising/co-mentoring and Now qualifiers. Own member evidence supports LAB; /moitra/ is not /people/person.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Daniela Rus",
+      "source_url": "http://people.csail.mit.edu/rus",
+      "sha256": "f46705414da0aabe27d2d9bc04ffdcf6ab0b75a49f82a2baf1152552ecfedc04",
+      "actual_name": "Daniela Rus",
+      "literal_path": "/rus",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1192,
+          "requested_url": "http://people.csail.mit.edu/rus",
+          "final_url": "https://danielarus.csail.mit.edu",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:53+00:00",
+          "status": 200,
+          "sha256": "f46705414da0aabe27d2d9bc04ffdcf6ab0b75a49f82a2baf1152552ecfedc04"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 518,
+          "requested_url": "http://people.csail.mit.edu/rus",
+          "final_url": "https://danielarus.csail.mit.edu",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:43:53+00:00",
+          "status": 200,
+          "sha256": "f46705414da0aabe27d2d9bc04ffdcf6ab0b75a49f82a2baf1152552ecfedc04"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Daniela Rus – Robotics",
+        "Group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://danielarus.csail.mit.edu/group-2/"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Daniela Rus",
+          "link": "https://danielarus.csail.mit.edu/group-2/",
+          "cached": false
+        }
+      ],
+      "recommended_site_kind": "unresolved",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected original links Group at its actual final Daniela Rus host. The exact /group-2/ original was not found in the ordinary native cache. A group navigation lead alone does not settle own members; retain this as unresolved rather than rely on the people.csail hostname or silently flip.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Nir Shavit",
+      "source_url": "https://people.csail.mit.edu/shanir/",
+      "sha256": "849c486994ee99cc34ff77433015d4ee049fff03e35b811d7cd35e960fd9a9a3",
+      "actual_name": "Nir Shavit",
+      "literal_path": "/shanir/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 267,
+          "requested_url": "https://people.csail.mit.edu/shanir/",
+          "final_url": "https://people.csail.mit.edu/shanir/",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:24:26+00:00",
+          "status": 200,
+          "sha256": "849c486994ee99cc34ff77433015d4ee049fff03e35b811d7cd35e960fd9a9a3"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1301,
+          "requested_url": "http://people.csail.mit.edu/shanir",
+          "final_url": "https://people.csail.mit.edu/shanir/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:44:11+00:00",
+          "status": 200,
+          "sha256": "849c486994ee99cc34ff77433015d4ee049fff03e35b811d7cd35e960fd9a9a3"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 580,
+          "requested_url": "http://people.csail.mit.edu/shanir",
+          "final_url": "https://people.csail.mit.edu/shanir/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:44:11+00:00",
+          "status": 200,
+          "sha256": "849c486994ee99cc34ff77433015d4ee049fff03e35b811d7cd35e960fd9a9a3"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Nir Shavit homepage",
+        "Multiprocessor Algorithmics Group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "http://groups.csail.mit.edu/mag/"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Nir Shavit",
+          "link": "http://groups.csail.mit.edu/mag/",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1381,
+          "url": "http://groups.csail.mit.edu/mag/",
+          "final_url": "https://web.archive.org/web/20210917192210id_/http://groups.csail.mit.edu/mag/",
+          "capture_url": "https://web.archive.org/web/20210917192210id_/http://groups.csail.mit.edu/mag/",
+          "fetched_at": "2026-10-22T22:28:34+00:00",
+          "status": 200,
+          "sha256": "a2641d4e3e9c456d227ff22e71d69d3b685c42595128bad469152860e876e83a"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The literal owned MAG link has a retained September2021 original with Faculty Prof. Nir Shavit, Postdocs Igor Zablotchi, Graduate Students and Past Members. This dated own member evidence supports LAB. The separate CCG publications URL was not used as roster evidence.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Justin Solomon",
+      "source_url": "http://people.csail.mit.edu/jsolomon/",
+      "sha256": "153002bcf9fae2dc0879ff819b2ed629cc9bf48f01ef04a1f67012b379c6db08",
+      "actual_name": "Justin Solomon",
+      "literal_path": "/jsolomon/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1258,
+          "requested_url": "http://people.csail.mit.edu/jsolomon/",
+          "final_url": "https://people.csail.mit.edu/jsolomon/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:44:19+00:00",
+          "status": 200,
+          "sha256": "153002bcf9fae2dc0879ff819b2ed629cc9bf48f01ef04a1f67012b379c6db08"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 606,
+          "requested_url": "http://people.csail.mit.edu/jsolomon/",
+          "final_url": "https://people.csail.mit.edu/jsolomon/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:44:19+00:00",
+          "status": 200,
+          "sha256": "153002bcf9fae2dc0879ff819b2ed629cc9bf48f01ef04a1f67012b379c6db08"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Justin Solomon",
+        "Geometric Data Processing Group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "http://gdp.csail.mit.edu/",
+        "https://groups.csail.mit.edu/gdpgroup/team.html"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Justin Solomon",
+          "link": "https://groups.csail.mit.edu/gdpgroup/team.html",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1385,
+          "url": "https://groups.csail.mit.edu/gdpgroup/team.html",
+          "final_url": "https://web.archive.org/web/20260125110700id_/https://groups.csail.mit.edu/gdpgroup/team.html",
+          "capture_url": "https://web.archive.org/web/20260125110700id_/https://groups.csail.mit.edu/gdpgroup/team.html",
+          "fetched_at": "2026-10-22T22:29:04+00:00",
+          "status": 200,
+          "sha256": "1ba56427e26231ceef785faad4f3eee4add8b8d912e5d12d5cd5146a90a0ac07"
+        },
+        {
+          "name": "Justin Solomon",
+          "link": "http://gdp.csail.mit.edu/",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 284,
+          "url": "http://gdp.csail.mit.edu",
+          "final_url": "https://groups.csail.mit.edu/gdpgroup/",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:25:01+00:00",
+          "status": 200,
+          "sha256": "247aae4c8e1dfb7adb03673b688cebe2213a5b6ffbf78d0022407fefd2430a93"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The selected source links the owned GDP group, whose exact cached Team page names Principal investigator Prof. Justin Solomon, Postdoctoral associates Ahmed Mahmoud/Mohammad Sina Nabizadeh and PhD students, preserving coadvising qualifications. Recommend LAB from actual own members.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Martin Wainwright",
+      "source_url": "https://wainwrigwork.github.io",
+      "sha256": "6971583ae6a279324ff0d84abf801368551ef9c570b2d4142b18a6c93a2fb704",
+      "actual_name": "Martin J. Wainwright",
+      "literal_path": "",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1274,
+          "requested_url": "https://wainwrigwork.github.io",
+          "final_url": "https://wainwrigwork.github.io/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T03:55:26+00:00",
+          "status": 200,
+          "sha256": "6971583ae6a279324ff0d84abf801368551ef9c570b2d4142b18a6c93a2fb704"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 610,
+          "requested_url": "https://wainwrigwork.github.io",
+          "final_url": "https://wainwrigwork.github.io/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T03:55:26+00:00",
+          "status": 200,
+          "sha256": "6971583ae6a279324ff0d84abf801368551ef9c570b2d4142b18a6c93a2fb704"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Martin J. Wainwright",
+        "Research Group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://wainwrigwork.github.io/group.html"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Martin Wainwright",
+          "link": "https://wainwrigwork.github.io/group.html",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1548,
+          "url": "https://wainwrigwork.github.io/group.html",
+          "final_url": "https://web.archive.org/web/20240617053817id_/https://wainwrigwork.github.io/group.html",
+          "capture_url": "https://web.archive.org/web/20240617053817id_/https://wainwrigwork.github.io/group.html",
+          "fetched_at": "2026-10-22T22:29:45+00:00",
+          "status": 200,
+          "sha256": "5abf9d4cae76e38514061954e8b534344ed0c63e15e406714b61c99bbefee9f1"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The literal own group.html original, actual June2024 capture, has Current graduate students (Fathima Faizal, Kakei Yamamoto), Current post-doctoral associates (Ran Chen, Yuling Yan) and Alumni. Preserve joint-advising and dated historical context. Own member page supports LAB on the root.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Ashia Wilson",
+      "source_url": "https://www.ashiawilson.com/",
+      "sha256": "c7f3412b682f6f86e4bdfedb684c11dccff9bb96dc5d4bdf45e089a3a6908a17",
+      "actual_name": "Ashia C. Wilson",
+      "literal_path": "/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1061,
+          "requested_url": "https://www.ashiawilson.com/",
+          "final_url": "https://www.ashiawilson.com/",
+          "capture_url": null,
+          "fetched_at": "2026-12-15T15:21:48",
+          "status": 200,
+          "sha256": "c7f3412b682f6f86e4bdfedb684c11dccff9bb96dc5d4bdf45e089a3a6908a17"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1168,
+          "requested_url": "https://www.ashiawilson.com/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-12-15T15:21:48",
+          "status": 200,
+          "sha256": "c7f3412b682f6f86e4bdfedb684c11dccff9bb96dc5d4bdf45e089a3a6908a17"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Ashia C. Wilson",
+        "Group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://www.ashiawilson.com/group.html"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Ashia Wilson",
+          "link": "https://www.ashiawilson.com/group.html",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 979,
+          "url": "https://www.ashiawilson.com/group.html",
+          "final_url": "https://www.ashiawilson.com/group.html",
+          "capture_url": null,
+          "fetched_at": "2026-10-31T04:20:43+00:00",
+          "status": 200,
+          "sha256": "0b606563051118dfb0662f029a01229f3bdb905aab1e3f1f8087980f02456dbe"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The exact cached own Group page has Principal Investigator, PhD Students (Vinith Suriyakumar, Vishwak Srinivasan), Postdocs (Joao Cavalcanti) and Alumni. This is actual member evidence, not the prospective-students page; recommend LAB.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Stephen Bates",
+      "source_url": "https://stephenbates19.github.io/",
+      "sha256": "f0271e5284ddddfca3a07cb504cb8500fcad7cc57dabaf849cb650ee3575edb6",
+      "actual_name": "Stephen Bates",
+      "literal_path": "/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1075,
+          "requested_url": "https://stephenbates19.github.io/",
+          "final_url": "https://stephenbates19.github.io/",
+          "capture_url": null,
+          "fetched_at": "2026-12-18T17:01:51",
+          "status": 200,
+          "sha256": "f0271e5284ddddfca3a07cb504cb8500fcad7cc57dabaf849cb650ee3575edb6"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1353,
+          "requested_url": "https://stephenbates19.github.io/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-12-18T17:01:51",
+          "status": 200,
+          "sha256": "f0271e5284ddddfca3a07cb504cb8500fcad7cc57dabaf849cb650ee3575edb6"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "About me",
+        "group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://stephenbates19.github.io/group.html"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Stephen Bates",
+          "link": "https://stephenbates19.github.io/group.html",
+          "cached": false
+        }
+      ],
+      "recommended_site_kind": "unresolved",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected named academic root links group.html. No exact original of that members URL was found in the ordinary native cache. The selected source is read, but the group lead is unresolved; do not assert a body roster or independently approve a no-lab classification from that link alone.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Berthold Horn",
+      "source_url": "http://people.csail.mit.edu/bkph",
+      "sha256": "a003be4d660ee447e80e26814072e19b8f0d3d0a4f615745b7cc3639535f07a6",
+      "actual_name": "Berthold K.P. Horn",
+      "literal_path": "/bkph",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 357,
+          "requested_url": "http://people.csail.mit.edu/bkph/",
+          "final_url": "https://people.csail.mit.edu/bkph/",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:27:42+00:00",
+          "status": 200,
+          "sha256": "a003be4d660ee447e80e26814072e19b8f0d3d0a4f615745b7cc3639535f07a6"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1170,
+          "requested_url": "http://people.csail.mit.edu/bkph",
+          "final_url": "https://people.csail.mit.edu/bkph/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:44:54+00:00",
+          "status": 200,
+          "sha256": "a003be4d660ee447e80e26814072e19b8f0d3d0a4f615745b7cc3639535f07a6"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 719,
+          "requested_url": "http://people.csail.mit.edu/bkph",
+          "final_url": "https://people.csail.mit.edu/bkph/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:44:54+00:00",
+          "status": 200,
+          "sha256": "a003be4d660ee447e80e26814072e19b8f0d3d0a4f615745b7cc3639535f07a6"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Berthold K.P. Horn",
+        "Professor of Computer Science and Engineering"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "pi_homepage",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected named source contains academic identity/affiliation and institutional links; no actual own members or own group heading was established in the inspected relevant metadata. Retain homepage without claiming all possible lab pages have been exhausted.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Bonnie Berger",
+      "source_url": "https://people.csail.mit.edu/bab/",
+      "sha256": "d2779ddfbd9b56472df6b095d51c8385067fbd6dc4db7073ff52018ad27aed1c",
+      "actual_name": "Bonnie Berger",
+      "literal_path": "/bab/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1171,
+          "requested_url": "http://theory.csail.mit.edu/~bab/",
+          "final_url": "https://people.csail.mit.edu/bab/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:45:35+00:00",
+          "status": 200,
+          "sha256": "d2779ddfbd9b56472df6b095d51c8385067fbd6dc4db7073ff52018ad27aed1c"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 803,
+          "requested_url": "http://theory.csail.mit.edu/~bab/",
+          "final_url": "https://people.csail.mit.edu/bab/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T18:45:35+00:00",
+          "status": 200,
+          "sha256": "d2779ddfbd9b56472df6b095d51c8385067fbd6dc4db7073ff52018ad27aed1c"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Bonnie Berger Home Page"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "pi_homepage",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected source is a named homepage with news/academic material. The inspected relevant metadata exposes no own roster or own member-page link. News announcing PI Berger and names in publications are not member evidence. Retain homepage on this source.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Lalana Kagal",
+      "source_url": "https://people.csail.mit.edu/lkagal/",
+      "sha256": "6a4554dc6dd5b024bfa9c6536f4ffc2974cff70c67bf0e8df6381c7e8e8e9fbd",
+      "actual_name": "Lalana Kagal",
+      "literal_path": "/lkagal/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1104,
+          "requested_url": "https://people.csail.mit.edu/lkagal/",
+          "final_url": "https://people.csail.mit.edu/lkagal/",
+          "capture_url": null,
+          "fetched_at": "2026-12-18T18:40:34",
+          "status": 200,
+          "sha256": "6a4554dc6dd5b024bfa9c6536f4ffc2974cff70c67bf0e8df6381c7e8e8e9fbd"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1266,
+          "requested_url": "https://people.csail.mit.edu/lkagal/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-12-18T18:40:34",
+          "status": 200,
+          "sha256": "6a4554dc6dd5b024bfa9c6536f4ffc2974cff70c67bf0e8df6381c7e8e8e9fbd"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Lalana Kagal",
+        "Decentralized Information Group (DIG)"
+      ],
+      "literal_owned_group_or_member_links": [
+        "http://dig.csail.mit.edu/",
+        "https://dig.csail.mit.edu/people.html"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Lalana Kagal",
+          "link": "https://dig.csail.mit.edu/people.html",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 431,
+          "url": "https://dig.csail.mit.edu/people.html#thumb",
+          "final_url": "https://dig.csail.mit.edu/people.html#thumb",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:30:30+00:00",
+          "status": 200,
+          "sha256": "96f603d2113a0b1fa901d330e7952f9d85012f8d23a4df668f5e692c3441d087"
+        },
+        {
+          "name": "Lalana Kagal",
+          "link": "http://dig.csail.mit.edu/",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-captures.sqlite",
+          "id": 1124,
+          "url": "https://dig.csail.mit.edu/",
+          "final_url": "https://dig.csail.mit.edu/",
+          "capture_url": null,
+          "fetched_at": "2026-10-22T03:57:49+00:00",
+          "status": 200,
+          "sha256": "5ebcc9a33ad86a2453e5f08ae66776f55f09f92f5ba89e010fb355a9f9a12995"
+        }
+      ],
+      "recommended_site_kind": "unresolved",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected source links DIG. The exact retained DIG People response exposes navigation and no actual person/role names in the verified view inspected here. Its title and People navigation are not an audited roster or proof of a sole-owned lab. Preserve unresolved own-member evidence rather than infer a result from the hostname.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Patrick Winston",
+      "source_url": "http://people.csail.mit.edu/phw/index.html",
+      "sha256": "9f37049c82416c9e3b9ee7683cd11326700fa204a08a9d5420deea86b9a56ac8",
+      "actual_name": "Patrick Henry Winston",
+      "literal_path": "/phw/index.html",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 541,
+          "requested_url": "http://people.csail.mit.edu/phw/index.html",
+          "final_url": "https://people.csail.mit.edu/phw/index.html",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T19:33:53+00:00",
+          "status": 200,
+          "sha256": "9f37049c82416c9e3b9ee7683cd11326700fa204a08a9d5420deea86b9a56ac8"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "The home page of Patrick Henry Winston"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "pi_homepage",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected named historical homepage has institutional/Genesis and other-group links, not an own member roster established by this review. Retain the visible historical update context and existing qualifications; no current active/living-status or continuous appointment claim follows.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Joel Emer",
+      "source_url": "http://people.csail.mit.edu/emer",
+      "sha256": "0cb22d6917e94b8b59092004f9910c522b56d5909c7862c1e213bc1801960685",
+      "actual_name": "Joel S. Emer",
+      "literal_path": "/emer",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 660,
+          "requested_url": "http://people.csail.mit.edu/emer",
+          "final_url": "https://people.csail.mit.edu/emer/",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T20:02:49+00:00",
+          "status": 200,
+          "sha256": "0cb22d6917e94b8b59092004f9910c522b56d5909c7862c1e213bc1801960685"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Joel S Emer",
+        "Students",
+        "Emze group"
+      ],
+      "literal_owned_group_or_member_links": [
+        "http://people.csail.mit.edu/emer/students"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Joel Emer",
+          "link": "http://people.csail.mit.edu/emer/students",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 964,
+          "url": "http://people.csail.mit.edu/emer/students",
+          "final_url": "https://people.csail.mit.edu/emer/students/",
+          "capture_url": null,
+          "fetched_at": "2026-10-31T04:19:27+00:00",
+          "status": 200,
+          "sha256": "8052f62ac555aa47da45c62271cb1a1b91183676912db9585b0bdd8ea2bc87b8"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The exact cached Students original explicitly lists Tanner Andrulis (SM/PhD, co-advised with Vivienne Sze), Fares Elsabbagh (SM/PhD, co-advised with Daniel Sanchez) and Alumni. Own members support LAB despite /emer/ looking personal. Preserve practice, industry and co-advising qualifications.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Cathy Wu",
+      "source_url": "http://www.wucathy.com/",
+      "sha256": "ba9ef0be94d165aed17e9f32da5320e5be2f6ff2967927ccbc0db7cd7db0a378",
+      "actual_name": "Cathy Wu",
+      "literal_path": "/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 721,
+          "requested_url": "http://www.wucathy.com/",
+          "final_url": "https://www.wucathy.com/",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T20:06:56+00:00",
+          "status": 200,
+          "sha256": "ba9ef0be94d165aed17e9f32da5320e5be2f6ff2967927ccbc0db7cd7db0a378"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 725,
+          "requested_url": "https://www.wucathy.com/#publications",
+          "final_url": "https://www.wucathy.com/#publications",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T20:07:08+00:00",
+          "status": 200,
+          "sha256": "ba9ef0be94d165aed17e9f32da5320e5be2f6ff2967927ccbc0db7cd7db0a378"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Cathy Wu",
+        "Group",
+        "Prospective Members"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://www.wucathy.com/group/"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Cathy Wu",
+          "link": "https://www.wucathy.com/group/",
+          "cached": true,
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 723,
+          "url": "https://www.wucathy.com/group/",
+          "final_url": "https://www.wucathy.com/group/",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T20:07:02+00:00",
+          "status": 200,
+          "sha256": "b4cb848350b11d667210edb21a1c90dace53f86b47d0a8d88d86258448ef386f"
+        }
+      ],
+      "recommended_site_kind": "lab_site",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": true,
+      "assessment": "The exact cached own Group page separates Postdocs/Research Scientists/Visiting Scholars (Yining Ma, postdoc), PhD Students (Cameron Hickert) and masters students. This establishes own members; prospective-member navigation and external working-group links were not used. Recommend LAB.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Roy E. Welsch",
+      "source_url": "https://mitmgmtfaculty.mit.edu/rwelsch/",
+      "sha256": "2e70515316b061938c711b12ccb4c034cd78aa4bcdc059c96befc581f8aecd3b",
+      "actual_name": "Roy Welsch",
+      "literal_path": "/rwelsch/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1137,
+          "requested_url": "https://mitmgmtfaculty.mit.edu/rwelsch/",
+          "final_url": "https://mitmgmtfaculty.mit.edu/rwelsch/",
+          "capture_url": null,
+          "fetched_at": "2026-12-18T19:16:43",
+          "status": 200,
+          "sha256": "2e70515316b061938c711b12ccb4c034cd78aa4bcdc059c96befc581f8aecd3b"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1329,
+          "requested_url": "https://mitmgmtfaculty.mit.edu/rwelsch/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-12-18T19:16:43",
+          "status": 200,
+          "sha256": "2e70515316b061938c711b12ccb4c034cd78aa4bcdc059c96befc581f8aecd3b"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Roy Welsch - MIT Personal Faculty",
+        "Roy Welsch",
+        "Support Staff"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "pi_homepage",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected shared MIT Personal Faculty source has personal biography/affiliations, not an own group or student/postdoc roster. Support staff/contact navigation is not a research-member list. Retain homepage; shared faculty host alone is not a dedicated lab.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "John J. Horton",
+      "source_url": "https://john-joseph-horton.com/",
+      "sha256": "b5a318ad4622498728b74a06cd3c5d54a5647ab9a55f5324b4695eee1546c15f",
+      "actual_name": "John J. Horton",
+      "literal_path": "/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1088,
+          "requested_url": "https://john-joseph-horton.com/",
+          "final_url": "https://john-joseph-horton.com/",
+          "capture_url": null,
+          "fetched_at": "2026-12-18T18:45:00",
+          "status": 200,
+          "sha256": "b5a318ad4622498728b74a06cd3c5d54a5647ab9a55f5324b4695eee1546c15f"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1246,
+          "requested_url": "https://john-joseph-horton.com/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-12-18T18:45:00",
+          "status": 200,
+          "sha256": "b5a318ad4622498728b74a06cd3c5d54a5647ab9a55f5324b4695eee1546c15f"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "John Horton's Academic Website",
+        "John J. Horton",
+        "Affiliations"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "pi_homepage",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected external root is a named academic website. Academic-group affiliations, outside-company/NBER roles and invited-seminar links do not establish an own roster. Retain homepage; no primary department or new interval is inferred.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Sinan Aral",
+      "source_url": "https://www.sinanaral.io/",
+      "sha256": "fcfd365920635b7902d06c753c560d69639761420f5d358f495f6e1927626d4d",
+      "actual_name": "Sinan Aral",
+      "literal_path": "/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1127,
+          "requested_url": "https://www.sinanaral.io/",
+          "final_url": "https://www.sinanaral.io/",
+          "capture_url": null,
+          "fetched_at": "2026-12-18T19:21:09",
+          "status": 200,
+          "sha256": "fcfd365920635b7902d06c753c560d69639761420f5d358f495f6e1927626d4d"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1347,
+          "requested_url": "https://www.sinanaral.io/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-12-18T19:21:09",
+          "status": 200,
+          "sha256": "fcfd365920635b7902d06c753c560d69639761420f5d358f495f6e1927626d4d"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Sinan Aral",
+        "Social Analytics Lab"
+      ],
+      "literal_owned_group_or_member_links": [
+        "https://www.sinanaral.io/research/lab"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Sinan Aral",
+          "link": "https://www.sinanaral.io/research/lab",
+          "cached": false
+        }
+      ],
+      "recommended_site_kind": "unresolved",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected named root exposes a literal Social Analytics Lab navigation link; the exact /research/lab original was not present in the two ordinary caches. Navigation/IDE directorship alone does not settle an own member roster. Keep the linked-group question unresolved.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Yanchong Zheng",
+      "source_url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+      "sha256": "ff62e06eaf78da3f245e51f27d66de0ff70b69a0d985a3745051f6a9b072a762",
+      "actual_name": "Yanchong (Karen) Zheng",
+      "literal_path": "/yanchong/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1126,
+          "requested_url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+          "final_url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+          "capture_url": null,
+          "fetched_at": "2026-12-18T19:18:44",
+          "status": 200,
+          "sha256": "ff62e06eaf78da3f245e51f27d66de0ff70b69a0d985a3745051f6a9b072a762"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1386,
+          "requested_url": "https://mitmgmtfaculty.mit.edu/yanchong/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-12-18T19:18:44",
+          "status": 200,
+          "sha256": "ff62e06eaf78da3f245e51f27d66de0ff70b69a0d985a3745051f6a9b072a762"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Y. Karen Zheng - MIT Personal Faculty",
+        "Yanchong (Karen) Zheng",
+        "Support Staff"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "pi_homepage",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected shared faculty source is a named personal site. Its research/citation names and Support Staff heading are not an own student/postdoc roster. Retain homepage with the source-stated name form and academic qualifications; no identity merge.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "Tess Smidt",
+      "source_url": "https://blondegeek.github.io/",
+      "sha256": "8d21b0d5777eb806fa5c2a34fabee08bea5cee87e4ab8cff3e5aa062314386ca",
+      "actual_name": "Tess E. Smidt",
+      "literal_path": "/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 910,
+          "requested_url": "https://blondegeek.github.io/",
+          "final_url": "https://blondegeek.github.io/",
+          "capture_url": null,
+          "fetched_at": "2026-10-30T20:22:52+00:00",
+          "status": 200,
+          "sha256": "8d21b0d5777eb806fa5c2a34fabee08bea5cee87e4ab8cff3e5aa062314386ca"
+        },
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1358,
+          "requested_url": "https://blondegeek.github.io/",
+          "final_url": "https://blondegeek.github.io/",
+          "capture_url": null,
+          "fetched_at": "2026-10-27T14:22:50+00:00",
+          "status": 200,
+          "sha256": "8d21b0d5777eb806fa5c2a34fabee08bea5cee87e4ab8cff3e5aa062314386ca"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "Tess E. Smidt",
+        "Principal Investigator, Atomic Architects"
+      ],
+      "literal_owned_group_or_member_links": [
+        "http://atomicarchitects.com/"
+      ],
+      "linked_original_metadata": [
+        {
+          "name": "Tess Smidt",
+          "link": "http://atomicarchitects.com/",
+          "cached": false
+        }
+      ],
+      "recommended_site_kind": "unresolved",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected root actually states the PI role and links Atomic Architects. That is a real owned-group lead, but the exact linked original was absent from ordinary native caches and the selected page has no observed actual roster. Preserve unresolved member evidence rather than promote role/recruitment/travel text to a completed roster review.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    },
+    {
+      "name": "James B. Orlin",
+      "source_url": "https://mitmgmtfaculty.mit.edu/jorlin/",
+      "sha256": "93a52c275d995d24bf1e6bb84a1a4d51fd0c2887983a6e16886751c0526953e6",
+      "actual_name": "James B. Orlin",
+      "literal_path": "/jorlin/",
+      "personal_path_precedence": false,
+      "native_original_verified": true,
+      "selected_original_observations": [
+        {
+          "container": "/n/fs/resemble/homogenizing-science/schools/mit/raw/labpage-audit-captures.sqlite",
+          "id": 1239,
+          "requested_url": "https://mitmgmtfaculty.mit.edu/jorlin/",
+          "final_url": null,
+          "capture_url": null,
+          "fetched_at": "2026-12-20T09:37:59",
+          "status": 200,
+          "sha256": "93a52c275d995d24bf1e6bb84a1a4d51fd0c2887983a6e16886751c0526953e6"
+        }
+      ],
+      "exact_selected_metadata_quotes": [
+        "James B. Orlin - MIT Personal Faculty",
+        "James B. Orlin",
+        "Support Staff"
+      ],
+      "literal_owned_group_or_member_links": [],
+      "linked_original_metadata": [],
+      "recommended_site_kind": "pi_homepage",
+      "existing_reason_code": "pi_homepage_only_no_lab_site",
+      "classification_error": false,
+      "assessment": "The selected shared faculty source has About/Teaching and personal academic identity. Support Staff is not an own research-member roster. Retain homepage; existing On leave and other source qualifications remain independent and are not cleared by this classification.",
+      "scope": "source-only website-kind recommendation; no student admissions, periods, homes, canonical source or native audit writes"
+    }
+  ]
+}
