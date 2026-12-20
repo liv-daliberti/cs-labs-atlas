@@ -2867,7 +2867,7 @@ The file is an array of items.
 | `[].relations` | array of object | no | replace_relations: the complete reviewed relation episodes, preserving independently supported earlier and later membership. Each source requires a captured hash and literal quote. | at least 1 item(s) |  |
 | `[].relations[]` | object | — |  |  |  |
 | `[].relations[].type` | string | yes | replace_sources: the relation type (default researched_advising). | pattern `^(direct_lab_membership\|researched_membership\|[a-z_]*advis[a-z_]*)$` |  |
-| `[].relations[].years` | array of integer | yes | replace_sources: the years. | at least 1 item(s) |  |
+| `[].relations[].years` | array of integer | yes | Reviewed episode years. An unknown-time nonstudent association may use [] only for researched visitor membership, or a generic member whose student period is explicitly unproven; never an undated degree/advising claim. |  |  |
 | `[].relations[].role` | string \| null | no | replace_sources: the role. |  |  |
 | `[].relations[].sources` | array of any | yes |  | at least 1 item(s) |  |
 | `[].relations[].student_period_unproven` | boolean | no | A source-dated generic group observation whose evidence does not establish a student programme in that year. Keep membership, but do not use these years for student-paper timing. |  |  |

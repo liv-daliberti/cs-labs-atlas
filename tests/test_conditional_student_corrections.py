@@ -165,6 +165,56 @@ def test_multiple_reviewed_episodes_preserve_later_membership_and_other_lab(tmp_
     assert result['relations'][0]['years'] == [2016]
 
 
+def test_unknown_time_visitor_preserves_identity_without_student_paper_links(tmp_path):
+    from pathlib import Path
+    from pihier import links
+    from schema_check import validate
+    import student_recall as recall
+    row = member('Known Visitor')
+    row['roles'] = ['visitor']
+    row['relations'][0].update(type='researched_membership', role='visitor', years=[2021, 2026])
+    relation = dict(type='researched_membership', role='visitor', years=[], sources=[dict(
+        url='https://example.edu/team', sha256='2' * 64, quote='Visitors: Known Visitor')])
+    d = dict(decision(row), action='replace_relations', relations=[relation], roles=['visitor'])
+    schema = json.loads((Path(__file__).parents[1] / 'schemas/student-corrections.schema.json').read_text())
+    assert not validate([d], schema)
+    stu = {'One PI': {row['person']: copy.deepcopy(row)}}
+    apply(tmp_path, stu, [d])
+    result = stu['One PI'][row['person']]
+    assert result['person'] == row['person'] and result['relations'] == [relation]
+    assert not links.student_role_ok(result)
+    assert recall.role_class(result) != 'phd'
+    assert not recall.is_current_phd(result) and not recall.is_current_phd_undated(result)
+    ctx = SimpleNamespace(school='example', here=tmp_path, n=collections.Counter(), pls=collections.defaultdict(list),
+        stu=stu, rows=[dict(pi='One PI', work='work', oa='W1', year=2026,
+                          byline=['One PI', 'Known Visitor'], _bylines=[(['One PI', 'Known Visitor'], ['Known Visitor'])])])
+    links.link_students(ctx)
+    assert ctx.sp == []
+
+
+@pytest.mark.parametrize('invalid', ['phd', 'advising', 'member', 'unguarded', 'source', 'hash', 'quote'])
+def test_undated_correction_keeps_role_guard_and_source_requirements(tmp_path, invalid):
+    from pathlib import Path
+    from schema_check import validate
+    row = member('Known Visitor')
+    relation = dict(type='researched_membership', role='visitor', years=[], sources=[dict(
+        url='https://example.edu/team', sha256='2' * 64, quote='Visitors: Known Visitor')])
+    d = dict(decision(row), action='replace_relations', relations=[relation], roles=['visitor'])
+    if invalid in ('phd', 'member'): relation['role'] = invalid
+    elif invalid == 'advising': relation['type'] = 'researched_advising'
+    elif invalid == 'unguarded': d.pop('expected_member_sha256')
+    elif invalid == 'source': relation['sources'] = []
+    elif invalid == 'hash': relation['sources'][0]['sha256'] = 'bad'
+    elif invalid == 'quote': relation['sources'][0]['quote'] = ''
+    schema = json.loads((Path(__file__).parents[1] / 'schemas/student-corrections.schema.json').read_text())
+    assert validate([d], schema)
+    stu = {'One PI': {row['person']: copy.deepcopy(row)}}
+    before = copy.deepcopy(stu)
+    with pytest.raises(ValueError, match='replace_relations'):
+        apply(tmp_path, stu, [d])
+    assert stu == before
+
+
 @pytest.mark.parametrize('invalid', ['unguarded', 'empty', 'year', 'bool_year', 'source', 'quote', 'hash', 'type'])
 def test_malformed_episode_replacement_stops_before_earlier_mutation(tmp_path, invalid):
     row = member()

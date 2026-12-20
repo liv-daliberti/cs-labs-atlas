@@ -119,12 +119,12 @@
        "pattern": "^(direct_lab_membership|researched_membership|[a-z_]*advis[a-z_]*)$"
       },
       "years": {
-       "description": "replace_sources: the years.",
+       "description": "Reviewed episode years. An unknown-time nonstudent association may use [] only for researched visitor membership, or a generic member whose student period is explicitly unproven; never an undated degree/advising claim.",
        "type": "array",
        "items": {
         "type": "integer"
        },
-       "minItems": 1
+       "minItems": 0
       },
       "role": {
        "description": "replace_sources: the role.",
@@ -177,6 +177,49 @@
          "properties": {
           "role": {
            "const": "member"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "anyOf": [
+        {
+         "properties": {
+          "years": {
+           "minItems": 1
+          }
+         }
+        },
+        {
+         "required": [
+          "type",
+          "role"
+         ],
+         "properties": {
+          "type": {
+           "const": "researched_membership"
+          },
+          "role": {
+           "const": "visitor"
+          }
+         }
+        },
+        {
+         "required": [
+          "type",
+          "role",
+          "student_period_unproven"
+         ],
+         "properties": {
+          "type": {
+           "const": "researched_membership"
+          },
+          "role": {
+           "const": "member"
+          },
+          "student_period_unproven": {
+           "const": true
           }
          }
         }
