@@ -607,6 +607,18 @@ def test_shared_faculty_host_needs_group_content_for_lab_kind(url):
                        domains=['ed.ac.uk'], lists_members=True) == 'pi_homepage'
 
 
+def test_shared_sloan_faculty_host_requires_own_group_evidence():
+    import lab_websites as W
+    url = 'https://mitmgmtfaculty.mit.edu/abonatti/'
+    assert W.site_kind(url, 'Alessandro Bonatti - MIT Sloan faculty personal website',
+                       domains=['mit.edu']) == 'pi_homepage'
+    assert W.site_kind(url, 'Decision Research Group', domains=['mit.edu']) == 'lab_site'
+    assert W.site_kind(url, domains=['mit.edu'], lists_members=True) == 'lab_site'
+    assert W.site_kind('https://vision.mit.edu/', domains=['mit.edu']) == 'lab_site'
+    assert W.site_kind('https://mitmgmtfaculty.mit.edu/~person/', 'Research Group',
+                       domains=['mit.edu'], lists_members=True) == 'pi_homepage'
+
+
 def test_faculty_cms_individual_research_output_is_not_a_homepage():
     import lab_websites as W
     assert 'selected_url_is_research_output' in W.selection_gaps('https://shi.buaa.edu.cn/wangzulin/en/lwcg/188339/content/22553.htm')
