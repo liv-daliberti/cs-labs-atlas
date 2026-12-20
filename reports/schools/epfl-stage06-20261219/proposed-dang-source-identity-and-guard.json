@@ -1,0 +1,998 @@
+{
+  "school": "epfl",
+  "author": "codex-epfl-stage06-20261219",
+  "status": "pending_exact_coupled_identity_and_guard_review",
+  "scientific_inputs_changed": false,
+  "native_job": 33026033,
+  "students_sha256": "6b2c12d82f60665de35c63ae524d95eab73a7f283f91c25fce90efdeb3a4da5d",
+  "preimage_probe_sha256": "e309002559f13679ecf76c52e2cd179c4ea12a4a9cc8e859fc8496aeb8eefcdc",
+  "corrections_input_sha256": "346639be17f8245aa2c7c7b28661618ad7ff7fc2f2a4d26571114894f9107299",
+  "source_facts": {
+    "file": "independent-r8-error-source-cohort-review.json",
+    "sha256": "f0538f606518f015a1b541e9f2c0267a66547e3e685bb8c5e0b37b71d7ef4d30"
+  },
+  "case_ids": [
+    "Mark Pauly|epfl_person_d4d222854f53f92feeea|ext:epfl:minh-dang|thesis-metadata-identity",
+    "Mark Pauly|epfl_person_d4d222854f53f92feeea|merged-guard-and-episodes"
+  ],
+  "identity_decision": {
+    "school": "epfl",
+    "scope": "within_lab",
+    "pi": "Mark Pauly",
+    "a": [
+      "epfl_person_d4d222854f53f92feeea",
+      "Ngoc Minh Dang"
+    ],
+    "b": [
+      "ext:epfl:minh-dang",
+      "Minh Dang"
+    ],
+    "verdict": "same_person",
+    "canonical_name": "Ngoc Minh Dang",
+    "reason": "The person-local GCM Minh Dang thesis title matches the owned Ngoc Minh Dang2016 doctoral DOI and exact institutional record: same title, DOI10.5075/epfl-thesis-6940, author Dang Ngoc Minh/SCIPER199221 and director Mark Pauly. Merge only these two same-lab records; preserve both names and all original provenance.",
+    "evidence": [
+      {
+        "url": "https://www.epfl.ch/labs/gcm/team/",
+        "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+        "quote": "Minh Dang Thesis : Analysis and Synthesis of Structured Variations in 3D Geometries Current Position: Software Engineer at Facebook AR/VR "
+      },
+      {
+        "url": "https://people.epfl.ch/mark.pauly?lang=en",
+        "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+        "quote": "Ngoc Minh Dang (2016)"
+      },
+      {
+        "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+        "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+        "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+      }
+    ]
+  },
+  "correction": {
+    "school": "epfl",
+    "pi": "Mark Pauly",
+    "student": "epfl_person_d4d222854f53f92feeea",
+    "action": "replace_relations",
+    "expected_member_sha256": "e79e20cf1bfa822bfa82af3d739785903f86cc6e8f4fdb6790d087c34dd8bc5b",
+    "roles": [
+      "phd_alumnus",
+      "phd"
+    ],
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [
+          2016
+        ],
+        "role": "phd_alumnus",
+        "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+        "programme_span_not_asserted": true,
+        "sources": [
+          {
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+            "quote": "Ngoc Minh Dang (2016)"
+          },
+          {
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+            "quote": "Past EPFL PhD Students"
+          }
+        ]
+      },
+      {
+        "type": "thesis_adviser",
+        "role": "phd",
+        "years": [
+          2016
+        ],
+        "years_basis": "explicit_institutional_doctoral_thesis_issue_event",
+        "degree_conferral_not_asserted": true,
+        "programme_span_not_asserted": true,
+        "sources": [
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2016</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"502\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Prof. Pierre Dillenbourg (président) ; Prof. Mark Pauly (directeur de thèse) ; Prof. Sabine Süsstrunk, Prof. Peter Wonka, Prof. Michael Wand (rapporteurs)</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Dang, Ngoc Minh</subfield>\n        <subfield code=\"g\">199221</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Pauly, Mark</subfield>\n        <subfield code=\"g\">196500</subfield>\n    </datafield>"
+          }
+        ],
+        "title": "Analysis and Synthesis of Structured Variations in 3D Geometries",
+        "matched_directors": [
+          "Mark Pauly"
+        ],
+        "identity_basis": "literal_same_SCIPER_author",
+        "exact_capture_bytes_verified": true,
+        "original_collection_response_not_claimed_recovered": true
+      }
+    ],
+    "reason": "Refresh the whole-member guard after the positive same-lab thesis-metadata identity merge. Preserve the already reviewed owned doctoral-alumnus2016 and exact institutional thesis-adviser2016 events. The second name on an undated former roster does not add a capture-year student episode.",
+    "evidence": [
+      {
+        "url": "https://www.epfl.ch/labs/gcm/team/",
+        "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+        "quote": "Minh Dang Thesis : Analysis and Synthesis of Structured Variations in 3D Geometries Current Position: Software Engineer at Facebook AR/VR "
+      },
+      {
+        "url": "https://people.epfl.ch/mark.pauly?lang=en",
+        "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+        "quote": "Ngoc Minh Dang (2016)"
+      },
+      {
+        "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+        "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+        "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+      }
+    ],
+    "source_holds": [
+      {
+        "original_relation": {
+          "type": "researched_advising",
+          "years": [
+            2016,
+            2016
+          ],
+          "role": "phd",
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/gcm/team/",
+              "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+              "quote": "Minh Dang Thesis : Analysis and Synthesis of Structured Variations in 3D Geometries Current"
+            }
+          ]
+        },
+        "qualification": "Duplicate-name source retained as undated former doctoral provenance;2016 is independently supported by owned and institutional metadata, not inferred from capture time."
+      }
+    ]
+  },
+  "supersedes_existing_correction": {
+    "school": "epfl",
+    "pi": "Mark Pauly",
+    "student": "epfl_person_d4d222854f53f92feeea",
+    "action": "replace_relations",
+    "expected_member_sha256": "ac1dcd32c4d9d2e1652b4493ef4f7bfb1ff98b0183ca402e4eb2be81b4e1b976",
+    "roles": [
+      "phd",
+      "phd_alumnus"
+    ],
+    "relations": [
+      {
+        "type": "researched_membership",
+        "years": [
+          2016
+        ],
+        "role": "phd_alumnus",
+        "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+        "programme_span_not_asserted": true,
+        "sources": [
+          {
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+            "quote": "Ngoc Minh Dang (2016)"
+          },
+          {
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+            "quote": "Past EPFL PhD Students"
+          }
+        ]
+      },
+      {
+        "type": "thesis_adviser",
+        "role": "phd",
+        "years": [
+          2016
+        ],
+        "years_basis": "explicit_institutional_doctoral_thesis_issue_event",
+        "degree_conferral_not_asserted": true,
+        "programme_span_not_asserted": true,
+        "sources": [
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2016</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"502\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Prof. Pierre Dillenbourg (président) ; Prof. Mark Pauly (directeur de thèse) ; Prof. Sabine Süsstrunk, Prof. Peter Wonka, Prof. Michael Wand (rapporteurs)</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Dang, Ngoc Minh</subfield>\n        <subfield code=\"g\">199221</subfield>\n    </datafield>"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Pauly, Mark</subfield>\n        <subfield code=\"g\">196500</subfield>\n    </datafield>"
+          }
+        ],
+        "title": "Analysis and Synthesis of Structured Variations in 3D Geometries",
+        "matched_directors": [
+          "Mark Pauly"
+        ],
+        "identity_basis": "literal_same_SCIPER_author",
+        "exact_capture_bytes_verified": true,
+        "original_collection_response_not_claimed_recovered": true
+      }
+    ],
+    "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+    "evidence": [
+      {
+        "url": "https://people.epfl.ch/mark.pauly?lang=en",
+        "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+        "quote": "Ngoc Minh Dang (2016)"
+      },
+      {
+        "url": "https://people.epfl.ch/mark.pauly?lang=en",
+        "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+        "quote": "Past EPFL PhD Students"
+      },
+      {
+        "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+        "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+        "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+      },
+      {
+        "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+        "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+        "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2016</subfield>\n    </datafield>"
+      }
+    ],
+    "case_id": "Mark Pauly|epfl_person_d4d222854f53f92feeea",
+    "proposal_sha256": "3f545d152bc0664f1f010d5741d9d250bc562a48ad59aa23da5254a1e9411a44",
+    "independent_review_sha256": "cd420544bd320e14cf69c983b47cf1e08d2ffc5c748ae0cba60426205116bd16",
+    "reviewed_by": "codex-epfl-exact-temporal-v3-review-20261220",
+    "reviewed_on": "2026-12-20"
+  },
+  "unmerged_pre_correction_members": [
+    {
+      "person": "epfl_person_d4d222854f53f92feeea",
+      "name": "Ngoc Minh Dang",
+      "roles": [
+        "phd_alumnus",
+        "phd_student"
+      ],
+      "relations": [
+        {
+          "type": "source_advising_context",
+          "years": [
+            2016,
+            2020
+          ],
+          "role": null,
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:57.405107+00:00",
+              "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "quote": ""
+            }
+          ],
+          "work": null
+        },
+        {
+          "type": "source_advising_context",
+          "years": [
+            2016,
+            2020
+          ],
+          "role": null,
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:32:57.405107+00:00",
+              "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+              "quote": ""
+            },
+            {
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "kind": "dept_sweep_ic",
+              "date": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "quote": ""
+            }
+          ],
+          "work": null
+        },
+        {
+          "type": "academic_adviser",
+          "years": [
+            2020
+          ],
+          "role": null,
+          "sources": [
+            {
+              "kind": "edic_published_theses_wayback",
+              "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+              "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+              "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+              "capture": "20201111095842"
+            }
+          ],
+          "work": null
+        },
+        {
+          "type": "academic_adviser",
+          "years": [
+            2026
+          ],
+          "role": null,
+          "sources": [
+            {
+              "kind": "faculty_profile",
+              "url": "https://people.epfl.ch/mark.pauly?lang=en",
+              "fetched_at": "2026-10-19T03:41:30.385796+00:00",
+              "sha256": "9c411b12d8b2cd2d2c669b018c8c05cdd0fafa18067de22d8986f40a5e48184c",
+              "capture": null
+            }
+          ],
+          "work": null
+        },
+        {
+          "type": "academic_adviser",
+          "years": [
+            2026
+          ],
+          "role": null,
+          "sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/135900",
+              "fetched_at": "2026-10-19T04:33:46.235726+00:00",
+              "sha256": "57eff0c3c4bd533dcab8a3077b751ba3e89191d91317b077683b628d3651203c",
+              "capture": null
+            }
+          ],
+          "work": null
+        },
+        {
+          "type": "thesis_adviser",
+          "years": [
+            2016
+          ],
+          "role": "Analysis and Synthesis of Structured Variations in 3D Geometries",
+          "sources": [
+            {
+              "kind": "infoscience_oai_marcxml",
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/135900",
+              "fetched_at": "2026-10-19T04:33:46.235726+00:00",
+              "sha256": "57eff0c3c4bd533dcab8a3077b751ba3e89191d91317b077683b628d3651203c",
+              "capture": null
+            }
+          ],
+          "work": null
+        }
+      ]
+    },
+    {
+      "person": "ext:epfl:minh-dang",
+      "name": "Minh Dang",
+      "roles": [
+        "phd"
+      ],
+      "relations": [
+        {
+          "type": "researched_advising",
+          "years": [
+            2016,
+            2016
+          ],
+          "role": "phd",
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/gcm/team/",
+              "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+              "quote": "Minh Dang Thesis : Analysis and Synthesis of Structured Variations in 3D Geometries Current"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expected_merged_pre_correction_member": {
+    "person": "epfl_person_d4d222854f53f92feeea",
+    "name": "Ngoc Minh Dang",
+    "roles": [
+      "phd_alumnus",
+      "phd_student",
+      "phd"
+    ],
+    "relations": [
+      {
+        "type": "source_advising_context",
+        "years": [
+          2016,
+          2020
+        ],
+        "role": null,
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+            "kind": "dept_sweep_ic",
+            "date": "2026-10-19T03:32:57.405107+00:00",
+            "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+            "quote": ""
+          },
+          {
+            "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+            "kind": "dept_sweep_ic",
+            "date": "2026-10-19T03:35:47.679401+00:00",
+            "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+            "quote": ""
+          }
+        ],
+        "work": null
+      },
+      {
+        "type": "source_advising_context",
+        "years": [
+          2016,
+          2020
+        ],
+        "role": null,
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20160114041315id_/http://phd.epfl.ch:80/edic/phdstudents",
+            "kind": "dept_sweep_ic",
+            "date": "2026-10-19T03:32:57.405107+00:00",
+            "sha256": "d5739711332bcf56cf299422fa30740d3e014396afc78f3812127bd10b6f506b",
+            "quote": ""
+          },
+          {
+            "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+            "kind": "dept_sweep_ic",
+            "date": "2026-10-19T03:35:47.679401+00:00",
+            "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+            "quote": ""
+          }
+        ],
+        "work": null
+      },
+      {
+        "type": "academic_adviser",
+        "years": [
+          2020
+        ],
+        "role": null,
+        "sources": [
+          {
+            "kind": "edic_published_theses_wayback",
+            "url": "https://web.archive.org/web/20201111095842id_/https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-published-theses/",
+            "fetched_at": "2026-10-19T03:35:47.679401+00:00",
+            "sha256": "668fcab31b09d0cf4f456505285a0cc7adaa3be4bd361b9c884f855ccc4bb9ef",
+            "capture": "20201111095842"
+          }
+        ],
+        "work": null
+      },
+      {
+        "type": "academic_adviser",
+        "years": [
+          2026
+        ],
+        "role": null,
+        "sources": [
+          {
+            "kind": "faculty_profile",
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "fetched_at": "2026-10-19T03:41:30.385796+00:00",
+            "sha256": "9c411b12d8b2cd2d2c669b018c8c05cdd0fafa18067de22d8986f40a5e48184c",
+            "capture": null
+          }
+        ],
+        "work": null
+      },
+      {
+        "type": "academic_adviser",
+        "years": [
+          2026
+        ],
+        "role": null,
+        "sources": [
+          {
+            "kind": "infoscience_oai_marcxml",
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/135900",
+            "fetched_at": "2026-10-19T04:33:46.235726+00:00",
+            "sha256": "57eff0c3c4bd533dcab8a3077b751ba3e89191d91317b077683b628d3651203c",
+            "capture": null
+          }
+        ],
+        "work": null
+      },
+      {
+        "type": "thesis_adviser",
+        "years": [
+          2016
+        ],
+        "role": "Analysis and Synthesis of Structured Variations in 3D Geometries",
+        "sources": [
+          {
+            "kind": "infoscience_oai_marcxml",
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/135900",
+            "fetched_at": "2026-10-19T04:33:46.235726+00:00",
+            "sha256": "57eff0c3c4bd533dcab8a3077b751ba3e89191d91317b077683b628d3651203c",
+            "capture": null
+          }
+        ],
+        "work": null
+      },
+      {
+        "type": "researched_advising",
+        "years": [
+          2016,
+          2016
+        ],
+        "role": "phd",
+        "sources": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Minh Dang Thesis : Analysis and Synthesis of Structured Variations in 3D Geometries Current"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "Minh Dang"
+    ],
+    "merged": [
+      "ext:epfl:minh-dang"
+    ],
+    "identityReview": [
+      {
+        "merged": "ext:epfl:minh-dang",
+        "reason": "The person-local GCM Minh Dang thesis title matches the owned Ngoc Minh Dang2016 doctoral DOI and exact institutional record: same title, DOI10.5075/epfl-thesis-6940, author Dang Ngoc Minh/SCIPER199221 and director Mark Pauly. Merge only these two same-lab records; preserve both names and all original provenance.",
+        "evidence": [
+          {
+            "url": "https://www.epfl.ch/labs/gcm/team/",
+            "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+            "quote": "Minh Dang Thesis : Analysis and Synthesis of Structured Variations in 3D Geometries Current Position: Software Engineer at Facebook AR/VR "
+          },
+          {
+            "url": "https://people.epfl.ch/mark.pauly?lang=en",
+            "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+            "quote": "Ngoc Minh Dang (2016)"
+          },
+          {
+            "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+            "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+            "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+          }
+        ]
+      }
+    ]
+  },
+  "native_records_before": [
+    {
+      "person": "epfl_person_d4d222854f53f92feeea",
+      "name": "Ngoc Minh Dang",
+      "roles": [
+        "phd",
+        "phd_alumnus"
+      ],
+      "relations": [
+        {
+          "type": "researched_membership",
+          "years": [
+            2016
+          ],
+          "role": "phd_alumnus",
+          "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+          "programme_span_not_asserted": true,
+          "sources": [
+            {
+              "url": "https://people.epfl.ch/mark.pauly?lang=en",
+              "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+              "quote": "Ngoc Minh Dang (2016)"
+            },
+            {
+              "url": "https://people.epfl.ch/mark.pauly?lang=en",
+              "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+              "quote": "Past EPFL PhD Students"
+            }
+          ]
+        },
+        {
+          "type": "thesis_adviser",
+          "role": "phd",
+          "years": [
+            2016
+          ],
+          "years_basis": "explicit_institutional_doctoral_thesis_issue_event",
+          "degree_conferral_not_asserted": true,
+          "programme_span_not_asserted": true,
+          "sources": [
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+              "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+              "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+              "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+              "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2016</subfield>\n    </datafield>"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+              "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+              "quote": "<datafield tag=\"502\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Prof. Pierre Dillenbourg (président) ; Prof. Mark Pauly (directeur de thèse) ; Prof. Sabine Süsstrunk, Prof. Peter Wonka, Prof. Michael Wand (rapporteurs)</subfield>\n    </datafield>"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+              "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+              "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Dang, Ngoc Minh</subfield>\n        <subfield code=\"g\">199221</subfield>\n    </datafield>"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+              "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+              "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Pauly, Mark</subfield>\n        <subfield code=\"g\">196500</subfield>\n    </datafield>"
+            }
+          ],
+          "title": "Analysis and Synthesis of Structured Variations in 3D Geometries",
+          "matched_directors": [
+            "Mark Pauly"
+          ],
+          "identity_basis": "literal_same_SCIPER_author",
+          "exact_capture_bytes_verified": true,
+          "original_collection_response_not_claimed_recovered": true
+        }
+      ],
+      "corrections": [
+        {
+          "action": "replace_relations",
+          "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+          "evidence": [
+            {
+              "url": "https://people.epfl.ch/mark.pauly?lang=en",
+              "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+              "quote": "Ngoc Minh Dang (2016)"
+            },
+            {
+              "url": "https://people.epfl.ch/mark.pauly?lang=en",
+              "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+              "quote": "Past EPFL PhD Students"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+              "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+              "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+            },
+            {
+              "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+              "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+              "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2016</subfield>\n    </datafield>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "person": "ext:epfl:minh-dang",
+      "name": "Minh Dang",
+      "roles": [
+        "phd"
+      ],
+      "relations": [
+        {
+          "type": "researched_advising",
+          "years": [
+            2016,
+            2016
+          ],
+          "role": "phd",
+          "sources": [
+            {
+              "url": "https://www.epfl.ch/labs/gcm/team/",
+              "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+              "quote": "Minh Dang Thesis : Analysis and Synthesis of Structured Variations in 3D Geometries Current"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "primary_source_facts": {
+    "names": [
+      "Ngoc Minh Dang",
+      "Minh Dang"
+    ],
+    "source_person_local_anchors": [
+      {
+        "source": {
+          "source_url": "https://www.epfl.ch/labs/gcm/team/",
+          "url": "https://www.epfl.ch/labs/gcm/team/",
+          "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+          "fetched_at": "2026-10-22T19:04:19+00:00",
+          "status": 200,
+          "year": 2026,
+          "content_type": "text/html; charset=UTF-8",
+          "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-captures.sqlite",
+          "table": "captures"
+        },
+        "person_local_quote": "Minh Dang Thesis : Analysis and Synthesis of Structured Variations in 3D Geometries Current Position: Software Engineer at Facebook AR/VR ",
+        "anchors": [
+          {
+            "name": "Minh Dang",
+            "href": "https://www.linkedin.com/in/nmdang/"
+          },
+          {
+            "name": "Analysis and Synthesis of Structured Variations in 3D Geometries",
+            "href": "https://infoscience.epfl.ch/record/217378"
+          }
+        ]
+      },
+      {
+        "source": {
+          "source_url": "https://people.epfl.ch/mark.pauly?lang=en",
+          "url": "https://people.epfl.ch/mark.pauly?lang=en",
+          "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+          "fetched_at": "2026-10-31T11:13:54+00:00",
+          "status": 200,
+          "year": 2026,
+          "content_type": "text/html; charset=utf-8",
+          "store": "/n/fs/resemble/homogenizing-science/schools/epfl/raw/labpage-audit-captures.sqlite",
+          "table": "captures"
+        },
+        "anchors": [
+          {
+            "name": "Ngoc Minh Dang (2016)",
+            "href": "http://dx.doi.org/10.5075/epfl-thesis-6940",
+            "parent_quote": "Quentin Becker (2025) , Sofien Bouaziz (2015) , Duygu Ceylan (2014) , Ngoc Minh Dang (2016) , Mario Moacir Deuss (2015) , Alexandru Eugen Ichim (2017) , Mina Konakovic (2019) , Uday Kusupati (2025) , Stefan Lienhard (2017) , Yingying Ren (2024) , Yuliy Gennadievich Schwartzburg (2015) , Anastasia Tkach (2018) , Ziqi Wang (2021)",
+            "preceding_heading": "Past EPFL PhD Students"
+          }
+        ]
+      }
+    ],
+    "institutional_exact_metadata": {
+      "source": {
+        "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+        "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+        "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+      },
+      "sha256_verified": true,
+      "metadata_only": [
+        {
+          "tag": "024",
+          "subfields": [
+            {
+              "code": "2",
+              "value": "doi"
+            },
+            {
+              "code": "a",
+              "value": "10.5075/epfl-thesis-6940"
+            }
+          ]
+        },
+        {
+          "tag": "245",
+          "subfields": [
+            {
+              "code": "a",
+              "value": "Analysis and Synthesis of Structured Variations in 3D Geometries"
+            }
+          ]
+        },
+        {
+          "tag": "260",
+          "subfields": [
+            {
+              "code": "a",
+              "value": "Lausanne"
+            },
+            {
+              "code": "b",
+              "value": "EPFL"
+            },
+            {
+              "code": "c",
+              "value": "2016"
+            }
+          ]
+        },
+        {
+          "tag": "502",
+          "subfields": [
+            {
+              "code": "a",
+              "value": "Prof. Pierre Dillenbourg (président) ; Prof. Mark Pauly (directeur de thèse) ; Prof. Sabine Süsstrunk, Prof. Peter Wonka, Prof. Michael Wand (rapporteurs)"
+            }
+          ]
+        },
+        {
+          "tag": "700",
+          "subfields": [
+            {
+              "code": "a",
+              "value": "Dang, Ngoc Minh"
+            },
+            {
+              "code": "g",
+              "value": "199221"
+            }
+          ]
+        },
+        {
+          "tag": "720",
+          "subfields": [
+            {
+              "code": "a",
+              "value": "Pauly, Mark"
+            },
+            {
+              "code": "g",
+              "value": "196500"
+            }
+          ]
+        }
+      ]
+    },
+    "both_full_native_inputs": [
+      {
+        "person": "epfl_person_d4d222854f53f92feeea",
+        "name": "Ngoc Minh Dang",
+        "roles": [
+          "phd",
+          "phd_alumnus"
+        ],
+        "relations": [
+          {
+            "type": "researched_membership",
+            "years": [
+              2016
+            ],
+            "role": "phd_alumnus",
+            "years_basis": "owned_printed_EPFL_doctoral_alumni_year",
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Ngoc Minh Dang (2016)"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Past EPFL PhD Students"
+              }
+            ]
+          },
+          {
+            "type": "thesis_adviser",
+            "role": "phd",
+            "years": [
+              2016
+            ],
+            "years_basis": "explicit_institutional_doctoral_thesis_issue_event",
+            "degree_conferral_not_asserted": true,
+            "programme_span_not_asserted": true,
+            "sources": [
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+                "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+                "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+                "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+                "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2016</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+                "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+                "quote": "<datafield tag=\"502\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Prof. Pierre Dillenbourg (président) ; Prof. Mark Pauly (directeur de thèse) ; Prof. Sabine Süsstrunk, Prof. Peter Wonka, Prof. Michael Wand (rapporteurs)</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+                "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+                "quote": "<datafield tag=\"700\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Dang, Ngoc Minh</subfield>\n        <subfield code=\"g\">199221</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+                "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+                "quote": "<datafield tag=\"720\" ind1=\" \" ind2=\"2\">\n        <subfield code=\"a\">Pauly, Mark</subfield>\n        <subfield code=\"g\">196500</subfield>\n    </datafield>"
+              }
+            ],
+            "title": "Analysis and Synthesis of Structured Variations in 3D Geometries",
+            "matched_directors": [
+              "Mark Pauly"
+            ],
+            "identity_basis": "literal_same_SCIPER_author",
+            "exact_capture_bytes_verified": true,
+            "original_collection_response_not_claimed_recovered": true
+          }
+        ],
+        "corrections": [
+          {
+            "action": "replace_relations",
+            "reason": "Replace inherited capture/aggregate observation dates with source-bound doctoral and lab episodes. Preserve supported historical/later memberships, typed adviser facts and explicit unresolved source claims. Original collection and frozen full before-member remain provenance.",
+            "evidence": [
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Ngoc Minh Dang (2016)"
+              },
+              {
+                "url": "https://people.epfl.ch/mark.pauly?lang=en",
+                "sha256": "ac068d6119e6a07b74ce5a3aa36e836b41ead5e4c450797f8e0e48da58b1f3ad",
+                "quote": "Past EPFL PhD Students"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+                "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+                "quote": "<datafield tag=\"245\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Analysis and Synthesis of Structured Variations in 3D Geometries</subfield>\n    </datafield>"
+              },
+              {
+                "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=ListRecords&resumptionToken=marcxml///com_20.500.14299_1/136100",
+                "sha256": "ec729ec8135bbf91b9e3886b38ce61187ba14cbbf37d7dafda84d82935adf1f8",
+                "quote": "<datafield tag=\"260\" ind1=\" \" ind2=\" \">\n        <subfield code=\"a\">Lausanne</subfield>\n        <subfield code=\"b\">EPFL</subfield>\n        <subfield code=\"c\">2016</subfield>\n    </datafield>"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "person": "ext:epfl:minh-dang",
+        "name": "Minh Dang",
+        "roles": [
+          "phd"
+        ],
+        "relations": [
+          {
+            "type": "researched_advising",
+            "years": [
+              2016,
+              2016
+            ],
+            "role": "phd",
+            "sources": [
+              {
+                "url": "https://www.epfl.ch/labs/gcm/team/",
+                "sha256": "8dd20f149b9a8dea54ba900ea6aaddf3515e0ce392da154c7408cc23ff18a10d",
+                "quote": "Minh Dang Thesis : Analysis and Synthesis of Structured Variations in 3D Geometries Current"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "identity_finding": "Positive within-lab same-title/doctoral-DOI/director/author chain, no global merge. Preserve both histories/roles and refresh any guarded corrected member preimage after a separately approved exact merge.",
+    "scientific_identity_or_guard_approval": false
+  },
+  "qualification": "Metadata-only identity proposal. No thesis methods, global merge, programme interval or degree-conferral claim. Identity and guard must receive the same exact independent approval and be applied together before rebuilding."
+}
